@@ -263,6 +263,7 @@ jobs:
         run: |
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
+          python3 -I -B results/komornik-upper-gaps/check-sparse.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py

@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Sums of geometric powers
 
-Two partial results address different notions of coverage. [Erdős–Graham 349](results/erdos-349-geometric-completeness/) gives a residue criterion for integer floors with algebraic bases below the plastic constant. [Komornik’s upper gaps](results/komornik-upper-gaps/) gives a dichotomy for sums of scaled Pisot spectra and removes the restriction on squares in the lower range of the gap problem. Both problems remain open in full.
+Two partial results address different notions of coverage. [Erdős–Graham 349](results/erdos-349-geometric-completeness/) gives a residue criterion for integer floors with algebraic bases below the plastic constant. [Komornik’s upper gaps](results/komornik-upper-gaps/) gives a dichotomy for sums of scaled Pisot spectra and removes the restriction on squares in the lower range of the gap problem. A separate [sparse remainder argument](results/komornik-upper-gaps/sparse-remainders.md) proves vanishing binary gaps for almost every base from one up to the positive root of the quartic in the proof. Both problems remain open in full.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
