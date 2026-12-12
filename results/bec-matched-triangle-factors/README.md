@@ -33,3 +33,5 @@ The [full-capacity variant](PREBOOKED-FULL-CAPACITY-MARKS.md) removes the size l
 The [connected-clique extension](PREBOOKED-CONNECTED-CLIQUES.md) allows edges between booked cliques through marked slots, with an explicit charge for affected fillers.
 
 The [unmarked-interface extension](PREBOOKED-UNMARKED-INTERFACES.md) permits edges with neither endpoint marked and preserves the light row bounds after conditioning on packing those interfaces.
+
+The [growing-degree variant](PREBOOKED-GROWING-UNMARKED-DEGREE.md) permits unbounded unmarked external degree by conditioning the layout of whole filler pools before their internal permutations.
