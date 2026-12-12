@@ -1,0 +1,63 @@
+# A local palette restriction for the six-color bowtie
+
+**Partial result for [issue 1809](https://github.com/1337isnot1337/solved-conjectures/issues/1809).** Give every vertex of a complete graph exactly $d$ neighbors in each of six colors, where $d$ is a positive integer. The graph has $6d+1$ vertices. A rainbow bowtie consists of two triangles sharing exactly one vertex and using all six colors once. This is one case of [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [December 2026 open regimes](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741) separate it from the case of disjoint triangles.
+
+**Lemma.** Fix a vertex $v$. Write $t(P)$ for the number of rainbow triangles through $v$ with unordered color triple $P$. Call a triple **heavy** when $t(P)\ge6d/5$. If $v$ is not the center of a rainbow bowtie, then, after a permutation of the colors depending on $v$, the heavy triples include all members of at least one row below.
+
+| Size | Required triples |
+| ---: | --- |
+| 4 | 012 034 135 245 |
+| 6 | 012 013 023 135 235 045 |
+| 7 | 012 013 124 234 135 235 145 |
+| 10 | 012 013 023 123 014 024 124 034 134 234 |
+
+For example, if some color belongs to no heavy triple through $v$, all ten triples avoiding that color are heavy. Each of the first three rows uses every color. This implication also holds at small degrees whenever its hypotheses hold.
+
+## Proof
+
+The triples occurring at $v$ contain no complementary pair. Triangles on complementary palettes cannot share an edge, so if both contain $v$ they give the required bowtie. Extend the occurring triples arbitrarily to a family $X$ choosing exactly one triple from each complementary pair. Write $H$ for the heavy triples, a subset of $X$.
+
+Let $A_a$ be the $d$ neighbors joined to $v$ in color $a$. A test consists of a nonnegative integer matrix $W$ of order six and a set $F$ of triples. For the edge $xy$ with $x\in A_a$, $y\in A_b$ and color $c$, assign cost $W_{ac}+W_{bc}$. Count each unordered edge outside $v$ once. Each $x\in A_a$ sees $d$ edges of each color except for only $d-1$ edges of color $a$ after deleting $v$. Thus total cost is
+
+```math
+d^2\sum_{a,c}W_{ac}-dT,\qquad T=\sum_a W_{aa}.
+```
+
+For $a\ne b$ define a symmetric lower bound for the repeated-color and free cases
+
+```math
+m_{ab}=\min\{W_{ac}+W_{bc}: c\in\{a,b\}\text{ or }\{a,b,c\}\in F\}.
+```
+
+For each triple $P$ let $L(P)$ be the maximum of zero and the six values $m_{ab}-W_{ac}-W_{bc}$ over orderings $(a,b,c)$ of $P$. An edge between different sets costs at least $m_{ab}$ except for a possible loss at most $L(P)$ if it makes a rainbow triangle with $v$ on palette $P$. Edges within a set have nonnegative cost. Each test used below satisfies
+
+```math
+T>0,\qquad \sum_{a\lt b}m_{ab}=\sum_{a,c}W_{ac}.
+```
+
+There are $d^2$ edges between each two sets. Comparing the two counts of total cost gives
+
+```math
+dT\le\sum_{P\in X}L(P)t(P).
+```
+
+Consequently the following two conditions together are impossible.
+
+1. Every member of $H$ has loss zero.
+2. The sum of the losses on $X$ is at most $5T/6$.
+
+Indeed, if every loss on $X$ is zero we already have a contradiction. Otherwise the right side is strictly less than $6d/5$ times the sum of those losses, since every positive loss on $X$ belongs to a triple outside $H$.
+
+## Finite check
+
+The [standard-library checker](check_local.py) contains the six tests, with each matrix written as six strings of digits. It checks the trace and sum identities, computes all losses and allows every permutation of the colors. It enumerates the $2^{10}$ choices of $X$ by pairing each triple containing zero with its complement. The property being tested is invariant under color permutations, so it skips a family only if obtained by a permutation of one already checked.
+
+For each representative, the checker enumerates every subset $H$ of its ten triples. It accepts a subset if it includes a relabeling of a row of the table. In every other case it finds a test satisfying both impossible conditions. This proves the lemma. The search that suggested the six matrices used linear programming. The proof uses only the supplied small integers.
+
+From the repository root run `python3 research/erdos-tuza-rainbow-bowtie/check_local.py` with assertions enabled. The count is 756 labeled row patterns, 13 orbits of completions, 1,024 completions and 11,809 subsets requiring exclusion over the 13 representatives.
+
+## Remaining question
+
+The row and permutation can vary from vertex to vertex. The [disjoint-triangles theorem](../erdos-tuza-rainbow-triangles/proof.md) gives two complementary palettes somewhere for $d\ge104$. To answer the bowtie question affirmatively one must still force complementary palettes at the same vertex for all sufficiently large admissible orders. The local tests alone do not do this.
+
+Cinna Davis and GPT-6.3 Astra, 12 December 2026. Computer-assisted partial result. No independent mathematical review or Lean verification.
