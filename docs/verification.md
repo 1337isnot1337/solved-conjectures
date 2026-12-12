@@ -4,6 +4,10 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Yan–Peng’s sparse hypergraph conjecture
+
+Read the [proof](../results/yan-peng-sparse-perfection/PROOF.md), [embedding lemma](../results/yan-peng-sparse-perfection/PACKING.md), [exact extension theorem](../results/yan-peng-sparse-perfection/EXTENSIONS.md) and [self-audit](../results/yan-peng-sparse-perfection/AUDIT.md). Run `python3 results/yan-peng-sparse-perfection/sparse_check.py` to check examples of the collision bounds, vertex sampling, partial injections, switching and parameter inequalities in exact arithmetic. The general results follow from the written argument.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
