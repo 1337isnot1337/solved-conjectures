@@ -1,0 +1,13 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d1192';w.mkdir(exist_ok=True)
+for term in ['"additive bases" AND "mean square"','"Erdős 1192"','"additive basis" AND "square mean"','"additive basis" AND "second moment"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':75}))
+for i,term in enumerate(['Erdős 1192','additive bases','additive basis','square mean']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/1192','https://www.erdosproblems.com/forum/thread/1192','https://www.ulam.ai/research/erdos1192.pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/1192.lean','https://erdosproblemaday.com/report/1192','https://users.renyi.hu/~p_erdos/1980-03.pdf','https://www.erdosproblems.com/forum/thread/1192/proof-claims','https://export.arxiv.org/api/query?search_query=all:%22additive%20basis%22&sortBy=submittedDate&sortOrder=descending&max_results=70','https://raw.githubusercontent.com/openai/math/main/overview.tex']):add(f'src{i}',url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 1192" OR "Erdős #1192" OR "square-mean" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 1192" OR "square mean"','repo:FlareZ123/sniper "Erdős 1192" OR "square mean"','repo:1337isnot1337/solved-conjectures "additive basis" OR "1192" in:comments']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'120'").replace("timeout=50","timeout=150").replace("max_workers=4","max_workers=2"))

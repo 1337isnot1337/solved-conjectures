@@ -1,0 +1,30 @@
+import os, json, subprocess, pathlib, concurrent.futures as cf, urllib.parse as u
+w=pathlib.Path(os.environ['W'])/'sailscan'
+w.mkdir(exist_ok=True)
+qs={}
+def add(k,url):qs[k]=url
+for term in ['"Steiner triple" AND sail','"Ramsey theory on Steiner triples"','"linear triple systems" AND Ramsey','"monochromatic sail"','"Steiner triple" AND "fan"','"Steiner triple" AND "block colorings"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':75}))
+for id in ['W2755279689','W3107619927','W4296905093','W4318016882']: add(id,'https://api.openalex.org/works?filter=cites:'+id+'&per_page=100')
+for id in ['DOI:10.1002/jcd.21585','arXiv:2011.13678','DOI:10.1016/j.disc.2020.112258']: add('s'+str(len(qs)), 'https://api.semanticscholar.org/graph/v1/paper/'+id+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000')
+for i,term in enumerate(['Steiner triple','monochromatic sail','linear triple systems']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+add('openai','https://raw.githubusercontent.com/openai/math/main/CONTENTS.md')
+add('arxiv','https://export.arxiv.org/api/query?search_query=all:%22Steiner%20triple%20systems%22&sortBy=submittedDate&sortOrder=descending&max_results=75')
+add('repo','gh:search/issues?'+u.urlencode({'q':'repo:1337isnot1337/solved-conjectures "sail" in:title,body','per_page':100}))
+add('registry','gh:search/issues?'+u.urlencode({'q':'repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Steiner triple"','per_page':100}))
+add('registry2','gh:search/issues?'+u.urlencode({'q':'repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "sail"','per_page':100}))
+add('ghrepos','gh:search/repositories?'+u.urlencode({'q':'"steiner triple" ramsey','per_page':100}))
+def go(k):
+ url=qs[k]
+ cmd=['gh','api',url[3:]] if url.startswith('gh:') else ['curl','--silent','--show-error','-L','--max-time','35',url]
+ try:
+  r=subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=50)
+  (w/k).write_bytes(r.stdout)
+  try:
+   js=json.loads(r.stdout); print(k,len(r.stdout),list(js)[:4] if isinstance(js,dict) else len(js),str(js.get('message',''))[:110] if type(js)==dict else '',flush=True)
+  except:print(k,len(r.stdout),r.stdout[:80],r.stderr[:60],flush=True)
+ except Exception as e: print(k,e)
+(w/'urls.json').write_text(json.dumps(qs))
+with cf.ThreadPoolExecutor(max_workers=4) as p:list(p.map(go,qs))

@@ -1,0 +1,16 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d1060';w.mkdir(exist_ok=True)
+for term in ['"k sigma k"','"Erdős 1060"','"divisor sum" AND "multiplicity"','"divisibility chain" AND "fibers"','"kσ(k)"','"A327153" OR "A212490"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':75}))
+for i,term in enumerate(['Erdős 1060','divisor sum','kσ(k)']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/1060','https://www.erdosproblems.com/forum/thread/1060','https://www.hugendubel.info/annot/564C42696D677C7C393738303338373230383630327C7C504446.pdf%3Fsq%3D1','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/1060.lean','https://www.erdosproblemaday.com/report/1060','https://raw.githubusercontent.com/cubres/erdos-1060-research/fc5ec4d6a77f8869ea5945bf72aa5ff752411cda/research/report-source.md','https://www.erdosproblems.com/forum/thread/1060/proof-claims','https://export.arxiv.org/api/query?search_query=all:%22divisor%20sum%22&sortBy=submittedDate&sortOrder=descending&max_results=70','https://raw.githubusercontent.com/openai/math/main/overview.tex','https://raw.githubusercontent.com/conjectures-io/conjectures-contribution/main/contributions/erdos-1060/index.md','https://api.openalex.org/works?search=sum%20divisors%20Kominers&per_page=100','https://www.ulam.ai/research/erdos1060.pdf','https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml','https://scottkom.com/assets/articles/Kominers_ksigmak.pdf','https://raw.githubusercontent.com/gyulev2718-arch/erdos1060/main/powerful_divisor_fibers_paper.pdf','https://cs.uwaterloo.ca/journals/JIS/VOL26/Pongsriiam/pong43.pdf','https://oeis.org/A327153/internal','https://oeis.org/A212490/internal','https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','https://github.com/cubres/erdos-1060-research','https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/reductions/Erdos1060.erdos_1060.parts.i.R1.lean','https://api.crossref.org/works?query.bibliographic=Kominers%20multiplicity%20divisor%20sum&rows=20']):
+ add('src'+str(i),url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 1060" OR "Erdős #1060" OR "kσ(k)" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 1060" OR "kσ(k)"','repo:FlareZ123/sniper "Erdős 1060" OR "kσ(k)"','repo:1337isnot1337/solved-conjectures "Erdős 1060" OR "kσ(k)" in:comments','repo:google-deepmind/formal-conjectures repo:leanprover-community/mathlib4 "1060" "Erdos"','repo:the-omega-institute/trureturing "k sigma k"','repo:lefttosolve2/open-math-agents "Erdős 1060" OR "Erdos #1060"']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+for i,term in enumerate(['erdos1060','"Erdős 1060"','"Erdos-1060"']):
+ add('repo'+str(i),'gh:search/repositories?'+u.urlencode({'q':term,'per_page':55}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'115'").replace("timeout=50","timeout=140").replace("max_workers=4","max_workers=2"))

@@ -1,0 +1,13 @@
+import subprocess as sp, json,re,sys,os,pathlib
+w=pathlib.Path(os.environ['W'])
+q='query{repository(owner:"1337isnot1337",name:"solved-conjectures"){'+''.join(f'n{n}: issueOrPullRequest(number:{n})'+'{...on Issue{stateReason title state comments(last:3){nodes{createdAt body url}}} ...on PullRequest{title state comments(last:3){nodes{createdAt body url}}}} ' for n in sys.argv[2:])+'}}'
+for i in range(5):
+ p=sp.run(['gh','api','graphql','-f','query='+q],capture_output=True,text=True)
+ if p.returncode==0:break
+ print(p.stderr[:110])
+r=json.loads(p.stdout)['data']['repository']
+(w/sys.argv[1]).write_text(json.dumps(r))
+for n,v in r.items():
+ print(n,v['state'],v.get('stateReason'))
+ if not v['comments']['nodes']:continue
+ t=v['comments']['nodes'][-1];print(t['createdAt'],' '.join(re.sub(r'\]\([^)]+\)',']',t['body']).split())[:350])

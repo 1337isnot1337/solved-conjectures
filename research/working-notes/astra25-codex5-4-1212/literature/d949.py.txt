@@ -1,0 +1,16 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d949';w.mkdir(exist_ok=True)
+for term in ['"sum-free" AND "continuum"','"Erdős 949"','"sum-free" AND "singular cardinal"','"sumsets" AND "cardinal"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':75}))
+for i,term in enumerate(['Erdős 949','sum-free','singular continuum']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/949','https://www.erdosproblems.com/forum/thread/949','https://users.renyi.hu/~p_erdos/1977-27.pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/949.lean','https://www.erdosproblemaday.com/report/949','https://raw.githubusercontent.com/Dominik-O22/erdos949-regular/main/docs/zfc.md','https://www.erdosproblems.com/forum/thread/949/proof-claims','https://export.arxiv.org/api/query?search_query=all:%22sum-free%22&sortBy=submittedDate&sortOrder=descending&max_results=70','https://raw.githubusercontent.com/openai/math/main/overview.tex','https://raw.githubusercontent.com/conjectures-io/conjectures-contribution/main/contributions/erdos-949/index.md','https://api.openalex.org/works?filter=cites:W2113268225&per_page=200','https://erdosproblemaday.com/submission/m5yv8g','https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml']):
+ add('src'+str(i),url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 949" OR "Erdős #949" OR "sum-free avoidance" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 949" OR "sum-free" "continuum"','repo:FlareZ123/sniper "Erdős 949" OR "sum-free" "continuum"','repo:1337isnot1337/solved-conjectures "Erdős 949" OR "949" "sum-free" in:comments','repo:google-deepmind/formal-conjectures repo:leanprover-community/mathlib4 "949" "Erdos"','repo:the-omega-institute/trureturing "sum-free" "continuum"','repo:lefttosolve2/open-math-agents "Erdős 949" OR "Erdos #949"']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+for i,term in enumerate(['erdos949','"Erdős 949"','"sum-free" continuum']):
+ add('repo'+str(i),'gh:search/repositories?'+u.urlencode({'q':term,'per_page':55}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'130'").replace("timeout=50","timeout=165").replace("max_workers=4","max_workers=2"))

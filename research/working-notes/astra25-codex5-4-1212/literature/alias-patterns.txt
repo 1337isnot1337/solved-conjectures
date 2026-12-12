@@ -1,0 +1,5 @@
+reg term='[Ee]rd[oő]s[_# ./-]*([Pp]roblem)?[_# ./-]*0?810\b|[Bb]urr.{0,40}[Ss].s.{0,35}([Cc]4|[Ff]our)|[Cc]ross.free [Mm]atching|[Rr]ainbow ([Ff]our.?[Cc]ycle|[Cc]_?4)|[Ff]ooling set'
+breg term='2612[.]05763|[Bb]abson.{0,60}([Ii]ntegral|[Ss]teingr)|[Mm]ahonian [Pp]attern|[Vv]incular.{0,60}([Pp]attern|[Ii]ntegral)|[Ii]ntegral.{0,60}[Vv]incular'
+reg1060 term='[Ee]rd[oő]s[_# ./-]*([Pp]roblem)?[_# ./-]*1060([^0-9]|$)|[Kk]σ[(][Kk][)]|[Kk]ominers.{0,45}([Dd]ivisor|[Ss]igma)|A327153|A212490|[Pp]owerful [Dd]ivisor'
+reg58 term='[Bb]orwein.{0,30}[Cc]hoi|[Cc]yclotomic.{0,20}[Ll]ittlewood|[Ll]ittlewood.{0,20}[Cc]yclotomic|[Kk]evin.{0,5}[Ff]athi'
+reg864 term='[Ee]rd[oő]s[_# ./-]*([Pp]roblem)?[_# ./-]*864([^0-9]|$)|A389182|[Oo]ne.[Rr]epeated.[Ss]um|[Ff]reud.{0,40}[Ss]idon|[Ss]idon.{0,40}[Ff]reud|[Mm]irror.[Cc]ore'

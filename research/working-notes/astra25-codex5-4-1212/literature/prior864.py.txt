@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,re
+for x in sorted(Path('d864').glob('*')):
+ if not re.match('(d|gh|repo|hex|pal|src5$)',x.name): continue
+ try:j=json.loads(x.read_bytes())
+ except:continue
+ if x.name=='src5':
+  print('zenodo',j['metadata']['title'][:108],len(j['files']));continue
+ seq=j.get('items',j.get('data',j.get('works',j.get('results',[]))))
+ pick=[]
+ for v in seq:
+  a=str(v.get('title',v.get('full_name',v.get('attributes',{}).get('titles',''))))
+  if len(seq)<4 or re.search('Sidon|Erd.?s.{0,5}864|864|one repeated sum|389182|Freud|one exceptional',a,re.I):
+   t=(str(v.get('number',v.get('id','')))+' '+a)[:115]
+   if t not in pick:pick.append(t)
+ print(x.name,len(seq),str(pick[:3])[:250])

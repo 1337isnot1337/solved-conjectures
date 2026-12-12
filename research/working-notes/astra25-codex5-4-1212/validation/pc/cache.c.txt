@@ -1,0 +1,59 @@
+#define _GNU_SOURCE
+#include <fcntl.h>
+#include <openssl/sha.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <sys/types.h>
+#include <sys/wait.h>
+#include <sys/stat.h>
+#include <sys/mman.h>
+#include <errno.h>
+/* Memoize exact stdout of two deterministic Pandoc conversions. All other
+   invocations are passed through. Never cache nonzero exits or diagnostics. */
+static void fail(char *m) {perror(m);exit(111);}
+static void copydata(int fd,int out,SHA256_CTX *key) {
+ unsigned char b[65536];ssize_t n;
+ while ((n=read(fd,b,sizeof b))>0) {
+    if(key)SHA256_Update(key,b,n);
+    if(out>=0)for (ssize_t i=0;i<n;){
+       ssize_t w=write(out,b+i,n-i);if(w<=0)fail("cache write");i+=w;
+    }
+ }
+ if (n<0)fail("cache read");
+}
+int main(int argc, char **argv) {
+ char *bin=getenv("PC_BIN"),*dir=getenv("PC_DIR"),*version=getenv("PC_ID");
+ if(!bin||!dir||!version) return 112;
+ int tohtml=argc==7 && !strcmp(argv[1],"--from") && !strcmp(argv[2],"json") && !strcmp(argv[3],"--to") && !strcmp(argv[4],"html5") && !strcmp(argv[5],"--mathml") && !strcmp(argv[6],"--wrap=none");
+ int markdown=argc==6 && !strcmp(argv[1],"--from") && !strcmp(argv[2],"markdown+gfm_auto_identifiers+autolink_bare_uris+tex_math_single_backslash+tex_math_dollars+task_lists-smart") && !strcmp(argv[3],"--to") && !strcmp(argv[4],"json") && argv[5][0]=='/';
+ if(!tohtml&&!markdown){execv(bin,argv);fail("pandoc");}
+ SHA256_CTX key; SHA256_Init(&key); SHA256_Update(&key,version,strlen(version)+1);
+ for(int i=1;i<argc;i++) SHA256_Update(&key,argv[i],strlen(argv[i])+1);
+ if(markdown){
+   int file=open(argv[5],O_RDONLY);if(file<0)fail("source");
+   copydata(file,-1,&key);close(file);
+ } else {
+   int file=memfd_create("stdin",0); if(file<0)fail("stdin");
+   copydata(0,file,&key);lseek(file,0,SEEK_SET);if(dup2(file,0)<0)fail("restore");close(file);
+ }
+ unsigned char sha[32];SHA256_Final(sha,&key);
+ char path[4096],tmp[4160];int len=snprintf(path,sizeof path,"%s/",dir);
+ if(len>3900||len<0)return 113;
+ for(int i=0;i<32;i++)sprintf(path+len+2*i,"%02x",sha[i]);
+ int stored=open(path,O_RDONLY);
+ if (stored>=0){copydata(stored,1,NULL);return 0;}
+ snprintf(tmp,sizeof tmp,"%s.XXXXXX",path);
+ int of=mkstemp(tmp),ef=memfd_create("diagnostics",0);
+ if(of<0||ef<0)fail("tmp");
+ pid_t pid=fork(); if(pid<0)fail("fork");
+ if(!pid){if(dup2(of,1)<0||dup2(ef,2)<0)fail("redir");close(of);close(ef);execv(bin,argv);fail("pandoc");}
+ int rc; if(waitpid(pid,&rc,0)!=pid)fail("waitpid");
+ int status=WIFEXITED(rc)?WEXITSTATUS(rc):128+WTERMSIG(rc);
+ off_t errs=lseek(ef,0,SEEK_CUR);
+ lseek(of,0,SEEK_SET);lseek(ef,0,SEEK_SET);
+ copydata(ef,2,NULL);copydata(of,1,NULL);
+ if(!status&&!errs){if(rename(tmp,path)<0)fail("store");}else unlink(tmp);
+ return status;
+}

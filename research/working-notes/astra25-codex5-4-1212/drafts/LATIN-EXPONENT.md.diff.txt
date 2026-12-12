@@ -1,0 +1,35 @@
+--- e946fc78c/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-EXPONENT.md
++++ early-draft/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-EXPONENT.md
+@@ -34,15 +34,12 @@
+ More precisely the following assertions hold.
+
+-**Upper bound.** There are absolute $`c,C>0`$ such that, with probability at least $`1-\exp(-c n^\beta)`$ for sufficiently large $`n`$, **all** selections $`S`$ of size $`m\ge Cn^\beta`$ satisfy
+-
+-```math
+- B(S)\ \ge\ c n^3 (m/n^2)^\sigma .
+-```
+-
+-**Lower bound and matching examples.** For each $`D>0`$ and $`\eta>0`$, every sufficiently large square with at most $`Dn^2`$ intercalates (rectangles with both diagonals repeated) has $`R(L)\ge n^{\beta-\eta}`$. Also for every $`n^\beta\le m\le n^2`$ it has **some** selection of size $`m`$ with
+-
+-```math
+- B(S)\ \le\ C_{D,\eta} n^3 (m/n^2)^{\sigma-\eta}.
+-```
++1. There are absolute $`c,C>0`$ such that, with probability at least $`1-\exp(-c n^\beta)`$ for sufficiently large $`n`$, **all** selections $`S`$ of size $`m\ge Cn^\beta`$ satisfy
++   ```math
++    B(S)\ \ge\ c n^3 (m/n^2)^\sigma .
++   ```
++2. For each $`D>0`$ and $`\eta>0`$, every sufficiently large square with at most $`Dn^2`$ intercalates (rectangles with both diagonals repeated) has $`R(L)\ge n^{\beta-\eta}`$. Also for every $`n^\beta\le m\le n^2`$ it has **some** selection of size $`m`$ with
++   ```math
++    B(S)\ \le\ C_{D,\eta} n^3 (m/n^2)^{\sigma-\eta}.
++   ```
+
+ [Kwan, Sah and Sawhney, Theorem 1.1](https://arxiv.org/pdf/2106.11932#page=2) give $`(1+o(1))n^2/4`$ intercalates with high probability, so these assertions prove the convergence.
+@@ -136,6 +133,6 @@
+
+ ```math
+- d\tau^{j-1}\ \ge
+- \ n^{5-j}(\epsilon p)^{\sigma-1}\kappa^{j-1}
++ d\tau^{j-1}\ \ge\
++ n^{5-j}(\epsilon p)^{\sigma-1}\kappa^{j-1}
+  R^{1-1/\sigma-(j-1)/4}.
+ ```

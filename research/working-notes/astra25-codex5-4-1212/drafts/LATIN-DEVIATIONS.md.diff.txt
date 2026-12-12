@@ -1,0 +1,22 @@
+--- e946fc78c/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-DEVIATIONS.md
++++ early-draft/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-DEVIATIONS.md
+@@ -23,5 +23,5 @@
+ A single cell survives with probability $`d/t^2`$. Suppose that a bad rectangle on rows $`i,i'`$ and columns $`j,j'`$ survives. Reorder so that $`(i,j)`$ and $`(i',j')`$ have the same symbol. The two label differences both equal some $`b\in D`$. The cross differences are $`b+(u_{i'}-u_i)`$ and $`b-(u_{i'}-u_i)`$. Both must be in $`D`$, so $`u_{i'}=u_i`$ and $`v_{j'}=v_j`$. In particular all symbols appearing on the rectangle have label $`b`$.
+
+-There are exactly $`td`$ successful assignments to the label variables attached to a fixed bad rectangle. Choose the common row label and $`b`$, then the column labels and all symbol labels are forced. There are seven variables if the rectangle has three symbols and six if it has two. The survival probabilities are therefore exactly $`d/t^6`$ and $`d/t^5`$, respectively.
++There are exactly $`td`$ successful assignments of the distinct labels attached to a fixed bad rectangle. Choose the common row label and $`b`$, then the column labels and all symbol labels are forced. Here distinct labels means the independent variables, which may take equal values. There are seven variables if the rectangle has three symbols and six if it has two. The survival probabilities are therefore exactly $`d/t^6`$ and $`d/t^5`$, respectively.
+
+ There are at most $`n\binom n2`$ rectangles with a repeated diagonal, as each pair of equal entries specifies one. Delete one cell from each surviving bad rectangle still present. By linearity of expectation some choice gives
+@@ -41,6 +41,6 @@
+
+ ```math
+- \Pr(R(L)\ge m)\ \le
+- \ \exp\big(O(n\log^2 n)\big)
++ \Pr(R(L)\ge m)\ \le\
++ \exp\big(O(n\log^2 n)\big)
+  \left(\frac{C_2 n^{9/2}}{m^{5/2}}\right)^m .
+ ```
+@@ -72,2 +72,3 @@
+
+ [Exact label enumeration](check_block_labels.py) checks each of the two survival probabilities, the single-cell probability and the failure of the block conclusion without the progression restriction. It is a finite check. The proof uses exact counting for all orders. [Search, comparison and scope](RANDOM-LATIN-AUDIT.md) apply to both notes. There is no independent review or Lean certificate.
++

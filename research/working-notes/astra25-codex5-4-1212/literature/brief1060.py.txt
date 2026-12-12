@@ -1,0 +1,12 @@
+import glob,json,re
+for path in sorted(glob.glob('d?')+glob.glob('gh?')+glob.glob('repo?')+glob.glob('pal?')+glob.glob('hex?')):
+ try:q=json.load(open(path))
+ except:continue
+ t=q.get('items',q.get('data',q.get('works',q.get('results',[]))))
+ print(path,len(t),end=' ')
+ st=[]
+ for k in t:
+  a=str(k.get('full_name',k.get('title',k.get('attributes',{}).get('titles',''))))
+  if re.search('1060|sigma\\(?k|powerful divisor|inverse.*sum|divisibility.chain|Kominers|preimages?|sum.of.divisors',a,re.I) or len(t)<6:
+   st.append(str(k.get('number',k.get('id','')))[:12]+' '+a[:90])
+ print('  '.join(st[:6])[:380])

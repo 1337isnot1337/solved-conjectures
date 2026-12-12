@@ -1,0 +1,18 @@
+exec(open('chk810.py').read().split('print(p[')[0])
+def order():
+ ranked=parse_results(s)
+ flags={'✅':'full','🟢':'partial','🟡':'partial','⬜':'none'}
+ assert [(a,flags[e])for _,a,e in ranked]==[(z['slug'],z['status'])for z in t if z['scope']=='result']
+ S={z['slug']for z in t}; expected=[a for _,a,e in ranked]
+ for a in re.findall(r'\]\((?:\./)?results/([^/\)#]+)/',s):
+  if a in S and a not in expected:expected.append(a)
+ ids=[z['slug'] for z in t]
+ print('fallback',len(ids)-len(expected))
+ for a in re.findall(r'(?m)^\| [^\n]+?\]\(results/([^/\)#]+)/',Path('hostedcontents').read_text()):
+  if a in S and a not in expected:expected.append(a)
+ print(len(expected),len(ids),set(ids)-set(expected), 'matching',expected==ids)
+ print('first different',next(((i,a,b)for i,(a,b) in enumerate(zip(expected,ids))if a!=b),None))
+ print('result position decomposed',expected.index(slug)+1,ids.index(slug)+1)
+ print('math nodes',sum(Path(x).read_text().count('<math')for x in Path('.').glob('page-*')))
+ print('partial order', [a for a in expected if a in set(z['slug']for z in t if z['scope']=='partial')]==[z['slug']for z in t if z['scope']=='partial'])
+order()

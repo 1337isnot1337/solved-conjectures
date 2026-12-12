@@ -1,0 +1,101 @@
+import collections,json,pathlib,subprocess as sp,os,sys,datetime,re
+w=pathlib.Path(os.environ['W'])
+r=w/sys.argv[1];r.mkdir(exist_ok=True)
+def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
+def save(name,data): (r/name).write_text(json.dumps(data))
+def call(query,var):
+ for _ in range(13):
+  proc=sp.run(['gh','api','graphql','--input','-'],input=json.dumps(dict(query=query,variables=var)),text=True,capture_output=True)
+  try:
+   data=json.loads(proc.stdout);assert not data.get('errors'),data['errors'][0]['message']
+   return data['data']['repository']
+  except Exception as e:print(now(),str(e)[:160],proc.stderr[:95],flush=True)
+ raise RuntimeError('could not retrieve data')
+def page(field,args,fields,count=80):
+ f=field.split('(')[0];cs=None;seen={}
+ while True:
+  query='query($cs:String){repository(owner:"1337isnot1337",name:"solved-conjectures"){'+field+'(first:'+str(count)+',after:$cs,'+args+'){totalCount pageInfo{hasNextPage endCursor} nodes{'+fields+'}}}}'
+  d=call(query,dict(cs=cs))[f];seen.update({v['number']:v for v in d['nodes']})
+  print(now(),field,args[:18],len(seen),d['totalCount'],flush=True)
+  if not d['pageInfo']['hasNextPage']:break
+  cs=d['pageInfo']['endCursor']
+ return list(seen.values())
+comments=collections.defaultdict(dict)
+for name in ('comments.jsonl',):
+ for line in (w/name).read_text().splitlines():
+  n,i,t,b=json.loads(line);comments[n][i]=(t,b)
+for c in json.loads((w/'entryrecent.json').read_text()):
+ n=int(c['issue_url'].split('/')[-1]);comments[n][c['id']]=(c['created_at'],c['body'])
+for prev in sorted(w.glob('rc*/comments.jsonl')):
+ if not prev.is_file(): continue
+ for line in prev.read_text().splitlines():
+  n,i,t,b=json.loads(line);comments[n][i]=(t,b)
+def add(n,d):
+ for c in d['nodes']:comments[n][c['databaseId']]=(c['createdAt'],c['body'])
+def dump():
+ with (r/'comments.jsonl').open('w') as f:
+  for n in sorted(comments):
+   for i,(t,b) in sorted(comments[n].items()): f.write(json.dumps([n,i,t,b])+'\n')
+common='number title body createdAt updatedAt state labels(first:10){nodes{name}} comments(last:10){totalCount nodes{databaseId createdAt body}}'
+prfields='baseRefName headRefOid headRefName changedFiles mergeStateStatus mergeable reviewDecision closingIssuesReferences(first:60){nodes{number}} commits(last:1){nodes{commit{statusCheckRollup{state}}}}'
+def collect(k,params,fields,size=70):
+ path=r/(k+'.raw')
+ if path.exists() and not os.environ.get('FRESH'):return json.loads(path.read_text())
+ p=page(k,params,fields,size);save(path.name,p);return p
+islist=collect('issues','states:OPEN,orderBy:{field:CREATED_AT,direction:ASC}',common)
+openissues=[]
+for v in islist:
+ n=v['number'];add(n,v['comments'])
+ openissues.append({**v,'created_at':v['createdAt'],'updated_at':v['updatedAt'],'comments':v['comments']['totalCount'],'labels':v['labels']['nodes']})
+save('opens.json',openissues);dump()
+ps=collect('pullRequests','states:OPEN,orderBy:{field:CREATED_AT,direction:ASC}',common+' '+prfields,45)
+save('status.json',ps)
+prs=[]
+for v in ps:
+ n=v['number'];add(n,v['comments']);prs.append({**v,'updated_at':v['updatedAt'],'head':{'sha':v['headRefOid'],'ref':v['headRefName']},'base':{'ref':v['baseRefName']}})
+save('prs.json',prs);dump()
+missing=[v for v in islist+ps if len(comments[v['number']])<v['comments']['totalCount']]
+print(now(),'missing comments',[(v['number'],len(comments[v['number']]),v['comments']['totalCount']) for v in missing],flush=True)
+for v in missing:
+ n=v['number'];cursor=None
+ while True:
+  query='query($cur:String){repository(owner:"1337isnot1337",name:"solved-conjectures"){issueOrPullRequest(number:'+str(n)+'){... on Issue{comments(first:100,after:$cur){pageInfo{hasNextPage endCursor} nodes{databaseId createdAt body}}} ... on PullRequest{comments(first:100,after:$cur){pageInfo{hasNextPage endCursor} nodes{databaseId createdAt body}}}}}}'
+  d=call(query,{'cur':cursor})['issueOrPullRequest']['comments'];add(n,d)
+  cursor=d['pageInfo']['endCursor']
+  if not d['pageInfo']['hasNextPage']: break
+ dump()
+closed=call('''query{repository(owner:"1337isnot1337",name:"solved-conjectures"){p:pullRequests(states:[CLOSED,MERGED],first:100,orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number title baseRefName mergedAt closedAt state headRefOid mergeCommit{oid}}} i:issues(states:CLOSED,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){nodes{number title closedAt stateReason}}}}''',{})
+save('closed.json',[[dict(v,closed_at=v['closedAt'],pull_request={'merged_at':v.get('mergedAt')}) for v in closed['p']['nodes']],[dict(v,closed_at=v['closedAt']) for v in closed['i']['nodes']]])
+print(now(),'snapshots',len(openissues),len(prs),sum(map(len,comments.values())),flush=True)
+def git(*args):return sp.check_output(['git',*args],text=True)
+for _ in range(4):
+ if sp.run(['git','fetch','-q','origin','research','main']).returncode==0:break
+else: raise RuntimeError('fetch failed')
+print('refs',git('rev-parse','origin/main','origin/research'),flush=True)
+print('policies',git('diff','--stat','origin/main','origin/research','--','AGENTS.md')[:100],flush=True)
+p=sp.run(['git','cat-file','--batch-check'],input=''.join(v['headRefOid']+'\n' for v in ps),text=True,capture_output=True)
+needed=['refs/pull/'+str(v['number'])+'/head' for v,line in zip(ps,p.stdout.splitlines()) if 'missing' in line]
+print(now(),'need pull objects',len(needed),flush=True)
+if needed:
+ for _ in range(3):
+  if sp.run(['git','fetch','-q','--no-write-fetch-head','origin',*needed]).returncode==0:break
+env=dict(os.environ,W=str(r))
+base=(w/'entry.py').read_text()
+base=base.replace(">'2026-12-11T18:00:00Z'",">'2026-12-12T06:44:00Z'")
+base=base.replace('for n,desc in zip(refs,g):', '''previous=collections.defaultdict(list)
+for line in pathlib.Path("'''+str(w)+'''/rc1448/evidence.tsv").read_text().splitlines():
+ a=line.split(chr(9),3)
+ if a[0].isdecimal() and ':' in a[1]:previous[int(a[0])].append(a[1])
+for n,desc in zip(refs,g):''')
+base=base.replace(" raw=git('diff','--name-only'",''' if previous[n] and previous[n][0].split(':')[0]==refs[n]:
+  for item in previous[n]:
+   f=item.split(':',1)[1]
+   covered[f.split('/')[1 if f.startswith('results/') else 2]].add(n)
+   audit.append((n,item))
+  continue
+ raw=git('diff','--name-only' ''')
+(r/'entry.py').write_text(base)
+print(now(),'start evidence',flush=True)
+with (r/'entry.log').open('w') as f:
+ sp.run(['python3','-u',str(r/'entry.py')],stdout=f,env=env,check=True)
+print(now(),'complete',flush=True)
