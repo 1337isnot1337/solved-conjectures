@@ -8,6 +8,8 @@ Let $`f(N)`$ be the largest length of a strictly increasing list of positive int
 
 The [prime-length argument](prime-windows.md) bounds the total length of disjoint long runs whose marks stay close to quadratics with a common real second derivative. It also excludes a positive-length fraction of marks within bounded error of any single real polynomial of bounded degree. The proof leaves irregular sequences open. [Finite tests](check_prime_windows.py).
 
+The [rounded exponential construction](short-lengths.md) shows why controlling only the short lengths presents a difficulty. At a fixed positive density one can avoid all collisions between lengths through a constant times the square root of $`\log N/\log\log N`$, or even a constant times $`\log N`$ along a subsequence. [Exact examples and longer collisions](check_short.py).
+
 ## A lower bound beyond the square-root scale
 
 The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
