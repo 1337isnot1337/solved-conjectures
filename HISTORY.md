@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Ma's generalized Zalcman conjecture
+
+Added a [written partial theorem](results/ma-zalcman/) covering all but at most finitely many pairs of distinct indices. It identifies the equality cases in the proved range. The threshold on the larger index is existential. The proof uses recent analytic estimates for the diagonal problem. The [audit](results/ma-zalcman/audit.md) discusses an earlier disputed claim, the numerical cross-checks and the absence of independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

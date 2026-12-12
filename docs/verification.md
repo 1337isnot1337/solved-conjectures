@@ -95,6 +95,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Ma’s generalized Zalcman conjecture
+
+Read the [two-index proof](../results/ma-zalcman/) and its [source audit](../results/ma-zalcman/audit.md). Run `python3 -B results/ma-zalcman/check_kernel.py` for finite numerical checks of the radial derivative formulas and the kernel comparison. Run `python3 -B results/ma-zalcman/check_neighbors.py` for exact polynomial checks of 17 chain equations and 17 Milin integrals. The theorem has an analytic proof independent of these checks.
+
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
