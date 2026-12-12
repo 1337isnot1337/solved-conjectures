@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau local limit conjecture
+
+The [proposed proof](results/bks-tableau-local-limit/PROOF.md) bounds the error when replacing each major-index probability by the corresponding Gaussian density. The estimate holds uniformly over all nondegenerate straight shapes. It uses [weighted subsets](results/bks-tableau-local-limit/ROWS.md) and [a relation between hooks and contents](results/bks-tableau-local-limit/HOOKS.md). The [audit](results/bks-tableau-local-limit/AUDIT.md) records the author checks and scope. No independent review or Lean verification.
+
 ## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
 
 The [proposed proof](results/bks-tableau-log-concavity/PROOF.md) gives two-sided exponential bounds in the square root of the partition size for the fraction of shapes failing log-concavity. A [short-hook estimate](results/bks-tableau-log-concavity/SHAPES.md) and Fourier inversion control all interior comparisons for a typical shape. The [audit](results/bks-tableau-log-concavity/AUDIT.md) records the author checks. No independent review or Lean verification.
