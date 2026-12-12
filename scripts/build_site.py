@@ -113,6 +113,7 @@ SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "U
 PARTIAL_CATEGORIES = {
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
+    "frankl-furedi-zero-two": "Graph theory and discrete geometry",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
@@ -134,6 +135,7 @@ SOURCE_TITLES = {
 STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
+    "Frankl–Füredi's zero-or-two problem": "frankl-furedi-zero-two",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",

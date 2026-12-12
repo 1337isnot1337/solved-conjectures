@@ -20,6 +20,10 @@ Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bo
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 11 December 2026 — Frankl–Füredi's zero-or-two problem
+
+The [parity construction](results/frankl-furedi-zero-two/) gives density at least of order $`r^{-2}`$ when every $`r+1`$ points must span zero or two edges. This improves the lower bound by a factor of order $`r`$ and extends to every fixed even cap. The exact maximum remains open. The written proof has finite checks and no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
