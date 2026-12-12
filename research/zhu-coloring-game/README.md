@@ -10,6 +10,8 @@
 
 [Restrictions on winning play](pairs.md) exclude the seven-blank obstruction below from any winning strategy in the ordinary three-color game. The proof also gives a forbidden configuration for every palette of at least three colors.
 
+[One shared color in short lists](binary.md) suffices for transfer in every Bob-turn position with at most two choices per blank. The proof classifies how connected groups of identical lists can interact and when Alice must wait for Bob to open one.
+
 [A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner.
 
 [Arbitrary openings in a list reversal](delay.md) show that Bob can delay the new color for as many moves as desired. This holds even on bipartite blank graphs of arbitrarily high vertex connectivity. The initial restrictions remain essential to the construction.
