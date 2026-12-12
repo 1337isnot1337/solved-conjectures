@@ -1,0 +1,29 @@
+# Which tableau major-index polynomials are unimodal?
+
+[Tracking issue #1709](https://github.com/1337isnot1337/solved-conjectures/issues/1709) · [Proposed theorem](PROOF.md) · [Thin cases and finite checks](THIN.md)
+
+**Partial result.** The proposed proof below gives Billey–Konvalinka–Swanson 8.1 and 8.3(1) for all sufficiently large sizes. We do not know how large is sufficient. Neither the completeness of the forty sporadic exceptions nor the cutoff of 30 for rectangles follows yet.
+
+The main assertion is strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
+
+## Argument
+
+1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
+2. [A fixed diagram below the first row](FIXED.md) gives a continuous spline with enough control of second differences to settle the case of bounded aft at least five.
+3. [The central estimate](CENTER.md) strengthens the displaced contour bound used in [the local limit argument for 8.5](https://github.com/1337isnot1337/solved-conjectures/blob/4c73dca64b8c596456217a779c5ec05a4c0a077b/research/bks-tableau-local-limit/PROOF.md) by retaining two powers of the frequency.
+4. [The short-hook argument](HOOKS.md) handles the remaining tilts without assuming typical hook multiplicities. It uses only the first row cancellation and a binary encoding of cells.
+5. [The small diagrams below the first row](THIN.md) give the stated infinite families. The exact sign certificate for three or four cells below the first row is computer-assisted. The main theorem is independent of computation.
+
+## Source and status
+
+See [Billey, Konvalinka and Swanson, arXiv:1905.00975v1, pp. 24–25](https://arxiv.org/pdf/1905.00975#page=24), [authors’ copy p. 23](https://users.fmf.uni-lj.si/konvalinka/syt_maj.pdf#page=23) and [journal metadata](https://doi.org/10.1016/j.aam.2019.101972). The four-corner assertion also appears as [Conjecture 4.1 of the conference account](https://arxiv.org/pdf/2005.10341#page=8). [The issue](https://github.com/1337isnot1337/solved-conjectures/issues/1709) records the search for prior resolutions and related work on support, fixed descents and parity subsequences. The authors’ prior results on the thin families are credited in [the small cases](THIN.md).
+
+Run the following from this directory with Python 3.12.
+
+```sh
+python3 check_thin.py
+```
+
+The certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. The new progress is the uniform theorem.
+
+OpenAI Codex developed the argument and performed the checks for Cinna Davis’s project. Author checks only. No independent review or Lean verification.
