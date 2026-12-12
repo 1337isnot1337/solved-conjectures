@@ -1,17 +1,32 @@
-# Volkmann’s small Davenport problem
+# Volkmann’s small Davenport conjecture
 
-[Issue 1573](https://github.com/1337isnot1337/solved-conjectures/issues/1573) asks for the maximum length of a sequence in which no nonempty set of positions can be ordered to multiply to the identity. For the extraspecial group of order 243 and exponent three, with $r$ elementary central factors of order three, [Volkmann’s formula (1)](https://arxiv.org/pdf/2609.37262v1#page=1) predicts $2r+10$.
+**Proposed disproof.** A list of 3,357 elements in $`E_2\times C_3^{1673}`$ has no nonempty selection that can be ordered to multiply to the identity. [Volkmann’s formula (1)](https://arxiv.org/pdf/2609.37262v1#page=1) would cap its length at 3,356.
 
-**Partial result, 11 December 2026.** At the first possible counterexample length there cannot be three noncommuting positions whose spatial sum is zero. This holds for all extraspecial groups of exponent three with elementary central factors. In symplectic rank four, a nonzero replacement weight across distinct triangle sum lines forces one selection outside the original triangle to meet every completion of that triangle in a central position. This restricts the central obstruction without removing it. The formula for arbitrary ranks is unresolved here.
+Here $`E_s`$ is the extraspecial group of order $`3^{2s+1}`$ and exponent three. The small Davenport constant $`d(G)`$ is the maximum length of a list with the avoidance property above. Combining the construction with [Volkmann’s upper bound](https://arxiv.org/pdf/2611.31324v1#page=1) gives
 
-* [Proof by signed completion counts](AFFINE.md)
-* [Addition and intersection properties of the allowed profiles](PROFILES.md)
-* [Finite consistency checks](check.py)
+```math
+d(E_s\times C_3^r)=4s+2r+3
+\qquad(s\ge2,\ r\ge0,\ s+r\ge1675).
+```
 
-Run `python3 check.py`. The script checks the interpolation degrees on all 1,992 unordered lists of lengths two through five over the ternary plane, and tests all 121 ordered pairs of local profile restrictions. It checks 720 dependent and 5,760 independent projected triangles in the four-dimensional quotient and 103,680 replacements nonorthogonal to all three old corners. The proofs do not depend on these checks. No independent review or Lean verification has occurred.
+This includes $`d(E_s)=4s+3`$ for all $`s\ge1675`$. The first failure of the conjecture at $`s=2`$ is somewhere between $`r=4`$ and $`r=1673`$ inclusive.
 
-## Source boundary
+## Two ways to check the disproof
 
-The starting points are the signed edge identities and triangle geometry in [Volkmann, Section 2](https://arxiv.org/pdf/2609.37262v1#page=3), the affine coefficient and central compression results in [arXiv 2611.23280](https://arxiv.org/abs/2611.23280), and the classification and fixed-sequence formulation in [arXiv 2611.31324](https://arxiv.org/abs/2611.31324). The last paper leaves two adjacent values at every general rank. Its optimality theorem concerns a single weight that works on all multiplicity profiles. The argument here conditions on the positions of a fixed list. The [one-plane family](https://arxiv.org/abs/2609.19810), [twelve-term exclusion](https://arxiv.org/abs/2609.22972) and known ranks through three retain their original attribution.
+* The [explicit counterexample](PROOF.md) specifies all 3,357 terms by [ternary equations](equations.txt). Although there are exponentially many subsets, only 3,738 nonempty solutions of the equations survive. Each forces at most six noncentral terms. The [checker](check.py) tries every order of these terms. This is a finite computation for the stated numerical threshold.
+* The [realization theorem](REALIZATION.md) proves that the failure of quadratic separation suffices to construct actual lists in high rank. It gives a written disproof of the all-rank conjecture using [Volkmann’s Theorem 2](https://arxiv.org/pdf/2611.31324v1#page=2), independently of the new numerical certificate.
 
-The [entry screen](https://github.com/1337isnot1337/solved-conjectures/issues/1573) gives the venues and limits. The research checkpoint makes no claim of priority for the underlying polynomial degree or edge identities. The steps of interest are the transfer from a replacement to a signed count outside the old triple, the exclusion of three terms, and the simultaneous central intersection condition.
+## Reproduction
+
+Run from the repository root with Python 3.12 or later and the standard library.
+
+```sh
+python3 results/extraspecial-davenport/check.py
+python3 results/extraspecial-davenport/check.py --emit > group-rows.txt
+```
+
+The second command writes one group element per line. In each row the first four digits are the symplectic vector, the next 1,673 are the radical coordinates and the final digit is the height. Repeated rows represent separate occurrences.
+
+See the [source record and self-audit](REVIEW.md) and [issue 1573](https://github.com/1337isnot1337/solved-conjectures/issues/1573). No independent mathematical review or Lean verification has been performed.
+
+The [earlier partial checkpoint](FIRST.md) records constraints on any potential counterexample.
