@@ -16,7 +16,7 @@ Thus a segment times a triangle suffices. All parameters are real and all bounda
 
 On a time circle of length 1800 the closed intervals from speed $i$ have centers $c_i+1800k/i$ and half-length $240/i$, where $s_i=-ic_i/1800$ modulo one. Write $p_i=1800/i$ and $r_i=240/i$. By the known value, the shifts minimize exactly when the intervals cover the circle.
 
-As in the [five-speed contact argument](FIVE.md), choose an interval continuing strictly to the right at each right endpoint. Draw $i\to j$ for a chosen continuation that starts exactly at the endpoint. The graph must have a directed cycle. Otherwise move the centers by small increments strictly decreasing along its arrows, preserving all strict inequalities. Then each right endpoint is strictly inside its chosen continuation, so the intervals still cover after a small common proportional shrink, contradicting the minimum.
+At a covering, choose an interval continuing strictly to the right at each right endpoint. Such a continuation exists because there are only finitely many intervals in a period. Conversely, these continuations suffice for coverage since an uncovered gap must start at a right endpoint. Draw $i\to j$ for a chosen continuation that starts exactly at the endpoint. The graph must have a directed cycle. Otherwise move the centers by small increments strictly decreasing along its arrows, preserving all strict inequalities. Then each right endpoint is strictly inside its chosen continuation, so the intervals still cover after a small common proportional shrink, contradicting the minimum.
 
 A contact means
 
@@ -66,4 +66,4 @@ Modulo 900 the separation of the interiors of $A$ and $B$ is at least 240. Thus 
 
 Write $c_2=900-a$, $c_4=b$, $c_5=c$. These are exactly the claimed restrictions. Conversely, the restrictions imply $b\le181$ and $c\ge-23$. In the displayed order of the seven gaps, speeds 4, 5, 2, 2, 4, the pair 5 then 4, and 2 cover their closures. This proves sufficiency as well.
 
-[Five-speed proof](FIVE.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+[Six-speed classification](SIX.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
