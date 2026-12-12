@@ -9,8 +9,9 @@
 * The characteristic polynomial of the graph induced on the 44 neighbors of the square outside its corners is forced. We determine both multiplicities of full-graph eigenvectors supported there. The formulas include rank loss.
 * A contact lattice has a forced index factor of 2,880. At full rank its index also has a power of seven controlled by the Seidel rank. Both the rank and the full-rank index can be read from $`F`$.
 * **If the contact lattice has rank 44 and index 20,160, the exterior determines the entire graph with its distinguished square up to an isomorphism fixing every labeled exterior point.** In particular, every automorphism of this exterior extends to a full graph automorphism preserving the square. The proof uses a restriction on level-seven orthogonal matrices that also holds independently of the square hypothesis.
+* A [second sufficient condition](GLUE.md) proves uniqueness if $`3I-F`$ has rank 41 with nonzero Smith product 2,205 and one unpaired cap has nonadjacent witnesses. At least 502 squares have the witness property by the cited prism bound. The proof uses an [integral comparison of two Euclidean representations](COMPARISON.md) and an obstruction to changing the gluing at five.
 
-We have no argument that a graph must have a square meeting the index hypothesis. No exterior is asserted to exist. The question of existence remains open here. The arguments use no graph symmetry or assumption on either translated-lattice minimum.
+We have no argument that a graph must have a square meeting either sufficient condition. No exterior is asserted to exist. The question of existence remains open here. The arguments use no graph symmetry or assumption on either translated-lattice minimum.
 
 ## 1. An exterior calculation
 
