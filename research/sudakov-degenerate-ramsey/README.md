@@ -1,6 +1,8 @@
 # A subquadratic exponent for the Ramsey coefficient of degenerate graphs
 
-**Research candidate for [#1610](https://github.com/1337isnot1337/solved-conjectures/issues/1610).**
+**Partial result on [Sudakov's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1610).**
+This is a written proof with [finite checks and an author audit](REVIEW.md).
+There has been no independent review or Lean verification.
 The [conjecture of Sudakov, §4](https://people.math.ethz.ch/~sudakovb/erdos-ramsey-problem.pdf#page=7)
 asks for a coefficient exponential in $`O(d)`$. It remains open.
 
@@ -11,7 +13,9 @@ graph $`H`$ on $`n\ge1`$ vertices,
 r(H,H)\le n\,2^{O(d^{3/2}(\log(2d))^2)}.
 ```
 
-Here every nonempty subgraph has minimum degree at most $`d`$. By deleting
+Here $`r(H,H)`$ is the least size of a complete graph for which every
+red–blue edge colouring contains a monochromatic copy of $`H`$.
+We work with finite simple graphs, and every nonempty subgraph of $`H`$ has minimum degree at most $`d`$. By deleting
 a vertex of degree at most $`d`$ repeatedly and reversing the deletion
 order, we obtain an order with at most $`d`$ earlier neighbours at each
 vertex. It follows that any subgraph on $`a`$ vertices has at most
@@ -78,7 +82,7 @@ We will use the following bound on the loss within one group.
 g(2+2b\log(2/p))\le T.
 ```
 
-Indeed the ratio of the left side to $`T`$ tends to
+Indeed, the ratio of the left side to $`T`$ tends to
 $`16\cdot10^{14}/A<1`$.
 
 ## 1. A host with both colours available
@@ -419,8 +423,8 @@ order within each layer. Apply (7) only to neighbours in strictly
 later stages, that is, those of smaller layer index. At the start
 of layer $`j`$ a vertex $`v`$ there has fewer than $`4d`$ core
 neighbours, fewer than $`4d`$ reserve neighbours and fewer than
-$`4d`$ neighbours already placed in deeper ordinary layers by Section 3. Thus the list of earlier images has
-length at most $`D`$ and was built under (7) after the core. Its
+$`4d`$ neighbours already placed in deeper ordinary layers by Section 3. Thus the list
+of earlier images has length at most $`D`$ and was built under (7) after the core. Its
 entries all lie in $`U_j`$. Since $`\lambda_v=1`$, its score is
 at most $`1/2`$. The indicator in Section 5 therefore vanishes.
 The candidate set in $`B_j`$ has size at least $`2^{-T}|B_j|`$.
