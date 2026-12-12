@@ -4,6 +4,8 @@
 
 The same gap occurs for every even edge size $r\ge4$ and every odd number $k\ge3$ of colors on the one-intersection graph. The chromatic Ramsey number of two $r$-edges meeting at one point is exactly $k+2$ in this range.
 
+The [star extension](STARS.md) shows that for every even uniformity at least four, the ordinary Ramsey lower bound for stars with at least two edges and at least two edge colors is attained exactly in the two-edge, two-color case. In particular, the lower bound can fail for trees.
+
 [Proof and four-vertex block design](PROOF.md) · [Sources and audit](AUDIT.md) · [Finite check](check.py) · [Publication record](https://github.com/1337isnot1337/solved-conjectures/issues/1720)
 
 This answers [Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=4) and [Problem 3.3 of Blázsik and Lemons](https://arxiv.org/pdf/2406.12118v1#page=5) by the same family. The separate [even-color conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/842) remains open here.

@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — A sharp gap for the one-intersection graph
 
-[Unions of matching pairs](results/gyarfas-one-intersection/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The even-color conjecture remains separate.
+[Unions of matching pairs](results/gyarfas-one-intersection/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The [star extension](results/gyarfas-one-intersection/STARS.md) classifies when the ordinary Ramsey lower bound is sharp for stars in even uniformity at least four. The even-color conjecture remains separate.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

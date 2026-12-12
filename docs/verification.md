@@ -6,7 +6,7 @@ dependencies and proof scope are separate from the site checks.
 
 ## Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question
 
-Run `python3 results/gyarfas-one-intersection/check.py` to construct the 40-vertex example, check its one-intersection coloring and three-clique, and count proper three-colorings by blocks. The count is zero on ten blocks. The [general proof](../results/gyarfas-one-intersection/PROOF.md) is independent of this [finite check](../results/gyarfas-one-intersection/AUDIT.md).
+Run `python3 results/gyarfas-one-intersection/check.py` to construct the 40-vertex example, check its one-intersection coloring and three-clique, and count proper three-colorings by blocks. The count is zero on ten blocks. The [general proof](../results/gyarfas-one-intersection/PROOF.md) and [star classification](../results/gyarfas-one-intersection/STARS.md) are independent of this [finite check](../results/gyarfas-one-intersection/AUDIT.md).
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
