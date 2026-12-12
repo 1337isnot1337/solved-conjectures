@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Gyárfás’s five-vertex bound
 
 The [proof](results/gyarfas-nearly-bipartite/PROOF.md) extends the earlier [finite reduction](results/gyarfas-nearly-bipartite/finite.md) and [grid case](results/gyarfas-nearly-bipartite/grids.md) to all nearly bipartite graphs. A change of the contracted trees rules out the last boundary pattern. A [corrected grid example](results/gyarfas-nearly-bipartite/PROOF.md#sharpness) shows that five deletions are necessary. The [source and verification record](results/gyarfas-nearly-bipartite/AUDIT.md) describes the essential computation and the absence of independent review and Lean verification.
