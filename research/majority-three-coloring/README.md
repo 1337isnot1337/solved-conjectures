@@ -1,0 +1,92 @@
+# Equitable three-colorings with few majority violations
+
+This is partial progress on [Kreutzer, Oum, Seymour, van der Zypen and Wood, Conjecture 2 and §5 Question 2](https://arxiv.org/pdf/1608.03040v1) ([journal](https://doi.org/10.37236/6410)). A vertex violates the condition when **strictly more than half** of its out-neighbors have its color. A coloring is equitable when the sizes of the three color classes differ by at most one. Digraphs are finite and loopless with no repeated arcs. A tournament has exactly one arc between each pair of vertices.
+
+**Theorem.** Every tournament has an equitable three-coloring with at most two violations. If its minimum outdegree is at least $12$, at most one violation is needed. If it is at least $28$, none are needed. In addition, every $n$-vertex digraph with minimum outdegree greater than $7n/17$ has an equitable majority three-coloring.
+
+In particular all regular tournaments are covered. For orders $1,3,5$, any equitable coloring works. At larger orders the degree $(n-1)/2$ exceeds $7n/17$. The general tournament and digraph questions remain open here.
+
+[Gacitúa Fuentes et al.](https://doi.org/10.1016/j.procs.2025.10.288) previously obtained at most four violations in arbitrary tournaments and none at minimum outdegree at least $35$. See also the [literature summary by Ben-Ameur and Maddaloni](https://arxiv.org/pdf/2610.11997v1#page=2). The novelty check, scope and related results are recorded in [issue #1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762). These computations are author checks. No independent review or Lean verification.
+
+## Order and triples
+
+Pad the tournament to a multiple of three by adding at most two vertices that beat all original vertices. No original out-neighborhood changes. Use an ordering of the original vertices maximizing the number of arcs pointing toward earlier positions. Append the added vertices, ordered with the winner last if there are two. This maximizes the same count for the larger tournament because every additional arc points backward. The minimum outdegree cannot decrease. The empty tournament needs no argument.
+
+Partition this order into consecutive triples, numbered from zero. Independently in each triple, assign the three colors by a uniform random permutation. The coloring on the original vertices is equitable because only the last triple can lose vertices.
+
+Fix a vertex in triple $i$, with $j$ earlier positions in that triple. Let $c$ be its number of out-neighbors within the triple. Among the other triples, let $a,b,f$ count those containing respectively one, two and three out-neighbors. Its outdegree is
+
+```math
+d=a+2b+3f+c.
+```
+
+Write $x$ for the number of out-neighbors in strictly earlier triples. Moving the vertex to the very start cannot increase the backward arc count. It must therefore beat at least half of its $3i+j$ predecessors. At most $\min(j,c)$ of these wins are in its own triple, so
+
+```math
+2x \ge 3i+j-2\min(j,c)\ge 3i-c.
+```
+
+We have $x\le d-c$ and $x\le i+b+2f$, since each earlier triple contributes at most one win plus any second and third wins. Hence
+
+```math
+3i\le 2d-c,\qquad i\le 2b+4f+c.
+```
+
+## Local probability and summation
+
+Condition on the vertex's color. In another triple with $s$ out-neighbors, the number of them matching the vertex is one with probability $s/3$ and otherwise zero. The contributions are independent and the own triple contributes zero. If $X$ is the total number matching, then $X-f$ has probability generating function
+
+```math
+\frac{(2+z)^a(1+2z)^b}{3^{a+b}}.
+```
+
+Thus $p(a,b,f,c)=\Pr(2X>d)$ is the sum of its coefficients above degree $\lfloor d/2\rfloor-f$. It vanishes if $d-2f\ge 2(a+b)$.
+
+For a minimum degree bound $D$, define $M_c(D,i)$ as the maximum of these probabilities over nonnegative integers $a,b,f$ satisfying the degree identity, the two index inequalities and $D\le d\lt200$. Use zero for an empty maximum. The internal scores in a triple are $0,1,2$ or $1,1,1$. Consequently the contribution from vertices in triples $0$ through $119$ whose degrees are below $200$ is at most
+
+```math
+F(D)=\sum_{i=0}^{119}
+\max\{M_0(D,i)+M_1(D,i)+M_2(D,i),\ 3M_1(D,i)\}.
+```
+
+[The finite calculation](check.py) uses integers with common denominator $3^{200}$. For fixed $b$ it multiplies the coefficient list by $2+z$ as $a$ increases. It loops over $e=d-2f$, from $a+2b$ up to the smaller of $199$ and $2(a+b)-1$. For each $c$ in $0,1,2$ with $c\le e-a-2b$, recover $f=e-a-2b-c$ and $d=e+2f$. This enumerates every possible positive term. Record it at the largest allowed index, capped at $119$, and take suffix maxima in the degree and index coordinates. This gives the following strict bounds.
+
+| $D$ | Upper bound for $F(D)$ |
+| --- | --- |
+| 0 | 2.800 |
+| 12 | 1.990 |
+| 28 | 0.910 |
+
+## The rest of the sum
+
+By Markov's inequality,
+
+```math
+p(a,b,f,c)\le 2^{-d/2}\mathbb E[2^X]\le(8/9)^{d/2}.
+```
+
+Indeed the factor of $\mathbb E[2^X]$ from a triple with $s$ out-neighbors is $1+s/3\le (4/3)^s$. The own triple contributes a factor one. There are at most $360$ vertices in the first $120$ triples. In every later triple $i$ we have $d\ge 3i/2$ and $(8/9)^{3/4}\lt 11/12$. The additional expected number of violations is therefore at most
+
+```math
+360(8/9)^{100}+3\sum_{i=120}^\infty(11/12)^i
+=360(8/9)^{100}+36(11/12)^{120}\lt 0.004.
+```
+
+The expected numbers are strictly below $3,2,1$ respectively. Since the number is integral, this proves the tournament claims. Removing the added vertices can only remove violations.
+
+## The dense digraph case
+
+Choose one uniform random equitable coloring with prescribed class sizes $k_j=\lfloor(n+j)/3\rfloor$ for $j=0,1,2$. Given that a vertex lies in a class of size $k$, its other $k-1$ class members are uniform among the $n-1$ other vertices. Equivalently, the $d$ out-neighbors sample $d$ positions without replacement. Thus $n$ times its probability of violation is
+
+```math
+\frac{1}{\binom{n-1}{d}}\sum_{j:k_j>0}k_j
+\sum_{h>d/2}\binom{k_j-1}{h}\binom{n-k_j}{d-h}.
+```
+
+For $1\le n\le252$ and $7n/17\lt d\lt n$, [exact integer arithmetic](check.py) gives a maximum of $390/437$. This already bounds the expected number of violations by less than one.
+
+For $n\ge253$, conditional on the class, any $s$ specified out-neighbors all match with probability at most $((k-1)/(n-1))^s\le3^{-s}$. Expanding $2^X$ as a product of one plus each matching indicator gives $\mathbb E[2^X]\le (4/3)^d$ without any independence assumption. The expectation of the number violating is therefore at most $n(8/9)^{7n/34}$. At $253$ this is bounded by $253(8/9)^{52}\lt1$. The ratio to the preceding term as $n$ increases is at most $(254/253)(8/9)^{7/34}\lt1$. This completes the proof.
+
+## Check and credit
+
+Run `python3 check.py` beside this file with assertions enabled. The script checks both finite maximizations and the rational tail estimates. The distributional argument and the ordering inequalities are in the proof above. Cinna Davis directed the research. OpenAI Codex developed this argument and checker.
