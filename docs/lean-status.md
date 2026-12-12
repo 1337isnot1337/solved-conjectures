@@ -12,6 +12,10 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 The exact exception list has an independently reviewed written proof and exact integer certificates. The classification has no Lean formalization. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
 
+## Erdős–Hajnal local triangles and global cliques (partial theorem)
+
+[The clique lower bound for Erdős 813](../results/erdos-813-local-triangle/) has a written proof and finite cross-checks. No independent review or Lean formalization.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Independent AI review of a written proof. No Lean formalization is registered or claimed. [Proof and review](../results/erdos-23-vega/).
