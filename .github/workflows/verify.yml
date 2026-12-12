@@ -36,6 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check Davies–Kang occupancy and squared vacancy identities
+        run: python3 -I -B results/davies-kang-occupancy/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         run: python3 results/triangle-free-correspondence-packing/check.py
       - name: Check clique-free packing triangle and adjustment estimates
@@ -111,6 +113,7 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/algebraic/check.py
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
+          python3 results/gyarfas-sumner-set-defined/hasse/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         run: |
           python3 -I -B results/proper-conflict-free-coloring/check.py
@@ -222,6 +225,8 @@ jobs:
         run: python3 -I -B results/hegarty-essential-subsets/check_diameters.py
       - name: Check the near-complete hypergraph transfer and common-link inequality
         run: python3 results/unavoidable-near-complete/check.py
+      - name: Check the Babson–Steingrímsson integrality obstruction
+        run: python3 results/babson-steingrimsson-integrality/verify.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Keszegh-Palvolgyi Property S certificate
@@ -386,6 +391,12 @@ jobs:
           python3 results/kitaev-word-representation/check_independent.py
           python3 results/kitaev-word-representation/check_last.py
           python3 results/kitaev-word-representation/check_slots.py
+          python3 results/kitaev-word-representation/check_fractional.py
+          python3 results/kitaev-word-representation/check_open.py
+          python3 results/kitaev-word-representation/check_tree.py
+          python3 results/kitaev-word-representation/check_forest.py
+          python3 results/kitaev-word-representation/check_splice.py
+          python3 results/kitaev-word-representation/check_components.py
 
       - name: Check path-perfect crossing detours and final color partitions
         run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
@@ -574,6 +585,7 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_children.py
           python3 results/erdos-general-position-pinned-distances/check_radial_profiles.py
+          python3 results/erdos-general-position-pinned-distances/check_cone_expansion.py
       - name: Check the one-sided signed permanent theorem
         run: |
           python3 results/real-van-der-waerden-radius/limit/one_side.py
@@ -617,6 +629,15 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+          python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+      - name: Check the Eulerian square determinant identities
+        run: |
+          python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+          python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
+      - name: Check the cube-dissection cutoff and small placements
+        run: |
+          python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py
+          python3 docs/research-results/erdos-769-cube-dissection/check_nearest_integer.py
       - name: Check edge-distance proofs, intersection arrays and lift constructions
         run: |
           python3 -B results/erdos-934-line-diameter/check.py
@@ -639,12 +660,19 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
       - name: Check reciprocal subsums and prime activation
-        run: python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+        run: |
+          python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+          python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+          python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
       - name: Check unit-fraction maxima, tree sums and three-summand estimates
         run: |
           python3 results/erdos-301-density/check_density.py
           python3 results/erdos-301-density/check_trees.py
           python3 results/erdos-301-density/ordinary/check_marginals.py
+      - name: Check the finite arithmetic for Shapiro’s separated generators
+        run: python3 results/erdos-951-shapiro/check_uniform.py
+      - name: Check the seven-vertex reduction and weighted counts for Erdős 813
+        run: python3 results/erdos-813-local-triangle/check_two_thresholds.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: |
           python3 -I -O -B results/erdos-1146-expansion/check.py
@@ -682,6 +710,7 @@ jobs:
           python3 results/conway-99-transport/holonomy/check.py
           python3 results/conway-99-transport/holonomy/cover_check.py
           python3 results/conway-99-transport/binary-incidence/check.py
+          python3 results/conway-99-transport/binary-incidence/check_four.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -774,6 +803,8 @@ jobs:
           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
       - name: Check the inverse APN switching spaces
         run: python3 -I -B results/inverse-apn-switching/check.py
+      - name: Check the ball comparison for Chen's diameter conjecture
+        run: python3 results/chen-diameter-conjecture/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
@@ -892,6 +923,8 @@ jobs:
           python results/kovalev-hardy-duality/review_constants.py
       - name: Check Pereira-Plosker boundary examples and catalyst rounding
         run: python3 results/pereira-plosker-trumping/check.py
+      - name: Check constants separating the two Rivero tail ratios
+        run: python3 results/rivero-tail-equivalence/check.py
       - name: Certify Roos-Seiringer positivity on the full compact interval
         run: python results/roos-seiringer-kernel/verify.py
       - name: Check Novelli–Thibon first moments and hook coefficients
@@ -1011,6 +1044,8 @@ jobs:
         run: python results/pula-song-wanless/verify.py
       - name: Check the four-cycle replacement for the Erdős–Sós Ramsey gap
         run: python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py
+      - name: Check the Erdős–Sauer multiplicity bounds
+        run: python docs/research-results/erdos-sauer-multiplicity/check_multiplicity.py
       - name: Verify partial results at Hadamard order 2396
         working-directory: results/hadamard-2396
         run: |
@@ -1049,6 +1084,8 @@ jobs:
           python results/lonely-runner-two-insertions/two_additions.py
           python results/erdos-gyarfas-abelian-covers/verify.py
           python results/erdos-gyarfas-abelian-covers/sharpness.py
+      - name: Check the cover-graph word representation bound
+        run: python results/kitaev-word-representation/check_covers.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
