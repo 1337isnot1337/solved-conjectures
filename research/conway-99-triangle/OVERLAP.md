@@ -2,9 +2,9 @@
 
 [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and limits](overlap_sources.md) · [Three-exterior reconstruction](check_overlap.py)
 
-**Partial result, 12 December 2026.** Fix three distinct triangles through a point of a putative Conway graph. Keep the three induced graphs on the points outside their respective closed neighborhoods, with the identifications of shared points. These data determine the **entire graph uniquely**, with no symmetry, connected-shell or rank hypothesis. In particular an isomorphism of these aligned data extends uniquely, carrying the distinguished triangles along with it.
+**Partial result, 12 December 2026.** Fix **two** distinct triangles through a point of a putative Conway graph. Keep the two induced graphs on the points outside their respective closed neighborhoods, with the identification of the 40 shared points. These data determine the **entire graph uniquely**, with no symmetry, connected-shell or rank hypothesis. An isomorphism of these aligned data extends uniquely, carrying the distinguished triangles along with it.
 
-For **two** such triangles the common 40 points satisfy an arithmetic compatibility test below. A nonsingular shift of their adjacency suffices for unique reconstruction. Neither result supplies the required exteriors or decides whether any exist.
+The first argument gives a short recovery method using three exteriors. The next compares the arithmetic invariants of two exteriors, including a direct matrix formula for their missing cross edges when a determinant is nonzero. The [final argument](#two-exteriors-without-a-rank-hypothesis) treats two exteriors even at a zero determinant. None of these arguments constructs compatible exteriors or decides existence.
 
 ## Three exteriors
 
@@ -118,3 +118,116 @@ From the induced adjacency $B_F$ on these 80 points obtain
 where here $N$ records the two anchors of each point of $F$, and $P$ its contacts with $C$. The diagonal identifies the rows with no contact. On them the star procedure recovers all anchors. Indeed an ordinary anchor has twelve rows in $F$ and at most eight contacts with $C$ across these rows by the common-neighbor cap. A selected anchor has ten rows and at most four contacts, since the two corners on the other side of its axis already share its mate with it. Thus each star retains at least four rows. An arbitrary row of $F$ has positive inner product with every retained row of a star precisely if it uses that anchor. Otherwise its two anchors could meet only two members.
 
 The two selected pairs are identified by the stars confined to $X$ and $Y$. The missing ordinary pairs are the five remaining mate pairs. Index the corners in a two-by-two array by their two anchors. The equations with the four selected anchors give every row and column sum of each point's contact array. Ambiguity requires both row and both column sums to be one. Now $PP^{\mathsf T}$ is known. Every corner has at least ten neighbors in $F$ and shares at most two with each other corner. Consequently each has a neighbor with a single contact, whose contact is identified by the sums. Inner products with these rows recover all of $P$. Its columns are independent by these same witnesses. The equations between $F$ and $C$ determine $P A[C]$ and hence the last edges. This proves uniqueness.
+
+## Two exteriors without a rank hypothesis
+
+**Theorem.** For $`k\ge14`$ with parameters $`(1+k^2/2,k,1,2)`$, the two aligned exterior graphs of distinct triangles through a point determine the entire marked graph up to unique isomorphism, if a completion exists. In particular the singular case of the previous test still has at most one completion.
+
+Use the two-exterior notation, with selected axes $i,j$. The classes $X,Y$ use only $i$ and only $j$, respectively, among these two axes. The four corners $C$ use both. Let $L$ be the $k-4$ ordinary anchors. For $v$ in $`L\cup C\cup X\cup Y`$ let $b_v$ be the indicator of its neighbors in $W$. We compare two completions, calling their edges old and new. We must first align $L$ and $C$.
+
+### Recovering the ordinary stars and the four corner columns
+
+The full equation on $W$ gives the known matrix
+```math
+K=(k-2)I+2J-Z^2-Z-A[W,X]A[X,W]-A[W,Y]A[Y,W]
+=\sum_{v\in L\cup C} b_v b_v^{\mathsf T}.
+```
+Each row index $w$ carries a label edge on $L$ and a set of $q_w=K_{ww}-2$ marks, its neighbors in $C$. An ordinary star has $k-6$ rows. On each star the total number of marks is at most eight, since a fixed corner and the anchor have at most two common neighbors. Two rows meet in the sense $K_{uv}>0$ precisely when they share an anchor or a mark.
+
+Suppose $w$ has no marks. The rows other than $w$ meeting it consist of the other $s=k-7$ members of each of its two stars. Each side meets pairwise. The partition into two such sides of size $s$ is unique. Indeed a row $r$ on either side meets at most $1+2q_r$ rows of the other side, one via its other label endpoint and at most two per mark. A different partition exchanges $t$ rows from each side, with $1\le t\le s/2$ after possibly reversing the sides.
+
+- If $t\ge2$, each row must meet at least two on the other side and each exchanged row at least four. Thus each side has at least $s+t\ge9$ marks, impossible.
+- If $t=1$, each exchanged row must meet at least six on the other side and must have at least three marks. The two exchanged rows then share at least two marks. They can share at most two by the common-neighbor bound, so each has exactly three. Of at most six opposite incidences of these three marks, two are already used by the other exchanged row. At most four other rows can be met via marks, and one via a label endpoint. This falls short of six.
+
+All stars containing an unmarked row are therefore common to the two completions. A star left over has $k=14$ and exactly one mark on each of its eight rows.
+
+Among rows with one mark, any eight pairwise meeting rows form a star or all have the same mark. To prove this, if their label edges intersect pairwise they form a star. Otherwise choose two disjoint label edges. They have the same mark $c$. Every edge of another mark must join the endpoints of the two chosen edges, giving at most four such edges. If one exists, the edges of mark $c$ meet it and number at most four, at most two per endpoint. Equality throughout would require all four joining edges and four edges of mark $c$ each meeting all four joining edges. But the complete bipartite graph on two plus two vertices has just two vertex covers of size two.
+
+These possibilities are distinguishable from the data. In a star on eight such rows, at most four unordered pairs have Gram entry two, since each mark occurs at most twice in the star. On eight rows of one mark, the sixteen label endpoints occupy just ten anchors, giving at least six pairs with Gram entry two. Indeed an anchor used $d$ times contributes $d(d-1)/2$ such pairs, and distinct label edges share at most one endpoint. This recovers every remaining star and aligns $L$, including its mate pairs.
+
+Subtract the ordinary stars' outer products from $K$. For $c\in C$, let $d_c$ be the number of its neighbors in $C$. It has $2-d_c$ neighbors in each of $X,Y$ and hence $k-6+d_c$ neighbors in $W$. This follows by counting occurrences of its two selected axes. In particular $0\le d_c\le2$. Each corner column shares at most two rows with each other corner, so has at least two rows with no other mark. The residual Gram matrix identifies these single-mark rows and their equivalence classes by positive inner product. Products with representatives give each full column. This aligns $C$.
+
+### A constraint on every change
+
+For $v\in X\cup Y$, let $q_v$ count its corner contacts. From the selected-axis counts, its degree within its own class is $2-q_v$, its degree to the opposite class is $4-q_v$, and its degree to $W$ is $k-8+q_v$. Hence $q_v$ is known.
+
+For any aligned vertex $u$ in $H=L\cup C\cup X\cup Y$ we know
+```math
+\sum_{v\in H,\ v\sim u} b_v
+=2\mathbf1-b_u-Zb_u.
+```
+Indeed the root and the four selected anchors have no neighbors in $W$. Thus when comparing the old and new neighbors of $u$ in $H$, the deleted and added sets have equal column sums as vectors. In particular the support of any deleted column must be covered by the added ones.
+
+For disjoint sets $S,S'$ of vertices of $X\cup Y$, define $e(S,S')$ to count the old edges between them and $g(S,S')$ to count triples $`(p,v,r)\in S\times(X\cup Y)\times S'`$ with $v$ an old common neighbor of $p,r$. Let $a(S,S')$ count pairs sharing an old selected anchor. Then
+```math
+\sum_{p\in S,\ r\in S'} b_p^{\mathsf T} b_r
+\le 2\lvert S\rvert\lvert S'\rvert-a(S,S')-e(S,S')-g(S,S').
+```
+This simply deducts already used common neighbors and the penalty for adjacency. When the column sums agree, the left side is the squared norm of their common sum, at least the total column weight on either side.
+
+### Corner rows cannot change
+
+At a corner $c$, there are $4-d_c$ neighbors in $H$. A deleted corner column has weight at least eight, so could not be covered by at most three others if $d_c>0$. The same holds for additions. Now any deleted member of $X\cup Y$ has weight at least seven since it sees $c$. This requires four changes and $d_c=0$.
+
+In that case the old and new neighbor sets $S,S'$ in $H$ are disjoint four-sets, each with two points of each class. The old set has one point per selected anchor. Hence $a(S,S')=4$ regardless of the new labels. The last inequality forces equality at 28 since every column has weight at least seven. In particular $e(S,S')=0$. Take the inner product of the common sum with $b_c$. On the old side it is at most two, since two of the four adjacent points already share a selected anchor with $c$. On the new side, in the old graph each point of $S'$ is nonadjacent to $c$, has no neighbor in $S$, and shares at most one selected anchor with $c$. It must share at least one neighbor in $W$ with $c$, giving at least four in all. This is impossible. All corner rows on $H$ are fixed.
+
+
+### Ordinary labels cannot change
+
+For $z\in L$ let $S_z$ be its old neighbors in $X\cup Y$, and $S'_z$ its new ones. Both have four points, one per selected anchor in the respective completion. If these sets differ, they must be disjoint. Indeed one or two replacements cannot cover a deleted column of weight at least six. With three replacements one class contributes two deleted and two added points. Each added point of that class shares an old selected anchor with one deleted point, allowing at most five positions of its column to be covered.
+
+Call such an anchor $z$ **changed**. For any $p\in S_z$ its ordinary label changes from $z$ to some $l\ne z$. All its corner contacts and its edges within its own class are fixed. In the equation at $p$, the column $b_z$ must be covered by $b_l$ and the new neighbors in the opposite class. The former covers at most one entry, and the latter at most two each. Thus $k-6\le1+2\cdot4$, forcing $k=14$. Moreover all four opposite neighbors must change, so $q_p=0$. These conclusions hold in reverse for $S'_z$ as well.
+
+Fix a changed $z$, put $S=S_z$, $S'=S'_z$, and let $`\bar z`$ denote its mate. Write $i_z$ for the number of members of $S'$ formerly labelled $`\bar z`$, and $o_z$ for the number of members of $S$ newly labelled $`\bar z`$. Summed over changed anchors, these two counts are equal. Each change to a mate contributes once at each end.
+
+Let $a_c$ count the old edges of $S$ across $X,Y$ and $a_s$ the old edges within either class on $S$. Let $e=e(S,S')$ and $g=g(S,S')$. All four columns on $S$ have weight six, their sum equals that on $S'$ by the equation at $z$, and $a(S,S')=4$. Thus
+```math
+24\le 28-e-g.
+```
+
+The old neighbors of $z$ consist of the root, its mate, its eight star rows in $W$ and the four points of $S$. In particular, for $v\in X\cup Y$,
+```math
+b_v^{\mathsf T}b_z
+=2-\mathbf1_{\text{ordinary label of }v\text{ is }z\text{ or }\bar z}
+-\lvert N(v)\cap S\rvert,
+```
+where $N(v)$ denotes the old neighborhood. Take the inner product of the equal column sums with $b_z$. The two sides give
+```math
+4-2(a_c+a_s)=8-i_z-e,\qquad
+i_z\ge 2(a_c+a_s)+g.
+```
+
+Now count the same star intersections over the **opposite-class neighbors** of $S$. Write $D_p$ for the old four such neighbors of $p\in S$, and $D'_p$ for the new four. Put
+```math
+\Phi_z=\sum_{p\in S}\sum_{v\in D_p} b_v^{\mathsf T}b_z.
+```
+For $p$ changing label from $z$ to $l$, the equation at $p$ gives
+```math
+8+\sum_{v\in D_p} b_v^{\mathsf T}b_z
+=b_l^{\mathsf T}b_z+\sum_{v\in D'_p} b_v^{\mathsf T}b_z
+\le\mathbf1_{l\ne\bar z}+8.
+```
+Hence $`\Phi_z\le4-o_z`$.
+
+For the reverse bound consider all sixteen ordered incidences $`(p,v)`$ in this sum. Since $v$ already sees $p$, its summand is zero or one. The zeros can come only from the following sources.
+
+- Label $z$ accounts for exactly $2a_c$ incidences.
+- Label $`\bar z`$ accounts for at most four, since each such point can see at most one member of $S$.
+- Otherwise a zero requires $v$ to see two members of $S$. Each pair in $S$ already shares $z$, leaving room for at most one such $v$, and none if adjacent. The two same-class pairs contribute at most $2(2-a_s)$ incidences and the four opposite-class pairs at most $4-a_c$. In the latter case $v$ can lie opposite only one endpoint.
+
+Consequently
+```math
+4+2a_s-a_c\le\Phi_z\le4-o_z,\qquad
+2(a_c+a_s)+g\le i_z.
+```
+Summing and using equality of the totals of $o_z$ and $i_z$ forces $a_c=a_s=g=0$ for every changed anchor. Both bounds on $`\Phi_z`$ must be equalities.
+
+This is impossible. Equality requires each opposite-class pair of $S$ to have an old common neighbor $v$ in $X\cup Y$. For this $v$ we have $b_v^{\mathsf T}b_z=0$. Applying the same star-intersection formula in the new graph shows $v$ sees at least one member of $S'$ there. But one of its two old contacts to $S$ is within its own class and therefore unchanged. Thus $v$ is a new common neighbor between $S$ and $S'$ in $X\cup Y$, contradicting $g=0$ with the roles of the two completions reversed.
+
+### Last edges and unique extension
+
+The ordinary labels are now identical. For $p\in X$ only contacts to $Y$ might change. If at most three are replaced, a deleted column of weight at least six cannot be covered. For three replacements this uses the fact that the three deleted contacts represent both selected anchors on the $Y$ axis, since each occurs at most twice. Thus an added column could meet them in at most five positions in total.
+
+If four are replaced, the old and new four-sets have equal column sums and the old set uses each selected anchor on that axis twice. The squared norm of the sum is at least 24 and the upper bound from selected anchors is $32-8=24$. Hence no old and new contacts can share an ordinary label, which would consume one further common neighbor. Yet the equation for $p$ and each ordinary anchor fixes the number of these contacts with that label, as every other contribution is fixed. This contradiction determines every edge.
+
+The graph on $`\Omega`$ is now known. Its label Gram matrix gives every anchor star by the three-exterior star procedure, and the missing pairs of labels give the matching. Membership of points in the exteriors distinguishes the selected axes. Adjoining the root gives the unique extension. This completes the proof. The two aligned exteriors have not been constructed.

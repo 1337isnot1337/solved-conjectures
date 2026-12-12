@@ -1,4 +1,4 @@
-"""Reconstruct from three aligned triangle exteriors, then check the full graph.
+"""Reconstruct from aligned triangle exteriors, then check the full graph.
 
 Run with Djematene's 243-vertex controls as described in overlap_sources.md.
 The recovery uses integer operations only. The theorem is independent of this test.
@@ -111,6 +111,59 @@ def recover(parts, k=14):
             a[v, [l, r]] = 1
             b[v, c[j][list(p)]] = b[v, c[h][list(q)]] = 1
 
+    return finish(b, a, k)
+
+
+def recover_large_pair(parts, k):
+    """Two aligned exteriors for degree >= 20, where support tests suffice.
+
+    The corners were removed from the input. Their indices come last
+    in the recovered outer graph, in order of their incidence signatures.
+    """
+    require(k >= 20 and len(parts) == 2)
+    n = k * (k - 2) // 2
+    b = np.zeros((n, n), dtype=int)
+    ids = []
+    for group, mat in parts:
+        ids.append(set(group))
+        b[np.ix_(group, group)] = mat
+    require(ids[0] | ids[1] == set(range(n - 4)))
+    require(all(np.array_equal(b[np.ix_(g, g)], mat) for g, mat in parts))
+    w = sorted(ids[0] & ids[1])
+    x, y = sorted(ids[0] - ids[1]), sorted(ids[1] - ids[0])
+    c = list(range(n - 4, n))
+    z = b[np.ix_(w, w)]
+    gram = (k - 2) * np.eye(len(w), dtype=int) + 2 - z - b[w] @ b[w].T
+    # Each ordinary star keeps at least k - 14 rows with no corner mark.
+    clean = np.flatnonzero(gram.diagonal() == 2)
+    sub = stars(gram[np.ix_(clean, clean)], k - 4)
+    ordinary = ((gram[:, clean] > 0) @ sub == sub.sum(axis=0)).astype(int)
+    marks = gram - ordinary @ ordinary.T
+    singles = np.flatnonzero(marks.diagonal() == 1)
+    corners = np.unique(marks[:, singles], axis=1)
+    require(corners.shape[1] == 4 and np.array_equal(corners @ corners.T, marks))
+    b[np.ix_(w, c)] = corners
+    b[np.ix_(c, w)] = corners.T
+    # At corners, at most four columns must be added. At single-axis
+    # vertices there are at most five, counting one ordinary anchor.
+    # A spurious column of weight >= 12 cannot be covered by these.
+    for block, choices in [(c, x + y + c), (x, y), (y, x)]:
+        columns = b[np.ix_(w, choices)]
+        if block != c:
+            columns = np.column_stack((columns, ordinary))
+        for u in block:
+            residual = 2 - b[w, u] - b[w] @ b[u]
+            present = np.all(columns <= residual[:, None], axis=0)
+            require(np.array_equal(columns @ present, residual))
+            b[u, choices] = present[:len(choices)]
+        if block == c:
+            b[np.ix_(x + y, c)] = b[np.ix_(c, x + y)].T
+    a = stars((k - 2) * np.eye(n, dtype=int) + 2 - b - b @ b.T, k)
+    return finish(b, a, k)
+
+
+def finish(b, a, k):
+    n = len(b)
     near = np.ones((k, k), dtype=int) + (k - 3) * np.eye(k, dtype=int) - a.T @ a
     g = np.zeros((n + k + 1, n + k + 1), dtype=int)
     g[:n, :n], g[n:-1, n:-1] = b, near
@@ -130,6 +183,23 @@ def test(a, root, triangles, rng):
         rng.shuffle(ids)
         parts.append((ids, a[np.ix_(outer[ids], outer[ids])]))
     actual = recover(parts, len(near))
+    compare(a, root, near, outer, actual)
+
+    # Supply only the first two exteriors with fresh visible indices.
+    visible = np.array(sorted(set(parts[0][0]) | set(parts[1][0])))
+    common = np.array(sorted(set(parts[0][0]) & set(parts[1][0])))
+    hidden = set(range(len(outer))) - set(visible)
+
+    def signature(v):
+        return tuple(a[outer[common], outer[v]])
+
+    pair = [(np.searchsorted(visible, ids), mat) for ids, mat in parts[:2]]
+    recovered = recover_large_pair(pair, len(near))
+    order = [*visible, *sorted(hidden, key=signature)]
+    compare(a, root, near, outer[order], recovered)
+
+
+def compare(a, root, near, outer, actual):
     # Identify the recovered neighbor order only after reconstruction.
     patterns = {a[outer, z].tobytes(): z for z in near}
     permutation = [patterns[actual[:len(outer), j].tobytes()]
@@ -155,7 +225,7 @@ def main(directory):
             for _ in range(2):
                 rng.shuffle(pairs)
                 test(a, root, pairs[:3], rng)
-        print(f.name, "16 aligned triples recovered")
+        print(f.name, "16 aligned pairs and 16 aligned triples recovered")
 
 
 if __name__ == "__main__":
