@@ -91,6 +91,10 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
+## Erdős’s cube-dissection upper bound
+
+Run `python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py` with ordinary Python 3 and assertions enabled. The [checker](research-results/erdos-769-cube-dissection/check_two_way.py) verifies the rational estimates, nine finite cases and example placements for the [written upper bound](research-results/erdos-769-cube-dissection/two-way-cutoff.md).
+
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.

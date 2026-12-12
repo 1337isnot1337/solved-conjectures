@@ -1,0 +1,21 @@
+# A uniform upper bound for Erdős’s cube-dissection problem
+
+How many smaller cubes suffice to tile a cube in every larger count? In dimension $d$, let $c(d)$ be the least integer such that **every** integer at least $c(d)$ is a possible tile count. The tiles are homothetic cubes and may have different sizes.
+
+For every $d\ge2$ with $d+1$ prime, we obtain
+
+```math
+ c(d)\lt \frac{39}{40}d^{d+1}.
+```
+
+[Connor and Marmorino](https://doi.org/10.1007/s00022-018-0424-4) give $1.8d^{d+1}$ under the same prime condition. [Erdős’s original conjecture, `II, p. 199](https://users.renyi.hu/~p_erdos/1974-27.pdf) is the lower bound $c(d)>d^d$. This upper estimate leaves that question open.
+
+The construction uses dissections that change the count by one in either direction modulo $d+1$. For an odd divisor of $d$ the smaller cubes can choose which corner they overlap. When $d$ is a power of two, a different placement replaces parts of the shell around a marked cube. Grid subdivisions finish each progression.
+
+- The [proof](two-way-cutoff.md) gives both constructions, their costs and the estimates in every eligible dimension.
+- The [grid lemma](residues.md) controls the cost of reaching later counts in a residue.
+- The [source and scope audit](two-way-audit.md) gives attribution and the limits of the search. [Issue 1225](https://github.com/1337isnot1337/solved-conjectures/issues/1225) tracks the unresolved conjecture.
+
+## Verification
+
+Run `python3 check_two_way.py` here. The [checker](check_two_way.py) verifies the numerical comparisons with exact fractions and reconstructs small placements one cell at a time. The proof is written and author-checked. There has been no independent mathematical review or Lean verification.
