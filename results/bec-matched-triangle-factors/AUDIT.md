@@ -42,3 +42,5 @@ For the [row-specific theorem](PREBOOKED-ROW-LISTS.md), the direct audit checked
 For the [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md), the direct written audit checked the unused equitable-class capacity, the common-neighbor exclusion count, the conditional light sample, and the arbitrary-red equality example. No independent review.
 
 The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for the vertex-exclusion and filler-capacity counts, exact independence of each booked red set, and the example with both complementary stars in the same booked clique. No independent review.
+
+The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked for the separation of candidate and filler classes, one lost filler per marked preimage, and the equality example with linearly many marked slots in a near-full clique. No independent review.
