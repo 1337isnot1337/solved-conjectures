@@ -12,6 +12,8 @@ Equivalently, every plateau of the maximum chromatic number as a function of ord
 
 ## A construction to test
 
+The [linear-cost theorem](linear.md) uses at most $2r-2$ shadows per selected vertex for a palette of size $r\ge2$, and gives a second construction with nearly quadratic auxiliary order. The [constraint reduction and order-22 census](screen.md) find the exact transversal costs on every smallest five-chromatic example. None improves the ordinary Mycielski order by this uniform test.
+
 Take a minimum graph. Select some of its vertices and give each a pair of new vertices called shadows. Each shadow copies its original's open neighbourhood. Add a disjoint edge and an isolated vertex. Both shadows see the isolated vertex, and they see opposite ends of the edge. The shadows are independent. This raises the chromatic number exactly when the selected vertices meet a particular family of sets defined by the optimal colourings of the base graph.
 
 The [criterion](palette.md) gives a necessary and sufficient condition, including the need to use a **common** colouring in each test. It explains why omitting even one ordinary shadow with a single apex cannot work on a minimum graph. It gives a different test for two colours and for arbitrary $`r`$.
