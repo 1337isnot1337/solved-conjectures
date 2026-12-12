@@ -50,3 +50,5 @@ The [audit](REVIEW.md) details the inputs and limits of the argument. To reprodu
 ## Exchange bounds on 12 December 2026
 
 The [coefficient and sink comparison](exchange.md) bounds how many shared factors can change their coefficients or cease to be sinks after several replacements. It includes sharp examples for the sink count and a one-edge result when incident edges can be connected by exchanges of size at most two at every vertex in the positive-height or unpinned problem. This is separate from the lower-order argument and does not require a common choice of speeds across products.
+
+The [two-factor completion theorem](pairs.md) locates all the pairs completing a fixed set of the other factors in relation to one four-dimensional space. At every order, in both versions and at either type of height, it gives a sharp bound on their combined weight for arbitrary incidence probabilities.
