@@ -23,8 +23,19 @@ For an upper bound, the [uniform group and semigroup theorem](https://github.com
 * The [prime-field construction](sharp.md) handles every remaining group. In a vector space we arrange that deleting each of infinitely many specified elements loses its sum with a common element. Passing to an infinite kernel makes the losses infinite. For odd primes the key is to protect the common sum even for new unmarked terms. This limits the cancellation possible when two short words of different lengths have the same value.
 * The [reduction and lifting argument](uniform.md) combines these results and treats non-groups by the classification of translatable semigroups and the earlier one-sided theorems [at general orders](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and [at order three](https://github.com/1337isnot1337/solved-conjectures/issues/1575).
 
+## Deleting a finite set
+
+For a regular deletion of size $`k`$, the remaining set must still be a basis. Write $`X_T(h,k)`$ for the maximum remaining order and $`S_T(h,k)`$ for the bound required only outside a finite exceptional family in each basis. For $`h,k\ge2`$ the [finite-deletion theorem](sets.md) gives
+
+```math
+X_T(h,k-1)\le S_T(h,k)\le X_T(h,k-1)+h-1.
+```
+
+* In unbounded exponent, at fixed $`k`$ the maximum grows like $`h^{k+1}`$ up to constants and the typical order like $`h^k`$. At fixed $`h`$ **both** grow like $`k^{h-1}`$. A [quotient counterexample](sets.md#the-quotient-lift-at-fixed-order) identifies the problem in the earlier fixed-order lower bound.
+* In [bounded exponent](bounded.md) the growth is logarithmic in $`k`$ at fixed $`h`$, with a sharp leading constant. In particular equality of the two functions holds for almost all deletion sizes at fixed order. This answers the [question about strict inequality before Theorem 10](https://ems.press/content/serial-article-files/37164?nt=1#page=9) in the negative in general.
+
 ## Scope and verification
 
-The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py) and [prime-field construction](check_sharp.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
+The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py), [prime-field construction](check_sharp.py) and [finite-set estimates](check_sets.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
 
 The exact group theorem concerns the typical order. Attainment after every deletion is asserted only under the hypotheses of the symmetric construction above. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713) and the [one-sided exact formula at higher orders](https://github.com/1337isnot1337/solved-conjectures/issues/1620) are separate questions.
