@@ -143,6 +143,12 @@ jobs:
       - name: Check the ordered matching rule for 2-bounded triple colourings
         run: python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py
 
+      - name: Check Cayley graph thinning, forbidden sums and resampling
+        run: |
+          python3 -I -B results/random-cayley-independence/check_thinning.py
+          python3 -I -B results/random-cayley-independence/check_layers.py
+          python3 -I -B results/random-cayley-independence/check_sharing.py
+
       - name: Check half-overlap hypergraph rectangles and monochromatic witnesses
         run: python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py
 
