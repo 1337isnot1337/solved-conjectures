@@ -1,24 +1,90 @@
 # History
 
+## 12 December 2026 — Integer Sidon sumset gaps
+
+One [family for Erdős 153](results/erdos-153-sidon-gaps/) controls all gap counts simultaneously and has logarithmic mean square. The transfer and subset theorems exclude structured counterexamples. The general question remains open. This entry is an unranked partial result with written proofs and finite cross-checks.
+
+## 12 December 2026 — Quotient bounds for plateaued APN maps
+
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
+## 12 December 2026 — Proofs, counterexamples and partial results
+
+The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+
+## 12 December 2026 — Tree chromatic Ramsey numbers
+
+The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
+
+## 12 December 2026 — Hankel minors of packing counts
+
+The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
+
+## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
+
+The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
+
+## 12 December 2026 — The exponent for dense iterated sumsets
+
+[Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
+
+## 12 December 2026 — Energy and size of sets with squarefree sums
+
+The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
+
+## 12 December 2026 — Borel selection for agnostic VC learning
+
+A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
+## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 11 December 2026 — Exact forbidden subset sums
+## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
-[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) now has a [quantitative extension](results/tengely-ulas-zygadlo/) to every arithmetic progression, a complete one-omission classification and sharp final-index bounds. [The source audit](results/tengely-ulas-zygadlo/REVIEW.md) credits the authors’ earlier data on Conjecture 3.7. Neither of the remaining Erdős 261 questions is claimed.
 
-## 11 December 2026 — Erdős’s nine-color critical graph conjecture
+## 12 December 2026 — Two long distances and the Erdős–Pach question
 
-[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+[When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
+
+## 12 December 2026 — Erdős 624 priority correction
+
+We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
+
+The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erdős-624-correction) shows why the disproof also covers the original exterior-map formulation.
+
+## 12 December 2026 — Bounded gaps with Poissonian correlations
+
+The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
 ## 11 December 2026 — Distinct consecutive sums beyond the square-root bound
 
 [The Erdős–Harzheim construction](results/erdos-357-distinct-consecutive-sums/) extends every fixed valid prefix by at least $`c\sqrt{N\log N}`$ new terms at most $`N`$ for sufficiently large $`N`$. Separate arguments give [an infinite sequence](results/erdos-357-distinct-consecutive-sums/all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index and a logarithmic average bound for the least-choice sequence. The [local analysis](results/erdos-357-distinct-consecutive-sums/local-review.md) adds an obstruction for polynomial profiles and a dense construction for short sums. These are partial results on Erdős 357.
+
+## 11 December 2026 — Exact forbidden subset sums
+
+[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — A power bound for rare distances in the plane
+
+[The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
+
+## 11 December 2026 — Erdős’s nine-color critical graph conjecture
+
+[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
@@ -683,9 +749,11 @@ Both general-position assertions of Conjecture 9.3 are true. A matching that avo
 
 The monophonic product assertion of Conjecture 9.3 fails on a uniform family built from prisms, starting at 45 vertices with exact product 540 against 529. A subdivision lemma classifies all triples ruled out of induced paths. [Proof](results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Lean verification](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
-## 2026-11-26 — Partial results on eleven open problems
+## 2026-11-26 — Partial results on eleven problems
 
-Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-on-eleven-open-problems) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+The [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863) included the set-mapping bound we withdrew on 12 December. The [retained results](CONTENTS.md#partial-results-on-open-problems) include a linear block-size multiplicity bound under abelian symmetry, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+
+**12 December 2026 update.** The [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) moves from the partial list to the ranked results. The [tree construction](results/erdos-hajnal-szemeredi-independence/continuum-tree.md) answers the original linear question affirmatively under CH. The [forcing argument](results/erdos-hajnal-szemeredi-independence/iteration.md) gives a model with no such graph, starting from GCH. This establishes independence relative to consistency of ZFC. The package includes the Baire-space strengthening, ordered repetitions, and the [source and proof audit](results/erdos-hajnal-szemeredi-independence/coloring-audit.md). No independent review or Lean verification.
 
 ## 2026-11-26 — Asgarli–Ghioca–Yip blocking-pencil problem
 
