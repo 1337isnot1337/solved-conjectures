@@ -6,9 +6,11 @@
 
 **Partial result on 8.1.** The [uniform theorem](PROOF.md) gives the classification for all sufficiently large sizes. Its bound is ineffective. Completeness of the forty sporadic exceptions remains open.
 
-**[An explicit initial interval](EARLY.md).** For every nonrectangle of size $`n\ge7`$ the first $`\lfloor n/2\rfloor`$ consecutive comparisons hold, starting at the shifted minimum. The proof uses the Wronski map and regular sequences of specified degrees. [Optional checks](check_early.py) cover the hook inequality through size 30 and the initial comparisons through size 44. The remaining range for 8.1 extends from that initial interval to the middle for shapes with at least five cells off a longest line.
+**[An explicit initial interval](EARLY.md).** For every nonrectangle of size $`n\ge7`$ the first $`\lfloor n/2\rfloor`$ consecutive comparisons hold, starting at the shifted minimum. The proof uses the Wronski map and regular sequences of specified degrees. [Optional checks](check_early.py) cover the hook inequality through size 30 and the initial comparisons through size 44. The argument is independent of computation.
 
-[Additional hook estimates](COMPARISON.md) give a convex comparison with the filled rows of a square, an explicit bound for each harmonic and a gap bound for the modulus at every angle. These estimates leave the full integral estimate open.
+**[An explicit middle interval](MIDDLE.md).** For $`n\ge79`$ and at least 27 cells off a longest line, we propose a computer-assisted proof of strict increase whenever $`(D+1)/2-k\le0.83 V_0/n`$ on the lower side of the middle. Here $`V_0`$ is the variance. The [Fourier bounds](FREQUENCIES.md), [width estimates](WIDTHS.md) and [interval checker](check_middle.py) are uniform in size. There is still a gap between the known initial and middle ranges.
+
+[Additional hook estimates](COMPARISON.md) give a convex comparison with the filled rows of a square, an explicit bound for each harmonic and a gap bound for the modulus at every angle. The middle-interval proof uses these estimates.
 
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
