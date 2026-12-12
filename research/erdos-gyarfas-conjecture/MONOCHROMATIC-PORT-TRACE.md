@@ -368,3 +368,28 @@ Since T is blocked, its own outgoing arc has C as one option, and its opposite l
 The subgraph induced by blocked rows consists of isolated vertices, isolated directed edges, and directed triangles. Each blocked row has only one outgoing arc. It cannot have two incoming arcs from blocked rows R,R': both would have to be on directed triangles with the same next row after their common head, yielding an undirected 4-cycle on those four distinct rows, forbidden by 06:50. Any path of two successive arcs among blocked rows closes to a directed triangle by the first paragraph. These statements give the claimed component list. An isolated blocked edge has a unique triangle completion (the outgoing arc from its head fixes the third vertex), and its completion row is unblocked. Distinct such pairs cannot use the same completion row: that row would have four distinct neighbors in the selected subcubic subgraph.
 
 Thus the adjacency gap of 07:26 is localized to disjoint triangle clusters rather than arbitrarily long chains. This is not yet a reroute for those clusters or a dyadic-cycle contradiction. Self-audited, independently unreviewed, no priority claim. MathLab suppression attribution as above.
+
+## The triangle cluster expands to an induced wheel with isolated boundary, 08:02 UTC
+
+Take the directed triangle forced by an adjacent blocked pair. In the notation of 07:50, if the return is T→P→R then U is a single middle row incident to the three opposite labels A,C,E, one at each of R,T,P. The return via Q instead gives the reflected description. In either case, index the three shared rows cyclically by x_i, their three incoming opposite labels by a_i, and the other outgoing choice at each row by b_i. Write o for the common middle row. Each arc has one four-edge lift through o and the other through b_i and a middle row z_i, giving the rim segments
+`a_i — x_i — b_i — z_i — a_{i+1}`
+(indices modulo three), with spokes o–a_i. The row z_i lies in the other middle class, since the pair options of one arc use different classes. The z_i are distinct, since the a_i already share o and cannot share a second row. All six labels a_i,b_i are distinct by their incident x rows and the two different choices at each row. This is a simple subdivided three-spoke wheel. It is induced: each a_i has all three neighbors displayed, and each b_i already has its unique X and other-middle neighbor, so its only possible additional internal neighbor would be o, which is cubic and full.
+
+There are nine unsaturated rim vertices: x_i,z_i on the row side and b_i on the label side. Each has a unique external neighbor (all these rows and ordinary labels are cubic). Those nine external neighbors are distinct and independent. For distinct rim vertices on the same side, sharing an outside neighbor would close an internal path of length six to an 8-cycle, except for the pair x_i,z_i, where their two-edge path through b_i would instead close a 4-cycle. Up to rotation and reversing paths, the required six-edge paths are the following; the list covers x–x, z–z, the two mixed offsets and b–b:
+```
+x0 a0 o a2 z1 b1 x1
+z0 b0 x0 a0 o a2 z1
+x0 a0 o a1 x1 b1 z1
+x0 a0 o a2 x2 b2 z2
+b0 x0 a0 o a1 x1 b1
+```
+Opposite-side external neighbors are distinct by bipartition, and cannot be adjacent: that would close an outside three-edge path with an internal five-edge path to give an 8-cycle. These six paths and cyclic rotations cover every opposite-side pair:
+```
+x0 a0 o a1 z0 b0
+x0 b0 z0 a1 x1 b1
+x0 a0 o a2 x2 b2
+z0 a1 o a0 x0 b0
+z0 a1 o a2 z1 b1
+z0 a1 o a2 x2 b2
+```
+Thus the rim's direct exterior attachments cannot shortcut each other. The wheel itself has only 6-, 10-, and 12-cycles (two spokes and one or two rim segments, or the full rim), so this does not yet eliminate the cluster. The next question is whether the exterior can meet all nine separated attachments without a dyadic lift. Working deduction, self-audited, independently unreviewed; no priority claim.
