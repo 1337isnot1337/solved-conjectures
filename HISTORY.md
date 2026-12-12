@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Both questions of Erdős 611
+
+A [counterexample to the Bollobás–Erdős–Tuza conjecture](results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) gives a linear minimum transversal size even when all maximal independent sets have size at least a prescribed fixed fraction of the order below one. A [second construction](results/erdos-611-clique-transversals/THRESHOLD.md) gives $`k_c(n)=\Theta_c(n)`$ for every fixed $`0<c<1`$. It rules out a sublinear threshold in [Tuza’s Problem 78](https://www.brics.dk/LS/01/1/BRICS-LS-01-1.pdf#page=37). This moves the existing partial entry into Results. The [intermediate bound](results/erdos-611-clique-transversals/TWO-MEASURES.md) already refuted [21ybv’s logarithmic estimates](https://doi.org/10.5281/zenodo.24820859). The [new proofs and finite checks](results/erdos-611-clique-transversals/LINEAR-REVIEW.md) have no independent review or Lean verification. The maximum-set problem and the optimal threshold constant are outside the claim.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

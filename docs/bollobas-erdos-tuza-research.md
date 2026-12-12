@@ -55,7 +55,7 @@ More generally, suppose each of the $r$ joined parts of $H$ consists of $s$ cliq
 =O_c\!\left(\min\{rb,s\log(b+1)+\log(r+1)\}\right)
 =O_c(\sqrt{n\log n}).
 ```
-The final estimate follows by bounding the minimum of $rb$ and $s\log(b+1)$ by their geometric mean, and using $n=(K+1)rsb$. The construction attains this order for every fixed $c$. The conjectured sublinear upper bound for arbitrary $c$-hollow graphs remains open.
+The final estimate follows by bounding the minimum of $rb$ and $s\log(b+1)$ by their geometric mean, and using $n=(K+1)rsb$. The construction attains this order for every fixed $c$. See the [later counterexamples](../results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) for arbitrary hollowness fractions below one.
 
 ## A constant upper bound for bounded modular width
 
