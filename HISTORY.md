@@ -2,7 +2,11 @@
 
 ## 12 December 2026 — Erdős’s triangle threshold at six and seven colors
 
-The [six-color case of Erdős #1011](results/erdos-1011/) has threshold $`\lfloor n^2/4\rfloor-6n+1`$ for every $`n\ge372`$. A finite classification and search supply the upper bound. The [seven-color coefficient](results/erdos-1011/SEVEN.md) is $`g(7)=23`$. The [89-vertex construction](results/erdos-1011/LIFT.md) improves the seven-color lower bound by 17 edges. The additive constant there and the general chromatic problem remain open.
+The [six-color case of Erdős 1011](results/erdos-1011/) has threshold $`\lfloor n^2/4\rfloor-6n+1`$ for every $`n\ge372`$. A finite classification and search supply the upper bound. The [seven-color coefficient](results/erdos-1011/SEVEN.md) is $`g(7)=23`$. An [87-vertex construction](results/erdos-1011/SMALL-LIFT.md) and an [order-23 census bound](results/erdos-1011/DELETIONS.md) give a correction between $`-191`$ and $`276`$ from order 12675. Its exact value and the general chromatic problem remain open.
+
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
@@ -27,6 +31,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
+
+## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
+
+Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
