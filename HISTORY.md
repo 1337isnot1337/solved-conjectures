@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Integrality of permutation statistics
 
 [@NSXSHINOBI’s contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1268), developed with Codex, disproves the unrestricted extension of [Babson and Steingrímsson’s Remark 6](https://arxiv.org/html/2612.05763v1#Thmtheorem6) to higher mean degrees with the same pattern length limit. The [construction](results/babson-steingrimsson-integrality/) works in every degree from four upward. The [audit](results/babson-steingrimsson-integrality/AUDIT.md) distinguishes separate cubic and quartic results reported elsewhere and records the written review and verification scope.
