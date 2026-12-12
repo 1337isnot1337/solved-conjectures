@@ -495,6 +495,11 @@ jobs:
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
       - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
         run: python3 results/gyarfas-tree-ramsey/check_linear.py
+      - name: Check the local-transversal arrays and sampling estimates
+        run: |
+          python3 -I -B results/erdos-local-transversals/check_large_sample.py
+          python3 -I -B results/erdos-local-transversals/check_growing.py
+          python3 -I -B results/erdos-local-transversals/check_partitions.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -799,7 +804,9 @@ jobs:
       - name: Check the short-interval sieve and signed unit-fraction sums
         run: python3 results/erdos-295-unit-fraction-length/check_short_intervals.py
       - name: Check the local transversal estimates for Erdos problem 616
-        run: python3 -I -B results/erdos-616-local-transversals/check.py
+        run: |
+          python3 -I -B results/erdos-616-local-transversals/check.py
+          python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py
       - name: Check geometric floor residues and upper gap examples
         run: |
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
