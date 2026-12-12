@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — A single coloring below the logarithmic scale in Cohen’s problem
+
+The [construction for Erdős 187](results/erdos-187-cohen/) gives a bound of order $`\log d/\log\log d`$ on the longest monochromatic progression of step $`d`$ for every large $`d`$. This answers the logarithmic rate question. The optimal rate remains open. The [written proof](results/erdos-187-cohen/PROOF.md) adapts ideas from OpenAI’s finite van der Waerden construction. [Author checks and sources](results/erdos-187-cohen/CHECKS.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

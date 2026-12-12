@@ -95,6 +95,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Cohen’s logarithmic question on monochromatic progressions
+
+Run `python3 -I -O -B results/erdos-187-cohen/verify.py` to exercise the grid, box and cut arguments on 4,400 progressions. The construction for arbitrarily many levels is in the [written proof](../results/erdos-187-cohen/PROOF.md). [Checks and limitations](../results/erdos-187-cohen/CHECKS.md)
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
