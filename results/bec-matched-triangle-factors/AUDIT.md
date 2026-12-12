@@ -40,3 +40,5 @@ For the [safe-half proof](PREBOOKED-SPLIT-CORE.md), the written audit checked th
 For the [row-specific theorem](PREBOOKED-ROW-LISTS.md), the direct audit checked the overlap reserve, the injection proving conditional event bounds under arbitrary nonneighbor avoidance, and the no-common-safe-slot equality example. No independent review.
 
 For the [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md), the direct written audit checked the unused equitable-class capacity, the common-neighbor exclusion count, the conditional light sample, and the arbitrary-red equality example. No independent review.
+
+The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for the vertex-exclusion and filler-capacity counts, exact independence of each booked red set, and the example with both complementary stars in the same booked clique. No independent review.
