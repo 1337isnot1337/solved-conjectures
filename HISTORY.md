@@ -6,11 +6,11 @@ The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus
 
 ## 12 December 2026 — Power maps and Erdős 509
 
-[Full entry](docs/history-2026-12-12.md#december-detail-8).
+Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
 
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
-[Full entry](docs/history-2026-12-12.md#december-detail-9).
+Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
@@ -126,85 +126,9 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
 
-## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
+## 1–8 December 2026
 
-Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
-
-## 8 December 2026 — Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
-
-Proves the 2004 conjecture of S. Akbari, M. Ghandehari, M. Hadian, and A. Mohammadian (*Linear Algebra Appl.* **390**, 345–355) for every odd integer $`m \ge 3`$ and every finite field $`\mathbb{F}_q`$, completing the full resolution for all $`m \ge 2`$ alongside Abdollahi (2008), Mohammadian (2010), and Shahverdi–Shahverdi ([arXiv:2610.37150](https://arxiv.org/abs/2610.37150)). The proof establishes $`\dim_F U + \dim_F C_{M_m(F)}(U) \le m^2`$, eliminates every nontrivial Jacobson-radical branch without assuming $`Z(R)`$ is a field (Theorem 1 for odd primes $`m \ge 3`$), and completes composite odd $`m = rk`$ via the double-centralizer orbit reduction (Theorem 2). Ranked 13 (tied with Ferroni–Higashitani and Caiolo–Ferroni–Hoster). Closes issue #1293. [Result](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) · [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Review](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md).
-
-## 8 December 2026 — Micheli–Papikian’s Drinfeld isogeny stabilization conjecture
-
-Proves Conjecture 3.10 of Giacomo Micheli and Mihran Papikian ([arXiv:2604.17080v2](https://arxiv.org/abs/2604.17080)) for every rank $`r \ge 2`$, every prime $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and every prime power $`q`$ (including wild characteristic $`p \mid r`$): the stabilization index of $`\mathbb{F}_{q^d}`$-linear spaces of isogenies between supersingular Drinfeld modules satisfies the sharp universal bound $`N(\phi,\psi) \le r`$, and $`N(\phi,\psi) = r`$ is realized for every $`r \ge 2`$ and every $`\mathfrak{p}`$. Ranked 23 (tied with Bétermin and Hajdu–Sárközy). Closes issue #1292. [Result](results/micheli-papikian-drinfeld-isogeny-stabilization/) · [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Review](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md).
-
-## 8 December 2026 — Shramov’s $`p`$-Jordan exponent conjecture (Kourovka 21.121(b))
-
-Proves Problem 21.121(b) of *The Kourovka Notebook* (21st ed., [arXiv:1401.0300](https://arxiv.org/abs/1401.0300)), posed by Constantin Shramov: every $`p`$-Jordan group $`\Gamma`$ satisfies $`e(\Gamma) \le 3`$, and in fact under the weaker hypothesis that finite $`p'`$-subgroups have abelian subgroups of index at most $`J`$, every finite subgroup $`G \le \Gamma`$ has a characteristic abelian $`p'`$-subgroup of index at most $`C(p, J)\lvert G\rvert_p^3`$ (with $`C(p, 1) = 1`$), so exponent $`3`$ is always attained whenever $`e(\Gamma) = 3`$. Ranked 8 (tied with Shumyatsky’s Kourovka conjugate prime-spectrum conjecture). Closes issue #1297. [Result](results/shramov-kourovka-21-121b-p-jordan/) · [Proof](results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Review](results/shramov-kourovka-21-121b-p-jordan/REVIEW.md).
-
-## 8 December 2026 — Bogo–Li’s partial Hasse self-reciprocity conjecture for $`\Pi_{17}`$
-
-Proves the self-reciprocity conjecture of Gabriele Bogo and Yingkun Li ([arXiv:2601.16944](https://arxiv.org/abs/2601.16944)) for the partial Hasse polynomials $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ of the double cover $`\Pi_{17}`$ of the Teichmüller curve $`W_{17}`$ for every prime $`p \neq 2, 17`$ and every prime ideal $`\mathfrak{p} \mid p`$ of $`\mathcal{O}_{\mathbb{Q}(\sqrt{17})}`$ (Theorem 1), and establishes a sharp refinement at $`p = 31327`$ showing an apparent-singularity double root drops the square-free degree from $`15663`$ to $`15661`$ (Theorem 2). Ranked 47 (tied with Shiu and Ulas). Closes issue #1294. [Result](results/bogo-li-pi17-partial-hasse/) · [Proof](results/bogo-li-pi17-partial-hasse/PROOF.md) · [Review](results/bogo-li-pi17-partial-hasse/REVIEW.md).
-
-## 8 December 2026 — Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture
-
-Disproves Conjecture 5.4 (`conj:speed`) of Hacene Djellout and Sen Yang ([arXiv:2612.07201](https://arxiv.org/abs/2612.07201)) on the exact $`\sqrt{n}`$-speed large deviation principle for the Hayashi–Yoshida covariation estimator under independent Poisson sampling. Two explicit partially overlapping gap mechanisms prove strict violation of the conjectured $`\sqrt{n}`$-speed LDP rate function across the full correlation regime. Ranked 61 (tied with Parashar and Fu–Tang–Han–Zeng). Closes issue #1288. [Result](results/djellout-yang-hayashi-yoshida-ldp/) · [Proof](results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Review](results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md).
-
-## 8 December 2026 — Filipin–Fujita–Jurasić’s triangular $`D(n)`$-quadruple conjecture
-
-Proves Conjecture 1.3 of Alan Filipin, Yasutsugu Fujita, and Ana Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)) in full generality for every odd integer $`k \ge 1`$ with $`p = 4k + \varepsilon`$ prime ($`\varepsilon \in \{-1, 1\}`$) and $`n = 2k^2 + \varepsilon k`$: the triangular $`D(n)`$-pair $`\{n, 2n\}`$ never extends to a triangular $`D(n)`$-quadruple. The proof combines inert-prime Pell descent ($`p^2 \mid c, d`$), a self-contained simultaneous Padé–Rickert approximation with five explicit Padé linear forms, exact integer certification of all 14 small-$`l`$ tuples ($`l \le 4`$), and Pell strong divisibility to close the remaining middle window for all $`l \ge 5`$. Ranked 47 (tied with Shiu, Ulas, and Bogo–Li). Closes issue #1301. [Result](results/filipin-fujita-jurasic-triangular-dn-quadruples/) · [Proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Review](results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md).
-
-## 8 December 2026 — Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
-
-Disproves Conjecture 4.9(i) of Luis Ferroni and Akihiro Higashitani ([arXiv:2307.10852v4](https://arxiv.org/abs/2307.10852), *EMS Surveys in Mathematical Sciences*, 2024) by constructing two explicit infinite families of finite simple graphs whose edge polytopes have linear Ehrhart coefficient $`[t^1]E_{P_G}(t) = -\frac{1}{16}a^2 + O(a^{3/2}) \to -\infty`$: the **connected** spanning hub-clique family $`G_{\mathrm{conn}}(4, a)`$ for every $`a \ge 15`$ (giving identical Ehrhart polynomials over both $`\mathbb{Z}^n`$ and $`\mathbb{Z}A_G`$; $`G_{\mathrm{conn}}(15,15,15,14)`$ has 60 vertices and $`[t^1]E \approx -0.1941`$) and the disconnected family $`4K_a`$ for every $`a \ge 14`$ ($`K_{14}\sqcup K_{14}\sqcup K_{14}\sqcup K_{13}`$ has 55 vertices and $`[t^1]E \approx -0.0974`$). Conjecture 4.9(ii) for symmetric edge polytopes remains open. Ranked 13 (tied with Caiolo–Ferroni–Hoster and Ferroni–Pagaria–Vecchi). Closes issue #1291. [Result](results/ferroni-higashitani-edge-polytope-ehrhart/) · [Proof](results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Review](results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md).
-
-## 8 December 2026 — Parashar’s regular constituent conjecture for $`\mathrm{GL}_n(\mathcal{O}_\ell)`$
-
-Proves Conjecture 1.3 of Ankita Parashar ([arXiv:2611.35876](https://arxiv.org/abs/2611.35876)) in full generality: for every $`n\ge2`$, every even or odd $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, occurring with multiplicity one. The proof is self-contained, yields an explicit Clifford-theoretic construction and closed-form dimension formula, passed independent adversarial review, and is backed by exact integer and cyclotomic-ring checks across 19 group families. Ranked 56 (tied with Fu–Tang–Han–Zeng and Claesson–Dukes–Steingrímsson). Closes issue #1287. [Result](results/parashar-gln-regular-principal-series/) · [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Review](results/parashar-gln-regular-principal-series/REVIEW.md).
-
-## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
-
-Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
-
-## 6 December 2026 — Erdős–Sauer asymptotic attribution
-
-The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
-
-## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
-
-Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
-
-## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
-
-[@Krabs-dev](https://github.com/Krabs-dev) disproves the 1985 conjecture of Bressoud and Goulden that the generating polynomials of the tournamented inversion number and major index are unimodal for every tournament. For a five-vertex tournament and $`a=(1,1,1,1,4)`$ the inversion polynomial over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12, and the same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. The Lean development proves the negation of the formal conjecture and passed the scoped strict build, axiom audit and kernel replay. The research note on the research branch, which shows that reciprocity of the major index fails, is credited; unimodality for the major index alone remains open. Closes issue #350. [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24799614).
-
-## 3 December 2026 — Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
-
-[@Krabs-dev](https://github.com/Krabs-dev) proves Conjecture 5.11 of Fu, Tang, Han and Zeng in full. The excedance polynomial of 123-avoiding derangements is $`\gamma`$-nonnegative for every $`n`$, and its central $`\gamma`$-coefficient is at least $`C_m^2`$ when $`n=2m`$, which gives the sign of $`G_{2m}(-1)`$. The Lean development proves the conjecture in its equivalent form and passed the scoped strict build, axiom audit and kernel replay. The earlier support and Catalan-coefficient note on the research branch is credited; Qixuan Fu's reported proof of the sign part has no known written account. Closes issue #367. [Proof](results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24798526).
-
-## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
-
-Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
-
-## 2 December 2026 — Middle-density rook bounds for Németh–Seberry–Shu
-
-Ricardo Pinho formalized seven components of the dense-row argument, including the pairing series, the high-degree tail and the reduction of the weighted core count to a cardinality bound. The full dense-row estimate remains a written result. [Proof scope and Lean verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-rook-bounds).
-
-## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
-
-Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)
-
-## 2 December 2026 — Erdős’s one-third pinned-distance conjecture in general position
-
-The first formalization proved the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. At this stage, Lean covered part of the separate argument for arbitrary collinearities. [Theorem and verification](results/erdos-general-position-pinned-distances/FORMALIZATION.md).
-
-## 1 December 2026 — Shiu’s harmonic denominator counting conjecture
-
-For every fixed ratio greater than one, there are arbitrarily large intervals of that ratio in which every reduced harmonic denominator is smaller than the corresponding least common multiple. These intervals contradict Shiu’s quantitative prediction. The infinitude question in Erdős 291 remains open. [Result and sources](results/shiu-harmonic-denominators/)
-
-## 1 December 2026 — Németh–Seberry–Shu Lean proof
-
-Lean now proves that the number of distinct binary-circulant permanent values divided by the prime order tends to infinity. It also proves the quadratic lower bound for the total number of values through a finite rook expansion and exchanges at near-full row sums. The result's proof page now gives this Lean-checked argument step by step; the original written disproof is kept separately. [Lean scope](results/nemeth-seberry-shu/FORMALIZATION.md) · [Proof](results/nemeth-seberry-shu/PROOF.md) · [Original written disproof](docs/nss/original-disproof.md).
+[Read the history for 1–8 December](docs/history-2026-12-01-08.md), including the proof records, attribution changes and verification updates.
 
 ## 29 November 2026 — Partial results checked for earlier work
 

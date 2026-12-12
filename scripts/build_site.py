@@ -92,6 +92,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "erdos-primitive-sequence",
     "quadratic-apn-mask-bound",
     "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
@@ -119,6 +120,8 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "holroyd-talbot": "Graph theory and discrete geometry",
+    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -152,6 +155,7 @@ PARTIAL_CATEGORIES = {
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
+    "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
     "grunbaum-even-double-torus": "Graph theory and discrete geometry",
     "planar-path-pairable-degree": "Graph theory and discrete geometry",
@@ -189,11 +193,17 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
+    "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
     "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
+    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
+    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
@@ -213,6 +223,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
+    "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
     "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
     "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
     "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
@@ -244,6 +255,7 @@ STATUS_LABEL_SLUGS = {
     "Regular-simplex sphere covering conjecture": "simplex-sphere-cover",
     "Liu–Mubayi’s conjecture on jumps below 4/9": "liu-mubayi-nonjump",
     "Zhu–Lin’s spectral Turán problem with two extra colors": "chromatic-turan-second-layer",
+    "Green’s Problem 12 on the Möbius ladder": "green-12-abelian-mobius-ladder",
     "Hutchinson–Richter–Seymour’s uniform width question": "hutchinson-richter-seymour",
     "Bollobás–Erdős–Tuza conjecture": "erdos-611-clique-transversals",
     "Kotrbčík et al.’s double-torus coloring question": "grunbaum-even-double-torus",
