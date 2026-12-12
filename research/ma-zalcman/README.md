@@ -2,7 +2,8 @@
 
 [Issue 1804](https://github.com/1337isnot1337/solved-conjectures/issues/1804) ·
 [Sources and audit](audit.md) · [Kernel](kernel.md) ·
-[Radial propagation](radial.md) · [Widely separated indices](arc.md)
+[Radial propagation](radial.md) · [Widely separated indices](arc.md) ·
+[Failure of a proposed operator bound](block.md)
 
 **Proposed partial theorem, 12 December 2026.** Let $`S`$ be the
 class of univalent analytic functions
