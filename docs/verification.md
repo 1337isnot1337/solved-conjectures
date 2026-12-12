@@ -95,6 +95,23 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Simultaneous Ulam decompositions in higher uniformity (partial result)
+
+The [growing-gap proof](../results/ulam-multiple-decompositions/band.md) and its [extension](../results/ulam-multiple-decompositions/half.md) give their parameter comparisons explicitly. The first five commands check the sparse orders, row choices and switching counts on the stated families. The ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five-sparse.md) and [six-sets](../results/ulam-multiple-decompositions/six.md) use exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` on all three five-set formulas and the single six-set formula. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.
+
+```sh
+python3 results/ulam-multiple-decompositions/check.py
+python3 results/ulam-multiple-decompositions/four_check.py
+python3 results/ulam-multiple-decompositions/strip_check.py
+python3 results/ulam-multiple-decompositions/one_less_check.py
+python3 results/ulam-multiple-decompositions/two_check.py
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 results/ulam-multiple-decompositions/five_order.py z3
+python3 results/ulam-multiple-decompositions/five_order.py cvc5
+python3 results/ulam-multiple-decompositions/six_order.py z3
+python3 results/ulam-multiple-decompositions/six_order.py cvc5
+```
+
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
