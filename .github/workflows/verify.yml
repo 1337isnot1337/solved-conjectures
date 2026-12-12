@@ -75,6 +75,8 @@ jobs:
           python3 docs/research-results/stanley-tree-subdivisions/verify_long_subdivision.py
           python3 docs/research-results/stanley-tree-subdivisions/verify_centroid_edge.py
           python3 docs/research-results/stanley-tree-subdivisions/verify_two_branches.py
+          python3 docs/research-results/stanley-tree-subdivisions/check_centroid_layers.py
+          python3 docs/research-results/stanley-tree-subdivisions/check_edge_rejoining.py
 
       - name: Check the two-token graph cycle certificate
         run: python3 results/fernandes-two-token-chromatic/verify.py

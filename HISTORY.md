@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Stanley tree reconstruction
+
+The [centroid layer arguments](docs/research-results/stanley-tree-subdivisions/CENTROID-LAYERS.md) allow unequal rooted branch shapes at the largest order. The [edge-rejoining obstruction](docs/research-results/stanley-tree-subdivisions/EDGE-REJOINING.md) constrains possible counterexamples with a common deletion forest. These partial results extend the existing entry.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
