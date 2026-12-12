@@ -68,6 +68,10 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Erlbacher’s five-positive-summand conjecture
+
+Compile and run both C++20 programs in [the result directory](../results/erdos-866-positive-five/) with the [reproduction commands](../results/erdos-866-positive-five/review.md). One searches by the largest reflected pair sum. The other searches a graph on positive vertices and tests constraints on missing odd labels. Keep assertions enabled. Both are by the same agent. The [proof](../results/erdos-866-positive-five/proof.md) uses these finite checks for the exact range and gives a separate argument for all sufficiently large n.
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).

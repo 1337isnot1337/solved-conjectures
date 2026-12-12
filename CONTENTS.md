@@ -141,6 +141,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Pairwise sums of positive integers
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | For n ≥ 13 the largest subset of 1 through 2n avoiding the pair sums of five distinct positive integers has size n + z(n), where z(n) counts distinct positive Fibonacci numbers through n. All sufficiently large extremizers are classified. This resolves C3 in the positive variant of Erdős 866. | ⬜ Not formalized | [Proof](results/erdos-866-positive-five/proof.md) · [Sources](results/erdos-866-positive-five/prior-art.md) · [Two exhaustive checks and review limits](results/erdos-866-positive-five/review.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
