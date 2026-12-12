@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Quantum Schrijver and Bethe inequalities
+
+[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

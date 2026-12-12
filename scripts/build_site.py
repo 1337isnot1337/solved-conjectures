@@ -298,6 +298,7 @@ STATUS_LABEL_SLUGS = {
     "Higashitani–Kummer–Michałek conjecture": "hkm-ehrhart",
     "Steinke–Zakynthinou’s agnostic VC learning conjecture": "steinke-zakynthinou-agnostic-vc",
     "Steinke–Zakynthinou agnostic threshold problem": "steinke-zakynthinou-thresholds",
+    "Eriksson’s quantum Schrijver and Bethe conjectures": "quantum-schrijver",
     "Johnson's conjecture": "johnson-pfaffian",
     "Brown–Mol's conjecture": "brown-mol",
     "Ekhad–Zeilberger’s most unfair bet conjecture": "ekhad-zeilberger-unfair-bet",
