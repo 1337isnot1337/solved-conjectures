@@ -18,6 +18,10 @@ parameter replace the earlier degree-two cutoff. Run
 `python3 research/goodman-multivalent/check_quadratic.py` from the
 repository root for the fifteen rational comparisons in the proof.
 
+The [cubic theorem](cubic.md) treats every index above three for
+cubic compositions. It uses the slack in the quadratic theorem and
+a third difference in the reverse direction.
+
 The [linear threshold theorem](linear.md) proves every sharp weight
 for a polynomial of degree at most $`p`$ in a normalized univalent
 function when $`n\ge20(p-1)`$ and $`p\ge2`$. It uses a positive

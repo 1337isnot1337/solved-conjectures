@@ -150,3 +150,13 @@ samples the Koebe inverse and splitting identities through degree 32.
 In the searches above I found no all-degree linear cutoff for this
 class. There is no claim here to have settled the range of indices
 between the degree and that cutoff.
+
+For the [cubic extension](cubic.md) I checked the first-column
+reduction from [the earlier handoff](https://github.com/1337isnot1337/solved-conjectures/blob/86f2dc9d568143fb8cb2a0231fbe38b17578133e/research/goodman-multivalent/first-column.md),
+the nonnegative moment weights at index four and the overlap of
+the endpoint and the three ordered parts. The rational values at
+indices six and seven are displayed in the proof. The [last page
+of the 1978 article](https://scispace.com/pdf/goodman-s-conjecture-and-the-coefficients-of-univalent-2er3o2o2dh.pdf#page=4)
+explicitly leaves the fourth quadratic coefficient in doubt. The
+Wikipedia report and the qualification about priority for both small
+degrees still apply. There was no independent review or Lean work.
