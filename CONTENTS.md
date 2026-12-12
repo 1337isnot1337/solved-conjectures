@@ -143,6 +143,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Poissonian correlations and spectral gaps
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | An explicit mean-spacing-one sequence has Poissonian pair and triple correlations and every gap below three. With correlations through order $`k`$, the optimal limsup gap is asymptotic to $`k/2`$. | ⬜ Not formalized | [Construction](results/poisson-correlations-bounded-gaps/PROOF.md) · [Finite orders](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Sources and checks](results/poisson-correlations-bounded-gaps/REVIEW.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
