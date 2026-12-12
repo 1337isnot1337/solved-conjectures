@@ -4,7 +4,7 @@
 
 **Theorem.** There are absolute $`b,\gamma,C>0`$ such that for every finite simple graph of sufficiently large maximum degree $`\Delta`$ both statements hold.
 
-1. For any integer $`1\le h\le b\sqrt\Delta`$ and arbitrary lists of size $`h\Delta+1`$, there is a proper coloring from the lists giving each vertex $`v`$ at least $`\min\{h,d(v)\}`$ singleton colors in its open neighborhood.
+1. For any integer $`1\le h\le b\Delta`$ and arbitrary lists of size $`h\Delta+1`$, there is a proper coloring from the lists giving each vertex $`v`$ at least $`\min\{h,d(v)\}`$ singleton colors in its open neighborhood.
 2. For arbitrary lists of size $`\Delta+1`$ there is a proper coloring from the lists giving at least $`\gamma d(v)`$ singleton colors in the open neighborhood of every $`v`$ with $`d(v)\ge C\log\Delta`$.
 
 The first assertion includes each fixed positive $`h`$ for all sufficiently large $`\Delta`$. Equal lists give the ordinary problem. The second assertion is a list strengthening of the minimum-degree conclusion in [Applications](APPLICATIONS.md).
@@ -14,7 +14,7 @@ The first assertion includes each fixed positive $`h`$ for all sufficiently larg
 The [partial coloring lemma](PROOF.md#partial-coloring-lemma) holds with arbitrary lists of size $`Q`$, with possibly different absolute constants. More explicitly, take a graph $`F`$ of maximum degree at most $`Q`$ and lists $`A_x`$ of size $`Q`$. For all sufficiently large $`Q`$, suppose
 
 * tests $`T`$ have sizes $`C\log Q\le |T|\le Q`$, with each vertex in at most $`Q`$ tests,
-* small sets $`B'`$ have sizes at most $`L\le Q`$, each vertex is in at most $`M\le Q`$ of them and $`ML^4\le\xi Q^2`$.
+* small sets $`B'`$ have sizes at most $`L\le Q`$, each vertex is in at most $`M\le Q`$ of them and $`ML^3\le\xi Q^2`$.
 
 Here $`C,\xi>0`$ are absolute. There is a proper partial coloring from the lists such that every small set contains at most one equal pair and each test has at least
 
@@ -124,6 +124,6 @@ In a successful outcome, after the long-tape erasures, erase all vertices on an 
 
 For the second theorem assertion take $`Q=\Delta`$, using the large neighborhoods as tests, as in [Theorem 1](APPLICATIONS.md). Use any $`Q`$ colors of each list in the lemma and the full lists in the greedy completion. At most $`Q`$ colors are forbidden by colored neighbors. Each new assignment destroys at most one existing singleton per incident test.
 
-For the first assertion take $`Q=h\Delta`$ and use exactly the [auxiliary graph, small sets and tests](APPLICATIONS.md#the-auxiliary-graph) of Theorem 2 there, with the new constants. The conditions on $`L`$ and $`\Delta L^4`$ hold as before by choosing $`b`$ small. Use any $`Q`$ colors per list at the partial step. In the completion of the high-degree vertices inequality (4) of that proof bounds the number of forbidden colors by $`Q`$, including at most $`h`$ per incident small set. On the low-degree vertices the designation and protection argument also forbids at most $`Q`$ colors per step. Each vertex has its own list of $`Q+1`$ colors, so both completions go through unchanged. This proves both assertions.
+For the first assertion take $`Q=h\Delta`$ and use exactly the [auxiliary graph, small sets and tests](APPLICATIONS.md#the-auxiliary-graph) of Theorem 2 there, with the new constants. The conditions on $`L`$ and $`\Delta L^3`$ hold as before by choosing $`b`$ small. Use any $`Q`$ colors per list at the partial step. In the completion of the high-degree vertices inequality (4) of that proof bounds the number of forbidden colors by $`Q`$, including at most $`h`$ per incident small set. On the low-degree vertices the designation and protection argument also forbids at most $`Q`$ colors per step. Each vertex has its own list of $`Q+1`$ colors, so both completions go through unchanged. This proves both assertions.
 
 [Source, scope and checks](LIST-AUDIT.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1832)

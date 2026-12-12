@@ -4,7 +4,7 @@
 
 For finite simple graphs of maximum degree $`\Delta`$, we prove both of the following with absolute constants $`b,\gamma,C>0`$ and $`\Delta`$ sufficiently large.
 
-* **Arbitrary degrees.** If $`1\le h\le b\sqrt{\Delta}`$, then $`h\Delta+1`$ colors suffice. In particular this holds for every fixed $`h`$. The examples of Dai, Ouyang and Pirot cited in [Proposition 6 of the source](https://arxiv.org/pdf/2505.04543v2#page=3) require that many colors for infinitely many maximum degrees for each fixed $`h`$.
+* **Arbitrary degrees.** If $`1\le h\le b\Delta`$, then $`h\Delta+1`$ colors suffice. In particular this holds for every fixed $`h`$. The examples of Dai, Ouyang and Pirot cited in [Proposition 6 of the source](https://arxiv.org/pdf/2505.04543v2#page=3) require that many colors for infinitely many maximum degrees for each fixed $`h`$.
 * **Large neighborhoods.** There is a proper coloring with at most $`\Delta+1`$ colors in which every vertex of degree at least $`C\log\Delta`$ sees at least $`\gamma d(v)`$ singleton colors. Thus when the minimum degree is at least $`C\log\Delta`$, one coloring works for every $`h`$ up to $`\gamma`$ times the minimum degree.
 
 Both statements also hold when each vertex receives its own arbitrary list of the indicated size and must use a color from that list. The [list theorem](LIST.md) includes [Cranston's question after Conjecture 47](https://www.combinatorics.org/ojs/index.php/eljc/article/download/ds25/pdf/#page=33).

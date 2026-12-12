@@ -4,7 +4,7 @@
 
 In [Coloring, List Coloring, and Painting Squares of Graphs, DS25, version 3, 3 July 2026, Section 5.3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/ds25/pdf/#page=33), Daniel W. Cranston proposes extending the sharp bound to lists immediately after Conjecture 47. The numbered conjecture itself is for ordinary coloring. We take the same quantifiers in the list extension. For every fixed positive integer $`h`$, once the maximum degree $`\Delta`$ is sufficiently large, lists of size $`h\Delta+1`$ must admit a proper coloring with at least $`\min\{h,d(v)\}`$ singleton colors in each open neighborhood.
 
-[The list theorem](LIST.md) proves this, uniformly up to $`b\sqrt\Delta`$. It also gives the large-neighborhood conclusion of [the companion theorem](APPLICATIONS.md) from arbitrary lists of size $`\Delta+1`$. In particular the case $`h=1`$ gives the exact bound for sufficiently large maximum degree. The [ordinary lower examples](https://arxiv.org/pdf/2505.04543v2#page=3) apply by giving everyone the same list.
+[The list theorem](LIST.md) proves this, uniformly up to $`b\Delta`$. It also gives the large-neighborhood conclusion of [the companion theorem](APPLICATIONS.md) from arbitrary lists of size $`\Delta+1`$. In particular the case $`h=1`$ gives the exact bound for sufficiently large maximum degree. The [ordinary lower examples](https://arxiv.org/pdf/2505.04543v2#page=3) apply by giving everyone the same list.
 
 This does not prove a bound of $`d(v)+1`$ colors at each vertex. It does not give a practical threshold, a solution of [the maximum-degree-four problem](https://github.com/1337isnot1337/solved-conjectures/issues/887) or a corresponding assertion about online coloring. The constants obtained can be extremely small.
 
