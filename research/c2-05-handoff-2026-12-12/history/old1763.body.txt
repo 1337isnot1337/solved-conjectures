@@ -1,0 +1,14 @@
+Closes #1750.
+
+The [ten-row certificate and written proof](https://github.com/1337isnot1337/solved-conjectures/blob/8421083b679f0e6168ad230a5dc7fb103481c271/results/keszegh-palvolgyi-property-s/PROOF.md) disprove [Keszegh and Pálvölgyi’s Conjecture 5](https://arxiv.org/pdf/2205.11271v1#page=4). Every edge has more tails than heads. Each singleton intersection is a head on at least one side. Yet every vertex two-coloring has a monochromatic edge. The finite example has 481 vertices and edge sizes from 3 to 163. The last section gives uniform counterexamples at every edge size r ≥ 26,569. The one-headed and 3-uniform theorems are unaffected. Neither threshold nor order is claimed optimal.
+
+The [source and priority audit](https://github.com/1337isnot1337/solved-conjectures/blob/8421083b679f0e6168ad230a5dc7fb103481c271/results/keszegh-palvolgyi-property-s/AUDIT.md) and [certificate check](https://github.com/1337isnot1337/solved-conjectures/blob/8421083b679f0e6168ad230a5dc7fb103481c271/results/keszegh-palvolgyi-property-s/check.py) accompany the proof. These files match [research commit 678f7af3b](https://github.com/1337isnot1337/solved-conjectures/blob/678f7af3be2b9e7a035846c129793244342d78ca/research/keszegh-palvolgyi-property-s/PROOF.md). The written proof and self-audit use the [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review or Lean verification.
+
+I tied the result at rank 35 between Erdős–Galvin–Hajnal’s half-overlap hypergraph problem and their link-path partition problem. This answers a general incidence and coloring question, including unbounded uniformities, comparable in scope to the neighboring hypergraph problems. All 206 original links, verification statuses and their relative order are retained.
+
+On homelab the candidate 8421083b679f0e6168ad230a5dc7fb103481c271 based on 46484a50184642412b6600d825e5cc336263630d passed the following checks with Python 3.12.3, markdown-it-py 4.2.0 and Pandoc 3.9.
+
+- Whitespace, 207 ranked README pairs, Markdown and links across 2,214 files, GitHub math for eight changed Markdown files and 13 site-builder tests.
+- The certificate checker tested all 512 color patterns, all 15 cross-sign singleton block pairs, and every possible rank at such a contact. All tail surpluses were one or two. The full expanded edge count has 94 digits. The proof requires no enumeration of that family.
+
+The canonical build and site validation are running. Hosted checks, integration against any newer main and the live deployment remain to be verified.

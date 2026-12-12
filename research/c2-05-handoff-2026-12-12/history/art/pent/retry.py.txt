@@ -1,0 +1,14 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={'later.pdf':'https://shelah.logic.at/files/95727/303.pdf','opg':'https://graph-theory-ai.github.io/graph-conjectures/','opg2':'https://www.openproblemgarden.org/category/graphs','kom':'https://korandi.org/docs/misc/setsgraphsnumbers/setsgraphsnumbers30.pdf','survey3':'https://users.renyi.hu/~p_erdos/1987-16.pdf','el':'https://www.erdosproblems.com/latex/597','ps':'https://www.erdosproblems.com/forum/thread/597/proof-claims','opg3':'https://www.openproblemgarden.org/category/set_theory','review':'https://people.clas.ufl.edu/jal/','citer':'https://api.crossref.org/works?query.bibliographic=Problems+and+results+on+finite+and+infinite+graphs+Erdos+1975+183&rows=20','citerb':'https://api.crossref.org/works?query.bibliographic=Erdos+1982+Combinatorial+Analysis+131+135&rows=20'}
+for i,doi in enumerate(['10.2307/2586684','10.1007/BF02762052','10.1090/conm/065/891250']):
+ url['ss'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/DOI:'+doi+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['ao'+str(i)]='https://api.openalex.org/works/https://doi.org/'+doi
+ url['oc'+str(i)]='https://api.opencitations.net/index/v2/citations/doi:'+doi
+for n in [597,1171,1172]:
+ for k,api in [('erd','https://www.erdosproblems.com/{}'),('forum','https://www.erdosproblems.com/forum/thread/{}'),('aday','https://www.erdosproblemaday.com/report/{}'),('aixiv','https://aixiv.online/problems/erdos-{}'),('formal','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/{}.lean'),('ulam','https://www.ulam.ai/research/erdos{}.pdf')]:url[k+str(n)]=api.format(n)
+url={k:v for k,v in url.items() if not Path(k).exists()}
+with concurrent.futures.ThreadPoolExecutor(2) as pool:list(pool.map(fetch,url.items()))
+for f in Path('.').glob('ao?'):
+ d=json.loads(f.read_text())
+ print(f,d.get('title'),d.get('id'),d.get('cited_by_count'))
+ if 'id' in d:fetch((f.name+'cit','https://api.openalex.org/works?filter=cites:'+d['id'].split('/')[-1]+'&per_page=200'))

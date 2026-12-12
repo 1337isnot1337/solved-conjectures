@@ -1,0 +1,84 @@
+from pathlib import Path
+import json,re,sys,subprocess,shutil
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results, cells
+slug='erdos-hajnal-szemeredi-independence'
+title='Erdős–Hajnal–Szemerédi independence-ratio problem'
+incoming=Path('../work/research')/slug
+dst=Path('results')/slug
+assert dst.is_dir()
+for file in ('coloring.md','iteration.md','coloring-audit.md'):
+ s=subprocess.check_output(['git','show','bd250c241f1c8a73200f9da30babbdf9e3a33c00:research/'+slug+'/'+file])
+ if (dst/file).exists():assert (dst/file).read_bytes()==s
+ else:(dst/file).write_bytes(s)
+def sub(file,old,new):
+ p=Path(file)
+ s=p.read_text()
+ assert s.count(old)==1,(p,old[:90])
+ p.write_text(s.replace(old,new))
+def change(file,pat,new):
+ p=Path(file)
+ s=p.read_text()
+ u,n=re.subn(pat,lambda m:new,s,flags=re.M)
+ assert n==1,(file,pat,n)
+ p.write_text(u)
+path=Path('README.md')
+old=path.read_text()
+old_order=parse_results(old)
+assert slug not in {s for _,s,_ in old_order}
+part=old.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+lines=part.splitlines()
+rows=[cells(row) for row in lines[2:]]
+pairs=[(row[i],row[i+1]) for i in (0,2) for row in rows if row[i]]
+assert len(pairs)==len(old_order)
+idx=next(i for i,e in enumerate(old_order) if e[1]=='erdos-361-critical')
+assert old_order[idx][0]==old_order[idx-1][0]
+tie=old_order[idx][0]
+entries=[]
+for (p,emoji),(rank,name,status) in zip(pairs,old_order):
+ if name==old_order[idx][1]:
+  entries.append((f'**{tie}.** [{title}](results/{slug}/)','⬜'))
+ assert emoji==status
+ entries.append((re.sub(r'^\*\*\d+\.\*\*',f'**{rank+int(rank>tie)}.**',p),emoji))
+mid=(len(entries)+1)//2
+new=lines[:2]
+for j,a in enumerate(entries[:mid]):
+ b=entries[mid+j] if mid+j<len(entries) else ('','')
+ new.append('| '+' | '.join(a+b)+' |')
+readme=old.replace(part,'\n'.join(new))
+order=parse_results(readme)
+assert [(s,e) for r,s,e in order if s!=slug]==[(s,e) for r,s,e in old_order]
+assert [(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in entries if f'(results/{slug}/)' not in p]==[(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in pairs]
+print(len(order),'entries, new position',idx+1,order[idx-1:idx+2])
+path.write_text(readme)
+def before(path,marker,insert):
+ p=Path(path)
+ s=p.read_text()
+ assert s.count(marker)==1,(path,marker,s.count(marker))
+ p.write_text(s.replace(marker,insert+marker))
+change('README.md',r'^- \[Erdős–Hajnal–Szemerédi independence-ratio problem\].*\n','')
+change('CONTENTS.md',r'^- \*\*Erdős–Hajnal–Szemerédi independence-ratio problem\.\*\*.*\n','')
+before('CONTENTS.md','| [Erdős–Graham’s integer cutoffs for forbidden subset sums]',f'| [{title}](results/{slug}/) | Independent of ZFC if ZFC is consistent. Under CH there is a graph of order and chromatic number $\\aleph_1$ with finite Hall ratio at most three. A countable support iteration gives a model in which every graph of that order with bounded finite Hall ratio is countably colorable. | ⬜ Not formalized | [CH construction](results/{slug}/continuum-tree.md) · [Iteration](results/{slug}/iteration.md) · [Audit](results/{slug}/coloring-audit.md) |\n')
+change('HISTORY.md',r'^\*\*12 December 2026 update\.\*\* The \[Erdős–Hajnal–Szemerédi supplement\].*',f'**12 December 2026 update.** The [Erdős–Hajnal–Szemerédi independence-ratio problem](results/{slug}/) moves from the partial list to the ranked results. The [tree construction](results/{slug}/continuum-tree.md) answers the original linear question affirmatively under CH. The [forcing argument](results/{slug}/iteration.md) gives a model with no such graph, starting from GCH. This establishes independence relative to consistency of ZFC. The package includes the Baire-space strengthening, ordered repetitions, and the [source and proof audit](results/{slug}/coloring-audit.md). No independent review or Lean verification.')
+sub('docs/lean-status.md','## Written partial results on eleven open problems','## Written results from the November 26 group')
+change('docs/lean-status.md',r'^The eleven notes on finite designs, set mappings, independence ratios,.*',f'The original group includes written results on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces. See the [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) for the remaining cases and the [verification record](verification.md#written-results-from-the-november-26-group) for finite checks. The [independence-ratio problem](../results/{slug}/) now has a written relative independence proof.')
+before('docs/lean-status.md','| Erdős–Graham’s integer cutoffs for forbidden subset sums |',f'| {title} | Not formalized | [Positive direction](../results/{slug}/continuum-tree.md) and [negative consistency direction](../results/{slug}/iteration.md) relative to ZFC. [Author checks](../results/{slug}/coloring-audit.md). No independent review. |\n')
+before('scripts/build_site.py','    "Erdős–Graham’s integer cutoffs for forbidden subset sums":',f'    "{title}": "{slug}",\n')
+before('site/search-aliases.json','  "erdos-361":',f'  "{slug}": ["Erdős Problem 75", "Erdos 75", "Erdos Hajnal Szemeredi", "finite Hall ratio", "On Almost Bipartite Large Chromatic Graphs", "uncountably chromatic", "linear independence ratio", "free ultrafilters", "Specker graph", "CH", "PFA", "ZFC independence"],\n')
+sub('docs/verification.md','## Written results on eleven open problems','## Written results from the November 26 group')
+sub('docs/verification.md','The following checkers reproduce finite parts of six arguments.',f'The [independence-ratio package](../results/{slug}/) now includes the [CH example](../results/{slug}/continuum-tree.md), [forcing proof](../results/{slug}/iteration.md) and [audit](../results/{slug}/coloring-audit.md). The following checkers reproduce finite parts of six arguments. The forcing and consistency arguments are checked in writing.')
+sub(dst/'continuum-tree.md','The specified order in ZFC remains open here.','The [iteration proof](iteration.md) gives the opposite consistency direction at the specified order.')
+sub(dst/'PROOF.md','The original linear question remains open here.','The [relative independence proof](iteration.md) addresses the original linear question.')
+sub(dst/'baire.md','This leaves the unrestricted problem open in ZFC.','The [forcing proof](coloring.md) removes the representation hypothesis, and the [iteration](iteration.md) gives the negative consistency direction over ZFC.')
+sub(dst/'tree-audit.md','All belong to the existing unranked partial result.','The [later iteration](iteration.md) uses these results in the same package.')
+sub(dst/'tree-audit.md','Neither the [positive result](baire.md) nor the [obstruction](special.md) resolves the unrestricted problem in ZFC.','The [positive result](baire.md) and the [obstruction](special.md) are conditional steps. See the [later audit](coloring-audit.md) for the unrestricted independence theorem.')
+sub(dst/'coloring-audit.md','[earlier vector result](README.md)','[earlier vector result](PROOF.md)')
+p=dst/'README.md'
+s=p.read_text()
+s=s.replace('## Necessary conditions','## Earlier necessary conditions')
+s=s.replace('If Baire space contains',f'**The question is independent of ZFC if ZFC is consistent.** The [CH construction](continuum-tree.md) has an independent set of size at least $(n+1)/3$ on every nonempty finite set of size $n$. The [iteration proof](iteration.md) constructs a model in which every graph of the specified order with a uniform positive independence fraction is countably colorable. Both directions start with the consistency of ZFC.\n\nThe [first forcing proof](coloring.md) shows that the Proper Forcing Axiom already implies the negative answer. The [source and proof audit](coloring-audit.md) explains the distinction from the weaker near-linear question discussed under [Erdős 75](https://www.erdosproblems.com/75). These are written proofs without independent review or Lean verification.\n\n## Other set-theoretic hypotheses\n\nIf Baire space contains')
+s=s.replace('The unrestricted ZFC question at order $\\aleph_1$ remains open here.','When CH fails this construction has more vertices than the question permits.')
+s=s.replace('[the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-szemeredi-independence/PROOF.md)','[the specific result or proof you used](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-hajnal-szemeredi-independence)')
+assert 'remains open' not in s
+p.write_text(s)
+assert json.loads(Path('site/search-aliases.json').read_text())[slug]

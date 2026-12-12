@@ -1,0 +1,53 @@
+from pathlib import Path
+import json,re,sys,subprocess,shutil
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results, cells
+slug='gyarfas-one-intersection'
+title='Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question'
+incoming=Path('../work/research')/slug
+dst=Path('results')/slug
+assert not dst.exists()
+assert subprocess.check_output(['git','rev-parse','HEAD'])==subprocess.check_output(['git','rev-parse','origin/main'])
+shutil.copytree(incoming,dst)
+path=Path('README.md')
+old=path.read_text()
+old_order=parse_results(old)
+part=old.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+lines=part.splitlines()
+rows=[cells(row) for row in lines[2:]]
+pairs=[(row[i],row[i+1]) for i in (0,2) for row in rows if row[i]]
+assert len(pairs)==len(old_order)
+idx=next(i for i,e in enumerate(old_order) if e[1]=='erdos-galvin-hajnal-half-overlap-hypergraphs')
+assert old_order[idx][0]==old_order[idx-1][0]
+tie=old_order[idx][0]
+entries=[]
+for (p,emoji),(rank,name,status) in zip(pairs,old_order):
+ if name==old_order[idx][1]:
+  entries.append((f'**{tie}.** [{title}](results/{slug}/)','⬜'))
+ assert emoji==status
+ entries.append((re.sub(r'^\*\*\d+\.\*\*',f'**{rank+int(rank>tie)}.**',p),emoji))
+mid=(len(entries)+1)//2
+new=lines[:2]
+for j,a in enumerate(entries[:mid]):
+ b=entries[mid+j] if mid+j<len(entries) else ('','')
+ new.append('| '+' | '.join(a+b)+' |')
+readme=old.replace(part,'\n'.join(new))
+order=parse_results(readme)
+assert [(s,e) for r,s,e in order if s!=slug]==[(s,e) for r,s,e in old_order]
+assert [(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in entries if f'(results/{slug}/)' not in p]==[(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in pairs]
+print(len(order),'entries, new position',idx+1,order[idx-1:idx+2])
+path.write_text(readme)
+def before(path,marker,insert):
+ p=Path(path)
+ s=p.read_text()
+ assert s.count(marker)==1,(path,marker,s.count(marker))
+ p.write_text(s.replace(marker,insert+marker))
+before('CONTENTS.md','| [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem]',f'| [{title}](results/{slug}/) | For every odd $k\\ge3$ and even $r\\ge4$, an $r$-uniform hypergraph needs $k+1$ colors while its one-intersection graph needs $k$. The chromatic Ramsey number for two such edges meeting at one point is $k+2$. | ⬜ Not formalized | [Proof](results/{slug}/PROOF.md) · [Sources and audit](results/{slug}/AUDIT.md) · [Finite check](results/{slug}/check.py) |\n')
+before('HISTORY.md',Path('HISTORY.md').read_text().splitlines()[2]+'\n',f'## 12 December 2026 — A sharp gap for the one-intersection graph\n\n[Unions of matching pairs](results/{slug}/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The even-color conjecture remains separate.\n\n')
+before('docs/lean-status.md','| Duke–Erdős–Rödl’s strong six-cycle problem |',f'| {title} | Not formalized | [Written counterexample and Ramsey consequence](../results/{slug}/PROOF.md). [Self-audit](../results/{slug}/AUDIT.md) and [finite check](../results/{slug}/check.py). No independent review or Lean verification. |\n')
+before('docs/verification.md','## Duke–Erdős–Rödl’s strong six-cycle problem\n',f'## {title}\n\nRun `python3 results/{slug}/check.py` to construct the 40-vertex example, check its one-intersection coloring and three-clique, and count proper three-colorings by blocks. The count is zero on ten blocks. The [general proof](../results/{slug}/PROOF.md) is independent of this [finite check](../results/{slug}/AUDIT.md).\n\n')
+before('scripts/build_site.py','    "Duke–Erdős–Rödl’s strong six-cycle problem":',f'    "{title}": "{slug}",\n')
+before('.github/workflows/verify.yml','      - name: Check the strong six-cycle construction\n',f'      - name: Check the four-uniform one-intersection counterexample\n        run: python3 results/{slug}/check.py\n')
+before('site/search-aliases.json','  "erdos-584-strong-c6":',f'  "{slug}": ["Gyarfas Riasanovsky Sherman-Bennett", "Blazsik Lemons", "1-intersection graph", "one-point intersection", "weak hypergraph coloring", "chromatic Ramsey number", "two-edge star", "Question 9", "Question 12", "Problem 3.3", "arXiv:1509.00551", "arXiv:2406.12118"],\n')
+before('results/blazsik-lemons-one-intersection/README.md','## Proofs\n',f'The separate [counterexample to Problem 3.3](../{slug}/) has minimum edge size four and odd one-intersection chromatic number. Conjecture 3.1 asks about even chromatic number.\n\n')
+assert json.loads(Path('site/search-aliases.json').read_text())[slug]

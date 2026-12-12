@@ -1,0 +1,16 @@
+import requests,concurrent.futures,pathlib,subprocess,json,urllib.parse,re,time
+from pathlib import Path
+url={'pre':'https://arxiv.org/pdf/2406.12118','prev':'https://arxiv.org/pdf/1509.00551','cross':'https://api.crossref.org/works/10.1016/j.disc.2025.114810','oa':'https://api.openalex.org/works/https://doi.org/10.1016/j.disc.2025.114810','oap':'https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2406.12118','ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2406.12118/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','ssj':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2025.114810/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','solved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','disc':'https://mathdiscoveries.org','trure':'https://trureturing.org','aixiv':'https://aixiv.online','erd':'https://www.erdosproblems.com/search?q=intersection+graph','aday':'https://www.erdosproblemaday.com','graph':'https://graph-theory-ai.github.io/graph-conjectures/','authors':'https://www.math.u-szeged.hu/~blazsik/'}
+for i,t in enumerate(['"1-intersection graph"','"one-intersection graph"','Blázsik Lemons','"1-intersection" hypergraph','creators.name:Blázsik']):
+ url[f'dc{i}']='https://api.datacite.org/dois?query='+urllib.parse.quote(t)+'&page%5Bsize%5D=50'
+for i,t in enumerate(['1-intersection graph','Blázsik','one-intersection graph']):
+ for k,f in [('hex','https://hexagonmath.org/api/v1/works?per_page=100&q='),('pal','https://data.palomar-registry.org/api/v1/results?q=')]:url[k+str(i)]=f+urllib.parse.quote(t)
+def fetch(kv):
+ k,v=kv
+ try:
+  a=requests.get(v,timeout=22)
+  print(k,a.status_code,len(a.content),flush=True)
+  if a.ok: Path(k).write_bytes(a.content)
+  if a.ok and k in ('oa','oap'):fetch((k+'cit','https://api.openalex.org/works?filter=cites:'+a.json()['id'].split('/')[-1]+'&per_page=100'))
+ except Exception as e: print(k,type(e).__name__,flush=True)
+with concurrent.futures.ThreadPoolExecutor(4) as pool: list(pool.map(fetch,url.items()))

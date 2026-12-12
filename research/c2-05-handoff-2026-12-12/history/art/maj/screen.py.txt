@@ -1,0 +1,13 @@
+from pathlib import Path
+import json,re,xml.etree.ElementTree as et
+sy=set()
+for f in sorted(Path('.').glob('dc?')):
+ for v in json.loads(f.read_text())['data']:
+  a=v['attributes'];ds=a['titles'][0]['title']
+  if ds not in sy:print(a['doi'],ds);sy.add(ds)
+for f in sorted(list(Path('.').glob('hex?'))+list(Path('.').glob('pal?'))):
+ print(f,str([l[:115]for l in re.findall('"title": ?"([^"]+)',f.read_text()) if re.search('digraph|majority',l,re.I)])[:350])
+for x in json.loads(Path('cross').read_text())['message']['items']:
+ print('cross',x['DOI'],x['title'][0])
+for x in et.fromstring(Path('arxiv').read_bytes()).findall('{*}entry'):
+ print(x.find('{*}id').text.split('/')[-1],x.find('{*}title').text.replace('\n',' '))

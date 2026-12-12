@@ -1,0 +1,19 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={}
+for i,q in enumerate(['"Hedetniemi" "uncountable"','"uncountable complementary"','"2610.08027"','"chromatic" "complementary graphs"','"uncountably chromatic"','creators.name:Soukup AND Hedetniemi','"uncountable chromatic"']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=100'
+for i,q in enumerate(['Hedetniemi','Lajos Soukup','2610.08027','uncountable graphs','complementary graphs']):
+ for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:url[pref+str(i)]=api+urllib.parse.quote(q)
+for i,a in enumerate(['2610.08027']):
+ url['ss'+str(i)]=f'https://api.semanticscholar.org/graph/v1/paper/arXiv:{a}/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['o'+str(i)]=f'https://api.openalex.org/works/https://doi.org/10.48550/arxiv.{a}'
+ url['ar'+str(i)]='https://arxiv.org/abs/'+a
+ url[a+'.pdf']='https://arxiv.org/pdf/'+a
+for i,q in enumerate(['uncountably chromatic','Hedetniemi','Uncountable Complementary Graphs']):
+ url['arxiv'+str(i)]='https://export.arxiv.org/api/query?search_query=all:%22'+urllib.parse.quote(q)+'%22&max_results=100'
+url.update({'hand.pdf':'https://danieltsoukup.github.io/academic/norwich_handout.pdf','author':'https://users.renyi.hu/~soukup/','cross':'https://api.crossref.org/works?query.title=Hedetniemi+Uncountable+Complementary+Graphs&rows=10','ox':'https://api.openalex.org/works?search=Hedetniemi%20uncountable%20complementary%20graphs&per_page=10','aday':'https://www.erdosproblemaday.com','aixiv':'https://aixiv.online/search?q=Hedetniemi','wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','open':'https://mathdiscoveries.org','wiki2':'https://en.wikipedia.org/wiki/Hedetniemi%27s_conjecture','graph':'https://graph-theory-ai.github.io/graph-conjectures/','trure':'https://trureturing.org','scdoi':'https://api.opencitations.net/index/v2/citations/doi:10.48550/arxiv.2610.08027'})
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))
+if Path('o0').exists():
+ d=json.loads(Path('o0').read_text())
+ print(d['id'],d['title'],d['cited_by_count'])
+ fetch(('o0cit','https://api.openalex.org/works?filter=cites:'+d['id'].split('/')[-1]+'&per_page=100'))

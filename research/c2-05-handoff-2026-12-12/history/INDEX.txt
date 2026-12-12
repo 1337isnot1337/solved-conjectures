@@ -1,0 +1,20 @@
+Historical research tools and descriptions
+
+These text snapshots retain the search queries, catalog checks, draft PR
+descriptions and publication code used in the 12 December work. They are
+archived for reproducibility of the research history. They depend on their
+original inputs, versions and working directories. Some perform network
+queries or would modify a checkout. Do not execute against a live branch.
+Public result pages contain the supported verification instructions.
+Private storage locations were replaced by input names. Environment files,
+credentials, local configuration, third-party downloads, compiled objects
+and unrelated issue data are excluded. The two PR descriptions record an
+earlier state. The final receipts are on issues #836, #1720 and #1750.
+
+Distinct snapshots are retained once. Identical copies are listed below.
+
+art/second/screen.py is identical to art/screen.py
+art/second/search.sh is identical to art/search.sh
+inv4/checks.py is identical to inv3/checks.py
+inv4/freshstatus.py is identical to inv3/freshstatus.py
+inv4/reconcile.py is identical to inv3/reconcile.py

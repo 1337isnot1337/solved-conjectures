@@ -1,0 +1,30 @@
+from pathlib import Path
+import urllib.parse,requests,re,concurrent.futures,json
+base=Path('../second/earlier.py').read_text().split('def fetch')[1].split('url={')[0]
+exec("def fetch"+base)
+url={}
+for i,q in enumerate(['"directed hypergraphs" Keszegh','"directed hypergraph" "2-coloring"','"Keszegh" "Pálvölgyi"','"one-headed" hypergraph','"tail-vertices"','creators.name:Keszegh','"coloring directed hypergraphs"','"2205.11271"','"2503.00189"']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=50'
+for i,q in enumerate(['Keszegh','Pálvölgyi','directed hypergraphs','one-headed directed','2205.11271','2503.00189']):
+ for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:url[pref+str(i)]=api+urllib.parse.quote(q)
+for i,a in enumerate(['2205.11271','2503.00189']):
+ url['ss'+str(i)]=f'https://api.semanticscholar.org/graph/v1/paper/arXiv:{a}/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['o'+str(i)]=f'https://api.openalex.org/works/https://doi.org/10.48550/arxiv.{a}'
+ url['ar'+str(i)]='https://arxiv.org/abs/'+a
+url['arxiv']='https://export.arxiv.org/api/query?search_query=all:%22directed%20hypergraphs%22%20AND%20all:coloring&max_results=100'
+url['mathdb']='https://mathdb.com/p/367343/keszegh-palvolgyi-conjecture-on-2-coloring-one-headed-direct'
+url['keszegh']='https://keszeghb.web.elte.hu/'
+url['palvolgyi']='https://domotorp.web.elte.hu/'
+url['cross']='https://api.crossref.org/works?query.title=Coloring+directed+hypergraphs&rows=6'
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))
+for f in Path('.').glob('dc?'):
+ try:
+  data=json.loads(f.read_text())['data']
+  print(f,len(data),[d['attributes']['titles'][0]['title'] for d in data if re.search('directed|tail|P.lv.lgyi',d['attributes']['titles'][0]['title'],re.I)][:6])
+ except:pass
+for f in Path('.').glob('ss?'):
+ print(f, [d['citingPaper']['title'] for d in json.loads(f.read_text())['data']])
+for f in Path('.').glob('o?'):
+ d=json.loads(f.read_text())
+ print(d['id'],d['title'],d['cited_by_count'])
+ fetch((f.name+'cit','https://api.openalex.org/works?filter=cites:'+d['id'].split('/')[-1]+'&per_page=100'))

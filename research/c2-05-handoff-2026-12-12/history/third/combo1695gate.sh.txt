@@ -1,0 +1,36 @@
+set -eu
+source "$D/env.sh"
+cd "$D/third/check"
+base=$(git rev-parse be867300f05e3cf838c3f0a98a94cd5fd4a90132)
+sha=$(git rev-parse HEAD)
+L=$D/gates/$sha; mkdir -p "$L"
+test -z "$(git status --porcelain --untracked-files=no)"
+test "$(git merge-base HEAD be867300f05e3cf838c3f0a98a94cd5fd4a90132)" = "$base"
+echo "$sha" >"$L/sha"; echo "$base" >"$L/base"
+{ date -u; python3 --version; pandoc --version|head -1; python3 -c 'import markdown_it;print(markdown_it.__version__)'; } |tee "$L/environment"
+do_check() {
+ local file="$L/$1"
+ echo "Starting $1 $(date -u +%T)"|tee -a "$L/status"
+ local name=$1
+ shift
+ if "$@" >"$file" 2>&1; then
+   echo "Passed $name $(date -u +%T)"|tee -a "$L/status"; tail -c420 "$file"; echo
+ else
+   echo "Failed $name $(date -u +%T)"|tee -a "$L/status"; tail -c910 "$file"; echo; return 1
+ fi
+}
+do_check whitespace git diff --check be867300f05e3cf838c3f0a98a94cd5fd4a90132 HEAD
+do_check readme python3 scripts/check_readme_verification.py
+do_check propertys python3 results/keszegh-palvolgyi-property-s/check.py
+do_check example python3 results/gyarfas-one-intersection/check.py
+do_check trees python3 results/erdos-hajnal-szemeredi-independence/check_trees.py
+do_check repetitions python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py
+(do_check docs python3 scripts/check_lean_docs.py && do_check github python3 scripts/check_github_math.py --changed-since be867300f05e3cf838c3f0a98a94cd5fd4a90132) & lint=$!
+(do_check test python3 scripts/test_build_site.py && do_check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && do_check site python3 scripts/check_site.py _site) & build=$!
+bad=0
+wait $lint || bad=1
+wait $build || bad=1
+test "$bad" = 0
+test "$(git rev-parse HEAD)" = "$sha"
+test -z "$(git status --porcelain --untracked-files=no)"
+date -u |tee "$L/done"

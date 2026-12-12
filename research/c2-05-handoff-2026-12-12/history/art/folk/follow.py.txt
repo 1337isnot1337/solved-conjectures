@@ -1,0 +1,6 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+d=json.load(open('gh-open-math-agents'))
+url={'opg':'https://graph-theory-ai.github.io/graph-conjectures/op/OPG_k4_free_countable_union_triangle_free/','opg2':'https://www.openproblemgarden.org/op/unions_of_triangle_free_graphs','more.pdf':'https://shelah.logic.at/files/95711/414.pdf','new.pdf':'https://arxiv.org/pdf/math/9906113','authors':'https://users.renyi.hu/~p_erdos/Erdos.html','book':'https://raw.githubusercontent.com/plby/latex-erdos-problems/main/1999/Problems.tex','arcr':'https://api.crossref.org/works?query.bibliographic=Consistency+of+positive+partition+theorems+for+graphs+and+models+Shelah&rows=6','sites':'https://trureturing.org/research'}
+for q in d['tree']:
+ if any(s in q['path'] for s in ['Erdos595','Erdos1174']):url['oma-'+q['path'].split('/')[-1]]='https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/'+q['path']
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))

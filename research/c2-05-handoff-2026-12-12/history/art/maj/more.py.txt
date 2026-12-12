@@ -1,0 +1,19 @@
+exec(open('primary.py').read().split('url={}')[0])
+url={}
+for i,a in enumerate(['10.37236/6410','10.37236/10067','10.37236/6923','10.1007/s10255-025-0002-0','10.1017/s096354831700044x']):
+ url['ssdoi'+str(i)]=f'https://api.semanticscholar.org/graph/v1/paper/DOI:{a}/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['refdoi'+str(i)]=f'https://api.crossref.org/works/{a}'
+ url['scdoi'+str(i)]=f'https://api.opencitations.net/index/v2/citations/doi:{a}'
+url['ejc']='https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p14'
+url['oum2']='https://dimag.ibs.re.kr/home/sangil/publications/'
+url['pds2']='https://web.math.princeton.edu/~pds/'
+url['kreu']='https://logic.las.tu-berlin.de/kreutzer/'
+url['wood']='https://users.monash.edu/~davidwo/publications.html'
+url['szabo']='https://page.mi.fu-berlin.de/szabo/extremal.html'
+url['erd']='https://www.erdosproblems.com/search?q=majority'
+url['aixiv']='https://aixiv.online/search?q=majority+coloring'
+url['x']= 'https://arxiv.org/abs/1911.01954'
+with concurrent.futures.ThreadPoolExecutor(2) as pool:list(pool.map(fetch,url.items()))
+for f in Path('.').glob('ssdoi?'):
+ v=json.loads(f.read_text())['data']
+ Path(f.name+'.txt').write_text('\n'.join(str(d['citingPaper']['title'])+' || '+str(d['citingPaper'].get('abstract')) for d in v))

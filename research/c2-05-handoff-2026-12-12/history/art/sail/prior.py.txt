@@ -1,0 +1,19 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={}
+for i,q in enumerate(['"monochromatic sail"', '"Steiner triple systems" "sail"','"Ramsey theory on Steiner triples"', '"Ramsey" "sail" "wicket"','"Steiner" "fan" "Ramsey"','"Gyárfás" "sail"','"Granath" "Hardee" "Watson"','"admissible matchings" "sail"', '"2011.13678"','"10.1002/jcd.21585"']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=100'
+for i,q in enumerate(['Steiner triple system','sail','Gyárfás','2011.13678','Sarkozy','Granath']):
+ for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:url[pref+str(i)]=api+urllib.parse.quote(q)
+for i,a in enumerate(['W2755279689','W3107619927','W4296905093','W4318016882']):
+ url['o'+str(i)]='https://api.openalex.org/works/'+a
+ url['oc'+str(i)]='https://api.openalex.org/works?filter=cites:'+a+'&per_page=100'
+for i,q in enumerate(['monochromatic sail','Ramsey Steiner systems','wicket sail']):
+ url['arxiv'+str(i)]='https://export.arxiv.org/api/query?search_query=all:%22'+urllib.parse.quote(q)+'%22&max_results=100'
+url.update({'original.pdf':'https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf','seq.pdf':'https://arxiv.org/pdf/2011.13678','ssq.pdf':'https://real.mtak.hu/162638/1/98.pdf','survey.pdf':'https://real.mtak.hu/162708/1/ejc40.pdf','author':'https://users.renyi.hu/~gyarfas/','author2':'https://web.cs.wpi.edu/~gsarkozy/','cross':'https://api.crossref.org/works?query.title=Ramsey+Steiner+sail&rows=20','aday':'https://www.erdosproblemaday.com','aixiv':'https://aixiv.online/search?q=monochromatic+sail','wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','open':'https://mathdiscoveries.org','wiki2':'https://en.wikipedia.org/wiki/Steiner_system','graph':'https://graph-theory-ai.github.io/graph-conjectures/','trure':'https://trureturing.org','scdoi':'https://api.opencitations.net/index/v2/citations/doi:10.1002/jcd.21585','erd':'https://www.erdosproblems.com/search?q=steiner+system'})
+with concurrent.futures.ThreadPoolExecutor(4) as pool:list(pool.map(fetch,url.items()))
+for i in range(4):
+ f=Path('o'+str(i))
+ if not f.exists():continue
+ d=json.loads(f.read_text())
+ print(d['id'],d['title'],d['cited_by_count'],d['doi'])
+ if d['doi']:fetch(('ss'+str(i),f'https://api.semanticscholar.org/graph/v1/paper/DOI:'+d['doi'].split('doi.org/')[-1]+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'))

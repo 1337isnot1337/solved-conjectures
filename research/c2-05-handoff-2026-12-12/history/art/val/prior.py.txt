@@ -1,0 +1,14 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={}
+for i,q in enumerate(['"strong valency"','"strong valency" "Hajnal"','"dense ideal" "Galvin"','"Máté" "dense ideal"','"uncountably chromatic" "hypergraphs"','"countably colorable" "sunflower"','"strong degree" "set systems"','"uncountable sunflower"','"uncountable" "singleton root"','"omega1-dense" "ideal"','"Hajnal" "chromatic number" "systems"','"strong valencies"']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=100'
+for i,q in enumerate(['strong valency','uncountable sunflower','dense ideal','Galvin Hajnal','uncountably chromatic','uncountable hypergraphs']):
+ for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:url[pref+str(i)]=api+urllib.parse.quote(q)
+for n in []:
+ for k,api in [('erd','https://www.erdosproblems.com/{}'),('forum','https://www.erdosproblems.com/forum/thread/{}'),('claims','https://www.erdosproblems.com/forum/thread/{}/proof-claims'),('aday','https://www.erdosproblemaday.com/report/{}'),('aixiv','https://aixiv.online/problems/erdos-{}'),('formal','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/{}.lean'),('ulam','https://www.ulam.ai/research/erdos{}.pdf'),('wiki','https://erdosproblems.ai/wiki/problems/set_theory/E{:04d}')]:url[k+str(n)]=api.format(n)
+for i,t in enumerate(['strong valency','uncountable sunflower','dense ideal','uncountably chromatic','Erdős Galvin Hajnal']):
+ url['arxiv'+str(i)]='https://export.arxiv.org/api/query?search_query=all:%22'+urllib.parse.quote(t)+'%22&max_results=100'
+ url['cr'+str(i)]='https://api.crossref.org/works?query.title='+urllib.parse.quote(t)+'&rows=20'
+ url['oa'+str(i)]='https://api.openalex.org/works?search='+urllib.parse.quote(t)+'&per_page=50'
+url.update({'eskew.pdf':'https://arxiv.org/pdf/1901.02822','trang.pdf':'https://sites.math.unt.edu/~ntrang/AD%2BCH.pdf','hajnal.pdf':'https://www.mathtube.org/sites/default/files/lecture-notes/Hajnal.pdf','cite':'https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=On+set-systems+having+large+chromatic+number&fields=title,year,abstract,citationCount'})
+with concurrent.futures.ThreadPoolExecutor(4) as pool:list(pool.map(fetch,url.items()))

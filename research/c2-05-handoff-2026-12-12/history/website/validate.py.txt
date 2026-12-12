@@ -1,0 +1,54 @@
+from pathlib import Path
+import json,requests,subprocess,re,hashlib,html,concurrent.futures
+target='ce882930ce6d3dfa43bfbf5bb30d28293451c368'
+p=json.load(open('catalogue-provenance.json'))
+m=json.load(open('build-manifest.json'))
+assert p['rendered_source']['commit']==p['attempted_source']['commit']==m['source_commit']==target and not m['source_dirty']
+assert p['mode']=='current' and p['rendered_catalogue_validation']==p['current_catalogue_validation']=='passed'
+assert p['website_run'].endswith('/48997818906')
+def git(*a):return subprocess.check_output(['git','-C','../work',*a])
+def show(path):return git('show',target+':'+path)
+for earlier in ['960897cf1322db3869204a7c1c54eba907d49099','c9f447dff4917b018e1f9896022dec2c262e1362','bd07b9b4fe2de6206647ad88f21bf68e1c621fa9']:git('merge-base','--is-ancestor',earlier,target)
+git('merge-base','--is-ancestor',target,'origin/main')
+params={}
+exec(show('scripts/check_readme_verification.py'),{'__name__':'probe',**params} if False else params)
+rows=params['parse_results'](show('README.md').decode())
+check={'✅':'full','🟢':'partial','🟡':'partial','⬜':'none'}
+assert [(s,check[e]) for r,s,e in rows]==[(r['slug'],r['status'])for r in m['results'] if r['scope']=='result']
+print('current deployment',target,'ranked',len(rows),'in order, statuses agree','manifest total',len(m['results']),len(m['pages']))
+slugs={'erdos-hajnal-szemeredi-independence':'4aa56edf9eb1df3fdc2cbd9e4373ec8f096cc4f8','gyarfas-one-intersection':'d2c97efb2a0e811d5db678dbf981565289c7b890','keszegh-palvolgyi-property-s':'ea1f5b873c6054dc698cbd5f7c12e273aacc4c64'}
+for s,h in slugs.items():
+ assert git('rev-parse',target+':results/'+s).decode().strip()==h
+ i,= [i for i,r in enumerate(rows) if r[1]==s];print(rows[i-1:i+2])
+assert all(sum(r['slug']==s for r in m['results'])==1 for s in slugs)
+dir=Path('current-'+target);dir.mkdir(exist_ok=True)
+def read(url,path):
+ f=dir/path
+ if not f.exists():
+  for k in range(3):
+   try:
+    z=requests.get(url+('?revision='+target if k!=1 else ''),timeout=25)
+    z.raise_for_status()
+    f.write_bytes(z.content);break
+   except Exception as e:
+    if k==2:raise
+ return f.read_bytes()
+def page(p):
+ s=p['route'];u=m['base_url']+s
+ h=read(u,s.rstrip('/').replace('/','--')+'.html').decode()
+ assert '<title>'+html.escape(p['title'],quote=False)+'</title>' in h or p['title'] in html.unescape(h),(s,h[:190])
+ assert ('rel="canonical" href="'+u+'"')in h or ('href="'+u+'" rel="canonical"') in h,s
+ text=' '.join(html.unescape(re.sub('<[^>]+>',' ',h)).split())
+ return (s,len(h),h.count('<math'),text.find('GitHub'),target[:10] in h)
+def raw(f):
+ z=read('https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/'+target+'/'+f,'src--'+f.replace('/','--'))
+ assert z==show(f),f
+ return f
+pages=[p for p in m['pages'] if any(p['route'].startswith('results/'+s+'/')for s in slugs)]
+files=git('ls-tree','-r','--name-only',target,'--',*['results/'+s for s in slugs]).decode().splitlines()
+with concurrent.futures.ThreadPoolExecutor(3) as pool:
+ a=list(pool.map(page,pages))
+ for t in a:print(*t)
+ print('checked',len(a),'live pages',sum(t[2] for t in a),'math elements')
+ b=list(pool.map(raw,files+['README.md']))
+ print('checked',len(b),'raw files against git')

@@ -1,0 +1,52 @@
+from pathlib import Path
+import re,sys,collections,json,subprocess,os
+B=Path('baseline')/'inv5'
+def index(f):return {x['number']:x for x in map(json.loads,open(f))}
+op=index('issues'); pr=index('pulls');prev=index(B/'comm')|index(B/'pr')
+d=list(map(json.loads,open('delta')))
+def allnodes(n):
+ f=Path(f'full-{n}')
+ if f.exists():return [j['body'] or '' for j in map(json.loads,open(f))]
+ p=prev.get(n,{}).get('comments',{}).get('nodes',[])
+ if (B/f'long-{n}').exists(): p=list(map(json.loads,open(B/f'long-{n}')))
+ b=[z['body']or'' for z in p]; dd=[z['body']or'' for z in d if z['n']==n]
+ vals=b+[w for w in dd if w not in b]
+ if len(vals)<op[n]['comments']:
+  print('missing',n,op[n]['comments']-len(vals),flush=True)
+  r=subprocess.check_output(['gh','api','--paginate',f"repos/{os.environ['R']}/issues/{n}/comments?per_page=100",'--jq','.[]|{id,body,created_at}'],text=True)
+  f.write_text(r)
+  vals=[j['body'] or '' for j in map(json.loads,r.splitlines())]
+ return vals
+cs={n:allnodes(n) for n in op}
+print('comments',sum(map(len,cs.values())),sum(o['comments'] for o in op.values()),'missing',[(n,len(cs[n]),o['comments'])for n,o in op.items() if o['comments']>len(cs[n])],flush=True)
+changed={x['n']for x in d}
+def g(*args):return subprocess.check_output(['git','-C','../work',*args],text=True)
+m,r=Path('ref').read_text().split()
+pnames={n:pr[n]['title']for n in pr}
+issues={n:op[n]['title']for n in op if n not in pr}
+def refs(s):return {int(y)for y in re.findall(r'(?:#|issues/|pull/)(\d{2,4})\b',s)}
+alltext={n:(op[n]['body']or'')+'\n'+'\n'.join(cs[n]) for n in op}
+imap={n:sorted(refs(alltext[n])&set(pr))for n in issues}
+for n in pr:
+ for i in refs(alltext[n])&set(issues):imap[i]=sorted(set(imap[i]+[n]))
+complete=r'(?i)(?:reviewed (?:proof|full|complete)|independent.{1,20}review.{0,16}pass|(?:solved|settle[ds]?|complete|proves?|disproves?|resolves?) (?:the (?:full |original )?(?:conjecture|question|problem)|resolution|counterexample|written proof)|full (?:proof|result|disproof|counterexample)|prior (?:resolution|proof|solution)|already (?:published|resolved|[a-z]+ on main)|closed as)'
+with open('candidates','w')as out:
+ for n in issues:
+  if n not in changed and n in prev:continue
+  ss='\n'.join(z['body'] or '' for z in d if z['n']==n)or alltext[n]
+  mm=list(re.finditer(complete,ss))
+  if not mm:continue
+  x=mm[-1];print(n,str(imap[n])[:54],issues[n][:47],ss[max(0,x.start()-20):x.end()+58].replace('\n',' '),file=out)
+print('changed issues and pr',len(changed&set(issues)),len(changed&set(pr)),flush=True)
+with open('art-check','w')as out:
+ for block in re.split(r'(?m)^(?=(?:research|results|work)/[^ ]+[.]md )',Path('artifacts').read_text()):
+  if not block.strip():continue
+  path=block.split(' ',1)[0]
+  s=g('show',r+':'+path)
+  mm=list(re.finditer(complete,s[:2200]+s[-1100:]))
+  ns=refs(s)&set(issues)
+  p=set()
+  for i in ns:p.update(imap.get(i,[]))
+  if mm or re.search(r'(?i)(?:audit|review|proof)\.md$',path):
+   print(path[:75],sorted(ns)[:5],sorted(p)[:6],[x.group() for x in mm[:2]],file=out)
+print('done')

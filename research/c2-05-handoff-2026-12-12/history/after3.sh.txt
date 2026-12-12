@@ -1,0 +1,22 @@
+set -eu
+cd "$D"
+sha=2b029d0681189e946af3ab7daca78e0af3f292b7
+L="$D/gates/$sha"
+for check in readme whitespace example docs 'github on retry' test build site;do grep -Fq "Passed $check " "$L/status";done
+test "$(git -C third/check rev-parse HEAD)" = "$sha"
+test -z "$(git -C third/check status --porcelain --untracked-files=no)"
+date -u |tee "$L/done"
+echo "passed 1728 after GitHub rendering retry $(date -u +%T)" |tee -a third/merges
+base=c568ea65d55750500c3a29a1f12802b3fe9d41e6
+for rec in "1763 kpmain kpgate" "1817 e75main e75gate";do
+ read -r id pl sc <<<"$rec"
+ hi=$(git -C "$D/$pl" rev-parse HEAD)
+ tree=$(git -C work merge-tree --write-tree "$base" "$hi")
+ sha=$(echo "Test merge #$id onto $base for homelab validation"| git -C work commit-tree "$tree" -p "$base" -p "$hi")
+ echo "$id $sha $tree $hi $(date -u +%T)"|tee -a third/merges
+ git -C third/check switch -q --detach "$sha"
+ sed -e 's|cd "$D/'"$pl"'"|cd "$D/third/check"|' -e "s|origin/main|$base|g" "$sc.sh" >"third/gate$id.sh"
+ if ! nice -n 10 bash "third/gate$id.sh" >"third/check$id.log" 2>&1;then tail -c600 "third/check$id.log";echo "failed $id";exit 1;fi
+ echo "passed $id $(date -u +%T)" |tee -a third/merges
+done
+date -u

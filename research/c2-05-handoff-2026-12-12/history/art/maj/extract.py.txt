@@ -1,0 +1,16 @@
+exec(open('primary.py').read().split('url={}')[0])
+for f in Path('hits').read_text().splitlines()[:2]:
+ o=json.loads(Path(f).read_text());name=Path(f).name[3:];owner='graph-theory-AI'
+ for ob in o['tree']:
+  p=ob['path']
+  if not re.search('(1608.03040|1911.01954|majority.{0,34}digraph)',p,re.I) or ob['type']!='blob':continue
+  if 'arxiv_names' in p:continue
+  print(p)
+  fetch((p.replace('/','_'),'https://raw.githubusercontent.com/'+owner+'/'+name+'/main/'+p))
+seen=set()
+with open('forward','w') as g:
+ for f in sorted(Path('.').glob('ssdoi?')):
+  for x in json.loads(f.read_text())['data']:
+   v=x['citingPaper'];t=v['title']
+   if t in seen:continue
+   seen.add(t); print(t,' || ',str(v.get('abstract')).replace('\n',' ').replace('\r',' '),file=g)

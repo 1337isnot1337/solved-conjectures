@@ -1,0 +1,17 @@
+Closes #1720. Related to #842, which remains open for Blázsik–Lemons Conjecture 3.1.
+
+For every odd k ≥ 3 and every even r ≥ 4 the block construction has vertex chromatic number k + 1 and one-intersection graph chromatic number k. This answers Gyárfás–Riasanovsky–Sherman-Bennett Question 9 (preprint Question 12) negatively, supplies the example requested in Blázsik–Lemons Problem 3.3, and gives χ(S₂ʳ,k) = k + 2 in these parameters. The three-uniform theorem and the even-k conjecture are unaffected.
+
+The [star extension](https://github.com/1337isnot1337/solved-conjectures/blob/36da1eab0041a197d28f26ae696767237dd3bcad/results/gyarfas-one-intersection/STARS.md) also settles the authors’ question of whether the ordinary Ramsey lower bound can fail for trees. Among stars with at least two edges and at least two colors, in even uniformity at least four the bound is sharp exactly for two edges and two colors. The proof gives exact chromatic Ramsey numbers if either parameter is odd and a gap of at most one in the general both-even case.
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/36da1eab0041a197d28f26ae696767237dd3bcad/results/gyarfas-one-intersection/PROOF.md), [source and prior-art audit](https://github.com/1337isnot1337/solved-conjectures/blob/36da1eab0041a197d28f26ae696767237dd3bcad/results/gyarfas-one-intersection/AUDIT.md) and [example checker](https://github.com/1337isnot1337/solved-conjectures/blob/36da1eab0041a197d28f26ae696767237dd3bcad/results/gyarfas-one-intersection/check.py) preserve the research package at e2575bfbd0deee1b85aff7eda10a69f6e0c371f2. The proof is written and self-audited, without Lean or independent mathematical review. Promotion uses the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
+The new row ties at rank 35, between Erdős–Galvin–Hajnal’s continuum rainbow-star problem and their half-overlap hypergraph problem. It settles a general incidence-coloring question and an infinite family of sharp chromatic Ramsey bounds, comparable in scope to these neighboring entries. The original 206 links, statuses and relative order are preserved. The related partial result remains separately scoped.
+
+Verified on homelab for 36da1eab0041a197d28f26ae696767237dd3bcad based on 080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5 with Python 3.12.3, markdown-it-py 4.2.0 and Pandoc 3.9.
+
+- Whitespace, 207 ranked entries, Markdown and links across 2,203 files, GitHub math for ten changed Markdown files and 13 builder tests passed.
+- The exhaustive example check found 540 edges on 40 vertices, 34,560 one-point intersections, 95,126,814,720 proper labeled three-colorings on nine blocks and zero on ten.
+- The canonical site build and site checks passed for 1,373 pages, 255 results, 1,372 sitemap URLs and 72,338 MathML formulas.
+
+Hosted checks, integration against any newer main and live deployment remain to be verified.

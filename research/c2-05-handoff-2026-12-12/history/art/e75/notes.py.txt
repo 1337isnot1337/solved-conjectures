@@ -1,0 +1,18 @@
+import json,re
+from pathlib import Path
+seen=set()
+for f in sorted(Path('.').glob('ss*')):
+ try:d=json.loads(f.read_text())['data']
+ except:continue
+ for x in d:
+  u=x['citingPaper']
+  if u['title'] not in seen:
+   print(f,u['title'],'||',str(u['abstract']).replace('\n',' '));seen.add(u['title'])
+for f in sorted(Path('.').glob('dc?')):
+ for x in json.loads(f.read_text())['data']:
+  a=x['attributes'];t=a['titles'][0]['title']
+  if t not in seen:
+   print(f,a['doi'],t,'||',a['created']);seen.add(t)
+for f in sorted([*Path('.').glob('hex?'),*Path('.').glob('pal?')]):
+ q=re.findall('"title": ?"([^"]+)',f.read_text())
+ if q:print(f,len(q),[v for v in q if re.search('uncount|[hH]all ratio|independ|chromatic graph|[ #]75\\b',v,re.I)][:5])

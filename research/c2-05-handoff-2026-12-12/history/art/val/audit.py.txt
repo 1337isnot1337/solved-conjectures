@@ -1,0 +1,14 @@
+import re,json,html,xml.etree.ElementTree as ET
+from pathlib import Path
+words=r'valenc|regular ideal|density of an ideal|dense ideal|sunflower|galvin.{0,70}hajnal|uncountabl.{0,70}colou?r|disjoint refinement|set.systems'
+for f in sorted(Path().glob('arxiv*')):
+ try:t=ET.parse(f).getroot()
+ except:continue
+ print(f,[(e.find('{*}title').text.replace('\n',' ')[:74])for e in t.findall('{*}entry')if re.search(words,e.find('{*}title').text,re.I)][:10])
+for p in sorted(Path().glob('cr*')):
+ j=json.load(open(p)); print(p,[s['title'][0][:75]for s in j['message']['items']if s.get('title')and re.search(words,s['title'][0],re.I)][:3])
+for p in sorted(Path().glob('pal*')):
+ j=json.load(open(p)); print(p,str(j)[0:150])
+for f in '../pasch/openai ../pasch/sites ../pasch/graph ../pasch/trure ../pasch/epw ../pasch/eprob ../pasch/book.pdf.txt ../pasch/open ../pasch/solved'.split():
+ if not Path(f).is_file():continue
+ print(f,re.findall('(?i).{0,45}(?:strong.?valenc|dense ideal|[Uu]ncountable sunflower|[Mm][aá]t[eé].{0,40}ideal|[Gg]alvin.{0,40}[Hh]ajnal).{0,40}',Path(f).read_text(errors='ignore'))[:4])

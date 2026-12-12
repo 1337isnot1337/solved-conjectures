@@ -1,0 +1,41 @@
+import json,os,subprocess,re,pathlib,collections,sys
+from pathlib import Path
+def api(path,*extra): return subprocess.check_output(['gh','api',*extra,path],text=True)
+def git(*a):return subprocess.check_output(['git','-C','work',*a],text=True)
+B=Path('baseline')/'inv4'
+I=Path(sys.argv[1]);I.mkdir(exist_ok=True)
+def index(f):return {x['number']:x for x in map(json.loads,open(f))}
+old=index(B/'open')
+issues=index(B/'comm');prs=index(B/'pr')
+R=os.environ['R']
+for p in ('issues','pulls'):
+ if not (I/p).exists():
+  r=api('repos/'+R+'/'+p+'?state=open&per_page=100','--paginate','--jq','.[] | {number,title,comments,updated_at,body,base:.base.ref,head:.head.sha,pr:(.pull_request!=null)}')
+  (I/p).write_text(r)
+op=index(I/'issues');pr=index(I/'pulls')
+print('Open issues and PRs',len(op)-len(pr),len(pr),[n for n in pr if n not in op],flush=True)
+changed={n for n,r in op.items() if n not in old or (r['comments'],r['updated_at'])!=(old[n]['comments'],old[n]['updated_at'])}
+print('New/closed/changed',set(op)-set(old),set(old)-set(op),len(changed),flush=True)
+if not (I/'delta').exists():
+ r=api('repos/'+R+'/issues/comments?since=2026-12-12T06:08:00Z&per_page=100','--paginate','--jq','.[]|{id,created_at,body,n:(.issue_url|split("/")|last|tonumber)}')
+ (I/'delta').write_text(r)
+diff=list(map(json.loads,open(I/'delta')))
+print('New claims',[(z['n'],z['body'][:25])for z in diff if z['n']==842 or z['n']==156],flush=True)
+def nodes(n):
+ a=(issues|prs).get(n,{}).get('comments',{}).get('nodes',[])
+ if (B/f'long-{n}').exists(): a=list(map(json.loads,open(B/f'long-{n}')))
+ return [z['body'] or '' for z in a]+[z['body']for z in diff if z['n']==n and z['body']]
+with open(I/'analysis','w')as f:
+ for n,x in op.items():
+  a=nodes(n)
+  body='\n'.join([x['body'] or '',*a])
+  pos=re.findall(r'(?i)(?:prior resolution|superseded|reviewed|proved|published|full proof|closed as|counterexample|publication PR|already solved|breakthrough).{1,95}',body)
+  print(n,x['title'],len(a),x['comments'],pos[-2:],a[-1][:200] if a else '',file=f)
+print('PR base and merge status',collections.Counter((x['base'],prs.get(n,{}).get('mergeStateStatus','unknown') if prs.get(n,{}).get('headRefOid')==x['head'] else 'updated') for n,x in pr.items()),flush=True)
+print('Changed PRs',[(n,x['title'][:65]) for n,x in pr.items()if prs.get(n,{}).get('headRefOid')!=x['head']],flush=True)
+M,L=(I/'ref').read_text().split();m=set(git('ls-tree','--name-only',M+':results').split());r=set(git('ls-tree','--name-only',L+':results').split());print('Catalogue',len(m),len(r),r-m)
+with open(I/'artifacts','w') as f:
+ for name in git('diff','--name-only', (B/'refs').read_text().split()[1],L,'--','research','results').splitlines():
+  if name.endswith('.md'):
+   body=git('show',L+':'+name)
+   print(name,body[:400],body[-350:],file=f)

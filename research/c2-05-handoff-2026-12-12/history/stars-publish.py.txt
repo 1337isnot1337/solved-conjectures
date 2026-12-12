@@ -1,0 +1,17 @@
+from pathlib import Path
+import shutil
+slug='gyarfas-one-intersection'
+incoming=Path('../work/research')/slug
+dst=Path('results')/slug
+for f in ['STARS.md','README.md']:
+ shutil.copyfile(incoming/f,dst/f)
+def revise(file,before,after):
+ p=Path(file)
+ s=p.read_text()
+ assert s.count(before)==1,(file,before)
+ p.write_text(s.replace(before,after))
+revise('HISTORY.md','The even-color conjecture remains separate.',f'The [star extension](results/{slug}/STARS.md) classifies when the ordinary Ramsey lower bound is sharp for stars in even uniformity at least four. The even-color conjecture remains separate.')
+revise('CONTENTS.md',f'[Proof](results/{slug}/PROOF.md) ·',f'[Proof](results/{slug}/PROOF.md) · [Star classification](results/{slug}/STARS.md) ·')
+revise('docs/lean-status.md',f'[Written counterexample and Ramsey consequence](../results/{slug}/PROOF.md).',f'[Written counterexample](../results/{slug}/PROOF.md) and [star classification](../results/{slug}/STARS.md).')
+revise('docs/verification.md',f'The [general proof](../results/{slug}/PROOF.md) is independent',f'The [general proof](../results/{slug}/PROOF.md) and [star classification](../results/{slug}/STARS.md) are independent')
+revise('site/search-aliases.json','"two-edge star", "Question 9",','"two-edge star", "t-good stars", "acyclic hypergraphs", "Question 9",')

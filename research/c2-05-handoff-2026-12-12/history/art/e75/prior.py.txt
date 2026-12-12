@@ -1,0 +1,25 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={}
+for i,q in enumerate(['"uncountably chromatic"','"uncountable chromatic"','"Hall ratio" graph','"Specker graph"','"almost bipartite" "large chromatic"','"Erdős problem 75"','"fractional" "Hall ratio"','"Erdos 75" independence','"Erdős-Hajnal-Szemerédi"','creators.name:Lambie-Hanson AND graph']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=50'
+for i,q in enumerate(['Erdős 75','Erdos 75','erdos-75','Erdős #75','uncountably chromatic','Hall ratio','Specker graph','independence ratio']):
+ for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:url[pref+str(i)]=api+urllib.parse.quote(q)
+for i,a in enumerate(['2411.16465','1902.08177','1812.07327','2104.07001']):
+ url['ss'+str(i)]=f'https://api.semanticscholar.org/graph/v1/paper/arXiv:{a}/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['o'+str(i)]=f'https://api.openalex.org/works/https://doi.org/10.48550/arxiv.{a}'
+ url['ar'+str(i)]='https://arxiv.org/abs/'+a
+ url[a+'.pdf']='https://arxiv.org/pdf/'+a
+for i,q in enumerate(['uncountably chromatic','Hall ratio','Specker graph']):
+ url['arxiv'+str(i)]='https://export.arxiv.org/api/query?search_query=all:%22'+urllib.parse.quote(q)+'%22&max_results=100'
+url.update({'ep':'https://www.erdosproblems.com/75','forum':'https://www.erdosproblems.com/forum/thread/75','ulam.pdf':'https://www.ulam.ai/research/erdos75.pdf','opn':'https://openproofnetwork.org/problems/erdos-75/','primary.pdf':'https://users.renyi.hu/~p_erdos/1982-11.pdf','cite':'https://emis.muni.cz/classics/Erdos/cit/50105033.htm','cross':'https://api.crossref.org/works?query.title=Almost+bipartite+large+chromatic+graphs&rows=6','ox':'https://api.openalex.org/works?search=almost%20bipartite%20large%20chromatic%20graphs&per_page=7','aday':'https://www.erdosproblemaday.com/75','aixiv':'https://aixiv.online/search?q=Erdos+75','wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','erLean':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/75.lean','hexnote.pdf':'https://hexagonmath.org/pdf/2610.00659v3'})
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))
+for f in Path('.').glob('o?'):
+ if f.name=='ox':continue
+ d=json.loads(f.read_text())
+ print(d['id'],d['title'],d['cited_by_count'])
+ fetch((f.name+'cit','https://api.openalex.org/works?filter=cites:'+d['id'].split('/')[-1]+'&per_page=100'))
+a=json.loads(Path('cross').read_text())['message']['items'][0]
+print('first DOI',a['title'],a['DOI'])
+doi=a['DOI']
+fetch(('ssdoi',f'https://api.semanticscholar.org/graph/v1/paper/DOI:{doi}/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'))
+fetch(('scdoi',f'https://api.opencitations.net/index/v2/citations/doi:{doi}'))

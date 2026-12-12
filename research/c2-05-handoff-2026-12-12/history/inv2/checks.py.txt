@@ -1,0 +1,30 @@
+import subprocess,json,os,collections
+from pathlib import Path
+def nodes():
+ cursor=''
+ for page in range(30):
+  qry='query {repository(owner:"1337isnot1337",name:"solved-conjectures"){pullRequests(states:OPEN,first:12'+cursor+'){pageInfo{hasNextPage endCursor} nodes{number title baseRefName headRefOid mergeStateStatus reviewDecision commits(last:1){nodes{commit{statusCheckRollup{state contexts(first:35){nodes{... on CheckRun{name status conclusion} ... on StatusContext{context state}}}}}}}}}}}'
+  z=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+qry],text=True))['data']['repository']['pullRequests']
+  yield from z['nodes']
+  info=z['pageInfo']
+  if not info['hasNextPage']:break
+  cursor=',after:"'+info['endCursor']+'"'
+if not Path('pchecks').exists():
+ with open('pchecks.tmp','w')as f:
+  for x in nodes():print(json.dumps(x),file=f)
+ Path('pchecks.tmp').rename('pchecks')
+cnt=collections.Counter()
+bad=[]; waiting=[]; empty=[]; details={}
+for x in map(json.loads,open('pchecks')):
+ n=x['number']; a=x['baseRefName'];c=x['commits']['nodes'][0]['commit']['statusCheckRollup'] or{}
+ t=c.get('contexts',{}).get('nodes',[])
+ st=collections.defaultdict(list)
+ for w in t:st[w.get('conclusion') or w.get('status')or w.get('state')].append(w.get('name',w.get('context')))
+ for k in st:cnt[a,k]+=1
+ if any(y in st for y in ('FAILURE','TIMED_OUT','ACTION_REQUIRED','STARTUP_FAILURE','ERROR')):bad.append(n)
+ if any(y in st for y in ('QUEUED','IN_PROGRESS','PENDING','WAITING','REQUESTED')):waiting.append(n)
+ if not t: empty.append(n)
+ details[n]=[a,x['headRefOid'][:12],x['mergeStateStatus'],dict(st)]
+ if n in (1728,1763,1695,1796,1711):print(n,*details[n][:3],{k:sorted(set(v))for k,v in st.items()})
+print('Counts',len(details),cnt,'bad',bad,'empty',empty,'waiting',len(waiting))
+Path('individual').write_text(json.dumps(details))

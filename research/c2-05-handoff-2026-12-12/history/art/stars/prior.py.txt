@@ -1,0 +1,21 @@
+from pathlib import Path
+import urllib.parse,requests,re,concurrent.futures
+base=Path('../second/earlier.py').read_text().split('def fetch')[1].split('url={')[0]
+exec("def fetch"+base)
+url={}
+for i,q in enumerate(['"chromatic Ramsey"','"chromatic Ramsey" tree','"t-good" hypergraph','"chromatic Ramsey" star','creators.name:Riasanovsky','"Ramsey number of acyclic hypergraphs"','"Gyárfás" hypergraph coloring trees','"loose trees" "chromatic number"']):
+ url['dc'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=50'
+ if i<4:
+  for pref,api in [('pal','https://data.palomar-registry.org/api/v1/results?q='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q=')]:
+   url[pref+str(i)]=api+urllib.parse.quote(q.replace('"',''))
+url['openalex']='https://api.openalex.org/works?filter=cites:W2241057603&per_page=100'
+url['afl.pdf']='https://web.math.princeton.edu/~nalon/PDFS/Publications/The%20chromatic%20number%20of%20Kneser%20hypergraphs.pdf'
+url['ss']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2016.08.029/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+url['arxiv']='https://export.arxiv.org/api/query?search_query=all:%22chromatic%20Ramsey%22&max_results=100'
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))
+import json
+for f in Path('.').glob('dc?'):
+ try:
+  data=json.loads(f.read_text())['data']
+  print(f,len(data),[d['attributes']['titles'][0]['title'] for d in data if re.search('Ramsey|hypergraph',d['attributes']['titles'][0]['title'],re.I)][:8])
+ except:pass

@@ -1,0 +1,94 @@
+from pathlib import Path
+import difflib,sys,subprocess,json,re
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results,cells
+def run(*a):return subprocess.check_output(['git',*a],text=True)
+def read(sha,f):return run('show',sha+':'+f)
+def resolve(sha):return run('rev-parse',sha).strip()
+base=resolve(sys.argv[1])
+assert base==resolve('HEAD') and not run('status','--porcelain','--untracked-files=no')
+table={
+'1728':('05330aef8315a5457426fdaba0fb56f792ebbe39','gyarfas-one-intersection','erdos-galvin-hajnal-half-overlap-hypergraphs'),
+'1763':('8421083b679f0e6168ad230a5dc7fb103481c271','keszegh-palvolgyi-property-s','erdos-galvin-hajnal-link-path-partition'),
+'1817':('8ebd7c689eba7df9732e9f3011c379deb9e5b403','erdos-hajnal-szemeredi-independence','erdos-361-critical')}
+def items(doc):
+  vals=parse_results(doc)
+  block=doc.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+  head=block.splitlines()[:2]
+  rows=[cells(z) for z in block.splitlines()[2:]]
+  pairs=[(re.sub(r'^\*\*\d+\.\*\* ','',row[j]),row[j+1]) for j in (0,2) for row in rows if row[j]]
+  assert len(pairs)==len(vals)
+  assert all(e==s and f'(results/{name}/)' in p for (p,e),(k,name,s) in zip(pairs,vals))
+  return block,head,[(name,k,*x) for (k,name,s),x in zip(vals,pairs)]
+def update(old,new,slug,anchor):
+  b,head,o=items(old)
+  n=items(new)[2]
+  pos=next(i for i,e in enumerate(o) if e[0]==anchor)
+  assert all(e[0]!=slug for e in o)
+  _,_,link,status=next(e for e in n if e[0]==slug)
+  rank=o[pos][1]
+  assert rank==o[pos-1][1]
+  newitems=o[:pos]+[(slug,rank,link,status)]+o[pos:]
+  pairs=[(f'**{r+(r>rank)}.** {p}',s) for (q,r,p,s) in newitems]
+  mid=(len(pairs)+1)//2
+  for i,x in enumerate(pairs[:mid]):
+    y=pairs[mid+i] if mid+i<len(pairs) else ('','')
+    head.append('| '+' | '.join(x+y)+' |')
+  val=old.replace(b,'\n'.join(head))
+  if slug.startswith('erdos-hajnal'):
+    lines=[z for z in val.splitlines(keepends=True) if z.startswith('- [') and f'(results/{slug}/)' in z]
+    if lines:
+      assert len(lines)==1
+      val=val.replace(lines[0],'')
+  ob=items(val)[2]
+  assert [(k,p,s)for k,r,p,s in ob if k!=slug]==[(k,p,s) for k,r,p,s in o]
+  print('Ranked',len(ob),'around',[(r,x)for x,r,p,s in ob[pos-1:pos+2]])
+  return val
+def replay(src,tar,current,f):
+  a=src.splitlines(keepends=True); b=tar.splitlines(keepends=True)
+  for tag,i,j,u,v in difflib.SequenceMatcher(None,a,b,autojunk=False).get_opcodes():
+    if tag=='equal':continue
+    before=''.join(a[i:j]); after=''.join(b[u:v])
+    if before:
+      assert current.count(before)==1,(f,tag,before[:110])
+      current=current.replace(before,after)
+    else:
+      for width in range(1,6):
+        right=''.join(a[j:j+width])
+        if right and current.count(right)==1:
+          current=current.replace(right,after+right)
+          break
+        left=''.join(a[max(i-width,0):i])
+        if left and current.count(left)==1:
+          current=current.replace(left,left+after)
+          break
+      else:
+        raise ValueError((f,after[:130],right[:90]))
+  return current
+stage={}
+for n in sys.argv[2:]:
+  tip,slug,anchor=table[n]
+  old=run('merge-base',tip,base).strip()
+  print(n,old)
+  for f in run('diff','--name-only',old,tip).splitlines():
+    path=Path(f)
+    current=stage.get(f,path.read_text() if path.exists() else None)
+    new=read(tip,f)
+    if f=='README.md':
+      value=update(current,new,slug,anchor)
+    elif current is None:
+      assert f.startswith('results/'+slug+'/')
+      value=new
+    else:
+      before=read(old,f)
+      if current==before:value=new
+      else:value=replay(before,new,current,f)
+    assert value!=current,f
+    if f.startswith('results/'+slug+'/'): assert value==new,f
+    stage[f]=value
+assert json.loads(stage['site/search-aliases.json'])
+for f,s in stage.items():
+  p=Path(f)
+  p.parent.mkdir(exist_ok=True,parents=True)
+  p.write_text(s)
+print(len(stage),'files')

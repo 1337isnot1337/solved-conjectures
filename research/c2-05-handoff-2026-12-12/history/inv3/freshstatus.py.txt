@@ -1,0 +1,22 @@
+import subprocess,json,os,collections
+from pathlib import Path
+def nodes():
+ cursor=''
+ for page in range(14):
+  qry='query {repository(owner:"1337isnot1337",name:"solved-conjectures"){pullRequests(states:OPEN,first:30'+cursor+'){pageInfo{hasNextPage endCursor} nodes{number title baseRefName headRefOid mergeStateStatus reviewDecision commits(last:1){nodes{commit{statusCheckRollup{state}}}}}}}}'
+  z=json.loads(subprocess.check_output(['gh','api','graphql','-f','query='+qry],text=True))['data']['repository']['pullRequests']
+  yield from z['nodes']
+  info=z['pageInfo']
+  if not info['hasNextPage']:break
+  cursor=',after:"'+info['endCursor']+'"'
+if not Path('freshprs').exists():
+ with open('freshprs.tmp','w')as f:
+  for x in nodes():print(json.dumps(x),file=f)
+ Path('freshprs.tmp').rename('freshprs')
+d={}
+for x in map(json.loads,open('freshprs')):
+ state=(x['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state','NONE')
+ d[x['number']]=(x['baseRefName'],x['mergeStateStatus'],state,x['headRefOid'][:9])
+print(len(d),collections.Counter(a[:2] for a in d.values()),collections.Counter((a[0],a[2])for a in d.values()))
+for n,v in d.items():
+ if n in [1695,1728,1763,1796,1817,1711]or v[0]=='main'and v[2]in ('FAILURE','NONE','SUCCESS'):print(n,*v)

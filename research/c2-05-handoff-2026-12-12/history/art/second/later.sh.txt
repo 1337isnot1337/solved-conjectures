@@ -1,0 +1,9 @@
+set -u
+f='1509\.00551|2406\.12118|2016\.08\.029|2025\.114810|one.intersection graph|1.intersection graph|bl.zsik|chromatic Ramsey number of acyclic'
+Q="$SCREEN_ROOT"
+rg --threads 1 -il -e "$f" "$Q"/common/gh-* "$Q"/kscreen/{gh-*,omega-problems,mar,wiki} openai disc aixiv graph aday trure early/pal? pal? |tee hitnames
+for d in "$PRINCIPIA_ROOT" "$G"/lean/.lake/packages/mathlib/Mathlib "$FORMAL_CONJECTURES_ROOT"; do echo "$d" >> hits; nice rg -j1 -i -l -e "$f" "$d" >> hits; done
+for q in 'repo:1337isnot1337/solved-conjectures "1509.00551" in:title,body,comments' '"Chromatic Ramsey number of acyclic hypergraphs" in:title,body,comments' '"1-intersection graph" "hypergraph" in:title,body,comments' 'repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards "1509.00551" in:title,body,comments'; do echo "$q"; gh api -X GET search/issues -f q="$q" --jq '[.total_count,(.items[]|[.repository_url,.number,.title])]'; done
+gh api -X GET search/code -f q='"1509.00551" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:graph-theory-AI/graph-conjectures' --jq '[.total_count,(.items[].html_url)]'
+gh api -X GET search/repositories -f q='"chromatic Ramsey number" hypergraph in:name,description,readme' --jq '[.total_count,(.items[].full_name)]'
+gh api repos/LeeMarshall1113/ai-math-results/releases?per_page=100 > leerecent

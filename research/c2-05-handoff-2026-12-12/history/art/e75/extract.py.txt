@@ -1,0 +1,8 @@
+import fitz
+from pathlib import Path
+for k in ('fnr','jech','ms','sz','gs'):
+ f=Path(k+'.pdf');txt=f.with_suffix('.txt')
+ if not f.is_file() or txt.exists(): continue
+ d=fitz.open(f)
+ if not d.is_pdf: continue
+ txt.write_text('\n'.join('==p'+str(i+1)+'==\n'+p.get_text() for i,p in enumerate(d)))

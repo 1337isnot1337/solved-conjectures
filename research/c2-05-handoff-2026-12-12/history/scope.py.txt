@@ -1,0 +1,12 @@
+from pathlib import Path
+import os,sys,subprocess,markdown_it,re
+assert markdown_it.__version__ == '4.2.0'
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document
+f=Path('research/blazsik-lemons-odd.md')
+s=f.read_text()
+assert s.encode()==subprocess.check_output(['git','show','HEAD:'+str(f)])
+e=list(check_document(Path.cwd(),f,s)); assert not e,e
+links=[u for u in re.findall(r'\]\(([^)]+)\)',s) if not u.startswith('https')]
+for u in links: assert (f.parent/u.split('#')[0]).exists(),u
+print('Scoped checks passed with',len(links),'local links')

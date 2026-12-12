@@ -1,0 +1,52 @@
+from pathlib import Path
+import json,re,sys,subprocess,shutil
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results, cells
+slug='keszegh-palvolgyi-property-s'
+title='Keszegh–Pálvölgyi’s Property S conjecture'
+incoming=Path('../work/research')/slug
+dst=Path('results')/slug
+assert not dst.exists()
+assert subprocess.check_output(['git','rev-parse','HEAD'])==subprocess.check_output(['git','rev-parse','origin/main'])
+shutil.copytree(incoming,dst)
+path=Path('README.md')
+old=path.read_text()
+old_order=parse_results(old)
+part=old.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+lines=part.splitlines()
+rows=[cells(row) for row in lines[2:]]
+pairs=[(row[i],row[i+1]) for i in (0,2) for row in rows if row[i]]
+assert len(pairs)==len(old_order)
+idx=next(i for i,e in enumerate(old_order) if e[1]=='erdos-galvin-hajnal-link-path-partition')
+assert old_order[idx][0]==old_order[idx-1][0]
+tie=old_order[idx][0]
+entries=[]
+for (p,emoji),(rank,name,status) in zip(pairs,old_order):
+ if name==old_order[idx][1]:
+  entries.append((f'**{tie}.** [{title}](results/{slug}/)','⬜'))
+ assert emoji==status
+ entries.append((re.sub(r'^\*\*\d+\.\*\*',f'**{rank+int(rank>tie)}.**',p),emoji))
+mid=(len(entries)+1)//2
+new=lines[:2]
+for j,a in enumerate(entries[:mid]):
+ b=entries[mid+j] if mid+j<len(entries) else ('','')
+ new.append('| '+' | '.join(a+b)+' |')
+readme=old.replace(part,'\n'.join(new))
+order=parse_results(readme)
+assert [(s,e) for r,s,e in order if s!=slug]==[(s,e) for r,s,e in old_order]
+assert [(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in entries if f'(results/{slug}/)' not in p]==[(re.sub(r'^\*\*\d+\.\*\* ','',p),e) for p,e in pairs]
+print(len(order),'entries, new position',idx+1,order[idx-1:idx+2])
+path.write_text(readme)
+def before(path,marker,insert):
+ p=Path(path)
+ s=p.read_text()
+ assert s.count(marker)==1,(path,marker,s.count(marker))
+ p.write_text(s.replace(marker,insert+marker))
+before('CONTENTS.md','| [Erdős–Galvin–Hajnal’s link-path partition problem]',f'| [{title}](results/{slug}/) | A 481-vertex directed hypergraph satisfies Property S and has no proper vertex two-coloring. There are uniform counterexamples of every edge size from 26,569 onward. | ⬜ Not formalized | [Proof](results/{slug}/PROOF.md) · [Sources and audit](results/{slug}/AUDIT.md) · [Certificate check](results/{slug}/check.py) |\n')
+before('HISTORY.md','## 11 December 2026 — Exact forbidden subset sums\n',f'## 12 December 2026 — Property S does not imply Property B\n\n[A signed cover and a matching decomposition](results/{slug}/) disprove the Keszegh–Pálvölgyi conjecture. The counterexample has 481 vertices. A second construction gives a counterexample in every sufficiently large uniformity. The one-headed theorem is unaffected.\n\n')
+before('docs/lean-status.md','| Matijasevick’s odd-target conjecture |',f'| {title} | Not formalized | [Written disproof and uniform extension](../results/{slug}/PROOF.md), [self-audit](../results/{slug}/AUDIT.md) and [finite check](../results/{slug}/check.py). No independent review or Lean verification. |\n')
+before('docs/verification.md','## Akbari–Ghandehari–Hadian',f'## {title}\n\nRun `python3 results/{slug}/check.py` to test all 512 majority and point patterns, all single-block contacts and the tail surpluses in the [proof tables](../results/{slug}/PROOF.md). The [audit](../results/{slug}/AUDIT.md) explains the matching argument and the scope of the check.\n\n')
+before('scripts/build_site.py','    "Matijasevick’s odd-target conjecture":',f'    "{title}": "{slug}",\n')
+before('.github/workflows/verify.yml','      - name: Check forbidden subset sum residues and small extremizers\n',f'      - name: Check the Keszegh-Palvolgyi Property S certificate\n        run: python3 results/{slug}/check.py\n')
+before('site/search-aliases.json','  "erdos-361":',f'  "{slug}": ["Keszegh Palvolgyi", "directed hypergraph", "Property S implies Property B", "two-coloring", "tail vertices", "singleton intersections", "Conjecture 5", "Conjecture 1.3", "arXiv:2205.11271", "arXiv:2503.00189"],\n')
+assert json.loads(Path('site/search-aliases.json').read_text())[slug]

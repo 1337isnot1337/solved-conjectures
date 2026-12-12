@@ -1,0 +1,21 @@
+set -eu; source env.sh; cd work
+file=$1
+name=$2
+python3 - "$file" <<'PY'
+import sys,re
+from pathlib import Path
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document,repair_document
+p=Path(sys.argv[1]);s=repair_document(p.read_text());p.write_text(s)
+errors=list(check_document(Path.cwd(),p,s));assert not errors,errors
+for url in re.findall(r'\]\(([^)]+)\)',s):
+ if not url.startswith('https'):assert (p.parent/url.split('#')[0]).exists(),url
+print('scoped checks passed',p)
+PY
+git add "$file"; git diff --cached --check; git commit -m "$3"; git rev-parse HEAD |tee "$D/$name.original"
+{ python3 scripts/check_lean_docs.py >"$D/$name-docs" 2>&1 && echo docs-ok || echo docs-fail; } >"$D/$name-check" & pid=$!
+python3 scripts/check_github_math.py --changed-since HEAD^ >"$D/$name-gh" 2>&1 && echo gh-ok >>"$D/$name-check" || echo gh-fail >>"$D/$name-check"
+wait "$pid" || :
+wc -l "$D/$name-docs"
+grep "$file" "$D/$name-docs" || :
+tail -c320 "$D/$name-gh"; cat "$D/$name-check"

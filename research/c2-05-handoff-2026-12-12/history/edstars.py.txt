@@ -1,0 +1,21 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,'scripts')
+from check_lean_docs import repair_document,check_document
+d=Path('research/gyarfas-one-intersection')
+p=Path('research/blazsik-lemons-odd.md')
+txt=p.read_text()
+a=txt.index('**Partial result')
+b=txt.index('## Theorem')
+txt=txt[:a]+'''**Earlier partial bound, 12 December 2026.** The [subsequent counterexample](gyarfas-one-intersection/PROOF.md) settles [Blázsik and Lemons, Problem 3.3](https://arxiv.org/pdf/2406.12118v1#page=5) and [Gyárfás, Riasanovsky and Sherman-Bennett, Question 12](https://arxiv.org/pdf/1509.00551) by taking odd $k\\ge3$ and even uniformity at least four. The bounds below restrict the order of such examples. They also apply to even $k\\ge4$ with the same minimum-size hypothesis. The separate even-color conjecture is tracked in [issue #842](https://github.com/1337isnot1337/solved-conjectures/issues/842).
+
+'''+txt[b:]
+p.write_text(txt)
+r=d/'README.md';txt=r.read_text();start=txt.index('[Proof and')
+txt=txt[:start]+'''The [star extension](STARS.md) shows that for every even uniformity at least four, the ordinary Ramsey lower bound for stars with at least two edges and at least two edge colors is attained exactly in the two-edge, two-color case. In particular, the lower bound can fail for trees.
+
+'''+txt[start:];r.write_text(txt)
+for f in [p,r,d/'STARS.md']:
+ t=repair_document(f.read_text())
+ f.write_text(t)
+ print(f,len(t),list(check_document(Path.cwd(),f,t)))

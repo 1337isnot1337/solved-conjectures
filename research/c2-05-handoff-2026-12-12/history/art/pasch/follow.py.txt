@@ -1,0 +1,12 @@
+exec(open('../maj/primary.py').read().split('url={}')[0])
+url={'li.pdf':'https://arxiv.org/pdf/2606.24882','li':'https://arxiv.org/abs/2606.24882','acs.pdf':'https://www.math.cmu.edu/users/jcumming/papers/polyx_revised_dec2006.pdf','sou.pdf':'https://www.renyi.hu/~soukup/setop/otka61600/rainbow.pdf','citer':'https://api.crossref.org/works?query.bibliographic=On+set-systems+having+large+chromatic+number+and+not+containing+prescribed+subsystems+Galvin+Hajnal&rows=25','prim':'https://api.openalex.org/works?filter=title.search:on%20set-systems%20having%20large%20chromatic%20number&per_page=20','ref1':'https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=On+set-systems+having+large+chromatic+number&fields=title,abstract,citationCount','dor':'https://www.ams.org/journals/tran/1983-280-02/S0002-9947-1983-0716846-0/S0002-9947-1983-0716846-0.pdf','art':'https://mathscinet.ams.org/mathscinet/relay-station?mr=0384520'}
+for i,doi in enumerate(['10.1007/s10474-007-6231-2','10.1007/s10474-008-7179-6','10.1090/S0002-9947-1983-0716846-0','10.48550/arXiv.2606.24882','10.48550/arXiv.2403.11223']):
+ url['ss'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/'+('arXiv:'+doi.split('.')[-2][-4:]+'.'+doi.split('.')[-1] if 'arXiv' in doi else 'DOI:'+doi)+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+ url['ao'+str(i)]='https://api.openalex.org/works/https://doi.org/'+doi
+ url['oc'+str(i)]='https://api.opencitations.net/index/v2/citations/doi:'+doi
+for i,q in enumerate(['"On set-systems having large chromatic number"', '"Galvin" "Hajnal" "uncountable"', '"Pasch" "ω1"', '"rainbow" "uncountable" "partition"', '"uncountable" "triples" "Ramsey"','"obligatory" "hypergraphs"']):
+ url['dd'+str(i)]='https://api.datacite.org/dois?query='+urllib.parse.quote(q)+'&page%5Bsize%5D=100'
+with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(fetch,url.items()))
+for f in Path('.').glob('ao?'):
+ d=json.loads(f.read_text());print(f,d.get('title'),d.get('id'),d.get('cited_by_count'))
+ if 'id' in d:fetch((f.name+'cit','https://api.openalex.org/works?filter=cites:'+d['id'].split('/')[-1]+'&per_page=200'))
