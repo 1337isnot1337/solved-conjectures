@@ -17,10 +17,10 @@ The [earlier mixed-field construction](mixed-fields.md) used an exponent of orde
 
 Work in the circle $`\mathbb R/\mathbb Z`$, using representatives in $`[0,1)`$. Call a score good if it has distance at least $`3/25`$ from zero. All our scores are dyadic. Split the good scores among three colors by the following sets, where the minus sign denotes reflection in zero.
 
-```ma
- \\ \begin{aligned}
- I&=[3/25,2/9),& J&=(2/9,4/9),& K&=(4/9,5/9),\\
- A&=I\cup(-I)\cup K,& B&=J,& C&=-J .
+```math
+ \begin{aligned}
+ I&=[3/25,2/9),& J&=(2/9,4/9),& K&=(4/9,5/9),
+ \\ A&=I\cup(-I)\cup K,& B&=J,& C&=-J .
  \end{aligned}
 ```
 
