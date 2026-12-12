@@ -116,3 +116,5 @@ Writing $`w=\mathbf1+9b`$ gives $`\sum b_i=-11`$, hence $`w^\mathsf{T}w/9=-11+9b
 Thus $`t\equiv\sum z_i\pmod9`$. Consequently $`7P-J/9`$ is integral. The first expression in Section 3 now produces the graph.
 
 In particular **every** witness in this last criterion must have rank 44 and span the entire negative eigenspace of the resulting graph. The test still requires an embedding in the specified integer coordinate lattice. Abstract Smith factors alone do not supply one.
+
+[The first translate](SHORT.md) characterizes the two possible shortest squared lengths in this residue class. It also gives explicit incidence matrices for all 52 marked configurations passing the path tests. The adjacency among the remaining 75 vertices is unresolved.
