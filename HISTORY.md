@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Two-row Schatten norm compression
+
+The [Audenaert partial theorem](results/audenaert-norm-compression/) proves the lower inequality for all exponents from one to four thirds via joint concavity of a penalized corner minimum. The [first variation theorem](results/audenaert-norm-compression/endpoint.md) treats trace equality. The [source audit](results/audenaert-norm-compression/interval-audit.md) credits Ma’s two-column reduction and separates the new interval from prior results. The full conjecture remains open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
