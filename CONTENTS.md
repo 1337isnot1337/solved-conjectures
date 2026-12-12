@@ -145,6 +145,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
+| [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | Determines the sharp coefficient of n log₂ n in the smallest Turán deficit with no twins, for every fixed forbidden clique size at least three. | ⬜ Not formalized | [Proof](results/tyomkyn-uzzell-twins/PROOF.md) · [Cover bound](results/tyomkyn-uzzell-twins/COVERS.md) · [Examples](results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md) · [Checks](results/tyomkyn-uzzell-twins/REVIEW.md) |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
 ## Erdős–Selfridge binomial coefficients
