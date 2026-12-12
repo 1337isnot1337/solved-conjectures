@@ -772,6 +772,8 @@ jobs:
           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
       - name: Check the inverse APN switching spaces
         run: python3 -I -B results/inverse-apn-switching/check.py
+      - name: Check the ball comparison for Chen's diameter conjecture
+        run: python3 results/chen-diameter-conjecture/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
