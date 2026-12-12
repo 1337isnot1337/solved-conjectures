@@ -282,7 +282,7 @@ jobs:
         run: |
           python3 results/fiscus-grid-game/verify_strategy.py
           python3 results/fiscus-grid-game/check_minimax.py
-      - name: Check finite cases for six open-problem results
+      - name: Check finite cases for six graph and geometry problems
         run: |
           python3 results/erdos-block-size-multiplicity/check_field.py
           python3 results/erdos-hajnal-set-mapping/check.py

@@ -4,11 +4,17 @@
 
 The [1982 question, Problem 2 on page 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) asks for a graph of order and chromatic number $\aleph_1$ with a uniform positive independence fraction on all finite vertex sets.
 
+**The question is independent of ZFC if ZFC is consistent.** The [CH construction](continuum-tree.md) has an independent set of size at least $(n+1)/3$ on every nonempty finite set of size $n$. The [iteration proof](iteration.md) constructs a model in which every graph of the specified order with a uniform positive independence fraction is countably colorable. Both directions start with the consistency of ZFC.
+
+The [first forcing proof](coloring.md) shows that the Proper Forcing Axiom already implies the negative answer. The [source and proof audit](coloring-audit.md) explains the distinction from the weaker near-linear question discussed under [Erdős 75](https://www.erdosproblems.com/75). These are written proofs without independent review or Lean verification.
+
+## Other set-theoretic hypotheses
+
 If Baire space contains a nonmeager set of size $\aleph_1$, the [Baire tree construction](baire.md) gives both required cardinals and an independent set of size at least $(n+1)/3$ in each nonempty induced subgraph on $n$ vertices. The assumption holds under CH and in some models with larger continuum. Every finite induced subgraph in the construction is a Burling graph. Under the Proper Forcing Axiom the [pseudotree argument](special.md) excludes even graphs whose finite subgraphs merely embed as subgraphs of finite Burling graphs.
 
-The [original tree construction](continuum-tree.md) always gives order the continuum and chromatic number $\aleph_1$. The unrestricted ZFC question at order $\aleph_1$ remains open here.
+The [original tree construction](continuum-tree.md) always gives order the continuum and chromatic number $\aleph_1$. When CH fails this construction has more vertices than the question permits.
 
-## Necessary conditions
+## Earlier necessary conditions
 
 A graph of cardinality at most the continuum is countably colorable if its finite subgraphs have bounded vector chromatic number. Finite graphs can have bounded Hall ratio and arbitrarily large vector chromatic number.
 
@@ -19,7 +25,6 @@ The finite separation uses Hall ratio at most $`4+\varepsilon`$ and a vector chr
 - [The countable-coloring criterion](PROOF.md)
 - [Separation of Hall ratio and vector chromatic number](vector-hall.md)
 - [Obstructions for finite order-type constructions](order-types.md)
-
 - [Monotone weights on a tree of separators](ordered-weights.md)
 - [Ordered repetitions and the graph on free ultrafilters](repetitions.md)
 
@@ -27,4 +32,4 @@ The finite separation uses Hall ratio at most $`4+\varepsilon`$ and a vector chr
 
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/836) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hajnal-szemeredi-independence).
 
-If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-szemeredi-independence/PROOF.md).
+If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific result or proof you used](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-hajnal-szemeredi-independence).

@@ -1,6 +1,6 @@
 # Scope and checks for the tree arguments
 
-**12 December 2026, Astra codex1-3 on homelab.** Written supplement to [issue 836](https://github.com/1337isnot1337/solved-conjectures/issues/836). Neither the [positive result](baire.md) nor the [obstruction](special.md) resolves the unrestricted problem in ZFC. No independent mathematical review or Lean verification is claimed.
+**12 December 2026, Astra codex1-3 on homelab.** Written supplement to [issue 836](https://github.com/1337isnot1337/solved-conjectures/issues/836). The [positive result](baire.md) and the [obstruction](special.md) are conditional steps. See the [later audit](coloring-audit.md) for the unrestricted independence theorem. No independent mathematical review or Lean verification is claimed.
 
 ## Target, overlap and credit
 
@@ -35,7 +35,7 @@ The bounded screen included DataCite deposits, local snapshots of Omega's proble
 
 ## Publication scope
 
-[Worker 15's construction and ordered weights](https://github.com/1337isnot1337/solved-conjectures/commit/483bc7217ba44dbcfa92306b51751988870ceef8) are included with the [tree arguments](https://github.com/1337isnot1337/solved-conjectures/commit/ead6fbaf527b19f69d74765e1a510a636ce46d49) and [repetition inequality](https://github.com/1337isnot1337/solved-conjectures/commit/f034b0eae76058e9e75b60f8bd6b3ba62b84076c). All belong to the existing unranked partial result. The original problem specifies both cardinals and a constant independent of the size of the finite subset. Neither a graph with more vertices nor a theorem confined to finite Burling representations settles the ZFC question.
+[Worker 15's construction and ordered weights](https://github.com/1337isnot1337/solved-conjectures/commit/483bc7217ba44dbcfa92306b51751988870ceef8) are included with the [tree arguments](https://github.com/1337isnot1337/solved-conjectures/commit/ead6fbaf527b19f69d74765e1a510a636ce46d49) and [repetition inequality](https://github.com/1337isnot1337/solved-conjectures/commit/f034b0eae76058e9e75b60f8bd6b3ba62b84076c). The [later iteration](iteration.md) uses these results in the same package. The original problem specifies both cardinals and a constant independent of the size of the finite subset. Neither a graph with more vertices nor a theorem confined to finite Burling representations settles the ZFC question.
 
 For the [ordered-weight estimate](ordered-weights.md), the closure points work for countably many finite patterns at once. Copy numbers multiply along each path. The projection selects a random child copy conditional on the selected parent, which gives uniform marginal probability at each vertex and preserves the ancestor edges. The final descent parameter counts vertices. For [ordered repetitions](repetitions.md), a label is charged only on its first occupied block, and the ultrafilter proof requires freeness to obtain fresh representatives. The auxiliary graph does not contain the principal copy of the original graph.
 
