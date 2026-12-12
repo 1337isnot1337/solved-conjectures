@@ -50,8 +50,18 @@ def quotient():
             assert sum(U[i]) == 13
             for j in range(9):
                 assert U[i][j]+sum(a*b for a, b in zip(U[i], U[j])) == 20+2*(i == j)
+        for i, j in combinations(range(9), 2):
+            cap = sum(min(U[i][h], U[j][h]) for h in range(9) if h not in {i, j})
+            assert cap == 8+R[i][j]
+            assert 20+R[i][j]-cap == 12
+        # Four independent zero-sum rectangles in the grid quotient.
+        rect = [[(int(x == a)-int(x == 2))*(int(y == b)-int(y == 2))
+                 for x, y in rows] for a in range(2) for b in range(2)]
+        assert len(set(zip(*rect))) == 9
+        assert all(sum(a*b for a, b in zip(U[i], v)) == v[i]
+                   for i in range(9) for v in rect)
     assert len(solutions) == 1
-    print("one normalized nine-point quotient and its complement verified")
+    print("nine-point quotient, matching capacities and kernel coordinates verified")
 
 
 if __name__ == "__main__":

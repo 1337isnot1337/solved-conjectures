@@ -13,7 +13,7 @@ Every such matrix is the adjacency matrix on the vertices at distance two from a
 
 A concrete alternative to the interval test is given below. [Theorem 2](#recovering-the-missing-edges) recovers the missing 84 edges from the 140 outer triangles when the pair labels are given. We also obtain tests on the triangles before any labelling is chosen.
 
-[Interval gap](GAP.md) · [Three boundary orders](EXTREMAL.md) · [Sources and scope](SOURCES.md) · [Exact checks](check.py)
+[Interval gap](GAP.md) · [Three boundary orders](EXTREMAL.md) · [Grid recovery](GRID.md) · [Sources and scope](SOURCES.md) · [Exact checks](check.py)
 
 ## Necessity
 
