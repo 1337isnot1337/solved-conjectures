@@ -9,3 +9,5 @@ The [projective reduction](core.md) retains the parities of paths in an actual s
 The [finite obstruction theorem](finite.md) bounds a counterexample to the five-vertex conjecture, if one exists, by 330 vertices. More generally it gives a quadratic bound for every transversal threshold at least six. The argument lifts a minor-minimal projective embedding into an actual subgraph before shortening paths.
 
 The [Möbius grid theorem](grids.md) proves the conjecture for arbitrary subdivisions of a rectangular Möbius grid, the family from the original sharp example. A short certificate covers every parity switching on its six-by-six subgrid.
+
+The [six-chord calculation](six-chords.md) restricts possible bit patterns when a single interior component reaches every gap. The [structural draft](middle-band.md) studies the existence of the chords. The required interior attachments remain unproved.
