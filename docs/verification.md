@@ -99,6 +99,10 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Letac’s dice conjecture with at most two representations per sum
+
+Run `python3 -I -B results/letac-unfair-dice/check_r2.py`. The [checker](../results/letac-unfair-dice/check_r2.py) tests the arithmetic, sparse path polynomials and recovery of difference triples on small supports. The [proof](../results/letac-unfair-dice/README.md) works for arbitrary finite supports and is independent of those checks. The [audit](../results/letac-unfair-dice/audit.md) records the scope and limitations.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
