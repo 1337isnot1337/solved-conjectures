@@ -18,7 +18,7 @@ Independent AI review of a written proof. No Lean formalization is registered or
 
 ## Erdős–Szekeres on the least binomial gcd
 
-The [exceptional-set theorem](../results/erdos-700-binomial-gcd/) is a written partial result with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
+The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-gcd/) are written partial results with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
 
 ## Heinig’s Andrásfai bipartification conjecture
 

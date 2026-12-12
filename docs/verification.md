@@ -109,7 +109,7 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 ## Erdős–Szekeres on the least binomial gcd
 
-Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and [source and proof audit](../results/erdos-700-binomial-gcd/audit.md). Run `python3 results/erdos-700-binomial-gcd/check_digits.py` for the Legendre valuation comparisons and three common-index examples. The finite checks do not establish the asymptotic theorem.
+Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and [source and proof audit](../results/erdos-700-binomial-gcd/audit.md). Run `python3 results/erdos-700-binomial-gcd/check_digits.py` for the Legendre valuation comparisons and three common-index examples. For the [block estimate](../results/erdos-700-binomial-gcd/loss.md), run `python3 -I -O -B results/erdos-700-binomial-gcd/check_loss.py` to test the exact rational boxes and their boundary cases. The [divisor estimates](../results/erdos-700-binomial-gcd/divisors.md) use the common-index argument and the stated exponential sum theorem. Review the asymptotic arguments separately from the finite checks.
 
 ## Heinig’s Andrásfai bipartification conjecture
 

@@ -1,6 +1,6 @@
 # Source check and proof audit for Erdős #700(iii)
 
-**11 December 2026.** This is a self-audited written partial result for [issue #1450](https://github.com/1337isnot1337/solved-conjectures/issues/1450). No independent mathematical review or Lean verification has been obtained. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) covers the publication cycle. The estimates do not give a pointwise improvement for all composite integers.
+**11–12 December 2026.** This is a self-audited written partial result for [issue #1450](https://github.com/1337isnot1337/solved-conjectures/issues/1450). No independent mathematical review or Lean verification has been obtained. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) covers the publication cycle. The estimates do not give a pointwise improvement for all composite integers.
 
 ## Original question and scope
 
@@ -39,3 +39,11 @@ Run `python3 check_digits.py` from the directory containing [the script](check_d
 | 19, 37 | 3 | 5 | 16 | 5,558,862,832 |
 
 In each case the index before multiplication fails for at least one prime. The listed index satisfies the digit inequalities and has valuation zero for the binomial coefficient in every listed base. These examples test the construction and index conventions. They do not test the asymptotic size thresholds or prove either theorem.
+
+## Digit and divisor extensions
+
+The [cumulative digit estimate](loss.md) comes from [cb6014245](https://github.com/1337isnot1337/solved-conjectures/commit/cb601424565c70313000a7a4bd6236faafbb4119). Its exponent for the permitted block loss is uniform in the starting position. The required block length can depend on that position. The [finite replay](check_loss.py) finds 2,667 open-box hits, all valid, and 21 further valid indices on excluded boundaries. The estimate does not assert a fixed positive loss per digit.
+
+The [prime-deletion argument](divisors.md) comes from [8a7893373](https://github.com/1337isnot1337/solved-conjectures/commit/8a78933730d6f2773be427ecb18e5c3d379dfce8). I checked the distinction between a prime and its exact power, the use of the fixed original logarithm, both orders of sampling, and the fiber estimate after reducing the Fourier denominator. In the retained-prime case the initial factor must keep every repeated copy except one of each prime, before adding the sampled primes. Inversion preserves fiber sizes since the samples are units. The number of deletions stays positive in the sampling estimate. The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1450#issuecomment-7648158162) records the source check and the limits of the conclusion.
+
+These are author checks under the same review exception. No independent review or Lean verification is claimed.
