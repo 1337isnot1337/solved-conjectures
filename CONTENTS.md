@@ -155,6 +155,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
 
+## Essential subsets of additive bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | Hegarty's Conjecture 1.3 for all fixed $`k\ge2`$. The exact-order maximum has the proposed leading constant, with a power saving relative to an inverse prime sum. The proof gives the next logarithmic term and extends to finitely generated cancellative abelian monoids. We also obtain both sharp growth exponents uniformly over infinite abelian groups. Two further theorems separate gaps at the minimum from long intervals of orders for prime cyclic groups. | Not formalized | [Proof](results/hegarty-essential-subsets/proof.md) · [Diameters](results/hegarty-essential-subsets/diameter.md) · [Expansion](results/hegarty-essential-subsets/expansion.md) · [Monoids](results/hegarty-essential-subsets/monoids.md) · [Groups](results/hegarty-essential-subsets/universal.md) · [Gaps](results/hegarty-essential-subsets/gaps.md) · [Intervals](results/hegarty-essential-subsets/intervals.md) · [Checks](results/hegarty-essential-subsets/REVIEW.md) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
