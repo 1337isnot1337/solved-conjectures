@@ -23,6 +23,7 @@ z=Bt=3p+10q .
 1. Precisely seven of the 231 entries of $`t`$ are odd. This is the minimum.
 2. On every triangle the least nonnegative residues of $`t`$ modulo two and three coincide.
 3. For some $`i`$, on any specified 86 of the 99 point positions, the binary residues of $`p`$ and ternary residues of $`q`$ both agree with $`c_i`$. Equivalently, $`z\equiv c_i\pmod6`$ at those positions.
+4. The binary reductions of the two labels have Hamming distance at most one on any specified 88 positions. This last test uses a finite [integer check](check_parity.py).
 
 In test 3 a wrong pair for a fixed $`i`$ differs from $`c_i`$ on at least 14 positions. The only possible equality cases come from a norm-14 eigenvector on one side, as specified below.
 
@@ -41,7 +42,7 @@ q^\mathsf T b =
 \left(\frac{q-2\mathbf1/11}{\sqrt7},Y_+ b\right)+\frac6{11}.
 ```
 
-So the first two tests can be applied to paired triangle projections without knowing which vertices are on the triangles. The last test uses the point Gram $`G=BB^\mathsf T=7I+A`$. It uses only the values of the two labels and the chosen entries of the proposed closed neighborhood.
+So the first two tests can be applied to paired triangle projections without knowing which vertices are on the triangles. Test 3 uses the point Gram $`G=BB^\mathsf T=7I+A`$. It uses only the values of the two labels and the chosen entries of the proposed closed neighborhood.
 
 ## Coordinate ranges
 
@@ -147,6 +148,65 @@ If $`q_i=2`$, put $`v=q-q_i^*`$. It has sum zero, norm 28, eigenvalue three and 
 
 This proves the distance bound. For equality in the joint test exactly one label is nonstandard relative to $`i`$. Indeed, simultaneous equality on both sides would require the same support to induce the complementary Fano graph and the two joined seven-point graphs. One is bipartite and the other contains triangles. Conversely a norm-14 eigenvector with entry $`-1`$ at $`i`$ added to the corresponding standard label preserves its norm and equation, and gives distance 14 if the other label is unchanged.
 
+## Test 4. Point parity and almost signed words
+
+There is also a test requiring no proposed center, no triangle list and no ternary values. For $`p,q`$ as above let $`w`$ be the binary Hamming distance between their reductions modulo two. Then
+
+```math
+w=1 \quad\text{for the 99 standard pairs},\qquad
+w\ge13 \quad\text{for all other pairs}.
+```
+
+Consequently distance at most one on **any 88 specified positions** recovers exactly the standard matches. A false match would have at least two discrepancies left. The test needs labels on the same point set. It does not construct the labels.
+
+Here is a finite proof. Since $`w`$ counts the odd entries of $`x`$ and $`x^\mathsf Tx=49`$, only 1, 5 and 9 need testing. Count the sites in each occupied cell $`i`$ with fixed label $`(a_i,b_i)=(p_v,q_v)`$, writing $`n_i`$ for its size. The [integer check](check_parity.py) enumerates the marginal counts by the two budgets above, and then all joint tables with these marginals, $`\sum n_i a_i b_i=-2`$ and the chosen $`w`$. For completeness the enumeration even retains two doubled entries of $`p`$ and two threes in $`q`$ whenever the budgets allow them.
+
+For a vertex in cell $`i`$ list its possible neighbor counts $`d`$ by cell, using
+
+```math
+0\le d_j\le n_j-[i=j],\qquad \sum_j d_j=14,\qquad
+\sum_j d_j a_j=-4a_i-2,\qquad \sum_j d_j b_j=3b_i+2 .
+```
+
+The code solves the last three equations for the zero cell and two cells with linearly independent labels. These exist by the norm and product conditions, and there are at least 46 common zeros. Call the current lists $`D_i`$. Apply the following two necessary tests repeatedly until no list changes or some list is empty.
+
+1. For $`d\in D_i`$ the number of oriented edges from $`i`$ to $`j`$ must lie between $`d_j+(n_i-1)\min_{e\in D_i} e_j`$ and the corresponding maximum. This interval must meet the reverse interval with endpoints $`n_j\min_{e\in D_j} e_i`$ and $`n_j\max_{e\in D_j} e_i`$.
+2. For each $`j`$ with $`d_j>0`$, form $`D_{ji}=\{e\in D_j:e_i>0\}`$, which must be nonempty. Test each single cell as a target $`H`$, and also the union of the cells on which $`x`$ is nonzero. Put $`e(H)=\sum_{h\in H}e_h`$ and similarly for $`n,d`$. Counting walks of length two from the chosen vertex into the target gives
+
+```math
+\sum_{j:d_j>0} d_j\min_{e\in D_{ji}} e(H)
+\le 2n(H)+12[i\in H]-d(H)
+\le\sum_{j:d_j>0} d_j\max_{e\in D_{ji}} e(H).
+```
+
+The middle expression uses $`A^2=12I+2J-A`$. A realized neighbor list is never discarded as long as all other realized lists are retained. This proves the validity of every deletion by induction.
+
+| Odd sites | Tables | No initial neighbor list | Edge test | Two-step test | Remaining |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 9 | 8 | 0 | 0 | 1 |
+| 5 | 89 | 88 | 1 | 0 | 0 |
+| 9 | 384 | 346 | 26 | 12 | 0 |
+
+The surviving table has one $`(3,4)`$, fourteen $`(-1,1)`$ and 84 zero pairs. This proves the assertion. Run `python3 check_parity.py` in this directory with the Python standard library. No floating point or optimization solver is used.
+
+**Application to seven-code lifts.** Let $`S=I+2A-J`$. An integral column $`y`$ with
+
+```math
+y\bmod7\in C_7,\qquad \sum_i y_i=-70,\qquad
+y^\mathsf Ty\lt112,\qquad
+\#\{i:y_i\ \text{odd}\}\ge87
+```
+
+must be a column of $`S`$. This complements [the signed-word argument](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/SIGNED.md), which allows the larger kernel and assumes a specific residue pattern.
+
+Indeed $`S^2=49(I+J)`$, so the norm is divisible by seven. It is even and at least 87, hence 98. Set
+
+```math
+x=Sy/7-7\mathbf1 .
+```
+
+Writing $`y=Su+7v`$ shows that $`x`$ is integral and reduces to $`Sv`$ modulo seven. Directly $`\sum_i x_i=7`$, $`x^\mathsf Tx=49`$ and $`Sx=7y`$. By [the seven-frame theorem](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/FRAMES.md), $`x=p+q`$ for one of our pairs. Now $`y\equiv x+\mathbf1\pmod2`$, so $`w\le12`$. This forces $`x=7e_i`$ and $`y=Se_i`$. Conversely every such column meets all four conditions.
+
 ## A sufficient condition before a graph is known
 
 There is a related formulation using only two lists of integral vectors, with no assumed adjacency matrix, incidence matrix or prescribed locations of large entries.
@@ -204,5 +264,7 @@ This is a continuation of [the same even-set study](SCREEN-60.md) of [Conway's P
 * [Djematene C1, note 110](https://github.com/amazing-source/conway99-c1/blob/18d4c08187065dbde2c0707c5364734ee64c67de/notes/110_ROUTES_CLOSES_ET_CODES_DES_DROITES.md) and YesterdaysLemon [Wave 102](https://github.com/YesterdaysLemon/conway-99-research/blob/85e705cc6c2a14d123120c93a847e30aaab1789e/attempts/wave102-prism-incidence-code/derivation.md) analyze the binary line-sum kernel. [Note 243](https://github.com/amazing-source/conway99-c1/blob/18d4c08187065dbde2c0707c5364734ee64c67de/notes/243_CODEX_CONTACTS_NORME26_ET_TRIANGLES_IMPAIRS.md) bounds odd triangle sums of negative norm-26 vectors. Here we couple two different eigenspaces at norms 23 and 30. [Wave 191](https://github.com/YesterdaysLemon/conway-99-research/blob/85e705cc6c2a14d123120c93a847e30aaab1789e/attempts/wave191-global-star-module-proof-b/derivation.md) and [Zhang's ternary adjacency note](https://github.com/mxym/math/blob/3dda7ecbdc9639507fc3509affe1b80912d5db46/research/conway-99/unpublished-neighbor-sieve/shared-norm-18/ternary-adjacency-code.md) concern different ternary spaces.
 * Compared the work linked above on the two permanent branches, the [issue thread](https://github.com/1337isnot1337/solved-conjectures/issues/1352), the three Davis heads [483b97d](https://github.com/1337isnot1337/conway-99/tree/483b97d5f3799a25b64244ab7a628b11eacfd485), [1427367](https://github.com/1337isnot1337/conway-99/tree/142736721631af16126eda0ad5b97322f12685f9) and [8fe94fa](https://github.com/1337isnot1337/conway-99/tree/8fe94fac5cd577f24ae9d8571b3fc7639e8113f4), and the YesterdaysLemon branches including [Wave 212](https://github.com/YesterdaysLemon/conway-99-research/tree/2b9e52cc7346847a8e071f4f0406eeaaaf1a7787).
 * Extended the earlier search with the graph name and parameters combined with triangle lattice, ternary, parity, binary, Smith, incidence, projection, Fano, triangle sums and matching. Used GitHub code, issues and commits, [DataCite](https://api.datacite.org/dois?query=%2299%2C14%2C1%2C2%22&page%5Bsize%5D=100&sort=-created), [OpenAIRE](https://api.openaire.eu/search/publications?keywords=%2299-graph%22+%22matching%22&format=json), [Hexagon Math](https://hexagonmath.org/api/v1/works?q=triangle+frames+Conway) including the earlier check of [Kovaľ v1](https://hexagonmath.org/pdf/2610.00225v1), and the linked preprints and supplements. The direct Zenodo search returned HTTP 400 and some GitHub queries initially returned 429. DataCite gave access to Zenodo records including [Wu and Peng](https://doi.org/10.5281/zenodo.24834120) and [Djematene v1.1](https://doi.org/10.5281/zenodo.25077422). The screen is bounded and gives no priority guarantee.
+
+The point parity screen uses the neighbor histogram method of [the mod-seven profile test](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/PROFILES.md) on pairs of integral labels. The 22:02–22:21 UTC source refresh also used triangle syndrome, Fano parity, weight seven, point lifts and norm-14 support. The GitHub code search for the parameters with ternary reported incomplete results. The even-sets query hit a rate limit.
 
 The proof is a self-audit. There is no independent mathematical review or Lean verification. The small arithmetic checks illustrate the score bounds and the two known root supports. They assume no example of a Conway graph.
