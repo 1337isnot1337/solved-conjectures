@@ -1,32 +1,47 @@
-# A distance certificate for the diameter-four case of Erdős–Gyárfás
+# Return paths and distance constraints for Erdős–Gyárfás
 
-**Partial theorem.** Every nonempty finite connected simple graph of minimum
-degree at least three and diameter at most four contains a simple cycle of
-length 4, 8 or 16.
+**Partial results.** The [written path argument](PATHS.md) shows that
+minimum degree three and girth at least twice the diameter force all
+even lengths strictly between the girth and twice the girth. It also
+bounds the diameter from below in terms of any missing even length
+strictly below twice the girth. The argument uses no computation.
 
-There is no upper bound on the order or maximum degree. For a disconnected
-graph it suffices that any one component have diameter at most four. The
+**Computer-assisted cases.** The certificates below give two exclusions,
+both with no upper bound on order or maximum degree.
+
+1. Every nonempty finite connected simple graph of minimum degree at least
+   three and diameter at most four contains a simple cycle of length 4,
+   8 or 16. [Prixkuri stated this conclusion on 29 November](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md#L102).
+   The certificate here gives separate, reproducible evidence. The length
+   16 is needed, as the example below shows.
+2. The same conclusion holds for diameter at most five and girth at least
+   seven. Only lengths 8 and 16 can occur in the conclusion in this case.
+
+For a disconnected graph it suffices that one component satisfy either
+hypothesis. The
 [original question](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0)
 (Erdős, 1995, printed p. 174, with Gyárfás) asks for any power of two at least
 four without a diameter hypothesis. A counterexample would have to have
-diameter at least five in **every** component. The unrestricted problem remains
-open in this work.
+diameter at least five in **every** component, and a diameter-five component
+would have girth 3, 5 or 6. The unrestricted problem remains open in this work.
 
-Computer-assisted result by eg12 for Cinna Davis, 12 December 2026,
+Research by eg12 for Cinna Davis, 12 December 2026,
 [tracking issue #296](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7658835946).
 I wrote both the search and a separate replay implementation. No independent
 review, formal verification or priority claim. See [source screen](SOURCES.md)
 for related work, including Ali Uyar's forcing trees and three diameter-four
 families.
 
-## Proof
+## Proof of the computer-assisted cases
 
 Suppose such a graph G avoids all three cycle lengths. It has a cycle by
-finiteness and minimum degree. Its girth g is at most nine. Otherwise a
-five-edge arc on a shortest cycle would have endpoints joined by a path
-of length at most four. The two distinct simple paths contain a cycle in
-their union, even if they meet internally. This gives a cycle of length at
-most nine. Excluding four and eight leaves g in {3, 5, 6, 7, 9}.
+finiteness and minimum degree. Write D for the diameter bound, four or
+five. The girth g is at most 2D + 1. Otherwise a (D + 1)-edge arc on a shortest cycle would have
+endpoints joined by a path of length at most D. The two distinct simple
+paths contain a cycle in their union, even if they meet internally. This
+gives a cycle of length at most 2D + 1. Excluding four and eight leaves
+g in {3, 5, 6, 7, 9} in the first case. The girth hypothesis in the
+second case leaves {7, 9, 10, 11}.
 
 For each g start with a labeled cycle of length g. A node of the proof
 tree excludes an injective embedding of its labeled graph H into G that
@@ -36,12 +51,12 @@ from the leaves using the following two rules.
 1. **Degree.** Choose x of degree below three in H. In G it has another
    neighbor. This is one of the other named vertices currently nonadjacent
    to x in H, or one fresh vertex. Branch on each possible extra edge.
-2. **Distance.** Assign a label from 0 through 5 to each vertex of H. Both
+2. **Distance.** Assign a label from 0 through D + 1 to each vertex of H. Both
    extremes must occur, and labels differ by at most one across every edge
-   of H. In G take a shortest path between vertices with labels 0 and 5.
+   of H. In G take a shortest path between vertices with labels 0 and D + 1.
    Cut the path at **every** visit to H. If each segment had length at least
    the absolute difference of its endpoint labels, the triangle inequality
-   would give a total length of at least five. Thus some segment has
+   would give a total length of at least D + 1. Thus some segment has
    endpoints a, b in H, length k strictly less than the absolute label
    difference, and all internal vertices outside H. Branch on each such
    unordered pair and each positive k below its label difference, adding
@@ -57,7 +72,8 @@ neighbor in the degree rule is always accounted for by a child.
 The [checker](verify.py) verifies the hypotheses of each rule and checks
 that **every** possibility is either discarded by such a path or covered
 by a verified child. At a leaf all possibilities must be discarded. The
-[five trees](diameter4.txt.xz) exclude all possible starting cycles. This
+[diameter-four trees](diameter4.txt.xz) and [diameter-five trees](diameter5-girth7.txt.xz)
+exclude all possible starting cycles under their respective hypotheses. This
 contradicts the existence of G.
 
 ## Replay and certificate format
@@ -69,6 +85,8 @@ The checker needs only the standard library.
 python3 research/erdos-gyarfas-conjecture/incremental-sat/verify.py
 ```
 
+**Diameter at most four**
+
 | Girth | Nodes | Leaves | Largest named graph |
 | --- | ---: | ---: | ---: |
 | 3 | 53,449 | 18,284 | 26 |
@@ -78,10 +96,22 @@ python3 research/erdos-gyarfas-conjecture/incremental-sat/verify.py
 | 9 | 3 | 1 | 13 |
 | Total | 61,636 | 22,045 | 26 |
 
+**Diameter at most five, girth at least seven**
+
+| Girth | Nodes | Leaves | Largest named graph |
+| --- | ---: | ---: | ---: |
+| 7 | 832 | 485 | 33 |
+| 9 | 69 | 33 | 27 |
+| 10 | 17 | 6 | 25 |
+| 11 | 3 | 1 | 16 |
+| Total | 921 | 525 | 33 |
+
 These are proof sizes. No complete-graph enumeration or bound on G is used.
-The XZ stream has SHA-256
+The first XZ stream has SHA-256
 `0b20c5de5a4ed8d8015767a0cb57992eda0fe4d03032db988e73f2c9a9301b37`.
-It expands to ASCII lines in preorder in the girth order above. Initial
+The second has SHA-256
+`24ee4c2bcb58d039aa4d4f36e50093c4a58cb2a3756bef2ed58bbe88c82b8e9a`.
+Each expands to ASCII lines in preorder in the girth order above. Initial
 vertices are numbered from zero around the cycle. The first field is `vX`
 for a degree move at X, or the labels in vertex order for a distance move.
 Subsequent fields `a,b,k` give children in traversal order. The special
@@ -89,12 +119,37 @@ value `b=-1` introduces one fresh neighbor of a. Otherwise introduce k − 1
 fresh internal vertices in order from a to b, using successive unused
 numbers. No parent relies on the failure of an earlier sibling.
 
-On 12 December 2026 the packaged checker reproduced the table on homelab.
-The decompressed certificate matched the five raw trees byte for byte. A
+On 12 December 2026 the packaged checker reproduced the tables on homelab.
+The decompressed certificates matched the raw trees byte for byte. A
 missing fresh-neighbor case, premature end of input and invalid potential
 labels were rejected. An early exploratory search had missed short paths with
 multiple old visits. The checker tests every crossing pair directly and does
 not trust a path enumerator in the generator.
+
+## Why the diameter-four conclusion needs 16
+
+The following is a description of [the last graph in mcolsen's 28-vertex
+census file](https://github.com/mcolsen/erdos-gyarfas/blob/9a6cf9b78a30671806d5a72b6849e2889852e3b2/results/tr8zero_n28_all21.g6#L21).
+I checked the isomorphism on homelab using the Fano lines obtained by
+translating {0, 1, 3} modulo seven.
+
+Keep the seven points of the Fano plane. For each line, put a triangle
+on its three flags, one for each incident point. Join each flag to its
+point. The resulting 28-vertex graph is cubic. Two points are at distance
+at most three via their common line. A point can reach a flag in at most
+four steps via the flag's point. Two flags on different lines can use the
+lines' common point in at most four steps. A point and a flag of a
+nonincident line require at least four steps, since every transition
+between different points costs at least three steps.
+
+A simple cycle other than a triangle uses exactly two external edges
+of each triangle it visits. Contract those triangles to line vertices.
+The result is a simple incidence cycle. It contains at least three points
+because two points share only one line. Each passage from point to point
+costs at least three steps. Thus the original cycle has length at least nine.
+Conversely the four points off any one line form a quadrangle with no
+three collinear. Traversing the four successive joining lines using
+the two-edge route within each triangle gives a simple 16-cycle.
 
 ## Finding a distance rule
 

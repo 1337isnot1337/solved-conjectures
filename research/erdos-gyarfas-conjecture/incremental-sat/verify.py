@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Replay positive-subgraph proof trees for the diameter-four case of Erdős 64.
+"""Replay positive-subgraph proof trees for two cases of Erdős 64.
 
-The fixed starting graphs are the only possible shortest cycles.  In a graph
-of diameter at most four, a shortest cycle of length at least ten would have
-a five-edge arc whose ends are at distance at most four.  Two different paths
-between these ends give a cycle of length at most nine.
+For a diameter bound D, the girth is at most 2D+1. Otherwise a (D+1)-edge
+shortest-cycle arc and a shorter path give a cycle of length at most 2D+1.
+The second certificate additionally assumes girth at least seven.
 
 At each line, suppose that the current labeled graph H is a subgraph of a
 counterexample.  The next recursive calls exclude graphs obtained by adding
@@ -13,7 +12,7 @@ requires H to be induced.  The two tests exhaust the ways that H could occur.
 
 * vX requires a missing neighbor of X.  It may be new or already named.
 * A string of digits labels H.  A short path between vertices with labels
-  0 and 5 must have some segment shorter than the label difference of its
+  0 and D+1 must have some segment shorter than the label difference of its
   ends, after cutting the path at every named vertex.  This segment is a new
   edge or a path with new internal vertices.  All possibilities are checked.
 
@@ -28,7 +27,10 @@ from itertools import pairwise
 from pathlib import Path
 
 FORBIDDEN = (4, 8, 16)
-GIRTHS = (3, 5, 6, 7, 9)
+TREES = (
+    ("diameter4.txt.xz", 4, (3, 5, 6, 7, 9)),
+    ("diameter5-girth7.txt.xz", 5, (7, 9, 10, 11)),
+)
 
 
 def complementary_path(graph, start, end, lengths):
@@ -51,11 +53,11 @@ def complementary_path(graph, start, end, lengths):
     return visit(start, 0)
 
 
-def verify_tree(rows, girth):
+def verify_tree(rows, girth, diameter):
     stats = Counter()
     witness_lengths = {
         k: {length - k for length in (*range(3, girth), *FORBIDDEN) if length > k}
-        for k in range(1, 5)
+        for k in range(1, diameter + 1)
     }
 
     def check(graph):
@@ -81,7 +83,7 @@ def verify_tree(rows, girth):
                     assert covered(x, y, 1)
         else:
             labels = list(map(int, tag))
-            assert len(labels) == n and min(labels) == 0 and max(labels) == 5
+            assert len(labels) == n and min(labels) == 0 and max(labels) == diameter + 1
             for a in range(n):
                 for b in graph[a]:
                     assert abs(labels[a] - labels[b]) <= 1
@@ -90,7 +92,7 @@ def verify_tree(rows, girth):
                         assert covered(a, b, k)
 
         for a, b, k in children:
-            assert 0 <= a < n and 1 <= k <= 4
+            assert 0 <= a < n and 1 <= k <= diameter
             if b == -1:
                 assert k == 1
                 extension = [a, n]
@@ -113,12 +115,13 @@ def main():
     if not __debug__:
         raise SystemExit("Run without -O or PYTHONOPTIMIZE.")
     total = 0
-    with lzma.open(Path(__file__).with_name("diameter4.txt.xz"), "rt", encoding="ascii") as rows:
-        for girth in GIRTHS:
-            counts = verify_tree(rows, girth)
-            total += counts["nodes"]
-            print(f"girth {girth}: {dict(counts)}", flush=True)
-        assert next(rows, None) is None
+    for filename, diameter, girths in TREES:
+        with lzma.open(Path(__file__).with_name(filename), "rt", encoding="ascii") as rows:
+            for girth in girths:
+                counts = verify_tree(rows, girth, diameter)
+                total += counts["nodes"]
+                print(f"diameter ≤ {diameter}, girth {girth}: {dict(counts)}", flush=True)
+            assert next(rows, None) is None
     print(f"Verified {total} proof nodes.")
 
 

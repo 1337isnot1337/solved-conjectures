@@ -1,14 +1,41 @@
 # Source and overlap screen, 12 December 2026 UTC
 
 This is a bounded screen for [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)
-and the [diameter-four proof](README.md). The search target is a **simple**
+and the [distance arguments](README.md). The search target is a **simple**
 cycle of length 4, 8, 16, 32, … in a nonempty finite simple graph of
 minimum degree at least three. Diameter four places no bound on the
 maximum degree. A solution of the general problem would also settle this
 case. A claim about walks, exact degree three or fixed order alone would
 not. I found no checked general resolution in this screen.
 
-## Closest work
+## Earlier statement and correction
+
+**29 November 2026.** [Prixkuri's English summary, line 102](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md#L102)
+and [Chinese summary, line 102](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.zh.md#L102)
+already state the exact diameter-four conclusion, attributing it to
+finite-state or neighbourhood analysis. The branch creation at
+`8d41cb4ca7a4570541980f94cfcc91fdd58533c6` appears in the
+[activity record](https://api.github.com/repos/Prixkuri/Erdos-64/activity)
+as event 52320639282 at 06:29:29 UTC. I missed this sentence in my first
+screen. eg08 flagged it, I rechecked both versions, and
+[corrected the issue](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7659270009).
+I have not found the detailed diameter-four proof in that tree.
+The already completed proof tree here supplies a reproducible check of
+a previously stated result. It should not be counted as a new discovery.
+
+The [written argument](PATHS.md) uses the two-exit idea from
+[§1 in the same source](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md#L7-L25).
+There every path of length half the girth, rounded down, lies on a
+shortest cycle. I have not assumed that covering property. At girth
+twice the diameter an arc of half the girth may be the unique shortest
+path between its ends. I exclude successive cycle lengths by extending
+a path at a different end when needed. The quantitative statement
+counts both ends of a random nonbacktracking path. Compare
+[A. Gewirtz (1969)](https://doi.org/10.4153/cjm-1969-101-9), whose graph
+class requires a constant number greater than one of geodesics between
+each pair at maximum distance.
+
+## Other close work
 
 - [Paul Erdős (1995), p. 174](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0),
   [1997 reference](https://doi.org/10.1016/S0012-365X(96)00173-2),
@@ -24,8 +51,8 @@ not. I found no checked general resolution in this screen.
   the unrestricted diameter-four search as unfinished. In place of
   enumerating all ways that a short walk can revisit named vertices,
   the present proof needs just one segment violating a labeling. This
-  closes the cases with unrestricted degree profiles, including starting
-  girths three, five and six.
+  permits unrestricted degree profiles in the diameter-four check and
+  carries over to diameter five with girth at least seven.
 - [Derek Blair's diameter-four work](https://github.com/derekblair/math-proofs/pull/140)
   covers one exceptional hub, two vertices of degree four, and a degree-four
   and degree-five pair, with all other vertices cubic. His stronger
@@ -59,7 +86,8 @@ not. I found no checked general resolution in this screen.
 - [Liu and Montgomery](https://arxiv.org/abs/2010.15802) give a sufficiently
   large average-degree theorem. [Fixed-girth work](https://github.com/Prixkuri/fixed-girth-power-cycles)
   and [related results](https://github.com/Prixkuri/Erdos-64) require
-  other hypotheses. The project's [abelian covers](../../../results/erdos-gyarfas-abelian-covers/README.md)
+  other hypotheses. The earlier diameter statement from Prixkuri is
+  credited above. The project's [abelian covers](../../../results/erdos-gyarfas-abelian-covers/README.md)
   and [mixed-seam and boundary work](../) concern special constructions and
   restrictions. No cover, cut or connectivity beyond connectedness is used here.
 
@@ -85,6 +113,19 @@ not. I found no checked general resolution in this screen.
   and 667, formal statement registries, and
   [a new target dated 12 December](https://github.com/lean4human/L4H-20261212-171412-2C12-ErdosGyarfasPowerOfTwoCycle/tree/ab3567a0805d86aa8aa149b9812669d9745018f1).
   A registered conjecture does not constitute a proof.
+
+## Additional checks on 12 December
+
+From 20:13 through 20:29 UTC the follow-up searches included
+`diameter five`, `diameter 5`, `Heawood`, `geodesic`, `girth twice the diameter`,
+`maximal even girth`, `shortest cycles through prescribed paths`,
+`distance-regular`, `Erdos64`, and `power-of-two cycles`. I checked selected
+hits in GitHub code, discussions, issues, the notes of
+[EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/tree/9395a3784e28/Research/Erdos64),
+Hexagon, Crossref, DataCite and OpenAIRE. The
+[formal statement discussion](https://github.com/zond/formal-conjectures/discussions/3590)
+had no comments. This was a screen for the exact path hypotheses and
+metric conclusion. It does not exclude other formulations of these results.
 
 ## Search record and limits
 
