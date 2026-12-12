@@ -21,3 +21,7 @@ Direct written self-audit. No independent review or Lean formalization.
 [Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
 
 [Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
+
+### Dense buffer blocks
+
+[Dense interiors](DENSE-BUFFER-BLOCKS.md) let the buffer contain cliques. [Frugal red reserve classes](FRUGAL-BUFFER-BLOCKS.md) reduce the cost of edges between blocks and to the core. [Concentrated buffer interfaces](CONCENTRATED-BUFFER-INTERFACES.md) remove the per-pair external degree cap between buffer blocks while retaining an explicit total degree and attachment bound. The smooth core assumption remains.

@@ -876,7 +876,7 @@ Run `python3 results/gyires-rank-two/centered/check.py` for the [spectral theore
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
-Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization. The [blue-buffer proof](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) adds random reserves and deterministic local switches.
+Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization. The [blue-buffer proof](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) adds random reserves and deterministic local switches. The [dense buffer proof](../results/bec-matched-triangle-factors/CONCENTRATED-BUFFER-INTERFACES.md) adds a two-stage equitable coloring and a lopsided local lemma for core and buffer conflicts.
 
 ## Rainbow four-cycles in typical Latin squares
 
