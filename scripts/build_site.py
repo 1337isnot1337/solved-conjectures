@@ -120,6 +120,7 @@ PARTIAL_CATEGORIES = {
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
+    "rainbow-seven-cycle": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "hadamard-2396": "Combinatorics",
 }
@@ -136,6 +137,7 @@ STATUS_LABEL_SLUGS = {
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
+    "Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds": "rainbow-seven-cycle",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",

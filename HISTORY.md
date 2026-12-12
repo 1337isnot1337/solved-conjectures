@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Rainbow seven-cycle densities and exact odd-cycle thresholds
+
+The [rainbow cycle results](results/rainbow-seven-cycle/) give the sharp seven-cycle density curve and answer Plasma AI’s five questions, including quantitative stability and a proof avoiding graph regularity. For a range of odd lengths and edge counts above the threshold the [exact theorem](results/rainbow-seven-cycle/EXACT.md) determines the minimum palette, the minimum possible maximum size of a pairwise compatible family and all extremal graphs. The known leading threshold asymptotic of Erdős 809 keeps its original attribution.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
