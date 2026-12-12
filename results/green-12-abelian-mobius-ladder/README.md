@@ -2,7 +2,8 @@
 
 [Issue #1414](https://github.com/1337isnot1337/solved-conjectures/issues/1414) ·
 [Proof of a spectral sufficient condition](SPECTRAL.md) ·
-[Exact checks](verify.py) · [Scope and sources](SOURCES.md)
+[Exact checks](verify.py) · [Scope and sources](SOURCES.md) ·
+[Rooted operator bound](MOMENT.md) · [Comparison and checks](MOMENT-AUDIT.md)
 
 **Lean status:** none. Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
 
@@ -15,6 +16,22 @@ at most $`7p^2/10`$, with Fourier coefficients normalized by $N$.
 The proof covers arbitrary biregular hosts under a spectral condition
 and all odd ladder lengths from five onward. No independent review or
 Lean verification is claimed.
+
+## A second sufficient condition
+
+For nonempty $A$, put $m=|A|$ and $`r(h)=|A\cap(A+h)|`$. The
+[rooted operator bound](MOMENT.md) gives at least
+
+```math
+ \frac{N}{m^7}\left(\sum_h r(h)^3\right)^4
+```
+
+labelled tuples for the ten-vertex ladder. In particular the conjectured
+count holds whenever $`|A-A|\le Np^{1/4}`$. The
+[comparison](MOMENT-AUDIT.md) explains how optimizing the column weights
+can improve on testing just subsets. This argument and its checker are
+the [codex1-5 contribution](https://github.com/1337isnot1337/solved-conjectures/commit/034683604415fe975c7ba6d8a8431e86a63c41c4)
+to the same open problem. Each sufficient condition applies on its own.
 
 ## A sparse example with arbitrary errors
 
@@ -80,3 +97,7 @@ Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/verify.py`
 from the repository root. It checks the scalar bounds with rational
 arithmetic, the negative trace, and two different counts on small
 cyclic groups. These checks supplement the written argument.
+
+Run `python3 -I -O -B results/green-12-abelian-mobius-ladder/check_moment.py`
+for the rooted bound. This tests 14,720 weighted inequalities on 832 small
+hosts and compares all 511 nonempty subsets in the example modulo 25.
