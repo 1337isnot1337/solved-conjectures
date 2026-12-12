@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**A joint gap estimate, 12 December 2026.** [Counting common neighbors with a second measure](joint-gap.md) keeps the full tight triangle count available and bounds the same gap in the price inequality.
+
 **Price balance, 12 December 2026.** [Counting the two parts of a signed measure](price-balance.md) gives a quadratic restriction from one top pair. It bounds internal edges separately in the two neighborhoods and includes the cost of the missed mass. [Symbolic substitutions](check_price_balance.py).
 
 **The exceptional vertex, 12 December 2026.** [Moving vertices before the signed count](exceptional-vertex.md) forces a vertex with many exceptional neighbors, on both sides when its degree is small enough. The common neighbors on one such edge consume a quantified part of the available degree sum. In a second range the exceptional neighbors enlarge an independent set.
