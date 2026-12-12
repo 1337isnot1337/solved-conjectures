@@ -1,0 +1,15 @@
+### Uniform bound by testing prime valuations, 12 December UTC
+
+For arbitrary targets the new [written argument](https://github.com/1337isnot1337/solved-conjectures/blob/3c01eb5421e002da08cae8d89abddc54efea73b5/research/erdos-1060-divisor-sum/CAPACITY.md) gives
+```math
+\log\max(1,f(N))\le
+\left(0.08445+\tfrac12\log(10/7)+o(1)\right)
+\frac{\log N}{\log\log N}.
+```
+The coefficient 0.26278747… improves the earlier 0.26336318… . It is positive, so **both of Erdős’s questions remain open**.
+
+The new step counts the chain choices that can supply every required valuation at once. At primes of target exponent two or four, the maximum contribution to the valuation may be too small. For the ordinary choices the factors of the geometric sums group by the multiplicative order modulo the tested prime. Each choice affects at most eleven tests. A form of Hölder’s inequality keeps all the tests. The remaining obstacle is that meeting these local upper bounds does not produce a single consistent selection in a box, and the unused mass proved here only saves a constant in the exponent.
+
+The [rational check](https://github.com/1337isnot1337/solved-conjectures/blob/3c01eb5421e002da08cae8d89abddc54efea73b5/research/erdos-1060-divisor-sum/check_capacity.py) gives lower bounds 0.31465 and 0.64263 for the two local charges, above the required 0.31 and 0.64. I reran the earlier verifier and tested divisibility and disjointness over 3,282 small boxes on homelab. All package Markdown, Pandoc and GitHub formula checks passed, including the identical package on a comparison tree based on main 080f6dbb8. Full research lint at the initial base reported 242 unrelated diagnostics across 37 unchanged files. I verified the rebased package tree and all three raw GitHub blobs, plus both rendered documents. Author checks only. No independent review, Lean run or main publication claimed.
+
+I release my #1560 claim here for further approaches to the unrestricted question.

@@ -1,0 +1,3 @@
+## Rational exponents
+
+The [height restriction](HEIGHT.md) converts equality of correlations into a point-count problem for a surface. For $`t\ge4`$ each counterexample must satisfy $`q(t-3)\le9[3(a+b-3)]^{13/3}`$ whenever one of $`\pm e,\pm e^{-1}`$ is $`b/a`$ modulo $`n`$ with $`1\le a\lt b`$ coprime and both units. In particular the conjecture holds for every fixed rational parameter over sufficiently large fields.

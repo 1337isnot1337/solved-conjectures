@@ -1,0 +1,53 @@
+from pathlib import Path
+import sys, re, itertools
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results, cells, PROBLEM
+slug="johansen-helleseth-kholosha"
+title="Johansen–Helleseth–Kholosha Gold-sum conjecture"
+def before(path,start,body):
+ p=Path(path)
+ s=p.read_text()
+ assert s.count(start)==1,(path,s.count(start))
+ assert slug not in s,path
+ p.write_text(s.replace(start,body+start))
+p=Path('README.md')
+s=p.read_text()
+old=parse_results(s)
+assert slug not in s
+start=s.index("\n## Results\n")+len("\n## Results\n")
+start=s.index("| Problem |",start)
+end=s.index("\n\n",start)
+t=s[start:end].splitlines()
+rows=[cells(x) for x in t[2:]]
+E=[]
+for offset in (0,2):
+ for c in rows:
+  if not c[offset]: continue
+  match=PROBLEM.fullmatch(c[offset])
+  E.append((int(match[1]),c[offset].split(' ',1)[1],c[offset+1],match[2]))
+assert [(r,d,e) for r,l,e,d in E]==old
+i=[j for j,x in enumerate(E) if x[3]=='pomerance-sarkozy-fluctuations'][0]+1
+assert E[i-1][0]==E[i][0]
+E.insert(i,(E[i-1][0],f'[{title}](results/{slug}/)','⬜',slug))
+print('Neighborhood:',[(r,d) for r,l,e,d in E[i-1:i+2]])
+R=[]
+for key, group in itertools.groupby(E,key=lambda a:a[0]):
+ rank=len(R)+1
+ for _,label,icon,d in group: R.append((f'**{rank}.** {label}',icon))
+M=(len(R)+1)//2
+R += [("","")]*(len(R)%2)
+tab=t[:2]+['| ' + ' | '.join(R[j]+R[j+M]) + ' |' for j in range(M)]
+new=s[:start]+'\n'.join(tab)+s[end:]
+assert [(d,e) for r,d,e in parse_results(new) if d!=slug]==[(d,e) for r,d,e in old]
+assert len(parse_results(new))==len(old)+1
+p.write_text(new)
+before("CONTENTS.md", "| [Féray’s conjugate-power word-measure conjectures]", f'| [{title}](results/{slug}/) | Proves [the gcd identity](https://arxiv.org/pdf/1309.5674v3#page=3) for every binary field and positive index. The joint distribution of the relative traces of the consecutive product and the reciprocal, together with the norm, is independent of the Galois generator. | ⬜ Not formalized | [Proof](results/{slug}/PROOF.md) · [Sources and audit](results/{slug}/AUDIT.md) · [Exact checks](results/{slug}/check.py) |\n')
+before('docs/lean-status.md','| Féray’s conjugate-power word-measure conjectures |',f'| {title} | Not formalized | [Written proof](../results/{slug}/PROOF.md) of the full greatest-common-divisor identity. Exact finite checks of the rotation lemma and joint distributions. Author review only. |\n')
+before('scripts/build_site.py','    "Féray’s conjugate-power word-measure conjectures":',f'    "{title}": "{slug}",\n')
+before('site/search-aliases.json','  "feray-conjugate-power-word":',f'  "{slug}": ["Johansen Helleseth Kholosha", "Gold exponential sum", "five-valued cross-correlation", "Artin–Schreier curves", "Liu Harrison Luo Conjecture 2", "Carlet Thornburgh Conjecture 5.19", "Open Problem 6", "10.1109/TIT.2009.2032854"],\n')
+before("docs/verification.md","## Pomerance–Sárközy’s fluctuation conjecture\n",f"## {title}\n\nRun `python3 results/{slug}/check.py` with Python 3.12 or later. For eight extensions of binary fields the script compares both the full period polynomial and determinant histograms and the joint trace and norm distributions over all generators. Shorter orbits are counted with their actual multiplicities. The [proof](../results/{slug}/PROOF.md) treats all degrees, including singular period curves. See the [author audit](../results/{slug}/AUDIT.md) for sources, the distinct second sum and verification limits. No independent review or Lean verification.\n\n")
+before('.github/workflows/verify.yml',"      - name: Check Nathanson's coefficient-adjusted Sidon systems\n",f'      - name: Check Gold sums and periodic recurrence distributions\n        run: python3 results/{slug}/check.py\n')
+h=Path('HISTORY.md')
+old=h.read_text()
+assert old.startswith('# History\n\n') and slug not in old
+h.write_text(old.replace('# History\n\n',f'# History\n\n## 12 December 2026 — The Johansen–Helleseth–Kholosha Gold sum\n\n[The proof](results/{slug}/PROOF.md) gives the greatest-common-divisor identity for every positive index and every binary field. It preserves both relative traces and the norm together under a change of Galois generator. This implies the corresponding equality of Artin–Schreier point counts. The [audit](results/{slug}/AUDIT.md) separates the companion rational-function question and records the earlier special cases, withdrawn claim and finite checks. Written proof with author review only.\n\n',1))

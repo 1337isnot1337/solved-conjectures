@@ -1,0 +1,22 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+slug="johansen-helleseth-kholosha"
+old="Johansen–Helleseth–Kholosha Gold-sum conjecture"
+title="Johansen–Helleseth–Kholosha exponential-sum conjectures"
+def edit(f,a,b):
+ p=Path(f);s=p.read_text()
+ assert s.count(a)==1, (p,a)
+ p.write_text(s.replace(a,b))
+def line(f,pattern,new):
+ old,=[x for x in Path(f).read_text().splitlines() if pattern in x]
+ edit(f,old,new)
+rows=parse_results(Path("README.md").read_text())
+for f in ['README.md','CONTENTS.md','docs/lean-status.md','docs/verification.md','scripts/build_site.py']:edit(f,old,title)
+assert rows==parse_results(Path("README.md").read_text())
+line('CONTENTS.md',title,f'| [{title}](results/{slug}/) | Proves [both identities in Open Problem 6](https://arxiv.org/pdf/2407.16072v1#page=19). The Gold sum depends only on the greatest common divisor in every degree. The companion sum equals the binary Kloosterman sum for all coprime indices. This gives the five-valued cross-correlation distribution. | ⬜ Not formalized | [Gold sum](results/{slug}/PROOF.md) · [Kloosterman identity](results/{slug}/COMPANION.md) · [Frequencies](results/{slug}/CORRELATION.md) · [Audit and checks](results/{slug}/AUDIT.md) |')
+line('docs/lean-status.md',title,f'| {title} | Not formalized | Written proofs of the [Gold sum](../results/{slug}/PROOF.md) and [companion identity](../results/{slug}/COMPANION.md), with a [moment calculation](../results/{slug}/CORRELATION.md). Exact finite checks and author review only. |')
+line('docs/verification.md',f'python3 results/{slug}/check.py',f'Run `python3 results/{slug}/check.py` and `python3 results/{slug}/check_companion.py` with Python 3.12 or later. The first script checks all spectral and joint trace and norm histograms for eight extensions. The second checks both sums and every projective fibre for all generators in degrees three through twelve and fifteen, with a Walsh transform check of the odd-degree frequencies. The [audit](../results/{slug}/AUDIT.md) distinguishes these examples from the proofs in arbitrary degree. No Lean verification or independent review.')
+edit('site/search-aliases.json','"Liu Harrison Luo Conjecture 2"', '"Kloosterman sum", "Liu Harrison Luo Conjectures 2 and 4"')
+edit('.github/workflows/verify.yml',f'        run: python3 results/{slug}/check.py', f'        run: python3 results/{slug}/check.py\n      - name: Check companion Kloosterman sum and cross-correlation frequencies\n        run: python3 results/{slug}/check_companion.py')
+edit('HISTORY.md','— The Johansen–Helleseth–Kholosha Gold sum','— The Johansen–Helleseth–Kholosha exponential sums')
+line('HISTORY.md',f'results/{slug}/PROOF.md',f'The [Gold sum](results/{slug}/PROOF.md) depends only on the greatest common divisor. The [companion Kloosterman identity](results/{slug}/COMPANION.md) holds in all degrees for coprime indices. Together these resolve Helleseth and Li’s Open Problem 6 and give the [cross-correlation frequencies](results/{slug}/CORRELATION.md) in odd degree. This is one catalogue entry with [sources and author checks](results/{slug}/AUDIT.md). No independent review or Lean verification.')

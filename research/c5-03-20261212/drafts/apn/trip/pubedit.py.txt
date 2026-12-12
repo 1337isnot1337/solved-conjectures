@@ -1,0 +1,55 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+import json
+old=Path("README.md").read_text()
+entries=parse_results(old)
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+before("README.md", "- [Erdős’s minimum overlap problem]", """- [Order-three symmetry in quadratic 3-to-1 functions](results/quadratic-triplicate-functions/). A symmetry after dropping two output bits lifts to the full function. Two criteria recover the symmetry from a single fibre or input. The general existence question stays open.
+""")
+new=Path("README.md").read_text()
+assert entries==parse_results(new)
+assert old.split("## Partial results on open problems")[0]==new.split("## Partial results on open problems")[0]
+print("Unchanged ranked table",len(entries))
+
+before("CONTENTS.md", "- **Erdős’s minimum overlap problem.", r"""- **Order-three symmetry in quadratic 3-to-1 functions.** In even dimension $`n\ge6`$, a fixed-point-free linear symmetry of order three can be detected even after dropping two output coordinates. A single fibre with more than $`19\cdot2^n/192-1`$ compatible neighbours also suffices. In the absence of symmetry each nonzero input has at least $`2^{n-2}`$ partners witnessing a balanced quadratic on the doubled input space. Neither universal conjecture of Budaghyan, Ivkovic and Kaleyski is decided. [Proofs and checks](results/quadratic-triplicate-functions/)
+""")
+before("HISTORY.md", "## 11–12 December 2026 — Catalogue additions", """## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
+""")
+before("docs/lean-status.md", "| Erdős’s minimum overlap problem |", """| Order-three symmetry in quadratic 3-to-1 functions | Not formalized | [Written proofs with author checks](../results/quadratic-triplicate-functions/) of the projection theorem and two local criteria. Both general conjectures are open. |
+""")
+before("docs/verification.md", "## Erdős’s minimum overlap problem", r"""## Order-three symmetry in quadratic 3-to-1 functions
+
+```sh
+python3 -I -B results/quadratic-triplicate-functions/check.py
+python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+```
+
+The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
+
+""")
+before("scripts/build_site.py",'    "erdos-36-minimum-overlap": "Number theory, packing and partitions",', '''    "quadratic-triplicate-functions": "Combinatorics",
+''')
+before("scripts/build_site.py",'    "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",', '''    "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
+''')
+before(".github/workflows/verify.yml", "      - name: Check Botsford boundary counts and path-hub cycle spectra", """      - name: Check quadratic 3-to-1 symmetries and radical counts
+        run: |
+          python3 -I -B results/quadratic-triplicate-functions/check.py
+          python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+""")
+before("site/search-aliases.json",'  "erdos-1146-expansion":', '''  "quadratic-triplicate-functions": ["Budaghyan Ivkovic Kaleyski", "Triplicate functions", "10.1007/s12095-022-00587-2", "quadratic 3-to-1 APN", "zero-sum property", "triple summation", "order-three symmetry", "quadratic radicals"],
+''')
+json.loads(Path("site/search-aliases.json").read_text())
+errors=[]
+for f in Path("results/quadratic-triplicate-functions").glob("*.md"):
+    errors+=check_document(Path.cwd(),f,f.read_text())
+print(errors)
+assert not errors

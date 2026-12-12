@@ -1,0 +1,63 @@
+from pathlib import Path
+import json
+from scripts.check_readme_verification import parse_results,cells
+from scripts.check_lean_docs import check_document
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+title="Edel–Pott’s APN switching invariant problem"
+slug="inverse-apn-switching"
+old=Path("README.md").read_text()
+original=parse_results(old)
+table=old.split("\n## Results\n")[1].lstrip("\n").split("\n\n",1)[0].splitlines()[2:]
+pairs=[(x.split(" ",1)[1],y) for j in (0,2) for l in table for x,y in [cells(l)[j:j+2]] if x]
+assert len(pairs)==len(original)
+index=[e[1] for e in original].index("micheli-papikian-drinfeld-isogeny-stabilization")
+assert original[index-1][1]=="hajdu-sarkozy-shifted-products" and original[index-1][0]==original[index][0]
+ranks=[r for r,k,s in original]
+ranks.insert(index,ranks[index])
+pairs.insert(index,(f"[{title}](results/{slug}/)","⬜"))
+items=[]
+last=0
+for i,(r,(x,y)) in enumerate(zip(ranks,pairs,strict=True),1):
+    if r!=last:
+        position=i
+        last=r
+    items.append(f"**{position}.** {x} | {y}")
+if len(items)%2:items.append(" | ")
+w=len(items)//2
+rows="\n".join(f"| {x} | {y} |" for x,y in zip(items[:w],items[w:]))
+new=old.replace("\n".join(table),rows)
+entries=parse_results(new)
+assert len(entries)==len(original)+1
+assert [e[1:] for e in entries if e[1]!=slug]==[e[1:] for e in original]
+assert entries[index]==(original[index][0],slug,"⬜")
+Path("README.md").write_text(new)
+print("New position",index+1,entries[index-1:index+2])
+before("CONTENTS.md", "| [The Steiner triple system sail problem]", r"""| [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | A graph symmetry singles out the entire switching class of the inverse in every odd dimension at least five. Every narrow APN switch of inversion is classified. The invariant separates that class from the others and gives no general pairwise classification. | Not formalized | [Proof](results/inverse-apn-switching/PROOF.md) · [Scope and checks](results/inverse-apn-switching/AUDIT.md) |
+""")
+before("HISTORY.md", "## 12 December 2026 — Matched clusters", """## 12 December 2026 — An invariant under APN switching
+
+[The inverse switching theorem](results/inverse-apn-switching/) determines every Boolean switch of inversion in odd dimensions. It answers Edel and Pott's invariant question by identifying an entire switching class through a graph symmetry. The unrestricted APN degree and single-change questions remain open.
+
+""")
+before("docs/lean-status.md", "| The Steiner triple system sail problem |", """| Edel–Pott’s APN switching invariant problem | Not formalized | [Written classification and invariant](../results/inverse-apn-switching/PROOF.md) with [small-field rank checks](../results/inverse-apn-switching/AUDIT.md). |
+""")
+before("docs/verification.md", "## The Steiner triple system sail problem", """## Edel–Pott’s APN switching invariant problem
+
+Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switching spaces by binary elimination in the [listed fields](../results/inverse-apn-switching/AUDIT.md). The check compares their dimensions and generators with the [written theorem](../results/inverse-apn-switching/PROOF.md). It requires Python 3.12 or later with assertions enabled.
+
+""")
+before("scripts/build_site.py",'    "The Steiner triple system sail problem": "steiner-triple-system-sail",','    "Edel–Pott’s APN switching invariant problem": "inverse-apn-switching",\n')
+before(".github/workflows/verify.yml", "      - name: Check the Steiner triple system sail counts", """      - name: Check the inverse APN switching spaces
+        run: python3 -I -B results/inverse-apn-switching/check.py
+""")
+before("site/search-aliases.json", '  "juhnke-lattice-paths": [', '''  "inverse-apn-switching": ["Edel Pott Problem 4", "Dillon switching", "inverse function", "CCZ switching equivalence", "almost perfect nonlinear", "APN switching classes"],
+''')
+assert json.loads(Path("site/search-aliases.json").read_text())[slug][0]=="Edel Pott Problem 4"
+for f in ("README.md","CONTENTS.md","HISTORY.md","docs/lean-status.md","docs/verification.md"):
+    issues=list(check_document(Path.cwd(),Path(f),Path(f).read_text()))
+    assert not issues,(f,issues[:3])

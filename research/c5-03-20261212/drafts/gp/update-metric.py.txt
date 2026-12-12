@@ -1,0 +1,45 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+def change(file, before, after):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(before)==1,(file,before)
+    p.write_text(s.replace(before,after))
+old=Path("README.md").read_text()
+k="results/komornik-upper-gaps/"
+change("README.md","This settles the square-Pisot exception in this range.",r"For binary digits the gaps also tend to zero for almost every base up to the root of $`q^3(q-1)=2`$.")
+new=Path("README.md").read_text()
+assert old.split("## Partial results on open problems")[0]==new.split("## Partial results on open problems")[0]
+assert parse_results(old)==parse_results(new)
+print("Unchanged ranked entries",len(parse_results(new)))
+change("CONTENTS.md",r"The binary range between $`\sqrt2`$ and the golden ratio remains open.",r"For binary digits the gaps also vanish for almost every base between $`\sqrt2`$ and the positive root of $`q^3(q-1)=2`$. The pointwise claim up to the golden ratio remains open.")
+change("HISTORY.md","Both problems remain open in full.","A separate [sparse remainder argument](results/komornik-upper-gaps/sparse-remainders.md) proves vanishing binary gaps for almost every base up to 1.543689…. Both problems remain open in full.")
+change("docs/lean-status.md","Written scaled-spectrum dichotomy and square-Pisot case.","Scaled-spectrum dichotomy, square-Pisot case and almost-everywhere binary theorem.")
+change("docs/verification.md","Run both standard-library checks with assertions enabled.","Run these standard-library checks with assertions enabled.")
+for name,spaces in [("docs/verification.md",0),(".github/workflows/verify.yml",10)]:
+    cmd="python3 -I -B "+k
+    change(name,cmd+"check-squares.py",cmd+"check-squares.py\n"+" "*spaces+cmd+"check-sparse.py")
+change("docs/verification.md","The linked written proofs establish the infinite claims.","The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The linked written proofs establish the infinite claims.")
+change(k+"README.md","**What remains open.**",r"""**Almost every binary base up to 1.543689…** Let $`\kappa`$ be the positive root of $`q^3(q-1)=2`$. The [sparse remainder argument](sparse-remainders.md) proves that the gaps also vanish for Lebesgue-almost every $`q`$ in $`[\sqrt2,\kappa]`$. For each base with vanishing gaps, every point strictly between 0 and $`1/(q-1)`$ has a binary expansion containing every finite binary word.
+
+**What remains open.**""")
+change(k+"README.md",r"This leaves $`\sqrt2\lt q\lt(1+\sqrt5)/2`$.",r"The pointwise assertion is still open on the exceptional set below $`\kappa`$ and above $`\kappa`$ up to the golden ratio.")
+change(k+"README.md","The proof is written and author-checked. The [finite checks](check-squares.py) certify three sample nets by interval arithmetic.","The proofs are written and author-checked. The finite checks cover [three sample nets](check-squares.py) and [five signed words](check-sparse.py).")
+p=Path(k+"AUDIT.md")
+p.write_text(p.read_text()+r"""
+## Extension for almost every base
+
+The [second proof](sparse-remainders.md) concerns almost every **base** and hence every interior point for each qualifying base. [Sidorov, Theorem 1.4](https://arxiv.org/pdf/math/0209247#page=3) treats almost every point for each fixed base. [Dajani and Jiang, Conjecture 1.2](https://doi.org/10.4064/aa170323-16-2) records the pointwise gap question. [Baker, Theorem 2.4](https://arxiv.org/pdf/1212.1349v2#page=4) supplies the expansion consequence. The [continuation search](https://github.com/1337isnot1337/solved-conjectures/issues/1759#issuecomment-7649559138) and searches by these quantifiers, the endpoint, signed expansions and gaps found no earlier resolution in this interval. The same limitations on coverage apply.
+
+1. The first supremum is over interior gaps of **finite** digit sets. This handles both ends, including when the middle of a finite set is past the first missing power. The number of preliminary centering digits may vary up to a fixed bound. Reserving that many places in advance keeps the distance between the two empty intervals bounded away from zero and below their lengths.
+2. The length-four block has exactly three trailing zeros. Its first step gives absolute remainder at most $`c/q^2`$ precisely because of the inequality $`q^3(q-1)\le2`$. At fixed digits the parameter derivative grows even across these forced steps.
+3. Each surviving parameter interval has a fixed sign. The outer branch can give two children only at the cost of removing a definite fraction of the old width. With at most one outer child the two possible lengths give $`1/q+1/q^4\lt1`$. These are the two separate contractions in the covering argument. A countable union gives measure zero without requiring a common dimension bound.
+
+The [checked research version](https://github.com/1337isnot1337/solved-conjectures/blob/561f8938f679798f0802732517a643419366bb01/research/komornik-upper-gaps/sparse-remainders.md) includes [five exact finite examples](check-sparse.py). These verify both signs, the derivative estimates, simultaneous control of the two binary remainders and a nonzero error below $`1/50`$. They make no assertion of infinitely many small errors at those particular bases.
+""")
+err=[]
+for p in Path(k).glob("*.md"):
+    err+=check_document(Path.cwd(),p,p.read_text())
+print(err)
+assert not err

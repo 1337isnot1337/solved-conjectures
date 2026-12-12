@@ -1,0 +1,14 @@
+4 2 ts 16 obs 0 0 0
+4 3 ts 0 obs 0 0 1
+4 4 ts 0 obs -1 -1 -1
+4 5 ts 8 obs 1 0 0
+6 2 ts 64 obs 0 0 0
+6 3 ts 0 obs 0 0 1
+6 7 ts 12 obs 0 0 1
+6 8 ts 0 obs -1 -1 -1
+6 17 ts 12 obs 0 0 1
+6 18 ts 64 obs 1 0 1
+8 3 ts 0 obs 0 0 1
+8 4 ts 0 obs -1 -1 -1
+8 6 ts 0 obs 0 0 1
+8 16 ts 0 obs -1 -1 -1

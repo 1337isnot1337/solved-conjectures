@@ -1,0 +1,1267 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index b624b4ec4..f63f15a3e 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -804,6 +804,8 @@ jobs:
+         run: |
+           python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py
+           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
++          python3 -I -B results/dobbertin-exclude-multiplicities/check-axis.py
++          python3 -I -B results/dobbertin-exclude-multiplicities/moment_check.py
+       - name: Check the inverse APN switching spaces
+         run: python3 -I -B results/inverse-apn-switching/check.py
+       - name: Check the ball comparison for Chen's diameter conjecture
+diff --git a/CONTENTS.md b/CONTENTS.md
+index 439cccbd8..1ead32bcb 100644
+--- a/CONTENTS.md
++++ b/CONTENTS.md
+@@ -976,7 +976,7 @@ Both complete arguments passed independent internal mathematical review. They ar
+ | [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | A 31-vertex non-spider, non-caterpillar tree has all 6,842 partition types and eight partitions of type `(3,2^14)`, refuting the predicted count of one. Its degree-four vertex has one leaf neighbor. The coefficient `[e₂¹⁴e₃]X_T=29` is a separate witness for the sign question, which an earlier caterpillar already refutes. [Prior-work calculation](results/li-coefficient-sign/NOVELTY.md#correction-to-the-sign-priority-28-november-2026). | ☑ | [Proof](results/li-coefficient-sign/PROOF.md) · [Check](results/li-coefficient-sign/verify.py) · [Lean scope](results/li-coefficient-sign/LEAN.md) |
+ | [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | Mazák–Zrubák, arXiv:2603.08822, Section 8: no graph with `Δ>=8` and circular chromatic index in `(Δ+1/2, Δ+1)` was known. For every `g>=2` the circulant `C_{6g+1}(1,...,2g-2, 2g+1, 3g)` is `4g`-regular and `4g`-connected with `χ'_c = 4g+2/3`, and `C_25(1,2,3,7,...,12)` is 18-regular and 18-connected with `χ'_c = 75/4`. This answers the non-trivial reading of their Problem 6 for `d ≡ 0 mod 4`, `d>=8`, and for `d=18`; Problem 7 is not answered. Computer-certified further examples include `C_31(1,2,3,7,...,12)` with `χ'_c = 93/5` and non-regular graphs with `Δ ≡ 1, 2 mod 4`, `25<=Δ<=54`. One independent model referee pass. | Partial overall: Theorems 1–2 and the C31/C33 regular examples have complete Lean proofs of regularity, vertex-deletion connectivity, and the actual real circular chromatic index. Strict sources, all-owned axiom audit, and stock-kernel replay passed. The nonregular Section 7 certificates and SAT exclusions remain outside this checkpoint. | [Proof](results/circular-index-upper-half-circulants/PROOF.md) · [Exact checks](results/circular-index-upper-half-circulants/verify.py) · [Certificates](results/circular-index-upper-half-circulants/data/part2_certificates.json) |
+ | [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | Deterministic polynomial-time construction, encoding and decoding at the exact-weight strong write-once memory capacity for every pair of fixed interior densities. The decoder sees only the written subset. | Not formalized | [Proof](results/constant-weight-strong-wom/PROOF.md) · [Review and priority audit](results/constant-weight-strong-wom/AUDIT.md) · [Encoder and decoder](results/constant-weight-strong-wom/verify.py) |
+-| [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | Every binary APN power graph in dimension at least three is a maximal Sidon set. The distance to any other APN function is at least $`q/88+2/3`$ on a field of order $`q`$. The minimum triple count for the Dobbertin family is $`q/6+O(q^{9/10})`$. Both alternatives of [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9) follow. | Not formalized | [All powers](results/dobbertin-exclude-multiplicities/ALL-POWERS.md) · [Sharp leading term](results/dobbertin-exclude-multiplicities/PROOF.md) · [Finite bounds](results/dobbertin-exclude-multiplicities/FINITE.md) · [Audit](results/dobbertin-exclude-multiplicities/AUDIT.md) |
++| [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | Every binary APN power graph in dimension at least three is a maximal Sidon set. The distance to any other APN function is at least $`q/88+2/3`$ on a field of order $`q`$. The minimum triple count for the Dobbertin family is $`q/6+O(q^{9/10})`$. Both alternatives of [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9) follow. The [exact vertical count](results/dobbertin-exclude-multiplicities/TRANSFER.md) settles Kaleyski’s equality for the Dobbertin family. [The general question](https://github.com/1337isnot1337/solved-conjectures/issues/1906) stays open. | Not formalized | [All powers](results/dobbertin-exclude-multiplicities/ALL-POWERS.md) · [Sharp leading term](results/dobbertin-exclude-multiplicities/PROOF.md) · [Finite bounds](results/dobbertin-exclude-multiplicities/FINITE.md) · [Audit](results/dobbertin-exclude-multiplicities/AUDIT.md) · [Vertical count audit](results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) |
+ | [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | A graph symmetry singles out the entire switching class of the inverse in every odd dimension at least five. Every narrow APN switch of inversion is classified. The invariant separates that class from the others and gives no general pairwise classification. | Not formalized | [Proof](results/inverse-apn-switching/PROOF.md) · [Scope and checks](results/inverse-apn-switching/AUDIT.md) |
+ | [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | Every two-coloring of the blocks of any sufficiently large Steiner triple system has a positive fraction of monochromatic sails, including a linear number of disjoint sails of one color. | Complete | [Lean scope](results/steiner-triple-system-sail/FORMALIZATION.md) · [Proof](results/steiner-triple-system-sail/PROOF.md) · [Review and priority audit](results/steiner-triple-system-sail/AUDIT.md) · [Exact checks](results/steiner-triple-system-sail/verify.py) |
+ | [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | The minimum number of projective closures of vertical translates of a fixed monomial of degree at least two needed to block the projective plane has logarithmic order over all finite fields. The exact minimum in Question 5.4 remains open in general. | Complete for the blocking-pencil theorem and the quantitative all-graph lower bound. The uniform ordering estimate is proved by Stepanov and twist averaging. | [Lean scope](results/asgarli-ghioca-yip-blocking-pencil/FORMALIZATION.md) · [Proof](results/asgarli-ghioca-yip-blocking-pencil/PROOF.md) · [Review and priority audit](results/asgarli-ghioca-yip-blocking-pencil/AUDIT.md) · [Exact checks](results/asgarli-ghioca-yip-blocking-pencil/verify.py) |
+diff --git a/HISTORY.md b/HISTORY.md
+index 1e4c6aa19..9abe9215d 100644
+--- a/HISTORY.md
++++ b/HISTORY.md
+@@ -1,8 +1,8 @@
+ # History
+ 
+-## 12 December 2026 — Quotient bounds for plateaued APN maps
++## 12 December 2026 — APN multiplicities
+ 
+-[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
++[Plateaued quotient bounds](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) leave Problem 8.2 open. [Dobbertin vertical counts](results/dobbertin-exclude-multiplicities/TRANSFER.md) are exact.
+ 
+ ## 12 December 2026 — Proofs, counterexamples and partial results
+ 
+diff --git a/README.md b/README.md
+index 370f5ac54..046b9ae11 100644
+--- a/README.md
++++ b/README.md
+@@ -286,6 +286,7 @@ These extend ranked results, give companion theorems to questions answered earli
+ - [Chen’s diameter bound for neighbor counts](results/chen-diameter-conjecture/). For connected $`(s,c,a,k)`$-graphs with $`2\le c\le k`$ and $`a\le c`$, the diameter is $`O_s(k/c)`$. This improves to $`O_s(\log k/\log c)`$ if $`s,c\ge3`$. [Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58) had already refuted the reading that permits unbounded labels on empty distance layers.
+ - [Strict interlacing of type-D Eulerian polynomials](results/chow-conjecture/). Cinna Davis and GPT-6.2 Astra proved that consecutive type-D Eulerian polynomials interlace strictly from rank three. This unranked strengthening is Lean-verified. Chow’s weak interlacing statement follows directly from Savage and Visontai’s published refinement theorem. [Priority audit](results/chow-conjecture/NOVELTY.md)
+ - [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/). In dimension $`2m`$ their number is at least $`c\,m2^m`$ for an absolute $`c>0`$. This rules out any fixed multiple of the square root of the input size along an infinite sequence and strengthens earlier answers to Bénéteau, Goluboff, Kölsch and Vaghasiya’s Open Problem VI.2. [Written proof](results/quadratic-apn-mask-bound/PROOF.md) · [Scope and checks](results/quadratic-apn-mask-bound/REVIEW.md)
++- [Vertical triple counts for Dobbertin powers](results/dobbertin-exclude-multiplicities/TRANSFER.md). The exact counts on cubes and noncubes give Kaleyski’s equality for the six classical APN power families. The unrestricted even-dimensional case remains open here.
+ - [Badalov’s first-index question](results/caiolo-ferroni-hoster/FIRST-INDEX.md). The rank-five matroids in the Caiolo–Ferroni–Hoster result also settle Badalov’s first-index question for the ordinary inverse Kazhdan–Lusztig polynomial. The first Turán ratio tends to zero. The supplement has a reviewed written proof and exact arithmetic checks.
+ - [Site-centered pinned distances](results/erdos-general-position-pinned-distances/README.md#circles-centered-at-sites). A separate relaxation of Erdős’s one-third question restricts only circles centered at sites. Mixed-circle incidence bounds, an active-bisector criterion, uniform-disk limits and a four-grid obstruction describe this case. A positive gap holds under the stated bounds on isosceles trapezoids and under a weaker bound on reflected-pair multiplicities that permits sparse exceptions. Under the global quadratic bound alone, every rescaled finite limiting measure at the one-third barrier is purely atomic or wholly nonatomic. If the limit contains several atoms, at least one atomic component must persist when their shrinking clouds are rescaled at a fixed high mass cutoff. In any growing independent sample from such a sequence, the expected fraction of convex-hull vertices tends to zero.
+ - [Leech lattice cold spots](docs/research-results/leech-cold-spots-asymptotics/README.md). As the Gaussian parameter tends to infinity, the cold spots approach deep holes of type $`E_8^3`$. This corrects the $`A_{24}`$ limiting type stated by Bachoc, Moustrou, Vallentin and Zimmermann. A further theorem characterizes which deep holes of any lattice remain global minimizers for all sufficiently large parameters. It also computes the exponentially small displacement near a Leech hole of type $`A_{24}`$. [Mixed-hole criterion](docs/research-results/leech-cold-spots-asymptotics/MIXED-HOLES.md)
+diff --git a/docs/history-2026-12-12.md b/docs/history-2026-12-12.md
+index 5dfb34101..720581652 100644
+--- a/docs/history-2026-12-12.md
++++ b/docs/history-2026-12-12.md
+@@ -54,6 +54,8 @@ The [proof](../results/gyarfas-nearly-bipartite/PROOF.md) extends the earlier [f
+ 
+ [Both alternatives of Mihaila and Thornburgh's Open Problem 8.1](../results/dobbertin-exclude-multiplicities/) follow from written proofs. A fourth moment argument gives maximal Sidon graphs and a linear Hamming distance bound for all APN powers in dimension at least three. Two additional arguments give the sharp leading term and effective bounds for the Dobbertin family. This is one result. The distance problem for arbitrary APN maps remains open.
+ 
++[Exact vertical counts](../results/dobbertin-exclude-multiplicities/TRANSFER.md) now follow from a cubic Walsh moment and a character sum on a singular cubic. The result covers the Dobbertin family and completes the six classical families in [Kaleyski’s question](https://github.com/1337isnot1337/solved-conjectures/issues/1906), which stays open for arbitrary APN powers. The [author checks](../results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) include direct counts and finite-field calculations. No new rank, independent review or Lean verification.
++
+ ## 12 December 2026 — Triangle-free correspondence packing
+ 
+ The [proof](../results/triangle-free-correspondence-packing/PROOF.md) gives full correspondence packings with $(1+o(1))d/\log d$ colors on triangle-free graphs of maximum degree at most $d$. It proves Conjecture 12 of Cambie, Cames van Batenburg, Davies and Kang and the $r=3$ case of Conjecture 15. [Author audit and finite checks](../results/triangle-free-correspondence-packing/REVIEW.md). No independent review or Lean verification.
+diff --git a/docs/lean-status.md b/docs/lean-status.md
+index b5a2e7e1d..643377ade 100644
+--- a/docs/lean-status.md
++++ b/docs/lean-status.md
+@@ -531,7 +531,7 @@ proofs are documented separately in the catalogue and result package.
+ | Nathanson’s linear-form Sidon systems conjecture | Complete | Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Lean scope](../results/nathanson-sidon-systems/FORMALIZATION.md). |
+ | Fiscus–Hurlbert–Myzelev–Pence grid conjecture | Complete | Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 positions and identifies all four winning openings. [Lean scope](../results/fiscus-grid-game/FORMALIZATION.md). |
+ | En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem | Not formalized | The [written proof](../results/constant-weight-strong-wom/PROOF.md) proves the capacity and polynomial complexity guarantees. A [reference implementation](../results/constant-weight-strong-wom/verify.py) checks exact-weight encoding and recovery. |
+-| Mihaila–Thornburgh’s APN power exclude-multiplicity problem | Not formalized | Written proofs for [all APN powers](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) and the [Dobbertin sharp leading term](../results/dobbertin-exclude-multiplicities/PROOF.md) with [finite checks](../results/dobbertin-exclude-multiplicities/AUDIT.md). |
++| Mihaila–Thornburgh’s APN power exclude-multiplicity problem | Not formalized | Written proofs for [all APN powers](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) and the [Dobbertin sharp leading term](../results/dobbertin-exclude-multiplicities/PROOF.md) with [finite checks](../results/dobbertin-exclude-multiplicities/AUDIT.md). [Vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.md) for all Dobbertin powers. |
+ | Edel–Pott’s APN switching invariant problem | Not formalized | [Written classification and invariant](../results/inverse-apn-switching/PROOF.md) with [small-field rank checks](../results/inverse-apn-switching/AUDIT.md). |
+ | The Steiner triple system sail problem | Complete | Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Lean theorems and verification receipt](../results/steiner-triple-system-sail/FORMALIZATION.md). |
+ | Fractional general position conjecture for square grids | Not formalized | The [written proof](../results/fractional-general-position-square-grids/PROOF.md) constructs the exact minimum fractional geodesic cover for every square grid. [Exact checker](../results/fractional-general-position-square-grids/verify.py). |
+diff --git a/docs/verification.md b/docs/verification.md
+index e43973ce3..5ccbb2eaa 100644
+--- a/docs/verification.md
++++ b/docs/verification.md
+@@ -1467,6 +1467,8 @@ Run `python3 results/mallik-diwan-kothari-degree-count/verify.py`. The checker v
+ 
+ Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py` to enumerate APN exponents through dimension nine and verify the [two-square identity](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) through dimension five. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check.py` for the eight Dobbertin witnesses, the split-coordinate identities on the four-element grid and the sixth moment arithmetic. Both use Python 3.12 or later with assertions enabled. See the [author audit](../results/dobbertin-exclude-multiplicities/AUDIT.md) for the scope of the written proofs. No Lean verification or independent review.
+ 
++The [exact vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.md) has two Python cross-checks. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-axis.py` for direct counts in dimensions ten and twenty and tests of the cubic and quadratic identities. Run `python3 -I -B results/dobbertin-exclude-multiplicities/moment_check.py` for the base-field moments through dimension fifty. The [scope and receipts](../results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) give the dependencies and expected output.
++
+ ## Edel–Pott’s APN switching invariant problem
+ 
+ Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switching spaces by binary elimination in the [listed fields](../results/inverse-apn-switching/AUDIT.md). The check compares their dimensions and generators with the [written theorem](../results/inverse-apn-switching/PROOF.md). It requires Python 3.12 or later with assertions enabled.
+diff --git a/results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md b/results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md
+new file mode 100644
+index 000000000..c78d282b6
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md
+@@ -0,0 +1,49 @@
++# Exact vertical count, scope and checks
++
++[Statement](TRANSFER.md) · [Moment](MOMENT.md) · [Pairing](PAIRING.md) · [Correlation](CORRELATION.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1906)
++
++## Target and dependencies
++
++The [source](https://doi.org/10.1007/s12095-019-00366-6) is Nikolay Kaleyski, *Changing APN functions at two points* (2019), Conjecture 21. The complete original text was access restricted. I use the explicit restatement immediately after Proposition 5.3 in [Mihaila and Thornburgh, arXiv:2509.02280v3, p. 22](https://arxiv.org/pdf/2509.02280v3#page=22), also [published](https://doi.org/10.1007/s12095-026-00908-9). It asks whether the multiplicities at $`(0,1)`$ and $`(1,0)`$ for an APN power agree with the first of these for the cube. The cited authors settle odd dimensions. The [horizontal equality](ALL-POWERS.md#3-the-axes) in even dimensions uses the common output multiset and the Sidon property. For the cube the two axes have equal multiplicity by the formula $`uv(u+v)`$ in that same proof.
++
++The mathematical advance of this supplement is the **exact vertical equality for every Dobbertin exponent**, including unbounded even dimensions. This is stronger than the [lower bound and maximality](README.md) in the original entry. Together with the plateaued case and the odd case it covers the six families in Kölsch's Table 1. We make no classification assumption. Neither this result nor the general third-moment criterion decides the conjecture for a potential further even-dimensional nonplateaued APN power. We count unordered triples of distinct points and make no claim that the vertical count minimizes multiplicity.
++
++The dependencies for the family are [Dobbertin's APN theorem](https://doi.org/10.1007/978-3-642-56755-1_11) and [Lukas Kölsch, arXiv:2611.18907v1, Theorem 2.3](https://arxiv.org/pdf/2611.18907v1#page=3). The latter is a preprint. The proof uses its pointwise Walsh evaluation, including $`a=1`$, and retains the cubic character of the nonlinear coefficient. A list of absolute values alone would not give this moment. [Satoshi Yoshiara's theorem](https://doi.org/10.1016/j.ffa.2017.05.004) supplies plateaudness in the even Kasami case. These earlier theorems and the other classical cases are credited dependencies.
++
++## Bounded search on 12 December 2026 UTC
++
++The [initial screen](https://github.com/1337isnot1337/solved-conjectures/issues/1722#issuecomment-7653849315), the [related lower-bound audit](AUDIT.md) and [issue 1906](https://github.com/1337isnot1337/solved-conjectures/issues/1906) distinguish the exact count from the earlier conjecture on lower bounds, from parity and from the one-point-change problem. The [reduction](https://github.com/1337isnot1337/solved-conjectures/commit/214c2c5c06c759bfaf980c7ab10c7614d20e724f) checked five base fields. The [general family argument](https://github.com/1337isnot1337/solved-conjectures/issues/1906#issuecomment-7656857295) is the continuation of that work.
++
++I repeated the search on main `7fc643ae8` and research `1ceb6ace6`, including open and closed issues and PRs. The exponent and the lower-bound result already have this entry. [Issue 1753](https://github.com/1337isnot1337/solved-conjectures/issues/1753) concerns general plateaued and quadratic maps, and [Omega 38939](https://github.com/the-omega-institute/trureturing/issues/38939) concerns parity. Neither is the present target.
++
++I checked the cited source records and versions, the available citing records and abstracts, arXiv, Crossref, DataCite including personal deposits, Hexagon, Palomar, GitHub issues, PRs and personal repositories, the Omega tracker, Principia statements and solution sources, Marshall's results, Mathlib, Formal Conjectures, Open Math Agents, Justin Sun Prize submissions, the manuscript and AI catalogues, and indexed preprint, forum, Wikipedia and social results. This included repository snapshots and filename searches where full text was unavailable. Terms included Kaleyski, Conjecture 21, the DOI and both preprint numbers, Mihaila, Thornburgh, Kölsch, APN powers and monomials, Dobbertin, differential and exclude multiplicities, graph triple sums, cubes, cubic twist, Walsh moments, Kloosterman moments and distance invariant. OpenAlex forward queries were rate limited and the aixiv API path failed. I used Semantic Scholar, indexed searches and direct paper checks. These are bounded searches, with no guarantee of priority.
++
++[Henry Chan Jung's computations](https://doi.org/10.5281/zenodo.24987657) cover earlier small dimensions. A [separate manuscript on Dobbertin lower bounds](https://github.com/jztdjfcsdj/dobbertin-exclude-multiplicity/blob/main/paper/manuscript.tex) also reports the exact ordered cube counts 1086 and 1046526 in dimensions ten and twenty, and uses subsets of qualifying inputs for further finite lower bounds. Those two exact values are prior. I found no earlier all-parameter evaluation of the vertical cube count in the sources checked.
++
++## Verification
++
++Author checks by OpenAI Codex for Cinna Davis's project. The argument is a proposed written proof. There is no independent review or Lean verification. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) was in effect. No finite range is used to extrapolate the identity.
++
++* The [moment calculation](MOMENT.md) keeps $`a=1`$ outside the Kloosterman family. At trace zero the cubic Walsh sums have a different radical size on cubes. Their entire twisted contribution cancels.
++* The [transfer](TRANSFER.md) counts the two zero-trace lines whose reciprocals also have trace zero. It keeps the trace-zero correction and the trace-one boundary of the quadratic kernel separate.
++* The [pairing](PAIRING.md) includes repeated roots. In the ratio parametrization the sum $`1-g`$ must be removed for zero coordinates. The case $`c=1`$ is included.
++* The [correlation](CORRELATION.md) restores the omitted domain boundaries and subtracts the extraneous root $`Y=1`$ at $`p=1`$. It treats each of the three exceptional Mellin characters separately. The last cubic has a repeated-root fiber at product one.
++
++Run the two standard-library checks from this directory with Python 3.12 or later and assertions enabled.
++
++```sh
++python3 -I -B check-axis.py
++python3 -I -B moment_check.py
++```
++
++[The axis checker](check-axis.py) enumerates the original field directly in dimensions ten and twenty. It takes one representative of each pair $`x,x+1`$ other than $`0,1`$ and bins $`1+F(x)+F(x+1)`$ by discrete logarithm modulo three. Each hit gives six ordered triples, so the three bins directly report unordered counts. Separately, in base fields of sizes four and sixteen the program counts irreducible cubics and cubes of linears, counts quadratic roots, and checks the pointwise formula for $`L_c`$ at every $`c\ne0`$. It uses integer coordinates in the basis $`1,\omega`$ with $`\omega^2+\omega+1=0`$ for the weighted sums. The two correlations also run over the base field of size 64.
++
++```text
++base 4 weighted V 5 Mellin sum 2
++base 16 weighted V 17 Mellin sum -100
++base 64 weighted V 65 Mellin sum 392
++dimension 10 vertical counts 181 165 165
++dimension 20 vertical counts 174421 174933 174933
++```
++
++[The moment checker](moment_check.py) instead computes the convolution on the smaller field. Its algorithm, coefficient bounds and exact output through dimension 50 are in the [moment check record](MOMENT.md#exact-checks).
+diff --git a/results/dobbertin-exclude-multiplicities/CORRELATION.md b/results/dobbertin-exclude-multiplicities/CORRELATION.md
+new file mode 100644
+index 000000000..2d2a771a2
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/CORRELATION.md
+@@ -0,0 +1,207 @@
++# The final correlation
++
++[Transfer and notation](TRANSFER.md) · [Pairing roots](PAIRING.md)
++
++We prove $`\sum_{c\ne0}N_c V_c=q+1`$ over $`K=\mathbb F_q`$, $`q=4^h`$. As in the transfer, $`g=-(-2)^h`$, $`U=K\setminus\{0,1\}`$ and
++
++```math
++ \begin{aligned}
++ R(z)&=z^3/(1+z)^2,\qquad
++ T(x)=\sum_y\chi\left(\frac{y(y+1)}{y+x}\right),
++ \\ V_c&=\sum_{\substack{b,t,z\in U\\t(1+b)=c b(1+t)}}
++       \chi(t/z)\psi(tz+bR(z)).
++ \end{aligned}
++```
++
++We use [Sections 1 and 2](TRANSFER.md#1-a-common-character-sum) for the transforms of $`T`$. Two identities used repeatedly are
++
++```math
++ R(z)+z=a^2+a,\quad a=z/(1+z),\qquad
++ \psi(R(z))=\psi(z).
++```
++
++## 1. Extending the domain
++
++At $`c=1`$ we have $`b=t`$. Substitution of $`a`$ for $`z`$ gives
++
++```math
++ V_1=\sum_{t\in U}\chi(t)T(t)=1-g.
++```
++
++Summing over every $`c\ne0`$ makes $`b,t`$ independent, so
++
++```math
++ \sum_{c\ne0}V_c
++ =\sum_{z\in U}\bar\chi(z)(-1-\psi(z))(g\bar\chi(z)-\psi(z))
++ =(1-g)(g-2).
++```
++
++For $`b\ne t`$ put $`A(b,t)=T(t(1+b)/(b+t))`$ and set $`A(t,t)=0`$. The sum to evaluate is
++
++```math
++ V=\sum_{z\in U}\bar\chi(z)
++     \sum_{b,t\in K}\chi(t)\psi(tz+bR(z)) A(b,t).
++```
++
++Restricting $`b,t`$ to $`U`$ gives $`\sum_{c\in U} A_c V_c`$, since $`t(1+b)/(b+t)=c/(1+c)`$. The added nonzero contributions all have $`A(b,t)=-1`$. For $`b=0,\ t\in U`$, for $`b=1,\ t\in U`$, and for $`t=1,\ b\ne1`$, respectively, the totals are
++
++```math
++ \begin{aligned}
++ -\sum_{z\in U}\bar\chi(z)(g\bar\chi(z)-\psi(z))&=2g-1,
++ \\ -\sum_{z\in U}\bar\chi(z)\psi(z)(g\bar\chi(z)-\psi(z))&=-q+g-1,
++ \\ \sum_{z\in U}\bar\chi(z)\psi(z)\psi(R(z))&=-1.
++ \end{aligned}
++```
++
++We shall prove $`V=q(g-2)^2`$. This suffices, since $`N_1=1`$ and $`N_c=q+1+A_c`$ otherwise. In detail,
++
++```math
++ \begin{aligned}
++ \sum_{c\ne0} N_cV_c
++ &=1-g+(q+1)(-q+4g-3)+V+q-3g+3
++ \\ &=q+1.
++ \end{aligned}
++```
++
++## 2. A Fourier transform in two variables
++
++Put $`H(y)=\chi(y(y+1))`$ and $`D(X,Y)=\chi((X+Y)/(XY))`$, zero when $`XY=0`$. Then
++
++```math
++ A(b,t)=\chi(b+t)+\sum_{y\in K} H(y)D(b+y,t+y)
++ -q\,\mathbf1_{\{b,t\}=\{0,1\}} .
++```
++
++For $`b,t\in U`$ distinct, substitute $`u=y(1+b)/(y+b)`$ in the sum defining $`T`$, on the projective line with the value at infinity set to zero. The new term at infinity is $`\chi(b+t)`$. When $`b=t`$ both sides vanish. For the boundary, the formula is symmetric since interchanging $`b,t`$ changes the argument of $`T`$ by one. At $`b=0,\ t\in U`$ the finite sum reduces to the character of $`t(y+1)/(y+t)`$ with $`y=0`$ omitted. Its sum is $`-\chi(t)-1`$. At $`b=1,\ t\in U`$ use $`(1+t)y/(y+t)`$ with $`y=1`$ omitted, giving $`-\chi(1+t)-1`$. At $`b=0,t=1`$ the finite sum is $`q-2`$, giving the indicated correction.
++
++Write $`r=R(z)`$. In $`V`$ the term $`\chi(b+t)`$ contributes
++
++```math
++ q\sum_{z\in U}\bar\chi(zr(r+z))=q\sum_{z\in U}\chi(z(1+z))=qg
++```
++
++by the variables $`b+t,t`$ and the two cubic Gauss sums. The correction contributes $`-q(g-1)`$.
++
++Use the double Fourier transform with kernel $`\psi(rX+sY)`$. For $`r\ne0`$ one has
++
++```math
++ \widehat D(r,s)=
++ \begin{cases}
++ g\chi(r+s)T(r/(r+s)) & r\ne s,
++ \\ q\chi(r) & r=s .
++ \end{cases}
++```
++
++Indeed $`Y=vX`$ gives $`g\sum_{v\ne0}\chi((1+v)(r+sv)/v)`$. For $`s\ne0,r\ne s`$ put $`v=1+(1+r/s)u`$ and use translation invariance of $`T`$. For $`s=0`$ the sum before multiplication by $`g`$ is $`-\chi(r)`$. For $`r=s`$ it is $`\chi(r)J(\bar\chi,\bar\chi)`$.
++
++Expand $`\chi(t)=g^{-1}\sum_l\bar\chi(l)\psi(lt)`$ in the convolution term of $`V`$. Translation by $`y`$ in both variables gives this contribution as
++
++```math
++ \frac1g\sum_{z\in U,l\in K}
++ \bar\chi(zl)\widehat H(r+s)\widehat D(r,s),\qquad s=z+l .
++```
++
++At $`r=s`$, use $`\widehat H(0)=g`$ and $`r=z^2(r+z)`$. The contribution is $`q\sum_{z\in U}\chi(z)=-q`$, exactly cancelling the two terms outside the convolution.
++
++For the rest, use $`\widehat H(r+s)=g\sum_{v^2+v=r+s}\chi(v)`$. Write $`h_u=u^2+u`$. Since $`r+z=h_a`$ and $`r=z^2 h_a`$, we obtain
++
++```math
++ \frac Vg=
++ \sum_{a,v\in U}\bar\chi\left(
++ \frac{a}{1+a}\frac{v}{1+v}(h_a+h_v)\right)
++ T\left(\frac{a^2 h_a}{(1+a)^2 h_v}\right).
++```
++
++Here $`l=h_a+h_v`$ and $`\chi(v)\chi(h_v)=\bar\chi(v/(1+v))`$.
++
++## 3. Three coordinates with sum one
++
++Set
++
++```math
++ X=(1+a)/a,\qquad Y=v/a,\qquad Z=(1+v)/a,\qquad
++ P=XYZ,\qquad \Delta=(1+X)(1+Y)(1+Z).
++```
++
++The coordinates are nonzero with sum one and $`X\ne1`$. Conversely recover $`a=1/(1+X)`$ and $`v=aY`$. We may include $`X=1`$ with zero weight. Since $`\Delta=(h_a+h_v)/a^3`$ and cubes are invisible to $`\chi`$, the sum becomes
++
++```math
++ \frac Vg=\sum_{\substack{X,Y,Z\ne0\\X+Y+Z=1}}
++ \chi(PY/\Delta)\,T(1/P).
++```
++
++Fix $`P=p^2\ne0`$ and $`Y\in U`$. The two other coordinates have sum $`1+Y`$ and product $`P/Y`$. Put
++
++```math
++ w=\frac{Y+p}{Y(1+Y)}.
++```
++
++Their number of orderings is $`1+\psi(P/(Y(1+Y)^2))=1+\psi(pw)`$. In fact the two exponents differ by $`j^2+j`$ with $`j=p/(1+Y)`$. Also $`\Delta=(1+Y)(P+Y^2)/Y`$, so $`\chi(PY/\Delta)=\chi(p^2 w)`$ since the ratio is a cube when nonzero. This remains true at $`Y=p`$ under our zero convention.
++
++The part with weight one in the number of orderings gives
++
++```math
++ \sum_{P\ne0}\chi(P) T(P) T(1/P)=1-(g-1)^2,
++```
++
++since $`\sum_{Y\in U}\chi(w)=\overline{T(p)}=T(P)`$.
++
++For the part with the sign, count the preimages of $`w\ne0`$. The equation is $`wY^2+(1+w)Y+p=0`$. At $`w=1`$ there is one root, otherwise there are $`1+\psi(pw/(1+w)^2)`$. Zero is never a root. When $`p=1`$, one is a root for every $`w`$ and must be discarded, including for $`w=1`$. Therefore
++
++```math
++ \sum_{Y\in U}\chi(p^2 w)\psi(pw)
++ =g\chi(p)+\bar\chi(p)\sum_{w\in U}\chi(w)\psi(pR(w))
++ -g\,\mathbf1_{p=1}.
++```
++
++Multiplying by $`T(1/P)=T(1/p)`$ and summing gives $`-q+B+g`$, where
++
++```math
++ B=\sum_{p\ne0,w\in U}\bar\chi(p)\chi(w)\psi(pR(w))T(1/p).
++```
++
++We used $`M(\bar\chi)=-g`$ and $`T(1)=-1`$.
++
++## 4. The singular cubic
++
++By multiplicative inversion $`T(1/p)`$ is the average over the $`q-1`$ characters $`\lambda`$ of $`M(\lambda)\lambda(p)`$. Summing over $`p`$ and then $`w`$ shows $`B`$ is the average of
++
++```math
++ F(\lambda)=M(\lambda)\mathcal G(\lambda\bar\chi)
++ J(\chi\bar\lambda^3,\lambda^2\chi).
++```
++
++Except at $`1,\chi,\bar\chi`$ this equals
++
++```math
++ F_0(\lambda)=\mathcal G(\lambda)^2
++             \mathcal G(\lambda\bar\chi)\mathcal G(\chi\bar\lambda^3).
++```
++
++Indeed use the formula for $`M`$ from the transfer. The product of the two characters in the Jacobi sum is $`\overline{\lambda\chi}`$ and $`\mathcal G(\lambda^2\chi)=\mathcal G(\lambda\bar\chi)`$. This calculation works even if $`\chi\bar\lambda^3=1`$. The three exceptional evaluations are
++
++```math
++ \begin{array}{c|rrr}
++ \lambda & 1&\chi&\bar\chi\\ \hline
++ F(\lambda)&q&-g&q
++ \\ F_0(\lambda)&q&-qg&q^2
++ \end{array}
++```
++
++so the average correction is $`g-q`$.
++
++Expand the four Gauss sums in $`F_0`$ with respective variables $`x,y,w,z`$. Averaging forces $`xyw=z^3`$. Set $`x=zu,\ y=zv,\ w=z/(uv)`$. The remaining character is $`\chi(uv)`$. Summing $`z\ne0`$ gives $`q`$ times the indicator of $`1+u+v+1/(uv)=0`$, minus one. The constant sums to zero. Thus the average of $`F_0`$ is
++
++```math
++ q\sum_{\substack{u,v\ne0\\u+v+1/(uv)=1}}\chi(uv)=q(g-1).
++```
++
++For the last equality fix $`t=uv`$. At $`t=1`$ only $`u=v=1`$ occurs. Else the sum $`u+v=1+1/t`$ gives $`1+\psi(t^3/(1+t)^2)=1+\psi(t)`$ orderings. The constant counts sum to zero against $`\chi(t)`$ and the signs give $`g-1`$.
++
++We have proved $`B=q(g-1)+g-q`$. Adding the parts from Section 3 yields
++
++```math
++ V/g=1-(g-1)^2-q+B+g=g(g-2)^2.
++```
++
++This gives $`V=q(g-2)^2`$, completing the required correlation.
+diff --git a/results/dobbertin-exclude-multiplicities/MOMENT.md b/results/dobbertin-exclude-multiplicities/MOMENT.md
+new file mode 100644
+index 000000000..da12cb050
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/MOMENT.md
+@@ -0,0 +1,171 @@
++# The vertical count as a twisted third moment
++
++**Partial result for [Kaleyski, Conjecture 21](https://github.com/1337isnot1337/solved-conjectures/issues/1906).** The [power theorem](ALL-POWERS.md) proves positivity on the exceptional vertical cube orbit. The stronger question asks for the **exact** value on this orbit. The conjecture is [attributed to Kaleyski](https://doi.org/10.1007/s12095-019-00366-6) and [restated after Mihaila–Thornburgh, Proposition 5.3](https://arxiv.org/pdf/2509.02280#page=22). We obtain an equivalence for every APN power in even binary dimension. For the Dobbertin family the [transfer and evaluation](TRANSFER.md) prove the required identity in all even dimensions of the family.
++
++## The moment criterion
++
++Let $`L`$ have square order $`Q=2^{2l}`$. Write $`\psi_L`$ for its canonical additive character. Fix either character $`\eta`$ of order three on $`L^\times`$, extended by zero. Let $`F(x)=x^d`$ be APN and put
++
++```math
++ W(a,b)=\sum_{x\in L}\psi_L(a F(x)+b x),
++ \qquad W(a)=W(a,1),\qquad
++ G=(-1)^{l+1}2^l .
++```
++
++Then $`G`$ is the Gauss sum for both cubic characters. The sums are equal by squaring and real by conjugation. The usual Gauss sum magnitude is $`\sqrt Q`$ and the sign follows from $`G\equiv-1\bmod 3`$ by grouping nonzero elements by cubic class.
++
++**Theorem.** For the unordered distinct-triple count of the graph of $`F`$,
++
++```math
++ m_F(0,1)=\frac{Q-2+2G}{6}
++ \quad\Longleftrightarrow\quad
++ \sum_{a\ne0}\eta(a)\big(W(a)^3-3QW(a)\big)=Q^2 .
++```
++
++The left side is precisely equality with the Gold cube. For the cube $`1+F(x)+F(x+1)=x(x+1)`$. Its sum under either cubic character equals $`G`$, by summing over the nonzero elements of absolute trace zero, each with two preimages.
++
++**Proof.** As in [the axis count](ALL-POWERS.md#3-the-axes), every nonzero cube occurs three times among the values of $`F`$ and nothing else occurs apart from zero. For $`f(x)=1+F(x)+F(x+1)`$, the only zeros are zero and one. Exactly $`2m_F(0,1)`$ arguments give a nonzero cube. The two noncube classes have equal counts by squaring. Thus
++
++```math
++ S=\sum_x\overline\eta(f(x))=3m_F(0,1)-(Q-2)/2 .
++```
++
++Expand $`\sum_{a\ne0,b}\eta(a)W(a,b)^3`$ and sum over $`b`$. The inputs now have sum zero. A zero input gives zero after summation over $`a`$. For first input $`u\ne0`$, write the other two as $`ux,u(x+1)`$. The cubic character ignores the factor $`u^d`$. The result is $`Q(Q-1)GS`$.
++
++For $`b=0`$, $`W(a,0)=G(\eta(a)+\overline\eta(a))`$ and the contribution is $`3(Q-1)G^3`$. For each $`b\ne0`$, replacing $`x`$ by $`x/b`$ gives the same weighted sum as for $`b=1`$. Also $`\sum_{a\ne0}\eta(a)W(a)=-G`$ by summing first over $`a`$. Dividing by $`Q-1`$ and using $`G^2=Q`$ gives
++
++```math
++ \sum_{a\ne0}\eta(a)\big(W(a)^3-3QW(a)\big)= QGS .
++```
++
++The required value of $`S`$ is $`G`$, proving the criterion.
++
++## Comparison with the other classical families
++
++If every nonzero component of the APN power is plateaued, the criterion follows at once. For fixed $`a\ne0`$ every nonzero Walsh value has the same modulus as $`W(a,0)`$, which is nonzero. Thus $`W(a)^3-3QW(a)`$ equals $`QW(a)`$ on cubes and $`-2QW(a)`$ on noncubes. The sums of $`W(a)`$ on the two noncube classes agree by squaring. As $`\eta`$ takes conjugate cube-root values there, the weighted sum in the criterion is $`Q\sum_{a\ne0}W(a)=Q^2`$, by orthogonality.
++
++This covers the Gold powers by quadraticity and the Kasami powers by [Yoshiara's plateaudness theorem](https://doi.org/10.1016/j.ffa.2017.05.004). Combined with the [Dobbertin calculation](TRANSFER.md) and the known odd-dimensional case, the equality holds for the six classical families in [Kölsch, Table 1](https://arxiv.org/pdf/2611.18907v1#page=2). We refer to the power representatives in that table. A general affine equivalence of graphs need not preserve a specified vertical point.
++
++## Removing a fifth-degree extension
++
++Now put $`q=2^m`$ with $`m`$ even, $`K=\mathbb F_q`$, $`L=\mathbb F_{q^5}`$, $`Q=q^5`$ and $`d=q^4+q^3+q^2+q-1`$. Write $`N,\mathrm{Tr}`$ for norm and trace to $`K`$, and $`e_i`$ for the elementary symmetric functions of the five conjugates. Use the canonical additive character $`\psi`$ on $`K`$, its cubic character $`\chi`$, and $`\eta=\chi\circ N`$.
++
++Define the Kloosterman sum and its cubic polynomial by
++
++```math
++ K_1(z)=\sum_{x\in K^\times}\psi(x+z/x),
++ \qquad K_3(z)=K_1(z)^3-3qK_1(z).
++```
++
++We use [Kölsch, Theorem 2.3 and Proposition 8.3](https://arxiv.org/pdf/2611.18907v1#page=3). The coefficient of the nonlinear term is $`a`$, the coefficient of the linear term is one. The value at $`a=1`$ is $`-q^2(q+1)`$. Its contribution to the moment after division by $`q^6`$ is $`-q^3-1`$.
++
++**The trace-zero part vanishes.** First $`\sum_{\mathrm{Tr}(a)=0} W(a)=0`$. Orthogonality on this hyperplane gives $`q^4\sum_{F(x)\in K}\psi_L(x)`$, and $`F(x)=N(x)/x^2`$ away from zero, so the sum is over $`K`$. The restriction of $`\psi_L`$ to $`K`$ is nontrivial. Also $`W(0)=0`$.
++
++For nonzero $`a`$ of trace zero, $`W(a)/q^2`$ is the cubic sum with cubic coefficient $`1/N(a)`$ in Kölsch's theorem. It is zero or has squared magnitude $`4q`$ for a cube and $`q`$ for a noncube. Indeed the radical of the polar form consists of the solutions of $`z^4+N(a)z=0`$, with respectively four or one solutions. Squaring the sum and differencing gives either zero or $`q`$ times the radical size. Consequently $`W(a)^3-3QW(a)`$ equals $`QW(a)`$ on cubes and $`-2QW(a)`$ on noncubes. If the three unweighted class sums of $`W(a)`$ in this hyperplane are $`A,B,C`$, then $`A+B+C=0`$ and $`B=C`$ by squaring. The weighted sum of the cubics is therefore $`Q(A+2B)=0`$.
++
++**Nonzero trace.** For $`s=\mathrm{Tr}(a)\ne0`$, set
++
++```math
++ T=N(a)/s^3,\qquad v=a/s+T .
++```
++
++Then $`1+\mathrm{Tr}(v)=T`$. This change is bijective onto the elements $`v`$ with $`T\ne0`$. Indeed $`v+T\ne0`$, since the trace of a scalar is itself. Recover $`s`$ from $`s^2=T/N(v+T)`$ and put $`a=s(v+T)`$. The exceptional $`a=1`$ corresponds precisely to $`v=0`$.
++
++One has $`\eta(a)=\chi(T)`$ and $`e_2(v)=e_2(a)/s^2`$ since adding the same scalar to five entries does not change their second elementary symmetric function in characteristic two. The Kloosterman parameter in Kölsch's theorem is
++
++```math
++ \frac{N(s^2+N(a)/a)}{s^{12}}
++ =\frac{N(a/s+T)}{T}.
++```
++
++Thus $`W(a)=q^2\psi(e_2(v)+T)K_1(N(v)/T)`$ outside the two cases already treated. The vertical count is equivalent to
++
++```math
++ \sum_{\substack{v\in L^\times\\ T=1+\mathrm{Tr}(v)\ne0}}
++ \chi(T)\psi(e_2(v)+T)K_3\big(N(v)/T\big)=q^4+q^3+1 .
++```
++
++The constant term includes the exceptional coefficient. No value of the Kloosterman polynomial at zero has been used.
++
++## A calculation entirely over the base field
++
++Use the commutative algebra with basis $`[s,b]`$, $`s\in K`$, $`b\in K^\times`$, and product
++
++```math
++ [s,b][u,c]=\psi(su)[s+u,bc].
++```
++
++The twist represents the cross term in the second coefficient of a product of monic polynomials. Define
++
++```math
++ B=\sum_{x\in K^\times}[x,x],\qquad
++ C=\sum_{s\in K,\,b\in K^\times}\psi(b)[s,b],
++ \qquad D=B^5-5B^3C+5BC^2 .
++```
++
++Write $`D(s,b)`$ for the coefficient of $`[s,b]`$. Then
++
++```math
++ D(s,b)=\sum_{\substack{v\in L^\times\\\mathrm{Tr}(v)=s,\,N(v)=b}}\psi(e_2(v)).
++```
++
++Indeed give each monic polynomial of nonzero constant term $`b`$ the weight $`\psi(c_2)[c_1,b]`$, where $`c_i`$ is the coefficient $`i`$ places below the leading term, zero if absent. This is multiplicative. Its generating series by degree is $`1+Bz+Cz^2`$, since from degree three on the free second coefficient sums to zero. Apply $`z`$ times the logarithmic derivative to the Euler product. Its fifth coefficient counts irreducible quintics five times and fifth powers of monic linear polynomials once. These are exactly the characteristic polynomials of the nonzero elements of $`L`$, with multiplicities. On the series side that coefficient is $`D`$.
++
++The remaining identity, with no extension-field arithmetic, is
++
++```math
++ \boxed{\sum_{T,b\in K^\times}
++ \chi(T)\psi(T)D(1+T,b)K_3(b/T)=q^4+q^3+1.}
++```
++
++The calculation uses $`q(q-1)`$ coefficients. The ordinary untwisted convolution also suffices after rescaling. For $`x\in K`$ let $`t(x)`$ be its absolute trace and $`h(x)`$ the second symmetric function of its $`m`$ binary conjugates. Put $`\gamma(x)=i^{t(x)}(-1)^{h(x)}`$. Then
++
++```math
++ h(x+y)=h(x)+h(y)+t(x)t(y)+t(xy),\qquad
++ \gamma(x)\gamma(y)=\psi(xy)\gamma(x+y).
++```
++
++Hence multiplying the coefficient at $`[s,b]`$ by $`\gamma(s)`$ converts our algebra to the ordinary group algebra of the additive and multiplicative groups.
++
++## Exact checks
++
++The [integer computation](moment_check.py) checks the boxed identity for $`q=4,16,64,256,1024`$. These correspond to binary dimensions 10, 20, 30, 40 and 50. They serve as finite cross-checks on the [written proof](TRANSFER.md).
++
++```sh
++python3 -I -B moment_check.py
++```
++
++The program finds a binary field polynomial by verifying that successive powers of the residue of the variable exhaust all nonzero bit strings. It keeps real and imaginary parts as integers. A Hadamard transform diagonalizes the additive convolution. Along the multiplicative exponents we pack signed coefficients in radix $`R`$ modulo $`R^{q-1}-1`$. After the forward additive transform each coefficient of $`B`$ has magnitude one and those of $`C`$ have magnitude at most $`q`$. Thus the three products have coefficients of magnitude at most $`q^4`$ each, before the integer multipliers. After the inverse unnormalized transform each real or imaginary digit is at most $`11q^5`$ in absolute value. We use $`R/2>11q^5`$, add $`R/2`$ in each position, take the least residue and unpack without carries. The unused imaginary part must vanish and division by $`q`$ is exact. Frobenius makes the two nontrivial class totals equal. Subtracting either one from the cube-class total evaluates the cubic character sum exactly.
++
++The second column is the same calculation with $`K_1`$ in place of $`K_3`$. Its first-moment value follows below.
++
++```text
++q first third_adams
++4 -27 321
++16 1041 69633
++64 -32703 17039361
++256 1048833 4311744513
++1024 -33553407 1100585369601
++```
++
++### The first moment
++
++Let $`g=(-1)^{m/2+1}\sqrt q`$, so $`G=q^2g`$. The sum with $`K_1`$ equals $`q+1-gq^2`$. To see this, compute the weighted trace-zero first moment by inserting an additive character for the trace condition. It is
++
++```math
++ \frac{G}{q}\sum_{x\in L,\,u\in K}
++ \psi_L(x)\overline\eta(F(x)+u).
++```
++
++The $`x=0`$ terms sum to zero. For $`x\ne0`$ factor out $`F(x)`$, invisible to $`\eta`$, and replace $`u`$ by $`N(x)y^2`$. The character becomes $`\eta(1+yx)`$. The term $`y=0`$ contributes $`-1`$ to the double sum. For $`y\ne0`$ put $`z=yx`$ and sum over $`y`$ to get
++
++```math
++ -1+\sum_{z\ne0}\eta(1+z)\big(q\,\mathbf1_{\mathrm{Tr}(z)=0}-1\big)
++ = q\left(\sum_{\mathrm{Tr}(w)=1}\eta(w)-1\right).
++```
++
++The last character sum is $`Gg/q=q^2`$, again by additive orthogonality and the two cubic Gauss sums. Thus the trace-zero part is $`G(q^2-1)`$. Removing it and the exceptional term $`-q^2(q+1)`$ from the full first moment $`-G`$ and dividing by $`q^2`$ gives the stated check.
++
++## Status
++
++The [source and verification record](AXIS-AUDIT.md) distinguishes the result for the classical power families from the unrestricted even-dimensional question. The latter remains open here.
+diff --git a/results/dobbertin-exclude-multiplicities/PAIRING.md b/results/dobbertin-exclude-multiplicities/PAIRING.md
+new file mode 100644
+index 000000000..c764d24f9
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/PAIRING.md
+@@ -0,0 +1,177 @@
++# Pairing roots of a cubic and a quadratic
++
++[Exact vertical multiplicities](TRANSFER.md) · [Last correlation](CORRELATION.md)
++
++We prove the pointwise identity in [Section 4 of the transfer](TRANSFER.md#4-completion),
++
++```math
++ L_c=g(1-V_c)+2qB_c,\qquad c\in K^\times.
++```
++
++We keep its notation, including $`U=K\setminus\{0,1\}`$. In this proof $`d`$ will be a field element. The two polynomials to be paired are
++
++```math
++ P(X)=X^3+pX^2+vX+w,\qquad Q(X)=X^2+(1+p)X+cw,\qquad w\ne0.
++```
++
++Write $`H=1+p+v+cw`$, $`R_P`$ for the number of distinct roots of $`P`$ in $`K`$, $`n_P`$ for its multiplicity as a characteristic polynomial in the cubic extension, and $`\sigma(Q)`$ for the number of distinct roots of $`Q`$ in $`K`$ minus one. Thus $`1-\sigma(Q)`$ is the characteristic-polynomial multiplicity in the quadratic extension. All sums indexed by $`P`$ include every $`p,v\in K`$ and $`w\in K^\times`$ exactly once. In particular
++
++```math
++ L_c=\sum_P n_P(1-\sigma(Q))\chi(H).
++```
++
++## 1. Removing two terms
++
++First define
++
++```math
++ L_c^0=\sum_P n_P\chi(H),\qquad
++ E_c=\sum_P R_P(1-\sigma(Q))\chi(H).
++```
++
++We will show
++
++```math
++ L_c^0=qB_c-1,\qquad E_c=-qB_c-g.
++```
++
++**The cubic term.** Write $`e=1+c`$, $`N`$ for the cubic norm and $`\eta=\chi\circ N`$ on the cubic extension. Then $`L_c^0=\sum_{X\ne0}\chi(N(1+X)+eN(X))`$. For $`c=1`$ this is $`-1`$. Otherwise remove $`X=1`$ and substitute $`Y=X/(1+X)`$. This gives
++
++```math
++ L_c^0=\chi(e)+\sum_{Y\ne0}\bar\eta(1+Y)\chi(1+eN(Y)).
++```
++
++The term $`Y=1`$ is zero. Consider the second summand as a function of all $`e\ne0`$. Summing against $`\lambda(e)`$ gives
++
++```math
++ J(\lambda,\chi)J(\bar\lambda,\bar\chi)^3.
++```
++
++Here the cubic lifting identity for the Jacobi sum follows from the Euler product. Give a monic polynomial $`f`$ weight $`\bar\lambda(f(0))\bar\chi(f(1))`$. Its series is $`1+J(\bar\lambda,\bar\chi)z`$, since the two evaluations vary independently from degree two on. The third logarithmic coefficient, using the derivative multiplied by $`z`$, gives the claimed cube.
++
++Except at $`\lambda=1,\bar\chi`$ the product is $`qJ(\bar\lambda,\bar\chi)^2`$. At those two characters replace $`q`$ by one. Inverting, the corrections are $`-1-\chi(e)`$. Therefore
++
++```math
++ L_c^0=-1+q\sum_{u\ne0}\bar\chi((1+u)(1+1/(eu))).
++```
++
++For $`k=1/e`$, the substitution $`u=1+(1+k)y`$ evaluates this sum as $`\bar\chi(1+k)T(1/(1+k))`$. Since $`1+k=x_c`$ and $`T`$ is real, this is $`B_c`$.
++
++**The marked root.** Fix a root $`z\ne0`$ and write $`r=1+p`$, $`b=cw`$. Then $`v=z^2+pz+w/z`$, and
++
++```math
++ H=z(z+1)+(z+1)r+l b,\qquad l=1+1/(cz).
++```
++
++Sum with $`r,b`$ the trace and norm of $`u\in\mathbb F_{q^2}^\times`$. Include $`u=0`$ for now. For $`l\ne0`$ complete the norm by replacing $`u`$ by $`u+(z+1)/l`$. The constant becomes $`z(z+1)(1+c)/(1+cz)`$. Every nonzero norm has $`q+1`$ preimages, so the sum is $`-q`$ times the character of that constant. For $`l=0`$ it is zero by the trace sum, or identically zero if $`z=1`$. Excluding zero subtracts $`J(\chi,\chi)=g`$ after summation over $`z`$. Thus
++
++```math
++ E_c=-q\sum_z\chi\left(\frac{z(z+1)(1+c)}{1+cz}\right)-g.
++```
++
++For $`c\ne1`$ the sum is $`\bar\chi(x_c)T(1/c)=B_c`$ by translation by one. For $`c=1`$ it vanishes.
++
++## 2. The joint count
++
++Put
++
++```math
++ D_c=\sum_P\chi(H)\sum_{\substack{z\in K\\P(z)=0}}
++ \left(1+\sigma(P/(X+z))\sigma(Q)\right).
++```
++
++The inner sum marks a distinct root, so a double root can be marked only once. If $`S_P`$ is the number of ordered splittings of $`P`$ over $`K`$, then $`\sum_{z:P(z)=0}\sigma(P/(X+z))=S_P-R_P`$. Indeed a quadratic has $`1+\sigma`$ ordered splittings, also in the double-root case. Since $`n_P=3-3R_P+S_P`$ we get
++
++```math
++ L_c=L_c^0-D_c-2E_c.
++```
++
++Here $`\sum_P\sigma(Q)\chi(H)=0`$ by summing over $`v`$, and $`\sum_P R_P\chi(H)=0`$ by the marked-root formula for $`H`$ above. In the latter, sum first over $`p`$ for $`z\ne1`$ and over $`w\ne0`$ for $`z=1`$.
++
++It remains to prove
++
++```math
++ D_c=g V_c+qB_c+g-1.
++```
++
++For the two quadratics at a marked root, take half the sum of the following two counts.
++
++- Both ordered pairs of roots are in $`K`$.
++- In each ordered pair the two entries are interchanged by the $`q`$-power map, allowing equality.
++
++This gives the required weight because the two ordered counts for one quadratic are $`1+\sigma`$ and $`1-\sigma`$. Let the first triple consist of the two unmarked roots and the marked root $`z`$, and the second of the two roots of $`Q`$ and the element one. The sums of the triples agree and their product ratio is $`c`$.
++
++Divide both triples by $`z`$, writing the results as
++
++```math
++ (X_1,X_2,1),\qquad (a X_1,b X_2,d),\qquad
++ d=1/z,\quad ab=c/d,\quad (1+a)X_1+(1+b)X_2=1+d.
++```
++
++All entries are nonzero. The character becomes $`\chi(d F)`$, where
++
++```math
++ F=(1+ab)X_1 X_2+X_1+X_2+d(aX_1+bX_2)
++```
++
++is the sum of the two second elementary symmetric functions after scaling. Indeed $`z^2`$ and $`d`$ differ by a cube. Conversely every such pair with the indicated Frobenius action gives the required original data by scaling back.
++
++## 3. Evaluating the quadratic sum
++
++Temporarily **allow** $`X_1`$ and $`X_2`$ to vanish in this parametrization, keeping $`a,b,d`$ nonzero. Put $`h=ab`$, $`m=a+b`$, $`k=1+h`$. These parameters are in $`K`$.
++
++When $`m=0`$ the two ratios are equal. Unless $`a=b=1`$, the linear constraint fixes $`X_1+X_2`$ and the average of the two ordered counts gives each $`X_1X_2\in K`$ once. Its coefficient $`1+a^2`$ in $`F`$ is nonzero, so this contributes zero. For $`a=b=1`$ we must have $`d=1`$ and then $`F=0`$.
++
++For $`m\ne0`$ the two possible orders of $`a,b`$ belong to exactly one of the two counts. They absorb the factor one half. For each $`s=X_1+X_2\in K`$ the two linear equations determine $`X_1,X_2`$ uniquely with the correct Frobenius action. We have
++
++```math
++ X_1X_2=\frac{(1+d)^2+m(1+d)s+(k+m)s^2}{m^2},
++ \qquad F=A s^2+B s+C,
++```
++
++where
++
++```math
++ A=\frac{k(k+m)}{m^2},\qquad
++ B=\frac{(1+d)(k+m)}{m},\qquad
++ C=\frac{k(1+d)^2}{m^2}+d(1+d).
++```
++
++If $`m=k`$ this is constant. Summing the contribution gives
++
++```math
++ q\sum_{h\in U}\chi\left(\frac{d(1+d)(1+c)}{1+h}\right)=qB_c,\qquad d=c/h.
++```
++
++Indeed put $`h=cu`$, discard the cube $`c^3`$ and use $`T(1/c)`$ as in Section 1. With $`m\ne k`$, the cases $`h=1`$ or $`d=1`$ give zero by a linear or a square bijection, or identically zero if both occur.
++
++In all remaining cases summing over $`s`$ gives
++
++```math
++ g\chi(d B^2/A)\psi(AC/B^2).
++```
++
++This follows by scaling to the map $`s\mapsto s^2+s`$, whose multiplicity at $`u`$ is $`1+\psi(u)`$. Set
++
++```math
++ b_0=1/k,\qquad t=d/(1+d),\qquad z_0=k/(m+k).
++```
++
++As $`h,d,m`$ vary here, the resulting parameters run bijectively over $`b_0,t,z_0\in U`$ with $`t(1+b_0)=c b_0(1+t)`$. Now $`d B^2/A=d(1+d)^2/z_0`$, giving $`\chi(t/z_0)`$. Also
++
++```math
++ \frac{AC}{B^2}
++ =\frac{k^2}{m^2(k+m)}+\frac{kd}{(k+m)(1+d)}
++ =b_0\frac{z_0^3}{(1+z_0)^2}+tz_0 .
++```
++
++Thus the remaining contribution is $`g V_c`$.
++
++Finally remove the added zero coordinates. In the interchanged case either both vanish or neither does. When both vanish the character is zero. In the split case the two choices of which one vanishes cancel the half. Taking $`X_1=0`$ gives $`X_2=(1+d)/(1+b)`$ for $`b\ne1`$. If $`b=1`$ we need $`d=1`$ and the character is zero. The surplus is therefore
++
++```math
++ \sum_{b,d\in U}\chi\left(d(1+d)\frac{1+bd}{1+b}\right)
++ =-J(\chi,\chi)-J(\bar\chi,\chi)=1-g.
++```
++
++For fixed $`d\in U`$ the fraction covers $`K\setminus\{1,d\}`$ once. Subtraction proves the formula for $`D_c`$. Inserting the three evaluations into $`L_c=L_c^0-D_c-2E_c`$ proves the pointwise identity.
+diff --git a/results/dobbertin-exclude-multiplicities/README.md b/results/dobbertin-exclude-multiplicities/README.md
+index 56d1fd789..75aa8c39f 100644
+--- a/results/dobbertin-exclude-multiplicities/README.md
++++ b/results/dobbertin-exclude-multiplicities/README.md
+@@ -12,6 +12,10 @@ For a power function on $`N=2^n`$ elements, the multiplicity at every point off
+ 
+ positions. The [two-square argument](ALL-POWERS.md) uses three Walsh sums related by multiplication and squaring. It does not assume the known families exhaust the APN powers.
+ 
++### An exact count on the vertical axis
++
++For every Dobbertin power in even dimension $`n`$, put $`G=(-1)^{n/2+1}2^{n/2}`$. At $`(0,b)`$ with $`b\ne0`$ the multiplicity is $`(2^n-2+2G)/6`$ on cubes and $`(2^n-2-G)/6`$ on noncubes. A [twisted moment criterion](MOMENT.md) and its [evaluation](TRANSFER.md) complete the vertical equality for the six classical APN power families. [Kaleyski's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1906) for arbitrary even-dimensional APN powers remains open here. This [supplement](AXIS-AUDIT.md) is a written proof with author checks only.
++
+ ## A sharp leading term for Dobbertin
+ 
+ For this family even the least represented point has asymptotically as many representations as the average.
+diff --git a/results/dobbertin-exclude-multiplicities/TRANSFER.md b/results/dobbertin-exclude-multiplicities/TRANSFER.md
+new file mode 100644
+index 000000000..32f4b390e
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/TRANSFER.md
+@@ -0,0 +1,240 @@
++# Exact vertical multiplicities for the Dobbertin powers
++
++[Problem and scope](README.md) · [Moment reduction](MOMENT.md) · [Pairing roots](PAIRING.md) · [Last correlation](CORRELATION.md) · [Audit](AXIS-AUDIT.md)
++
++Let $`q=4^h`$ with $`h\ge1`$, $`K=\mathbb F_q`$, $`Q=q^5`$, $`g=-(-2)^h`$ and $`G=q^2g`$. Work on $`\mathbb F_Q`$ with
++
++```math
++ F(x)=x^{q^4+q^3+q^2+q-1}.
++```
++
++**Theorem.** The number of unordered triples of distinct graph points with sum $`(0,b)`$, for $`b\ne0`$, is
++
++```math
++ m_F(0,b)=
++ \begin{cases}
++ (Q-2+2G)/6 & b\text{ a cube},
++ \\ (Q-2-G)/6 & b\text{ a noncube}.
++ \end{cases}
++```
++
++In particular the stronger equality in [Kaleyski's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1906) holds throughout the Dobbertin family. Odd binary dimensions are covered by the [known odd case](ALL-POWERS.md#3-the-axes). The theorem here concerns every even binary dimension divisible by five, with the specified exponent.
++
++It suffices to treat $`b=1`$. Scaling covers all cubes, squaring equates the two other classes, and the average over nonzero $`b`$ is $`(Q-2)/6`$. Indeed the ordered inputs with sum zero and no repetition are $`u,ux,u(x+1)`$ with $`u\ne0`$ and $`x\ne0,1`$. Their outputs cannot sum to zero by the APN property.
++
++We use the [boxed third-moment identity](MOMENT.md#a-calculation-entirely-over-the-base-field) as the equivalent target. The proof replaces the degree-five extension by a product of a cubic and a quadratic count. Pairing the corresponding roots leaves a double sum. Its correlation with a second cubic count will reduce to a **singular** plane cubic.
++
++## 1. A common character sum
++
++Use the canonical binary character $`\psi`$ of $`K`$ and a cubic character $`\chi`$ of $`K^\times`$. Extend **every** multiplicative character by zero at zero, including the trivial character $`1`$. Fractions within characters contribute zero at a zero denominator. Put $`U=K\setminus\{0,1\}`$ and write
++
++```math
++ \begin{aligned}
++ \mathcal G(\lambda)&=\sum_{u\ne0}\lambda(u)\psi(u),&
++ J(\lambda,\mu)&=\sum_u\lambda(u)\mu(1+u),
++ \\ T(x)&=\sum_u\chi\left(\frac{u(u+1)}{u+x}\right),&
++ K_1(k)&=\sum_{u\ne0}\psi(u+k/u).
++ \end{aligned}
++```
++
++We have $`\mathcal G(1)=-1`$, $`\mathcal G(\chi)=\mathcal G(\bar\chi)=g`$ as in the [moment reduction](MOMENT.md), and $`\mathcal G(\lambda^2)=\mathcal G(\lambda)`$ by squaring. For nontrivial $`\lambda`$, additive orthogonality gives $`\mathcal G(\lambda)\mathcal G(\bar\lambda)=q`$. When $`\lambda\mu\ne1`$, grouping the product of the Gauss sums by the sum of the inputs gives
++
++```math
++ J(\lambda,\mu)=\mathcal G(\lambda)\mathcal G(\mu)/\mathcal G(\lambda\mu).
++```
++
++Also $`J(\lambda,\bar\lambda)=-1`$ for $`\lambda\ne1`$, by substituting $`u/(1+u)`$. In particular $`J(\chi,\chi)=g`$.
++
++The function $`T`$ is invariant under $`x\mapsto x+1`$ by translation. It is real and invariant under squaring. We prove these last assertions along with the identities
++
++```math
++ T(x)=\sum_{v\in U}\chi((1+v)/v)\psi(x(v^2+v)),
++ \qquad T(x)=\psi(x)K_1(x^3(1+x))\quad(x\in U)
++```
++
++where the first formula holds for all $`x`$. Directly $`T(0)=T(1)=-1`$.
++
++For the additive Fourier transform with kernel $`\psi(dx)`$, put $`H(x)=\chi(x(x+1))`$. Then
++
++```math
++ \widehat H(d)=g\sum_{v^2+v=d}\chi(v).
++```
++
++Indeed the transform vanishes for $`\psi(d)=-1`$ by translation by one. Otherwise write $`d=v^2+v`$. The phase equals $`\psi(v^2(x^2+x))`$. The map $`x\mapsto x^2+x`$ covers the trace-zero hyperplane twice, giving the two Gauss sums with parameters $`v^2`$ and $`v^2+1`$. Now $`T`$ is the additive convolution of $`H`$ and $`\bar\chi`$, so $`\widehat T(d)=g\chi(d)\widehat H(d)`$. Inverting gives the first formula. Pairing $`v`$ with $`1+v`$ proves reality, and squaring all inputs then gives invariance under squaring.
++
++For $`d\ne0`$ the number of roots in $`K`$ of $`u^3+u=1/d`$ is $`1+\widehat T(d)/q`$. To see this, choose $`v^2+v=d`$ in the quadratic extension. The substitution $`u=t+t^{-1}`$ gives
++
++```math
++ t^3+t^{-3}=1/d,\qquad t^3=v/(v+1)\ \text{or}\ (v+1)/v.
++```
++
++For $`u\in K`$, the two possible $`t`$ are reciprocal and lie either in $`K^\times`$ or in the group of order $`q+1`$ of norm one. The two groups meet only at one, excluded here. If $`v\in K`$, use the first group and just one of the two reciprocal right sides. This gives $`1+\chi(v/(1+v))+\chi((1+v)/v)`$ roots. Otherwise use the second group, in which cubing is bijective, giving one root. These are the stated numbers.
++
++For $`x\ne0`$, Fourier inversion therefore gives
++
++```math
++ T(x)=1+\sum_{u\in U}\psi\left(\frac{x}{u(1+u)^2}\right).
++```
++
++Decompose $`1/(u(1+u)^2)=1/u+1/(1+u)+1/(1+u)^2`$ and change variable to $`w=(1+u)/u`$. The resulting phase under $`\psi`$ is $`xw+(x+\sqrt x)/w+\sqrt x`$. The initial one supplies $`w=1`$. This gives $`\psi(x)K_1(x(x+\sqrt x))`$, equal to the second formula by squaring.
++
++## 2. A cubic count and its correlation
++
++For $`c\ne0`$ let $`N_c`$ count $`z\in\mathbb F_{q^3}^\times`$ with trace one and reciprocal trace $`\mathrm{Tr}(1/z)=c`$. All extension traces and norms below are to $`K`$. Put
++
++```math
++ x_c=\frac{c}{1+c},\qquad A_c=T(x_c),\qquad
++ B_c=\bar\chi(x_c)T(1/x_c)\quad (c\in U),\qquad B_1=0.
++```
++
++We claim
++
++```math
++ N_1=1,\qquad N_c=q+1+A_c\ (c\in U),\qquad
++ \sum_{c\ne0}N_c=q^2-q+1.
++```
++
++For a monic cubic, write $`R`$ for the number of distinct roots in $`K`$ and $`S`$ for the number of ordered triples of roots in $`K`$ giving the polynomial, with multiplicity. Its multiplicity as the characteristic polynomial of an element of the cubic extension is $`3-3R+S`$. For an irreducible, a linear times an irreducible quadratic, three distinct linear factors, a double and a simple root, or a triple root, this gives respectively $`3,0,0,0,1`$.
++
++The polynomials here are $`X^3+X^2+cwX+w`$ with $`w\ne0`$. For $`c=1`$ they all have the root one and only the triple root contributes. Otherwise each root $`u\notin\{0,1,1/c\}`$ determines exactly one $`w`$, and the excluded values give none. The remaining two roots have sum $`1+u`$ and product $`u(1+u)/(1+cu)`$. Their number of orderings is
++
++```math
++ 1+\psi\left(\frac{u}{(1+u)(1+cu)}\right).
++```
++
++Substitute $`t=(1+cu)/(1+u)`$ in the sum of signs and restore $`t=1,c`$, each of sign one. This gives
++
++```math
++ N_c=3(q-1)-3(q-3)+(q-3)-2+
++ \psi(1/(1+c))K_1(c/(1+c)^4)=q+1+A_c
++```
++
++by Section 1 and translation by one. For the total, among the $`q+1`$ scalar lines of trace zero precisely two also have reciprocal trace zero. Indeed both conditions mean the characteristic polynomial is $`X^3+w`$, so the Frobenius ratio $`z^q/z`$ is a nonidentity cube root of unity. Each such ratio gives one line, since $`z\mapsto z^{q-1}`$ maps onto the norm-one group. By inversion there are $`q-1`$ lines of reciprocal trace zero and nonzero trace. Subtract these from the $`q^2`$ elements of trace one.
++
++We will need
++
++```math
++ \sum_{c\ne0}N_c B_c=-g(q-1).
++```
++
++Write $`M(\lambda)=\sum_{x\ne0}\lambda(x)T(x)`$. The form $`T(x)=\sum_{u\ne0}\chi(1+u)\bar\chi(1+x/u)`$ gives
++
++```math
++ M(\lambda)=J(\lambda,\chi)J(\lambda,\bar\chi),\qquad
++ M(1)=1,\qquad M(\chi)=M(\bar\chi)=-g.
++```
++
++Away from these three characters,
++
++```math
++ M(\lambda)=\frac{q\mathcal G(\lambda)^2}
++ {\mathcal G(\lambda\chi)\mathcal G(\lambda\bar\chi)},\qquad
++ M(\lambda)M(\lambda\chi)=q M(\bar\lambda\chi).
++```
++
++The second equality follows by pairing reciprocal Gauss sums. In particular
++
++```math
++ \sum_{x\in U}\chi(x)T(x)T(1/x)=-(g-1)^2.
++```
++
++Indeed including $`x=1`$ gives the average over $`\lambda`$ of $`M(\lambda)M(\lambda\chi)`$ by character orthogonality. Replacing the product by $`q M(\bar\lambda\chi)`$ gives $`qT(1)=-q`$. The three differences, for $`1,\chi,\bar\chi`$ respectively, are $`g(q-1),0,g(q-1)`$. Remove the term one at $`x=1`$. The same holds with $`\bar\chi`$ by inversion. Now $`\sum B_c=1-g`$, so the desired weighted sum is $`(q+1)(1-g)-(g-1)^2`$.
++
++## 3. Transfer of the moment
++
++With $`D`$ from the [base-field algebra](MOMENT.md#a-calculation-entirely-over-the-base-field), put
++
++```math
++ a(k)=\sum_{t\ne0}\chi(t)\psi(t)D(1+t,kt),\qquad
++ K_3(k)=K_1(k)^3-3qK_1(k).
++```
++
++For $`k\ne0`$ we have $`K_3(k)=\sum_{c\ne0}N_c K_1(ck)`$. First, $`K_3(k)`$ is the Kloosterman sum over the cubic extension with parameter $`k`$. To see this, weight monic polynomials with nonzero constant term by $`\psi`$ of the sum of the roots plus $`k`$ times the sum of the inverse roots. The weight is multiplicative. The generating series is $`1+K_1(k)z+qz^2`$. In degree two the middle coefficient sums to zero unless the constant term is $`k`$, and in higher degrees the two relevant coefficients vary independently for fixed constant term. The third coefficient of the logarithmic derivative multiplied by $`z`$ gives the assertion by the Euler product. Now group the extension sum by scalar lines. A line where neither trace vanishes contributes $`K_1(ck)`$ after normalization to trace one. The two lines with both traces zero contribute $`2(q-1)`$. The $`2(q-1)`$ lines with exactly one zero trace each contribute $`-1`$.
++
++For $`c\ne0`$ define
++
++```math
++ L_c=\sum_{\substack{X\in\mathbb F_{q^3}^\times,\ u\in\mathbb F_{q^2}^\times
++ \\ \mathrm{Tr}(X)+\mathrm{Tr}(u)=1,\ N(u)=cN(X)}}
++ \chi(e_2(X)+\mathrm{Tr}(u)+N(u)).
++```
++
++Here $`e_2`$ is the second elementary symmetric function of the conjugates in the indicated extension. We show
++
++```math
++ \sum_{k\ne0}a(k)K_1(ck)=q+1-gqL_c.
++```
++
++First $`\sum a(k)=gq^2-1`$. For this calculation alone, allow zero constant terms and keep only the trace coordinate in the twisted algebra. Its polynomial series becomes $`1+B_0z`$, where $`B_0=\sum_s[s]`$. From degree two on the free second coefficient sums to zero. The twist gives $`B_0^2=q[1]`$ since $`\sum_s\psi(s(s+t))=q`$ at $`t=1`$ and vanishes elsewhere. Thus $`B_0^5=q^2 B_0`$ and $`B_0^3=q\sum_s\psi(s)[s]`$. The fifth logarithmic coefficient gives $`q^2`$ on every trace fiber, with the zero element still included. Excluding zero subtracts one from the weighted sum. The third coefficient similarly gives
++
++```math
++ \sum_{\mathrm{Tr}(x)=p,\ x\in\mathbb F_{q^3}}\psi(e_2(x))=q\psi(p).
++```
++
++Return to the original algebra, writing $`D_3=B^3-3BC`$ and $`D_2=2C-B^2`$ for the cubic and quadratic logarithmic coefficients. They count extension elements by trace and norm with weight $`\psi(e_2)`$. Then $`D=-D_3D_2-BC^2`$. In $`C^2`$ the coefficient at $`[s,b]`$ is zero off $`s=1`$ and equals $`qK_1(b)`$ there. After multiplication by $`B`$ the contributing term of $`B`$ at trace $`1+t`$ of the product is $`[t,t]`$. The twist cancels $`\psi(t)`$, leaving a factor $`\sum_{t\ne0}\chi(t)=0`$ for each $`k`$.
++
++Use the kernel $`K_1(ck)+1`$ temporarily. In $`D_3D_2`$, write $`p,v,w`$ for the trace, second coefficient and norm of $`x\in\mathbb F_{q^3}^\times`$. Write $`r,b`$ for the trace and norm of the quadratic element, so $`t=1+p+r`$ and $`k=wb/t`$. The phase is $`\psi(v+t(1+p)+b)`$ since $`\psi(pr+t)=\psi(t(1+p))`$. The multiplicity of a nonzero norm $`b`$ at trace $`r`$ in the quadratic extension is
++
++```math
++ n_2(r,b)=1-\mathbf1_{r\ne0}\psi(b/r^2),
++```
++
++with the second term omitted at zero. For $`d\ne0`$, summing the Kloosterman kernel first in $`b`$ gives
++
++```math
++ \sum_{b\ne0}\psi(l b)(K_1(db)+1)=
++ \begin{cases}q\psi(d/l)&l\ne0,\\ q&l=0.\end{cases}
++```
++
++This follows by expanding the kernel and using additive orthogonality. Taking $`d=cw/t`$ and using $`n_2`$, the contribution of $`D_3D_2`$ divided by $`q`$ becomes
++
++```math
++ \sum_{x,t\ne0}\chi(t)\psi(v+t(1+p))
++ \left[\psi(cw/t)-\psi\left(\frac{cw r^2}{t(1+r)^2}\right)
++       +\mathbf1_{r=0}\right].
++```
++
++The second sign is one at $`r=1`$. The correction at $`r=0`$ contributes $`-1`$, since $`t=1+p`$ and the cubic trace-fiber formula gives zero before excluding $`x=0`$. At $`r=1`$, the sum multiplying the second sign is $`qg`$ by the same formula with $`t=p`$.
++
++For the first sign set $`x=tX`$ with $`P,E,W`$ the three coefficients of $`X`$. Under $`\psi`$ the exponent becomes $`t^2(1+P+E+cW)`$. Use $`\sum_t\chi(t)\psi(t^2 A)=g\chi(A)`$.
++
++For the second sign with $`r\ne1`$, put $`s=1+r`$, $`x=sY`$ and $`t=s(1+\mathrm{Tr}(Y))`$. Writing $`P',E',W'`$ for the coefficients of $`Y`$, the exponent under $`\psi`$ becomes
++
++```math
++ s^2\left(1+P'+E'+\frac{cW'}{1+P'}\right)+\frac{cW'}{1+P'}.
++```
++
++Summing $`s`$ gives the factor $`g\chi((1+P')(1+P'+E')+cW')`$ times the remaining sign. Substitute $`X=Y/(1+P')`$, a bijection on the elements of trace different from one. Dividing the argument of $`\chi`$ by the cube $`(1+P')^3`$ gives $`1+P+E+cW`$. The remaining sign is $`\psi(cW/(1+P)^2)`$. Subtracting from the first sum thus gives $`gL_c`$ by the formula for $`n_2`$.
++
++Altogether the divided contribution of $`D_3D_2`$ is $`gL_c-1-qg`$. Negate, multiply by $`q`$ and subtract $`\sum a(k)`$ to remove the added one in the kernel. This proves the claimed transfer.
++
++## 4. Completion
++
++Write $`R(z)=z^3/(1+z)^2`$ on $`U`$ and put
++
++```math
++ V_c=\sum_{\substack{b,t,z\in U\\ t(1+b)=cb(1+t)}}
++ \chi(t/z)\psi(tz+bR(z)).
++```
++
++The two remaining calculations are proved separately.
++
++1. [Pairing roots](PAIRING.md) gives $`L_c=g(1-V_c)+2qB_c`$ for every $`c\ne0`$.
++2. [The final correlation](CORRELATION.md) gives $`\sum_{c\ne0} N_c V_c=q+1`$.
++
++Consequently
++
++```math
++ \sum_{c\ne0}N_cL_c
++ =g(q^2-q+1-q-1)-2qg(q-1)=-gq^2.
++```
++
++This is exactly what the moment requires. Indeed
++
++```math
++ \sum_{k\ne0}a(k)K_3(k)
++ =\sum_{c\ne0}N_c(q+1-gqL_c)
++ =(q+1)(q^2-q+1)+q^4=q^4+q^3+1.
++```
++
++The [moment criterion](MOMENT.md#the-moment-criterion) proves the theorem.
+diff --git a/results/dobbertin-exclude-multiplicities/check-axis.py b/results/dobbertin-exclude-multiplicities/check-axis.py
+new file mode 100644
+index 000000000..d39163500
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/check-axis.py
+@@ -0,0 +1,133 @@
++"""Exact checks of the vertical counts, root pairing and cubic correlation."""
++
++from array import array
++
++
++def tables(m):
++    q = 1 << m
++    modulus = q + {2: 3, 4: 3, 6: 3, 10: 9, 20: 9}[m]
++    power = array("I", [0]) * (q - 1)
++    log = array("i", [-1]) * q
++    x = 1
++    for i in range(q - 1):
++        assert x and log[x] == -1
++        log[x] = i
++        power[i] = x
++        x <<= 1
++        if x >= q:
++            x ^= modulus
++    assert x == 1
++    return power, log
++
++
++def direct(n):
++    """Run on the original input field, without a Walsh formula."""
++    Q, q = 1 << n, 1 << (n // 5)
++    power, log = tables(n)
++    d = (Q - 1) // (q - 1) - 2
++    f = array("I", [0]) * Q
++    for i, x in enumerate(power):
++        f[x] = power[i * d % (Q - 1)]
++    counts = [0, 0, 0]
++    for x in range(2, Q, 2):
++        y = 1 ^ f[x] ^ f[x ^ 1]
++        assert y
++        counts[log[y] % 3] += 1
++    G = -((-2) ** (n // 2))
++    assert [6*z for z in counts] == [Q-2+2*G, Q-2-G, Q-2-G]
++    print("dimension", n, "vertical counts", *counts)
++
++
++def coefficients(histogram):
++    """A + B omega in the basis 1, omega with 1 + omega + omega^2 = 0."""
++    a, b, c = histogram
++    return a - c, b - c
++
++
++def check(m):
++    q, g = 1 << m, -((-2) ** (m // 2))
++    K, U = range(q), range(2, q)
++    power, log = tables(m)
++    mul = [[power[(log[x] + log[y]) % (q - 1)] if x and y else 0
++            for y in K] for x in K]
++    inv = [0] + [power[-log[x]] for x in range(1, q)]
++    psi = []
++    for x in K:
++        z = 0
++        for _ in range(m):
++            z = mul[z][z] ^ x
++        assert z in (0, 1)
++        psi.append(1 - 2*z)
++
++    T = []
++    for x in K:
++        a = [0, 0, 0]
++        for y in U:
++            if x != y:
++                a[(log[y] + log[1 ^ y] - log[x ^ y]) % 3] += 1
++        v, b = coefficients(a)
++        assert b == 0
++        T.append(v)
++
++    # R(z) and V grouped by the multiplicative ratio of the two parameters.
++    R = [mul[z][power[2*(log[z] - log[z ^ 1]) % (q - 1)]] for z in K]
++    V = [[0, 0, 0] for _ in K]
++    for t in U:
++        for b in U:
++            c = power[(log[t] + log[b ^ 1] - log[b] - log[t ^ 1]) % (q-1)]
++            for z in U:
++                V[c][(log[t] - log[z]) % 3] += psi[mul[t][z] ^ mul[b][R[z]]]
++    V = list(map(coefficients, V))
++    assert V[1] == (1 - g, 0)
++
++    # Enumerate irreducible cubics and cubes of linear polynomials directly.
++    # For the quadratic, count how many elements of the base are roots.
++    N = [0] * q
++    L = [[0, 0, 0] for _ in K]
++    if q <= 16:
++        for p in K:
++            for v in K:
++                values = {mul[x][mul[x][x ^ p] ^ v] for x in K}
++                for w in power:
++                    n3 = 3 if w not in values else int(v == mul[p][p] and w == mul[p][v])
++                    if not n3:
++                        continue
++                    if p == 1:
++                        N[mul[v][inv[w]]] += n3
++                    for c in power:
++                        b = mul[c][w]
++                        H = v ^ 1 ^ p ^ b
++                        if H:
++                            n2 = 2 - sum(mul[x][x ^ 1 ^ p] == b for x in K)
++                            L[c][log[H] % 3] += n3*n2
++        assert N[0] == q-1 and N[1] == 1
++        for c in power:
++            a, b = V[c]
++            i, j = 0, 0
++            if c != 1:
++                x = mul[c][inv[c ^ 1]]
++                assert N[c] == q + 1 + T[x]
++                hist = [0, 0, 0]
++                hist[-log[x] % 3] = T[inv[x]]
++                i, j = coefficients(hist)
++            assert coefficients(L[c]) == (g*(1-a) + 2*q*i, -g*b + 2*q*j)
++        assert coefficients([sum(N[c]*L[c][j] for c in power)
++                             for j in range(3)]) == (-g*q*q, 0)
++
++    # Check both correlations, including the repeated-root correction.
++    for j in (0, 1):
++        dot = sum((q+1+T[mul[c][inv[c ^ 1]]])*V[c][j] for c in U)
++        assert dot + V[1][j] == (q+1 if j == 0 else 0)
++    B = [0, 0, 0]
++    for p in power:
++        for w in U:
++            B[(log[w] - log[p]) % 3] += psi[mul[p][R[w]]]*T[inv[p]]
++    assert coefficients(B) == (q*(g-1)+g-q, 0)
++    print("base", q, "weighted V", q+1, "Mellin sum", coefficients(B)[0])
++
++
++if __name__ == "__main__":
++    for m in (2, 4, 6):
++        check(m)
++    for n in (10, 20):
++        direct(n)
+diff --git a/results/dobbertin-exclude-multiplicities/moment_check.py b/results/dobbertin-exclude-multiplicities/moment_check.py
+new file mode 100644
+index 000000000..f88094687
+--- /dev/null
++++ b/results/dobbertin-exclude-multiplicities/moment_check.py
+@@ -0,0 +1,128 @@
++"""Exact fifth-degree moment on binary fields. Python 3.12+, standard library."""
++
++from argparse import ArgumentParser
++
++
++def field(m):
++    q = 1 << m
++    for polynomial in range(q + 1, 2 * q, 2):
++        x = 1
++        powers = []
++        for _ in range(q - 1):
++            powers.append(x)
++            x <<= 1
++            if x >= q:
++                x ^= polynomial
++            if x == 1:
++                break
++        if len(powers) == q - 1 and x == 1:
++            break
++    assert len(set(powers)) == q - 1 and 0 not in powers and x == 1
++    log = {x: i for i, x in enumerate(powers)}
++    phase = [0] * q
++    for i, x in enumerate(powers):
++        tr = sub = 0
++        for j in range(m):
++            k = (i << j) % (q - 1)
++            if tr:
++                sub ^= powers[(log[tr] + k) % (q - 1)]
++            tr ^= powers[k]
++        assert 0 <= tr <= 1 and 0 <= sub <= 1
++        phase[x] = tr + 2 * sub
++    return powers, phase
++
++
++def hadamard(a):
++    h = 1
++    while h < len(a):
++        for i in range(0, len(a), 2 * h):
++            for j in range(i, i + h):
++                u, v = a[j], a[j + h]
++                a[j], a[j + h] = u + v, u - v
++        h *= 2
++
++
++def rotate(x, y, r):
++    return ((x, y), (-y, x), (-x, -y), (y, -x))[r % 4]
++
++
++def compute(m):
++    q, n = 1 << m, (1 << m) - 1
++    powers, phase = field(m)
++    signs = [1 - 2 * (p % 2) for p in phase]
++    kl = [sum(signs[x ^ powers[k - i]] for i, x in enumerate(powers))
++          for k in range(n)]
++    k3 = [x ** 3 - 3 * q * x for x in kl]
++
++    # One signed digit per multiplicative exponent, in a cyclic integer ring.
++    width = (5 * m + 5 + 7) // 8
++    size = 8 * width
++    half = 1 << (size - 1)
++    assert half > 11 * q ** 5
++    bits = size * n
++    mask = (1 << bits) - 1
++    centre = (mask // ((1 << size) - 1)) * half
++
++    def reduce(z):
++        # Two folds suffice for all bounded products below.
++        z = (z & mask) + (z >> bits)
++        return (z & mask) + (z >> bits)
++
++    def mul(u, v):
++        a, b = u
++        c, d = v
++        return reduce(a*c - b*d), reduce(a*d + b*c)
++
++    atoms = [0] * q
++    for j, a in enumerate(powers):
++        atoms[a] = 1 << (size * j)
++    block = sum(signs[a] * atoms[a] for a in powers)
++    re, im, cr, ci = [], [], [], []
++    for t in range(q):
++        x, y = rotate(atoms[t], 0, phase[t])
++        re.append(x)
++        im.append(y)
++        x, y = rotate(1, 0, phase[t])
++        cr.append(x)
++        ci.append(y)
++    for v in (re, im, cr, ci):
++        hadamard(v)
++    for t in range(q):
++        b = re[t], im[t]
++        c = cr[t] * block, ci[t] * block
++        b2 = mul(b, b)
++        d = mul(b2, b2)
++        e = mul(b2, c)
++        f = mul(c, c)
++        g = tuple(x - 5*y + 5*z for x, y, z in zip(d, e, f))
++        re[t], im[t] = mul(b, g)
++    for v in (re, im):
++        hadamard(v)
++    result = [0, 0, 0]
++    first = [0, 0, 0]
++    for i, a in enumerate(powers):
++        t = a ^ 1
++        v, w = rotate(re[t], im[t], -phase[t])
++        assert w % mask == 0
++        packed = ((v + centre) % mask).to_bytes(width*n, "little")
++        for j in range(n):
++            d = int.from_bytes(packed[width*j:width*(j+1)], "little") - half
++            assert d % q == 0 and abs(d) <= 11*q**5
++            z = signs[a] * (d // q)
++            result[i % 3] += z * k3[j-i]
++            first[i % 3] += z * kl[j-i]
++    gauss = (-1)**(m//2 + 1) * (1 << (m//2))
++    assert first[1] == first[2] and result[1] == result[2]
++    assert first[0] - first[1] == q + 1 - gauss*q*q
++    moment = result[0] - result[1]
++    assert moment == q**4 + q**3 + 1
++    return q, first[0] - first[1], moment
++
++
++if __name__ == "__main__":
++    parser = ArgumentParser()
++    parser.add_argument("m", type=int, nargs="*", default=[2, 4, 6, 8, 10])
++    print("q first third_adams")
++    for m in parser.parse_args().m:
++        assert m >= 2 and not m % 2
++        print(*compute(m), flush=True)
+diff --git a/site/search-aliases.json b/site/search-aliases.json
+index c9a80fe41..2848e2ccc 100644
+--- a/site/search-aliases.json
++++ b/site/search-aliases.json
+@@ -319,7 +319,7 @@
+     "inverse descents",
+     "pattern avoiding permutations"
+   ],
+-  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280"],
++  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280", "Kaleyski Conjecture 21", "vertical triple counts", "Dobbertin multiplicities", "twisted Walsh moment", "arXiv:2611.18907"],
+   "dukes-revstack": [
+     "Mark Dukes",
+     "revstack",

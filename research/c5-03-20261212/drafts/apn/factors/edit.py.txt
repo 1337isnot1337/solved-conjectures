@@ -1,0 +1,20 @@
+from pathlib import Path
+import json
+slug="johansen-helleseth-kholosha"
+def edit(f,a,b):
+ p=Path(f);s=p.read_text()
+ assert s.count(a)==1,(p,a)
+ p.write_text(s.replace(a,b))
+def inline(f,pattern,a,b):
+ old,=[x for x in Path(f).read_text().splitlines() if pattern in x]
+ assert old.count(a)==1,old
+ edit(f,old,old.replace(a,b))
+inline('CONTENTS.md',slug,'This gives the five-valued cross-correlation distribution.',f'This gives the five-valued cross-correlation distribution in odd degree. A [determinant formula](results/{slug}/FACTORS.md) proves Ahmadi, McGuire and Rojas-León’s Conjecture 12 for all indices.')
+inline('docs/lean-status.md',slug,'Exact finite checks',f'The [L-polynomial factorization](../results/{slug}/FACTORS.md) holds for every index. Exact finite checks')
+inline('docs/verification.md',f'python3 results/{slug}/check.py',f'`python3 results/{slug}/check.py` and `python3 results/{slug}/check_companion.py`',f'`python3 -B results/{slug}/check.py`, `python3 -B results/{slug}/check_companion.py` and `python3 -B results/{slug}/check_factors.py`')
+inline('docs/verification.md',f'python3 -B results/{slug}/check.py','The [audit]', 'The third checks 102 twisted traces and the integer factors through index five. The [audit]')
+inline('HISTORY.md',f'results/{slug}/PROOF.md','This is one catalogue entry',f'The [factorization theorem](results/{slug}/FACTORS.md) resolves Ahmadi, McGuire and Rojas-León’s Conjecture 12 by separating every divisor of the index. This is one catalogue entry')
+edit('.github/workflows/verify.yml',f'run: python3 results/{slug}/check.py',f'run: python3 -B results/{slug}/check.py')
+edit('.github/workflows/verify.yml',f'run: python3 results/{slug}/check_companion.py',f'run: python3 -B results/{slug}/check_companion.py\n      - name: Check primitive L-polynomial factors and twisted traces\n        run: python3 -B results/{slug}/check_factors.py')
+edit('site/search-aliases.json','"Liu Harrison Luo Conjectures 2 and 4"', '"Liu Harrison Luo Conjectures 2 and 4", "Ahmadi McGuire Rojas-León Conjecture 12", "1409.8510", "10.1016/j.jnt.2015.04.014", "Artin-Schreier L-polynomial factorization"')
+json.loads(Path('site/search-aliases.json').read_text())

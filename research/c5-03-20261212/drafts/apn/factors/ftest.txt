@@ -1,0 +1,7 @@
+d=2: 14 twisted traces checked
+d=3: 15 twisted traces checked
+d=4: 16 twisted traces checked
+d=5: 15 twisted traces checked
+d=6: 12 twisted traces checked
+d=7: 14 twisted traces checked
+d=8: 16 twisted traces checked

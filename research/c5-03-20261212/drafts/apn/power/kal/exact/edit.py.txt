@@ -1,0 +1,56 @@
+from pathlib import Path
+import json
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+
+slug = 'dobbertin-exclude-multiplicities'
+prefix = f'results/{slug}/'
+def update(path, key, fn):
+    p = Path(path)
+    lines = p.read_text().splitlines(keepends=True)
+    [i] = [i for i, line in enumerate(lines) if key in line]
+    old = lines[i]
+    lines[i] = fn(old)
+    assert lines[i] != old
+    new = ''.join(lines)
+    if p.suffix == '.md':
+        errors = list(check_document(Path.cwd(),p,new))
+        assert not errors,(p,errors[:5])
+    p.write_text(new)
+
+def extend(line, text):
+    return line.rstrip()+' '+text+'\n'
+
+front = Path("README.md")
+original = front.read_text()
+rows = parse_results(original)
+assert [s for r,k,s in rows if k == slug] == ["⬜"]
+entry = "- [Vertical triple counts for Dobbertin powers](results/dobbertin-exclude-multiplicities/TRANSFER.md). The exact counts on cubes and noncubes give Kaleyski’s equality for the six classical APN power families. The unrestricted even-dimensional case remains open here.\n"
+update("README.md","- [Non-bent components of quadratic APN maps]",lambda line: line+entry)
+assert parse_results(front.read_text()) == rows and front.read_text().replace(entry,'')==original
+print('unchanged ranks',len(rows))
+
+def contents(line):
+    before,proof=line.rstrip().split(' | Not formalized | ')
+    return (before + ' The [exact vertical count](results/dobbertin-exclude-multiplicities/TRANSFER.md) settles Kaleyski’s equality for the Dobbertin family. [The general question](https://github.com/1337isnot1337/solved-conjectures/issues/1906) stays open.'
+           +' | Not formalized | '+proof[:-2]+' · [Vertical count audit](results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) |\n')
+
+update("CONTENTS.md",f']({prefix})',contents)
+update("docs/lean-status.md",prefix+'ALL-POWERS.md',lambda line:line.rstrip()[:-2]+' [Vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.md) for all Dobbertin powers. |\n')
+update("docs/verification.md",prefix+'check-power.py',lambda line:line+"""
+The [exact vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.md) has two Python cross-checks. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-axis.py` for direct counts in dimensions ten and twenty and tests of the cubic and quadratic identities. Run `python3 -I -B results/dobbertin-exclude-multiplicities/moment_check.py` for the base-field moments through dimension fifty. The [scope and receipts](../results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) give the dependencies and expected output.
+""")
+update("HISTORY.md","# History\n",lambda line:line+"""
+## 12 December 2026 — Exact vertical multiplicities for Dobbertin powers
+
+[The APN supplement](results/dobbertin-exclude-multiplicities/TRANSFER.md) proves Kaleyski’s equality for the Dobbertin family. The unrestricted conjecture remains open here.
+""")
+update("docs/history-2026-12-12.md",prefix,lambda line:line+"""
+[Exact vertical counts](../results/dobbertin-exclude-multiplicities/TRANSFER.md) now follow from a cubic Walsh moment and a character sum on a singular cubic. The result covers the Dobbertin family and completes the six classical families in [Kaleyski’s question](https://github.com/1337isnot1337/solved-conjectures/issues/1906), which stays open for arbitrary APN powers. The [author checks](../results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) include direct counts and finite-field calculations. No new rank, independent review or Lean verification.
+""")
+update("site/search-aliases.json",f'"{slug}":',lambda line:line.replace('],',', "Kaleyski Conjecture 21", "vertical triple counts", "Dobbertin multiplicities", "twisted Walsh moment", "arXiv:2611.18907"],'))
+assert 'Kaleyski Conjecture 21' in json.loads(Path('site/search-aliases.json').read_text())[slug]
+update(".github/workflows/verify.yml",prefix+"check.py",lambda line:line+line.replace("check.py","check-axis.py")+line.replace("check.py","moment_check.py"))
+status=Path("docs/lean-status.md").stat().st_size
+print("status",status,"history",Path("HISTORY.md").stat().st_size)
+assert status<204800

@@ -1,0 +1,13 @@
+from pathlib import Path
+import os
+d=Path(os.environ['PACK']);base=Path(os.environ['CAMP'])/'apn/power'
+p=d/'README.md'
+txt=p.read_text()
+a=txt.index('Let $')
+b=txt.index('The paper offers')
+c=txt.index('**Credit and verification.**')
+text=(base/'intro').read_text().rstrip()+'\n\n'+txt[a:b]+'The [all-power theorem](ALL-POWERS.md) covers hypothetical further families too. It does not give exact multiplicities for all powers or settle the [single-change problem for arbitrary APN maps](https://github.com/1337isnot1337/solved-conjectures/issues/1613).\n\n'+txt[c:]
+text=text.replace("The elementary script checks calculations and witnesses. Neither proof depends on a large computation.","The two elementary scripts check calculations and witnesses. The proofs do not depend on computation.")
+text=text.replace("The **exclude multiplicity** of $`p\\notin S`$ counts unordered triples of distinct points of $`S`$ with sum $`p`$. Write","Write")
+p.write_text(text)
+p=d/'AUDIT.md';p.write_text(p.read_text().rstrip()+'\n\n'+(base/'powaudit').read_text())

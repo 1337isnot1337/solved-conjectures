@@ -1,0 +1,11 @@
+import concurrent.futures as cf, urllib.parse as p,urllib.request as r,pathlib,json,sys
+u={'fc':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/1060.lean','gypaper':'https://raw.githubusercontent.com/gyulev2718-arch/erdos1060/main/README.md','cubres':'https://raw.githubusercontent.com/cubres/erdos-1060-research/main/research/report-source.md','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','guy':'https://www.hugendubel.info/annot/564C42696D677C7C393738303338373230383630327C7C504446.pdf%3Fsq%3D1','oeis1':'https://oeis.org/A327153/internal','oeis2':'https://oeis.org/A212490/internal','ep':'https://www.erdosproblems.com/1060','forum':'https://www.erdosproblems.com/forum/thread/1060','ulam':'https://www.ulam.ai/research/erdos1060.pdf','day':'https://erdosproblemaday.com/report/1060','arxiv':'https://export.arxiv.org/api/query?search_query=all:%22divisor%20sum%22%20AND%20all:%22multiplicity%22&max_results=100','ss':'https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22Kominers%22%20%22divisor%22&fields=title,abstract,citationCount','md':'https://mathdiscoveries.org','wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','kom':'https://scottkom.com/assets/articles/Kominers_ksigmak.pdf','jis':'https://cs.uwaterloo.ca/journals/JIS/VOL26/Pongsriiam/pong43.pdf','aixiv':'https://aixiv.online','oa':'https://api.openalex.org/works?search=Kominers%20multiplicity%20divisor%20sums&per_page=50','crossref':'https://api.crossref.org/works?query=Kominers%20sigma%20divisor%20Erdos%20multiplicity&rows=50'}
+for i,q in enumerate(['Erdos 1060','kσ(k)','multiplicity divisor sum']):
+ for k,url in [('datacite','https://api.datacite.org/dois?page%5Bsize%5D=100&query='),('hex','https://hexagonmath.org/api/v1/works?per_page=100&q='),('pal','https://data.palomar-registry.org/api/v1/results?q=')]:
+  u[k+str(i)]=url+p.quote(q)
+def go(kv):
+ k,v=kv
+ try:
+  b=r.urlopen(r.Request(v,headers={'User-Agent':'ResearchPriorWorkCheck/1.0'}),timeout=18).read();pathlib.Path(k).write_bytes(b);print(k,len(b),flush=True)
+ except Exception as e:print(k,e,flush=True)
+with cf.ThreadPoolExecutor(4) as t:list(t.map(go,u.items()))

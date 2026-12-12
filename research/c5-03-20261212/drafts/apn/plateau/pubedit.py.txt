@@ -1,0 +1,50 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+old=Path("README.md").read_text()
+entries=parse_results(old)
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+before("README.md", "- [Erdős’s minimum overlap problem]", r"""- [Exclude multiplicities of plateaued APN maps](results/plateaued-apn-exclude-multiplicities/). Offsets attaining the known lower bound form an affine space when nonempty. For quadratic maps, all sufficiently small multiplicities occur in one subspace of dimension strictly below half the ambient dimension for large dimensions.
+""")
+new=Path("README.md").read_text()
+assert entries==parse_results(new)
+assert old.partition("## Results\n")[2].split("\n\n",1)[0]==new.partition("## Results\n")[2].split("\n\n",1)[0]
+assert old.split("## Partial results on open problems")[0]==new.split("## Partial results on open problems")[0]
+print("Unchanged ranked table",len(entries))
+
+before("CONTENTS.md", "- **Erdős’s minimum overlap problem.", r"""- **Exclude multiplicities of plateaued APN maps.** In dimension $`2m`$, extremal offsets form an affine space if present. For quadratic maps, outside at most $`2^{(1-c)m}`$ offsets the count follows two explicit levels to within $`O(2^{2m(1-c)})`$ for an absolute $`c>0`$. The universal minimum is open. [Proofs and finite checks](results/plateaued-apn-exclude-multiplicities/)
+""")
+before("HISTORY.md", "## 12 December 2026 — Matched clusters", """## 12 December 2026 — Exclude multiplicities of plateaued APN maps
+
+Added [partial results on Mihaila–Thornburgh 8.2](results/plateaued-apn-exclude-multiplicities/). The proofs describe the set of extremal offsets, use symmetries to bound the minimum and locate all small counts for large quadratic maps in a low-dimensional subspace. The general minimum remains open.
+
+""")
+before("docs/lean-status.md", "| Hadamard order-2396 partial results |", """| Exclude multiplicities of plateaued APN maps | Not formalized | Extremal offsets and concentration for quadratic maps. [Scope and finite checks](../results/plateaued-apn-exclude-multiplicities/AUDIT.md). |
+""")
+before("docs/verification.md", "## Erdős’s minimum overlap problem", """## Exclude multiplicities of plateaued APN maps
+
+```sh
+python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
+```
+
+The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof.
+
+""")
+before("scripts/build_site.py",'    "wild-number-complete-graphs": "Graph theory and discrete geometry",', '''    "plateaued-apn-exclude-multiplicities": "Combinatorics",
+''')
+before("scripts/build_site.py",'    "Erdős essential-component conjecture": "erdos-1146-expansion",', '''    "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
+''')
+before(".github/workflows/verify.yml", "      - name: Check the two-token graph cycle certificate", """      - name: Check plateaued APN exclude multiplicities
+        run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
+""")
+root=Path.cwd()
+errors=[]
+for f in (root/"results"/"plateaued-apn-exclude-multiplicities").glob("*.md"):
+    errors+=check_document(root,f,f.read_text())
+print(errors)
+assert not errors

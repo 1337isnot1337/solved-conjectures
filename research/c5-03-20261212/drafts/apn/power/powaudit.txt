@@ -1,0 +1,26 @@
+## The all-power alternative, 12 December 2026
+
+[The all-power proof](ALL-POWERS.md) takes up the second alternative of the same [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9). It gives a positive lower bound at every off-graph point in every dimension where that is possible uniformly, and a linear bound away from one axis class. This also proves the distance-one conjecture of [Budaghyan, Carlet, Helleseth, Li and Sun, p. 2](https://opencryptology.org/2016/143/versions/20190225T172456Z.pdf#page=2) for all APN powers and their CCZ equivalents. [Issue 1613](https://github.com/1337isnot1337/solved-conjectures/issues/1613) remains open for general maps. The proof does not determine the disputed vertical value in Kaleyski's Conjecture 21 in even dimension.
+
+The odd axis formulas and the derivative-image approach are in Mihaila and Thornburgh, Propositions 5.2–5.3. The horizontal reduction here uses only the common output multiset. The main new step is a directed mixed-moment identity for nonzero coordinates, valid without a list of exponents or a bound on the Walsh spectrum. The original [Dobbertin argument](PROOF.md) remains useful because it gives the sharp leading constant.
+
+The additional screen checked main `c568ea65d` and research through `9cc4e9af4`, the same author, issue, PR, coordination and prior-art sources as above, power monomials, maximal Sidon graphs, one-point switches, triple coverage and exclude multiplicities, and subsequent work and citing records. The inverse-switch classification in [issue 1876](https://github.com/1337isnot1337/solved-conjectures/issues/1876) concerns an arbitrary Boolean perturbation of one family. [Issue 1753](https://github.com/1337isnot1337/solved-conjectures/issues/1753) asks for a sharper plateaued bound. Neither is the general power question. This extends the [same research package](https://github.com/1337isnot1337/solved-conjectures/commit/af09eb41efd301eb99280eaceacd7414d0ff821e), with no second catalogue entry. No prior general resolution surfaced in this bounded search.
+
+### Author checks
+
+1. All character averages use exactly $`q(q-1)`$ equally likely pairs. The fourth input zero contributes $`3q-2`$, explaining the additive correction in $`C(1,t)`$. Frobenius gives the law for the ratio $`t^2`$. No pair is reversed.
+2. A numerical moment optimization suggested looking for a positive combination of fourth moments. The final certificate consists of two explicit rational squares. Adding their expectations cancels the mixed terms exactly. No numerical optimum or positive-semidefinite feasibility assertion is needed.
+3. The mixed estimate gives strict positivity from $`q=32`$. The proof covers the smaller fields directly. The only unresolved **linear** slice is the even-dimensional vertical cube class. Positivity there first forces at least two changed inputs, so a nonzero one can then be chosen for the distance estimate.
+4. Run `python3 -I -B check-power.py` here. For $`3\le n\le9`$ it checks every positive exponent modulo $`2^n-1`$ up to output squaring. A direct pair table detects APN and counts representations on both normalized slices. For $`3\le n\le5`$ it also computes the full Walsh sums and tests the integer two-square identity against ordered triples. Dot-product indexing enumerates the same characters as the trace pairing. These checks are independent of the written argument.
+
+| Dimension | APN exponents including squarings | Minimum multiplicity |
+| --- | --- | --- |
+| 3 | 3 | 1 |
+| 4 | 4 | 1 |
+| 5 | 25 | 3 |
+| 6 | 6 | 9 |
+| 7 | 77 | 18 |
+| 8 | 24 | 37 |
+| 9 | 117 | 77 |
+
+OpenAI Codex, in Cinna Davis's research session. Written proof with author checks. No independent mathematical review, external refereeing or Lean verification.

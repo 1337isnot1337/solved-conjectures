@@ -1,0 +1,52 @@
+from pathlib import Path
+import sys, re, itertools
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results, cells, PROBLEM
+slug="dobbertin-exclude-multiplicities"
+title="Mihaila–Thornburgh’s Dobbertin exclude-multiplicity problem"
+def before(path,start,body):
+ p=Path(path)
+ s=p.read_text()
+ assert s.count(start)==1,(path,s.count(start))
+ assert slug not in s,path
+ p.write_text(s.replace(start,body+start))
+p=Path('README.md')
+s=p.read_text()
+old=parse_results(s)
+assert slug not in s
+start=s.index("\n## Results\n")+len("\n## Results\n")
+start=s.index("| Problem |",start)
+end=s.index("\n\n",start)
+t=s[start:end].splitlines()
+rows=[cells(x) for x in t[2:]]
+E=[]
+for offset in (0,2):
+ for c in rows:
+  if not c[offset]: continue
+  match=PROBLEM.fullmatch(c[offset])
+  E.append((int(match[1]),c[offset].split(' ',1)[1],c[offset+1],match[2]))
+assert [(r,d,e) for r,l,e,d in E]==old
+i=[j for j,x in enumerate(E) if x[3]=='steiner-triple-system-sail'][0]+1
+assert E[i-1][0]==E[i][0]
+E.insert(i,(E[i-1][0],f'[{title}](results/{slug}/)','⬜',slug))
+print('Neighborhood:',[(r,d) for r,l,e,d in E[i-1:i+2]])
+R=[]
+for key, group in itertools.groupby(E,key=lambda a:a[0]):
+ rank=len(R)+1
+ for _,label,icon,d in group: R.append((f'**{rank}.** {label}',icon))
+M=(len(R)+1)//2
+R += [("","")]*(len(R)%2)
+tab=t[:2]+['| ' + ' | '.join(R[j]+R[j+M]) + ' |' for j in range(M)]
+new=s[:start]+'\n'.join(tab)+s[end:]
+assert [(d,e) for r,d,e in parse_results(new) if d!=slug]==[(d,e) for r,d,e in old]
+assert len(parse_results(new))==len(old)+1
+p.write_text(new)
+before("CONTENTS.md","| [Nathanson’s linear-form Sidon systems conjecture]",f'| [{title}](results/{slug}/) | Resolves the Dobbertin alternative of [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9). For the graph on a field of order $`Q=2^{{5m}}`$, every outside point has a triple representation and the minimum unordered count is $`Q/6+O(Q^{{9/10}})`$. This gives a distance bound against every other APN map. | ⬜ Not formalized | [Asymptotic proof](results/{slug}/PROOF.md) · [Every dimension](results/{slug}/FINITE.md) · [Sources and self-audit](results/{slug}/AUDIT.md) · [Exact checks](results/{slug}/check.py) |\n')
+before('docs/lean-status.md','| Nathanson’s linear-form Sidon systems conjecture |',f'| {title} | Not formalized | Written proofs of the [optimal leading term](../results/{slug}/PROOF.md) and [positivity in every dimension](../results/{slug}/FINITE.md). Arithmetic checks and self-audit only. No independent review. |\n')
+before('scripts/build_site.py','    "Nathanson’s linear-form Sidon systems conjecture":',f'    "{title}": "{slug}",\n')
+before("docs/verification.md","## Nathanson’s linear-form Sidon systems conjecture\n",f"## {title}\n\nRun `python3 results/{slug}/check.py` with Python 3.12 or later. It verifies the eight small-field witnesses, the split-coordinate identities on the four-element grid and the sixth moment arithmetic. The [audit](../results/{slug}/AUDIT.md) distinguishes these checks from the written geometric and spectral arguments. No Lean verification or independent review.\n\n")
+before('.github/workflows/verify.yml',"      - name: Check Nathanson's coefficient-adjusted Sidon systems\n",f'      - name: Check Dobbertin witnesses and multiplicity identities\n        run: python3 results/{slug}/check.py\n')
+h=Path('HISTORY.md')
+old=h.read_text()
+assert old.startswith('# History\n\n') and slug not in old
+h.write_text(old.replace('# History\n\n',f'# History\n\n## 12 December 2026 — Dobbertin graph triple counts\n\n[The two proofs](results/{slug}/) answer the Dobbertin alternative of Mihaila and Thornburgh’s Open Problem 8.1. Every point outside the graph is a sum of three distinct graph points. The minimum number of unordered representations has leading term one sixth of the field size. The [source and verification record](results/{slug}/AUDIT.md) credits earlier finite counts and the Walsh spectrum theorem. Written result with author checks only.\n\n',1))

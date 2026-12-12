@@ -1,0 +1,28 @@
+4 7 1 0 1 0
+6 10 1 0 1 0
+extra m=8 r=4
+extra m=8 r=64
+8 127 3 2 5 0
+10 190 1 0 3 2
+extra m=12 r=4
+extra m=12 r=8
+extra m=12 r=512
+extra m=12 r=1024
+12 1666 5 4 18 82
+14 2860 1 0 14 1170
+extra m=16 r=4
+extra m=16 r=16
+extra m=16 r=64
+extra m=16 r=1024
+extra m=16 r=4096
+16 32767 7 6 114 1462
+extra m=18 r=8
+extra m=18 r=32768
+18 36040 3 2 62 858
+extra m=20 r=4
+extra m=20 r=32
+extra m=20 r=64
+extra m=20 r=16384
+extra m=20 r=32768
+20 431746 7 6 464 74898
+22 831340 1 0 472 93622

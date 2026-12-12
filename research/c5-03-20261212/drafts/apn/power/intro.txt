@@ -1,0 +1,17 @@
+# Mihaila–Thornburgh’s APN power exclude-multiplicity problem
+
+[All powers](ALL-POWERS.md) · [Dobbertin asymptotic](PROOF.md) · [Dobbertin in every dimension](FINITE.md) · [Audit](AUDIT.md) · [Power checks](check-power.py) · [Dobbertin checks](check.py) · [Issue 1722](https://github.com/1337isnot1337/solved-conjectures/issues/1722)
+
+**Answer to both alternatives of [Open Problem 8.1](https://arxiv.org/pdf/2509.02280#page=27).** Every binary almost perfect nonlinear power function in dimension at least three has a maximal Sidon graph. Every point outside it is a sum of three distinct graph points. The number of unordered representations is the exclude multiplicity.
+
+For a power function on $`N=2^n`$ elements, the multiplicity at every point off the graph with **nonzero first coordinate** is at least $`N/88-1/3`$. On the vertical axis this same estimate holds except possibly at nonzero cubes in even dimension, where we prove positivity. Any distinct APN map differs from the power function in at least
+
+```math
+ \max\left\{2,\left\lceil N/88+2/3\right\rceil\right\}
+```
+
+positions. The [two-square argument](ALL-POWERS.md) uses three Walsh sums related by multiplication and squaring. It does not assume the known families exhaust the APN powers.
+
+## A sharp leading term for Dobbertin
+
+For this family even the least represented point has asymptotically as many representations as the average.

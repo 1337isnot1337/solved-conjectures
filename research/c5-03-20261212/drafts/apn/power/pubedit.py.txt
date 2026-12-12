@@ -1,0 +1,65 @@
+from pathlib import Path
+import json
+from scripts.check_readme_verification import parse_results,cells
+from scripts.check_lean_docs import check_document
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+title="Mihaila–Thornburgh’s APN power exclude-multiplicity problem"
+slug="dobbertin-exclude-multiplicities"
+old=Path("README.md").read_text()
+original=parse_results(old)
+table=old.split("\n## Results\n")[1].lstrip("\n").split("\n\n",1)[0].splitlines()[2:]
+pairs=[(x.split(" ",1)[1],y) for j in (0,2) for l in table for x,y in [cells(l)[j:j+2]] if x]
+assert len(pairs)==len(original)
+index=[e[1] for e in original].index("shumyatsky-conjugate-prime-spectrum")
+assert original[index-1][1]=="feray-conjugate-power-word" and original[index-1][0]==original[index][0]
+ranks=[r for r,k,s in original]
+ranks.insert(index,ranks[index])
+pairs.insert(index,(f"[{title}](results/{slug}/)","⬜"))
+items=[]
+last=0
+for i,(r,(x,y)) in enumerate(zip(ranks,pairs,strict=True),1):
+    if r!=last:
+        position=i
+        last=r
+    items.append(f"**{position}.** {x} | {y}")
+if len(items)%2:items.append(" | ")
+w=len(items)//2
+rows="\n".join(f"| {x} | {y} |" for x,y in zip(items[:w],items[w:]))
+new=old.replace("\n".join(table),rows)
+entries=parse_results(new)
+assert len(entries)==len(original)+1
+assert [e[1:] for e in entries if e[1]!=slug]==[e[1:] for e in original]
+assert entries[index]==(original[index][0],slug,"⬜")
+Path("README.md").write_text(new)
+print("New position",index+1,entries[index-1:index+2])
+before("CONTENTS.md", "| [The Steiner triple system sail problem]", r"""| [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | Every binary APN power graph in dimension at least three is a maximal Sidon set. The distance to any other APN function is at least $`q/88+2/3`$ on a field of order $`q`$. The minimum triple count for the Dobbertin family is $`q/6+O(q^{9/10})`$. Both alternatives of [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9) follow. | Not formalized | [All powers](results/dobbertin-exclude-multiplicities/ALL-POWERS.md) · [Sharp leading term](results/dobbertin-exclude-multiplicities/PROOF.md) · [Finite bounds](results/dobbertin-exclude-multiplicities/FINITE.md) · [Audit](results/dobbertin-exclude-multiplicities/AUDIT.md) |
+""")
+before("HISTORY.md", "## 12 December 2026 — Matched clusters", """## 12 December 2026 — Triple coverage for every APN power
+
+[Both alternatives of Mihaila and Thornburgh's Open Problem 8.1](results/dobbertin-exclude-multiplicities/) follow from written proofs. A fourth moment argument gives maximal Sidon graphs and a linear Hamming distance bound for all APN powers in dimension at least three. Two additional arguments give the sharp leading term and effective bounds for the Dobbertin family. This is one result. The distance problem for arbitrary APN maps remains open.
+
+""")
+before("docs/lean-status.md", "| The Steiner triple system sail problem |", """| Mihaila–Thornburgh’s APN power exclude-multiplicity problem | Not formalized | Written proofs for [all APN powers](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) and the [Dobbertin sharp leading term](../results/dobbertin-exclude-multiplicities/PROOF.md) with [finite checks](../results/dobbertin-exclude-multiplicities/AUDIT.md). |
+""")
+before("docs/verification.md", "## The Steiner triple system sail problem", """## Mihaila–Thornburgh’s APN power exclude-multiplicity problem
+
+Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py` to enumerate APN exponents through dimension nine and verify the [two-square identity](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) through dimension five. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check.py` for the eight Dobbertin witnesses, the split-coordinate identities on the four-element grid and the sixth moment arithmetic. Both use Python 3.12 or later with assertions enabled. See the [author audit](../results/dobbertin-exclude-multiplicities/AUDIT.md) for the scope of the written proofs. No Lean verification or independent review.
+
+""")
+before("scripts/build_site.py",'    "The Steiner triple system sail problem": "steiner-triple-system-sail",','    "Mihaila–Thornburgh’s APN power exclude-multiplicity problem": "dobbertin-exclude-multiplicities",\n')
+before(".github/workflows/verify.yml", "      - name: Check the Steiner triple system sail counts", """      - name: Check APN power moments and Dobbertin witnesses
+        run: |
+          python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py
+          python3 -I -B results/dobbertin-exclude-multiplicities/check.py
+""")
+before("site/search-aliases.json", '  "dukes-revstack": [', '''  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280"],
+''')
+assert json.loads(Path("site/search-aliases.json").read_text())[slug][0]=="Mihaila Thornburgh Open Problem 8.1"
+for f in ("README.md","CONTENTS.md","HISTORY.md","docs/lean-status.md","docs/verification.md"):
+    issues=list(check_document(Path.cwd(),Path(f),Path(f).read_text()))
+    assert not issues,(f,issues[:3])

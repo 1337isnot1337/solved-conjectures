@@ -1,0 +1,52 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+old=Path("README.md").read_text()
+entries=parse_results(old)
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+before("README.md", "- [Erdős’s four-cycle threshold conjecture]", r"""- [Four-valued binary Niho decimations](results/niho-four-values/). The maximal fourth value and all powers of two on the norm-one circle are classified. This settles all half-degrees twice a prime. A separate parity test extends the coverage through half-degree 24.
+""")
+new=Path("README.md").read_text()
+assert entries==parse_results(new)
+assert old.split("## Partial results on open problems")[0]==new.split("## Partial results on open problems")[0]
+print("Unchanged ranked table",len(entries))
+
+before("CONTENTS.md", "- **Erdős’s four-cycle threshold conjecture.", r"""- **Four-valued binary Niho decimations.** For $`q=2^m`$, the maximal fourth Walsh value $`q\sqrt q`$ forces the predicted decimation. A power of two on the norm-one circle forces this maximal value. Together with the known $`2q`$ case this settles $`m`$ twice a prime. The classification through $`m=24`$ uses a computer-assisted parity test. Other intermediate values remain open. [Proofs and bounded check](results/niho-four-values/)
+""")
+before("HISTORY.md", "## 12 December 2026 — Matched clusters", """## 12 December 2026 — Four-valued binary Niho decimations
+
+Added [partial results on Helleseth and Li's Open Problem 3](results/niho-four-values/). Projection onto an affine plane handles the maximal fourth value. A norm identity on each secant excludes further exceptions among powers of two on the norm-one circle. The parity computation covers the remaining cases through half-degree 24. The unrestricted classification stays open.
+
+""")
+before("docs/lean-status.md", "| Erdős’s minimum overlap problem |", """| Four-valued binary Niho decimations | Not formalized | Written proofs for the maximal fourth value and powers of two on the circle. The [finite classification through half-degree 24](../results/niho-four-values/SIEVE.md) is computer-assisted. |
+""")
+before("docs/verification.md", "## Erdős’s minimum overlap problem", r"""## Four-valued binary Niho decimations
+
+```sh
+g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/niho-parity
+/tmp/niho-parity
+```
+
+The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
+
+""")
+before("scripts/build_site.py",'    "wild-number-complete-graphs": "Graph theory and discrete geometry",', '''    "niho-four-values": "Combinatorics",
+''')
+before("scripts/build_site.py",'    "Erdős essential-component conjecture": "erdos-1146-expansion",', '''    "Four-valued binary Niho decimations": "niho-four-values",
+''')
+before(".github/workflows/verify.yml", "      - name: Check the two-token graph cycle certificate", """      - name: Check the binary Niho parity exclusion
+        run: |
+          g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/niho-parity
+          /tmp/niho-parity
+""")
+root=Path.cwd()
+errors=[]
+for f in (root/"results"/"niho-four-values").glob("*.md"):
+    errors+=check_document(root,f,f.read_text())
+print(errors)
+assert not errors

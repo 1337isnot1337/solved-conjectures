@@ -1,0 +1,62 @@
+from pathlib import Path
+from scripts.check_readme_verification import parse_results
+from scripts.check_lean_docs import check_document
+old=Path("README.md").read_text()
+entries=parse_results(old)
+def before(path,marker,addition):
+    p=Path(path)
+    doc=p.read_text()
+    assert doc.count(marker)==1,(path,marker,doc.count(marker))
+    p.write_text(doc.replace(marker, addition+marker))
+
+before("README.md", "- [Wild number of complete graphs]", r"""- [Erdős–Graham 349 on geometric floors](results/erdos-349-geometric-completeness/). Below the plastic constant, a finite prefix representing all residues modulo an explicit integer characterizes completeness for every algebraic base and every positive multiplier. A series criterion covers strong completeness for general sequences in this ratio range.
+- [Komornik’s upper gap conjecture](results/komornik-upper-gaps/). For digits from zero through $`m`$ and bases $`1\lt q\le\sqrt{m+1}`$, consecutive gaps tend to zero exactly for non-Pisot bases. This settles the square-Pisot exception in this range.
+""")
+new=Path("README.md").read_text()
+assert entries==parse_results(new)
+assert old.partition("## Results\n")[2].split("\n\n",1)[0]==new.partition("## Results\n")[2].split("\n\n",1)[0]
+assert old.split("## Partial results on open problems")[0]==new.split("## Partial results on open problems")[0]
+print("Unchanged ranked table",len(entries))
+
+before("CONTENTS.md", "- **Wild-number conjecture for complete graphs.", r"""- **Erdős–Graham 349 on geometric floors.** For every algebraic base strictly between one and the plastic constant and every positive multiplier, the subset sums eventually fill exactly the residue classes they meet modulo a computable integer. For real parameters the modulus 6 suffices outside countably many pairs. The general classification remains open. [Proof, scope and checks](results/erdos-349-geometric-completeness/)
+- **Komornik’s upper gap conjecture.** For a Pisot base $`1\lt\beta\le m+1`$ and its digit spectrum $`X_m(\beta)`$, adding a positive scaled copy gives gaps tending to zero exactly when the scale lies outside $`\mathbb Q(\beta)`$. This treats the missing square-Pisot case through $`\sqrt{m+1}`$. The binary range between $`\sqrt2`$ and the golden ratio remains open. [Proof, scope and checks](results/komornik-upper-gaps/)
+""")
+
+before("HISTORY.md", "## 11 December 2026 — Exact forbidden subset sums", """## 12 December 2026 — Sums of geometric powers
+
+Two partial results address different notions of coverage. [Erdős–Graham 349](results/erdos-349-geometric-completeness/) gives a residue criterion for integer floors with algebraic bases below the plastic constant. [Komornik’s upper gaps](results/komornik-upper-gaps/) gives a dichotomy for sums of scaled Pisot spectra and removes the restriction on squares in the lower range of the gap problem. Both problems remain open in full.
+
+""")
+before("docs/lean-status.md", "| Erdős’s minimum overlap problem |", """| Erdős–Graham 349 on geometric floors | Not formalized | Written residue and strong completeness criteria below the plastic constant. [Checks and scope](../results/erdos-349-geometric-completeness/AUDIT.md). |
+| Komornik’s upper gap conjecture | Not formalized | Written scaled-spectrum dichotomy and square-Pisot case. [Checks and scope](../results/komornik-upper-gaps/AUDIT.md). |
+""")
+before("docs/verification.md", "## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)", """## Sums of geometric powers
+
+Run both standard-library checks with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
+python3 -I -B results/komornik-upper-gaps/check-squares.py
+```
+
+The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The linked written proofs establish the infinite claims.
+
+""")
+before("scripts/build_site.py",'    "erdos-36-minimum-overlap": "Number theory, packing and partitions",', '''    "erdos-349-geometric-completeness": "Number theory, packing and partitions",
+    "komornik-upper-gaps": "Number theory, packing and partitions",
+''')
+before("scripts/build_site.py",'    "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",', '''    "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
+    "Komornik’s upper gap conjecture": "komornik-upper-gaps",
+''')
+before(".github/workflows/verify.yml", "      - name: Check the big-descent Schur expansion", """      - name: Check geometric floor residues and upper gap examples
+        run: |
+          python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
+          python3 -I -B results/komornik-upper-gaps/check-squares.py
+""")
+root=Path.cwd()
+errors=[]
+for sub in ["erdos-349-geometric-completeness","komornik-upper-gaps"]:
+    for f in (root/"results"/sub).glob("*.md"):
+        errors+=check_document(root,f,f.read_text())
+print(errors)
+assert not errors
