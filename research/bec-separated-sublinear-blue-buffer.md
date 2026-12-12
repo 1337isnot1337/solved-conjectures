@@ -37,3 +37,19 @@ The pair $R[Z],B[W]$ has the same order $Lh$, and $2\Delta(R[Z])\Delta(B[W])\le 
 The discarded excess color classes are not themselves required to be independent as a union and are not forced into specific clusters. The separate Sauer–Spencer application handles their induced red edges. Conversely the frugality control is maintained while trimming because every retained class is a subset of one temporary group. All exact sizes use the original order $Ls$; the actual core normalization is $w$ and the overall red bound stays $s$. The absence of blue edges across the buffer cut is essential to the last gluing step.
 
 [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1) and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1) state exact results with one fixed actual maximum-degree cap; Kim–Liu also give general asymptotic packing with fixed slack. The present buffer can occupy a vanishing fraction of the order. Neither theorem implies its exact zero-slack growing-degree scope. Earlier source qualifications on Kun's announcement and Ishihara's strict inequality appear in [issue #156](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7649945044). No priority claim.
+
+## Extension: the blue buffer can be sparsely attached
+
+The complete separation can be replaced by the following condition. Keep the hypotheses on $B[U]$, the sizes and the red cap, and let $a$ be the maximum number of neighbors a blue core vertex has in $W$, $b$ the maximum number of neighbors a blue buffer vertex has in $U$, and $D=\Delta(B[W])$. It suffices that
+```math
+s\bigl(\max(a,b)+D\bigr)\le (Lh-1)/16.
+```
+Thus for $L$ comparable to $s$, buffer vertices and core vertices may have cross degrees of order $h$. This permits the entire blue graph to be connected.
+
+For $L>3s$, this load condition gives $D+b\le Lh/(16s)\le L/64$ in $W$, while $U$ has degree at most $s-1+\eta s+L/64$. In either case $2s\Delta(B)<Ls$ for $\eta\le1/4$, so Sauer–Spencer applies as before. Otherwise first build and pack the core exactly as above, ignoring all edges to the unplaced buffer region. Let $N=Lh$ and fix the resulting core bijection.
+
+For each unplaced red vertex $z$, forbid a blue buffer slot $w$ if some red core neighbor of $z$ is already mapped to a blue core neighbor of $w$. There are at most $sa$ forbidden slots in any red row and at most $sb$ forbidden red vertices in any blue column. The row count follows by summing the at most $a$ buffer neighbors of the images of the at most $s$ red core neighbors. For the column count, each of the at most $b$ blue core neighbors has a fixed red preimage with at most $s$ red neighbors. This accounts for all cross conflicts, even if the core packing depended on the red grouping.
+
+Choose a uniform bijection on the buffer. Include forbidden single-assignment bad events of probability $1/N$ and double-assignment collision events inside the buffer of probability $1/(N(N-1))$. Their lopsided dependency graph joins events sharing an unfixed red vertex or a blue slot, by the same [canonical-injection lemma](https://doi.org/10.37236/981) (equivalently by releasing the specified partial matching). For a given red vertex the number of double events is at most $s(2|E(B[W])|)\le sND$, and for a blue slot it is at most $D(2|E(R[Z])|)\le DN s$. Thus every endpoint probability weight is bounded by $s\max(a,b)/N+sD/(N-1)\le1/16$. An event has at most four endpoints, so its adjacent probability weight is at most $1/4$. The same asymmetric local lemma with $x_E=2p_E$ gives a bijection that avoids all forbidden assignments and all internal collisions. Combine with the fixed core bijection. There is no probabilistic independence assumption between the forbidden-list construction and core packing.
+
+The load condition for this attached extension is stronger than the disconnected-buffer degree criterion of the parent theorem; both statements are retained.
