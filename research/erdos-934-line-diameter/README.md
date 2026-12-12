@@ -4,6 +4,8 @@
 
 **Research result, 11 December 2026.** The leading constant exists at every fixed line graph diameter. It is the supremum over finite examples, with no loss in passing to large degree. Its numerical determination remains open in the cases under investigation. This is a written argument without external review or Lean verification.
 
+**High-girth case, 12 December 2026.** At fixed line diameter at least four, every regular graph of girth at least twice that diameter is bipartite once the degree is sufficiently large. The [proof](RADIAL.md) bounds the number of distinct walk supports using cycles in the last distance layer. It then compares two traces. [Checks](check_radial.py)
+
 For a positive integer $`d`$, let $`m_t(d)=h_t(d)-1`$ denote the maximum number of edges of a finite simple graph of maximum degree at most $`d`$ whose line graph has diameter at most $`t`$. Thus any two distinct edges have endpoints at graph distance at most $`t-1`$. For $`t\ge2`$ put
 
 ```math
