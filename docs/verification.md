@@ -4,6 +4,17 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Clique partition ratio
+
+For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
+
+```sh
+python3 -m pip install numpy==2.5.5 scipy==1.18.1 highspy==1.16.1
+python3 results/erdos-faudree-ordman-clique-ratio/verify.py
+```
+
+The [combined verifier](../results/erdos-faudree-ordman-clique-ratio/verify.py) runs the star and four-cycle certificates, the packing and slope inequalities, the stationary and neighborhood tests for four to six covers, and finally the three-cover simplex subdivision. It also cross-checks the rectangle estimate on small arrays. The numerical solvers propose coefficients. Rational or integer tests decide acceptance, and the four-cycle enumeration uses GMP cddlib. Subdivision counts may vary with solver choices. The [self-review](../results/erdos-faudree-ordman-clique-ratio/REVIEW.md) records the scope of the computational steps.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
