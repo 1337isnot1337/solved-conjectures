@@ -58,6 +58,8 @@ The product-weighted formulation is equivalent to the full finite statement by r
 
 - [Strict extremal expansion](STRICT-EXTREMAL-EXPANSION.md) rules out a cut attaining the elementary crossing lower bound at the maximum-density maximizer and gives a uniform strict gap for balanced splits. Maximizing `B+lambda e` makes the expansion gap explicit at all scales, also increasing the minimum degree and replacing stationarity by the exact affine missed-degree law.
 
+- [Two-colour switching moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) control the directional degree imbalance in any proper three-colouring using the three separate colour-cut excesses. Both moment tests admit equality on the balanced five-cycle. They complement the rooted bound for row-balanced links.
+
 ## Remaining gap
 
 The necessary conditions do not yet force a global maximizing graphon into any of the covered classes or yield an all-order bound directly. One specific next avenue is to find a nontrivial independent-attachment distribution whose payoff is exactly first-order optimal and whose disjointness edges create a useful second-order comparison. Ordinary copied neighborhoods cannot do that on a saturated graphon, and one-sided guarded trimming cannot force any missed addition in the common optimum law. A different avenue is to make the signed flag inequalities sufficiently strong in the medium density band. Neither possibility is stated as a completed proof.
