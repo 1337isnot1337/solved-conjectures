@@ -6,7 +6,7 @@ This is the research index for [Erdős Problem 23](https://www.erdosproblems.com
 
 - [Erdős–Faudree–Pach–Spencer](https://combinatorica.hu/~p_erdos/1988-12.pdf) explicitly set out the sharp open statement and the classical density cuts.
 - [Balogh–Clemen–Lidický](https://arxiv.org/abs/2103.14179) prove the two density tails and the 2N²/47 general upper bound. For unit total vertex mass, the unresolved ordered density band is .2486 to .3197.
-- [Ferudun](https://arxiv.org/abs/2606.28041) gives the near-sharp bound in this band with an explicit positive error and an integrality argument for multiples of five through order 200. Neither conclusion is the all-order theorem.
+- [Ferudun v2, 5 December 2026](https://arxiv.org/abs/2606.28041v2) withdraws the earlier order-ten certificate. Earlier references here to a finite-order consequence of v1 should be read with that withdrawal. A separate [test of the August proof candidate](../erdos-23-bipartization/HORN-WITNESS.md) finds a negative implemented Horn row inside the band.
 - The [2026 Caro–Wei localization paper](https://arxiv.org/html/2609.00210v1) still states this exact case as open. The [Brandt spectral bound](https://arxiv.org/abs/2204.00093) is established, but bounds a spectral relaxation and does not imply a sharp integral cut without an additional rounding argument.
 - Related [Erdős Problems wiki proof notes](https://erdosproblems.ai/wiki/research/triangle_free_bipartization/proof_sketch) are leads and certificate targets, not an accepted all-order resolution. Checks distinguished the sparse-half conjecture (a balance-constrained induced-subgraph problem) and the solved maximum-pentagon-count problem from the bipartization conjecture.
 

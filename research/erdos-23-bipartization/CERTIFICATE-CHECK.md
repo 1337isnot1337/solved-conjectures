@@ -1,6 +1,8 @@
 # A consistency check for an Erdős 23 certificate
 
-**Unreviewed audit note.** This is a proposed test of the relaxation in [Sections 3 and 4 of the external draft](https://github.com/khanukov/erdos23/blob/e35fca0daf5fc9ab1e289fe36262c73edb27cd15/paper/erdos23_full_solution_draft.tex#L129-L206). The certificate has not been replayed here. The observation identifies no particular erroneous row and gives no resolution of Erdős 23.
+**Update, 12 December 2026.** A [negative value of an implemented Horn row](HORN-WITNESS.md) gives a concrete obstruction strictly inside the density band. The five-cycle test below motivated the check.
+
+**Original audit note.** This is a proposed test of the relaxation in [Sections 3 and 4 of the external draft](https://github.com/khanukov/erdos23/blob/e35fca0daf5fc9ab1e289fe36262c73edb27cd15/paper/erdos23_full_solution_draft.tex#L129-L206). The certificate has not been replayed here. The observation identifies no particular erroneous row and gives no resolution of Erdős 23.
 
 The draft reports zero multipliers for both density bounds and a strictly negative dual objective. In a linear combination of inequalities, a row with zero multiplier contributes nothing. Consequently the same upper bound would apply to every point satisfying the remaining inequalities, including points outside the stated density band.
 
