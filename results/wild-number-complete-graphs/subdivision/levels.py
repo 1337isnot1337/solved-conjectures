@@ -76,7 +76,8 @@ def raw(h, a, b, i, j=-1, k=-1):
 
 
 def sizes(h, r=0):
-    return [a for a in range(3, h//2+1, 3) if a >= r and (a*2 < h or r % 2 == 0)]
+    return [a for a in range(max(3, r), h//2+1)
+            if a % 3 <= h % 3 and (a*2 < h or r % 2 == 0)]
 
 
 def grid(keys, fn):
@@ -201,7 +202,7 @@ class Level:
                          ub-bb, u-v-ub+bb, uu-ub-bu+bb)
                     if a <= b:
                         q.ge(raw(h, a, b, l)-uu)
-        if h == 6:
+        if h in (6, 7):
             q.eq(self.average(3, "B")-self.p+atom("success"))
         if h == 9:
             f = self.product(3, 3, 0, "B", "B")
@@ -267,7 +268,7 @@ class Level:
 def certificate(n, top, prices):
     proof = Prices(prices)
     child = None
-    for h in range(6, top+1, 3):
+    for h in range(6+n%3, top+1, 3):
         level = Level(n, h, proof)
         if child:
             level.connect(child)
