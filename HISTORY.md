@@ -1,8 +1,16 @@
 # History
 
+## 12 December 2026 — Quotient bounds for plateaued APN maps
+
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+
+## 12 December 2026 — Tree chromatic Ramsey numbers
+
+The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
 
 ## 12 December 2026 — Hankel minors of packing counts
 
@@ -24,9 +32,17 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 
 A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
 
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
+## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
@@ -45,6 +61,10 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
 
 The [certified source](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb/solution/download) gives an unrestricted coloring on $`2^d`$ points for each multiple $`d\ge 200000`$ of 100. Every set of at least $`h=d+1217`$ points sees every color on its subsets. For any sufficiently large $`n`$, take the least such $`d\ge\log_2 n`$, restrict to $`n`$ points and map the palette onto them. To meet the [original exterior rule](https://www.renyi.hu/~p_erdos/1968-01.pdf), change the value of each proper subset naming one of its members to any point outside it. For each desired color $`c`$, any $`(h+1)`$-set contains an $`h`$-set avoiding $`c`$. A subset of that smaller set naming $`c`$ keeps its value. Thus $`H(n)\le d+1218\lt\log_2 n+1318`$, contradicting the conjectured divergence and superseding our upper bound.
+
+## 12 December 2026 — Bounded gaps with Poissonian correlations
+
+The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
