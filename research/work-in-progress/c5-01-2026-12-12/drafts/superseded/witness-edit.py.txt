@@ -1,0 +1,35 @@
+from pathlib import Path
+p=Path('doc/PROOF.md')
+s=p.read_text()
+i=s.index('Put $`L=2^')
+j=s.index('It suffices to prove',i)
+s=s[:i]+r"""A rank of at least $`r`$ is witnessed inside the set by at most
+$`2^r`$ vertices. Keep one vertex realizing each root-to-leaf answer
+sequence, with the same tests in the ambient graph. This observation
+will control how predictions can interact.
+
+"""+s[j:]
+s=s.replace(' M=\\max\\{2b+1,(b+1)L,w+L\\}.',' L=2^r,\\qquad M=\\max\\{2b+1,(b+1)L,w+L\\}.')
+s=s.replace('`\\nu(Y\\cap Q)\\gt L`','`\\rho(Y\\cap Q)=r`')
+i=s.index('Otherwise choose $`x_1,y_1')
+j=s.index('If $`b+1`$',i)
+s=s[:i]+r"""Take $`U\subseteq Y\cap Q`$ of rank $`r`$ with $`|U|\le L`$.
+Every vertex of $`U`$ is in $`Q`$ and hence misses only a small set
+of $`W`$. On the other hand, a common neighbor in $`W`$ of every
+vertex of $`U`$ must be in $`P`$. Otherwise its neighborhood in
+$`Y`$ would be small despite containing $`U`$. Thus
+
+```math
+ W\setminus P\subseteq\bigcup_{u\in U}\big(W\setminus N(u)\big),
+```
+
+which gives the claimed cover. The argument uses the tests witnessing
+the rank of $`U`$ in the ambient graph. They need not belong to
+$`Y`$ or $`W`$.
+
+"""+s[j:]
+s=s.replace(r'\nu(Y\cap Q)\le L',r'\nu(Y\cap Q)\le1')
+s=s.replace(r't(bL+1)',r't(b+1)')
+s=s.replace('and the candidates in each can be covered by at most $`L`$\nsmall sets by the interaction bound.', 'and each removes at most one small set of candidates by\\nthe interaction bound.'.replace('\\\\n','\\n')).replace('candidates by\\nthe interaction','candidates by\nthe interaction')
+s=s.replace('even of unbounded dimension.', 'and does not assume model-theoretic stability of all definable relations.')
+p.write_text(s)

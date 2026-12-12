@@ -1,0 +1,8 @@
+Superseded author drafts. Retained only to preserve the development at wrap-up.
+These fragments may have errors and were replaced. Do not run them as verifiers,
+treat them as current conclusions or count them as additional results.
+The nine-character directories identify local intermediate trees before amendment
+or publication. The files are included here so that those trees need not survive.
+The current proof versions are the published packages and research history
+listed in the archive root. The three edit scripts depend on earlier source
+layouts. The early moment conjecture was replaced by the third-moment result.

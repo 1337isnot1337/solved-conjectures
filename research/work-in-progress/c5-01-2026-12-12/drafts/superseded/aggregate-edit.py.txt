@@ -1,0 +1,57 @@
+from pathlib import Path
+p=Path('research/minc/gyires-transport')
+def change(name,pairs):
+ f=p/(name+'.md')
+ s=f.read_text()
+ for u,v in pairs:
+  assert u in s,u
+  s=s.replace(u,v)
+ f.write_text(s)
+change('lower',[
+(r"when the entries vanish", "under an aggregate bound"),
+(r"$v=\max_i s_i\to0$",r"$\sum_i s_i^2=o(S)$"),
+(r"""the squared norm of every embedded row is at most $(1+\eta)v/\tau$. Indeed the corresponding part of $Z^2$ is bounded by $`(I-H)_+/\tau`$ and $`(I-H)_+\preceq I-H+\eta v I`$. The contributions are orthogonal.""",r"""the squared norm of embedded row $i$ is at most $(1+\eta)\sqrt{s_i}/\tau$. Indeed this part of $Z^2$ is bounded by $`(I-H)_+/\tau`$. Its numerator has $i$th diagonal entry at most $`\|(I-H)e_i\|\le\sqrt{s_i}+\eta s_i`$ by Cauchy–Schwarz and $G^2\preceq G$. The bound sums to $o(S)$ over $B_m$ for fixed $\tau$. The same holds with weights $w_j=\sum_{i\in B_m}G_{ij}$ in place of the indicator of $B_m$, since for both choices of weights, $0\le w_j\le1$ and Hölder gives
+$`\sum_j w_j\sqrt{s_j}\le |B_m|^{3/4}(\sum_j s_j^2)^{1/4}=o(S)`$.
+The two parts of the embedding are orthogonal."""),
+(r"""For each small class consider removing its center alone. For $i$ in that class, row $i$ of $G$ has total weight at least $1-mv$ outside the class, since $G_{ij}\le\sqrt{s_i s_j}$.""",r"""Exclude the small classes containing a row with $s_i\gt1/(4m^2)$. There are $o(S)$ such classes since $\sum_i s_i^2=o(S)$. For each remaining small class consider removing its center alone. For $i$ in that class, row $i$ of $G$ has total weight at least $1/2$ outside the class, since $G_{ij}\le\sqrt{s_i s_j}\le\sqrt{s_i}$."""),
+])
+change('upper',[
+(r"$v=\max_i s_i\to0$",r"$\sum_i s_i^2=o(S)$"),
+(r"+3\eta S+o(S)",r"+5\eta S+o(S)"),
+(r"a=1-2\eta v\ge1/2",r"a=1-2\eta\ge1/2"),
+(r"with $o(S)$ in place of $O(S)$",r"with $2\eta S+o(S)$ in place of $O(S)$"),
+(r"\max_i B_{ii}=o(1)",r"\sum_i B_{ii}^2=o(S)"),
+(r"{\sqrt{\det(I+2B)}}",r"{\sqrt{\det(I+2aB)}}"),
+(r"and $a=1-2\eta v\to1$.",r"and $a=1-2\eta\ge1/2$."),
+(r"\varepsilon=C_0(\sqrt\alpha+1-a)",r"\varepsilon=C_0\sqrt\alpha"),
+(r"(2-\varepsilon)(h_i",r"(2a-\varepsilon)(h_i"),
+(r"p=2-\varepsilon",r"p=2a-\varepsilon"),
+(r"Replacing $p$ by 2",r"Replacing $p$ by $2a$"),
+(r"\log\det(I+2B)-\log\det(I+2B_J)",r"\log\det(I+2aB)-\log\det(I+2aB_J)"),
+(r"Indeed $e^{-\alpha^2/(4t)}=o(t)$ as $t\downarrow0$, the maximum diagonal tends to zero and the trace is $O_T(S)$.",r"Indeed $e^{-\alpha^2/(4t)}\le C_\alpha t^2$ for $t\gt0$ and $\sum_i B_{ii}^2=o(S)$."),
+(r"The determinants multiply since the two covariances have orthogonal ranges.",r"""To replace $2a$ by 2 in the determinant in (9), use
+$`\log\det(I+2B)-\log\det(I+2aB)\le4\eta\mathop{\mathrm{tr}}(B(I+B)^{-1})\le4\eta S`$
+by $2a\ge1$ and (5). The resulting determinants multiply since the two covariances have orthogonal ranges."""),
+(r"\le o_T(S)+O\left(k_T",r"\le 2\eta S+o_T(S)+O\left(k_T"),
+])
+change('small-entries',[
+(r"Gyires's permanent inequality for all sufficiently small entries",r"Gyires's permanent inequality under a moment condition"),
+(r"with $\max_{ij} A_{ij}\le a$ satisfies",r"""satisfying
+
+```math
+ \sum_{ij} A_{ij}^3\le a \sum_{ij} A_{ij}^2
+```
+
+obeys"""),
+(r"There is no restriction on the rank",r"**In particular, it suffices that every entry is at most $a$.** The moment condition also permits isolated entries equal to one. There is no restriction on the rank"),
+(r"including disconnected graphs and graphs with arbitrarily many common neighbors. The threshold here is nonexplicit. This does not settle the case of unrestricted entries.",r"including disconnected graphs and graphs with arbitrarily many common neighbors. It also allows the direct sum of an identity matrix of any fixed size with the normalized biadjacency matrix of a regular bipartite graph of degree $d$ on two parts of size $d^2$, for sufficiently large $d$. The latter block contributes $d$ to the sum of squares and one to the sum of cubes. The threshold here is nonexplicit. The unrestricted conjecture remains open."),
+(r"with $\max_{ij} A_{ij}\to0$ and $S\to\infty$",r"with $\sum_{ij} A_{ij}^3=o(S)$ and $S\to\infty$"),
+(r"Here $\max_i s_i\le\max_{ij}A_{ij}\to0$.",r"Here $\sum_i s_i^2\le\sum_{ij}A_{ij}^3=o(S)$ by Cauchy–Schwarz in each row, using its sum one."),
+(r"+3\eta S+o(S)",r"+5\eta S+o(S)"),
+(r"S/n\le\max_i s_i\to0",r"S/n\le\sum_i s_i^2/S\to0"),
+(r"\log 2-3\eta",r"\log 2-5\eta"),
+(r"with maximum entry tending to zero",r"with $\sum_{ij} A_{ij}^3/S\to0$"),
+(r"The first is impossible by the",r"In the first case $\max_{ij}A_{ij}\to0$ since the sum of cubes tends to zero. That case is impossible by the"),
+])
+change('AUDIT',[(r"The [second theorem](small-entries.md) removes the sum-of-squares restriction on the small-entry assertion.",r"The [second theorem](small-entries.md) removes the sum-of-squares restriction on the small-entry assertion and allows large entries with sufficiently small share of the sum of squares."),(r"It still assumes small entries.",r"It assumes a small ratio of the sum of cubes to the sum of squares.")])
+change('README',[(r"[uniform small-entry theorem](small-entries.md) removes the Frobenius bound from the small-entry consequence below.",r"[moment theorem](small-entries.md) removes the Frobenius bound from the small-entry consequence below and also permits isolated large entries.")])

@@ -1,0 +1,66 @@
+from pathlib import Path
+p=Path('doc/PROOF.md')
+s=p.read_text()
+s=s.replace('**Theorem.** Fix a finite forest $`F`$ and nonnegative integers $`D,w`$.\nEvery finite simple graph $`G`$ of clique number at most $`w`$, with\nneighborhood Littlestone dimension at most $`D`$ and no induced copy\nof $`F`$, has chromatic number bounded in terms of $`D,w,F`$ alone.',r'''**Theorem.** For every finite forest $`F`$ and nonnegative integer
+$`D`$ there is a polynomial $`p_{D,F}`$ such that every finite simple
+graph $`G`$ of neighborhood Littlestone dimension at most $`D`$ and
+with no induced copy of $`F`$ satisfies
+
+```math
+ \chi(G)\le p_{D,F}(\omega(G)).
+```''')
+s=s.replace('Consequently the Gyárfás–Sumner conjecture holds on every edge-stable\nclass.', 'Consequently the **polynomial Gyárfás–Sumner conjecture** holds on\\nevery edge-stable class.'.replace('\\\\n','\\n'))
+s=s.replace('Assume\n$`w\\ge1`$ and that', 'Write $`w=\\omega(G)`$. Assume\\n$`w\\ge1`$ and that'.replace('Assume\\n','Assume\n'))
+s=s.replace('by $`C(r,b)`$ with $`D,w,T`$ understood.', 'by $`C(r,b)`$, a polynomial in $`w`$ with $`D,T`$ understood.')
+s=s.replace(r'M=\max\{2b+1,(b+1)L,w+L\}',r'M=(b+1)L')
+s=s.replace('Call a covering piece', 'In particular $`M\\ge2b+1`$. Call a covering piece')
+s=s.replace('**Interaction bound.** Draw an arc $`P\\to Q`$ on $`\\mathcal P`$ if','**Interaction bound.** For **distinct** $`P,Q\\in\\mathcal P`$, draw\\nan arc $`P\\to Q`$ if'.replace('draw\\nan','draw\nan'))
+i=s.index('If $`P\\to P`$')
+j=s.index('Consequently we can',i)
+s=s[:i]+s[j:]
+s=s.replace('of $`P(Y)`$, including $`Q=P(Y)`$, we have','of $`P(Y)`$ but **different from it**, we have')
+s=s.replace('## Tree growth in one coordinate of a color vector','''## Control of a prediction's intersection with its own piece
+
+So far we have a bound only between distinct predictions. We now
+handle the diagonal, paying a polynomial factor depending on $`w`$.
+
+For every $`P\\\\in\\\\mathcal P`$, choose a maximal clique in $`G[P]`$
+and number its vertices from one, separately for each prediction.
+For every $`u\\\\in P`$ record the index of one clique member nonadjacent
+to $`u`$. It exists by maximality, with $`u`$ itself an option when
+it belongs to the clique.
+
+For a vertex $`u`$, take the sorted list of indices recorded for it
+over all predictions containing it, padding with zeros to length $`b`$.
+This is possible by the incidence bound. Partition by this list, using
+at most $`(w+1)^b`$ parts. For one part $`B`$ and one fixed $`P`$,
+the indices recorded for $`P`$ by vertices of $`B\\\\cap P`$ all lie
+in the same list of at most $`b`$ positive numbers. We need not know
+which list position corresponds to $`P`$.
+
+If $`Y`$ predicts $`P`$, then each of those clique members belongs
+to $`P`$ and hence misses only a small subset of $`Y`$. Together
+these exceptions cover $`Y\\\\cap P\\\\cap B`$. Therefore
+
+```math
+ \\\\nu(Y\\\\cap P\\\\cap B)\\\\le b.
+```
+
+## Tree growth in one coordinate of a color vector'''.replace('\\\\','\\'))
+s=s.replace('Partition $`X`$ by a vector','Refine the partition of $`X`$ by a vector')
+s=s.replace('This gives at most $`(2b+2)^b`$\\nparts.', 'This gives at most\\n$`(w+1)^b(2b+2)^b`$ parts.'.replace('most\\n','most\n')).replace('This gives at most $`(2b+2)^b`$\nparts.','This gives at most\n$`(w+1)^b(2b+2)^b`$ parts.')
+s=s.replace('t(b+1)','t(2b+1)')
+i=s.index('these by incidence, and')
+j=s.index('A surviving candidate',i)
+s=s[:i]+r'''these by incidence. Each $`Q\ne P_x`$ costs at most one small set
+inside $`Y_x`$ by the interaction bound. The case $`Q=P_x`$ costs
+at most $`b`$ small sets since we are working in $`B`$. The total
+for this vertex is at most $`2b`$ small sets. In particular we
+excluded $`P_u`$, which contains $`u`$. '''+s[j:]
+s=s.replace(r'C(r,b)=\big((2b+2)h\big)^b',r'C(r,b)=\big((w+1)(2b+2)h\big)^b')
+s=s.replace('where $`K`$ is evaluated at the current $`b`$. The desired bound\nis $`C(D,1)`$. We make no claim of polynomial dependence on $`w`$.',r'''where $`K`$ is evaluated at the current $`r,b`$. In particular,
+neither $`K`$ nor the next cover size $`bK`$ depends on $`w`$.
+After $`D`$ steps we have the desired polynomial $`C(D,1)`$.''')
+s=s.replace('This recovers qualitative χ-boundedness','This recovers polynomial χ-boundedness').replace('gives an explicit polynomial in the clique number.', 'gives a smaller explicit exponent directly in the tuple dimension.')
+s=s.replace('holds on\\nevery','holds on\nevery')
+p.write_text(s)
