@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "babson-steingrimsson-integrality": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{REPOSITORY}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -177,6 +182,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
