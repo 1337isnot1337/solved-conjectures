@@ -12,4 +12,4 @@ The [earlier project work](https://github.com/1337isnot1337/solved-conjectures/i
 
 ## All orders under a condition on the two longest lengths
 
-The [middle-distance theorem](middle-distances.md) supplies two rare lengths for every order above four under a ratio and incidence condition. It bounds the total multiplicity excess over an interval of lengths when there are exceptional points. [Source comparison and exact checks](middle-audit.md).
+The [middle-distance theorem](middle-distances.md) supplies two rare lengths for every order above four under a ratio and incidence condition. It bounds the total multiplicity excess over an interval of lengths when there are exceptional points. The [minimum-separation theorem](middle-separation.md) removes the leaf restriction outside an explicit range, with no assumption on the ratio of the two largest lengths. [Source comparison and exact checks](middle-audit.md).

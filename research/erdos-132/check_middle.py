@@ -26,10 +26,9 @@ def check(points, stats):
     mult = Counter(dist2(x, y) for x, y in combinations(points, 2))
     top, second = sorted(mult, reverse=True)[:2]
     gap = top - second
-    if 9 * gap > second:
-        return {}
-    stats['within ratio'] += 1
-    middle = {d for d in mult if gap <= d and (top - d) ** 2 >= 4 * second * gap}
+    if 25 * gap <= 4 * second:
+        stats['within ratio'] += 1
+    middle = {d for d in mult if gap <= d and d * second >= (d + gap) ** 2}
     far = {x: max(dist2(x, y) for y in points) for x in points}
     active = {x for x in points if far[x] >= second}
     diameter = {x for x in active if far[x] == top}
@@ -47,11 +46,14 @@ def check(points, stats):
             if d in middle:
                 assert dot(x, t, y) >= 0
                 slots[d, side(x, t, y)].append(y)
-        for members in slots.values():
+        for (d, _), members in slots.items():
             assert len(members) <= 2
             if len(members) == 2:
                 y, z = sorted(members, key=lambda v: -dot(x, t, v))
                 assert y in leaves and z in diameter and z in witnesses[leaves[y]]
+                if 16*gap <= 3*second and 49*second <= 400*d <= 196*second:
+                    assert dist2(y, z)*second < 16*gap*gap
+                    stats['narrow interval doubles'] += 1
                 incidences[y, z].add(x)
                 stats['doubled sides'] += 1
     for centers in incidences.values():
@@ -62,11 +64,23 @@ def check(points, stats):
     sub = Counter(dist2(x, y) for x, y in combinations(active, 2))
     n = len(points)
     assert sum(max(0, sub[d] - len(active)) for d in middle) <= budget
-    if not middle:
+    if 25*gap <= 4*second and not middle:
         stats['empty interval'] += 1
         short = max(d for d in mult if d < gap)
         assert mult[short] <= n
-    if len(active) == n and not leaves:
+    least = min(mult)
+    if gap > least and (gap - least)**2 > 4*least*second:
+        classes = len({tuple(witnesses[x]) for x in diameter})
+        assert mult[least] <= n + 2*(n - len(active)) + 4 - classes
+        stats['neighbor classes'] += 1
+    if len(active) == n:
+        if (gap > least and (gap - least)**2 > 4*least*second):
+            stats['below gap'] += 1
+            assert mult[least] <= n
+        if least * second >= 16*gap**2:
+            stats['separated'] += 1
+            assert sum(v <= n for v in mult.values()) >= 2
+    if 25*gap <= 4*second and len(active) == n and not leaves:
         stats['theorem'] += 1
         assert all(mult[d] <= n for d in middle)
         assert sum(v <= n for v in mult.values()) >= 2
@@ -78,6 +92,11 @@ def main():
     y, z, w, t, x, other = (-13, 0), (13, 0), (-493, 360), (-480, -60), (0, 300), (0, 334)
     example = (y, z, w, t, x, other)
     assert check(example, stats)[y, z] == {x, other}
+    smaller = ((-25, 0), (25, 0), (-1881, 1392), (-1856, -232),
+               (0, 1160), (0, 1226))
+    assert check(smaller, stats)[smaller[:2]] == set(smaller[-2:])
+    check(((0, 0), (10001, 0), (9999, 200), (9750, 0), (9360, 2730)), stats)
+    assert stats['below gap'] and stats['narrow interval doubles'] >= 2
     # Take all subsets of a circle and a set with extra interior sites.
     circle = tuple((x, y) for x in range(-5, 6) for y in range(-5, 6)
                    if x*x + y*y == 25)

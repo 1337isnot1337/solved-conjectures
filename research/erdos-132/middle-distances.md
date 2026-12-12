@@ -4,7 +4,7 @@ This note treats [Erdős and Pach, Question 1, printed page 69](https://ems.pres
 
 ## A case valid at every order
 
-**Theorem.** Suppose the second-largest length is at least $3/\sqrt{10}$ times the diameter. Suppose also that each point satisfies at least one of the following conditions.
+**Theorem.** Suppose the second-largest length is at least $5/\sqrt{29}$ times the diameter. Suppose also that each point satisfies at least one of the following conditions.
 
 * It is an endpoint of a diameter.
 * It has at least two neighbors at the second-largest length.
@@ -12,11 +12,11 @@ This note treats [Erdős and Pach, Question 1, printed page 69](https://ems.pres
 
 Then the answer is yes, for every $n\ge5$. No convexity or genericity assumption is needed.
 
-In fact, after scaling the second-largest length to one and writing the diameter as $\Delta=\sqrt{1+h^2}$, **every** occurring length in $[h,1-h]$ is rare under these assumptions. The theorem includes the possibility that this interval contains no occurring length.
+In fact, after scaling the second-largest length to one and writing the diameter as $\Delta=\sqrt{1+h^2}$, **every** occurring length in $[h,U]$ where $U=(1+\sqrt{1-4h^2})/2$ is rare under these assumptions. The theorem includes the possibility that this interval contains no occurring length.
 
 ## A quantitative statement with exceptions
 
-Work at this scale with $0\lt h\le1/3$. For a point $x$ put $T_x=\max_p |p-x|$. Let $H$ consist of the points with $T_x\ge1$, and let $A$ be the diameter endpoints. Put $N=|H|$. Among $H\setminus A$, let $L$ consist of the points $y$ with just one unit neighbor $w_y$ and with $w_y\in A$. Define
+For the proposition allow $0\lt h\le1/2$. Then $[h,U]$ is the interval of $d\ge h$ satisfying $d(1-d)\ge h^2$. For the theorem, $h\le2/5$ ensures that $[h,U]$ contains $[h,2h]$ and $U\ge4/5$. For a point $x$ put $T_x=\max_p |p-x|$. Let $H$ consist of the points with $T_x\ge1$, and let $A$ be the diameter endpoints. Put $N=|H|$. Among $H\setminus A$, let $L$ consist of the points $y$ with just one unit neighbor $w_y$ and with $w_y\in A$. Define
 
 ```math
  Q=\sum_{y\in L} \deg_\Delta(w_y),
@@ -24,7 +24,7 @@ Work at this scale with $0\lt h\le1/3$. For a point $x$ put $T_x=\max_p |p-x|$. 
 
 where the degree counts neighbors at distance $\Delta$. Write $m_H(d)$ for the number of unordered pairs in $H$ at distance $d$.
 
-**Proposition.** For each $x\in H$ and $h\le d\le1-h$, at most two points of $H\setminus L$ are at distance $d$ from $x$. Moreover, summing over distinct occurring lengths in this interval,
+**Proposition.** For each $x\in H$ and $h\le d\le U$, at most two points of $H\setminus L$ are at distance $d$ from $x$. Moreover, summing over distinct occurring lengths in this interval,
 
 ```math
  \sum_d\max\{0,m_H(d)-N\}\le Q .
@@ -42,23 +42,36 @@ Fix $x\in H$ as origin. Choose a farthest point $t$ with $T=|t|=T_x$ and use its
 
 Thus the directions lie in a closed semicircle. Split it into two sides of the ray through $t$, assigning the ray itself to just one side. Suppose $y,z\in H$ at distance $d$ lie on the same side. Reflect if needed and name them so their angles satisfy $0\le\alpha\lt\beta\le\pi/2$.
 
-Take **any** farthest point $w$ from $y$, so $s=|w-y|\ge1$. We claim $|w-z|>s$. Suppose instead that $|w-z|\le s$. Then $w\cdot(z-y)\ge0$. Put $r=|w|$. We have $r\ge s-d\ge h$ and
+Take **any** farthest point $w$ from $y$, so $s=|w-y|\ge1$. We claim $|w-z|>s$. Suppose instead that $|w-z|\le s$. Then $w\cdot(z-y)\ge0$. Put $r=|w|$. We have $r\ge s-d\ge1-d>0$. Choose the angle $\gamma$ of $w$ in $[-\pi,\pi]$. Put $\theta=(\alpha+\beta)/2$. Since $z-y$ has direction $\pi/2+\theta$, the inequality $w\cdot(z-y)\ge0$ gives two possibilities.
+
+If $\gamma\le\theta-\pi$, the angle of $-w$ lies between zero and $\theta$. Since $\theta\lt\beta$, the diameter bound for $t,z$ gives
 
 ```math
- 2w\cdot t \ge r^2+T^2-\Delta^2 \ge 0.
+ 2T\cos\theta>2T\cos\beta \ge (d^2-h^2)/d\ge0 .
 ```
 
-The angle $\gamma$ of $w$ can therefore be chosen in $[-\pi/2,\pi/2]$. Since $z-y$ has direction $\pi/2+(\alpha+\beta)/2$, the first dot product forces $\gamma\ge(\alpha+\beta)/2$. Hence $w\cdot y/d\ge w\cdot t/T$. This gives
+It follows that
+
+```math
+ \Delta^2\ge |t-w|^2
+ \ge T^2+r^2+2Tr\cos\theta
+ >1+(1-d)(1-h^2/d)\ge\Delta^2 .
+```
+
+The last step uses $d(1-d)\ge h^2$.
+
+If $\gamma\ge\theta$, we have $\gamma\ge\alpha$ and hence $w\cdot y/d\ge w\cdot t/T$. Since $2w\cdot t\ge r^2+T^2-\Delta^2$, we get
 
 ```math
  \begin{aligned}
  1\le s^2
  &\le d^2+(1-d/T)r^2+(d/T)(\Delta^2-T^2)
- \\ &\le d^2+\Delta^2-dT \le 1+h^2-d(1-d)\lt 1 .
+ \\ &\le d^2+\Delta^2-dT
+ \le 1+h^2-d(1-d)\le 1 .
  \end{aligned}
 ```
 
-The last strict inequality uses $d(1-d)\ge h(1-h)>h^2$. This proves the claim. There are only two lengths at least one, so necessarily
+At least one step is strict. When $T=1$ one has $r\le T\lt\Delta$, and otherwise $T>1$. This proves the claim. There are only two lengths at least one, so necessarily
 
 ```math
  |w-y|=1,\qquad |w-z|=\Delta .
@@ -111,8 +124,8 @@ For each point and each length fix the two sides as above. Let $b(d)$ count the 
 
 The hypotheses say $N=n$ and $L$ is empty. If the interval contains an occurring length we are done.
 
-Otherwise some distance is less than $h$. To see this, if all distances were greater than $1-h$, their largest to smallest ratio would be less than or equal to $\sqrt{10}/2$. Any five planar points contain an angle of at least $108^\circ$. For a convex pentagon use the angle sum. A point on a side gives a straight angle, and at an interior point of a triangle containing it some angle is at least $120^\circ$. These alternatives cover nonconvex sets by triangulating their hull. The cosine rule at such an angle gives a ratio at least $2\sin(54^\circ)=(1+\sqrt5)/2>\sqrt{10}/2$.
+Otherwise some distance is less than $h$. To see this, if all distances were greater than $U\ge4/5$, their largest to smallest ratio would be less than or equal to $\sqrt{29}/4$. Any five planar points contain an angle of at least $108^\circ$. For a convex pentagon use the angle sum. A point on a side gives a straight angle, and at an interior point of a triangle containing it some angle is at least $120^\circ$. These alternatives cover nonconvex sets by triangulating their hull. The cosine rule at such an angle gives a ratio at least $2\sin(54^\circ)=(1+\sqrt5)/2>\sqrt{29}/4$.
 
-Let $a$ be the largest distance below $h$. The relation of being at distance at most $a$ is transitive, since $2a\lt2h\le1-h$ and no distance lies in $(a,1-h]$. It partitions the points into classes. Every pair at distance $a$ is diametral within its class, so the planar diameter bound gives at most $n$ such pairs in total. This completes the proof.
+Let $a$ be the largest distance below $h$. The relation of being at distance at most $a$ is transitive, since $2a\lt2h\le U$ and no distance lies in $(a,U]$. It partitions the points into classes. Every pair at distance $a$ is diametral within its class, so the planar diameter bound gives at most $n$ such pairs in total. This completes the proof.
 
-[Scope and checks](middle-audit.md) · [Research overview](README.md)
+[A necessary small scale without the leaf restriction](middle-separation.md) · [Scope and checks](middle-audit.md) · [Research overview](README.md)
