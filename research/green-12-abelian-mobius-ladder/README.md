@@ -4,6 +4,19 @@
 [Proof of a spectral sufficient condition](SPECTRAL.md) ·
 [Exact checks](verify.py) · [Scope and sources](SOURCES.md)
 
+**Quarter-density theorem, 12 December 2026.** The [new operator
+proof](QUARTER.md) establishes Sidorenko's inequality for every
+biregular host of density at least one quarter and all odd Möbius
+ladder lengths from five. This covers Green's ten-vertex question
+at these densities. See the [exact certificates and audit](QUARTER-CHECKS.md).
+
+**Sparse regimes.** The [low-moment bound](VARIANCE.md) applies
+even at arbitrarily low density with a large Fourier coefficient.
+The [separation examples](VARIANCE-CHECKS.md) explain how it
+complements the [optimized rooted test](MOMENT.md) and the spectral
+argument below. See also the [rooted operator audit](MOMENT-AUDIT.md).
+The unrestricted question remains open.
+
 **Partial result, 12 December 2026.** Let $A$ have density $p$ in a
 finite abelian group of order $N$. [Green's Problem 12, page 9](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9)
 asks whether at least $`p^{15}N^{10}`$ labelled tuples satisfy
