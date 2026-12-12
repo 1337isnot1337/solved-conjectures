@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Finite coverage in Sylver Coinage
+
+Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
+
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
