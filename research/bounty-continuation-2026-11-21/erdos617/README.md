@@ -76,3 +76,7 @@ The [earlier clique-residue record](https://erdosproblems.ai/wiki/research/erdos
 The audit has not located the full all-disjoint reduction or the connected q(q−1)<r combination in those records. That limited search result does not establish priority. The earlier [repository packing argument](../../../docs/erdos-gyarfas-balanced-coloring.md) assumes a sufficiently large packing and an appropriate independent set in the residue. The present restrictions do not discharge those assumptions. No complete proof, counterexample coloring, full-target Lean verification, submission, or payment is claimed.
 
 The [final source and scope audit](prior-work-and-scope-audit.md) records the exact prior overlap, reviewed hypotheses, current sponsor status, and limits of the search.
+
+## Continuation on 12 December 2026
+
+The [quadratic edge gap](surplus.md) uses the missing edges in each part of a minimizing partition. An induced set of $sr+1$ vertices in a hypothetical counterexample can have independence number at most $s$ in one color only if $r<10s(s-1)$. This is a separate written partial result with [exact checks](check_surplus.py) and [a source record](sources-20261212.md). The November review does not cover this continuation.
