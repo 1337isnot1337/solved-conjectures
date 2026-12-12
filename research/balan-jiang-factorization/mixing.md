@@ -1,105 +1,120 @@
-# Sparse orthogonal products on two prescribed sets
+# Orthogonal products of depth proportional to the squared logarithm
 
-This is a tool for the [positive factorization problem](README.md). A single product works at once for exponentially many prescribed pairs. The sets must be fixed independently of that product.
+Here is the mixing estimate used in the [path construction](paths.md). Each step only mixes pairs. A single product controls exponentially many prescribed pairs at once. The sets must be fixed independently of that product.
 
-**Lemma.** Let $`N=2^p`$ and fix $`0\lt\delta\lt1`$. There are positive constants $`C_1,C_2,c`$ depending only on $`\delta`$. Let $`m=\lceil C_1p^7\rceil`$ and let $`B`$ be the smallest power of two at least $`C_2p^{10}`$. For all sufficiently large $`p`$, take $`m`$ independent steps, each a uniform signed permutation followed by a fixed block diagonal orthogonal matrix. Each block is a normalized Walsh matrix of order $`B`$. Write $`U`$ for their product in time order. Given any two subsets of the real Euclidean unit ball with at most $`\exp(cN/p^8)`$ members each, with probability tending to one,
+**Lemma.** Let $`N=2^p`$ and fix $`0\lt\delta\lt1`$. There are positive constants $`C_1,c`$ depending only on $`\delta`$. Each step independently takes a uniform signed permutation, applies the orthogonal transformation
+
+```math
+ (a,b)\longmapsto ((a+b)/\sqrt2,(a-b)/\sqrt2)
+```
+
+on consecutive pairs, then takes another independent uniform signed permutation. Let $`U`$ be the product in time order of $`m=\lceil C_1p^2\rceil`$ steps. Given any two subsets of the real Euclidean unit ball with at most $`\exp(cN)`$ members each, with probability tending to one,
 
 ```math
  |\langle Ux,y\rangle|\le\delta
  \qquad\text{for every pair from the two sets}.
 ```
 
-The failure probability bound is uniform in the sets. No assertion of convergence to Haar measure is needed.
+The failure probability bound is uniform in the sets. The proof first controls trajectories starting from flat vectors. A Gram matrix estimate then gives a conclusion for **all** inputs, including ones chosen after seeing the matrices.
 
-## One step
+## Counting large coordinates along a trajectory
 
-Write $`h_s(x)`$ for the Euclidean norm of the $`s`$ largest absolute coordinates of $`x`$, with $`h_0=0`$. For any fixed $`z`$ of norm at most one and maximum coordinate modulus at most $`a`$, let $`F=h_s(Vz)`$ for one step $`V`$. We will use
+Write $`U_t`$ for the product through step $`t`$, starting with $`U_0=I`$. A flat test of size $`s`$ has $`s`$ nonzero entries, each $`\pm1/\sqrt{s}`$. For any start time $`i\in\{0,\ldots,m-1\}`$ and flat test $`v`$ follow $`x_t=U_t U_i^T v`$ for $`0\le t\lt m`$. We go both forwards and backwards from $`i`$. The inverse steps have the same law, since the pair transformation is symmetric and the two signed permutations are independent.
+
+For any dyadic $`1\le r\le N/256`$ let $`M_r(x)`$ count entries of modulus at least $`1/\sqrt r`$. With probability tending to one, simultaneously for all those $`r`$, all dyadic $`1\le s\le N/256`$, start times and flat tests,
 
 ```math
- \mathbb E F\le [3s(a^2/B+1/N)]^{1/4},
- \qquad
- \mathbb E \exp(\lambda(F-\mathbb E F))\le
- \exp(12\lambda^2a^2)\quad(\lambda\ge0).
+ \sum_{t=0}^{m-1} M_r(x_t)
+ \le C\big(r+s+mr\sqrt{r/N}\big).
  \tag{1}
 ```
 
-For the first estimate, condition on the permutation. If a block receives squared mass $`w`$, each of its output coordinates has fourth moment at most $`3w^2/B^2`$ by expanding the fourth power in independent signs. The expected sum of the squared masses squared, $`\mathbb E\sum w^2`$, is at most $`a^2+(B-1)/(N-1)`$. The diagonal contribution is bounded by $`\sum z_i^4`$, and two distinct input positions land in the same block with probability $`(B-1)/(N-1)`$. Now $`F^4\le s\sum_i (Vz)_i^4`$.
+Here and below $`C`$ denotes absolute constants.
 
-Here are details of the concentration estimate. For positive $`Z`$ put $`\mathcal E(Z)=\mathbb E[Z\log Z]-\mathbb E[Z]\log\mathbb E[Z]`$, and put $`D(u,v)=u\log(u/v)-u+v`$. For a uniform permutation of $`N`$ objects and any positive function $`Z`$ of that permutation, write $`Z^{ij}`$ for the value after interchanging positions $`i,j`$. Then
+To prove this, consider one direction of time and one step starting from a unit vector $`x`$. The pairs of inputs form a uniform perfect matching. Call a pair a collision if both moduli exceed $`1/(8\sqrt r)`$, and let $`Z`$ count these collisions. Put
 
 ```math
- \mathcal E(Z)\le \frac{2}{N}\sum_{i\lt j}\mathbb E D(Z,Z^{ij}).
+ \Phi_r(x)=\sum_j\min(4r x_j^2,1).
+```
+
+For the output $`x'`$ we have
+
+```math
+ \Phi_r(x')-\Phi_r(x)\ge \tfrac12 M_r(x)-3Z .
  \tag{2}
 ```
 
-Induct from $`N=1`$. Condition on the object at a given position $`i`$. The entropy splits into the mean conditional entropy and the entropy of the conditional means. Averaged over $`i`$, the first part is bounded by the sum in (2) with coefficient $`2(N-2)/(N(N-1))`$, by induction on the remaining positions. For the second part, if the conditional means are $`u_j`$ indexed by objects, concavity of the logarithm bounds their entropy by $`N^{-2}\sum_{j,k}D(u_j,u_k)`$. Couple the two conditional permutations by swapping the two objects. Joint convexity of $`D`$ (its Hessian is positive semidefinite) bounds this last average by $`N^{-1}\sum_l\mathbb E D(Z,Z^{il})`$ for the fixed position $`i`$. Averaging over positions adds $`2/N^2`$ to the coefficient, proving (2).
+Indeed, scale both entries of a pair by $`2\sqrt r`$, and write their moduli as $`a\ge b`$. On a noncollision $`b\le1/4`$. If $`a\ge2`$, both outputs have modulus greater than one and the gain is at least $`15/16`$. Otherwise the gain is still nonnegative. This is immediate by conservation of squared norm if neither output exceeds the cap. If the larger output exceeds one then $`a+b>\sqrt2`$, so $`(a-b)/\sqrt2\ge b`$, and the two capped squares pay for the input. A collision can lose at most two and contributes at most two to $`M_r`$. This proves (2).
 
-For independent signs and a permutation, the right side of (2) gains at most $`\sum_i\mathbb E D(Z,Z^{i})`$, where the superscript $`i`$ denotes changing sign $`i`$. Indeed condition successively on the signs, using the same two-term entropy splitting and joint convexity for the conditional means. For a single uniform sign the two-mean bound above is already sufficient.
-
-Apply this to $`Z=\exp(\lambda F)`$. For any of these involutions, writing a prime for the transformed values, symmetry gives
+At most $`64r\le N/4`$ input positions are eligible for a collision. Conditionally on the trajectory so far,
 
 ```math
- \mathbb E D(Z,Z')=\tfrac12\mathbb E[(Z-Z')(\log Z-\log Z')]
- \le \lambda^2\mathbb E[Z(F-F')_+^2].
+ \mathbb E\binom Zl \le \frac1{l!}\left(\frac{C r^2}{N}\right)^l .
 ```
 
-At the current signed permutation, $`F`$ is attained by a linear functional of norm at most one on the signed permuted vector, since $`h_s`$ is the supremum against unit vectors on at most $`s`$ coordinates. Write $`w`$ for its coefficient vector after absorbing the current signs. Using that same functional at each changed point, a transposition has positive drop at most $`2a|w_i-w_j|`$ and a sign change at most $`2a|w_i|`$. As $`\sum_{i\lt j}(w_i-w_j)^2\le N`$, the entropy is at most $`12\lambda^2 a^2\mathbb E Z`$. For $`\psi(\lambda)=\log\mathbb E Z`$ this bounds the derivative of $`\psi(\lambda)/\lambda`$ by $`12a^2`$. Integrating from zero gives (1).
+In fact a fixed collection of $`l`$ disjoint pairs occurs with probability $`1/((N-1)(N-3)\cdots(N-2l+1))`$. Use $`2l\le64r`$ and at most $`(64r)^{2l}/l!`$ candidate collections. Larger $`l`$ give zero. Expanding $`(1+(e^\theta-1))^Z`$ therefore bounds the conditional exponential moment by $`\exp(C(e^\theta-1)r^2/N)`$. Multiply these bounds by successive conditioning over at most $`m`$ steps.
 
-## How often can a trajectory concentrate?
-
-Let $`U_t`$ be the product through step $`t`$, starting with $`U_0=I`$. Fix an arbitrarily small constant $`\eta>0`$. We show that with probability tending to one,
+With $`\theta=\tfrac12\log(N/r)`$, Markov's inequality gives, except with probability at most $`\exp(-10s\log(eN/s))`$,
 
 ```math
- \frac1m\sum_{t=0}^{m-1} h_K(U_t x)^2\le\eta
- \qquad(\|x\|_2\le1),
+ \sum Z\le C\left(mr\sqrt{r/N}+
+ \frac{s\log(eN/s)}{\log(N/r)}\right).
+```
+
+The quotient is $`O(r+s)`$. For $`r\le s`$ compare logarithms, and for $`r>s`$ use monotonicity of $`u\log(eN/u)`$ on $`(0,N]`$. There are $`2^s\binom Ns\le(2eN/s)^s`$ tests of size $`s`$. The union over both directions, all tests, times and scales has failure probability tending to zero. Finally $`0\le\Phi_r\le4r`$. Sum (2) separately in the two directions and allow up to $`r`$ large entries at each final time. This gives (1).
+
+## Flat tests and arbitrary inputs
+
+For a unit vector $`x`$ write $`|x|_{(j)}`$ for the decreasing list of moduli, $`h_s(x)`$ for the Euclidean norm on the first $`s`$ ranks, and
+
+```math
+ g_s(x)=\frac1{\sqrt s}\sum_{j=1}^s |x|_{(j)} .
+```
+
+This last quantity is the maximum inner product with a flat test of size $`s`$. For any trajectory starting at such a test, (1) gives
+
+```math
+ \sum_{t=0}^{m-1} g_s(x_t)
+ \le C\left(\sqrt m + m(s/N)^{1/6}\right).
  \tag{3}
 ```
 
-where $`K`$ is the largest power of two at most $`c_0N/p^8`$. Here $`c_0`$ is sufficiently small and $`C_1,C_2`$ sufficiently large depending on $`\eta`$.
-
-Use each dyadic $`s\le K`$, put $`R=C_0p^2`$ and $`u=\lfloor s/R\rfloor`$. Call a flat test at scale $`s`$ a vector with $`s`$ nonzero entries, each $`\pm1/\sqrt s`$. Start at any time $`i\lt m`$ from a fixed such test $`v`$. Set $`x_t=U_t U_i^T v`$ for $`i\le t\le m`$. Remove the largest $`u`$ coordinates in modulus from $`x_t`$, getting $`z_t`$ with $`\|z_t\|_\infty^2\le1/(u+1)\le R/s`$. Set $`F_t=h_s(V_{t+1}z_t)`$, where $`V_{t+1}`$ is the next step. The triangle inequality gives
+To see this, coordinates smaller than $`16/\sqrt N`$ contribute at most $`16m\sqrt{s/N}`$. Group the others into dyadic ranges from $`1/\sqrt r`$ to $`\sqrt{2/r}`$ for $`r\le N/256`$. Their contribution is at most
 
 ```math
- h_s(x_{t+1})^2\le h_u(x_t)^2+2F_t.
+ C\sum_r \frac{\min\{ms,mr,r+s+mr\sqrt{r/N}\}}{\sqrt{sr}} .
 ```
 
-Indeed both norms are at most one and their difference is at most $`F_t`$. The conditional mean of $`F_t`$ is bounded by $`d=[3(R/B+K/N)]^{1/4}`$. Multiplying the conditional exponential bounds (1) and applying Markov's inequality gives, for $`r>0`$,
+For $`r\le s`$, the portion from $`r+s`$ is bounded by $`C\sum_{r\le s}\min(mr,s)/\sqrt{sr}=O(\sqrt m)`$ by splitting at $`s/m`$. The last term costs $`O(m\sqrt{s/N})`$ by a geometric sum. For $`r>s`$ the first portion uses $`\min(ms,r)`$ and splits at $`ms`$, again giving $`O(\sqrt m)`$. For the last term put $`a=s/N`$, $`u=r/N`$. It costs at most
 
 ```math
- \Pr\left(\sum_{t=i}^{m-1} F_t>md+mr\right)
- \le \exp(-msr^2/(48R)).
+ Cm\sum_{u>a}\min\{\sqrt{a/u},u/\sqrt a\}
+ =O(m a^{1/6})
 ```
 
-Take $`r=20\sqrt{Rp/m}`$. The upper bound survives a union over all $`m`$ start times, all scales and all $`2^s\binom Ns\le(2N)^s`$ tests at each scale. Thus with probability tending to one, simultaneously,
+by splitting at $`u=a^{2/3}`$.
 
-```math
- \sum_{t=i}^{m-1}\big(h_s(x_t)^2-h_u(x_t)^2\big)\le 1+2m(d+r).
- \tag{4}
-```
-
-To pass to arbitrary inputs, choose **any** sequence of flat tests $`v_t`$ of scale $`s`$, even after seeing the matrices. The Gram matrix of $`U_t^T v_t`$ has entries above the diagonal given by the inner products of the trajectory starting at $`v_i`$ with the later tests $`v_t`$. A test has norm at most $`\sqrt{u/s}`$ on the top $`u`$ coordinates. Consequently
-
-```math
- |\langle x_t,v_t\rangle|^2
- \le 2/R+2\big(h_s(x_t)^2-h_u(x_t)^2\big).
-```
-
-The last difference bounds the squared norm on the remaining test support **when the test uses the top $`s`$ positions**. For a general test first replace its inner product in absolute value by $`s^{-1/2}`$ times the sum of the largest $`s`$ moduli, then use that bound. By (4) and symmetry the squared Frobenius norm of the Gram matrix is at most $`m^2(4/R+4/m+8(d+r))`$. Its operator norm is at most its Frobenius norm. Hence for any unit $`x`$, taking the maximizing flat test at each time gives
+Choose **any** flat tests $`v_t`$ of size $`s`$ at the different times and form the Gram matrix of $`U_t^T v_t`$. The absolute row sum in row $`i`$ is bounded by the left side of (3) for the trajectory starting at $`v_i`$. Hence the operator norm is bounded by the right side. This argument needs no union bound over the sequences of tests. For arbitrary unit $`x`$ take a maximizing test at each time. The squared operator norm of the matrix with rows $`v_t^T U_t`$ is the norm of that Gram matrix. Consequently
 
 ```math
  \frac1m\sum_{t=0}^{m-1} g_s(U_t x)^2
- \le \sqrt{4/R+4/m+8(d+r)},
- \qquad g_s(z)=\frac1{\sqrt s}\sum_{j=1}^s |z|_{(j)},
+ \le C\left(m^{-1/2}+(s/N)^{1/6}\right).
 ```
 
-where the moduli are listed in decreasing order. Indeed the squared operator norm of the matrix with rows $`v_t^T U_t`$ equals the norm of that Gram matrix.
+For dyadic $`K`$ we have $`h_K(z)^2\le2\sum_{s\le K}g_s(z)^2`$ over dyadic scales, by bounding ranks $`s+1`$ through $`2s`$ by the mean of the first $`s`$ moduli and including the first rank separately. Thus simultaneously for all $`\|x\|_2\le1`$,
 
-Now $`h_K(z)^2\le 2\sum_{s\le K}g_s(z)^2`$ over dyadic scales, by bounding ranks $`s+1`$ through $`2s`$ by the mean of the first $`s`$ moduli and including the first rank separately. There are at most $`p+1`$ scales. First increase $`C_0`$, then decrease $`c_0`$ and increase $`C_2,C_1`$. Each of $`1/R,d,r`$ is then at most an arbitrarily small constant times $`p^{-2}`$. This proves (3).
+```math
+ \frac1m\sum_{t=0}^{m-1} h_K(U_t x)^2
+ \le C\left((p+1)/\sqrt m+(K/N)^{1/6}\right).
+ \tag{4}
+```
+
+Take $`K`$ the largest power of two at most $`c_0N`$. Choose $`c_0\le1/256`$ sufficiently small and $`C_1`$ sufficiently large that the right side is at most $`\delta^2/16`$.
 
 ## A cut with independent signs
 
-Take $`\eta=\delta^2/16`$. Realize each step as an extra independent diagonal sign matrix followed by an independent step of the original law. This has the same distribution. For any fixed input of norm at most one, (3) supplies a time before an extra diagonal at which the top $`K`$ norm is at most $`\delta/4`$.
+Realize each step as an extra independent diagonal sign matrix followed by an independent step of the original law. This has the same distribution. For every input of norm at most one, (4) supplies a time before an extra diagonal at which the top $`K`$ norm is at most $`\delta/4`$.
 
-For a **fixed** time and pair $`x,y`$, condition on everything except the diagonal there. The input to that diagonal and the test transported back through the remaining steps are then fixed. If the top $`K`$ norm of the input is at most $`\delta/4`$, those coordinates contribute at most $`\delta/4`$ in absolute value. On the remaining coordinates the sum of squares of the sign coefficients is at most $`1/K`$. The probability of an absolute inner product above $`\delta`$ together with this top-norm condition is at most $`2\exp(-\delta^2 K/8)`$ by the sign exponential bound $`\cosh(t)\le e^{t^2/2}`$.
+For a **fixed** time and pair $`x,y`$, condition on everything except the diagonal there. The input to that diagonal and the test transported back through the remaining steps are then fixed. If the top $`K`$ norm of the input is at most $`\delta/4`$, those coordinates contribute at most $`\delta/4`$ in absolute value. On the remaining coordinates the sum of squares of the sign coefficients is at most $`1/K`$. The probability of an absolute inner product above $`\delta`$ together with this top-norm condition is at most $`2\exp(-\delta^2 K/8)`$ by $`\cosh(t)\le e^{t^2/2}`$.
 
-Sum this probability over the $`m`$ possible times and all pairs. The sum tends to zero for sufficiently small $`c`$. Add the failure probability of (3) only once. This proves the lemma.
+Sum this probability over the $`m`$ possible times and all pairs. The sum tends to zero for sufficiently small $`c`$. Add the failure probability of (4) only once. This proves the lemma.
