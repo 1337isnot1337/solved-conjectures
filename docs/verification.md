@@ -10,7 +10,7 @@ Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dime
 
 ## Essential subsets in integer bases
 
-Run `python3 -I -B results/hegarty-essential-subsets/check.py` for the residue overlap example, linear forms on the plane modulo three, seven binary examples, twelve product quotients and every designated deletion and one-term restoration in those examples. The [proof and check record](../results/hegarty-essential-subsets/REVIEW.md) separates these examples from the asymptotic argument.
+Run `python3 -I -B results/hegarty-essential-subsets/check.py` for the residue overlap example, linear forms on the plane modulo three, seven binary examples, twelve product quotients and every designated deletion and one-term restoration in those examples. Run `python3 -I -B results/hegarty-essential-subsets/check_diameters.py` for the direct order computations, norm exclusions, diagrams and mixed-radix examples. The [proof and check record](../results/hegarty-essential-subsets/REVIEW.md) separates these examples from the asymptotic argument.
 
 ## Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
 
