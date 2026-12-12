@@ -4,7 +4,7 @@
 
 ## A sharp partial result
 
-The [square-factor theorem](SQUARES.md) proves the conjectured bound for every cubic graph whose vertices partition into squares, allowing chords. In this class it also characterizes equality. The connected equality graphs are exactly the [joined three-square examples](TIGHT-FAMILY.md), including the original example. A [finite check](check_squares.py) compares the classification with exact cycle-space optima.
+The [short-factor theorem](SHORT-FACTORS.md) proves the bound if the vertices partition into triangles and squares, allowing chords and bridges. Any triangle in the chosen factor forces strict inequality. For the [square-factor case](SQUARES.md), the connected equality graphs are exactly the [joined three-square examples](TIGHT-FAMILY.md), including the original example. The [mixed](check_short_factors.py) and [square](check_squares.py) checks compare these statements with exact cycle-space optima.
 
 ## The bridge part is exactly a one-terminal inequality
 
