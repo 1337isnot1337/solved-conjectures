@@ -13,6 +13,8 @@ This removes low ranks in the [centered code formulation](https://github.com/Yes
 
 The [two-code test](MOD33.md) gives a separate equivalence using minimum vectors of a pair of lattices built from the full ternary and eleven-element projections. The existence of a passing pair is open. The [two projected triangle lattices](PROJECTIONS.md) give a limitation of the approach. After separate membership tests, matching the two projections of an integer combination has only a seven-primary obstruction.
 
+The [eleven-class shell identity](ELEVEN.md) forces at least 466 further labels with entries between minus one and two in every maximal seven-extension of the positive projection lattice. It also gives a signed count on the singular points of its discriminant space.
+
 ## 1. Lift the point labels
 
 Each edge is in one triangle, so each vertex lies in seven and there are 231 triangles. Put $`G=BB^\mathsf{T}=A+7I`$. The integer identity $`A^2+A=12I+2J`$ gives
