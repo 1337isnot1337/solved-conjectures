@@ -87,6 +87,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "erdos-primitive-sequence",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -136,6 +137,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",

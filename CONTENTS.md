@@ -18,6 +18,12 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 - [An exact power-rank formula for a rank-six recurrence](docs/rank-six-power-ranks/). Principia Math in Progress refuted the particular-rank clause of Conjecture 5.3 in September with a rank-eight recurrence whose power ranks detect perfect squares. Both proofs use the same eventual-quasipolynomial interpretation. The result here gives a separate rank-six sequence and its exact power ranks for every exponent at least 49. [Earlier proof](https://github.com/PrincipiaMathOrg/math-solutions/blob/47371706c400c79d06e3fb62190fcf6f7a725c85/site-backup/mathdb-366795/mathdb-366795-solution.tex).
 - [Gamma moments, log-concavity and real zeros for weighted complete graphs](docs/weighted-complete-graph-moments/). The Omega Institute published the complete-graph answer to González D’León–Wachs Question 7.1 on 23 November 2026, before this repository’s 24 November publication. Its polynomial factor is the normalized associated Laguerre polynomial in equation (4) here. The Gamma-moment representation, strict coefficient log-concavity and exact real-zero count are the scope of this supplement. [Earlier proof](https://github.com/the-omega-institute/trureturing/pull/33676).
 
+## Primitive sets and divisibility
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/) | A convergent series characterizes the exponent sequences with gaps bounded below by a fixed fraction of their average gap. A finite transport criterion applies to arbitrary cutoffs. Unranked supplement to an earlier exact enumeration for the prescribed-density part of Erdős 892. | ⬜ Not formalized | [Threshold](results/erdos-primitive-sequence/counting-test.md) · [Transport](results/erdos-primitive-sequence/transport.md) · [Audit](results/erdos-primitive-sequence/REVIEW.md) |
+
 ## Open complexity research
 
 See the [working catalogue on `research`](https://github.com/1337isnot1337/solved-conjectures/blob/research/CONTENTS.md#open-complexity-research) for current campaigns and records. They are not solved-result entries.
