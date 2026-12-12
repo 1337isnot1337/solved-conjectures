@@ -2,9 +2,9 @@
 
 [Joint tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Sources and scope](SOURCES.md) · [Proof of the degree reduction](DEGREE.md)
 
-**Research draft, 11 December 2026.** Neither the exact constant nor the proposed transversal inequality is proved here. No independent review or Lean check of this draft.
+**12 December 2026.** The [new argument](GENERAL.md) proves Ouahchi's proposed transversal inequality in full generality. Its [finite checks](check_general.py) build on the [sparse I11 proof](../erdos-757-stability/THIRTY-THREE.md). There has been no independent review or Lean verification. The exact density in Erdős 757 remains open.
 
-[Erdős 757](https://www.erdosproblems.com/757) asks for the best fraction of a finite set of real points that can always be retained with all positive distances distinct, assuming that any four points determine at least five distances. The [constant 5b ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) gives bounds 8/15 and 5/9.
+[Erdős 757](https://www.erdosproblems.com/757) asks for the best fraction of a finite set of real points that can always be retained with all positive distances distinct, assuming that any four points determine at least five distances. The [constant 5b ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the 7/13 report and the 5/9 construction. Our sparse theorem gives 6/11.
 
 The three-term progressions form a linear triple system without the configuration $F_7$ defined in the proof. Write $n,m,c$ for its nonisolated points, triples and nonempty components. A Sidon subset is the complement of a transversal. [Amin Ouahchi, section 8](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/main/paper.tex) asks about the inequality
 
@@ -12,7 +12,7 @@ The three-term progressions form a linear triple system without the configuratio
 11\tau \le 3n+2m+c
 ```
 
-for **all** linear triple systems free of this configuration. In a progression system the middles are distinct, and neither extreme of any component can be a middle. Hence $m\le n-2c$, and a positive answer would give a Sidon subset of size at least $`(6N+3c)/11`$ among all $N$ points, including isolates.
+for **all** linear triple systems free of this configuration. In a progression system the middles are distinct, and neither extreme of any component can be a middle. Hence $m\le n-2c$, and the general theorem gives a Sidon subset of size at least $`(6N+3c)/11`$ among all $N$ points, including isolates.
 
 ## A shorter radius and a stronger gain
 
@@ -26,6 +26,6 @@ Combining the [parallel local cover argument](../erdos-757-stability/UNIFORM.md)
 
 In a counterexample with as few edges as possible the maximum degree is at most **four**. Degree four forces a split into exactly two equality cases of very different roles. The argument uses a construction with two copies of a system with two specified points, followed by a matching argument. The earlier calculation in [Open Problems Lab, section 2](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths) gives degree at most six for this version. Its degree-three bound concerns a different inequality with extra sparsity.
 
-## What remains
+## Completion of the degree reduction
 
-The two-copy construction needs a size comparison. It does not prove that every equality case has flexible minimum transversals. Next, analyze the larger component of a degree-four split and the case in which deleting a degree-three point leaves a connected system. This argument uses no ordering of the original real points.
+The [general proof](GENERAL.md) avoids the two-copy size comparison. First we show that a minimum counterexample to the critical bound would be regular with every proper edge family missing at least two edges sparse. The proof rules out a triangle by a three-point deletion and a neighbourhood calculation. In the triangle-free case a deletion following a shortest cycle maintains criticality, minimum degree two and small slack until the cycle closes. The incompatible leaf in the degree-four argument can then be confined to a single triple by replacement, giving a contradiction.
