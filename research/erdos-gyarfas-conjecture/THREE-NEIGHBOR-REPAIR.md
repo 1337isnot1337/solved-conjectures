@@ -13,6 +13,8 @@ The following restrictions hold.
 
 The ring length bound in item 3 will follow from a separate statement about arbitrary disjoint 6- and 10-cycles with external matching edges. It does not bound the order. Overlaps of the covering cycles and longer cycles remain substantial obstacles.
 
+The [two-ring supplement](TWO-RING-OFFSETS.md) gives restrictions on pairs of equal-size rings, including a reason that certain changes of order between the links must overlap. It excludes a cover consisting of just two rings of length at most 66 by checking only cycles using two or four links.
+
 ## Deleting a vertex
 
 Fix any vertex $v$. Its neighbors induce a matching together with isolated vertices. No vertex outside the closed neighborhood is adjacent to more than one neighbor of $v$. Both assertions follow from the absence of a square.
