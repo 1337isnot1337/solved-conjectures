@@ -1,6 +1,6 @@
 # Extensions of the square-minus-one construction
 
-**Partial result on [Erdős 85](https://www.erdosproblems.com/85).** Write $f(n)$ for the least minimum degree forcing a four-cycle at order $n$. The known binary construction gives $`f(q^2-1)\ge q+1`$ for every power of two $q$. The question is whether $`f(n+1)<f(n)`$ for unbounded $n$. See [Walters et al., `5](https://zenodo.org/records/23519149) and the [scope and source check](RIGIDITY-AUDIT.md).
+**Partial result on [Erdős 85](https://www.erdosproblems.com/85).** Write $f(n)$ for the least minimum degree forcing a four-cycle at order $n$. The known binary construction gives $`f(q^2-1)\ge q+1`$ for every power of two $q$. The question is whether $`f(n+1)<f(n)`$ for unbounded $n$. See [Walters et al., Section 5](https://zenodo.org/records/23519149) and the [scope and source check](RIGIDITY-AUDIT.md).
 
 We classify **all** graphs sufficiently close to the construction, even with a small increase in the number of vertices and only a minimum-degree requirement. In this range the added vertices must occur in pairs. Thus a witness of minimum degree $q$ at order $`q^2`$ must be far from every labelling of that construction. This does not exclude a distant witness.
 
