@@ -142,6 +142,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Hard-core occupancy and the degree sequence
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the individual degrees. Equality characterizes disjoint unions of cliques. | ⬜ Not formalized | [Proof](results/davies-kang-occupancy/PROOF.md) · [Comparison of squares](results/davies-kang-occupancy/SQUARES.md) · [Scalar estimate](results/davies-kang-occupancy/SCALAR.md) · [Sources and audit](results/davies-kang-occupancy/AUDIT.md) · [Checks](results/davies-kang-occupancy/check.py) |
+
 ## Correspondence packing
 
 | Result | Scope | Lean status | Evidence |
@@ -575,6 +581,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | Proved for every connected graph on at least three vertices; the only graphs with singleton spectra are matchings with isolates. | Not formalized | [Proof](results/oriented-general-position-spectrum-nonconstancy/PROOF.md) · [Audit](results/oriented-general-position-spectrum-nonconstancy/AUDIT.md) · [Exact checker](results/oriented-general-position-spectrum-nonconstancy/verify.py) |
 | [Welton–Khudairi–Tuite lower general position product conjecture](results/welton-khudairi-tuite-lower-gp-product/) | Later derivation of a disproof first published by [River Zhang on Zenodo, 15 October 2026](https://doi.org/10.5281/zenodo.23383004). Unranked; not counted as a new resolution. False with an unbounded gap. Both connected factors can have lower general position number at least any given $M\ge7$, but their Cartesian product has a maximal general position set of six vertices. | Not formalized | [Proof](results/welton-khudairi-tuite-lower-gp-product/PROOF.md) · [Audit](results/welton-khudairi-tuite-lower-gp-product/AUDIT.md) · [Exact checker](results/welton-khudairi-tuite-lower-gp-product/verify.py) |
 
+## A renewal characterization of exponential functionals
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Not formalized | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) |
+
 ## Matching excess and plane-partition polynomials
 
 | Problem | Result | Formalization | Evidence |
@@ -733,6 +745,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
 | [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Not formalized | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) |
+
+## Exponential functionals of Lévy processes
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. | Not formalized | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) |
 
 ## Radial kernels in BCS theory
 
@@ -930,6 +948,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 | [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | Proves a uniform vertex-transversal bound for prescribed pairs at congestion two on all undirected supply graphs. The [prescribed-parity theorem](results/chen-prescribed-parity-exact-one-marker/) answers the second question. | Not formalized | [Proof](results/chen-parity-free-exact-one-marker/PROOF.md) · [Sources](results/chen-parity-free-exact-one-marker/SOURCES.md) · [Independent review](results/chen-parity-free-exact-one-marker/REVIEW.md) · [Flow replay](results/chen-parity-free-exact-one-marker/verify.py) |
 | [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | Disproves claw-free path-perfectness and answers the exact forbidden-star question with three leaves. | Not formalized | [Proof](results/cameron-clow-claw-free-path-perfect/PROOF.md) · [Source audit](results/cameron-clow-claw-free-path-perfect/SOURCES.md) · [Independent review](results/cameron-clow-claw-free-path-perfect/REVIEW.md) · [Finite checks](results/cameron-clow-claw-free-path-perfect/verify.py) |
 | [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | The minimum positive excess grows at every fixed even girth from eight on. Zero is excluded outside eight and twelve for large degree. Odd-girth excess and diameter defect have power lower bounds at every fixed radius from three on. At diameter three the defect is $`\Omega(d^{4/5})`$. | Not formalized | [Even girth](results/moore-fixed-radius/EVEN.md) · [Odd girth and diameter](results/moore-fixed-radius/PROOF.md) · [Diameter three](results/moore-fixed-radius/diameter-three/TRACE-NORM.md) · [Sources and checks](results/moore-fixed-radius/SOURCES.md) |
+| [Chen’s diameter bound for neighbor counts](results/chen-diameter-conjecture/) | Unranked supplement. [Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58) covers the unbounded-label reading on empty distance layers. For $`2\le c\le k`$ and $`a\le c`$, proves $`O_s(k/c)`$ diameter. Improves this to $`O_s(\log k/\log c)`$ when $`s,c\ge3`$. | ⬜ Not formalized | [Proof](results/chen-diameter-conjecture/PROOF.md) · [Author checks and sources](results/chen-diameter-conjecture/REVIEW.md) · [Transport tests](results/chen-diameter-conjecture/check.py) |
 | [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | Constructs an infinite family of 2K₂-free critical graphs with a one-color gap, refutes the P₅-free conjecture, and makes five the exact forbidden-path order. | Not formalized | [Proof](results/cameron-clow-twok2-free-path-perfect/PROOF.md) · [Source audit](results/cameron-clow-twok2-free-path-perfect/SOURCES.md) · [Independent review](results/cameron-clow-twok2-free-path-perfect/REVIEW.md) · [Prior selector construction](results/cameron-clow-twok2-free-path-perfect/SELECTORS.md) · [Finite checks](results/cameron-clow-twok2-free-path-perfect/verify.py) |
 | [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | Every co-diamond-free graph is path-perfect, with a Hamilton path in every vertex-critical induced obstruction. | Not formalized | [Proof](results/cameron-clow-co-diamond-path-perfect/PROOF.md) · [Source audit](results/cameron-clow-co-diamond-path-perfect/SOURCES.md) · [Independent review](results/cameron-clow-co-diamond-path-perfect/REVIEW.md) · [Finite checks](results/cameron-clow-co-diamond-path-perfect/verify.py) |
 | [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | Gives the optimal degree of polynomial growth for every fixed clique bound in the normal-cover extremal problem. | Not formalized | [Proof](results/gajser-mohar-polynomial-normal-cover/PROOF.md) · [Source audit](results/gajser-mohar-polynomial-normal-cover/SOURCES.md) · [Independent review](results/gajser-mohar-polynomial-normal-cover/REVIEW.md) · [Finite checks](results/gajser-mohar-polynomial-normal-cover/verify.py) |
@@ -1072,6 +1091,8 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 ## Primary sources
 
+- **Arista–Rivero's uniqueness conjecture.** Jonas Arista and Víctor Rivero, [*Implicit renewal theory for exponential functionals of Lévy processes*](https://doi.org/10.1016/j.spa.2023.06.004), [conjecture after Theorem 3 in v1](https://arxiv.org/pdf/1510.01809v1#page=8) and [Theorem 2.1 in v2](https://arxiv.org/pdf/1510.01809v2#page=7).
+
 - **Cames van Batenburg–Kang’s bounded-codegree graph packing problem.** [Cames van Batenburg and Kang, *Packing Graphs of Bounded Codegree*, pp. 738–739](https://doi.org/10.1017/S0963548318000032). The [source note](results/packing-bounded-codegree/SOURCES.md) identifies the request about degree-product terms preceding the separate triangle-free question.
 
 - **Bell–Skandera conjecture.** [Bell and Skandera, *Multicomplexes and polynomials with real zeros*, Question 1.1 and Conjecture 4.1](https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8). Faces are indexed by cardinality, including the empty face. See the [scope and earlier work](results/bell-skandera/CHECKS.md).
@@ -1118,6 +1139,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 - Kovalev: *Hardy-type norms of matrices*, [arXiv:2607.17373v1](https://arxiv.org/abs/2607.17373v1), Conjecture 6.1, printed page 9. The lower inequality is refuted; the separately stated upper comparison is not resolved.
 
+- Víctor Rivero, [*Tail asymptotics for exponential functionals of Lévy processes: The convolution equivalent case*](https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2), equation (3), 2012. See also [Arista–Rivero (2.5)](https://arxiv.org/pdf/1510.01809v2#page=9) and [Minchev–Savov (3.50)](https://arxiv.org/pdf/2510.19114v2#page=26).
 - Roos–Seiringer: *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis 249 (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x), §5, the unnumbered radial-kernel nonnegativity assertion following Lemma 5.1 and Figures 1–2. The full scalar assertion is distinct from positivity of the unaveraged kernel.
 
 
