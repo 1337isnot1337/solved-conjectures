@@ -6,6 +6,8 @@ The [earlier large-order result](../../results/wild-number-complete-graphs/) and
 
 [Conditional overlap bounds](conditional-overlap.md) constrain the joint blocking counts for two disjoint outside triples, including repeated closures. This is a separate test of proposed counting data.
 
+The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of the six ordinary vertices with no triple colour and at most four double colours meeting the root. Each has at least six admissible splits. Finding a successful completion on the last nine vertices remains open.
+
 ## The test
 
 In a proper 15-colouring of $K_{15}$ each colour consists of seven edges, since the 105 edges exhaust the 15 capacities. Each vertex misses one colour and each colour misses one vertex. Complete the matchings by pairing each missed vertex with an added root in its missing colour. Call a set closed if some completed matching pairs all its points within it.
