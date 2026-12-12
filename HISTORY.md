@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Goodman's coefficient conjecture for polynomial compositions
+
+The [partial theorem](results/goodman-multivalent/) proves the sharp weights at every index above the degree for all sufficiently large degrees. Together with explicit ranges and the quadratic and cubic theorems this leaves at most finitely many pairs of degree and index for polynomial compositions. No numerical degree threshold is claimed. The general analytic conjecture remains open. [Sources, research history and rational checks](results/goodman-multivalent/audit.md)
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
