@@ -2,6 +2,8 @@
 
 ## Major-index progress, 12 December 2026
 
+The [one-vertex theorem](apex.md) treats every singleton tournament that becomes transitive on deleting one vertex. It permits arbitrary wins and losses at that vertex and unbounded strongly connected components. See the [exact finite certificate](check_apex.py) and [audit](apex-sources.md).
+
 The [equal-count theorem](repeated-common.md) proves symmetric unimodality at every length for every tournament when each letter present occurs the same number of times, at least twice. It extends the [earlier pairing proof](common-multiplicity.md) through the missing counts three to nine. See the [exact certificate](check_common.py) and [source record](repeated-sources.md). Singleton tournaments and unrestricted unequal counts remain open.
 
 [The eventual theorem](eventual.md) uses Caleshu's local limits and an argument tracking a possible dip through the deletion recurrence. It gives full coefficient unimodality for all sufficiently long words, uniformly over orientations and profiles, with no effective threshold. See the [Gaussian product estimates](gaussian-products.md) and [identity checks](check_eventual.py). This is an unreviewed partial result. A finite counterexample is still possible.
