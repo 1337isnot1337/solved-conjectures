@@ -147,7 +147,8 @@ We use a special case of the equal-length setting considered in
 [EvanDashRust's equal-ear analysis](https://github.com/EvanDashRust/Conjecture-Killers/blob/53d3cd27a1f47c977ea599a4dcfbdbb513a27e3d/Research/Erdos64/work/astra63/equal_ears.md).
 The extra connectivity gives the following direct classification.
 
-**Lemma.** Suppose an induced connected interior $W$ has external
+**Lemma.** In a simple graph with no four-cycle, suppose an induced
+connected interior $W$ has external
 neighborhood partitioned into two nonempty groups $A,B$, each with
 at most two vertices. Every nonempty subset of $W$ has at least three
 neighbors outside that subset. In each group of two, all passages
@@ -181,21 +182,22 @@ at least four, impossible.
 
 Thus any $U$ sees just one member of $B$, say $y$, and contacts
 $z_i,z_{i+3}$. By induction it is an edge, with both ends adjacent
-to $y$. If there were another member of $B$, it could reach some
-$z_j$ directly or through another component without meeting $U$.
-From there the two options via $z_i$ and $z_{i+3}$ to $y$ have
-different lengths, since no integer is equidistant from $i$ and
-$i+3$. This is impossible.
+to $y$. The two internal sites $z_{i+1},z_{i+2}$ cannot be adjacent
+to $y$, by the four-cycles using the nearer contact and its neighbor
+in $U$. Neither site can contact a different component. Indeed that
+component would also have two contacts three apart, so the intervals
+would cross. Taking both three-edge detours and traversing their
+overlap backwards gives a strictly longer passage between the ends of
+$A$. If the contacts in order are $r,s,t,u$ with pairs $r,t$ and
+$s,u$, the gain is twice the positive distance from $s$ to $t$.
 
-If $B$ consists only of $y$, the internal site $z_{i+1}$ cannot
-be adjacent to $y$, by the four-cycle through $z_i$ and its neighbor
-in $U$. Its third edge leads to another component whose contacts
-are also three apart. These two intervals cross. Taking both
-three-edge detours and traversing their overlap backwards gives a
-strictly longer passage between the ends of $A$. Indeed if the
-contacts in order are $r,s,t,u$ with pairs $r,t$ and $s,u$,
-the gain is twice the positive distance from $s$ to $t$.
-So no such $U$ exists.
+Thus both internal sites must have edges to a second member of $B$.
+Take one **internal** contact of $U$, which exists by connectedness
+of $W$. From this second member of $B$ go to either internal site,
+then along the passage to that fixed contact and through $U$ to $y$.
+These two lengths differ by one. Both interiors lie in $W$ even if
+the unused contact is an endpoint of $A$. This contradicts the common
+length in $B$. So no such $U$ exists.
 
 Every internal site now has a neighbor in $B$. For a single member,
 three internal sites would give a four-cycle. For two members, no
