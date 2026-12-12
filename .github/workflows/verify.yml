@@ -22,6 +22,9 @@ jobs:
           python3 results/ulam-multiple-decompositions/four_check.py
           python3 results/ulam-multiple-decompositions/strip_check.py
           python3 results/ulam-multiple-decompositions/one_less_check.py
+          python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+          python3 results/ulam-multiple-decompositions/five_order.py z3
+          python3 results/ulam-multiple-decompositions/five_order.py cvc5
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers

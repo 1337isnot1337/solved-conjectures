@@ -2,7 +2,7 @@
 
 **Lean status:** none.
 
-**Partial result, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least one less than the uniformity. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound for $`3\le k\le r-2`$ remains open here in uniformities at least five. [Proof audit and tests](sources.md) · [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+**Partial result, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least one less than the uniformity and for three systems of five-sets. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound for $`3\le k\le r-2`$ remains open here in uniformities at least six. [Proof audit and tests](sources.md) · [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
 
 ## Theorem
 
@@ -26,6 +26,12 @@ The [extension to one fewer input than positions](one-less.md) proves for every 
  U_q(n,q+1)\asymp n^{q^2/(q+1)} /(\log n)^{q/(q+1)}.
 ```
 The proof combines an [asymmetric tree](strip-order.md) for the [sparser range](strip-cost.md) with [choices of rows](one-less-rows.md) using projections onto pairs and triples and a [separate link argument](one-less-links.md). The four-uniform formula above agrees at q equal to three.
+
+For three five-uniform systems the [computer-assisted proof](five.md) gives
+```math
+ U_3(n,5)\asymp n^{32/11}/(\log n)^{8/11}.
+```
+Here only the [ordering lemma in the sparse estimate](five-sparse.md) uses computer assistance. The [critical alignment](five-rows.md) is analytic. Together with the [two-input odd-uniform proof](https://github.com/1337isnot1337/solved-conjectures/pull/1723), this determines the order in uniformity five for every fixed number of inputs.
 
 ## The critical edge count when k is at least r
 

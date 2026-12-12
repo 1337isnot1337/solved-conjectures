@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Simultaneous Ulam decompositions in higher uniformity
 
-The [partial theorem](results/ulam-multiple-decompositions/) gives the sharp order for all fixed input counts at least one less than the uniformity in uniformities four and above, improving the bounds of Chung, Erdős and Graham. The [examples](results/ulam-multiple-decompositions/examples.md) also apply with fewer inputs in higher uniformity. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721) tracks the remaining cases.
+The [partial theorem](results/ulam-multiple-decompositions/) gives the sharp order for all fixed input counts at least one less than the uniformity in uniformities four and above, improving the bounds of Chung, Erdős and Graham. The [computer-assisted extension](results/ulam-multiple-decompositions/five.md) settles the order for three systems of five-sets. The [examples](results/ulam-multiple-decompositions/examples.md) also apply with fewer inputs in higher uniformity. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721) tracks the remaining cases.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
