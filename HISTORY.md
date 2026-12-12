@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Billey–Konvalinka–Swanson on rectangular tableaux
+
+The [proposed proof](results/bks-rectangular-tableaux/RECTANGLES.md) gives near unimodality for the major index of rectangular tableaux throughout the range of Conjecture 8.3(1). The proof centers a tilted distribution between consecutive coefficients and uses the rectangular grid of hooks to control the tails. [Four computer checks](results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md) are required. No independent review or Lean verification.
+
 ## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau local limit conjecture
 
 The [proposed proof](results/bks-tableau-local-limit/PROOF.md) bounds the error when replacing each major-index probability by the corresponding Gaussian density. The estimate holds uniformly over all nondegenerate straight shapes. It uses [weighted subsets](results/bks-tableau-local-limit/ROWS.md) and [a relation between hooks and contents](results/bks-tableau-local-limit/HOOKS.md). The [audit](results/bks-tableau-local-limit/AUDIT.md) records the author checks and scope. No independent review or Lean verification.

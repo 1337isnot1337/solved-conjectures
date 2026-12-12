@@ -28,6 +28,10 @@ Run `python3 results/bks-tableau-log-concavity/check_shapes.py` from the reposit
 
 Run `python3 results/bks-tableau-local-limit/check_local.py` from the repository root with Python 3.12. The [checker](../results/bks-tableau-local-limit/check_local.py) tests hook and content identities, row cancellation and variance bounds on shapes through size 25, and the subset formula through size 24. These examples check the algebra. The [proof](../results/bks-tableau-local-limit/PROOF.md) has no computational cutoff. [Source and audit](../results/bks-tableau-local-limit/AUDIT.md)
 
+## Billey–Konvalinka–Swanson on rectangular tableaux
+
+All four programs are part of the proof. Use GCC, the GMP development libraries and Python 3.12 with assertions enabled. Run the commands in the [verification guide](../results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md) from `results/bks-rectangular-tableaux/`. The two exact checks cover [areas through 1,023](../results/bks-rectangular-tableaux/check_rectangles.cpp) and [prefixes at larger areas](../results/bks-rectangular-tableaux/check_prefix.cpp), with 368,566,775 coefficient comparisons in total. The [central](../results/bks-rectangular-tableaux/check_center.py) and [tail](../results/bks-rectangular-tableaux/check_tail.py) interval bounds use `python-flint==0.9.0`.
+
 ## Bogo–Li’s partial Hasse self-reciprocity conjecture
 
 Run `python3 results/bogo-li-pi17-partial-hasse/verify.py` from the repository root (requires Python 3.12+). It verifies the involution invariance and self-reciprocity of the Cartier–Manin matrix and partial Hasse polynomials over $`\mathbb{F}_p`$ for split and inert primes, checks exact divisibility at apparent singularities, and certifies the $`p = 31327`$ double-root degree drop $`15661`$ versus $`15663`$ in exact $`\mathbb{F}_{31327}`$ arithmetic. [Proof](../results/bogo-li-pi17-partial-hasse/PROOF.md) · [Independent review](../results/bogo-li-pi17-partial-hasse/REVIEW.md)
