@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Yan–Peng conjecture for linear hypergraphs (partial).** The [proof for triples](results/yan-peng-linear-perfection/EXACT.md) gives normalized Lagrangian density $`(t-2)(t-3)/(t-1)^2`$ for every sufficiently large linear triple system on $`t`$ vertices. This is also the exact ordinary Turán density for Steiner triple systems. A [spanning lemma](results/yan-peng-linear-perfection/NEAR.md) reduces higher uniformities to an embedding problem with spare vertices. [Self-audit and checks](results/yan-peng-linear-perfection/EXACT-AUDIT.md).
+
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).

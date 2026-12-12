@@ -142,6 +142,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 This section is ordered by the significance of the partial contributions.
 
+- [Yan–Peng conjecture for linear hypergraphs](results/yan-peng-linear-perfection/). The exact Lagrangian density holds for all sufficiently large linear triple systems. This also gives the ordinary Turán density of every sufficiently large Steiner triple system. Higher uniformities remain open. Written self-audit only.
 - [Bollobás–Eldridge–Catlin conjecture](results/bec-matched-triangle-factors/). The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. Written self-audit only.
 - [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/). The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Independent review](results/erdos-23-vega/REVIEW.md)
 - [Blitvić–Kammoun–Steingrímsson packing cutoff question](results/blitvic-kammoun-steingrimsson-packing-cutoff/). No fixed number of occurrences determines all subsequent packing counts. Whether a small cutoff depending on pattern length suffices remains open.
