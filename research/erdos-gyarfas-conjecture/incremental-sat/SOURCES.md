@@ -52,7 +52,9 @@ each pair at maximum distance.
   enumerating all ways that a short walk can revisit named vertices,
   the present proof needs just one segment violating a labeling. This
   permits unrestricted degree profiles in the diameter-four check and
-  carries over to diameter five with girth at least seven.
+  carries over to diameter five with girth at least six. The larger
+  proof uses information from previously excluded paths when exploring
+  later children.
 - [Derek Blair's diameter-four work](https://github.com/derekblair/math-proofs/pull/140)
   covers one exceptional hub, two vertices of degree four, and a degree-four
   and degree-five pair, with all other vertices cubic. His stronger
@@ -131,6 +133,8 @@ metric conclusion. It does not exclude other formulations of these results.
 
 [Query ledger](queries.tsv) gives UTC times, public URLs with exact
 parameters and response hashes for a reproducible subset of the screen.
+For discussion searches the URL gives the equivalent web query. The
+response hash is for GitHub GraphQL search, discussion type, first 50.
 `http-200` and `gh-0` denote successful retrieval by HTTP and the GitHub
 CLI respectively. Other codes record failed attempts. Responses include
 metadata and search hits of varying relevance. A row does not certify
