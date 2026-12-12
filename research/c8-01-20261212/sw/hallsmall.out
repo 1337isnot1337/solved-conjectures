@@ -1,0 +1,3 @@
+exception G3 2 1
+exception G17 4 5
+Counter({'deletions': 12362, 'families': 9052, 'graphs': 1252, 'essential': 237, 'connected exceptions': 2})

@@ -1,0 +1,99 @@
+Research handoff, 12 December 2026, c8-01
+
+Preservation branch only. Keep these scratch files off main. The checked
+proofs and the precise statements are in the repository packages cited below.
+These experiments and conjectural ideas have no separate priority claim.
+No Lean run, independent proof review or external refereeing.
+
+Issue #306, simultaneous switching for main eigenvalues
+
+Start at research/switching-main-eigenvalues in this checkout. SQUARES.md,
+KOSZUL.md and FINITE.md are the written results (research commits c4de2be0c,
+89fd9b94d and 3a15ad4fd). The full conjecture remains open. PR #1932
+updates an unranked partial result and leaves the general issue open.
+
+In sw, run python3 -B hallsmall.py with NetworkX and python-flint. Its
+saved output records an exact diagnostic on 1,252 nonempty atlas graphs,
+9,052 subfamilies and 12,362 deletions, including both known connected
+exceptions. This finite check cannot settle the unrestricted question.
+
+The separate cascade experiment uses core.py. The six-vertex G0 has two
+nonadjacent twins A, two adjacent twins B, all cross edges between A and B,
+then a vertex x adjacent to A and to a leaf y. Signs hitting the twin modes
+at 0 and -1 must be opposite on each twin pair. The +1 mode with values
+0,0,1,1,-2,-2 then forces equal signs at x and y. Try to keep adding
+integer eigenmodes which remove many surviving sign patterns. Attachment
+rows must annihilate each retained mode. See the boundary matrix criterion
+in FINITE.md for what an actual obstruction would need.
+
+Run from sw with python3 -B cascade34.py 3 3. The interrupted log
+cascade34.out has 1,837 lines and no PENDING or POSSIBLE hit. The search
+has heuristics, including pruning extensions retaining more than 3/4 of
+signs. It is incomplete even within the input size. A hit would require
+checking the full eigenspace intersections, component coverage by the
+boundary rows, and exhaustion of signs. No counterexample is claimed.
+The other small scripts and traces here are exploratory versions.
+
+An unfinished alternative is the borderline Koszul case with rank r=2p,
+especially two simple integer lines. Try computing the homology in total
+degree 2p using the two resolutions of Tor between the quotient by the
+linear forms spanning U and the quotient by all coordinate squares. In
+the resolution by squares the degree-2p term in position p consists of
+constant exterior vectors. The differential tests the linear relations
+among the squares restricted to F=U perpendicular. The expected dimension
+is binomial(n-dim(span of coordinatewise products of pairs from F),p).
+Check gradings and maps to the subcomplexes meeting prescribed blocks.
+Even if this dimension calculation works, one still has to control the
+relevant classes and the passage to the Boolean relations x_i^2=1.
+
+Issue #1935, Saxton and Yu, squarefree permanents
+
+See https://github.com/1337isnot1337/solved-conjectures/issues/1935 for
+the bounded literature search and the primary formulations. References
+include https://doi.org/10.1016/j.jcta.2013.02.002 and
+https://www.preprints.org/manuscript/202603.0035 .
+The following is an unfinished route only. Neither this question nor the
+essential hyperplane cover bound is resolved here.
+
+Write L_i=sum_j c_ij x_j in the characteristic-zero algebra with x_j^2=0.
+The support condition is |N(S)| >= 2|S|-1 for every nonempty row set.
+A nonzero product means a nonzero maximal permanent. The block choice in
+KOSZUL.md cannot force the specified coefficients. In particular the
+existence of a matching does not rule out cancellation.
+
+Suppose there is a counterexample, smallest in row count m, then in number
+of columns. A proper tight nonempty S would split it. The rows outside S,
+projected off N(S), satisfy the condition by applying it to S union T and
+subtracting |N(S)|. Multiply a surviving monomial for S by a surviving
+monomial on the complement. All rows of S must use coordinates in N(S)
+and exhaust the inside part of this monomial. Its coefficient factors.
+Thus all proper nonempty sets have at least twice their cardinality in
+neighbors. Deleting any column would preserve the condition if the full
+set were slack. Projection preserves vanishing, so n=2m-1. The m=1
+case is immediate. For m>1 each product omitting one row survives even
+after setting any one column variable to zero by smaller row count.
+
+Taking the coefficient of x_j in the squarefree product gives
+sum_i c_ij (product of L_k over k different from i, with x_j=0)=0.
+Hence no column can occur in just one row. For each set J of m-1 columns
+the vector of its permanents with one row omitted is orthogonal (under
+the bilinear pairing) to each remaining column. If those remaining
+columns span the row-index space then the entire vector vanishes. The
+missing step is to force a compatible full-rank complement or replace
+that argument when all relevant complements have low rank. Full-support
+rows are also excluded by injectivity of multiplication by a full linear
+form from degree m-1 to m at n=2m-1 (squarefree Lefschetz).
+
+Possible next approaches are a method tracking dependencies after column
+deletion, power ideals describing the relations among the row forms,
+or a filtered Koszul argument for prescribed vectors. In the graph problem
+one could choose generic forms from each eigenspace block to have exactly
+the block supports and detect the same finite set of signs. A positive
+solution of the permanent problem would then bound the total support of
+an inclusion-minimal unsatisfiable m-block family by 2m-2. To see why,
+if the total support were larger and there were deficient subsets, choose
+one maximizing 2|S|-|N(S)|. It is proper. S can be satisfied on N(S)
+by minimality and the remaining forms off N(S) satisfy the expansion
+condition. A surviving top squarefree coefficient survives fixing the
+coordinates in N(S), giving an extension. Without a deficient subset the
+permanent assertion would apply directly. This implication is conditional.
