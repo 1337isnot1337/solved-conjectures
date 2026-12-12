@@ -4,6 +4,10 @@
 
 Let $`f(N)`$ be the largest length of a strictly increasing list of positive integers at most $`N`$ for which the sums over all nonempty consecutive blocks are distinct. Erdős and Harzheim asked how fast $`f(N)`$ grows and whether $`f(N)=o(N)`$.
 
+## An obstruction for runs with regular growth
+
+The [prime-length argument](prime-windows.md) bounds the total length of disjoint long runs whose marks stay close to quadratics with a common real second derivative. It also excludes a positive-length fraction of marks within bounded error of any single real polynomial of bounded degree. The proof leaves irregular sequences open. [Finite tests](check_prime_windows.py).
+
 ## A lower bound beyond the square-root scale
 
 The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
