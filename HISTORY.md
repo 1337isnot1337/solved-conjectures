@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Integrality of permutation statistics
+## 12 December 2026 — Permutation statistics
 
-[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted fixed-cutoff extension of Babson and Steingrímsson’s Remark 6 in every mean degree at least four. The [audit](results/babson-steingrimsson-integrality/AUDIT.md) records the scope and later work.
+[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted extension of Babson and Steingrímsson’s fixed cutoff in every mean degree from four on.
 
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
@@ -10,7 +10,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
