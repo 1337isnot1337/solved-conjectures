@@ -1,6 +1,6 @@
 # Simultaneous Ulam decompositions in higher uniformity
 
-**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least one less than the uniformity and for three systems of five-sets. We also determine it with two fewer inputs than positions for every uniformity at least seven. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for three or four inputs in uniformity six and for $`3\le k\le r-3`$ in uniformities at least seven. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here for $`k\ge r-2`$ with at least three inputs in uniformities at least four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for $`3\le k\le r-3`$ in uniformities at least six. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
 
 ## Theorem
 
@@ -37,6 +37,12 @@ With [two fewer inputs than positions](two.md), for every fixed $`q\ge6`$,
  n^{q-1-1/(q^2-q-1)}/(\log n)^{q(q-2)/(q^2-q-1)} .
 ```
 The [sparse estimate](two-sparse.md) chooses one of two trees using singleton weights. The [row argument](two-rows.md) controls several simultaneous constraints by finding a shared position of nearly maximal triples in a different input.
+
+For [four systems of six-sets](six.md) we get
+```math
+ U_4(n,6)\asymp n^{75/19}/(\log n)^{15/19}.
+```
+The [six-position choices near the transition](six-choices.md) and the [critical row and link bounds](six-rows.md) are analytic. The remaining part of the sparse estimate uses a [computer-assisted ordering lemma](six_order.py). The two-fewer-input formula therefore also holds at q equal to five, and agrees with the five-uniform result at q equal to four.
 
 ## The critical edge count when k is at least r
 
