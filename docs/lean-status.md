@@ -14,7 +14,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Kitaev’s half-order question
 
-The [word-representation bounds](../results/kitaev-word-representation/) are written partial results with finite cross-checks. No Lean formalization or independent mathematical review is claimed.
+The [word-representation bounds](../results/kitaev-word-representation/), including the [sharp three-color theorem](../results/kitaev-word-representation/slots.md), are written partial results with finite cross-checks. No Lean formalization or independent mathematical review is claimed.
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 

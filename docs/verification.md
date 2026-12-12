@@ -105,13 +105,15 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 ## Kitaev’s half-order question
 
-Read the [proof guide](../results/kitaev-word-representation/), [linear estimate](../results/kitaev-word-representation/rate.md) and [self-audit](../results/kitaev-word-representation/AUDIT.md). Run these checks from the repository root with Python 3.12 and assertions enabled.
+Read the [proof guide](../results/kitaev-word-representation/), [linear estimate](../results/kitaev-word-representation/paired-triangles.md), [three-color proof](../results/kitaev-word-representation/slots.md) and [self-audit](../results/kitaev-word-representation/AUDIT.md). Run these checks from the repository root with Python 3.12 and assertions enabled.
 
 ```bash
 python3 results/kitaev-word-representation/check_half.py
 python3 results/kitaev-word-representation/check_pairs.py
 python3 results/kitaev-word-representation/check_triangles.py
 python3 results/kitaev-word-representation/check_independent.py
+python3 results/kitaev-word-representation/check_last.py
+python3 results/kitaev-word-representation/check_slots.py
 ```
 
 They check letter counts and all two-letter projections of constructed words. The general bounds and their scope depend on the written proofs.

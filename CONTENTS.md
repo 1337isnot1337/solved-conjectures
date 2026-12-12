@@ -28,7 +28,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
-- **Kitaev’s half-order question (partial).** Every word-representable graph of order $`n\ge3`$ admits a uniform representation with at most $`\lfloor(41n+29)/74\rfloor`$ copies per letter. For $`n\ge10`$ the bound $`\lfloor(5n-1)/9\rfloor`$ is also available. [Proofs and checks](results/kitaev-word-representation/) · [Sources and self-audit](results/kitaev-word-representation/AUDIT.md). [Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf#page=6) remains open.
+- **Kitaev’s half-order question (partial).** Every word-representable graph of order $`n\ge3`$ admits a uniform representation with at most $`\lfloor(21n+23)/38\rfloor`$ copies per letter. For $`n\ge10`$ the bound $`\lfloor(5n-1)/9\rfloor`$ is also available. The [sharp bound for three-colorable graphs](results/kitaev-word-representation/slots.md) holds for every $`n\ge4`$. [Proofs and checks](results/kitaev-word-representation/) · [Sources and self-audit](results/kitaev-word-representation/AUDIT.md). [Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf#page=6) remains open.
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 

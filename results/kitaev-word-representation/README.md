@@ -5,10 +5,14 @@
 **Partial theorem.** Every word-representable graph on $`n\ge3`$ vertices satisfies
 
 ```math
- R(G)\le \left\lfloor\frac{41n+29}{74}\right\rfloor.
+ R(G)\le \left\lfloor\frac{21n+23}{38}\right\rfloor.
 ```
 
-For $`n\ge10`$ one can also use $`R(G)\le\lfloor(5n-1)/9\rfloor`$. These bounds still exceed the conjectured $`\lfloor n/2\rfloor`$ for infinitely many orders. The [full question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open here. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
+**The sharp bound holds for all three-colorable graphs.** For $`n\ge4`$ each such graph has a representing word with exactly $`\lfloor n/2\rfloor`$ copies per letter. The [proof](slots.md) uses three matchings to schedule delays and advances of letters in the color classes. The crown graphs with a universal vertex show sharpness at every odd order from five onwards.
+
+For general word-representable graphs with $`n\ge10`$ one can also use $`R(G)\le\lfloor(5n-1)/9\rfloor`$. These bounds still exceed the conjectured $`\lfloor n/2\rfloor`$ for infinitely many orders. The [full question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open here. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
+
+## Primary statements
 
 A word represents a graph if its alphabet is the vertex set and two distinct letters alternate after all the others are erased exactly when their vertices are adjacent. The representation number $`R(G)`$ is the smallest positive number of copies per letter in such a word with equal multiplicities. [Kitaev, Section 9](https://arxiv.org/pdf/1705.05924#page=35) asks whether more than half the order, rounded down, can be necessary. For $`n=2m+1`$ and $`m\ge2`$, a crown graph with an added universal vertex needs $`m`$. [Akgün, Gent, Kitaev and Zantema, Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf#page=6) ask whether this is the maximum. Their conjecture would also give the even bound by adding an isolate.
 
@@ -21,11 +25,13 @@ Think of the current counts of all the letters as a vector. Keeping counts on ea
 3. [Joining cycles](blocks.md) isolates the case of one cycle whose cost exceeds half its length. [The antichain construction](neighborhood.md) supplies the neighborhood adjustment used for shortened visits.
 4. [Shortening one visit](half.md) gives the half-order theorem when the assignment cost is at least $`\lceil n/2\rceil`$. [Shortening two](pairs.md) gives the second general bound above.
 5. [Triangle matching](triangles.md) and [the final count](rate.md) lower the coefficient from $`5/9`$ to $`41/74`$. Either there are many ways to join three cycles inexpensively, or a matching argument allows several visits to be shortened in the same word.
+6. [Pairing the triangles](paired-triangles.md) lets one triangle supply the separator for another and gives the leading coefficient $`21/38`$.
+7. [Omitting an independent set](last.md) gets within one copy of the target for three colors. [Matching the color lists](slots.md) removes the extra copy.
 
 A separate [independent-set theorem](independent.md) bounds the number of copies by the size of a neighborhood, plus one and a tour cost on the remaining vertices, when the omitted vertices have pairwise intersecting neighborhoods. They may be comparable in the reachability order.
 
 ## Reproduction and attribution
 
-The [audit](AUDIT.md) records the original statements, preceding work, authorship, checks and limits. The [verification guide](../../docs/verification.md#kitaevs-half-order-question) gives the four Python commands.
+The [audit](AUDIT.md) records the original statements, preceding work, authorship, checks and limits. The [verification guide](../../docs/verification.md#kitaevs-half-order-question) gives the six Python commands.
 
 If you use these results, please credit the authors named in the audit and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof you use](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/kitaev-word-representation), together with the original problem source. Where author context helps, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Upper bounds on word-representation numbers
 
-The [new partial result](results/kitaev-word-representation/) gives $`\lfloor(41n+29)/74\rfloor`$ copies for every word-representable graph of order $`n\ge3`$, with a second estimate for $`n\ge10`$ and a separate neighborhood criterion. [Kitaev’s question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open. The ranked results are unchanged.
+The [new partial result](results/kitaev-word-representation/) gives $`\lfloor(21n+23)/38\rfloor`$ copies for every word-representable graph of order $`n\ge3`$, with a second estimate for $`n\ge10`$ and a separate neighborhood criterion. The [three-color theorem](results/kitaev-word-representation/slots.md) achieves $`\lfloor n/2\rfloor`$ at all orders $`n\ge4`$. [Kitaev’s question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open. The ranked results are unchanged.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
