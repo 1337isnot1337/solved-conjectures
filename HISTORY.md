@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Typical order after deletion in translatable semigroups
 
-The [uniform theorem](results/grekos-group-orders/) gives $`S_T(h)/h\to2`$ for every translatable semigroup. The group constructions use symmetric bases and a count of simultaneous omissions in a vector space. The proof credits the earlier [one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and [upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620). The exact value is obtained for groups of exponent two and those with every positive integral dilate of full cardinality. The [prime-field extension](results/grekos-group-orders/sharp.md) gives the exact value at orders three through five in every infinite abelian group.
+The [exact theorem](results/grekos-group-orders/) gives $`S_G(h)=2h-1`$ for every infinite abelian group and every $`h\ge2`$. The [prime-field construction](results/grekos-group-orders/sharp.md) complements the symmetric bases by handling small integral dilates. The [semigroup theorem](results/grekos-group-orders/uniform.md) places $`S_T(h)`$ between $`2h-2`$ and $`2h-1`$ for every translatable semigroup, with equality at the upper endpoint for orders two and three. It uses the earlier one-sided results [at three](https://github.com/1337isnot1337/solved-conjectures/issues/1575) and [at general orders](https://github.com/1337isnot1337/solved-conjectures/issues/1597), and the [uniform upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620).
 
 ## 11 December 2026 — Exact forbidden subset sums
 
