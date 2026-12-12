@@ -46,7 +46,9 @@ $S_n$ leaves the interior of the gap to the next label empty. Conversely
 intervals of length $c$ starting at the subset sums cover $`[0,S_n+c)`$
 inductively after increasing $c$ to handle the initial labels.
 Our result is partial. We first prove a more flexible criterion in terms
-of the gaps of a finite tail.
+of the gaps of a finite tail. A [product estimate](product.md) allows
+larger gaps. Under bounded overshoot the coefficient 3 in the square
+bound can increase by $`O(1/\log n)`$.
 
 ## The possible obstruction
 
