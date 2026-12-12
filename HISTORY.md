@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Integrality of permutation statistics
 
-[@NSXSHINOBI’s contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1268), developed with Codex, disproves the unrestricted extension of [Babson and Steingrímsson’s Remark 6](https://arxiv.org/html/2612.05763v1#Thmtheorem6) to higher mean degrees with the same pattern length limit. The [construction](results/babson-steingrimsson-integrality/) works in every degree from four upward. The [audit](results/babson-steingrimsson-integrality/AUDIT.md) distinguishes separate cubic and quartic results reported elsewhere and records the written review and verification scope.
+[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted fixed-cutoff extension of Babson and Steingrímsson’s Remark 6 in every mean degree at least four. The [audit](results/babson-steingrimsson-integrality/AUDIT.md) records the scope and later work.
 
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
