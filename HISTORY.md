@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Removing the anchor from double partitions
+
+The [Holroyd–Talbot partial results](results/holroyd-talbot/) include the strict weighted star theorem for every unanchored double partition of width at least three, the independent-trace inequality and a clique-separator theorem. The general graph conjecture stays open. The ranked table is unchanged.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
