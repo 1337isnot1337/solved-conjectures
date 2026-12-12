@@ -6,6 +6,7 @@
 
 ## What is proved here
 
+- [Spherical graphs on lines](SPHERICAL-LINES.md) give a sufficient incidence condition for the global bound and simultaneous polynomial gaps on either side of the square root for minimum degree and local independence. The latter holds even on the union of all lines through each point. The explicit test system still has global independence of order $n^{2/3}$. [Checks](check_spherical_lines.py)
 - [Weighted counting](WEIGHTED.md) gives $`\overline d(G)\ll\alpha(G)^{11/8}`$ for every graph with both exclusions. The seven-vertex condition therefore forces an independent set of size $`\gg n^{8/19}`$. The argument uses the [initial two-threshold proof](TWO-THRESHOLDS.md), which gave exponent $`13/31`$, and improves the [11 December lower bound by Demin](https://doi.org/10.5281/zenodo.25079451). [Proof checks and attribution](TWO-THRESHOLDS-AUDIT.md) · [Finite checks](check_two_thresholds.py)
 - [Common neighbors in characteristic two](FROBENIUS.md) classifies large subsets of a layer whose pairs all have a common neighbor in another layer. The construction uses a graph of a Frobenius power times its argument and a quadratic surface over a subfield. This is a restriction on potential constructions. It leaves the global independence bound open. [Finite checks](check_frobenius.py)
 - [Exact threshold and Poisson law](SPINDLE-THRESHOLD.md): the independent fair-cut Hermitian construction has spindle scale $q^{17}p^7s^{11}$, with limiting mean (1/16384) times that scale in the critical window. The proof works over arbitrary prime powers.
