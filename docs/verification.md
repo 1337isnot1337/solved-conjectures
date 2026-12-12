@@ -95,6 +95,21 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Gyires’s inequality under rank, moment or spectral bounds
+
+Run `python3 results/gyires-rank-two/constants.py` from the repository root. The standard-library checker bounds the Bessel maximum by rational series estimates and checks the probability constants and overlap of the two ranges. See the [proof](../results/gyires-rank-two/) and [scope of the checks](../results/gyires-rank-two/audit.md). The entropy argument and the cited result through order 15 are mathematical inputs.
+
+For the [moment theorem](../results/gyires-rank-two/moment/small-entries.md) and [bounded comparison](../results/gyires-rank-two/moment/bounded.md), use Python 3.12 with SymPy 1.14.0.
+
+```sh
+python3 results/gyires-rank-two/moment/check.py
+python3 results/gyires-rank-two/moment/check_counts.py
+```
+
+The scripts check rational partition, Gaussian, count and determinant identities. They do not compute the threshold or verify the limiting estimates. See the [inputs and scope](../results/gyires-rank-two/moment/AUDIT.md).
+
+Run `python3 results/gyires-rank-two/centered/check.py` for the [spectral theorem](../results/gyires-rank-two/centered/). This checks the constants using rational logarithm bounds and tests a differential inequality coefficient by coefficient for 279 pairs of integer powers. The [trace proof](../results/gyires-rank-two/centered/TRACE.md) treats real powers analytically. See the [spectral audit](../results/gyires-rank-two/centered/AUDIT.md).
+
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.

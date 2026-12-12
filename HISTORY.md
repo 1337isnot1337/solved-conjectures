@@ -1,5 +1,13 @@
 # History
 
+## 12 December 2026 — Gyires’s inequality up to second singular value one half
+
+The [spectral proof](results/gyires-rank-two/centered/) extends the same partial result to matrices of arbitrary rank and support with second singular value at most one half. A [trace estimate](results/gyires-rank-two/centered/TRACE.md) for positive semidefinite perturbations of the flat matrix gives the needed upper bound. The [checks](results/gyires-rank-two/centered/AUDIT.md) cover scalar constants and integer examples. The unrestricted conjecture is open. No independent review or Lean verification.
+
+## 12 December 2026 — A third-moment condition for Gyires’s inequality
+
+The [moment theorem](results/gyires-rank-two/moment/small-entries.md) gives an absolute threshold, valid in every order, for the ratio of the sum of cubed entries to the sum of squared entries. It applies to the normalized biadjacency matrix of every simple regular bipartite graph of sufficiently large degree. The [bounded-norm estimate](results/gyires-rank-two/moment/bounded.md) compares the permanent and both Gram permanents without a spectral gap assumption. These extend the same partial entry. The threshold is nonexplicit and the general conjecture remains open. The new arguments have no independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
@@ -7,6 +15,10 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Gyires’s permanent inequality in rank two
+
+The [rank-two argument](results/gyires-rank-two/) proves the squared Gram bound in every order from 16 onwards. Together with Goyal’s theorem through order 15 this gives the rank-two case of Minc’s Conjecture 20. The exact checks cover the numerical estimates. The new proof has no independent review or Lean verification.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
