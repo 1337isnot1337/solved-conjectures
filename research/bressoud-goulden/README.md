@@ -2,6 +2,8 @@
 
 ## Major-index progress, 12 December 2026
 
+The [effective criterion](effective.md) gives two rational inequalities on the counts that suffice for every orientation. They include arbitrary multiplicities at least 120 on at least four letters, and some profiles with a high proportion of singletons. See the [Fourier estimates](effective-fourier.md), [supporting check](check_effective.py) and [scope](effective-sources.md).
+
 The [one-vertex theorem](apex.md) treats every singleton tournament that becomes transitive on deleting one vertex. It permits arbitrary wins and losses at that vertex and unbounded strongly connected components. See the [exact finite certificate](check_apex.py) and [audit](apex-sources.md).
 
 The [equal-count theorem](repeated-common.md) proves symmetric unimodality at every length for every tournament when each letter present occurs the same number of times, at least twice. It extends the [earlier pairing proof](common-multiplicity.md) through the missing counts three to nine. See the [exact certificate](check_common.py) and [source record](repeated-sources.md). Singleton tournaments and unrestricted unequal counts remain open.
