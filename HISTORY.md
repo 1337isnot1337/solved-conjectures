@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Two ranges for border-strip Schur positivity
+## 12 December 2026 — Border-strip Schur positivity in all sufficiently large degrees
 
-[Alexandersson’s question](results/alexandersson-border-strip/) has a uniform lower bound for Schur coefficients in two asymptotic ranges. The proof for all inputs at indices of height at most two-thirds of the size is written. The extension to all indices for inputs without a majority row or column is computer-assisted. The full conjecture remains open. Author checks only, without independent review or Lean verification.
+[Alexandersson’s question](results/alexandersson-border-strip/) now has a uniform positive lower bound for every Schur coefficient in all sufficiently large degrees. The computer-assisted proof gives no starting threshold. The all-degree conjecture remains open. Author checks only, without independent review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

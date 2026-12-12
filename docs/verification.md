@@ -18,9 +18,9 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 ## Alexandersson’s border-strip conjecture
 
-Read the [uniform bound](../results/alexandersson-border-strip/PROOF.md) and the [character and strip estimates](../results/alexandersson-border-strip/ESTIMATES.md). Run `python3 -I -O -B results/alexandersson-border-strip/check.py` to cross-check the rational constants and the commutator and coefficient bounds through size seven.
+Read the [theorem and proof](../results/alexandersson-border-strip/MAJORITY.md) and the [proof guide](../results/alexandersson-border-strip/). Two exact computations are essential. Run `python3 -O -B results/alexandersson-border-strip/tall.py` to check the size-22 polynomials and the infinite tail estimates. Run `python3 -O -B results/alexandersson-border-strip/majority.py` to check the bounds on the compact parameter region by rational subdivision.
 
-The [extension to every index for inputs without a majority row or column](../results/alexandersson-border-strip/TALL.md) also requires `python3 -O -B results/alexandersson-border-strip/tall.py`. This checks polynomial coefficients for all 1,002 shapes of size 22 and verifies the rational tail bound. Both programs use the standard library.
+Two further programs check identities. Run `python3 -I -O -B results/alexandersson-border-strip/check.py` for the commutator and character estimates, and `python3 -O -B results/alexandersson-border-strip/edge.py` for the [endpoint asymptotic](../results/alexandersson-border-strip/EDGE.md). All four programs use the standard library.
 
 ## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))
 
