@@ -6,7 +6,7 @@ dependencies and proof scope are separate from the site checks.
 
 ## Typical deletion orders in translatable semigroups
 
-Run `python3 -I -B results/grekos-group-orders/check.py` for 477 marked omissions in the [symmetric construction](../results/grekos-group-orders/proof.md). Run `python3 -I -B results/grekos-group-orders/check_vector.py` for the length inequalities in the collision lemma and `python3 -I -B results/grekos-group-orders/check_sharp.py` for finite stages, unequal-length collisions and omissions in the [prime-field construction](../results/grekos-group-orders/sharp.md). The [review](../results/grekos-group-orders/REVIEW.md) gives the scope of the checks.
+Run `python3 -I -B results/grekos-group-orders/check.py` for 477 marked omissions in the [symmetric construction](../results/grekos-group-orders/proof.md). Run `python3 -I -B results/grekos-group-orders/check_vector.py` for the length inequalities in the collision lemma and `python3 -I -B results/grekos-group-orders/check_sharp.py` for finite stages, unequal-length collisions and omissions in the [prime-field construction](../results/grekos-group-orders/sharp.md). Run `python3 -I -B results/grekos-group-orders/check_sets.py` for the [quotient counterexample](../results/grekos-group-orders/sets.md#the-quotient-lift-at-fixed-order) and small instances of the [coefficient bound](../results/grekos-group-orders/bounded.md#an-estimate-on-coefficient-vectors). The [review](../results/grekos-group-orders/REVIEW.md) gives the scope of the checks.
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
