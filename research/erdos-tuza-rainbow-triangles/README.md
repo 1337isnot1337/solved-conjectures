@@ -135,3 +135,7 @@ The parameter $t(m)$ is also the smallest possible transversal number for triang
 ## Connectivity forced by the exact finite degrees
 
 For a sufficiently large counterexample, the [last palette reduction](../erdos-pyber-tuza-rainbow-six-cycle/LAST-PALETTE-ORBIT.md) labels the colors by three pairs. [All three graphs obtained by taking the union of a pair must be connected](connected-pairs.md). This excludes the connectivity pattern of the [six-part example](https://doi.org/10.5281/zenodo.24894621) at every finite order with the prescribed degrees. It leaves the full two-triangle problem open.
+
+## All normal Cayley colorings
+
+[Two disjoint triangles using all six colors exist](normal-cayley.md) for every admissible order in every balanced coloring by group differences invariant under conjugation and inversion. This includes all abelian difference colorings. The new argument relates the colors of three independent group elements to the colors of their pairwise products and quotients. An [integer score](signed-weights.json) with expectation zero is [strictly positive on every pattern allowed by the remaining palette family](check_signed.py).
