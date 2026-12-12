@@ -7,6 +7,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 **Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
 
 - [Cyclic color lists](slots.md) prove the sharp half-order bound for **all three-colorable graphs**, by fitting delays and advances together through three matchings.
+- [Two moves between visits](gaps.md) give a sufficient condition for omitting independent letters in general orientations, with an order dimension bound for the remaining comparisons. [Direct checks](check_gaps.py) include a family where the last-predecessor criterion fails.
 - [The last predecessor of each omitted letter](last.md) proves $`\lfloor n/2\rfloor+1`$ for all three-colorable graphs, including the sharp family for the conjecture. It also gives an independent-set criterion in general orientations with [direct checks](check_last.py).
 - [Pairing triangles](paired-triangles.md) gives $`\lfloor(21n+23)/38\rfloor`$ for $`n\ge3`$. It uses one triangle's middle vertex to shorten another triangle and includes [direct word checks](check_triangles.py).
 - [Two ways of joining triangles](rate.md) gives $`\lfloor(41n+29)/74\rfloor`$ copies for $`n\ge3`$, decreasing the linear coefficient from $`5/9`$. The [matching construction](triangles.md) and its [direct checks](check_triangles.py) handle simultaneous shortenings.
