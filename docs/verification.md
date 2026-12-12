@@ -111,6 +111,23 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
 
+## Density Folkman numbers and transversals of maximum independent sets
+
+With Python 3.12 and assertions enabled, run
+
+```sh
+python3 results/bollobas-erdos-tuza-maximum-sets/check.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_network.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_assignment.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_regular.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_coloring.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_lines.py
+```
+
+The first three scripts check the earlier constructions, including every five-vertex deletion in a 52-vertex example. The next two test the [network, damaged certificates and assignment estimates](../results/bollobas-erdos-tuza-maximum-sets/network-review.md), including a direct graph test on 88 vertices. The sixth script tests [the tuple inequalities and regular completions](../results/bollobas-erdos-tuza-maximum-sets/regular-review.md). The last two check [the modified senders, incidence identities, lifting and sampling](../results/bollobas-erdos-tuza-maximum-sets/lines-review.md) in the [density Folkman disproof](../results/bollobas-erdos-tuza-maximum-sets/density-folkman.md). The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/logarithms.md) is written. See the [scope and sources](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
+
 ## Soukup’s complementary graph products
 
 Run `python3 results/soukup-complementary-graph-product/verify_components.py` to check the component description on all 65,536 labelled four-by-four bipartite relations. The [review](../results/soukup-complementary-graph-product/REVIEW.md) records the separate mathematical checks for the forcing and order arguments.

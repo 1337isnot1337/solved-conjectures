@@ -86,6 +86,10 @@ The mixed-hole stability criterion and the local $`A_{24}`$ expansion have writt
 
 The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
 
+## Transversals of maximum independent sets
+
+The [partial results](../results/bollobas-erdos-tuza-maximum-sets/) have written proofs and finite checks for the [construction](../results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree threshold](../results/bollobas-erdos-tuza-maximum-sets/regular-review.md). There is no Lean formalization or independent review.
+
 ## Book domination roots and monophonic circulants
 
 Both [all-orders classifications](research-results/README.md#all-orders-graph-classifications) have written proofs and executable checks. Neither manuscript has a registered formalization.
@@ -350,6 +354,7 @@ proofs are documented separately in the catalogue and result package.
 | Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture | Not formalized | Independently reviewed written proof of Conjecture 1.3 for every odd $`k \ge 1`$ with $`p = 4k \pm 1`$ prime (including $`k = 1`$) via inert-prime Pell parametrization, self-contained Padé–Rickert approximation, and Pell strong divisibility, backed by exact integer, rational, and 80-digit certified arithmetic verification. [Proof](../results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Review and checks](../results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md). |
 | Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture | Not formalized | Independently reviewed written disproof of Conjecture 4.9(i) via connected spanning hub-clique graphs $`G_{\mathrm{conn}}(4,a)`$ ($`a \ge 15`$) and disconnected $`4K_a`$ ($`a \ge 14`$), with exact rational convex-hull, interpolation, and monotonic tail verification. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Review and checks](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md). |
 | Parashar’s regular constituent conjecture | Not formalized | Independently reviewed written proof of Conjecture 1.3 for all $`n,\ell\ge2`$ and every finite commutative local principal ideal ring, with exact integer and cyclotomic-ring computational verification. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Review and checks](../results/parashar-gln-regular-principal-series/REVIEW.md). |
+| Hàn–Rödl–Szabó density Folkman conjecture | Not formalized | [Written disproof](../results/bollobas-erdos-tuza-maximum-sets/density-folkman.md) with [source comparison and finite checks](../results/bollobas-erdos-tuza-maximum-sets/lines-review.md). No independent review. |
 | Erdős’s nine-color critical graph conjecture | Not formalized | [Written disproof](../results/erdos-917-critical-graphs/PROOF.md) at nine colors. [Finite graph checks](../results/erdos-917-critical-graphs/REVIEW.md) cover explicit colorings and small SAT instances. No independent review. |
 | Duke–Erdős–Rödl’s strong six-cycle problem | Not formalized | Written disproof of the threefold exponent loss for all fixed $`0\lt\beta\lt1/2`$. No independent review. [Proof](../results/erdos-584-strong-c6/proof.md) · [Self-audit and finite checks](../results/erdos-584-strong-c6/audit.md) |
 | Matijasevick’s odd-target conjecture | Not formalized | Written proof of Conjecture 9.4 and a uniform exact theorem. No independent review. [Proof](../results/erdos-361/PROOF.md) · [Checks and sources](../results/erdos-361/REVIEW.md) |
