@@ -4,6 +4,8 @@
 
 The [sharp inverse power-map inequality](POWER-MAPS.md) gives the conjectured bound for arbitrary root multisets with rotational symmetry of order at least three. It also gives the exact degree-dependent worst case for compositions of monic quadratics. [Proof audit and sources](POWER-AUDIT.md) · [Finite checks](check_power_maps.py)
 
+The [finite force inequality](FORCES.md) bounds the product of the geometric mean pair distance and total normalized force from below by one half. The [extremal-set reduction](EXTREMAL.md) gives necessary conditions on any first failure, including a rational square, ties between covering partitions and an integral identity. The estimate needed for several disks remains open.
+
 ## Exact cover for collinear zeros
 
 Let $Q(z)=\prod_{j=1}^n(z-x_j)$ with each $x_j$ real, and let $`I=\{t\in\mathbb R:|Q(t)|\le1\}`$. This is compact and is a finite union of disjoint closed intervals $[a_i,b_i]$. Every component contains a root: otherwise $\log|Q(t)|$ is strictly concave between the nearest roots, and cannot have a sublevel component strictly inside that gap. On either infinite outer gap, $|Q|$ is monotone away from the roots. Thus the number of intervals $m$ is at most $n$, and none of them is a singleton.
