@@ -31,4 +31,6 @@ For every sufficiently large admissible order, [a 45-color construction](mixed-f
 
 The [rank bound](obstruction.md) shows that a fixed number of logarithmic-dimensional tests of this form must leave many pairs uncovered, even if the field characteristics differ. It uses the biased submatrix lemma of Bhowmick, Dvir and Lovett.
 
+The [growing-modulus construction](large-modulus.md) improves the bound on the relative size of the exceptional set to $`\exp(-c\log N/\log\log N)`$ at the same 45 colors. It also raises the threshold for a complete admissible partition that would refute the one-copy conjecture. [Finite checks](check_modulus.py)
+
 The [quantitative equivalences](thresholds.md) show what would suffice for a counterexample. A polynomial saving in the number of uncovered pairs would do, as would a complete partition whose excess factor over linear cost is at most the exponential of a fixed power of the iterated logarithm. In the other direction, an affirmative answer for every fixed palette would force almost linear disjoint packings in a single color and at least $n^{2-o(1)}$ copies in total.
