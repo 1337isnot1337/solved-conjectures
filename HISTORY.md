@@ -20,6 +20,10 @@ The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-
 
 The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
 
+## 12 December 2026 — Erdős 197
+
+[Three lists are necessary](results/erdos-197-two-set-permutations/) to avoid monotone three-term progressions.
+
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
 [Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.

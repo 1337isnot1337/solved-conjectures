@@ -661,6 +661,8 @@ jobs:
           python3 results/fox-sudakov-eight-cycles/polynomial.py
           python3 results/fox-sudakov-eight-cycles/center.py
           python3 results/fox-sudakov-eight-cycles/strong.py
+      - name: Check finite comparisons in the two-list proof for Erdős 197
+        run: python3 -I -B results/erdos-197-two-set-permutations/check_phase.py
       - name: Check the field and quotient identities for Erdős 66
         run: python3 -I -O -B results/erdos-66-logarithmic-bases/check.py
       - name: Check the earlier row rotations and carries for Erdős 66
