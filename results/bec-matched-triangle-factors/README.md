@@ -19,3 +19,5 @@ Direct written self-audit. No independent review or Lean formalization.
 [Separated and sparsely attached buffers](BLUE-BUFFER.md), [frugal leftovers with heavier attachments](FRUGAL-BUFFER.md), and [uniform reserves with linear buffer-internal and buffer-to-core degree](UNIFORM-RED-RESERVE.md). These give ordinary packing at the exact red cap under a smooth clustered blue core and the stated directional attachment conditions. Unrestricted BEC remains open.
 
 [Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
+
+[Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
