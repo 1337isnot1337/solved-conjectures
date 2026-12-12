@@ -143,6 +143,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Rainbow subgraphs in balanced colorings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | In every completely balanced six-coloring of the complete graph with degree at least 104 per color, two disjoint triangles use all six colors. This resolves the large-order two-triangle case of Erdős 811. | ⬜ Not formalized | [Computer-assisted proof](results/erdos-tuza-rainbow-triangles/proof.md) · [Reduction](results/erdos-tuza-rainbow-triangles/palette-reduction.md) · [Source and verification audit](results/erdos-tuza-rainbow-triangles/audit.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |

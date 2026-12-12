@@ -1,6 +1,14 @@
-# Erdős–Tuza’s rainbow disjoint-triangles problem
+# Density and symmetry for Erdős–Tuza rainbow disjoint triangles
+
+The [full large-order existence proof](../../../results/erdos-tuza-rainbow-triangles/proof.md) now gives degree at least 104 per color. This page preserves earlier results on density, constructions and special cases.
 
 Erdős and Tuza singled out the disjoint union of two triangles among the graphs for which the balanced rainbow question was open. The host is $K_{6d+1}$, with each of six colors occurring on exactly $d$ edges at each vertex. Necessarily $d$ is even. The question asks for two vertex-disjoint triangles whose six edges use all six colors. The all-cliques result claimed by Kitamura in September 2026 concerns a different family of target graphs. [Erdős–Tuza (1993), p. 81](https://doi.org/10.1016/S0167-5060(08)70377-7) · [Clemen–Wagner, introduction](https://arxiv.org/abs/2303.15476) · [Problem 811 discussion](https://www.erdosproblems.com/forum/thread/811) · [Issue 809](https://github.com/1337isnot1337/solved-conjectures/issues/809)
+
+## All Cayley colorings and solvable transitive actions
+
+Every balanced Cayley coloring has two disjoint triangles using all six colors. In fact there are $\Omega(n^6)$ such pairs as the order grows. The same conclusions hold for any transitive color-preserving action of a finite group of order coprime to six, and hence for solvable transitive actions. The proof uses a cut estimate for unions of colors and the colors seen from a sixth vertex along a five-point orbit segment.
+
+[Theorem and proof](all-cayley.md) · [Positive-density transversals](transitive-palettes.md) · [Integer checker](check_progression.py) · [Scope, sources and audit](audit-cayley.md)
 
 ## Every partition of the palette into three classes occurs on a triangle
 
@@ -26,7 +34,7 @@ An intersecting family of triples on six colors extends to one choosing a single
 
 At most $(6d+1)d(6d-1)/2$ triangles contain an edge of the designated color, strictly fewer. The subtraction counts each monochromatic triangle three times, which is valid for this lower bound.
 
-The [exact enumeration](palettes.py) reduces the 1,024 maximal families to 13 isomorphism classes and then to **three** surviving classes. It uses permutations of six labels, set containment and integer arithmetic. The full problem remains open. In a single host two complementary palettes can be represented by intersecting physical triangles, so this classification controls lexicographic-power constructions in particular.
+The [exact enumeration](palettes.py) reduces the 1,024 maximal families to 13 isomorphism classes and then to **three** surviving classes. It uses permutations of six labels, set containment and integer arithmetic. In a single host two complementary palettes can be represented by intersecting physical triangles, so this classification controls lexicographic-power constructions in particular.
 
 ## Exactly balanced colorings with few rainbow Eulerian subgraphs
 
@@ -36,7 +44,7 @@ The [exact enumeration](palettes.py) reduces the 1,024 maximal families to 13 is
 3hd\,|E(H)|\,n^{|V(H)|-2}
 ```
 
-labeled rainbow copies of $H$. In particular the rainbow density tends to zero for both the six-cycle and the union of two triangles in Erdős and Tuza's question. The construction allows positive counts, so existence in all sufficiently large hosts remains open for these targets. [Erdős–Tuza (1993), p. 81](https://doi.org/10.1016/S0167-5060(08)70377-7)
+labeled rainbow copies of $H$. In particular the rainbow density tends to zero for both the six-cycle and the union of two triangles in Erdős and Tuza's question. The construction permits positive counts and therefore does not obstruct existence of the rainbow pair. [Erdős–Tuza (1993), p. 81](https://doi.org/10.1016/S0167-5060(08)70377-7)
 
 **Construction.** Put $m=hd$. Start with the complete bipartite cut between $A$ of size $m$ and $B$ of size $m+1$. Remove the edges of a matching saturating $A$ and add a perfect matching on the $m$ vertices of $B$ touched by that matching. The resulting graph $G$ and its complement in $K_n$ are both $m$-regular. Decompose each into $h$ spanning $d$-regular subgraphs, using separate colors for the two graphs. For completeness, any even-regular graph can be oriented along Euler tours of its components. Splitting each vertex into outgoing and incoming copies gives a regular bipartite graph. Hall's theorem supplies a perfect matching, and removing it repeatedly partitions this graph into perfect matchings. Each projects to a spanning 2-factor. Group $d/2$ such factors per color.
 
@@ -71,9 +79,11 @@ where $T_w$ is the triangle obtained by deleting $w$. Conditional on the strings
 
 An intersecting palette construction can therefore occur only inside the classes of degrees $(4,4,4,6,6,6)$ and $(5,5,5,5,5,5)$.
 
+The [five-vertex certificate](FIVE-VERTEX-PALETTE-CERTIFICATE.md) also excludes the second of these classes, by the same infinite product argument. The following classification records the earlier step before this exclusion.
+
 ## The palettes that must actually occur
 
-**Theorem.** A balanced coloring whose rainbow palettes are pairwise intersecting realizes either nine or ten distinct palettes. Up to relabeling, its palette family is the design
+**Theorem.** A balanced coloring whose rainbow palettes are pairwise intersecting realizes either nine or ten distinct palettes by the enumeration alone. With the five-vertex exclusion above, only the ten-palette one-flip case survives. Up to relabeling, its palette family is the design
 
 ```math
 \mathcal D=\{012,013,024,035,045,125,134,145,234,235\},
@@ -105,7 +115,7 @@ For a finite threshold, deleting any set of at most $d$ vertices leaves a triang
 
 Hence there are at least $\lfloor d/3\rfloor+1$ mutually disjoint transversal triangles. If $d\ge72$, at least four of them have the same palette. The image of one of those under the symmetry has the complementary palette and can meet at most three of the four. This proves existence already at $d=72$ and above under the vertex symmetry hypothesis. If the color-preserving automorphisms are transitive on vertices, the result holds at **every** admissible order: start with one transversal triangle and its complementary image. Apply a uniformly random color-preserving automorphism to the latter. Its expected overlap with the former is $9/n<1$, since $n\ge13$.
 
-For example, over a finite field of order $q\equiv1\pmod {12}$, color a difference by its multiplicative coset of the sixth powers. The six colors are well-defined on unoriented edges because $-1$ is a sixth power. Translations preserve colors and are transitive; multiplication by a primitive element cycles the six colors. The conclusion applies at every such field order. It also applies to arbitrary six-colorings with the stated symmetry, without a field or group model. The unrestricted Erdős–Tuza question remains open.
+For example, over a finite field of order $q\equiv1\pmod {12}$, color a difference by its multiplicative coset of the sixth powers. The six colors are well-defined on unoriented edges because $-1$ is a sixth power. Translations preserve colors and are transitive; multiplication by a primitive element cycles the six colors. The conclusion applies at every such field order. It also applies to arbitrary six-colorings with the stated symmetry, without a field or group model.
 
 ## A square-root bound on vertex-disjoint rainbow copies
 
@@ -130,4 +140,4 @@ For equality take disjoint sets $A,B,S$ of sizes $m,m-s+1,s$ with $s=t(m)$. On $
 
 Now take $m=hd$ and split this graph and its complement into $h$ spanning $d$-regular color classes each by the 2-factor argument above. A rainbow copy of $H$ would use exactly $h$ edges of the first graph. If it avoided $S$, those would be exactly its edges crossing a cut. Every Eulerian graph crosses a cut an even number of times, a contradiction. For $H$ equal to the disjoint union of two triangles, take $h=3$.
 
-The parameter $t(m)$ is also the smallest possible transversal number for triangles containing an **odd** number of graph edges, over these regular graphs. In a complete ambient graph with edges labeled inside/outside the graph, all triangles have even edge sum exactly when the graph is a cut: fix a vertex, label every other vertex by its edge to that vertex, and use the triangle equation to recover every edge as the sum of its endpoint labels modulo two. This applies after every vertex deletion. A maximal vertex-disjoint collection of odd triangles covers all odd triangles with its vertices. Thus every regular graph in the statement has at least $t(m)/3$ vertex-disjoint odd triangles and the construction has at most $t(m)$. This sharp order applies to the parity obstruction. The existence of even one rainbow pair in every large balanced host remains open. [Independent construction check](cut_deletion.py)
+The parameter $t(m)$ is also the smallest possible transversal number for triangles containing an **odd** number of graph edges, over these regular graphs. In a complete ambient graph with edges labeled inside/outside the graph, all triangles have even edge sum exactly when the graph is a cut: fix a vertex, label every other vertex by its edge to that vertex, and use the triangle equation to recover every edge as the sum of its endpoint labels modulo two. This applies after every vertex deletion. A maximal vertex-disjoint collection of odd triangles covers all odd triangles with its vertices. Thus every regular graph in the statement has at least $t(m)/3$ vertex-disjoint odd triangles and the construction has at most $t(m)$. This sharp order applies to the parity obstruction. The [large-order theorem](../../../results/erdos-tuza-rainbow-triangles/proof.md) guarantees at least one pair. [Independent construction check](cut_deletion.py)
