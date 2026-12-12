@@ -16,6 +16,10 @@ A [sharp bound in terms of the Fourier denominator](results/plateaued-fourier-ra
 
 [Counting triangles among representatives of the differences](results/eriksson-high-dimensional-rulers/) proves the sharp leading factor √2 and an exponential error in Eriksson’s Conjecture 4.3. The argument applies also to unrestricted difference bases. A separate bound in the opposite direction uses Eriksson’s transfer theorem. [A second proof](results/eriksson-high-dimensional-rulers/PLANAR.md) follows one complex zero through a half-turn to prove the strict planar separation asked for in Section 5. This is a written proof with finite checks and no independent review or Lean formalization.
 
+## 11 December 2026 — Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
+
+[The all-girth proof](results/bermond-bollobas-cages/all-girths/PROOF.md) rules out bounded excess even on an infinite subsequence for any fixed degree at least three, answering BB3 and giving analogous diameter results. [The progression proof](results/bermond-bollobas-cages/PROOF.md) answers BB2 with an exponential estimate at sufficiently large half-girths divisible by 257. Both are written proofs with finite checks.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

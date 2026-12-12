@@ -137,6 +137,7 @@ STATUS_LABEL_SLUGS = {
     "The logarithmic gap in Fourier dimension": "fourier-sparsity-dimension",
     "Sharp Fourier rank and the dimension of bent families": "plateaued-fourier-rank",
     "Eriksson’s high-dimensional sparse-ruler conjecture": "eriksson-high-dimensional-rulers",
+    "Eze–Jajcay’s cage questions and the fixed-degree Moore bounds": "bermond-bollobas-cages",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",
