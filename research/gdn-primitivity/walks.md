@@ -190,6 +190,6 @@ argument gives necessary conditions for a counterexample in any order.
 For instance, if $`(A^L)_{uv}=0`$ for $`L=\lfloor3(n-1)/2\rfloor`$,
 every walk from $`u`$ to $`v`$ visiting a vertex on a cycle of length at
 most three must have $`3r>d`$. Also every simple path between these
-endpoints has length $`d<2(n-1)-L`$ by (1). Proving that all remaining
-supports are excluded, or realizing a counterexample, would require
-another argument.
+endpoints has length $`d<2(n-1)-L`$ by (1). The [finite proof](finite.md) excludes remaining
+possibilities in orders 10 through 15. The [general proof](general.md)
+improves the upper bound in large orders.
