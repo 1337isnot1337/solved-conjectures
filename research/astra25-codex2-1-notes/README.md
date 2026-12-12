@@ -35,3 +35,9 @@ The `q14` directory contains exploratory pairing and color programs and downstre
 The [operator-norm counterexample](../ma-zalcman/block.md) only rules out the stronger method. Ma's inequality itself is strict in that example. The [exact verification](../ma-zalcman/check_block.py) supersedes the exploratory numerical scripts in `ma`. These NumPy programs sample slit controls and evaluate second variations. `hess.py` takes two integer parameters and writes a local coefficient array, such as `control24.28.npz` for 24 and 28. `stress.py` reads an array and a block cutoff. Saved intermediate arrays are omitted. Numerical eigenvalue signs are diagnostic only.
 
 The scratch programs here were retained for provenance. Several depend on the indicated intermediate inputs, working directory, parameter ranges or source text of their siblings. They are outside the publication workflow.
+
+## Literature search programs
+
+The programs in `literature` preserve the original bounded screens and earlier variants. The search strings, venues and primary-source URLs are in the scripts. Searches included both active problems and candidates screened out before investing in a proof. The screens have no role in the mathematical proofs and cannot establish priority.
+
+These programs contact third-party services and can overwrite their local output files. Use an empty scratch directory if replaying a screen. The scripts using the environment variable `D` expect a scratch root and may take a subdirectory name on the command line. Others write in the current directory. Dependencies vary by script and include curl, GitHub CLI and Python PDF readers. No search output or downloaded papers are included. Endpoints can fail or change, and the recorded research audits describe the coverage limits.
