@@ -137,6 +137,7 @@ STATUS_LABEL_SLUGS = {
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
+    "Unavoidable hypergraphs in the dense range": "unavoidable-hypergraphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",

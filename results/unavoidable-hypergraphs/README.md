@@ -1,0 +1,34 @@
+# Unavoidable hypergraphs in the dense range
+
+**Written proof, 12 December 2026.** This proves [Bucić, Draganić, Sudakov and Tran, Conjecture 6.2](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28), the dense part of a problem of Chung and Erdős. The new cases are the higher uniformities. [Sources and audit](sources.md) · [Issue 1731](https://github.com/1337isnot1337/solved-conjectures/issues/1731) · [Finite checks](check.py)
+
+## Statement
+
+An r-uniform hypergraph is $`(n,e)`$-unavoidable if it occurs as a subhypergraph of **every** r-uniform hypergraph on n vertices with e edges. All hypergraphs are simple, and copies need not be induced. Let $`\mathrm{un}_r(n,e)`$ be the largest number of edges of such an unavoidable hypergraph.
+
+For every fixed integer $`r\ge2`$ and fixed $`\epsilon>0`$, in the range $`n^{r-1}\ll e\ll n^{r-\epsilon}`$,
+```math
+ \boxed{\displaystyle
+ \mathrm{un}_r(n,e)\asymp
+ \min\left\{\frac{e^{r/(r-1)}}{n^{r-1+1/(r-1)}},\ e^{1/r}\right\}.}
+```
+More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-\epsilon}`$ with fixed positive $`c_0,C_0`$, with constants allowed to depend on these and on $`r,\epsilon`$. This settles the stated conjecture. The other ranges of the more general Question 6.1, exact values and leading constants are outside this claim.
+
+## The lower bound
+
+We use the unions of generalized stars suggested immediately after the conjecture. A tree encodes the pattern. The root has no label. Every other node is a vertex, and every path from the root to a leaf gives one edge of the pattern. To control the probability that two distinct vertices receive the same image, we need pointwise bounds on later coordinates of a random edge given earlier coordinates. The bounds depend on how many nodes can branch off between the two levels.
+
+1. The [ordering lemma](ordering.md) gives the required sequence of positions for a supermodular function on the r coordinates.
+2. The [embedding argument](embedding.md) constructs this function from conditional probabilities on an edge. It selects a common order on a positive proportion of the edges of each host and removes prefixes that have lost too many extensions. The ordered classes and the embedding may depend on the host. The tree itself is fixed by the parameters. A random labelling followed by pruning embeds that tree with the claimed number of edges.
+
+## The upper bound
+
+We give the details of the examples from the authors' [Theorem 5.10](https://arxiv.org/pdf/2011.12944v2#page=20) in general uniformity. Let H be unavoidable with v nonisolated vertices and h edges. Ignore isolated vertices. Any n-vertex host with at least e edges contains H, by first trimming to e.
+
+* A clique on $`O(e^{1/r})`$ vertices with the rest isolated gives $`v=O(e^{1/r})`$.
+* Let $`s=\lceil C(e/n)^{1/(r-1)}\rceil`$ with C a sufficiently large fixed constant. Use $`\lfloor n/s\rfloor`$ disjoint cliques of order s. There are at least e edges since $`s=o(n)`$ and we may take $`s\ge 2r`$. Thus each connected component of H has at most s vertices, taking connectivity by chains of intersecting edges.
+* On the other hand take all edges with one vertex in a fixed set of $`\lceil C'e/n^{r-1}\rceil`$ points and the others in its complement. This set has size $`o(n)`$ and for large enough fixed $`C'`$ the host has at least e edges. Consequently H has $`O(e/n^{r-1})`$ nonempty components since each must meet this set.
+
+The last two bounds together give $`v=O(e^{r/(r-1)}/n^{r-1+1/(r-1)})`$.
+
+Finally, put $`N=\binom nr`$ and choose e edges uniformly without replacement. A fixed injection of the vertices of H gives a copy with probability at most $`(e/N)^h`$. Since a copy must always exist, $`1\le n^v(e/N)^h`$. Thus $`h\le v\log n/\log(N/e)=O_\epsilon(v)`$ for large n. Combining the two estimates on v proves the matching upper bound.
