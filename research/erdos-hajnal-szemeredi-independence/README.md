@@ -29,3 +29,7 @@ The source check used the original paper, the subsequent discussion, Lambie-Hans
 ## Linear independence at the continuum
 
 A [tree construction](continuum-tree.md) has order the continuum, chromatic number $\aleph_1$ and finite Hall ratio at most three. It gives the requested order under the continuum hypothesis. The unconditional question at order $\aleph_1$ remains unresolved here. A separate [ordered-weight argument](ordered-weights.md) gives a necessary condition on an uncountably chromatic induced subgraph of any example.
+
+## The first uncountable cardinal
+
+The [Baire tree construction](baire.md) reaches the required order whenever Baire space has a nonmeager subset of size $\aleph_1$, even if the continuum is larger. Conversely, under the Proper Forcing Axiom, the [pseudotree argument](special.md) excludes every graph of order $\aleph_1$ whose finite subgraphs embed in finite Burling graphs. This settles the dependence on set theory for that construction class. The general problem is still open in this work. [Source comparison and author checks](tree-audit.md).
