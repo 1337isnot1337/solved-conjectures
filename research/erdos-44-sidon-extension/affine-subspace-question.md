@@ -1,5 +1,7 @@
 # A possible obstruction for affine additive subspaces
 
+Update, 12 December 2026. The [density gap proof](affine-subspace.md) answers the construction question below and treats integer representatives as well.
+
 Unverified idea for [issue 1122](https://github.com/1337isnot1337/solved-conjectures/issues/1122), 12 December 2026. This concerns one construction for [Erdős 44](https://www.erdosproblems.com/44). It does not settle the unrestricted integer extension question.
 
 Take an additive subgroup $V$ of order $q$ in $\mathbb F_{q^2}$ and $u$ outside it. Let $H$ be the scalar stabilizer field of $V$, of size $s$. Can a multiplicatively Sidon subset of $u+V$ have density tending to one unless $V$ is a line over the field of order $q$?
