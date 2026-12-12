@@ -2,7 +2,7 @@
 
 **Research draft, 12 December 2026.** This is a partial obstruction to constructing a counterexample to [Erdős #64](https://www.erdosproblems.com/64). The minimum-degree-three problem remains open. No independent review or formal verification. See [sources and scope](SOURCES.md) and [finite checks](check.py).
 
-See [partial matchings between complete binary trees](WELDS.md) for a separate obstruction with multiple crossings and arbitrary permutations. The [one-level argument](RIMS.md) allows arbitrary terminal edges and bounds the length of a cycle whose terminals have suitable siblings. The [third-contact argument](EXITS.md) forces consecutive even lengths from a long path with an extra terminal neighbor at each intervening vertex.
+See [partial matchings between complete binary trees](WELDS.md) for a separate obstruction with multiple crossings and arbitrary permutations. The [one-level argument](RIMS.md) allows arbitrary terminal edges and bounds the length of a cycle whose terminals have suitable siblings. The [global distance test](ISOMETRY.md) fails even for arbitrarily large terminal gaps. The [third-contact argument](EXITS.md) forces consecutive even lengths from a long path with an extra terminal neighbor at each intervening vertex.
 
 Consider a finite chain of disjoint connected simple graphs. Each piece has four distinct ports in two pairs, called left and right. Join the right pair of each piece to the next left pair by two paths in either matching. The paths have private interiors. Each join may instead identify its two ends, at cost zero. Assume that this gives a simple graph and keeps the edges of the pieces distinct. Extra edges in a host graph can be ignored.
 
