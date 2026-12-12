@@ -99,3 +99,17 @@
 2026-12-12T20:11:03.083386+00:00	hh3	200	78	https://hexagonmath.org/api/v1/works?q=99+graph+Gram&per_page=100	d61144a85971db1d87cdd7cbd3f7e08f4117c811eb831732ea8d28198a5cef0b
 2026-12-12T20:11:05.776087+00:00	hh4	200	78	https://hexagonmath.org/api/v1/works?q=99+graph+triangle+partner&per_page=100	d61144a85971db1d87cdd7cbd3f7e08f4117c811eb831732ea8d28198a5cef0b
 2026-12-12T20:11:08.259644+00:00	hh5	200	78	https://hexagonmath.org/api/v1/works?q=srg+99&per_page=100	d61144a85971db1d87cdd7cbd3f7e08f4117c811eb831732ea8d28198a5cef0b
+2026-12-12T20:28:47.082192+00:00	fresh1	0	15746	https://api.github.com/graphql
+2026-12-12T20:28:51.828504+00:00	dcnew0	200	12097	https://api.datacite.org/dois?query=%22Conway%22+%2299%22+%22rook%22+%22grid%22&page%5Bsize%5D=50	6c6e3d64233bc9c1de93b60daa5f474f49283bbceb3e585f2cca56a8fb898bed
+2026-12-12T20:28:56.470264+00:00	dcnew1	200	50433	https://api.datacite.org/dois?query=%22Conway%22+%22covered%22+%22prism%22&page%5Bsize%5D=50	639d60a46fdb5f8f3e2fb396f12863399deb66c03a1a681f089732f7b3024860
+2026-12-12T20:29:00.268969+00:00	dcnew2	200	43707	https://api.datacite.org/dois?query=%22Conway+99%22+%22certificate%22&page%5Bsize%5D=50	b784ba6617fd5eb43de77796218de467924e44620ecaae9ceb80fbffb461d7a9
+2026-12-12T20:29:03.974272+00:00	dcnew3	200	164	https://api.datacite.org/dois?query=%22Conway+99%22+%22canonical%22&page%5Bsize%5D=50	e14fe0150df86d13c5d6b3f7cec4fb366aeaff5bb749433fd96862c77cd72a16
+2026-12-12T20:29:09.222945+00:00	dcnew4	200	172	https://api.datacite.org/dois?query=%22negative+eigenvector%22+%22Conway%22&page%5Bsize%5D=50	22a5775774cdb3ed46314ddaea95f835ed3c232409375a0dade71782c554bd51
+2026-12-12T20:29:13.235886+00:00	dcnew5	200	10785	https://api.datacite.org/dois?query=%22triple%22+%22prism%22+%2299-graph%22&page%5Bsize%5D=50	b18446faf2b98c093c7434aaee136477b4a64b1c63d835d6798770823d68fcb7
+2026-12-12T20:29:16.121412+00:00	version0	200	14737	https://api.datacite.org/dois/10.5281/zenodo.24834120	01b08be4158e4c1c164c53d874e97b00949998c9ef047ff05d21318d9d224dcb
+2026-12-12T20:29:19.196370+00:00	version1	200	11066	https://api.datacite.org/dois/10.5281/zenodo.25077422	4f99f5aa6add42c3aef17c45cf336f44e6519f4fbdf2dfee65865440e44edc47
+2026-12-12T20:29:22.441805+00:00	version2	200	6532	https://api.datacite.org/dois/10.5281/zenodo.23496196	1d574665f21d48f6ff5e085b95df08d7736d509aaf5fe5a2ba5b20c5521ed766
+2026-12-12T20:29:25.235904+00:00	version3	200	7147	https://api.datacite.org/dois/10.5281/zenodo.23399271	d7086cd090fcb221b11810de80a9182e75856a9657b9d02672241033fabdb0b4
+2026-12-12T20:29:28.375869+00:00	version4	200	11173	https://api.datacite.org/dois/10.5281/zenodo.24763240	6fe349a1f18623d8263c7b6a9175ae4f34a0e5fb668de78c2e9927b499e612ed
+2026-12-12T20:45:24.165090+00:00	add1	200	65700	https://api.github.com/search/code?q=%22covered-root%22+%22flow%22+%22prism%22&per_page=100&page=1	970c5fc7c96da1d8715b97856bd68c56a60b2f9c71e9174ed056c2cd9247f840
+2026-12-12T20:45:46.446396+00:00	add2	200	487531	https://api.github.com/search/code?q=%22Conway%22+%22signed%22+%22dirty%22+%22square%22&per_page=100&page=1	c8cae63fbfafde3b44f3f5c369372874ceb966f4b433f22cb0e4dd6b4a42647a
