@@ -1,8 +1,8 @@
 # Bounded gaps with Poissonian pair and triple correlation
 
-**Yes.** A strictly increasing sequence of mean spacing one can have the same limiting pair and triple correlations as a Poisson process while every gap is less than four. This answers the existence question of [Aistleitner, Blomer and Radziwiłł, Section 1.6, page 48](https://ems.press/content/serial-article-files/42560#page=8).
+**Yes.** A strictly increasing sequence of mean spacing one can have the same limiting pair and triple correlations as a Poisson process while every gap is less than three. This answers the existence question of [Aistleitner, Blomer and Radziwiłł, Section 1.6, page 48](https://ems.press/content/serial-article-files/42560#page=8).
 
-The construction starts with cells of length two. Give each cell one point with probability $`2/3`$ or four points with probability $`1/3`$. The expected counts of ordered choices of one, two and three distinct points are exactly 2, 4 and 8. Uniform positions then give the required spatial statistics. An explicit enumeration of finite words turns this calculation into a deterministic sequence that works for all interval tests and every prefix limit.
+Put one point in each even unit interval. Each odd unit interval gets either three points or none, with mean one. Now compare a pair or triple of positions with the same positions shifted by one. At most one interval can contain multiple positions. The shift interchanges the two parities, so the excess of ordered choices for one parity cancels the deficit for the other. An explicit enumeration of finite words turns this calculation into a deterministic sequence that works for all interval tests and every prefix limit.
 
 [Read the construction and proof](PROOF.md)
 
@@ -18,7 +18,7 @@ Thus any prescribed finite list of initial correlations permits bounded gaps. Th
 
 [Finite-order proof](FINITE-ORDER.md) · [Interpolation estimate](INTERPOLATION.md)
 
-The bound four is attained as a limsup by the explicit example. The optimal value of $`G_3`$ and the distribution of gaps in actual flat-torus spectra remain separate questions.
+The bound three is attained as a limsup by the explicit example. The optimal value of $`G_3`$ and the distribution of gaps in actual flat-torus spectra remain separate questions.
 
 ## Evidence
 

@@ -10,7 +10,7 @@ Use the [ordered interval tests and density normalization](PROOF.md#the-statemen
  \le \frac{k}{2}+O\!\left(\sqrt{k\log k}\right).
 ```
 
-The upper bound permits a different sequence for each $`k`$. The lower bound rules out one bounded-gap sequence working for all orders. For order three the [direct construction](PROOF.md) gives the explicit bound four.
+The upper bound permits a different sequence for each $`k`$. The lower bound rules out one bounded-gap sequence working for all orders. For order three the [direct construction](PROOF.md) gives the explicit bound three.
 
 The lower bound comes from sliding a single test interval. For the upper bound we must make **all** intervals of a given length contain a point. Dividing the line into independent nonempty cells loses a factor of two in the maximum gap. Instead we remove empty runs one at a time in overlapping windows, preserving the desired moments at every step.
 

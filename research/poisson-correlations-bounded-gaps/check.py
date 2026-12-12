@@ -15,21 +15,24 @@ def grid_checks():
     """Coarse bins of all ordered samples without replacement from a letter."""
     letters = 0
     for b in range(1, 6):
-        hist = {j: Counter() for j in range(1, 4)}
+        hist = {(parity, j): Counter() for parity in (0, 1) for j in range(1, 4)}
         size = 3 * b**4
         for c, *u in product(range(1, 4), *[range(b)] * 4):
             v = [5 * x + i for i, x in enumerate(u, 1)]
-            if c != 3:
-                v = v[:1]
-            require(len(set(v)) == len(v) and 0 < min(v) <= max(v) < 5 * b,
-                    "coincidence or boundary point")
-            for j, table in hist.items():
-                for tup in permutations(v, j):
-                    table[tuple(x // 5 for x in tup)] += 1
-        for j, table in hist.items():
-            require(len(table) == b**j, "missing bin tuple")
-            require(all(value * b**j == size * 2**j for value in table.values()),
-                    "incorrect factorial measure")
+            even, odd = v[:1], v[1:] if c == 3 else []
+            for parity, points in enumerate((even, odd)):
+                require(len(set(points)) == len(points)
+                        and all(0 < t < 5 * b for t in points),
+                        "coincidence or boundary point")
+                for j in range(1, 4):
+                    for tup in permutations(points, j):
+                        hist[parity, j][tuple(x // 5 for x in tup)] += 1
+        for j in range(1, 4):
+            for key in product(range(b), repeat=j):
+                even = hist[0, j][key] * b**j
+                odd = hist[1, j][key] * b**j
+                require(even == (size if j == 1 else 0), "even factorial moment")
+                require(even + odd == 2 * size, "parity sum")
         letters += size
     print(f"Grid alphabets checked on {letters} letters, orders 1 to 3.")
 

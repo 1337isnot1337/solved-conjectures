@@ -25,61 +25,64 @@ These are the ordered, distinct-index tests of [equation (1.3)](https://ems.pres
 **Theorem.** There is an explicitly specified sequence with Poissonian correlations through order three and
 
 ```math
- \gamma_{i+1}-\gamma_i\lt4\quad(i\ge1),
+ \gamma_{i+1}-\gamma_i\lt3\quad(i\ge1),
  \qquad
- \limsup_{i\to\infty}(\gamma_{i+1}-\gamma_i)=4.
+ \limsup_{i\to\infty}(\gamma_{i+1}-\gamma_i)=3.
 ```
 
-## How to choose one cell
+## A period of two unit cells
 
-Use cells $`[2a,2a+2)`$. To obtain a reference law, choose a count $`M`$ equal to 1 with probability $`2/3`$ and 4 with probability $`1/3`$. Given the count, take that many independent uniform points of the cell. Use independent choices in different cells. For $`(x)_j=x(x-1)\cdots(x-j+1)`$ the relevant identities are
+Begin with a reference law on the whole real line with independent choices in the cells $`[a,a+1)`$ for integers $`a`$.
+
+* In even cells put one uniform point.
+* In odd cells put three independent uniform points with probability $`1/3`$ and no points otherwise.
+
+Let $`M`$ denote the cell count, and $`(x)_s=x(x-1)\cdots(x-s+1)`$. The first moment is one for both parities. The second and third falling factorial moments are both zero in even cells and both two in odd cells.
+
+For $`1\le j\le3`$ let $`\rho_j(x_1,\ldots,x_j)`$ denote the density of the expected counting measure of ordered tuples of distinct points. On each product of cells it is the product over occupied cells of $`\mathbb E(M)_s`$, where $`s`$ labelled coordinates lie in that cell. This follows by conditioning on the counts and using independent uniform positions.
+
+If all coordinates lie in distinct cells, the density is one. Otherwise exactly one cell is used at least twice, since the tuple has size at most three. Its parity determines whether the density is zero or two. Consequently, for almost all tuples,
 
 ```math
- \mathbb E M=2,\qquad \mathbb E(M)_2=4,\qquad \mathbb E(M)_3=8.
+ \rho_j(x_1,\ldots,x_j)+\rho_j(x_1+1,\ldots,x_j+1)=2 .
 ```
 
-Consequently the expected counting measure of ordered tuples of $`j`$ distinct points is Lebesgue measure on $`\mathbb R^j`$ for $`j=1,2,3`$, using cells on the whole line. Indeed fix the cell of each labelled coordinate. A cell used by $`s`$ coordinates supplies a density $`\mathbb E(M)_s/2^s=1`$ on its product of intervals. Multiply these factors over the occupied cells, then sum over the cell assignments. In particular the expected number of qualifying tuples with the first point in a given cell is
+Fix the differences $`u_i=x_i-x_1`$. Integrating the two terms together over $`0\le x_1\lt1`$ gives an integral of two over one period of the anchor. Integrating the differences in the prescribed intervals shows that the expected number of qualifying tuples anchored in $`[0,2)`$ is
 
 ```math
  2\prod_{\ell=2}^j |I_\ell|.
 ```
 
-The empty product for $`j=1`$ counts the points in that cell. Matching the factorial moments takes care of every pattern of shared cells, including two points in one cell and the third in another.
+For $`j=1`$ the empty product gives the expected number of points in the period. The cancellation is for differences after averaging the anchor. The spatial density before that averaging can be zero on whole products of cells.
 
 ## An explicit infinite sequence
 
-For each positive integer $`b`$ take the alphabet
+Group successive even and odd cells into blocks of length two. For each positive integer $`b`$ take the alphabet
 
 ```math
  \mathcal A_b=\{1,2,3\}\times\{0,\ldots,b-1\}^4.
 ```
 
-A letter $`(c,u_1,u_2,u_3,u_4)`$ gives the following offsets from the left endpoint of its cell. For $`c=1,2`$ use just the first offset. For $`c=3`$ use all four.
+A letter $`(c,u_1,u_2,u_3,u_4)`$ supplies a point in the even cell at offset $`(u_1+1/5)/b`$ from its left endpoint. If $`c=3`$ it also supplies three points in the odd cell at offsets $`(u_i+i/5)/b`$ for $`i=2,3,4`$ from the left endpoint of that cell. The fractional shifts keep all points distinct and strictly inside their cells.
 
-```math
- v_i=\frac{2}{b}\left(u_i+\frac i5\right),\qquad 1\le i\le4 .
-```
+List every word of length $`b`$ over this alphabet once, in lexicographic order, and concatenate the list. Its length in blocks is $`P_b=b(3b^4)^b`$. Stage $`b`$ consists of $`P_{b+1}`$ copies of this list. Concatenate stages starting with $`b=1`$, assigning letters to successive blocks starting at zero. Sort the points within each block and read from left to right.
 
-The fractional shifts keep the points distinct and strictly inside the cell.
-
-List every word of length $`b`$ over this alphabet once, in lexicographic order, and concatenate the list. Its length in cells is $`P_b=b(3b^4)^b`$. Stage $`b`$ consists of $`P_{b+1}`$ copies of this list. Concatenate stages starting with $`b=1`$, assigning their letters to consecutive cells starting at zero. Sort the points within each cell and read from left to right.
-
-Every cell contains at least one and at most four points. Thus every gap is strictly below four. For each $`b\ge2`$ there is a word starting with two singletons having $`u_1=0`$ and $`u_1=b-1`$ respectively. Their gap is $`4-2/b`$. This proves the limsup claim.
+Every even cell contains a point, so successive points are at distance strictly below three. For each $`b\ge2`$ a word starts with two letters having $`c=1`$, with $`u_1=0`$ and $`u_1=b-1`$ respectively. Their gap is $`3-1/b`$. This gives the asserted limsup.
 
 ## All prefixes, with all interval tests
 
-Fix a test and include the one-point count as a possible test. Count tuples by the cell of their first point, initially allowing the other points anywhere in the infinite sequence. The contribution from one cell is bounded in terms of the test alone, and depends only on the letters within some fixed number $`D`$ of cells of it. Both facts follow from the bound of four points per cell and boundedness of the intervals.
+Fix a test and include the one-point count as a possible test. Count tuples by the block of their first point, initially allowing the other points anywhere in the infinite sequence. The contribution from one block is bounded in terms of the test alone, and depends only on the letters within some fixed number $`D`$ of blocks of it. Both facts follow from the bound of four points per block and boundedness of the intervals.
 
-In a complete list at stage $`b\gt2D`$, at most $`2D/b`$ of the anchors by cell position are within $`D`$ cells of a word boundary. At each other position within the word, the average over the complete list is exactly the expectation with $`2D+1`$ independent uniform letters. Under uniform letters, the count has the reference law, and the four coordinates $`u_i`$ are independent discrete uniforms. Coupling by $`u_i=\lfloor bU_i\rfloor`$ for independent continuous uniforms $`U_i`$ on $`[0,1)`$ shows that the offsets converge to independent continuous uniforms on $`[0,2)`$. Under the limiting law no tested difference of distinct points lies on a prescribed endpoint with positive probability. Bounded convergence therefore gives the limiting list average
+In a complete list at stage $`b\gt2D`$, at most $`2D/b`$ of the anchor blocks are within $`D`$ blocks of a word boundary. At each other position within the word, the average over the complete list is exactly the expectation with $`2D+1`$ independent uniform letters. Under uniform letters, the two counts have the reference law, and the four coordinates $`u_i`$ are independent discrete uniforms. Coupling by $`u_i=\lfloor bU_i\rfloor`$ for independent continuous uniforms $`U_i`$ on $`[0,1)`$ shows that the offsets converge to independent continuous uniforms in their respective unit cells. Under the limiting law no tested difference of distinct points lies on a prescribed endpoint with positive probability. Bounded convergence therefore gives the limiting list average
 
 ```math
  2\prod_{\ell=2}^j |I_\ell|.
 ```
 
-The error from the boundary cells tends to zero uniformly in the neighboring words. This argument works for any fixed choice of open, closed or half-open intervals, including singleton tests.
+The error from the boundary blocks tends to zero uniformly in the neighboring words. This argument works for any fixed choice of open, closed or half-open intervals, including singleton tests.
 
-For a prefix ending in stage $`b\ge2`$, the incomplete list has length at most $`P_b`$ and the preceding stage alone has length $`P_{b-1}P_b`$. Thus the incomplete part contributes a vanishing fraction. Complete lists have the asserted limiting average, and any fixed set of early stages has vanishing weight. This proves the same limit over arbitrary prefixes of cells.
+For a prefix ending in stage $`b\ge2`$, the incomplete list has length at most $`P_b`$ and the preceding stage alone has length $`P_{b-1}P_b`$. Thus the incomplete part contributes a vanishing fraction. Complete lists have the asserted limiting average, and any fixed set of early stages has vanishing weight. This proves the same limit over arbitrary prefixes of blocks.
 
-In particular the first $`m`$ cells have $`2m+o(m)`$ points. For the first $`N`$ points the last occupied cell has index $`N/2+o(N)`$, giving $`\gamma_N/N\to1`$. The partial final cell and removal of tuples reaching past the prefix affect only a bounded number of anchor cells and a bounded number of tuples per such cell. Dividing the cell average by the limiting two points per cell proves the claimed $`T_j`$ limits. The sequence was fixed before choosing the intervals, so the same sequence works for all tests.
+In particular the first $`m`$ blocks have $`2m+o(m)`$ points. For the first $`N`$ points the last occupied block has index $`N/2+o(N)`$, giving $`\gamma_N/N\to1`$. The partial final block and removal of tuples reaching past the prefix affect only a bounded number of anchor blocks and a bounded number of tuples per such block. Dividing the block average by the limiting two points per block proves the claimed $`T_j`$ limits. The sequence was fixed before choosing the intervals, so the same sequence works for all tests.
 
 This answers the existence question with an achieved bound. The infimum of the possible limsup gaps at order three is a different optimization problem.
