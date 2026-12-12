@@ -462,9 +462,9 @@ The [five-vertex proof](../results/gyarfas-nearly-bipartite/PROOF.md) uses the f
 | `python3 results/gyarfas-nearly-bipartite/check_splits.py` | Disk routings, 200,446 visits to normalized sets of splits, the seven surviving words and their path and parity checks. |
 | `python3 results/gyarfas-nearly-bipartite/check_grid.py` | Earlier special case with 68 subdivisions, 408 paths and 136 forbidden patterns. |
 
-## Written partial results on open problems
+## Written results on eleven open problems
 
-The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The following checkers reproduce finite parts of these arguments. Their conclusions and scope are described on the individual result pages.
+Of the five executable checks in the [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863), the grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The following four checks concern the [partial results](../CONTENTS.md#partial-results-on-open-problems). Their landing pages give the statements and scope.
 
 | Problem | Run from the repository root | Exact checks |
 | --- | --- | --- |
