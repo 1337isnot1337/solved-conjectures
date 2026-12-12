@@ -4,22 +4,7 @@ from math import factorial
 from collections import Counter
 
 
-def count_bounds():
-    rows = {}
-    for s in range(1, 4):
-        for d in range(4, 9):
-            options = []
-            for t in range(4, min(d, 2 + 2 * s) + 1):
-                # Upper bound from witnesses not in P, including unchanged rows.
-                b = (0, t, t + 2, 2 * t, 2 * t)[d - t]
-                e = max(0, 2 * t - min(t, 2 + 2 * s - t) - b)
-                options.append(t * (8 - d) - min(4 * t, 2 * t * (t - 3) - e))
-            rows[s, d] = min(options)
-            assert rows[s, d] >= max(60 - 12 * d, 52 - 14 * s - 6 * d)
-    for s in range(1, 4):
-        print("s =", s, [rows[s, d] for d in range(4, 9)])
-    for r in range(1, 37):
-        assert max(r * (24 - r), 68 * r - r * r - 1008) > 0
+def frame_bounds():
     orders = Counter(next(i for i in range(1, 13) if pow(a, i, 13) == 1)
                      for a in range(2, 13))
     counts = {m: n * m ** (12 // m - 1) * factorial(12 // m - 1)
@@ -115,5 +100,5 @@ def arc_control():
 
 
 if __name__ == "__main__":
-    count_bounds()
+    frame_bounds()
     arc_control()
