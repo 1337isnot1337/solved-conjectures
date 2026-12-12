@@ -99,6 +99,10 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
 
+## Erdős’s Sidon subset problem
+
+Run `python3 results/erdos-757-sidon-subsets/check_local.py`, `python3 results/erdos-757-sidon-subsets/check_leaf.py` and `python3 results/erdos-757-sidon-subsets/check_thirty_three.py` for the ten-point systems, four-color obstruction, contact tests and final extensions. The [written proof](../results/erdos-757-sidon-subsets/PROOF.md) establishes the general bound. See the [verification record](../results/erdos-757-sidon-subsets/REVIEW.md) for the scope of the finite checks.
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)

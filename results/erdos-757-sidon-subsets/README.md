@@ -1,0 +1,21 @@
+# Erdős’s Sidon subset problem
+
+**Partial result.** Suppose every four points of a finite set of $N$ real numbers determine at least five distinct positive distances. Then some subset of at least $6N/11$ points has all unordered pair sums distinct, including the sums of points with themselves.
+
+The gain over [Rahim Iqbal’s reported 7/13](https://github.com/teorth/optimizationproblems/pull/706) is $1/143$. The [self-similar construction](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) bounds the constant from above by $5/9$. The sharp value in [Erdős Problem 757](https://www.erdosproblems.com/757) remains open.
+
+Make each three-term arithmetic progression an edge. Deleting a smallest set that meets all edges leaves a largest Sidon subset. The proof establishes [Turcotte’s I11 conjecture](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md) by proving $11\tau\le3n+2m$ for sparse linear triple systems avoiding the specified five-edge configuration. Here $\tau$ counts the points in a smallest transversal, $n$ counts points and $m$ counts edges. If the progression system has $c$ components containing an edge, the size guarantee improves to $(6N+4c)/11$.
+
+- [Proof of the transversal theorem and its application](PROOF.md)
+- [Sources and prior results](SOURCES.md)
+- [Verification record](REVIEW.md) and [finite checks](check_thirty_three.py)
+- [Research discussion and parallel approaches](https://github.com/1337isnot1337/solved-conjectures/issues/1345)
+
+The written proof includes finite case checks and a self-audit. There is no Lean formalization of the improvement. It has not had independent mathematical review.
+
+<details>
+<summary>Citation</summary>
+
+If you use this bound, please credit its authors and cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-757-sidon-subsets/PROOF.md). Cite the [original sources](SOURCES.md) for their respective results. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+
+</details>
