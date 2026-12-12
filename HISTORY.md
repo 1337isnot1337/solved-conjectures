@@ -4,13 +4,15 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 12 December 2026 — Wild numbers at fourteen further orders
+## 12 December 2026 — Wild numbers at sixteen further orders
 
 The [seven-point argument](results/wild-number-complete-graphs/order-37/) proves the sharp value 25 at orders 37 and 38. Its [checker](results/wild-number-complete-graphs/order-37/verify_37.py) combines a second moment over 297 cycle types with bounds on missed components. For every minimum proper colouring at order 37, more than one in 3,500 partitions into eleven triples and one four-set succeeds.
 
+The [nine-point calculation](results/wild-number-complete-graphs/order-39/) gives the sharp value 26 at orders 39 and 40. Its [checker](results/wild-number-complete-graphs/order-39/verify_39.py) combines a lower bound on the energy of the witness counts with an upper bound from one and two marked triples over 385 rooted cycle types.
+
 The [singleton repair theorem](results/wild-number-complete-graphs/order-43/) proves the sharp value 29 for every minimum proper colouring at orders 43 and 44. The [exact count](results/wild-number-complete-graphs/order-43/verify_43.py) gives a uniform success probability above 1/200. The [source record](results/wild-number-complete-graphs/order-43/audit.md) credits Boruszewski's earlier methods.
 
-The [subdivision theorem](results/wild-number-complete-graphs/subdivision/) gives wild numbers 13 at 19 and 20, 17 at 25 and 26, 21 at 31 and 32, and 30 at 45 and 46. Its [rational certificates](results/wild-number-complete-graphs/subdivision/audit.md) couple up to seven distinguished sets and cover 1,005 cycle types. The [order-51 certificate](results/wild-number-complete-graphs/order-51/) gives the sharp value 34 at orders 51 and 52. Together with [earlier results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), these cases give the conjectured value for every order from 41 and leave only 15, 21, 22, 27, 28, 33, 34, 39 and 40. The new cases extend the existing partial result. They have exact checks and no independent review or Lean verification. [Issue 155](https://github.com/1337isnot1337/solved-conjectures/issues/155) stays open.
+The [subdivision theorem](results/wild-number-complete-graphs/subdivision/) gives wild numbers 13 at 19 and 20, 17 at 25 and 26, 21 at 31 and 32, and 30 at 45 and 46. Its [rational certificates](results/wild-number-complete-graphs/subdivision/audit.md) couple up to seven distinguished sets and cover 1,005 cycle types. The [order-51 certificate](results/wild-number-complete-graphs/order-51/) gives the sharp value 34 at orders 51 and 52. Together with [earlier results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), these cases give the conjectured value for every order from 35 and leave only 15, 21, 22, 27, 28, 33 and 34. The new cases extend the existing partial result. They have exact checks and no independent review or Lean verification. [Issue 155](https://github.com/1337isnot1337/solved-conjectures/issues/155) stays open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

@@ -374,7 +374,7 @@ STATUS_LABEL_SLUGS = {
     "Eleven-through-fourteen-runner equality": "tight-eleven-to-fourteen",
     "Mazák–Zrubák conjecture on complete graphs minus an edge": "circular-index-complete-minus-edge",
     "Circular chromatic index of complete graphs minus a few edges": "circular-index-complete-minus-edges",
-    "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture with nine orders remaining": "wild-number-complete-graphs",
+    "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture with seven orders remaining": "wild-number-complete-graphs",
 }
 
 

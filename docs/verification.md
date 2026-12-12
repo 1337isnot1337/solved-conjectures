@@ -1326,6 +1326,16 @@ python3 results/wild-number-complete-graphs/order-37/verify_37.py wild-number
 
 The [checker](../results/wild-number-complete-graphs/order-37/verify_37.py) uses only the pinned dependency revision `94729409d8ef452d4998e4e6e83ae3c95839bf37`. It checks 297 cycle types and 152,024 parameter boxes across all 445 rooted-triple counts. The minimum gap is 948,421,824 units of 10^−12. See the [proof](../results/wild-number-complete-graphs/order-37/) and [audit](../results/wild-number-complete-graphs/order-37/audit.md).
 
+## Wild number of complete graphs at orders 39 and 40
+
+Use the same pinned wild-number checkout as for 37 and 38. This run also needs GCC with C++20 and its undefined-behaviour sanitizer runtime, about 1 GiB of memory and several minutes of CPU time.
+
+```sh
+python3 results/wild-number-complete-graphs/order-39/verify_39.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-39/verify_39.py) rebuilds the [frame inequalities](../results/wild-number-complete-graphs/order-39/frames.md) and the [marked-triple sums](../results/wild-number-complete-graphs/order-39/marks.md) using integers and rationals. It checks all 385 rooted cycle types and 256,985 triple orbits. The [audit](../results/wild-number-complete-graphs/order-39/audit.md) gives the exact coefficient gaps and source information.
+
 ## Wild number of complete graphs at orders 43 and 44
 
 Use the same dependency and build requirements as at order 37. With the clone above, run

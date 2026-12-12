@@ -617,6 +617,8 @@ jobs:
           python3 results/wild-number-complete-graphs/order-43/verify_43.py "$RUNNER_TEMP/wild-number"
       - name: Check the seven-point block for wild numbers at orders 37 and 38
         run: python3 results/wild-number-complete-graphs/order-37/verify_37.py "$RUNNER_TEMP/wild-number"
+      - name: Check the wild-number energy bound at orders 39 and 40
+        run: python3 results/wild-number-complete-graphs/order-39/verify_39.py "$RUNNER_TEMP/wild-number"
       - name: Check the four wild-number subdivision certificates
         run: python3 results/wild-number-complete-graphs/subdivision/verify.py "$RUNNER_TEMP/wild-number"
       - name: Check wild numbers at orders 51 and 52
