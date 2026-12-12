@@ -34,3 +34,7 @@ The choices of supports and the stopping time are analysis tools. To apply the s
 For $`1\le s\le d`$ and $`0\lt\delta\lt1`$ the same construction gives a matrix with $`k=O(\min(d,\delta^{-2}s\log(ed/s)))`$ rows and application time $`O(d\log(2k))`$ that with probability at least $`5/6`$ preserves squared norms within relative error $`\delta`$ on **all** $`s`$-sparse vectors.
 
 Indeed, take the origin and a Euclidean $`1/4`$-net of the unit sphere on every $`s`$-element support. As in [the net estimate](power.md#light-vectors), at most $`1+(9ed/s)^s`$ points suffice. Apply the theorem with $`\varepsilon=\delta/2`$. On each support the symmetric compression of $`\Phi^T\Phi-I`$ now has quadratic form bounded in modulus by $`\delta/2`$ on the net. Approximating a unit eigenvector for its largest absolute eigenvalue loses at most half its norm, so the norm is at most $`\delta`$. This is a consequence of the same construction and is counted with it.
+
+## Credit and checks
+
+The [audit and reproduction notes](audit.md#reproducible-finite-checks) explain what the [exact checks](check.py) cover. If you use this result, please credit the authors of the original questions and cite [Cinna Davis](https://itsdavis.com/), [this repository](https://github.com/1337isnot1337/solved-conjectures) and the specific [circuit](power.md) or [embedding proof](embedding.md) you use. This argument was developed in the project with OpenAI Codex.
