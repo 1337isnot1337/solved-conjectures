@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Typical order after deletion in infinite abelian groups
+## 12 December 2026 — Typical order after deletion in translatable semigroups
 
-[Symmetric bases](results/grekos-group-orders/) attain the typical order $`2h-1`$ after every nonempty deletion smaller than the group, for groups of exponent two and those with every positive integral dilate of full cardinality. The result uses the earlier [group upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620). The one-sided problem remains separate.
+The [uniform theorem](results/grekos-group-orders/) gives $`S_T(h)/h\to2`$ for every translatable semigroup. The group constructions use symmetric bases and a count of simultaneous omissions in a vector space. The proof credits the earlier [one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and [upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620). The exact value is obtained for groups of exponent two and those with every positive integral dilate of full cardinality.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

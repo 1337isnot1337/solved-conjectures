@@ -4,9 +4,9 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
-## Typical deletion orders in infinite abelian groups
+## Typical deletion orders in translatable semigroups
 
-Run `python3 -I -B results/grekos-group-orders/check.py`. This checks the short zero sums and 477 marked omissions in six finite examples at orders two through four. See the [construction](../results/grekos-group-orders/proof.md) and [self-review](../results/grekos-group-orders/REVIEW.md) for the infinite argument and the precise group hypotheses.
+Run `python3 -I -B results/grekos-group-orders/check.py` for 477 marked omissions in the [symmetric construction](../results/grekos-group-orders/proof.md). Run `python3 -I -B results/grekos-group-orders/check_vector.py` for the coefficient patterns, incidence bound and two simultaneous marks in the [uniform proof](../results/grekos-group-orders/uniform.md). The [review](../results/grekos-group-orders/REVIEW.md) gives the scope of the finite checks.
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 

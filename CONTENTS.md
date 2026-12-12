@@ -99,11 +99,11 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | Proves the 2004 conjecture of Akbari, Ghandehari, Hadian, and Mohammadian for every odd prime $`m \ge 3`$ without assuming $`Z(R)`$ is a field (Theorem 1), and extends the proof to every composite odd $`m = rk`$ (Theorem 2), completing the conjecture for all integers $`m \ge 2`$ and all finite fields $`\mathbb{F}_q`$ alongside Mohammadian (2010) and Shahverdi–Shahverdi (2026). | ⬜ Not formalized | [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review and prior art](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md) · [Exact verifier](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py) |
 
-## Deletions from additive bases in infinite abelian groups
+## Deletions from additive bases in translatable semigroups
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Bienvenu–Girard–Lê’s typical order problem for infinite groups](results/grekos-group-orders/) | For groups of exponent two and groups in which every positive integral dilate has the size of the group, $`S_G(h)=2h-1`$ for every $`h\ge2`$. A single basis at each order attains this after every nonempty deletion of smaller cardinality. This answers the [fixed semigroup asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9) for those groups. | Not formalized | [Proof](results/grekos-group-orders/proof.md) · [Sources and checks](results/grekos-group-orders/REVIEW.md) |
+| [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | The typical order after one deletion is $`2h+O(\sqrt h)`$ uniformly in the translatable semigroup, settling the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9). For groups of exponent two or with every positive integral dilate of full cardinality, the exact value is $`2h-1`$ for $`h\ge2`$. | Not formalized | [Uniform proof](results/grekos-group-orders/uniform.md) · [Exact construction](results/grekos-group-orders/proof.md) · [Review](results/grekos-group-orders/REVIEW.md) |
 
 ## Supersingular Drinfeld modules and isogeny spaces
 
