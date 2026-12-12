@@ -1,6 +1,6 @@
 # Erdős–Purdy equal-volume simplices
 
-**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension seven, and through six with a prescribed vertex. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
+**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension seven in both versions. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
 
 **Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
@@ -28,7 +28,7 @@ The sharp leading terms at the thresholds are
 ```math
 \begin{aligned}
 g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le7),
-\\ G_{2k}^{(k)}(n)&=(1+o(1))\left(\frac nk\right)^k &&(2\le k\le6).
+\\ G_{2k}^{(k)}(n)&=(1+o(1))\left(\frac nk\right)^k &&(2\le k\le7).
 \end{aligned}
 ```
 
@@ -43,5 +43,6 @@ The leading constants beyond those ranges remain unresolved here. The power savi
 5. [Counting the blockers on perpendicular planes](offsets.md) and using the second derivative test at the maximum yield $k=5$.
 6. The [center restriction](centers.md) proves the sharp weighted bound at every order if all centers lie in an affine subspace of dimension at most four, including the origin in lifted problems. For lifted products it also suffices that each edge separately has its centers in a linear subspace of dimension at most two. Neither hypothesis is known for arbitrary extremizers.
 7. A [second moment and deletion argument](deletion.md) gives the new unrestricted cases. Two different edges cannot share all but one vertex on a pair-covered lifted support. Counting what remains after deleting two vertices gives the positive-height result at order seven, which in turn gives the unpinned result at order eight.
+8. A [refined count at height zero](pinned-seven.md) gives the matching prescribed-vertex range. It uses a larger set of blockers and a separate estimate when a sink occurs on many edges.
 
 The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
