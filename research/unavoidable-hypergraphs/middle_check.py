@@ -41,16 +41,16 @@ def heavy(q):
     U = Q(1, N)
     P = U+Q(1, 6)
     b = 3 if N <= 10 else 4
-    assert Q(3, q) <= P and 2*t <= Q(1, 3)
-    assert 6*t-Q(1, 3) <= P
-    assert N-4-(Q(1, 3)-T)/T >= (3 if q == 14 else 2)
+    assert Q(3, q) <= min(P+U-t, Q(1, 3)) and 2*t <= Q(1, 3)
+    assert 6*t-Q(1, 3) <= Q(1, 3) and 5*t-Q(1, 3) <= P
+    assert N-3-(Q(1, 3)-T)/T >= (3 if q == 14 else 2)
     assert Q(1, 3)-T <= (2 if q == 14 else 1)*P
     L = Q(2, 3)-2*T
     assert L <= (3 if q == 14 else 2)*P and L-P <= Q(1, 3)
-    if q == 11:
+    if q <= 11:
         assert N-2-L/U > 2 and 5*t-Q(1, 3) <= P
     for k in (1, 2):
-        assert Q(q, 3)-k >= (1 if q == 11 else 2)
+        assert Q(q, 3)-k >= (1 if q <= 11 else 2)
         assert b-k >= (2 if q == 14 else 1)
         for M in range(5, N-k+1):
             budget = min(L, (M+k)*t-Q(1, 3))
@@ -121,7 +121,7 @@ def sample(q, delta, terms):
                             B = must+list(more)
                             X = [x for x in other if x not in B]
                             F = A+sum(B)
-                            if all(cost(y, F) <= P for y in Y) and all(
+                            if all(cost(y, F) <= P+s*unit*(y == u) for y in Y) and all(
                                     cost(x, F) <= D for x in X):
                                 yield first+B+X+Y
 
@@ -137,18 +137,36 @@ def sample(q, delta, terms):
     return h
 
 
+def eight():
+    P, D = Q(7, 24), Q(11, 24)
+    assert 3*P-Q(2, 3) > Q(1, 8)
+    assert Q(5, 8)-Q(1, 3) == P
+    assert Q(9, 10)-3*P == Q(1, 40)
+    assert 2*D > Q(9, 10)
+    for M in (4, 5, 6):
+        budget = Q(M, 8)
+        count = min(M, 5)
+        for j in range(count+1):
+            if j*P < budget:
+                c = count-j
+                assert c >= 3
+                assert budget-j*P <= {3: Q(1, 3), 4: Q(1, 2), 5: Q(5, 6)}[c]
+    assert Q(9, 10)-2*P <= Q(1, 3) and Q(9, 10)-P <= Q(2, 3)
+
+
 def main():
+    eight()
     rng = Random(1815)
     counts = Counter()
     print("Candidate counts", [bounds(n) for n in range(9, 14)])
-    for q in range(10, 15):
-        if q >= 11:
+    for q in range(9, 15):
+        if q >= 10:
             heavy(q)
         V = (1 << (q+1))-1
         first = Q(1, q-2)-Q(1, q-1)
         second = Q(1, q-2)-Q(1, q)
         values = [Q(0), first/2, first]
-        if q >= 11:
+        if q >= 10:
             values += [(first+second)/2, second, Q(1, 2)]
         for delta in values:
             profiles = [[(V, d, 1)] for d in range(q)]

@@ -33,13 +33,13 @@ The [six-uniform theorem](six.md) gives the order for **all edge counts** in uni
 
 ## Results below the dense range
 
-For all fixed $`r\ge12`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
+For all fixed $`r\ge11`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
 ```math
  \mathrm{un}_r(n,e)\asymp_r
  \min\{K_1,\max\{K_2,(e/n^{r-2})^{1/2}K_3\}\}
  \qquad(n^{r-2}\le e\le n^{r-1}).
 ```
-The [upper bound](interval-upper.md) works for $`r\ge7`$. The [intermediate construction](middle.md) covers uniformities twelve through fifteen and the first phase in eleven. The [construction from sixteen onward](interval-order.md) uses a [closure lemma](interval-ends.md) to choose both ends of the tree. See the [exact tests](interval_check.py) for the two transitions.
+The [upper bound](interval-upper.md) works for $`r\ge7`$. The [intermediate construction](middle.md) covers uniformities eleven through fifteen and the first phase in ten. The [construction from sixteen onward](interval-order.md) uses a [closure lemma](interval-ends.md) to choose both ends of the tree. See the [exact tests](interval_check.py) for the two transitions.
 
 
 The [one-centre tree](sparse.md) gives a sharp order throughout part of the next interval in [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815). Put $`r=q+1`$ with $`q\ge6`$ and $`p=\lceil q/2\rceil+1`$. Then

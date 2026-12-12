@@ -1,6 +1,6 @@
 # The two transitions in intermediate uniformities
 
-Here we prove the lower bound of the [interval theorem](interval.md) for $`12\le r\le15`$. We also prove it through the first transition in uniformity eleven. For notation local to this proof divide weights and rates in [the general embedding criterion](interval-order.md) by $`\lambda=\log_n(n^r/e)`$. Write
+Here we prove the lower bound of the [interval theorem](interval.md) for $`11\le r\le15`$. We also prove it through the first transition in uniformity ten. For notation local to this proof divide weights and rates in [the general embedding criterion](interval-order.md) by $`\lambda=\log_n(n^r/e)`$. Write
 ```math
  q=r-1,\quad H=1/\lambda=1/2+\delta,\quad
  t_j=1/(r-j),\quad T=\max\{t_1,\min(t_2,t_3-\delta)\}.
@@ -14,7 +14,7 @@ Use the following initial block Z.
 * For $`\delta\le t_3-t_2`$ take a pair, put $`s=0`$ and give both positions rate zero. Here $`T=t_2`$.
 * Otherwise take a triple with rates $`(0,s,0)`$ where $`s=t_3-T\le\delta`$. Its first point is called z.
 
-Write $`N=r-|Z|`$, so that $`9\le N\le13`$ in the claimed ranges. Put
+Write $`N=r-|Z|`$, so that $`8\le N\le13`$ in the claimed ranges. Put
 ```math
  U=1/N=T+s,\qquad P=U+1/6,\qquad D=U+1/3.
 ```
@@ -25,7 +25,7 @@ Here are sufficient conditions. Write R for the final pair of Y, and $`w(x\mid S
 1. For a triple Z each other point of Z has increment at most $`1/2`$ given z. Every point outside Z has increment at most $`1/3`$ given Z.
 2. Each x in X satisfies $`w(x\mid Z)\le P`$ and $`w(x\mid Z\cup B)\le D`$.
 3. On Y the increments given Z are at most U, allowing $`U+s`$ for its first point. For a triple Z, the increments on R given z are at most T, and that on the first point of Y given z is at most U.
-4. On Y the increments given $`Z\cup B`$ are at most P and those given $`V\setminus Y`$ at most $`1/3`$. On R the increments given $`V\setminus R`$ are at most $`1/2`$.
+4. On Y the increments given $`Z\cup B`$ are at most P, allowing $`P+s`$ for its first point, and those given $`V\setminus Y`$ at most $`1/3`$. On R the increments given $`V\setminus R`$ are at most $`1/2`$.
 
 Indeed for intervals containing a positive rate one can start the interval at its first such rate by supermodularity. For an endpoint in B the smallest cap on the increment is $`H-s-1/6\ge1/3`$. For X the smallest caps for starts before X and within X are P and $`D+s`$. For Y, starts in Z and B give condition 3. Starts at the first point of X, the first point of Y and its second point follow from condition 4 since $`\delta\ge s`$. Intervals of zero rates only use the original increment cap.
 
@@ -43,13 +43,15 @@ Here the closure of any admissible pair in C is C by minimality.
 
 If C misses just one point, the pair in $`Q\cap C`$ is therefore inadmissible. Its failure is witnessed inside C since C is closed. Starting with Q, adjoining that witness and then adjoining an admissible pair in C and replaying its growth would cost above $`2/3+(N-4)/N\ge1`$. If C misses two points, let y be its sole point in Q. No pair in C through y is admissible even within C, so the [one-position fact](interval-select.md) after fixing y gives $`w(C)-w(y)>2/3`$. Supermodularity now gives $`w(V)\ge w(Q)+w(C)-w(y)>1`$.
 
-This proves the assertion. In the pair case of our construction take A as Z and apply the [block lemma](middle-tail.md) on the rest with $`t=U`$ and no distinguished point. Its hypotheses hold and it supplies conditions 2 through 4.
+This proves the assertion, with the extra property that at least three points remain outside the closure. In particular, if exactly three increments over A are at most $`1/N`$, those three points still have increments at most $`1/N`$ given their entire complement.
+
+In all applications of the block lemma below include its [eight-position extension](eight.md) when $`N=8`$. In the pair case of our construction take A as Z and apply the [block lemma](middle-tail.md) on the rest with $`t=U`$ and no distinguished point. Its hypotheses hold and it supplies conditions 2 through 4.
 
 ## Choosing a triple
 
-Henceforth $`11\le q\le14`$, $`N=q-2`$, $`1/q\le T\le 1/(q-1)`$. All conditioning below uses the original w. First suppose some pair has weight above $`1/2`$. Complete that pair to Z so that every outside increment over Z is at most $`1/3`$, by the [one-position fact](interval-select.md) since less than $`1/2`$ remains. Use the same fact inside Z to choose z for condition 1. At least three outside points have increment at most T over Z, since more than $`N-q/2\ge 7/2`$ do. As $`w(Z)>2T`$, we may use the [block lemma](middle-tail.md) with $`t=T`$ after fixing Z. The remaining total is at most $`1-2T\le NT`$. The chosen Y satisfies condition 3 in any order, and the lemma supplies the other bounds.
+Henceforth $`10\le q\le14`$, $`N=q-2`$, $`1/q\le T\le 1/(q-1)`$. All conditioning below uses the original w. First suppose some pair has weight above $`1/2`$. Complete that pair to Z so that every outside increment over Z is at most $`1/3`$, by the [one-position fact](interval-select.md) since less than $`1/2`$ remains. Use the same fact inside Z to choose z for condition 1. At least three outside points have increment at most T over Z, since more than $`N-q/2\ge3`$ do. As $`w(Z)>2T`$, we may use the [block lemma](middle-tail.md) with $`t=T`$ after fixing Z. The remaining total is at most $`1-2T\le NT`$. The chosen Y satisfies condition 3 in any order, and the lemma supplies the other bounds.
 
-Assume now that every pair has weight at most $`1/2`$. If some z has at most one other point with increment above T given z, apply the starting pair assertion after fixing z. This completes Z, leaving at least three points with increment at most U over Z. Apply the block lemma after Z with $`t=U`$, distinguishing the possible one among these points with increment above T given z. If used it comes first in Y, as required by condition 3.
+Assume now that every pair has weight at most $`1/2`$. If some z has at most one other point with increment above T given z, apply the starting pair assertion after fixing z. This completes Z, leaving at least three points with increment at most U over Z. Apply the block lemma after Z with $`t=U`$, distinguishing the possible one among these points with increment above T given z. If used it comes first in Y, as required by condition 3. For $`N=8`$ its increment given Z is above $`T\ge1/10`$, and the extra property of the starting pair applies when exactly three increments over Z are at most U. In every other use of the block lemma with a triple Z and $`N=8`$, its threshold t is $`T\le1/9`$ and there is no distinguished point.
 
 ### Growth from a singleton
 
@@ -68,7 +70,7 @@ If condition 1 holds, and at least three points outside Z have increments at mos
 ```math
  w(Z\cup A)-w(Z)-T|A\setminus R|
 ```
-on the other N points has total at most $`2T`$ and is nondecreasing. Include in B every point with increment above P over Z. At most one exists since each costs above $`1/6`$ in this residual weight, and none is in Y since $`U+s\lt P`$. Fill B arbitrarily outside Y. All increments given $`Z\cup B`$ are at most $`3T`$, sufficient for X. More precisely the remaining weight after fixing $`V\setminus Y`$ is at most $`1-(N-1)T\le3/q\le P`$. Thus condition 4 holds as well by supermodularity.
+on the other N points has total at most $`2T`$ and is nondecreasing. Include in B every point with increment above P over Z. At most one exists since each costs above $`1/6`$ in this residual weight, and none is in Y since $`U+s\lt P`$. Fill B arbitrarily outside Y. All increments given $`Z\cup B`$ are at most $`3T`$, sufficient for X. More precisely the remaining weight after fixing $`V\setminus Y`$ is at most $`1-(N-1)T\le3/q\le\min\{P+s,1/3\}`$. For $`q=10`$ use $`s\ge1/8-1/9`$. On R the increments given $`Z\cup B`$ are at most T since R consists of the two points outside the closed set C. Thus condition 4 holds by supermodularity.
 
 It remains to handle a failure of condition 1. Since the pair weights are at most $`1/2`$, this produces a four-set Q containing Z with
 ```math
