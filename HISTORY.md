@@ -4,6 +4,18 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Billey–Konvalinka–Swanson on rectangular tableaux
+
+The [proposed proof](results/bks-rectangular-tableaux/RECTANGLES.md) gives near unimodality for the major index of rectangular tableaux throughout the range of Conjecture 8.3(1). The proof centers a tilted distribution between consecutive coefficients and uses the rectangular grid of hooks to control the tails. [Four computer checks](results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md) are required. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau local limit conjecture
+
+The [proposed proof](results/bks-tableau-local-limit/PROOF.md) bounds the error when replacing each major-index probability by the corresponding Gaussian density. The estimate holds uniformly over all nondegenerate straight shapes. It uses [weighted subsets](results/bks-tableau-local-limit/ROWS.md) and [a relation between hooks and contents](results/bks-tableau-local-limit/HOOKS.md). The [audit](results/bks-tableau-local-limit/AUDIT.md) records the author checks and scope. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
+
+The [proposed proof](results/bks-tableau-log-concavity/PROOF.md) gives two-sided exponential bounds in the square root of the partition size for the fraction of shapes failing log-concavity. A [short-hook estimate](results/bks-tableau-log-concavity/SHAPES.md) and Fourier inversion control all interior comparisons for a typical shape. The [audit](results/bks-tableau-log-concavity/AUDIT.md) records the author checks. No independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
