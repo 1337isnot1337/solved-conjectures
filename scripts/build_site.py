@@ -134,7 +134,6 @@ SOURCE_TITLES = {
 }
 STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
-    "Erdős’s all-length unit-fraction problem": "erdos-301-density",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
@@ -153,6 +152,7 @@ STATUS_LABEL_SLUGS = {
     "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
     "Steinerberger’s closed-geodesic compactness problem": "steinerberger-closed-geodesic-compactness",
+    "Erdős’s all-length unit-fraction problem": "erdos-301-density",
     "Erdős–Galvin–Hajnal’s repeated-pair partition problem": "erdos-galvin-hajnal-repeated-pair-partition",
     "Erdős–Galvin–Hajnal’s four-configuration avoidance problem": "erdos-galvin-hajnal-four-configuration-avoidance",
     "Erdős–Galvin–Hajnal’s link-path partition problem": "erdos-galvin-hajnal-link-path-partition",
