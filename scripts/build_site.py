@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "erdos-1146-expansion": "Number theory, packing and partitions",
     "ruzsa-uniform-progressions": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -132,6 +133,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",

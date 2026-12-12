@@ -91,6 +91,10 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
+## Erdős essential-component conjecture
+
+Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Run `python3 -I -B results/ruzsa-uniform-progressions/verify.py`. The [checker](../results/ruzsa-uniform-progressions/verify.py) tests interpolation and separation on 4,004 node sets, the cubic norm identity on 15,625 base-point and step pairs, and all two million cell and carry cases in the [four-term example](../results/ruzsa-uniform-progressions/four-term.md). The [written proof](../results/ruzsa-uniform-progressions/proof.md) establishes the bounds for all parameters. The replay covers finite examples.
