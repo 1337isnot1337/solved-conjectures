@@ -1,6 +1,10 @@
 # Xie–Xu's conjecture
 
-Research checkpoint, 21 November 2026. No resolution.
+## Partial results, 12 December 2026
+
+[Issue 206](https://github.com/1337isnot1337/solved-conjectures/issues/206) remains open. The [marginal reduction](marginals.md) gives necessary conditions for a minimum-order weighted counterexample. The [grouped construction](groups.md) proves the numerical inequalities in an unbounded-rank family, including examples outside both the two-matroid intersection theorem and the conditional antipodal-pairs criterion. Its [coefficient check](group_check.py) uses exact integer arithmetic. These are research results without Lean verification or independent review.
+
+## Archived checkpoint, 21 November 2026
 
 Target: Conjecture 4.4 of arXiv:2408.09152v2, the full additive 2-matroid ultra-log-concavity assertion, tracked in issue #206. The distinct graph Conjecture 4.1 is already proved in ipitchford/dependence-ultra-log-concavity; the old rank-dependent Conjecture 4.8 is already refuted by Alex Chengyu Li (Crab Research, September 2026). Both are excluded. The current ipitchford README and complete frontier and rank-four notes explicitly retain the general Conjecture 4.4 as open. Its eight-point hypergraph obstruction fails 2-augmentation, so it is not a conjecture counterexample.
 
