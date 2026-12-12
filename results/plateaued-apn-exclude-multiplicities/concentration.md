@@ -25,7 +25,7 @@ In particular $`\mu_t\ge Q/8-O(Q^{1-c})`$ there.
 
 2. All offsets with $`\mu_t\le\eta Q`$ lie in a single linear subspace of $`Y`$ of dimension at most $`(1-c)m`$. In particular, if the invertible linear maps preserving multiplicities have no common invariant subspace of dimension between 1 and $`(1-c)m`$, then every offset has multiplicity greater than $`\eta Q`$.
 
-The first assertion controls both tails around prescribed levels. The second places the small offsets in one subspace, a conclusion stronger than just a bound on their number. The two exceptional sets need not coincide. These are partial results for [Mihaila–Thornburgh 8.2](https://arxiv.org/pdf/2509.02280v3#page=27). They leave open the minimum for general maps inside the exceptional subspace.
+The first assertion controls both tails around prescribed levels. The second places the small offsets in one subspace, a conclusion stronger than just a bound on their number. The two exceptional sets need not coincide. These are partial results for [Mihaila–Thornburgh 8.2](https://arxiv.org/pdf/2509.02280v3#page=26). They leave open the minimum for general maps inside the exceptional subspace.
 
 ## A weight with the largest atom removed
 

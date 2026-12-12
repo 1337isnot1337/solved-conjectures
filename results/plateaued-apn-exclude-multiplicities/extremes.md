@@ -1,6 +1,6 @@
 # Extreme offsets in the graphs of plateaued APN maps
 
-This note gives partial results for [Mihaila–Thornburgh, Open Problem 8.2](https://arxiv.org/pdf/2509.02280v3#page=27) ([journal version](https://doi.org/10.1007/s12095-026-00908-9)). The general minimum is still open. The [concentration theorem](concentration.md) gives a stronger asymptotic bound outside an exceptional set for quadratic maps.
+This note gives partial results for [Mihaila–Thornburgh, Open Problem 8.2](https://arxiv.org/pdf/2509.02280v3#page=26) ([journal version](https://doi.org/10.1007/s12095-026-00908-9)). The general minimum is still open. The [concentration theorem](concentration.md) gives a stronger asymptotic bound outside an exceptional set for quadratic maps.
 
 ## Setup
 
