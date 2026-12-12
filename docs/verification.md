@@ -2384,12 +2384,15 @@ The optional SAT search is not needed for verification. The [scoped Lean replay]
 
 ## Zhang's Question 8.5: shifted lonely runner counterexamples
 
-Read the [minimizer argument](../results/shifted-lonely-runner-counterexamples/MINIMIZERS.md) and the [five-speed proof](../results/shifted-lonely-runner-counterexamples/FIVE.md). The [six-speed shift proof](../results/shifted-lonely-runner-counterexamples/SIX-PHASES.md) uses only the known value for the individual tuple, two contact cycles and interval arithmetic. Check the examples of the general theorem with Python. Reproduce the five-speed tail calculation with a C++20 compiler. The [five-speed audit](../results/shifted-lonely-runner-counterexamples/FIVE-AUDIT.md) gives the expected counts and the dependence on Blanco, Criado and Santos for speed sums through 100.
+Read the [minimizer argument](../results/shifted-lonely-runner-counterexamples/MINIMIZERS.md) and the [five-speed proof](../results/shifted-lonely-runner-counterexamples/FIVE.md). The [six-speed classification](../results/shifted-lonely-runner-counterexamples/SIX.md) combines the published counts through sum 90 with a small-case check and a lattice enumeration. The [six-speed audit](../results/shifted-lonely-runner-counterexamples/SIX-AUDIT.md) gives the expected output. The [six-speed shift proof](../results/shifted-lonely-runner-counterexamples/SIX-PHASES.md) uses only the known value for the individual tuple, two contact cycles and interval arithmetic. Check the examples of the general theorem with Python. Reproduce the five-speed tail calculation with a C++20 compiler. The [five-speed audit](../results/shifted-lonely-runner-counterexamples/FIVE-AUDIT.md) gives the expected counts and the dependence on Blanco, Criado and Santos for speed sums through 100.
 
 ```sh
 python3 -I -O -B results/shifted-lonely-runner-counterexamples/check_minimizers.py
 g++ -std=c++20 -O2 -Wall -Wextra -Werror results/shifted-lonely-runner-counterexamples/check_five.cpp -o /tmp/shifted-five
 /tmp/shifted-five
+python3 -I -O -B results/shifted-lonely-runner-counterexamples/check_six_small.py
+g++ -std=c++20 -O3 -Wall -Wextra -Werror results/shifted-lonely-runner-counterexamples/check_six.cpp -o /tmp/shifted-six
+/tmp/shifted-six
 ```
 
 Run `python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py` to check the [81- and 84-runner certificates](../results/shifted-lonely-runner-counterexamples/ANCHORS.md). It verifies the exact maximum by closed coverage and attainment, and checks every right endpoint at the target radius with integers. These two cases have no Lean verification.
