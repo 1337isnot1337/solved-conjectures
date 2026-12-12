@@ -22,9 +22,10 @@
 
 **Lean status:** none.
 
-**Unranked structural partial.** s`$. The proof does not cover branching quotients or settle the unrestricted conjecture.
+**Unranked structural partial.** s`$. A separate proof covers every prescribed quotient forest of fixed maximum degree, including branching trees, under the same conditions. Neither proof covers branching quotients with cycles or settles the unrestricted conjecture.
 
 - [Arbitrary cycle factors: theorem and proof](CYCLE-FACTORS.md)
+- [Arbitrary bounded-degree forests: theorem and proof](FORESTS.md)
 - [Triangle-factor case](GENERAL.md)
 - [Sparse cuts and reservation transfer](CUTS.md)
 - [Triangle product lemmas](ROTORS.md)
