@@ -871,6 +871,9 @@ jobs:
           python3 results/erdos-hammer-838/check_binary.py
           python3 results/erdos-bounded-blocking-set/check_spread.py
           python3 results/multicolor-steiner-sail/check_mixed.py
+          python3 results/multicolor-steiner-sail/check_modulus.py
+          python3 results/multicolor-steiner-sail/check_common_labels.py
+          python3 results/multicolor-steiner-sail/check_products.py
       - name: Check Gyárfás's five-vertex bound and the earlier grid case
         run: |
           python3 results/gyarfas-nearly-bipartite/check_eleven.py
