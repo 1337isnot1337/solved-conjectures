@@ -18,6 +18,10 @@ Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bi
 - Among triangle-free graphs on $`n\ge5k`$ vertices requiring at least $`k`$ vertex deletions to become bipartite, the sharp maximum edge count is $`\lfloor(n-k)^2/4\rfloor+k^2`$. A stronger inequality uses the independence number of the deleted graph.
 - A finite list depending only on $`r`$ evaluates the edge maximum at every order, with an effective transition to a single shifted quadratic. The observation that an exact algorithm exists is due to Simonovits, as reported by Tyomkyn and Uzzell. The general numerical coefficients and the optimal cutoff for six colors remain undetermined here.
 
+## Further bounds on the general threshold
+
+The [seven-color census and rainbow criterion](SEVEN.md) give $`g(7)=23`$. The [support bound](SUPPORT.md) gives the maximum of two adjacent shifted quadratics for every chromatic parameter $`r`$ once $`n`$ reaches $`\exp(r\log r+O(r\log\log r))`$. At seven colors a single shifted quadratic applies for $`n\ge197953`$, with additive correction between $`-276`$ and $`385`$ for the edge maximum. The exact correction remains open.
+
 ## Verification
 
 The [small checks](verify.py) test the deletion inequalities on all labeled triangle-free graphs through order six and check balancing and construction identities. They are separate from the finite proof of the six-color upper bound. The [classification](classify.py), [construction](construction.py) and [upper-bound verifier](upper.cpp) are proof components. See [replay instructions](CONSTANT.md#6-replay).
