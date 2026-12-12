@@ -139,3 +139,7 @@ For a sufficiently large counterexample, the [last palette reduction](../erdos-p
 ## All normal Cayley colorings
 
 [Two disjoint triangles using all six colors exist](normal-cayley.md) for every admissible order in every balanced coloring by group differences invariant under conjugation and inversion. This includes all abelian difference colorings. The new argument relates the colors of three independent group elements to the colors of their pairwise products and quotients. An [integer score](signed-weights.json) with expectation zero is [strictly positive on every pattern allowed by the remaining palette family](check_signed.py).
+
+## All Cayley colorings and solvable transitive actions
+
+[Every balanced Cayley coloring has a rainbow pair of vertex-disjoint triangles](all-cayley.md), even without conjugation symmetry. There are uniformly $\Omega(n^6)$ such pairs as the order grows. The result extends to a transitive color-preserving action of a finite group of order coprime to six, and hence also to solvable transitive actions. The proof uses [positive-density transversals](transitive-palettes.md), triangle removal and an [integer score on five points of a group orbit](check_progression.py). This strengthens the normal Cayley result above. The arbitrary-coloring case remains open.
