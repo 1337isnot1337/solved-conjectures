@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Fixed seven with local scores
+
+The [fixed-seven theorem](results/erdos-644-two-point-transversals/fixed-seven/README.md) gives a sharp asymptotic bound under additive threshold conditions with small blocks. Its proof uses a common deletion price, the Fano plane and a reserve of blocks for rounding. The general questions in Erdős 644 remain open. [Comparison and checks](results/erdos-644-two-point-transversals/fixed-seven/audit.md)
+
 ## 12 December 2026 — Two-point transversals for growing samples
 
 The [large-sample theorem](results/erdos-644-two-point-transversals/) proves the sharp leading constant one when both the sample size and the predicted transversal size grow. This extends the [earlier restricted-family results](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) toward Erdős Problem 644. Both fixed-sample questions remain open. [Source comparison and author checks](results/erdos-644-two-point-transversals/AUDIT.md)
