@@ -7,9 +7,11 @@ This is the geometric input to the [compression argument](proof.md). We use the 
 Write $\sigma=\log q$, $Y=\log\sigma$, with $q$ prime. Let $\lambda$ tend to infinity arbitrarily slowly, with $\lambda\le\log Y$. Use the range
 
 ```math
- Y\le K\le C\sigma/(Y\lambda^8),
+ Y\le K\le C\sigma/(\sqrt Y\lambda^{12}),
  \qquad P=K\lambda.
 ```
+
+This covers both the [original schedule](proof.md) and the [four-clique refinement](scale-budget.md). The latter uses the enlarged upper endpoint. The proof below uses $P=o(\sigma)$, $\log\sigma=o(P)$ and $K=o(P)$, all uniform in this range. In particular $p\ge c\sqrt Y\lambda^{11}$ in the moment calculation.
 
 All dimension bounds and constants in hypotheses are fixed. In opposite point systems of $\mathrm{PG}(j,q)$, $2\le j\le d$, let $S\subseteq U$ and $T\subseteq V$ be nonempty. The decoder knows $U,V$. Suppose
 
