@@ -27,6 +27,6 @@ The archive holds 762 original working files. The Markdown fragments and unlabel
 
 ## Earlier checkpoints
 
-The branch history preserves 184 local commits, including earlier revisions from rebases and temporary checks. The [checkpoint index](checkpoints.tsv) lists the original commit IDs. Each storage commit groups a set of parents for retention and keeps the same research tree. Use the original commit to inspect a draft at that point.
+The branch history preserves 317 local commits, including earlier revisions from rebases and temporary checks. The [checkpoint index](checkpoints.tsv) lists the original commit IDs. Each storage commit groups a set of parents for retention and keeps the preceding archive or research tree. Use the original commit to inspect a draft at that point.
 
 If you use a result, cite the precise note or experiment and credit its authors. Please include [the author site](https://itsdavis.com/) and [the project repository](https://github.com/1337isnot1337/solved-conjectures). For author context, see [Cinna Davis on GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
