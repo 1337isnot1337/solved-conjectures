@@ -4,7 +4,7 @@
 
 ## Exact question
 
-[Erdős, *On the combinatorial problems which I would most like to see solved*, Combinatorica 1 (1981), §IV.3, scan p. 8](https://www.renyi.hu/`p_erdos/1981-16.pdf#page=8) places the conjecture with Sauer immediately after the Erdős–Goodman–Pósa graph theorem. The symbol $f-1$ is the largest possible number of edges avoiding the specified complete hypergraph. For every integer $r\ge2$ and every finite simple $r$-uniform hypergraph $G$ on $n$ vertices the question is whether
+[Erdős, *On the combinatorial problems which I would most like to see solved*, Combinatorica 1 (1981), §IV.3, scan p. 8](https://www.renyi.hu/~p_erdos/1981-16.pdf#page=8) places the conjecture with Sauer immediately after the Erdős–Goodman–Pósa graph theorem. The symbol $f-1$ is the largest possible number of edges avoiding the specified complete hypergraph. For every integer $r\ge2$ and every finite simple $r$-uniform hypergraph $G$ on $n$ vertices the question is whether
 
 ```math
 |E(G)|-r\nu(G)\le \mathop{\mathrm{ex}}_r(n,K_{r+1}^{(r)}),
