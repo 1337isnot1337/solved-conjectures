@@ -52,3 +52,5 @@ The [unmarked-interface proof](PREBOOKED-UNMARKED-INTERFACES.md) was directly ch
 The [growing-degree proof](PREBOOKED-GROWING-UNMARKED-DEGREE.md) was directly checked for the two separate conditional laws, the unconditioned candidate-pair tests, and the equality example. No independent review.
 
 The [dense-interface proof](PREBOOKED-QUADRATIC-INTERFACES.md) was directly checked for the layout product, simultaneous pruning budget, both endpoint loads, and the exact-threshold complete bipartite example. No independent review.
+
+The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked for simultaneous heavy-pair avoidance, distinct column and row load tests, and the equality example using both regimes. No independent review.
