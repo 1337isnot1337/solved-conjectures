@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Crossing prime splits in Erdős 301
 
 A [uniform removal theorem](results/erdos-301-density/tree-removal.md) gives ordinary convergence for arbitrary-length reciprocal relations whose large-prime splits fit a tree. Failure of the unrestricted limit would require linearly many disjoint relations with crossing large-prime splits. [Scope and checks](results/erdos-301-density/tree-audit.md)
