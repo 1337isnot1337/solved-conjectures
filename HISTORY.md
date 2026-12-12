@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Counting powers with few digit changes
+
+The [reciprocal estimate](results/erdos-1146-expansion/reciprocals.md) gives $`m^{\alpha+o(1)}`$ exceptions at $`m^\alpha`$ changes among the first $m$ powers for every fixed $`0\lt\alpha\lt1`$ and every multiplicatively independent pair of integer bases. The earlier density-one result gave $o(m)$ exceptions. The essential-component question remains open. [Sources and arithmetic checks](results/erdos-1146-expansion/reciprocal-audit.md). No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
