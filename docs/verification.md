@@ -558,6 +558,27 @@ The pinned strict source build, all-owned transitive axiom audit (815 declaratio
 
 Run `python3 results/erdos-361-critical/check.py` from the repository root to check the interval and progression arithmetic, check the range obstructions, test the distinct-sum lemma and enumerate small cases including finite exceptions. See the [written proof](../results/erdos-361-critical/PROOF.md) and [verification record](../results/erdos-361-critical/REVIEW.md) for the eventual statements and scope.
 
+For the [extension to all limits in the outer thirds](../results/erdos-361-critical/TRANSITIONS.md) run the following checks from the repository root with Python assertions enabled and a C++17 compiler. The Python programs use the standard library and the local modules `gaps.py` and `linear.py`. The two C++ programs and the Python interval and residue calculations are parts of the proof. The [verification record](../results/erdos-361-critical/REVIEW.md) gives the coverage and source dependencies.
+
+```sh
+(
+  cd results/erdos-361-critical
+  out=$(mktemp -d)
+  python3 gaps.py
+  python3 six.py
+  python3 five.py
+  python3 four.py
+  python3 three.py
+  python3 middle.py
+  python3 middle-windows.py
+  python3 transitions.py
+  c++ -std=c++17 -O2 four-windows.cpp -o "$out/four-windows"
+  "$out/four-windows"
+  c++ -std=c++17 -O2 transitions.cpp -o "$out/transitions"
+  "$out/transitions"
+)
+```
+
 ## Pomerance–Sárközy’s fluctuation conjecture
 
 With the pinned Lean toolchain and Mathlib installed, run the target

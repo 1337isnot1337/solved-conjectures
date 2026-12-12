@@ -480,6 +480,22 @@ jobs:
         run: python3 results/loneliness-on-a-hyperplane/verify.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
         run: python3 results/erdos-361-critical/check.py
+      - name: Check all forbidden subset sum limits in the outer thirds
+        working-directory: results/erdos-361-critical
+        run: |
+          out="$RUNNER_TEMP"
+          python3 gaps.py
+          python3 six.py
+          python3 five.py
+          python3 four.py
+          python3 three.py
+          python3 middle.py
+          python3 middle-windows.py
+          python3 transitions.py
+          c++ -std=c++17 -O2 four-windows.cpp -o "$out/four-windows"
+          "$out/four-windows"
+          c++ -std=c++17 -O2 transitions.cpp -o "$out/transitions"
+          "$out/transitions"
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations
