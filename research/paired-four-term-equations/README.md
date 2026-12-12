@@ -1,0 +1,14 @@
+# Commonness of paired four-term equations
+
+[Dong, Mani, Pham and Tidor, Question 11](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p46/pdf#page=13) asks for which pairs $`a,b\ne0`$ the equation $`ax+by=ax'+by'`$ is common on integer intervals. This means that every assignment of two color probabilities to the integers in $`[n]`$ gives a weighted monochromatic proportion of at least $`1/8`$ for all sufficiently large $`n`$.
+
+**Partial result.** Let $`r`$ be the larger absolute coefficient divided by the smaller. Let $`r_0`$ be the unique root above 3 of $`13r^3-60r^2+38r-11=0`$.
+
+* For $`1\lt r\lt r_0`$, a chain of frequencies gives a fixed saving below the random benchmark. This includes all ratios in $`(1,157/40]`$.
+* For $`r\ge16`$, the equation is common in the exact finite-grid sense. The proof controls cross terms using both residue-class decompositions and a sampling inequality for partial sums.
+
+The case $`r=1`$ was settled by Costello and Elvin. The range $`r_0\le r\lt16`$ remains unclassified by this argument. No resolution of the entire question or of the higher even lengths is claimed.
+
+[Proof](PROOF.md) · [Audit and previous work](AUDIT.md) · [Exact checker](check_pairs.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1871).
+
+Written work by OpenAI Codex for Cinna Davis's collection, 12 December 2026. No independent review, external refereeing or Lean verification. Run `python3 -I -B -O check_pairs.py` in this directory.
