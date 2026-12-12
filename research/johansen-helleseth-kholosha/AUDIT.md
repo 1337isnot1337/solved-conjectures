@@ -1,6 +1,6 @@
-# Sources, scope and checks for the Gold sum
+# Sources, scope and checks for the two exponential sums
 
-[Statement](README.md) · [Proof](PROOF.md) · [Finite checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1807)
+[Statements](README.md) · [Gold sum](PROOF.md) · [Companion identity](COMPANION.md) · [Issue 1807](https://github.com/1337isnot1337/solved-conjectures/issues/1807) · [Issue 1821](https://github.com/1337isnot1337/solved-conjectures/issues/1821)
 
 ## Exact target
 
@@ -8,10 +8,16 @@ Aina Johansen, Tor Helleseth and Alexander Kholosha, [Further Results on m-Seque
 
 * [Liu, Harrison and Luo, version 3, Conjecture 2](https://arxiv.org/pdf/1309.5674v3#page=3) states the equality for every positive index, with the greatest common divisor on the right. Their Conjecture 4 is about a separate sum. Their Proposition 11 handles index three when the extension degree is prime to three.
 * [Carlet and Thornburgh, version 2, Conjecture 5.19](https://arxiv.org/pdf/2608.23888v2#page=32) restates the general question, credits the 2009 article and reports the unresolved general case. They obtain a congruence modulo sixteen when the indices are coprime and the absolute degree is at least four.
-* [Helleseth and Li, Open Problem 6](https://arxiv.org/pdf/2407.16072v1#page=19) asks for two identities for odd absolute degree and coprime indices. The theorem proves the first, and includes even degrees and arbitrary common divisors.
+* [Helleseth and Li, Open Problem 6](https://arxiv.org/pdf/2407.16072v1#page=19) asks for two identities for odd absolute degree and coprime indices. Both identities are proved here. Both extend to even degrees, and the Gold sum also treats arbitrary common divisors.
 * [Ahmadi, McGuire and Rojas-León, Sections 4–6](https://arxiv.org/pdf/1409.8510#page=10) distinguish their coprime Conjectures 17 and 18 from the full common-divisor version. Corollary 20 verifies the coprime case for indices through five. Their Theorem 23 implies that the L-polynomial for index one divides the L-polynomial for every positive index, by the equality now proved. We make no additional claim here for the general polynomial factorization in their Conjecture 12.
 
 For clarity on signs, put $`D_k:y^2+y=x^{2^k+1}+1/x`$ and take its smooth projective model. Each nonzero field element contributes $`1+(-1)^{\mathop{\mathrm{Tr}}(x^{2^k+1}+1/x)}`$ points. Each of the two rational poles has odd order and contributes one point, by total ramification in the Artin–Schreier cover. Thus the count is $`2^n+1+G_n(k)`$ with the sum as defined here. The sign does not affect equality of counts.
+
+## The second identity and the moment calculation
+
+The companion [Conjecture 4 on page 4](https://arxiv.org/pdf/1309.5674v3#page=4) sets the summand's argument at one to zero. The left side therefore includes one extra positive unit. Proposition 9 there treats index three for degrees prime to three. The two identities are separately tracked because the first preserves two traces of a single variable and the second requires counting fibres of a different rational map. They share the rotation lemma and have one catalogue entry.
+
+The [frequency calculation](CORRELATION.md) uses the established four-variable count as stated in [Liu, Harrison and Luo, Theorem 7](https://arxiv.org/pdf/1309.5674v3#page=5) and the cubic sum evaluation on page 3. It derives the support and the moments directly to avoid relying on the printed amplitudes in their Theorem 6. The largest displacement from minus one is at most $`2^{(n+3)/2}`$ by the polar radical bound. The larger printed exponent $`(3n+1)/2`$ in that version would exceed the period.
 
 ## Prior work and attribution
 
@@ -30,5 +36,7 @@ The project search covered main `8b9b4119d`, research `3669bd5e6`, the queued ca
 3. **Singular fibres.** A factor of the period quadratic would be a polynomial unit, impossible for the given nonconstant trace. Only the two smooth ends are used to impose the order conditions. The proof never replaces the affine order by its normalization.
 4. **Twisting.** A generating shift gives constant dimensions along the whole orbit of the two-point difference. The shift increment is even modulo the period. Using the square of a line bundle keeps the fractional ideal stable under the derivation, so no diagonal coefficients appear.
 5. **Arithmetic.** Run `python3 check.py` from this directory with assertions enabled. The script verifies the field power tables by full cycles and compares the complete histograms for every generator. It checks both the rotation lemma on all nonzero edge inputs and the joint trace and norm statement on all nonzero field inputs. Conjugate inputs with identical contributions are counted with their actual orbit size. The eight pairs of base order and relative degree are $`(2,5),(2,8),(2,9),(4,5),(2,12),(4,7),(8,5),(4,8)`$. All passed on homelab, including the $`65\,535`$ nonzero elements in the last field with four generators.
+
+For the companion run `python3 check_companion.py` in the same directory. The [script](check_companion.py) uses the power tables in [check.py](check.py). It evaluates the original rational expression and both sums directly, groups its inputs by the first edge value and compares every fibre with the predicted count, including empty fibres and scalar period matrices. In odd degrees a separate Walsh transform checks the full frequency table. The checks cover every generator in degrees three through twelve and fifteen.
 
 The finite checks illustrate the proof. They are not a step in establishing the general result. This is an author-checked written argument under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), without independent mathematical review, external refereeing or Lean verification.

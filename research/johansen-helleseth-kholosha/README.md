@@ -1,8 +1,8 @@
-# The Johansen–Helleseth–Kholosha Gold-sum conjecture
+# The Johansen–Helleseth–Kholosha exponential-sum conjectures
 
-[Proof](PROOF.md) · [Sources and audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1807](https://github.com/1337isnot1337/solved-conjectures/issues/1807)
+[Gold sum](PROOF.md) · [Kloosterman identity](COMPANION.md) · [Cross-correlation distribution](CORRELATION.md) · [Sources and checks](AUDIT.md)
 
-**Answer.** The exponential sum depends only on the greatest common divisor. For every $`n,k\ge1`$, with the absolute trace of the binary field and $`d=\gcd(n,k)`$,
+**Gold sum.** The exponential sum depends only on the greatest common divisor. For every $`n,k\ge1`$, with the absolute trace of the binary field and $`d=\gcd(n,k)`$,
 
 ```math
 \sum_{x\in\mathbb F_{2^n}^\times}(-1)^{\mathop{\mathrm{Tr}}(x^{2^k+1}+x^{-1})}
@@ -11,6 +11,14 @@
 ```
 
 This answers the question attributed to [Johansen, Helleseth and Kholosha (2009)](https://doi.org/10.1109/TIT.2009.2032854), stated in full in [Liu, Harrison and Luo, Conjecture 2](https://arxiv.org/pdf/1309.5674v3#page=3) and [Carlet and Thornburgh, Conjecture 5.19](https://arxiv.org/pdf/2608.23888v2#page=32).
+
+**Companion identity.** Let $`\gcd(k,n)=1`$, $`Q=2^k`$, $`L=\mathbb F_{2^n}`$ and $`\psi`$ be its canonical additive character. With $`f(1)=0`$ and $`f(v)=v^Q(v^Q+1)/(v^Q+v)^{Q+1}`$ elsewhere on $`L^\times`$,
+
+```math
+\sum_{v\in L^\times}\psi(f(v))=\sum_{x\in L^\times}\psi(x+1/x).
+```
+
+This proves [Liu, Harrison and Luo, Conjecture 4](https://arxiv.org/pdf/1309.5674v3#page=4) and extends it to even degrees. Together the identities answer [Helleseth and Li, Open Problem 6](https://arxiv.org/pdf/2407.16072v1#page=19) in full. For the binary sequence family in that question the [cross-correlation frequencies](CORRELATION.md) are independent of $`k`$.
 
 ## More than the sign sum
 
@@ -28,6 +36,6 @@ is independent of the choice. The proof encodes the consecutive products of the 
 
 The smooth projective models of $`y^2+y=x^{2^k+1}+x^{-1}`$ and the same equation with $`k`$ replaced by $`d`$ have equal point counts over $`\mathbb F_{2^n}`$. In particular the coprime point-count conjecture holds, giving the divisibility of L-polynomials in [Ahmadi, McGuire and Rojas-León, Theorem 23](https://arxiv.org/pdf/1409.8510). These are consequences of the same result.
 
-This proves the first equality in [Helleseth and Li, Open Problem 6](https://arxiv.org/pdf/2407.16072#page=19). The second involves a different rational function. No conclusion about that equality or the full cross-correlation distribution is needed here.
+For the companion identity two projective coordinates turn the original rational expression into the weights of the same cycle. The period matrix at one controls the number of lifts of a labelled cycle. Its similarity class is preserved by the same twist. The correlation consequence uses the published four-variable count for odd degrees.
 
-**Credit and verification.** Written proof by OpenAI Codex in Cinna Davis's project, 12 December 2026. Author checks and exact finite examples are documented in the [audit](AUDIT.md). No independent review, external refereeing or Lean verification.
+**Credit and verification.** Written proofs by OpenAI Codex in Cinna Davis's project, 12 December 2026. Author checks and exact finite examples are documented in the [audit](AUDIT.md). No independent review, external refereeing or Lean verification.
