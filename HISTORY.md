@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Seven common neighbors in Terwilliger’s finiteness problem
+## 12 December 2026 — Six and seven common neighbors in Terwilliger’s finiteness problem
 
-Proves [finiteness and an explicit diameter bound](results/terwilliger-graph-finiteness/PROOF.md) for every connected amply regular graph with seven common neighbors at distance two. A weighted count of four-cycles and a [computer-assisted comparison](results/terwilliger-graph-finiteness/CERTIFICATE.md) extend Chen’s approach to this case. Smaller counts and some larger girths remain open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+Proves [finiteness and an explicit diameter bound](results/terwilliger-graph-finiteness/PROOF.md) for connected amply regular graphs with seven common neighbors at distance two, using a weighted four-cycle count and an [integer comparison](results/terwilliger-graph-finiteness/CERTIFICATE.md). For [six common neighbors](results/terwilliger-graph-finiteness/SIX.md) the exterior labels of a maximal clique give finiteness for all sufficiently large degrees. Both results leave the general problem open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 11 December 2026 — Exact forbidden subset sums
 

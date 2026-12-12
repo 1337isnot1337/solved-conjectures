@@ -586,6 +586,8 @@ jobs:
         run: |
           python3 results/circular-index-complete-minus-edges/verify.py
           python3 results/circular-index-complete-minus-edges/verify_seq.py
+      - name: Check the six-common-neighbor estimates in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_six.py
       - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
         run: |
           c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"

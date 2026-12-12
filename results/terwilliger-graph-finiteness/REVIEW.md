@@ -17,7 +17,7 @@ The searches used Terwilliger, the original title and DOI, amply regular graphs,
 
 I also checked DataCite (including repository deposits), the Omega tracker and problem records, Principia, personal proof repositories, formal-conjectures, the Mathlib index, open-math-agents, Lee Marshall’s collection, Justin Sun Prize submissions, Hexagon, Palomar, the OpenAI manuscript index, the graph-theory-AI repositories, open problem and AI result catalogues, aiXiv, and indexed web and social results. These searches are limited by indexing and update delays. Some records supplied only metadata, titles or abstracts. OpenAlex rate-limited the citation queries. I did not use the absence of an indexed proof as a proof of novelty.
 
-## Checks on the argument
+## Checks on the argument for seven
 
 * The geometry uses an upper bound for common neighbors at nonedges in each local graph. It requires no claim of equality in a local graph. The bounds drop from seven to six at one vertex and to five at a common neighborhood.
 * The initial edge only guarantees the order bound for its own largest clique. Replacing the clique as in (5) makes the upper bound on partners valid at all edges of the new initial clique.
@@ -26,3 +26,20 @@ I also checked DataCite (including repository deposits), the Omega tracker and p
 * In each finite test the same tangent must work simultaneously for every support size and both numbers of partners at the seed. For $`L\ge1000`$ the table forgets part of the negative contribution of $`H_0`$ only where this raises the upper bound. In particular the coefficient $`c_0`$ in the final comparison can have either sign.
 * I compiled and ran [the checker](check.cpp) with GCC 13.3 in C++17 mode. The optimized build and a build with libstdc++ assertions and undefined-behavior checks agreed. I also replayed the selected finite witnesses in a separate Python calculation using exact integers and a quadratic-root degree cap. It verified 60,347 seed sizes and 31,655,567 constraints. A second implementation of the scaled comparison found the same 21,024 constraints and minimum integer gap 7,752,064,000. The [reproduction procedure](CERTIFICATE.md#4-reproduction) needs only the included C++ program.
 * These are author checks. There has been no independent mathematical review, Lean verification or external refereeing. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to independent review.
+
+## Six common neighbors
+
+[Chen, v2, Theorems 1.4 and 1.5](https://arxiv.org/pdf/2610.36620v2#page=4) and the curvature formula already give finiteness in large ranges, including all sufficiently large degrees **for any fixed adjacent-pair count** at six. Our [six-common-neighbor result](SIX.md) permits that count to vary with the degree. In particular it treats sequences in the region $`L^2\ge8k+6(L+4)`$ with $`L`$ unbounded. Neither this nor the result for seven resolves the general conjecture.
+
+The new proof keeps the curvature reduction and the idea of starting at an edge without a line. It bounds the Laplacian directly on functions constant on the parts of a neighborhood partition. For an uncovered edge it uses the intersections of exterior labels with each other and with other maximal cliques. The proof for six does not depend on the finite checker for seven.
+
+I repeated the prior-result search above for six, including asymptotic finiteness, cliques, local triangular graphs, halved cubes and the degree dependence of previous results. I compared the current branches, open and closed issues and PRs, and the listed repositories and registries, including the updates to the Omega tracker. The DataCite queries returned 142 distinct records. I checked available recent submissions and forward citations to the three primary sources. The Palomar entry on graphs with a regular distance-two graph concerns the number of vertices in a distance sphere. It does not prove this statement. I found no earlier uniform theorem at six. The same access and indexing limits apply, including the OpenAlex rate limit.
+
+### Checks on the argument for six
+
+* A common neighborhood loses two from the nonedge bound. A section in it can be extended to a maximal clique of the original graph with both endpoints attached. Distinct large sections can overlap, so the argument estimates the cost of repeated memberships.
+* In equation (5), the pair count is ordered. The label intersection is positive in the sum for the product. Omitting zero intersections in the missed-point count is an inequality in the direction used.
+* A singleton mass need not come from a small clique. The comparison for a label of size one charges the largest two masses separately when necessary. The interval with linear singleton contributions retains possible mass lost from the tail in the limit.
+* A bound with an error of smaller order than $`L|W|`$ suffices for concentration. At the equality pattern the proof needs an error of smaller order than $`|W|`$ or a negative term to absorb it. Section 6 chooses the cutoff again after concentration. It bounds repeated pairs, diagonal pairs and the cost of vertices outside the principal sections separately.
+* The [Python check](check_six.py) uses rational arithmetic and lower square-root bounds. It verified 55 strict endpoint comparisons and the one equality under Python 3.14 and Python 3.12. In a halved cube the vertices are even subsets of an $`n`$-set, adjacent when their symmetric difference has size two. The program also checked the common-neighbor counts, label sizes, intersection sizes and ordered counting identity there for $`6\le n\le12`$. This family exhibits the limiting label pattern. Its degree is outside the range of inequality (1) of the proof.
+* The argument is asymptotic. These are author checks with no independent review, Lean verification or refereeing.

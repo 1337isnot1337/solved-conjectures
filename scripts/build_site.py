@@ -200,7 +200,7 @@ STATUS_LABEL_SLUGS = {
     "Nathanson’s linear-form Sidon systems conjecture": "nathanson-sidon-systems",
     "Fiscus–Hurlbert–Myzelev–Pence grid conjecture": "fiscus-grid-game",
     "En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem": "constant-weight-strong-wom",
-    "Seven common neighbors in Terwilliger’s finiteness problem": "terwilliger-graph-finiteness",
+    "Six and seven common neighbors in Terwilliger’s finiteness problem": "terwilliger-graph-finiteness",
     "The Steiner triple system sail problem": "steiner-triple-system-sail",
     "Asgarli–Ghioca–Yip blocking-pencil problem": "asgarli-ghioca-yip-blocking-pencil",
     "Erdős–Gyárfás point-degree spectrum conjecture": "erdos-gyarfas-point-degree-spectrum",
