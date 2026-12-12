@@ -248,6 +248,61 @@ Take indices $`r_i=1+64D(i-1)\le k`$ and let $H$ be the least dyadic at least $D
 ```
 These integers are strictly increasing. A violation of (3) for $`i\lt j`$ puts $`Q=HL`$ within $`3D(j-i)`$ of $`x_{r_j}-x_{r_i}+32D(j-i)`$, including rounding error. The required increment over the closed cycle lies between $`29D(j-i)-D`$ and $`35D(j-i)`$, hence is available. This contradiction proves (3). There are at least $`k/(64D)`$ indices when $k>0$, and the positions fit in $`N=\lceil 2n/D\rceil+2`$ consecutive integers. Now the counting estimate following (3) applies with $`A=O(n/k)`$. This gives the stated bound.
 
+## Changing the cycle to remove even the shared detours
+
+A high-degree vertex can obstruct independent changes on one prescribed cycle. By changing a vanishing fraction of the cycle one can make even the *supply* of short alternatives sparse. We include both signs of the change.
+
+**Theorem 6.** Fix $r=1$ or $r=2$. In graphs with no dyadic cycle, let $C_0$ be a shortest cycle above a dyadic $P$ among those of length divisible by $r$. Thus for $r=1$ both parities enter the minimization. Use a sequence with $`n=|C_0|\to\infty`$ and $`D_G(V(C_0))=o(n)`$. There is a cycle $`C_{\ast}`$ of length divisible by $r$, of length $`n+o(n)`$, with the following properties.
+
+* Its edge set differs from that of $C_0$ in $o(n)$ edges.
+* Only $o(n)$ arcs of $`C_{\ast}`$ admit a path between their ends with interior off $`C_{\ast}`$, of length at most five and differing in length from the arc by $r$ in either direction.
+
+In particular, when $r=1$, only $o(n)$ arcs of length at most four admit a path one edge longer meeting $`C_{\ast}`$ only **within** that arc. This needs neither a geodesic condition nor a choice avoiding any vertex. It allows an odd output cycle. When $r=2$ the theorem concerns changes of two and the output cycle is even.
+
+### A small excess above the minimum
+
+Consider a cycle $C$ of length $`n+h`$ divisible by $r$, with $`h=o(n)`$ and ambient diameter $o(n)$ on its vertices. Every disjoint family of switches with changes $`+r`$ or $`-r`$ has size $o(n)$. Indeed, more than $h/r$ negative switches would give a cycle of length $`n-r\ge P`$, impossible by minimality or dyadic exclusion. For positive switches use Theorem 1's proof with
+```math
+ D=\max(4,h,D_G(V(C))).
+```
+The short-return argument only uses savings greater than $2D$, as checked in Theorem 3. A shortening of this size with length divisible by $r$ lands at or below $P$. For $r=2$ the same proof now applies. For $r=1$ every increment up to the number of surviving switches is attainable. Thus (1) holds for **both** parities, and *any* shortening of the indicated size within the deletion and addition budgets is forbidden. One may discard the parity selections in the return argument. A return within $W'$ is already impossible by its saving greater than $7D$. The reverse-order cycles need not be even, and (1) still gives (3). This proves the assertion.
+
+### What a previous change can expose
+
+Write $`S=V(C_0)`$. For a set $X$ write $`X^+`$ for $X$ together with all vertices having at least two neighbors in $X$. Then
+```math
+ |X^+|\le(1+d)|X|,
+```
+with $d$ as in [the packing proof](FRONTIER-RETURNS.md#a-tree-and-a-disjoint-cycle). For each added vertex project one two-edge path on $X$. The edges are distinct by square exclusion. A dyadic cycle in the projection would lift to one with twice the length, so there are at most $`d|X|`$ projected edges.
+
+For either orientation of any original arc of length at most seven write $s,t$ for its ends. For each neighbor $a$ of $s$ in $`S^+`$ distinct from $t$, choose one simple four-edge path from $a$ to $t$ if any exists. Record its three internal vertices in $`F(a,t)`$, using the same choice for equal pairs. If there is no such path put $`F(a,t)=\varnothing`$. There are $O(n)$ pairs by the bound on induced edges in $`S^+`$ and the constant number of arcs starting at $s$. Form
+```math
+ T=S^+\cup\bigcup_{a,t} F(a,t), \qquad Y=T^+ .
+```
+These sets have order $O(n)$. Orient the edges of $G[Y]$ with bounded outdegree by repeatedly removing a vertex of degree at most $2d$ and directing its incident edges to the remaining vertices. For an integer $`K\ge2`$ protect original vertices of degree greater than $K$ in $G[Y]$. There are $O(n/K)$ protected vertices.
+
+Perform rounds of replacements. Only original arcs containing no protected vertex and no vertex of a previously used arc may be used. Keep all inserted paths intact forever. An **active arc** is such an untouched arc currently admitting a replacement as in the theorem. Each round takes an inclusion-maximal disjoint family of the replacements, including their arcs in testing disjointness. The order of selection is specified below. Perform all of them. These are simple cycles, and their lengths stay at least $n$. Indeed applying a single negative change at length $n$ is impossible by the preceding argument, and disjoint changes can be applied successively. For every fixed number of rounds the total number of replacements is $o(n)$ by induction using the small-excess bound. Every new vertex stays within five edges of $S$, and each change affects only a bounded number of edges.
+
+Starting with the second round, every available replacement must contain internally some $u$ **removed in the immediately preceding round**. Otherwise the replacement would have been available before that round, disjoint from all its selected switches. Its untouched arc avoids all earlier used arcs, its interior misses the current cycle, and it misses the vertices just removed. This contradicts maximality. Each original vertex is removed at most once, even if it is later used inside a new path.
+
+Count an arc at most once in a round, selecting one available path and one such $u$ for the count. We bound the total over rounds after the first.
+
+* Contacts $u$ next to an end cost $O(n)$ in total. Charge the edge in $G[S]$ from that end to $u$. Each $u$ is fresh only once, with boundedly many arcs per end.
+* For a four-edge path $`s,a,u,b,t`$, both $a,b$ lie in $`S^+`$. There are at most $`K^2`$ ordered choices per arc, and each determines $u$ by square exclusion. This costs $`O(K^2 n)`$.
+* The remaining paths, reversing the arc if necessary, are $`s,a,u,b,c,t`$. Here $`a\in S^+`$. The last four edges meet the recorded path from $a$ to $t$ internally, or their union would give an 8-cycle. For each $a$ there are at most six rounds with $`u\in F(a,t)`$ or $`b\in F(a,t)`$, since $a,b$ determine $u$. Otherwise $`c\in F(a,t)`$ and $`b\in Y`$ by its neighbors $u,c$. When the edge is oriented $`c\to b`$ there are boundedly many $b$ per $c$, again fixing $u$ given $a$. These exceptions cost $`O(Kn)`$ in all.
+
+### Choosing which contacts to insert
+
+It remains to count the five-edge paths in the last case with $`b\to c`$. In any round, group the counted paths of this type by $c$, with group sizes $`w_c`$. Before any other selections in that round, greedily take these paths with their arcs in nonincreasing order of $`w_c`$, skipping conflicts. Then extend to a maximal family using all available replacements.
+
+Call a counted path paid in this round if its $a$ or $c$ is inserted, even by another path. The number paid over all rounds is $`O(Kn)`$. For each oriented arc there are at most $K$ choices of $a$ and at most $`3K`$ choices of $c$ in the recorded sets, and an inserted vertex remains on the cycle thereafter.
+
+Every skipped unpaid path conflicted with an earlier greedy selection. A selected arc meets only a bounded number of other possible arcs. For a conflict of path interiors, the vertex on the skipped path must be $u$ or $b$, since otherwise the path is paid. For any fixed vertex in the role of $b$ there are boundedly many possible labels $c$ by the orientation. In the role of $u$ there are at most $K$ neighbors $b$ in $Y$, since this removed vertex was unprotected. Thus a selected path with label $z$ blocks at most $`O(K w_z)`$ unpaid paths, using the order of selection and the bounded number of vertices on a path. Selected paths have different labels and all paths with a selected label are paid. Summing gives $`O(K^2 n)`$ occurrences in total.
+
+Take $L$ rounds after the first. At the start of some such round at most $`O(K^2 n/L)`$ untouched unprotected arcs are active. In the full current cycle, arcs through protected vertices cost $`O(n/K)`$ and arcs meeting any of the previously changed portions cost $o(n)$ for fixed $K,L$. These estimates use the arc length bound of seven. First choose $K$ large and then $L$ large compared with $`K^2`$. A diagonal choice gives the two little-oh statements simultaneously. Equivalently, minimize the sum of the number of changed edges and the number of qualifying arcs over all cycles of length divisible by $r$ and at least $n$. The limsup of this minimum divided by $n$ is bounded by a constant times $`1/K+K^2/L`$ for every fixed $K,L$.
+
+Finally, consider the stated application at $r=1$ to an arc of length $`j\le4`$. Between consecutive contacts of a proposed path with that arc, compare the path length with the absolute difference of contact positions. If only the ends are contacts, this is already a replacement. Otherwise all spans are at most three. No saving of two is possible, since it would be a chord of a three-edge arc. Unless some segment has difference one in absolute value, all differences are zero or at least two. But the sum of the spans exceeds $j$ by a nonnegative even number, so the total length could not be $`j+1`$. Each replacement found this way lies in boundedly many windows of length at most four on the output cycle. This proves the application.
+
 ## A common vertex can defeat all the detours
 
 One cannot replace vertex avoidance by arbitrary fixed amounts of edge avoidance at general scales. Here is a family that also shows why the low-diameter test cannot simply count exact paths.
@@ -266,4 +321,4 @@ The example obstructs the passage to [eg16's ordered choices](https://github.com
 
 ## What is missing
 
-The minimum-degree hypothesis has not yet supplied the routes in Theorem 4 or controlled the unavoidable vertices. A large packing away from a boundary does not guarantee a positive density of independent detours **on the shortest even cycle above the chosen threshold**. The argument also permits cycles whose marked ends are spread over ambient distances comparable to the cycle length. It leaves these cases of the full minimum-degree-three problem unresolved.
+The minimum-degree hypothesis has not yet supplied the routes in Theorem 4 or controlled the unavoidable vertices. A large packing away from a boundary does not guarantee a positive density of independent detours **on the shortest even cycle above the chosen threshold**. Theorem 6 allows us to rule out any proposed supply of short replacements that persists after changing a vanishing fraction of a shortest cycle in its class. Minimum degree alone has not been shown to force that persistence. The argument also permits cycles whose marked ends are spread over ambient distances comparable to the cycle length. It leaves these cases of the full minimum-degree-three problem unresolved.

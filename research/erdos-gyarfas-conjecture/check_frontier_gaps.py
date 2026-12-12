@@ -102,6 +102,44 @@ def hub_checks():
     print(f"Shared hub: {cases} graphs, {cycles} cycles, {routes} exact routes")
 
 
+def new_contacts():
+    """After a replacement, a previously unusable five-edge path becomes clean."""
+    counts = Counter()
+    for step, sign, other, s, t in ((1, 1, 18, 6, 10), (1, -1, 21, 9, 15),
+                                    (2, -1, 17, 4, 11)):
+        n = 32+step
+        graph = nx.cycle_graph(n)
+        first = [0, *range(n, n+1+step), 2]
+        nx.add_path(graph, first)
+        a, b, c, d = range(n+5, n+9)
+        new = [s, a, 1, b, c, t]
+        old = [s, a, other, d, c, t]
+        nx.add_path(graph, new)
+        nx.add_path(graph, old)
+        lengths = Counter(map(len, nx.simple_cycles(graph)))
+        assert all(length & (length-1) for length in lengths)
+        assert min(length for length in lengths if length > 32 and length % step == 0) == n
+        # A first round containing only the 0-to-2 replacement is maximal.
+        for x in range(3, n):
+            for y in range(x+1, min(x+8, n)):
+                for path in nx.all_simple_paths(graph, x, y, cutoff=5):
+                    if abs(len(path)-1-(y-x)) == step:
+                        assert not set(path[1:-1]).isdisjoint(range(n))
+        changed = first[:-1] + list(range(2, n))
+        paths = [p for p in nx.all_simple_paths(graph, s, t, cutoff=5) if len(p) == 6]
+        assert not any(set(p[1:-1]).isdisjoint(range(n)) for p in paths)
+        assert [p for p in paths if set(p[1:-1]).isdisjoint(changed)] == [new]
+        assert set(new[2:-1]).intersection(old[2:-1]) == {c}
+        final = changed[:changed.index(s)] + new[:-1] + list(range(t, n))
+        assert nx.is_simple_path(graph, final) and graph.has_edge(final[-1], final[0])
+        assert len(final) == n+step+sign*step
+        counts["cycles"] += lengths.total()
+        counts["graphs"] += 1
+        counts["five-edge paths"] += len(paths)
+    print("New contacts", counts)
+
+
 if __name__ == "__main__":
     local_links()
     hub_checks()
+    new_contacts()
