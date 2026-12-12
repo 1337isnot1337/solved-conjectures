@@ -92,4 +92,4 @@ Suppose $a\ge4h^2$. The [five-point angle argument](middle-distances.md) gives $
 
 The separation assumption and $a\le\Delta/\varphi$ now give $a\lt7/10$. For any occurring $d$ between $7/20$ and $7/10$ we have $d\ge h$. This is immediate for $h\le7/20$, and otherwise $d\ge a\ge4h^2>h$. The preceding result excludes every doubled side at $d$, so its multiplicity is at most $n$. If there is no such length, the largest length below $7/20$ is rare by the same clustering argument as before, since the upper endpoint is twice the lower one.
 
-[Checks and scope](middle-audit.md) · [Middle distances](middle-distances.md)
+[Sharper window for close long lengths](shorter-pair.md) · [Checks and scope](middle-audit.md) · [Middle distances](middle-distances.md)

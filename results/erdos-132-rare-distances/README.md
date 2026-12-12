@@ -1,5 +1,7 @@
 # Erdős–Pach on rare distances
 
+**Lean status:** none.
+
 Among $`n`$ distinct points in the plane, a positive distance is rare if it occurs between at most $`n`$ unordered pairs of points and at least one pair.
 
 ## A power lower bound
@@ -24,7 +26,15 @@ Scale the second-largest length to one. Write $D>1$ for the diameter. For $n\ge5
  D-1\le a\lt 4(D^2-1).
 ```
 
-Also, if $D\le\sqrt{29}/5$ and each point with just one unit neighbor either meets a diameter or has its unit neighbor off all diameters, there are two rare lengths. The [angular argument](middle-distances.md) bounds the total excess multiplicity of middle lengths even with exceptions. The [scope and examples](middle-audit.md) illustrate why two centers can have the same exceptional pair.
+For $D\le\sqrt{11}/3$ the [shorter-pair theorem](shorter-pair.md) sharpens this to
+
+```math
+ D-1\le a\lt \frac{1-\sqrt{1-4(D^2-1)}}{2}.
+```
+
+Under the same ratio and incidence assumptions there are two rare lengths if every point with just one unit neighbor either meets a diameter or has its unit neighbor off all diameters. The key step holds throughout the interval $d(1-d)\ge D^2-1$. If a point has two neighbors at distance $d$ on the same side of its farthest direction, they are closer than $d$ to each other. Thus a minimum distance in this interval occurs on at most $n$ pairs.
+
+The [earlier angular argument](middle-distances.md) gives a tighter bound on total excess multiplicity over a smaller interval. The [scope and examples](middle-audit.md) illustrate the distinction.
 
 ## Verification
 

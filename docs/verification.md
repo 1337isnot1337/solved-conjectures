@@ -502,7 +502,7 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 
 Run `python3 -I -O -B results/erdos-132-rare-distances/verify.py` to check the determinant and collinear reconstruction calculations in finite examples. The general power lower bound uses the [written proof](../results/erdos-132-rare-distances/rate.md).
 
-Run `python3 -I -B results/erdos-132-rare-distances/check_middle.py` for exact examples testing the [angular count](../results/erdos-132-rare-distances/middle-distances.md) and [separation estimates](../results/erdos-132-rare-distances/middle-separation.md). Keep assertions enabled. See the [test scope](../results/erdos-132-rare-distances/middle-audit.md).
+Run `python3 -I -B results/erdos-132-rare-distances/check_middle.py` for exact examples testing the [angular count](../results/erdos-132-rare-distances/middle-distances.md), [separation estimates](../results/erdos-132-rare-distances/middle-separation.md) and [shorter-pair theorem](../results/erdos-132-rare-distances/shorter-pair.md). The last check tries every farthest direction on 4,792 configurations and three additional examples below the earlier cutoff. Keep assertions enabled. See the [test scope](../results/erdos-132-rare-distances/middle-audit.md).
 
 ## Erdős–Gyárfás point-degree spectrum conjecture
 
