@@ -6,6 +6,10 @@ For fixed $p\ge3$, let $f(r,p,2)$ be the largest transversal number of an $r$-un
 
 The [large-sample theorem](LARGE-SAMPLE.md) proves that for arbitrary families with the at-most convention the extremal transversal number is asymptotic to the uniformity divided by the square root of the sample size, whenever both the sample size and that quotient tend to infinity. It includes a quantitative bound on the size of a subfamily witnessing failure of two-point piercing. This develops the [December draft](DRAFT-large-p.md). Both fixed-sample questions remain open here. [Sources and checks](LARGE-SAMPLE-CHECKS.md)
 
+## Three-point transversals
+
+For the [general local-transversal problem](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf), the [three-point theorem](THREE-POINT.md) gives the sharp leading constant one when the sample size and the uniformity divided by its cube root both grow without bound. The proof uses the same requests to cover internal triples and certain external points. [Sources and checks](THREE-POINT-CHECKS.md)
+
 ## Exact eventual periodicity for the complete model
 
 Let $b_p(n)$ be the least $b$ for which $p$ subsets of an $n$-point ground set, each of size at most $b$, cover all pairs. Let $L(p)$ denote the *all-to-all comparison data limit* of Hall, Kelly and Tian. Hall, Horsley and Stinson identify it as the least maximum block weight of a pair covering by $p$ blocks with total point weight one. They prove rational attainment and identify its reciprocal as the maximum fractional matching number of an intersecting hypergraph on $p$ vertices. [Hall–Horsley–Stinson, §3, Lemma 3.1](https://arxiv.org/abs/2309.00213)
