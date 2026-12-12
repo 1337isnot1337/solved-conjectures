@@ -6,6 +6,8 @@
 
 The [earlier lift](../erdos-hajnal-odd-cycle-chromatic-span/HIGH-GIRTH-EDGE-LIFT.md) gives arbitrary girth at $\chi=4$ and $r=3$. [Phal and Gemini](https://github.com/shubhamphal/erdos-640/blob/cb98b4011e3d76cce6ede393d3b137763625fe15/paper/erdos_640.tex#L162-L184) give arbitrary **odd** girth, arbitrary chromatic number and $r_t=3$ for every prescribed $t$. This settles the [unrestricted problem](https://github.com/1337isnot1337/solved-conjectures/issues/1010#issuecomment-7649341812) externally and excludes every nonbipartite choice of $H$ here. The distinction already matters for a four-cycle.
 
+**Update.** The [nested extension theorem](TOWERS.md) gives a uniform six-color bound for all four-cycle-free subgraphs of the Phal–Gemini family. It also bounds the chromatic number after excluding any fixed complete bipartite subgraph. This strengthens the local obstruction below for these hosts.
+
 ## A bound for unions of paths
 
 If $t,d$ are positive integers and $`|V(G)|\lt (t+1)^d`$, then
