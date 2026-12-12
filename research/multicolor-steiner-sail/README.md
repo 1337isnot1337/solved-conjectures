@@ -36,3 +36,7 @@ The [growing-modulus construction](large-modulus.md) improves the bound on the r
 The [quantitative equivalences](thresholds.md) show what would suffice for a counterexample. A polynomial saving in the number of uncovered pairs would do, as would a complete partition whose excess factor over linear cost is at most the exponential of a fixed power of the iterated logarithm. In the other direction, an affirmative answer for every fixed palette would force almost linear disjoint packings in a single color and at least $n^{2-o(1)}$ copies in total.
 
 The [common-label obstruction](common-labels.md) rules out a linear number of admissible matchings defined by fixed sums or differences under one abelian labeling, even on a graph missing a vanishing proportion of the pairs. The two types can coexist. [Finite checks](check_common_labels.py)
+
+The [tuple argument](tuple-records.md) gives a polynomial excess over linear cost for differences in one group, even a noncommutative group, when the missing fraction is polynomially small. More generally it tests whether two values on a triangle predict the third up to a short list.
+
+The [product of link matchings](induced-products.md) bounds the sail count in terms of the number of induced matchings of linear size in a Ruzsa–Szemerédi graph. The degree restrictions on this implication matter. [Finite checks for both arguments](check_products.py)
