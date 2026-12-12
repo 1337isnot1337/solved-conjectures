@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Regular-simplex sphere covering conjecture
+
+For five sets covering the unit three-sphere, the [sharp minimum](results/simplex-sphere-cover/global.md) of the largest diameter is √(10/3). All optimal covers contain the ten critical simplex points in their closures, with [linear stability](results/simplex-sphere-cover/stability.md) for nearly optimal covers. A [smooth deformation](results/simplex-sphere-cover/proof.md) improves the largest diameter of the regular-simplex cells in every ambient dimension at least five. This disproves the optimality conjecture recorded by Kalai and extends the range of radii with exact chromatic number one more than the ambient dimension. A [volume bound](results/simplex-sphere-cover/deficit.md) and a [construction using antipodal pairs](results/simplex-sphere-cover/limit.md) show that the optimal relative diameter deficit times the dimension converges to a constant strictly above the simplex value of one half. These proofs have author checks only.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
