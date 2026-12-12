@@ -41,6 +41,30 @@ def overlapping_sets():
     print("Overlapping supports modulo 15, target 13: two terms versus three")
 
 
+def check_plane():
+    # Four directions for linear forms on the plane over F_3.
+    plane = [(x, y) for x in range(3) for y in range(3) if x or y]
+    directions = [(1, j) for j in range(3)] + [(0, 1)]
+    tests = 0
+    for mask in range(1, 1 << len(plane)):
+        points = [v for i, v in enumerate(plane) if mask & (1 << i)]
+        supports = {frozenset((x, y) for x, y in points if (x*a + y*b) % 3)
+                    for a, b in directions}
+        supports.discard(frozenset())
+        for size in range(2, len(supports) + 1):
+            for family in combinations(supports, size):
+                if any(not any(e != f and e & f for f in family) for e in family):
+                    continue
+                # Two distinct directions span. Every pair of representatives
+                # of distinct supports is independent.
+                k = max(map(len, family))
+                union = frozenset().union(*family)
+                for e, f in combinations(family, 2):
+                    assert e | f == union and len(union) <= 2*k - 1
+                    tests += 1
+    print("Same-prime overlapping families and basis choices", tests)
+
+
 def verify_product(k, primes, t):
     coordinates = [best(p, k) for p in primes]
     for p, (d, _) in zip(primes, coordinates):
@@ -79,6 +103,7 @@ def verify_product(k, primes, t):
 
 if __name__ == "__main__":
     overlapping_sets()
+    check_plane()
     for k, primes in [(2, (3, 5, 7)), (3, (5, 7, 11))]:
         data = [verify_product(k, primes, t) for t in range(6)]
         first = data[0][1]
