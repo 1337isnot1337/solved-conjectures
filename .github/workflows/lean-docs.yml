@@ -1,24 +1,16 @@
 name: Lean documentation
 on:
-  push:
-    branches: [main, research]
-    paths:
-      - '**/*.md'
-      - '**/*.markdown'
-      - '**/*.mdx'
-      - '**/*.lean'
-      - 'scripts/check_github_math.py'
-      - 'scripts/test_check_github_math.py'
-      - 'scripts/build_site.py'
-      - 'scripts/check_lean_docs.py'
-      - 'scripts/test_check_lean_docs.py'
-      - '.github/workflows/lean-docs.yml'
   pull_request:
     branches: [main, research]
   workflow_dispatch:
 
 permissions:
   contents: read
+
+# Keep both required contexts on every PR, including non-Markdown changes.
+concurrency:
+  group: documentation-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   markdown:
@@ -39,12 +31,13 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # The PR merge commit's first parent is the comparison base.
+          fetch-depth: 2
       - name: Install Pandoc
         run: sudo apt-get update && sudo apt-get install --no-install-recommends -y pandoc
       - run: python3 scripts/test_check_github_math.py
       - name: Compare source equations with GitHub Markdown output
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: python3 scripts/check_github_math.py --changed-since "$BASE_SHA"

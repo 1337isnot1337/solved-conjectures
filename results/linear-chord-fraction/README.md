@@ -1,0 +1,22 @@
+# Draganić and Girão’s linear chord question
+
+Even a very large minimum degree cannot force a cycle with one chord per hundred vertices. The same holds with a hundred replaced by any fixed positive integer.
+
+For every integer $d\ge1$, every $\varepsilon\gt0$ and every prescribed girth bound, there are arbitrarily large finite simple bipartite graphs of minimum degree at least $d$ and girth above that bound in which every cycle of length $\ell$ has fewer than $\varepsilon\ell$ chords.
+
+[Proof](PROOF.md) · [Sources and author audit](REVIEW.md) · [Finite checks](checks.py)
+
+## What changes
+
+[Draganić and Girão](https://arxiv.org/pdf/2601.08769) proved a lower bound with a polylogarithmic loss. They asked in their introduction and on page 12 if a sufficiently large constant minimum degree forces a linear number of chords on some cycle. The answer is negative. Their separately numbered Conjecture 5.1 assumes a degree bound growing with the graph order and is outside this result.
+
+[Shubham Milind Phal and Gemini](https://github.com/shubhamphal/erdos-642/blob/c5de51e822b34a7128a7620ee8d7655c32449dd3/paper/erdos_642.pdf#page=2) previously ruled out one chord per vertex and explicitly left the positive-fraction question open. We use their construction. At each attachment we make the new piece’s left side small enough that the graph assembled so far controls the induced edges on all its vertices used by a cycle of the relevant length. We can then charge the cost of cutting just one piece to the paths left by that cut.
+
+**Lean status:** None. The proof is written and self-contained. The author audit and finite checks do not constitute independent review.
+
+<details>
+<summary>Citation and credit</summary>
+
+If you use this result, please credit Cinna Davis and OpenAI Codex and cite [itsdavis.com](https://itsdavis.com/) and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/PROOF.md). Please also cite the original question and the Phal–Gemini construction above. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+
+</details>
