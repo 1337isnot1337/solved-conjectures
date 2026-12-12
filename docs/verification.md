@@ -4,6 +4,10 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Typical deletion orders in translatable semigroups
+
+Run `python3 -I -B results/grekos-group-orders/check.py` for 477 marked omissions in the [symmetric construction](../results/grekos-group-orders/proof.md). Run `python3 -I -B results/grekos-group-orders/check_vector.py` for the length inequalities in the collision lemma and `python3 -I -B results/grekos-group-orders/check_sharp.py` for finite stages, unequal-length collisions and omissions in the [prime-field construction](../results/grekos-group-orders/sharp.md). Run `python3 -I -B results/grekos-group-orders/check_sets.py` for the [quotient counterexample](../results/grekos-group-orders/sets.md#the-quotient-lift-at-fixed-order) and small instances of the [coefficient bound](../results/grekos-group-orders/bounded.md#an-estimate-on-coefficient-vectors). Run `python3 -I -B results/grekos-group-orders/check_faces.py` for finite tests of the [ordered-group estimate](../results/grekos-group-orders/faces.md#across-the-face), [height intervals](../results/grekos-group-orders/boundary.md) and conversion from modular lists. The [review](../results/grekos-group-orders/REVIEW.md) gives the scope of the checks.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).

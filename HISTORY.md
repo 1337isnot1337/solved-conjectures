@@ -4,6 +4,14 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Typical order after deletion in translatable semigroups
+
+The [exact theorem](results/grekos-group-orders/) gives $`S_G(h)=2h-1`$ for every infinite abelian group and every $`h\ge2`$. The [prime-field construction](results/grekos-group-orders/sharp.md) complements the symmetric bases by handling small integral dilates. The [semigroup theorem](results/grekos-group-orders/uniform.md) places $`S_T(h)`$ between $`2h-2`$ and $`2h-1`$ for every translatable semigroup, with equality at the upper endpoint for orders two and three. It uses the earlier one-sided results [at three](https://github.com/1337isnot1337/solved-conjectures/issues/1575) and [at general orders](https://github.com/1337isnot1337/solved-conjectures/issues/1597), and the [uniform upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620).
+
+The [finite-deletion theorem](results/grekos-group-orders/sets.md) places the typical order for size $`k\ge2`$ within $`h-1`$ of the maximum for size $`k-1`$. In unbounded exponent both orders for size $`k`$ grow like $`k^{h-1}`$ at fixed $`h\ge2`$. A quotient counterexample explains the disagreement with the earlier lower bound. In [bounded exponent](results/grekos-group-orders/bounded.md) the growth is logarithmic at fixed order, and equality of typical and maximal orders holds for a density-one set of deletion sizes.
+
+The [face criterion](results/grekos-group-orders/faces.md) extends regularity and essential-set bounds beyond translatable semigroups. For cancellative abelian monoids finitely generated modulo their units and with group of differences of unbounded exponent, [typical orders have smaller growth than maximal orders](results/grekos-group-orders/boundary.md) at fixed deletion size exactly in the translatable case.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
