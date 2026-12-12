@@ -1,0 +1,14 @@
+Superseded intermediate texts, preserved only for research history.
+These drafts are not independent results or approved proof versions.
+Refer to PR 1915 and PR 1899 for the published arguments and corrections.
+The columns give the original Git blob, working path and archive file.
+
+9b18f8e46df0179264ace9d776853174111cb7d8  research/davies-kang-occupancy/SQUARES.md  9b18f8e46df0-SQUARES.txt
+d72b2339c4906c89f166967f895ac07ecd4902e0  research/davies-kang-occupancy/PROOF.md  d72b2339c490-PROOF.txt
+5c765121bd6900600ce382b8ba5857ee4115030b  research/davies-kang-occupancy/README.md  5c765121bd69-README.txt
+11dd12a13a352a6515a53648b20311d22d4fa160  research/davies-kang-occupancy/SCALAR.md  11dd12a13a35-SCALAR.txt
+61d4c14a999bbc8efd6282a536a2f7a7d5edb03c  research/davies-kang-occupancy/README.md  61d4c14a999b-README.txt
+17d4502f6a5c9f6dca02fca0270edf93beca1887  research/davies-kang-occupancy/README.md  17d4502f6a5c-README.txt
+afa46020dbb880cbe34019cc4a963bb2f9298270  research/davies-kang-occupancy/README.md  afa46020dbb8-README.txt
+e89b2666f6f52dcbb7183e0b11eb64cf06ca9d11  research/davies-kang-occupancy/README.md  e89b2666f6f5-README.txt
+bce8c6da5e24e6623d6cf4ab30c0a3a6940f43a5  research/strong-colorability/AUDIT.md  bce8c6da5e24-AUDIT.txt
