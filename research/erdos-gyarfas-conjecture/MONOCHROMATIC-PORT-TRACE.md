@@ -290,3 +290,15 @@ Moreover c_z≤t_z. Charge a 6-cycle to its label A opposite the xy row. Its two
 In particular, putting d(U,W) for the number of ordinary transitions between a middle row U and W in the relevant core, the two-edge counts obey
 `sum over z of (sum over U of type xz binom(d(U,W),2) + sum over U of type yz binom(d(U,W),2) − c_z) ≤ binom(|W|,2)`.
 The binomial sums count paths with no double counting in a core; subtracting exactly c_z leaves the union of distinct W pairs. This converts overlap into a bounded resource with a shared count across three different projections. The inequality does not yet contradict the feasible degree profiles. The underlying binary suppression is from [MathLab, §§6–7](https://hexagonmath.org/pdf/2612.01080v1); this is a self-audited working deduction without independent review or a priority claim.
+
+## Six-cycle overlap budget by row class, 04:14 UTC
+
+Fix one ordinary triangle type xyz. Its incidence graph has three row classes xy,xz,yz, one neighbor from each class for every A label. On the A labels form the intersection graph, joining two labels if they share a row and coloring the edge by that row's class. The shared row is unique by absence of a 4-cycle. The 6-cycles counted at 04:02 are exactly the rainbow triangles of this intersection graph.
+
+These rainbow triangles are **edge-disjoint**. Suppose two share the edge AB, say of class xy, and have third labels C,D. If they use xz and yz in the same order around AB, both C and D share A's xz row and B's yz row (or the reflected assignment), making a 4-cycle. If their orders are opposite, the quadrilateral A,C,B,D has alternating xz and yz links. The two links of each class use distinct rows, since otherwise A and B would share a row of that class in addition to their xy row. Thus it lifts to a simple 8-cycle. In either case there is a contradiction.
+
+Let t be the multiplicity of xyz and n_i be the number of rows in class i having one or two neighbors of that type. Each rainbow triangle uses one intersection edge of each class. The number available in class i is the sum over its rows of binom(d,2), where d is the incidence degree within this triangle type. Since d≤3 and the sum of d in each class equals t, that edge count is exactly t−n_i. The shared overlap count therefore satisfies
+`c_xyz ≤ t − max(n_xy,n_xz,n_yz)`.
+A nonempty type must have at least one such partial row: if every row it touches had all three incidences in the type, the type would induce a closed cubic subgraph of the original bipartite graph of order at most a+b−k<N (excluding the k ports alone), which is impossible by minimality. Hence c_xyz≤t−1 even before using actual degree distributions.
+
+This sharpens the budget in the joint counting inequality whenever a row class mixes types. It does not yet force a contradiction. The intersection-graph translation uses standard linear-hypergraph incidence language; earlier projection attribution stands, and priority is unconfirmed. Working deduction, self-audited only.
