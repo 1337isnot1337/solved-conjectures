@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Unavoidable hypergraphs in the dense range
 
-The [proof](results/unavoidable-hypergraphs/) establishes the dense-range estimate for unavoidable hypergraphs in every fixed uniformity. It embeds the unions of generalized stars suggested by Bucić, Draganić, Sudakov and Tran after their [Conjecture 6.2](results/unavoidable-hypergraphs/sources.md). The [adjacent interval](results/unavoidable-hypergraphs/interval.md) has two transitions for every fixed uniformity at least 241. A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven. The full Chung–Erdős question stays open.
+The [proof](results/unavoidable-hypergraphs/) establishes the dense-range estimate for unavoidable hypergraphs in every fixed uniformity. It embeds the unions of generalized stars suggested by Bucić, Draganić, Sudakov and Tran after their [Conjecture 6.2](results/unavoidable-hypergraphs/sources.md). The [adjacent interval](results/unavoidable-hypergraphs/interval.md) has two transitions for every fixed uniformity at least 16. A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven. The full Chung–Erdős question stays open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
