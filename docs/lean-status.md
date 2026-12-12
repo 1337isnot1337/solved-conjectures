@@ -14,6 +14,14 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 The exact exception list has an independently reviewed written proof and exact integer certificates. The classification has no Lean formalization. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
 
+## Shapiro’s separated generators
+
+The [uniform bound and signed construction](../results/erdos-951-shapiro/) have written partial proofs and arithmetic checks. Neither has Lean verification.
+
+## Erdős–Hajnal local triangles and global cliques (partial theorem)
+
+[Erdős 813](../results/erdos-813-local-triangle/) has a written partial proof with finite checks and no Lean verification.
+
 ## Blázsik–Lemons one-intersection conjecture
 
 The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
@@ -81,6 +89,10 @@ The [limit formula and general upper bounds](../results/erdos-934-line-diameter/
 ## Book domination roots and monophonic circulants
 
 Both [all-orders classifications](research-results/README.md#all-orders-graph-classifications) have written proofs and executable checks. Neither manuscript has a registered formalization.
+
+## Erdős–Sauer decomposition conjecture
+
+[Bounded multiplicity](research-results/erdos-sauer-multiplicity/MULTIPLICITY.md) has a written partial proof with finite checks and no Lean verification.
 
 ## Written results from the November 26 group
 
@@ -535,7 +547,7 @@ proofs are documented separately in the catalogue and result package.
 | The Steiner triple system sail problem | Complete | Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Lean theorems and verification receipt](../results/steiner-triple-system-sail/FORMALIZATION.md). |
 | Fractional general position conjecture for square grids | Not formalized | The [written proof](../results/fractional-general-position-square-grids/PROOF.md) constructs the exact minimum fractional geodesic cover for every square grid. [Exact checker](../results/fractional-general-position-square-grids/verify.py). |
 | Bukh’s algebraically independent distance conjecture | Not formalized | The [planar disproof](../results/bukh-independent-distances/planar.md) and [growth theorem](../results/bukh-independent-distances/growth.md) use rigidity. A separate [finite disproof](../results/bukh-independent-distances/finite.md) works in dimension three. |
-| Erdős’s one-third pinned-distance conjecture | Complete | Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md). [First proof](../results/erdos-general-position-pinned-distances/PROOF.md) · [Arbitrary-collinearity proof](../results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Review and finite checks](../results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md). The [site-centered partial results](../results/erdos-general-position-pinned-distances/README.md#circles-centered-at-sites) also have written proofs and finite checks, including the [four-grid construction](../results/erdos-general-position-pinned-distances/FOUR-GRIDS-REVIEW.md) and the [sparse-trapezoid criterion](../results/erdos-general-position-pinned-distances/SPARSE-TRAPEZOIDS-REVIEW.md), with a [lower-moment extension](../results/erdos-general-position-pinned-distances/THIN-EXCEPTIONAL-PAIRS-REVIEW.md) and a [global-bound atomic-limit theorem](../results/erdos-general-position-pinned-distances/ATOMIC-LIMITS-REVIEW.md), including [bounds at the next scale](../results/erdos-general-position-pinned-distances/ATOMIC-CHILDREN-REVIEW.md) and a [full-mass radial decomposition and sampled hull theorem](../results/erdos-general-position-pinned-distances/RADIAL-PROFILES-REVIEW.md). |
+| Erdős’s one-third pinned-distance conjecture | Complete | Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md). [First proof](../results/erdos-general-position-pinned-distances/PROOF.md) · [Arbitrary-collinearity proof](../results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Review and finite checks](../results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md). The [site-centered partial results](../results/erdos-general-position-pinned-distances/README.md#circles-centered-at-sites) include [active bisector concentration and a rate for the sampled hull](../results/erdos-general-position-pinned-distances/CONE-EXPANSION.md). The linked page gives the written arguments, reviews and finite checks. These site-centered results have no Lean verification. |
 | Cioba–Savvas shutout number conjecture | Complete for the global degree bounds | Lean proves the exponential degree lower bounds for the immediate shutout and free-star games over arbitrary finite simple graphs. [Scope and replay](../results/cioba-savvas-shutout-number/FORMALIZATION.md). |
 | Mobile general position complexity | Not formalized | The [written proof](../results/mobile-general-position-complexity/PROOF.md) gives PSPACE-completeness for ordinary, fixed-start, and completely mobile thresholds at diameter two. [Exact move checker](../results/mobile-general-position-complexity/verify.py). |
 | Misère Domination Game | Not formalized | The [written proof](../results/misere-domination-game/PROOF.md) gives exact congruences for paths and cycles and solves impartial misère octal 0.337. [Independent game checker](../results/misere-domination-game/verify.py). |
