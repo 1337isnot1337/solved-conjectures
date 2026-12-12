@@ -14,6 +14,8 @@ Our objective is to construct it or rule it out without further hypotheses. The 
 * If a spread exists, **some** spread has at least 195 such pairs. This statement allows arbitrary matchings between grids. Every spread having $h=0$ has at least 198, even when individual triangles lie on grids.
 * With an additional rectangle hypothesis from Zhang, **every** spread has at least 117 such pairs. This last bound uses an external computational exclusion that I have not replayed.
 
+The separate [eleven-grid obstruction](affine.md) shows that in any partition into eleven rook grids some intergrid matching must be non-affine. It uses neither a condition on how many triangles meet three grids nor the rectangle hypothesis.
+
 ## Counting the unselected lines
 
 Call the triangles lines. Each edge belongs to exactly one line, so there are 231 lines and seven through each site. Distinct lines meet in at most one site. An outside site cannot see two points of a line because they already have a common neighbor on that line. Thus between disjoint lines there is a matching of size $j$ between zero and three. Call the pair full for $j=3$, partial for $j=1,2$, and anticomplete for $j=0$.
