@@ -143,3 +143,7 @@ For a sufficiently large counterexample, the [last palette reduction](../erdos-p
 ## All Cayley colorings and solvable transitive actions
 
 [Every balanced Cayley coloring has a rainbow pair of vertex-disjoint triangles](all-cayley.md), even without conjugation symmetry. There are uniformly $\Omega(n^6)$ such pairs as the order grows. The result extends to a transitive color-preserving action of a finite group of order coprime to six, and hence also to solvable transitive actions. The proof uses [positive-density transversals](transitive-palettes.md), triangle removal and an [integer score on five points of a group orbit](check_progression.py). This strengthens the normal Cayley result above. The arbitrary-coloring case remains open.
+
+## Pairwise commuting color matrices
+
+[The disjoint rainbow triangle pair exists for all sufficiently large balanced colorings with commuting color matrices](commuting.md). This requires only equal counts for the two orientations of a prescribed pair of colors to a third point over each fixed edge. An [exact five-point certificate](check_commuting.py) excludes the last palette family at every positive degree in this class. The case of arbitrary balanced colorings remains open.
