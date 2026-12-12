@@ -2,6 +2,8 @@
 
 This is a written partial theorem from Cinna Davis's project, developed by Codex. [Research proof e6833c8](https://github.com/1337isnot1337/solved-conjectures/blob/e6833c8d434c09a35d23844776762182cf468f28/research/erdos-132/rate.md) and [issue 1407](https://github.com/1337isnot1337/solved-conjectures/issues/1407) record the development. The [source note](rate-sources.md) explains the dependence on Mehta and earlier work. This is a self-review. There has been no independent review, external refereeing or Lean verification of the new power bound.
 
+The [additional criteria](middle-distances.md) have a [separate audit](middle-audit.md). Their research commits are [2c385b9](https://github.com/1337isnot1337/solved-conjectures/commit/2c385b9d6ae0179c7bb53c5bd1d9cbe8f2502a09) and [bc9bd7a](https://github.com/1337isnot1337/solved-conjectures/commit/bc9bd7ad09f5c4899b5838f27ced1443371f0401). They use a direct geometric argument independent of the asymptotic proof.
+
 ## Points checked in the proof
 
 * The argument assumes few rare distances only in a proof by cases. The bound on the total number of lengths comes from counting **unordered** pairs. It allows up to $`K`$ rare lengths in addition to the rich ones.
