@@ -7,7 +7,7 @@
  \qquad(0\le t\le 1/2).
 ```
 
-In particular, only finitely many orders can still violate [Hwang's conjecture](https://doi.org/10.1080/03081089108818095). The proof does not give a cutoff $N$. The [finite bound](finite.md) separately proves positive curvature at the midpoint in every order when $\sum a_{ij}^2\ge34$. The new [matching theorem](matching.md) gives strict log-convexity on the whole half-interval for every nonzero substochastic padding limit. The unrestricted finite-order problem remains open here.
+In particular, only finitely many orders can still violate [Hwang's conjecture](https://doi.org/10.1080/03081089108818095). The proof does not give a cutoff $N$. The [finite bound](finite.md) separately proves positive curvature at the midpoint in every order when $\sum a_{ij}^2\ge34$. The new [matching theorem](matching.md) gives strict log-convexity on the whole half-interval for every nonzero substochastic padding limit. The [exact small-order certificates](small.md) give positive curvature in orders four through six. The unrestricted finite-order problem remains open here.
 
 This concerns chords whose two endpoints lie in the first half of the segment. The [Lih–Wang inequality](https://github.com/1337isnot1337/solved-conjectures/issues/60) compares with the outer endpoint at $t=1$. Neither the theorem nor the proof below uses equivalence of those statements.
 
