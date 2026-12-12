@@ -6,6 +6,12 @@ in every nonempty finite simple graph of minimum degree at least three.
 The statements below constrain a possible counterexample at arbitrary
 circumference. They do not establish a dyadic length. Author check only.
 
+The virtual chords and the conclusion about removing a label with few
+interior occurrences have a direct predecessor. See the [30 November
+Graph-Theory-LLM-Proofs note, Phase 2 §3](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/0558528cf94227361abff0641592f71fba6b61ad/attacks_landmark/chords_of_longest_cycles/output.md).
+The argument below uses the exceptional gap in Li and Liu's lemma and
+counts the contributions of all three colors.
+
 ## A test for rerouting through several bridges
 
 Let $C$ be a longest cycle in a finite simple graph $G$. Use any family of
@@ -107,7 +113,8 @@ on the number of chords. The Petersen graph attains six with a nine-cycle
 and one outside vertex.
 
 For any disjoint assignment as above, orient $C$. A transition from
-region $i$ to a different region $j$ occurs at most once. Otherwise
+region $i$ to a different region $j$ occurs at most once, as in
+[Birmelé, Lemma 4(iii)–(iv)](https://arxiv.org/abs/0711.2360). Otherwise
 delete two edges $xy$ and $uv$ in that cyclic order, with $x,u$ in
 $A_i$ and $y,v$ in $A_j$. The remaining paths join $y$ to $u$ and $v$
 to $x$. Join $x$ to $u$ and $y$ to $v$ through the two regions. This
@@ -143,6 +150,16 @@ and [Ducoffe and Dumitru, v1](https://arxiv.org/abs/2609.28594v1)
 give the target and the minimal-counterexample setting. The argument
 above does not assume a cubic reduction of a general counterexample.
 
+- The [machine-generated November note](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/0558528cf94227361abff0641592f71fba6b61ad/attacks_landmark/chords_of_longest_cycles/output.md)
+  ([run metadata](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/0558528cf94227361abff0641592f71fba6b61ad/attacks_landmark/chords_of_longest_cycles/meta.json),
+  commit by Emanuele Natale) assigns one label per vertex of a chordless
+  longest cycle, builds the same stars, lifts single and double uses
+  and proves the peeling conclusion by parity when all gap endpoints
+  have support. It combines this with an ordered four-edge exchange
+  to bound circumference in terms of the number of covering components.
+  The present gap test works with one exceptional gap, arbitrary marked
+  sets and overlaps. The weighted bound concerns every disjoint assignment
+  even in the presence of ordinary chords.
 - The direct inputs are the two cited statements in Li and Liu, v2
   (16 April 2025). [Thomassen](https://doi.org/10.1016/j.jctb.2026.03.001),
   Theorems 1–4 and Corollaries 1–4, is close prior work on selecting
