@@ -586,6 +586,10 @@ jobs:
         run: |
           python3 results/circular-index-complete-minus-edges/verify.py
           python3 results/circular-index-complete-minus-edges/verify_seq.py
+      - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
+        run: |
+          c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"
+          "$RUNNER_TEMP/terwilliger-seven"
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check Cardon cubic and Rowland rank-sequence certificates

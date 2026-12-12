@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Seven common neighbors in Terwilliger’s finiteness problem
+
+Proves [finiteness and an explicit diameter bound](results/terwilliger-graph-finiteness/PROOF.md) for every connected amply regular graph with seven common neighbors at distance two. A weighted count of four-cycles and a [computer-assisted comparison](results/terwilliger-graph-finiteness/CERTIFICATE.md) extend Chen’s approach to this case. Smaller counts and some larger girths remain open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
