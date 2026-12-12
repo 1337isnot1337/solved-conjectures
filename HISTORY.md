@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — A surface-dependent threshold for four colors
+
+The [uniform width question of Hutchinson, Richter and Seymour](results/hutchinson-richter-seymour/) has a negative answer. Simple Eulerian triangulations of orientable surfaces can have any prescribed width of at least three and chromatic number of at least five in every sufficiently large genus. The [genus bounds](results/hutchinson-richter-seymour/GROWTH.md) give logarithmic growth for the largest possible width at each fixed chromatic number of at least six. The sharp growth at five colors remains open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
