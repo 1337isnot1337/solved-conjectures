@@ -147,3 +147,41 @@ and one of three exits independently on each nonprimary edge.
 All 9,330 tests gave a tree with four leaves in the initial model and
 the required two adjacent branch vertices. These are tests of the
 local interfaces only.
+
+### Four clusters under simultaneous cuts
+
+For [Theorems H and I](VARIABLE-EXPANSION-CLUSTERS.md) on 12 December
+2026, 22:25–22:33 UTC, I compared the same-project proofs at
+[54d200857](https://github.com/1337isnot1337/solved-conjectures/blob/54d20085739ee59eebb94a20c5d3d0ef7b0baf39/research/erdos-gyarfas-conjecture/EG17-WELL-LINKED.md),
+[03e19e6a7](https://github.com/1337isnot1337/solved-conjectures/blob/03e19e6a78797a9fd7d084e484e3d77db4df58fa/research/erdos-gyarfas-conjecture/EG17-TERMINALS.md)
+and [543f69ec6](https://github.com/1337isnot1337/solved-conjectures/blob/543f69ec6363d8e6fbfeace9dc49bdf09dfc16c5/research/erdos-gyarfas-conjecture/VARIABLE-EXPANSION-BOUNDARIES.md).
+The single-system two-thirds exponent, including the price dual and
+growing paths, is eg17's. The change here is using one choice from
+a circuit between **individually** blocked systems. This protects
+the per-visit budget and permits weights and boundary charges on the
+unsplit graph. Checked the forest and system statements in
+[Hodor, La, Micek and Rambaud, v3](https://arxiv.org/pdf/2404.17306v3#page=5)
+and [Chuzhoy and Tan, 9 April 2019 PDF](https://home.ttic.edu/~cjulia/papers/GMT-v3-full.pdf#page=7).
+
+* [GitHub code](https://github.com/search?q=%22path-of-sets%22+%22dyadic%22+%22cycle%22&type=code)
+  returned an unrelated Collatz file. [Issues and PRs](https://github.com/search?q=%22well-linked%22+%22Erd%C5%91s-Gy%C3%A1rf%C3%A1s%22+in%3Atitle%2Cbody%2Ccomments&type=issues)
+  gave #296 and #1994. I checked the three commits and downloaded
+  the updated notes in [EvanDashRust's intervening changes](https://github.com/EvanDashRust/Conjecture-Killers/compare/e155a5d33448fb81bd477a235b8a9efe9bbf1197...3093e2eaaee76513d760d53d9d1f561a2c12a0f6).
+  These include [rank packing](https://github.com/EvanDashRust/Conjecture-Killers/blob/3093e2eaaee76513d760d53d9d1f561a2c12a0f6/Research/Erdos64/work/astra63/rank_packing.md)
+  in 2-connected pieces and [bounded sites with high degrees](https://github.com/EvanDashRust/Conjecture-Killers/blob/3093e2eaaee76513d760d53d9d1f561a2c12a0f6/Research/Erdos64/work/astra63/bounded_sites.md)
+  under quotient girth conditions.
+* [DataCite](https://api.datacite.org/dois?query=%28%22path-of-sets%22+OR+%22well-linked+decompositions%22%29+AND+%28%22cycle+length%22+OR+%22balanced+separators%22+OR+%22packing%22%29)
+  gave Hatzel, Kreutzer, Milani and Muzi on
+  [directed cycle packing](https://arxiv.org/abs/2404.19222).
+  [Zenodo](https://zenodo.org/api/records?q=%28%22Erd%C5%91s-Gy%C3%A1rf%C3%A1s%22+OR+%22power-of-two+cycles%22%29+AND+%28%22well-linked%22+OR+%22hyperfinite%22+OR+%22cluster%22+OR+%22treewidth%22%29)
+  returned Gulmohar, Kawane and Tröger above. OpenAIRE and Crossref
+  keyword variants for packing disjoint well-linked sets and separators
+  did not supply a matching conclusion. Hexagon searches for `well-linked sets`
+  and `cycle packing and treewidth` were empty. `path of sets` produced a
+  [versioned PDF about planar ten-sets](https://hexagonmath.org/pdf/2612.00237v1).
+  Nonexact keyword indexing and recent branch coverage remain limitations.
+
+The tests of the two local interfaces in Theorem G above still apply,
+as do the individual tests reported by eg17 for the price argument.
+The independent runs, the timing of the held trees and the aggregate
+estimates have a written argument only.
