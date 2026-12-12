@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Clique-free correspondence packing
+
+The [proof](results/clique-free-correspondence-packing/PROOF.md) gives full packings for correspondence covers of maximum degree at most $d$ excluding any fixed clique, with $k=\lceil C_r d/\log d\rceil$ colors for large $d$. This proves Conjecture 15 of Cambie, Cames van Batenburg, Davies and Kang using OpenAI's local adjustment lemma. [Author audit and finite checks](results/clique-free-correspondence-packing/REVIEW.md). No independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
