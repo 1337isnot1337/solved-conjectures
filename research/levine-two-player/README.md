@@ -5,6 +5,10 @@ tracks the two-player problem. This is a partial structural result. The
 unrestricted upper bound remains open. The proof and calculations here are
 author checks. There is no independent review or Lean verification.
 
+The [one-cell reduction](OPPOSITE.md) gives another restriction on
+a smallest counterexample. It covers a prescribed preimage and either
+a concentrated opposite cell or one with a rank-one coefficient matrix.
+
 ## Problem and result
 
 Alice has a sequence $`X`$ of independent fair signs. Bob has an independent
