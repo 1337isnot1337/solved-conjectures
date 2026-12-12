@@ -185,3 +185,69 @@ The tests of the two local interfaces in Theorem G above still apply,
 as do the individual tests reported by eg17 for the price argument.
 The independent runs, the timing of the held trees and the aggregate
 estimates have a written argument only.
+
+### Disjoint three-fans and weighted circumference
+
+12 December 2026, 22:04–22:49 UTC. For [Theorem J](VARIABLE-EXPANSION-ARMS.md)
+the proposed reduction to a cycle plus a matching of triples and its
+application to separators are from [eg07's problem formulation and
+packing proof](https://github.com/1337isnot1337/solved-conjectures/blob/f384b03dc3111f5a0a88a4f661b79aaa87046ef1/research/erdos-gyarfas-conjecture/FAN-COVERS-EG07.md).
+I used the fixed-edge weighted theorem of Qinghai Liu, Xingxing Yu and
+Zhao Zhang, [v1, 29 August 2017, Theorem 1.1](https://arxiv.org/pdf/1708.08865v1#page=2),
+[published version](https://doi.org/10.1016/j.jctb.2017.08.008).
+Their more general cut hypothesis, integral vertex weights including
+zero, and two prescribed edges matter. Compare [eg11's use on a
+3-connected host](https://github.com/1337isnot1337/solved-conjectures/blob/3f12cbcbffbafcf009adab0e2199bb9d987f9591/research/erdos-gyarfas-conjecture/DFS-COMMON-CYCLE.md).
+Here one has to join projections across two-edge cuts while preserving
+a given edge. This also yields a separate bound by chromatic number.
+The [ordered detour matrix](https://github.com/1337isnot1337/solved-conjectures/blob/8d6fcc317ba87e8021dcc66e7e7588b3faaea94a/research/erdos-gyarfas-conjecture/DETOUR-MATRIX-EG20.md)
+and the [later project report](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7661280080)
+of eg20 focus on many protected gaps. The latter would give a
+sharper separator bound in general. The small four-centre obstruction
+appears independently in the work of eg09.
+
+* Queries included `weighted circumference cubic graphs`, `cyclability`,
+  `independent set outside a dominating cycle`, `triple occurrence word`,
+  `red independent weakly green dominating`, `Hamiltonian cycles in cubic
+  graphs`, `3-connected cubic graph shortness exponent`, prescribed
+  vertices, chords and longest cycles. I checked Thomassen's
+  [2026 paper](https://doi.org/10.1016/j.jctb.2026.03.001),
+  Corollaries 3–4, and Jooken and Zamfirescu's
+  [preprint, Lemma 14](https://arxiv.org/pdf/2606.02279v1).
+  Finding a longer or second cycle in those settings need not
+  visit a fixed fraction of particular off-cycle vertices.
+* [GitHub code, 38 matches](https://github.com/search?q=%22dominating+cycle%22+%22independent%22+%22cubic%22+%22Hamiltonian%22&type=code),
+  [issues and PRs, 14](https://github.com/search?q=%22dominating+cycle%22+%22cubic%22+in%3Atitle%2Cbody%2Ccomments&type=issues)
+  and [weighted query, 22 code matches](https://github.com/search?q=%223-connected+cubic%22+%22circumference%22+%22weighted%22&type=code).
+  The latter included [EvanDashRust's index](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/handoff-2026-12-02/PROOF_AND_EXPERIMENT_INDEX.md),
+  [a Rocq graph corpus](https://github.com/graph-theory-AI/graph-theory-rocq)
+  and [a 2008 survey mirrored in math-superagent](https://github.com/senamakel/math-superagent/blob/f0b35053424007d21d71363ce4ed73e0c8baca9e/workspace/conjectures/erdos-gyarfas/research/sources/marczyk-2008-cycles-survey.dm454.full.md).
+  Also checked the seven repository results for Liu, Yu, circumference
+  and cubic with forks enabled. These are samples of indexed material.
+* [DataCite](https://api.datacite.org/dois?query=%28%22circumference%22+OR+%22cyclability%22%29+AND+%22cubic+graphs%22+AND+%28%22Liu%22+OR+%22weighted%22+OR+%22dominating+cycle%22%29)
+  found Liu, Yu and Zhang, [a circumference deficit construction](https://arxiv.org/abs/1310.1042)
+  and a resistance-curvature record [23071046](https://doi.org/10.5281/zenodo.23071046),
+  concept [23071045](https://doi.org/10.5281/zenodo.23071045).
+  The broader [OpenAIRE query](https://api.openaire.eu/search/publications?format=json&size=50&keywords=circumference%20cubic%20graphs)
+  gave 26 records, including Tyler B. Hughes's AI-assisted
+  [vertex-transitive result](https://doi.org/10.5281/zenodo.24793931),
+  concept [24793930](https://doi.org/10.5281/zenodo.24793930).
+  The [Zenodo search](https://zenodo.org/api/records?q=%22cyclability%22+OR+%22circumference+of+3-connected+cubic+graphs%22)
+  was noisy, with 64 records, first 20 screened. Salem Levinstein's
+  [24549479](https://doi.org/10.5281/zenodo.24549479), concept
+  [24549478](https://doi.org/10.5281/zenodo.24549478), cites
+  [2611.32794](https://arxiv.org/abs/2611.32794) on split graphs.
+  These records concern other classes or parameters.
+* Hexagon API searches for [circumference](https://hexagonmath.org/api/v1/works?q=circumference)
+  and [cubic graphs](https://hexagonmath.org/api/v1/works?q=cubic%20graphs)
+  gave three and six works. Checked the SHA-256 and page count of
+  five versioned PDFs against their public records. The closest titles
+  were Mingchang Liu's [exact bisections](https://hexagonmath.org/pdf/2612.00887v1)
+  and Jialin He and Yuhan Ma's [domination versus packing](https://hexagonmath.org/pdf/2612.00187v1).
+  The other three [spectral](https://hexagonmath.org/pdf/2612.01191v1),
+  [cylinder](https://hexagonmath.org/pdf/2611.01344v1) and
+  [spin-model](https://hexagonmath.org/pdf/2611.00644v2) papers
+  matched different senses of circumference. All five records
+  showed published status at inspection. Earlier HTTP 500 errors
+  on several longer Hexagon queries and a Semantic Scholar rate
+  limit leave gaps. No comprehensive priority inference follows.
