@@ -10,6 +10,8 @@ Suppose a strongly regular graph with parameters $(99,14,1,2)$ exists and the [f
 
 The [third fibre obstruction](THIRD.md) and [matching octad extension test](OCTAD.md) together require between three and seven of the twelve other neighbours of $p$ to miss the marked six-cycle. The projection problem remains open. A graph could also have minimum $196/9$, where these marked graphs are not required. There is no symmetry assumption on the graph.
 
+[Signed rows](ROWS.md) detect the marking by a single scalar once the contact counts are known. For all fourteen remaining pairs of third-fibre counts, compatible separate rows can fail simultaneous extension even with their common core prescribed.
+
 ## How to encode both markings
 
 Use the [earlier notation](../SHORT.md#the-rigid-configuration). Let $a,b,p$ be the triangle on the distinguished edge $ab$. The two fibres of $a,b$ off the triangle have twelve vertices each. Their union $F$ splits into the two independent sets $S$ and $U=F\setminus S$ from the two markings. Use subscripts $a,b$ for the fibres. Each of the four resulting groups has six members. Write $C_i$ for the other three negative points in the first marking and $R_i$ for the positive point labelled by the pair in $C$ omitting $C_i$. The six vertices form a cycle, with $C_i$ adjacent to $R_j$ exactly when $i\ne j$.
