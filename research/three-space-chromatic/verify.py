@@ -1,6 +1,7 @@
 """Finite checks in the six-colour lower bounds for two-spheres."""
 
-from itertools import combinations, product
+from itertools import combinations, permutations, product
+from math import gcd
 
 
 def require(test, information):
@@ -143,6 +144,58 @@ def dodecahedron():
     return len(normals)
 
 
+def obtuse():
+    """Test the discrete constraints after the geometric strip arguments."""
+    for n in (2, 4, 6):
+        for m in range(n):
+            require(not (n < 4*m < 2*n and gcd(m, n) == 1), (m, n))
+
+    orders = surviving = orientations = 0
+    for pairs in permutations(D):
+        orders += 1
+
+        def joined(i, j):
+            return pairs[i % 5].isdisjoint(pairs[j % 5])
+
+        # All five pairs occur, and the step graph must be the
+        # disjointness graph.  Each length is strictly below the step.
+        if any(joined(i, i+1) and
+               not (joined(i-1, i+1) and joined(i, i+2)) for i in range(5)):
+            continue
+        surviving += 1
+        require(all(not joined(i, i+1) for i in range(5)), pairs)
+        for choices in product((0, 1), repeat=5):
+            # A consistent plus side would give the same sign to
+            # every occurrence of each label.
+            plus = {sorted(p)[j] for p, j in zip(pairs, choices)}
+            minus = {sorted(p)[1-j] for p, j in zip(pairs, choices)}
+            require(plus & minus, (pairs, choices))
+            orientations += 1
+    require((orders, surviving, orientations) == (120, 10, 320), orders)
+
+    # The first two states are diagonals, 2 denotes the spare label.
+    # Each transition between different diagonals costs two edges.
+    square = {frozenset((i, (i+1) % 4)) for i in range(4)}
+    for a, b in product((0, 2), (1, 3)):
+        plus = {a, b}
+        minus = set(range(4)) - plus
+        require(sum(bool(e & plus and e & minus) for e in square) == 2, plus)
+
+    counts = []
+    for n in (3, 4):
+        words = [w for w in product(range(3), repeat=n)
+                 if len(set(w)) == 3 and all(w[i] != w[i-1] for i in range(n))]
+        possible = []
+        for w in words:
+            cost = n + sum(2 not in (w[i], w[i-1]) for i in range(n))
+            if cost <= 4:
+                possible.append(w)
+                require(n == 3 or w.count(2) == 2, w)
+        counts.append((len(words), len(possible)))
+    require(counts == [(6, 6), (12, 4)], counts)
+    return orders, orientations, sum(m for m, _ in counts)
+
+
 if __name__ == "__main__":
     n = palettes()
     count, transitions = pentagon()
@@ -150,3 +203,6 @@ if __name__ == "__main__":
           f"{count**2} Hamming distances and {transitions} disjoint transitions.")
     print(f"Checked {five_arcs()} ordered walks on five arcs and "
           f"all {dodecahedron()} dodecahedral faces.")
+    orders, choices, words = obtuse()
+    print(f"Checked {orders} pentagon orders, {choices} side assignments "
+          f"and {words} square words for obtuse steps.")

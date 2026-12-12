@@ -22,10 +22,11 @@ The [first step](four-space.md) excludes five measurable colours on the two-sphe
 
 ## Spheres of varying radius
 
-For unit chord length, every measurable colouring of a two-sphere of radius $`r>1/\sqrt2`$ needs at least six colours. **Exactly six suffice for every $`1/\sqrt2\lt r\le\sqrt3/2`$.** The lower bound even permits a null set of uncovered points.
+For unit chord length, a measurable colouring of a two-sphere of radius $`r>1/\sqrt3`$, $`r\ne1/\sqrt2`$, needs at least six colours. **Exactly six suffice for $`1/\sqrt3\lt r\le\sqrt3/2`$ with the same exception.** The lower bound permits a null set of uncovered points. At the excluded radius $`1/\sqrt2`$ four suffice. At $`1/\sqrt3`$ the [answer to Malen’s question](https://github.com/1337isnot1337/solved-conjectures/blob/a85ed7afbdaf976f3300a12fa4ff9cdced38221f/research/malen-five-sphere/proof.md) gives exactly five.
 
 1. [The first range of angles](radii.md) uses a separating set in a thin band and the possible changes of the two traces along a circle. At rotation order five the opposite pole supplies an obstruction. Section 6 checks the classical upper bound including the right endpoint. [Exact arithmetic](verify.py).
 2. [The exceptional angles](rotations.md) admit genuine two-colourings on individual circles. Comparing nearby circles and varying the heights of two strips removes these exceptions.
-3. [Three-spheres](three-spheres.md) need at least ten measurable colours for every $`r>1/\sqrt2`$. A choice of side reduces the number of possible exceptions to eight. No cycle of triangles with all edges shorter than a quarter-circle can carry odd degree on so few vertices. Section 5 gives the higher-dimensional spherical corollary.
+3. [Obtuse steps](obtuse.md) cover the smaller radii above the five-colour example. On a square of interfaces, two diagonal pairs cannot occur at nearly opposite longitudes. On a pentagon the two sides would have to alternate around an odd cycle.
+4. [Three-spheres](three-spheres.md) need at least ten measurable colours for every $`r>1/\sqrt2`$. A choice of side reduces the number of possible exceptions to eight. No cycle of triangles with all edges shorter than a quarter-circle can carry odd degree on so few vertices. Section 5 gives the higher-dimensional spherical corollary.
 
 **Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
