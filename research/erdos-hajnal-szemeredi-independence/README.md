@@ -33,3 +33,7 @@ A [tree construction](continuum-tree.md) has order the continuum, chromatic numb
 ## The first uncountable cardinal
 
 The [Baire tree construction](baire.md) reaches the required order whenever Baire space has a nonmeager subset of size $\aleph_1$, even if the continuum is larger. Conversely, under the Proper Forcing Axiom, the [pseudotree argument](special.md) excludes every graph of order $\aleph_1$ whose finite subgraphs embed in finite Burling graphs. This settles the dependence on set theory for that construction class. The general problem is still open in this work. [Source comparison and author checks](tree-audit.md).
+
+## A necessary condition using ordered repetitions
+
+[Ordered repetitions](repetitions.md) give a finite cutoff for repeating a directed pattern whose undirected graph violates the weighted bound. They also yield a simultaneous fractional coloring on the free ultrafilters of any graph with bounded Hall ratio. Countable colorability of that auxiliary graph leaves the original question open.
