@@ -18,7 +18,7 @@ More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-
 
 The [entropy formula](entropy.md) determines $`\log_n\mathrm{un}_r(n,e)`$ up to $`o(1)`$ uniformly in the edge count, for every fixed $`r\ge3`$. For $`e\le\binom nr/2`$, one tree attains the lower bound $`c_r n^{B_r(\log_n e)}`$. The exponent is characterized by an optimization on entropy vectors of r variables. See the [exact type-class checks](entropy_check.py). An exponent formula alone leaves the order up to constants open in general.
 
-## The first growing interval and uniformity five
+## The first growing interval and uniformities five and six
 
 For every fixed $`r\ge5`$ with $`k=\lfloor r/2\rfloor`$ the [first interval](first.md) satisfies
 ```math
@@ -28,6 +28,8 @@ For every fixed $`r\ge5`$ with $`k=\lfloor r/2\rfloor`$ the [first interval](fir
 The obstruction in even uniformities uses two independent polynomial systems. The known four-uniform answer has a different form. The lower bound uses Bradač, Bucić and Sudakov's sunflower theorem.
 
 The [five-uniform theorem](five.md) gives the order for **all edge counts** in uniformity five. In the interval from $`n^3`$ to $`n^4`$ the transitions occur at $`n^{7/2}`$ and $`n^{11/3}`$. Between them the order is $`e/n^3`$. See the [finite checks](first_check.py) of the two polynomial blocks and the five-position tree.
+
+The [six-uniform theorem](six.md) gives the order for **all edge counts** in uniformity six. Throughout $`n^4\le e\le n^5`$ the order is $`\min\{e^{5/6}/n^3,(e/n)^{1/5}\}`$. This supplement uses a [computer-assisted six-position lemma](six_order.py). The proof of Conjecture 6.2 itself does not require that computation.
 
 ## Results below the dense range
 

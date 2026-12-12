@@ -65,3 +65,17 @@ Entropy bounds on the size of a relation with degree constraints and sharpness b
 Every estimate for a rational type uses its distribution and alphabet fixed as n grows. The closed set of almost-entropic vectors enters through approximation with strict entropy margins. There is no claimed effective rate of convergence uniform over the alphabet sizes, or reduction of the optimization to a finite linear program.
 
 Run `python3 entropy_check.py` for [finite tests of the type construction](entropy_check.py). All binary joint types on three coordinates at length four and four coordinates at length three were tested. The 330 and 816 types give 30,072 coordinate and conditioning-set checks against exact ratios of integer products. No numerical evaluation of the entropy cone enters the analytic proof. No independent or Lean review.
+
+## Full six-uniform order
+
+The same source and venue checks as for the first growing interval include the six-uniform case. The new [intermediate range](six.md) goes beyond the earlier bounds from sunflower Turán numbers. I found no matching earlier formula. The endpoint $`n^4`$ gives order $`n^{1/3}`$, not the $`n^{1/2}`$ that the two-transition expression for large r would predict. The two new hosts in the common-pair case are a product of two dimension-two systems and a system of labelled triples with a common group and modular sum zero. Their embeddings can differ. The order on the pattern, including the two common vertices, is the same for both. The upper transition $`d=8/19`$ also gives $`6u=4/5`$ in the lower bound.
+
+For the six-position lemma run the [two encodings](six_order.py) from this directory in a Python environment with the packages below.
+
+```sh
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 six_order.py z3
+python3 six_order.py cvc5
+```
+
+Both returned `180 unsat` on 12 December 2026. They share the constraints defining the weight function and the symmetry rule. The negated order tests are encoded separately. Each is over all real weights and all real s in the interval, with strict violations and no discretization. cvc5 runs with internal proof production and checking enabled. This is a computer-assisted step in the proof of the six-uniform lower bound. There is no independent mathematical review or Lean verification.

@@ -17,4 +17,4 @@ Constants are uniform over the interval. As e increases the order first follows 
 * The [upper bound](interval-upper.md) holds for $`r\ge7`$. A sparse random graph forces an ordering in which a vertex has boundedly many earlier neighbours. Polynomial evaluation blocks then give sharp bounds on edges through prescribed positions. Three different restrictions on pairs distinguish the regimes.
 * The [lower bound](interval-order.md) uses a common branching tree. Its first levels have two possible forms, chosen only from n, e and r. The proof orders the positions of a conditional weight profile. It uses a [closure argument](interval-ends.md) and [selection from five positions](interval-select.md) to control the two ends of the tree.
 
-The [earlier one-centre result](sparse.md) gives a simpler construction over a shorter interval and applies already for $`r\ge7`$.
+The [earlier one-centre result](sparse.md) gives a simpler construction over a shorter interval and applies already for $`r\ge7`$. For separate estimates in small uniformities see [five](five.md) and [six](six.md). In particular, in uniformity six the $`K_2`$ term drops out.

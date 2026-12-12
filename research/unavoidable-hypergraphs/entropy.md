@@ -123,4 +123,4 @@ The [first interval](first.md) gives $`B_r(\rho)=\max\{0,(\rho-k)/(r-k)\}`$ for 
  B_r(\rho)=\min\left\{\frac{r\rho}{r-1}-(r-1)-\frac1{r-1},\,\frac{\rho}{r}\right\}
  \qquad (r-1\le\rho\le r)
 ```
-by continuity. The [five-uniform order](five.md) evaluates the remaining interval in that uniformity. For $`r\ge16`$ the [two-transition formula](interval.md) evaluates the entire interval $`r-2\le\rho\le r-1`$. These are checks and consequences of the two-sided estimates, independent of any assumption on the polyhedrality of entropy regions.
+by continuity. The [five-uniform](five.md) and [six-uniform](six.md) orders evaluate the remaining intervals in those uniformities. For $`r\ge16`$ the [two-transition formula](interval.md) evaluates the entire interval $`r-2\le\rho\le r-1`$. These are checks and consequences of the two-sided estimates, independent of any assumption on the polyhedrality of entropy regions.
