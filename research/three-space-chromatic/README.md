@@ -22,8 +22,10 @@ The [first step](four-space.md) excludes five measurable colours on the two-sphe
 
 ## Spheres of varying radius
 
-[Six colours on two-spheres](radii.md) · [Sources and author checks](radii.md#7-sources-scope-and-author-checks) · [Exact arithmetic](verify.py)
+For unit chord length, every measurable colouring of a two-sphere of radius $`r>1/\sqrt2`$ needs at least six colours. **Exactly six suffice for every $`1/\sqrt2\lt r\le\sqrt3/2`$.** The lower bound even permits a null set of uncovered points.
 
-For $`r>1/\sqrt2`$, let $`\theta`$ be the angle of a unit step on the circle of neighbours at distance one. When $`\theta/\pi`$ is irrational or the rotation has odd order, six measurable colours are necessary. For $`r\le\sqrt3/2`$ under these hypotheses, six suffice. The argument uses a separating set in a thin band, the possible changes of the two traces along the circle, and both poles when the rotation has order five.
+1. [The first range of angles](radii.md) uses a separating set in a thin band and the possible changes of the two traces along a circle. At rotation order five the opposite pole supplies an obstruction. Section 6 checks the classical upper bound including the right endpoint. [Exact arithmetic](verify.py).
+2. [The exceptional angles](rotations.md) admit genuine two-colourings on individual circles. Comparing nearby circles and varying the heights of two strips removes these exceptions.
+3. [Three-spheres](three-spheres.md) need at least ten measurable colours for every $`r>1/\sqrt2`$. A choice of side reduces the number of possible exceptions to eight. No cycle of triangles with all edges shorter than a quarter-circle can carry odd degree on so few vertices. Section 5 gives the higher-dimensional spherical corollary.
 
 **Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.

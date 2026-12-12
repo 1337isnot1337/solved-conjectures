@@ -1,4 +1,4 @@
-"""Finite checks for Sections 5–7 of ten.md and Sections 4–5 of fourteen.md. No external modules required.
+"""Finite checks for Sections 5–7 of ten.md and the proofs on three-spheres. No external modules required.
 
 Graphs are generated with repetitions up to isomorphism. Case counts refer to
 this generator, not to isomorphism classes. They include all possible degrees
@@ -96,6 +96,8 @@ def check_geometry():
     require(sqrt6**2 > 6 and sqrt2**2 > 2, "half angle")
     lower2 = 288 * (1 - (sqrt6 + sqrt2) / 4)
     require((14 * Q(89, 100))**2 < 16 * lower2, lower2)
+    for n in range(4, 9):
+        require(n * (n - 4) < 2 * (3 * n - 6), n)
     print("Checked the curved-shell constants. Face area bound:", bound)
 
 
@@ -111,7 +113,7 @@ def check_shell():
                 continue
             # A label on both lists alone accounts for all incident faces.
             for i in range(n):
-                require(sum(i in f for f in faces) >= 3, (i, faces))
+                require(sum(i in f for f in faces) >= 4, (i, faces))
             # Otherwise test all disjoint nonempty lists omitting <=2 vertices.
             vertices = set(range(n))
             for k in range(3):
@@ -123,11 +125,13 @@ def check_shell():
                             second = left - first
                             mixed = sum(bool(f & first) and bool(f & second) for f in faces)
                             require(mixed >= 3, (first, second, faces))
+                            if mixed == 3:
+                                require(min(s, len(second)) == 1, (first, second, faces))
                             splits += 1
     require(stats == Counter({(6, 8): 1, (7, 10): 3, (8, 12): 12, (9, 14): 54}), stats)
     require(splits == 435474, splits)
     print("Generated graph cases by (vertices, triangles):", dict(sorted(stats.items())))
-    print("Checked the sign projections and", splits, "ordered splits of the lists.")
+    print("Checked the sign projections and", splits, "ordered splits, including singleton sides.")
 
 
 if __name__ == "__main__":

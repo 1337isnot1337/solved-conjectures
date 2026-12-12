@@ -129,7 +129,7 @@ By pairing with $`F_i`$ as in [Section 1 of the three-space proof](ten.md), its 
 
 ## 3. From separated degrees to a single point
 
-We now apply [Sections 2–6 of the three-space proof](ten.md). We give the changes of geometry and specifies the topological argument being applied.
+We now apply [Sections 2–6 of the three-space proof](ten.md). We give the changes of geometry and specify the topological argument being applied.
 
 ### Construction of the degrees
 
