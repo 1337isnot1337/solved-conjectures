@@ -27,6 +27,13 @@ any fixed $`c<1/2`$, if the maximum degree is at most $`cn`$
 and $`n`$ is large enough, there are five hubs such that all
 but $`O_c(1)`$ of the other vertices have exactly two neighbours
 among them.
+The [rounded lower bound](exact-lower.md) strengthens this to
+$2\lceil n/5\rceil-1$ for all sufficiently large even $n$.
+Near the leading constant $2/5$ all nine edges of a triangular
+bipyramid have linearly many common neighbours. The two apices
+have common-neighbour counts differing by a bounded amount at
+each of the three other hubs. [Finite checks](exact-lower.py).
+
 These bounds leave the exact value open.
 
 The [five-hub routing theorem](exact-routing.md) gives a planar
