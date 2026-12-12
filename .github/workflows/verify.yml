@@ -262,6 +262,7 @@ jobs:
           python3 -B results/goodman-multivalent/check_quadratic.py
           python3 -B results/goodman-multivalent/check_linear.py
           python3 -B results/goodman-multivalent/check_deletion.py
+          python3 -B results/goodman-multivalent/check_degree.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion

@@ -2,8 +2,10 @@
 
 **Partial result.** For a polynomial of degree at most $`p`$ in a
 univalent function, the proposed sharp estimate holds for every
-$`n>p`$ when $`p\le3`$. For $`p\ge4`$ it holds at the first three
-indices above the degree and for every $`n\ge20(p-1)`$.
+$`n>p`$ when $`p`$ is sufficiently large. It also holds at every
+$`n>p`$ when $`p\le3`$. In every degree the proven ranges include
+the first three indices above the degree, $`n-p-1\le p/200`$ and
+$`n\ge20(p-1)`$.
 
 Write the composition as $`\sum b_j z^j`$ on the unit disk. In these
 ranges the conclusion is
@@ -15,9 +17,16 @@ ranges the conclusion is
 
 The Koebe function $`z/(1-z)^2`$ gives equality separately in each
 weight. The full 1948 conjecture concerns every analytic function of
-valence at most $`p`$ at every $`n>p`$. Intermediate indices at higher
-degrees and the extension beyond polynomial compositions remain open
-in this work.
+valence at most $`p`$ at every $`n>p`$. For polynomial compositions
+there are at most **finitely many** pairs of degree and index
+left open by these bounds. The degree threshold is not quantified.
+The extension beyond polynomial compositions remains open here.
+
+The [large-degree proof](large-degrees.md) uses both expansions
+of the determinant. A [two-variable estimate](band.md) treats
+indices close to the degree. For the middle range, [splitting
+the inverse flow](smoothing.md) allows repeated finite differences
+to control the cancellation where the alternating terms are largest.
 
 The [quadratic proof](quadratic.md) estimates a third difference
 using the reciprocal square root of the univalent function divided by
@@ -33,8 +42,8 @@ cancellation between adjacent powers.
 
 The [source and verification record](audit.md) explains the scope
 of earlier claims and the exact arithmetic in the
-[quadratic](check_quadratic.py), [linear](check_linear.py) and
-[deletion](check_deletion.py) checks.
+[quadratic](check_quadratic.py), [linear](check_linear.py),
+[deletion](check_deletion.py) and [large-degree](check_degree.py) checks.
 [Open problem and research history](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
 **Lean status:** none. Written proofs with rational checks. No

@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Goodman's coefficient conjecture for polynomial compositions
 
-The [partial theorem](results/goodman-multivalent/) proves all sharp weights above a cutoff linear in the degree, at the first three indices above every degree and at all indices above the degree for quadratics and cubics. The general analytic conjecture remains open. [Sources, research history and rational checks](results/goodman-multivalent/audit.md)
+The [partial theorem](results/goodman-multivalent/) proves the sharp weights at every index above the degree for all sufficiently large degrees. Together with explicit ranges and the quadratic and cubic theorems this leaves at most finitely many pairs of degree and index for polynomial compositions. No numerical degree threshold is claimed. The general analytic conjecture remains open. [Sources, research history and rational checks](results/goodman-multivalent/audit.md)
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

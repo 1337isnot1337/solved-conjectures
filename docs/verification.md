@@ -97,7 +97,7 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 ## Goodman’s coefficient conjecture
 
-Run `python3 -B results/goodman-multivalent/check_quadratic.py`, `python3 -B results/goodman-multivalent/check_linear.py` and `python3 -B results/goodman-multivalent/check_deletion.py` with assertions enabled. They verify the finite rational comparisons and sample the coefficient identities and both probability laws in the deletion estimate. The [written proofs](../results/goodman-multivalent/) establish the analytic estimates. [Scope and self-checks](../results/goodman-multivalent/audit.md)
+Run `python3 -B results/goodman-multivalent/check_quadratic.py`, `python3 -B results/goodman-multivalent/check_linear.py`, `python3 -B results/goodman-multivalent/check_deletion.py` and `python3 -B results/goodman-multivalent/check_degree.py` with assertions enabled. They verify the finite rational comparisons and sample the coefficient identities, both deletion laws, the divided difference and the inverse splitting ratios. The [written proofs](../results/goodman-multivalent/) establish the analytic estimates. [Scope and self-checks](../results/goodman-multivalent/audit.md)
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 

@@ -27,9 +27,10 @@ first coefficients requires additional cancellation.
 reports the polynomial-composition cases at degrees two and three
 as known without an inline citation. I could not trace the broader
 all-index report to a proof in the references. No priority claim
-about these small degrees is made. The principal advance here is a
-uniform index bound **linear in the degree**, simultaneously for all
-columns of the determinant at arbitrarily large degrees.
+about these small degrees is made. The principal advance here is an
+estimate at every index and in every column for all sufficiently
+large degrees, reducing the polynomial case to finitely many pairs
+of indices.
 
 ## Bounded prior-resolution search, 12 December 2026
 
@@ -93,18 +94,34 @@ the second and third gaps at all degrees, including Lyzzaik–Styer
 determinants, returned no matching prior result. This was a
 bounded search.
 
+For the [large-degree argument](large-degrees.md), further searches
+using high valence, all indices, asymptotic bounds and equivalent
+determinants turned up no prior proof with an absolute degree
+threshold and no upper or lower restriction on the gap. The proof
+requires the upper and lower expansions, a common range above the
+degree, and uniform control of high finite differences. I checked
+the sign in the divided difference, both circle normalizations,
+the ratio after splitting the radial flow, and the error relative
+to the first loss even arbitrarily close to Koebe. The number of
+exceptional pairs is not bounded numerically here. Each such pair
+still quantifies over univalent functions.
+
 Run from the repository root with Python 3 and assertions enabled.
 
 ```sh
 python3 -B results/goodman-multivalent/check_quadratic.py
 python3 -B results/goodman-multivalent/check_linear.py
 python3 -B results/goodman-multivalent/check_deletion.py
+python3 -B results/goodman-multivalent/check_degree.py
 ```
 
 The first script verifies the 15 rational comparisons at indices
 5–19. The second verifies the 117 comparisons at 11–127, with
 rounded cost at most nine tenths of the available bound. It also
 checks the inverse and splitting weights through degree 32. The third tests
-36 time densities and 5,120 density ratios at vertices. These
+36 time densities and 5,120 density ratios at vertices.
+The fourth checks the constants for the common range, compares
+910 multiplier extractions to triangular inversion and checks
+8,990 probability ratios for the split inverse. These
 checks do not verify the analytic inequalities. The proofs have
 been self-checked. There is no independent review or Lean verification.
