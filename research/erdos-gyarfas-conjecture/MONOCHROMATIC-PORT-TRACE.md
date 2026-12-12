@@ -717,3 +717,26 @@ A traversal of the quotient cycle *switches* at a merged vertex if its two incid
 For the working comparison where $z$ has degree $k$ and lies on the defect side, the anchors can be exactly the neighborhood of $z$. Each defect meets at most one member of that neighborhood, since two common neighbors of $d_i,z$ would give a 4-cycle. For each anchor touched by a defect, assign that anchor to one defect that touches it; these chosen defects are different. Assign the untouched anchors arbitrarily to the remaining defects. Any incidence from a defect to the anchor of a different defect now points to a defect assigned its own incident anchor, which has no incidence to any other anchor. Thus no reciprocal pair arises, and the linkage conclusion applies with all anchors around a single known vertex. In the two-switch branch, if its two lifted paths pair the defects to anchors and avoid $z$, appending the two-edge path through $z$ gives a simple defect-to-defect path of length dyadic plus two. This last concatenation is conditional: the same-color path pairing or use of $z$ in a lifted path can prevent it.
 
 The single contraction lift is related to [Ducoffe–Dumitru v1, Lemma 2.1](https://arxiv.org/html/2609.28594v1#S2). This is a working route back to the full same-color-defect comparison, not an exclusion or resolution. Self-audited, independently unreviewed, no priority claim.
+
+
+## Exact mixed-pairing weights for the simultaneous repair, 14:02 UTC
+
+Fix an anchor pool $W$ of size $k$. For even $r\ge2$ let $L_{r,s}$ count endpoint matchings on a selected set of $r$ defects and $r$ anchors that admit disjoint simple paths in $K$ of some dyadic total length. Count each matching once even if it has multiple witnesses. The type $s$ is the number of defect-to-defect paths, which equals the number of anchor-to-anchor paths; the other $r-2s$ paths go across the colors. A uniformly random bijection between $D$ and $W$ must satisfy the following necessary inequality:
+```math
+\sum_{r\ \mathrm{even}}\sum_{s=0}^{\lfloor r/2\rfloor}
+L_{r,s}\,\frac{(r-1)!}{(k)_r}\,\frac{4^s}{\binom{2s}{s}}
+\ \ge\ \Pr(\text{no reciprocal incidence}),
+```
+where $(k)_r=k(k-1)\cdots(k-r+1)$. The converse is not asserted: this is a union bound, and a linkage may traverse both preimages of a nonswitched pair for a particular assignment.
+
+For the weight, fix one of the counted path matchings on $2r$ endpoints. The number of mixed bijections on those endpoints whose union with the matching forms a single alternating cycle is $(r-1)!\,4^s/\binom{2s}{s}$. For $s=0$, regard every cross-color path pair as a single labeled item. A cyclic permutation of the $r$ items determines the connecting bijection, giving $(r-1)!$. For $s>0$, orient the alternating cycle temporarily and start at a fixed defect-to-defect item. The $s$ defect-to-defect and $s$ anchor-to-anchor items must alternate in their relative cyclic order; each flips the incoming color for the next item. There are $s!(s-1)!$ such anchored orders. Distribute and order the $m=r-2s$ cross-color items in the $2s$ intervening gaps in $m!\binom{m+2s-1}{2s-1}$ ways. Their orientations in a gap are forced by the incoming color. The $2s$ same-color items each admit two orientations. Divide by two for reversal, then simplify to the stated count. Each resulting prescribed set of $r$ assignments occurs with probability $1/(k)_r$. By 13:50, every legal bijection is covered by at least one event, proving the bound. An independent direct enumeration of permutations checked the weight for every type with $2\le r\le8$; the argument above is not restricted to those sizes.
+
+For the high-vertex pool $W=N_K(z)$, the right side is explicit. Let $t_j$ count the defects adjacent to anchor $j$ and let $e_h(t)$ be the elementary symmetric sum of degree $h$ in these multiplicities. Each defect touches at most one anchor, as noted at 13:50. A set of $q$ simultaneous reciprocal incidences must consist of disjoint pairs of defects whose $2q$ touched anchors are all distinct. The row pairs must be disjoint because sharing a row would force the partner rows to have the same assigned anchor; repeated touched anchors are impossible by bijectivity. Conversely every such selection and matching of rows prescribes a consistent event. Inclusion–exclusion therefore gives
+```math
+\Pr(\text{legal})=
+\sum_{q=0}^{\lfloor k/2\rfloor}(-1)^q
+\frac{(2q-1)!!\ e_{2q}(t)}{(k)_{2q}},
+```
+with the empty term one. For example, unique touched anchors at every defect give $5/8$ for $k=5$ and $29/48$ for $k=6$. In all high-vertex pools the union bound for bad pairs alone gives legality probability at least $1/2$. The mixed weights distinguish same-side from crossing linkage profiles, unlike the uncolored stub bound of 11:50. The next bottleneck is an upper bound on the actual linkage counts, not another existence proof for legal assignments.
+
+Matching connectivity antecedent: [Cygan–Kratsch–Nederlof](https://arxiv.org/abs/1211.1506). Working necessary inequality, self-audited and independently unreviewed; no priority or complete resolution claim.
