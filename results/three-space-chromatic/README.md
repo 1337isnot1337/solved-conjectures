@@ -20,4 +20,4 @@ The supporting arguments are arranged in the following order.
 
 The proof excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The comparison inequalities of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) then give a lower bound of nine measurable colours on the unit three-sphere and thirteen colours in four-space.
 
-**Verification.** The two-sphere results use measurability. The new written proofs and finite checks have author review only, with no independent mathematical review, external refereeing or Lean verification.
+**Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
