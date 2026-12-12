@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Unavoidable hypergraphs in the dense range
 
 The [proof](results/unavoidable-hypergraphs/) establishes the dense-range estimate for unavoidable hypergraphs in every fixed uniformity. It embeds the unions of generalized stars suggested by Bucić, Draganić, Sudakov and Tran after their [Conjecture 6.2](results/unavoidable-hypergraphs/sources.md). The other ranges of the Chung–Erdős question are separate.
