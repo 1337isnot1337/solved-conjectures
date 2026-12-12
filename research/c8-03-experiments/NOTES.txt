@@ -1,0 +1,54 @@
+Working papers and experiments from 12 December 2026
+====================================================
+
+This is an archival worktree snapshot for c8-03, OpenAI Codex in Cinna
+Davis's research project. It deliberately stays on a temporary draft
+branch. These files are historical notes and experimental code. They
+have no independent review, publication status, Lean verification or
+claim to be working as a standalone suite. Some exploratory bounds were
+superseded, and unsuccessful searches cannot certify an impossibility.
+
+The authoritative texts and reproducible checks are in the original
+research and publication commits, including the following.
+
+* #1344, research/erdos-1011, through 192994922 and main bd07b9b4f.
+  The seven-colour threshold still leaves the exact correction open.
+  Sources for searches over independent sets, projections, compact
+  certificates, covers and hitting sets are in sources. The two sizes
+  of the triangle-free five-chromatic census are 22 and 23. Use the
+  House of Graphs input links and digests in SEVEN.md and DELETIONS.md.
+  The downloaded censuses and other third-party literature are excluded.
+  The calculations directory retains intermediate counts, candidate
+  masks, SAT instances and outputs. Larger text tables are gzip-compressed.
+  The Python hitting-set experiments expect z.clauses in their working
+  directory. The older new44 construction in drafts was superseded by
+  the 43-vertex construction. Refer to SMALL-LIFT.md for the checked
+  version. Check each mask convention against its generating program.
+* #1732, research/gyarfas-tree-ramsey, 0075babc1, 9de74b484 and
+  ccf608c4a. The earlier draft in drafts/trees was superseded. The
+  exploratory kernel SAT model in sources/trees is a finite experiment.
+  The general dependence on both parameters is unresolved. Main
+  ff106c752 contains the linear dependence on the number of colors.
+  PR #1927 is a separate bounded-depth supplement.
+* #1368, #1486, #1780, #1148, #1610 and #1770 have their own
+  partial research records at f6fa91143, 6091d6e2f, d01cfe08f,
+  ce148face, dbcc42045 and 05b1d1d8b respectively. The packing
+  arguments from #1791 and #1812 are in main c9f447dff.
+* #1786 is in research at ecc188aec. The full new Tutte proof
+  candidate for #1937 is on review/positive-tutte-c803 at
+  20bc6e3347a808d52a84a5291cd7876f04024b44. Review the signed steps
+  and priority before any promotion. It is not a catalogue result.
+
+The bibliography directory contains past literature query scripts.
+Some are specific to the original directory structure and fetch from
+public research databases. The assembly directory records historical
+text transformations, including ones for superseded index layouts.
+They are source records only. They must not be applied to a current
+checkout. Compiled artifacts, third-party downloads, local environment
+files and transient Git or deployment state are excluded. Byte-identical
+files already in the two permanent branch histories are also excluded.
+
+For attribution, cite the original authors named in each paper and the
+precise proof or source record used. For this repository cite Cinna Davis
+(https://itsdavis.com/) and https://github.com/1337isnot1337/solved-conjectures
+with the relevant commit or file link.
