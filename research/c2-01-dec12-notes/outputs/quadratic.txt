@@ -1,0 +1,15 @@
+5 cost at most 351958/11375 budget at least 157/5
+6 cost at most 620890931/13761000 budget at least 1689/35
+7 cost at most 18939583/313500 budget at least 147/2
+8 cost at most 688592237/8745750 budget at least 740/7
+9 cost at most 42221003/424200 budget at least 1459/10
+10 cost at most 707881639/5763000 budget at least 6437/33
+11 cost at most 36718147/247000 budget at least 1271/5
+12 cost at most 663981745139/3750999000 budget at least 46378/143
+13 cost at most 796225997/3829500 budget at least 2845/7
+14 cost at most 950736511/3938700 budget at least 32599/65
+15 cost at most 279939604/1009125 budget at least 17097/28
+16 cost at most 1928522085239/6102789000 budget at least 62448/85
+17 cost at most 15711837041/43989000 budget at least 3499/4
+18 cost at most 3442668117209/8586756750 budget at least 333275/323
+19 cost at most 221896889/496125 budget at least 18103/15
