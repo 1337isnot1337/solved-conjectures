@@ -1,6 +1,8 @@
 # Zhao’s weighted three-sum question
 
-**Partial result, 12 December 2026.** The construction below gives an exponent of $`\log 3/(2\log 13)=0.21415867\ldots`$ for the question of Yufei Zhao in [Green’s comments on Problem 16, page 11](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=11). The exponent $`1/3`$ remains open here.
+**Open.** [Zhao’s question in the comments on Green 16, p. 11](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=11) asks for exponent $`1/3`$. [Yekhanin’s four moment checks](audit.md#prior-bound-from-coding-theory) already give $`1/4-o(1)`$. A [three-check reduction](frobenius.md) identifies the remaining obstruction for a different choice of checks.
+
+The ternary example below is retained as an earlier attempt only. Its exponent $`\log 3/(2\log 13)=0.21415867\ldots`$ is weaker than the prior bound. Neither the example nor the prior bound is a discovery claim.
 
 [Sources, scope and checks](audit.md) · [Verification script](check.py) · [Research issue 1715](https://github.com/1337isnot1337/solved-conjectures/issues/1715)
 
