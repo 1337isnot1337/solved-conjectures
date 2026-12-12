@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Ulam decompositions of two odd-uniform hypergraphs
+
+The [written proof](results/ulam-odd-decompositions/) determines the growth order in Chung, Erdős and Graham’s two-input problem for all fixed odd uniformities at least five. It also gives matching bounds for the largest common piece guaranteed at each edge count. The [source record](results/ulam-odd-decompositions/sources.md) credits the earlier polynomial-block construction and separates the result on triples.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
