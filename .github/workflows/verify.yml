@@ -700,6 +700,7 @@ jobs:
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
+          python3 -I -B results/komornik-upper-gaps/check-universal.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
       - name: Check the rank-two Gyires estimates
