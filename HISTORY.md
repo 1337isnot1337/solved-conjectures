@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Four-valued binary Niho decimations
+
+Added [partial results on Helleseth and Li's Open Problem 3](results/niho-four-values/). Projection onto an affine plane handles the maximal fourth value. A norm identity on each secant excludes further exceptions among powers of two on the norm-one circle. The parity computation covers the remaining cases through half-degree 24. The unrestricted classification stays open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
