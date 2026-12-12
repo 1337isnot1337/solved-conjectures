@@ -1,5 +1,17 @@
 # History
 
+## 12 December 2026 — Primitive sets at prescribed scales
+
+The [counting theorem](results/erdos-primitive-sequence/counting-test.md) gives a sharp threshold for positive density along prescribed powers of two under a spacing hypothesis. The [interval estimate](results/erdos-primitive-sequence/intervals.md) and matching examples determine all possible lower bounds on the frequency of peaks. A [transport theorem](results/erdos-primitive-sequence/transport.md) covers arbitrary integer cutoffs by a uniform bound on finite linear programs. These extend the [November partial results](docs/research-results/erdos-primitive-sequence/) and are unranked in view of the [earlier prefix-counting test](results/erdos-primitive-sequence/REVIEW.md). No new solved-conjecture entry or Lean verification.
+
+## 12 December 2026 — Prime covers with bounded reciprocal cost
+
+Added a [lower sieve for arbitrary residue classes](results/erdos-ruzsa-prime-covers/) beyond the square root and the resulting structural estimate for long Jacobsthal gaps. These extend the earlier restricted results on Erdős 1200. The full conjecture remains open here. The proofs have author checks and finite regressions, without independent review or Lean verification.
+
+## 12 December 2026 — Removing the anchor from double partitions
+
+The [Holroyd–Talbot partial results](results/holroyd-talbot/) include the strict weighted star theorem for every unanchored double partition of width at least three, the independent-trace inequality and a clique-separator theorem. The general graph conjecture stays open. The ranked table is unchanged.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.

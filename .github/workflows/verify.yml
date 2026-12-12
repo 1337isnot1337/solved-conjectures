@@ -36,6 +36,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check transport and divisor identities for primitive density peaks
+        run: |
+          python3 results/erdos-primitive-sequence/check_transport.py
+          python3 results/erdos-primitive-sequence/check_divisors.py
+          python3 results/erdos-primitive-sequence/check_intervals.py
+      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
+      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
       - name: Check correspondence packing probabilities and multiplier tails
         run: python3 results/triangle-free-correspondence-packing/check.py
       - name: Check clique-free packing triangle and adjustment estimates

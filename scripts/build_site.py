@@ -86,6 +86,7 @@ EXTERNAL_CREDIT = {
     ),
 }
 UNRANKED_SUPPLEMENTS = {
+    "erdos-primitive-sequence",
     "chow-conjecture",
     "quadratic-apn-mask-bound",
     # Kept as later derivations after a confirmed earlier public resolution.
@@ -112,6 +113,8 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "holroyd-talbot": "Graph theory and discrete geometry",
+    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
@@ -173,6 +176,9 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
+    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",

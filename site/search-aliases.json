@@ -1,4 +1,7 @@
 {
+  "erdos-primitive-sequence": ["Erdős 892", "Erdos problem 892", "primitive sequence", "prescribed dyadic peaks", "density peaks", "divisibility", "transport criterion"],
+  "erdos-ruzsa-prime-covers": ["Erdos 1200", "Erdős problem 1200", "Erdos Ruzsa", "bounded-cost prime covers", "small sieve", "Jacobsthal function", "10.1016/0022-314X(80)90032-3"],
+  "holroyd-talbot": ["Holroyd Talbot", "Borg Holroyd", "unanchored double partitions", "independent traces", "complete multipartite graphs", "clique trees", "Erdos Ko Rado", "math/0307073", "10.1016/j.disc.2008.05.052"],
   "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation"],
   "triangle-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 12", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "clique-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 15", "forbidden clique", "DP-coloring", "packing list-colourings", "independent transversal factor"],
