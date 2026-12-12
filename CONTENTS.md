@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős and Graham’s short monochromatic odd cycles (Erdős 609).** For $`k`$ colours and $`2^k+1`$ vertices the shortest monochromatic odd cycle has length at most $`16384k^2`$. The argument factors the overlaps of half-dimensional subspaces using weighted distances on a double cover. A matching lower estimate remains open. [Proof and self-audit](results/erdos-609-short-odd-cycles/).
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
