@@ -2,6 +2,10 @@
 
 **Status: open.** [Conjecture 1 of *Induced Cycles in Graphs*](https://arxiv.org/pdf/1406.0606) asks whether every finite simple cubic graph $G$ has an induced 2-regular subgraph on at least $|V(G)|/2$ vertices. This is not the separate computational-complexity conjecture. [Henning–Joos–Löwenstein–Rautenbach](https://arxiv.org/abs/1406.2438) give restricted lower bounds. [Erveš–Tepeh](https://www.sciencedirect.com/science/article/pii/S0096300325004266) study a possible link to domination. [Knor–Sedlar–Škrekovski](https://arxiv.org/abs/2608.17851) refute two domination conjectures but do not settle this one. Follow-up searches used the author names, “induced cycles vertex number,” “induced 2-regular,” and the $n/2$ bound, separately screening for proof and counterexample. Repository claim: [#933](https://github.com/1337isnot1337/solved-conjectures/issues/933).
 
+## A sharp partial result
+
+The [square-factor theorem](SQUARES.md) proves the conjectured bound for every cubic graph whose vertices partition into squares, allowing chords. In this class it also characterizes equality. The connected equality graphs are exactly the [joined three-square examples](TIGHT-FAMILY.md), including the original example. A [finite check](check_squares.py) compares the classification with exact cycle-space optima.
+
 ## The bridge part is exactly a one-terminal inequality
 
 Call $H$ a one-terminal graph if it is finite, connected, simple, and cubic except at a specified vertex $x$ of degree two. Define $a(H)$ to be the largest size of an induced 2-regular vertex set avoiding $x$, and $m(H)=c_{\rm ind}(H)$ with no restriction. Include the empty set for the calculation of these maxima.
