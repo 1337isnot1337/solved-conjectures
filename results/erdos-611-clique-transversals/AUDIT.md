@@ -1,6 +1,6 @@
 # Review of the Bollobás–Erdős–Tuza transversal bounds
 
-The first question of Erdős #611 asks for a sublinear set meeting all maximal cliques when every maximal clique has size at least a fixed fraction of the order. Taking complements gives the maximal independent sets in this package. Cooper and Hollars also ask for a transversal of just the large maximal independent sets in an arbitrary graph. The lower construction concerns the first question. The induced-biclique theorem also applies to their stronger formulation. The unrestricted questions remain open. [Erdős–Gallai–Tuza](https://doi.org/10.1016/0012-365X(92)90681-5) · [Erdős #611](https://www.erdosproblems.com/611) · [Cooper–Hollars, §§1 and 7](https://arxiv.org/html/2607.15486v1)
+The first question of Erdős #611 asks for a sublinear set meeting all maximal cliques when every maximal clique has size at least a fixed fraction of the order. Taking complements gives the maximal independent sets in this package. Cooper and Hollars also ask for a transversal of just the large maximal independent sets in an arbitrary graph. The lower construction concerns the first question. The induced-biclique theorem also applies to their stronger formulation. The [later disproof](LINEAR-TRANSVERSALS.md) has a [separate review](LINEAR-REVIEW.md). [Erdős–Gallai–Tuza](https://doi.org/10.1016/0012-365X(92)90681-5) · [Erdős #611](https://www.erdosproblems.com/611) · [Cooper–Hollars, §§1 and 7](https://arxiv.org/html/2607.15486v1)
 
 ## Independent mathematical review, 26 November 2026
 
