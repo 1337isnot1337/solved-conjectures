@@ -23,10 +23,10 @@ An axis gives the triangle consisting of $o$ and the two paired anchors. Its ext
 | Class | Selected axes used | Size at $k=14$ |
 |---|---|---:|
 | $W$ | none | 24 |
-| $X_i$ | only $i$ | 12 each |
+| $X_i$ | only $i$ | 16 each |
 | $C_i$ | both axes other than $i$ | 4 each |
 
-Two outer points have known adjacency precisely when their labels together miss some selected axis. In particular every row at $W$ is known, and a row at $X_i$ lacks only the entries at $C_i$. Put $`U=W\cup X_1\cup X_2\cup X_3`$.
+Each $X_i$ has twice $k-6$ vertices, one for each selected sign and ordinary anchor. Thus at $k=14$ the class sizes sum to $24+48+12=84$. Two outer points have known adjacency precisely when their labels together miss some selected axis. In particular every row at $W$ is known, and a row at $X_i$ lacks only the entries at $C_i$. Put $`U=W\cup X_1\cup X_2\cup X_3`$.
 
 **Recovering stars.** On any set of complete rows of $B$, the displayed identity recovers the corresponding Gram matrix of labels. If the graph of labels on its used anchors has minimum degree at least four, this determines the individual anchor stars up to ordering. Two meeting label edges have as common incident edges, including themselves, their full shared star and possibly one edge joining their other ends. Within this set the possible extra edge meets just three edges counting itself. Every star member meets at least four. This recovers the star at each anchor.
 
