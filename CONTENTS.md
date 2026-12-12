@@ -103,7 +103,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | The typical order after one deletion is $`2h+O(\log h)`$ uniformly in the translatable semigroup, settling the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9). For groups of exponent two or with every positive integral dilate of full cardinality, the exact value is $`2h-1`$ for $`h\ge2`$. | Not formalized | [Uniform proof](results/grekos-group-orders/uniform.md) · [Exact construction](results/grekos-group-orders/proof.md) · [Review](results/grekos-group-orders/REVIEW.md) |
+| [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | The typical order after one deletion is $`2h+O(\log h)`$ uniformly in the translatable semigroup, settling the [asymptotic question](https://ems.press/content/serial-article-files/37164?nt=1#page=9). For groups of exponent two or with every positive integral dilate of full cardinality, the exact value is $`2h-1`$ for $`h\ge2`$. The same value holds at orders three through five for every infinite abelian group, and in the specified prime-field quotient cases. | Not formalized | [Orders three through five](results/grekos-group-orders/sharp.md) · [Uniform proof](results/grekos-group-orders/uniform.md) · [Exact construction](results/grekos-group-orders/proof.md) · [Review](results/grekos-group-orders/REVIEW.md) |
 
 ## Supersingular Drinfeld modules and isogeny spaces
 
