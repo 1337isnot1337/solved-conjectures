@@ -1345,7 +1345,7 @@ Run `python3 results/conway-99-transport/check.py` with assertions enabled. The 
 
 For the [fixed transport and solvability proofs](../results/conway-99-transport/holonomy/README.md) run `python3 results/conway-99-transport/holonomy/check.py` and `python3 results/conway-99-transport/holonomy/cover_check.py`. The first checks the grids, the 27-point obstruction and the multiplier orders. The second checks the group-algebra calculation in the symmetric group on four letters and the local volume and cube counts on small examples. These are controls for written arguments.
 
-For the [binary bounds](../results/conway-99-transport/binary-incidence/README.md), run `python3 results/conway-99-transport/binary-incidence/check.py`. This checks the polynomial and the finite shortened-code profiles in the argument. See [sources and reproduction](../results/conway-99-transport/binary-incidence/SOURCES.md).
+For the [binary bounds](../results/conway-99-transport/binary-incidence/README.md), run `python3 results/conway-99-transport/binary-incidence/check.py`. This checks the polynomial and the finite shortened-code profiles in the argument. For the [improvement to rank 89](../results/conway-99-transport/binary-incidence/FOUR-WORDS.md), run `python3 results/conway-99-transport/binary-incidence/check_four.py`. It enumerates the small weight and edge profiles and checks the final inequalities. See [sources and reproduction](../results/conway-99-transport/binary-incidence/SOURCES.md).
 
 ## Fishburn’s regular-polygon threshold
 
