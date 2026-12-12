@@ -6,7 +6,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
