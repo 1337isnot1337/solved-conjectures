@@ -12,7 +12,7 @@ The [uniform extension](extension.md) gives a finite bound depending only on the
 
 ## Work on the remaining case
 
-At order four a [finite extension with one protected element](finite-extension.md) gives four-term coverage and a six-term omission on deleting that element, while preserving its multiplicity in three-term sums. The statement is for cyclic groups with an arbitrary finite initial configuration satisfying the multiplicity hypothesis. Protecting several marks together and obtaining a compatible sequence of integer cutoffs are still open steps in this approach.
+At order four the [finite extension with one protected element](finite-extension.md) gives four-term coverage and a six-term omission on deleting that element, while preserving its multiplicity in three-term sums. A [further lift](several-marks.md) preserves multiplicity at **any finite set of marks**. Both start from an arbitrary finite configuration with the required multiplicity property. The results concern cyclic groups. An iteration with compatible integer cutoffs is still needed for the original problem.
 
 ## Target
 
