@@ -2,6 +2,10 @@
 
 For fixed $p\ge3$, let $f(r,p,2)$ be the largest transversal number of an $r$-uniform hypergraph in which any $p$ edges can be met by two vertices. Erdős Problem 644 asks whether $f(r,p,2)/r$ has a limit for every fixed $p$. The proposed $3/4$ for $p=7$ is the complete-hypergraph value. The 1999 parity construction beats that model by one on an infinite sequence of ranks. [1992 source record](https://eprints.sztaki.hu/110/) · [1999 primary paper](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf) · [Kostochka (2002)](https://doi.org/10.1007/s004930200013) · [Erdős Problem 644](https://www.erdosproblems.com/644) · [Issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786)
 
+## All fixed local transversal sizes
+
+The [general theorem](GROWING.md) proves the sharp asymptotic $`f(k,p,r)\sim k/p^{1/r}`$ for every fixed local transversal size $`r`$ when the sample size $`p`$ and $`k/p^{1/r}`$ grow independently. It uses a recursive statement about prescribed vertices outside an approximately forced set, followed by polynomial interpolation on groups with prerequisites. It leaves fixed samples open. [Sources and audit](GROWING-CHECKS.md) · [Finite checks](check_growing.py)
+
 ## The sharp bound for growing samples
 
 The [large-sample theorem](LARGE-SAMPLE.md) proves that for arbitrary families with the at-most convention the extremal transversal number is asymptotic to the uniformity divided by the square root of the sample size, whenever both the sample size and that quotient tend to infinity. It includes a quantitative bound on the size of a subfamily witnessing failure of two-point piercing. This develops the [December draft](DRAFT-large-p.md). Both fixed-sample questions remain open here. [Sources and checks](LARGE-SAMPLE-CHECKS.md)
