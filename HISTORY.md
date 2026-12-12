@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Short intervals in Erdős 295
+
+The [two-length bound](results/erdos-295-unit-fraction-length/) improves the exceptional exponent for the first two possible lengths together. It uses [separation of edited sums](results/erdos-295-unit-fraction-length/short-intervals.md) and leaves pointwise divergence open. [Sources and checks](results/erdos-295-unit-fraction-length/short-intervals-audit.md)
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
