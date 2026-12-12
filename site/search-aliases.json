@@ -458,7 +458,7 @@
     "Kravitz Loneliness Spectrum Conjecture",
     "Cordella sporadic quintuples"
   ],
-  "random-cayley-independence": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "Alon Conjecture 4.4", "Green non-sumsets", "random entangled graphs", "Cayley sum graphs", "independence number"],
+  "random-cayley-independence": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "Alon Conjecture 4.4", "Green non-sumsets", "random entangled graphs", "Cayley sum graphs", "low-degree algorithms", "resampling colours", "independence number"],
   "frankl-generator-families": [
     "Frankl conjecture",
     "union closed sets",

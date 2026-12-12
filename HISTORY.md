@@ -8,6 +8,10 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 12 December 2026 — Independent sets in correlated colour samples
+
+The [resampling theorem](results/random-cayley-independence/RESAMPLING.md) bounds expected overlap independently of the vertex count and limits what normalized low-degree scores can find. The unrestricted random Cayley graph problem remains open.
+
 ## 11 December 2026 — Two partial results on sparse Cayley graphs
 
 The [random-colour estimate](results/random-cayley-independence/PROOF.md) extends the exponent 3/2 from abelian groups to arbitrary groups. The [forbidden-sum construction](results/random-cayley-independence/FORBIDDEN-SUMS.md) extends the interval method of Shouqiao Wang to all finite abelian groups and generator counts. With Chae and Lee’s lower bound this determines the exponent for Green’s problem in odd order. [Checks and remaining gaps](results/random-cayley-independence/AUDIT.md)
