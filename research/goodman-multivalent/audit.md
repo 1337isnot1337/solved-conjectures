@@ -173,3 +173,40 @@ from the classical inverse bound. The searches above and a further
 check for Lyzzaik–Styer determinants at the second and third gaps
 turned up no matching all-degree proof. This is a bounded search.
 The results have no independent review or Lean verification.
+
+## All sufficiently large degrees
+
+The [large-degree theorem](large-degrees.md) concerns the same
+Lyzzaik–Styer problem. It gives one absolute lower threshold on
+$`p`$ with no restriction on $`n>p`$, in contrast to a lower
+threshold on $`n`$ at a given degree. In particular this is a
+finite reduction in the *pairs of integers* remaining, with no
+numerical bound for the degree threshold here. The outstanding
+cases still quantify over univalent functions. The polynomials of
+univalent functions form the subclass under consideration in the
+1978 paper and [Grinshpan (1997)](https://www.mathnet.ru/eng/aa788).
+The [three-gap](diagonal.md), [band](band.md), and [linear](linear.md)
+arguments are used for separate ranges.
+
+The earlier venue checks and further searches on 12 December for
+asymptotic results, high valence, all indices, large degree,
+polynomial compositions and Lyzzaik–Styer determinants did not
+identify a prior proof of this uniform large-degree claim.
+Grinshpan's several-variable formulation and the monomial result of
+Todorov concern different statements. This remains a bounded search.
+
+The self-check covered the sign in the divided difference, the
+normalization at the two saddle radii, both density ratios after
+splitting the inverse, and the error relative to the endpoint loss
+even when the slit direction is arbitrarily close to constant.
+I checked the backward difference by shifting the forward
+difference, the multiplicities of size-two parts, and the tail
+bound before iterating the alternating-sum identity.
+
+Run `python3 -B research/goodman-multivalent/check_degree.py`.
+The [script](check_degree.py) checks the rational constants in the
+band estimate, compares 910 extractions from the divided difference
+with triangular inversion on two formal inputs and checks 8,990
+probability ratios for the split inverse. These are algebraic tests,
+not checks of the asymptotic analysis. The argument has no
+independent review or Lean verification.

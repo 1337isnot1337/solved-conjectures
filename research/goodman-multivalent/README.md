@@ -11,6 +11,18 @@ For an analytic function with valence at most $`p`$ in the disk, Goodman
 proposed sharp upper bounds for the modulus of each Taylor coefficient
 after the first $`p`$, in terms of the moduli of those first coefficients.
 
+The [large-degree theorem](large-degrees.md) proves all the sharp
+weights for **every index above the degree** once the degree
+bound is sufficiently large. This covers polynomials of univalent
+functions. Together with the linear bound below, only finitely many
+pairs of degree and index can remain in that subclass. No numerical
+degree threshold or decision procedure for those cases is given.
+
+The proof uses a [common range near the degree](band.md) and
+[finite differences of the coefficient products](smoothing.md).
+Run `python3 -B research/goodman-multivalent/check_degree.py`
+for the algebraic checks. Details are in the [audit](audit.md).
+
 The [quadratic theorem](quadratic.md) gives the sharp bound for
 every quadratic polynomial in a univalent function, at **all** indices
 above two. A third difference and a square integral in the Loewner
@@ -39,8 +51,8 @@ rational comparisons and checks of the splitting weights.
 
 The [earlier large-index theorem](large-indices.md) gave a cubic
 cutoff for $`p\ge5`$ and separate cutoffs for degrees two through four.
-It also characterizes equality in those ranges. Intermediate indices at
-higher degrees and the extension to general analytic multivalent
+It also characterizes equality in those ranges. Possible exceptional pairs of
+degree and index and the extension to general analytic multivalent
 functions remain open here.
 
 - The [inverse coefficient estimate](inverse.md) uses a fractional
