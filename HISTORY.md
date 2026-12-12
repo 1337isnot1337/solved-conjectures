@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Equilateral sets in Manhattan space
+
+For [Kusner’s conjecture](results/kusner-l1/), a joint bound for small cuts gives an asymptotic coefficient at most $`(1+\sqrt5)/8`$ in front of $`d\log d`$. Two symmetry hypotheses separately give the sharp bound and force the cross-polytope at equality. The unrestricted sharp bound remains open. Written proofs with author checks and no independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
