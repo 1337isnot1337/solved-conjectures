@@ -19,8 +19,8 @@ In any dimension a unit-distance set is finite by boundedness and separation. Fo
 Write $P$ for the ordinary permutation representation of $G$ on the coordinates and $W$ for the signed one, both real and orthogonal. For $t\ge0$ and any invariant set $Y\subseteq X$ use matrices with columns indexed by $Y$,
 
 ```math
- (F_t)_{j,x}={\bf1}_{|x_j|>t},\qquad
- (S_t)_{j,x}=\mathop{\mathrm{sgn}}(x_j){\bf1}_{|x_j|>t}.
+ (F_t)_{j,x}=\mathbf{1}_{|x_j|>t},\qquad
+ (S_t)_{j,x}=\mathop{\mathrm{sgn}}(x_j)\mathbf{1}_{|x_j|>t}.
 ```
 
 They intertwine the permutation action on $Y$ with $P$ and $W$, respectively. For every vector $z$ on $Y$ with coordinate sum zero,
@@ -32,7 +32,7 @@ They intertwine the permutation action on $Y$ with $P$ and $W$, respectively. Fo
 
 Indeed, half the integral of the sum of squared differences of the two columns equals the Manhattan distance, by checking like and opposite signs separately. Sum against $z_xz_y$ over ordered pairs and use the unit distances. All integrals of squared norms here are finite sums of interval lengths times squared norms. The threshold method comes from the [cut description](chain.md) of [Koolen, Laurent and Schrijver](https://ir.cwi.nl/pub/1171/1171D.pdf).
 
-When acting by ordinary permutations we can instead use $`(T_t)_{j,x}={\bf1}_{x_j>t}`$ for $t\in\mathbb R$, with
+When acting by ordinary permutations we can instead use $`(T_t)_{j,x}=\mathbf{1}_{x_j>t}`$ for $t\in\mathbb R$, with
 
 ```math
  2\int_{\mathbb R}\|T_t z\|_2^2\,dt=\|z\|_2^2.
@@ -52,7 +52,7 @@ We use the following elementary facts.
 
 - A finite real orthogonal representation decomposes as an orthogonal sum of irreducibles, by taking invariant complements. A nonzero intertwiner between irreducibles is an isomorphism by its kernel and image. It can be rescaled to an isometry since its squared norm operator is invariant and symmetric, so has only one eigenspace. Thus (1) or (2) ensures every irreducible in the zero-sum space occurs in the corresponding targets.
 - For a transitive point orbit $Y$, an equivariant map out of $`\mathbb R^Y`$ is determined by one column, and this column can be any vector fixed by the stabilizer of the chosen point. Indeed, transport it by the group to define the other columns. For target $P$ the dimension of this space of maps equals the number of stabilizer orbits on coordinates. For target $W$ it is at most that number, since at most one value per orbit can be prescribed.
-- The space of invariant matrices in a permutation representation has dimension the number of orbits on ordered pairs, by inspecting the entries. Its symmetric part uses unordered pairs and the diagonal. In particular $`P={\bf1}\oplus V`$, with $V$ the irreducible zero-sum space. Otherwise an invariant projection within $V$ would give a third independent symmetric matrix besides the identity and the all-ones matrix. If the action on ordered pairs of distinct indices is transitive, all invariant operators on $V$ are scalars.
+- The space of invariant matrices in a permutation representation has dimension the number of orbits on ordered pairs, by inspecting the entries. Its symmetric part uses unordered pairs and the diagonal. In particular $`P=\mathbf{1}\oplus V`$, with $V$ the irreducible zero-sum space. Otherwise an invariant projection within $V$ would give a third independent symmetric matrix besides the identity and the all-ones matrix. If the action on ordered pairs of distinct indices is transitive, all invariant operators on $V$ are scalars.
 - Every transitive permutation group of degree greater than one has a derangement. Its average number of fixed points is one by counting stabilizers, and the identity fixes more than one. On $V$ a coordinate derangement has trace $-1$.
 
 For later use consider a transitive point orbit under any group transitive on coordinates and acting by ordinary permutations. Restrict $T_t$ to the zero-sum space on that orbit. Its range has coordinate sum zero, since each column has the same sum. Each proper threshold between the minimum and maximum gives a nonzero matrix. For two such thresholds the Frobenius inner product is **strictly positive**. In each coordinate row the two indicators have nested nonempty proper supports in the point orbit. After subtracting their row means their inner product is $`u(1-v/|Y|)>0`$ where $u\le v$ are the two support sizes. The same argument works for $F_t$ when the group acts with signs and the thresholds are proper for the magnitudes.
@@ -65,7 +65,7 @@ We claim that two size-$`d`$ orbits must have disjoint **open** coordinate range
 
 In this real line or complex plane, the nonzero operators for any one point orbit have pairwise positive real inner products by the Frobenius calculation. They lie in an angular interval of length less than $`\pi/2`$. To see this, measure all their arguments within $`(-\pi/2,\pi/2)`$ of one chosen argument, then compare the extreme ones. Rotate the identifications separately to place each interval strictly inside $`(-\pi/4,\pi/4)`$. Therefore the integrand in (3) has positive real trace wherever both maps are nonzero, proving the claim.
 
-Here is a consequence used again below. Suppose two size-$`d`$ orbits under ordinary coordinate permutations have disjoint open ranges, say the first ends at $b$ and the second starts at $c\ge b$. Distances of the first orbit to the constant vector $b{\bf1}$ have a common value $u$, and those of the second to $c{\bf1}$ have a common value $v$. Each is at least $1/2$ by the triangle inequality inside that orbit. Cross distances give $`1=u+d(c-b)+v`$. Hence $b=c$ and $u=v=1/2$. The deviations within either orbit have disjoint coordinate supports, since they have a common sign and each pair attains equality through the constant vector. The $d$ nonzero deviations therefore occupy one coordinate apiece, giving exactly the claimed translated set. No further point can be added. Equal distances to opposite vertices force every coordinate of the additional point to be that of the center, whose distance is $1/2$.
+Here is a consequence used again below. Suppose two size-$`d`$ orbits under ordinary coordinate permutations have disjoint open ranges, say the first ends at $b$ and the second starts at $c\ge b$. Distances of the first orbit to the constant vector $b\mathbf{1}$ have a common value $u$, and those of the second to $c\mathbf{1}$ have a common value $v$. Each is at least $1/2$ by the triangle inequality inside that orbit. Cross distances give $`1=u+d(c-b)+v`$. Hence $b=c$ and $u=v=1/2$. The deviations within either orbit have disjoint coordinate supports, since they have a common sign and each pair attains equality through the constant vector. The $d$ nonzero deviations therefore occupy one coordinate apiece, giving exactly the claimed translated set. No further point can be added. Equal distances to opposite vertices force every coordinate of the additional point to be that of the center, whose distance is $1/2$.
 
 With at most one size-$`d`$ orbit we have at most $d+2\lt 2d$ points, since the constant vectors lie on one line. This proves the ordinary case.
 
@@ -102,7 +102,7 @@ The space of invariant operators on $W$ has dimension at most two. Its diagonal 
 Let $Y$ be a point orbit. By (1) its permutation representation decomposes as
 
 ```math
- {\bf1}\oplus V^{\oplus k}\oplus U
+ \mathbf{1}\oplus V^{\oplus k}\oplus U
 ```
 
 where all constituents of $U$ occur in $W$. In this case $F_t$ on the zero-sum space acts only on the $V$ copies, and $S_t$ acts only on $U$ and kills the constants too.
@@ -134,13 +134,13 @@ This subgroup acts by ordinary permutations. If it is transitive on unordered co
 
 with inequivalent irreducible summands having only scalar endomorphisms. Any $g$ outside $L$ interchanges these summands, since it normalizes $L$ and neither summand is $G$-invariant. In particular each has dimension $`e=(d-1)/2`$.
 
-For an $L$-orbit $Y$ on points the permutation representation is $`{\bf1}\oplus V_1^{\oplus k_1}\oplus V_2^{\oplus k_2}`$ by (2). Take a coordinate derangement $h\in L$ and $g\notin L$. The sum of the traces on $`\mathbb R^Y`$ at $h$ and $`ghg^{-1}`$ is $`2-(k_1+k_2)`$, since conjugation swaps the two traces on the summands of $V$. Both permutation traces are nonnegative. The case $`k_1+k_2=1`$ is impossible. Indeed $`|Y|=(d+1)/2`$ would be coprime to $d$. Every threshold matrix on the orbit has constant row sums and constant column sums. Its total number of ones is divisible by both sizes, excluding any proper threshold.
+For an $L$-orbit $Y$ on points the permutation representation is $`\mathbf{1}\oplus V_1^{\oplus k_1}\oplus V_2^{\oplus k_2}`$ by (2). Take a coordinate derangement $h\in L$ and $g\notin L$. The sum of the traces on $`\mathbb R^Y`$ at $h$ and $`ghg^{-1}`$ is $`2-(k_1+k_2)`$, since conjugation swaps the two traces on the summands of $V$. Both permutation traces are nonnegative. The case $`k_1+k_2=1`$ is impossible. Indeed $`|Y|=(d+1)/2`$ would be coprime to $d$. Every threshold matrix on the orbit has constant row sums and constant column sums. Its total number of ones is divisible by both sizes, excluding any proper threshold.
 
 In the nonconstant case we therefore have $`|Y|=d`$. The stabilizer of a point has three orbits on coordinates by the column description, so there are at most three coordinate values and two proper thresholds. If both copies were of the same $V_i$, the threshold maps on the zero-sum space would land in $V_i$. Stacking with weights from (2) would force two proper thresholds with a square isometry, impossible by strict positivity of their Frobenius inner product. Hence $`k_1=k_2=1`$.
 
 Identify the zero-sum space of each such orbit isometrically and equivariantly with $`V_1\oplus V_2`$. A proper threshold now gives a pair of real scalars. For each orbit one can select an index $i$ for which the scalar is always nonzero with constant sign through the open range, ignoring the finitely many endpoints. For one threshold this is immediate. For two, the sum of the products of the corresponding scalars is positive by the Frobenius calculation. If two orbits select the same index, they have disjoint open ranges, since otherwise (3) on that summand integrates a product of strict constant sign over a set of positive length. By the disjoint-range argument this leaves no room for any further point. In particular three size-$`d`$ orbits are impossible.
 
-It remains to account for $L$-fixed points. These are constant vectors and must occur in opposite pairs since $G$ contains an element acting by global negation times a permutation. We have already excluded zero in a nontrivial configuration. A pair is therefore $`\pm c{\bf1}`$ with $`c=1/(2d)`$. If a further $G$-orbit exists, each of its points $x$ has
+It remains to account for $L$-fixed points. These are constant vectors and must occur in opposite pairs since $G$ contains an element acting by global negation times a permutation. We have already excluded zero in a nontrivial configuration. A pair is therefore $`\pm c\mathbf{1}`$ with $`c=1/(2d)`$. If a further $G$-orbit exists, each of its points $x$ has
 
 ```math
  \sum_j\max(|x_j|,c)=1
@@ -149,7 +149,7 @@ It remains to account for $L$-fixed points. These are constant vectors and must 
 by averaging distances to the two constants. For independent uniform $x,y$ in that orbit put $`U=|x_1|`$, $`U'=|y_1|`$ and $`p=\Pr(U>c)`$. Then $`\mathbb E(U-c)_+=c`$, so that
 
 ```math
- \mathbb E\max(U,U')\ge (2-p)\mathbb E[U{\bf1}_{U>c}]
+ \mathbb E\max(U,U')\ge (2-p)\mathbb E[U\mathbf{1}_{U>c}]
  =(2-p)(1+p)c\ge 2c .
 ```
 

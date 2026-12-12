@@ -26,7 +26,7 @@ Indeed take a combination $L$ of maximal rank and let $K=\ker L$. The orthogonal
 Let $Y$ be the $2d$ oriented coordinate axes. For real $t\ge0$ form the matrix from $`\mathbb R^X`$ to $`\mathbb R^Y`$ given by
 
 ```math
- (T_t)_{u,x}={\bf1}_{\langle u,x\rangle>t}.
+ (T_t)_{u,x}=\mathbf{1}_{\langle u,x\rangle>t}.
 ```
 
 Each map intertwines the two permutation actions. There are only finitely many different maps, and the integrals below are finite sums weighted by interval lengths.
@@ -47,7 +47,7 @@ Now $`U^{\mathsf T}T_t`$ commutes with its transpose because both are invariant 
 
 Every pair now attains equality in the triangle inequality through zero. No two points can have a nonzero entry of the same sign on the same coordinate. Each point uses at least one oriented axis, and there are exactly as many points as axes. Each therefore uses just one, giving the claimed set.
 
-**Ordinary coordinate permutations.** When no signs change, instead take $`(S_t)_{j,x}={\bf1}_{x_j>t}`$ with $t$ ranging over the real line. These maps intertwine the actions with target dimension $d$. A vector in their common kernel has sum zero by taking $t$ below every coordinate value. For such a vector $v$, the integrated squared distances of columns give
+**Ordinary coordinate permutations.** When no signs change, instead take $`(S_t)_{j,x}=\mathbf{1}_{x_j>t}`$ with $t$ ranging over the real line. These maps intertwine the actions with target dimension $d$. A vector in their common kernel has sum zero by taking $t$ below every coordinate value. For such a vector $v$, the integrated squared distances of columns give
 
 ```math
  \int_{\mathbb R}\|S_tv\|^2\,dt

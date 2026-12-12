@@ -6,12 +6,12 @@ Use the [single-coordinate notation](chain.md). We allow the positions of the kn
 
 For every $`0\lt d\lt1`$, put $`\lambda=(1-d^2)/4`$. Then
 ```math
- E\le \lambda P+s d\tanh\left(\frac{\mathop{\rm arctanh} d}{s}\right).
+ E\le \lambda P+s d\tanh\left(\frac{\mathop{\mathrm{arctanh}} d}{s}\right).
 \tag{6}
 ```
 Here $`d`$ is a real parameter, independent of the dimension. For each $`s,d`$, equality is possible with some choice of knots and nonnegative weights satisfying (2). This sharpness is for the single-coordinate inequality. It does not assert membership in an equilateral family.
 
-In the limit as $`s`$ tends to infinity the second term becomes $`d\mathop{\rm arctanh}d`$, the term in Gallinger's span bound. There is a strict loss for each finite $`s`$.
+In the limit as $`s`$ tends to infinity the second term becomes $`d\mathop{\mathrm{arctanh}}d`$, the term in Gallinger's span bound. There is a strict loss for each finite $`s`$.
 
 ### Chord identity
 
@@ -37,7 +37,7 @@ Suppose there are at least two interior knots. Clamp each one to $`[2\lambda,1-2
 
 Interpolate linearly between the distinct clamped knots. The resulting function agrees with the test at the original knots. Its energy is therefore an upper bound for $`E-\lambda P`$ by (2) and Cauchy–Schwarz. Put
 ```math
- S(x)=\mathop{\rm arctanh}\frac{1-2x}{d},\qquad
+ S(x)=\mathop{\mathrm{arctanh}}\frac{1-2x}{d},\qquad
  n=s-1.
 ```
 Before interpolation, the energy is $`1-\lambda/c-\lambda/e+d(S(c)+S(e))/2`$ by integration as in [the joint bound](chain.md). There are at most $`n`$ chord intervals and their parameter lengths sum to $`S(c)+S(e)`$. Applying (7), padding with zero lengths and using concavity gives
@@ -48,7 +48,7 @@ Before interpolation, the energy is $`1-\lambda/c-\lambda/e+d(S(c)+S(e))/2`$ by 
 \tag{8}
 ```
 
-Put $`y=(\mathop{\rm arctanh}d)/s`$, $`v=\tanh y`$ and $`k=1-v^2`$. Use the tangent upper bound $`\tanh x\le v+k(x-y)`$ for $`x\ge0`$. The dependence of the resulting right side on each of $`x=c,e`$ is through
+Put $`y=(\mathop{\mathrm{arctanh}}d)/s`$, $`v=\tanh y`$ and $`k=1-v^2`$. Use the tangent upper bound $`\tanh x\le v+k(x-y)`$ for $`x\ge0`$. The dependence of the resulting right side on each of $`x=c,e`$ is through
 ```math
  B(x)=-\lambda/x+(dk/2) S(x).
 ```

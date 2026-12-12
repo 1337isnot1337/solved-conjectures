@@ -24,7 +24,7 @@ For any real $`z_i`$ of sum zero,
 ```
 Indeed, evaluate $`-T\sum_{i<h}z_i z_h\|y_i-y_h\|_1`$ first by the cuts and then by the radii. With $`z_i=\sqrt{p_i}\,v_i`$, this is a decomposition of the identity on $`H=(\sqrt p)^\perp`$ into positive operators $`w_{jk}a_{jk}a_{jk}^{\mathsf T}`$, where
 ```math
-(a_{jk})_i=\sqrt{p_i}\,({\bf1}_{i\in S_{jk}}-t_{jk}).
+(a_{jk})_i=\sqrt{p_i}\,(\mathbf{1}_{i\in S_{jk}}-t_{jk}).
 ```
 Taking traces gives $`\sum_{j,k}w_{jk}q(t_{jk})=m-1`$.
 
@@ -82,7 +82,7 @@ Suppose the two extreme groups have probabilities at least $`a,b>0`$, with $`a+b
 d=\sqrt{1-4\lambda},\qquad
 c(x)=\max(x,2\lambda),\qquad
 J_\lambda(x)=\frac12-\frac{\lambda}{c(x)}
-+\frac d2\,\mathop{\rm arctanh}\left(\frac{1-2c(x)}d\right).
++\frac d2\,\mathop{\mathrm{arctanh}}\left(\frac{1-2c(x)}d\right).
 ```
 For $`a,b\le1/2`$ one has
 ```math
@@ -105,7 +105,7 @@ b_{jk}=a_{jk}^{\mathsf T}B a_{jk}
 ```
 in (3), calling the resulting maxima $`V_j(B)`$. The star distances can be realized with those orders, allowing additional ties, and within the caps if and only if
 ```math
-\mathop{\rm tr} B\le\sum_j V_j(B)\qquad
+\mathop{\mathrm{tr}} B\le\sum_j V_j(B)\qquad
 \text{for every symmetric }B.
 \tag{5}
 ```

@@ -13,7 +13,7 @@ The idea is to split off the smaller sides of cuts of size well below the square
 
 ## Equilateral identity and chain bound
 
-Normalize all distances between distinct points to one. There are $m$ points. Each gap between consecutive distinct values of a coordinate gives a cut of the labels, with weight $w$ equal to twice the gap. Denote its smaller side by $S$, breaking ties either way. We sum with multiplicity. Write $`s=\lvert S\rvert`$, let $P$ be orthogonal projection off the all-ones vector, and set $`v_S=P{\bf1}_S`$. Then
+Normalize all distances between distinct points to one. There are $m$ points. Each gap between consecutive distinct values of a coordinate gives a cut of the labels, with weight $w$ equal to twice the gap. Denote its smaller side by $S$, breaking ties either way. We sum with multiplicity. Write $`s=\lvert S\rvert`$, let $P$ be orthogonal projection off the all-ones vector, and set $`v_S=P\mathbf{1}_S`$. Then
 
 ```math
  \sum_S w_S v_S v_S^{\mathsf T}=P,
@@ -72,7 +72,7 @@ For every real vector $z$ supported on at most $b$ labels,
  \tag{4}
 ```
 
-To see this, split $`{\bf1}_S=v_S+(s/m){\bf1}`$ and take the square root of the left side. By the triangle inequality and (1) it is at most
+To see this, split $`\mathbf{1}_S=v_S+(s/m)\mathbf{1}`$ and take the square root of the left side. By the triangle inequality and (1) it is at most
 
 ```math
  \|z\|+\sqrt b\,\|z\|\left(\sum_{s\le b} w_S(s/m)^2\right)^{1/2}.
@@ -93,7 +93,7 @@ Fix a nonempty small chain $r$ and support $z$ on its largest set. For $z$ nonne
 
 It holds for signed vectors as well, since replacing each entry by its absolute value only increases the left side. We have $`\epsilon\le c_{ri}\le U`$.
 
-Change variables to $`\sqrt{c_{ri}}z_i`$. The vectors on the left of (5) now have entries $`{\bf1}_{i\in S}/\sqrt{c_{ri}}`$ and squared lengths $`L_S=\sum_{i\in S}1/c_{ri}`$. By nesting, their inner product is the smaller squared length. Thus their unit normalizations satisfy (2) with $`h_S=\log L_S`$. Here $`1/U\le L_S\le b/\epsilon`$. Applying (2) and summing over chains proves
+Change variables to $`\sqrt{c_{ri}}z_i`$. The vectors on the left of (5) now have entries $`\mathbf{1}_{i\in S}/\sqrt{c_{ri}}`$ and squared lengths $`L_S=\sum_{i\in S}1/c_{ri}`$. By nesting, their inner product is the smaller squared length. Thus their unit normalizations satisfy (2) with $`h_S=\log L_S`$. Here $`1/U\le L_S\le b/\epsilon`$. Applying (2) and summing over chains proves
 
 ```math
  \sum_{r,i}\frac{d_{ri}}{c_{ri}}\le Z .
