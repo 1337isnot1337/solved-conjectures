@@ -6,12 +6,16 @@ For every odd $`n\ge3`$, is the regular polygon the unique maximizer up to
 isometry and relabelling of the product of all ordered pair distances
 among $`n`$ planar points of diameter at most two?
 
-[The current bound](thousand.md) proves the assertion for every odd
-$`n\ge1001`$. It uses a [harmonic extension estimate](radial-pairs.md)
-for the radial differences and polynomial interpolation for the largest
-angular gap. The proof is written and self-checked. It leaves at most
-492 odd orders from 17 through 999 after the prior results through 15.
+[The current bound](hundred.md) proves the assertion for every odd
+$`n\ge101`$. It uses an [arclength estimate](localization.md) for
+any constant-width completion of a maximizer, then recovers regularity
+by studying the polar angles. The proof is written and self-checked.
+It leaves at most 42 odd orders from 17 through 99 after the prior
+results through 15.
 
+[The preceding cutoff of 1,000](thousand.md) uses a
+[harmonic extension estimate](radial-pairs.md) for the radial
+differences and polynomial interpolation for the largest angular gap.
 [An earlier argument here](large-orders.md) gives the cutoff
 $`100\,000`$ via an [angular transport inequality](transport.md)
 for arbitrary positive gaps. Hu had already established the eventual
@@ -61,8 +65,9 @@ questions have a [separate campaign](https://github.com/1337isnot1337/solved-con
 [Sources and scope](audit.md) record the prior-art check. The proof is written,
 without independent review or Lean verification. Run the [numerical
 cross-check](check.py) and rational margin checks for [the earlier estimate](check_constants.py),
-[the current cutoff](check_thousand.py), [separation](check_separation.py)
-and [localization](check_localization.py)
+[the 1,000 cutoff](check_thousand.py), [separation](check_separation.py)
+[localization](check_localization.py)
+and [the 100 cutoff](check_hundred.py)
 with Python 3 in this directory.
 
 ```sh
@@ -71,4 +76,5 @@ python3 check_constants.py
 python3 check_thousand.py
 python3 check_separation.py
 python3 check_localization.py
+python3 check_hundred.py
 ```

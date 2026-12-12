@@ -188,3 +188,23 @@ subintervals. This is a self-audited written argument with a finite
 arithmetic check, without independent review or Lean verification.
 It controls the area of any completion, which can exceed the area
 of the polygon itself.
+
+## Cutoff of 100
+
+[The bound above 100](hundred.md) uses the same primary question
+and prior-work screen as the preceding estimates, in particular
+Hu's eventual theorem. The conclusion is partial. The 42 odd orders
+17 through 99 remain outside this proof. The proof uses two meshes.
+I checked separately the transfer of the largest gap and its third
+moment from arclength to polar angle. In the estimate for the polar
+mesh I checked the extra gap term from rounding, its coefficient
+after including the perimeter cost, the normalizations of the radial
+sums and the role of odd parity in the second harmonic estimate.
+In particular the second case removes the additive error that would
+otherwise remain for arbitrarily small changes in the radii.
+
+[The arithmetic script](check_hundred.py) reuses elementary bounds
+from the localization check. It tests 490 additional rational
+subintervals and the margins in the rest of the argument. These are
+self-checks of a written proof. There is no independent review or
+Lean verification of this reduction.
