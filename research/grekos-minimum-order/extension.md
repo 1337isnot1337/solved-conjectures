@@ -1,6 +1,6 @@
 # Retaining a prescribed Sidon set in a cyclic three-basis
 
-This is a finite extension theorem toward [simultaneous minimality](README.md). The [earlier cyclic model](cyclic.md) gives long intervals of ordinary triple sums but does not retain a specified prefix. Here the priority is to retain the prefix. The interval issue is still open.
+This is a finite extension theorem toward [simultaneous minimality](README.md). The [earlier cyclic model](cyclic.md) gives long intervals of ordinary triple sums but does not retain a specified prefix. Here the priority is to retain the prefix. The [ordinary extension](interval.md) separately handles the interval and prefix together.
 
 ## Statement
 
