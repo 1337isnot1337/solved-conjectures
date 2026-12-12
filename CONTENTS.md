@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Fixed off-diagonal Ramsey numbers (partial).** For each fixed $`s\ge4`$ the [lower bound](results/off-diagonal-ramsey-order/) is $`\Omega_s(t^{s-1}/((\log t)^{s-2}(\log\log t)^{s-2}))`$. The iterated-logarithm factor remains. [Proof](results/off-diagonal-ramsey-order/proof.md) · [Optimality for this construction](results/off-diagonal-ramsey-order/field-sizes.md) · [Unavoidable independent sets](results/off-diagonal-ramsey-order/flag-obstruction.md) · [Smoothed estimator](results/off-diagonal-ramsey-order/short-rows.md) · [Sources](results/off-diagonal-ramsey-order/sources.md) · [Audit and checks](results/off-diagonal-ramsey-order/review.md).
+
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
