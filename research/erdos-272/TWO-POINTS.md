@@ -8,7 +8,7 @@ n=N-1,\quad P(u)=\binom u2,\quad z=\lfloor n/4\rfloor,\quad B=P(n+1)+1+z .
 
 **Theorem.** For $`N\ge52`$, if a pair meets every member of $`\mathcal F`$, then $`\lvert\mathcal F\rvert\le B`$.
 
-[Szabó's construction](https://arxiv.org/pdf/2607.23004#page=3) attains this. The pair can be anywhere and need not be a member. Thus a counterexample in this range needs at least three points to hit the family.
+[Szabó's construction](https://arxiv.org/pdf/2607.23004#page=3) attains this. The pair can be anywhere and need not be a member. The [small-ground extension](SMALL.md) completes this argument, so at every ground size a counterexample needs at least three points to hit the family.
 
 This is a partial result on [Erdős problem 272](https://www.erdosproblems.com/272), with a proof for this case across the range $`N\ge52`$. For comparison, [Wu](https://github.com/killtoki123456/Erdos-Problem-272-An-Independent-Proof-with-an-Explicit-Threshold/blob/5677c4f71e1aff67062a141adc75a318878bb1f8/erdos272_arxiv_en.pdf) reports a proof for $`N\ge4000`$ with no restriction on the transversal number. We use ideas from that work including the common AP core, isolated contacts, intrinsic pairs, counting by the actual step and separating the configurations with an AP on one side. We do not assume the reported threshold or the correctness of the large certificate archives. The two-root argument here uses bounds on the number of intrinsic pairs tailored to the actual minimum sizes at the two roots.
 

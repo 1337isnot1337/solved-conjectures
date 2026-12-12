@@ -691,6 +691,7 @@ bool unresolved(Band b, bool refinement) {
     return true;
 }
 
+#ifndef ERDOS272_INCLUDE
 int main() {
     crossing_tail();
     grids();
@@ -731,3 +732,4 @@ int main() {
            largest, refined, crossing, lateral);
     puts("No surviving range.");
 }
+#endif
