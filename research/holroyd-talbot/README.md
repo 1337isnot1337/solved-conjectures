@@ -2,6 +2,12 @@
 
 Research note, 2026-11-24. See [issue #348](https://github.com/1337isnot1337/solved-conjectures/issues/348). Written proof using an external theorem; not Lean-verified or externally refereed. This proves a broad class, not the original conjecture in full generality.
 
+## December continuation
+
+The [separator theorem](clique-trees.md) proves both sharp-range conclusions for graphs whose complements are chordal with all maximal cliques of equal size, and for graphs in which distinct maximal independent sets intersect in at most the tested rank. It gives a common allocation for eligible mixed levels and includes a more general component criterion. The [finite checks](check_clique_trees.py) exercise the counting steps.
+
+The private-clique note below records the November approach. Subsequent work includes [Peng on independent witnesses](https://doi.org/10.5281/zenodo.25019793) and [the theorem for ordinary coronas and well-covered chordal graphs](https://doi.org/10.5281/zenodo.25075310). Ordinary coronas are therefore no longer a separate open target. Chordality of the complement in the December result concerns a different graph.
+
 ## Statement and scope
 
 For a graph H, write I_r(H) for its independent r-sets, I_r(H;v) for those containing v, and μ(H) for the minimum size of a maximal independent set. A graph is r-EKR if every pairwise intersecting F ⊆ I_r(H) satisfies |F| ≤ max_v |I_r(H;v)|. It is strictly r-EKR if every maximizer is a full star. Holroyd–Talbot (2005) conjecture the first property for 1 ≤ r ≤ μ(H)/2 and the strict property for 1 < r < μ(H)/2.
