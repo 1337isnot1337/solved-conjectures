@@ -34,3 +34,11 @@ The unrestricted exact BEC conjecture remains open. These proofs have direct wri
 - [Arbitrary exceptional subgraph](PINNED-EXCEPTIONAL-SUBGRAPH.md): a sufficiently small linear-size exceptional set requires no chromatic bound. Its vertices are placed before the independent block bijections.
 
 These are structural partials at the exact equal-cap BEC threshold, with direct written self-audits only. They do not resolve unrestricted BEC.
+
+## Growing red chromatic number with bounded blue multiplicity per interface
+
+- [Many mesoscopic red colors](MESOSCOPIC-COLORS.md): the weighted layout handles growing external degree even with many nondivisible color pools.
+- [Reserve-free remainder routing](RESERVE-FREE-PATH.md): no macroscopic color is required.
+- [Growing red chromatic bound](GROWING-CHROMATIC-SMOOTH-BLUE.md): no lower bound on any red color class. The large-order chromatic bound is proportional to cluster size divided by the fourth power of its logarithm.
+
+The blue hypothesis bounds the number of neighbors of each vertex in each individual other cluster, not the total external degree or quotient degree. These remain author-audited structural partials, not unrestricted BEC.
