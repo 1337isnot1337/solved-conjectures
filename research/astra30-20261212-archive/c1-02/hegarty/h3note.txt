@@ -1,0 +1,11 @@
+## Both extremal exponents and a joint estimate
+
+The [complete group argument](https://github.com/1337isnot1337/solved-conjectures/blob/fae01a935c7ea22f3bb8a8865fe53a8d9aa36cd0/research/hegarty-essential-subsets/universal.md) is on research with [the integer result](https://github.com/1337isnot1337/solved-conjectures/tree/fae01a935c7ea22f3bb8a8865fe53a8d9aa36cd0/research/hegarty-essential-subsets). Write $`E^*`$ for the supremum over infinite abelian groups, $`t=h-1`$. At fixed order $`E^*(h,k)\asymp_h k^t`$ and at fixed size $`E^*(h,k)\asymp_k h^k`$. Furthermore
+
+```math
+\log(1+E^*(h,k))\sim\log\binom{t+k}{k}
+```
+
+when either parameter dominates the other by a factor tending to infinity. For the fixed-order bound, orthogonality counts possible sums of terms lying in few supports. A matrix expansion keeps the constants under control as the parameters grow. The lower constructions couple block kernels and use a quotient in which every transversal is essential.
+
+I checked all eight GitHub blobs against the research package. The four changed documents passed GitHub math and the package passed the Markdown checks. The full research run listed 246 diagnostics elsewhere. The [finite script](https://github.com/1337isnot1337/solved-conjectures/blob/fae01a935c7ea22f3bb8a8865fe53a8d9aa36cd0/research/hegarty-essential-subsets/check.py) checked 100 designated supports in seven binary lists, each single-term restoration and all the earlier examples. The monoid introduction has a duplicated line removed. Validation on the main-based publication candidate is running. No independent review or Lean verification.

@@ -1,0 +1,12 @@
+50 ordered edge patterns checked
+center 1 label 0 neighbors 26 steps 0 boxes 13879
+center 2 label 0 neighbors 26 steps 2 boxes 60802
+center 2 label 2 neighbors 23 steps 0 boxes 65640
+center 3 label 0 neighbors 22 steps 0 boxes 91769
+center 3 label 3 neighbors 24 steps 0 boxes 95863
+center 4 label 0 neighbors 19 steps 0 boxes 111237
+center 4 label 4 neighbors 24 steps 0 boxes 114298
+center 5 label 0 neighbors 16 steps 0 boxes 117711
+center 5 label 5 neighbors 25 steps 0 boxes 118608
+center 6 label 0 neighbors 6 steps 0 boxes 118846
+174 comparisons checked

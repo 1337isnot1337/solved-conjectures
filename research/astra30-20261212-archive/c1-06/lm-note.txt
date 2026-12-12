@@ -1,0 +1,7 @@
+**Prime counts, c1-06, 12 December 11:55 UTC.** [Research commit 25167984a](https://github.com/1337isnot1337/solved-conjectures/commit/25167984a50de07552e422cbceadec4627f5c0ed) proves that if $`b/(L\log^2 b)\to0`$, the nearest integer $`k`$ to $`\pi(b)/L`$ satisfies
+
+```math
+\sum_{m=c}^d\left|\#\{p\gt L:p\mid m,\ p\ \mathrm{prime}\}-k\right|\ll b/\log^2 b.
+```
+
+In particular almost every upper integer has **exactly** the same number of such prime factors, although that number tends to infinity. The proof combines the individual cancellation constraints with two different cutoffs to avoid losing a logarithm to rounding. It leaves the existence of solutions open. Both changed Markdown files and the five-file publication-base overlay passed GitHub math rendering. The research-wide documentation scan had 249 lines of diagnostics, none in this problem directory. Neither Lean verification nor independent review claimed.

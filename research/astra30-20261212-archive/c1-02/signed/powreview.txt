@@ -1,0 +1,27 @@
+## Exact formula and lifting
+
+The [old uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/7fed95ba6234cd1f1cd479a00c00cf2c66f33fa1/research/grekos-group-orders/uniform.md) used an incidence bound and lost a logarithmic term. The [earlier exact result](https://github.com/1337isnot1337/solved-conjectures/blob/7fed95ba6234cd1f1cd479a00c00cf2c66f33fa1/research/grekos-group-orders/sharp.md) used a common summand but required $`p=2`$ or $`p\ge h-2`$. The [new proof](sharp.md) removes that restriction. I rechecked the two primary statements, searches for exact orders, elementary abelian groups and deletion in translatable semigroups, the issue and PR records, and the two catalogues through main `8b9b4119d` and research `c8ad9dba4`. I found no other matching resolution. Issues 1575, 1597 and 1620 concern the one-sided order. The present proof uses their work as follows.
+
+1. **Groups.** A proper drop in cardinality along a chain of integral dilates produces an infinite prime-field quotient. In its basis one can reserve infinitely many generators for the kernel. The construction fixes the countable family of marks before the first step and uses only finitely many other dimensions per step. A finite representation in the limit appears at a finite stage. Only one missed value per mark is needed because of the infinite kernel.
+2. **Collision.** On the last block with different coefficients, nonzero differences are constant. The two orientations can have different length budgets. When the residue is one, the old expression for the block sum saves $`p`$ positions per repeated negative term. The positive expression for $`y`$ rules out a deficit of exactly one at any coordinate. Both facts are needed to control the cost of turning the equality into a representation. In the tight case with no block member left over, all negative terms must be marks. Independence of $`y`$ from them supplies a surviving unmarked summand.
+3. **Two copies.** At three, the short-word condition is applied after reduction, so it gives multiplicities modulo three even if some old terms coincide. At larger primes a short two-copy obstruction costs too many distinct atoms to have a nonconstant pair of coefficient lists. The edge case $`t=0`$ uses the unequal coefficients one and two. The check on new atoms also covers the equality case $`p=5,H=2`$.
+4. **Non-groups.** The [reduction](uniform.md) uses [Proposition 32 of the preprint](https://arxiv.org/abs/2002.03919v3), the [prescribed-order theorem](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth) and the [order-three theorem](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order). For the latter I checked the addition of a mark, the selection of the prime and the class, and the cases in the last coverage repair. The extra exclusions on the new tail class are finite before the prime is chosen. For general orders, every covering row has ordinary terms. Both arguments yield an unmarked term for the finite group coordinate at no extra cost. The [sharp upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) is credited above.
+
+### Finite checks of the new argument
+
+Run `python3 -I -B check_vector.py`. The [length check](check_vector.py) runs over $`2\le H\le24`$ and primes $`3,5,7,11,13`$. It uses the positive-word length test to generate 284 possible forced block parameters. Eight feasible patterns with residue other than $`\pm1`$ are excluded by direct modular division. Of 639,610 residue-one budgets checked, 20,397 reach the bound, each forcing equality in the earlier length test. These counts concern the inequalities alone.
+
+Run `python3 -I -B check_sharp.py`. The [stage check](check_sharp.py) enumerates actual reduced words. For each sum through length $`H`$ it intersects the supports of all its words. Two such sums test the deletion condition through length $`2H`$ since any word can be split in halves. In odd characteristic the check includes **every** nonzero atom. For collisions it records the two shortest distinct words by length, counting ties, and the least cost of a word with an unmarked term, allowing zero padding.
+
+| Prime and order | Block lengths | Distinct sums through $`H`$ at last stage | Collision counts at last stage, by increasing $`t`$ |
+| --- | --- | ---: | --- |
+| 2, 5 | 5 | 562 | Not applicable |
+| 7, 3 | 3 | 36 | 0 |
+| 3, 2 | 2 | 6 | 0 |
+| 3, 5 | 4, 4 | 1,649 | 15 |
+| 3, 6 | 4, 4 | 7,161 | 41, 12 |
+| 5, 3 | 2 | 21 | 0 |
+| 5, 7 | 6 | 7,891 | 7 |
+| 5, 8 | 6 | 30,958 | 8, 1 |
+
+In the second stage at $`p=3,h=6`$, the moved atom is unmarked. Two additional calls to the same `test` function on 12 December 2026 were `test(3, 9, 6, [(0, [1, 1, 2, 2, 3, 4, 5])])` and `test(7, 10, 4, [(0, [1]*6 + [2, 3])])`. The first gave block length six, 98,721 distinct sums and collision counts 1,575, 880 and 176. The second gave block length eight, 496,045 distinct sums and collision counts 10 and 1. All checks passed. They give examples only, with no role in the proof.

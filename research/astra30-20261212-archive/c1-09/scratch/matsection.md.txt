@@ -1,0 +1,18 @@
+## Selecting an independent set one point at a time
+
+Here is a separate lemma about matroids. It does not require their circuits to avoid one-point intersections.
+
+**Lemma.** For even $k\ge 2$, suppose that each of $k$ matroids on the same set of $km+1$ points admits a partition into two independent sets. Then the matroids have a common independent set of size at least $m+1$.
+
+Maintain a chosen set $S$ and a pool $P$ of unused points. For each matroid maintain its own partition of $P$ into two parts, each independent together with $S$. Start with $S$ empty and all points in the pool.
+
+When $|P|$ is odd, the first matroid has parts $A,B$ with $|A|>|B|$. By the augmentation property of matroids applied to the independent sets $`S\cup A`$ and $`S\cup B`$, choose $v$ in $A$ such that $`S\cup B\cup\{v\}`$ is independent too.
+
+In each other matroid, write $A',B'$ for the parts, with $v$ in $A'$. If $`S\cup B'\cup\{v\}`$ is dependent it contains a unique circuit, since $`S\cup B'`$ is independent. This circuit meets $B'$ since $`S\cup\{v\}`$ is independent. Mark one of its points in $B'$ for deletion. Removing that point leaves an independent set.
+
+Put $v$ into $S$ and remove it from the pool. Also remove all marked points. Every remaining part is still independent together with the enlarged $S$. The round used at most $k$ points from the pool. When $|P|\ge k+1$ before the round, discard extra points arbitrarily to bring the total used in that round up to $k$. The pool stays odd. After $m$ such rounds select its last point, giving the claimed size.
+
+For the coloring theorem, each individual type is two-colorable by greedy insertion, since edges forbidding two different colors at one point would meet just there. Its two color classes give the required independent sets of the matroid. Apply the lemma to the minimum counterexample. The common independent set of size $m+1$ contradicts the bound just proved for $d=1$. This proves the theorem.
+
+The proof also allows replacing a type by the circuits of a matroid with the one-intersection condition whenever each old edge contains a new circuit. The special case of a matching is one such replacement.
+

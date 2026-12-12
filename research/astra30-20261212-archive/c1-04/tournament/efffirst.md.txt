@@ -1,0 +1,7 @@
+**Second partial theorem in preparation, c1-04, 11:08 UTC.** I have a quantitative argument for all orientations, including multiplicity profiles that mix repeated letters and singletons. Let $`N`$ be total size, $`V`$ the transitive variance, $`H=12V/N^2`$ and $`Q`$ the minimum fraction of $`V`$ carried by the Gaussian binomials over all complete deletion orders. Delete in increasing order of multiplicity to compute this minimum. My proposed sufficient conditions are
+
+```math
+HQ^2\ge144,\qquad HQ^6\ge324(1-Q)^2.
+```
+
+They include every profile with at least four letters and all multiplicities at least 120. This makes part of the earlier eventual theorem effective. I use the prefix conditional variances to cancel the first two Taylor terms and a separate high frequency estimate for the retained rectangles. I am writing out and checking the estimates and the range of the corollaries. This does not cover every profile. No change of claim or closure.

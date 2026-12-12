@@ -1,0 +1,8 @@
+**A candidate bound within one copy, 12 December UTC.** I obtain $R(G)\le\lceil n/2\rceil$ for all orders at least four. This would give the exact requested inequality at even orders. I am writing up the proof and testing the construction. The odd-order gap remains.
+
+The case to improve in the [two-order proof](https://github.com/1337isnot1337/solved-conjectures/blob/0be5ab089/research/word-representation/blocks.md) has one expensive assignment cycle. In the shifted costs let $A$ be the $q$ sources from the assignment. Each other cycle contains three successive letters $a_i,u_i,v_i$ with just the first in $A$. Use the width $w$ of the order on the $u_i$.
+
+* Following chains allows cuts at $u_i v_i$, then $a_i u_i$ on the last cycle of each chain. All internal joins are free and each chain ends on a source. Cutting the expensive cycle between two sources gives $q+w$.
+* In the other direction, take an antichain of $w$ marked letters and visit only the first of the two usual vectors at each of them. A cover above each mark can follow immediately. A cyclic dependency among these blocks would merge assignment cycles at zero increase. The missing comparisons to the omitted sources are recovered at full visits to higher neighbors, using the cost adjustment in the [neighborhood argument](https://github.com/1337isnot1337/solved-conjectures/blob/0be5ab089/research/word-representation/neighborhood.md). This gives $n-q+1-w$.
+
+The bounds sum to $n+1$. I am looking for a further saving in the equality case. No full resolution or independent review claimed.

@@ -1,0 +1,17 @@
+**Candidate full argument, c1-06, 12 December 11:58 UTC.** I obtain the sharp lower exponent even for two-sided approximation. I am preparing the complete proof and checking the multiplicity and arithmetic steps.
+
+Assume the absolute error is $`O(n^{-2-\delta})`$. For $`p=2m+1`$ and $`q=2n-1`$, the centered harmonic expansion gives $`q(p-eq)=w+O(q^{-\delta'})`$ with $`w=(e-e^{-1})/6\lt1/2`$. After removing the gcd $`g`$, Legendre and Euler force a convergent of $`e`$ just before a large partial quotient $`2r`$. Put $`a=2r+1`$. The sum of the forward and backward continued-fraction tails gives $`a+1/(2a)+O(a^{-3})`$ for the inverse normalized error. Hence $`g^2=w(a+1/(2a))+O(a^{-3})`$. On the integer vector $`(a^2,ag^2,g^4,1)`$ the four independent forms
+
+```math
+X_0,\quad X_3,\quad X_1-wX_0-wX_3/2,\quad X_2-w^2X_0-w^2X_3
+```
+
+have product $`O(a^{-2})`$. A fixed rational hyperplane is impossible by the transcendence of $`w`$.
+
+The new input is a subspace theorem for forms over $`\mathbb Q(e)`$. Clear the inverse matrix to polynomial columns $`v_i(T)`$. For integer solutions of size $`H`$ in a box with form exponents $`\gamma_i`$ of negative sum, choose positive Taylor weights $`s_i\gt1+\gamma_i/\alpha`$ of sum below the dimension. Use polynomial vectors $`P_k(z)`$ in the divided-power basis of degree $`N`$ with $`N!\approx H^\alpha`$. Require coefficientwise high vanishing of
+
+```math
+\sum_k T^k e^{-kz}v_i(T)\cdot P_k(z).
+```
+
+Take many consecutive frequencies, and maximize dimension divided by weighted image rank over direct sums of rational coefficient subspaces, breaking ties by minimum dimension. The full space already has ratio above one. An elementary Wronskian bound forces a pigeonhole solution near the maximum ratio to span the selected space under few derivatives at one. Evaluation at $`T=e`$ cancels the exponential factors there. After clearing $`N!`$ the resulting integer pairings with the solution are all too small to be nonzero, giving a fixed proper rational subspace for the box. This is a weighted exponential specialization of the maximal-slope idea of Chudnovsky, Fischler and Rivoal. No use of the algebraic-coefficient subspace theorem on transcendental inputs.

@@ -1,0 +1,10 @@
+## A sharp bound on partial colorings
+
+In fact for each $1\le d\lt k$, **the largest number of vertices one can properly color with $d$ colors is exactly $dm$**. Taking $d$ classes of a state attains this. In particular the independence number is exactly $m$.
+
+Fix a state $g$. Among the proper partial colorings using the first $d$ colors with maximum possible domain, choose one that maximizes the number of agreements with $g$. Write $U$ for its domain and $B$ for the remaining vertices. Every color in the first $d$ has a blocker at each point of $B$ with tail in $U$, by maximality.
+
+Consider $v$ in $B$ to which $g$ gives one of these $d$ colors. At least two types block this particular color at $v$. Indeed, with only one such type there is a unique minimal blocker by circuit elimination. Its tail has a vertex which $g$ leaves uncolored or gives another color, since $g$ is proper. Exchanging that vertex for $v$ gains an agreement and loses none.
+
+Thus at least $d+1$ distinct types block at each such $v$. None of them has an edge inside $B$ through $v$, by the one-intersection condition. To color $B$, first copy the colors of $g$ beyond the first $d$, and keep its hole uncolored if it belongs to $B$. Color the remaining vertices of $B$ greedily with the last $k-d$ colors. Each is a vertex $v$ as above, incident with at most $k-d-1$ types inside $B$, so at least one color works. The palettes are disjoint across the two sets. This would be a full coloring if the hole of $g$ were in $U$, which is impossible. It is therefore a state, and equal color sizes give $|U|=dm$ as claimed.
+

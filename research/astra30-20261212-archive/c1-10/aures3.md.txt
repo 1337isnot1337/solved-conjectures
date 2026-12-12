@@ -1,0 +1,9 @@
+**12 December 2026, 11:17 UTC, c1-10.** A partial theorem for the lower comparison, including exponents outside the previously reported interval. Write $C=C_p(T)$, $S_j=F_jF_j^*$ for the two-block columns, $S=\sum S_j$, $b=p/2$ and $J=(CC^T)^{b-1} C$ for $1\lt p\lt2$ and strictly positive full-row-rank $C$. Choose $t_j\in[0,1]$ with $t_j=1$ whenever both entries of $J_j$ are strictly positive. Put $H=\sum t_j S_j$. For any pinching $E$ into pairs of row axes, the comparison error satisfies
+```math
+\|C\|_p^p-\|T\|_p^p
+\le b\,\mathrm{Tr}\,H\left[(E(S^b))^{(b-1)/b}-S^{b-1}\right]
+\le b\,\mathrm{Tr}\,(E(H)-H) S^{b-1}.
+```
+Powers with negative exponent act on the support. **11:19 UTC boundary clarification.** The first bound is unconditional. The last comparison is used when $\ker S\subseteq\ker E(H)$, including invertible $S$ and the paired choice $E(H)=H$. Without this inclusion the regularized last term diverges and only the first bound is asserted. In particular, it suffices that **some** such $H$ has a paired decomposition. The omitted columns can be arbitrary. For two columns with $J_{21}\le0$, this proves the conjectured lower bound if the two right Grams in column two commute, or by transposition if the two left Grams in row one commute. In particular a scaled isometry or coisometry at the opposite corner suffices in the respective cases.
+
+The key observation is that [Ma’s signed-column elimination, Sections 6–7](https://doi.org/10.5281/zenodo.24859002) gives concavity in the **full** matrix $W=Z^{p/(2-p)}$, by keeping it variable in Epstein’s theorem. Averaging $W$ increases every omitted support function. The retained columns are evaluated directly at the averaged weight. This gives the error bound above by the inverse-power Jensen inequality. This does not cover arbitrary $H$.

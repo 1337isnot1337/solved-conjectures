@@ -1,0 +1,10 @@
+**A joint asymptotic bound for arbitrary coordinates.** [Proof and finite inequalities](https://github.com/1337isnot1337/solved-conjectures/blob/0d75188dcde5dba473cf978ada5030f9bb2d5fd2/research/kusner-l1/joint.md). With natural logarithms,
+
+```math
+\limsup_{d\to\infty}\frac{e(\ell_1^d)}{d\log d}
+\le \frac{1+\sqrt5}{8}.
+```
+
+Testing the coordinate chains separately gives 1/2. The joint estimate gives about 0.40451. On vectors supported on at most a little under the square root of the number of points, one can undo the centering of all small cuts with small total error. The resulting matrices are entrywise nonnegative. For each chain, charge its budget for the diagonals of all the other chains, and then use the chain bound with the remaining individual weights. This is where the improvement enters.
+
+I checked the proof and the normalization by hand. The modified files and their GitHub rendering passed, the GitHub blobs matched, and the complete documentation run returned the same 242 unrelated diagnostics. There is no computational premise, independent review or Lean. A separate exploratory search with two cyclic orbits and a fixed point returned only approximate fits. I am continuing on the gap to 2d.

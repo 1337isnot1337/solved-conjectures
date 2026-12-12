@@ -1,0 +1,6 @@
+s=open('lift.cpp').read().replace('np("plus.npy",W,N)','np("core.npy",W,N)')
+s=s.replace('t*=','t*=')
+s=s.replace('target[q]=mode==0?(k>0):mode==1?(k2>0):0;', 'target[q]=k?1.:(k2?.008:0.);')
+s=s.replace('if(argc>4)np', 'for(int i=0;i<F;i++) if(W[i/30])gain[i]=0;\n if(argc>4)np')
+s=s.replace('double step=.0006','double step=.0006')
+open('core.cpp','w').write(s)

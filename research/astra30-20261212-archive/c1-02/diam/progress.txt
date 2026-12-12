@@ -1,0 +1,5 @@
+## An obstruction to consecutive orders in Section 5
+
+For a prime $`p`$ and three-element bases, the minimum possible order can be isolated. A quadratic norm condition on the two-step diameter predicts a gap. The direct computation on all normalized bases gives smallest two orders 16 and 18 at 107, and 40 and 42 at 587. At 13,463 and 1,072,811 explicit steps attain the universal lower bound, and a test for representation by $`x^2-xy+y^2`$ rules out the next two and three orders, respectively.
+
+I have a written argument aiming at $`\gg X^{3/4}/\log X`$ primes per dyadic interval with a gap of length $`\gg(\log p)^{1/4}`$. It uses an angular second moment for real quadratic Hecke characters, subconvexity and a sieve on all shifts. I am checking the argument before attaching this supplement to #1808. It is independent of the proof of Conjecture 1.3 already in that PR.

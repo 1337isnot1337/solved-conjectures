@@ -1,0 +1,24 @@
+## 5. A consequence for finite orders
+
+Let $§X§$ tend to infinity. For each $§X§$, order two disjoint subsets
+of $§[1,X]§$ avoiding the same progressions, with total reciprocal
+weight $§o(\log X)§$ omitted. For **every** nondecreasing function
+$§g:(0,\infty)\to[0,\infty)§$ tending to infinity,
+
+§§§math
+\frac1{\log X}\sum_{n\text{ covered}}\frac{g(p(n)/n)}{n}
+\longrightarrow\infty .
+§§§
+
+Indeed if the expression were bounded by $§K§$ along a sequence,
+the bad terms in Section 1 with $§p(n)>L_i n§$ would have reciprocal
+weight at most $§K\log X/g(L_i)§$. Choose $§L_i§$ large enough to give
+the required dyadic averages, allowing a factor $§2§$ for dyadic
+normalization and a margin for the omitted terms. For any fixed
+$§j§$ and all sufficiently large $§X§$ in the sequence the same finite
+union bound gives (2), restricting to complete dyadic blocks.
+Discarding a fixed number of blocks at either end accommodates every
+shift for $§i\le j§$ and permits $§k_j\to\infty§$. Only the array
+chosen for level $§j§$ is used there. Sections 2–4 apply without any
+compatibility between arrays, giving a contradiction.
+

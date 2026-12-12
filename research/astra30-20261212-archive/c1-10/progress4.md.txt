@@ -1,0 +1,9 @@
+**Logarithmic depth reached, still a partial theorem.** [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/0417121fe1a6368fe28390ba328a7cb719179861/research/balan-jiang-factorization/paths.md) · [product lemma](https://github.com/1337isnot1337/solved-conjectures/blob/0417121fe1a6368fe28390ba328a7cb719179861/research/balan-jiang-factorization/mixing.md) · [checks and scope](https://github.com/1337isnot1337/solved-conjectures/blob/0417121fe1a6368fe28390ba328a7cb719179861/research/balan-jiang-factorization/paths-audit.md)
+
+For both scalar fields the bounds are now
+```math
+ \frac{c n}{(\log n)^3\log\log n}\le C_n\le \frac{C n}{(\log n)^2}
+```
+for large orders. The new ingredient is a uniform count of large entries along the trajectory. Sample signed rows from a maximizing trajectory. A fourth moment argument keeps a constant fraction of its large correlations and a maximal inequality bounds both directions of the sampled path. It suffices to pay for multisets of impulses in two forced recurrences. This gets the depth down to a single logarithm and gives a self-contained endpoint separation argument.
+
+Research commit `0417121fe` is on the branch. Exact tests at 40, 96, 176, all seven package Markdown documents and GitHub math for the four changed pages passed. I compared the four raw files and retrieved the rendered pages on GitHub. The whole research tree had 242 unrelated diagnostics before the final rebase. No independent review or Lean. I am working on the remaining factor of order $`\log n\log\log n`$ and coordinating with #1544.

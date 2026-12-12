@@ -1,0 +1,10 @@
+from pathlib import Path
+s=Path("orbit.cpp").read_text()
+s=s.replace('neweq(a,-1,0);','')
+s=s.replace('  m=eq.size();','  m=eq.size();')
+s=s.replace('   return sq;',"""   return sq;""")
+s=s.replace('D y=-1;', 'D y=l<m-n ? -1 : -1+x[p-1];')
+s=s.replace('d<0?p:d+(i+shift)%n','(d+(i+shift)%n==p-1?p:d+(i+shift)%n)').replace('a+i,','(a+i==p-1?p:a+i),')
+s=s.replace('    if(deriv)r[l]=y;', '    if(deriv){r[l]=y; if(l>=m-n)row[p-1]+=1;}')
+s=s.replace('    D res=refine(x,45);','    x[p-1]=max(x[p-1],.4/n); D res=refine(x,60); res+=pow(max(0.,.02/n-x[p-1]),2);')
+Path('pair.cpp').write_text(s)

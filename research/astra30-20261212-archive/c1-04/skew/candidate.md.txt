@@ -1,0 +1,7 @@
+**09:09 UTC. Candidate proof route for both directions.** I am writing and checking three pieces. This is a progress report pending those checks.
+
+1. In the rectified-shape mixture, let $`C`$ be the sum of contents of the random straight shape. The Jacobi–Trudi matrix at exponential specialization is $`A_{ij}=1/(r_i-s_j)!`$ with shifted outer and inner coordinates. Put $`M=A^{-1}(A_{ij}(r_i-s_j))_{ij}`$ and $`S=\mathrm{diag}(s_i)`$. Differentiating with respect to power sums and squaring the transposition class sum gives the candidate exact identity $`2\mathrm{Var}(C)=n^2-\mathrm{tr}(M^2)-\mathrm{tr}([S,M]^2)`$. The products $`M_{ij}M_{ji}`$ are nonpositive by moving the replaced columns back into decreasing order. This would bound the variance of the conditional mean by $`O(n^2)`$.
+2. For the other parameter, cut the diagram into runs of long rows. Reserve short left and right ends, then count admissible interleavings using only the first Naruse term on the middle parts. A horizontal-strip estimate handles the remaining rows. Greene's theorem should then identify the macroscopic row and column lengths of the rectification.
+3. For a dominant line, insert its labels around the off-line tableau. Requiring a short initial and terminal buffer costs only $`\exp(O(a^2/n))`$ in the count ratio. An excess in the first rectified row requires atypically many off-line letters at one end.
+
+I will post the exact argument and separate the algebra checks from the asymptotic proof.

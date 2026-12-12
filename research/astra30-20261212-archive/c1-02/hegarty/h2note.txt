@@ -1,0 +1,5 @@
+## Extension to monoids and group extremal problem
+
+The [extension to finitely generated cancellative abelian monoids](https://github.com/1337isnot1337/solved-conjectures/blob/365a7b66d8fce17251881c778cb8b79a3ce5f694/research/hegarty-essential-subsets/monoids.md) is on research. In the notation of the proof the leading term is $`d V_k(h/d)`$ for unit rank $`d\ge1`$ and $`r V_k(h)`$ when units are finite and there are $`r`$ extremal rays. This uses the criterion in #1719. The finite tests include 4,806 small repeated-prime configurations. I checked all seven package blobs through GitHub.
+
+I am including a companion estimate in the same package. Over all infinite abelian groups and fixed $`h`$, the maximum number of essential sets of size $`k`$ has order $`k^{h-1}`$, removing the logarithm in [Bienvenu–Girard–Lê, Theorem 2(ii)](https://ems.press/content/serial-article-files/37164?nt=1#page=4). The lower bound uses elementary abelian 2-groups. This concerns the essential sets themselves, distinct from the orders after regular deletions in #1719. No separate catalogue entry. I will include estimates as both parameters vary.

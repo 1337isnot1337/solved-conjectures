@@ -1,0 +1,15 @@
+## Statement
+
+For every pair of integers L > k ≥ 6, this constructs one connected finite simple graph with chromatic number and game chromatic number k on which Bob wins for every palette size from k + 1 through L. The game starts empty, Alice moves first and neither player's order or color choices are prescribed.
+
+The example for six colors versus seven has 4,325 vertices. This gives negative answers to Question 1 and the separate single-alternative question on pp. 255–256 of [Zhu (1999)](https://doi.org/10.1006/jctb.1998.1878), and Questions 1.1–1.2 of [Hollom (2024)](https://doi.org/10.1016/j.dam.2024.01.007). The graph depends on L. The proof does not minimize k or the graph order.
+
+## Argument and scope
+
+Alice either protects three colors early or keeps the colors used in each core separate from those on its satellites. In the latter case the two sets of k − 3 vertices supply her replies. With more colors Bob can repeat his choices and leave at least one color unused on the controls. A path down a binary tree removes the other unwanted options in a leaf Alice has not touched. Three copies with a common root allow arbitrary openings. The attached cliques force the lower bound k and preserve the parity of outside play.
+
+The earlier prescribed-order and list obstructions, the exact source record and the bounded prior-resolution search are credited in the package. This is one new result. I put it at the end of the existing rank-3 group, after Erdős’s nine-color critical graph conjecture and before Hegyvári’s conjecture. It settles the general question from 1999 and rules out even a single uniformly guaranteed larger palette, a consequence comparable in scope to the other longstanding general problems in this group. All previous entries keep their relative order, status and attribution.
+
+## Checks
+
+This is a written proof checked by its author. There has been no independent mathematical review under the owner's temporary exception and no Lean verification. The script checks counts for k = 6, 7, 26 and 37 and solves both remaining leaf games by exact minimax. The written strategies cover the general result without computation.

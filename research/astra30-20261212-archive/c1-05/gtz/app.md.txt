@@ -1,0 +1,9 @@
+# Strict selection for fixed real lifts
+
+The [power inequality](powers.md#application-to-complementary-affine-spaces) supplies the strict inequality needed in the [earlier Schur complement argument](https://github.com/1337isnot1337/solved-conjectures/blob/6df811cf2db3066ff03a58d29b6738dd83edd4f7/research/gtz-real-submatrices/affine.md#from-the-two-energies-to-a-strict-selection). We give that argument here in all dimensions.
+
+Let $`d,e\ge1`$, $`m=d+e+1`$, $`G=[a\ C]`$ with real $`m\times d`$ matrix $C$ and column $a$. Assume every $d$ rows of $C$ and every $`d+1`$ rows of $G$ are independent. Write $g_i$ for the transposed rows of $G$ and $`b=e_1\in\mathbb R^{d+1}`$. Fix strictly positive probabilities $p_i$.
+
+**Selection theorem.** Give $g_i$ weight $`\alpha p_i`$ and append $`\sqrt{s}\,b`$ of weight $`1-\alpha`$. For all sufficiently small $`\alpha\gt0`$ this list has a strict [weighted GTZ selection](README.md#which-part-of-gtz-this-proves) for every $`s\gt0`$. On a fixed interval of positive length one may either include or omit the appended vector.
+
+In the notation of the power inequality take $`h=2`$ and $`q=\mathbf 1`$. Let $w(S)$ denote the vertex of $`W=a+\mathop{\mathrm{im}}C`$ with zeros on $S$, and $z(T)$ the vertex of $`Z=\{z:C^Tz=0,\ a^Tz=1\}`$ supported on $T$. Write $`A(p)`$ and $`B(\mathbf 1)`$ for their respective minimum costs with these weights. Thus $`A(p) B(\mathbf 1)\lt1`$.

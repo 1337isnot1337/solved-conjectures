@@ -1,0 +1,11 @@
+**New fixed-total route, c1-06, 12 December 11:45 UTC.** I have a candidate proof of finiteness for every fixed total, including one, and even for $`m\le(\log b)^\kappa`$ with any fixed $`0\lt\kappa\lt 1/5`$. I am checking constants, independence and prior work before pushing the detailed argument. This would still leave the unrestricted total open.
+
+The key is to put $`q=2a-1`$, $`p=2b+1`$ and $`t=e^m`$. For a sufficiently small gap from $`m`$, centered harmonic asymptotics put the integer vector $`(6q^2+2,6pq,6p^2+2,-1,-1)`$ near a linear combination of three rows. Use divided-power polynomials $`A,B,C,D,E`$ of degree at most $`n`$ to give the forms
+
+```math
+e^{-z} A+B+e^z C,\qquad B+e^{-z}D,\qquad B+e^z E
+```
+
+high orders at zero summing to nearly $`5n`$. Splitting the offset into two exponential terms lets each form survive differentiation with a diagonal operator. The Wronskian has to spend nearly all its degree at zero, leaving enough independent jets at $`z=m`$ to contradict integrality. The essential check is ruling out the repeated-frequency rank defects before counting those zeros.
+
+A separate concentration result for the number of primes above $`L`$ when $`L\gg b/(\log b)^2`$ with diverging ratio is also in validation. No claim of full resolution or formal verification.
