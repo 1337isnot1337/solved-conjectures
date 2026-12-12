@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The exponent for dense iterated sumsets
+
+[Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
