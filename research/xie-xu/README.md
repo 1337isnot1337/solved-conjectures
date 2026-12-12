@@ -2,7 +2,7 @@
 
 ## Partial results, 12 December 2026
 
-[Issue 206](https://github.com/1337isnot1337/solved-conjectures/issues/206) remains open. The [marginal reduction](marginals.md) gives necessary conditions for a minimum-order weighted counterexample. The [grouped construction](groups.md) proves the numerical inequalities in an unbounded-rank family, including examples outside both the two-matroid intersection theorem and the conditional antipodal-pairs criterion. Its [coefficient check](group_check.py) uses exact integer arithmetic. These are research results without Lean verification or independent review.
+[Issue 206](https://github.com/1337isnot1337/solved-conjectures/issues/206) remains open. The [marginal reduction](marginals.md) gives necessary conditions for a minimum-order weighted counterexample. The [two-marker reduction](two-markers.md) shows that such a system has at most one forbidden pair and describes all possible limiting weight regimes. The [grouped construction](groups.md) proves the numerical inequalities in an unbounded-rank family, including examples outside both the two-matroid intersection theorem and the conditional antipodal-pairs criterion. Its [coefficient check](group_check.py) uses exact integer arithmetic. These are research results without Lean verification or independent review.
 
 ## Archived checkpoint, 21 November 2026
 
