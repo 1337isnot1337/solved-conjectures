@@ -5,7 +5,7 @@
 For a quadratic almost perfect nonlinear (APN) map $`F:\mathbb F_2^{2m}\to\mathbb F_2^{2m}`$, let $`N_F`$ consist of the nonzero linear functionals $`b`$ for which $`b\circ F`$ is not bent. Here a bent Boolean function has all Walsh coefficients of absolute value $`2^m`$. For every $`m\ge2`$, with an absolute $`c>0`$, we obtain
 
 ```math
-|N_F|\ge c\, 2^m\sqrt{\frac{m}{\log(2m)}}.
+|N_F|\ge c\,m2^m.
 ```
 
 In particular, the ratio of the minimum count to the square root of the input size tends to infinity. This answers the asymptotic question in [#1761](https://github.com/1337isnot1337/solved-conjectures/issues/1761).
@@ -14,10 +14,10 @@ In particular, the ratio of the minimum count to the square root of the input si
 
 ## Argument
 
-A small number of non-bent masks would force many of their polar forms to have radicals of nearly half the input dimension. The mask set, with zero included, is the support of a binary polynomial of degree at most $`m`$. Slicing that support by random linear equations forces the large radicals to occur densely on an affine flat. In that flat the disjointness of the radicals makes a family of matrices close to projections. Their products give incompatible estimates for the rank of an alternating form.
+A small number of non-bent masks would force many of their polar forms to have radicals of nearly half the input dimension. The mask set, with zero included, is the support of a binary polynomial of degree at most $`m`$. Slicing that support by random linear equations forces the large radicals to occur densely on an affine flat. In that flat the disjointness of the radicals makes a family of matrices close to projections. Counting equal images along edges of a graph gives incompatible estimates for the rank of an alternating form. The linear factor in the bound uses [Chen and Ye, Theorem 1.1](https://arxiv.org/pdf/2611.30721v1#page=2). Section 5 of the matrix argument gives a factor of $`m/\log(2m)`$ using an elementary substitute for this step.
 
 1. [Proof of the bound and the additive energy estimate](PROOF.md)
-2. [Matrix lemma, including the extension from a dense set to its span](MATRICES.md)
+2. [Matrix lemma and a variant with an elementary matrix step](MATRICES.md)
 3. [Sources, scope and verification record](REVIEW.md)
 4. [Finite cross-checks](check.py)
 

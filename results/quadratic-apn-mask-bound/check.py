@@ -59,7 +59,7 @@ def projections():
             assert compose(p, p) == p
             projections.append(p)
     assert len(projections) == 20
-    checks = closed = 0
+    checks = closed = edges = 0
     for p in projections:
         shifts = {add(p, q) for q in projections}
         for u in shifts:
@@ -71,13 +71,22 @@ def projections():
                 if add(u, w) in shifts:
                     assert commute
                     closed += 1
+                if commute and rank(add(u, w)) == 4:
+                    # An edge with invertible difference separates every
+                    # nonzero vector in the first block, as in (5).
+                    edges += 1
+                    other = compose(w, w)
+                    for x in range(1, 16):
+                        if not action(p, x):
+                            assert action(diag, x) != action(other, x)
                 if commute:
                     for x in range(16):
                         if not action(p, x):
                             y = action(j, action(diag, x))
                             assert (y & action(w, x)).bit_count() % 2 == 0
-    assert 0 < closed < checks
-    print("Normalized projection triples, closed shifts:", checks, closed)
+    assert 0 < closed < checks and edges > 0
+    print("Normalized projection triples, closed shifts, ordered edges:",
+          checks, closed, edges)
 
 
 def gold(n, modulus):
