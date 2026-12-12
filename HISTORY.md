@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Erdős’s spanning hypercube problem
+
+The [written proof](results/erdos-1035-spanning-hypercube/proof.md) answers [Erdős 1035](https://www.erdosproblems.com/1035) affirmatively. It gives an absolute density threshold for spanning cubes via a balanced bipartite embedding theorem. The [author audit](results/erdos-1035-spanning-hypercube/audit.md) includes supplementary finite checks. There is no independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
