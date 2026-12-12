@@ -148,3 +148,39 @@ and each resulting component has order at most $`C_2 M^{C_2\delta}`$, enlarging 
 ```
 
 This is the required invariant at the next scale. At the stopping scale $`M`$ we have $`M\le K`$ and, unless no step was taken, $`M>\sqrt K`$. Thus the number of deletions is bounded by $`n K^{-c/2}`$. Use the exponent $`c/2`$ in the theorem. For $`K`$ below the fixed large-scale threshold delete all vertices and increase the constant. This gives the assertion for every $`K`$. $`\square`$
+
+## 5. An edge bound with no smaller-obstruction alternative
+
+The bounded-degree version can keep track of exceptional vertices **additively**, even in a subgraph of a larger host. For comparison see EvanDashRust's [BoundedDegreeShoreReturns](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/BoundedDegreeShoreReturns.md), [TwoConnectedGeneralSocket](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/TwoConnectedGeneralSocket.md) and [SmallSeparatorConsequence](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/SmallSeparatorConsequence.md) for qualitative fragmentation arguments. Here it helps to split the large blocks themselves and count all incidences at cut vertices at once.
+
+Use the block-cut forest, with a block also for every bridge or isolated vertex. A leaf block means a block node of degree exactly one in this forest. Do not count a component consisting of a single block as a leaf.
+
+**Theorem E.** There are absolute constants $`c,C>0`$ such that the following holds for every finite simple dyadic-free graph $`H`$ of order $`n`$ and every integer $`K\ge1`$ with $`\Delta(H)\le K^c`$. Let $`b`$ count its vertices of degree at most two and $`l`$ its leaf blocks. There is a set of at most
+
+```math
+C(b+l+nK^{-c})
+```
+
+edges of $`H`$ whose removal leaves no component larger than $`K`$.
+
+In particular, if $`H`$ is any dyadic-free subgraph of a 2-connected graph of minimum degree three, the same estimate holds with $`b+l`$ replaced by the number $`p`$ of missing host incidences at vertices of $`H`$, adjusting $`C`$. Indeed, $`b\le p`$ and every leaf block has a missing incidence at a noncut vertex, since otherwise its attachment would disconnect the host. Those interiors are disjoint. The host may have dyadics and may have larger maximum degree.
+
+**Proof.** Take $`\delta>0`$ small enough that any 2-connected block of sufficiently large order $`m`$ with maximum degree at most $`m^\delta`$ and vertex expansion at least $`m^{-2\delta}`$ either contains a dyadic or has more than $`m/1000`$ vertices of degree two. This follows from [Theorem B](VARIABLE-EXPANSION-POLES.md) with $`r=m^{2\delta}`$, by choosing $`\delta`$ small enough that its interval has endpoint ratio at least two. Take $`c=\delta/2\lt 1/2`$. We may assume $`K`$ sufficiently large since deleting all edges costs at most $`An`$ by Liu and Montgomery.
+
+In any current block of order $`m>\sqrt K`$ with an edge cut of size less than $`m^{-\delta}`$ times the order of its smaller side, remove the cut edges. Recompute the blocks and repeat while possible. Every block with edges after a split is contained in an old block. Within the split block it is on one side of the cut. These facts follow, for example, because every new 2-connected subgraph is a 2-connected subgraph of the old graph, and old blocks meet in at most one vertex.
+
+For the cost, charge at most $`m^{-\delta}`$ per smaller-side vertex to any incident edge of the block, possibly one just removed. Each edge takes at most two charges at that operation. If it survives with a charge, its new block has order at most $`m/2`$. The charges over the lifetime of each edge therefore sum to $`O(K^{-\delta/2})`$ by a geometric series. The number $`k`$ of deleted edges is $`O(n K^{-\delta/2})`$.
+
+Call the resulting graph $`H'`$. A remaining block of order $`m>\sqrt K`$ has maximum degree at most $`K^c\le m^\delta`$ and vertex expansion at least $`m^{-\delta}/K^c\ge m^{-2\delta}`$. It is 2-connected. Thus the sum $`S`$ of the orders of these $`t`$ large blocks is at most 1000 times their total number of degree-two vertices, counted separately in each block.
+
+* Noncut vertices of degree two in these blocks number at most $`b+2k`$.
+* The new forest has at most $`l+2k`$ leaf blocks. For a leaf with no edge loss at any noncut vertex of that leaf, the same block was already a leaf. Indeed its interior still has only the attachment as a possible exit even in $`H`$, and the rest of its component beyond that attachment was already present in $`H`$. Each other leaf charges one distinct lost incidence.
+* In any forest the sum of the excesses $`\max\{0,d-2\}`$ is at most the number of leaves. Every cut-vertex node has degree at least two. The total number of cut-vertex incidences at the large blocks is therefore at most $`2t+l+2k`$.
+
+Consequently $`S\le1000(b+l+4k+2t)`$. Since $`t\le S/\sqrt K`$, the last term is absorbed for large $`K`$. Delete all edges in the large blocks at cost at most $`AS=O(b+l+k)`$.
+
+Every remaining block has order at most $`\sqrt K`$. In the new forest put weight one on each cut-vertex node and the number of noncut vertices in a block on its block node. Root the trees arbitrarily. While a tree has total weight greater than $`K`$, choose a deepest node whose current descendant subtree including itself has weight greater than $`K`$. Mark that node and remove its whole descendant subtree from further consideration. Each child subtree has weight at most $`K`$, so deleting just the marked nodes in the end leaves tree parts of weight at most $`K`$. At most $`n/K`$ nodes are marked.
+
+For a marked cut vertex delete all its incident edges, and for a marked block delete all its edges. This costs $`O(\sqrt K)`$ per node by the degree bound and the edge bound for dyadic-free graphs. Noncut vertices in a marked block and marked cut vertices become isolated. Every other surviving connected component is represented within a single remaining tree part, since a path through any deleted node would have to use one of the removed edges. Thus all orders are at most $`K`$. The final cost $`O(n/\sqrt K)`$ fits the claimed bound. $`\square`$
+
+**A consequence for the original question.** A connected dyadic-free graph of minimum degree three with a leaf block of order $`s`$ gives a graph of minimum degree three without a dyadic on at most $`2s`$ vertices. Only the attachment may have degree two in that block. If it does, join two copies at their attachments by a bridge. Hence in a least-order counterexample every leaf block has order at least half the original order and there are at most two for large order. For a bridgeless cubic graph there are no leaf blocks at all, since a cut vertex would need at least four incidences. In either case under the stated degree bound Theorem E gives $`O(nK^{-c})`$ deleted edges for $`1\le K\le n`$. This does not handle an arbitrary degree distribution.

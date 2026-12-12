@@ -186,6 +186,31 @@ def check_rigid():
     print("Rigid network checks", dict(counts))
 
 
+def check_leaf_blocks():
+    """Try every single edge loss in each connected atlas graph."""
+    tests = new_leaves = 0
+    for g in nx.graph_atlas_g():
+        if len(g) < 2 or not nx.is_connected(g):
+            continue
+        old = list(nx.biconnected_components(g))
+        old_cut = set(nx.articulation_points(g))
+        old_leaves = [b for b in old if len(b & old_cut) == 1]
+        for u, v in list(g.edges):
+            tests += 1
+            g.remove_edge(u, v)
+            blocks = list(nx.biconnected_components(g))
+            cuts = set(nx.articulation_points(g))
+            leaves = [b for b in blocks if len(b & cuts) == 1]
+            assert sum(max(0, len(b & cuts) - 2) for b in blocks) <= len(leaves)
+            assert len(leaves) <= len(old_leaves) + 2
+            for leaf in leaves:
+                if leaf not in old_leaves:
+                    new_leaves += 1
+                    assert (leaf - cuts) & {u, v}
+            g.add_edge(u, v)
+    print("Leaf block checks", tests, "edge losses,", new_leaves, "new leaves")
+
+
 def check_weighted():
     """Seek actual integer certificates for every edge off a shortest pair."""
     blocks = roots = forced = 0
@@ -243,6 +268,7 @@ if __name__ == "__main__":
     check_terminals()
     check_weighted()
     check_rigid()
+    check_leaf_blocks()
     graphs = [nx.random_regular_graph(3, 160, seed=i) for i in range(8)]
     graphs += [nx.path_graph(161), nx.barbell_graph(21, 110), nx.star_graph(159),
                nx.convert_node_labels_to_integers(nx.grid_2d_graph(12, 13))]
