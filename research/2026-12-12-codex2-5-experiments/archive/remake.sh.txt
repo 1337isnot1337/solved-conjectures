@@ -1,0 +1,34 @@
+: "${WK:?set WK to the historical temporary root}";export WK;export PATH="$WK/tools/bin:$PATH";export GOMAXPROCS=1;export MAIN="$WK/main-1648" PP=results/yan-peng-linear-perfection SMAIN="$WK/main-161" SS=results/blitvic-kammoun-steingrimsson-overlap-one D=research/2026-11-21-blitvic-kammoun-steingrimsson;
+set -eu
+for role in y s;do
+export ROLE=$role; if [ "$role" = y ];then p="$MAIN"; head=ca64069d8c6c14264958cad3c410ef8fc0c66389;else p="$SMAIN";head=bae11022635137823a4e4e22400d72c7f41095eb;fi
+cd "$p";  test "$(git rev-parse HEAD)" = "$head"
+if git merge-base --is-ancestor "$MERGE_BASE" HEAD;then echo already-current;continue;fi
+if [ ! -f "$(git rev-parse --git-path MERGE_HEAD)" ];then
+git -c rerere.enabled=false merge --no-commit --no-ff "$MERGE_BASE" >"$WK/port-$role.log" 2>&1 || { test -f "$(git rev-parse --git-path MERGE_HEAD)"; }
+fi
+if git diff --name-only --diff-filter=U|grep -vE '^(HISTORY.md|README.md|docs/lean-status.md)$'|grep .;then exit 23;fi
+if [ "$role" = s ] && git diff --name-only --diff-filter=U|grep -Fxq README.md;then exit 21;fi
+test "$(git rev-parse MERGE_HEAD)" = "$MERGE_BASE"
+if [ "$role" = y ];then
+python3 - <<'PY'
+from pathlib import Path
+import subprocess
+p=Path('docs/lean-status.md')
+s=subprocess.check_output(['git','show','MERGE_HEAD:'+str(p)],text=True)
+keep=[x for x in subprocess.check_output(['git','show','HEAD:'+str(p)],text=True).splitlines(True) if 'results/yan-peng-linear-perfection/' in x or 'results/yan-peng-disjoint-unions/' in x]
+assert len(keep)==2 and all(x not in s for x in keep)
+i=s.index('| Erdős’s nine-color critical graph conjecture |')
+p.write_text(s[:i]+''.join(keep)+s[i:])
+PY
+git add docs/lean-status.md
+fi
+python3 "$WK/port-catalogue.py"
+git add HISTORY.md README.md
+git diff --cached --check "$MERGE_BASE"
+git diff --cached --stat "$MERGE_BASE" |tail -3
+if [ "$role" = y ];then git diff --cached --exit-code HEAD -- "$PP" results/yan-peng-disjoint-unions;else git diff --cached --exit-code HEAD -- "$SS";fi
+if git diff --cached --name-only "$MERGE_BASE" |grep -vE '^([.]github/workflows/verify.yml|CONTENTS.md|HISTORY.md|README.md|docs/lean-status.md|docs/verification.md|scripts/build_site.py|site/search-aliases.json|results/yan-peng-(linear-perfection|disjoint-unions)/.*|results/blitvic-kammoun-steingrimsson-overlap-one/.*)$'|grep .;then exit 22;fi
+git commit -q -m "Keep the current December catalogue and apply the verified additions"
+git log -1 --format='%H %T %P' |tee "$WK/receipt-$role"; git status -sb|head -4
+done

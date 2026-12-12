@@ -1,0 +1,34 @@
+#!/bin/bash
+set -eu
+: "${WK:?set WK to the historical temporary root}";export WK;export PATH="$WK/tools/bin:$PATH";export GOMAXPROCS=1;export MAIN="$WK/main-1648" PP=results/yan-peng-linear-perfection SMAIN="$WK/main-161" SS=results/blitvic-kammoun-steingrimsson-overlap-one D=research/2026-11-21-blitvic-kammoun-steingrimsson;
+role=$1;mode=$2
+if [ "$role" = s ];then export MAIN="$SMAIN" PP="$SS";fi
+read -r EXPECTED TREE prev BASE < "$WK/receipt-$role"
+set -eu; cd "$MAIN"; id=$(git rev-parse --short=11 HEAD); export LOGDIR="$WK/$id"; mkdir -p "$LOGDIR"; test "$(git rev-parse HEAD)" = "$EXPECTED" ||exit 5; echo "Candidate $id";
+checkthis(){ local label=$1; shift; date -u >> "$LOGDIR/times"; echo "Starting $label" >> "$LOGDIR/times"; status=0; "$@" >"$LOGDIR/$label.out" 2>&1 || status=$?; echo "$status" > "$LOGDIR/$label.rc"; echo "Finished $label $status" >> "$LOGDIR/times"; echo "$label $status"; tail -4 "$LOGDIR/$label.out" | cut -c1-210; return $status; }
+
+case "$mode" in
+docs) checkthis docs python3 scripts/check_lean_docs.py ;;
+math) export MD_BASE_PATH="$PATH"; export PATH="$WK/md-api:$PATH"; source "$WK/pcache/enable.sh"; checkthis math python3 scripts/check_github_math.py --changed-since "$BASE" ;;
+build) source "$WK/pcache/enable.sh"
+export SC_PANDOC_TRACE="$LOGDIR/render.log"
+checkthis build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+checkthis site python3 scripts/check_site.py _site ;;
+tests)
+if [ "$role" = y ];then
+checkthis readme python3 scripts/check_readme_verification.py
+checkthis full python3 "$PP"/full_check.py
+checkthis exact python3 "$PP"/exact_check.py
+checkthis small python3 "$PP"/quadratic_check.py
+checkthis robust python3 "$PP"/robust_check.py
+checkthis union python3 results/yan-peng-disjoint-unions/check.py
+checkthis unit python3 scripts/test_build_site.py
+else
+checkthis readme python3 scripts/check_readme_verification.py
+checkthis six python3 -I -O -B "$PP"/check_six.py
+checkthis range python3 -I -O -B "$PP"/check_range.py
+checkthis tail python3 -I -O -B "$PP"/check_tail.py
+checkthis unit python3 scripts/test_build_site.py
+fi
+;;
+esac
