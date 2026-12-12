@@ -1,6 +1,6 @@
 # One coloring for every common difference
 
-[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md) · [Fixed step](FIXED-STEP.md) · [Orthogonality](ORTHOGONALITY.md)
+[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md) · [Fixed step](FIXED-STEP.md) · [Orthogonality](ORTHOGONALITY.md) · [Aligned blocks](BLOCKS.md)
 
 **Partial result.** The square-root endpoint of [Erdős problem 177](https://www.erdosproblems.com/177) remains open here. The entropy theorem determines when the discrepancy bound allows exponentially many colorings, up to a constant factor in the bound. A single coloring could still exist when the entropy is zero.
 
@@ -16,10 +16,11 @@ Write `D(d)` for the supremum of the absolute sum of the signs over finite arith
 ```
 
 - **Finite automata.** Every [automatic sign sequence](FIXED-STEP.md) has square-root or larger fluctuations in the length along some single fixed progression. Even if the allowed bound depends arbitrarily on the common difference, this rules out automatic sequences. Under the square-root bound on the difference, an admissible word's agreement rate with any fixed automatic sign sequence must approach one half [uniformly over shifts](ORTHOGONALITY.md).
+- **Aligned blocks.** For any fixed finite set of primes, the dimension of the span of aligned length-`M` blocks in an endpoint signing is at least a constant times `√M` whenever all prime factors of `M` belong to that set. The [proof](BLOCKS.md) also gives uniform orthogonality to sequences whose block dimension divided by `√M` tends to zero along such a subsequence. This includes changing substitutions of bounded alphabet size over those lengths.
 
 For example, `g(d) = √(d log(2d))` already forces zero entropy. Replacing the logarithm by its power `1 + ε` allows positive entropy for every positive `ε`. The theorem deals with uniform bounds on all progressions, including those with very large starting point.
 
-**Status.** Written partial theorems prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy, finite estimate and automatic-sequence obstructions are the contributions proposed here. The [author checks](CHECKS.md) include an [exact finite verifier](verify.py). No independent review, formal verification or external acceptance is claimed.
+**Status.** Written partial theorems prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy, finite estimate, automatic-sequence obstructions and aligned block theorem are the contributions proposed here. The [author checks](CHECKS.md) include an [exact finite verifier](verify.py). No independent review, formal verification or external acceptance is claimed.
 
 <details>
 <summary>Citation and sources</summary>
