@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Upper bounds on word-representation numbers
+
+The [new partial result](results/kitaev-word-representation/) gives $`\lfloor(41n+29)/74\rfloor`$ copies for every word-representable graph of order $`n\ge3`$, with a second estimate for $`n\ge10`$ and a separate neighborhood criterion. [Kitaev’s question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open. The ranked results are unchanged.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
