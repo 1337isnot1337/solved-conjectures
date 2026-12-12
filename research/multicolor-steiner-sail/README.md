@@ -22,3 +22,5 @@ This gives $F_t(a)\le(3/2)a\sqrt{1+t F_{t-1}(a)/2}$ using upper bounds inductive
 Small-independence Steiner systems are known to exist. This argument applies to every system with the indicated independence bound. Arbitrary Steiner systems can have much larger independent sets, so the all-host multicolor question remains open. [Grable, Phelps and Rödl, *The minimum independence number for designs*](https://doi.org/10.1007/BF01200754).
 
 In the uniform random host model there is also a [positive multicolor sail density inside every linear-sized vertex subset](random-systems.md). This holds simultaneously for all block colorings and yields nearly spanning disjoint packings.
+
+For arbitrary hosts, the [complete graph criterion](matchings.md) shows that the all-color question is equivalent to a superlinear lower bound on the number of monochromatic matchings needed to partition a complete graph under a local triangle restriction.
