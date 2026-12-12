@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Diameter-three Moore defect
+
+The [supplement](results/moore-fixed-radius/diameter-three/README.md) proves a defect of order at least $`d^{4/5}`$ by bounding the trace norm of the path multiplicity matrix. It preserves the preceding three-quarters bound and credits Garbe's shifted determinant. The [linear question](https://github.com/1337isnot1337/solved-conjectures/issues/1499) remains open. This is a self-checked written partial result with finite path counts, without independent review or Lean verification.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
