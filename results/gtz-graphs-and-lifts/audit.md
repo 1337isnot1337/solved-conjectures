@@ -1,0 +1,32 @@
+# Scope, sources and proof checks
+
+## Statement and attribution
+
+The source is S. A. Goreinov, E. E. Tyrtyshnikov and N. L. Zamarashkin, [A theory of pseudoskeleton approximations](https://doi.org/10.1016/S0024-3795(96)00301-1), 1997, equation (2.6). The [RA-18 problem record](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/randomized-and-low-rank-approximation/RA-18/README.md) gives the real inverse-norm statement and number. The publisher's full text was inaccessible in this check. The [Sengupta–Pautov preprint](https://arxiv.org/abs/2604.05944) and [Sun's weighted two-column proof](https://arxiv.org/abs/2611.34506) also state the target.
+
+Cinna Davis directed this investigation. OpenAI Codex developed the proofs and example checks for this package. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1555) records the research sequence.
+
+- The [periodic selection proof](https://github.com/1337isnot1337/solved-conjectures/blob/85c2fe7a20c1f7575c29a1488611c1ca3690ede2/research/gtz-real-submatrices/graphs.md) treats arbitrary finite graph spaces and all edge scales. [Nesterenko](https://arxiv.org/abs/2511.02387) gives extremal constructions and the weighting criterion for two-connected series–parallel graphs. The graph proof here works without a series–parallel decomposition.
+- The [power argument](https://github.com/1337isnot1337/solved-conjectures/blob/0c69f2b22df4b58870304a820a0d58e31e87c22a/research/gtz-real-submatrices/affine-general.md) applies in all dimensions. The passage to fixed lifts uses the repository's [earlier affine and Schur complement proof](https://github.com/1337isnot1337/solved-conjectures/blob/6df811cf2db3066ff03a58d29b6738dd83edd4f7/research/gtz-real-submatrices/affine.md), whose strict product argument required one dimension to be at most two. [Holden's construction](https://github.com/ajt60gaibb/OpenProblemsInNLA/issues/238) motivates the question about lifts and refutes the complex conjecture. The orthant argument here is real.
+- The [equal-row-norm theorem](https://github.com/1337isnot1337/solved-conjectures/pull/1586) and the [Abdul-Hadi and Codex preprint](https://github.com/nazeeh111/open-mathematics/tree/6446b1730e2f0c4e553dbcf03978a8f55c2d5484/problems/31-real-gtz) concern six rows and three columns. Neither supplies the graph or lift results across ranks. This package makes no new claim for the six-row question.
+
+## Prior work on tree preconditioning
+
+The [tree argument](graphs.md#tree-preconditioning) bounds the largest generalized eigenvalue by the edge count with inherited weights. Total stretch is a trace, which can exceed that count. See [Spielman and Woo](https://arxiv.org/abs/0903.2816) and the [recent low-stretch tree work](https://arxiv.org/abs/2609.35136) for the distinction between spectral control and the distance objective. The reweighted result also uses [Batson–Spielman–Srivastava](https://arxiv.org/pdf/0808.0163#page=2). We make no claim of an efficient algorithm or an optimal constant there.
+
+[Spielman's ICM paper](https://doi.org/10.1142/9789814324359_0164) uses identical weights on subgraph edges in Section 5 and writes the same weight function on the graph and spanning tree in Section 6. The [congestion obstruction](graphs.md#sources-and-boundaries) explains why the inherited-weight question in Problem 4 is excluded as prior work. It does not address the new weighted GTZ bound with an edge-count factor. No new solution of a separate ICM problem is counted.
+
+## Bounded screen on 12 December 2026
+
+The searches included the original authors, source identifiers, RA-18, weighted and rescaled row selection, graphic and cographic representations, spanning tree preconditioners, support numbers, spectral distortion, and powers of blocking pairs. We compared both permanent branches and open and closed GitHub issues and pull requests. The source screen included arXiv, DataCite including repository deposits, Semantic Scholar citation records for the original GTZ and ICM papers, the numerical linear algebra tracker, [Evko's project](https://github.com/GrigoryEvko/gtz), MathOverflow, personal proof repositories, the Omega tracker, Principia Math, AI Math Results, Formal Conjectures, Open Math Agents, Mathlib, Hexagon and Palomar. We found no earlier general graph-space theorem or matching finite-generator power inequality in the material checked. This is a bounded finding. Some author-site requests failed certificate validation, and OpenAlex and some citation requests were rate-limited.
+
+## Author checks
+
+1. On the cycle torus the integral spanning vectors give enough periods for compactness. The centered second difference uses an upper bound on curvature at the two interval endpoints. A closed active set cannot include a cut, because both sides of every cut have strictly more charge than half the cut mass.
+2. The cut-space contraction transposes a rectangular operator and inverts the two diagonal weights. The endpoint argument holds the desired weights fixed separately on each side. The cycle and dense examples use the quotient in the graph-over-tree order.
+3. In the fixed point proof the box stays away from zero, and zero first moments leave their ratios free. Complementarity holds for every optimizer in the second family. In the equality argument all the coordinate simplex vertices must be used with positive probability, which is needed for the sign and replacement steps.
+4. The two Schur complement limits use a fixed template. Finitely many templates allow a common positive mass threshold. The proof gives no uniform bound as minors approach zero.
+
+Run `python3 results/gtz-graphs-and-lifts/check_examples.py` from the repository root with standard Python. It checks the charge margins on every cut and enumerates all tree-sized sets using exact rational semidefiniteness. The seven-cycle, complete graph on four vertices, complete bipartite graph with parts of size three and a multigraph with a bridge give 7, 6, 14 and 4 successful trees respectively for the displayed input data in the script. It also checks the moment comparison for degree-three and degree-four polynomial examples with powers two and three. These are illustrative checks. The proof does not depend on enumeration.
+
+No independent review was performed. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies at preparation. No Lean verification is claimed.

@@ -1,0 +1,22 @@
+name: Check graph and lift examples
+
+on:
+  push:
+    paths:
+      - 'results/gtz-graphs-and-lifts/**'
+      - '.github/workflows/verify-gtz-graphs-and-lifts.yml'
+  pull_request:
+    paths:
+      - 'results/gtz-graphs-and-lifts/**'
+      - '.github/workflows/verify-gtz-graphs-and-lifts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  graph-and-lift-examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 results/gtz-graphs-and-lifts/check_examples.py

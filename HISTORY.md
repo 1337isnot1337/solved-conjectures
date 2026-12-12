@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Selection on graph spaces and fixed lifts
+
+The [GTZ partial results](results/gtz-graphs-and-lifts/) establish weighted selection on all scaled graph cut and cycle spaces. The tree bound is sharp with the original weights. The package also gives an all-dimensional inequality for real affine lifts. The unrestricted real conjecture remains open. The ranked table is unchanged.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
