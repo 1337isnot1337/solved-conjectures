@@ -676,6 +676,16 @@ Run `python3 results/erdos-301-density/check_trees.py` for the [compatible-split
 
 Run `python3 results/erdos-301-density/ordinary/check_marginals.py` for the [three-summand estimate](../results/erdos-301-density/ordinary/proof.md). It checks the four root descriptions of an exact identity, finite local congruences, the diagonal margin and the interval summation. The [second moment](../results/erdos-301-density/ordinary/second-moment.md) is proved in writing.
 
+The [common-position proof](../results/erdos-301-density/crossing/) and [transfer theorem](../results/erdos-301-density/transfer/) supply ingredients for the [four-position threshold](../results/erdos-301-density/four/). Run these from the root with assertions enabled.
+
+```sh
+python3 -B results/erdos-301-density/crossing/check_common.py
+python3 -B results/erdos-301-density/transfer/check_transfer.py
+python3 -B results/erdos-301-density/four/check_four.py
+```
+
+These check reconstructions, incidence ranks, congruences, samples for all graph shapes and numerical margins. The asymptotic removal, projection and matching arguments are written proofs.
+
 ## Erdős–Hajnal–Tuza local transversal problem
 
 Run `python3 -I -B results/erdos-616-local-transversals/check.py` for the numerical slack, the 30-row example and the distance obstruction on the pairs of a six-set. The [proof](../results/erdos-616-local-transversals/PROOF.md) and [geometric lemma](../results/erdos-616-local-transversals/FINITE-ROWS.md) give the general upper bound. See the [source audit](../results/erdos-616-local-transversals/AUDIT.md) for scope and limitations.
@@ -869,6 +879,21 @@ The first script checks the local factorizations in the [projection proof](../re
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
+
+## Induced cycles with short factors
+
+Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run
+
+```sh
+python3 -B results/induced-cycles-short-factors/check_squares.py
+python3 -B results/induced-cycles-short-factors/check_short_factors.py
+```
+
+These standard-library checks compare the written partial theorem with exact induced-cycle optima and bridge-side calculations. They use Python 3.10 or later with assertions enabled.
+
+## Erdős’s distinct products problem at even orders
+
+Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 

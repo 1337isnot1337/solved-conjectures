@@ -58,7 +58,7 @@ Added [partial results on the two triplicate-function conjectures](results/quadr
 
 ## 11–12 December 2026 — Catalogue additions
 
-The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+[11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
 
 ## 12 December 2026 — Schur positivity for border-strip tableaux
 
