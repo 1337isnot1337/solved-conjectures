@@ -584,6 +584,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bourin’s crossed-Heinz conjecture](results/bourin-crossed-heinz/) | Later partial results on a conjecture first proved in full by [Yulong Tian and Jinli Xu, arXiv:2611.35532, 26 November 2026](https://arxiv.org/abs/2611.35532). Unranked; not counted as a new result. The inequality holds in every dimension and every unitarily invariant norm for all exponents when the spectra of both inputs lie in one positive interval with endpoint ratio at most √2. It also holds uniformly near every positive definite matrix paired with itself, with an explicit radius depending only on the spectral bounds. At each fixed rational exponent, the inequality with one input of bounded rank is exactly decidable across every finite dimension and every unitarily invariant norm. Without the input-rank restriction, the worst normalized gap for each prescribed number of leading singular values is computable to any positive rational accuracy. | Not formalized | [Theorems and scope](results/bourin-crossed-heinz/) |
 
+## Exponential functionals of Lévy processes
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. | Not formalized | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) |
+
 ## Radial kernels in BCS theory
 
 | Problem | Result | Formalization | Evidence |
@@ -939,6 +945,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 - Kovalev: *Hardy-type norms of matrices*, [arXiv:2607.17373v1](https://arxiv.org/abs/2607.17373v1), Conjecture 6.1, printed page 9. The lower inequality is refuted; the separately stated upper comparison is not resolved.
 
+- Víctor Rivero, [*Tail asymptotics for exponential functionals of Lévy processes: The convolution equivalent case*](https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2), equation (3), 2012. See also [Arista–Rivero (2.5)](https://arxiv.org/pdf/1510.01809v2#page=9) and [Minchev–Savov (3.50)](https://arxiv.org/pdf/2510.19114v2#page=26).
 - Roos–Seiringer: *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis 249 (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x), §5, the unnumbered radial-kernel nonnegativity assertion following Lemma 5.1 and Figures 1–2. The full scalar assertion is distinct from positivity of the unaveraged kernel.
 
 

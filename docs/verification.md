@@ -1498,6 +1498,14 @@ python3 results/kovalev-hardy-duality/review_constants.py
 
 All three scripts use only the Python standard library and exact integer or rational arithmetic. The packages contain independent mathematical reviews, root reviews, exact source statements, and current prior-resolution audits. No Lean formalization is claimed for either package.
 
+## Rivero's tail-equivalence conjecture
+
+The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
+
+```bash
+python3 results/rivero-tail-equivalence/check.py
+```
+
 ## Computer-assisted proof of Roos–Seiringer's conjecture
 
 The [Roos–Seiringer package](../results/roos-seiringer-kernel/) proves positivity of the radial Dirichlet kernel on the whole positive real axis, together with its continuous value at zero. Analytic arguments cover arguments at most one and at least forty. On the intervening interval, an analytic derivative bound transfers each exact midpoint enclosure to a whole closed interval.

@@ -380,6 +380,7 @@ STATUS_LABEL_SLUGS = {
     "Ekhad–Zeilberger’s most unfair bet conjecture": "ekhad-zeilberger-unfair-bet",
     "Kauers–Koutschan recurrence conjecture": "kauers-koutschan-recurrence",
     "Kovalev's conjecture": "kovalev-hardy-duality",
+    "Rivero's tail-equivalence conjecture": "rivero-tail-equivalence",
     "Roos–Seiringer's conjecture": "roos-seiringer-kernel",
     "Dospolova–Germanskov–Zaporozhets's conjecture": "dospolova-germanskov-zaporozhets",
     "Chen–Khare–Sahi's conjecture": "chen-khare-sahi-macdonald",
