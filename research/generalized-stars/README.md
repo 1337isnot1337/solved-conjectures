@@ -20,7 +20,7 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
 ```math
  G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
 ```
-  This yields the constant-factor order whenever $`G\ge n^{r-2}B^2`$. For $`D\ge n`$ the order is always $`n^r`$. The proof is combinatorial.
+  This yields the constant-factor order whenever $`G\ge n^{r-2}B^2`$. For $`D\ge n`$ the order is always $`n^r`$. The proof is combinatorial. For [two consecutive splits](adjacent.md) one can replace B in the error term by the degree at the second split even when it is smaller.
 * In **every uniformity** we obtain an [entropy formula](entropy.md) for the growth exponent, uniformly for all degree lists with a genuine split. It is a maximization over a fixed number of coordinates, independent of n, allowing subpolynomial losses.
 * If the last split occurs at level t, padding with levels of degree one [stabilizes](stability.md) from $`s=t(t+2)`$ onward. For every fixed $`r\ge s`$, retaining the same degrees through t gives
 ```math
