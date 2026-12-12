@@ -149,8 +149,86 @@ def test_completion(rng, r):
     return len(cycles)
 
 
+class ChordGraph(StarGraph):
+    """A cubic multigraph with a fixed matching of chords."""
+
+    def __init__(self, pairs):
+        n = self.n = 2 * len(pairs)
+        self.circle = (1 << n) - 1
+        self.free = list(range(n, n + len(pairs)))
+        chord = {x: e for e, pair in zip(self.free, pairs) for x in pair}
+        self.orders = [[(i - 1) % n, i, chord[i]] for i in range(n)]
+        self.basis = [(1 << e) | ((1 << b) - (1 << a))
+                      for e, (a, b) in zip(self.free, pairs)]
+
+
+def matchings(sites):
+    if not sites:
+        yield []
+        return
+    for j, x in enumerate(sites[1:], 1):
+        for rest in matchings(sites[1:j] + sites[j + 1:]):
+            yield [(sites[0], x)] + rest
+
+
+def degree(table):
+    coeff = table[:]
+    for i in range(len(coeff).bit_length() - 1):
+        for x in range(len(coeff)):
+            if bit(x, i):
+                coeff[x] ^= coeff[x ^ (1 << i)]
+    return max(x.bit_count() for x, a in enumerate(coeff) if a)
+
+
+def test_chords(rng, pairs, planted=0):
+    g = ChordGraph(pairs)
+    t = len(pairs)
+    twists = rng.getrandbits(3 * t)
+    for p in g.basis[:planted]:
+        twists ^= p & g.tau(p, twists)
+    for i in range(planted, t):
+        rows = g.rows(g.circle, twists)
+        before = rank(rows)
+        rows[i] ^= 1 << i
+        if rank(rows) > before:
+            twists ^= 1 << g.free[i]
+    assert rank(g.rows(g.circle, twists)) == t
+    rows = [sum(dot(g.tau(x, twists), y) << j for j, y in enumerate(g.basis))
+            for x in g.basis]
+    assert not any(rows[:planted])
+    q = t - rank(rows)
+    extra = rng.getrandbits(g.n - 1) & rng.getrandbits(g.n - 1)
+    choices = [0]
+    for p in g.basis:
+        choices.extend([v ^ p for v in choices])
+    table = []
+    for v in choices:
+        red = g.circle ^ v
+        table.append(int(rank(g.rows(red, twists)) == t))
+        if table[-1]:
+            assert len(list(g.components(red))) == 1
+    assert table[0] and 2 * degree(table) <= 2 * t - q
+    marked = [z if not v & extra else 0 for z, v in zip(table, choices)]
+    w = max(i.bit_count() for i, z in enumerate(marked) if z)
+    assert t - w <= degree(marked) <= degree(table) + extra.bit_count()
+    return q
+
+
+def test_chord_families(rng):
+    counts = [test_chords(rng, pairs) for t in range(1, 6)
+              for pairs in matchings(tuple(range(2 * t)))]
+    print(f"{len(counts)} chord diagrams, {sum(q > 0 for q in counts)} positive coranks")
+    for r in range(1, 5):
+        word = [v for i in range(r) for v in (r + i, i, 2 * r + i, i)]
+        word.extend(range(r, 3 * r))
+        pairs = [tuple(i for i, y in enumerate(word) if y == x) for x in range(3 * r)]
+        assert test_chords(rng, pairs, r) >= r
+    print("4 planted chord diagrams up to 12 labels")
+
+
 if __name__ == "__main__":
     rng = Random(20261212)
     test_small(rng)
     total = sum(test_completion(rng, r) for r in range(3, 26))
     print(f"23 diagonal completions up to 75 labels, {total} prescribed cycles")
+    test_chord_families(rng)

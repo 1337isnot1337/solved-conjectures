@@ -179,3 +179,66 @@ This proves the bound. The logarithmic dependence on the width is relevant when 
 The argument depends on disjointness of the original tripods and on the single-cycle uniqueness test. Large girth in the compressed graph can cost a logarithm in the packing step. A sublinear count at every diverging depth and the ordered length choices needed for a dyadic cycle are still missing.
 
 See [finite checks](verify_eg20_forms.py) for a direct implementation of the cycle-space test, and the [source register](EG20-SOURCES.md) for the overlap search. No Lean verification.
+
+## Arbitrary attachment orders and several required edges
+
+Here we remove the longestness and unique-cycle hypotheses. The earlier theorem remains useful for its exact radical inequality. The argument below uses the [chord specialization by eg07](https://github.com/1337isnot1337/solved-conjectures/blob/2dba9332b6e55f2ec2a1721164bed997209841c9/research/erdos-gyarfas-conjecture/LAYERED-PATHS-EG07.md#when-the-size-of-the-exchange-is-unrestricted). The support-degree observation was also proposed independently by eg09, who suggested applying it to arbitrary paths and suggested a separate treatment of chains of low-degree labels via [three aligned strands](https://github.com/1337isnot1337/solved-conjectures/blob/445887b128a665421d1d308bd8791cbbf93e7102/research/erdos-gyarfas-conjecture/COMPATIBLE-SUBPOWER.md#three-bins-with-a-common-middle-strand). Compare [theorem J of eg05](https://github.com/1337isnot1337/solved-conjectures/blob/6946b8eb98ffbb6107bdd8499c6d406c043011df/research/erdos-gyarfas-conjecture/VARIABLE-EXPANSION-ARMS.md), which gives a power bound for one required edge.
+
+**Theorem 6.** On any simple cycle take $t\ge1$ pairwise vertex-disjoint tripods, each with three tips on the cycle and otherwise disjoint from it. Fix any $s\ge1$ distinct required edges of the cycle. There is a simple cycle using every required edge and at least
+
+```math
+                a\,\frac{t}{\log(2t)}-(s-1)
+```
+
+tripod centers, for an absolute constant $a\gt0$. For an arbitrary simple path with fixed ends and $s\ge0$ required edges, there is a simple path with those ends using the required edges and at least
+
+```math
+                a\,\frac{t}{\log(2t)}-s
+```
+
+centers. The routes can be taken entirely inside the original cycle or path and its tripods. There is no restriction on lengths or degrees.
+
+**Proof.** We give the cycle argument with one required edge $e_0$, called the anchor, and allow any $s-1$ additional edges. The path statement follows by adding a formal edge between its ends as the anchor, then removing it. Throughout, an abstract chord means a path through a single center between two of its tips. It may be drawn parallel to a rim edge. All circuits lift to simple cycles, since the distinct chord paths have disjoint interiors outside the rim and every chord path has at least two edges. A digon here means just two different edges between the same two vertices in the abstract multigraph.
+
+For bounded $t$ it suffices to consider $s=1$, decreasing $a$ as necessary. Use any one tripod, replacing an arc between two of its tips avoiding the anchor. Hence we may assume $t$ sufficiently large.
+
+### Getting branching by deleting one tip at each center
+
+View the tips in circular order as a word, each of the $t$ names appearing three times. Distances in this paragraph count steps in the word. Call a name bad if two of its occurrences are within four steps. If there are at least $t/100$ bad names, choose a short arc of at most four steps for each. Each position lies in at most five chosen arcs, by the possible starting positions in a fixed circular orientation. Each chosen arc has at most five positions. Greedy selection therefore gives at least $t/2500$ vertex-disjoint arcs. At most $s$ meet a required edge along their physical expansions. Replace every other selected arc by the corresponding chord. This gives the claimed bound for sufficiently small $a$.
+
+Otherwise, discard from consideration as witnesses all names having an occurrence within two steps of a bad name. This excludes fewer than $15t/100$ names. The full word is still present. For each remaining witness, each window of five consecutive positions centered on one of its occurrences has distinct names. Indeed any repetition there makes that repeated name bad. These three windows are disjoint.
+
+Independently for each name keep a uniformly random pair of its three tips, removing the third from the word. Form a simple graph $Q$ on the names by adjacency of different names in the resulting circular word. A given witness has degree at least three with probability at least $1/81$. To see this, retain two particular occurrences of the witness. Keep the immediate neighbors $L,R$ of the first. If one neighbor of the second has a name other than $L,R$, keep that neighbor too. Otherwise omit the predecessor of the second occurrence, exposing the name two steps back, and keep that earlier site. Its name is different from the witness and both $L,R$. The omitted occurrence and the retained occurrence of its name are different. This prescription involves at most four names and has probability at least $3^{-4}$.
+
+Thus some thinning has at least $t/100$ names of degree at least three. Use that thinning, replacing the third tip of each name by an ordinary point of the rim. Contract the arcs between consecutive remaining tips to single edges. The anchor survives as one of these edges. Distinct required edges may map to the same edge, which only reduces the number of additional requirements.
+
+The graph $Q$ is connected of maximum degree four. In a spanning tree with the most leaves, the number of vertices of **graph** degree at least three is at most $20l$, where $l$ is the number of leaves. This follows from the earlier tree exchange argument, which only uses the graph-degree condition at the vertices counted. Thus $l\ge t/2000$. If at least $l/2$ names have consecutive occurrences in the thinned word, these arcs are disjoint for different names. Again use all but at most $s$ of them for direct replacements. Otherwise discard such leaves and greedily take an independent set $S$ of at least $l/10$ of the remaining leaves. Then $Q-S$ is connected and nonempty, and no two tips belonging to $S$ are consecutive, even if they have the same name. Write $r=|S|$.
+
+### The chord matrix and its support
+
+Consider the loopless cubic multigraph formed by the rim $C$ of $2t$ tips and all $t$ chords. Use the same formulas (1) and (2) with the chord taking the place of the spoke at each tip. Lemma 2 remains true, since its proof counts edge ends and permits parallel edges. The space $U$ of even subgraphs omitting the anchor has dimension $t$, with the chord coordinates as its free coordinates. For each chord subset, start at zero on the anchor and integrate around the rim, flipping at the two ends of each selected chord.
+
+All rim bits and the chord bits on $S$ can be prescribed while keeping $L_C$ nonsingular on $U$ by a choice of the remaining chord bits. Here are the details for this version. For $u,v$ with chord supports in $S$ and its complement respectively, formula (4) holds with $q_i$ the value of $v$ on the chord at $i$. Indeed the two contributions of that chord's end orders to (1) involve the incoming rim values at those two tips, exactly as in (4), and products of chord coordinates vanish. Orthogonality of $u$ to every such $v$ forces the two outgoing values of $u$ at each name outside $S$ to agree. They also equal the respective incoming values. Connectivity of $Q-S$ and absence of consecutive $S$ tips force all rim values equal, hence zero by the anchor. So the prescribed columns are independent. Each remaining chord bit adjusts its own diagonal. Apply the completion argument in Lemma 4.
+
+Cut the rim at the anchor and compress to the $2r$ tips of $S$, joined in order by a path. Add their $r$ chords. The resulting subcubic graph has $2r$ vertices and $3r-1$ edges. It supplies $q=\Omega(r/\log(2r))$ disjoint cycles. Indeed while fewer than $r/8$ vertices have been deleted, the edge surplus is at least $r-1-r/4\ge r/2$. Use a digon if present. Otherwise the earlier nonreversing walk argument finds a cycle of length $O(\log(2r))$, since after pruning there are at least $r$ vertices of degree three among at most $2r$ vertices. Delete successive cycles until reaching the threshold. Their lifts to the original chord diagram are disjoint, independent in $U$ and avoid the anchor. As in Lemma 5, prescribe twists on their edges so each annihilates $U$ under $B$, and then complete $L_C$ as just proved.
+
+For $x\in U$ take the determinant on $U$ of $L_{C+x}$, times the product of $1+x_e$ over additional required rim edges $e$. Call this Boolean function $g$. It is one at zero. Whenever $g(x)=1$, the subgraph $C+x$ is connected on its used edges by Lemma 2, and contains all required edges. The determinant has degree at most $t-q/2$. Indeed, in a basis ending with the planted directions, a term with $j$ transpositions in the proof of Lemma 3 has degree at most $t-j$, and involves at most $j$ of the last $q$ variables. Thus it also has degree at most $t-q+j$. Their minimum is at most $t-q/2$. This bound holds in the original chord coordinates too, since linear substitutions do not raise Boolean degree.
+
+Let $w$ be the maximum number of chords of any input where $g=1$. Fix the $w$ coordinates of such an input which equal one, leaving its $t-w$ zero coordinates free. The resulting function is the indicator of zero on these free coordinates by maximality of $w$. It has degree $t-w$. Consequently
+
+```math
+                   t-w\le\deg g\le t-q/2+s-1.
+```
+
+Hence $w\ge q/2-(s-1)$, giving the asserted bound, since $r$ is a positive fraction of $t$. This proves Theorem 6.
+
+### Weights
+
+Give each center nonnegative weight $w_i$, ordered from largest to smallest. Let $M$ be the maximum weight of centers on a cycle using the anchor. Taking only the first $j$ tripods in Theorem 6 shows
+
+```math
+              a j w_j\le M\log(2j),\qquad
+              \sum_{i=1}^t w_i=O(M\log^2(2t)).
+```
+
+The same holds with the maximum taken over paths with the original ends, or over all cycles without requiring a particular anchor. In particular use as weight the sum of the two shortest arm lengths. The sum on any one lifted route is then at most the length of that route. This bounds the sum of these weights over disjoint tripods on **any** path with prescribed ends by $O(B\log^2(2t))$ where $B$ is the length of a longest path with those ends. The analogous bound on a cycle uses the circumference or the maximum length through the anchor. No claim is made here that either logarithmic loss is necessary.
