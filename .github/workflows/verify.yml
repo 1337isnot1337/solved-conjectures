@@ -615,6 +615,8 @@ jobs:
         run: python3 results/lower-oriented-general-position-np-hardness/verify.py
       - name: Check the counterexamples to the lower general position product bound
         run: python3 results/welton-khudairi-tuite-lower-gp-product/verify.py
+      - name: Check the Yan–Peng disjoint-union calculations
+        run: python3 results/yan-peng-disjoint-unions/check.py
       - name: Check the independent general-position inequalities
         run: python3 results/general-position-nordhaus-gaddum/verify.py
       - name: Check the Moore walk polynomials and excess matrices
@@ -623,6 +625,12 @@ jobs:
           python3 -B results/moore-fixed-radius/check_even.py
           python3 -B results/moore-fixed-radius/diameter-three/check.py
           python3 -B results/moore-fixed-radius/diameter-three/check_lists.py
+      - name: Check the Yan–Peng linear hypergraph calculations
+        run: |
+          python3 results/yan-peng-linear-perfection/full_check.py
+          python3 results/yan-peng-linear-perfection/exact_check.py
+          python3 results/yan-peng-linear-perfection/quadratic_check.py
+          python3 results/yan-peng-linear-perfection/robust_check.py
       - name: Check the Bollobás–Erdős–Tuza transversal bounds
         run: |
           python3 results/erdos-611-clique-transversals/check.py

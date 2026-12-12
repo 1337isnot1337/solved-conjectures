@@ -188,6 +188,8 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
