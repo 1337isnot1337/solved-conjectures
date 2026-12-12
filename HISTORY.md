@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Sums of distinct powers at positive cutoffs
+
+For [Erdős 124](results/erdos-124-powers/), the proposed hypotheses imply uniform density one even at the critical reciprocal sum. A [two-part theorem](results/erdos-124-powers/two-parts.md) gives cofiniteness and an asymptotic count without a third coprime part. The general finite-exception claim remains open. Written proofs with author checks only.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
