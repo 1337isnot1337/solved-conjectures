@@ -1267,6 +1267,15 @@ It checks over two million tree-cover intersections and all rectangle
 partitions of the specified small matrices. These checks are supplementary
 to the written general proof.
 
+## Even orders in the Erdős–Herzog–Piranian distance product problem
+
+Run both commands from the repository root with assertions enabled.
+
+    python3 -I -B results/erdos-1045-even/check_trace.py
+    python3 -I -B results/erdos-1045-even/check_fourier.py
+
+The [algebra check](../results/erdos-1045-even/check_trace.py) tests the trace and elimination identities on 248 rational point and origin pairs. The [Fourier check](../results/erdos-1045-even/check_fourier.py) verifies the new polynomial and rational estimates, including the strict final bound. These scripts do not rerun the external chord-layer entropy proof. See the [audit and dependency record](../results/erdos-1045-even/audit.md).
+
 ## Erdős’s arbitrary-cardinal bipartization conjecture
 
 Read the [proof](../results/erdos-arbitrary-cardinal-bipartization/PROOF.md) and the

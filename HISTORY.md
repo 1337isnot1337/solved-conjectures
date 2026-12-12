@@ -64,6 +64,10 @@ See the [daily history](docs/history-2026-12-12.md) for the Borel selection theo
 
 Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
 
+## 12 December 2026 — [Distance products](results/erdos-1045-even/)
+
+Partial result for 1,600 or more points.
+
 ## 11–12 December 2026 — Catalogue additions
 
 [11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
