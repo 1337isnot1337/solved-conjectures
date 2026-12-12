@@ -1,4 +1,4 @@
-# Tail estimates when $`Lt\ge4`$
+# Tail estimates when the scaled width is at least four
 
 Use [the tail notation](TAILS.md). Thus $`W=Lt\ge4`$ and $`t\le\min((d-1)/80,1/7)`$. Put $`l=L-1,\ b_0=d-1,\ w=lt,\ z=b_0 t`$. In particular $`w\ge27/7`$ and $`z\ge80t^2`$. We shall use
 

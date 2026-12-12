@@ -51,7 +51,7 @@ Now the left side of (8) is the modulus of the characteristic function of $`\sum
 
 The squared modulus of each factor is $`1-4p_j(1-p_j)\sin^2((v+j\theta)/2)`$. The sum of squared sines is at least $`n(1-\rho_\delta)/2`$ by (7) for every $`v`$. This gives (8).
 
-## Applying the bound for $`0\lt\alpha\lt1`$
+## Applying the bound for 0 < α < 1
 
 Write
 
@@ -71,7 +71,7 @@ The set $`S`$ in (2) differs from $`\{L+1,\ldots,n\}`$ by just these exchanges i
 
 For any fixed $`T`$ the added logarithm is $`o(n)`$. We can take $`\epsilon=\tfrac12\min(\alpha,1-\alpha)`$ in (8), so the right side is at most $`e^{-cn}`$ eventually with $`c\gt0`$ independent of $`T`$. This implies (6) by reducing $`c`$ to absorb the factor $`n`$.
 
-## Thin diagrams, $`\alpha=1`$
+## Thin diagrams, α = 1
 
 Here $`m=o(n)`$ and all $`s\in S`$ exceed $`n-2m`$. Fix a small $`\xi\gt0`$ to be chosen independently of $`T`$. Let $`P_j(q)=1+\cdots+q^{j-1}`$ and $`A_j=|P_j(z)|/P_j(r)`$.
 

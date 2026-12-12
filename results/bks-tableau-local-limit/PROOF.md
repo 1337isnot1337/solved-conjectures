@@ -40,7 +40,7 @@ Delete the first row, leaving the diagram $`\nu`$ of size $`m`$. All hooks there
 
 Here $`h\in\nu`$ is shorthand for the hook multiset of $`\nu`$. We have $`D\le mn`$. Moreover every $`s\in S`$ exceeds $`n-2m`$, since $`\nu'_j=0`$ for $`j\gt m`$ and the corresponding row hooks cover $`1,\ldots,L-m`$ if $`L\gt m`$.
 
-## Uniformity and the case of bounded $`m`$
+## Uniformity and the case of bounded m
 
 Suppose the error in (1) times $`\sigma m`$ were unbounded. Choose a sequence along which it tends to infinity. Necessarily $`n\to\infty`$ since for bounded $`n`$ there are only finitely many shapes and both terms are bounded uniformly in $`k`$.
 

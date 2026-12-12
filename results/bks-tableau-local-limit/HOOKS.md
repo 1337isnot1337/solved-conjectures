@@ -15,7 +15,7 @@ Using the normalized hook quotient,
 
 We prove an upper bound of $`-c_\delta n`$ with $`c_\delta\gt0`$ independent of fixed $`T`$ for all sufficiently large indices of the sequence. It suffices to test sequences of frequencies, passing further to subsequences on which $`n\theta`$ stays bounded or tends to infinity.
 
-## Bounded $`n\theta`$
+## Bounded nθ
 
 Write $`v=n\theta\ge\delta`$ and $`B=\tfrac12\log(1+(v/T)^2)`$. Each numerator term is at most $`B`$, by $`|\sin x|\le x\le\sinh x`$ for $`x\ge0`$. For $`j\ge n/2`$ use
 
@@ -67,7 +67,7 @@ At $`q=e^{\mathrm i\theta}`$ it gives
  \tag{11}
 ```
 
-## Diverging $`n\theta`$
+## Diverging nθ
 
 We claim that
 

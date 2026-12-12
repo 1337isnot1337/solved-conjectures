@@ -30,7 +30,7 @@ g++ -std=c++17 -O3 -ftrapv check_prefix.cpp -lgmpxx -lgmp -o check_prefix
 ./check_prefix
 ```
 
-## Common estimates for $`0\lt t\le\tau_d`$
+## Common estimates for tilts up to the cutoff
 
 Put $`W=Lt,\ Z=dt,\ U=W+Z`$, and $`m=(d-1)(L-1)`$. The remaining exponent multisets $`a,b`$ in (R1) each have size $`m`$. Define
 

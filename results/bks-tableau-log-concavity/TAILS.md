@@ -58,7 +58,7 @@ For all three values of $`d`$, writing $`z=e^{-ht}`$, we have
 
 These follow from geometric summation, the only extra factor being $`1+z`$ for $`d=3`$.
 
-## Small positive tilt with $`nt\to\infty`$
+## Small positive tilt with nt → ∞
 
 Suppose $`t\to0`$. Take
 

@@ -12,7 +12,7 @@ Use [the rectangle setup](RECTANGLES.md). Let $`2\le s=nt\le8`$, $`X=7/2`$, $`x=
 
 We show $`B\ge0.018`$, strengthened to $`B\ge2u_0+0.033`$ at $`s=2`$. Here $`u_0=1/48`$ for two rows and $`1/36`$ otherwise. Symmetry supplies the same estimate for negative angles.
 
-## When $`(L+d)\theta\le\pi`$
+## When (L + d)θ ≤ π
 
 First let $`x\le2\pi`$. Pair each hook $`h`$ with a dominating $`j`$ as in [the central estimate](CENTRAL-ARCS.md). Each $`R_h-R_j`$ is nondecreasing in $`x`$ on this range. In fact, differentiating $`R_j`$ in $`x`$ gives
 
@@ -56,7 +56,7 @@ The average of $`h^2/n^2`$ is at most $`(L+d)^2/(3n^2)`$ by summing squares. The
 
 This is increasing. Up to $`\pi`$ use $`\pi y(3+y^2)/(12(1+y^2))\lt1`$, verified at $`\pi`$ since the expression is increasing. Above $`\pi`$ the derivative is positive directly. For $`y\ge7/8`$ use $`g(7/8)\gt0.184`$. At $`s=2`$ we have $`y\gt\pi`$ and $`g(\pi)\gt0.44`$. If $`y\lt7/8`$ then $`x\lt7`$ and $`d\ge3`$ since $`x\gt2\pi`$. Thus $`(L+d)/n\le1/3+3/1024`$, so the average of $`h^2/n^2`$ is at most $`0.038`$. Now $`g(\pi/4)\gt0.161`$ and the loss is at most $`0.046\cdot49\cdot0.038`$. These bounds suffice.
 
-## At least fifteen rows and $`(L+d)\theta\ge\pi`$
+## At least fifteen rows and (L + d)θ ≥ π
 
 Set $`w=L\theta/2,\ u=d\theta/2`$. The average cosine over all hooks is
 
@@ -83,7 +83,7 @@ Use $`h/n\le1/15+15/1024`$ and (O1). We obtain
 
 This exceeds $`0.02`$, and $`0.09`$ at $`s=2`$, by the 120 interval checks below.
 
-## Two through fourteen rows and $`(L+d)\theta\ge\pi`$
+## Two through fourteen rows and (L + d)θ ≥ π
 
 Here use the canceled quotient. Write $`y=L\theta,\ c=d/1024\ge1/L`$ and let
 

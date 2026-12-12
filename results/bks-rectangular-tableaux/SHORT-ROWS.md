@@ -1,4 +1,4 @@
-# Tail estimates when $`Lt\le4`$
+# Tail estimates when the scaled width is at most four
 
 Use [the tail notation](TAILS.md) in this document. Thus $`s=nt\gt8`$, $`0\lt t\le\tau_d`$, $`W=Lt\le4`$, $`Z=dt\le W`$, $`U=W+Z`$ and $`m=(d-1)(L-1)`$. We have $`d\ge3`$ since $`dW=s\gt8`$. Put $`p=mt`$. We will use
 
@@ -46,7 +46,7 @@ Write $`x=|\theta|/t`$ and $`\Delta=-\log|\phi(\theta)|=\sum_b R_b-\sum_a R_a`$.
 
 These suffice since $`E\le m\le n`$ and $`1/t\le n/8`$. On $`1/2\le x\le1`$ the absolute contribution to (R2) is at most $`0.8\sqrt n\cdot0.5\cdot2.01 e^{-7n/1024}`$. On $`x\ge1`$ use $`|M|\le4/t`$ for a total at most $`4\sqrt{2\pi n}(n/8)^2 e^{-20n/1024}`$. Both decrease from $`n=1024`$, and their sum is below $`0.1`$.
 
-## When $`xU\le\pi`$
+## When xU ≤ π
 
 As in [the outer estimates](OUTER-ARCS.md), the sine and hyperbolic sine product bounds give
 
@@ -71,7 +71,7 @@ The expression is concave in $`x^2`$. The same scalar routine checks that both e
 
 The program verifies that this exceeds $`0.031`$ for $`U\le\pi`$, again using the upper endpoint in the first term. Both bounds imply (S1).
 
-## When $`xU\ge\pi`$
+## When xU ≥ π
 
 If $`U\le1`$, apply the full-hook cosine bound in [the outer estimates](OUTER-ARCS.md). Its proof used only $`L\ge32,\ d\le L`$ and $`(L+d)|\theta|\ge\pi`$. By (O1) and the chord inequality,
 
