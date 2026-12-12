@@ -16,6 +16,10 @@ The [quadratic bound for Erdős 609](results/erdos-609-short-odd-cycles/) replac
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 11–12 December 2026 — Triangle and odd-cycle Ramsey bounds
+
+The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. A [weighted random ordering](results/erdos-554-odd-cycle-ratios/five.md) bounds the five-cycle Ramsey number by the square root of the factorial times a subexponential factor. The five-cycle comparison remains open. The written proofs have author checks only.
+
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
