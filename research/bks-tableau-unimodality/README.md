@@ -8,6 +8,8 @@
 
 **[An explicit initial interval](EARLY.md).** For every nonrectangle of size $`n\ge7`$ the first $`\lfloor n/2\rfloor`$ consecutive comparisons hold, starting at the shifted minimum. The proof uses the Wronski map and regular sequences of specified degrees. [Optional checks](check_early.py) cover the hook inequality through size 30 and the initial comparisons through size 44. The remaining range for 8.1 extends from that initial interval to the middle for shapes with at least five cells off a longest line.
 
+[Additional hook estimates](COMPARISON.md) give a convex comparison with the filled rows of a square, an explicit bound for each harmonic and a gap bound for the modulus at every angle. These estimates leave the full integral estimate open.
+
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
 ## Argument for the uniform theorem
