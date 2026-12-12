@@ -46,3 +46,5 @@ The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for
 The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked for the separation of candidate and filler classes, one lost filler per marked preimage, and the equality example with linearly many marked slots in a near-full clique. No independent review.
 
 For the [connected-clique proof](PREBOOKED-CONNECTED-CLIQUES.md), the direct audit checked the extra candidate and filler exclusions, all booked-region edge types, and the connected exact-threshold example. No independent review.
+
+The [unmarked-interface proof](PREBOOKED-UNMARKED-INTERFACES.md) was directly checked for the strict auxiliary packing bound, canonical endpoint counts, and the conditional concentration estimate. No independent review.
