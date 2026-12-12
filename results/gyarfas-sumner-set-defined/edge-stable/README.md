@@ -28,6 +28,10 @@ predictions can contain any given vertex. Choosing local clique indices
 bounds the cost of a prediction meeting its own piece. This keeps the
 parameters of the rank induction independent of clique number.
 
+The [algebraic applications](../algebraic/README.md) include all
+intersection graphs of affine lines and orthogonality graphs of spheres
+in fixed dimension.
+
 The unrestricted [discovery problem](https://github.com/1337isnot1337/solved-conjectures/issues/320)
 remains open. This is a written proof without independent mathematical
 review or Lean verification.

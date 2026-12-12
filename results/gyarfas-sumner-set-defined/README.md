@@ -25,6 +25,18 @@ adjacency. Few predictions can contain any given vertex. Recording
 indices in local maximal cliques controls a prediction meeting its
 own piece and keeps the bound polynomial.
 
+## Geometric applications
+
+For each fixed dimension, the bound applies to intersection graphs of
+affine lines and to orthogonality graphs of spheres. These give positive
+answers to the line question in Problem 4.1 and all of Problem 4.2 of
+[Davies and Yuditsky](https://doi.org/10.5802/igt.17). The segment question
+in Problem 4.1 remains open here.
+
+* [Proof for both families](algebraic/PROOF.md)
+* [Source and scope](algebraic/README.md)
+* [Exact geometric checks](algebraic/check.py)
+
 ## Explicit exponent for equality tests
 
 **Theorem for all set-defined classes.** Fix a dimension $`d\ge1`$
@@ -75,8 +87,9 @@ remain outside the conclusions.
 
 If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
 and cite the [edge-stable proof](edge-stable/PROOF.md),
-[set-defined proof](PROOF.md) or [shift-subgraph proof](shift/PROOF.md)
-you used. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
+[geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md) or [shift-subgraph proof](shift/PROOF.md)
+you used. Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
+the line and sphere questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
 or the relevant [specific questions](https://arxiv.org/abs/2607.23754v2) by Sarosh
 Adenwalla, Samuel Braunfeld, Tomáš Hons, John Sylvester and Viktor
 Zamaraev. Where author context helps, link to Cinna Davis on

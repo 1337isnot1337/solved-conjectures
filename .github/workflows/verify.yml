@@ -39,6 +39,7 @@ jobs:
       - name: Check induced trees in edge-stable, set-defined and shift graphs
         run: |
           python3 results/gyarfas-sumner-set-defined/edge-stable/check.py
+          python3 results/gyarfas-sumner-set-defined/algebraic/check.py
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
       - name: Check the grid colorings for Erdos problem 917
