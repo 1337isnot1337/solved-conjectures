@@ -1,4 +1,5 @@
 {
+  "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
@@ -13,7 +14,7 @@
   "erdos-584-strong-c6": ["Erdős Problem 584", "Erdos 584", "Duke Erdos Rodl", "strongly C6-connected", "cycle-connected subgraphs", "internal four-cycles", "matrix lifts", "short common cycles"],
   "faust-tait-postage-limit": ["Faust and Tait", "Conjecture 1.5", "2507.23627", "postage stamp problem", "additive h-bases", "restricted bases", "signed denominations", "Rohrbach", "Nathanson", "convolution domination"],
   "rohrbach-finite-bases": ["Erdős Problem 791", "Erdos 791", "Rohrbach", "postage stamp problem", "finite additive 2-bases", "Kevin Ford", "Alzahrani", "two stamps", "Kohonen", "Mrose", "autoconvolution domination"],
-  "kohonen-extremal-symmetry": ["Kohonen Question 3", "symmetric extremal basis", "postage stamp problem", "symmetric additive 2-bases", "asymmetry", "1403.5945"],
+  "kohonen-extremal-symmetry": ["Kohonen Question 3", "symmetric extremal basis", "postage stamp problem", "symmetric additive 2-bases", "restricted range gap", "asymmetry", "1403.5945"],
   "erdos-819-quasi-sidon": ["Erdős Problem 819", "Erdos 819", "Erdős Problem 840", "Erdos 840", "Erdős and Freud", "quasi Sidon", "quasi-Sidon", "autoconvolution", "truncated sumsets", "Pikhurko Problem 11", "maximum sumset size"],
   "erdos-361": ["Erdős Problem 361", "Erdos 361", "Matijasevick", "forbidden subset sums", "least nondivisor", "2611.17205"],
   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],

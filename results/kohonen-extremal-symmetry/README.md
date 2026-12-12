@@ -4,7 +4,7 @@
 
 ## Statement
 
-Take $`A=\{0=a_0\lt a_1\lt\cdots\lt a_k=m\}`$ in the integers, with $`K=k+1`$. The range $`N`$ is the greatest integer for which $`[0,N]\cap\mathbb Z\subseteq A+A`$. Summands may coincide. An extremal basis maximizes this range at its length. A basis is admissible if $`N\ge m`$ and symmetric if $`A=m-A`$.
+Take $`A=\{0=a_0\lt a_1\lt\cdots\lt a_k=m\}`$ in the integers, with $`K=k+1`$. The range $`N`$ is the greatest integer for which $`[0,N]\cap\mathbb Z\subseteq A+A`$. Summands may coincide. An extremal basis maximizes this range at its length. A basis is admissible if $`N\ge m`$, restricted if $`N=2m`$, and symmetric if $`A=m-A`$.
 
 Define the **discrepancy** of the two ends by
 
@@ -29,7 +29,9 @@ Define the **discrepancy** of the two ends by
 
 Here the maximum is over nonnegative bases containing zero. Every extremizer is admissible. Otherwise its largest element exceeds $`N`$, cannot be $`N+1`$ since zero is present, and can be replaced by $`N+1`$ to improve the range. Hence for every sufficiently large $`k`$, **every** extremizer has $`d\gt10^{-6}`$. Symmetry would give $`d=0`$.
 
-The threshold 100,000 concerns the upper bound alone. We give no numerical threshold for the ordinary lower construction. The proof of the upper bound below is independent of that construction, which is a separate written result without independent review.
+**Stronger separation without symmetry.** We also prove that any basis with $`K\ge100000`$ and $`N\ge0.403K^2`$ has more than $`0.000004K`$ elements above $`0.500001N`$. Consequently at every sufficiently large length **no ordinary extremizer is restricted**. The [proof for asymmetric bases](restricted.md) introduces a way to control the imaginary part of a convolution square and then uses the sign argument below.
+
+The threshold 100,000 concerns the upper bounds alone. We give no numerical threshold for the ordinary lower construction. The proof of the upper bound below is independent of that construction, which is a separate written result without independent review.
 
 ## The finite comparison
 

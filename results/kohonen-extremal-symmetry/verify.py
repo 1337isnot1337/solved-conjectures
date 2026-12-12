@@ -34,6 +34,46 @@ def G(y):
             - Q(3, 4)*trig(9*y, 0)[1])
 
 
+def restricted():
+    a, b = Q(9, 2), Q(403, 1000)
+    k, m, theta = 10**5, 2*10**9, Q(2, 10**5)
+    defect = Q(1, k) + Q(8, 10**6) + 4*b/10**6
+    require(defect < theta)
+    require(4*theta + 2*b*(a+a*a/6)/m < Q(86, 10**6))
+    require(R(a, 1) + Q(86, 10**6) < Q(19, 1000))
+    require(2*theta + 2*b*9/m < Q(8, 10**5))
+    require(1-2*b+2*theta < Q(195, 1000))
+    require(Q(195, 1000)*Q(56, 100)/4 < Q(29, 1000))
+    print("Restricted comparison and error bounds passed.")
+
+    # Lower endpoint for A, upper bound for both absolute values of U.
+    z = Q(34, 100)
+    for j in range(51):
+        x = Q(j, 100)
+        c, s = trig(a*x, 0), trig(a*x, 1)
+        A = x*s[0] + c[0]/a
+        U = z*Q(98, 1000) + x*max(abs(t+z) for t in c)
+        require(A > 0 and A*A-U*U > Q(305, 10000))
+    require(2*(3**2 + 1*15 + 4**2 + 1*20) <= 120)
+    require(Q(305, 10000)-Q(120, 8*100**2) >= Q(29, 1000))
+    print("Derivative comparison at 51 nodes passed.")
+
+    # Small x, then both pieces of the lower bound for H.
+    require(a*a*(36-a*a)/24 - a*a*6**4/720/16 > 10)
+    require((a*a/3)**2/16 < 3)
+    for part, indices in enumerate([range(25, 76), range(75, 101)]):
+        for j in indices:
+            x = Q(j, 100)
+            c, s = trig(a*x, 0), trig(a*x, 1)
+            f = max(abs(x*c[0]-s[1]/a), abs(x*c[1]-s[0]/a))
+            term = (1-trig(6*x, 0)[0]) if part == 0 else 2
+            lower = 1-c[1] - (a/6)**2*term
+            require(Q(56, 100)*lower - f*f > Q(14, 1000))
+    require(Q(56, 100)*2*a*a + 2*(a*a + (1+1/a)*(a+a*a)) < 130)
+    require(Q(14, 1000)-Q(130, 8*100**2) > 0)
+    print("Surplus comparison at 51 + 26 nodes passed.")
+
+
 def check():
     # The finite-to-continuous comparison in the text.
     b, b0, eps = Q(403, 1000), Q(402995, 10**6), Q(8, 10**5)
@@ -69,3 +109,4 @@ def check():
 
 if __name__ == "__main__":
     check()
+    restricted()

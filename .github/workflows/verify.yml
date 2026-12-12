@@ -35,7 +35,7 @@ jobs:
           python3 -I -B results/rohrbach-finite-bases/verify.py
       - name: Check fixed-order postage stamp arithmetic
         run: python3 -I -B results/faust-tait-postage-limit/verify.py
-      - name: Check the Fourier obstruction to symmetric two-stamp extremizers
+      - name: Check the Fourier obstruction to symmetric and restricted two-stamp extremizers
         run: python3 -I -B results/kohonen-extremal-symmetry/verify.py
       - name: Check Shiu's overlapping harmonic cancellation intervals
         run: python3 results/shiu-harmonic-denominators/check_example.py
@@ -268,6 +268,8 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+      - name: Check the digit-change and 3-smooth expansion calculations
+        run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion
