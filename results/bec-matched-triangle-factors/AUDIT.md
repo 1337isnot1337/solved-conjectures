@@ -30,3 +30,7 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 The [mixed-interior proof](MIXED-BUFFER-INTERIORS.md) uses the pinned unequal-capacity construction and counts canonical events with two assignments in the same permutation. Direct audit checked both orientations, the small-group concentration and size conditions, and the degree product at equality. No independent review, Lean formalization or priority claim.
 
 The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written audit. The initial equitable classes are large enough even at $L=s+2$; the hypergeometric tests use the population remaining after booking, and include red vertices already booked when bounding neighbors into the reserve. No independent review or Lean formalization.
+
+## Clique-to-core attachments
+
+The [diffuse attachment theorem](PREBOOKED-DIFFUSE-ATTACHMENTS.md) was directly checked for the weighted sample bound, the two canonical endpoint loads, and the growing-degree equality examples. Its [marked-slot extension](PREBOOKED-HEAVY-CORE-SLOTS.md) was checked for the order of booking and forced-reserve selection, the changed hypergeometric mean, the complete buffer conflict count, and the linear-star examples. See the [pinned research record](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7660138159). No independent review, Lean, priority claim, or unrestricted resolution.
