@@ -38,3 +38,13 @@ The distinction is between Definition 4 as written and the statement about asymp
 The operator formula on pp. 7–8 is for the real interval. In the asymptotic lower bound, the residue matrices removed by averaging are positive semidefinite, and the cross term uses primitives with a uniform Lipschitz bound. The finite certificate uses a varying perturbation size, with a loss that vanishes in the normalized density. It concerns the exact weighted definition. It does not give actual two-colorings with a fixed relative improvement at ratio four.
 
 Run `python3 -I -B -O check_cycle.py`. The standard-library program checks reflection, both matrix inversions, all three period sums and the finite energy on four grids. The grid of length 202,240 has quadratic value $`-12`$. The proof uses only the period sums and a uniform bounded error to get arbitrarily large counterexamples. The numbers in the file are a fixed certificate, independent of the eigenvalue search used to find them.
+
+## Complete classification under divisibility
+
+[Integer-ratio proof](INTEGER-RATIOS.md) · [Positive definiteness](check_integers.py) · [Matrix expansion](check_assembly.py).
+
+For the additional cases we repeated searches for commonness of the paired equation with coefficients 1 and $`b`$, monochromatic additive quadruples, interval commonness and classification with the source paper's names or identifier on 12 December 2026. These returned the source, related work and three-variable results. We did not locate this divisibility classification. The essential unrestricted question still includes nonintegral ratios.
+
+The transfer polynomial was found by testing inequalities on frequencies and then testing the actual remainder classes. No floating-point estimate is used in the proof. In particular, the matrix includes **both** shifts $`N,N+1`$ with the exact weights of the remainder and retains the partial final residue block. The mass term uses the difference of the endpoint vectors. An argument using only zero-mean perturbations would have left a gap in the positive direction.
+
+Run `python3 -I -B -O check_integers.py` and `python3 -I -B -O check_assembly.py`. The first program verifies the tridiagonal inversions and both positive definite forms for all 115 base lengths. The second expands the quadratic form a second way, by taking squared differences directly, compares every entry to the assembled matrix, and checks one insertion including all boundary couplings in each base case. The unlimited insertion step is proved in Section 4. These are reproducible computer-assisted checks of a written argument by its author.

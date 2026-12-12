@@ -7,7 +7,7 @@ For $`ax+by=ax'+by'`$, separate two meanings of the random benchmark $`1/8`$.
 
 **Theorem.** For every pair of nonzero integer coefficients, asymptotic optimality is equivalent to positive semidefiniteness of the smoothed operator of the paper after reducing to coprime positive coefficients. For $`a=1,\ b=4`$ this operator is even positive definite, and the two minima are $`1/8+O(1/n)`$. Yet the exact weighted inequality fails for arbitrarily large $`n`$. Hence the equivalence suggested after Definition 4 fails when asymptotic minimization is understood at the level of limiting fractions.
 
-The implication from a negative smoothed direction to uncommonness is due to Dong, Mani, Pham and Tidor. We give the matching asymptotic lower bound and a discrete construction separating the two criteria. This supplements the [two ranges](PROOF.md) for [Question 11](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p46/pdf#page=13). The remaining ratios are unclassified here.
+The implication from a negative smoothed direction to uncommonness is due to Dong, Mani, Pham and Tidor. We give the matching asymptotic lower bound and a discrete construction separating the two criteria. This supplements the [two ranges](PROOF.md) for [Question 11](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v33i4p46/pdf#page=13). The [integer-ratio supplement](INTEGER-RATIOS.md) treats the other integral ratios.
 
 ## 1. The asymptotic criterion
 
