@@ -1,0 +1,39 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import subprocess,sys,os,re
+sys.path.insert(0,'.')
+from scripts.check_readme_verification import parse_results
+R=Path(os.environ["PPO"])
+D=os.environ["D"]
+ref="4964a48aee2f4c1003c4e3088d8f8abadfe11fca"
+g=lambda *a:subprocess.check_output(['git',*a],text=True)
+head=g('rev-parse','HEAD').strip()
+for f in ["SIX.md","TRANSFER.md","SPEED.md","SIX-AUDIT.md","check_six.py"]:
+    p=R/f
+    assert not p.exists(),p
+    s=g('show',ref+':'+D+'/'+f)
+    if f=="SIX-AUDIT.md":
+        s=s.replace('python3 '+D+'/check_six.py','python3 -I -O -B '+str(R)+'/check_six.py')
+        s=s.replace("No earlier resolution of this six-letter case was located.", "At publication preparation I checked the overlap-one listing and the proof files on main at `"+head[:9]+"`. The new uniform range theorem there treats sufficiently long patterns at fixed gap and has no six-letter cutoff. This update extends its partial entry. No earlier resolution of this six-letter case was located.")
+    p.write_text(s)
+def edit(f,k,x,after=False):
+    p=Path(f)
+    t=p.read_text()
+    assert t.count(k)==1,(str(f),k,t.count(k))
+    w=t.replace(k,k+x if after else x+k)
+    p.write_text(w)
+old=Path('README.md').read_text()
+edit('README.md','- [Overlap-one permutation packings]('+str(R)+'/). ','The counts are Stieltjes moments for every pattern of length at most six. ',True)
+new=Path('README.md').read_text()
+assert old.split('## Results\n',1)[1].strip().split('\n\n')[0]==new.split('## Results\n',1)[1].strip().split('\n\n')[0]
+assert parse_results(old)==parse_results(new)
+edit("CONTENTS.md","**Blitvić–Kammoun–Steingrímsson overlap-one moment conjecture (partial).** ","The [six-letter case]("+str(R)+"/SIX.md) of end ranks 2 and 5 in either order has a unique Stieltjes law. With the source results this proves the conjecture through length six. See the [transfer proof]("+str(R)+"/TRANSFER.md), [audit]("+str(R)+"/SIX-AUDIT.md) and [exact checks]("+str(R)+"/check_six.py). ",True)
+edit(R/"README.md","* [The range theorem]", "* [The six-letter theorem](SIX.md) proves the assertion from the first occurrence when the length is six and the endpoints are 2 and 5 in either order. The law is unique. This and the primary paper cover every pattern of length at most six. The proof uses a [positive third-order transfer](TRANSFER.md) and [bounds for its potential](SPEED.md). [Source and audit](SIX-AUDIT.md) · [Exact checks](check_six.py)\n")
+edit('HISTORY.md','# History\n\n','## 12 December 2026 — Overlap one through length six\n\nThe [third-order transfer theorem]('+str(R)+'/TRANSFER.md) gives [Stieltjes moments]('+str(R)+'/SIX.md) for patterns of length six with end ranks 2 and 5, covering the first length left by known cases. This extends the existing overlap-one entry. The unrestricted problem remains open.\n\n',True)
+edit('docs/lean-status.md','on Stieltjes moments for long patterns at fixed gap,','on Stieltjes moments through length six and ')
+f=Path('docs/lean-status.md')
+f.write_text(f.read_text().replace('through length six and on Stieltjes moments for long patterns','through length six and for long patterns'))
+edit('docs/verification.md','## Overlap-one permutation packings\n\n','Run `python3 -I -O -B '+str(R)+'/check_six.py`. The [six-letter checks](../'+str(R)+'/SIX-AUDIT.md) test insertion identities, compare the constants in the first-zero argument, reproduce counts in two ways, restore factorials and check finite Hankel pivots. The [proof](../'+str(R)+'/SIX.md) gives all orders.\n\n',True)
+edit('.github/workflows/verify.yml','      - name: Check the fixed-boundary kernel and overlap-one Hankel forms','      - name: Check the third-order transfer and the six-letter counts\n        run: python3 -I -O -B '+str(R)+'/check_six.py\n')
+edit('site/search-aliases.json','"one-position overlap", "2611.12829"','"third-order transfer", "six-letter patterns", "end ranks 2 and 5", ')
+print("Extended existing partial. Unchanged ranked rows",len(parse_results(new)))

@@ -1,0 +1,56 @@
+# Historical Git tree comparison and update procedure. Authentication removed.
+# Preserved as text only. Do not execute against live branches.
+import os, subprocess, requests, pathlib, time
+p=pathlib.Path(os.environ['WK'])
+dir=os.environ['D']
+ref=os.environ.get('REF','341d6f5d6c817a6a36ddbbade8366671f05e1480')
+def g(*args):
+    return subprocess.check_output(['git',*args]).decode()
+baseDir=g('rev-parse',ref+'~:'+dir).strip()
+newDir=g('rev-parse',ref+':'+dir).strip()
+paths=g('diff','--name-only',ref+'~',ref).splitlines()
+assert all(a.startswith(dir+'/') for a in paths) and paths
+tree=[{'path':s[len(dir)+1:],'mode':'100644','type':'blob','content':g('show',ref+':'+s)} for s in paths]
+sess=requests.Session()
+url='https://api.github.com/repos/1337isnot1337/solved-conjectures/'
+def ask(method,path,**kw):
+    r=sess.request(method,url+path,timeout=150,**kw)
+    if not r.ok:
+        if method=='PATCH' and r.status_code in (409,422):
+            print('Concurrent change',r.status_code,r.text[:140],flush=True)
+            return None
+        raise RuntimeError((r.status_code,r.text[:300]))
+    return r.json()
+def get(path):return ask('GET',path)
+def add(path,**data):return ask('POST','git/'+path,json=data)['sha']
+def sub(tree,path):
+    res=get('git/trees/'+tree)
+    assert not res['truncated']
+    return next(a['sha'] for a in res['tree'] if a['path']==path and a['type']=='tree')
+print(baseDir,newDir,len(paths),flush=True)
+msg=g('log','-1','--format=%B',ref).strip()
+created=False
+for i in range(8):
+    head=get('branches/research')['commit']
+    base=head['sha']
+    root=head['commit']['tree']['sha']
+    actual=root
+    for unit in dir.split('/'):
+        actual=sub(actual,unit)
+    print('Checking',base,actual,flush=True)
+    if actual==newDir:
+        final=get('commits?sha='+base+'&path='+dir+'&per_page=1')[0]['sha']
+        break
+    if actual!=baseDir:raise ValueError('Project changed')
+    if not created:
+        check=add('trees',base_tree=baseDir,tree=tree)
+        assert check==newDir,(check,newDir)
+        created=True
+    r=add('trees',base_tree=root,tree=[{'path':dir,'mode':'040000','type':'tree','sha':newDir}])
+    sha=add('commits',message=msg,tree=r,parents=[base])
+    if ask('PATCH','git/refs/heads/research',json={'sha':sha,'force':False}):
+        final=sha
+        break
+else:raise RuntimeError('Still racing')
+print('Research commit',final,flush=True)
+(p/'pushed1648').write_text(final+'\n')

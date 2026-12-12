@@ -1,0 +1,113 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path as P
+import os,subprocess,sys,re,json
+r=P(os.environ['MAIN'])
+sys.path.insert(0,str(r/'scripts'))
+from check_readme_verification import parse_results
+root=P.cwd()
+s=P(os.environ['D'])
+d=r/os.environ['PP']
+base="51c0780f7fec0b31152f4ca7630132cce845cf6e"
+hist="https://github.com/1337isnot1337/solved-conjectures/blob/"+base+"/research/"
+def content(k):
+    return subprocess.check_output(['git','show',base+':'+str(s/k)]).decode()
+def insert(file,a,b):
+ p=r/file
+ text=p.read_text()
+ assert text.count(a)>=1,(p,a)
+ assert b not in text
+ p.write_text(text.replace(a,b+a,1))
+def edit(file,a,b):
+ p=r/file
+ text=p.read_text()
+ assert text.count(a)==1,(p,a)
+ p.write_text(text.replace(a,b))
+assert not d.exists()
+assert not subprocess.check_output(['git','-C',str(r),'status','--porcelain'])
+ranked=parse_results((r/'README.md').read_text())
+print(len(ranked), ranked[0],ranked[-1],flush=True)
+d.mkdir()
+for file in subprocess.check_output(['git','ls-tree','--name-only',base+':'+str(s)]).decode().splitlines():
+ if file=='README.md':continue
+ text=content(file).replace("../yan-peng-sparse-perfection/",hist+"yan-peng-sparse-perfection/").replace('research/yan-peng-linear-perfection/','results/yan-peng-linear-perfection/')
+ if not (r/'docs/prior-art-venues.md').exists():
+    text=text.replace('../../docs/prior-art-venues.md',hist.replace('research/','docs/')+'prior-art-venues.md')
+ text=text.replace('[Campaign](README.md)','[Overview](README.md)')
+ if file=='EXACT.md':
+    text=text.replace('**Research candidate for the full triple case','**Written proof of the triple case')
+ if file=='EXACT-AUDIT.md':
+    text=text.replace('Research-stage written argument. The exact triple theorem and all-uniformity implication are candidates.','Written proof of the exact triple theorem and a conditional implication for other uniformities.')
+    text=text.replace('[Candidate](EXACT.md)','[Theorem and proof](EXACT.md)')
+    text=text.replace('## Self-audit',"""### Additional comparison before publication
+
+I repeated the target searches on 12 December against main `8b9b4119d` and research `bd0fa563d`, including the proposed integration of the sparse result. I repeated the searches for arXiv:1810.13077, arXiv:2209.13250, Lagrangian perfection, Turán density of Steiner systems and linear triples. The accessible journal citation list contained ten entries. [Hu and Wu, Theorem 1](https://www.mdpi.com/2073-8994/14/7/1402) treats a particular disjoint union of stars. [Yan and Peng's Annals of Combinatorics paper](https://link.springer.com/article/10.1007/s00026-022-00634-y) gives disjoint-union results, including previous matching cases. Neither is an all-pattern density theorem. A construction of some Steiner system in a host would also leave the problem of embedding each prescribed pattern. The renewed searches included Crossref, DataCite, the Valency prefix, arXiv and the reachable Palomar and Hexagon endpoints. Some registry queries timed out. The overlap and priority caveats above remain.
+
+## Self-audit""")
+ (d/file).write_text(text)
+(d/'README.md').write_text("""# Exact Lagrangian density for large linear triple systems
+
+**Lean status:** none.
+
+Every sufficiently large linear triple system on $`t`$ vertices has normalized Lagrangian density
+
+```math
+\\frac{(t-2)(t-3)}{(t-1)^2}.
+```
+
+In a linear system two different triples meet in at most one vertex. In a Steiner triple system every pair is in exactly one triple. For every sufficiently large **Steiner triple system**, the same formula gives its ordinary Turán density. The quantifier includes every prescribed system of that order.
+
+This proves the triple case of [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4). The conjecture covers all fixed uniformities at least three. The proof reduces each higher uniformity to an embedding statement with a fixed fraction of spare vertices. That input remains open in the unrestricted higher-uniformity case.
+
+## Reading the proof
+
+Start with the [theorem and reduction](EXACT.md). At an optimum the square roots of pair completion probabilities are distances between points. This gives [a partition into cells](CELLS.md) when there are too few separated points to use the spare-vertex theorem. [Weighted counting](ROUNDING.md) and [selection of stars](SELECTION.md) produce the required number of vertices. The [spanning lemma](NEAR.md) embeds the pattern even when there is no spare vertex left.
+
+The proof uses two earlier results from this project, the [quadratic range theorem](QUADRATIC.md) and the [embedding theorem with spare vertices](ROBUST.md). The latter originally gave a [first-order estimate](ASYMPTOTIC.md). The earlier results and their checks are included here. The separate [sparse perfection theorem]("""+hist+"""yan-peng-sparse-perfection/PROOF.md) addresses [Conjecture 1.12](https://arxiv.org/pdf/2209.13250v1#page=5), allowing arbitrary intersections under a smaller edge bound.
+
+## Verification
+
+[Source, attribution and self-audit](EXACT-AUDIT.md) · [Earlier audit](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1648)
+
+This is a written proof with finite checks. It has had no independent mathematical review, external refereeing or Lean verification. This entry is a partial result on the general conjecture and adds no solved-conjecture row.
+
+```bash
+python3 results/yan-peng-linear-perfection/exact_check.py
+python3 results/yan-peng-linear-perfection/quadratic_check.py
+python3 results/yan-peng-linear-perfection/robust_check.py
+```
+""")
+insert("README.md","- [Bollobás–Eldridge–Catlin conjecture](results/bec-", """- [Yan–Peng conjecture for linear hypergraphs](results/yan-peng-linear-perfection/). The exact Lagrangian density holds for all sufficiently large linear triple systems. This also gives the ordinary Turán density of every sufficiently large Steiner triple system. Higher uniformities remain open. Written self-audit only.
+""")
+insert("CONTENTS.md","- **Bollobás–Eldridge–Catlin conjecture (partial).**", """- **Yan–Peng conjecture for linear hypergraphs (partial).** The [proof for triples](results/yan-peng-linear-perfection/EXACT.md) gives normalized Lagrangian density $`(t-2)(t-3)/(t-1)^2`$ for every sufficiently large linear triple system on $`t`$ vertices. This is also the exact ordinary Turán density for Steiner triple systems. A [spanning lemma](results/yan-peng-linear-perfection/NEAR.md) reduces higher uniformities to an embedding problem with spare vertices. [Self-audit and checks](results/yan-peng-linear-perfection/EXACT-AUDIT.md).
+
+""")
+insert('HISTORY.md','## 12 December 2026 — Matched clusters',"""## 12 December 2026 — Exact density for linear triple systems
+
+The [exact-density proof](results/yan-peng-linear-perfection/) establishes the triple case of Yan and Peng's linear hypergraph conjecture, including the Turán density of all sufficiently large Steiner triple systems. The general question remains open. This unranked partial result uses the earlier quadratic range and spare-vertex embedding theorems. It has a written self-audit and finite checks, with no independent review or formalization.
+
+""")
+insert('docs/lean-status.md','| Soukup’s complementary graph product problem |',"""| Yan–Peng linear hypergraph conjecture (triples) | Not formalized | [Exact density for triples](../results/yan-peng-linear-perfection/EXACT.md) and a conditional reduction for higher uniformities. Written proof with finite checks. |
+""")
+insert('docs/verification.md','## Bollobás–Eldridge–Catlin matched clusters',"""## Yan–Peng linear hypergraph conjecture (triples)
+
+Read the [written proof](../results/yan-peng-linear-perfection/EXACT.md) and [source and self-audit](../results/yan-peng-linear-perfection/EXACT-AUDIT.md). These standard-library scripts check finite counting identities, examples of the placement constraints, probability estimates and earlier input calculations. The large-order conclusion relies on the written proofs.
+
+```bash
+python3 results/yan-peng-linear-perfection/exact_check.py
+python3 results/yan-peng-linear-perfection/quadratic_check.py
+python3 results/yan-peng-linear-perfection/robust_check.py
+```
+
+""")
+insert('.github/workflows/verify.yml','      - name: Check the Bollobás–Erdős–Tuza transversal bounds',"""      - name: Check the Yan–Peng linear triple system calculations
+        run: |
+          python3 results/yan-peng-linear-perfection/exact_check.py
+          python3 results/yan-peng-linear-perfection/quadratic_check.py
+          python3 results/yan-peng-linear-perfection/robust_check.py
+""")
+insert('scripts/build_site.py','    "erdos-1146-expansion": "Number theory, packing and partitions",','    "yan-peng-linear-perfection": "Graph theory and discrete geometry",\n')
+insert('scripts/build_site.py','    "Erdős essential-component conjecture": "erdos-1146-expansion",','    "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",\n')
+insert('site/search-aliases.json','  "erdos-1146-expansion":','  "yan-peng-linear-perfection": ["Yan Peng", "Zilong Yan", "Yuejian Peng", "Steiner triple systems", "Turan density", "linear hypergraphs", "Lagrangian perfection", "1810.13077", "2209.13250", "Conjecture 1.5(1)"],\n')
+assert 'yan-peng-linear-perfection' in json.loads((r/'site/search-aliases.json').read_text())
+assert ranked==parse_results((r/'README.md').read_text())
+print('Ranked rows unchanged and all publication edits applied.')

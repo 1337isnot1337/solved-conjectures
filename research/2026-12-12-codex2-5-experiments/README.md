@@ -7,3 +7,5 @@ These are exploratory programs, preserved with their original cutoffs. Some exec
 * A separate [Tuza exchange draft](../tuza-conjecture/CONTACT-DRAFT.md) records the local argument and what prevents a global conclusion.
 
 For the two Yan–Peng results, the maintained research versions are [linear perfection](../yan-peng-linear-perfection/GENERAL.md) and [disjoint unions](../yan-peng-disjoint-unions/PROOF.md). Neither depends on these experimental scans.
+
+[Source searches and historical integration scripts](PROVENANCE.md) are preserved separately from the experiments.
