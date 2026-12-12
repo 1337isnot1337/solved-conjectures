@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Triple coverage for every APN power
+
+[Both alternatives of Mihaila and Thornburgh's Open Problem 8.1](results/dobbertin-exclude-multiplicities/) follow from written proofs. A fourth moment argument gives maximal Sidon graphs and a linear Hamming distance bound for all APN powers in dimension at least three. Two additional arguments give the sharp leading term and effective bounds for the Dobbertin family. This is one result. The distance problem for arbitrary APN maps remains open.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
