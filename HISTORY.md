@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Proper conflict-free coloring on random quartic graphs
+
+A [second-moment calculation and cycle conditioning](results/proper-conflict-free-coloring/random/README.md) give the limiting law for the number of four-colorings with a singleton in each open neighborhood. The optimum is four with probability tending to one in the uniform labeled simple 4-regular model. The worst-case five-color question remains open. [Scope and finite checks](results/proper-conflict-free-coloring/random/AUDIT.md)
+
 ## 12 December 2026 — Proper conflict-free coloring at large maximum degree
 
 The [two theorems](results/proper-conflict-free-coloring/APPLICATIONS.md) settle Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot. A common [partial coloring argument](results/proper-conflict-free-coloring/PROOF.md) preserves many singleton colors on large sets. The [list proof](results/proper-conflict-free-coloring/LIST.md) answers Cranston’s extension after Conjecture 47 and gives both bounds for arbitrary lists. [List source and audit](results/proper-conflict-free-coloring/LIST-AUDIT.md). The general bounded-degree cases of Caro, Petruševski and Škrekovski remain open. [Author audit and finite checks](results/proper-conflict-free-coloring/AUDIT.md). No independent review or Lean verification.
