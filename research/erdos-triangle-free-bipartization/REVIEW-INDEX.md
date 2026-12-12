@@ -26,6 +26,9 @@ The product-weighted formulation is equivalent to the full finite statement by r
 
 ## What is known about a hypothetical counterexample
 
+- The [independent mass cap](INDEPENDENCE.md) puts every independent set strictly below 47 percent at every weight maximum above the target. It follows from the expected loss on the complement and an exact [five-draw certificate](check_independence.py). This strengthens the half-mass exclusions below.
+- The [large independent set theorem](LARGE-INDEPENDENT-SET.md) proves the deletion bound at the original weights whenever some independent set carries at least half the mass. The [interpolation checker](check_large.py) covers the full first-variation parameter interval.
+
 - The [graphon maximizer](SATURATED-GRAPHON-EXTREMIZER.md) can be chosen saturated almost everywhere and has a common optimal-cut law that is stationary and passes every independent-neighbourhood attachment test. The local flip defect is linear in the optimality gap. The [finite attachment argument](INDEPENDENT-ATTACHMENT-LAW.md) gives a quantitative near-maximizer version and a second-order layer condition.
 - [Pentagon scarcity](TWO-HOP-PENTAGON-CUT.md) and their [root profiles](PENTAGON-PROFILE-CUT.md) constrain both the total pentagon density and the fraction of two-root attachment profiles. [Signed four-path rows](SIGNED-FOUR-PATH.md) incorporate true optimal-cut constraints and are tight at the balanced pentagon. An exploratory signed relaxation did not close the band.
 - A [proper-three-colour obstruction](RAINBOW-INDEPENDENT-TRIPLES.md) gives a measurable independent-transversal floor and an incompatible rooted separator test. The [directed six-cycle](DIRECTED-SIX-CYCLE.md) and [Petersen-root profiles](PETERSEN-ROOT.md) give complementary local tests.
