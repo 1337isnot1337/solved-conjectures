@@ -41,3 +41,15 @@ For an explicit pair attaining the local bound use
 ```
 
 The second-largest distance is 600 and the squared diameter is 385636. Both $x$ and $x'$ see $y,z$ together on the same side of their ray toward $t$. Their two squared distances to the pair are 90169 and 111725. The point $y$ has the single neighbor $w$ at the second-largest length, and $wz$ is diametral. This shows sharpness of the two-center step only.
+
+## Extending the interval below the square root of the squared gap
+
+In the [shorter-pair argument](shorter-pair.md) I used the same sources and active-point distinction as above. The change in the proof matters when the direction of the outer neighbor makes an obtuse angle with the farthest axis. In this case the cosine estimate may be negative. I kept the two factors together before bounding them. The lower bound on the angle between neighbors in the contradiction is inclusive at $60^\circ$, and the upper bound on the outer angle is strict at $120^\circ$. The proof of uniqueness uses the absence of a distance strictly between one and the diameter. Strict convexity gives at most four possible centers in the enlarged interval. Sharpness of this latter estimate is not claimed.
+
+The [same checker](check_middle.py) tests all farthest axes on the 4,792 configurations above. It found 3,604 with the shortest length in the active set inside the enlarged interval, 689 meeting the extended sufficient criterion, and 68 instances of two neighbors on a side, counting axes. Three further configurations have such a pair below the previous cutoff. In one of them the outer angle is obtuse. For that example take
+
+```math
+ y=(-1,0),\quad z=(1,0),\quad w=(-34,44),\quad t=(-55,5),\quad x=(0,5).
+```
+
+Here $|xt|^2=3025$, $|tz|^2=3161$ and $|xz|^2=26$. In particular $(t-x)\cdot(z-x)=-55$. The other two examples test a positive height and a zero height for the unit witness. These are checks of the local estimates. They do not resolve the unrestricted question.

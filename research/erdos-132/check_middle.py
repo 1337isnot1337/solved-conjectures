@@ -28,7 +28,8 @@ def check(points, stats):
     gap = top - second
     if 25 * gap <= 4 * second:
         stats['within ratio'] += 1
-    middle = {d for d in mult if gap <= d and d * second >= (d + gap) ** 2}
+    interval = {d for d in mult if d * second >= (d + gap) ** 2}
+    middle = {d for d in interval if d >= gap}
     far = {x: max(dist2(x, y) for y in points) for x in points}
     active = {x for x in points if far[x] >= second}
     diameter = {x for x in active if far[x] == top}
@@ -62,6 +63,32 @@ def check(points, stats):
             assert len(centers & diameter) == 1
             stats['two centers'] += 1
     sub = Counter(dist2(x, y) for x, y in combinations(active, 2))
+    # In the enlarged interval, test every choice of farthest point.
+    collisions = defaultdict(set)
+    for x in active:
+        for t in witnesses[x]:
+            slots = defaultdict(list)
+            for y in active:
+                d = dist2(x, y)
+                if d in interval:
+                    slots[d, side(x, t, y)].append(y)
+            for (d, _), members in slots.items():
+                assert len(members) <= 2
+                if len(members) == 2:
+                    y, z = sorted(members, key=lambda v: -dot(x, t, v))
+                    assert y in leaves and z in diameter and z in witnesses[leaves[y]]
+                    assert dist2(y, z) < d
+                    collisions[y, z].add(x)
+                    stats['extended doubles with axis'] += 1
+                    if d < gap:
+                        stats['sub-root doubles with axis'] += 1
+                    if dot(x, t, z) < 0:
+                        stats['obtuse outer direction'] += 1
+    assert all(len(xs) <= 4 for xs in collisions.values())
+    assert sum(max(0, sub[d] - len(active)) for d in interval) <= 2 * budget
+    if min(sub) in interval:
+        assert sub[min(sub)] <= len(active)
+        stats['active minimum in interval'] += 1
     n = len(points)
     assert sum(max(0, sub[d] - len(active)) for d in middle) <= budget
     if 25*gap <= 4*second and not middle:
@@ -74,6 +101,11 @@ def check(points, stats):
         assert mult[least] <= n + 2*(n - len(active)) + 4 - classes
         stats['neighbor classes'] += 1
     if len(active) == n:
+        if 9 * gap <= 2 * second:
+            # a >= b if a is in the interval or at least 1/2.
+            if least in interval or 4 * least >= second or not leaves:
+                assert sum(v <= n for v in mult.values()) >= 2
+                stats['extended criterion'] += 1
         if (gap > least and (gap - least)**2 > 4*least*second):
             stats['below gap'] += 1
             assert mult[least] <= n
@@ -108,6 +140,14 @@ def main():
     # Two tight clusters on the line give the gap alternative.
     check(((0, 0), (1, 0), (2, 0), (29, 0), (30, 0)), stats)
     print(dict(sorted(stats.items())))
+    # Additional examples in the part of the interval below the old cutoff.
+    extended = Counter()
+    check((y, z, w, (-480, -220), (0, 140)), extended)
+    check(((-1, 0), (1, 0), (-34, 44), (-55, 5), (0, 5)), extended)
+    check(((-1, 0), (1, 0), (-60, 0), (0, 11), (-12, 0)), extended)
+    assert extended['obtuse outer direction'] >= 1
+    assert extended['sub-root doubles with axis'] >= 3
+    print('Additional examples', dict(sorted(extended.items())))
 
 
 if __name__ == '__main__':
