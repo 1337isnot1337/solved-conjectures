@@ -21,3 +21,15 @@ Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` from the repos
 * It enumerates the probability laws for 116 primes at three scales, checking total probability, mean exactly 1 and both variance bounds with rational arithmetic.
 
 These tests check finite identities used by the arguments. The dimension, Fourier integral and asymptotic estimates rest on the written proofs.
+
+## Extensions of 12 December
+
+The first two proofs retain the review above. The [heavy-prime estimate](https://github.com/1337isnot1337/solved-conjectures/commit/3d74d83e0441dc42ed6cd2c423e5fc48378db7ee) and [curve estimate and application](https://github.com/1337isnot1337/solved-conjectures/commit/7670c191dda97b871c4514aeadaf9c1466cf0eb2) were developed in two later Codex sessions in the same project. These extensions have written proofs and author checks. No independent review, external refereeing or Lean verification is claimed for them.
+
+In the [first extension](heavy-primes.md), a uniform random number of copies at each prime supplements a mixture of scales. This supplies decay even if the number of primes is too small to activate a scale of order $x$ with a fixed share of the mean. The two choices together respect the available multiplicities.
+
+For the [curve estimate](curve-sieve.md), the count allows a different set of failed residue tests for every integer. The greedy selection loses at most a quarter of the prime rows in total. Grouping equal points by multiplicity before the Hilbert-function bound is important. It supplies a compensating inverse multiplicity in the bounds for degree and genus. The separator argument allows other positive-dimensional components in the hyperplane. The integral determinant uses coordinate functions, so its entries are integers on the points being counted.
+
+In the [application](cube-threshold.md), a coarse count handles frequencies passing at least half the tests. The sharper bound is needed only when nearly all tests pass. For $`L=x^{1/3}(\log x)^8`$, the remaining primes of mass below $1/L$ cost $`O(x^2/L^3)=O(x/(\log x)^{24})`$. Smaller primes can still contribute up to one unit of mass each. This is why a count of those primes remains in the theorem.
+
+Run `python3 -I -B results/erdos-312-unit-fractions/check_heavy.py` and `python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py` with assertions enabled. The first checks the independent choices for 257, 512 and 1,027 primes. The second checks a grouped congruence example, determinant ranks, isolated-point separators and four two-scale mixtures. They test finite identities. The uniform Fourier bounds and the geometric estimates use the written arguments.

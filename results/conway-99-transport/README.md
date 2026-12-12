@@ -9,7 +9,7 @@
 3. [Covers](COVERS.md). Every connected graph cover in which the squares lift to closed squares is finite, even when triangles need not close. Equivalently, filling the squares alone gives a complex with finite fundamental group.
 4. [Integral and odd-characteristic square ranks](RANK.md). Alternating square vectors have rank 594 over every field of odd characteristic, answering a question from Wave 181 of the YesterdaysLemon archive. Over the integers they generate four times every vector in the unsigned incidence kernel.
 5. [Fixed neighbour transport](holonomy/README.md). Using the same cyclic rule on every crossing gives a doubly transitive group on fourteen directions. The [square fundamental group](holonomy/covers.md) has derived length at most three, with an abelian normal subgroup of index at most 22. If the transport acts projectively, the index is at most 14 and [each square is in at most two induced cubes](holonomy/fixed.md).
-6. [Binary incidence bounds](binary-incidence/README.md). The point-by-triangle matrix has binary rank at least 88. Deleting the rows of a closed neighbourhood leaves rank at least 80.
+6. [Binary incidence bounds](binary-incidence/README.md). The point-by-triangle matrix has [binary rank at least 89](binary-incidence/FOUR-WORDS.md). Deleting the rows of a closed neighbourhood leaves rank at least 80.
 
 The proof assumes no symmetries of the graph. Its existence remains open. The [earlier triangle-exterior work](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-triangle) studies a different question.
 
