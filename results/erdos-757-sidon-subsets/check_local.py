@@ -1,163 +1,96 @@
-"""Check the local table and cover arithmetic in UNIFORM.md using Python 3.
-
-No use is made of tests for realizability by progressions. This checks the
-local classification, not the global transversal argument or sharpness.
-"""
+"""Finite cross-checks for the seven-thirteenths argument. Python 3.12+."""
 
 from collections import Counter
-from fractions import Fraction
-from itertools import combinations, permutations, product
-
-PAIRS = ((1, 2), (3, 4), (5, 6))
-STAR = tuple((0, *pair) for pair in PAIRS)
-INTERNAL = tuple(product(*PAIRS))
-CROSS = tuple(p for p in combinations(range(1, 7), 2) if p not in PAIRS)
-SYMMETRIES = [(0, *a, *b, *c) for p in permutations(PAIRS)
-              for a, b, c in product(*(permutations(pair) for pair in p))]
+from itertools import chain, combinations, permutations, product
 
 
-def canonical(pairs, triples):
-    def relabel(rows, perm):
-        return tuple(sorted(tuple(sorted(perm[v] for v in row)) for row in rows))
-    return min((relabel(pairs, p), relabel(triples, p)) for p in SYMMETRIES)
-
-
-def small_cover(edges, degree):
-    # Size-two rows stand for edges with an unlabelled external third point.
-    full = [v for v, d in degree.items() if d == 3]
-    for lost in combinations(full, 3):
-        meet = [set(e) for e in edges if set(e).intersection(lost)]
-        for pick in combinations(set(range(7)).difference(lost), 3):
-            if all(e.intersection(pick) for e in meet):
-                return True
-    return False
-
-
-def classify():
-    inside, outside, crosses = set(), set(), set()
-    total = 0
-    for size in range(3):  # Three internal triples violate sparsity on 7 points.
-        for triples in combinations(INTERNAL, size):
-            if any(len(set(x).intersection(y)) != 1 for x, y in combinations(triples, 2)):
-                continue  # two intersections violate linearity, zero gives F
-            usable = [p for p in CROSS if not any(set(p) <= set(t) for t in triples)]
-            for count in range(7):
-                for pairs in combinations(usable, count):
-                    edges = STAR + triples + pairs
-                    degree = Counter(v for edge in edges for v in edge)
-                    if max(degree.values()) > 3:
-                        continue
-                    adj = {p for e in triples for p in combinations(e, 2)} | set(pairs)
-                    if any(adj.isdisjoint(combinations(t, 2)) for t in INTERNAL):
-                        continue
-                    if not triples:
-                        crosses.add(canonical(pairs, ()))
-                    if small_cover(edges, degree):
-                        continue
-                    if triples:
-                        inside.add(canonical(pairs, triples))
-                        total += 1
-                    else:
-                        # Also exclude internal triples in neighboring stars.
-                        if any(all(tuple(sorted((v, x))) in adj for x in pair)
-                               for pair in PAIRS for v in range(1, 7) if v not in pair):
-                            continue
-                        outside.add(canonical(pairs, triples))
-
-    def decode(s):
-        return tuple(tuple(map(int, pair)) for pair in s.split())
-
-    rows = ("24 26 46", "14 24 26", "14 45 26", "14 36 24", "14 36 25 24")
-    expected = {canonical(decode(row), ((1, 3, 5),)) for row in rows}
-    across = ("13 14 23 24", "13 14 23 25 46", "13 14 25 26", "13 14 25 26 35",
-              "13 14 25 26 35 46", "13 14 25 36 46", "13 15 24 26 35 46")
-    require(crosses == {canonical(decode(row), ()) for row in across}
-            and len(crosses) == 7, "seven cross graphs")
-    triangles = canonical(decode("13 15 35 24 26 46"), ())
-    if inside != expected or len(inside) != 5 or outside != {triangles}:
-        raise ValueError((inside, outside))
-    print(f"{total} labelled patterns with an internal triple, five symmetry classes")
-    print("No internal triple at the root: seven classes, one with only matchings")
-
-
-# Maximize the deletion bounds at the upper endpoint of the eta interval.
-ETA = Fraction(1, 16)
-A, B, C, P, LIGHT = 105 - ETA, 119, 49, 480, 160
-D = P - A - 3 * B
-
-
-def possible(parent, paid, points, edges, ends, strict=True):
-    """All (components, heavy, isolates) satisfying the two necessary bounds."""
-    cases = set()
-    for k in range(ends + 1):
-        for h in range(k + 1):
-            for i in range(ends + 1):
-                if 2 * k - h + i > ends:
+def check_counts():
+    # Vertex deletion (2) with a critical edge at every contact.
+    for slack in (-1, 0):
+        for d in range(3, 12):
+            for k, h, i in product(range(2*d+1), repeat=3):
+                if h > k or 2*k-h+i > 2*d or 5*h > slack+9-3*d+k-3*i:
                     continue
-                upper = parent + P * paid - A * (points + i) - B * edges + C * (k - 1)
-                if upper > LIGHT * h or (not strict and upper == LIGHT * h):
-                    cases.add((k, h, i))
-    return cases
+                if d == 3:
+                    assert h == i == 0 and k <= 3
+                if slack < 0:
+                    assert d <= 4 and (d < 4 or (h, i, k) == (0, 0, 4))
+    # Deletion of two incompatible points in a tight subcubic system.
+    for j in range(3, 7):
+        for k, h, i in product(range(2*j+1), repeat=3):
+            if h <= k and 2*k-h+i <= 2*j and 5*h <= 6-3*j+k-3*i:
+                assert (j, k, h, i) == (3, 3, 0, 0)
+    # Leaf and two neighbors. The contacts left in components are unavailable.
+    for k, i, drop in product(range(5), range(5), range(3)):
+        if k+i > 4 or (not k and i < 3):
+            continue
+        if 5*k <= 13*drop-19+k-3*i:
+            assert drop == 2 and k == 1 and i <= 1
+    print("Deletion counts checked")
 
 
-def require(condition, label):
-    if not condition:
-        raise ValueError(label)
+def admissible(edges):
+    if any(len(a & b) > 1 for a, b in combinations(edges, 2)):
+        return False
+    degree = Counter(chain.from_iterable(edges))
+    if len(degree) != 10 or max(degree.values()) > 3:
+        return False
+    for x, d in degree.items():
+        if d == 3:
+            pairs = [e - {x} for e in edges if x in e]
+            neighbors = set.union(*map(set, pairs))
+            for t in product(*pairs):
+                if set(t) in edges and neighbors-set(t) in edges:
+                    return False
+    return all(len(set().union(*part)) >= k+2
+               for k in range(1, 8) for part in combinations(edges, k))
 
 
-def deletion_tests():
-    require(B - 2 * C == 21 and A + B - C > LIGHT, "single edge and availability")
-    require(P - A - C - 5 * (B - C) < 0 and B > C, "all degrees >= 5")
-    require(possible(0, 1, 1, 4, 8) == {(4, 0, 0)}, "degree four")
-    require(possible(D, 1, 1, 3, 6, strict=False) == {(k, 0, 0) for k in (1, 2, 3)},
-            "cubic deletion")
-    require(all(i == 0 for _, _, i in possible(21, 1, 1, 3, 6)), "cubic next to leaf")
-    require(21 + P - 3 * A - 2 * B + C < 0, "two leaves")
-    for edges, ends in ((3, 5), (4, 8)):
-        require(not possible(36, 1, 2, edges, ends), "incompatible pair")
-    # The replacement estimate is exactly 21 - 2 eta for all positive eta.
-    require(D + 3 * A + B + C - P == 21 - 2 * ETA,
-            "replacement")
-    require(P - 2 * A - 2 * B >= 32 and D + C - 32 < 36, "private pair")
-    require(B - C > 36 and 36 - (B - 2 * C) < 32, "redundant edge")
-    # Initially the three deletions can leave at most 7-i components.
-    allowed = {(i, k) for i in range(1, 7) for k in range(8 - i)
-               if 3 * D + C * (k - 1) - A * i > 0}
-    require(allowed == {(1, 3), (1, 4), (1, 5), (1, 6), (2, 5)}, "claw counts")
-    require(3 * D + 4 * C - A < 146 < LIGHT, "claw lightness")
-    require(3 * D + 2 * C - A < 48 < 2 * 32, "three components")
-    require(48 + 3 * 105 + 4 * B - 2 * P < 0, "two full members")
-    print("Deletion, replacement and claw bounds passed")
+def minimum_covers(edges):
+    for k in range(1, 8):
+        covers = [set(t) for t in combinations(range(10), k)
+                  if all(e.intersection(t) for e in edges)]
+        if covers:
+            return covers
+    raise AssertionError("No cover")
 
 
-def cover_cases():
-    for paid, edges in ((3, range(7, 10)), (4, [10]), (5, range(12, 15))):
-        cases = set()
-        for e in edges:
-            t = 2 * paid
-            ends = 3 * (e - t)
-            cases.update((e, *case) for case in possible(0, paid, t, e, ends))
-            require(not possible(0, paid - 1, t, e, ends), "smaller drop")
-        expected = {(12, 3, 0, 0)} if paid == 5 else set()
-        require(cases == expected, (paid, cases))
-        print(f"{paid} covering {paid}: (edges, components, heavy, isolates) = {sorted(cases)}")
-
-
-def cross_tests():
-    require(3 * P - 5 * A - 7 * B < 83 < LIGHT - C, "four cross-pair labels")
-    require(83 - B + 2 * C < min(A, LIGHT), "redundant edge, three pieces")
-    require(83 - B + C < 32, "redundant edge, two pieces")
-    require(possible(83, 1, 2, 4, 8) == {(4, 0, 0)}, "incompatible pair in row I")
-    eta = Fraction(1, 90)
-    require(0 < eta <= ETA and 3 * 45 * eta <= 9 and 6 * 45 * eta <= 3,
-            "layer inequality")
-    require(1 - (224 - eta) / P == Fraction(8, 15) + Fraction(1, 43200),
-            "Sidon constant")
-    print("Four-cross cut bounds and final constant passed")
+def check_leaf():
+    # Fix z,u,v as 0,1,2. The other edges through 1 and 2 share zero
+    # or one vertex. The remaining four triples avoid 0,1,2.
+    triples = list(map(frozenset, combinations(range(3, 10), 3)))
+    candidates = Counter()
+    tight = Counter()
+    for shared, outer in enumerate(((2, 5, 6), (2, 3, 5))):
+        start = tuple(map(frozenset, ((0, 1, 2), (1, 3, 4), outer)))
+        for extra in combinations(triples, 4):
+            edges = start + extra
+            if not admissible(edges):
+                continue
+            candidates[shared] += 1
+            covers = minimum_covers(edges)
+            assert len(covers[0]) <= 4
+            if len(covers[0]) < 4:
+                continue
+            assert shared == 1
+            assert set().union(*covers) == set(range(10))
+            forbidden = [pair for pair in combinations(range(10), 2)
+                         if not any(set(pair) <= t for t in covers)]
+            assert forbidden == [(0, 1), (0, 2)]
+            # Canonical form with the distinguished leaf fixed.
+            forms = []
+            for swap, tail in product((False, True), permutations(range(6, 10))):
+                label = (0, 2, 1, 3, 5, 4) if swap else (0, 1, 2, 3, 4, 5)
+                label += tail
+                forms.append(tuple(sorted("".join(sorted(str(label[x]) for x in e))
+                                          for e in extra)))
+            tight[(min(forms), len(covers))] += 1
+    assert sorted(size for _, size in tight) == [32, 33]
+    print("Admissible labeled completions, disjoint/shared", candidates[0], candidates[1])
+    for (edges, covers), count in sorted(tight.items()):
+        print("Tight", "012 134 235", *edges, "minimum covers", covers, "labelings", count)
 
 
 if __name__ == "__main__":
-    classify()
-    deletion_tests()
-    cover_cases()
-    cross_tests()
+    check_counts()
+    check_leaf()

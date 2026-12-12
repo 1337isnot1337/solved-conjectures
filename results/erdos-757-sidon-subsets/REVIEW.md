@@ -1,40 +1,28 @@
 # Verification and scope
 
-## What the proof establishes
+The [proof](PROOF.md) establishes a lower bound for all finite sets in [Erdős 757](https://www.erdosproblems.com/757). It leaves the interval from $7/13$ to $5/9$. The [source record](SOURCES.md) distinguishes inputs, earlier approaches and the new inequality.
 
-On 11 December 2026 the [bounds ledger](https://github.com/teorth/optimizationproblems/blob/fe733726072fa00b0a7747bbb186b0a4430e61a1/constants/5b.md) listed a lower bound of 8/15 and an upper bound of 5/9. The [proof](PROOF.md) advances the lower bound for all finite sets in the question. It does not determine the greatest possible constant. The term proportional to the number of points is important. A fixed additive improvement in each connected component alone would not imply a larger constant.
+## Self-audit, 12 December 2026
 
-The [prior-art screen](SOURCES.md) records the precise target and sources checked. In particular we used Ouahchi's first theorem as stated in his 1 December manuscript. We have not independently replayed his Lean verification. The underlying problem and the two endpoint proofs are due to the authors and contributors identified there.
+There has been no independent mathematical review, external refereeing or Lean verification of this improvement. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission.
 
-## Checks on the argument
+- **Scope of induction.** The induction is on edge count in the sparse linear class excluding the five specified edges on seven points. The two-edge test uses a piece missing at least three edges. The triple on unavailable leaves is added after deleting three edges. A replacement saves at least one edge unless the piece is already a triple.
+- **Contacts.** Counting the number of incident points gives a weaker condition than counting the distinct removed edges that meet a light component. The latter condition is used for the perfect matchings. Availability prescribes a single point. Whenever two points in one component are needed, the proof gives a separate compatibility argument.
+- **Equality with a leaf.** After removal of the leaf and its neighbors, at least three distinct labels remain. The one-isolate possibility would leave two unavailable points in a system of slack at most five. Deletion of one unavailable point there makes all the others available. For an unavailable point of degree two, both pieces after its deletion must be tight, and a cross arrangement forces them to be single edges.
+- **Sparsity repair.** A minimal violating family after the addition through three leaves uses all three units of degree deficit on those leaves. Consequently no other triple meets that family. Removing a cubic point restores sparsity, leaves no isolates and gives a connected smaller counterexample.
+- **Final substitutions.** The three-terminal replacement is used only when the opposite terminals do not already span an edge. Every retained terminal has just one spoke. Each of the new triples has at least one chosen point in any transversal. Replacing one such point by a minimum transversal of the removed component costs at most its transversal number minus one.
+- **Final count.** When cubic points are pairwise nonadjacent, each degree-two point accounts for at most two of their incidences. The resulting inequality makes Ouahchi’s bound strong enough to exclude strictly negative integer slack. No special geometry beyond the stated reduction is assumed.
 
-This is a self-audit. There is no claim of independent mathematical review, external refereeing or Lean verification. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this publication.
+## Reproducible finite check
 
-- **Scope of minimality.** All graphs obtained by deleting edges are still in the class. The two-edge incompatibility test adds edges only to a piece missing at least three original edges. The replacements save an edge unless the piece is a single triple, which is handled directly. For three terminals the possible new forbidden configuration is checked explicitly.
-- **Touching edges.** One removed edge can contribute multiple exterior incidences. A light component must touch at least two *different* removed edges when the parent's slack is below 21. This is used before passing to a weaker incidence count. A component gets a minimum transversal containing any *one* prescribed point. Simultaneous choices in the same component use separate compatibility arguments.
-- **Restoring vertices.** The three deleted claw neighbors are independent. Thus each new isolate sees all three on different edges, and restoring any one of them restores all isolates. A missed component survives as a separate component after restoration. Reversing the order of the other two deletions forces at least two distinct edge contacts from each.
-- **Five covering five.** In the exceptional boundary count exactly three components remain and each accounts for two incidences. The point $c$ uses two, even if the label $r$ equals $p$. The choices through $c$ and $r$ therefore use different components. This is the reason the last four-point cover can use both outside points.
-- **Radius.** To eliminate an internal triple at a root one uses claw exclusion at the root and its neighbors and cubicity through distance two. A cubic ball of radius three suffices. The [parallel radius-three argument](https://github.com/1337isnot1337/solved-conjectures/blob/f00a030c19058839c156f4f0451b4545971dbadb/research/erdos-757-transversals/RADIUS_THREE.md) eliminates the remaining seven cases at that same radius. The layer estimate uses its [charge to low neighbors](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-7633956751).
-- **Four cross pairs.** The seven removed edges have six exterior contacts. Four stay together after deletion. Any other component touches only the third edge through the center and would need slack at least 160. The two-component redundant-edge estimate is below 13, strictly less than the 32 required by the incompatibility test. The checker also tests the last four-component count.
-
-## Reproduction
-
-Run the following command from the repository root with Python 3.12 or later.
+From the repository root run
 
 ```sh
 python3 results/erdos-757-sidon-subsets/check_local.py
 ```
 
-The [checker](check_local.py) uses only the standard library. It starts with three pairs of neighbors, enumerates possible extra edges among them and tests whether three points meet all triples incident to another three. A pair row stands for an edge whose third point is outside the neighborhood. It only tests covers of points with all incident edges specified. Canonicalization uses the 48 permutations preserving the partition into pairs. The separate counting check takes the loose endpoint of the interval for the deletion inequalities and enumerates nonnegative integer component counts. The script is a check on the written proof. It does not decide the exact constant or enumerate all hypergraphs.
+The [checker](check_local.py) uses the Python standard library and assertions. It tests finite ranges of the deletion inequalities and checks the ten-point leaf case directly. Fix a leaf on 012 with outer triples 134 and either 256 or 235. These exhaust the label patterns by linearity. Choose the four remaining triples among the 35 triples on the other seven vertices. The checker counts 372 admissible labeled completions in the first case and 318 in the second. For every completion it computes the minimum transversal size by enumeration. After quotienting by relabelings preserving the distinguished leaf, equality occurs in precisely two types, both in the second case. Each has 24 labelings. The two types have 32 and 33 minimum transversals respectively and agree with the [earlier examples](https://github.com/1337isnot1337/solved-conjectures/blob/61439cb182d55a52682addef4c30e231a2d264d7/research/erdos-757-stability/ZERO.md).
 
-Observed output on 11 December 2026 with Python 3.12.3 follows.
+As an additional sample check I recomputed the cover sizes in 9,401 [Open Problems Lab records](https://github.com/kyleglsn22-spec/open-problems-lab/blob/main/explorer/erdos757/tight/results/near_tight_classes.log.gz). For each record with reported minimum $t$, a Boolean variable per vertex and a positive clause per triple were combined with cardinality bounds of $t$ and $t-1$ in separate SAT calls. The first was feasible and the second infeasible throughout. The counts at slack 0, 1, 2 and 3 were 15, 55, 1,177 and 8,154. The compressed file had SHA-256 `9ee89fd69e2a18b5d7832453392162145c3e4a7416edb5c637282c6f1f9d010f`. This was an auxiliary check of the supplied instances only.
 
-```text
-176 labelled patterns with an internal triple, five symmetry classes
-No internal triple at the root: seven classes, one with only matchings
-Deletion, replacement and claw bounds passed
-3 covering 3: (edges, components, heavy, isolates) = []
-4 covering 4: (edges, components, heavy, isolates) = []
-5 covering 5: (edges, components, heavy, isolates) = [(12, 3, 0, 0)]
-Four-cross cut bounds and final constant passed
-```
+The general argument does not depend on either computation.
