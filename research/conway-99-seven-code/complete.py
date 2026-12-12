@@ -94,7 +94,7 @@ def complete(rows, n=99, k=14, positive=3):
     return rows
 
 
-def control():
+def golay():
     # Ternary Golay graph. Follow Davis's conway-99 triangle_ball.py construction.
     points = list(product(range(3), repeat=5))
     for poly in points:
@@ -111,6 +111,11 @@ def control():
         for step in steps:
             row[index[tuple((a+b) % 3 for a, b in zip(p, step))]] = 1
     check(adjacency, 243, 22)
+    return adjacency
+
+
+def control():
+    adjacency = golay()
     words = [[(-1)**(i+j)*(2*a-1+(i == j)) for j, a in enumerate(row)]
              for i, row in enumerate(adjacency[:-10])]
     known = normalize(words, 243, 22, 161)
