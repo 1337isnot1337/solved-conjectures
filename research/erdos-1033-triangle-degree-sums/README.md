@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**The maximum edge sum, 12 December 2026.** In the finite maximizing reduction, after averaging the minimum class, [every edge of largest endpoint sum](top-edge.md) has a maximum-degree endpoint. The proof uses the two regularity measures and [two cubic expansions](check_top_edge.py). This still permits an edge of largest sum to miss some vertices.
+
 **The union of maximum-degree neighborhoods, 12 December 2026.** [A class-size criterion](maximum-neighborhoods.md) gives the sharp coefficient even when the chosen maximum-degree vertices have different neighborhoods and some edges outside their class have no witness in it. There is a quantitative correction for vertices missed by the whole class. See the [symbolic checks](check_maximum.py).
 
 **Edges with no witness, 12 December 2026.** The [missing-neighbor argument](charges.md) allows edges outside an independent set to violate the degree-sum bound used in the original cut theorem below. It charges those edges to missing pairs and gives a sufficient condition in terms of internal degrees, with [symbolic checks](check_charges.py). The independent set need not be regular.
