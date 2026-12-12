@@ -8,7 +8,7 @@ Suppose every four points of a finite set of reals determine at least five dista
 
 ## Beyond six elevenths
 
-The [degree-three bound](FORTY-TWO.md) and [transfer argument](TRANSFER.md) give the candidate bound $h\ge(203N+119c)/372$ in unrestricted degree. The gain over $6/11$ is $1/4092$ and the gap to $5/9$ is $11/1116$. This uses the exclusion of $Q_8$ proved by Open Problems Lab. The degree-three result alone gives $23N/42$ when no point is in more than three progressions. The [chains](CHAIN.md) explain why some stronger choices of coefficients fail even without $Q_8$.
+The [degree-three bound](FORTY-TWO.md) and [transfer argument](TRANSFER.md) give the candidate bound $h\ge(131N+79c)/240$ in unrestricted degree. The gain over $6/11$ is $1/2640$ and the gap to $5/9$ is $7/720$. This uses the exclusion of $Q_8$ proved by Open Problems Lab. The degree-three result alone gives $23N/42$ when no point is in more than three progressions. The [chains](CHAIN.md) explain why some stronger choices of coefficients fail even without $Q_8$.
 
 The finite checks for the new steps are [prescription closure](check_prescriptions.py), [small configurations and 27-point attachments](check_forty_two.py) and [the 17-point test](check_transfer.py). These results continue the same unresolved problem. No independent review or Lean verification.
 

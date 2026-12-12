@@ -303,6 +303,10 @@ The [finite check](check_forty_two.py) generates these 27-point systems. The int
 
 For each first pair $p$ containing a distinguished leaf and each disjoint second pair $q$, require noncubic contacts, with no pair already adjacent. The order of the last two pairs is retained. On the set of minimum transversals mark all those hitting both pairs. To defeat all of these, a third pair can use only points absent from their union. Try every such pair disjoint from the first two, with the same adjacency restriction and requiring that the three pairs include all leaves. There are 4,984 inputs. Of these, 1,752 have two leaves and 2,816 have one leaf and no missed choice. Each of the other 416 has one leaf and four missed ordered choices. All 1,664 missed choices fail the structural checks. No restoration surviving the linearity, degree and $F$ test defeats all the minimum transversals. This contradicts $\tau(H)=\tau(J)+1$ and proves the theorem.
 
+## All orders in the small-slack description
+
+The preceding [classification of marked pieces](#describing-every-small-piece-with-an-incompatible-pair) holds without the auxiliary size restriction. Indeed, now that the theorem is proved, fix any desired size and take $M$ at least two greater. The induction through slack one, the contact tests and the induction describing the pieces used only the bound on strictly smaller critical pieces and the indicated room for augmentations. They use no negative-slack example. In particular, if $n-m=2$ and $s\le3$, all pairs are compatible. Otherwise the marking and (3) force a construction from tens alone. Each has $n-m=3$, and the value on joining two inputs is the sum of their values minus one.
+
 ## Reproduction
 
 Use Python 3.12 or later with assertions enabled. The finite parts here use [check_prescriptions.py](check_prescriptions.py) and [check_forty_two.py](check_forty_two.py), importing the earlier checks in this directory. The final step also invokes the 33-coefficient inequality, whose [verification instructions](../erdos-757-transversals/GENERAL.md#reproduction) apply separately.
