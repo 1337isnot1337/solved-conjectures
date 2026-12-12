@@ -491,6 +491,8 @@ jobs:
           python automorphisms.py
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
+      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
       - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás
         run: |
           python -m pip install scipy==1.15.3

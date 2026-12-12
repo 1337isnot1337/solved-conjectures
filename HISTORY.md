@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Prime covers with bounded reciprocal cost
+
+Added a [lower sieve for arbitrary residue classes](results/erdos-ruzsa-prime-covers/) beyond the square root and the resulting structural estimate for long Jacobsthal gaps. These extend the earlier restricted results on Erdős 1200. The full conjecture remains open here. The proofs have author checks and finite regressions, without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

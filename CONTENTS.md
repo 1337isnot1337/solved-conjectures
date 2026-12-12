@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős–Ruzsa prime covers and sparse Jacobsthal gaps.** The [missing-prime estimate](results/erdos-ruzsa-prime-covers/missing-primes.md) takes the arbitrary-class lower sieve beyond the square root for bounded reciprocal budgets. Its [consequences](results/erdos-ruzsa-prime-covers/sparse-gaps.md) include a power saving in Jacobsthal gaps under the same budget and a bound on the prime mass missing in any example with a nearly quadratic gap. [Scope and finite checks](results/erdos-ruzsa-prime-covers/missing-primes-audit.md). The unrestricted covering problem is open here.
+
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
