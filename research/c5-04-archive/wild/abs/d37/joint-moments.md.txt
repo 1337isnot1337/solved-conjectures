@@ -1,0 +1,77 @@
+# A joint inside and outside moment bound
+
+This is a refinement of the [component estimate](order-43/components.md) for [Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). In particular it applies to the [ten-split bound](ten-splits.md) at order 37. The aim is to bound the charged mass $D$ more sharply. This note does not supply a sign for the final inequality.
+
+## Keeping a common distribution
+
+Use the same [singleton layout](order-43/), now at odd order $n=3t+1$. Put $k=(n-1)/2$, $W=nk$ and $m=|H|$. Count the [main and correction terms](order-43/components.md#which-components-to-count) with the midpoint rule at $t/2$ and, after omitting a source of size $r\le3$, at $(t-r)/2$. Each term has a support of $j$ blocks. Conditional on the support with its partition and the singleton $x$, the exterior partition is uniform. Indeed, for each specified term, full membership and connectivity of the marked components can be tested by exposing only their own blocks, the two designated vertices and the fixed matching. No further test on the remaining blocks is made in that count.
+
+Write $q=3(t-j)$, $d_q=\binom{q-1}2$ and suppose $q\ge6$. Let $h$ be the number of forbidden blocks inside the support. Let $v$ be the number of distinct forbidden triples **contained in the exterior vertex set**, before any partition there. Denote by $X_{jhv}$ the total expected weight of terms at these indices, before imposing avoidance. Let $y$ be the number of forbidden exterior blocks. A specific triple occurs with probability $1/d_q$. Two disjoint triples occur with probability $1/(d_q d_{q-3})$. Thus
+
+```math
+\mathbb E(y\mid\mathrm{support})=v/d_q,\qquad
+\mathbb E(y(y-1)\mid\mathrm{support})=R/(d_q d_{q-3}),
+```
+
+where $R$ is the ordered disjoint-pair count of the exterior forbidden family.
+
+Write $U_q(v)$ for any upper bound on the probability of no exterior hit at these parameters. A valid upper bound on the contribution to $D$ is
+
+```math
+\sum_{j,v} U_q(v)X_{j,0,v}.
+```
+
+Here the variables on the right can be replaced by any maximizer of the following relaxation. The point of using a common distribution is that high exterior counts assigned to terms with an inside hit are also constrained by mixed and exterior pair moments.
+
+## Constraints from marked blocks
+
+Use the [matching chart](order-43/components.md#the-matching-chart) with its sizes changed to $n,t$. Let $M_j,I_j,O_j$ be the total term mass, and the two sums of hits obtained by planting one block. The single-triple populations are $W,3m-W,3m-W,(n-6)m+W$ for the types $11,10,01,00$.
+
+For two ordered disjoint planted triples retain the same signature $(a,b,r)$ and write $N_{abr}$ for the number of ordered pairs and colours with this signature. Here $r$ counts edges of the colour between the two triples. The same $N$ must be used at all $j$. Put
+
+```math
+P_{ji}=\frac{t(t-1)}{\binom n3\binom{n-3}3}
+  \sum_{a,b,r}N_{abr} R_2(j,i;a,b,r),
+```
+
+with the chart's conditional weight for exactly $i$ planted blocks inside the support. Each of the following sums ranges over all $h,v$ at fixed $j$ and all variables are nonnegative.
+
+```math
+\begin{aligned}
+\sum X_{jhv}&=M_j, &
+\sum hX_{jhv}&=I_j, &
+\sum (v/d_q)X_{jhv}&=O_j,
+\\ \sum h(h-1)X_{jhv}&=P_{j2}, &
+\sum (2hv/d_q)X_{jhv}&=P_{j1}.
+\end{aligned}
+```
+
+Use any valid functions $R^-(q,v)\le R\le R^+(q,v)$ and impose
+
+```math
+\sum R^-(q,v) X_{jhv}
+ \le d_q d_{q-3} P_{j0}
+ \le \sum R^+(q,v) X_{jhv}.
+```
+
+These constraints follow by counting the ordered pairs of hits according to zero, one or two inside blocks. The factor two in the mixed moment allows either ordering.
+
+For instance, if $d_i$ and $g_e$ are the point and pair degrees of the exterior forbidden family then inclusion-exclusion gives
+
+```math
+R=v(v-1)-\sum_i d_i^2+\sum_e g_e^2.
+```
+
+The [incidence and spectral inequalities](order-43/components.md#avoidance-in-a-region) apply with the general pair-degree bound three and the global labelled point degree $3k$. One may always omit the two inequalities for $P_{j0}$ if no bounds on $R$ are used.
+
+## A further identity across the matching signatures
+
+In addition to symmetry under interchanging the planted blocks and the edge totals, one can impose the exact identity
+
+```math
+\sum_{b,r} N_{(1,1),b,r}=(W-9k+9)m-W .
+```
+
+Indeed, a fixed second triple $T$ with $f(T)$ root labels sees $W-9k+9-f(T)$ labels on triples disjoint from it. This follows from the global labelled degrees $3k$ at a point and three at a pair. Each such label is exactly one choice of the first triple and a colour of type $(1,1)$ there. Sum over the second triple and use $\sum f(T)=W$.
+
+The linear optimization is only a way to propose coefficients. To turn it into a numerical theorem one needs dual bounds valid on the whole parameter range, with the individual inequalities and all rounding checked. The remaining endpoint penalty is separate.

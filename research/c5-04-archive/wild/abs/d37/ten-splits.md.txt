@@ -1,0 +1,57 @@
+# A signed bound from the ten splits of a six-set
+
+This is a reduction toward [Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), in particular at order 37. It refines the [singleton argument](order-43/) for a far side of size two. It gives no numerical resolution of the remaining orders.
+
+## Statement
+
+Complete a minimum proper colouring at odd order $n=3t+1$ with $t\ge6$ to a one-factorization by adding a root $z$. Choose a uniform ordinary vertex $x$ and a uniform partition of the remaining $3t$ ordinary vertices into triples. For each matching contract the triples, keeping $z$ and $x$ separate. Write $Z$ for the event that no triple is closed together with $z$ by any colour, and $G$ for the existence of one extra edge from $x$ to a triple making every test connected. A set is closed for a colour if it is a union of matching edges of that colour. Use the following charges on $Z$.
+
+* In the colour of $xz$ remove that isolated edge and charge twice the number of remaining components minus two.
+* In every other colour the source is the component containing $x$. Charge the number of components minus one, except that a two-component colour whose source contains at most three triples has charge zero. Call such a colour easy.
+
+Write $\Delta$ for the total charge, $P=\Pr(Z)$ and $D=\mathbb E[1_Z\Delta]$. If $\Delta=1$, a unique colour has positive charge. Its far side is the component away from $x$. Record its triple blocks as $F$. A block is excluded if it is in an easy source.
+
+Use a residual penalty $B'$ on $Z$ given by the following rules. Use zero in all other cases.
+
+1. Pay two if $\Delta=0$ and every block is excluded.
+2. Pay one if $\Delta=1$, the far side has size other than two and all its blocks are excluded.
+3. Pay one if $\Delta=1$, the far side has size two and a single easy source contains both its blocks.
+
+For each colour $c$ other than the colour of $xz$, consider each ordinary six-set $S$ closed for $c$ and avoiding $x$. Let $I_S$ indicate that $S$ is a union of two blocks in the layout. Given $I_S=1$, forget the split of $S$ into blocks but retain the exterior partition. Perform the coarser test joining $x$ and $S$ into a single block. Require every colour to pass this test and require that all exterior blocks avoid the forbidden rooted triples.
+
+For fixed exterior data passing these requirements, examine the ten unordered splits of $S$ into two triples.
+
+* Let $k$ count the splits in $Z$.
+* Among the $k$ splits let $b$ count those where **both** triples are excluded, and $u$ those where **neither** triple is excluded. Exclusions are assessed on the split layout with $x$ still separate.
+
+Set $k=b=u=0$ if either requirement fails or $I_S=0$. The new bound is
+
+```math
+2\Pr(G\cap Z)\ \ge
+  \ 2P-D-\mathbb E[1_Z B']-
+  \frac{1}{30}\mathbb E\sum_{c,S} I_S(3b-u).
+```
+
+Thus a frame with $u\ge3b$ makes no positive contribution to the last penalty. A bound on the positive part alone also suffices. With $a$ the number of excluded halves counted over the $k$ splits, one has $3b-u=a+2b-k\le 2a-k$. In particular, the frame can be discarded when $2a\le k$.
+
+## Proof
+
+On a layout in $Z$ consider every pair $(c,S)$ above with $I_S=1$ passing the coarser test. Call these pairs active. The two blocks of $S$ form a single component of $c$. Each block has odd order, so some matching edge must connect the two blocks. Everything outside $S$ is in the component of $x$ because the coarser test passed. Since $t\ge6$, this source has at least four blocks and the charge of $c$ is one. Each active pair uses a different positive-charge colour. Write $q$ for their number, so $q\le\Delta$.
+
+On this layout give an active pair weight $g=1$ if both blocks are excluded, $g=-1/3$ if neither is excluded and $g=0$ otherwise. We claim
+
+```math
+2\,1_G\ \ge\ 2-\Delta-B'-\sum_{\mathrm{active}}g .
+```
+
+If the layout is successful this follows from $\sum g\ge-q/3$. The same bound settles every failure with $\Delta\ge3$. Consider a failure with smaller charge.
+
+* With charge zero an unexcluded block would repair every colour, so the first penalty applies.
+* With charge one the special colour is connected after removing $xz$, and the only positive charge comes from a nonspecial two-component colour. Every block of its far side must be excluded. If either one-unit penalty applies, no active pair can have negative weight. Indeed the only possible active pair would have that same far side. Otherwise the far side consists of two blocks and no easy source contains both. Joining them to $x$ repairs the positive-charge colour, the special colour and every easy colour. The six-set is closed without $z$ by parity, so this is an active pair of weight one.
+* With charge two, suppose an active pair had neither block excluded. Its colour would be repaired by either endpoint choice. The remaining unit of charge must come from another nonspecial colour with two components. At least one of the two blocks lies away from its source, since the coarser test for this colour passed. Using that block repairs every colour, a contradiction. Therefore every active weight is nonnegative.
+
+This proves the claim. Conditional on $x,S$, the exterior partition and $I_S=1$, the ten splits are uniform. The requirements for the coarser test and exterior blocks are independent of which split is chosen. Averaging $1_Z g$ over the splits gives $(3b-u)/30$. Linearity, with the pointwise bound protecting against repeated use of the same layout, proves the inequality.
+
+## What remains
+
+The estimate is useful if the expected positive part of the new frame term, together with the residual penalty, is below $2P-D$. It is still necessary to bound exclusions by larger sources and to control the cases with a larger far side. An individual split with both halves excluded no longer forces a full unit penalty whenever any other eligible split of the same frame has neither half excluded.

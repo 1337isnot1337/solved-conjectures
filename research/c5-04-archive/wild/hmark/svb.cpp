@@ -1,0 +1,241 @@
+#include <algorithm>
+#include <array>
+#include <cassert>
+#include <cmath>
+#include <cstdio>
+#include <cstdint>
+#include <vector>
+#include <unordered_map>
+#include <map>
+using namespace std;
+using U=uint64_t;
+using I=int64_t;
+using V=vector<I>;
+int lengths[21],base[40],cid[40],nb,n0;
+int len[40],nxt[40];
+int ctz(U x){return __builtin_ctzll(x);}
+int layer[3]={2,8,32};
+int maskid[2048];
+vector<V> tables[3];
+void load(){
+ for(int k=0;k<3;k++){
+  char name[32];sprintf(name,"sv%d.int",k);
+  FILE*f=fopen(name,"rb");assert(f);
+  V x(layer[k]*layer[k]*(40-3*k));
+  auto u=fread(x.data(),sizeof(I),x.size(),f);assert(u==x.size());fclose(f);
+  tables[k].push_back(move(x));
+ }
+}
+void init(vector<int> p){
+ nb=p.size();int s=0;
+ for(int j=0;j<nb;j++){
+  int a=lengths[j]=p[j]*2;
+  for(int i=0;i<a;i++){
+   base[s+i]=s;cid[s+i]=j;len[s+i]=a;nxt[s+i]=s+(i+1)%a;
+  }
+  s+=a;
+ }
+ assert(s==40);
+ fill(maskid,maskid+2048,-1);
+ map<vector<int>,int> ids;
+ for(int k=0;k<3;k++)tables[k].resize(1);
+ for(int mask=0;mask<(1<<nb);mask+=2){
+  vector<int> key;
+  for(int j=0;j<nb;j++)if(mask>>j&1)key.push_back(lengths[j]);
+  auto [it,fresh]=ids.emplace(key,ids.size());maskid[mask]=it->second;
+  if(fresh&&mask){
+   int prev=maskid[mask&(mask-1)];
+   for(int k=0;k<3;k++){
+    auto &q=tables[k][prev];int d=layer[k]*layer[k]*lengths[ctz(mask)];
+    V b(q.size()>d?q.size()-d:0);
+    for(int i=0;i<int(b.size());i++)b[i]=q[i]+q[i+d];
+    tables[k].push_back(move(b));
+   }
+  }
+ }
+}
+using Perm=array<unsigned char,40>;
+U canon(U x,Perm& p){
+ U rep=x&((U(1)<<lengths[0])-1);
+ array<pair<U,int>,10> tmp;
+ for(int j=0;j<lengths[0];j++)p[j]=j;
+ int m=0,s=lengths[0];
+ for(int i=1;i<nb;i++){
+  int l=lengths[i];
+  U q=(x>>s)&((U(1)<<l)-1);
+  U y=q;int move=0;
+  if(q)for(int j=1;j<l;j++){
+   U z=0;
+   for(U v=q;v;v&=v-1){
+    int r=ctz(v);int u=j%2?j+l-r:j+r;
+    z|=U(1)<<(u%l);
+   }
+   if(z<y)y=z,move=j;
+  }
+  for(int r=0;r<l;r++)p[s+r]=(move%2?move+l-r:move+r)%l;
+  tmp[m++]={y,s};s+=l;
+  if(i+1==nb||lengths[i+1]!=l){
+   sort(tmp.begin(),tmp.begin()+m);
+   for(int k=0;k<m;k++){
+    int offset=s-(m-k)*l;
+    rep|=tmp[k].first<<offset;
+    int t=tmp[k].second;
+    for(int j=t;j<t+l;j++)p[j]+=offset;
+   }
+   m=0;
+  }
+ }
+ return rep;
+}
+int endpoint[40];
+template<int s> inline I kernel(U x,U y=0){
+ constexpr int b=2*(1<<(2*s));int paths[8],k=0;
+ int mask=(1<<nb)-1;
+ U a=x|y|1;
+ while(a){
+  int i=ctz(a),j=i;
+  int m=cid[i];mask^=1<<m;
+  do{
+   a&=a-1;
+   int r=a?ctz(a):40;
+   int v=(r<40 && cid[r]==m)?r:i;
+   int t=v-j-1+(v==i?len[i]:0);
+   int u1=!j?1:(x>>j&1)?2:8;
+   int u2=!v?1:(x>>v&1)?2:8;
+   paths[k++]=b*b*t+(j%2?u1:b*u1)+(v%2?b*u2:u2);
+   j=v;
+  }while(j!=i);
+ }
+ const I*Q=tables[s][maskid[mask]].data();
+ if(s==0)return 2*Q[0];
+ auto eight=[&](int v){
+  int i=paths[0],j=paths[1],k=paths[2];
+  auto four=[&](int r){return Q[r]+Q[r+i]+Q[r+j]+Q[r+i+j];};
+  return four(v)+four(v+k);
+ };
+ if(s==1)return 2*eight(0);
+ int i=paths[3],j=paths[4],l=paths[5];
+ return 2*(eight(0)+eight(i)+eight(j)+eight(i+j)+eight(l)+eight(l+i)+eight(l+j)+eight(l+i+j));
+}
+constexpr int R=39,J=R*(R-1)/2,M=R*(R-1)*(R-2)/6;
+struct Row {int a,b,c;};
+Row triples[M],faces[M];
+U keys[M];
+int edge(int a,int b){return a>b?(a-1)*(a-2)/2+b-1:(b-1)*(b-2)/2+a-1;}
+int adj[J][R-2],eid[J][2];
+int rep[M];
+Perm perms[M];
+void link(){
+ int u=0,ps[J]={};
+ for(int i=2;i<=R;i++)for(int j=1;j<i;j++){
+  int z=edge(i,j);eid[z][0]=i;eid[z][1]=j;
+  for(int k=1;k<j;k++){
+   int a=edge(i,k),b=edge(j,k);faces[u]={z,a,b};triples[u]={i,j,k};
+   keys[u]=(U(1)<<i)|(U(1)<<j)|(U(1)<<k);
+   adj[z][ps[z]++]=u;adj[a][ps[a]++]=u;adj[b][ps[b]++]=u;u++;
+  }
+ }
+ assert(u==M);
+}
+using PV=array<I,J>;
+using FV=array<I,M>;
+inline I sumface(const PV &P,int i){
+ auto [a,b,c]=faces[i];
+ return P[a]+P[b]+P[c];
+}
+I project(const FV &F,PV &p){
+ I z[R+1]={},s=0;
+ for(int j=0;j<J;j++){
+  I g=0;
+  for(int i:adj[j])g+=F[i];
+  p[j]=g;z[eid[j][0]]+=g;z[eid[j][1]]+=g;s+=g;
+ }
+ I u=2*(s/3)/(R-2);
+ for(int i=1;i<=R;i++)z[i]=(z[i]-u)/(2*R-6);
+ I A=0;
+ for(int j=0;j<J;j++){
+  p[j]=(p[j]-z[eid[j][0]]-z[eid[j][1]])/(R-4);
+  A+=p[j];
+ }
+ return A;
+}
+I checkprice(FV& Z){
+ PV P;I total=0;
+ for(int j=0;j<J;j++){
+  I r=INT64_MIN;
+  for(int i:adj[j])r=max(r,Z[i]);
+  P[j]=r;total+=r;
+ }
+ for(int i=0;i<M;i++)Z[i]=3*Z[i]-sumface(P,i);
+ for(int j=0;j<J;j++){
+  I r=INT64_MIN;
+  for(int i:adj[j])r=max(r,Z[i]);
+  assert(r<=0);total+=r;
+  for(int i:adj[j])Z[i]-=r;
+ }
+ return total;
+}
+void solve(){
+ map<U,int> ids;
+ vector<int> representatives;
+ for(int j=0;j<M;j++){
+  U k=canon(keys[j],perms[j]);
+  auto [it,fresh]=ids.emplace(k,ids.size());
+  rep[j]=it->second;
+ }
+ int y=ids.size();
+ vector<U> k(y);
+ vector<Row> a(y);
+ vector<I> b(y);
+ I z=kernel<0>(0);
+ printf(" %ld\n%d\n",z,y);
+ for(auto [x,h]:ids){
+  k[h]=x;
+  U t=x;int j=ctz(t);t&=t-1;int l=ctz(t);t&=t-1;
+  a[h]={j,l,ctz(t)};b[h]=kernel<1>(x);
+ }
+ vector<PV> p(y);
+ vector<FV> f(y);
+ vector<I> tot(y);
+ for(int h=0;h<y;h++){
+  U x=k[h];
+  auto& F=f[h];
+  for(int i=0;i<M;i++){
+   if(!(x&keys[i]))F[i]=kernel<2>(x,keys[i])-b[h]-b[rep[i]]+z;
+  }
+  tot[h]=project(F,p[h]);
+ }
+ for(int h=0;h<y;h++){
+  auto& Z=f[h];
+  FV G;PV q;
+  auto [j,l,s]=a[h];
+  for(int i=0;i<M;i++){
+   auto &r=p[rep[i]];auto &v=perms[i];
+   int u=v[j],w=v[l],d=v[s];
+   G[i]=r[edge(u,w)]+r[edge(u,d)]+r[edge(w,d)];
+  }
+  I m=project(G,q);
+  FV H;
+  for(int i=0;i<M;i++)H[i]=((k[h]&keys[i])?0:b[h]+b[rep[i]]-z)+Z[i];
+  for(auto& x:H)x=-x;
+  PV q0;
+  I w=project(H,q0);
+  for(int i=0;i<M;i++)H[i]-=sumface(q0,i);
+  I lower=-3*w-checkprice(H);
+  for(int i=0;i<M;i++)Z[i]+=sumface(q,i)-G[i]-sumface(p[h],i);
+  I rem=checkprice(Z);
+  I upper=3*(2*tot[h]-m)+rem;
+  printf("%lu %ld %ld %ld %ld\n",k[h],b[h],upper,rem,lower);
+ }
+}
+int main(){
+ load();link();
+ int r;
+ while(scanf("%d",&r)==1){
+  vector<int>P(r);
+  for(int &v:P)if(scanf("%d",&v)!=1)return 2;
+  init(P);
+  printf("%d",r);for(int z:P)printf(" %d",z);
+  solve();fflush(stdout);
+ }
+}
