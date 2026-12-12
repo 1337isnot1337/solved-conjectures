@@ -923,3 +923,18 @@ Let $N$ be the minimum counterexample order. The following comparisons apply to 
 In the comparison graph $J=K-z$, a component of type $(1,4)$ is impossible: reinsert $z$ with the four spokes in that component, and apply the first repair to its sole defect. This removes **both** unbalanced possibilities left at 17:14. A component of type $(1,1)$ is also impossible by the second repair; the weaker order bound from 16:15 is superseded. Consequently every component is balanced with at least two marks of each color. The only disconnected partitions of the number of marks per color are $2+3$ at $k=5$, and $2+4$, $3+3$, or $2+2+2$ at $k=6$. This uses only the degree and order hypotheses on $K$, not a hypothesis about parallel cells. Neither the remaining splits nor the connected case are excluded.
 
 The opposite-color identification and parity lift are related to [Ducoffe–Dumitru, Lemma 2.1](https://arxiv.org/html/2609.28594v1#S2); no novelty or priority is claimed. Self-audited, not independently reviewed, and not a resolution of the conjecture.
+
+
+## Balanced splits have a half-order obstruction, 17:50 UTC
+
+Let $C$ be a balanced component of $J=K-z$ with $m$ marks of each color. The equality of marked counts and the bipartite degree sum imply that its two color classes have equal size, so $|C|$ is even. For both $m=2$ and $m=3$ the order bound is $2|C|+1\ge N$.
+
+To prove it, reinsert a copy of $z$ joined to all anchors in $C$, and add one edge between two of the old defects (same color, so nonadjacent before the addition). The graph just before adding the edge is a subgraph of $K$, and any cycle using the one added edge is odd, by the bipartition of that subgraph. All degrees are now at least three except a single vertex of degree two: $z$ when $m=2$, and the third old defect when $m=3$. Identify this vertex across two disjoint copies. The resulting simple minimum-degree-three graph has $2|C|+1$ vertices. Every simple cycle lies in one copy because the copies share only one vertex. The graph is still dyadic-free, proving the bound by the definition of $N$.
+
+Because $|J|=|K|-1\le N-1$, this strengthens the 17:38 list:
+
+- The $2+2+2$ split at $k=6$ is impossible: two such components already use at least $N-1$ vertices, leaving none for the third.
+- The $2+3$ split at $k=5$ and $3+3$ at $k=6$ require **both** components to have order exactly $(N-1)/2$ and $|K|=N$. In particular $N\equiv1\pmod4$. Every one-defect doubling above now gives a minimum-order counterexample, but it is not a smaller one.
+- In the $2+4$ split, the four-mark component has order at most $(N-1)/2$. Reinserting $z$ and adding any matching of two edges on the four old defects gives a smaller minimum-degree-three graph, since the other component is omitted. A forced dyadic cycle uses both added edges: with zero it would already be in $K$, and with exactly one its length would be odd. Removing the added edges gives two vertex-disjoint simple paths in $C+z$ joining the two added pairs to each other and totaling a power of two minus two. This applies to each of the three possible added matchings and allows one path to use $z$.
+
+This is a working restriction on the comparison graph, not a resolution. The one-defect doubling comparison is from [Ducoffe–Dumitru, §4.1](https://arxiv.org/html/2609.28594v1#S4.SS1). At equality, the existence of a cut vertex itself is not a contradiction; the [cut-vertex terminal-path tests in iis:2611.00573](https://isitsolved.com/journal/2611.00573/both-sides-of-a-cut-vertex-in-a-minimal-erdos-gyarfas) may help analyze that case, but are not assumed here. Self-audited and independently unreviewed; no priority claim.
