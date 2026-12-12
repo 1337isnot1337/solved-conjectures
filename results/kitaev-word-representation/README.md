@@ -10,6 +10,8 @@
 
 **The sharp bound holds for all three-colorable graphs.** For $`n\ge4`$ each such graph has a representing word with exactly $`\lfloor n/2\rfloor`$ copies per letter. The [proof](slots.md) uses three matchings to schedule delays and advances of letters in the color classes. The crown graphs with a universal vertex show sharpness at every odd order from five onwards.
 
+**Two further sharp bounds.** For $`n\ge4`$, the same half-order bound holds for every [triangle-free word-representable graph](covers.md) and for every word-representable graph with [independent-set surplus at most two](forest.md). The former includes all cover graphs of finite posets. The latter includes every graph in the problem with a matching missing at most two vertices.
+
 For general word-representable graphs with $`n\ge10`$ one can also use $`R(G)\le\lfloor(5n-1)/9\rfloor`$. These bounds still exceed the conjectured $`\lfloor n/2\rfloor`$ for infinitely many orders. The [full question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open here. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
 
 ## Primary statements
@@ -30,8 +32,18 @@ Think of the current counts of all the letters as a vector. Keeping counts on ea
 
 A separate [independent-set theorem](independent.md) bounds the number of copies by the size of a neighborhood, plus one and a tour cost on the remaining vertices, when the omitted vertices have pairwise intersecting neighborhoods. They may be comparable in the reachability order.
 
+## The matching and order proofs
+
+Write $`d=\max_X (|X|-|N(X)|)`$ over independent vertex sets. A matching leaving $`p`$ vertices uncovered implies $`d\le p`$, since each matched vertex of $`X`$ has a different partner outside $`X`$.
+
+- [Perfect fractional matchings](fractional.md) give the case $`d=0`$. At odd orders an obstruction to inserting an edge forces a change of the cost matrix.
+- [Opening a tour](open.md) lets us omit a set of vertices that can all be made sources. A [tree of alternating paths](tree.md) gives either such a set or an odd tour, proving $`d=1`$. The [two-tree proof](forest.md) handles $`d=2`$.
+- At arbitrary surplus, a [condition on the reachability order](splice.md) rules out a shortest cycle of conflicting requests. A different [contraction argument](components.md) works if each component of the bipartite graph between a smallest maximizing set and its neighbors contributes one to the surplus.
+
+The [cover-graph theorem](covers.md) uses a second assignment and the absence of triangles. Its hypotheses do not bound the chromatic number or require a matching.
+
 ## Reproduction and attribution
 
-The [audit](AUDIT.md) records the original statements, preceding work, authorship, checks and limits. The [verification guide](../../docs/verification.md#kitaevs-half-order-question) gives the six Python commands.
+The [audit](AUDIT.md) records the original statements, preceding work, authorship, checks and limits. The [verification guide](../../docs/verification.md#kitaevs-half-order-question) gives the Python commands and the SciPy dependency for the cover-graph check.
 
 If you use these results, please credit the authors named in the audit and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof you use](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/kitaev-word-representation), together with the original problem source. Where author context helps, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

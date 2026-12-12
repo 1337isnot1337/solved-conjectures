@@ -644,6 +644,15 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` to check the lifting of subsums through compression, the count by cofactors, and the mean and variance of the mixture on finite examples. The general bound and the prime reduction use the [written proofs](../results/erdos-312-unit-fractions/).
 
+Run the two additional checks with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+```
+
+These check exact probability laws, ranks of residue matrices and interpolation examples. The [review record](../results/erdos-312-unit-fractions/REVIEW.md) describes the analytical steps and the limits of these checks.
+
 ## Erdős’s all-length unit-fraction problem
 
 Run `python3 results/erdos-301-density/check_density.py` for exact subset-sum maxima, the prime decompositions through 16 and two finite divisor bounds. The [proof](../results/erdos-301-density/proof.md) gives the upper limit and controls exceptional sizes. The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
@@ -855,9 +864,21 @@ python3 results/kitaev-word-representation/check_triangles.py
 python3 results/kitaev-word-representation/check_independent.py
 python3 results/kitaev-word-representation/check_last.py
 python3 results/kitaev-word-representation/check_slots.py
+python3 results/kitaev-word-representation/check_fractional.py
+python3 results/kitaev-word-representation/check_open.py
+python3 results/kitaev-word-representation/check_tree.py
+python3 results/kitaev-word-representation/check_forest.py
+python3 results/kitaev-word-representation/check_splice.py
+python3 results/kitaev-word-representation/check_components.py
 ```
 
-They check letter counts and all two-letter projections of constructed words. The general bounds and their scope depend on the written proofs.
+The [cover-graph theorem](../results/kitaev-word-representation/covers.md) has one further check. Use a Python environment with NumPy 2.2.6 and SciPy 1.15.3 to match the verification workflow.
+
+```bash
+python3 results/kitaev-word-representation/check_covers.py
+```
+
+The word checks test letter counts and all two-letter projections. The tree, forest and component checks test path costs, exchanges and the final partitions. The [proof for surplus at most two](../results/kitaev-word-representation/forest.md) and the [order](../results/kitaev-word-representation/splice.md) and [component](../results/kitaev-word-representation/components.md) criteria are written arguments. The unrestricted bound is open.
 
 ## Sums of geometric powers
 
