@@ -1,12 +1,18 @@
-# Wild number of complete graphs for n ≥ 155
+# Wild number of complete graphs at orders 43, 44 and n ≥ 155
 
-[Catalogue](../../CONTENTS.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
+[Catalogue](../../CONTENTS.md) · [Orders 43 and 44](order-43/) · [Order-43 audit](order-43/audit.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
 **Related earlier work (note added 29 November 2026).** The AFTD platform's Lean proof of the case $`n=279`$ ([file](https://github.com/rainwangphy/aftd-platform/blob/86faa26c/lean/AFTD/Kb/Tcs/WildNumberCompleteGraph279MinProperColoringEq.lean), committed 25 October 2026) lies inside the range treated here and came first. So does its result for every $`n\ge30{,}000{,}001`$, already credited below. Cite them for those cases.
 
-**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. The paper proved the cases `3 <= n <= 12`. This written proof leaves `13 <= n <= 154` outside its scope. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
+**Partial result.** Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi holds at orders 43 and 44 and for every `n >= 155`. The paper proves the cases `3 <= n <= 12`. The general conjecture remains open.
 
-**Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
+**Orders 43 and 44.** Every minimum proper colouring has wild number 29. A random singleton and fourteen triples at order 43 admit a successful last edge with probability above 1/200. The [proof](order-43/) uses [matching counts](order-43/components.md) and a [bound on blocked endpoints](order-43/exclusions.md). The [checker](order-43/verify_43.py) tests all 603 rooted-triple counts. This new computer-assisted argument has no independent review. The [audit](order-43/audit.md) explains the prior work used and the checks performed.
+
+## The earlier large-order result
+
+Each of Theorems A and B received one referee pass by a separate model instance. The notes incorporate the minor corrections those passes identified. Neither referee found an error affecting the statements.
+
+**Large-order contributor.** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
 
 **Lean status:** none. No Lean formalization is included.
 
@@ -17,7 +23,7 @@ An [earlier AFTD report](https://rainwangphy.github.io/aftd-platform/blog/2026-1
 ## Scope and limitations
 
 - **Proved:** for every `n >= 155` and every minimum proper edge colouring `ρ` of `K_n`, the wild number equals the paper's lower bound. Odd `n >= 189` is Theorem A ([REPORT.md](REPORT.md)), odd `155 <= n <= 187` is Theorem B ([IMPROVEMENT.md](IMPROVEMENT.md)), and even `n >= 156` follows from odd `n-1` by a vertex-deletion lemma.
-- **External follow-up.** @NOELOO6 reports exact Lean proofs for all minimum colorings at every order at least 77 and at additional smaller orders. The submission is under review. [Pinned all-orders-from-77 theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
+- **External follow-up.** @NOELOO6 reports exact Lean proofs for all minimum colorings at every order at least 77 and at additional smaller orders. [Pinned all-orders-from-77 theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Merged submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
 - **Limit of the tested local-lemma criteria.** Both theorems apply a local-lemma-type criterion to a uniformly random partition into triples. The second referee showed rigorously that the Theorem B criterion fails for every weight `a > 1` at every odd `n` from 141 to 153, even with tighter counts than the author's ([`review2/cond.out`](review2/cond.out)). The author's estimate (IMPROVEMENT.md, Section 7) is that any criterion of this form for uniform triple partitions stalls near 150. Closing the gap needs a different argument.
 - **Evidence is not proof.** For every odd `n` from 13 to 169 a random search found an optimal colour-connecting set for every factorization tried: cyclic, Steiner quasigroup, `F_2^k` minus a point, and several Kempe-switched ones (REPORT.md, Section 6). These factorizations are not a uniform or exhaustive sample, and the search proves nothing about other colourings.
 - **Tools for continuing** are in [`continuation/`](continuation/) and are partial work, not results:
