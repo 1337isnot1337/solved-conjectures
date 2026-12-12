@@ -1,0 +1,80 @@
+# How much overlap can the partial maps have?
+
+Let $h$ be the adjacency bit on unordered pairs of $\omega_1$ in a witness to [Soukup, Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2). Thus both factors have uncountable chromatic number while their categorical product has countable chromatic number. A partial map $p$ on $\omega_1$ is allowed if $p(x)\lt x$ throughout its domain and
+```math
+h(p(x),p(y))=h(x,y)\quad\text{whenever both values exist and differ}.
+```
+The [product coloring criterion](COMPONENTS.md) gives countably many such maps enumerating every predecessor from every vertex. The question here is how often a *single* map can do useful work on several vertices at once.
+
+Let $\mathcal P$ be any countable family of allowed maps, whether or not it enumerates the predecessors. The following are necessary conditions.
+
+* **ZFC.** For each bit $r$, the pairs of bit $r$ on which every common map is constant cannot be covered by countably many complete bipartite subgraphs of the graph of bit $r$. In particular these pairs cannot all touch a fixed countable set.
+* **Under Martin's axiom for $\aleph_1$ dense sets.** There are three vertices $z,x,y$, with $z$ below both $x$ and $y$, satisfying
+```math
+h(z,x)=h(x,y)\ne h(z,y)
+```
+such that every member of $\mathcal P$ defined on all three is constant there. There is no requirement that a member defined on just two of them be constant.
+
+Both assertions hold anew on any uncountable restriction, using maps on that restriction with images in it, by enumerating in order type $\omega_1$. The first rules out total predecessor enumerations even if totality is required only above a fixed countable ordinal. The second rules out an enumeration that can always make a nonconstant simultaneous move on a triple of the indicated shape. It uses a single comparison of two families of finite sets, one for each bit.
+
+## Pairs
+
+Call the pairs in the first assertion terminal. For any other pair of bit $r$, apply a common map with distinct images. Continue on its image until reaching a terminal pair. The bit stays $r$ and the larger ordinal strictly decreases, so this takes finitely many steps.
+
+If the terminal pairs of this bit had the indicated cover, pull it back by every finite composition of the maps, including the identity. A preimage of a complete bipartite graph with disjoint shores is again such a graph, allowing empty shores, because the two images on a cross pair differ. These countably many graphs would cover every pair of bit $r$. This contradicts the [induced matching theorem](DIRECTED-OPEN.md). In fact a countable set meeting every terminal pair would give the forbidden cover by stars.
+
+For example, suppose every map in a predecessor enumeration were defined at every vertex above some countable ordinal $\delta$. For $y>x>\delta$, choose a map sending $y$ to $x$. Its value at $x$ is strictly smaller, so the pair is not terminal. This contradicts the first assertion.
+
+## Preparing the two families
+
+For distinct $u,u'$ and distinct $v,v'$, the symmetric refinement $f$ of the countable product coloring satisfies
+```math
+f(u,v)=f(u',v')\quad\Longrightarrow\quad h(u,u')=h(v,v').
+```
+Indeed use the pair of product colors in the two orders. There is no uncountable homogeneous set of either bit by the [homogeneous-set argument](ONE-COHEN.md#structural-reductions-for-arbitrary-candidates).
+
+For each $`r\in\{0,1\}`$ let $Q_r$ consist of the finite sets homogeneous of bit $r$, including singletons and the empty set, ordered by reverse inclusion. Neither poset satisfies the countable chain condition under the stated axiom. Here are the details. If $Q_r$ did, consider those conditions for which the union of all their extensions is countable. If these were dense we could take a countable maximal antichain of them. Every singleton would be compatible with a member, giving a countable cover of $\omega_1$ by countable sets. Thus below some condition the union of extensions of any condition is unbounded. Requiring an element above each given ordinal now gives $\aleph_1$ dense sets in that cone. Martin's axiom gives a filter whose union is uncountable and homogeneous, a contradiction.
+
+For each bit take an uncountable antichain and pass to a delta system of fixed finite size. Discard its root. The resulting nonempty petals are pairwise disjoint, and the union of any two petals still fails to be homogeneous of this bit. Indeed all incidences with the common root already have the right bit. With both families available, select one petal from each in each of $\omega_1$ stages. All positions within a stage are distinct, and the stages occur in strictly increasing blocks. This is possible since only countably many petals of either family can meet a given countable initial segment.
+
+Use fixed coordinate sets $I_0,I_1$ for the two petals of each tuple $\bar v_\alpha$. By thinning to an uncountable subsequence, make the finite array of $f$-values within each tuple constant across tuples, and reindex by $\omega_1$. For any $\alpha\lt\beta$, the diagonal bits
+```math
+h(v_\alpha(i),v_\beta(i))\quad (i\in I_0\cup I_1)
+```
+are all equal. This follows from the implication for $f$ by taking any two coordinates. Their common bit can depend on $\alpha,\beta$.
+
+## Separating pairs by low values
+
+Close $\mathcal P$ under nonempty finite compositions. The family is still countable and its members still satisfy both requirements. For each countable nonzero limit ordinal $\beta$ put
+```math
+\delta_\beta=\sup_{\alpha\lt\beta}(\max\bar v_\alpha+1).
+```
+Thus earlier tuples are below the cut and the current tuple is at or above it.
+
+For two different coordinates $i,j$ of the same petal $I_r$, say that a map separates them low at $\beta$ if its two values there are defined, distinct and at least one is below $\delta_\beta$. We can find a stationary set $S$ of such limit indices on which, for each of these finitely many pairs, either
+
+1. no map in the enlarged family separates them low, or
+2. a fixed map separates them low throughout $S$, with one specified coordinate having a fixed value.
+
+Process one pair at a time on the current stationary set. If the absence of a low separation occurs on a stationary subset, restrict to it. Otherwise restrict to a stationary set with one fixed map and choice of low coordinate by countable completeness of the nonstationary ideal. Each low value is bounded by $\max\bar v_\alpha$ for some $\alpha\lt\beta$. Apply the pressing-down lemma to the least such index to get a stationary subset with a fixed countable bound, then thin to a fixed value.
+
+In case 2 the cross bits between these two coordinates of *any* two different tuples indexed in $S$ are $r$ in both orders. To see this, let the fixed low value be $a$ and the other value in tuple $\beta$ be $b_\beta$. Then $b_\beta\ne a$ and $h(a,b_\beta)=r$ by the within-petal bit. The same two images compute the cross bit when the low coordinate comes from any other tuple.
+
+## A descent on triples
+
+Take $\alpha\lt\beta$ in $S$ and let $r$ be their common diagonal bit. The two petals for $r$ have nonhomogeneous union. Thus some distinct $i,j\in I_r$ satisfy
+```math
+h(v_\alpha(i),v_\beta(j))\ne r.
+```
+They must fall under case 1. Set $z=v_\alpha(i)$, $x=v_\beta(i)$, $y=v_\beta(j)$ and $\delta=\delta_\beta$. We have
+```math
+z\lt\delta\le\min(x,y),\qquad
+h(z,x)=h(x,y)=r,\qquad h(z,y)\ne r.
+```
+Furthermore **every** map in the enlarged family with distinct values on $x,y$ has both values at or above $\delta$.
+
+If a map defined on all three is nonconstant there, it must separate $x,y$. Otherwise the two different bits from $z$ would have the same pair of distinct images. Consequently its three images are distinct, with the first below the cut and the other two at or above it. The bit pattern survives. The assertion about every further map also survives by closure under composition. We may therefore repeat the move. This must stop since the first ordinal strictly decreases, leaving a triple with the claimed property.
+
+## Limits
+
+The triple argument only needs both finite homogeneous-set posets to have uncountable antichains. Martin's axiom supplies this for a witness. A general predecessor enumeration can split its domains so widely that the three vertices have no common map. The pair and triple obstructions do not prove nonexistence of a witness, and the unconditional ZFC question remains open here. Written proof with author checks only.
