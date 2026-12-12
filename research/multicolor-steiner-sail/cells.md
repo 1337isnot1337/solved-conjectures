@@ -28,13 +28,13 @@ This assertion ignores edges of colors outside $I$. We give the recursion explic
 
 For $r=1$ take $\kappa=b$. Otherwise fix two colors in $I$, red and blue. Start with the one cell $W$ and $q_0=b$. At level $i$, for $0\le i\lt d$, there are $2^i$ disjoint cells of columns, each of size at least $q_i n$, corresponding to all red-blue patterns on the rows already chosen. Define
 ```math
- b_i=\min(q_i,b/2^{i+1}),\qquad
+ b_i=\min(q_i,b/2^{i+2}),\qquad
  k_i=\kappa_{r-1}(b_i,f/2),\qquad
  q_{i+1}=\min(q_i/3,f(k_i)/2).
 ```
 A row in $X$ is good if in every cell it sees at least $q_{i+1}n$ columns in each of red and blue. A good row extends the sequence by retaining these red and blue subcells, discarding any other columns. No earlier row can be good again.
 
-If some sequence reached this way has fewer than $bn/2$ good extensions, then at least $b_i n$ rows fail on the same cell and the same color, say $e$, by pigeonholing among $2^{i+1}$ possibilities. The edges of color $e$ between these rows and this cell number at most $q_{i+1} n^2$. Apply the induction hypothesis there with $`I\setminus\{e\}`$ and error function $f/2$. In the rectangle outcome $a\ge k_i$, so even after adding back color $e$ the error is at most
+If some sequence reached this way has fewer than $bn/2$ good extensions, then at least $bn/2$ rows are bad. At least $`bn/2^{i+2}\ge b_i n`$ rows fail on the same cell and the same color, say $e$, by pigeonholing among $2^{i+1}$ possibilities. The edges of color $e$ between these rows and this cell number at most $q_{i+1} n^2$. Apply the induction hypothesis there with $`I\setminus\{e\}`$ and error function $f/2$. In the rectangle outcome $a\ge k_i$, so even after adding back color $e$ the error is at most
 ```math
  \big(f(a)/2+q_{i+1}\big)n^2 \le f(a)n^2.
 ```
@@ -114,7 +114,7 @@ Indeed $g/2$ satisfies the hypothesis with $G+1$. With $H=H_{r-1}(G+1)$, start w
  q_i\ge x^{T_i},\qquad b_i\ge x^{T_i},\qquad
  k_i\ge x^{(T_i+1)H},\qquad q_{i+1}\ge x^{T_{i+1}}.
 ```
-For the last inequality use $x\le1/8$ and $((T_i+1)H+1)G+1\le T_{i+1}$. Both terms of the final minimum are at least $x^{H_r(G)}$.
+For the second inequality, $`i\lt d`$, $`T_i\ge d+2`$ and $x\le b/8$ give $`x^{T_i}\le b/2^{i+2}`$. For the last inequality use $x\le1/8$ and $((T_i+1)H+1)G+1\le T_{i+1}$. Both terms of the final minimum are at least $x^{H_r(G)}$.
 
 Take $D_0=2$. If $\lambda_{s-1}(b)\ge x^{D_{s-1}}$, set $D=D_{s-1}$, $H=H_s(2D+1)$ and $D_s=6H(D+1)$. Then
 ```math
