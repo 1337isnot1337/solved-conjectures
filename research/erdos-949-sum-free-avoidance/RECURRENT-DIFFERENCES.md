@@ -1,6 +1,6 @@
 # Repeated differences at a singular continuum
 
-Partial result for [Erdős 949](https://www.erdosproblems.com/949), 12 December 2026. The question in [`6 of the original paper, scan page 15](https://old.renyi.hu/~p_erdos/1977-27.pdf#page=15) asks for a continuum-sized set $A$ of reals such that $`A\cup(A+A)`$ misses a given sum-free set $S$. All sums here include repetitions. The general case remains open.
+Partial result for [Erdős 949](https://www.erdosproblems.com/949), 12 December 2026. The question in [Section 6 of the original paper, scan page 15](https://old.renyi.hu/~p_erdos/1977-27.pdf#page=15) asks for a continuum-sized set $A$ of reals such that $`A\cup(A+A)`$ misses a given sum-free set $S$. All sums here include repetitions. The general case remains open.
 
 ## A sufficient condition with no common cardinal bound
 
