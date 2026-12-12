@@ -2,6 +2,8 @@
 
 [Tracking issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Source and scope](SOURCES.md) · [Arithmetic checks](check.py)
 
+**Updated bound.** The [four-word argument](FOUR-WORDS.md) raises the binary rank lower bound to **89**. It also determines the three symmetric-difference sizes when four distinct weight-36 words sum to zero and describes the complement of a weight-60 word. The earlier estimates below are preserved for their proof and the shortened bound.
+
 **Partial result, 12 December 2026.** In a hypothetical strongly regular graph with parameters $`(99,14,1,2)`$, let $`B`$ be the point-by-triangle incidence matrix and $`C=\ker_{\mathbb F_2}B^\mathsf T`$. Thus an element of $`C`$ labels the vertices by bits with even sum on every triangle.
 
 1. The code $`C`$ is doubly even and hence self-orthogonal. Every word has weight divisible by four.
