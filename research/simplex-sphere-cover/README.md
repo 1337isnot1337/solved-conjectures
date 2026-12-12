@@ -1,8 +1,12 @@
-# A better sphere cover than the regular simplex
+# When is the regular simplex optimal for covering the sphere?
 
-[Strict improvement](proof.md) · [Order of the deficit](deficit.md) · [Leading constant](limit.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
+[Dimension four](global.md) · [Higher dimensions](proof.md) · [Order of the deficit](deficit.md) · [Leading constant](limit.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
 
-**Written disproof of the regular-simplex optimality conjecture.** In every ambient dimension $`n\ge5`$, the unit sphere and unit ball admit a cover by $`n+1`$ sets whose largest Euclidean diameter is strictly smaller than the diameter of a regular-simplex cell. The improvement comes from an arbitrarily small smooth deformation of the spherical partition.
+**The regular simplex is optimal exactly in ambient dimensions two, three and four** among dimensions $`n\ge2`$. In dimension four every cover of the unit three-sphere by five arbitrary sets has a part of diameter at least $`\sqrt{10/3}`$, attained by the simplex. The same holds for the unit ball. [Hadwiger](https://gazeta.spm.pt/getArtigo?gid=904) proved the cases of dimensions two and three.
+
+The [four-dimensional lower bound](global.md) uses [ten paths and a matrix lemma](selection.md) for the Petersen graph. A degree argument forces a system of positive linear dependences to degenerate. We show that every possible degeneration violates the geometric bounds. There is also a [local rigidity result at equality](four.md).
+
+**Disproof in all higher dimensions.** In every ambient dimension $`n\ge5`$, the unit sphere and unit ball admit a cover by $`n+1`$ sets whose largest Euclidean diameter is strictly smaller than the diameter of a regular-simplex cell. The improvement comes from an arbitrarily small smooth deformation of the spherical partition.
 
 With $`r=\lfloor n/2\rfloor`$, $`s=\lceil n/2\rceil`$, the old diameter is
 
@@ -25,6 +29,6 @@ A [block construction](limit.md) then proves that there is a common leading cons
 
 Thus the regular-simplex constant $`1/2`$ is strictly suboptimal even to leading order. The lower bound for $`L`$ uses a four-dimensional cube whose corners move according to the parity of their signs.
 
-**Scope.** This refutes universal optimality. The optimality question in dimension four is left open here, as are the exact optimum and the sharp asymptotic constant. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
+**Scope.** This refutes universal optimality. The exact optimum for $`n\ge5`$ and the sharp asymptotic constant remain open. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
 
-**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine and every pair of generators in the cube construction. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.
+**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine, all generator pairs in the cube construction and the constants and subgraph cases in the four-dimensional proof. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.

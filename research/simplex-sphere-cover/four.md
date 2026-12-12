@@ -1,6 +1,6 @@
 # The regular simplex is locally optimal in dimension four
 
-This note concerns the dimension left over in [the disproof](proof.md) of universal optimality in [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9). It is a **local result**. It does not settle the global four-dimensional optimum.
+The [global proof](global.md) determines the minimum possible largest diameter of five sets covering the three-sphere. This separate argument gives additional information at equality for covers close to the regular simplex.
 
 Use the unit sphere $`S`$ in $`H=\mathbf1^\perp\subset\mathbb R^5`$, with Euclidean distance, and $`I=\{1,\ldots,5\}`$. The simplex cells are $`C_i=\{x\in S:x_i=\min_j x_j\}`$. For each two-element set $`A`$ put
 

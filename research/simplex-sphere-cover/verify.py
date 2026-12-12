@@ -1,4 +1,4 @@
-"""Exact finite checks for proof.md and limit.md. Standard library only."""
+"""Exact finite checks for proof.md, limit.md and global.md. Standard library only."""
 
 from fractions import Fraction as Q
 from itertools import combinations, product
@@ -168,8 +168,111 @@ def check_cube():
     print(f"cube  ray pairs={count}  tight={tight}  least positive slack={slack}")
 
 
+def check_constants():
+    # Endpoint estimates and energy comparison in global.md.
+    def upper(t):
+        return (3*t/5 - Q(1, 18)) / (2*t/5 + Q(1, 18))
+
+    def lower(t):
+        return (3*t/5 + Q(15, 8)) / (2*t/5 + 2)
+
+    split = Q(9, 20)
+    require(upper(split) == Q(193, 212) < lower(Q(0)) == Q(15, 16))
+    require(upper(Q(1, 2)) == Q(22, 23) < lower(split) == Q(429, 436))
+    t = Q(12, 25)
+    require(t*t < Q(5, 18)*Q(5, 6))
+    p = 2*t/5
+    require(p == Q(24, 125) and (p + Q(2, 3))/(p + Q(1, 9)) < 3)
+
+    # The difference after clearing denominators is quadratic in c.
+    def difference(c):
+        d = (5-c)/4
+        x, y = p + d/9, p + 2*d/3
+        z = 2*p + d/9 + 2*c/3
+        return x*(2*z + 3*p + Q(4, 9)) - y*z
+
+    c0, plus, minus = map(difference, (Q(0), Q(1), Q(-1)))
+    a, b = (plus + minus)/2 - c0, (plus - minus)/2
+    require((a, b, c0) == (Q(23, 324), -Q(1367, 6750), Q(149399, 1012500)))
+    disc = b*b - 4*a*c0
+    require(disc == -Q(90671, 102515625))
+    print(f"four  energy slack={Q(25, 108)-t*t}  discriminant={disc}")
+
+
+def check_components():
+    # Enumerate all subgraphs by choosing edges. Ignore isolated vertices.
+    vertices = [frozenset(pair) for pair in combinations(range(5), 2)]
+    edges = [(a, b) for a, b in combinations(vertices, 2) if not a & b]
+    counts = {}
+    for mask in range(1, 1 << len(edges)):
+        graph = {}
+        for j, (a, b) in enumerate(edges):
+            if mask >> j & 1:
+                graph.setdefault(a, set()).add(b)
+                graph.setdefault(b, set()).add(a)
+        if any(len(row) < 2 for row in graph.values()):
+            continue
+        seen = {next(iter(graph))}
+        while True:
+            reached = seen.union(*(graph[a] for a in seen))
+            if reached == seen:
+                break
+            seen = reached
+        if len(seen) != len(graph):
+            continue
+        m = len(graph)
+        branches = {a for a in graph if len(graph[a]) == 3}
+        b = len(branches)
+        counts[m, b] = counts.get((m, b), 0) + 1
+        if m == 5:
+            require(b == 0 and all(sum(i in a for a in graph) == 2
+                                   for i in range(5)))
+        elif m in (6, 7):
+            require(b <= 2)
+        elif m == 8:
+            x, y = set(vertices) - seen
+            require(not x & y and b <= 4)
+            e, = set(range(5)) - x - y
+            require(all(len(graph[a]) == 2 for a in seen if e in a))
+        elif m == 9:
+            require(b <= 6)
+            if b == 6:
+                x, = set(vertices) - seen
+                i, j = x
+                for a in branches:
+                    if i in a:
+                        neighbours = set()
+                        for v in graph[a]:
+                            if v in branches:
+                                neighbours.add(v)
+                            else:
+                                neighbours.update(graph[v] - {a})
+                        require(neighbours == {v for v in branches if j in v})
+        else:
+            require(m == 10)
+            if b in (6, 8):
+                for a in seen - branches:
+                    for c in graph[a]:
+                        cycle = {v for v in vertices if len(v & c) == 1}
+                        require(sum(len(graph[v] & cycle) for v in cycle) >= 10)
+        if b == 4:
+            paths = []
+            for a in branches:
+                for v in graph[a]:
+                    prev = a
+                    while v not in branches:
+                        w, = graph[v] - {prev}
+                        prev, v = v, w
+                    require(v != a)
+                    paths.append((a, v))
+            require(any(paths.count(pair) == 1 for pair in paths))
+    print("connected supports by (size, degree-three count)", sorted(counts.items()))
+
+
 if __name__ == "__main__":
     for dimension in range(4, 10):
         check(dimension)
 
     check_cube()
+    check_constants()
+    check_components()

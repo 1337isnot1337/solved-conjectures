@@ -1,6 +1,6 @@
-# A path selection obstruction on the three-sphere
+# Paths and a matrix lemma for the three-sphere
 
-**Research status.** This is a reduction of the remaining global four-dimensional question in [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9). The [local result](four.md) has a different proof. We derive a necessary property of every hypothetical improvement. The existence of the simultaneous selection that would rule it out is open here.
+These are the topological and linear algebra ingredients of the [global four-dimensional proof](global.md) for the problem in [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9).
 
 ## 1. Ten paths from a better cover
 
@@ -28,7 +28,7 @@ Take a partition of unity $`f_i`$ subordinate to the five sets, so $`f_i(x)>0`$ 
 
 has positive dot product with $`f(x)`$ throughout because $`\|f(x)\|^2\ge1/4`$. After normalization this is a homotopy to an odd map. Use the [odd-degree theorem](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/diecktop.pdf#page=276). In particular $`f`$ is onto. The centre of the facet missing $`i`$ gives a point of $`Y_i`$.
 
-In the target, join the two facet centres by segments through the centre of their common triangular face. Along the entire path each component outside $`A`$ is positive, so the inverse image of the path lies in $`X_A`$. Let $`U`$ be the union of the components of this open set that meet the inverse image of the first endpoint. The components are open and path connected. The boundary of $`U`$ misses $`X_A`$. The local degree on $`U`$ is constant along the target path because no point of the path lies in $`f(\partial U)`$. At the first endpoint this degree is the global degree by excision. Hence some preimage of the second endpoint lies in $`U`$. This proves the lemma.
+In the target, join the two facet centres by segments through the centre of their common triangular face. Along the entire path each component outside $`A`$ is positive, so the inverse image of the path lies in $`X_A`$. Let $`U`$ be the union of the components of this open set that meet the inverse image of the first endpoint. The components are open and path connected. The boundary of $`U`$ misses $`X_A`$. The [local degree](https://cowles.yale.edu/sites/default/files/2022-08/d0902.pdf#page=29) on $`U`$ is constant along the target path because no point of the path lies in $`f(\partial U)`$. At the first endpoint this degree is the global degree by excision. Hence some preimage of the second endpoint lies in $`U`$. This proves the lemma.
 
 ## 2. The simultaneous selection
 
@@ -48,7 +48,7 @@ For each $`A`$, the entries $`c_i y_i\cdot x_A`$ are negative outside $`A`$ by S
 
 ## 3. A matrix lemma for the Petersen graph
 
-**Lemma.** Let ten unit vectors $`x_A`$ spanning $`\mathbb R^4`$ satisfy (1). Some edge has $`x_A\cdot x_B\le-2/3`$.
+**Lemma.** Let ten vectors $`x_A`$ spanning $`\mathbb R^4`$ satisfy (1). There are positive multipliers $`t_A`$ such that the matrix obtained by multiplying each row of (1) by $`t_A`$ is symmetric positive semidefinite of rank six. For unit vectors some edge has $`x_A\cdot x_B\le-2/3`$.
 
 **Signs on six vertices.** Fix $`A=\{a,b\}`$. A nonzero linear functional $`\ell`$ annihilating $`x_A`$ and its three neighbours exists by (1). The other six vertices form a six-cycle. In fact, writing $`ak=\{a,k\}`$ and $`bk=\{b,k\}`$ for $`k\notin A`$, the edges are $`ak`$ joined to $`bl`$ for $`k\ne l`$. We claim that the three $`\ell(x_{ak})`$ have one strict sign, and the three $`\ell(x_{bk})`$ the other.
 
@@ -72,7 +72,7 @@ is in the kernel of the map sending the oriented edge basis to these bivectors. 
 
 On the six-cycle above the principal submatrix $`M_C`$ has a kernel vector $`z`$ given by the values of $`\ell`$, since the other four values vanish. Put $`Z=\mathop{\mathrm{diag}}z`$. The symmetric matrix $`Z M_C Z`$ has row sums zero and strictly negative off-diagonal entries on the cycle edges, since the signs alternate. It is a weighted graph Laplacian. Its quadratic form is a positive weighted sum of squared differences around the cycle. Thus $`M_C`$ is positive semidefinite of rank five. The vertex $`A`$ has no edge to the cycle and $`t_A>0`$, so adjoining it gives a positive semidefinite principal submatrix of rank six. By the rank bound, $`M`$ itself is positive semidefinite. Indeed it already has a six-dimensional subspace of strict positivity.
 
-**Comparison.** For any ten unit vectors $`u_A`$ we consequently have
+**Comparison.** Now assume all the $`x_A`$ are unit. For any ten unit vectors $`u_A`$ we consequently have
 
 ```math
  0\le\sum_A t_A + 2\sum_{AB}w_{AB}\,u_A\cdot u_B,
@@ -80,8 +80,8 @@ On the six-cycle above the principal submatrix $`M_C`$ has a kernel vector $`z`$
 
 where each edge occurs once. This follows by summing the quadratic form over coordinate columns. For $`x_A`$ there is equality. Take $`u_A`$ to be the regular-simplex face centres, with edge inner products all $`-2/3`$. Since the edge weights are strictly positive, the weighted mean of the inner products for $`x_A`$ is at most $`-2/3`$. This proves the lemma.
 
-## What remains
+## Application
 
-An affirmative selection theorem for the paths coming from the cover would prove global optimality. Section 1 gives paths and Section 3 rules out a positive selection in a better cover. Neither shows such a selection exists. In particular solving only the ten equations for zero determinants of the four vectors at each star would miss the coefficient signs. The proof of the matrix lemma uses strict positivity both for the alternating signs and for the dimension argument that makes the weights symmetric.
+The [global proof](global.md) uses the matrix assertion for non-unit vectors and the six-cycle signs at strictly positive solutions. It compares the energy of a family of configurations with that of the regular configuration, then studies limits as some coefficients tend to zero. Determinant equations alone would lose the sign information essential to this argument.
 
-This is an author-checked intermediate argument for [issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590), without independent or formal verification. The [source notes](sources.md) describe the original question. Searches for Petersen graph stresses, vector colourings, minimum semidefinite rank and spherical rigidity concern related matrix techniques. No separate priority claim is made for the matrix lemma.
+See the [source notes](sources.md) for attribution and scope. Searches for Petersen graph stresses, vector colourings, minimum semidefinite rank and spherical rigidity concern related matrix techniques. No separate priority claim is made for the matrix lemma.
