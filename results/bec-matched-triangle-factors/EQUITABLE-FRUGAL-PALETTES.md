@@ -2,7 +2,7 @@
 
 **Status.** Restricted exact-threshold consequences, directly author-audited. Not unrestricted Bollobás–Eldridge–Catlin. No independent review, Lean verification, or priority claim.
 
-Let $R,B$ have order $Ls$ with $L\ge s+2$, with $\Delta(R)\le s$ and $B$ partitioned into $s$-vertex clusters. Write $d$ for the maximum external blue degree. The following conditions independently suffice for packing, with no hypothesis on the red chromatic number.
+Let $R,B$ have order $Ls$ with $L\ge s+2$, with $\Delta(R)\le s$ and $B$ partitioned into clusters of size $s$. Write $d$ for the maximum external blue degree. The following conditions independently suffice for packing, with no hypothesis on the red chromatic number.
 
 1. If all red connected components have order at most $M$, let $t=\lceil M/L\rceil$. Then $4e dt<s$ suffices, without any quotient or per-interface restriction on blue. In particular, for red components of order $O(s)$, blue external degree can grow linearly with arbitrary interface shapes. This includes unions of cliques of order proportional to $s$.
 2. Fix an integer $k\ge1$. Suppose each blue vertex has at most $k$ neighbors in any particular other cluster and $d\le\eta s$ for a sufficiently small fixed constant $\eta$. For all sufficiently large $s$, it suffices that
@@ -35,6 +35,6 @@ Inside group $i$, use Hajnal–Szemerédi with $q_i$ colors, with distinct color
 
 ## Scope and source audit
 
-Hajnal–Szemerédi is used on individual components or random multiple-of-$s$ groups, not to assert an unproved equitable-frugal theorem for general red at zero slack. Part 1 uses no smooth-blue assumption. Part 2 does use it and cannot be applied at $\Delta(R)=s$. Both extend to sufficiently large orders with the stated hypotheses independent of the BEC product, so they cover any exact-gate instances in their scope.
+Hajnal–Szemerédi is used on individual components or random groups with sizes divisible by $s$, not to assert an unproved equitable-frugal theorem for general red at zero slack. Part 1 uses no smooth-blue assumption. Part 2 does use it and cannot be applied at $\Delta(R)=s$. Both extend to sufficiently large orders with the stated hypotheses independent of the BEC product, so they cover any exact-gate instances in their scope.
 
 [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1) and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1) give exact results with one actual degree bounded; Kim–Liu also give general asymptotic packing with fixed relative product slack. These do not as stated use the component/cluster interaction here. [Ishihara's strict bound and Kun's announcement](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7649945044) retain their earlier qualifications. The palette inputs and the local lemma are established; the restricted clustered application and the balanced/frugal constructions above are the contributions asserted here. No priority claim.
