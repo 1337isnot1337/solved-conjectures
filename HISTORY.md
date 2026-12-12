@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Gyires’s inequality up to second singular value one half
+
+The [spectral proof](results/gyires-rank-two/centered/) extends the same partial result to matrices of arbitrary rank and support with second singular value at most one half. A [trace estimate](results/gyires-rank-two/centered/TRACE.md) for positive semidefinite perturbations of the flat matrix gives the needed upper bound. The [checks](results/gyires-rank-two/centered/AUDIT.md) cover scalar constants and integer examples. The unrestricted conjecture is open. No independent review or Lean verification.
+
 ## 12 December 2026 — A third-moment condition for Gyires’s inequality
 
 The [moment theorem](results/gyires-rank-two/moment/small-entries.md) gives an absolute threshold, valid in every order, for the ratio of the sum of cubed entries to the sum of squared entries. It applies to the normalized biadjacency matrix of every simple regular bipartite graph of sufficiently large degree. The [bounded-norm estimate](results/gyires-rank-two/moment/bounded.md) compares the permanent and both Gram permanents without a spectral gap assumption. These extend the same partial entry. The threshold is nonexplicit and the general conjecture remains open. The new arguments have no independent review or Lean verification.

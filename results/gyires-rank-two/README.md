@@ -1,13 +1,14 @@
-# Gyires's inequality in rank two and under a moment bound
+# Gyires's inequality under rank, moment or spectral bounds
 
 **Lean status:** none
 
-**Two partial theorems for Minc's Conjecture 20.** Let $A$ be a real nonnegative doubly stochastic matrix of order $n$, $d_n=n!/n^n$ and $J$ the matrix with all entries $1/n$. Each of the following hypotheses suffices.
+**Three partial theorems for Minc's Conjecture 20.** Let $A$ be a real nonnegative doubly stochastic matrix of order $n$, $d_n=n!/n^n$ and $J$ the matrix with all entries $1/n$. Each of the following hypotheses suffices.
 
 - The [rank-two proof](#proof-in-orders-at-least-16) applies when the ordinary matrix rank is at most two.
 - The [moment theorem](moment/small-entries.md) applies when $`\sum_{ij} A_{ij}^3\le a\sum_{ij} A_{ij}^2`$ for an absolute $a\gt0$. In particular, it suffices that every entry is at most $a$. This includes the normalized biadjacency matrix of every simple regular bipartite graph of sufficiently large degree. The proof supplies no numerical threshold.
+- The [spectral theorem](centered/) applies when $`\|A-J\|_{\mathrm{op}}\le1/2`$. In orders at least two this bounds the second singular value of $A$.
 
-Under either hypothesis we have
+Under any one of the three hypotheses we have
 
 ```math
 \mathop{\mathrm{per}}(A)^2\ \ge\ d_n\,\mathop{\mathrm{per}}(AA^T),
@@ -22,6 +23,10 @@ with equality exactly at $J$. The same statement holds with $A$ replaced by its 
 ```
 
 with the same equality case. This is [Gyires's original inequality](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf) on the stated classes. The unrestricted question remains open.
+
+## Spectral bound
+
+The [spectral proof](centered/) imposes no condition on the rank or the support. For example it applies to $`(J+B)/2`$ for every doubly stochastic $B$. Its [Gaussian trace bound](centered/TRACE.md) also applies to centered positive semidefinite perturbations of $J$ of operator norm less than one, even when the perturbed matrix has negative entries. The [source record](centered/AUDIT.md) describes the earlier bounds, the exact scalar checks and the limits of the numerical examples. This is a written proof without independent mathematical review or Lean verification.
 
 ## Moment theorem and determinant comparison
 
@@ -121,4 +126,4 @@ The left side increases, as its square is $`(1+w)(1+w^2)/(4(1-w))`$. The check a
 
 ## Citation
 
-If you use these results, please credit Gyires for the problem and Goyal for the earlier rank-two cases. Cite [Cinna Davis’s site](https://itsdavis.com/) and the specific argument you use, such as the [moment theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyires-rank-two/moment/small-entries.md) or the [rank-two proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two), with the relevant [rank-two](audit.md) or [moment](moment/AUDIT.md) source record. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+If you use these results, please credit Gyires for the problem and Goyal for the earlier rank-two cases. Cite [Cinna Davis’s site](https://itsdavis.com/) and the specific argument you use, such as the [moment theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyires-rank-two/moment/small-entries.md), the [spectral theorem](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two/centered) or the [rank-two proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two), with the relevant [rank-two](audit.md), [moment](moment/AUDIT.md) or [spectral](centered/AUDIT.md) source record. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
