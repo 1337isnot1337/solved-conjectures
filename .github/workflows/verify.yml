@@ -111,6 +111,7 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/algebraic/check.py
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
+          python3 results/gyarfas-sumner-set-defined/hasse/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         run: |
           python3 -I -B results/proper-conflict-free-coloring/check.py

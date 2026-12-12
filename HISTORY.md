@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A comb or a ladder in Hasse diagrams
+
+[The Hasse diagram theorem](results/gyarfas-sumner-set-defined/hasse/PROOF.md) forces an induced comb or ladder of any prescribed length at sufficiently high chromatic number. Both contain paths with a single added leaf at each of any nonconsecutive positions. This is a partial answer to Davies and Yuditsky’s Problem 4.3. The [audit](results/gyarfas-sumner-set-defined/hasse/AUDIT.md) records the use of the shift-union theorem and the limits of the checks.
+
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
