@@ -1,5 +1,7 @@
 # Sun's disjoint cosets: counterexample construction checkpoint
 
+**External counterexample, recorded 12 December 2026.** [Ke Xiang (4 December, manuscript and certificate)](https://doi.org/10.5281/zenodo.24818450) disproved the general group assertion. In a group of order 12,960 the construction gives 2,161 disjoint left cosets. The index 2,160 occurs 2,159 times and the other two indices are 4,320 and 6,480. Every pair has gcd 2,160. This leaves the question for integer residue classes separate. The notes below record earlier work. See [issue 231](https://github.com/1337isnot1337/solved-conjectures/issues/231) for the certificate check.
+
 Date: 2026-11-21. No counterexample was found. No conjecture resolution, prize submission, accepted award, or payment is claimed. All jobs described here have finished.
 
 ## Exact paid problem and prior work

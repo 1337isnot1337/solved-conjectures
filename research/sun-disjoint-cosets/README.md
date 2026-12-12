@@ -1,6 +1,8 @@
 # Sun’s disjoint cosets conjecture
 
-Sun offers $200 for the first complete solution. Given $k\ge2$ pairwise disjoint left cosets $g_iH_i$ of finite-index subgroups of a group $G$, must $\gcd(n_i,n_j)\ge k$ for some $i\ne j$, where $n_i=[G:H_i]$? Factoring out the normal core of the intersection preserves all indices and disjointness and reduces the problem to finite groups. The following results are partial. [Sponsor's statement and prize](https://mathoverflow.net/questions/316709/a-challenging-problem-on-disjoint-cosets) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/231)
+**External counterexample, recorded 12 December 2026.** [Ke Xiang (4 December, manuscript and certificate)](https://doi.org/10.5281/zenodo.24818450) disproved the general group assertion. In a group of order 12,960 the construction gives 2,161 disjoint left cosets. The index 2,160 occurs 2,159 times and the other two indices are 4,320 and 6,480. Every pair has gcd 2,160. This leaves the question for integer residue classes separate. The notes below record earlier work. See [issue 231](https://github.com/1337isnot1337/solved-conjectures/issues/231) for the certificate check.
+
+Sun asked the following question. Given $k\ge2$ pairwise disjoint left cosets $g_iH_i$ of finite-index subgroups of a group $G$, must $\gcd(n_i,n_j)\ge k$ for some $i\ne j$, where $n_i=[G:H_i]$? Factoring out the normal core of the intersection preserves all indices and disjointness and reduces the problem to finite groups. The following results are partial. [Sponsor's statement and prize](https://mathoverflow.net/questions/316709/a-challenging-problem-on-disjoint-cosets) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/231)
 
 ## Removing private prime factors
 
