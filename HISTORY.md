@@ -8,6 +8,18 @@
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+
+## 11 December 2026 — Two partial results on sparse Cayley graphs
+
+The [random-colour estimate](results/random-cayley-independence/PROOF.md) extends the exponent 3/2 from abelian groups to arbitrary groups. The [forbidden-sum construction](results/random-cayley-independence/FORBIDDEN-SUMS.md) extends the interval method of Shouqiao Wang to all finite abelian groups and generator counts. With Chae and Lee’s lower bound this determines the exponent for Green’s problem in odd order. [Checks and remaining gaps](results/random-cayley-independence/AUDIT.md)
+
+## 11 December 2026 — Stability for density sumsets
+
+The [answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/) repairs near equality along a subsequence. It preserves both input densities and gives natural density equal to their sum for the repaired sumset. The written proof has an author self-check and finite illustrations. It has no independent review or Lean verification.
+
+## 11 December 2026 — Fishburn’s regular-polygon threshold
+
+[The proof](results/fishburn-polygon-rigidity/proof.md) gives the eventual exact value, growing as one quarter of the number of vertices up to a bounded error. The [source note](results/fishburn-polygon-rigidity/sources.md) records the limits on access to the original pages.
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
