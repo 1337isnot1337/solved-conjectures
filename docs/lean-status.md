@@ -1073,6 +1073,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-2.md#hartkestoleewestyancey-matching-excess-conjecture).
 
+## Simultaneous Ulam decompositions in higher uniformity (partial result)
+
+Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) and include [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md).
+
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
 Not formalized. [Cycle factors](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forests](../results/bec-matched-triangle-factors/FORESTS.md) are written structural results within the stated matched-cluster model. No independent review. Unrestricted BEC remains open.

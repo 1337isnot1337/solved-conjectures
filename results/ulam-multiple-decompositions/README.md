@@ -1,0 +1,68 @@
+# Simultaneous Ulam decompositions in higher uniformity
+
+**Lean status:** none.
+
+**Partial result, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least the uniformity and for three inputs in uniformity four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound for $`3\le k\lt r`$ remains open here in uniformities at least five. [Proof audit and tests](sources.md) · [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+
+## Theorem
+
+Take k simple r-uniform hypergraphs, each with n vertices and the same number of edges. Partition each edge set into pieces so that corresponding pieces in all k systems are isomorphic. Copies need not be induced. Bijections can vary from piece to piece. Let $`U_k(n,r)`$ be the largest possible minimum number of pieces over all such lists of inputs and all edge counts.
+
+For all fixed $`k\ge r\ge4`$,
+```math
+ U_k(n,r)\asymp_{k,r}
+ \left(\frac{n^{r-1}}{\log n}\right)^{r(k-1)/(rk-1)} .
+```
+For the [earlier three-uniform result](https://github.com/1337isnot1337/solved-conjectures/pull/1519), the analogous formula holds for $`k\ge4`$. The three-input case in triples behaves differently. We use the triple paper's idea of leaving one coordinate unaligned and the [switching argument for two odd-uniform systems](https://github.com/1337isnot1337/solved-conjectures/blob/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd/alignment.md).
+
+The [three-input argument for four-sets](four.md) also gives
+```math
+ U_3(n,4)\asymp n^{9/4}/(\log n)^{3/4}.
+```
+Together with the two-input even case in [the original Theorem 3](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=10), this handles every fixed input count in uniformity four.
+
+## The critical edge count when k is at least r
+
+Throughout the upper bound for k at least r let
+```math
+ L=\log n,\quad K=k-1,\quad p=m/n^r,\quad t=m^{1/r},\qquad
+ p_*=(L/n^{r-1})^{r/(rk-1)},\quad m_*=n^r p_*,\quad t_*=m_*^{1/r}.
+```
+Here m denotes the common number of edges remaining. We have
+```math
+ n^r p_*^k=t_*L,\qquad
+ p_*^{1-k}=\frac{m_*}{t_*L}=n^{\alpha+o(1)},\qquad
+ \alpha=\frac{r(r-1)(k-1)}{rk-1}.
+```
+The [examples](examples.md) give the lower bound $`\gg p_*^{1-k}`$.
+
+For the upper bound, a common piece means isomorphic subhypergraphs of the k current systems. Always remove a largest common piece. We group the steps by the value of m **before** deletion. In each interval the number of steps is at most its upper endpoint divided by a lower bound on the deletion size. This includes the last step that leaves the interval.
+
+* For $`m\ge m_*`$, independent random bijections give expected overlap at least $`n^r p^k`$. In the range $`2^j m_*\le m\lt 2^{j+1}m_*`$, this costs at most $`2^{1-j(k-1)}p_*^{1-k}`$ steps. Sum over $`j\ge0`$.
+* For $`m\lt m_*/L^2`$ the [sparse estimates](sparse.md) cost $`O(p_*^{1-k})`$ steps in total.
+* For $`m_*/L^2\le m\le m_*`$ put
+```math
+ W=1+\log\left(\frac{tL}{n^r p^k}\right)
+   =1+(k-1/r)\log(m_*/m).
+```
+  We prove below that there is a common piece with $`\gg tL/W`$ edges. This gives
+```math
+ O\left((1+j)2^{-j(1-1/r)}p_*^{1-k}\right)
+```
+  steps for $`2^{-j-1}m_*\le m\lt 2^{-j}m_*`$ in this range. The sum converges.
+
+## Proof of the critical estimate
+
+Suppose it fails. Then there is a sequence with n tending to infinity, $`m_*/L^2\le m\le m_*`$, in which the maximum common size is $`o(tL/W)`$. All asymptotic statements in the next three arguments concern this sequence or a subsequence. Put
+```math
+ \lambda=\frac{r(r-1)}{rk-1},\quad
+ \delta=\lambda/r\le1/(r+1),\quad a=1-\delta,\quad
+ h=t L .
+```
+Thus $`p=n^{-\lambda+o(1)}`$, $`t=n^{a+o(1)}`$ and $`n^r p^k=n^{a+o(1)}`$.
+
+1. The [projection estimates](projections.md) leave one possible exceptional input A. Aligning large common pieces of smaller projections gives bounds on products of degrees. These use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/tree/c337a363c3125a9d9aa78808b6692eeec7ad0e0f/research/unavoidable-hypergraphs).
+2. If many edges of A have an endpoint of degree at most $`m/h`$, the [row selection and matching argument](matching.md) gives a common piece of order at least h. The equality case $`k=r`$ requires handling two possible sizes of obstructions, pairs and triples of positions.
+3. Otherwise many edges in A are supported on $`O(h)`$ vertices. The [switching and concentration argument](switches.md) gives the full $`tL/W`$ bound, including the logarithmic improvement on t.
+
+Both alternatives contradict the assumed sequence. This proves the critical estimate and the theorem.
