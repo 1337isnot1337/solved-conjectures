@@ -1,0 +1,20 @@
+Historical commands for checking the stacked PR 1819 draft. These depend on
+the matching parent, shared checkout layout variables and disposable output.
+There is no site generation step for this last conflict repair.
+
+trap '' HUP
+d="$WORK/validation-bdde19b6e";mkdir -p "$d"
+test "$(git rev-parse HEAD)" = bdde19b6ebf4d6249537b079c0fb17cbdcf5dfdc || exit 2
+exec >"$d/stages" 2>&1
+function stage_check {
+ local key=$1;shift
+ "$@" > "$d/$key.log" 2>&1; local rc=$?;echo "$rc" >"$d/$key.rc";echo "$key $rc";return $rc
+}
+date -u
+stage_check readme python3 scripts/check_readme_verification.py ||exit 2
+stage_check diff git diff --check "$Q" HEAD ||exit 2
+(stage_check docs python3 scripts/check_lean_docs.py) & a=$!
+(stage_check github python3 scripts/check_github_math.py --changed-since "$Q";stage_check testsite python3 scripts/test_build_site.py) & b=$!
+(stage_check verify python3 -I -B "$L/check.py";stage_check large python3 -I -B "$SL/check_large_sample.py";stage_check growing python3 -I -B "$SL/check_growing.py";stage_check partition python3 -I -B "$SL/check_partitions.py") & c=$!
+wait "$a" "$b" "$c";date -u
+git status --porcelain

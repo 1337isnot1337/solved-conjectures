@@ -1,0 +1,92 @@
+PR 1934, superseded combined validation only. Do not merge the validation branch.
+e47c84a6189ab487b4404443f204437ed8bce9a9
+ee70514d7073cfd674788b035e78b268e7dd6482
+1a719b18b0c5d9cbdc3ea2a74050cba25d8002b0
+diff 0
+readme 0
+Checked 318 README importance ranks and verification emojis.
+docs 0
+Checked GitHub math delimiters, Markdown tables, Lean fences, and source links across 3285 files.
+github 0
+Checked GitHub math rendering for 59 Markdown files.
+testsite 0
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 11.073s
+
+OK
+verify 0
+Joint law checked on all 1024 labeled graphs of order five at p=1/2,1/3,1/5
+6228 labeled triangle-free graphs, 12456 activity cases
+build 0
+Built 410 result pages and 2459 HTML pages in _site
+Canonical site: https://itsdavis.com/solved-conjectures/
+Source commit: e47c84a6189ab487b4404443f204437ed8bce9a9
+site 0
+Verified 2459 HTML pages, 410 results, 2458 sitemap URLs, and 172693 MathML formulas.
+Titles, descriptions, canonicals, source scopes, attribution, internal links, anchors, and local assets passed.
+End of checks for this tree.
+
+PR 1819, draft validation against PR 1725 only. No build or site check on this revision.
+bdde19b6ebf4d6249537b079c0fb17cbdcf5dfdc
+27b5bb1611135ee9c1ad76e2eaeba1e9a7277aa8
+0db5a1ad41c93c6b57345d0a281d6bf2685d5f1e 7ef4c4b75ca22b2599b2133c093beaaa6e5550d7
+diff 0
+readme 0
+Checked 317 README importance ranks and verification emojis.
+docs 0
+Checked GitHub math delimiters, Markdown tables, Lean fences, and source links across 3256 files.
+github 0
+Checked GitHub math rendering for 8 Markdown files.
+testsite 0
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 11.459s
+
+OK
+verify 0
+168 ordered bases, 35 support patterns, 1225 ordered pairs
+16384 subset scores, 38424 maximizing paths with ties
+491904 price crossings
+large 0
+Arrays: 72 including composite orders [25, 27, 49, 91]
+Sample and response tests: 35840
+Exact sampling inequalities: 559
+growing 0
+Candidate four-sets, survivors, covering ideals 5985 124 11
+Match patterns, positive duplicate counts, first crossings 4096 256 760
+Height vectors, direct and interpolated cases 390625 120 12
+Tail inequalities and complete-family checks 500 32606
+partition 0
+Conditional survival identities 14
+Small deletion sets 1586 maximum misses [0, 0, 0, 2, 2, 2]
+Sampling without replacement 816
+End of checks for this tree.
+
+Research commits reachable in the permanent research history as of 12 December 2026 UTC.
+Each count is the number of changed files. The path is the first such file.
+bce82316f7852a77c00711b2c015ae0386046c2e 3 research/bounty-lean-2026-11-21/clique-transversal/OCCUPANCY-AUDIT.md
+7e8916171ff0c2718fba2b0410d9e405c81b856f 3 research/triangle-free-correspondence-packing/README.md
+38a189df6e5fc4f7ff8d16cbfcae3a132a5efe38 5 research/triangle-free-correspondence-packing/PROOF.md
+5ef80b8b8d7b16e105a5fbf7598276febd3aa8e4 4 research/triangle-free-correspondence-packing/PROOF.md
+9266d0e35b6c76d1c4f02d5b904e464315352d42 3 research/erdos-hajnal-tuza-local-transversals/FOUR-SUBFAMILIES.md
+f7242c7000497d10fea92a27f6edac8a7540e80c 5 research/clique-free-correspondence-packing/PROOF.md
+feb07fbffb08dd790878cdb7ec5baffc97ed5f5c 3 research/clique-free-correspondence-packing/README.md
+ec74dbb02363778531f9c5e754e4df889b323fe9 5 research/erdos-hajnal-tuza-local-transversals/EXPLICIT-AUDIT.md
+220460c3386a7d7877d9abd638b990983a753779 2 research/strong-colorability/LOCAL.md
+20e09e5e43be1ed5c4d295d33c038720e367e5e6 1 research/strong-colorability/PACKING.md
+51a6571d9564c417779e5bfa4a253b49d209954a 1 research/strong-colorability/AUDIT.md
+df741166b279d2f734f81daf0ab22990e01ea56f 3 research/erdos-fon-der-flaass-kostochka-tuza/fixed-seven/README.md
+99ed4da99dec528dee5cc19fea764af8e5c722f2 5 research/proper-conflict-free-coloring/APPLICATIONS.md
+26d64e3a227837e308ba1f5f527cd111c5f831a4 7 research/proper-conflict-free-coloring/AUDIT.md
+c923864d9e22733e56e155349667ac4b01452f61 6 research/proper-conflict-free-coloring/APPLICATIONS.md
+dc1a20fa8fb4046b672a710a9d7771700d297e9b 7 research/proper-conflict-free-coloring/README.md
+a5564eb81a03843736fa401d23f51fd2dc75406c 2 research/proper-conflict-free-coloring/RESERVED.md
+13903f39be36c4e443fd9d615147c46eb27cb1e0 1 research/davies-kang-occupancy/README.md
+42f78c5247622dda53f8252578cb8f398be4d9cd 1 research/davies-kang-occupancy/README.md
+30d9590935ca3f3ef4a81f6925ef06d5f279508b 1 research/davies-kang-occupancy/README.md
+40e1b70a51dcb900878be983f13cc755c13ff0ce 1 research/davies-kang-occupancy/README.md
+33f6693c54fbade930d7803ff6847d6d0b73c92b 4 research/davies-kang-occupancy/PROOF.md
+756df14b637ef546225b9db91a836ba9f2e2bd8c 3 research/davies-kang-occupancy/AUDIT.md
+140f3a8ba27c0180a393843cedc0f39e4eaf6d81 3 research/davies-jenssen-high-degree-padding/RATIO-AUDIT.md
+2e48703e37907154ff6aeadf0b40f213f8db4a9f 4 research/davies-jenssen-high-degree-padding/RATIO-AUDIT.md
