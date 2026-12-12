@@ -8,4 +8,4 @@ The main step forces every edge into a large clique in the parameter range where
 
 **Scope.** This proves the case $`s=2`$, $`c=7`$ of [Terwilliger’s conjecture](https://arxiv.org/pdf/2610.36620v2#page=6). The smaller values of $`c`$ remain unresolved in general, and the problem for larger $`s`$ has separate open cases. [Tracking issue #1666](https://github.com/1337isnot1337/solved-conjectures/issues/1666)
 
-**Verification.** The written proof uses the [C++17 integer checker](check.cpp) as an essential step. See [reproduction instructions](CERTIFICATE.md#4-reproduction) and the [source record and self-audit](REVIEW.md). No independent mathematical review, Lean verification or refereeing.
+**Verification.** The written proof uses the [C++17 integer checker](check.cpp) as an essential step. See [reproduction instructions](CERTIFICATE.md#4-reproduction) and the [source record and self-audit](REVIEW.md). No Lean formalization, independent mathematical review or refereeing.
