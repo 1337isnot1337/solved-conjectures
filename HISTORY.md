@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Regular-simplex sphere covering conjecture
+## 12 December 2026 — Regular-simplex sphere covering conjecture
 
-A [smooth deformation](results/simplex-sphere-cover/) improves the largest diameter of the regular-simplex cells in every ambient dimension at least five. This disproves the optimality conjecture recorded by Kalai and extends the range of radii with exact chromatic number one more than the ambient dimension. A [volume bound](results/simplex-sphere-cover/deficit.md) and a [construction using antipodal pairs](results/simplex-sphere-cover/limit.md) show that the optimal relative diameter deficit times the dimension converges to a constant strictly above the simplex value of one half. These proofs have author checks only.
+For five sets covering the unit three-sphere, the [sharp minimum](results/simplex-sphere-cover/global.md) of the largest diameter is √(10/3). All optimal covers contain the ten critical simplex points in their closures, with [linear stability](results/simplex-sphere-cover/stability.md) for nearly optimal covers. A [smooth deformation](results/simplex-sphere-cover/proof.md) improves the largest diameter of the regular-simplex cells in every ambient dimension at least five. This disproves the optimality conjecture recorded by Kalai and extends the range of radii with exact chromatic number one more than the ambient dimension. A [volume bound](results/simplex-sphere-cover/deficit.md) and a [construction using antipodal pairs](results/simplex-sphere-cover/limit.md) show that the optimal relative diameter deficit times the dimension converges to a constant strictly above the simplex value of one half. These proofs have author checks only.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

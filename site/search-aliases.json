@@ -474,7 +474,7 @@
     "Legendre pairs",
     "automorphism obstruction"
   ],
-  "simplex-sphere-cover": ["quantitative Borsuk problem", "Gil Kalai", "Problem 4.5", "Larman and Tamvakis", "diameter deficit", "antipodal pairs", "sphere partition", "Voronoi partition", "Danila Cherkashin", "Vsevolod Voronov", "small spheres", "unit ball", "1505.04952", "2611.38307"],
+  "simplex-sphere-cover": ["quantitative Borsuk problem", "Gil Kalai", "Knaster", "Hadwiger", "Petersen graph", "three-sphere", "five-set cover", "Problem 4.5", "Larman and Tamvakis", "diameter deficit", "antipodal pairs", "sphere partition", "Voronoi partition", "Danila Cherkashin", "Vsevolod Voronov", "small spheres", "unit ball", "1505.04952", "2611.38307"],
   "hegyvari-floor-doubling": [
     "Norbert Hegyvari",
     "Erdos 354",
