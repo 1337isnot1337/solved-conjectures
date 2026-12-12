@@ -465,3 +465,72 @@ a prefix still works after further columns. The numbers of surviving
 extensions for one through five columns were 6 of 6, 51 of 288,
 133 of 8,262, 37 of 51,072 and 0 of 27,750. The hand argument
 does not rely on these enumerations.
+
+## Ordered paths and two copies
+
+[Proof](LAYERED-PATHS-EG07.md) and
+[checker](check_layered_paths_eg07.py). Focused 12 December 2026
+UTC extension of the fan screen. The target here is the family of
+ordered graphs excluding connected exchanges on **two disjoint
+cycles of the same bounded even length**. No global ordering of
+edges or compatibility of local orders is assumed.
+
+* The even-to-next-odd test and the idea of combining two exchanges
+  come from [eg20](https://github.com/1337isnot1337/solved-conjectures/blob/8d6fcc317ba87e8021dcc66e7e7588b3faaea94a/research/erdos-gyarfas-conjecture/DETOUR-MATRIX-EG20.md),
+  who treats pairs of two-edge paths and compares repeated symbols.
+  See also [Nivasch, v3](https://arxiv.org/pdf/0807.0484v3) on
+  Davenport–Schinzel sequences and formations. Here both the
+  interleaving and the count change. The new argument uses two copies
+  of a cycle on path layers, a parity correction and an exclusion of
+  an ordered pair of interval tuples. No bound on formations is used.
+* [Conlon, Janzer and Lee, v2, section 6](https://arxiv.org/pdf/1903.10631v2)
+  use counts with fixed endpoints on every proper subpath to extract
+  internally disjoint paths in subdivision problems. This is the
+  multiplicity argument used above. [Conlon, v2](https://arxiv.org/pdf/1411.0856v2)
+  concerns the size attainable when few paths of specified length
+  link each pair, in the setting of ordinary theta graphs. A pair
+  of internally disjoint paths alone need not give a connected
+  exchange with the imposed orders.
+* [Methuku and Tomon, v1](https://arxiv.org/pdf/1908.03189v1) study
+  forbidden zero-one matrices and bipartite ordered graphs.
+  [Janzer, Janzer, Methuku and Tardos, v1](https://arxiv.org/pdf/2411.07188v1)
+  bound the total size of lists in which no triple occurs in the
+  same order twice, with applications to a particular edge-ordered
+  four-cycle. Our word test has different hypotheses. In particular
+  the vertices themselves are ordered cyclically, each has its own
+  order of incidents and the test uses general even subgraphs.
+  [Edge-ordered forests](https://arxiv.org/abs/2206.12979) have
+  a different containment condition. Forests themselves cannot
+  contain a nonempty even selection.
+* Searches included “ordered paths”, “ordered bipartite”, “ordered
+  cycles”, “theta graphs”, “intersection-reverse”, “formation-free”,
+  “prescribed edges”, “extremal”, “bounded endpoint multiplicity”,
+  “proper subpaths” and “admissible paths”. [Hexagon](https://hexagonmath.org/api/v1/works?per_page=100&q=ordered%20graph)
+  gave one work on non-nested matchings for “ordered graph” and no
+  works for “ordered cycles” or “multi-dimensional permutation”.
+  [DataCite](https://api.datacite.org/dois?query=%22intersection-reverse%22)
+  identified the related Janzer et al. records above.
+  [Zenodo](https://zenodo.org/api/records?size=20&q=%22ordered%20cycles%22%20OR%20%22ordered%20bipartite%22)
+  returned no hits for this disjunction, and the ordered graph
+  extremal query gave two records. Also queried OpenAIRE and Crossref.
+  The [GitHub code search](https://github.com/search?q=%22connected+exchange%22+%22tripods%22&type=code)
+  with “connected exchange” and “tripods” returned one physics digest
+  after a rate-limit retry. The combination of “Erdős-Gyárfás” with
+  “ordered paths” had no hits. Screened indexed issues and PRs for
+  “ordered bipartite” with “extremal” and “cycle”, and repository
+  results for “intersection-reverse”. These checks are incomplete,
+  particularly for non-default branches, synonyms and ongoing work.
+  No claim of priority.
+
+On CPython 3.14.6 the checker fixed one circular order and varied the
+other cycle up to direction, with every choice of ports. The numbers
+of cases on three through seven sites were 8, 48, 384, 3,840 and
+46,080. Of these 50,360 cases, 23,599 used the extra parity mark.
+It checked the resulting graph on all ports directly. In a separate
+test it used every within-layer comparison and relative order for
+path lengths two through six with one seeded layer permutation
+each, then 100 seeded cases at each length 10, 25, 64, 128.
+All 5,856 cases produced one circuit in the expanded word, including
+2,829 parity corrections. These checks concern the circuit construction.
+They do not exhaust the counting argument or certify an unrestricted
+solution.
