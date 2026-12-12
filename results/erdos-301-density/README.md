@@ -19,6 +19,14 @@ The proof works for any condition preserved under taking subsets and dividing by
 
 [Proof](proof.md) · [Prior work and verification](prior-art.md) · [Finite checks](check_density.py)
 
+## Which long relations can prevent ordinary convergence?
+
+For each prime power, split the denominators in a relation into the ones it divides and the ones it misses. Two splits cross when all four intersections are nonempty. If we only forbid relations whose splits from primes above a fixed cutoff are pairwise compatible, the optimal ratio **converges at every length, even when the length is unrestricted**.
+
+The proof arranges compatible splits on a tree. Each internal vertex carries a three-term addition. Counting the common divisors between adjacent vertices gives a uniform removal theorem. Any failure of the original limit would require linearly many disjoint relations with crossing splits from arbitrarily large primes.
+
+[Tree argument and density theorem](tree-removal.md) · [Scope and verification](tree-audit.md) · [Exact finite checks](check_trees.py)
+
 ## Scope
 
 This is a partial theorem on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. This theorem is independent of those estimates.
