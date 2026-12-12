@@ -10,7 +10,7 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 ## 12 December 2026 — The postage stamp problem at every fixed order
 
-[Faust–Tait’s convergence question](results/faust-tait-postage-limit/) has a positive answer for both integer and nonnegative denominations. The proof converts convolution bounds into exact integer covers, giving a factorial-scale estimate, an iterated size coefficient of $`1/e`$ and a [restricted version](results/faust-tait-postage-limit/restricted.md). The argument is independent of the estimates in the withdrawn source. The [audit](results/faust-tait-postage-limit/REVIEW.md) records the finite checks and scope. Independent review and formal verification are outstanding.
+[Faust–Tait’s convergence question](results/faust-tait-postage-limit/) has a positive answer for both integer and nonnegative denominations. The proof converts convolution bounds into exact integer covers, giving a factorial-scale estimate, an iterated size coefficient of $`1/e`$ and a [restricted version](results/faust-tait-postage-limit/restricted.md) from order three on. The argument is independent of the estimates in the withdrawn source. The [audit](results/faust-tait-postage-limit/REVIEW.md) records the finite checks and scope. Independent review and formal verification are outstanding.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
