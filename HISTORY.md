@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Triangle-free correspondence packing
 
 The [proof](results/triangle-free-correspondence-packing/PROOF.md) gives full correspondence packings with $(1+o(1))d/\log d$ colors on triangle-free graphs of maximum degree at most $d$. It proves Conjecture 12 of Cambie, Cames van Batenburg, Davies and Kang and the $r=3$ case of Conjecture 15. [Author audit and finite checks](results/triangle-free-correspondence-packing/REVIEW.md). No independent review or Lean verification.
