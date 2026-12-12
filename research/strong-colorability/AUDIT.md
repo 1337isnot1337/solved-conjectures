@@ -50,6 +50,8 @@ extra colors. Restriction to the original vertices proves the bound,
 with every part and neighborhood meeting the extra palette on fewer
 than $`\rho b/3`$ vertices.
 
+[Full packings after adding a graph of small maximum degree](SPLIT.md) give two cases where the palette equals the width. One permits edges between arbitrary small pieces. The other bounds row-interaction components after deleting the added edges. See the [scope and checks](SPLIT-CHECKS.md).
+
 ## Source and priority checks
 
 * The weighted independent transversal theorem of Aharoni, Berger and
