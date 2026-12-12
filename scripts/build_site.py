@@ -138,6 +138,7 @@ STATUS_LABEL_SLUGS = {
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
+    "Erdős–Faudree–Ordman’s clique-partition ratio": "erdos-faudree-ordman-clique-ratio",
     "Matijasevick’s odd-target conjecture": "erdos-361",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",

@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Erdős–Faudree–Ordman’s clique-partition ratio
+
+The [sharp ratio theorem](results/erdos-faudree-ordman-clique-ratio/) determines the constant 1/56 for edge clique partitions versus covers. It combines the earlier construction, rounding and large-cover bounds with the remaining four- through eight-cover arguments. The [computer-assisted proof](results/erdos-faudree-ordman-clique-ratio/PROOF.md) includes the strict inequality on infinitely many orders. [Sources and self-review](results/erdos-faudree-ordman-clique-ratio/REVIEW.md). No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
