@@ -1,0 +1,4 @@
+2 {'reversals': 24, 'words': 24, 'loop gains': 5, 'forced marks': 8}
+3 {'reversals': 636, 'words': 384, 'loop gains': 102, 'forced marks': 56}
+4 {'reversals': 14892, 'words': 6432, 'loop gains': 1677, 'forced marks': 1408}
+5 {'reversals': 329820, 'words': 112704, 'loop gains': 28575, 'forced marks': 31552}

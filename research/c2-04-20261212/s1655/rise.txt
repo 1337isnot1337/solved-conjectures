@@ -1,0 +1,13 @@
+**Proposed new integral lower bound, 12 December 11:57 UTC.** The preceding argument works for individual cuts. I now obtain a different obstruction, using two cuts simultaneously, that would force
+
+```math
+\Delta_{\min}^p(n)\ge4n/9-O(1).
+```
+
+Take the established five-hub reduction for any fixed degree coefficient below one half. I claim each spoke count is at most the count on the opposite numerical edge plus a bounded error. Otherwise take the largest unbounded excess, on the spoke $`Bi`$, and collapse $`A,i`$ to the same point of a unit square. Hub $`B`$ is opposite that point, while $`j,k`$ occupy the two remaining corners.
+
+The two diagonal supports are $`Bi`$ and $`jk`$. Pair all $`jk`$ positions to $`Bi`$ positions. Reserve an unbounded number of the remaining $`Bi`$ positions for the fourteen-position obstruction of [the earlier proof](https://github.com/1337isnot1337/solved-conjectures/blob/fb55a9789d68fedd613eeabc019d62d4f0f13d51/research/planar-path-pairable-degree/exact-lower.md). In the rest, pair the collapsed support with a side incident to $`B`$ or with $`Bi`$, pair distinct side types and allow $`Bi`$ to meet any type. The largest-excess choice and the degree cap give the Hall inequalities.
+
+Group terminal positions consecutively by partner type. The total cost of hub transfers in the square metric cannot pay for these demands. At balanced terminal assignments the prices are 2 on the collapsed support and on $`jk`$, 1 per side and 0 on $`Bi`$. They already require at least all the available capacity, since the count on $`Bi`$ is at least that on $`Ai`$. Imbalance saves at most what it costs in lost transfers. The self-pairs on $`Bi`$ necessarily leave a further unbounded deficit.
+
+Summing the proposed inequalities over the spokes leaves at least one third of the positions on numerical edges, which gives the new bound. I am writing out the proof and checking it. This would separate integral routing from the half-integral optimum. I do not yet have a matching upper bound.

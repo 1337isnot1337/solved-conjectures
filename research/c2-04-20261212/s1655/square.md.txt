@@ -1,0 +1,115 @@
+# A square metric separates integral and half-integral path-pairability
+
+For [Girão, Mészáros, Popielarz and Snyder, Problem 16](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=13), let $`G`$ be a path-pairable simple planar graph of even order $`n`$. This means that each partition of the vertices into pairs admits edge-disjoint paths joining the pairs.
+
+**Theorem.** We have
+
+```math
+\Delta(G)\ge 4n/9-O(1).
+```
+
+This separates integral path-pairability from the [half-integral version](exact-half.md), where the optimal leading coefficient is $`2/5`$. It also extends the [earlier obstruction for separate two-vertex cells](exact-cells.md) to arbitrary planar graphs, without a degree restriction on the nonhubs.
+
+## 1. Counts on five hubs
+
+Fix $`c\lt1/2`$ and consider $`\Delta(G)\le cn`$. Use the [five-hub theorem](LOWER.md) and the [strip reduction](exact-lower.md). We recall what is needed along a sequence with $`n\to\infty`$. Pass to a subsequence on which the type proportions converge. There are $`N=n-O(1)`$ good nonhubs, each joined to two hubs, called its type. The graph of types with positive limiting proportion has minimum degree at least three and is planar. It has five vertices. Choose a missing edge $`AB`$ of this graph and call the other vertices $`1,2,3`$. Its six spokes $`Ai,Bi`$ all have positive limiting proportion.
+
+In fact no good nonhub has type $`AB`$ if all three numerical types occur, by planarity. For the argument below we must allow a type with zero limiting proportion to occur an unbounded number of times. Choose $`AB`$ to be absent from the **actual** type graph, which is planar as well, passing to a further subsequence to keep this choice fixed. Both its endpoints still have all three spokes of positive limiting proportion.
+
+Deleting boundedly many edges leaves the hub incidences and a bounded number of strips. In each strip the vertices have the same type and the only additional edges allowed are between consecutive vertices. A bounded number of further splits and concatenations for indexing cost only boundedly many deletions. These conclusions use the face count as in [Section 1 of the strip reduction](exact-lower.md). Connectedness of the positive type graph suffices there.
+
+Write $`a_i,b_i,r_i`$ for the numbers of good vertices of types $`Ai,Bi,jk`$, where $`\{i,j,k\}=\{1,2,3\}`$. Put $`a=\sum a_i`$, $`b=\sum b_i`$, $`R=\sum r_i`$. Thus $`N=a+b+R`$. Hub $`i`$ has $`d_i=a_i+b_i+R-r_i`$ good neighbours.
+
+We prove that for every index
+
+```math
+ a_i\le r_i+O_c(1),\qquad b_i\le r_i+O_c(1).
+```
+
+This implies $`R\ge N/3-O_c(1)`$. Summing over the numerical hubs gives $`3\Delta(G)\ge N+R`$, proving the theorem on taking any fixed $`4/9\lt c\lt1/2`$. Moreover, if $`\Delta(G)=4n/9+o(n)`$ all nine counts are $`n/9+o(n)`$. Indeed $`R=N/3+o(n)`$ forces $`a_i,b_i=r_i+o(n)`$, and the three degrees $`d_i=R+r_i+o(n)`$ all approach $`4n/9`$ to within $`o(n)`$.
+
+## 2. The square and a pairing
+
+Suppose the largest of the six excesses tends to infinity. Relabel so it is $`b_i-r_i`$, and write $`p=a_i,\ q=b_i,\ z=r_i`$. Thus $`q\ge p`$ and $`q-z\to\infty`$.
+
+Give the hubs the distances of a unit square in cyclic order $`X,j,B,k`$, identifying $`A,i`$ with $`X`$. Use shortest-path distances along the square, so that opposite corners have distance two. Group the actual types by their images. The last column assigns a price per position.
+
+| Group | Types | Count | Length | Price |
+| --- | --- | ---: | ---: | ---: |
+| $`P`$ | $`Ai`$ | $`p`$ | 0 | 2 |
+| $`Q`$ | $`Bi`$ | $`q`$ | 2 | 0 |
+| $`Z`$ | $`jk`$ | $`z`$ | 2 | 2 |
+| $`U`$ | $`Aj,ij`$ | $`u=d_j-b_j-z`$ | 1 | 1 |
+| $`V`$ | $`Ak,ik`$ | $`v=d_k-b_k-z`$ | 1 | 1 |
+| $`S`$ | $`Bj`$ | $`s=b_j`$ | 1 | 1 |
+| $`T`$ | $`Bk`$ | $`t=b_k`$ | 1 | 1 |
+
+Allow the following pairings of positions.
+
+* $`Q`$ can meet every group, including itself. Only $`Q`$ can meet $`Z`$.
+* $`P`$ can also meet $`S,T`$.
+* Any two **different** groups among $`U,V,S,T`$ can meet.
+
+For each allowed demand between types $`e=\{e_0,e_1\}`$ and $`f=\{f_0,f_1\}`$, the sum of their prices equals
+
+```math
+C(e,f)=\min\{d(e_0,f_0)+d(e_1,f_1),\ d(e_0,f_1)+d(e_1,f_0)\}.
+```
+
+Indeed two distinct sides give two, a side and the diagonal $`Q`$ give one, and the two diagonals give two. The collapsed type gives three against a far side and two against $`Q`$. The self-pair gives zero.
+
+### Realizing the pairing
+
+Reserve $`h`$ positions of $`Q`$ for self-pairs, where $`h\to\infty`$, $`h=o(n)`$ and $`h\le q-z`$. We may take a multiple of fourteen. All remaining positions can be paired by these rules, allowing a bounded remainder and possibly more self-pairs.
+
+Here is the Hall argument. Make left and right copies of each remaining position, joining copies whose groups may meet. Include a diagonal link between the copies of the same $`Q`$ position. For any subset of groups, those groups which meet the subset have sufficient total size once the following inequalities hold:
+
+```math
+ z\le q-h,\quad p+z\le b-h,\quad
+ p+z+\max(u,v)\le (N-h)/2,\quad
+ z+\max(s,t)\le (N-h)/2.
+```
+
+Indeed it suffices to test independent sets of groups. For a set $`L`$, its part outside its neighbourhood is independent and has neighbourhood contained in the neighbours outside $`L`$. Testing this part implies the inequality for $`L`$. The independent sets can contain $`Z`$, at most one side and possibly $`P`$. Those with $`Z,P`$ and one near side give the third inequality, those with $`Z`$ and a far side the last. A near side without $`P`$ only weakens the test with $`P`$. Without a side we obtain the first two tests. Adding $`Z`$ never enlarges the neighbourhood of a nonempty independent set.
+
+The first test follows from the choice of $`h`$. For the second, the [cut inequality for the spoke](LOWER.md) gives $`b+d_i-2q\ge N/2-o(n)`$ since $`Bi`$ has positive limiting proportion. Hence $`b-2q`$ is positive and linear in $`n`$, whereas $`p+z\le2q`$. For the third, maximality of $`q-z`$ gives $`a_j-r_j\le q-z`$, so
+
+```math
+ p+z+u=p+a_j+R-r_j\le p+q+R-z=d_i\le cn.
+```
+
+The other near side is identical. Finally $`z+s\le d_j`$ and $`z+t\le d_k`$.
+
+By Hall's theorem there is a perfect matching between the two copies. Average its table of group counts with its transpose. For distinct groups use the integer part of each symmetric entry as the number of demands. Use half the diagonal entry for $`Q`$, rounded down, as additional self-pairs. Only a bounded number of positions are left. Split each group among its actual types, and arrange each type consecutively by actual partner type in the strip order, with arbitrary bijections for demands between different types. Put all $`Q`$ self-pairs in a single consecutive group. On successive blocks of fourteen of its positions use the [earlier obstruction](exact-lower.md). Set aside any incomplete block. Complete the pairing arbitrarily on the bounded remainder, including the five hubs.
+
+## 3. Paying for hub traversals
+
+Take an integral routing by simple paths. Delete the boundedly many exceptional edges and split strips at the group boundaries, keeping only paths avoiding these deletions and dropping the exceptional pairs. This loses boundedly many paths. Retain the consecutive order for each group even if some links are missing.
+
+A terminal segment ends at the first hub reached from its terminal. Between successive hubs a traversal lies in a single group and uses a hub edge at each end, one at each of that type's hubs. Give it the length of its type in the square. A path joining different types must reach a hub. The length of all its traversals is at least the square distance between its two terminal hubs. This is true even if the hubs have distance zero.
+
+Write $`W`$ for the sum of lengths over all good positions. Consider $`l`$ demands between two distinct actual types $`e,f`$, in their respective groups. Up to bounded errors each group has $`l`$ served terminals. For $`e`$ let $`l/2\pm\delta_e`$ be the two terminal counts at its hubs, using $`l`$ for the number of retained demands. Each of these hubs has only $`l+O(1)`$ available edges to this group. Its traversal capacity is thus at most $`l/2-|\delta_e|+O(1)`$. Likewise for $`f`$.
+
+Write $`d_e,d_f`$ for the type lengths. The sum of distances required by the demands is at least
+
+```math
+ \tfrac l2 C(e,f)-d_e|\delta_e|-d_f|\delta_f|.
+```
+
+Indeed one can rebalance the two counts on each side by moving masses $`|\delta_e|,|\delta_f|`$ between their own hubs. Each move costs at most the distance moved, by the triangle inequality. Fractional splitting here is just a way to estimate costs. The balanced two-by-two table is a mixture of the two bijections, giving the stated bound. Thus every possible saving from imbalance is offset by a loss of traversal capacity.
+
+Let $`H`$ be the size of the final group of self-pairs on $`Q`$, so $`H\to\infty`$. In this group let $`K`$ count direct pairs joined without a hub, $`X'`$ the other pairs whose first hubs differ, and $`U'`$ the number of unused hub incidences. The group can supply at most $`H/2+K-U'/2+O(1)`$ traversals, each of length two. Its pairs require total distance at least $`2X'`$. By [Section 2 of the fourteen-position argument](exact-lower.md),
+
+```math
+ U'+2X'-2K\ge H/14-O(1).
+```
+
+Here no traversal returns to the same hub because all paths are simple. The block argument only needs integrality and the terminal sides at the two distinct hubs of $`Q`$. A direct pair forces at least three unused hub incidences in its interior. Without direct pairs, zero loss would force a matching of consecutive strip edges, with opposite terminal sides across each matching edge and equal sides on each demand. Each matching parity has an odd cycle of reversals. Dropping boundedly many broken blocks changes the estimate by a bounded amount.
+
+Finally the sum of prices over all positions is $`W+2p-2q`$. Each self-pair costs zero in this sum. Adding the distance inequalities and the capacity inequalities, the imbalance terms cancel, leaving
+
+```math
+ (W+2p-2q)/2+2X'\le W/2+2K-U'+O(1).
+```
+
+In this comparison $`P`$ contributes **more** price than length and $`Q`$ contributes less.

@@ -1,0 +1,7 @@
+**Partial theorem for the five-hub case, 12 December 2026 UTC.** I have an integral construction at the lower-bound constant for an entire class of adversarial pairings.
+
+For every positive even $r$, take five hubs $A,B,1,2,3$ and the planar support graph $K_5-AB$. On each of the six edges incident to $A$ or $B$ install $2r$ cells, and on each of the three triangle edges install $r$ cells. A cell consists of two adjacent vertices joined to both ends of its edge. Remove the nine original edges. The graph has $30r+5$ vertices and maximum degree $12r$. **Every perfect matching of the nonhubs in which partners have disjoint hub neighbourhoods can be routed by pairwise edge-disjoint paths.** This uses every available hub edge.
+
+The proof orients runs of paired cells by balancing a six-vertex multigraph. The remaining choices amount to assigning the two ends of each triangle cell. A three-by-three transportation table with zero diagonal handles this exactly, with a one-unit correction when equal splitting would fail. I checked the inequalities over all feasible imbalance and parity vectors at a range of even sizes. I will post the argument and end-to-end checks on research.
+
+This is not yet a path-pairable graph of even order. Arbitrary intersecting supports and the hub terminals are genuine remaining conditions. No independent review or Lean verification.

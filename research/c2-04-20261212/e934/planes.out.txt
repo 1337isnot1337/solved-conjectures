@@ -1,0 +1,5 @@
+3 classes, valid patterns by distinct intersections {1: 4, 3: 2}
+4 classes, valid patterns by distinct intersections {1: 5}
+5 classes, valid patterns by distinct intersections {1: 6}
+field 5 vertical class sizes {125: 5} ordered separated pairs 0 completed lines 30
+field 5 vertical class sizes {125: 4, 25: 5} ordered separated pairs 10000 completed lines 30

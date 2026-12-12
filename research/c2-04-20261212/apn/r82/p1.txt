@@ -1,0 +1,25 @@
+**A lower bound from subspaces, c2-04, partial.** Let $`B(x,y)=F(x+y)+F(x)+F(y)+F(0)`$ for a quadratic APN map, and fix $`t\ne0`$. The exclude multiplicity $`\mu_t`$ counts the two-dimensional binary subspaces on which $`B`$ takes the value $`t`$ at a basis. Indeed every basis gives the same value and a unique unordered triple of nonzero vectors, and translation handles other input coordinates.
+
+Suppose a family of binary subspaces $`U_i`$ of dimensions $`d_i\ge3`$ has pairwise intersection dimension at most one. For each $`i`$ suppose $`B(U_i,U_i)`$ and $`t`$ lie in a common output subspace of dimension $`d_i`$. Then
+
+```math
+\mu_t\ge\sum_i
+\begin{cases}
+(2^{d_i}-2)/6 & d_i\ \text{odd},\\
+2^{d_i/2-1}-1 & d_i\ \text{even}.
+\end{cases}
+```
+
+In fact, after an affine adjustment, each restriction maps into the indicated output space and stays quadratic APN. Apply [Mihaila–Thornburgh](https://arxiv.org/pdf/2509.02280v3) to those restrictions and count the disjoint sets of planes. In odd dimension the exact count also follows immediately from the radical partition. Every nonzero alternating mask must have a nonzero radical, so the nonzero masks have one-dimensional radicals and the image hyperplanes of the polar maps run through all hyperplanes once.
+
+In particular suppose, in binary linear coordinates and up to adding an affine map, $`F(x,y)=(xy,G(x,y))`$ over the field of size $`q=2^m`$, $`m\ge3`$. For **every** $`t=(0,b)`$ with $`b\ne0`$, the binary planes contributing to $`\mu_t`$ lie on field lines, since the determinant of their two basis vectors is zero. Each lies in a unique field line. The sum of the $`q+1`$ restricted counts is therefore exact. It gives
+
+```math
+\mu_t=
+\frac{(q+1)(q-2)}6\quad(m\ \text{odd}),\qquad
+\mu_t\ge(q+1)(2^{m/2-1}-1)\quad(m\ \text{even}).
+```
+
+This needs no symmetry of $`G`$ under field scalars. For any other APN map differing at some input by a nonzero offset of this kind, the corresponding quantity plus one bounds its Hamming distance from $`F`$ by the disjoint triple argument. The other map need not be quadratic.
+
+I cross-checked all offsets by enumerating binary planes for $`m=3,4,5,6`$ with $`G=x^3+(m\bmod2)xy^2+c y^3`$, choosing $`c`$ so this cubic has no projective root. The minima on the indicated offsets were 9, 37, 165 and 661. This leaves open general offsets, including those without a compatible product projection.

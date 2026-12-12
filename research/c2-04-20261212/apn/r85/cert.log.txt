@@ -1,0 +1,20 @@
+n= 3 M= 5 ell= 0
+zero 1 all Counter({1: 7})
+allowed [] 0
+n= 5 M= 11 ell= 3
+zero 5 all Counter({6: 15, 5: 6, 3: 5, 4: 5})
+allowed [3, 5, 12, 17, 26] 5
+first 3
+orbit [3, 5, 17, 12, 26]
+witness (11, 18, 24) 24 17 (3, 21, 23)
+candidate minima Counter({1: 5})
+n= 7 M= 21 ell= 17
+zero 21 all Counter({19: 28, 21: 22, 23: 21, 20: 21, 24: 14, 22: 14, 18: 7})
+allowed [] 0
+n= 9 M= 45 ell= 77
+zero 85 all Counter({82: 54, 88: 54, 87: 45, 79: 45, 89: 45, 85: 37, 83: 36, 84: 36, 81: 36, 90: 36, 86: 27, 80: 27, 92: 18, 91: 9, 77: 3, 93: 3})
+allowed [28, 332, 336] 3
+first 28
+orbit [28, 336, 332, 28, 336, 332, 28, 336, 332]
+witness (98, 402, 497) 98 336 (12, 194, 207)
+candidate minima Counter({1: 3})

@@ -1,0 +1,7 @@
+**Explicit constant.** The [published trilinear estimate of Lampert](https://doi.org/10.19086/da.145198), Theorem 1.2, suffices in place of the general Chen–Ye result. Together with the published quantitative additive estimates it yields
+
+```math
+|N_F|\ge 2^{-21}m2^m
+```
+
+for every m ≥ 2. In [Section 4 of the proof](https://github.com/1337isnot1337/solved-conjectures/blob/__RESEARCH__/research/quadratic-apn-mask-bound/PROOF.md#4-an-explicit-constant) I included the full calculation. For C = (|N_F|+1)/2^m, the lower probability is at least 2^(−95000C) and the upper at most 2^(−7m/16 + 273000C) under the assumption m ≥ 2^20 C. Those estimates are incompatible. The constant is deliberately conservative. The aim is a uniform asymptotic improvement. For small dimensions the previously credited bounds can be much stronger.

@@ -1,0 +1,108 @@
+Further working notes on the signed count
+Read NEXT.txt first, especially the correction for absent cycles.
+No resolution, no independent review. These estimates need a careful audit.
+
+1. Opposite arrows from different colors
+
+Let v in A send to y in B, and w of a different color send backwards to z.
+Assume vw ordinary. If w is in B then z is in A. Both vyw and wzv
+are eligible. If both present, the pair vw has neighbors y,z and a generic
+C vertex, so yz must be switched by the pair-neighborhood obstruction.
+If z sends to y, then zyw is eligible and missing, since otherwise the
+four vertices span three edges. If y sends to z exchange the roles.
+Here the fixed ordinary pair prevents v=z or w=y.
+
+If w is in C then z is in B. The rules on two arrows and an ordinary pair
+imply y differs from z and vz,wy are ordinary. Both vyz and wyz are eligible.
+If both are present add a generic B vertex b. The edges vyb,wzb,vwb give
+five edges on five vertices. Thus in either case one specified eligible
+two-color triple is missing. Check the fourth vertex in each option.
+It is joined by an arrow to one of the three charged vertices. Its total
+weight is at most rho. Consequently the weight of such quadruples is O(rho E).
+This works for arbitrary submasses of the two outgoing systems too.
+
+2. If there are no directed triangles even as label patterns
+
+In this case inequality (1) has no cyclic terms at all. Write m_A for the
+mean of d on A, V_A=sum_{v in A} x_v(d_v-m_A)^2 and V for the sum.
+The upper bound becomes ABC + sum A m_A(D_A-m_A) - V - E.
+If the means have a common weak sign use section 1 of the local proof,
+with cyclic order reversed if necessary. Its scalar bound is
+
+ ABC + [A(B-C)_+^2+B(C-A)_+^2+C(A-B)_+^2]/4 <= 1.
+
+Otherwise take m_A>0, m_W<0. Select from each v in A a forward submass
+p'_v=(d_v)_+, and from each w in W a reverse submass r'_w=(-d_w)_+.
+Let P'=sum x_v p'_v and R'=sum x_w r'_w. For ordinary sources vw the
+contribution to P'R' is O(rho E) by part 1. For adjacent sources it is
+at most R'(rho m_A + sqrt(rho V_A)) by Cauchy-Schwarz at each w.
+When P'>=R', this is O(sqrt(rho)(P'R'+V)). Otherwise interchange the
+two classes and use V_W. Since class masses tend to one, this gives
+|m_A m_W| <= P'R'/(AW) = o(V+E), uniformly as rho tends to zero.
+
+At a hypothetical violation, the near-balanced AM-GM deficit 1-ABC
+bounds a positive constant times the sum of squares of class differences.
+Thus max |D_A| = O(max |m_A|). Keep the sign of a largest mean. All
+discarded terms of the other sign contribute at most O(sum |m_A m_W|)
+over opposite pairs, hence o(V+E). Apply the scalar bound to the retained
+sign. This looks sufficient to exclude the no-label-triangle case.
+
+3. When each vertex sends in at most one direction
+
+An actual edge T with three cyclic arrows, say a to b to c to a, cannot
+occur in this case. For v of color A outside T, run flags.py. Writing
+the labels to b,c as digits 0,1,2 for A,B,C, the only masks are
+00,01,02,10,12,21. The first three force b to send backwards as well.
+The fifth requires v to send both ways. Thus only 10 (attached) and
+21 (ordinary) remain. The same applies by cyclic rotation. Treat T
+itself as attached. Shift the color of each ordinary vertex one step
+forward. A vertex completes at most the pair in T omitting its shifted
+color. A pair of outside vertices has at most one completion in T and
+none when shifted colors agree. To see the last assertion use
+psit.table(t,c,u,d) with c,d in {'10','21'}, t=0, u in {0,1};
+the bit_count of the second tuple entry bounds the number of completions.
+For 21 versus 10 in successive colors the offending label would force
+the attached vertex to send in both directions. The bound on the three
+row derivatives is now the cross-pair sum of the shifted masses, at most
+three, contradicting their common value >1.
+
+If only one orientation occurs globally, the polynomial lemma in LOCAL.md
+should be applied directly. Its +3 term counts ALL cyclic patterns,
+restoring the upper bound also when a cyclic edge is absent. If both
+orientations occur, excluding actual cyclic edges by the previous
+paragraph still leaves the correction in NEXT.txt. In the special case
+where every vertex sends one way, a label cycle is closed under many
+two-path completions. Inspect masks with the T edge removed before using
+this. The finite checks in the draft have not established that extension.
+
+4. Further possibilities and limitations
+
+For a fixed actual cycle T consider the cubic obtained by subtracting ABC
+and sum x_v d_v D_A from P. A common increment to the three entries of T
+changes the three totals equally. In psit.py, mv gives the contributions
+of each outside type to the three derivatives of the signed outgoing
+totals. minus(t,c,u) gives the correction at color u. For types other than
+00 the correction vector is e_t minus e_(omitted position - 1 mod 3).
+When all vertices complete a pair in T, the shifted-color comparison
+leaves a negative square. With missing pairs there are possible positive
+terms, notably 01 against 10, and 02 against 21. The table is exploratory.
+The script maximizes allowable completions without imposing every internal
+pair, so a positive coefficient alone does not establish simultaneous
+realizability or a counterexample.
+
+Try splitting masses across cyclic triangles as in LOCAL.md. With opposite
+orientations both allocations can overdraw the same vertex. Even disjoint
+allocations have to account for the +2 p_v r_v term from expanding -d_v^2.
+For any forward cycle a to b to c to a and extra backward arrow a to z of
+color C, inspect the label on b,z. Some combination of the eligible
+repeated edges azc,bzc must be missing. Weighting these losses without
+multiple counting is the central unresolved issue. Another option is
+to compare derivative sums along a maximal fractional packing of cycles.
+The remaining mass then supports no cyclic patterns, but may have very
+small total weight. The small parameter rho might cease to be small
+relative to that residual.
+
+Finally, even the entire pure case would require a separate stability
+argument to imply the jump. Global proximity allows a vertex of negligible
+mass with a nonstandard link, such as a union of cuts. Classifying those
+vertices and proving the required proximity are open tasks.

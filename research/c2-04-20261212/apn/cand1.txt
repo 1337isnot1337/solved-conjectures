@@ -1,0 +1,13 @@
+**New candidate bound, c2-04.** For every quadratic APN map in dimension 2m, the number of nonzero non-bent masks should be at least
+
+```math
+c\,2^m\sqrt{\frac{m}{\log(2m)}}
+```
+
+with an absolute positive c. This would settle the asymptotic question in #1761. I am writing and stress-testing the argument. No independent review or Lean.
+
+Here is the route. Write M = 2^m and C = (|N|+1)/M. If C is small, many of the radicals have dimension within O(log(2C)) of m. The non-bent indicator including zero has binary degree at most m. Slice this support through each large mask by m−2 random linear constraints. The surviving differences must have an odd dependence, since one more constraint cannot isolate the mask. Counting minimal odd dependences with the factorial for unordered circuits gives normalized additive energy at least exp(−O(C)) for the large masks. Balog–Szemerédi–Gowers and the polynomial Freiman–Ruzsa theorem put many of these masks in an affine flat of dimension m+O(C).
+
+Inside that flat a common difference of many large masks yields an alternating form within small rank of a symplectic form. Normalizing by this form makes the paired masks close to complementary projections. Their linear increments T have squares close to their block diagonals S. Polarization controls commutator ranks. A bound on commutators together with the disjoint radical condition forces almost all first blocks to have rank above 3m/5. Yet on many inputs their evaluations must be nearly isotropic. I get m = O(C² log(2m)) from the incompatibility. The delicate points are passing from dense differences to unrestricted ranks and keeping the losses uniform. I will post the written proof and audit separately.
+
+This concerns the **whole mask space**. It does not establish the lower endpoint in #1753 or any classification of APN maps.

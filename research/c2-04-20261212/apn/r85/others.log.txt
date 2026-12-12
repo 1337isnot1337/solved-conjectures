@@ -1,0 +1,6 @@
+carmon 222920
+change 0 curl: (22) The requested URL returned error: 403
+
+two 0 curl: (22) The requested URL returned error: 403
+
+small 0 curl: (6) Could not resolve host: hvlopen.brage.unit.no

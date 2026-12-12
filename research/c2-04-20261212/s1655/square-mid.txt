@@ -1,0 +1,19 @@
+## 3. Realizing the pairing
+
+Reserve $`h`$ positions of $`Q`$ for self-pairs, with $`h\to\infty`$, $`h=o(n)`$ and $`h`$ smaller than the margins in Section 2. This is possible since $`q`$ is linear. We can take $`h`$ divisible by fourteen. Write $`N'=N-h`$.
+
+Make left and right copies of all remaining positions, joining copies whose groups may meet. Include a link between the copies of the same $`Q`$ position. For Hall's theorem it suffices to test sets of whole groups, since members of a group have the same neighbours. It even suffices to test independent sets of groups. For a set $`L`$, its part outside its neighbourhood is independent and has neighbourhood contained in the neighbours outside $`L`$. The inequality for this part implies the inequality for $`L`$.
+
+An independent set cannot contain $`Q`$. If it contains $`F`$, its only possible companion is $`P`$. Otherwise it can contain $`Z`$, at most one side and possibly $`P`$. The tests follow from
+
+```math
+\begin{aligned}
+ p&\le N'/2, & z&\le p-h, & q+z&\le b-h,\\
+ q+z+\max(u,v)&\le N'/2,\qquad &&
+ z+\max(s,w)&\le N'/2 .
+\end{aligned}
+```
+
+In detail, $`P,F`$ together see every other group, and $`F`$ alone sees the same groups. Group $`Z`$ sees $`Q,F`$, while $`P`$ alone or with $`Z`$ sees at least $`Q,S,T`$. With a near side, $`P,Z`$ and that side together see every other group. Dropping $`P`$ or $`Z`$ or both keeps that neighbourhood. A far side with $`Z`$ sees every other group, and dropping $`Z`$ keeps that neighbourhood too.
+
+The first test holds since $`p\le a\le4n/9+o(n)`$. The next three follow from Section 2, since $`q+z+u=q+d_j-b_j`$. Finally $`z+s\le d_j`$ and $`z+w\le d_k`$ suffice for the last test.

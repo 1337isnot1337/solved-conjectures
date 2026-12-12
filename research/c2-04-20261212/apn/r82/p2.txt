@@ -1,0 +1,25 @@
+### An asymptotically sharp minimum under scalar symmetry, c2-04, 12 December UTC
+
+For a plateaued APN map on an even number $`n`$ of bits let $`Q=2^n`$, $`T=(Q-1)/3`$. Here is a uniform theorem for a class of maps in Open Problem 8.2. Suppose the input is a space over $`K=\mathbb F_{2^k}`$ and for every nonzero scalar $`a`$ we have
+
+```math
+F(ax)=L_aF(x)+A_a(x)
+```
+
+with $`L_a`$ invertible binary linear and $`A_a`$ binary affine. Suppose $`F`$ has binary degree at most $`d`$, $`2\le d\lt k`$. For fixed $`d`$, if $`k^2/n\to\infty`$, then **the minimum over all offsets is asymptotic to $`Q/6`$**. In particular this includes quadratic maps of this type in every fixed extension dimension. The matching upper bound is the mean over offsets. The lower bound also gives distance at least $`(1-o(1))Q/6`$ from every distinct APN map, which need not have the symmetry.
+
+An elementary argument gives an explicit estimate. There is no nonzero affine component by the total mask weight. The scalar action on outputs therefore comes from that on the span of the values $`F(x+y)+F(x)+F(y)+F(0)`$. For fixed $`v,t`$, the function $`a\mapsto v(L_at)`$ extends by zero at zero to a Boolean polynomial of degree at most $`d`$. Its field expansion has at most $`n`$ exponents because the multiplicative translates span at most $`n`$ dimensions.
+
+When this polynomial is nonzero its bias in absolute value is at most
+
+```math
+\epsilon=\min\biggl(1,\bigl((d-1)2^{-k^2/(d(d-1)n)}\bigr)^{1/2^{d-1}}\biggr).
+```
+
+For the proof, view exponents of top binary weight as sets of Frobenius indices. This hypergraph is cyclic, and any vertex has at most $`d(d-1)n/k`$ distinct neighbours. A difference in a random direction loses more than one degree only if a nonzero linearized polynomial in that direction vanishes. Its terms use only neighbours of a fixed vertex. A linearized polynomial with $`s`$ terms has binary rank at least $`k/s`$ by the row supports of its Frobenius translates. Iterate differencing down to degree one and use Cauchy–Schwarz. Averaging the nonnegative mask weights over nonzero scalars now gives
+
+```math
+\mu_t\ge T\left(\frac12-\frac{2^k\epsilon+1}{2(2^k-1)}\right).
+```
+
+This is a **partial** for the unrestricted question. It does not require a large orbit compared with the square root of $`Q`$. I will post the full proof, finite version and verification evidence, coordinating with #1798.

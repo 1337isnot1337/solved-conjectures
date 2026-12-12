@@ -1,0 +1,10 @@
+from prior import *
+z={'vcrdoi':'https://api.crossref.org/works/10.1109/TIT.2026.3695003','voj':'https://api.openalex.org/works/https://doi.org/10.1109/TIT.2026.3695003','vsj':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TIT.2026.3695003/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','vbsg':'https://link.springer.com/article/10.1007/s00493-024-00092-5','vpfr':'https://arxiv.org/pdf/2311.05762','vsthist':'gh repos/studio-quire/findings/commits?path=bent-components-rm.md&per_page=100','vstudio':'gh repos/studio-quire/findings/git/trees/main?recursive=1','vomega':'gh repos/the-omega-institute/trureturing/git/trees/dev?recursive=1','vop':'https://the-omega-institute.github.io/trureturing-mdbook/Problems/beneteau-et-al-2026-apn-radical-partition.html','vomegaauth':'gh repos/the-omega-institute/trureturing/issues/37921/comments?per_page=100','vpre':'https://eprint-classic.github.io/2026.html','vdep':'gh repos/10m-u/open-problems-catalog/git/trees/HEAD?recursive=1','vcount':'gh repos/suvrit/count-ex-machina/git/trees/HEAD?recursive=1'}
+run(z)
+terms=['"non-bent components" "APN"','"bent components" "quadratic"','"APN" "square root"','"component radicals" "APN"', '"APN functions" "Goluboff"','"3695003"']
+for i,t in enumerate(terms):
+ run({'xt'+name+str(i):url.format(q(t)) for name,url in [('dc','https://api.datacite.org/dois?query={}&page%5Bsize%5D=50'),('pal','https://data.palomar-registry.org/api/v1/results?q={}'),('hex','https://hexagonmath.org/api/v1/works?q={}&per_page=100')]})
+grp='repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards repo:graph-theory-AI/graph-conjectures repo:graph-theory-AI/Graph-Theory-LLM-Proofs repo:1337isnot1337/solved-conjectures '
+for i,t in enumerate(['"2510.12008"','"non-bent" "APN"','"3695003" "APN"','"Goluboff" "APN"','"APN" "nonbent"','"APN" "non-bent" in:readme','"APN" "partition" "Kölsch" in:readme']):
+ get(('xtgh'+str(i),'gh search/'+('issues?q='+q(grp+t) if i<5 else 'repositories?q='+q(t))+'&per_page=100'))
+ time.sleep(3)

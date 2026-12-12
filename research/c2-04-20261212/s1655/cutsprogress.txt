@@ -1,0 +1,13 @@
+**Strip routing for every individual hub cut, 12 December 2026.** I have an argument for the following intermediate statement. Use full strips on the balanced bipyramid with $`2r`$ positions on each spoke and $`r`$ on each numerical edge, so there are $`15r`$ positions. Take any pairing of these positions. For each bipartition of the hubs **separately**, contract each side to one vertex and keep parallel edges. At sufficiently large even $`r`$ the entire pairing has an integral routing in this two-hub graph.
+
+Here is the key count. Assign crossing positions paired to a noncrossing position to its prescribed side. Delete them from the strip order, expanding any later link through such positions along the original strip. This uses the two strip edges independently of the assigned terminal edge. If $`f`$ pairs remain on the crossing strips, put consecutive positions in cells of size two, with one singleton if needed in each strip. Let $`m`$ be the number of cells and $`h`$ the number of strips. The remaining pairs can be served within strips or by equal terminal sides while keeping at least
+
+```math
+m-\lfloor(4m+3h)/21\rfloor
+```
+
+edge-disjoint transfers between the two sides. In particular one can retain $`17f/21-O(1)`$. At the tightest cuts through a spoke the required rate is $`4/5`$.
+
+For the count, superpose the demand matching and the cell matching. Odd cycles in the number of cells are the obstructions. A triangle with two consecutive cells can be repaired with no loss using their direct demand. In the adjacency graph of remaining odd cycles, a matching saves one loss per matched pair by joining their two cycles with a single shifted cell. In the Tutte–Berge count, the only tight odd components consist of three triangles occupying one interval of nine cells. When such a component is unmatched, three consecutive distinct labels allow both internal links to be shifted and save another loss. This yields the displayed bound. I am preparing the full argument.
+
+I exhaustively checked pairings of up to 14 free positions on one strip and on every split into two, using a separate dynamic program over side choices and disjoint local routes. These tests support the estimate. The argument gives no simultaneous choice across all cuts. The full five-hub problem remains open. No independent mathematical review or Lean.

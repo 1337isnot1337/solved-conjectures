@@ -1,0 +1,22 @@
+## 7. The prism-free case
+
+In particular in either projective case of [the fixed transport theorem](primitive.md#6-a-consequence-for-prisms), $|Q|\le14$.
+
+Indeed assume there is no triangular prism. There is none in $\Lambda$ either. Its projection would be injective on a prism since any two vertices in a prism are at distance at most two and projection is locally bijective.
+
+At distance two from the root $o$, a vertex $y$ has exactly two predecessors $p,q$. Let $r$ complete the triangle on $op$. The other common neighbour $w$ of $r,y$ besides $p$ exists because $r$ cannot be adjacent to $y$ by uniqueness on $pr$. It is at distance two from $o$ since it sees $r$ and cannot be $p$ or $q$ (the latter is not adjacent to $r$). It is different from the third point on $yp$ by uniqueness on $pr$. If it were the third point on $yq$, the lines $opr$ and $qyw$ would be matched. The third points on $yp,yq$ are distinct vertices at distance two as well. Thus $y$ has at least three neighbours at its level and $b-c\le 9-2=7$.
+
+The improvement by one propagates to every distance $i\ge2$ by the closed-neighbourhood comparison. Repeating the summation with the stronger estimate gives
+
+```math
+ (1+2t)F'(t)\le 13F(t)+1+14t.
+```
+
+Integrating the derivative of $F(t)/(1+2t)^{13/2}$ now gives
+
+```math
+ F(1)\le 3^{13/2}\left(1+\frac7{11}-\frac6{13}\right)
+ -\frac{21}{11}+\frac6{13}\lt1485=15\cdot99,
+```
+
+where the strict inequality follows for example from $\sqrt 3\lt 26/15$.

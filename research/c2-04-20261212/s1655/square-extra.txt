@@ -1,0 +1,9 @@
+## Scope, audit and checks
+
+The exact minimum remains open here. The construction with doubled edges in [the half-integral result](exact-half.md) has a smaller leading coefficient. The loss in Section 4 uses an integral matching of strip edges. Distances are a sum of two cut metrics, but the same routing must pay both costs simultaneously.
+
+The [finite checks](square.py) verified all 256 subsets of the eight groups against the Hall tests by comparing their linear forms coefficient by coefficient. They checked the 21 allowed group pairs against the square distances and the imbalance estimate on all 36,380 tables of total size from one through twelve for pairs of distinct groups. The [previous check](exact-lower.py) covers the fourteen-position obstruction. The proof does not depend on finite enumeration.
+
+A preliminary argument [reversed the sign](https://github.com/1337isnot1337/solved-conjectures/issues/1655#issuecomment-7651204140) in the difference between total price and length. The repair here assigns the high price to exactly as many collapsed positions as there are opposite spoke positions. The additional zero-price group allows the Hall argument even for unequal spokes. The only loss required from the fourteen-position obstruction is unbounded growth.
+
+See the [source audit](REVIEW.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1655). The source question also appears as [preprint Problem 4.2](https://arxiv.org/pdf/1705.06068v1#page=13). A further bounded search for planar path-pairability, maximum degree, the four-ninths threshold and related multiflow results found no earlier resolution in the checked material. Cinna Davis directed the research. Codex developed and checked the argument on 12 December 2026. No independent mathematical review, external refereeing or Lean verification is claimed.

@@ -1,0 +1,65 @@
+## 1. Counts on five hubs
+
+We will also prove that at $`\Delta(G)=4n/9+o(n)`$ all nine types below have $`n/9+o(n)`$ vertices each. With a bounded error in the degree, all the errors in these counts are bounded too.
+
+Consider any sequence with $`\Delta(G)\le4n/9+o(n)`$ and $`n\to\infty`$. In particular we may use a fixed degree coefficient less than one half. Use the [five-hub theorem](LOWER.md) and the [strip reduction](exact-lower.md). We recall the details needed here, passing to a subsequence on which the type proportions converge.
+
+* There are $`N=n-O(1)`$ good nonhubs. Each has two hub neighbours, called its type. The actual type graph on the five hubs is planar, by keeping one two-edge path of each type. Choose a missing edge $`AB`$ and call the other vertices $`1,2,3`$, passing to a further subsequence to keep this choice fixed. The graph of types with positive limiting proportion has minimum degree at least three by [Sections 3 and 4 of the five-hub proof](LOWER.md). Hence all six spokes $`Ai,Bi`$ have positive limiting proportion.
+* Deleting boundedly many edges leaves the hub incidences of the good vertices and a bounded number of strips. In a strip all positions have the same type and the only additional edges allowed are between consecutive positions. This uses the face count in [Section 1 of the strip reduction](exact-lower.md), where connectedness of the positive type graph suffices. A bounded number of further splits cost only boundedly many deletions.
+
+Write $`a_i,b_i,r_i`$ for the numbers of good positions of types $`Ai,Bi,jk`$, where $`\{i,j,k\}=\{1,2,3\}`$. Put $`a=\sum a_i`$, $`b=\sum b_i`$, $`R=\sum r_i`$. Write $`N=a+b+R=18t`$, with $`t`$ possibly nonintegral. Count only good neighbours in hub degrees. For the numerical hubs these degrees satisfy
+
+```math
+ d_i=a_i+b_i+R-r_i,\qquad d_1+d_2+d_3=18t+R.
+```
+
+The cut on the endpoints of a spoke gives
+
+```math
+ b+d_i-2b_i\ge9t-O(1).
+```
+
+Indeed the left side is the number of positions whose type crosses the cut. The positions internal to either side have positive limiting proportions, the complementary side having at least $`N-b-d_i`$ positions. If either internal count exceeded half the order, placing all crossing positions on the other side would violate path-pairability, since the smaller side would exceed the number of crossing positions by a linear amount. Otherwise distribute the crossing positions to balance the cut up to bounded error, splitting at most one strip. Each crossing position contributes one boundary edge to a hub. The discarded edges cost only a bounded amount. Every smaller-side vertex can be paired across a cut, giving the inequality.
+
+Adding the cuts for $`Bi,Bk`$ gives the useful cancellation
+
+```math
+ 2b_j\ge18t-d_i-d_k-O(1)=d_j-R-O(1).
+```
+
+## 2. The square and the obstruction criterion
+
+Fix $`i`$. Interchange $`A,B`$ if necessary so $`p=a_i\ge q=b_i`$. Write $`z=r_i`$. We show there is a contradiction if all the following quantities tend to positive infinity:
+
+```math
+ p-z,\qquad b-q-z,\qquad
+ 9t-q-d_\ell+b_\ell\quad(\ell=j,k).
+```
+
+Give the hubs the distances of a unit square in cyclic order $`X,j,B,k`$, identifying $`A,i`$ with $`X`$. Use shortest-path distances along the square, so opposite corners have distance two. Group the types by their images. Split the collapsed positions into two groups, putting exactly $`q`$ of them into $`P`$ and the rest into $`F`$. The last column assigns a price per position.
+
+| Group | Types | Count | Length | Price |
+| --- | --- | ---: | ---: | ---: |
+| $`P`$ | $`Ai`$ | $`q`$ | 0 | 2 |
+| $`F`$ | $`Ai`$ | $`p-q`$ | 0 | 0 |
+| $`Q`$ | $`Bi`$ | $`q`$ | 2 | 0 |
+| $`Z`$ | $`jk`$ | $`z`$ | 2 | 2 |
+| $`U`$ | $`Aj,ij`$ | $`u=d_j-b_j-z`$ | 1 | 1 |
+| $`V`$ | $`Ak,ik`$ | $`v=d_k-b_k-z`$ | 1 | 1 |
+| $`S`$ | $`Bj`$ | $`s=b_j`$ | 1 | 1 |
+| $`T`$ | $`Bk`$ | $`w=b_k`$ | 1 | 1 |
+
+The sum of all prices equals the sum $`W`$ of all lengths. Allow precisely the following pairs, in either order.
+
+* $`Q`$ meets every group, including itself.
+* $`F`$ can also meet $`Z`$ or any side.
+* $`P`$ can also meet $`S,T`$.
+* Any two different groups among $`U,V,S,T`$ can meet.
+
+For each allowed pair of types $`e=\{e_0,e_1\}`$ and $`f=\{f_0,f_1\}`$, the sum of the prices is at most
+
+```math
+ C(e,f)=\min\{d(e_0,f_0)+d(e_1,f_1),\ d(e_0,f_1)+d(e_1,f_0)\}.
+```
+
+Indeed two distinct sides give two, a side and diagonal $`Q`$ give one, and the two diagonals give two. The collapsed type gives three against a far side, one against a near side and two against either diagonal. The self-pair gives zero.

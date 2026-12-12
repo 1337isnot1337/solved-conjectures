@@ -1,0 +1,12 @@
+**Candidate sharper lower bound for the unrestricted problem.** For all sufficiently large even orders I obtain
+
+```math
+\Delta_{\min}^p(n)\ge 2\lceil n/5\rceil-1.
+```
+
+I am checking and writing up two steps after the existing five-hub lemma.
+
+1. At limiting maximum degree two fifths, every support pair has mass at most 13/90. One can force crossings between the two sides of a hub cut and pin some of the crossing strips to the larger side. On the remaining strips, a fixed pairing every 14 positions obstructs both parities of a saturated routing. Thus all nine edges of a triangular bipyramid have positive limiting mass. This excludes the limiting wheel.
+2. On every strip protect the two ends by long intervals whose vertices are paired to the opposite support of the corresponding triangular face. A path visiting fewer than two hubs must traverse an entire such interval. It then forces many unused hub edges by parity. Counting the used hub incidences, odd at each of the five hubs, gives the stated rounding.
+
+This improves the bounded-error side if the checks hold. The upper bound for arbitrary pairings is still missing.

@@ -1,0 +1,9 @@
+### A plane forced by two partitions at each incidence
+
+[New proof](https://github.com/1337isnot1337/solved-conjectures/blob/aeb10887ef6ee65d787a0c9ddb70d40465b1290f/research/erdos-934-witt-lifts/planes.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/aeb10887ef6ee65d787a0c9ddb70d40465b1290f/research/erdos-934-witt-lifts/review.md) · [Code](https://github.com/1337isnot1337/solved-conjectures/blob/aeb10887ef6ee65d787a0c9ddb70d40465b1290f/research/erdos-934-witt-lifts/planes_check.py)
+
+Under the two local partition conditions in the proof, a lift of a triangle-free regular base of degree b ≥ 5 with the unique path lifts and line diameter three forces an affine plane of order b − 1. The converse holds for a base of line diameter at most three. Class sizes can vary, there is no given common projection, and separated pairs in a fiber are allowed. Pairwise independence of the class labels and a conditional second moment bound the mass of the largest class. At every edge the diameter condition then forces all other classes to be uniform at one endpoint, giving a net missing one parallel class.
+
+At degree 15 the plane would have order 14, excluded by Bruck–Ryser. This rules out all lifts by the earlier truncated polynomial equations even with different rings on different edges and arbitrary coordinate permutations. The theorem leaves arbitrary lifts and the general bound open. I retain the unrestricted work.
+
+Homelab checks enumerated the tie patterns through five classes, tested two 625-point local block systems with 0 and 10,000 ordered separated pairs, and checked plane completion and the modular obstruction. All four documents passed scoped validation and Pandoc. The three changed pages passed the GitHub math check. The whole research Markdown check reported 267 findings in other files. All six remote blobs were verified. No independent review, Lean or priority claim.

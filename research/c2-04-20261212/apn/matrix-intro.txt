@@ -1,0 +1,36 @@
+# Large radicals cannot be dense in a flat
+
+We prove the matrix step in [the non-bent component bound](PROOF.md). All vector spaces are over the binary field.
+
+**Matrix lemma.** Let $`m\to\infty`$ and let $`b\mapsto A_b`$ be a linear family of alternating bilinear forms on a space $`V`$ of dimension $`2m`$, indexed by another vector space. The following three conditions cannot hold together along a sequence.
+
+1. A set $`S`$ of at least $`2^{m-o(m)}`$ indices lies in an affine flat of dimension $`m+o(m)`$.
+2. Each $`A_b`$ for $`b\in S`$ has nullity $`m+o(m)`$, uniformly in $`b`$.
+3. For $`b,c\in S`$ distinct, $`\ker A_b\cap\ker A_c=0`$.
+
+There is no disjointness hypothesis on any other pair. We argue by contradiction. A matrix estimate up to rank $`o(m)`$ means the difference has that rank bound. Errors add under sums and products, by telescoping. We use only boundedly many operations on each estimate. All little-oh estimates are uniform in the displayed vectors and forms.
+
+## 1. Normalize a pair of forms
+
+Let $`H`$ be the direction space of the flat, with $`k=\dim H=m+o(m)`$. We can choose $`d\in H\setminus\{0\}`$ such that $`E=S\cap(S+d)`$ has density $`\eta=|E|/|H|\ge 2^{-o(m)}`$ in the flat. Indeed the sum of the intersection sizes over nonzero differences is $`|S|(|S|-1)`$.
+
+Call $`u\in H`$ popular if $`|E\cap(E+u)|\ge\eta^2|H|/2`$. At least half of the ordered pairs in $`E^2`$ have popular difference. Fix $`a\in E`$ so that
+
+```math
+B=\{u\in H:a+u\in E,\ u\text{ popular}\}
+```
+
+has size at least $`|E|/2`$. Thus $`|B|\ge 2^{m-o(m)}`$.
+
+For any two distinct $`b,c\in S`$, the map $`z\mapsto A_b z=A_c z`$ on $`\ker A_{b+c}`$ is injective by disjointness, and takes values in the annihilator of $`\ker A_b+\ker A_c`$. Thus
+
+```math
+\dim\ker A_{b+c}=o(m).
+\tag{1}
+```
+
+In particular this holds for $`d`$. Choose a nonsingular alternating form $`J`$ differing from $`A_d`$ by rank $`o(m)`$, by adding a symplectic form on its even-dimensional radical and extending the addition by zero on a complement. Use $`J`$ to identify $`V^\vee`$ with $`V`$ and write
+
+```math
+T_u=J^{-1}A_u .
+```

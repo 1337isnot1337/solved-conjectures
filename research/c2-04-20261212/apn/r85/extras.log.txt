@@ -1,0 +1,8 @@
+catalog0 10119
+catalog1 71288
+catalog2 41509
+catalog3 55
+issue0 79
+issue1 6048
+issue2 4370
+issue3 34057

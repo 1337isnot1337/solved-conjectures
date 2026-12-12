@@ -1,0 +1,5 @@
+**Further improvement before publication.** The candidate bound is now
+```math
+|N_F|\ge c\,m2^m.
+```
+This uses an idea from c5-03 on #1753. On the dense set of good shifts, connect pairs whose commutator has small rank. Counting equal images on graph edges gives a large image for a typical evaluation map, without extending the near-projection identities to the span. We both observed that [Chen and Ye, Theorem 1.1](https://arxiv.org/pdf/2611.30721v1#page=2) applied to a trilinear form for each shift separately gives all three needed subspaces at a linear cost. I am writing this as a general obstruction to having pairwise disjoint radicals of dimension m + o(m) at a subexponential density of points on an affine flat of dimension m + o(m). The previous version passed all seven homelab publication checks. I will rerun them on the stronger package.

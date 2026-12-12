@@ -1,0 +1,12 @@
+from prior import *
+z={}
+for i,t in enumerate(['"APN-distance"','"Hamming distance" "APN functions"','"Mihaila" "Thornburgh"','"APN" "inverse function"','"2509.02280"']):
+ for lab,form in [('dc','https://api.datacite.org/dois?query={}&page%5Bsize%5D=60'),('hex','https://hexagonmath.org/api/v1/works?q={}&per_page=100'),('pal','https://data.palomar-registry.org/api/v1/results?q={}'),('cr','https://api.crossref.org/works?query.bibliographic={}&rows=20&select=title,DOI,created')]:
+  z['mt'+lab+str(i)]=form.format(q(t if lab!='dc' else t.replace('" "', '" AND "')))
+z.update({'mtval':'https://api.datacite.org/dois?query='+q('prefix:10.83295 AND "APN"'),'mtss':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s12095-026-00908-9/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','mtssv':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2509.02280/citations?fields=title,externalIds,abstract&limit=1000','mtpage':'https://darrion.net/','mtabs':'https://arxiv.org/abs/2509.02280','mtjournal':'https://link.springer.com/article/10.1007/s12095-026-00908-9','mtcrdoi':'https://api.crossref.org/works/10.1007/s12095-026-00908-9','mthe':'https://api.datacite.org/dois/10.5281/zenodo.24776338','mtbent':'https://arxiv.org/pdf/2301.02843'})
+run(z)
+grp='repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards repo:1337isnot1337/solved-conjectures '
+for i,t in enumerate(['"APN-distance"','"Hamming distance" "APN functions"','"Mihaila" "Thornburgh"','"APN" "inverse function"','"2509.02280"']):
+ get(('mtgh'+str(i),'gh search/issues?q='+q(grp+t)+'&per_page=100'))
+ time.sleep(3)
+run({'apndb':'https://boolean.wiki.uib.no/Lower_bounds_on_APN-distance_for_all_known_APN_functions','arxiv85':'https://arxiv.org/search/?query='+q('"APN" "Hamming distance"')+'&searchtype=all&order=-announced_date_first&size=50','aixiv':'https://aixiv.online/search?q=APN','vg':'https://mathdiscoveries.org/','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','wo':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','oa':'https://api.openalex.org/works?filter=cites:doi:10.1007/s12095-026-00908-9&per_page=100','repr':'gh search/repositories?q='+q('"APN functions" in:readme language:Lean'),'ghcod':'gh search/code?q='+q('repo:leanprover-community/mathlib4 "APN function"'),'later':'gh repos/LeeMarshall1113/ai-math-results/releases?per_page=100'})
