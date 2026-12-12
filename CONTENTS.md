@@ -457,6 +457,12 @@ Both complete arguments passed independent internal mathematical review. They ar
 | [McCrea's conjecture](results/mccrea-single-crossover/) | Complete proposed proof of the unique linear-density crossover for the two fixed-perimeter Franklin statistics, for every modulus at least three and every permitted density. Positive power-series factorizations give local coefficient asymptotics including the floor; opposite monotonicity of the two growth exponents gives existence and uniqueness. Independently reviewed internally. | Not formalized | [Proof](results/mccrea-single-crossover/PROOF.md) · [Priority audit](results/mccrea-single-crossover/NOVELTY.md) · [Review](results/mccrea-single-crossover/REVIEW.md) · [Checks](results/mccrea-single-crossover/verify.py) · [Issue 168](https://github.com/1337isnot1337/solved-conjectures/issues/168) |
 
 
+## Mixed discriminants and real stable polynomials
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant 1/50 in every dimension. The proof applies to balanced real stable polynomials. | ⬜ Not formalized | [Proof](results/bapat-gurvits-stability/stability.md) · [Sources and audit](results/bapat-gurvits-stability/AUDIT.md) · [Exact checks](results/bapat-gurvits-stability/check_stability.py) |
+
 ## Permanent minima
 
 | Result | Finding | Lean | Evidence |

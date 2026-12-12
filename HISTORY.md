@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Dimension-free stability for mixed discriminants
+
+[The written proof](results/bapat-gurvits-stability/stability.md) answers Eriksson’s [Section 8, problem 1](https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15) with constant 1/50, including noncommuting complex tuples. A trace estimate inside the capacity infimum gives the stronger exponential bound for balanced real stable polynomials. The [audit](results/bapat-gurvits-stability/AUDIT.md) records the earlier permanent result, sources and exact checks. No independent review or Lean verification. [Issue 1698](https://github.com/1337isnot1337/solved-conjectures/issues/1698)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
