@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Two-sided stability below the logarithm
+
+For each fixed $`0\lt\alpha\lt1`$, [one additive basis](results/ruzsa-slow-bases/) has between positive constant multiples of $`\log n/(\log\log n)^\alpha`$ ordered representations of every sufficiently large integer. This answers the qualitative question in Ruzsa’s Problem 2.8. His example with exponent one remains open. [Proof and checks](results/ruzsa-slow-bases/audit.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
