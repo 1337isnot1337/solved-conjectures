@@ -6,6 +6,8 @@ The exact target is [Erdős #810](https://www.erdosproblems.com/810), from [Burr
 
 ## Uniformly random Latin squares
 
+The [exponent theorem](LATIN-EXPONENT.md) proves that the logarithm of the largest rainbow selection divided by the logarithm of the order converges in probability to a constant between $`7/4`$ and $`9/5`$. It gives an exact formula for that constant in terms of a finite-pattern inequality. Evaluating the exponent numerically is open here. The [finite optimization and threshold test](LATIN-PROFILE.md) determine the typical size up to absolute constant factors at each order. They also give a necessary and sufficient condition for the original problem in terms of triple sets with bounded pair densities.
+
 The [counting argument](RANDOM-LATIN.md) proves that, with high probability, any selection of cells of an order-$`n`$ square in which every selected rectangle is rainbow has size $`O(n^{9/5})`$. It gives a simultaneous lower bound on the number of bad rectangles in larger selections. A selection can depend on the whole square. A [block construction and exceptional-set count](LATIN-DEVIATIONS.md) give a lower bound of $`n^{7/4-o(1)}`$ for typical squares and a sharper upper tail for dense examples. The worst-case coloring problem remains open. [Audit and checks](RANDOM-LATIN-AUDIT.md).
 
 ## Prior finite group-table theorem
