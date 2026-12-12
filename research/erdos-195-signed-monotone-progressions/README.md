@@ -9,6 +9,7 @@ Davis–Entringer–Graham–Simmons force a three-term progression already in t
 - [Prefix constraints](PREFIX-STRUCTURE.md) give a closed prefix with acyclic raw precedences and no avoiding continuation. They also rule out contiguous outward shells with any internally three-term-free positive order.
 - [Two-sign merges](TWO-SIGN-MERGES.md) give explicit incompatible comparisons in the fixed half orders of Roma-Shem's Python construction. A second argument excludes making every far reversal reciprocal while also avoiding mixed progressions whose first value is negative and whose other values are positive.
 - [Reflection pairs](FOLDING.md) show that a merge of identical reflected half-orders is feasible exactly when the adjacent-pair merge works.
+- [Prefix concentration](CONCENTRATION.md) shows that binary continuations on either ray require almost the whole ray prefix to occupy one residue class modulo each fixed power of two. Positive overlap with a linearly sized interval forces linearly many disjoint comparisons in both directions at one bounded-depth node.
 - [Binary completion](BINARY-BLOCKS.md) records a separate proof that a successful signed listing must have infinitely many prefixes without a compatible binary tail. Lopez and collaborators reported the overlapping conclusion in their earlier overview.
 
 ## 1. Contiguous outward shells do not suffice
