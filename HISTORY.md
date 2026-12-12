@@ -4,9 +4,9 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 12 December 2026 — A seven-thirteenths Sidon subset for Erdős 757
+## 12 December 2026 — A 13/24 Sidon subset for Erdős 757
 
-A [transversal inequality](results/erdos-757-sidon-subsets/) raises the guaranteed Sidon subset density in a (4,5)-set from $8/15$ to $7/13$. This partial theorem leaves the exact constant open. It has a written proof and finite checks, without independent review or Lean verification.
+A [transversal inequality](results/erdos-757-sidon-subsets/) raises the guaranteed Sidon subset density in a (4,5)-set from the reported $7/13$ to $13/24$. This partial theorem leaves the exact constant open. It has a written proof and finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

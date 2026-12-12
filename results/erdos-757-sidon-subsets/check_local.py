@@ -1,32 +1,7 @@
-"""Finite cross-checks for the seven-thirteenths argument. Python 3.12+."""
+"""Ten-point leaf cases in the proof of the 13/24 bound. Python 3.12+."""
 
 from collections import Counter
 from itertools import chain, combinations, permutations, product
-
-
-def check_counts():
-    # Vertex deletion (2) with a critical edge at every contact.
-    for slack in (-1, 0):
-        for d in range(3, 12):
-            for k, h, i in product(range(2*d+1), repeat=3):
-                if h > k or 2*k-h+i > 2*d or 5*h > slack+9-3*d+k-3*i:
-                    continue
-                if d == 3:
-                    assert h == i == 0 and k <= 3
-                if slack < 0:
-                    assert d <= 4 and (d < 4 or (h, i, k) == (0, 0, 4))
-    # Deletion of two incompatible points in a tight subcubic system.
-    for j in range(3, 7):
-        for k, h, i in product(range(2*j+1), repeat=3):
-            if h <= k and 2*k-h+i <= 2*j and 5*h <= 6-3*j+k-3*i:
-                assert (j, k, h, i) == (3, 3, 0, 0)
-    # Leaf and two neighbors. The contacts left in components are unavailable.
-    for k, i, drop in product(range(5), range(5), range(3)):
-        if k+i > 4 or (not k and i < 3):
-            continue
-        if 5*k <= 13*drop-19+k-3*i:
-            assert drop == 2 and k == 1 and i <= 1
-    print("Deletion counts checked")
 
 
 def admissible(edges):
@@ -85,12 +60,13 @@ def check_leaf():
                 forms.append(tuple(sorted("".join(sorted(str(label[x]) for x in e))
                                           for e in extra)))
             tight[(min(forms), len(covers))] += 1
-    assert sorted(size for _, size in tight) == [32, 33]
+    assert candidates == {0: 372, 1: 318}
+    assert tight == {(("367", "468", "479", "589"), 33): 24,
+                     (("367", "468", "569", "789"), 32): 24}
     print("Admissible labeled completions, disjoint/shared", candidates[0], candidates[1])
     for (edges, covers), count in sorted(tight.items()):
         print("Tight", "012 134 235", *edges, "minimum covers", covers, "labelings", count)
 
 
 if __name__ == "__main__":
-    check_counts()
     check_leaf()

@@ -1,17 +1,17 @@
 # Erdős’s Sidon subset problem
 
-**Partial result.** Suppose every four points of a finite set of $N$ real numbers determine at least five distinct positive distances. Then some subset of at least $7N/13$ points has all unordered pair sums distinct, including the sums of points with themselves.
+**Partial result.** Suppose every four points of a finite set of $N$ real numbers determine at least five distinct positive distances. Then some subset of at least $13N/24$ points has all unordered pair sums distinct, including the sums of points with themselves.
 
-The lower bound increases [Ouahchi’s lower bound of 8/15](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex) by $1/195$. The [self-similar construction](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) bounds the constant from above by $5/9$. The sharp value in [Erdős Problem 757](https://www.erdosproblems.com/757) remains open.
+The gain over [Rahim Iqbal’s reported 7/13](https://github.com/teorth/optimizationproblems/pull/706) is $1/312$. The [self-similar construction](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) bounds the constant from above by $5/9$. The sharp value in [Erdős Problem 757](https://www.erdosproblems.com/757) remains open.
 
-Make each three-term arithmetic progression an edge. Deleting a smallest set that meets all edges leaves a largest Sidon subset. The proof bounds the number of deletions. In particular, it shows that a connected equality case of maximum degree three with a point on just one edge must have either three or ten points. That restriction forces the structure around points on three edges in a hypothetical smallest counterexample.
+Make each three-term arithmetic progression an edge. Deleting a smallest set that meets all edges leaves a largest Sidon subset. The proof gives $24\tau\le6n+5m+c$ for sparse linear triple systems avoiding the specified five-edge configuration. It classifies the near-equality cases with a point on just one edge and checks the resulting finite attachments.
 
 - [Proof of the transversal theorem and its application](PROOF.md)
 - [Sources and prior results](SOURCES.md)
-- [Verification record](REVIEW.md) and [finite checker](check_local.py)
+- [Verification record](REVIEW.md) and [finite checks](check_twenty_four.py)
 - [Research discussion and parallel approaches](https://github.com/1337isnot1337/solved-conjectures/issues/1345)
 
-The written proof has a self-audit and finite checks. There is no Lean formalization of the improvement. It has not had independent mathematical review.
+The written proof includes finite case checks and a self-audit. There is no Lean formalization of the improvement. It has not had independent mathematical review.
 
 <details>
 <summary>Citation</summary>
