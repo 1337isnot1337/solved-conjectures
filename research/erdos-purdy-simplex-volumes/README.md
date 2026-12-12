@@ -46,3 +46,7 @@ The leading constants beyond those ranges remain unresolved here. The power savi
 8. A [refined count at height zero](pinned-seven.md) gives the matching prescribed-vertex range. It uses a larger set of blockers and a separate estimate when a sink occurs on many edges.
 
 The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
+
+## Exchange bounds on 12 December 2026
+
+The [coefficient and sink comparison](exchange.md) bounds how many shared factors can change their coefficients or cease to be sinks after several replacements. It includes sharp examples for the sink count and a one-edge result when incident edges can be connected by exchanges of size at most two at every vertex in the positive-height or unpinned problem. This is separate from the lower-order argument and does not require a common choice of speeds across products.
