@@ -1,0 +1,65 @@
+# Source and scope audit, 12 December 2026
+
+## Exact question
+
+[Buhler et al., version 8,
+Conjecture 2](https://arxiv.org/pdf/1407.4711#page=9) asks whether
+$`V_2=7/20`$. The game uses two independent stacks, fair hats and
+simultaneous play. The selectors may differ. Conditioning on strategy
+randomness reduces upper bounds to deterministic play. The recursive
+lower bound is due to earlier work. The [99a tracker](https://teorth.github.io/optimizationproblems/constants/99a.html)
+records the unrestricted optimization problem.
+
+The limiting many-player question in
+[issue 1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452)
+and the graph sampling question in
+[PR 1525](https://github.com/1337isnot1337/solved-conjectures/pull/1525)
+have different quantifiers. The current argument is about the two-player
+problem alone. A sharp result on a prescribed pair of preimages still
+leaves the global optimization open.
+
+## Dependencies and comparison
+
+* [Heilman and Tamuz, Lemma 3.1](https://arxiv.org/abs/2503.09042)
+  use the signed Fourier pairing. The small-weight estimate in the proof
+  is the usual level-one inequality, included with its exponential-moment
+  proof.
+* The [analytical framework](https://arxiv.org/abs/2508.01737) and
+  [Ruget, Theorem 3](https://hal.science/hal-05886729v1) concern structured
+  strategies and composition. The sharpness example here is a recursive
+  strategy. The upper bound allows arbitrary behavior on the complement
+  of the two cells, including a third cell split among many labels.
+* The [December 4 report prepared with ChatGPT](https://hexagonmath.org/pdf/2612.00497v1)
+  reports the computer-assisted upper bound $`449/1280`$ in Theorem 1.1.
+  I have not certified that computation and do not use it. Section 8.3
+  gives a cyclic repair argument with error radius $`3/32`$ on the **three**
+  mixed cells and arbitrary continuation. The last step of the proof
+  uses its elementary margin argument with the weaker radius $`1/16`$.
+  That step and the recursive cyclic construction are credited dependencies.
+  A balanced binary split of the third cell can have error $`1/8`$ for
+  the prescribed orientation even when the first two cells are exact.
+  Our calculation first controls this possibility by comparing the two
+  conditionings of the smaller game, then handles small perturbations
+  by the weighted sign sum. No recognition theorem for arbitrary optimal
+  play is asserted. A recursive splice can inherit a strict improvement
+  from a smaller game, as explained in that report's Appendix E.
+
+## Search record and checks
+
+For [issue 1764](https://github.com/1337isnot1337/solved-conjectures/issues/1764)
+I searched for the two-player Levine game, the notorious hat puzzle,
+Conjecture 2, the constant $`7/20`$, equivalent success optimizations and
+subsequent bounds. I compared both repository branches, issue and PR
+matches, the sources above, the 99a tracker, arXiv, Crossref, DataCite,
+aiXiv, project venue and formal-library listings and the Omega and
+personal repository searches. I used cached listings where available.
+Some follow-up service queries timed out or were rate limited, including
+OpenAlex. This bounded screen did not locate a full resolution or the
+two-cell stability statement. It does not establish priority.
+
+[The verifier](check_cells.py) checks all 256 rules with four observed
+bits and four available labels subject to the two exact cells, together
+with 144 reproducible samples on larger alphabets. The direct calculation
+includes an extra unobserved position of zero correlation. All arithmetic
+is integral or rational. This is an author cross-check of the formulas.
+The [written proof](README.md) carries the general result.
