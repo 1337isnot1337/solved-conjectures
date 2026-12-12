@@ -2,6 +2,10 @@
 
 [Signed resolvent proof](resolvent.md) · [Source and checks](audit.md) · [Issue 213](https://github.com/1337isnot1337/solved-conjectures/issues/213)
 
+The [uniform interval theorem](interval.md) now proves the lower comparison
+for all inputs up to four thirds. The result here gives separate
+information about equality and the derivative.
+
 Consider [Audenaert, Conjecture 1](https://arxiv.org/pdf/math/0702186v2#page=2).
 Let $T$ have two block rows and any finite number of block columns,
 with arbitrary compatible complex blocks. Write
@@ -23,7 +27,7 @@ a nonnegative scalar table tensored with one positive semidefinite
 matrix or such a tensor separately on each of two rows with
 disjoint column supports. Both forms give equality at all exponents.
 The neighborhood is allowed to depend on *all* the entries. The
-general uniform conjecture remains open.
+full exponent question remains open.
 
 ## 1. The trace-norm equality case
 
