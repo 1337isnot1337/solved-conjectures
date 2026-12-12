@@ -35,6 +35,8 @@ in the exponent. In particular the Ramsey number is $`n^{1+o(1)}`$
 when $`d\log^3(2d)=o(\log n)`$. This gives part of
 [Conlon–Fox–Sudakov Conjecture 2.16](https://people.math.ethz.ch/~sudakovb/ramsey-survey.pdf#page=19).
 
+The [ordered partition theorem](BATCHES.md) replaces the chromatic factor by a multiple colouring parameter on just the edges between parts, provided each vertex has bounded degree into its own and earlier parts combined. In particular it proves the logarithmic order in Conlon–Fox–Sudakov Conjecture 2.16 for bounded fractional chromatic number. [Proof checks](BATCH-CHECKS.md).
+
 ## Strategy
 
 Peel off vertices of degree at most $`2^T`$ one layer at a time, with
