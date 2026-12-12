@@ -1,4 +1,5 @@
 {
+  "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation"],
   "triangle-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 12", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "clique-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 15", "forbidden clique", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "ruzsa-uniform-progressions": ["Imre Ruzsa", "Ruzsa Problem 3.2", "Ben Green Problem 13", "Deng Tidor Zhao", "Shi Dong", "four-term arithmetic progressions", "Fourier uniformity", "Gowers uniformity", "symmetric AP coloring", "4-AP density", "Erdős 160", "Erdos problem 160", "arXiv:2307.06914", "arXiv:2607.20752"],
@@ -7,7 +8,7 @@
   "erdos-1109-squarefree-sumsets": ["Erdős problem 1109", "Erdos 1109", "Erdos Sarkozy", "square-free sums", "additive energy", "Konyagin", "Yi Yu"],
   "erdos-611-clique-transversals": ["Erdős problem 611", "Erdos 611", "Bollobas Erdos Tuza", "clique transversal", "maximal independent set", "c-hollow graphs", "21ybv Question 11.1", "Cooper Hollars", "iterated logarithm", "Ruzsa–Szemerédi induced matchings", "Erdős #611", "Erdős Gallai Tuza", "Tuza Problem 78", "clique transversal threshold", "linear hitting sets", "21ybv Question 11.3", "Cooper Hollars Conjecture 7.2"],
   "erdos-tuza-rainbow-triangles": ["Erdős 811", "Erdos 811", "Erdos Tuza", "2K3", "2K_3", "rainbow pair of disjoint triangles", "completely balanced six-coloring", "Class A palettes"],
-  "proper-conflict-free-coloring": ["Chuet Dai Ouyang Pirot", "proper conflict-free colouring", "h-PCF", "arXiv:2505.04543", "10.1002/rsa.70054", "Conjectures 7 and 11", "Cranston Conjecture 47", "Cranston list extension", "proper conflict-free choosability", "singleton colors in neighborhoods"],
+  "proper-conflict-free-coloring": ["Chuet Dai Ouyang Pirot", "proper conflict-free colouring", "h-PCF", "arXiv:2505.04543", "10.1002/rsa.70054", "Conjectures 7 and 11", "Cranston Conjecture 47", "Cranston list extension", "proper conflict-free choosability", "singleton colors in neighborhoods", "odd coloring of random regular graphs", "random quartic graphs", "Caro Petruševski Škrekovski Conjecture 6.4"],
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem", "reciprocal moment", "powers with few digit changes", "exceptional exponents", "nonzero digits", "digit sum"],
   "erdos-544-ramsey-gaps": ["Erdős problem 544", "Erdos 544", "Erdos Sos", "consecutive Ramsey numbers", "Ramsey gaps", "R(3,k)", "Wagner graph", "four-cycle replacement"],
   "fox-sudakov-eight-cycles": ["Erdős 584", "Erdos 584", "Duke Erdos Rodl", "Fox Sudakov", "ordinary cycle-connected subgraphs", "strong eight-cycle connectivity", "strongly C8-connected", "C8-connected", "eight-cycle threshold", "eight-cycle connectivity", "one-third threshold", "short common cycles"],
@@ -22,6 +23,7 @@
   "yan-peng-sparse-perfection": ["Zilong Yan", "Yuejian Peng", "arXiv:2209.13250", "Conjecture 1.12", "Lagrangian density", "lambda-perfect", "λ-perfect", "linear hyperpath", "hypergraph packing", "sparse hypergraphs", "extensions", "Turán numbers", "degree stability"],
   "botsford-cycle-spectra": ["Elias Botsford", "positive difference sets", "distance sets", "OEIS A067247", "decorated hub graphs", "cycle spectra", "Question 10.3", "Erdős–Faudree", "Erdos 84", "Erdős problem 84", "22966207", "24356011"],
   "erdos-1032-order": ["Erdős problem 1032 quantitative order", "Erdos 1032", "4-critical graphs", "edge critical", "maximum minimum degree", "g(n,4)", "Simonovits and Toft", "Ethan Yang", "n/log n"],
+  "shallit-divisibility": ["Shallit Problem 14", "ACCEPTS-INTEGER", "automatic sets of rational numbers", "synchronous automata", "regular divisor languages", "arXiv:1702.01394"],
   "tyomkyn-uzzell-twins": ["Tyomkyn and Uzzell", "strong Turan stability", "Problem 5.1", "Problem 3.12", "1409.8665", "10.37236/4717", "twin-free saturated graphs", "maximal clique-free graphs", "equal open neighborhoods"],
   "planar-path-pairable-degree": ["Girão Mészáros Popielarz Snyder", "path-pairability", "path pairable", "planar terminal pairability", "square metric", "triangular bipyramid", "4n/9", "half-integral routing", "arXiv:1705.06068", "10.37236/7291"],
   "ulam-multiple-decompositions": ["Chung Erdos Graham", "U-decompositions", "simultaneous Ulam", "isomorphic subhypergraphs", "common edge partitions", "10.1016/0097-3165(82)90023-1"],
@@ -32,6 +34,7 @@
   "real-van-der-waerden-radius": ["Sinkhorn", "Minc Problem 13", "Lavi Conjecture 1.3", "signed van der Waerden radius", "Frobenius radius", "diffuse rows", "entry bound", "small entries", "centered rook sum", "Gaussian product inequality"],
   "erdos-761-orientations": ["Erdős 761", "Erdos problem 761", "Erdős–Neumann-Lara conjecture", "dichromatic number", "set-defined graphs", "fractional local biclique cover"],
   "goodman-multivalent": ["Grinshpan", "Lyzzaik", "Styer", "Goodman’s coefficient conjecture", "10.1090/S0002-9939-1978-0460619-7", "several-variable coefficient conjecture", "A. W. Goodman", "p-valent functions", "univalent polynomial compositions", "Lyzzaik–Styer determinants", "Bieberbach theorem", "Koebe function", "10.1090/S0002-9947-1948-0023910-X"],
+  "gyires-rank-two": ["Gyires", "Minc Conjecture 20", "permanent ratio inequality", "Gram permanent", "rank two doubly stochastic matrices", "third moment condition", "permanents of regular bipartite graphs", "Gyires small entries", "Gyires second singular value", "trace bound for positive semidefinite permanents"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
@@ -94,6 +97,7 @@
   "erdos-901-property-b": ["Erdős Problem 901", "Erdos 901", "Erdos Lovasz", "property B", "non-two-colorable hypergraphs", "internal codegrees", "partial Steiner systems"],
   "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "three-colourable triangle-free graphs", "3-colorable", "tripartite", "domination number three", "three dominating vertices", "large independent set", "independent mass", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
+  "balan-jiang-factorization": ["Balan Jiang", "Oberwolfach 21/2024 Open Problem 11", "positive semidefinite matrices", "rank-one decomposition", "gamma plus", "PSD factorization cost", "Bandeira Mixon Steinerberger", "entrywise 1-norm"],
   "bourin-crossed-heinz": ["Bourin Question 4", "arXiv:0805.1954", "crossed-Heinz inequality", "common scalar shifts", "Ky Fan deficits", "bounded input rank", "gap-independent finite witness"],
   "lambie-hanson-uhrik-disjoint-type-guessing": ["Lambie-Hanson", "Uhrik", "Uhrík", "Question 6.1", "arXiv:2312.01828", "disjoint type guessing", "ladder systems", "bounded depth", "tail-coordinate guessing", "mixed orientations", "role exchange"],
   "grunbaum-even-double-torus": ["Grünbaum", "Grunbaum coloring", "Kotrbčík", "Kotrbcik", "even triangulations", "double torus", "representativity two", "Tait coloring", "Blanuša snarks", "10.1002/jgt.22169"],
@@ -559,6 +563,7 @@
     "Cordella sporadic quintuples"
   ],
   "sokal-boros-moll": ["Boros-Moll", "Boros Moll polynomials", "Alan Sokal", "Bishal Deb P1.6", "coefficientwise Hankel total positivity", "Hankel determinants", "Stieltjes moment sequence"],
+  "random-cayley-independence": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "Alon Conjecture 4.4", "Green non-sumsets", "random entangled graphs", "Cayley sum graphs", "low-degree algorithms", "resampling colours", "independence number"],
   "frankl-generator-families": [
     "Frankl conjecture",
     "union closed sets",
