@@ -153,6 +153,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
 
+## Fixed-term representations in the Erdős–Graham equation
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture](results/tengely-ulas-zygadlo/) | Conjecture 3.3 holds. For every arithmetic progression of term counts, the number of possible starting integers is unbounded. The proof gives a quantitative rate along a subsequence, classifies all one-omission solutions and determines the largest final index at every term count. The two remaining Erdős 261 questions are open. | Not formalized | [Proof](results/tengely-ulas-zygadlo/PROOF.md) · [Source and review](results/tengely-ulas-zygadlo/REVIEW.md) · [Checks](results/tengely-ulas-zygadlo/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
