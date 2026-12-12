@@ -8,6 +8,8 @@
 
 [Restoring two more deleted sites](SEVENTY.md) · [Modular and integral tests on 70 vertices](WINGS.md)
 
+[Height four and the common exterior of four triangles](WINDMILL.md)
+
 **Theorem.** Suppose a finite simple graph is regular of degree $k\ge14$, and distinct vertices have one common neighbor if adjacent and two otherwise. Pick two distinct vertices $p,q$. Delete both closed neighborhoods, keeping just the induced graph on the vertices left. Every isomorphism between two such remaining graphs extends **uniquely** to an isomorphism of the full graphs carrying one unordered pair of roots to the other. The extension can be computed in polynomial time.
 
 In particular the graph on the **71 common nonneighbors of a nonedge** or the **72 common nonneighbors of an edge** would determine a Conway graph. No labels, contacts, symmetry or choice of a lattice minimum are part of the input. This only reduces the search. It does not provide or exclude an admissible graph on either number of points.
