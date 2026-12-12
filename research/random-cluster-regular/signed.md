@@ -325,8 +325,8 @@ Adding a pin adjacent to the current pinned set costs a factor at most
 
 ```math
  C=\begin{cases}
- (1+w)/(q+w),&x>0,\\
- (1+w)/w,& x=0\text{ and the graph is bridgeless}.
+ (1+w)/(q+w),&x>0,
+ \\(1+w)/w,& x=0\text{ and the graph is bridgeless}.
  \end{cases}
 ```
 
