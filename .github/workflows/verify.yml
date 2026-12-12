@@ -400,6 +400,8 @@ jobs:
           python3 results/chern-fu-lin-joint-eulerian/joint-certificate.py
           python results/gilmore-crossing-nesting/verify.py
           python results/chow-conjecture/verify.py
+      - name: Check the quadratic APN component identities
+        run: python3 -I -B results/quadratic-apn-mask-bound/check.py
       - name: Verify the book-root and circulant classifications
         run: |
           python3 docs/research-results/rather-book-domination-roots/check.py
