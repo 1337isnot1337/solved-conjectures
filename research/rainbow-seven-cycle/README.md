@@ -1,10 +1,20 @@
-# The sharp seven-cycle density curve and stability at the threshold
+# The sharp seven-cycle density curve and exact odd-cycle thresholds
 
-**Written proof, 11 December 2026.** Cinna Davis with OpenAI Codex. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1470) · [Source and self-review](REVIEW.md) · [Finite checks](check.py)
+**Written proof, 12 December 2026.** Cinna Davis with OpenAI Codex. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1470) · [Source and self-review](REVIEW.md) · [Finite checks](check.py)
 
 This answers **Questions 1–5** in [Plasma AI, *The seven-cycle case of the maximal anti-Ramsey conjecture*, Section 8](https://github.com/plasma-ai/erdos-809/blob/eb385a88c1c98f88cafcc7d833abfb86d63b8bfc/paper/c7_threshold.pdf#page=11). The leading threshold asymptotic of [Erdős 809](https://www.erdosproblems.com/809) was already known.
 
 For a simple graph $`G`$, let $`k(G)`$ be the largest size of a family of edges in which every pair lies on a common seven-cycle. Different pairs may use different cycles. Every coloring making all seven-cycles rainbow needs at least $`k(G)`$ colors.
+
+## Exact values and all extremal graphs
+
+The [exact theorem](EXACT.md) applies for some absolute $`c>0`$, all sufficiently large $`n`$, odd $`7\le\ell\le cn`$ and $`E=\lfloor n^2/4\rfloor+j`$ with $`1\le j\le cn`$. Take the most balanced pair of cliques of orders $`p+1\ge q+1`$ sharing one vertex, on $`n`$ vertices in total, with at least $`E`$ edges. Among all graphs with at least $`E`$ edges, both the minimum palette for rainbow $`\ell`$-cycles and the minimum of $`k_\ell(G)`$ (defined as above with length $`\ell`$) have size
+
+```math
+E-\binom{q+1}{2}.
+```
+
+Every optimizer is obtained by removing the surplus edges arbitrarily from the larger clique. In particular, with one extra edge the answer is $`\binom{m+2}{2}-1`$ for $`n=2m`$ and $`\binom{m+2}{2}`$ for $`n=2m+1`$. The proof forces a single cut vertex by counting how edges in the nearly complete parts can be matched to incompatible edges.
 
 ## At a fixed density above one quarter
 
@@ -30,4 +40,4 @@ The proof first separates nearly bipartite graphs by a constant gap. A matching 
 
 ## Verification
 
-Run `python3 check.py` here for supplementary finite checks. These include an exhaustive small weighted-graph calculation, algebra checks and direct searches for seven-cycles through specified edge pairs. The general argument is written mathematics, without independent review, peer review or Lean verification. The [spectral cleaning proof](CLEANING.md) supplies the method requested in Question 5, avoiding Szemerédi’s regularity lemma. This part is qualitative.
+Run `python3 check.py` here for supplementary finite checks. These include an exhaustive small weighted-graph calculation, algebra checks and the integer rounding rule, and direct searches for seven- and nine-cycles through specified edge pairs. The general argument is written mathematics, without independent review, peer review or Lean verification. The [spectral cleaning proof](CLEANING.md) supplies the method requested in Question 5, avoiding Szemerédi’s regularity lemma. This part is qualitative.
