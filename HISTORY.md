@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Uniform endpoints in a perfect difference set
+
+For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set represents every positive difference $`n`$ uniquely by height $`O(n^{2.9999})`$. This saves a fixed power over the earlier cubic bound with a logarithmic saving. The [counting estimate](results/erdos-1194-perfect-differences/density.md) answers the subsidiary R1 existence question. The optimal exponent remains open. [Proof and audit](results/erdos-1194-perfect-differences/audit.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
