@@ -12,6 +12,10 @@ For a power function on $`N=2^n`$ elements, the multiplicity at every point off 
 
 positions. The [two-square argument](ALL-POWERS.md) uses three Walsh sums related by multiplication and squaring. It does not assume the known families exhaust the APN powers.
 
+### A linked question on the vertical axis
+
+The [twisted moment criterion](MOMENT.md) treats the stronger [Kaleyski conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1906). For the Dobbertin powers it reduces the exact count to a calculation over the smaller field. The finite checks reach binary dimension 50. The criterion leaves a general character identity open.
+
 ## A sharp leading term for Dobbertin
 
 For this family even the least represented point has asymptotically as many representations as the average.
