@@ -196,6 +196,7 @@ STATUS_LABEL_SLUGS = {
     "Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture": "monophonic-product-nordhaus-gaddum",
     "Mallik–Diwan–Kothari degree-count conjecture": "mallik-diwan-kothari-degree-count",
     "Byrne–Tait’s odd-length Sidon-set question": "byrne-tait-odd-sidon",
+    "Mihaila–Thornburgh’s Dobbertin exclude-multiplicity problem": "dobbertin-exclude-multiplicities",
     "Nathanson’s linear-form Sidon systems conjecture": "nathanson-sidon-systems",
     "Fiscus–Hurlbert–Myzelev–Pence grid conjecture": "fiscus-grid-game",
     "En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem": "constant-weight-strong-wom",
