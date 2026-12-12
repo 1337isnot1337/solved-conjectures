@@ -708,6 +708,8 @@ jobs:
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
+      - name: Check residual independent sets and planted pair counts
+        run: python3 -I -B results/triangle-free-independence-ratio/check.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
       - name: Check the rank-two Gyires estimates
