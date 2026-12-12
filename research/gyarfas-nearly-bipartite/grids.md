@@ -1,6 +1,6 @@
 # Subdivisions of Möbius grids
 
-Take a rectangular grid with $h$ rows and $w$ columns, $h,w\ge3$, and join its first row to its last row by the matching that reverses column order. Subdivide the edges into paths of arbitrary positive lengths. This is the family appearing in Gyárfás’s example for sharpness. The following argument treats all lengths, heights and widths.
+Take a rectangular grid with $h$ rows and $w$ columns, $h,w\ge3$, and join its first row to its last row by the matching that reverses column order. Subdivide the edges into paths of arbitrary positive lengths. This is the family underlying [the sharpness example and its correction](PROOF.md#sharpness). The following argument treats all lengths, heights and widths.
 
 **Theorem.** Every nearly bipartite graph obtained by subdividing a Möbius grid can be made bipartite by deleting at most five vertices.
 
