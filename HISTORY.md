@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Local transversals of every fixed size for growing samples
+
+The [general theorem](results/erdos-local-transversals/GROWING.md) gives the sharp leading constant one for every fixed local transversal size when the sample size and predicted transversal number both grow. A [two-point bound](results/erdos-local-transversals/PROOF.md) also gives an explicit error estimate. These results extend the [earlier restricted models](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [General audit](results/erdos-local-transversals/GROWING-CHECKS.md) · [Two-point audit](results/erdos-local-transversals/AUDIT.md)
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

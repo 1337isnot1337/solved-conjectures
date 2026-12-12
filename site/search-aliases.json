@@ -1,4 +1,5 @@
 {
+  "erdos-local-transversals": ["Erdős Problem 644", "Erdos 644", "Erdős–Hajnal–Tuza", "Fon-Der-Flaass", "Kostochka", "two-point cover", "three-point cover", "local transversal number", "fixed local cover size", "property (p,t)", "property (p,2)", "property (p,3)"],
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
