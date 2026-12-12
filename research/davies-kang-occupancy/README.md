@@ -1,6 +1,6 @@
 # Closed-neighborhood elimination and necessary conditions for the occupancy problem
 
-[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It reduces the full problem to arbitrary activities on bipartite graphs, proves the conjecture for every chordal graph at every activity and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
+[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It reduces the full problem to arbitrary activities on bipartite graphs, proves the conjecture for every chordal graph at every activity and for arbitrary graphs in a larger activity range and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
 
 ## A weighted equivalent
 
@@ -49,6 +49,108 @@ For any $c>0$, the minimum of $M-cB$ on this segment occurs at an endpoint. Inde
 Delete zero weights. A noncomplete connected chordal component has a simplicial vertex $u$ as recalled below. As the component is connected and $N[u]$ is a proper clique, some $v$ in this clique has a neighbor outside it. Then $N[u]\subsetneq N[v]$. For positive activities the transfer above has strictly increasing, strictly convex $B$. For $c=1$ this makes the difference strictly larger at an interior point than its minimum at the endpoints. Induct on the number of vertices, as induced subgraphs stay chordal. On disjoint unions of cliques the formula holds with equality by evaluating each clique separately.
 
 For completeness, a noncomplete chordal graph has two nonadjacent simplicial vertices. Induct on its order, taking one vertex from each of two components in the disconnected case. In the connected case take an inclusion-minimal separator between two nonadjacent vertices. Every separator vertex has neighbors in the two components containing the separated vertices, by minimality. The separator is a clique, since two nonadjacent members would give an induced cycle of length at least four by joining them through each component by a shortest path. On each of these components together with the separator, take a simplicial vertex outside the separator. This is immediate if the smaller graph is complete and follows from the induction hypothesis otherwise. The two vertices work in the original graph.
+
+## A local inequality and an activity range on all graphs
+
+**Theorem.** For arbitrary nonnegative activities the proposed inequality holds if $`\sum_{j\in N(i)} x_j\le 3(1+x_i)`$ at every vertex, where $N(i)$ denotes the open neighborhood. It also holds if every closed neighborhood has total activity at most $10/3$. For a common activity and maximum degree $\Delta$ we may use either of
+
+```math
+(\Delta-3)\lambda\le 3,\qquad \Delta\lambda\le 10/3.
+```
+
+In each of these ranges equality holds precisely on disjoint unions of cliques in the positive-weight support. More generally, any violation requires some vertex where **both** $a_i>3q_i$ and $`\sum_{j\in N(i)}x_j>3(1+x_i)`$.
+
+The first common-activity condition alone extends the window $`\lambda\le1/(\Delta-5)`$ in [The Omega Institute, Corollary 8.3](https://github.com/the-omega-institute/trureturing/blob/e6dd088fb2a82d9e9ae39032eb5dd7a15b829985/docs/develop/theory/HARD_CORE_COMMON_ACTIVITY_STABILITY_AND_DEFECT.md) for $\Delta\ge7$. The second improves the large-degree constant. This argument does not require the bipartite reduction.
+
+### Balancing squares across edges
+
+Delete vertices of zero activity. Put
+
+```math
+W_i=\sum_{j\in N(i)}x_j,\quad \nu_i=\frac{W_i}{1+x_i},\quad
+R_i=\frac{a_i}{q_i}-1,\quad
+F_i=4(a_i-q_i)+\sum_{j\in N(i)}x_j(a_j^2-a_i^2).
+```
+
+We have $`\sum_i x_i F_i=4(M-B)`$ by cancellation across each edge. Isolated vertices have $R_i=F_i=0$. For any other vertex we claim
+
+```math
+\begin{aligned}
+F_i &\ge 4q_i R_i^2/\nu_i &&\text{if } R_i\lt0,\\ {}
+F_i &\ge q_i R_i(2-R_i+R_i/\nu_i) &&\text{if } R_i\ge0.
+\end{aligned}
+```
+
+Write $L=|I\cap N(i)|$ and $`g=\sum_{j\in N(i)}x_j(a_j-a_i)=\mathbb E L-W_i a_i`$. We have $`\Pr(L>0)=1-(1+x_i)a_i`$, since a configuration with no selected neighbor either avoids the closed neighborhood or selects $i$. Thus $g\ge-R_i$. Also
+
+```math
+\Pr(L=1)=\sum_{j\in N(i)}x_j\Pr(A_i\cap A_j)\le W_i a_i.
+```
+
+Indeed removal of the unique selected neighbor $j$ leaves both closed neighborhoods empty. Since $`\mathbb E L\ge 2\Pr(L>0)-\Pr(L=1)`$, we get $g\ge-2R_i$ as well.
+
+By Cauchy–Schwarz,
+
+```math
+F_i=4q_i R_i+2a_i g+\sum_{j\in N(i)}x_j(a_j-a_i)^2
+\ge 4q_i R_i+2a_i g+g^2/W_i.
+```
+
+The last expression is nondecreasing for $g\ge-W_i a_i$. Insert $-2R_i$ when $R_i\lt0$ and $-R_i$ otherwise. Both lie in that range in their respective cases. Use $`1/W_i=q_i(1+1/\nu_i)`$ to obtain the claims.
+
+At a nonisolated vertex $`a_i\lt1/(1+x_i)`$, so $R_i\lt\nu_i$. Thus $F_i>0$ whenever $R_i\ne0$ and either $R_i\le2$ or $\nu_i\le3$. For the latter implication with $1\lt\nu_i\le3$, use $`2-R_i+R_i/\nu_i>3-\nu_i`$. This proves the first range and the simultaneous necessary conditions. A useful more precise threshold when $\nu_i>1$ is
+
+```math
+R_i\lt\frac{2\nu_i}{\nu_i-1}.
+```
+
+### Bounding a vacancy by its two-step neighborhood
+
+For $j\in N(i)$ let $`r_{ij}=\prod_{w\in N(j)\setminus\{i\}}(1+x_w)^{-1}`$. We claim
+
+```math
+a_i^{-1}\ge x_i+\prod_{j\in N(i)}(1+x_j r_{ij}).
+```
+
+Put $H=G-N[i]$ and $J=G[N(i)]$. Sum over independent subsets $S$ of $J$ when $i$ is absent. The contribution from $S$ to $`Z(G-i)/Z(H)`$ is at least
+
+```math
+\prod_{j\in S}\left(x_j\prod_{w\in N(j)\cap V(H)}(1+x_w)^{-1}\right).
+```
+
+Indeed deleting the exterior neighbors of $S$ from $H$ reduces its partition function by at most the product of their $1+x_w$ factors. Counting a repeated neighbor several times only weakens the lower bound.
+
+This gives the partition function on $J$ with activities $`z_j=x_j r_{ij}\prod_{w\in N_J(j)}(1+x_w)`$ as a lower bound. Remove an edge $uv$ of $J$ and at the same time divide $z_u$ by $1+x_v$ and $z_v$ by $1+x_u$. The partition function cannot increase. In fact, fixing the choices at all other vertices, only the case where both endpoints are available needs checking. Writing primes for the new weights, we have
+
+```math
+1+z'_u+z'_v+z'_u z'_v\le 1+z_u+z_v,
+```
+
+since the new weight of $v$ is at most $x_v$ and the decrease at $u$ is $x_v$ times its new weight. At the end the graph is empty of edges and the weights are $x_j r_{ij}$. The deletion recurrence for $i$ proves the claim.
+
+Suppose now that $W_i\le 10/3$ and each neighbor $j$ of $i$ satisfies $1/q_j-1-x_i\le10/3$. This holds under either the closed-neighborhood condition or the common-activity condition $\Delta\lambda\le10/3$. Set $\rho=\exp(-10/3)$. Then $r_{ij}\ge \rho\exp(x_j)$ and
+
+```math
+a_i^{-1}\ge x_i+\exp(\rho W_i),
+```
+
+because $`\exp(\rho x)-1\le \rho x\exp(x)`$ for $x\ge0$. Only $\nu_i>3$ needs consideration. Put $t=(\exp(\rho W_i)-1)/W_i$. We have
+
+```math
+t\ge\rho+\rho^2 W_i/2
+>\frac{10}{281}+\frac32\left(\frac{10}{281}\right)^2
+>\frac1{27}\ge\frac{\nu_i-3}{3\nu_i-1}.
+```
+
+Here $W_i>3$ and $\nu_i\le10/3$. For the numerical bound $\exp(10/3)\lt281/10$, sum the exponential series through degree nine and bound its tail by the degree-ten term times $`1/(1-10/33)`$. The resulting upper bound is $1027936909/36669429$. Consequently
+
+```math
+R_i\le\frac{\nu_i(1-t)}{1+\nu_i t}\lt\frac{2\nu_i}{\nu_i-1},
+```
+
+so the local inequality proves the other ranges.
+
+In all the stated ranges equality requires $R_i=0$ everywhere. Then $g\ge0$ and the exact square expansion at $F_i=0$ gives $g=0$. Hence $`\mathbb E L=\Pr(L>0)`$. Two nonadjacent neighbors could be selected together with positive probability, so each neighborhood is a clique. This forces every connected component to be a clique. The converse follows by direct evaluation.
 
 ## A variance inequality
 
