@@ -211,6 +211,49 @@ def check_leaf_blocks():
     print("Leaf block checks", tests, "edge losses,", new_leaves, "new leaves")
 
 
+def check_incidence():
+    """Join incidence cycles, including parallel pairs and shared skeletons."""
+    patterns = residues = 0
+    for g in range(1, 33):
+        recurrent = set()
+        x = 1 % g
+        while x not in recurrent:
+            recurrent.add(x)
+            x = (2 * x) % g
+        # Keep the periodic tail only.
+        start = x
+        recurrent = {start}
+        while (x := (2 * x) % g) != start:
+            recurrent.add(x)
+        for a, b in product([1, 1 + g, 1 + 2 * g], repeat=2):
+            for overlap in {1, min(a, b), (1 + min(a, b)) // 2}:
+                # A distinct entry site for each incidence. Hubs have
+                # disjoint labels and each is joined to exactly two sites.
+                graph = nx.Graph()
+                visits = {}
+                for color, size in enumerate([a, b]):
+                    for index in range(size):
+                        piece = index if color == 0 or index < overlap else a + index
+                        left, right = (color, index, 0), (color, index, 1)
+                        graph.add_edge(left, (color, index))
+                        graph.add_edge(right, (color, (index + 1) % size))
+                        visits.setdefault(piece, []).append((left, right))
+                for i, pairs in visits.items():
+                    if i == 0:
+                        (u, v), (w, z) = pairs
+                        graph.add_edges_from([(u, z), (w, v)])
+                    else:
+                        graph.add_edges_from(pairs)
+                assert len(graph) == 3 * (a + b)
+                assert nx.is_connected(graph) and all(d == 2 for _, d in graph.degree)
+                patterns += 1
+            for x, y in product(range(g), repeat=2):
+                if (x + y) % g in recurrent:
+                    assert (2 * a * x + 2 * b * y) % g in recurrent
+                    residues += 1
+    print("Incidence checks", patterns, "patterns,", residues, "residue choices")
+
+
 def check_weighted():
     """Seek actual integer certificates for every edge off a shortest pair."""
     blocks = roots = forced = 0
@@ -269,6 +312,7 @@ if __name__ == "__main__":
     check_weighted()
     check_rigid()
     check_leaf_blocks()
+    check_incidence()
     graphs = [nx.random_regular_graph(3, 160, seed=i) for i in range(8)]
     graphs += [nx.path_graph(161), nx.barbell_graph(21, 110), nx.star_graph(159),
                nx.convert_node_labels_to_integers(nx.grid_2d_graph(12, 13))]
