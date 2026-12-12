@@ -94,6 +94,10 @@ jobs:
         run: python3 -B results/binary-sidon-spaces/check.py
       - name: Check Carlet differential support examples and identities
         run: python3 -B results/carlet-apn-linear-structures/check.py
+      - name: Check quadratic 3-to-1 symmetries and radical counts
+        run: |
+          python3 -I -B results/quadratic-triplicate-functions/check.py
+          python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
       - name: Check Botsford boundary counts and path-hub cycle spectra
         run: python3 results/botsford-cycle-spectra/verify_counts.py
       - name: Check the four-critical minimum-degree construction
@@ -181,13 +185,20 @@ jobs:
           python3 results/unavoidable-hypergraphs/middle_check.py
           python3 results/unavoidable-hypergraphs/first_check.py
           python3 results/unavoidable-hypergraphs/entropy_check.py
-      - name: Check six- and seven-position lemmas in exact real arithmetic
+          python3 results/unavoidable-hypergraphs/branch_check.py
+      - name: Check unavoidable hypergraph lemmas in exact real arithmetic
         run: |
           python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
           python3 results/unavoidable-hypergraphs/six_order.py z3
           python3 results/unavoidable-hypergraphs/six_order.py cvc5
           python3 results/unavoidable-hypergraphs/seven_order.py z3
           python3 results/unavoidable-hypergraphs/seven_order.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_start.py z3
+          python3 results/unavoidable-hypergraphs/seven_start.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_finish.py z3
+          python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
+          python3 results/unavoidable-hypergraphs/eight_pair.py z3
+          python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
       - name: Check the cut bounds for Erdos problem 23
         run: |
           python3 results/erdos-23-vega/check_three_colours.py
@@ -357,6 +368,8 @@ jobs:
         run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
       - name: Check APN scalar and field-line bounds
         run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+      - name: Check quotient APN multiplicity bounds
+        run: python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 
       - name: Check the binary Niho parity exclusion
         run: |
@@ -448,6 +461,8 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
+      - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
+        run: python3 results/gyarfas-tree-ramsey/check_linear.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -787,6 +802,15 @@ jobs:
         run: python3 results/wang-yang-fuss-narayana/check.py
       - name: Check the Bell–Skandera shadow and resultant estimates
         run: python3 -I -O -B results/bell-skandera/check_constants.py
+      - name: Check Alexandersson’s Schur positivity proof and sharp lower bound
+        working-directory: results/alexandersson-border-strip
+        run: |
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror pairs.cpp -o "$RUNNER_TEMP/border-pairs"
+          "$RUNNER_TEMP/border-pairs"
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror derangements.cpp -o "$RUNNER_TEMP/border-derangements"
+          "$RUNNER_TEMP/border-derangements"
+          python3 -IB interior_bounds.py
+          python3 -IB edge_bounds.py
       - name: Check the permutation-pattern interval rank dip
         run: python3 results/mcnamara-steingrimsson-rank-unimodality/verify.py
       - name: Certify the two stable Waring-gap symmetry defects
