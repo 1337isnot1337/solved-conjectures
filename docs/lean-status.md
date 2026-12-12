@@ -50,39 +50,7 @@ No formalization is registered.
 
 ## Tree reconstruction after long subdivisions
 
-The [centroid and common-deletion results](research-results/stanley-tree-subdivisions/CENTROID-AUDIT.md) have written proofs, an author audit and finite Python checks. There is no independent review or Lean verification of these additions. The general question remains open.
-
-Arbitrary-core reconstruction has an independently reviewed written proof and a finite Python check of labeled splits and internal lengths. It has no Lean formalization. [Review and scope](research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
-
-The generic leaf-distance classification and its rational obstruction for every positive leaf surplus have independently reviewed written proofs, exact finite checks and no Lean formalization. [Total length](research-results/stanley-tree-subdivisions/LEAF-DECK-LENGTH.md) · [Classification](research-results/stanley-tree-subdivisions/CHERRY-CLASSIFICATION.md) · [Application](research-results/stanley-tree-subdivisions/SCALAR-PENDANT-OBSTRUCTION.md) · [Sources and independent review](research-results/stanley-tree-subdivisions/LEAF-DECK-REVIEW.md)
-
-The proper diameter-six reconstruction theorem and extended weighted-core invariant have an independently reviewed written proof and exact finite checks. Neither is Lean-formalized. [Proof](research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX.md) · [Independent review, sources and checks](research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX-REVIEW.md)
-
-A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. [Written proof](research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Independent review and finite checks](research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
-
-The decorated-subdivision density theorem for arbitrary fixed rooted caps and any choice of varying internal edges has an independently reviewed written proof and finite checks. The theorem has no Lean formalization. [Subdivision theorem](research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-DENSITY.md) · [Review and checks](research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-REVIEW.md)
-
-The metric-tree leaf bound, the two-relation uniqueness theorem and the finite marked and unmarked decisions have internally reviewed written proofs and finite checks. No Lean proof is registered. [Unmarked theorem](research-results/stanley-tree-subdivisions/DISTANCE-CANCELLATION-CODIMENSION.md) · [Marked theorem](research-results/stanley-tree-subdivisions/HEIGHT-RELATION-KERNEL.md) · [Review and checks](research-results/stanley-tree-subdivisions/DISTANCE-NULLITY-REVIEW.md)
-
-The linear leaf-surplus reduction and its all-or-none conclusion for large leaf counts have an independently reviewed written proof and finite regression checks. Both conclusions have no Lean formalization. [Theorem](research-results/stanley-tree-subdivisions/LINEAR-LEAF-SURPLUS.md) · [Review](research-results/stanley-tree-subdivisions/LINEAR-SURPLUS-REVIEW.md)
-
-The written proof excludes two extra leaves for marked trees at every order when the nonzero target heights are rationally independent. The unmarked theorem for generic trees with at least 28 leaves additionally uses an exhaustive integer degree-and-rank calculation. Both received independent internal review and have no Lean formalization. [Proof and threshold](research-results/stanley-tree-subdivisions/TWO-SURPLUS-TAIL.md) · [Review](research-results/stanley-tree-subdivisions/MARKED-TWO-SURPLUS-REVIEW.md)
-
-The one-extra-leaf theorem for generic tree subdivisions has a computer-assisted written proof. Its exhaustive integer degree-profile check and two mathematical exclusions received independent internal review. Lean verification remains open. [Scope and proof](research-results/stanley-tree-subdivisions/ONE-EXTRA-LEAF.md) · [Review](research-results/stanley-tree-subdivisions/ONE-EXTRA-LEAF-REVIEW.md)
-
-The degree-unrestricted finite reduction controlled only by extra leaves and the accompanying single-hub bounds have an independently reviewed written proof and exact profile checks. They have no Lean formalization. [Proof](research-results/stanley-tree-subdivisions/LEAF-SURPLUS-KERNEL.md) · [Review and scope](research-results/stanley-tree-subdivisions/LEAF-SURPLUS-REVIEW.md)
-
-A reviewed written theorem identifies minimum-leaf representatives generically for every fixed tree topology and establishes histogram-only reconstruction for arbitrary degrees under the incident-branch condition. It has no Lean formalization. [Theorem](research-results/stanley-tree-subdivisions/ROBUST-HUB-DISTANCES.md) · [Independent review](research-results/stanley-tree-subdivisions/ROBUST-HUB-REVIEW.md)
-
-The affirmative histogram reconstruction theorem for every tree with one four-valent vertex and otherwise trivalent hubs has an internally reviewed written proof, two reproducible finite checks and no Lean formalization. [Theorem and review](research-results/stanley-tree-subdivisions/QUARTIC-DISTANCE-REVIEW.md)
-
-The fixed-excess reduction for the ordinary distance histogram has an internally reviewed written proof with finite pruning checks and no Lean formalization. [Review and scope](research-results/stanley-tree-subdivisions/FIXED-EXCESS-REVIEW.md)
-
-The quantitative path-distance certificate and its histogram-only trivalent corollary have complete internally reviewed written proofs and finite checks. They have no Lean formalization. [Scope and review](research-results/stanley-tree-subdivisions/PATH-DISTANCE-REVIEW.md)
-
-The independent-length, exterior-order and dominant-arm two-hub reconstructions and the length-transposition identity have reviewed written proofs and finite Python checks. They have no Lean formalization. [Two-hub review](research-results/stanley-tree-subdivisions/TWO-HUB-SUBDIVISIONS-REVIEW.md)
-
-The independent hub subdivision, balanced-edge, leaf-centroid, earlier subdivision and repeated-branch theorems have written proofs and executable finite checks. Their Lean status is unformalized. [Mathematical scope and evidence](research-results/stanley-tree-subdivisions/README.md)
+[Read checkpoint](lean-checkpoints-2.md#tree-reconstruction-after-long-subdivisions).
 
 ## Cioba–Savvas shutout number conjecture
 
@@ -284,23 +252,7 @@ Lean proves the marked counting recurrence and its bijection with actual parking
 
 ## Steinke–Zakynthinou’s agnostic VC learning conjecture
 
-The companion paper's Conjecture 4.18 uses distribution-free information on fixed paired supersamples. Its two guarantees hold for every positive sample size by [the Lean theorem](../lean/Conjectures/AgnosticVC/FixedPairing.lean). The COLT bounty version uses conditional mutual information for iid data. [Companion paper, Definition 1.1 and Conjecture 4.18](https://arxiv.org/pdf/2001.09122v3)
-
-Lean proves the two guarantees for a single proper learner. The original CMI is at most $`19{,}712d`$ nats, and the expected empirical excess on every sample is at most $`583\sqrt{d/n}`$. The [fixed-pairing theorem](../lean/Conjectures/AgnosticVC/FixedPairing.lean) bounds every deterministic paired pool for arbitrary hypothesis sets. The population theorem specifies measurability of its chosen representatives and discharges this assumption for countable measurable classes, countable instance domains with measurable singletons, and classes ordered with a countable initial segment of measurable predictors realizing every finite trace. A separate theorem requires only almost-everywhere measurability of the pool information to obtain the iid bound. [Theorem](../lean/Conjectures/AgnosticVC/Theorem.lean) · [Verification receipt](../results/steinke-zakynthinou-agnostic-vc/verification.json)
-
-The negative statements are also formalized. The [global Borel disproof](../lean/Conjectures/AgnosticVC/BorelChoiceObstruction.lean) has standard Borel spaces and Borel finite-trace tests. The [completed-iid disproof](../lean/Conjectures/AgnosticVC/CompletedFiniteGroups.lean) defeats every candidate constant with a VC-one class of finite supports. Measurability of the scalar expected empirical loss under one completed iid law suffices for the disproof. The [written analysis](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/steinke-zakynthinou-agnostic-vc/completed-finite-groups.md) proves class-by-class distribution-uniform convergence in outer probability and quantifies its sample-size dependence. The general standard Borel completed-iid conjecture remains open in this repository.
-
-The [local reconstruction theorem](../lean/Conjectures/AgnosticVC/LocalReconstructionMeasurable.lean) proves the actual iid CMI bound $`197{,}120d+32k`$ nats for classes with measurable proper reconstructions from at most $`k`$ rows. It retains the empirical rate and covers the [circle-orbit example](../lean/Conjectures/AgnosticVC/OrbitIidRates.lean) with $`k=1`$.
-
-For a single VC-one class of disjoint two-point supports, Lean verifies that the empirical rate is impossible when the scalar expected loss must be universally measurable. The [verified uniform-deviation envelope](../lean/Conjectures/AgnosticVC/FiniteSupportUniform.lean) has expectation at most $`2/\sqrt n+2/n`$ for that class under every iid law. A [written learner](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/steinke-zakynthinou-agnostic-vc/completed-disjoint-support-learner.md) proves both rates for the same class with measurability on each completed iid law.
-
-The [integer-noise learner](../lean/Conjectures/AgnosticVC/NoisySupportIid.lean) gives actual iid CMI at most $`20s`$ nats and all-sample expected empirical excess at most $`m/n+8/\sqrt n`$ for bounded support size $`m`$ and overlap $`s`$. The [sharp-deviation extension](../lean/Conjectures/AgnosticVC/NoisySupportSharpIid.lean) removes the support-size restriction given a sharp outer uniform-convergence bound. A positive-outer-mass event of too many hits on a null support would violate that bound under a reweighted iid law.
-
-The [conditional joint-law disproof](../lean/Conjectures/AgnosticVC/ConditionalJointObstruction.lean) derives the literal finite-support obstruction from measurability of the actual conditional selector/output kernel used for iid CMI. Lean also verifies the version with conditional laws on an ambient standard Borel code space, where the proper subclass has the trace Borel sigma-algebra. The [repeated-feature lemmas](../lean/Conjectures/AgnosticVC/RepeatedFeatureReadout.lean) verify a measurable version for any repeated-feature readout and an almost-sure hit bound for every null finite support.
-
-The [seeded-pool disproof](../lean/Conjectures/AgnosticVC/ConditionalJointObstruction.lean) assumes completed measurability only of the actual ambient output on the iid pool, fair selector and independent seed, along with ordinary seed expectations on every fixed sample. It derives the empirical-loss contradiction directly from those random variables.
-
-The [fair-label disproof](../lean/Conjectures/AgnosticVC/FairLabelObstruction.lean) forces iid CMI at least $`n/32`$ for tolerance at most $`1/8`$, allowing improper outputs. Lean verifies the benchmark, population and empirical loss estimates, and the contradiction for every candidate constant, with the published generalization inequality as an explicit premise.
+[Read checkpoint](lean-checkpoints-2.md#steinkezakynthinous-agnostic-vc-learning-conjecture).
 
 ## Steinke–Zakynthinou threshold theorem
 
