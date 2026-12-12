@@ -1,0 +1,36 @@
+set -eu
+cd "$campaign"
+export GH_REPO=1337isnot1337/solved-conjectures
+mkdir -p "$1";cd "$1"
+ln -sfn "$campaign/work" work
+cp "$campaign/list.py" .
+if test ! -f base-comments.jsonl;then
+ python3 - "$2" <<'PY'
+import sys,json
+from pathlib import Path
+base=Path(sys.argv[1])
+v={}
+for n in ['base-comments','delta-comments']:
+ for line in (base/(n+'.jsonl')).open():
+  row=json.loads(line)
+  v[row[1]]=row
+with open("base-comments.jsonl","w") as f:
+ for z in v.values():print(json.dumps(z,ensure_ascii=False),file=f)
+PY
+fi
+since=$(python3 -c 'import json,datetime as d;ts=max(json.loads(l)[2] for l in open("base-comments.jsonl"));print((d.datetime.fromisoformat(ts.replace("Z","+00:00"))-d.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ"))')
+echo "$since"
+date -u
+git -C work fetch --quiet origin research main
+git -C work rev-parse origin/main origin/research >refs
+cat refs
+bash "$campaign/collect.sh"
+gh api --paginate "repos/$GH_REPO/issues/comments?since=$since&per_page=100&sort=updated&direction=asc" --jq '.[]|[(.issue_url|split("/")[-1]|tonumber),.id,.updated_at,.body]' > delta-comments.tmp
+mv delta-comments.tmp delta-comments.jsonl
+wc -l delta-comments.jsonl
+bash "$campaign/prstatus.sh"
+wc -l contexts.jsonl
+sed -e "s/e05d082b09f6abc013db9966f846d1ba26f3bc6b/$3/" -e "s/2026-12-12T06:00/$4/" -e "s/if not pathlib.Path(name+'.jsonl').exists():fetch/if True:fetch/" "$campaign/audit.py" >audit.py
+python3 audit.py >inspection.log
+head -5 inspection.log
+date -u

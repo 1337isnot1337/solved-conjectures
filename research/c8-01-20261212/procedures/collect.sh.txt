@@ -1,0 +1,7 @@
+set -eo pipefail
+for item in 'issues?state=open' 'pulls?state=open' 'issues?state=closed&sort=updated&direction=desc';do
+  name=${item%%\?*}; case "$item" in *closed*) name=closed;;esac
+  gh api --paginate "repos/$GH_REPO/$item&per_page=100" --jq '.[]' > "$name.tmp"
+  mv "$name.tmp" "$name.jsonl"
+  wc -l "$name.jsonl"
+done

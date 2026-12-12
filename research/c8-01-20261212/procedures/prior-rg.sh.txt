@@ -1,0 +1,3 @@
+s=PUBLIC_PRIOR_ART_ROOT
+p="$1"
+rg -j2 -il -g '!**/.git/**' "$p" "$s"/{ai-math-results/results,trureturing/Problems,math-solutions,FormalConjectures,mathlib}

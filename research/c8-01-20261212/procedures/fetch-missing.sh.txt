@@ -1,0 +1,6 @@
+set -eu
+python3 - <<'PY' | git -C work cat-file --batch-check | awk '$2=="missing" {print $1}' >missing-shas
+import json
+for x in open('pulls.jsonl'):print(json.loads(x)['head']['sha'])
+PY
+if [ -s missing-shas ]; then xargs git -C work fetch -q origin <missing-shas;fi

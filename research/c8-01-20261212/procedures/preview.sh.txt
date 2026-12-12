@@ -1,0 +1,11 @@
+set -e
+source "$campaign/setup"
+cd "$campaign/work"
+git archive HEAD research/sokal-boros-moll | tar -C "$campaign/preview" -xf -
+cd "$campaign/preview"
+git add research/sokal-boros-moll; git commit -qm 'Check the #101 research package against main without publishing' || git diff --cached --quiet
+test "$(git rev-parse HEAD:research/sokal-boros-moll)" = "$(git -C "$campaign/work" rev-parse HEAD:research/sokal-boros-moll)"
+python3 scripts/check_github_math.py --changed-since origin/main > "$campaign/math-$1.log" 2>&1 || { tail -10 "$campaign/math-$1.log";exit 1; }
+tail -3 "$campaign/math-$1.log"
+python3 scripts/check_lean_docs.py > "$campaign/doc-$1.log" 2>&1 || { tail -6 "$campaign/doc-$1.log";exit 1; }
+tail -1 "$campaign/doc-$1.log"

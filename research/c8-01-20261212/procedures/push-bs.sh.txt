@@ -1,0 +1,33 @@
+set -eu
+source "$campaign/setup"
+cd "$campaign/work"
+test -z "$(git status --porcelain)"
+verified=$(git rev-parse 41186a2d1:research/bell-skandera)
+test -s "$campaign/bs/41186a2d1dfdfbbb256df19080486acfecb48f69/docs"
+! grep -F 'research/bell-skandera/' "$campaign/bs/41186a2d1dfdfbbb256df19080486acfecb48f69/docs" || exit 1
+for attempt in 1 2 3 4 5 6; do
+ git fetch --quiet origin main research || continue
+ git rebase --quiet origin/research || exit 1
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ test "$(git rev-parse HEAD:research/bell-skandera)" = "$verified"
+ git diff --check HEAD^ HEAD
+ if git diff --name-only HEAD^ HEAD | grep -v '^research/bell-skandera/'; then exit 1;fi
+ python3 - <<'PY'
+from pathlib import Path
+from scripts.check_lean_docs import check_document
+for file in Path("research/bell-skandera").glob('*.md'):
+ checks=list(check_document(Path.cwd(),file,file.read_text()))
+ if checks:raise RuntimeError(str(checks[:10]))
+print('All #342 package Markdown passes')
+PY
+ python3 -I -O -B research/bell-skandera/check_constants.py
+ if test "$attempt" = 1;then python3 scripts/check_github_math.py --changed-since HEAD^;fi
+ if git push origin HEAD:refs/heads/research; then
+  git rev-parse HEAD |tee "$campaign/bs/research-sha"
+  git fetch --quiet origin research
+  git merge-base --is-ancestor HEAD origin/research
+  git rev-parse origin/research
+  exit
+ fi
+done
+exit 2

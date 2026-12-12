@@ -1,0 +1,31 @@
+set -eu
+source "$campaign/setup"
+cd "$campaign/work"
+test -z "$(git status --porcelain)"
+for attempt in 1 2 3 4 5;do
+ git fetch --quiet origin main research || continue
+ git rebase --quiet origin/research || exit 1
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ for item in POWER.md check_power.py; do
+  file="research/erdos-934-line-diameter/$item"
+  test "$(git rev-parse HEAD:$file)" = "$(git -C "$campaign/preview-lg" rev-parse HEAD:$file)"
+ done
+ git diff --check HEAD^ HEAD
+ test "$(git diff --name-only HEAD^ HEAD)" = "$(printf 'research/erdos-934-line-diameter/%s\n' POWER.md check_power.py)"
+ python3 - <<'PY'
+from pathlib import Path
+from scripts.check_lean_docs import check_document
+for file in Path("research/erdos-934-line-diameter").glob('*.md'):
+ checks=list(check_document(Path.cwd(),file,file.read_text()))
+ if checks:raise RuntimeError(str(checks[:10]))
+print('Whole #1357 package passes Markdown checks')
+PY
+ if [ "$attempt" = 1 ]; then python3 scripts/check_github_math.py --changed-since HEAD^; fi
+ if git push origin HEAD:refs/heads/research; then
+  git rev-parse HEAD
+  git fetch --quiet origin research
+  git merge-base --is-ancestor HEAD origin/research
+  exit
+ fi
+done
+exit 2

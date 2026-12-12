@@ -1,0 +1,28 @@
+set -eu
+source "$campaign/setup"
+cd "$campaign/work"
+test -z "$(git status --porcelain)"
+for attempt in 1 2 3 4 5;do
+ git fetch --quiet origin main research || continue
+ git rebase --quiet origin/research || exit 1
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ test "$(git rev-parse HEAD:research/kusner-l1)" = "$(git -C "$campaign/preview-kl" rev-parse HEAD:research/kusner-l1)"
+ git diff --check HEAD^ HEAD
+ if git diff --name-only HEAD^ HEAD | grep -v '^research/kusner-l1/'; then exit 1;fi
+ python3 - <<'PY'
+from pathlib import Path
+from scripts.check_lean_docs import check_document
+for file in Path("research/kusner-l1").glob('*.md'):
+ checks=list(check_document(Path.cwd(),file,file.read_text()))
+ if checks:raise RuntimeError(str(checks[:10]))
+print('Whole #1401 package passes Markdown checks')
+PY
+ if [ "$attempt" = 1 ]; then python3 scripts/check_github_math.py --changed-since HEAD^; fi
+ if git push origin HEAD:refs/heads/research; then
+  git rev-parse HEAD
+  git fetch --quiet origin research
+  git merge-base --is-ancestor HEAD origin/research
+  exit
+ fi
+done
+exit 2

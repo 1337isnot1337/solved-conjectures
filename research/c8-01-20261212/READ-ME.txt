@@ -155,3 +155,9 @@ Other  Earlier open questions on Sidon extensions and Borel minimax were
        third-party repositories and private or unrelated material are excluded.
        Local paths in the memoization utility are placeholders. It was only
        used for already rendered input bytes, never as a proof checker.
+
+The procedures directory contains historical command files as plain text
+for provenance only. They depend on obsolete checkouts and some include
+publication commands. Do not source or run them. Host-specific search
+roots were replaced by placeholders. The current project instructions
+and the primary proof packages govern all future checks.

@@ -1,0 +1,26 @@
+set -eu
+source "$campaign/setup"
+cd "$campaign/pub-bs"
+export GH_REPO=1337isnot1337/solved-conjectures
+ref=$(cat "$campaign/bs/research-sha")
+git fetch -q origin main research
+git merge-base --is-ancestor "$ref" origin/research
+git merge --quiet --ff-only origin/main
+test "$(git rev-parse HEAD)" = "8b9b4119de0c37e8c9ba796abcba3d46a1f369ea"
+python3 "$campaign/bs/publish.py" "$ref"
+p=results/bell-skandera
+python3 -I -O -B "$p/check_constants.py"
+python3 scripts/check_readme_verification.py
+python3 - <<'PY'
+from pathlib import Path
+from scripts.check_lean_docs import check_document
+for f in Path('results/bell-skandera').glob('*.md'):
+ e=list(check_document(Path.cwd(),f,f.read_text()))
+ if e:raise RuntimeError(e[:3])
+PY
+git add .github/workflows/verify.yml CONTENTS.md HISTORY.md README.md docs/lean-status.md docs/verification.md results/bell-skandera scripts/build_site.py site/search-aliases.json
+git diff --cached --check
+git diff --cached --stat
+git commit -qm 'Prove Bell–Skandera for all real-rooted integer inputs with constant term one (#342)'
+git rev-parse HEAD
+bash "$campaign/validate-pub.sh" pub-bs

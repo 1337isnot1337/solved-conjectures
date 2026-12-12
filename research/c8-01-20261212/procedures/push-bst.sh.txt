@@ -1,0 +1,33 @@
+set -eu
+source "$campaign/setup"
+cd "$campaign/work"
+test -z "$(git status --porcelain)"
+verified=$(git rev-parse 4fe618cd8:research/alexandersson-border-strip)
+test -s "$campaign/bst/4fe618cd82071fdff7e2e1cadd240f2e53e98dd0/docs"
+! grep -F 'research/alexandersson-border-strip/' "$campaign/bst/4fe618cd82071fdff7e2e1cadd240f2e53e98dd0/docs" || exit 1
+for attempt in 1 2 3 4 5 6; do
+ git fetch --quiet origin main research || continue
+ git rebase --quiet origin/research || exit 1
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ test "$(git rev-parse HEAD:research/alexandersson-border-strip)" = "$verified"
+ git diff --check HEAD^ HEAD
+ if git diff --name-only HEAD^ HEAD | grep -v '^research/alexandersson-border-strip/'; then exit 1;fi
+ python3 - <<'PY'
+from pathlib import Path
+from scripts.check_lean_docs import check_document
+for file in Path("research/alexandersson-border-strip").glob('*.md'):
+ checks=list(check_document(Path.cwd(),file,file.read_text()))
+ if checks:raise RuntimeError(str(checks[:10]))
+print('All #176 package Markdown passes')
+PY
+ python3 -I -O -B research/alexandersson-border-strip/check.py
+ if test "$attempt" = 1;then python3 scripts/check_github_math.py --changed-since HEAD^;fi
+ if git push origin HEAD:refs/heads/research; then
+  git rev-parse HEAD |tee "$campaign/bst/research-sha"
+  git fetch --quiet origin research
+  git merge-base --is-ancestor HEAD origin/research
+  git rev-parse origin/research
+  exit
+ fi
+done
+exit 2

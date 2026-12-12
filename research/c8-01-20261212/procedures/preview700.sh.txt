@@ -1,0 +1,11 @@
+set -e
+source "$campaign/setup"
+cd "$campaign/work"
+git archive HEAD research/erdos-700-binomial-gcd | tar -C "$campaign/preview700" -xf -
+cd "$campaign/preview700"
+git add research/erdos-700-binomial-gcd; git commit -qm 'Check the #1450 research package against main without publishing' || git diff --cached --quiet
+test "$(git rev-parse HEAD:research/erdos-700-binomial-gcd)" = "$(git -C "$campaign/work" rev-parse HEAD:research/erdos-700-binomial-gcd)"
+python3 scripts/check_github_math.py --changed-since origin/main > "$campaign/math-$1.log" 2>&1 || { tail -10 "$campaign/math-$1.log";exit 1; }
+tail -3 "$campaign/math-$1.log"
+python3 scripts/check_lean_docs.py > "$campaign/doc-$1.log" 2>&1 || { tail -6 "$campaign/doc-$1.log";exit 1; }
+tail -1 "$campaign/doc-$1.log"

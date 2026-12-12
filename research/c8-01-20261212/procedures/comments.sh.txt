@@ -1,0 +1,5 @@
+for id in "$@"; do
+  gh api --paginate "repos/$GH_REPO/issues/$id/comments?per_page=100" --jq '.[]' > "c$id.tmp" && mv "c$id.tmp" "c$id.jsonl"
+  echo "---- $id"
+  jq -r '[.updated_at,.body[:280]]|@tsv' "c$id.jsonl" | tail -3
+done
