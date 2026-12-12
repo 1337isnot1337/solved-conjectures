@@ -2,9 +2,24 @@
 
 [Research issue #811](https://github.com/1337isnot1337/solved-conjectures/issues/811) · [Erdős #295](https://www.erdosproblems.com/295)
 
-Let $`k(N)`$ be the least length of a representation of $`1`$ by distinct unit fractions with denominators at least $`N`$. The conjecture asks whether $`k(N)-(e-1)N\to\infty`$. The unrestricted conjecture remains open here. The estimates below apply to every expansion, not only one attaining $`k(N)`$.
+Let $`k(N)`$ be the least length of a representation of $`1`$ by distinct unit fractions with denominators at least $`N`$. The conjecture asks whether $`k(N)-(e-1)N\to\infty`$. The unrestricted conjecture remains open here. The earlier height estimates below apply to every expansion.
 
-## Results
+## How often can the first two lengths occur?
+
+Let $`h(N)`$ be the first length for which the block of consecutive denominators starting at $`N`$ has reciprocal sum at least one. The two shortest possibilities $`h(N)`$ and $`h(N)+1`$ together occur as the minimum for at most
+
+```math
+ O_\theta(X^\theta)\quad\text{starts } N\le X,
+ \qquad \theta>\frac{4-\sqrt7}{3}=0.451416\ldots .
+```
+
+The proof separates the reciprocal sums of edited blocks at distances below the square root. It also forces an intermediate denominator for most starts admitting short representations with few terms above $`N^2`$. Neither conclusion rules out isolated exceptions at arbitrarily large starts.
+
+[Proof of the three theorems](short-intervals.md) · [Prior work and checks](short-intervals-audit.md) · [Finite verifier](check_short_intervals.py)
+
+## Earlier height estimates
+
+[Tienxion's September 2026 note](https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf) already gives the exponential tail-product obstruction and bounds under denominator ceilings. See the [project's earlier audit](../bounty-session-2026-11-21/erdos295/README.md). We retain the following estimates as background.
 
 For a finite set of denominators $`D\subset[N,\infty)\cap\mathbb Z`$ with $`\sum_{a\in D}1/a=1`$, write $`k=|D|`$, $`A=\max D`$, and $`s=k-(e-1)N+3`$. Then for all sufficiently large $`N`$:
 ```math
