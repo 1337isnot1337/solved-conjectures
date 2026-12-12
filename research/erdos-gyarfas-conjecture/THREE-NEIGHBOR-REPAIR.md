@@ -23,7 +23,9 @@ Give each vertex of $H=G-N[v]$ adjacent to some neighbor $x$ of $v$ the label $x
 2d-2\lfloor d/2\rfloor \ge 3.
 ```
 
-By minimality the repaired graph has a cycle of length $D$ in $`\mathcal D`$. It uses the hub. The remaining path in $H$ has length $D-2$, and its ends have different labels since otherwise it closes through their common label in $G$. Replacing the hub by the two labels joined through $v$ gives the required cycle of length $D+2$. This is the all-port argument of [Derek Blair](https://github.com/derekblair/math-proofs/tree/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-apex-port-quotients) applied without a bipartiteness requirement.
+By minimality the repaired graph has a cycle of length $D$ in $`\mathcal D`$. It uses the hub. The remaining path in $H$ has length $D-2$, and its ends have different labels since otherwise it closes through their common label in $G$. Replacing the hub by the two labels joined through $v$ gives the required cycle of length $D+2$.
+
+This vertex statement is prior work. For cubic vertices see [CN1 and its corollary, 27 July](https://github.com/rosharma719/erdos64/blob/ffe421bb0dba4b3ab946f10cee6b20dc7d551174/contraction_neighborhood.md#i4-the-cubic-power-path-lemma-cn1-proved). For every vertex of an unrestricted order-minimum see [Jig 399, statement 19](https://jig.so/p/399?s=19) by ~qf9gr3 and savcab. Compare also [Derek Blair's bipartite apex quotients](https://github.com/derekblair/math-proofs/tree/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-apex-port-quotients). We use the fact that the two leaves and center are the entire intersection with the closed neighborhood.
 
 ### Two replacement vertices
 
@@ -206,6 +208,93 @@ The powers in different tests need not coincide. More explicitly, if the paths f
 In a triangle-free cubic $G$ write $n$ for its order, $m$ for the size of $M$ and $s$ for the number of vertices with $t(v)=3$. A vertex marks exactly $3-t(v)$ edges. There are $n+2m-s$ marks and only $3n/2-m$ edges eligible for a mark. Thus at least $3m-n/2-s$ edges are marked at both ends. This bound can be vacuous. In the perfect case every ring edge is marked at both ends. The chord witnesses are not claimed to be distinct.
 
 The failure of one turn also has a single-vertex interpretation. If $u$ marks $uv$, delete $u$ and identify $a_0,a_1$. This gives a dyadic-free graph with precisely one degree-two vertex $v$, since a dyadic cycle would lift unchanged or through the missing turn. Its order is $n-2$ for $n$ the order of $G$. For any vertex other than $v$ not adjacent to $v$ in this graph, adding the missing edge to $v$ therefore forces a path between them of length one less than a power. If there is no common cubic neighbor, identifying them instead forces a dyadic path. These implications concern the smaller graph, where the identified vertex can be internal to such a path.
+
+One more exact test uses the saving of **two** vertices. In the smaller graph $H$ just obtained, let $I$ consist of vertices other than $v$ that have no path from $v$ of length in $`\mathcal D-2`$. The merged site is in $I$, since a path from $v$ ending there lifts to one in $G-u$ ending at one of $a_0,a_1$, which could be closed through $u$. For any distinct $x,y\in I$ there is a path between them in $H$ of length in $`\mathcal D-2`$. Indeed add one fresh vertex adjacent to $v,x,y$. The graph is still smaller than $G$, so a dyadic cycle is forced through the new vertex. Using the new edge to $v$ is impossible by definition of $I$. Compare the [interior-site tests of EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/interior_saturation.md) for minimization among graphs already allowing one bivalent vertex.
+
+### Paired vertices and contiguous turns
+
+Say $u,w$ have the same membership if every cycle of length in $`\mathcal D+2`$ contains either both or neither. They need not have the same neighbors. Assume neither vertex is on a triangle.
+
+- At distance at least three, there is a cycle of length in $`\mathcal D+4`$ containing both, with no chord at either.
+- At distance two, say along $u,x,w$, if no hexagon contains that path, there is a cycle of length in $`\mathcal D+4`$ containing the whole path, with no chord at either endpoint.
+- If adjacent and cubic, there is a cycle of length in $`\mathcal D+4`$ with $uw$ as a chord. This follows from the two independent shortenings since the two single-vertex alternatives are ruled out by equal membership.
+
+For the first assertion contract the two disjoint closed neighborhoods by the star lemma. In lifting the forced dyadic cycle each star contributes zero or two, since every edge leaving the star is at a leaf. A single contribution of two would give a cycle of length $D+2$ meeting just one center. Both therefore contribute. No other leaf of either star can occur.
+
+For the second assertion contract $N[u]\cup N[w]$ to one vertex. No outside vertex touches it twice. Two contacts within one star would make a square, and one at each of two private leaves would make a hexagon through the indicated path. By the triangle and square restrictions, $x$ has a neighbor outside and each private leaf has at most one neighbor among the opposite private leaves and at least one outside. Thus the contracted vertex has at least five distinct neighbors. Lift via the tree of edges incident with $u,w$ inside the contracted set. Length zero is impossible as usual. Length two would pass through just one center. The remaining length four route has to use $u,x,w$ and gives the assertion.
+
+In the perfect matching equality case above, vertices of each ring have the same membership. A hexagon must itself be a ring. Thus **every pair in a ring of length at least ten lies on a cycle of length in $`\mathcal D+4`$**. At each vertex in such a ring all three turns are realized at these lengths. The internal turn follows from the distance-two case. The other two follow from the adjacent case for each incident ring edge. In fact every edge of $G$ is covered by cycles of these lengths even when hexagons are present, since the adjacent case for ring edges suffices for edge coverage.
+
+### Counting distinct witnesses
+
+Let $A$ be a nonempty set of $a$ vertices of $G$ with pairwise distances at least four, now allowing triangles and higher degrees. Partition $A$ into $q$ classes by equality of membership in cycles of length in $`\mathcal D+2`$. There are at least $a-q$ **distinct simple cycles**, each of a length
+
+```math
+D+2s,\qquad D\in\mathcal D,\qquad 2\le s\le a,\qquad 2s\le D,
+```
+
+and each containing at least $s$ vertices of $A$ at which it has no incident chord. None of these lengths belongs to $`\mathcal D+2`$ or to $`\mathcal D`$. The statement applies to any such set, including a subset of a larger one.
+
+For any nonempty $S\subseteq A$, simultaneously contract the full closed neighborhoods at its centers. There are no edges between these neighborhoods by the distance bound. An outside vertex has at most one neighbor in each, by square exclusion, and each contracted vertex has degree at least three by the single-neighborhood calculation. A dyadic cycle in the quotient thus lifts to a cycle $Z$ of length
+
+```math
+D+2s,\qquad s=\lvert S\cap V(Z)\rvert\ge1,
+```
+
+with no chord at any of these $s$ centers. A visited block adds exactly two since its two attachments must be different leaves. For $s\ge2$, consecutive visited centers around the cycle are spaced by at least four. Thus $4s\le\lvert Z\rvert$, so $D$ is the unique power in $`[\lvert Z\rvert/2,\lvert Z\rvert)`$. As $G$ has no dyadic cycle, the case $2s=D$ is actually impossible. In particular there is no second counting of $Z$ under another power. Uniqueness of that power also prevents a cycle two above a power from being counted at $s\ge2$.
+
+Use one variable $x_v$ per vertex of $A$. For each membership class $B$ take the linear factor $`1-\sum_{v\in B}x_v`$. If $s=1$ in the preceding lift then its unique center in $S$ is alone from its class in $S$, so a class factor vanishes at the indicator of $S$. For each distinct possible lifted cycle $Z$ with $s\ge2$, take one further factor
+
+```math
+1-\frac1s\sum_{v\in I(Z)}x_v,
+```
+
+where $I(Z)$ consists of vertices of $A$ on $Z$ with no incident chord. For the chosen lift this factor vanishes since all selected centers on $Z$ are in $I(Z)$.
+
+The product equals one at the origin and vanishes at every other Boolean vector. Its degree is at least $a$ by the cube covering argument of [Alon and Füredi](https://doi.org/10.1006/eujc.1993.1011). Indeed in the alternating sum of the evaluations with signs $`(-1)^{\lvert S\rvert}`$ every monomial missing any variable cancels, whereas the product gives sum one. Counting factors proves the assertion.
+
+The same argument on any matching $M'$ of edges lying on no triangle gives at least $`\lvert M'\rvert`$ distinct witness cycles in the matching contraction test. Here use one variable per edge and a factor $`1-\frac{1}{s}\sum_{e\in M'\cap E(Z)}x_e`$ per possible lift, where $s=\lvert Z\rvert-D$. Disjointness gives $2s\le\lvert Z\rvert$, so again $D$ is unique. This also holds on every submatching.
+
+For example in the perfect matching case choose alternate edges in each ring. This matching has size $n/2$. At most one witness per ring stays within the ring, so if there are $c$ rings then at least $n/2-c$ distinct witnesses cross between rings using at least one of the chosen edges. If we instead restrict to one ring of length $r$ and want even witnesses, select pairwise distance-four-or-more centers there. A vertex of the ring has at most eight other ring vertices within distance three in $G$, six along the ring and at most two via adjacent external mates. A greedy choice gives at least $\lceil r/9\rceil$ centers with identical membership. Hence at least $\lceil r/9\rceil-1$ distinct crossing witnesses of the even lengths above meet this ring, with $s\le\lceil r/9\rceil$ if we choose exactly that many centers.
+
+### How many edges can escape both lengths?
+
+Let $G$ be triangle-free and cubic. Write $m_2$ for the number of edges outside $F_2$ and $W$ for their endpoints. Thus $\lvert W\rvert=2m_2$. Then
+
+```math
+10m_2\le 3n-4.
+```
+
+Indeed take $u\in W$ with uncovered edge $uv$ and other neighbors $a,b$. Apply the two independent shortenings to $u,a$ with both parameters two. A $D+2$ cycle through $u$ avoiding $a$ would use $uv$. A $D+4$ cycle with chord $ua$ would also use $uv$. Both are impossible. Thus $a$ is on a $D+2$ cycle avoiding $u$. As $ua$ itself is covered in $F_1$, we have $t(a)\ge2$. The same holds for $b$.
+
+Consequently all the other neighbors of vertices of $W$ are outside $W$. Suppress the two-edge paths $a,u,b$ after discarding the uncovered matching. On the remaining $n-2m_2$ vertices consider just the $2m_2$ edges from those paths, giving a graph $Q$. No two coincide by square exclusion. Every simple cycle in $Q$ lifts with twice its length, so $Q$ has no dyadic cycle. If $m_2>0$, no nonempty subgraph of $Q$ has minimum degree three by minimality.
+
+Let $l$ count original edges entirely outside $W$. Degree counting gives $2l=3n-10m_2$. The case $l=0$ would make $Q$ cubic. If $l=1$, both ends of the sole such edge have neighbors in $W$, so each has at least two realized turns and the edge is in $F_1$. But a covering cycle containing that edge would consist of it and two-edge paths through $W$, giving odd length. Thus $l\ge2$, as claimed.
+
+### An isolated hexagon forces exterior linkages
+
+Let $G$ be cubic and let a component of $F_1$ be a hexagon $R$ with vertices numbered cyclically from zero through five. This includes any hexagonal ring in the perfect matching case. It is induced by the chord-free witness at every vertex. Its six outgoing edges are in $M$, so their outside endpoints $p_i$ are distinct. Work in $G-V(R)$, and use the indices to name these terminals. For an exterior linkage require simple paths, pairwise vertex-disjoint. Unused terminals may occur internally.
+
+Consider the following possible **types**, counted by the pairings, regardless of powers and path choices.
+
+- For each even index $e$ and odd index $o$, type $A(e,o)$ pairs the remaining four indices by two disjoint sides of the hexagon. This matching is unique. Require exterior paths for these pairs with length sum $D-4$.
+- Each of three types $B$ pairs an opposite pair and the two remaining disjoint sides. Require exterior paths for all three pairs with length sum $D-7$.
+
+Then some $A$ occurs, and for each $e,o$ **either $A(e,o)$ occurs or some $B$ omitting the pair $eo$ occurs**. In particular at least three of the twelve types occur. If no $B$ occurs all nine types $A$ occur. If only one $B$ occurs then each of its three pairs forces the corresponding $A$. The power may vary from one occurrence to another.
+
+For the test at $e,o$, replace $R$ by a path $x,y,z,w$. Attach the two even terminals other than $e$ at $x$, terminal $o$ at $y$, terminal $e$ at $z$ and the two remaining odd terminals at $w$. The smaller graph has minimum degree three. Take a forced dyadic cycle. Each visit to the path has two attachment edges and a possibly trivial internal segment. The exterior portions pair the used terminals. When reinserting the hexagon, it suffices to find disjoint arcs pairing those terminals that still make one cycle with the exterior paths and increase the total length by zero or two. Such a cycle is forbidden since it uses outgoing edges of $R$.
+
+For a single visit the internal length is zero or two for same-parity terminals, and one or three otherwise. The original arc lengths are two and four in the former case and either one and five or three and three in the latter. There is always a forbidden restoration.
+
+For two visits the total internal length is at most two. On $R$ there are two ways to pair the four terminals by disjoint arcs, following alternate gaps around the circle. At least one pairing forms one cycle with the exterior, since the only failure would be repeating the exterior pairing. If the two visits use length one in total, the parity split is three to one and both ways use total length three. If they use length two the split is two to two and the two ways have lengths two and four. All these give a forbidden restoration. At length zero both end groups are used, and only the restoration using the two disjoint sides is guaranteed to have the required length. Its failure means the exterior has exactly that pairing, giving $A(e,o)$.
+
+For three visits all terminals occur, and both end groups are paired in place with $eo$ joined via the middle edge. Both alternating matchings on $R$ have length three in total, an increase of two. On six terminals two perfect matchings form one circuit exactly when they have no common pair. Thus the exterior shares an edge with each alternating matching of $R$. A side in one and a disjoint side in the other must be opposite sides. This gives a type $B$, with the required sum since the repair used six attachment edges and one internal edge. The exterior cannot include $eo$, as this would repeat a pair of the repair.
+
+Finally replace $R$ by two isolated vertices, each joined to the three terminals of one parity. The single-visit test still rules out one visit. Two visits force an $A$ by the same length-zero test.
+
+In a type $B$, necessarily $D\ge32$. A path of length $p$ for adjacent indices closes via $R$ at both $p+3$ and $p+7$. Neither can be dyadic or two more than a power. In particular $p\ge2$ and any odd $p$ is at least 17. The opposite-pair path closes at its length plus five, so its length is at least two and if odd at least seven. The sum $D-7$ is odd and at least $7+2+2=11$, proving the bound. For each type $A$, using the other two arcs, of total length four, gives a crossing cycle of length $D+4$.
+
+The [checker](verify_three_neighbor.py) enumerates the two, four and six used terminals, disjoint paths in each replacement and every exterior pairing that makes one circuit with them. Of 501 abstract cases, 36 lack a restoration at shift zero or two. These are the nine choices of $A$ for the isolated hubs and the three obstructions for each of the nine replacements by a path. They are possible failures of this **test**, with no assertion that each can occur in an actual counterexample.
 
 For the next argument the main consequence of equality is that **every cycle using matching edges avoids both $`\mathcal D`$ and $`\mathcal D+2`$**.
 
