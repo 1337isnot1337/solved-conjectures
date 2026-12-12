@@ -1,6 +1,6 @@
 # Enlarging every independent set of size at most 14 in a Conway 99-graph
 
-[Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and checks](SOURCES.md) · [Arithmetic and local tests](check.py) · [Two-for-one exchanges and eleven-vertex counts](JOINT.md)
+[Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and checks](SOURCES.md) · [Arithmetic and local tests](check.py) · [Two-for-one exchanges and eleven-vertex counts](JOINT.md) · [Weighted contacts on dense nine-sets](SIGNED.md)
 
 **Partial theorem.** Every strongly regular graph with parameters $(99,14,1,2)$ has an independent set of size at least 15. More precisely, any independent set of size $h$ between 1 and 14 can be enlarged after at most $9h$ single-vertex swaps, followed by deleting at most two points and inserting more points than were deleted.
 
