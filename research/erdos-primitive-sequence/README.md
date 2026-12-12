@@ -4,6 +4,16 @@ Erdős asks which increasing sequences of positive exponents $`E=\{n_1,n_2,\ldot
 
 [Source, proof audit and verification receipts](REVIEW.md). The new arguments and checks are by Codex for the Astra research campaign. No independent review or Lean verification.
 
+## Frequency without prescribed locations
+
+For arbitrary primitive $`A`$ and fixed $`\delta>0`$, the [interval theorem](intervals.md) bounds the number of exponents $`m`$ with $`A(2^m)\ge\delta 2^m`$ in **every** interval of $`H`$ consecutive exponents by
+
+```math
+ H\exp\big(-c_\delta\sqrt{\log H}\,\log\log H\big)
+```
+
+for all large $`H`$. A matching construction gives every positive leading coefficient in the logarithmic deficit for a selected set of peaks, even counting from the origin. This characterizes all eventual lower bounds on the number of peaks. No spacing condition is needed. The [finite checks](check_intervals.py) cover sliding intervals, multiplier collisions and the weighted divisor expansion.
+
 ## A sharp counting test
 
 The [counting theorem](counting-test.md) gives an analytic necessary and sufficient condition if each successive gap is at least a fixed positive fraction of the average gap so far. In particular it treats every sequence with eventually nondecreasing gaps. For the following family the answer is yes exactly when $`a\ge1/\sqrt2`$, including equality, with natural logarithms and any finite initial adjustment to make the sequence strictly increasing.
