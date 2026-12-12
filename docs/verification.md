@@ -16,6 +16,10 @@ Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verif
 
 Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` from the repository root (requires Python 3.12+). It verifies the exact lattice-filtration stabilization bound $`N(\phi,\psi) \le r`$ across cyclic, split, and wild-$`p \mid r`$ maximal orders over $`\mathbb{F}_q[T]`$, verifies the explicit maximal-stabilization witnesses $`N = r`$ for $`r = 2, 3, 4, 5`$, and checks all explicit examples in Micheli–Papikian. [Proof](../results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review](../results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md)
 
+## Weetman’s finiteness conjecture
+
+Run `python3 results/weetman-locally-strongly-regular/check.py` from the repository root. The check uses rational arithmetic for the neighborhood estimates and an alternative polynomial calculation for the final contradiction. The [written proof](../results/weetman-locally-strongly-regular/PROOF.md) supplies the counting and spectral arguments. The [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md) gives the sources and the exact limits of the check.
+
 ## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))
 
 Run `python3 results/shramov-kourovka-21-121b-p-jordan/verify.py` from the repository root (requires Python 3.12+). It verifies the defining-characteristic automorphism inequalities across 2,892 finite simple groups of Lie type, checks the exact partition of all 27 sporadic and Tits groups, tests 704 cross-characteristic $`\mathrm{PSL}_2(r^f)`$ triples, computes exact conjugacy-class minima $`\kappa(U_0)`$ from raw matrix/group laws for all five rank-1/2 unipotent families, checks explicit $`\mathrm{P\Gamma L}_2`$ torus actions, and performs brute-force subgroup-lattice verification across nine finite groups. [Proof](../results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Independent review](../results/shramov-kourovka-21-121b-p-jordan/REVIEW.md)
@@ -76,6 +80,10 @@ Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit color
 
 Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
 
+## Ackelsberg–Richter’s Freiman theorem for density
+
+Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.
@@ -94,6 +102,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
+
+## Strict growth for rectangular density
+
+Run `python3 results/bulinski-rectangular-density/check.py` from the repository root. The [exact checks](../results/bulinski-rectangular-density/check.py) enumerate small grids for the coverage estimate, the sharp comparison of the two densities and the intermediate growth bound. The [proof](../results/bulinski-rectangular-density/PROOF.md) is independent of the enumeration. See the [scope and source record](../results/bulinski-rectangular-density/REVIEW.md) for what remains open.
 
 ## Erdős’s minimum overlap problem
 
@@ -408,6 +420,10 @@ The pinned strict source build, all-owned transitive axiom audit (288 declaratio
 
 Run `python3 results/erz-big-descent-schur/verify.py` for the direct permutation and Frobenius-coordinate checks. Run `python3 results/erz-big-descent-schur/check_review.py` for the two-variable RSK expansion through degree nine and the higher-Durfee transforms. The [review](../results/erz-big-descent-schur/AUDIT.md) explains how the proof covers every degree.
 
+## Opposite edges in Conway’s 99-graph problem
+
+Run `python3 results/conway-99-transport/check.py` with assertions enabled. The [finite checks](../results/conway-99-transport/check.py) test the parity argument, degree ranges and signs in the proof. They also test the three-step counts, all 64 unions of opposite-edge classes in the rook graph and all 288 transfers in a double cover. The [square rank proof](../results/conway-99-transport/RANK.md) has controls for cyclic groups of orders two through seven and rank checks on the 27-point Hamming graph. See the written arguments for [edges](../results/conway-99-transport/PROOF.md), [directions](../results/conway-99-transport/DIRECTED.md) and [finite covers](../results/conway-99-transport/COVERS.md). Conway’s existence problem remains open. [Sources and self-audit](../results/conway-99-transport/REVIEW.md)
+
 ## Sidon products, pattern packings and the four-cycle threshold
 
 The [Byrne–Tait verification instructions](../results/byrne-tait-odd-sidon/README.md#lean-verification) reproduce the strict proof build, axiom audit and kernel replay. Run `python3 results/byrne-tait-odd-sidon/verify.py` for the two finite group actions, `python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py` for direct enumeration from packing windows, and `python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py` for the affine path and charging tests. Each proof has a separate review identifying the arguments that cover its unrestricted parameters.
@@ -473,6 +489,10 @@ The [complete scoped Lean proof](../results/asgarli-ghioca-yip-blocking-pencil/F
 ## Mallik–Diwan–Kothari degree-count conjecture
 
 Run `python3 results/mallik-diwan-kothari-degree-count/verify.py`. The checker verifies all 3,420 three-edge matchings and all 36 edge deletions on the 16-vertex counterexample directly. Separate Hall checks sample 15 members of the infinite family. The [proof](../results/mallik-diwan-kothari-degree-count/PROOF.md) does not depend on the checker. [Source and audit](../results/mallik-diwan-kothari-degree-count/AUDIT.md). Lean constructs a minimal extendable bipartite counterexample for every stated even order and verifies its exact edge and degree counts. Explicit permutations identify the original 16-vertex search witness with the smallest family member. [Lean theorems and verification receipt](../results/mallik-diwan-kothari-degree-count/FORMALIZATION.md).
+
+## Mauldin’s circle subgroup problem
+
+Run `python3 results/mauldin-circle-origami/check.py` from the repository root. The finite check tests missing labels and local extension counts through six stages with short blocks. The [proof](../results/mauldin-circle-origami/PROOF.md) handles arbitrary scales, countable covers and rational images. See the [self-audit](../results/mauldin-circle-origami/REVIEW.md) for the uses of compactness and prior theorems.
 
 ## The Steiner triple system sail problem
 

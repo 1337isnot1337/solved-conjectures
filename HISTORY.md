@@ -1,5 +1,25 @@
 # History
 
+## 12 December 2026 — Weetman’s finiteness conjecture
+
+[Proves finiteness](results/weetman-locally-strongly-regular/PROOF.md) for connected locally strongly regular graphs in the remaining case of [Conjecture 1.14](https://arxiv.org/pdf/2610.36620v2#page=7). A matching between successive layers of a shortest path gives a growth bound incompatible with the adjacency norm of an infinite graph. The existence of the hypothetical local graphs is a separate question. [Sources, self-audit and checks](results/weetman-locally-strongly-regular/REVIEW.md)
+
+## 11 December 2026 — Opposite edges in Conway’s 99-graph problem
+
+Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The [ordered version](results/conway-99-transport/DIRECTED.md) also determines the commuting matrices supported on edges and the diagonal. It implies [finiteness of connected covers preserving squares](results/conway-99-transport/COVERS.md). An [integral bound](results/conway-99-transport/RANK.md) proves the unsigned square rank in odd characteristic, including the characteristic-three question in the Wave 181 audit. The existence question remains open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
+
+## 11 December 2026 — Mauldin’s circle subgroup problem
+
+Answers [Problem 4.8](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6) with a circle subgroup whose generated field has Hausdorff dimension zero in all finite powers. Every countable cover of the subgroup has a member of lower box dimension one. The [construction](results/mauldin-circle-origami/PROOF.md) permits any countable list of Hausdorff gauges. [Sources, self-audit and scope](results/mauldin-circle-origami/REVIEW.md)
+
+## 11 December 2026 — Strict growth for rectangular density
+
+Proves [a strict-growth bound](results/bulinski-rectangular-density/PROOF.md) towards Bulinski’s rectangular Plünnecke question and determines the sharp comparison with tableau density. The full geometric-mean conjecture remains open. [Scope and exact checks](results/bulinski-rectangular-density/REVIEW.md)
+
+## 11 December 2026 — Ackelsberg–Richter’s Freiman theorem for density
+
+Answers [Question 16.10](https://arxiv.org/pdf/2604.12864v1#page=114) for both definitions of Bohr sets. With separate widths, bounded dimension suffices for containment at comparable density. With one common radius, the sharp worst-case dimension grows logarithmically in the reciprocal density. [Written proof](results/ackelsberg-richter-density-freiman/PROOF.md) · [Self-audit and finite checks](results/ackelsberg-richter-density-freiman/REVIEW.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
