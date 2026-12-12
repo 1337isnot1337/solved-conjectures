@@ -17,7 +17,7 @@ A coloring is identified with its vector of indicator functions. The same produc
 
 ## 1. Uniformity controls the tests
 
-Take $`k\ge4`$ with $`k\ge m-1`$ for every test. Use the interval $`U^k[N]`$ norm, namely the cyclic $`U^k`$ norm of the extension by zero divided by that of $`{\bf1}_{[N]}`$ in a cyclic group of prime order $`p`$ sufficiently large compared to $`N`$. For definiteness take $`CN<p<2CN`$, with a fixed sufficiently large $`C`$, using Bertrand's postulate. The normalization is independent of such $`p`$, since cubes supported on the interval lift uniquely from their vertices at the origin and the $`k`$ unit directions. Taking $`C>2^{k+2}`$ more than suffices. The cyclic norm to power $`2^k`$ is the mean over $`x,h_1,\ldots,h_k`$ of the product at $`x+\omega\cdot h`$ for $`\omega\in\{0,1\}^k`$, conjugating factors of odd weight.
+Take $`k\ge4`$ with $`k\ge m-1`$ for every test. Use the interval $`U^k[N]`$ norm, namely the cyclic $`U^k`$ norm of the extension by zero divided by that of $`\mathbf{1}_{[N]}`$ in a cyclic group of prime order $`p`$ sufficiently large compared to $`N`$. For definiteness take $`CN<p<2CN`$, with a fixed sufficiently large $`C`$, using Bertrand's postulate. The normalization is independent of such $`p`$, since cubes supported on the interval lift uniquely from their vertices at the origin and the $`k`$ unit directions. Taking $`C>2^{k+2}`$ more than suffices. The cyclic norm to power $`2^k`$ is the mean over $`x,h_1,\ldots,h_k`$ of the product at $`x+\omega\cdot h`$ for $`\omega\in\{0,1\}^k`$, conjugating factors of odd weight.
 
 For every tolerance there is a $`\delta>0`$ such that replacing $`f`$ by $`f'`$ with
 

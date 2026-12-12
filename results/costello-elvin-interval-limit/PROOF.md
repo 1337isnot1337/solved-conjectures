@@ -41,7 +41,7 @@ For a fixed template the limiting frequency of a word $`w\in[r]^t`$ is
  \sum_{a\in(\mathbb Z/q\mathbb Z)^d}
  \int_P
  \prod_{j=1}^t
- {\bf1}_{C(\ell_j(a),\,\ell_j(y))=w_j}\,dy .
+ \mathbf{1}_{C(\ell_j(a),\,\ell_j(y))=w_j}\,dy .
  \tag{1}
 ```
 
