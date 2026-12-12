@@ -1,14 +1,16 @@
 # How close can one get to the Ajtai–Komlós–Szemerédi bound?
 
-[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Current proof](all-cliques.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](all-review.md)
+[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Current proof](flag-streams.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](flag-review.md)
 
-**Research candidate, 12 December 2026. Partial results.** For each fixed $s\ge4$ the [new bound](all-cliques.md) is
+**Research candidate, 12 December 2026. Partial results.** For each fixed $s\ge4$ the [new bound](flag-streams.md) is
 
 ```math
- r(s,t)\ge c_s\frac{t^{s-1}}{(\log t)^{s-2}(\log\log t)^{s-1}}.
+ r(s,t)\ge c_s\frac{t^{s-1}}{(\log t)^{s-2}(\log\log t)^{s-2}}.
 ```
 
-A [common projection](quotients.md) of many ordered pairs at once extends the four-clique argument to all fixed dimensions. Subspace lists and a two-row test handle the boundary sizes. See the [self-audit](all-review.md) and [finite geometry checks](check_projection.py). The constant-factor question remains open here.
+The [upper estimate for independence](flag-streams.md) separates complementary subspaces and increases the stream length by a factor of $\log\log q$. A [matching obstruction](flag-obstruction.md) shows that every ordered stream of $N\ge q^d\sqrt{\log q}$ incident flags in $\mathrm{PG}(d,q)$ has independence number at least of order $`q\log q\,\log\log q+N/q^{d-1}`$, where $d=s-1$. The random stream over a prime field attains this order with high probability. See the [review](flag-review.md) and [finite checks](check_flags.py). The general constant-factor question remains open.
+
+In the [preceding bound](all-cliques.md) the exponent of $\log\log t$ is $s-1$. A [common projection](quotients.md) of many ordered pairs at once extends the four-clique argument to all fixed dimensions. Subspace lists and a two-row test handle the boundary sizes. See the [self-audit](all-review.md) and [finite geometry checks](check_projection.py). The constant-factor question remains open here.
 
 **Further geometric progress.** The [alternating description](masked-rows.md) removes the minimum growing deficit from the estimate for one sparse pair. The [pencil estimates](pencil.md) and [pilot argument](pilot.md) give a cost of $O_d(q(b+1)(x+y+h))$ for logarithmic product deficit $b$, domain gaps $x,y$ and individual error parameter $h$. See the [review](masked-review.md). The ordered Ramsey argument still incurs losses over successive rounds.
 
