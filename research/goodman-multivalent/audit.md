@@ -160,3 +160,16 @@ of the 1978 article](https://scispace.com/pdf/goodman-s-conjecture-and-the-coeff
 explicitly leaves the fourth quadratic coefficient in doubt. The
 Wikipedia report and the qualification about priority for both small
 degrees still apply. There was no independent review or Lean work.
+
+The [deletion estimate](deletion.md) and [near-diagonal
+theorem](diagonal.md) use the earlier radial parametrization, the
+inverse endpoint bound and the first-column recursion cited above.
+I checked both ways to insert a factor, the normalization of the
+density, its affine maximum, the multinomial ratios, the sign of the
+upper tail and the gap in the recursion. The [exact arithmetic
+check](check_deletion.py) covers 36 densities and 5,120 vertex
+ratios at lengths one through nine. The first gap alone follows
+from the classical inverse bound. The searches above and a further
+check for Lyzzaik–Styer determinants at the second and third gaps
+turned up no matching all-degree proof. This is a bounded search.
+The results have no independent review or Lean verification.

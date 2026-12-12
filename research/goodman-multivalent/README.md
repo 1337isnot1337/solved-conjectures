@@ -22,6 +22,13 @@ The [cubic theorem](cubic.md) treats every index above three for
 cubic compositions. It uses the slack in the quadratic theorem and
 a third difference in the reverse direction.
 
+The [near-diagonal theorem](diagonal.md) gives all columns at
+the first three indices above the degree. For the first column the
+proven range grows linearly with the degree. The [deletion
+estimate](deletion.md) compares two successive inverse coefficients.
+Run `python3 research/goodman-multivalent/check_deletion.py` for
+the small exact checks of both probability laws.
+
 The [linear threshold theorem](linear.md) proves every sharp weight
 for a polynomial of degree at most $`p`$ in a normalized univalent
 function when $`n\ge20(p-1)`$ and $`p\ge2`$. It uses a positive
@@ -32,7 +39,7 @@ rational comparisons and checks of the splitting weights.
 
 The [earlier large-index theorem](large-indices.md) gave a cubic
 cutoff for $`p\ge5`$ and separate cutoffs for degrees two through four.
-It also characterizes equality in those ranges. The low indices at
+It also characterizes equality in those ranges. Intermediate indices at
 higher degrees and the extension to general analytic multivalent
 functions remain open here.
 
