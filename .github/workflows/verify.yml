@@ -467,6 +467,15 @@ jobs:
           python audit.py
           python border.py
           python automorphisms.py
+      - name: Verify the sharp bound for Erdos problem 1033
+        working-directory: results/erdos-1033-triangle-degree-sums
+        run: |
+          for file in check.py check_two_blocks.py check_top_edge.py check_witnesses.py check_price_balance.py check_identities.py check_equal.py
+          do
+            python3 -I -B "$file"
+          done
+          g++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -fsanitize=undefined -fno-sanitize-recover=all check_unequal.cpp -o "$RUNNER_TEMP/check-erdos-1033"
+          "$RUNNER_TEMP/check-erdos-1033"
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
       - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás
