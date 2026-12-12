@@ -72,6 +72,16 @@ python3 scripts/verify_lean_target.py \
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
 
+## Faust–Tait’s fixed-order postage stamp limit
+
+Run the standard-library [arithmetic check](../results/faust-tait-postage-limit/verify.py) from the repository root.
+
+```sh
+python3 -I -B results/faust-tait-postage-limit/verify.py
+```
+
+It tests decoding with carries, signed and simultaneous differences, all targets in a sample block, three coupled buckets, and exceptional-block repairs including clipping at the upper endpoint. See the [audit](../results/faust-tait-postage-limit/REVIEW.md) for the counts. The general existence arguments and limits are in the [written proof](../results/faust-tait-postage-limit/README.md).
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.
