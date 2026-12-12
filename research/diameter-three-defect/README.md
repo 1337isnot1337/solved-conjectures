@@ -8,6 +8,8 @@ The [trace norm argument](TRACE-NORM.md) gives a defect of at least $`\Omega(d^{
 
 The earlier [entropy argument](ENTROPY.md) bounds this second moment by counting six-cycles with all three opposite pairs above a threshold. Together with Garbe's shifted determinant it gives a defect of at least $`(1-o(1))(d/8)^{3/4}`$. **The linear question remains open here.** The [different fixed-radius questions](https://github.com/1337isnot1337/solved-conjectures/issues/1415) ask only for power bounds, and at diameter three this was already known.
 
+The [local restrictions](LOCAL.md) show that a sublinear defect would require a large second moment at **every** root. At almost all roots the graph joining repeated endpoints that share a neighbor would also need large spectral radius. This uses the commutation of adjacency and defect, together with an involution on ordered pairs of paths. The [local checks](check_local.py) include graphs with both five- and six-cycles.
+
 ## Sources and priority
 
 The spectral part adapts Sections 3 and 4 of [Garbe, arXiv:2611.26037v1](https://arxiv.org/abs/2611.26037v1). In particular the integral determinant, the shift at the middle cluster and the comparison of outer and middle error energy come from that work. The new step here is to control arbitrary path multiplicities by the support entropy of a cyclically invariant family of six-cycles. The entropy facts used are the chain rule, monotonicity under conditioning and the support-size bound.
