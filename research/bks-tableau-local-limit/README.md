@@ -1,0 +1,9 @@
+# A uniform local limit for the major index
+
+**Proposed full proof of [Billey–Konvalinka–Swanson, Conjecture 8.5](https://arxiv.org/pdf/1905.00975#page=25).** Fix any shape with a nonconstant major index, and sample its standard Young tableaux uniformly. The error in replacing each integer probability by the matching Gaussian density is at most $`C/(\sigma m)`$. Here $`\sigma`$ is the standard deviation, $`m`$ counts cells outside a longest row or column, and $`C`$ is absolute.
+
+The [proof](PROOF.md) treats the small frequencies and reduces the rest to two estimates. [Removing a long row](ROWS.md) gives a comparison with random subsets. [A relation between hooks and contents](HOOKS.md) deals with diagrams where all rows and columns are short compared with the size.
+
+[Source and audit](AUDIT.md) · [Exact algebra checks](check_local.py) · [Issue #1705](https://github.com/1337isnot1337/solved-conjectures/issues/1705)
+
+Written proof with author checks. No independent mathematical review or Lean verification.
