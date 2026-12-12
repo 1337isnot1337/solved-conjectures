@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Which gaps occur at a primorial?
+
+For [Erdős problem 854](results/erdos-854-primorial-gaps/), almost every even length through the maximum occurs for a set of indices of natural density one. A [sampling argument](results/erdos-854-primorial-gaps/short-transfer.md) reduces the exceptional count. At every sufficiently large index there is a [long initial interval of realized lengths](results/erdos-854-primorial-gaps/transfer.md#prescribed-lengths), with [an additional bound using that index’s maximum](results/erdos-854-primorial-gaps/same-level.md). The uniform comparison of the number of lengths with the maximum remains open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
