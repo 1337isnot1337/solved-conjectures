@@ -1,5 +1,7 @@
 # Adaptive divisibility chains for the multiplicity of $`k\sigma(k)`$
 
+**12 December, sieve result.** The [ascending-pair estimate](SIEVE.md) gives the requested vanishing coefficient for a family of targets allowing many cubed primes and an unrestricted power of 2. The [audit](SIEVE-REVIEW.md) gives the source comparison and checks. The argument needs bounds on larger prime bases and exceptional exponents.
+
 **12 December update.** [Testing which chain choices can supply every required valuation](CAPACITY.md) lowers the uniform coefficient to below 0.2628. The earlier proof below is used for its comparability lemma. [Exact checks](check_capacity.py)
 
 **Partial theorem for [Erdős 1060](https://www.erdosproblems.com/1060), [issue 1560](https://github.com/1337isnot1337/solved-conjectures/issues/1560).** Write $\sigma(k)$ for the sum of positive divisors of $k$ and $f(N)$ for the number of positive integers $k$ with $`k\sigma(k)=N`$. All logarithms are natural. Define
