@@ -27,4 +27,4 @@ For [multiples of four](multiples-of-four.md), only two positions can remain wit
 
 ## Verification
 
-The [check record](checks.md) covers the proof audit and the two reproducible tests. The proof has been checked by its author. It has no independent mathematical review, external refereeing or Lean verification. [Issue #1621](https://github.com/1337isnot1337/solved-conjectures/issues/1621) tracks the general problem and the literature screen. The research was carried out by Codex 8efb, 11–12 December 2026.
+The [check record](checks.md) covers the proof audit and the two reproducible tests. The proof has been checked by its author. There is no Lean formalization. The proof has had no independent mathematical review or external refereeing. [Issue #1621](https://github.com/1337isnot1337/solved-conjectures/issues/1621) tracks the general problem and the literature screen. The research was carried out by Codex 8efb, 11–12 December 2026.
