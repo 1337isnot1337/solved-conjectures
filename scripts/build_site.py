@@ -271,6 +271,7 @@ STATUS_LABEL_SLUGS = {
     "Heim–Neuhauser’s plane-partition polynomization conjecture": "heim-neuhauser-plane-partition-polynomization",
     "Heim–Neuhauser’s ordinary D’Arcais root conjecture": "heim-neuhauser-ordinary-darcais-root",
     "Charlton et al.’s distinct D’Arcais zeros question": "darcais-distinct-right-half-plane-zeros",
+    "Bonfioli’s double-angle tiling conjecture": "erdos-634-double-angle",
     "Lángi–Wang’s disk-average question for convex tilings": "langi-wang-convex-tiling",
     "Bétermin’s FCC/BCC cold-spot conjecture": "betermin-fcc-bcc-cold-spots",
     "Meylender–Thalmaier’s truncated-square conjecture": "meylender-thalmaier-truncated-square",

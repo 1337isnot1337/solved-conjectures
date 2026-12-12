@@ -245,6 +245,8 @@ jobs:
         run: python3 results/fractional-general-position-square-grids/verify.py
       - name: Check pinned-distance multiplicities and diameter neighbors
         run: python3 results/erdos-general-position-pinned-distances/verify.py
+      - name: Check Bonfioli double-angle counterexamples
+        run: python3 -I -O -B results/erdos-634-double-angle/verify.py
       - name: Check farthest-site conflicts, retention and triangle counts
         run: |
           python3 results/erdos-general-position-pinned-distances/verify_farthest_conflicts.py
