@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Two ranges for border-strip Schur positivity
+
+[Alexandersson’s question](results/alexandersson-border-strip/) has a uniform lower bound for Schur coefficients in two asymptotic ranges. The proof for all inputs at indices of height at most two-thirds of the size is written. The extension to all indices for inputs without a majority row or column is computer-assisted. The full conjecture remains open. Author checks only, without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
