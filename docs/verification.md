@@ -95,6 +95,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
@@ -115,10 +119,6 @@ Run `python3 results/soukup-complementary-graph-product/verify_boolean_orders.py
 
 Run `python3 results/soukup-complementary-graph-product/verify_grid_patterns.py` to check both grid orientations, every permutation pair through arity six and a finite construction of reserved rational intervals. Run `python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py` to check the two-sign certificates on six vertices, disjoint-rectangle tests and the six-cycle obstruction. [Grid review](../results/soukup-complementary-graph-product/GRID-REVIEW.md) · [Ordinal comparison review](../results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)
 
-## Balan–Jiang factorization constant
-
-Run `python3 -I -O -B results/balan-jiang-factorization/verify.py` from the repository root. The [exact checks](../results/balan-jiang-factorization/REVIEW.md) cover coefficient bounds, the trace pairing and the Gram matrix for the sparse test at selected degrees. The [uniform estimates](../results/balan-jiang-factorization/random.md) and [limiting argument](../results/balan-jiang-factorization/lower.md) are written proofs without Lean formalization or independent review.
-
 ## Bourin’s crossed-Heinz inequality
 
 The [bounded-input-rank review](../results/bourin-crossed-heinz/INPUT-RANK-REVIEW.md) records two independent rational checks of the resolvent and the comparison budget. Run `python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py` and `python3 results/bourin-crossed-heinz/verify_input_rank_schur.py`.
@@ -136,6 +136,20 @@ Run `python3 results/komjath-property-b/verify_core_repair.py` to check each leg
 ## Mean independent-set size at given average degree
 
 Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
+
+## Balan–Jiang factorization constant
+
+Use Python 3.12 or later from the repository root.
+
+```sh
+python3 -I -O -B results/balan-jiang-factorization/verify.py
+python3 -I -O -B results/balan-jiang-factorization/check_paths.py
+python3 -B results/balan-jiang-factorization/check_order.py
+```
+
+The [path checks](../results/balan-jiang-factorization/paths-audit.md) verify the trace pairing on three rational examples, 32 Gaussian powers and two families of moving cuts. They do not certify the [mixing estimate](../results/balan-jiang-factorization/mixing.md) or the [asymptotic argument](../results/balan-jiang-factorization/path-order.md).
+
+The [exact checks](../results/balan-jiang-factorization/REVIEW.md) cover coefficient bounds, the trace pairing and the Gram matrix for the sparse test at selected degrees. The [uniform estimates](../results/balan-jiang-factorization/random.md) and [limiting argument](../results/balan-jiang-factorization/lower.md) are written proofs without Lean formalization or independent review.
 
 ## Higher-dimensional cube covering
 
@@ -963,6 +977,8 @@ Run commands from the repository root with Python assertions enabled (do not use
 The [Hadamard order-2396 replay](../results/hadamard-2396/) compares the C++ output with the archived pairs and runs a separate Python audit.
 
 The partial-result entries contain their replay commands for the [Frankl generator theorems](../results/frankl-generator-families/), [two-speed insertion](../results/lonely-runner-two-insertions/) and [abelian cover certificate and sharpness example](../results/erdos-gyarfas-abelian-covers/). Their current formalized scope and remaining dependencies are recorded in the [Lean status](lean-status.md).
+
+For the unranked mixed-seam Erdős–Gyárfás certificate, run `python3 results/erdos-gyarfas-abelian-covers/verify_ring_window.py`. It cross-checks finite integer interval conditions, not the graph proof or the general conjecture. [Scope and audit](../results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md).
 
 ## Analytic proofs without computation
 

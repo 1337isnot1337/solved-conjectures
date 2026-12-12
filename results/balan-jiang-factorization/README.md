@@ -2,6 +2,14 @@
 
 **Partial result.** See [issue 1513](https://github.com/1337isnot1337/solved-conjectures/issues/1513), based on [Oberwolfach Report 21/2024, p. 1174, Open Problem 11](https://ems.press/content/serial-article-files/49476#page=12).
 
+**12 December 2026, stronger written lower bound.** The [path construction](paths.md) and [sparse orthogonal products](mixing.md) give
+
+```math
+ C_n\ge c\,\frac{n}{(\log n)^3\log\log n}
+```
+
+for all sufficiently large orders over both fields. The upper and lower bounds are now within a factor of order $`\log n\log\log n`$. [Scope, checks and limitations](paths-audit.md). A [spectral estimate](bands.md) also gives the cubic logarithm in the denominator whenever the count of positive normalized eigenvalues up to $u$ is at most $K n\sqrt u$ for fixed $K$. For the random paths, a [matching upper bound](path-order.md) now proves the displayed order on this family with probability tending to one. The order over all matrices remains open.
+
 **Written argument, 11 December 2026.** The worst cost ratio has exponent one, yet it is sublinear. Over both the real and complex fields, for every $`\varepsilon>0`$ and all sufficiently large $n$,
 
 ```math
@@ -71,3 +79,10 @@ C_n\le\left(\frac4\pi\,7^m+\frac{2\sqrt n}{\pi(2m+1)}\right)^2 .
 ```
 
 Taking $`m=\lfloor(\log n)/(4\log 7)\rfloor`$ proves the asserted order. The construction works over the original scalar field.
+
+<details>
+<summary>Citation</summary>
+
+If you use this result, please credit its authors and cite [Cinna Davis](https://itsdavis.com/) and the specific argument you used, such as the [path construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/balan-jiang-factorization/paths.md) or its [matching upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/balan-jiang-factorization/path-order.md). Credit [earlier work](REVIEW.md) separately. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+
+</details>

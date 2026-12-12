@@ -259,8 +259,6 @@ jobs:
         run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
-      - name: Check Balan–Jiang polynomial identities
-        run: python3 -I -O -B results/balan-jiang-factorization/verify.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
@@ -268,6 +266,11 @@ jobs:
       - name: Reproduce the Claesson–Dukes–Steingrímsson stack-sorting count
         shell: pwsh
         run: ./results/claesson-dukes-steingrimsson-stack-sorting/verify.ps1
+      - name: Check Balan–Jiang polynomial, path and Gaussian identities
+        run: |
+          python3 -I -O -B results/balan-jiang-factorization/verify.py
+          python3 -I -O -B results/balan-jiang-factorization/check_paths.py
+          python3 -B results/balan-jiang-factorization/check_order.py
       - name: Check strictly convex normed coloring identities
         run: python3 -I -S -B -O results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py
       - name: Check projective rigidity of planar measures identities
