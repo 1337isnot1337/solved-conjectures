@@ -432,7 +432,7 @@ where $`e_7=4.4`$ and all earlier $`e_k=1`$. Define
 \begin{aligned}
  A_j(z)&=\sum_{k=0}^{9} f_k M_k(z)
    \sqrt{c_{4+2k}^2+w_{4+2k}(z)c_{5+2k}^2},
- \\ {\cal E}_j&=g_j\left[
+ \\ \mathcal{E}_j&=g_j\left[
   J^\lambda A_j(1/Q)+h_4
      \left(\frac{W}{Q-D}\right)^\lambda U_j(1/(Q-D))\right],
 \end{aligned}
@@ -444,7 +444,7 @@ Here $`Q-D`$ is positive. For example, (2) and the auxiliary variance
 give $`Q\ge(p_0-1)/36`$.
 
 The integral of the residual after averaging is at most the average of
-$`{\cal E}_j/(N^{j+1}W^\lambda)`$. To see this, first split it into the
+$`\mathcal{E}_j/(N^{j+1}W^\lambda)`$. To see this, first split it into the
 tail of $`F`$ after degree three and the term $`F(e^{-R}-1)`$.
 For $`0\le x\le T`$ the absolute series from degree 24 onward has sum at
 most $`\rho`$ times that from degree 21 onward, by (9), with
@@ -479,7 +479,7 @@ Consequently it suffices that
 
 ```math
  \mathbb E_a\left[p-(p-d)u^4(1-X/W)^{-\lambda}
-                         -{\cal E}_j/\gamma_j\right]\ge0 .
+                         -\mathcal{E}_j/\gamma_j\right]\ge0 .
 \tag{11}
 ```
 
@@ -491,14 +491,14 @@ for (7).
 
 ## 5. The sign tests
 
-Let $`{\cal T}_j(V_*)`$ denote the sum of the multiplier error, (3) and
+Let $`\mathcal{T}_j(V_*)`$ denote the sum of the multiplier error, (3) and
 (6) with $`S^2=N^2 V_*`$ and the appropriate choice of $`C_j,h`$.
 Put $`\kappa=K/N^3`$. The error in the scaled **second** difference
 from the corresponding $`\phi''`$ is at most
 
 ```math
  E_2=\frac{\gamma_2 p v^{3/2}}{(.4v+.6p/36)^{7/2}}
-       +2.547\,\frac{\kappa}{v^{3/2}}+{\cal T}_2(v).
+       +2.547\,\frac{\kappa}{v^{3/2}}+\mathcal{T}_2(v).
 \tag{12}
 ```
 
@@ -520,7 +520,7 @@ The error in the scaled **first** difference from $`\phi'`$ is at most
  E_{1,a}={}&
  \frac{\gamma_1(p-d)u^4 v_a}{(.4v_a+.38L+.6(p-d)u^2/36)^3}
  + \frac{2.548\,h_4 U_1(1/v_a)}{v_a^2}
- \\ &+1.197\,\frac{\kappa-B}{v_a^{3/2}}+{\cal T}_1(v_a).
+ \\ &+1.197\,\frac{\kappa-B}{v_a^{3/2}}+\mathcal{T}_1(v_a).
 \end{aligned}
 \tag{13}
 ```
@@ -560,7 +560,7 @@ upper bound grows by a factor below $`1.05`$ per step. Using the
 lower variance bounds in (3) and in the multiplier error gives
 
 ```math
- {\cal T}_1(v_a)\lt .0004,\qquad {\cal T}_2(v)\lt .002 .
+ \mathcal{T}_1(v_a)\lt .0004,\qquad \mathcal{T}_2(v)\lt .002 .
 ```
 
 For (12), $`R^{3/2}/(.4R+.6)^{7/2}`$ is maximal at $`R=9/8`$
@@ -615,7 +615,7 @@ $`h_4\le p H/(2880\cdot 2.94)`$. Substituting in (13) gives
 
 ```math
 \begin{aligned}
- E_{1,a}-{\cal T}_1(v_a)
+ E_{1,a}-\mathcal{T}_1(v_a)
  &\le \frac1{30}\left(
    \frac{1.296\,\eta t}{(.4t+.38+.22\eta)^3}
    +\frac{.46(1-\eta)}{t^2}\right)
