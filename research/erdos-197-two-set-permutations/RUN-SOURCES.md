@@ -61,3 +61,53 @@ priority.
 * Finite positions make the distance between a fixed run and all
   sufficiently distant runs exactly one, even when the lists have
   arbitrarily large delays.
+
+## The extension to arbitrary ratios bounded away from one
+
+[Statement and proof](RUNS.md) · [Doubling rigidity](DOUBLING-RIGIDITY.md)
+
+The [Lopez manuscript, Addendum 2](https://github.com/Alex-lop/erdos-195-197-paper/blob/9faf749f6448448797941544e8f8a63d66fb5961/erdos-195-197.tex#L721-L731)
+reports a run obstruction when the endpoint ratios are bounded below
+by a fixed number strictly above $`\sqrt3`$. The extension proves it for
+**every** fixed number strictly above one, including arbitrary variation
+of the ratios. It also permits a power saving in the number of missing
+members of each run. The periodic argument separately permits the
+weaker summability condition there. Both are partial results on #197.
+
+[Peng, Theorem 1.2](https://hexagonmath.org/pdf/2612.00104v1#page=2)
+already excludes almost full intervals of ratio bounded above two
+in one avoiding set. The separation estimate of the new proof is
+needed for *two different* intervals whose doubles overlap the other
+interval, including very short relative lengths. The ratio-two
+upper bound is included only as a special case in the argument.
+I extended the above searches to arbitrary runs, interval size,
+multiplicative intervals, alternating runs, lower limits of ratios
+and upper logarithmic density. I found no earlier obstruction for
+the full range of ratios in this bounded check.
+
+Additional author checks on 12 December 2026, without independent
+review or Lean verification, covered the following points.
+
+* The small-window estimate averages over blocks. It does not
+  bound every short window in the presence of holes. The anchor length
+  is fixed before sending the scale to infinity. Every possible prefix
+  witness inside a good block covers the entire indicated test interval
+  by reflection, apart from holes in the target run.
+* The selection probabilities in the geometric descent use the lengths
+  **before** enlargement. Each child retained in a limiting finite path
+  has probability bounded away from zero. Equality of the sums forces
+  the limiting enlargement to vanish on those paths. Maximality in
+  the actual partitions is then available to order neighbouring nodes.
+* The two colours of the limiting tree play different roles. Doubling
+  of red into blue holds on each fixed compact window for all sufficiently
+  late rescalings. The argument does not assume that the blue indicator
+  converges or that the original partition is periodic.
+* Every expanding image stays strictly between consecutive listed blue
+  intervals. A visible open red interval between them prevents one image
+  interval in the limiting blue support from splitting across the gap.
+  The length grows faster than the right endpoint. This contradiction
+  uses only finitely many iterations for any chosen initial interval.
+* The final compactness argument bounds each adjacent same-colour pair
+  in the original sequence. A subsequence with unbounded normalized
+  error would have one fixed finite derivation in its own limit, which
+  suffices to contradict that subsequence.
