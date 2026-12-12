@@ -10,7 +10,7 @@ Replace the exceptional-block support inequalities by the following condition: e
 ~~~math
 |X|+T\bigl(r(x)+d_{B[X]}(x)\bigr)\le N.
 ~~~
-Then the graphs pack. The ordinary bounds $e_*$ and $d_E$ still measure edges out of individual exceptional slots and into the full exceptional set, respectively. In particular, it suffices that $|E|+Tk\le N$ if the graph on $E$, with the weight $r(x)$ on each vertex, admits a peeling order in which each deleted vertex has its current degree plus its weight at most $k$.
+Then the graphs pack. The ordinary bounds $`e_*`$ and $d_E$ still measure edges out of individual exceptional slots and into the full exceptional set, respectively. In particular, it suffices that $|E|+Tk\le N$ if the graph on $E$, with the weight $r(x)$ on each vertex, admits a peeling order in which each deleted vertex has its current degree plus its weight at most $k$.
 
 ## Proof
 
@@ -18,7 +18,7 @@ Choose the reserve $Z$ and freeze the core packing as in the support booking the
 
 Peel $E$ by the displayed test, using the current set $X$ at each deletion. Assign the red preimages in reverse peeling order. When the recorded $x$ is reached, precisely the other $|X|-1$ slots of its recorded set have been assigned. Exclude their preimages to preserve injectivity. To avoid conflicts, also exclude the reserve-neighbors of the preimages of the $r(x)$ adjacent core slots and of the $d_{B[X]}(x)$ already assigned adjacent exceptional slots. There are at most $|X|-1+T(r(x)+d_{B[X]}(x))$ forbidden preimages. This is at most $N-1$, even if all the exclusions are disjoint. Choose any remaining red vertex. Each edge incident entirely to assigned slots is handled when its last endpoint is placed.
 
-Apply the ordinary reserve coloring and block permutation argument to $Z$ minus the booked preimages. It uses only the inherited reserve-degree bound, the size of the remainder, and the same row and column counts. Specifically, an ordinary red vertex has at most $T$ neighbors among the exceptional preimages. All their fixed images have at most $e_*$ neighbors in any particular ordinary block. Regardless of their choice, the ordinary partition ensures that every preimage of a fixed slot has at most $t$ red neighbors in an ordinary class. Thus the counts remain $C+Te_*$ and $t(b+d_E)$ for the two directions, with no change to ordinary-to-ordinary events. This completes the packing.
+Apply the ordinary reserve coloring and block permutation argument to $Z$ minus the booked preimages. It uses only the inherited reserve-degree bound, the size of the remainder, and the same row and column counts. Specifically, an ordinary red vertex has at most $T$ neighbors among the exceptional preimages. All their fixed images have at most $`e_*`$ neighbors in any particular ordinary block. Regardless of their choice, the ordinary partition ensures that every preimage of a fixed slot has at most $t$ red neighbors in an ordinary class. Thus the counts remain $`C+Te_*`$ and $t(b+d_E)$ for the two directions, with no change to ordinary-to-ordinary events. This completes the packing.
 
 ## Separation at exact BEC equality
 
