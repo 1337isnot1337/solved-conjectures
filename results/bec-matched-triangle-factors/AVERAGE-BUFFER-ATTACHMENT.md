@@ -37,3 +37,5 @@ Thus the probability that the sum exceeds $2s\bar a+6a\log s$ is at most $s^{-6}
 Freeze the selected core packing. In the [deterministic gluing argument](FRUGAL-BUFFER.md#glue-by-the-deterministic-switch-rather-than-a-second-local-lemma), the first pivot walk count at a red reserve vertex is now bounded by $2s\bar a+6a\log s+TD$. The first two terms are the actual fixed load of its red core neighbors, and the last controls its red reserve neighbors under any current assignment. The second walk count at a blue buffer cell is at most $T(b+D)$, using the red reserve degree bound even at the preimages of core neighbors. Their sum is strictly below $N$, so each swap removes a collision incident with the buffer and creates none. This packs the remaining vertices while the core stays fixed.
 
 The smooth core and per-cluster mean conditions remain structural assumptions. The published fixed-degree and fixed-slack comparisons and the unverified Kun announcement qualification remain as in the uniform-reserve proof.
+
+A [global-mean extension](GLOBAL-BUFFER-ATTACHMENT.md) permits unrestricted variation among the cluster means if the reserve is wide enough.
