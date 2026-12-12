@@ -37,6 +37,12 @@ The [generalization](monoids.md) uses the earlier [criterion for finite deletion
 
 At a single prime, arbitrary character supports need not be independent. We charge only basis characters in the product bound and check separately why a full-size support isolated among these would be isolated among all the original supports as well. In the lower examples the quotient has at most the free rank many independent coordinates per prime. The torsion part may be sent to zero. When the unit group is finite, essential sets on different minimal infinite faces avoid their intersection.
 
+## Arbitrary groups
+
+The [uniform estimate](universal.md) uses the same maximum over order **at most** $`h`$ as [Bienvenu, Girard and Lê, Theorems 2 and 3](https://ems.press/content/serial-article-files/37164?nt=1#page=4). We use their finite-quotient viewpoint. Their upper bound at fixed order loses a power of a logarithm, and their binary lower example uses a single block at a time. Our first construction couples the block kernels so that a choice in every block yields a single minimal support. The other uses all transversals at once. The cited estimates, searches for essential sets in groups, character supports, semigroup versions and subsequent work gave no matching joint theorem in our bounded check. We neither improve their universal inequality at order two nor assert growth for divisible groups.
+
+The proof counts positions in a list. In the quotient, several different terms of the infinite basis can have the same image. Counting only distinct images in the support sizes would give an incorrect argument. The upper bounds use one character per support, without supposing these characters linearly independent.
+
 ## Reproducible finite checks
 
 Run `python3 -I -B check.py`. The [script](check.py) checked the overlap example, minimized diameters over all eligible lists in the first three designated prime coordinates, and checked all distances in twelve joint quotients. It also removed each designated set and restored each of its members separately.
@@ -47,5 +53,7 @@ Run `python3 -I -B check.py`. The [script](check.py) checked the overlap example
 | 3 | 5, 7, 11 | 8 through 13 | 385, 5,005, 5,005, 5,005, 7,315, 11,165 |
 
 Over the plane modulo three, the script also enumerated every subset of the eight nonzero vectors and all distinct supports of nonzero linear forms on it. It checked 4,806 choices of a family with no isolated support and a pair spanning its characters, verifying both the union and the saving in size.
+
+The two binary constructions were checked at small parameters by computing all reached cosets, deleting each indicated support and restoring one position at a time. The check includes an extra lift of a repeated column.
 
 All finite checks passed. They check the finite models. The lifting, asymptotics, analytic inputs and infinite assertions are justified by the written argument. There is no independent review or Lean verification.

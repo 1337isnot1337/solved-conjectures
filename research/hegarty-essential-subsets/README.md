@@ -47,6 +47,7 @@ E(h,k)=
 * [Cyclic diameters](diameter.md) derives the needed quantitative estimate from an effective Hecke operator bound and the simplex correspondence.
 * [Prime sum inversion](expansion.md) derives the constant and correction term.
 * [Finitely generated monoids](monoids.md) gives the corresponding asymptotic using the rank of the unit group or the number of minimal infinite faces.
+* [Uniform bounds over infinite abelian groups](universal.md) gives both sharp exponents, removing a logarithmic loss at fixed order and matching the known upper exponent at fixed size.
 * [Source comparison and checks](REVIEW.md) records attribution, the interpretation of the source, the bounded literature search and [finite examples](check.py).
 
 This is a written proof with self-review, without independent mathematical review or Lean verification. The finite checks are supplementary. [Issue 1790](https://github.com/1337isnot1337/solved-conjectures/issues/1790) tracks the result.
