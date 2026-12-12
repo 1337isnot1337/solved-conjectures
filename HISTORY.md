@@ -1,5 +1,13 @@
 # History
 
+## 12 December 2026 — Volkmann’s small Davenport conjecture
+
+The [counterexample](results/extraspecial-davenport/) exceeds the proposed maximum by one. The proof determines the small Davenport constant for extraspecial groups of exponent three with elementary central factors in high rank, and gives a general realization theorem for ternary subset sums. No independent review or Lean verification is claimed.
+
+## 11 December 2026 — Kneser’s theorem for rectangular lower density
+
+The [counterexample](results/rectangular-kneser/) disproves Ackelsberg and Richter’s proposed two-dimensional Kneser theorem. The sumset has a strict lower-density deficit and fails to have a density even along squares. No independent mathematical review or Lean verification is claimed.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

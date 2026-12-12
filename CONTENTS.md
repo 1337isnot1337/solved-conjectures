@@ -105,6 +105,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
 
+## Small Davenport constants of extraspecial groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | Disproves the all-rank formula by constructing a list of 3,357 terms where the proposed maximum is 3,356. Gives $`d(E_s\times C_3^r)=4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$, and a general criterion for ternary subset sums. | ⬜ Not formalized | [Explicit proof](results/extraspecial-davenport/PROOF.md) · [Realization theorem](results/extraspecial-davenport/REALIZATION.md) · [Audit](results/extraspecial-davenport/REVIEW.md) · [Verifier](results/extraspecial-davenport/check.py) |
+
 ## Finite subgroups and p-Jordan groups
 
 | Result | Scope | Lean status | Evidence |
@@ -152,6 +158,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
+
+## Kneser’s theorem for rectangular lower density
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | A diagonal strip construction disproves both conclusions of Ackelsberg and Richter’s Question 16.4. For a single set of lattice points the lower density of its sumset falls strictly below twice its lower density, while the sumset has upper density one. | ⬜ Not formalized | [Proof](results/rectangular-kneser/PROOF.md) · [Audit](results/rectangular-kneser/REVIEW.md) · [Checks](results/rectangular-kneser/check.py) |
 
 ## Erdős–Selfridge binomial coefficients
 
