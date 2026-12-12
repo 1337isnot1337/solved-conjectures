@@ -35,7 +35,8 @@ def translates():
                     assert len(sizes) <= 2
                     if len(sizes) == 2:
                         u, v = sizes
-                        assert (m - t) ** 2 <= u * v
+                        d = m - t
+                        assert 2 * d * m <= (d + u) * (d + v)
                         checked += 1
     return checked
 
@@ -43,7 +44,7 @@ def translates():
 def collision():
     # At h=36 in characteristic three, start with independent b1,b2,n1,n2.
     # Coordinates 4,... represent the free elements of four successive blocks.
-    h, m, w = 36, 32, 24
+    h, m, w, cut = 36, 32, 27, 24
     lengths = (h, h - 2, h, h)
     dim = 4 + sum(n - 1 for n in lengths)
     units = [tuple(int(i == j) for i in range(dim)) for j in range(dim)]
@@ -61,9 +62,9 @@ def collision():
         return base + [total(z, negative(total(*base)))]
 
     x = block(h, total(n1, negative(n2)))
-    z = total(n1, negative(total(*x[:w])))
-    assert total(z, *x[:w]) == n1
-    assert total(z, *x[w:], *x[w:]) == n2
+    z = total(n1, negative(total(*x[:cut])))
+    assert total(z, *x[:cut]) == n1
+    assert total(z, *x[cut:], *x[cut:]) == n2
     y = block(h - 2, total(z, negative(b1), negative(b2)))
     assert total(*y, b1, b2) == z
     # A unit net mark coefficient of -1 should leave its mark unchosen.
@@ -71,11 +72,11 @@ def collision():
     v2 = block(h, total(n2, b2))
     X = total(*x)
     Y = total(*y)
-    Z = total(*x[:w])
+    Z = total(*x[:cut])
     assert total(X, n2) == n1 and total(Y, b1, b2, Z) == n1
     # Any word equal to n1 or n2 has constant counts mod 3 within
     # each listed class, by the private coordinates of the blocks.
-    classes = [[b1], [b2], x[:w], x[w:], y, v1, v2]
+    classes = [[b1], [b2], x[:cut], x[cut:], y, v1, v2]
     sums = [total(*c) for c in classes]
     best = [None, None]
     for counts in product(range(3), repeat=len(classes)):
