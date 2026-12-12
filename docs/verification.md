@@ -97,16 +97,19 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
-The first four commands check the sparse orders, row choices and switching counts on the stated families. The [five-set ordering lemma](../results/ulam-multiple-decompositions/five-sparse.md) requires exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` for all three cases. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.
+The first five commands check the sparse orders, row choices and switching counts on the stated families. The ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five-sparse.md) and [six-sets](../results/ulam-multiple-decompositions/six.md) use exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` on all three five-set formulas and the single six-set formula. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.
 
 ```sh
 python3 results/ulam-multiple-decompositions/check.py
 python3 results/ulam-multiple-decompositions/four_check.py
 python3 results/ulam-multiple-decompositions/strip_check.py
 python3 results/ulam-multiple-decompositions/one_less_check.py
+python3 results/ulam-multiple-decompositions/two_check.py
 python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
 python3 results/ulam-multiple-decompositions/five_order.py z3
 python3 results/ulam-multiple-decompositions/five_order.py cvc5
+python3 results/ulam-multiple-decompositions/six_order.py z3
+python3 results/ulam-multiple-decompositions/six_order.py cvc5
 ```
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
