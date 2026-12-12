@@ -3,7 +3,7 @@
 These check finite parts of the construction. They are not a proof of a limit.
 """
 
-from itertools import combinations
+from itertools import combinations, product
 from math import gcd, prod
 
 
@@ -101,9 +101,53 @@ def verify_product(k, primes, t):
     return n, max(actual) + 1
 
 
+def binary_examples():
+    def span(terms, start):
+        seen = set(start)
+        for a in terms:
+            seen |= {x ^ a for x in seen}
+        return seen
+
+    def verify(n, columns, relations, t, k, supports):
+        zero = span(relations, [0])
+        reached = set(zero)
+        assert all(a not in zero for a in columns)
+        for _ in range(t):
+            reached |= {x ^ a for x in reached for a in columns}
+        assert len(reached) == 1 << n
+        assert len(set(supports)) == len(supports)
+        for support in supports:
+            assert len(support) == k
+            remaining = [a for i, a in enumerate(columns) if i not in support]
+            subspace = span(remaining, zero)
+            assert len(subspace) == 1 << (n - 1)
+            for i in support:
+                assert len(span([columns[i]], subspace)) == 1 << n
+        print("Binary example, t, k, supports", t, k, len(supports))
+
+    for t, d, extra in [(2, 2, 1), (3, 2, 0), (2, 3, 1)]:
+        units = [1 << (d*i) for i in range(t)]
+        columns = [u*v for u in units for v in range(1, 1 << d)]
+        columns += [u ^ v for u, v in zip(units, units[1:])]
+        columns += [1]*extra
+        supports = [tuple(i for i, a in enumerate(columns) if (a & f).bit_count() % 2)
+                    for f in range(1 << (t*d)) if all(f & u for u in units)]
+        assert len(supports) == 1 << (t*(d-1))
+        verify(t*d, columns, [], t, t*(1 << (d-1)) + extra, supports)
+
+    for k, b in [(2, 2), (2, 5), (3, 3), (4, 2)]:
+        columns = [1 << i for i in range(k*b)]
+        mask = (1 << b) - 1
+        relations = [mask ^ (mask << (b*i)) for i in range(1, k)]
+        supports = list(product(*(range(i*b, (i+1)*b) for i in range(k))))
+        assert len(supports) == b**k
+        verify(k*b, columns, relations, (k*b+1)//2, k, supports)
+
+
 if __name__ == "__main__":
     overlapping_sets()
     check_plane()
+    binary_examples()
     for k, primes in [(2, (3, 5, 7)), (3, (5, 7, 11))]:
         data = [verify_product(k, primes, t) for t in range(6)]
         first = data[0][1]
