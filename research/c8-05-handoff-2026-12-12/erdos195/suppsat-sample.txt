@@ -1,0 +1,20 @@
+signed False allow d False both False 10 8 True 0 20 [10, 12, 16, 17, 18, 19, 20, 21, 22, 24]
+signed False allow d False both False 18 8 False 24
+signed False allow d False both False 28 8 False 25
+signed False allow d False both False 40 8 False 39
+signed False allow d False both False 56 8 False 44
+signed False allow d True both False 10 8 True 0 72 [18, 19]
+signed False allow d True both False 18 8 True 0 136 [34, 35]
+signed False allow d True both False 28 8 True 0 216 [54, 55]
+signed False allow d True both False 40 8 True 0 312 [78, 79]
+signed False allow d True both False 56 8 True 0 440 [110, 111]
+signed True allow d True both False 10 8 True 0 144 [18, 19]
+signed True allow d True both False 18 8 True 0 272 [34, 35]
+signed True allow d True both False 28 8 True 0 432 [54, 55]
+signed True allow d True both False 40 8 True 0 624 [78, 79]
+signed True allow d True both False 56 8 True 0 880 [110, 111]
+signed True allow d True both True 10 8 True 0 152 [18, 19]
+signed True allow d True both True 18 8 True 0 280 [34, 35]
+signed True allow d True both True 28 8 True 0 440 [54, 55]
+signed True allow d True both True 40 8 True 0 632 [78, 79]
+signed True allow d True both True 56 8 True 0 888 [110, 111]

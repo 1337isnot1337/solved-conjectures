@@ -1,0 +1,912 @@
+Archived working code. The relative paths are historical. See the handoff note before reading or reusing these snippets.
+
+===== again295/refresh.py =====
+import concurrent.futures, urllib.parse, urllib.request, json, time, re, pathlib
+fns={
+ 'page':'https://www.erdosproblems.com/295',
+ 'forum':'https://www.erdosproblems.com/forum/thread/295',
+ 'claims':'https://www.erdosproblems.com/forum/thread/295/proof-claims',
+ 'wiki':'https://erdosproblems.ai/wiki/problems/unit_fractions/E0295',
+ 'ulam.pdf':'https://www.ulam.ai/research/erdos295.pdf',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/295.lean',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'hexagon':'https://hexagonmath.org/api/v1/works?q=Erdos%20295&per_page=100',
+ 'hexagon2':'https://hexagonmath.org/api/v1/works?q=Egyptian%20fractions&per_page=100',
+ 'palomar':'https://data.palomar-registry.org/api/v1/results?q=Erdos%20295',
+ 'palomar2':'https://data.palomar-registry.org/api/v1/results?q=Egyptian%20fractions',
+ 'mathdiscoveries':'https://mathdiscoveries.org/',
+ 'aixiv':'https://aixiv.online/',
+ 'problemaday':'https://www.erdosproblemaday.com/report/295',
+ 'oeis':'https://oeis.org/A192881',
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:math/9904181/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.math/9904181',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22minimum+length+unit+fractions%22+OR+all:%22Erdos+295%22&max_results=25',
+ 'papers':'https://api.openalex.org/works?search=Erdos%20295%20Egyptian%20fractions&per_page=20',
+ 'trure':'https://trureturing.org/',
+ 'authors':'https://mathweb.ucsd.edu/~ronspubs/',
+ 'principia':'https://raw.githubusercontent.com/PrincipiaMathOrg/math-solutions/main/README.md',
+ 'tien.pdf':'https://raw.githubusercontent.com/tienxion/ai-erdos/main/erdos295_reviewed_lower_bounds.pdf',
+ 'tien':'https://raw.githubusercontent.com/tienxion/ai-erdos/main/README.md',
+ 'short':'https://raw.githubusercontent.com/openai/math/main/preprints/Short-Egyptian-fractions-September-25-2026/build/introduction.tex',
+ 'oeish':'https://oeis.org/A192881/history',
+ 'es':'https://www.renyi.hu/~p_erdos/1971-09.pdf',
+ 'es71':'https://www.renyi.hu/~p_erdos/1971-10.pdf',
+ 'd1':'https://api.openalex.org/works/https://doi.org/10.4064/aa99-2-1',
+ 'd2':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa99-2-1/citations?fields=title,abstract&limit=1000',
+
+ 'rj':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/src/data/research/erdos-295.json'
+}
+for i,q in enumerate(['"Erdős 295" OR "Erdos 295" OR "Erdős Problem 295" OR "Erdos Problem 295"','"minimum length unit fractions" OR "minimum length Egyptian fractions" OR "shortest Egyptian fractions"','"Erdos Straus" AND "reciprocals"','"A192881" OR "nearly shortest" OR "Egyptian fraction length"','prefix:10.83295 AND ("unit fractions" OR "295" OR "minimum length unit fractions")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+def fetch(kv):
+ k,u=kv
+ try:
+  p=pathlib.Path(k)
+  if not p.exists():
+   req=urllib.request.Request(u,headers={'User-Agent':'math-literature-review/1.0'})
+   with urllib.request.urlopen(req,timeout=24) as r:
+    data=r.read(15000000)
+   p.write_bytes(data)
+  print(k,p.stat().st_size,flush=True)
+  if k in ('oa','d1'):
+   wid=json.loads(p.read_bytes())['id'].split('/')[-1]
+   fetch((k+'cite','https://api.openalex.org/works?filter=cites:'+wid+'&per_page=200'))
+ except Exception as e: print(k,str(e)[:105],flush=True)
+fns={k:v for k,v in fns.items() if k not in ['ulam.pdf','es','es71','tien.pdf','oeish']};
+with concurrent.futures.ThreadPoolExecutor(3) as ex:list(ex.map(fetch,fns.items()))
+
+===== gate312b/gh.graphql | prior312/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 312\" OR \"Erdős #312\" OR \"approximating 1\" OR \"Korsky\" OR \"2607.04157\"",type:ISSUE,first:30){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:1343){title state updatedAt comments(last:4){nodes{url bodyText}}}}
+ f:search(query:"\"Erdos312.erdos_312\" OR \"ErdosProblems/312\" OR \"Erdős 312\" OR \"Erdős Problem 312\" in:title",type:ISSUE,first:80){...data}
+ a:search(query:"\"2607.04157\" OR \"Approximating 1 by Sums of Unit Fractions\" OR \"Korsky\" in:title",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 312\" OR \"Erdős 312\" OR \"Korsky\" OR \"2607.04157\" OR \"Erdos312.erdos_312\"",type:ISSUE,first:45){...data}
+ r:search(query:"erdos-312 OR erdos312 OR \"approximating 1 by sums\" OR \"unit fractions multiset\"",type:REPOSITORY,first:16){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== gate312b/sources.py =====
+import pathlib, re, urllib.parse, json
+text=pathlib.Path('../prior295/sources.py').read_text()
+exec(text[:text.index("for i,q in enumerate")].replace('295','312').replace('E0295','E0312').replace('math/9904181','2607.04157').replace('minimum length unit fractions','Approximating+1+by+Sums+of+Unit+Fractions'))
+fns={k:v for k,v in fns.items() if k not in ['tien.pdf','tien','es','es71','oeish','oeis','d1','d2','short','authors']}
+fns.update({
+'korsky.pdf':'https://arxiv.org/pdf/2607.04157',
+'korsky':'https://arxiv.org/abs/2607.04157',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+'oa2':'https://api.openalex.org/works?filter=cites:W7167607295&per_page=200',
+'community':'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml',
+'hex3':'https://hexagonmath.org/api/v1/works?q=Korsky&per_page=80',
+'pal3':'https://data.palomar-registry.org/api/v1/results?q=Korsky',
+'oma':'https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/proofs/Erdos312.erdos_312.R2.H1.lean'})
+for i,q in enumerate(['"Erdős 312" OR "Erdos 312" OR "Erdős Problem 312" OR "Erdos Problem 312"','"approximating 1 by sums" OR "2607.04157" OR "Korsky"','"Egyptian fractions" AND ("approximation" OR "multiset" OR "subsum")','"unit fractions" AND ("exponential" OR "multisets" OR "approximation")','prefix:10.83295 AND ("unit fractions" OR "312" OR "Korsky")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(2)'))
+
+===== next195/refresh.py =====
+from pathlib import Path
+import urllib.parse
+base=Path('../prior/sources.py').read_text()
+prior=base[base.index('fns={'):base.index('for i,q in enumerate(')]
+exec(prior)
+for name in ['oeis','dp','ss','oa','rj','papers']:
+ del fns[name]
+fns={k:v.replace('301','195').replace('unit_fractions','additive_combinatorics').replace('unit%20fraction%20free','monotone%20arithmetic%20progressions').replace('unit-fraction-free','monotone%20progressions')for k,v in fns.items()}
+for k in ['2211.04451','2609.12780','2609.13350','2302.09662','1004.1740']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+fns['source1.pdf']='https://fanchung.ucsd.edu/ron/papers/77_06_no_long_aps.pdf'
+fns['source2.pdf']='https://matwbn.icm.edu.pl/ksiazki/aa/aa34/aa3417.pdf'
+fns['alex.tex']='https://raw.githubusercontent.com/Alex-lop/erdos-195-197-paper/HEAD/erdos-195-197.tex'
+fns['alex2']='https://raw.githubusercontent.com/Alex-lop/erdos-195-odd-difference/HEAD/README.md'
+fns['alex3']='https://raw.githubusercontent.com/Alex-lop/erdos-195-valuation-bands/HEAD/README.md'
+fns['oapublished']='https://api.openalex.org/works/https://doi.org/10.1016/j.disc.2024.114183'
+fns['sspublished']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2024.114183/citations?fields=title,abstract,publicationDate&limit=1000'
+fns['oagy']='https://api.openalex.org/works/https://doi.org/10.4064/aa-34-1-81-90'
+fns['ssgy']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa-34-1-81-90/citations?fields=title,abstract,publicationDate&limit=1000'
+fns['aix195']='https://aixiv.online/problems/erdos-195'
+fns['rj195']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/src/data/proofs/erdos-195/meta.json'
+fns['ax195']='https://arxiv.org/search/?query=%22monotone+arithmetic+progressions%22&searchtype=all&order=-announced_date_first&size=50'
+fns['ag3']='https://api.openalex.org/works?search=avoiding%20monotone%20arithmetic%20progressions&per_page=25'
+fns['wikiunsolved']='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics'
+fns={k:v for k,v in fns.items() if not k.endswith(".pdf")}; fns["roma"]="https://raw.githubusercontent.com/Roma-Shem/erdos-195-partial-results/HEAD/README.md"
+for j,q in enumerate(['"Erdős 195"','"Erdos 195"','"Erdős Problem 195"','"Erdos Problem 195"','"monotone arithmetic progressions"','"permutation" AND "signed integers"','"monotone progressions" AND "permutation"','"Erdős" AND "four-term progressions"','creators.name:Adenwalla','"4-AP-free permutation"','"permutation of the integers"','"Kohlmeyer" AND "progressions"','prefix:10.83295 AND "permutations"']):
+ fns['d'+str(j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== pre467/detail.graphql | prior467/detail.graphql =====
+query{
+a:repository(owner:"lefttosolve2",name:"open-math-agents"){a:pullRequest(number:2024){bodyText} b:pullRequest(number:8484){bodyText} c:pullRequest(number:11385){bodyText} d:pullRequest(number:43180){bodyText}}
+b:repository(owner:"google-deepmind",name:"formal-conjectures"){c:pullRequest(number:7027){bodyText} d:pullRequest(number:10222){bodyText}e:issue(number:744){title bodyText} f:issue(number:5681){title bodyText}}}
+
+===== pre467/get.py | prior467/get.py =====
+import pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+exec(base[base.index('fns={'):base.index('for i,q in enumerate(')])
+for name in ['oeis','dp','ss','oa','papers']:del fns[name]
+fns={k:v.replace('301','467').replace('unit_fractions','primes').replace('unit%20fraction%20free','prime%20covering').replace('unit-fraction-free','disjoint%20prime%20covers')for k,v in fns.items()}
+fns['aix467']='https://aixiv.online/problems/erdos-467'
+fns['rj467']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/src/data/proofs/erdos-467/meta.json'
+fns['ax']='https://arxiv.org/search/?query=%22large+gaps%22+AND+%22sieve%22&searchtype=all&order=-announced_date_first&size=50'
+fns['wikiunsolved']='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics'
+fns['claims689']='https://www.erdosproblems.com/forum/thread/689/proof-claims'
+fns['forum689']='https://www.erdosproblems.com/forum/thread/689'
+fns['lt']='https://lefttosolve.com/p/Erdos467.erdos_467'
+fns['hexp']='https://hexagonmath.org/api/v1/works?q=Erd%C5%91s%20Problem%20467&per_page=100'
+fns['hex689']='https://hexagonmath.org/api/v1/works?q=Erdos%20689&per_page=100'
+fns['hexgap']='https://hexagonmath.org/api/v1/works?q=sieved%20sets&per_page=100'
+for k in ['1412.5029','1801.09076','1408.5110','1408.5110v2']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+for j,q in enumerate(['"Erdős 467"','"Erdos 467"','"Erdős Problem 467"','"Erdos Problem 467"','"disjoint prime covers"','"prime covering" AND "Graham"','"primes" AND "disjoint sieves"','"Erdős" AND "residue classes" AND "primes"','"Erdős" AND "prime covers"','"Erdős" AND "sieved sets"','"Erdős Problem 689"','"long gaps in sieved sets"','prefix:10.83295 AND "primes" AND "cover"','"partition the primes"','"double covering" AND "primes"','"disjoint" AND "Erdős" AND "large gaps"','"large gaps between primes"','"two disjoint" AND "residue classes" AND "primes"','"covering intervals" AND "primes"','"Graham" AND "primes" AND "intervals"']):
+ fns['d'+str(j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== pre467/gh.graphql | prior467/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"two-colour prime\" OR \"prime covering\" OR \"Erdős 467\" OR \"Erdős #467\" OR \"disjoint prime\" OR \"Erdos 467\" OR \"split sieve\"",type:ISSUE,first:45){...data}
+ oa:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos467\" OR \"ErdosProblems/467\" OR \"Erdos689\" OR \"sieved sets\" OR \"Erdős problem 467\" OR \"disjoint prime covers\"",type:ISSUE,first:85){...data}
+ more:search(query:"\"Erdos467\" in:title OR \"Erdős 467\" in:title OR \"Erdos 467\" in:title OR \"prime split covering\" in:title OR \"Erdos #467\" in:title OR \"Erdős Problem 467\" in:title",type:ISSUE,first:75){...data}
+ repo:search(query:"erdos-467 OR \"erdős 467\" OR \"disjoint prime covers\" OR \"Erdos 689\"",type:REPOSITORY,first:40){repositoryCount nodes{...on Repository{nameWithOwner description pushedAt}}}
+ pr:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:1119){title state updatedAt comments(last:7){totalCount nodes{bodyText createdAt}}}}
+ fc:repository(owner:"google-deepmind",name:"formal-conjectures"){object(expression:"HEAD:FormalConjectures/ErdosProblems/467.lean"){...on Blob{text}}}
+}
+fragment data on SearchResultItemConnection{issueCount nodes{...on Issue{title url state} ... on PullRequest{title url state}}}
+
+===== pre467/hs.py =====
+import requests,pymupdf,pathlib,concurrent.futures
+def get(x):
+ key,url=x
+ try:
+  r=requests.get(url,timeout=35)
+  print(key,r.status_code,len(r.content),flush=True)
+  if r.content[:4]==b'%PDF':
+   pathlib.Path(key+'.pdf').write_bytes(r.content)
+   doc=pymupdf.open(stream=r.content,filetype='pdf')
+   pathlib.Path(key+'.txt').write_text(''.join('PAGE '+str(i+1)+'\n'+p.get_text() for i,p in enumerate(doc)).replace('\x00',''))
+  else:pathlib.Path(key+'.htm').write_bytes(r.content)
+ except Exception as e: print(e)
+urls={'iw':'https://matwbn.icm.edu.pl/ksiazki/aa/aa29/aa2914.pdf','bw':'https://www.math.purdue.edu/~twooley/publ/2000SUM2S.pdf','e80':'https://users.renyi.hu/~p_erdos/1980-03.pdf','e80lib':'https://erdosproblems.ai/wiki/library/number_theory/erdos_1980_survey_problems_combinatorial_number_theory', 'e1204fc':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/HEAD/FormalConjectures/ErdosProblems/1204.lean','e1204day':'https://www.erdosproblemaday.com/report/1204'}
+with concurrent.futures.ThreadPoolExecutor(4) as ex:list(ex.map(get,urls.items()))
+
+===== pre467/info.py | prior467/info.py =====
+from pathlib import Path
+import json,html,re
+sch={r['citingPaper']['title']:r['citingPaper'].get('abstract') or ''for p in Path('.').glob('ss*')if p.name!='ss1801.09076' for r in json.loads(p.read_text())['data']}
+print(len(sch),'citing titles',sum(map(bool,sch.values())),'abstracts')
+for x,y in sch.items():
+ if re.search('sieved|cover|disjoint|[Dd]ouble.*sieve|Erd.s Problem|sifted|[Tt]wo.{0,6}class|sums of two squares|large gaps in (a )?sequence',x,re.I) or re.search('partition.*primes|689|467|prime covers|cover.*congruen|disjoint sets of primes',y,re.I):
+  print(x[:92],y[:125])
+for name in ['page','problemaday','rj467','aix467','lt','vib','steps','mathdiscoveries','openai','wikiunsolved','fg']:
+ s=html.unescape(re.sub(r'<[^>]*>',' ',re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>','',Path(name).read_text())));s=re.sub(r'\s+',' ',s)
+ if name=='lt':print(s[s.find('Reduction R1'):s.find('Reduction R1')+355])
+ if name in ['steps','vib']:print(name,s[:166])
+ print(name,re.findall(r'.{0,24}(?:Erd.s.{0,17}(?:467|689)|two (?:prime|sieve|sets of primes)|dual cover|sieve split|two.colou?r prime|disjoint prime cover).{0,62}',s,re.I)[:2])
+
+===== pre467/more.py =====
+import pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+fns={'ulam689.pdf':'https://www.ulam.ai/research/erdos689.pdf','wiki467':'https://erdosproblems.ai/wiki/problems/number_theory/E0467','wiki689':'https://erdosproblems.ai/wiki/problems/integer_sequences/E0689','fc689':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/689.lean','palo689':'https://data.palomar-registry.org/api/v1/results?q=erdos_689','tug.pdf':'https://www.math.tugraz.at/~elsholtz/WWW/papers/papers77large54.pdf','fg':'https://arxiv.org/search/?query=%22sieved+sets%22&searchtype=all&order=-announced_date_first&size=50','vib':'https://raw.githubusercontent.com/vibemathing/problem-um-ep-467-erd-s-problem-467-13eab2bd/HEAD/README.md','steps':'https://raw.githubusercontent.com/steps-re/erdos84-f12/HEAD/README.md'}
+for k in ['1802.07604','1408.4505','1412.5029']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+for j,q in enumerate(['"Erdős Problem #467"','"Erdős Problem 467" AND "sieve"','"Erdos Problem 467" AND "cover"','"Erdős" AND "twofold covering"','"Graham" AND "dual covering"','"Erdos" AND "689" AND "primes"','"sieved sets"','"gaps between sums of two squares"','"partition" AND "primes" AND "residue classes" AND "cover"','"congruence classes" AND "two sets" AND "primes"','"Erdős" AND "prime" AND "split covering"','"prime residual" AND "Erdős"','creators.name:"Yu, Yi" AND "467"']):
+ fns['d'+str(20+j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+for j,q in enumerate(['"sieve" AND "Graham" AND "two classes"','"Erdős" AND "affine" AND "prime covering"','"two disjoint prime covers"','"monochromatic prime factors"','"colouring" AND "sieve" AND "congruence classes"','"Jacobsthal function" AND "cover"','"sieve" AND "arbitrary residues"','"two colour" AND "prime covering"']):
+ fns['d'+str(33+j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+fns['ss1509.02371']='https://api.semanticscholar.org/graph/v1/paper/arXiv:1509.02371/citations?fields=title,abstract,publicationDate&limit=1000'
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== prior/apps.py =====
+import subprocess, json, re, urllib.request, pathlib, concurrent.futures
+def run(repo):
+ key=repo.replace('/','_')
+ def github_get(path):
+  try:
+   req=urllib.request.Request('https://api.github.com/repos/'+repo+path,headers={'User-Agent':'Math-Research-Inventory'})
+   return json.loads(urllib.request.urlopen(req,timeout=23).read())
+  except Exception as e:
+   r=subprocess.run(['gh','api','repos/'+repo+path],capture_output=True)
+   if not r.returncode:return json.loads(r.stdout)
+   raise ValueError(str(e)+str(r.stderr)[:75])
+ try:
+  data=github_get('/git/trees/HEAD?recursive=1')
+  paths=[a['path'] for a in data['tree']]
+  pathlib.Path(key+'.tree').write_text('\n'.join(paths))
+  print(repo,data['sha'][:9],len(paths),data['truncated'],[p for p in paths if re.search(r'(?:erd[oő]s[ _/-]*(?:problem)?[ _#/-]*0?301\b|unit.fraction.free|reciprocal.sum.free|A390394|(?:^|/)(?:erdos[_-])?0301[^0-9]|egyptian.fractions?)',p,re.I)][:8],flush=True)
+ except Exception as e:print(repo,str(e)[:110],flush=True)
+with concurrent.futures.ThreadPoolExecutor(3) as t:list(t.map(run,['leanprover-community/mathlib4','graph-theory-AI/graph-conjectures','graph-theory-AI/Graph-Theory-LLM-Proofs','10m-u/open-problems-catalog','suvrit/count-ex-machina','vibemathing/problem-um-ep-301-erd-s-problem-301-cac0ae96','rjwalters/lean-genius','google-deepmind/formal-conjectures','rainwangphy/aftd-platform','mnn31/erdos-lean','WanfangChen/Erdos']))
+
+===== prior/gh_batch.graphql =====
+query {
+  local: search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 301\" OR \"unit-fraction-free\" OR \"Erdos 301\" OR \"erdos-301-proof\"", type:ISSUE,first:30){...data}
+  all: search(query:"\"unit-fraction-free\" OR \"erdos-301-proof\" OR \"A390394\" OR \"reciprocal sum free\"", type:ISSUE,first:55){...data}
+  others: search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 301\" OR \"Erdős 301\" OR \"ErdosProblems/301\" OR \"Erdős Problem 301\"",type:ISSUE,first:60){...data}
+  repos: search(query:"erdos-301 OR \"erdős 301\" OR \"unit-fraction-free\"", type:REPOSITORY,first:15){nodes{... on Repository{nameWithOwner pushedAt description}}}
+  formal: repository(owner:"google-deepmind",name:"formal-conjectures"){defaultBranchRef{name} object(expression:"HEAD:FormalConjectures/ErdosProblems/301.lean"){... on Blob{text}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior/github.py =====
+import subprocess, urllib.parse, json, pathlib, time
+def search(k,q,endpoint="issues"):
+ f=pathlib.Path('gh-'+k+'.json')
+ if not f.exists():
+  r=subprocess.run(['gh','api','search/'+endpoint+'?'+urllib.parse.urlencode({'q':q,'per_page':100})],capture_output=True)
+  if r.returncode: print(k,r.stderr.decode()[:130],flush=True);return
+  f.write_bytes(r.stdout)
+ d=json.loads(f.read_bytes()); print(k,d['total_count'],flush=True)
+ for x in d['items'][:14]: print(x.get('html_url',''), x.get('title',x.get('full_name'))[:110],flush=True)
+q='"Erdős 301" OR "Erdos 301" OR "Erdős Problem 301" OR "Erdos Problem 301" OR "unit-fraction-free"'
+for key,repo in [('local','1337isnot1337/solved-conjectures'),('omega','the-omega-institute/trureturing'),('formal','google-deepmind/formal-conjectures'),('open','lefttosolve2/open-math-agents'),('jsp','TheJustinSunPrize/awards')]:
+ search(key,'repo:'+repo+' '+q)
+search('all','"A390394" OR "unit-fraction-free" OR "erdos-301-proof" OR "reciprocal sum free"')
+search('repos','"erdos 301" OR "erdos-301" OR "unit-fraction-free" OR "Erdős 301"','repositories')
+search('catalog','"ai-math-results"','repositories')
+search('omegaextra','repo:the-omega-institute/trureturing "reciprocals" "301"')
+search('openextra','repo:lefttosolve2/open-math-agents "ErdosProblems/301"')
+
+===== prior/new.py =====
+import concurrent.futures, urllib.parse, urllib.request, json, time, re, pathlib
+fns={
+ 'page':'https://www.erdosproblems.com/301',
+ 'forum':'https://www.erdosproblems.com/forum/thread/301',
+ 'claims':'https://www.erdosproblems.com/forum/thread/301/proof-claims',
+ 'wiki':'https://erdosproblems.ai/wiki/problems/unit_fractions/E0301',
+ 'ulam.pdf':'https://www.ulam.ai/research/erdos301.pdf',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/301.lean',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'hexagon':'https://hexagonmath.org/api/v1/works?q=Erdos%20301&per_page=100',
+ 'hexagon2':'https://hexagonmath.org/api/v1/works?q=unit%20fraction%20free&per_page=100',
+ 'palomar':'https://data.palomar-registry.org/api/v1/results?q=Erdos%20301',
+ 'palomar2':'https://data.palomar-registry.org/api/v1/results?q=unit%20fraction%20free',
+ 'mathdiscoveries':'https://mathdiscoveries.org/',
+ 'aixiv':'https://aixiv.online/',
+ 'problemaday':'https://www.erdosproblemaday.com/report/301',
+ 'oeis':'https://oeis.org/A390394',
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02945/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2610.02945',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22unit-fraction-free%22+OR+all:%22Erdos+301%22&max_results=25',
+ 'papers':'https://api.openalex.org/works?search=Erdos%20301%20reciprocal%20sets&per_page=20',
+ 'trure':'https://trureturing.org/',
+ 'authors':'https://mathweb.ucsd.edu/~ronspubs/',
+ 'principia':'https://raw.githubusercontent.com/PrincipiaMathOrg/math-solutions/main/README.md',
+ 'dp':'https://raw.githubusercontent.com/donalddellapietra/erdos-301-proof/main/README.md',
+ 'rj':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/src/data/research/erdos-301.json'
+}
+for i,q in enumerate(['"Erdős 301" OR "Erdos 301" OR "Erdős Problem 301" OR "Erdos Problem 301"','"unit-fraction-free" OR "unit fraction free sets" OR "reciprocal sum-free"','"Della Pietra" AND "reciprocals"','"A390394" OR "divisor blocks" OR "reciprocal-sum-free"','prefix:10.83295 AND ("unit fractions" OR "301" OR "unit-fraction-free")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+def fetch(kv):
+ k,u=kv
+ try:
+  p=pathlib.Path(k)
+  if not p.exists():
+   req=urllib.request.Request(u,headers={'User-Agent':'math-literature-review/1.0'})
+   with urllib.request.urlopen(req,timeout=24) as r:
+    data=r.read(15000000)
+   p.write_bytes(data)
+  print(k,p.stat().st_size,flush=True)
+  if k=='oa':
+   wid=json.loads(p.read_bytes())['id'].split('/')[-1]
+   fetch(('oacite','https://api.openalex.org/works?filter=cites:'+wid+'&per_page=200'))
+ except Exception as e: print(k,str(e)[:105],flush=True)
+fns={
+ "dp-new":"https://api.datacite.org/dois/10.5281/zenodo.25091391",
+ "oacite":"https://api.openalex.org/works?filter=cites:"+json.loads(pathlib.Path('oa').read_bytes())['id'].split('/')[-1]+"&per_page=200",
+ "ss":"https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02945/citations?fields=title,externalIds,publicationDate,abstract&limit=1000",
+ "new-wang":"https://api.openalex.org/works/https://doi.org/10.5281/zenodo.20404609",
+ "new-explicit":"https://hexagonmath.org/api/v1/works?q=reciprocal-sum-free&per_page=100",
+ "new-trees":"https://api.datacite.org/dois?query=%22compatible%20splits%22%20AND%20%22reciprocal%22",
+ "new-recips":"https://api.datacite.org/dois?query=%22reciprocal%20relations%22%20AND%20%22density%22",
+ "new-laminar":"https://api.datacite.org/dois?query=%22unit%20fractions%22%20AND%20%22laminar%22",
+ "new-holder":"https://www.erdosproblemaday.com/submission/bt5932"}
+with concurrent.futures.ThreadPoolExecutor(3) as ex:list(ex.map(fetch,fns.items()))
+
+===== prior/sources.py =====
+import concurrent.futures, urllib.parse, urllib.request, json, time, re, pathlib
+fns={
+ 'page':'https://www.erdosproblems.com/301',
+ 'forum':'https://www.erdosproblems.com/forum/thread/301',
+ 'claims':'https://www.erdosproblems.com/forum/thread/301/proof-claims',
+ 'wiki':'https://erdosproblems.ai/wiki/problems/unit_fractions/E0301',
+ 'ulam.pdf':'https://www.ulam.ai/research/erdos301.pdf',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/301.lean',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'hexagon':'https://hexagonmath.org/api/v1/works?q=Erdos%20301&per_page=100',
+ 'hexagon2':'https://hexagonmath.org/api/v1/works?q=unit%20fraction%20free&per_page=100',
+ 'palomar':'https://data.palomar-registry.org/api/v1/results?q=Erdos%20301',
+ 'palomar2':'https://data.palomar-registry.org/api/v1/results?q=unit%20fraction%20free',
+ 'mathdiscoveries':'https://mathdiscoveries.org/',
+ 'aixiv':'https://aixiv.online/',
+ 'problemaday':'https://www.erdosproblemaday.com/report/301',
+ 'oeis':'https://oeis.org/A390394',
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02945/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2610.02945',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22unit-fraction-free%22+OR+all:%22Erdos+301%22&max_results=25',
+ 'papers':'https://api.openalex.org/works?search=Erdos%20301%20reciprocal%20sets&per_page=20',
+ 'trure':'https://trureturing.org/',
+ 'authors':'https://mathweb.ucsd.edu/~ronspubs/',
+ 'principia':'https://raw.githubusercontent.com/PrincipiaMathOrg/math-solutions/main/README.md',
+ 'dp':'https://raw.githubusercontent.com/donalddellapietra/erdos-301-proof/main/README.md',
+ 'rj':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/src/data/research/erdos-301.json'
+}
+for i,q in enumerate(['"Erdős 301" OR "Erdos 301" OR "Erdős Problem 301" OR "Erdos Problem 301"','"unit-fraction-free" OR "unit fraction free sets" OR "reciprocal sum-free"','"Della Pietra" AND "reciprocals"','"A390394" OR "divisor blocks" OR "reciprocal-sum-free"','prefix:10.83295 AND ("unit fractions" OR "301" OR "unit-fraction-free")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+def fetch(kv):
+ k,u=kv
+ try:
+  p=pathlib.Path(k)
+  if not p.exists():
+   req=urllib.request.Request(u,headers={'User-Agent':'math-literature-review/1.0'})
+   with urllib.request.urlopen(req,timeout=24) as r:
+    data=r.read(15000000)
+   p.write_bytes(data)
+  print(k,p.stat().st_size,flush=True)
+  if k=='oa':
+   wid=json.loads(p.read_bytes())['id'].split('/')[-1]
+   fetch(('oacite','https://api.openalex.org/works?filter=cites:'+wid+'&per_page=200'))
+ except Exception as e: print(k,str(e)[:105],flush=True)
+with concurrent.futures.ThreadPoolExecutor(4) as ex:list(ex.map(fetch,fns.items()))
+
+===== prior1204/add1204.py =====
+import pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+fns={}
+for k in ['2010.01211','1407.4897']:
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,externalIds,abstract&limit=1000'
+ fns['open'+k]='https://api.opencitations.net/index/v2/citations/doi:10.48550/arXiv.'+k
+fns['mathbases']='https://mathbases.org/d/narrow-admissible-tuples'
+fns['nat']='https://raw.githubusercontent.com/Thinkpool-Labs/narrow-admissible-tuples/HEAD/README.md'
+fns['lb']='https://raw.githubusercontent.com/laughingbear/erdos-1204-lean/HEAD/README.md'
+fns['lt1']='https://lefttosolve.com/p/Erdos1204.erdos_1204.parts.i'
+fns['iwss']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa-29-1-69-95/citations?fields=title,externalIds,abstract&limit=1000'
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+
+===== prior1204/get.py =====
+import pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+exec(base[base.index('fns={'):base.index('for i,q in enumerate(')])
+for name in ['oeis','dp','ss','oa','papers','rj']:del fns[name]
+fns={k:v.replace('301','1204').replace('unit_fractions','primes').replace('unit%20fraction%20free','admissible%20tuples').replace('unit-fraction-free','admissible%20tuples')for k,v in fns.items()}
+fns['aix1204']='https://aixiv.online/problems/erdos-1204'
+fns['rj1204']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/src/data/proofs/erdos-1204/meta.json'
+fns['rjB']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/proofs/Proofs/Erdos1204B.lean'
+fns['rjProb']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/proofs/Proofs/Erdos1204Problem.lean'
+fns['wikiunsolved']='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics'
+fns['lt']='https://lefttosolve.com/p/Erdos1204.erdos_1204'
+fns['oeis']='https://oeis.org/A008407'
+fns['hexp']='https://hexagonmath.org/api/v1/works?q=Erd%C5%91s%20Problem%201204&per_page=100'
+fns['hex2']='https://hexagonmath.org/api/v1/works?q=diameter%20of%20admissible&per_page=100'
+fns['hex3']='https://hexagonmath.org/api/v1/works?q=half-dimensional%20sieve&per_page=100'
+fns['tr']='https://arxiv.org/search/?query=admissible+tuples&searchtype=all&order=-announced_date_first&size=50'
+for k in ['2010.01211','1407.4897','1402.4862','2006.01094','1907.11649']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+for j,q in enumerate(['"Erdős 1204"','"Erdos 1204"','"Erdős Problem 1204"','"Erdos Problem 1204"','"admissible tuples" AND "diameter"','"admissible k-tuples"','"Hensley" AND "Richards" AND "primes"','"Erdős" AND "Elliott" AND "admissible"','"half-dimensional sieve"','"half dimensional sieve"','"Sieving intervals" AND "Siegel"','"admissible sets" AND "Erdős" AND "primes"','prefix:10.83295 AND "admissible" AND "prime"','"prime tuples" AND "diameter"','"minimal diameter" AND "admissible"','"admissible sequences" AND "Elliott"','"admissible" AND "Hensley" AND "Richards"','"two-colour" AND "sieves"','"prime covering" AND "admissible"','"Graham" AND "sieve" AND "prime covering"']):
+ fns['d'+str(j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== prior1204/gh.graphql =====
+query{
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 1204\" OR \"Erdős problem 1204\" OR \"admissible tuples\" OR \"Hensley\" OR \"admissible k-tuples\" in:title,body,comments",type:ISSUE,first:55){...data}
+ oa:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos1204\" OR \"ErdosProblems/1204\" OR \"prime tuple diameter\" OR \"Erdős problem 1204\" OR \"admissible k-tuples\" OR \"Erdős 1204\"",type:ISSUE,first:85){...data}
+ more:search(query:"\"Erdos1204\" OR \"Erdős 1204\" OR \"Erdos 1204\" OR \"admissible tuple diameter\" OR \"Erdos #1204\" OR \"Erdős Problem 1204\" in:title",type:ISSUE,first:65){...data}
+ repo:search(query:"erdos-1204 OR \"erdős 1204\" OR \"admissible k-tuples\" OR \"narrow admissible\"",type:REPOSITORY,first:45){repositoryCount nodes{...on Repository{nameWithOwner description pushedAt}}}
+}
+fragment data on SearchResultItemConnection{issueCount nodes{...on Issue{title url state} ... on PullRequest{title url state}}}
+
+===== prior168/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 168\" OR \"Erdős #168\" OR \"Witsenhausen\" OR \"A386439\" OR \"2612.11149\" OR \"density of sets without\"",type:ISSUE,first:75){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:1362){title state updatedAt comments(first:90){nodes{url bodyText}}}}
+ f:search(query:"\"2612.11149\" OR \"Erdos168\" OR \"A386439\" OR \"Erdos_168\" OR \"Erdos 168\" in:title,body",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 168\" OR \"Erdos #168\" OR \"Erdos168\" OR \"Erdos_168\" OR \"2612.11149\" OR \"Witsenhausen\"",type:ISSUE,first:55){...data}
+ r:search(query:"\"Erdos 168\" OR \"Erdős-168\" OR \"Erdos168\" OR \"A386439\" OR \"2612.11149\"",type:REPOSITORY,first:32){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior168/sources.py =====
+from pathlib import Path
+text=Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','168').replace('E0295','E0168').replace('unit_fractions','additive_combinatorics').replace('A192881','A386439').replace('math/9904181','2612.11149').replace('minimum length unit fractions','density+of+sets+without').replace('Egyptian%20fractions','Witsenhausen'))
+fns={k:v for k,v in fns.items() if k not in ('tien.pdf','tien','short','es','es71','d1','d2','papers')}
+fns.update({'paper.pdf':'https://arxiv.org/pdf/2612.11149','arc':'https://arxiv.org/abs/2612.11149','author':'https://raw.githubusercontent.com/daizisheng/erdos-168/main/README.md','ax2':'https://aixiv.online/problems/erdos-168','day':'https://www.erdosproblemaday.com/day/168-smooth-prefix-frontier','mathprog':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0168/','unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','papers':'https://api.openalex.org/works?search=3-smooth%20extremal%20density%20Witsenhausen&per_page=100','oma':'https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/proofs/Erdos168.erdos_168.parts.ii.R1.H1.lean'})
+for i,q in enumerate(['"Erdős 168" OR "Erdos 168" OR "Erdős Problem 168" OR "Erdos Problem 168"','"Witsenhausen" AND "density"','"Density of sets without"','"A386439" OR "2612.11149"','prefix:10.83295 AND ("Erdos 168" OR "Erdos #168" OR "density of sets" OR "Witsenhausen")','"Irrationality" AND "3-smooth"','"Spencer" AND "sparse sets hitting"']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':90})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))
+
+===== prior195/follow.py =====
+import re, json, pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+fns={'roma':'https://raw.githubusercontent.com/Roma-Shem/erdos-195-partial-results/HEAD/README.md','kk':'https://hexagonmath.org/api/v1/works/2611.00785v1/source','aden':'https://s-adenwalla.github.io/','positive':'https://arxiv.org/abs/2609.12780','signed':'https://arxiv.org/abs/2609.13350','vib':'https://raw.githubusercontent.com/vibemathing/problem-um-ep-195-erd-s-problem-195-edcbdaad/HEAD/README.md','2608.12604.pdf':'https://arxiv.org/pdf/2608.12604','h3':'https://hexagonmath.org/api/v1/works?q=progressions&per_page=100','h4':'https://hexagonmath.org/api/v1/works?q=permutations&per_page=100','claim1':'https://www.erdosproblems.com/195','act':'https://erdosproblems.ai/wiki/problems/additive_combinatorics/E0195','proofreg':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0195/'}
+for k in ['gy','published','2609.12780','2609.13350','2211.04451']:
+ w=json.loads(pathlib.Path('oa'+k).read_text())['id'].split('/')[-1]
+ fns['oa'+k+'cite']='https://api.openalex.org/works?filter=cites:'+w+'&per_page=100&select=id,title,abstract_inverted_index'
+for j,q in enumerate(['"permutations" AND "Adenwalla"','"Kohlmeyer" AND "4AP"','"permutations" AND "Erdős and Graham"','"permutation" AND "avoiding four-term"','"permutation" AND "integers" AND "4AP"','creators.name:Kruer','creators.name:Adenwalla AND "permutations"','"Davis" AND "Entringer" AND "Simmons"']):
+ fns['d'+str(13+j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+
+===== prior195/get.py =====
+from pathlib import Path
+import urllib.parse
+base=Path('../prior/sources.py').read_text()
+prior=base[base.index('fns={'):base.index('for i,q in enumerate(')]
+exec(prior)
+for name in ['oeis','dp','ss','oa','rj','papers']:
+ del fns[name]
+fns={k:v.replace('301','195').replace('unit_fractions','additive_combinatorics').replace('unit%20fraction%20free','monotone%20arithmetic%20progressions').replace('unit-fraction-free','monotone%20progressions')for k,v in fns.items()}
+for k in ['2211.04451','2609.12780','2609.13350','2302.09662','1004.1740']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+fns['source1.pdf']='https://fanchung.ucsd.edu/ron/papers/77_06_no_long_aps.pdf'
+fns['source2.pdf']='https://matwbn.icm.edu.pl/ksiazki/aa/aa34/aa3417.pdf'
+fns['alex.tex']='https://raw.githubusercontent.com/Alex-lop/erdos-195-197-paper/HEAD/erdos-195-197.tex'
+fns['alex2']='https://raw.githubusercontent.com/Alex-lop/erdos-195-odd-difference/HEAD/README.md'
+fns['alex3']='https://raw.githubusercontent.com/Alex-lop/erdos-195-valuation-bands/HEAD/README.md'
+fns['oapublished']='https://api.openalex.org/works/https://doi.org/10.1016/j.disc.2024.114183'
+fns['sspublished']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2024.114183/citations?fields=title,abstract,publicationDate&limit=1000'
+fns['oagy']='https://api.openalex.org/works/https://doi.org/10.4064/aa-34-1-81-90'
+fns['ssgy']='https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa-34-1-81-90/citations?fields=title,abstract,publicationDate&limit=1000'
+fns['aix195']='https://aixiv.online/problems/erdos-195'
+fns['rj195']='https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/src/data/proofs/erdos-195/meta.json'
+fns['ax195']='https://arxiv.org/search/?query=%22monotone+arithmetic+progressions%22&searchtype=all&order=-announced_date_first&size=50'
+fns['ag3']='https://api.openalex.org/works?search=avoiding%20monotone%20arithmetic%20progressions&per_page=25'
+fns['wikiunsolved']='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics'
+for j,q in enumerate(['"Erdős 195"','"Erdos 195"','"Erdős Problem 195"','"Erdos Problem 195"','"monotone arithmetic progressions"','"permutation" AND "signed integers"','"monotone progressions" AND "permutation"','"Erdős" AND "four-term progressions"','creators.name:Adenwalla','"4-AP-free permutation"','"permutation of the integers"','"Kohlmeyer" AND "progressions"','prefix:10.83295 AND "permutations"']):
+ fns['d'+str(j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== prior195/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"monotone progression\" OR \"Erdős 195\" OR \"Erdős #195\" OR \"Adenwalla\" OR \"signed four-term\"",type:ISSUE,first:45){...data}
+ oa:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"monotone arithmetic progressions\" OR \"Erdos195\" OR \"ErdosProblems/195\" OR \"Adenwalla\" OR \"Erdős problem 195\"",type:ISSUE,first:90){...data}
+ more:search(query:"\"Erdos195\" in:title OR \"Erdős 195\" in:title OR \"Erdos 195\" in:title OR \"monotone arithmetic progressions\" in:title OR \"Erdos #195\" in:title",type:ISSUE,first:75){...data}
+ repo:search(query:"erdos-195 OR \"erdős 195\" OR \"monotone progressions\" OR \"4-AP-free\"",type:REPOSITORY,first:40){repositoryCount nodes{...on Repository{nameWithOwner description pushedAt}}}
+ pr:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:810){title state updatedAt comments(last:9){totalCount nodes{bodyText createdAt}}}}
+ fc:repository(owner:"google-deepmind",name:"formal-conjectures"){object(expression:"HEAD:FormalConjectures/ErdosProblems/195.lean"){...on Blob{text}}}
+}
+fragment data on SearchResultItemConnection{issueCount nodes{...on Issue{title url state} ... on PullRequest{title url state}}}
+
+===== prior195/scan.py =====
+import pymupdf as fitz, pathlib, urllib.request, os,subprocess,sys
+for f in ['79_09_combinatorial_number_theory','80_11_number_theory']:
+ dest=pathlib.Path(f+'.pdf')
+ for url in ['https://fanchung.ucsd.edu/ron/papers/','https://mathweb.ucsd.edu/~ronspubs/']:
+  if dest.exists():break
+  try:
+   data=urllib.request.urlopen(url+dest.name,timeout=40).read()
+   if data.startswith(b'%PDF'):
+    dest.write_bytes(data)
+    print(url+dest.name)
+  except Exception as e:print(e)
+ if not dest.exists():continue
+ doc=fitz.open(dest)
+ print(f,len(doc),sum(len(p.get_text()) for p in doc),flush=True)
+os.environ['OMP_THREAD_LIMIT']='1'
+for f in ['79_09_combinatorial_number_theory','80_11_number_theory']:
+ dest=pathlib.Path(f+'.pdf')
+ if not dest.exists():continue
+ for i,p in enumerate(fitz.open(dest)):
+  if i>49 and f.startswith('80'):break
+  s=p.get_text()
+  if len(s)<50:
+   s=subprocess.run(['tesseract','stdin','stdout','-l','eng'],input=p.get_pixmap(dpi=154,colorspace=fitz.csGRAY).tobytes('png'),stdout=subprocess.PIPE,stderr=subprocess.DEVNULL).stdout.decode()
+  pathlib.Path(f+'-%02d.txt'%i).write_text(s)
+  if 'permut' in s.lower():print(f,i,[v for v in s.splitlines() if 'permut' in v.lower()][:2],flush=True)
+
+===== prior220/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Althofer\" OR \"Althöfer\" OR \"Stochastic Collatz\" OR \"1503.03658\"",type:ISSUE,first:55){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:220){title state updatedAt comments(last:4){nodes{url bodyText}}}}
+ f:search(query:"\"randomized Collatz\" OR \"stochastic Collatz\" OR \"Althöfer\" OR \"random sign Collatz\" in:title",type:ISSUE,first:80){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Althöfer\" OR \"Althofer\" OR \"randomized Collatz\" OR \"stochastic Collatz\" OR \"1503.03658\"",type:ISSUE,first:45){...data}
+ r:search(query:"\"Althöfer\" OR \"Althofer\" OR \"Stochastic Collatz\" OR \"random Collatz\" OR \"randomized collatz\"",type:REPOSITORY,first:35){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior220/sources.py =====
+import pathlib,urllib.parse
+text=pathlib.Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','220').replace('E0295','E0220').replace('math/9904181','1503.03658').replace('minimum length unit fractions','randomized+collatz').replace('unit_fractions','graph_theory').replace('Egyptian%20fractions','Collatz'))
+fns={k:v for k,v in fns.items() if k not in ['page','forum','claims','wiki','ulam.pdf','formal','rj','problemaday','hexagon','palomar','tien.pdf','tien','es','es71','oeish','oeis','d1','d2','short','authors']}
+fns.update({
+'prize':'https://althofer.de/collatz-prizes.html',
+'home':'https://althofer.de/',
+'paper.pdf':'https://arxiv.org/pdf/1503.03658',
+'arc':'https://arxiv.org/abs/1503.03658',
+'deep':'https://raw.githubusercontent.com/1337isnot1337/solved-conjectures/40a16837a082861ff01fd298eca79215671cfdaa/research/althofer-stochastic-collatz/deep-return.md',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+'hex3':'https://hexagonmath.org/api/v1/works?q=Althofer&per_page=80',
+'pal3':'https://data.palomar-registry.org/api/v1/results?q=Althofer',
+'papers':'https://api.openalex.org/works?search=randomized%20Collatz%20stochastic&per_page=85',
+'wiki':'https://en.wikipedia.org/wiki/Collatz_conjecture',
+'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/Wikipedia/CollatzConjecture.lean'})
+for i,q in enumerate(['"Althöfer" AND "Collatz"','"stochastic Collatz" OR "randomized version of the Collatz" OR "randomised Collatz"','"random sign" AND "Collatz"','"random Collatz" OR "probabilistic Collatz"','prefix:10.83295 AND "Collatz"','"Althofer" AND "Collatz"','"Collatz" AND "almost sure"','"3n±1" AND "Collatz"']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':65})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))
+
+===== prior229/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Shallit\" OR \"ACCEPTS-INTEGER\" OR \"divisibility in automata\" OR \"1702.01394\"",type:ISSUE,first:80){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:229){title state updatedAt comments(last:6){nodes{url bodyText}}}}
+ f:search(query:"\"ACCEPTS-INTEGER\" \"Shallit\" OR \"divisibility in automata\" OR \"Shallit 14\" OR \"undecidability and finite automata\"",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"1702.01394\" OR \"ACCEPTS-INTEGER\" OR \"Shallit 14\" OR \"automatic sets of rational numbers\"",type:ISSUE,first:35){...data}
+ r:search(query:"\"Shallit\" \"divisibility\" OR \"divisibility automata\" OR \"automatic sets of rational numbers\" OR \"ACCEPTS-INTEGER\" Shallit",type:REPOSITORY,first:30){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior229/sources.py =====
+import pathlib,urllib.parse
+text=pathlib.Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','220').replace('E0295','E0220').replace('math/9904181','1702.01394').replace('minimum length unit fractions','automatic+sets+rational+numbers').replace('unit_fractions','graph_theory').replace('Egyptian%20fractions','ACCEPTS-INTEGER'))
+fns={k:v for k,v in fns.items() if k not in ['page','forum','claims','wiki','ulam.pdf','formal','rj','problemaday','hexagon','palomar','tien.pdf','tien','es','es71','oeish','oeis','d1','d2','short','authors']}
+fns.update({
+'fields.pdf':'https://cs.uwaterloo.ca/~shallit/Fields/shallit.pdf',
+'bc4.pdf':'https://cs.uwaterloo.ca/~shallit/Talks/bc4.pdf',
+'paper.pdf':'https://arxiv.org/pdf/1702.01394',
+'rowland.pdf':'https://arxiv.org/pdf/1110.2382',
+'journal.pdf':'https://joerg.endrullis.de/assets/papers/automata-undecidability-2017.pdf',
+'home':'https://cs.uwaterloo.ca/~shallit/talks.html',
+'works':'https://cs.uwaterloo.ca/~shallit/papers.html',
+'author':'https://ericrowland.github.io/papers.html',
+'arc':'https://arxiv.org/abs/1702.01394',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+'hex3':'https://hexagonmath.org/api/v1/works?q=Shallit&per_page=95',
+'pal3':'https://data.palomar-registry.org/api/v1/results?q=Shallit',
+'papers':'https://api.openalex.org/works?search=automatic%20sets%20of%20rational%20numbers&per_page=55',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22ACCEPTS-INTEGER%22+OR+all:%22Automatic+sets+of+rational+numbers%22&max_results=50'})
+for i,q in enumerate(['"ACCEPTS-INTEGER"','"Shallit" AND ("divisibility" OR "integer quotient" OR "ACCEPTS-INTEGER")','"automatic sets of rational numbers" OR "automatic subsets of rational numbers"','"Undecidability and finite automata" OR "decidability of divisibility"','prefix:10.83295 AND "Shallit"','"divisibility" AND ("regular language" OR "finite automata")','"automatic" AND ("Shallit" AND "Rowland")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':85})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))
+
+===== prior25/fetchguide.py =====
+import urllib.request,urllib.parse,concurrent.futures,re,html,pathlib,time,sys
+Path=pathlib.Path
+def clean(s):
+ from bs4 import BeautifulSoup
+ b=BeautifulSoup(s,'lxml')
+ for k in b.select("span.katex"):
+  a=k.find("annotation")
+  k.replace_with(a.get_text() if a else "")
+ for t in b.select("script,style,nav,svg"):t.decompose()
+ return '\n'.join(l.strip() for l in b.get_text().splitlines() if l.strip())
+def get(tag):
+ if tag=='guide':file=Path('guide')
+ else:
+  file=Path('library')/(tag+'.html')
+  if not file.exists():
+   try:
+    time.sleep(0.4)
+    url='https://erdosproblems.ai/wiki/research/erdos_25/'+tag
+    req=urllib.request.Request(url,headers={'User-Agent':'math-literature-review/1.0'})
+    with urllib.request.urlopen(req,timeout=25) as r:data=r.read(9000000)
+    file.parent.mkdir(exist_ok=True,parents=True);file.write_bytes(data)
+   except Exception as e:
+    print(tag,str(e)[:88]);return
+ text=clean(file.read_text())
+ file.with_suffix('.txt').write_text(text)
+ print(tag,len(text),flush=True)
+if __name__=='__main__':
+ with concurrent.futures.ThreadPoolExecutor(2) as ex:list(ex.map(get,sys.argv[1:]))
+
+===== prior25/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 25\" OR \"Erdős #25\" OR \"Chojecki\" OR \"truncated congruence\" OR \"delayed congruences\" OR \"Erdős #486\"",type:ISSUE,first:75){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:934){title state updatedAt comments(first:90){nodes{url bodyText}}}pullRequest(number:1464){state headRefOid comments(last:5){nodes{url bodyText}}}}
+ f:search(query:"\"Erdos_25\" OR \"Erdos25\" OR \"delayed congruences\" OR \"truncated congruence sieves\" in:title,body",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 25\" OR \"Erdos #25\" OR \"Erdos25\" OR \"Erdos_25\" OR \"Chojecki\" OR \"truncated congruence\"",type:ISSUE,first:55){...data}
+ r:search(query:"\"Erdos 25\" OR \"Erdős-25\" OR \"Erdos25\" OR \"truncated congruences\" OR \"delayed congruences\"",type:REPOSITORY,first:32){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior25/more.py =====
+from pathlib import Path
+s=Path('../prior295/sources.py').read_text()
+exec(s[:s.index('fns=')])
+fns={'er95.pdf':'https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0','er95':'https://revistas.usp.br/resenhasimeusp/en/article/view/74798','plasma':'https://erdosproblems.ai/wiki/problems/integer_sequences/E0025/claims/2026_10_19_plasma_ai','claimwang':'https://erdosproblems.ai/wiki/problems/divisors/E0486/claims/2026_07_16_wang','ar26.pdf':'https://arxiv.org/pdf/2602.24031','oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2602.24031','ss26':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2602.24031/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','oa95':'https://api.openalex.org/works?search=some+of+my+favourite+problems+in+number+theory+combinatorics+and+geometry&per_page=2','ss95':'https://api.semanticscholar.org/graph/v1/paper/search/match?query=some+of+my+favourite+problems+in+number+theory+combinatorics+and+geometry&fields=title,citations.title,citations.abstract'}
+for i,t in enumerate(['"logarithmic density" AND "sieve"','"truncated congruence sieves"','creators.name:Chojecki AND congruences','creators.name:Wang AND "Erdos Problem 486"','"Erdős Problem #25"','prefix:10.83295 AND density','"size-dependent congruences"','"delayed sieve"']):
+ fns['dc'+str(i+6)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':t,'page[size]':75})
+for i,t in enumerate(['truncated congruence','logarithmic density','Problem 25','singleton congruence']):
+ fns['hx'+str(i)]='https://hexagonmath.org/api/v1/works?'+urllib.parse.urlencode({'q':t,'per_page':100})
+ fns['pa'+str(i)]='https://data.palomar-registry.org/api/v1/results?'+urllib.parse.urlencode({'q':t})
+exec(s[s.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))
+
+===== prior25/sources.py =====
+from pathlib import Path
+text=Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','25').replace('E025','E0025').replace('unit_fractions','integer_sequences').replace('minimum length unit fractions','truncated+congruence+sieves').replace('Egyptian%20fractions','delayed%20congruences'))
+fns={k:v for k,v in fns.items() if k not in ('tien.pdf','tien','short','es','es71','d1','d2','papers','oeis','oeish','ss','oa')}
+fns.update({'486':'https://www.erdosproblems.com/486','wang':'https://api.github.com/repos/ShouqiaoW/erdos/contents/486','ax2':'https://aixiv.online/problems/erdos-25','theorem':'https://theoremdb.org/records/R1222/','mathprog':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0025/','unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','papers':'https://api.openalex.org/works?search=logarithmic%20density%20truncated%20congruence%20sieves&per_page=50','oa':'https://api.openalex.org/works?search=truncated%20congruence%20sieves%20chojecki&per_page=20','ss':'https://api.semanticscholar.org/graph/v1/paper/search?query=truncated%20congruence%20sieves&fields=title,citations.title,citations.abstract&limit=8','structured':'https://erdosproblems.ai/wiki/research/erdos_25/structured_residues','oma':'https://lefttosolve.com/p/Erdos25.erdos_25','repo':'https://raw.githubusercontent.com/daedalus/alphaproof-nexus/main/README.md','1957.pdf':'https://combinatorica.hu/~p_erdos/1957-05.pdf','1961.pdf':'https://renyi.hu/~p_erdos/1961-22.pdf','1971.pdf':'https://www.renyi.hu/~p_erdos/1971-23.pdf','claim486':'https://isitsolved.com/journal/2612.00841/erdos-486-survivors-of-delayed-congruences-need-not-have'})
+for i,q in enumerate(['"Erdős 25" OR "Erdos 25" OR "Erdős Problem 25" OR "Erdos Problem 25"','"logarithmic density" AND "congruences"','"truncated congruence" OR "delayed congruences"','"Chojecki" AND "sieves"','prefix:10.83295 AND ("Erdos 25" OR "Erdos #25" OR "logarithmic density" OR "congruence sieve")','"Erdos 486" OR "Erdos Problem 486" OR "Shouqiao Wang" AND "congruences"']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':95})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)').replace("k in ('oa','d1')","k=='d1'"))
+
+===== prior295/audit2.graphql =====
+query {
+ project:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:237){title state bodyText comments(last:6){totalCount nodes{bodyText createdAt}}}}
+ formal:repository(owner:"google-deepmind",name:"formal-conjectures"){pullRequest(number:8606){state bodyText comments(last:3){nodes{bodyText}}}}
+ oma: repository(owner:"lefttosolve2",name:"open-math-agents"){
+ part1:pullRequest(number:183200){title state bodyText}
+ part2:pullRequest(number:230330){title state bodyText}
+ part3:pullRequest(number:173057){title state bodyText}
+ part4:pullRequest(number:243579){title state bodyText}
+ }
+ more:search(query:"\"Erdos295.erdos_295\" in:title OR \"Erdos 295\" in:title OR \"Erdős 295\" in:title",type:ISSUE,first:80){issueCount nodes{... on PullRequest{title url} ... on Issue{title url}}}
+}
+
+===== prior295/cite.py =====
+from pathlib import Path
+base=Path('sources.py').read_text()
+fns={'oa71c2':'https://api.openalex.org/works?filter=cites:W4206625565&select=title,abstract_inverted_index,doi&per_page=20',
+'oa71c3':'https://api.opencitations.net/index/v2/citations/doi:10.2307/2317539',
+'branchp':'https://raw.githubusercontent.com/oakplank/mathematics/HEAD/erdos/295/successive-cutoffs/step-frequencies.pdf',
+'arxivsite':'https://arxiv.org/search/?query=%22Egyptian+fractions%22&searchtype=all&source=header',
+'val':'https://api.datacite.org/dois?query=prefix:10.83295%20AND%20%22Egyptian%20fractions%22&page%5Bsize%5D=70',
+'tsite':'https://trureturing.org/research/'}
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+
+===== prior295/factorlit.py =====
+from pathlib import Path
+base=Path('sources.py').read_text()
+fns={'factor3.pdf':'https://arxiv.org/pdf/2601.00910','factor1.pdf':'https://arxiv.org/pdf/1805.05123','saturation.md':'https://raw.githubusercontent.com/oakplank/mathematics/HEAD/erdos/295/harmonic-crossing/saturation-range.md'}
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+import pymupdf as f
+for k in ('factor1.pdf','factor3.pdf'):
+ if Path(k).exists():Path(k+'.txt').write_text('\n'.join(p.get_text() for p in f.open(k)))
+
+===== prior295/getmore.py =====
+from pathlib import Path
+base=Path('sources.py').read_text()
+pre=base[:base.index('fns={')]
+post=base[base.index('def fetch'):]
+fns={'chen':'https://raw.githubusercontent.com/chenyaso12/erdos-295-exceptional-sets/HEAD/README.md','sod':'https://raw.githubusercontent.com/Sodelin/Egyptian-Fractions-Erdos-295/HEAD/README.md','vibe':'https://raw.githubusercontent.com/vibemathing/problem-um-ep-295-erd-s-problem-295-1c0b857b/HEAD/README.md','rjmeta':'https://raw.githubusercontent.com/rjwalters/lean-genius/HEAD/src/data/proofs/erdos-295/meta.json','ax2':'https://export.arxiv.org/api/query?search_query=all:%22Egyptian%20fractions%22+OR+all:%22Erdos%20295%22&max_results=90&sortBy=submittedDate&sortOrder=descending','s1':'https://api.openalex.org/works?search=Representation%20of%201%20by%20Egyptian%20Fractions&filter=publication_year:1971','oeish2':'https://oeis.org/history?seq=A192881','gsc':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0295/'}
+exec(pre+post)
+
+===== prior295/gh_batch.graphql =====
+query {
+  local: search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 295\" OR \"unit-fraction length\" OR \"Erdos 295\" OR \"Erdős #295\" OR \"minimum-length\" OR \"shortest Egyptian\"", type:ISSUE,first:40){...data}
+  all: search(query:"\"erdos295\" OR \"A192881\" OR \"minimum-length unit-fraction\" OR \"nearly shortest Egyptian\" OR \"Erdős Problem 295\"", type:ISSUE,first:80){...data}
+  others: search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 295\" OR \"Erdős 295\" OR \"ErdosProblems/295\" OR \"Erdős Problem 295\" OR \"Egyptian fractions\"",type:ISSUE,first:65){...data}
+  repos: search(query:"erdos-295 OR \"erdős 295\" OR \"shortest Egyptian\"", type:REPOSITORY,first:15){nodes{... on Repository{nameWithOwner pushedAt description}}}
+  project:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:811){title state updatedAt comments(last:8){totalCount nodes{bodyText url createdAt}}} defaultBranchRef{target{oid}}}
+  formal: repository(owner:"google-deepmind",name:"formal-conjectures"){defaultBranchRef{name} object(expression:"HEAD:FormalConjectures/ErdosProblems/295.lean"){... on Blob{text}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior295/morepaper.py =====
+from pathlib import Path
+from urllib.parse import quote
+base=Path('sources.py').read_text()
+fns={'br1.pdf':'https://raw.githubusercontent.com/oakplank/mathematics/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.pdf',
+'br2.pdf':'https://raw.githubusercontent.com/oakplank/mathematics/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/local-estimates.pdf',
+'ch1.tex':'https://raw.githubusercontent.com/chenyaso12/erdos-295-exceptional-sets/HEAD/erdos295_exceptional_sets.tex',
+'ch2.tex':'https://raw.githubusercontent.com/chenyaso12/erdos-295-exceptional-sets/HEAD/erdos295_exceptional_sets(2).tex',
+'oa71cite':'https://api.openalex.org/works?filter=cites:'+__import__('json').loads(Path('oa71').read_text())['id'].split('/')[-1]+'&per_page=200'}
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+import pymupdf as f
+for k in ('br1.pdf','br2.pdf'):
+ if Path(k).exists():Path(k+'.txt').write_text('\n'.join(p.get_text() for p in f.open(k)))
+
+===== prior295/needed.py =====
+from pathlib import Path
+base=Path('sources.py').read_text()
+fns={'bmd':'https://raw.githubusercontent.com/oakplank/mathematics/2ac71b59ffddd11fa4a8f5f0aeefa2cf9b39be32/erdos/295/typical-excess.md','saito.pdf':'https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2217-02.pdf','et.pdf':'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F477D0891318DC5B434FC2A7A6E4EA8/S1446788700000860a.pdf/notes-on-erdos-turan-inequality.pdf',
+'cohn.pdf':'https://arxiv.org/pdf/math/0601660','vc.pdf':'https://arxiv.org/pdf/2006.13930'}
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+import pymupdf as f
+for k in fns:
+ if Path(k).exists() and k.endswith('.pdf'):
+  with f.open(k) as pdf:
+   t='\n'.join(p.get_text() for p in pdf)
+   Path(k+'.txt').write_text(t)
+   print(k, [('p'+str(i+1)+': '+ln.strip()[:70]) for i,p in enumerate(pdf) for ln in p.get_text().splitlines() if any(term in ln.lower() for term in ['second derivat', 'second-deriv','erdős–tur','corput','erdos-tur','erdős-tur'])][:9])
+
+===== prior295/op.py =====
+from pathlib import Path
+base=Path('sources.py').read_text()
+url='https://runbolicarey.com/assets/downloads/On_the_largest_prime_factor_of_integers_in_short_intervals'
+fns={'baker.pdf':'https://mathdept.byu.edu/~baker/NumbersPrimeFactorII.pdf','lf1.pdf':url+'.pdf','lf2.pdf':url+'_II.pdf','lf4.pdf':url+'_IV.pdf','old.pdf':'https://matwbn.icm.edu.pl/ksiazki/aa/aa91/aa9137.pdf'}
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):])
+import pymupdf as f
+for k in fns:
+ if Path(k).exists():
+  s='\n'.join(p.get_text() for p in f.open(k))
+  Path(k+'.txt').write_text(s)
+  print(k, ' '.join(s.split())[:362])
+
+===== prior295/plus.py =====
+from pathlib import Path
+import urllib.parse
+base=Path('sources.py').read_text()
+fns={'ss71':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.2307/2317539/citations?fields=title,abstract&limit=1000',
+'oa71':'https://api.openalex.org/works/https://doi.org/10.2307/2317539',
+'branch':'https://erdosproblemaday.com/submission/6pv6gh',
+'papers2':'https://export.arxiv.org/api/query?search_query=all:%22Erdos%20295%22&max_results=20',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics'}
+for j,q in enumerate(['"Erdős 295"','"Erdos 295"','"Erdős Problem 295"','"Erdos Problem 295"','"Egyptian fractions" AND "minimum denominator"','"Erdos" AND "nearly shortest"','creators.name:Branch AND "Egyptian fractions"','"Egyptian fractions" AND "Straus"','"Erdős-Graham" AND "Egyptian fractions"']):
+ fns['j'+str(j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':70})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k=='oa71':").replace("('oacite'","('oa71cite'"))
+
+===== prior295/sources.py =====
+import concurrent.futures, urllib.parse, urllib.request, json, time, re, pathlib
+fns={
+ 'page':'https://www.erdosproblems.com/295',
+ 'forum':'https://www.erdosproblems.com/forum/thread/295',
+ 'claims':'https://www.erdosproblems.com/forum/thread/295/proof-claims',
+ 'wiki':'https://erdosproblems.ai/wiki/problems/unit_fractions/E0295',
+ 'ulam.pdf':'https://www.ulam.ai/research/erdos295.pdf',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/295.lean',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'hexagon':'https://hexagonmath.org/api/v1/works?q=Erdos%20295&per_page=100',
+ 'hexagon2':'https://hexagonmath.org/api/v1/works?q=Egyptian%20fractions&per_page=100',
+ 'palomar':'https://data.palomar-registry.org/api/v1/results?q=Erdos%20295',
+ 'palomar2':'https://data.palomar-registry.org/api/v1/results?q=Egyptian%20fractions',
+ 'mathdiscoveries':'https://mathdiscoveries.org/',
+ 'aixiv':'https://aixiv.online/',
+ 'problemaday':'https://www.erdosproblemaday.com/report/295',
+ 'oeis':'https://oeis.org/A192881',
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:math/9904181/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.math/9904181',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22minimum length unit fractions%22+OR+all:%22Erdos+295%22&max_results=25',
+ 'papers':'https://api.openalex.org/works?search=Erdos%20295%20Egyptian%20fractions&per_page=20',
+ 'trure':'https://trureturing.org/',
+ 'authors':'https://mathweb.ucsd.edu/~ronspubs/',
+ 'principia':'https://raw.githubusercontent.com/PrincipiaMathOrg/math-solutions/main/README.md',
+ 'tien.pdf':'https://raw.githubusercontent.com/tienxion/ai-erdos/main/erdos295_reviewed_lower_bounds.pdf',
+ 'tien':'https://raw.githubusercontent.com/tienxion/ai-erdos/main/README.md',
+ 'short':'https://raw.githubusercontent.com/openai/math/main/preprints/Short-Egyptian-fractions-September-25-2026/build/introduction.tex',
+ 'oeish':'https://oeis.org/A192881/history',
+ 'es':'https://www.renyi.hu/~p_erdos/1971-09.pdf',
+ 'es71':'https://www.renyi.hu/~p_erdos/1971-10.pdf',
+ 'd1':'https://api.openalex.org/works/https://doi.org/10.4064/aa99-2-1',
+ 'd2':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa99-2-1/citations?fields=title,abstract&limit=1000',
+
+ 'rj':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/src/data/research/erdos-295.json'
+}
+for i,q in enumerate(['"Erdős 295" OR "Erdos 295" OR "Erdős Problem 295" OR "Erdos Problem 295"','"minimum length unit fractions" OR "minimum length Egyptian fractions" OR "shortest Egyptian fractions"','"Erdos Straus" AND "reciprocals"','"A192881" OR "nearly shortest" OR "Egyptian fraction length"','prefix:10.83295 AND ("unit fractions" OR "295" OR "minimum length unit fractions")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+def fetch(kv):
+ k,u=kv
+ try:
+  p=pathlib.Path(k)
+  if not p.exists():
+   req=urllib.request.Request(u,headers={'User-Agent':'math-literature-review/1.0'})
+   with urllib.request.urlopen(req,timeout=24) as r:
+    data=r.read(15000000)
+   p.write_bytes(data)
+  print(k,p.stat().st_size,flush=True)
+  if k in ('oa','d1'):
+   wid=json.loads(p.read_bytes())['id'].split('/')[-1]
+   fetch((k+'cite','https://api.openalex.org/works?filter=cites:'+wid+'&per_page=200'))
+ except Exception as e: print(k,str(e)[:105],flush=True)
+with concurrent.futures.ThreadPoolExecutor(4) as ex:list(ex.map(fetch,fns.items()))
+
+===== prior312/sources.py =====
+import pathlib, re, urllib.parse, json
+text=pathlib.Path('../prior295/sources.py').read_text()
+exec(text[:text.index("for i,q in enumerate")].replace('295','312').replace('E0295','E0312').replace('math/9904181','2607.04157').replace('minimum length unit fractions','Approximating+1+by+Sums+of+Unit+Fractions'))
+fns={k:v for k,v in fns.items() if k not in ['tien.pdf','tien','es','es71','oeish','oeis','d1','d2','short','authors']}
+fns.update({
+'korsky.pdf':'https://arxiv.org/pdf/2607.04157',
+'korsky':'https://arxiv.org/abs/2607.04157',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+'oa2':'https://api.openalex.org/works?filter=cites:W7167607295&per_page=200',
+'community':'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml',
+'hex3':'https://hexagonmath.org/api/v1/works?q=Korsky&per_page=80',
+'pal3':'https://data.palomar-registry.org/api/v1/results?q=Korsky',
+'oma':'https://raw.githubusercontent.com/lefttosolve2/open-math-agents/main/proofs/Erdos312.erdos_312.R2.H1.lean'})
+for i,q in enumerate(['"Erdős 312" OR "Erdos 312" OR "Erdős Problem 312" OR "Erdos Problem 312"','"approximating 1 by sums" OR "2607.04157" OR "Korsky"','"Egyptian fractions" AND ("approximation" OR "multiset" OR "subsum")','"unit fractions" AND ("exponential" OR "multisets" OR "approximation")','prefix:10.83295 AND ("unit fractions" OR "312" OR "Korsky")']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':75})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))
+
+===== prior389/deeper/doit.py =====
+from pathlib import Path
+s=Path('../../prior295/sources.py').read_text()
+exec(s[:s.index('fns=')])
+fns={}
+for i,t in enumerate(['stable sets Hildebrand', 'consecutive smooth triples','well-distributed sequences','multiplicative functions spectrum','smooth numbers Type I','Poisson-Dirichlet','Bharadwaj Rodgers','McNamara Hildebrand']):
+ fns['d'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':' AND '.join(t.split()),'page[size]':55})
+ fns['h'+str(i)]='https://hexagonmath.org/api/v1/works?'+urllib.parse.urlencode({'q':t,'per_page':100})
+ fns['p'+str(i)]='https://data.palomar-registry.org/api/v1/results?'+urllib.parse.urlencode({'q':t})
+exec(s[s.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(2)').replace("k in ('oa','d1')","k=='none'"))
+
+===== prior389/deeper/recent.graphql =====
+query {
+ a:search(query:"repo:1337isnot1337/solved-conjectures \"Hildebrand\" OR \"well-distributed\" OR \"Poisson–Dirichlet\" OR \"Poisson-Dirichlet\" OR \"McNamara\" OR \"Bharadwaj\"",type:ISSUE,first:75){...data}
+ b:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Hildebrand\" OR \"well-distributed sequences\" OR \"Poisson–Dirichlet\" OR \"McNamara\" OR \"Poisson-Dirichlet\" OR \"Bharadwaj\"",type:ISSUE,first:70){...data}
+ c:search(query:"\"smooth blocks\" OR \"well-distributed sequences\" OR \"Poisson–Dirichlet\" OR \"Hildebrand stable sets\" OR \"stable sets Hildebrand\"",type:REPOSITORY,first:35){nodes{... on Repository{nameWithOwner description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior389/extra.py =====
+from pathlib import Path
+s=Path('../prior295/sources.py').read_text()
+exec(s[:s.index('fns=')])
+fns={'trure-proj':'https://api.github.com/repos/the-omega-institute/trureturing/git/trees/dev?recursive=1','trure-main':'https://api.github.com/repos/the-omega-institute/trureturing/git/trees/HEAD?recursive=1','principia-tree':'https://api.github.com/repos/PrincipiaMathOrg/math-solutions/git/trees/HEAD?recursive=1','lee-tree':'https://api.github.com/repos/LeeMarshall1113/ai-math-results/git/trees/HEAD?recursive=1','lee-releases':'https://api.github.com/repos/LeeMarshall1113/ai-math-results/releases?per_page=100','walters389':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/research/problems/erdos-389/knowledge.md','walters389p':'https://raw.githubusercontent.com/rjwalters/lean-genius/main/proofs/Proofs/Erdos389Problem.lean','page396':'https://www.erdosproblems.com/396','forum396':'https://www.erdosproblems.com/forum/thread/396','claims396':'https://www.erdosproblems.com/forum/thread/396/proof-claims','oeis396':'https://oeis.org/A375077','carman':'https://raw.githubusercontent.com/benthecarman/erdos-389-396-hypothesis-h/HEAD/README.md','plasmap':'https://erdosproblems.ai/wiki/problems/factorials_binomials','releaseq':'https://data.palomar-registry.org/api/v1/results?q=Erdos%20396','e396':'https://api.datacite.org/dois?query=%22Erdos%20Problem%20396%22&page%5Bsize%5D=65','sourcetheorem':'https://openproofnetwork.org/problems/erdos-389/','more':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0396/'}
+for i,t in enumerate(['389 divisibility','Erdos 396','central binomial coefficient consecutive','shifted divisibility','Ulas']):
+ fns['hexx'+str(i)]='https://hexagonmath.org/api/v1/works?'+urllib.parse.urlencode({'q':t,'per_page':100})
+ fns['palx'+str(i)]='https://data.palomar-registry.org/api/v1/results?'+urllib.parse.urlencode({'q':t})
+exec(s[s.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)').replace("k in ('oa','d1')","k=='d1'"))
+
+===== prior389/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 389\" OR \"Erdős #389\" OR \"Ulas\" OR \"adjacent product\" OR \"adjacent-product\" OR \"Erdos389\"",type:ISSUE,first:75){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:232){title state updatedAt comments(first:90){nodes{url bodyText}}}}
+ f:search(query:"\"Erdos_389\" OR \"Erdos389\" OR \"Erdos 389\" OR \"Erdős 389\" in:title,body",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 389\" OR \"Erdos #389\" OR \"Erdos389\" OR \"Erdos_389\" OR \"Ulas\" OR \"consecutive product\"",type:ISSUE,first:55){...data}
+ r:search(query:"\"Erdos 389\" OR \"Erdős-389\" OR \"Erdos389\" OR \"block product divisibility\" OR \"Erdos-Graham divisibility\"",type:REPOSITORY,first:32){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior389/sources.py =====
+from pathlib import Path
+text=Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','389').replace('unit_fractions','factorials_binomials').replace('minimum length unit fractions','Erdos+divisibility+consecutive+product').replace('Egyptian%20fractions','Erdos%20Graham%20divisibility'))
+fns={k:v for k,v in fns.items() if k not in ('tien.pdf','tien','short','es','es71','d1','d2','papers','oeis','oeish','ss','oa')}
+fns.update({'ax2':'https://aixiv.online/problems/erdos-389','mathprog':'https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0389/','oa':'https://api.openalex.org/works/https://doi.org/10.1142/S1793042112501497','ss':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1142/S1793042112501497/citations?fields=title,externalIds,abstract&limit=1000','oma':'https://lefttosolve.com/p/Erdos389.erdos_389','smooth.pdf':'https://hexagonmath.org/pdf/2612.00201v1','weblink':'https://www.academia.edu/48555588/A_Note_on_Erd%C5%91s_Straus_and_Erd%C5%91s_Graham_Divisibility_Problems_With_an_Appendix_by_Andrzej_Schinzel_','mathscholar':'https://api.crossref.org/works/10.1142/S1793042112501497','book.pdf':'https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf','long.pdf':'https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AD82FC41D44AEF6E34BB638E58D8AC8F/S1446788700001750a.pdf/on_strings_of_consecutive_integers_with_no_large_prime_factors.pdf'})
+for i,q in enumerate(['"Erdős 389" OR "Erdos 389" OR "Erdős Problem 389" OR "Erdos Problem 389"','"Erdos" AND "divisibility" AND "Graham"','"Ulas" AND "Erdos" AND "binomial"','"integer" AND "consecutive products" AND "divisibility"','prefix:10.83295 AND ("Erdos 389" OR "Erdos #389" OR "divisibility" OR "Erdos Graham")','"smooth consecutive integers" OR "strings of consecutive integers" OR "square root smooth integers"']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':95})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)').replace("k in ('oa','d1')","k=='d1'"))
+
+===== prior467/more.py =====
+import pathlib,urllib.parse
+base=pathlib.Path('../prior/sources.py').read_text()
+fns={'ulam689.pdf':'https://www.ulam.ai/research/erdos689.pdf','wiki467':'https://erdosproblems.ai/wiki/problems/number_theory/E0467','wiki689':'https://erdosproblems.ai/wiki/problems/integer_sequences/E0689','fc689':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/689.lean','palo689':'https://data.palomar-registry.org/api/v1/results?q=erdos_689','tug.pdf':'https://www.math.tugraz.at/~elsholtz/WWW/papers/papers77large54.pdf','fg':'https://arxiv.org/search/?query=%22sieved+sets%22&searchtype=all&order=-announced_date_first&size=50','vib':'https://raw.githubusercontent.com/vibemathing/problem-um-ep-467-erd-s-problem-467-13eab2bd/HEAD/README.md','steps':'https://raw.githubusercontent.com/steps-re/erdos84-f12/HEAD/README.md'}
+for k in ['1802.07604','1408.4505','1412.5029']:
+ fns[k+'.pdf']='https://arxiv.org/pdf/'+k
+ fns['ss'+k]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+k+'/citations?fields=title,abstract,publicationDate&limit=1000'
+ fns['oa'+k]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+k
+for j,q in enumerate(['"Erdős Problem #467"','"Erdős Problem 467" AND "sieve"','"Erdos Problem 467" AND "cover"','"Erdős" AND "twofold covering"','"Graham" AND "dual covering"','"Erdos" AND "689" AND "primes"','"sieved sets"','"gaps between sums of two squares"','"partition" AND "primes" AND "residue classes" AND "cover"','"congruence classes" AND "two sets" AND "primes"','"Erdős" AND "prime" AND "split covering"','"prime residual" AND "Erdős"','creators.name:"Yu, Yi" AND "467"']):
+ fns['d'+str(20+j)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':100})
+exec(base[:base.index('fns={')]+base[base.index('def fetch'):].replace("if k=='oa':","if k.startswith('oa') and not k.endswith('cite'):").replace("('oacite'","(k+'cite'"))
+
+===== prior467/references467.py =====
+import requests,pymupdf,concurrent.futures,pathlib
+def run(x):
+ f,url=x
+ r=requests.get(url,timeout=40)
+ print(f, r.status_code,len(r.content),flush=True)
+ if r.content[:4]==b'%PDF':
+  pathlib.Path(f+".pdf").write_bytes(r.content)
+  doc=pymupdf.open(stream=r.content,filetype="pdf")
+  pathlib.Path(f+".txt").write_text(''.join('\nPAGE '+str(i+1)+'\n'+p.get_text() for i,p in enumerate(doc)))
+with concurrent.futures.ThreadPoolExecutor(3) as ex:
+ list(ex.map(run,[('ms','https://arxiv.org/pdf/1509.02371'),('ford','https://ford126.web.illinois.edu/sieve2023.pdf'),('ked','https://kskedlaya.org/ant/ant.pdf')]))
+
+===== prior813/gh.graphql =====
+query {
+ local:search(query:"repo:1337isnot1337/solved-conjectures \"Erdős 813\" OR \"Erdős #813\" OR \"local triangle\" OR \"Moser spindle\" OR \"2007.03667\"",type:ISSUE,first:30){...data}
+ own:repository(owner:"1337isnot1337",name:"solved-conjectures"){issue(number:925){title state updatedAt comments(last:4){nodes{url bodyText}}}}
+ f:search(query:"\"Erdos813.erdos_813\" OR \"ErdosProblems/813\" OR \"Erdős 813\" OR \"Erdős Problem 813\" in:title",type:ISSUE,first:80){...data}
+ a:search(query:"\"2007.03667\" OR \"every seven vertices\" OR \"Moser spindle\" in:title",type:ISSUE,first:60){...data}
+ o:search(query:"repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards \"Erdos 813\" OR \"Erdős 813\" OR \"Moser spindle\" OR \"2007.03667\" OR \"Erdos813.erdos_813\"",type:ISSUE,first:45){...data}
+ r:search(query:"erdos-813 OR erdos813 OR \"seven vertices\" OR \"Moser spindle Ramsey\"",type:REPOSITORY,first:16){nodes{... on Repository{nameWithOwner pushedAt description}}}
+}
+fragment data on SearchResultItemConnection {issueCount nodes{... on PullRequest{title url state} ... on Issue{title url state}}}
+
+===== prior813/sources.py =====
+import pathlib,urllib.parse
+text=pathlib.Path('../prior295/sources.py').read_text()
+exec(text[:text.index('for i,q in enumerate')].replace('295','813').replace('E0295','E0813').replace('math/9904181','2007.03667').replace('minimum length unit fractions','local+to+global+Ramsey').replace('unit_fractions','graph_theory').replace('Egyptian%20fractions','Moser%20spindle'))
+fns={k:v for k,v in fns.items() if k not in ['tien.pdf','tien','es','es71','oeish','oeis','d1','d2','short','authors']}
+fns.update({
+'bs.pdf':'https://people.math.ethz.ch/~sudakovb/local-to-global-independent-sets.pdf',
+'arc':'https://arxiv.org/abs/2007.03667',
+'bsj':'https://link.springer.com/article/10.1007/s00493-023-00023-w',
+'d1':'https://api.openalex.org/works/https://doi.org/10.1007/s00493-023-00023-w',
+'d2':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s00493-023-00023-w/citations?fields=title,abstract&limit=1000',
+'wiki-unsolved':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+'community':'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml',
+'hex3':'https://hexagonmath.org/api/v1/works?q=local%20Ramsey&per_page=80',
+'pal3':'https://data.palomar-registry.org/api/v1/results?q=Demin',
+'erdosbib':'https://www.renyi.hu/~p_erdos/',
+'demin':'https://zenodo.org/records/25079451'})
+for i,q in enumerate(['"Erdős 813" OR "Erdos 813" OR "Erdős Problem 813" OR "Erdos Problem 813"','"local to global" AND ("Erdos" OR "independence" OR "Ramsey")','"Moser spindle" AND ("Ramsey" OR "independent" OR "clique")','"every seven vertices" OR "every 7 vertices" OR "independent triples"','prefix:10.83295 AND ("Moser spindle" OR "813")','"Erdős-Hajnal" AND "local"','creators.name:Demin AND "Ramsey"']):
+ fns['dc'+str(i)]='https://api.datacite.org/dois?'+urllib.parse.urlencode({'query':q,'page[size]':45})
+exec(text[text.index('def fetch'):].replace('ThreadPoolExecutor(4)','ThreadPoolExecutor(3)'))

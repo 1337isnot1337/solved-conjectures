@@ -1,0 +1,1213 @@
+Archived working code. The relative paths are historical. See the handoff note before reading or reusing these snippets.
+
+===== double467.sh =====
+set -e
+python3 - <<'PY'
+from subprocess import check_output as co
+import re,html,os
+from pathlib import Path
+for d,sub,ref in [('pub467c','erdos-467-two-prime-covers','212c25c13')]:
+ def src(r):return co(['git','-C',d,'show',r])
+ def rc(r):return co(['git','-C',d,'rev-parse',r]).decode().strip()
+ p=Path(d)/'results'/sub
+ for f in sorted(p.iterdir()):
+  if not f.is_file():continue
+  if f.name=='README.md':continue
+  before=src(f'{ref}:research/{sub}/{f.name}')
+  after=f.read_bytes()
+  if f.name=='audit.md': assert after.startswith(before) and b'## The link to admissible tuples' in after[len(before):]
+  else:
+   if f.name=='middle-interval.md': after=re.sub(rb'https://github.com/1337isnot1337/solved-conjectures/blob/[a-f0-9]{40}/research/erdos-467-two-prime-covers/',b'',after)
+   assert after==before,f
+ m=src('origin/main:README.md').split(b'## Partial results on open problems')[0];assert (Path(d)/'README.md').read_bytes().startswith(m)
+ print(d,rc('HEAD')[:12],'on',rc('origin/main')[:12],len(m),'ranked bytes unchanged')
+ for page in sorted((Path(d)/'_site/results'/sub).rglob('index.html')):
+  s=page.read_text()
+  print(page.parent.name, len(re.findall('<math[ >]',s)),'MathML', len(re.findall(r'href="[^"]+"',s)),'links',html.unescape(re.sub('<[^>]*>','',re.search('<h1.*?</h1>',s).group(0)))[:77])
+  assert '<merror' not in s and not any(j in s for j in [r'\(x\\',r'\\begin{aligned}'])
+  if page.parent.name in ('balanced-partitions','middle-interval'):
+   print(html.unescape(re.sub('<[^>]*>','',re.findall('<math.*?</math>',s,re.S)[2]))[:140])
+ print('Passed')
+PY
+
+===== doublecheck.sh =====
+set -e
+python3 - <<'PY'
+from subprocess import check_output as co
+import re,html,os
+from pathlib import Path
+for d,sub,ref in [('pub295','erdos-295-unit-fraction-length','68c0fd6e3214b1ffcfb73589bbd46377758cf476'),('pub','erdos-301-density','6cfd475a4')]:
+ def src(r):return co(['git','-C',d,'show',r])
+ def rc(r):return co(['git','-C',d,'rev-parse',r]).decode().strip()
+ p=Path(d)/'results'/sub
+ for f in sorted(p.iterdir()):
+  if not f.is_file():continue
+  if d=='pub' or f.name in ['short-intervals.md','check_short_intervals.py']:assert f.read_bytes()==src(f'{ref}:research/{sub}/{f.name}'), f
+ m=src('origin/main:README.md').split(b'## Partial results on open problems')[0];assert (Path(d)/'README.md').read_bytes().startswith(m)
+ print(d,rc('HEAD')[:12],'on',rc('origin/main')[:12],len(m),'ranked bytes unchanged')
+ for page in sorted((Path(d)/'_site/results'/sub).rglob('index.html')):
+  s=page.read_text()
+  print(page.parent.name, len(re.findall('<math[ >]',s)),'MathML', len(re.findall(r'href="[^"]+"',s)),'links',html.unescape(re.sub('<[^>]*>','',re.search('<h1.*?</h1>',s).group(0)))[:77])
+  assert '<merror' not in s and not any(j in s for j in [r'\(x\\',r'\\begin{aligned}'])
+  if page.parent.name in ('short-intervals','tree-removal'):
+   print(html.unescape(re.sub('<[^>]*>','',re.findall('<math.*?</math>',s,re.S)[2]))[:140])
+ print('Passed')
+PY
+
+===== edit229.py =====
+from pathlib import Path
+import subprocess as sp,json,sys,re
+research=Path('../pushedsha229').read_text().strip()
+src='research/bounty-lean-2026-11-21/shallit-divisibility'
+web=f'https://github.com/1337isnot1337/solved-conjectures/blob/{research}/{src}/'
+dest=Path('results/shallit-divisibility')
+assert not dest.exists()
+dest.mkdir()
+srcs=['regular-divisors.md','residue-obstruction.md','source-and-checks.md','residue-length.md','check_regular_divisors.py']
+for f in srcs:
+ s=sp.check_output(['git','show',f'{research}:{src}/{f}'],text=True)
+ if f in ('source-and-checks.md','residue-length.md'):
+  s=re.sub(r'\]\(([\w-]+\.md)\)',lambda m:m.group(0) if m[1] in srcs else ']('+web+m[1]+')',s)
+  s=s.replace('python3 '+src+'/check_regular_divisors.py','python3 '+str(dest)+'/check_regular_divisors.py')
+  if f=='residue-length.md':
+   old='**A path through a branching state.**'
+   assert old in s
+   s=s.replace(old,"A state is branching if two differently labelled outgoing edges stay in its strongly connected component. Each edge begins a return word. The two concatenations in opposite order have equal length and different first digits.\n\n"+old)
+ (dest/f).write_text(s)
+(dest/'README.md').write_text(Path('../land229.md').read_text())
+def before(f,marker,value):
+ p=Path(f)
+ s=p.read_text()
+ assert s.count(marker)==1 and value not in s,(f,marker)
+ p.write_text(s.replace(marker,value+'\n'+marker))
+marker='- [Seven upper-half circular chromatic index certificates]'
+before('README.md',marker,'- [Shallit’s divisibility problem for finite automata](results/shallit-divisibility/). An effective criterion on the divisors characterizes when every query has a finite automaton for all successful endings. The general existence question remains open.')
+before('CONTENTS.md',marker,'- **Shallit’s divisibility problem for finite automata (partial).** A finite test on a regular language of divisors decides whether every automatic query has a regular language of successful endings. This is equivalent to a universal linear witness bound. In the other case a single query can have more than quadratically many endings of which a correct finite automaton can keep only linearly many. [Result](results/shallit-divisibility/) · [Classification](results/shallit-divisibility/regular-divisors.md) · [Lower bounds](results/shallit-divisibility/residue-obstruction.md) · [Sources and checks](results/shallit-divisibility/source-and-checks.md)')
+before('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold','''## 12 December 2026 — Divisibility in automatic relations
+
+The [partial result on Shallit’s Problem 14](results/shallit-divisibility/) classifies regular divisor languages for which every automatic query admits finite-state recognition of all successful endings. It gives a [decision procedure on those families](results/shallit-divisibility/regular-divisors.md) and a [sharp obstruction](results/shallit-divisibility/residue-obstruction.md) to that procedure outside them.
+''')
+before('docs/lean-status.md','| Dawkins–Nappo–Tong–Zimbizi wild-number conjecture for n ≥ 155 |','| Shallit’s divisibility problem for finite automata | Not formalized | [Classification](../results/shallit-divisibility/regular-divisors.md) and [obstruction](../results/shallit-divisibility/residue-obstruction.md) for regular languages of divisors. The [finite checks](../results/shallit-divisibility/source-and-checks.md) cover the arithmetic steps. The unrestricted problem remains open. |')
+before('docs/verification.md','## Wild number of complete graphs for n ≥ 155','''## Shallit’s divisibility problem for finite automata
+
+Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
+''')
+before('.github/workflows/verify.yml','      - name: Check the wild-number conditions for complete graphs with n at least 155','''      - name: Check regular divisors and modular endings in automatic relations
+        run: python3 results/shallit-divisibility/check_regular_divisors.py''')
+before('scripts/build_site.py','    "wild-number-complete-graphs": "Graph theory and discrete geometry",','    "shallit-divisibility": "Number theory, packing and partitions",')
+before('scripts/build_site.py','    "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture for n ≥ 155":','    "Shallit’s divisibility problem for finite automata": "shallit-divisibility",')
+before('site/search-aliases.json','  "tyomkyn-uzzell-twins":','  "shallit-divisibility": ["Shallit Problem 14", "ACCEPTS-INTEGER", "automatic sets of rational numbers", "synchronous automata", "regular divisor languages", "arXiv:1702.01394"],')
+json.loads(Path('site/search-aliases.json').read_text())
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results
+assert parse_results(Path('README.md').read_text())==parse_results(sp.check_output(['git','show','HEAD:README.md'],text=True))
+print('Ranked entries identical')
+
+===== edit312.py =====
+from pathlib import Path
+import json,subprocess as sp,sys
+def read(ref,path):
+    return sp.check_output(['git','show',ref+':'+str(path)],text=True)
+def change(path,old,new):
+    f=Path(path)
+    s=f.read_text()
+    assert s.count(old)==1,(path,old[:78])
+    f.write_text(s.replace(old,new))
+def after(path,key,line):
+    f=Path(path)
+    s,=[l for l in f.read_text().splitlines() if key in l]
+    change(f,s,s+line)
+d=Path('results/erdos-312-unit-fractions')
+src=Path('research/erdos-312-unit-fractions')
+head='7670c191dda97b871c4514aeadaf9c1466cf0eb2'
+for name in ['frequency-count.md','prime-spectrum.md']:
+    assert read(head,src/name)==(d/name).read_text()
+for name in ['heavy-primes.md','check_heavy.py','cube-threshold.md','curve-sieve.md','check_curve_sieve.py']:
+    f=d/name
+    assert not f.exists()
+    s=read(head,src/name)
+    assert s==read('origin/research',src/name)
+    f.write_text(s)
+change(d/'cube-threshold.md','[Campaign](README.md)','[Result and scope](README.md)')
+change(d/'README.md','**Verification.** Written proof with [independent internal review](REVIEW.md) and [finite arithmetic checks](verify.py).',r'''3. [Prime counts across scales](heavy-primes.md). The number of distinct small prime divisors controls the error. At a logarithmic cutoff $L$, at most a constant times $`(x/L)^2`$ heavy primes can remain above the cutoff, where $x$ measures the logarithm of the reciprocal gap.
+4. [The cube-root threshold](cube-threshold.md). A [count of integer points on curves](curve-sieve.md) gives the conjectured strict bound $`1-\sum_{n\in S}1/n\lt e^{-cK}`$ if at most $K/2$ distinct primes below
+
+```math
+ \exp\big(K^{1/3}(\log K)^8\big)
+```
+
+divide any of the given denominators. The restriction counts all prime divisors in that range, including factors of composite denominators. Multiplicities are arbitrary. The preceding argument required a cutoff of $`\exp(\sqrt K)`$, which is larger for sufficiently large $K$.
+
+**Verification.** The [review record](REVIEW.md) distinguishes the independent internal review of the first two arguments from the authors' checks of the two extensions. The finite checks cover [compression and frequencies](verify.py), [heavy-prime probability laws](check_heavy.py) and [interpolation and mixtures](check_curve_sieve.py).''')
+change(d/'README.md','several scales.\n\n3.','several scales.\n3.')
+change(d/'README.md','where $x$ measures the logarithm of the reciprocal gap.','where $x$ is the larger of a fixed constant and the logarithm of the reciprocal gap.')
+change(d/'README.md','At a logarithmic cutoff $L$,','For $`16\\log x\\le L\\le x`$,')
+after('README.md','(results/erdos-312-unit-fractions/).',r''' A [cube-root threshold](results/erdos-312-unit-fractions/cube-threshold.md) gives that exponent under a restriction on the number of small prime divisors.''')
+change('CONTENTS.md','The linear exponent remains open for prime denominators. [Proof](results/erdos-312-unit-fractions/)',r'''The [linear exponent](results/erdos-312-unit-fractions/cube-threshold.md) holds if at most $K/2$ distinct primes below $`\exp(K^{1/3}(\log K)^8)`$ divide the denominators. The general case remains open even for prime denominators. [Proofs and scope](results/erdos-312-unit-fractions/)''')
+after('docs/history-2026-12-12.md','[The partial theorem for Erdős 312]',r'''
+
+The [heavy-prime estimate](../results/erdos-312-unit-fractions/heavy-primes.md) and [cube-root threshold](../results/erdos-312-unit-fractions/cube-threshold.md) give the linear exponent under successively weaker restrictions on the small prime divisors. The [simultaneous residue bound](../results/erdos-312-unit-fractions/curve-sieve.md) uses integer points on algebraic curves. The extensions have author checks only.''')
+change('HISTORY.md','## 12 December 2026 — Proofs, counterexamples and partial results',r'''## 12 December 2026 — Small prime divisors in Erdős 312
+
+The [new bound](results/erdos-312-unit-fractions/cube-threshold.md) lowers the logarithm of the prime cutoff from $`\sqrt K`$ to $`K^{1/3}(\log K)^8`$ in a sufficient condition for the linear exponent. It extends the existing [partial result](results/erdos-312-unit-fractions/).
+
+## 12 December 2026 — Proofs, counterexamples and partial results''')
+change('docs/lean-status.md','The prime reduction and improved general bound have written proofs and finite arithmetic checks. [Review and scope](../results/erdos-312-unit-fractions/REVIEW.md).','[Partial bounds and checks](../results/erdos-312-unit-fractions/REVIEW.md).')
+after('docs/verification.md','results/erdos-312-unit-fractions/verify.py',r'''
+
+Run the two additional checks with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+```
+
+These check exact probability laws, ranks of residue matrices and interpolation examples. The [review record](../results/erdos-312-unit-fractions/REVIEW.md) describes the analytical steps and the limits of these checks.''')
+change('.github/workflows/verify.yml','        run: python3 -I -O -B results/erdos-312-unit-fractions/verify.py','''        run: |
+          python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+          python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+          python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py''')
+change('site/search-aliases.json','"Samuel Korsky", "one-sided approximation"]','"Samuel Korsky", "one-sided approximation", "heavy primes", "cube-root threshold", "simultaneous residue estimate"]')
+json.loads(Path('site/search-aliases.json').read_text())
+with (d/'REVIEW.md').open('a') as f:
+    f.write(r'''
+## Extensions of 12 December
+
+The first two proofs retain the review above. The [heavy-prime estimate](https://github.com/1337isnot1337/solved-conjectures/commit/3d74d83e0441dc42ed6cd2c423e5fc48378db7ee) and [curve estimate and application](https://github.com/1337isnot1337/solved-conjectures/commit/7670c191dda97b871c4514aeadaf9c1466cf0eb2) were developed in two later Codex sessions in the same project. These extensions have written proofs and author checks. No independent review, external refereeing or Lean verification is claimed for them.
+
+In the [first extension](heavy-primes.md), a uniform random number of copies at each prime supplements a mixture of scales. This supplies decay even if the number of primes is too small to activate a scale of order $x$ with a fixed share of the mean. The two choices together respect the available multiplicities.
+
+For the [curve estimate](curve-sieve.md), the count allows a different set of failed residue tests for every integer. The greedy selection loses at most a quarter of the prime rows in total. Grouping equal points by multiplicity before the Hilbert-function bound is important. It supplies a compensating inverse multiplicity in the bounds for degree and genus. The separator argument allows other positive-dimensional components in the hyperplane. The integral determinant uses coordinate functions, so its entries are integers on the points being counted.
+
+In the [application](cube-threshold.md), a coarse count handles frequencies passing at least half the tests. The sharper bound is needed only when nearly all tests pass. For $`L=x^{1/3}(\log x)^8`$, the remaining primes of mass below $1/L$ cost $`O(x^2/L^3)=O(x/(\log x)^{24})`$. Smaller primes can still contribute up to one unit of mass each. This is why a count of those primes remains in the theorem.
+
+Run `python3 -I -B results/erdos-312-unit-fractions/check_heavy.py` and `python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py` with assertions enabled. The first checks the independent choices for 257, 512 and 1,027 primes. The second checks a grouped congruence example, determinant ranks, isolated-point separators and four two-scale mixtures. They test finite identities. The uniform Fourier bounds and the geometric estimates use the written arguments.
+''')
+with (d/'prior-art.md').open('a') as f:
+    f.write(r'''
+## Checks for the two prime thresholds
+
+The [heavy-prime argument](heavy-primes.md) and [curve estimate](curve-sieve.md) build on the [prime packing argument](prime-spectrum.md). The [application](cube-threshold.md#3-sources-and-checks) compares the different hypotheses of Croot, Mao and Yip, Theorem 1.3. In particular the exceptional primes can depend on the integer being tested.
+
+On 12 December the screen was repeated for Erdős 312, Korsky and arXiv 2607.04157, approximation by unit fractions, reciprocal subsums and the inverse-sieve estimate. The primary question, paper versions, problem page, forum, DataCite, arXiv, Hexagon, Palomar, the project branches and issues, AI-result catalogues and formal-library records gave no matching earlier resolution or estimate. The Ulam reference for problem 312 returned 404 and OpenAlex citation queries were rate limited. Search coverage is incomplete. The other entries for exact representations by distinct reciprocals and the [minimum length problem](../erdos-295-unit-fraction-length/) allow a choice of denominators. Here one must use only the supplied multiset.
+''')
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results
+assert parse_results(Path('README.md').read_text())==parse_results(read('HEAD','README.md'))
+print('All ranked entries unchanged')
+
+===== integrate.py =====
+import re,subprocess
+from pathlib import Path
+for f in ['.github/workflows/verify.yml','HISTORY.md','docs/lean-status.md','docs/verification.md','scripts/build_site.py']:
+ p=Path(f);s=p.read_text()
+ def both(m):
+  assert 'erdos-301-density' in m[1] and ('1146' in m[2] or '361' in m[2])
+  return m[1]+('\n' if f in ['HISTORY.md','docs/verification.md'] else '')+m[2]
+ s,n=re.subn('(?ms)^<<<<<<< HEAD\n(.*?)^=======\n(.*?)^>>>>>>> origin/main\n',both,s)
+ assert n and '<<<<<<<' not in s
+ p.write_text(s)
+def replace(f,old,new):
+ p=Path(f);s=p.read_text();assert s.count(old)==1,(f,old);p.write_text(s.replace(old,new))
+replace('.github/workflows/verify.yml','      - name: Check unit-fraction maxima and prime decompositions\n        run: python3 results/erdos-301-density/check_density.py','''      - name: Check unit-fraction maxima, prime decompositions and tree sums
+        run: |
+          python3 results/erdos-301-density/check_density.py
+          python3 results/erdos-301-density/check_trees.py''')
+replace('README.md','The ordinary limit remains open.','The ratio converges when the large-prime splits are compatible. The unrestricted limit remains open.')
+replace('CONTENTS.md','[Result](results/erdos-301-density/)','The ordinary limit holds if the splits of denominator positions by prime powers above a fixed prime cutoff are pairwise compatible. [Tree theorem](results/erdos-301-density/tree-removal.md) · [Result](results/erdos-301-density/)')
+replace('HISTORY.md','# History\n\n','''# History
+
+## 12 December 2026 — Crossing prime splits in Erdős 301
+
+A [uniform removal theorem](results/erdos-301-density/tree-removal.md) gives ordinary convergence for arbitrary-length reciprocal relations whose large-prime splits fit a tree. Failure of the unrestricted limit would require linearly many disjoint relations with crossing large-prime splits. [Scope and checks](results/erdos-301-density/tree-audit.md)
+
+''')
+replace('docs/lean-status.md','[Finite checks and scope](../results/erdos-301-density/prior-art.md). No independent review.', '[Tree removal theorem](../results/erdos-301-density/tree-removal.md) for compatible splits. [Scope and checks](../results/erdos-301-density/tree-audit.md). No independent review.')
+replace('docs/verification.md','The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.','''The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
+
+Run `python3 results/erdos-301-density/check_trees.py` for the [compatible-split theorem](../results/erdos-301-density/tree-removal.md). It reconstructs branch sums and checks the exponent margins on small trees. The [audit](../results/erdos-301-density/tree-audit.md) distinguishes these finite calculations from the written argument and the remaining crossing case.''')
+
+===== integrate295.py =====
+from pathlib import Path
+import subprocess
+
+source = "68c0fd6e3214b1ffcfb73589bbd46377758cf476"
+slug = "erdos-295-unit-fraction-length"
+label = "Erdős’s minimum-length unit-fraction conjecture"
+path = Path("results") / slug
+path.mkdir()
+for file in ("short-intervals.md", "short-intervals-audit.md", "check_short_intervals.py"):
+    value = subprocess.check_output(["git", "show", f"{source}:research/{slug}/{file}"], text=True)
+    if file == "short-intervals-audit.md":
+        value = value.replace("../bounty-session-2026-11-21/erdos295/README.md", f"https://github.com/1337isnot1337/solved-conjectures/blob/{source}/research/bounty-session-2026-11-21/erdos295/README.md")
+    (path / file).write_text(value)
+(path / "README.md").write_text(Path("../landing295.md").read_text())
+
+def insert(name, anchor, addition, before=False):
+    p = Path(name)
+    lines = p.read_text().splitlines(keepends=True)
+    pos, = [i for i, line in enumerate(lines) if line.startswith(anchor)]
+    lines.insert(pos + int(not before), addition + "\n")
+    p.write_text("".join(lines))
+
+insert("README.md", "- [Erdős’s minimum overlap problem]", r"""- [Erdős’s minimum-length unit-fraction conjecture](results/erdos-295-unit-fraction-length/). Up to $`X`$, the first two possible lengths together are optimal for at most $`O(X^{0.452})`$ starts. The pointwise divergence question remains open.""")
+insert("CONTENTS.md", "- **Erdős’s minimum overlap problem.", r"""- **Erdős’s minimum-length unit-fraction conjecture (partial).** Write $`h(N)`$ for the first length at which the consecutive block starting at $`N`$ has reciprocal sum at least one. The minimum is at most $`h(N)+1`$ at only $`O_\theta(X^\theta)`$ starts up to $`X`$ for every $`\theta>(4-\sqrt7)/3`$. The proof separates edited sums below the square-root scale and gives an intermediate denominator for short representations with few large terms. [Result](results/erdos-295-unit-fraction-length/) · [Proof](results/erdos-295-unit-fraction-length/short-intervals.md) · [Prior work and verification](results/erdos-295-unit-fraction-length/short-intervals-audit.md)""")
+insert("HISTORY.md", "## 11 December 2026 — Exact forbidden subset sums", r"""## 12 December 2026 — Short intervals in Erdős 295
+
+The [two-length bound](results/erdos-295-unit-fraction-length/) improves the exceptional exponent for the first two possible lengths together. It uses [separation of edited sums](results/erdos-295-unit-fraction-length/short-intervals.md) and leaves pointwise divergence open. [Sources and checks](results/erdos-295-unit-fraction-length/short-intervals-audit.md)
+""", before=True)
+insert("docs/lean-status.md", "| Erdős’s minimum overlap problem |", r"""| Erdős’s minimum-length unit-fraction conjecture | Not formalized | [Written partial results](../results/erdos-295-unit-fraction-length/short-intervals.md) for Erdős 295. The [finite checker](../results/erdos-295-unit-fraction-length/check_short_intervals.py) covers sieve weights and signed differences. [Scope and attribution](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) |""")
+insert("docs/verification.md", "## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)", r"""## Erdős’s minimum-length unit-fraction conjecture
+
+Run `python3 results/erdos-295-unit-fraction-length/check_short_intervals.py` with assertions enabled for exact checks of the sieve weights and 162,972 signed differences of edited blocks. The [written proof](../results/erdos-295-unit-fraction-length/short-intervals.md) supplies the asymptotic arguments. See the [audit](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) for the distinction between the two-length bound and the remaining pointwise question.
+""", before=True)
+insert(".github/workflows/verify.yml", "        run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py", """      - name: Check the short-interval sieve and signed unit-fraction sums
+        run: python3 results/erdos-295-unit-fraction-length/check_short_intervals.py""")
+insert("scripts/build_site.py", '    "erdos-36-minimum-overlap":', f'    "{slug}": "Number theory, packing and partitions",')
+insert("scripts/build_site.py", '    "Erdős’s minimum overlap problem":', f'    "{label}": "{slug}",')
+insert("site/search-aliases.json", '  "erdos-36-minimum-overlap":', '  "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],')
+assert Path('README.md').read_text().split('\n## Results\n')[1].strip().split('\n\n')[0] == Path('../table295').read_text()
+
+===== integrate467.py =====
+from pathlib import Path
+import subprocess
+
+slug = "erdos-467-two-prime-covers"
+label = "Erdős–Graham’s two-colour prime covering problem"
+path = Path("results") / slug
+path.mkdir()
+ref = Path("../candidate467a").read_text().strip()
+for file in ("middle-interval.md", "smooth-split.md", "audit.md"):
+    source = subprocess.check_output(["git", "show", f"{ref}:research/{slug}/{file}"], text=True)
+    if file == "middle-interval.md":
+        for previous in ("monochromatic-factors.md","fixed-affine.md","one-prime-class.md"):
+            source = source.replace(f"]({previous})", f"](https://github.com/1337isnot1337/solved-conjectures/blob/a098e59d6834ae1c8eca73dd7a97631290502cd7/research/{slug}/{previous})")
+    (path / file).write_text(source)
+(path / "README.md").write_text(Path("../landing467.md").read_text())
+
+def insert(name, anchor, addition, before=False):
+    p = Path(name)
+    lines = p.read_text().splitlines(keepends=True)
+    pos, = [i for i, line in enumerate(lines) if line.startswith(anchor)]
+    lines.insert(pos + int(not before), addition + "\n")
+    p.write_text("".join(lines))
+
+insert("README.md","- [Erdős essential-component conjecture]",r"""- [Erdős–Graham’s two-colour prime covering problem](results/erdos-467-two-prime-covers/). Two disjoint prime covers of an interval of length $`X`$ exist with cutoff $`O(X\log\log X/\log\log\log X)`$. This order is necessary when each colour has a single centre on a middle band of primes. The unrestricted question remains open.""")
+insert("CONTENTS.md","- **Erdős essential-component conjecture.",r"""- **Erdős–Graham’s two-colour prime covering problem (partial).** With $`U=\log\log X/\log\log\log X`$, a prime cutoff of order $`XU`$ suffices to cover $`[1,X]`$ in both colours. This order is sharp when each colour uses one bounded-slope primitive affine form near the interval on a middle band of primes, even with arbitrary residues at both ends. [Result](results/erdos-467-two-prime-covers/) · [Construction](results/erdos-467-two-prime-covers/smooth-split.md) · [Obstruction](results/erdos-467-two-prime-covers/middle-interval.md) · [Sources and checks](results/erdos-467-two-prime-covers/audit.md)""")
+insert("HISTORY.md","## 12 December 2026 — Matched clusters",r"""## 12 December 2026 — Two-colour prime covers
+
+The [smooth split](results/erdos-467-two-prime-covers/smooth-split.md) gives simultaneous covers on a shorter interval. The [matching obstruction](results/erdos-467-two-prime-covers/middle-interval.md) determines the order of the cutoff when each colour has a common affine form only on a middle band. [Erdős 467](results/erdos-467-two-prime-covers/) remains open for arbitrary classes. [Sources and checks](results/erdos-467-two-prime-covers/audit.md)
+""",before=True)
+insert("docs/lean-status.md","| Erdős essential-component conjecture |",r"""| Erdős–Graham’s two-colour prime covering problem | Not formalized | [Written construction](../results/erdos-467-two-prime-covers/smooth-split.md) and [sharp bound under a middle-prime restriction](../results/erdos-467-two-prime-covers/middle-interval.md) for Erdős 467. [Scope and attribution](../results/erdos-467-two-prime-covers/audit.md) |""")
+insert("docs/verification.md","## Erdős essential-component conjecture",r"""## Erdős–Graham’s two-colour prime covering problem
+
+Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. Both proofs are written. The unrestricted problem remains open.
+""",before=True)
+insert("scripts/build_site.py",'    "erdos-1146-expansion":',f'    "{slug}": "Number theory, packing and partitions",')
+insert("scripts/build_site.py",'    "Erdős essential-component conjecture":',f'    "{label}": "{slug}",')
+insert("site/search-aliases.json",'  "erdos-1146-expansion":','  "erdos-467-two-prime-covers": ["Erdős problem 467", "Erdos 467", "two-color prime covering", "disjoint prime covers", "split sieve", "smooth numbers"],')
+assert Path('README.md').read_text().split("## Partial results on open problems")[0] == Path('../table467').read_text()
+
+===== inventory.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p inventory
+for kind in pullRequests issues; do
+ if [[ $kind == issues ]]; then fields='number title updatedAt comments(last:2){totalCount nodes{databaseId createdAt bodyText}}'; else fields='number title updatedAt baseRefName headRefName headRefOid isDraft mergeable mergeStateStatus reviewDecision commits(last:1){nodes{commit{statusCheckRollup{state}}}} comments(last:2){totalCount nodes{databaseId createdAt bodyText}}'; fi
+ after=null
+ page=0
+ while true; do
+   page=$((page+1))
+   gh api graphql -f query="query {repository(owner:\"1337isnot1337\",name:\"solved-conjectures\"){ $kind(first:60,states:OPEN,after:$after,orderBy:{field:CREATED_AT,direction:ASC}){totalCount pageInfo{hasNextPage endCursor} nodes{$fields}}}}" | jq --arg kind "$kind" '.data.repository[$kind]//error("empty")' > "inventory/$kind$page.json"
+   read -r more after < <(jq -r '.pageInfo|[.hasNextPage,(.endCursor|@json)]|@tsv' "inventory/$kind$page.json")
+   if [[ $more != true ]]; then break; fi
+ done
+ jq -s 'map(.nodes) | add|unique_by(.number)' $(for ((p=1;p<=page;p++));do echo "inventory/$kind$p.json";done) > "inventory/$kind.json"
+ jq -r 'length' "inventory/$kind.json"
+done
+
+===== preview229.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub229"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck divisors python3 results/shallit-divisibility/check_regular_divisors.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+
+===== reconcile.py =====
+import re,pathlib,subprocess,json,collections
+base=pathlib.Path("research")
+def git(*args):return subprocess.check_output(["git","-C",str(base),*args],text=True).strip()
+def ls(ref,tree):return set(git("ls-tree","-d","--name-only",ref+":"+tree).splitlines())
+A=ls('origin/main','results'); B=ls('origin/research','research'); C=ls('origin/c805-1695','results')
+issues=json.load(open("inventory/issues.json")); prs=json.load(open("inventory/pullRequests.json"))
+def text(i):
+ return (i['title']+' '+' '.join(m['bodyText'] for m in i['comments']['nodes'])).replace('\n',' ')
+def count(t):return dict(collections.Counter(t))
+print(len(A),len(B),len(C),'additions',len(C-A),'removals',A-C)
+print('issues',len(issues),'PRs',len(prs),'issues with recent discussion',sum(i['comments']['totalCount']>0 for i in issues))
+for b in ['main','research']:
+ ps=[p for p in prs if p['baseRefName']==b]
+ print(b,len(ps),count(p['mergeStateStatus'] for p in ps),count((p['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state') for p in ps))
+tree=git("ls-tree","--name-only","-r","origin/research:research").splitlines()
+change=git('diff','--name-only','434e1102d','origin/research','--','research/').splitlines()
+files={}
+for path in tree:
+ if re.search('review|audit|proof|solved|conclusion',path.rsplit('/',1)[-1],re.I) and path.endswith('.md'):files.setdefault(path.split('/')[0],[]).append(path)
+print('dirs with proof/review',len(files),'review/audit',sum(bool(re.search('audit|review',' '.join(fs),re.I)) for fs in files.values()))
+report=pathlib.Path("inventory/reviews.txt").open("w")
+for folder,paths in sorted(files.items()):
+ refs=[n['number'] for n in prs+issues if folder in text(n)]
+ print(folder, 'main' if folder in A else 'bulk' if folder in C else '-',refs,file=report)
+ for path in paths:
+  file=base/'research'/path
+  if file.exists():
+   txt=file.read_text(errors='replace')
+   print(path,len(txt),txt[:210].replace('\n',' '),re.findall('(?im)^.*(?:not (?:prove|settle)|whole conjecture|prior reso|remain[s ] open|review|counterexample|full (?:statement|resolution)).{0,75}',txt)[:2],file=report)
+print('new review files', [p for p in change if re.search('review|audit|proof',p.rsplit('/',1)[-1],re.I) and p.endswith('.md')])
+print('recently changed',len(change))
+print('prior-prs',[(p['number'],p['title'][:55]) for p in prs if re.search('withdraw|earlier reso|prior reso|superseded',p['title'],re.I)])
+print('closed detail from current comments',[(p['number'],p['title'][:45]) for p in issues if re.search('(?:has been|now|already) (?:merged|on main|published to main)',text(p),re.I)][:22])
+
+===== resume-check.sh =====
+set -eu;current=$(git -C research rev-parse origin/main)
+for p in "$@"; do
+git -C pub$p merge-base --is-ancestor "$current" HEAD || { echo 'new base';break; }
+test "$(git -C research rev-parse origin/main)" = "$current" || break
+v="reval-$p-${current:0:10}"
+echo "$(date -u +%T) $p $current"
+if grep -Fq 'failed math' "validate-$(git -C pub"$p" rev-parse HEAD |cut -c1-10)/success";then
+  sed '/^: > "\$log\/success"/,/^runcheck docs /d' validate$p.sh > "resume$p.sh"
+  for t in 1 2 3;do if nice -n 13 bash resume$p.sh >"$v-retry$t" 2>&1;then tail -5 "$v-retry$t";break;else tail -8 "$v-retry$t";grep -Eiq 'timeout|HTTP 5|EOF|network' "$v-retry$t" || exit 3; fi;done
+fi
+done
+
+===== resume301b.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub301b"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== scans/fast.py =====
+import pathlib,subprocess as sp,re,collections,json
+from collections import Counter,defaultdict
+P=pathlib.Path
+def load(n):return json.load(open(n+'.json'))
+def git(*a):return sp.check_output(['git','-C','../../research',*a]).decode(errors='replace').strip()
+def tree(ref,sub):return set(git('ls-tree','--name-only','-d',ref+':'+sub).splitlines())
+main,res,batch=P('refs').read_text().split()
+old=P('since').read_text().strip()
+A=tree(main,'results'); B=tree(res,'research'); C=tree(batch,'results')
+issues={r['number']:r for r in load('inventory/issues')};prs={r['number']:r for r in load('inventory/pullRequests')}
+raw={r['number']:r for r in load('../../issues')}; recent={r['number']:r for r in load('recent')};raw.update(recent)
+comments=defaultdict(dict)
+for c in load('comments'):
+ n=int(c['url'].rsplit('/',1)[1]);comments[n][c['id']]=c['body']or ''
+for i,r in {**prs,**issues}.items():
+ for c in r['comments']['nodes']: comments[i][c['databaseId']]=c['bodyText'] or ''
+def core(n):
+ r=raw.get(n,{'title':'','body':''})
+ return r['title']+'\n'+(r.get('body')or '')
+def docs(n):return core(n)+'\n'+'\n'.join(comments[n].values())
+def norm(s):return re.sub(r'\s+',' ',s).strip()
+allissues={i:docs(i) for i in issues}
+allprs={i:docs(i)+' '+r['headRefName'] for i,r in prs.items()}
+comn={i:docs(i) for i in recent}
+prmap=defaultdict(set)
+for i,r in prs.items():
+ for j in r.get('closingIssuesReferences',{}).get('nodes',[]): prmap[j['number']].add(i)
+ for j in re.findall(r'(?:#|issues/)(\d{1,5})\b',allprs[i]):prmap[int(j)].add(i)
+def prrefs(n):return prmap[n]
+loweri={i:t.lower()for i,t in allissues.items()}
+lowerp={i:t.lower()for i,t in allprs.items()}
+def latest(n):
+ return norm(list(comments[n].values())[-1]) if comments[n] else ''
+print('refs',main[:10],res[:10],batch[:10])
+print('catalogue',len(A),len(B),len(C),'adds',len(C-A),'removes',A-C)
+print('issues',len(issues),'prs',len(prs),'unique recent',len(recent),'comments',len(load('comments')))
+for b in ['main','research']:
+ sub=[r for r in prs.values() if r['baseRefName']==b]
+ print(b,len(sub),Counter(r['mergeStateStatus'] for r in sub),Counter((r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state','') for r in sub))
+print('closures',[(i,r['title'][:36]) for i,r in recent.items() if r['state']=='closed' and not r['pr']])
+print('merges',[(i,r['title'][:40]) for i,r in recent.items() if r.get('merged_at')])
+print('prior-prs',[(i,r['title'][:55]) for i,r in prs.items() if re.search('withdraw|earlier reso|prior reso|superseded|retraction|correction',r['title'],re.I)])
+print('success',[(i,r['mergeStateStatus'],r['reviewDecision']) for i,r in prs.items() if r['baseRefName']=='main' and (r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state')=='SUCCESS'][:20])
+out=open('pubclaims','w'); active=open('active','w');unpaired=open('unpaired','w')
+for n,r in issues.items():
+ l=latest(n)
+ tag=','.join(i['name'] for i in r['labels']['nodes'])
+ if re.search(r'\b(claim|active|reserved|progress)\b',tag,re.I):print(n,tag,r['updatedAt'][:16],r['title'][:60],l[:124],file=active)
+ if re.search(r'(?:now|already|landed|present|verified|merged|published|live|included)\s+(?:on|into|to|in)\s+.?(?:origin/)?main\b|issue (?:can|may) .*clos|issue.*should be closed',l,re.I):
+  print(n,r['title'][:62],l[:280],file=out)
+ if n in recent and re.search(r'\b(full proof|full solution|complete solution|resolve[sd] the|proves? the (?:conjecture|full|unrestricted)|publication (?:candidate|ready)|counterexample|prior resolution|prepared (?:for |a )?publication)\b',l,re.I) and not prrefs(n):
+  print(n,r['title'][:55],l[:240],file=unpaired)
+for f in [out,active,unpaired]:f.close()
+with open('prlist','w') as f:
+ for n,p in prs.items():
+  print(n,p['baseRefName'],p['headRefOid'][:9],p['mergeStateStatus'],(p['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state',''),p['title'],norm(core(n))[len(p['title']):][:150],file=f)
+files=git('ls-tree','-r','--name-only',res,'--','research').splitlines()
+changed=set(git('diff','--diff-filter=AMR','--name-only',old,res,'--','research').splitlines())
+m={n for n in files if n.endswith('.md') and (n in changed or re.search(r'review|audit|proof|prior.art|complete|solved|publication',n.rsplit('/',1)[-1],re.I))}
+log=git('log','--format=@@%h %s','--name-only',old+'..'+res,'--','research/').splitlines()
+titles=defaultdict(list);cur=''
+for l in log:
+ if l.startswith('@@'):cur=l[2:]
+ elif l.startswith('research/'):titles[l.split('/')[1]].append(cur)
+fp=sp.Popen(['git','-C','../../research','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE)
+group=defaultdict(list)
+for n in sorted(m):
+ fp.stdin.write((res+':'+n+'\n').encode());fp.stdin.flush()
+ header=fp.stdout.readline().decode().split()
+ data=fp.stdout.read(int(header[-1])+1).decode(errors='replace')
+ group[n.split('/')[1]].append((n,data))
+fp.stdin.close();fp.wait()
+print('delta',len(changed),'files',len(titles),'campaigns, texts',len(m),len(group))
+proof=re.compile(r'\b(?:full (?:resolution|result|answer|problem|solution|proof|counterexample|conjecture)|(?:original|entire|whole|exact) (?:problem|conjecture|statement)|resolves? (?:the|this|both)|settles?|proof complete|complete (?:resolution|proof|solution)|independently (?:checked|reviewed)|unconditional solution|publish|prior (?:theorem|resolution))\b',re.I)
+print('review/audit groups',sum(any(re.search('audit|review',p.rsplit('/',1)[-1],re.I)for p,t in docs)for docs in group.values()))
+detail=open('artifacts','w');index=open('mapping','w');other=open('other','w')
+for key,fs in sorted(group.items()):
+ delta=[(p,t)for p,t in fs if p in changed]
+ sources=delta or fs
+ text='\n'.join(t for p,t in sources)
+ heads=sorted(set(titles[key]))
+ related={int(i)for i in re.findall(r'(?:#|issues/)(\d{1,4})\b',' '.join(heads))if int(i)in issues}
+ related|={int(i)for i in re.findall(r'issues/(\d+)\b',text) if int(i) in issues}
+ related|={i for i,t in loweri.items() if key.lower() in t}
+ hits={i for i,t in lowerp.items() if key.lower() in t}
+ related.discard(156);related.discard(1138)
+ for n in related:hits.update(prrefs(n))
+ prv={n for n in recent if not recent[n]['pr'] and recent[n]['state']=='closed' and key in docs(n)}
+ base='main' if key in A else '1695' if key in C else '-'
+ row=' '.join((key,base,str(sorted(related)),str(sorted(hits)),str(sorted(prv))))
+ print(row,file=detail)
+ for p,t in sources:
+  lines=[norm(l) for l in t.splitlines() if proof.search(l)]
+  print(' ',p.split(key+'/',1)[-1],len(t),norm(t)[:159],' | '.join(lines[:2])[:285],file=detail)
+ if delta:
+  tag='*'if proof.search(text) or any(re.search(r'audit|proof|review|solved',p.rsplit('/',1)[-1],re.I)for p,t in delta)else '-'
+  print(tag,row,'/'.join(h[10:63]for h in heads[:2]),file=index)
+ elif base=='-' and not hits:print(row,norm(text)[:125],file=other)
+for f in (detail,index,other):f.close()
+
+===== scans/scan.py =====
+import pathlib,subprocess as sp,re,collections,json
+from collections import Counter,defaultdict
+P=pathlib.Path
+def load(n):return json.load(open(n+'.json'))
+def git(*a):return sp.check_output(['git','-C','../../research',*a]).decode(errors='replace').strip()
+def tree(ref,sub):return set(git('ls-tree','--name-only','-d',ref+':'+sub).splitlines())
+main,res,batch=P('refs').read_text().split()
+old=P('since').read_text().strip()
+A=tree(main,'results'); B=tree(res,'research'); C=tree(batch,'results')
+issues={r['number']:r for r in load('inventory/issues')};prs={r['number']:r for r in load('inventory/pullRequests')}
+raw={r['number']:r for r in load('../../issues')}; recent={r['number']:r for r in load('recent')};raw.update(recent)
+comments=defaultdict(dict)
+for c in load('comments'):
+ n=int(c['url'].rsplit('/',1)[1]);comments[n][c['id']]=c['body']or ''
+for i,r in {**prs,**issues}.items():
+ for c in r['comments']['nodes']: comments[i][c['databaseId']]=c['bodyText'] or ''
+def core(n):
+ r=raw.get(n,{'title':'','body':''})
+ return r['title']+'\n'+(r.get('body')or '')
+def docs(n):return core(n)+'\n'+'\n'.join(comments[n].values())
+def norm(s):return re.sub(r'\s+',' ',s).strip()
+allissues={i:docs(i) for i in issues}
+allprs={i:docs(i)+' '+r['headRefName'] for i,r in prs.items()}
+comn={i:docs(i) for i in recent}
+def prrefs(n):
+ pat=rf'(?:#|issues/){n}\b'
+ return [i for i,r in prs.items() if n in [j['number'] for j in r.get('closingIssuesReferences',{}).get('nodes',[])] or re.search(pat,allprs[i])]
+def latest(n):
+ return norm(list(comments[n].values())[-1]) if comments[n] else ''
+print('refs',main[:10],res[:10],batch[:10])
+print('catalogue',len(A),len(B),len(C),'adds',len(C-A),'removes',A-C)
+print('issues',len(issues),'prs',len(prs),'unique recent',len(recent),'comments',len(load('comments')))
+for b in ['main','research']:
+ sub=[r for r in prs.values() if r['baseRefName']==b]
+ print(b,len(sub),Counter(r['mergeStateStatus'] for r in sub),Counter((r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state','') for r in sub))
+print('closures',[(i,r['title'][:36]) for i,r in recent.items() if r['state']=='closed' and not r['pr']])
+print('merges',[(i,r['title'][:40]) for i,r in recent.items() if r.get('merged_at')])
+print('prior-prs',[(i,r['title'][:55]) for i,r in prs.items() if re.search('withdraw|earlier reso|prior reso|superseded|retraction|correction',r['title'],re.I)])
+print('success',[(i,r['mergeStateStatus'],r['reviewDecision']) for i,r in prs.items() if r['baseRefName']=='main' and (r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state')=='SUCCESS'][:20])
+out=open('pubclaims','w'); active=open('active','w');unpaired=open('unpaired','w')
+for n,r in issues.items():
+ l=latest(n)
+ tag=','.join(i['name'] for i in r['labels']['nodes'])
+ if re.search(r'\b(claim|active|reserved|progress)\b',tag,re.I):print(n,tag,r['updatedAt'][:16],r['title'][:60],l[:124],file=active)
+ if re.search(r'(?:now|already|landed|present|verified|merged|published|live|included)\s+(?:on|into|to|in)\s+.?(?:origin/)?main\b|issue (?:can|may) .*clos|issue.*should be closed',l,re.I):
+  print(n,r['title'][:62],l[:280],file=out)
+ if n in recent and re.search(r'\b(full proof|full solution|complete solution|resolve[sd] the|proves? the (?:conjecture|full|unrestricted)|publication (?:candidate|ready)|counterexample|prior resolution|prepared (?:for |a )?publication)\b',l,re.I) and not prrefs(n):
+  print(n,r['title'][:55],l[:240],file=unpaired)
+for f in [out,active,unpaired]:f.close()
+with open('prlist','w') as f:
+ for n,p in prs.items():
+  print(n,p['baseRefName'],p['headRefOid'][:9],p['mergeStateStatus'],(p['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state',''),p['title'],norm(core(n))[len(p['title']):][:150],file=f)
+files=git('ls-tree','-r','--name-only',res,'--','research').splitlines()
+changed=set(git('diff','--diff-filter=AMR','--name-only',old,res,'--','research').splitlines())
+m={n for n in files if n.endswith('.md') and (n in changed or re.search(r'review|audit|proof|prior.art|complete|solved|publication',n.rsplit('/',1)[-1],re.I))}
+log=git('log','--format=@@%h %s','--name-only',old+'..'+res,'--','research/').splitlines()
+titles=defaultdict(list);cur=''
+for l in log:
+ if l.startswith('@@'):cur=l[2:]
+ elif l.startswith('research/'):titles[l.split('/')[1]].append(cur)
+fp=sp.Popen(['git','-C','../../research','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE)
+group=defaultdict(list)
+for n in sorted(m):
+ fp.stdin.write((res+':'+n+'\n').encode());fp.stdin.flush()
+ header=fp.stdout.readline().decode().split()
+ data=fp.stdout.read(int(header[-1])+1).decode(errors='replace')
+ group[n.split('/')[1]].append((n,data))
+fp.stdin.close();fp.wait()
+print('delta',len(changed),'files',len(titles),'campaigns, texts',len(m),len(group))
+proof=re.compile(r'\b(?:full (?:resolution|result|answer|problem|solution|proof|counterexample|conjecture)|(?:original|entire|whole|exact) (?:problem|conjecture|statement)|resolves? (?:the|this|both)|settles?|proof complete|complete (?:resolution|proof|solution)|independently (?:checked|reviewed)|unconditional solution|publish|prior (?:theorem|resolution))\b',re.I)
+print('review/audit groups',sum(any(re.search('audit|review',p.rsplit('/',1)[-1],re.I)for p,t in docs)for docs in group.values()))
+detail=open('artifacts','w');index=open('mapping','w');other=open('other','w')
+for key,fs in sorted(group.items()):
+ delta=[(p,t)for p,t in fs if p in changed]
+ sources=delta or fs
+ text='\n'.join(t for p,t in sources)
+ heads=sorted(set(titles[key]))
+ related={int(i)for i in re.findall(r'(?:#|issues/)(\d{1,4})\b',' '.join(heads))if int(i)in issues}
+ related|={int(i)for i in re.findall(r'issues/(\d+)\b',text) if int(i) in issues}
+ related|={i for i,t in allissues.items() if key.lower() in t.lower()}
+ hits={i for i,t in allprs.items() if key.lower() in t.lower()}
+ for n in related:hits.update(prrefs(n))
+ prv={n for n in recent if not recent[n]['pr'] and recent[n]['state']=='closed' and key in docs(n)}
+ base='main' if key in A else '1695' if key in C else '-'
+ row=' '.join((key,base,str(sorted(related)),str(sorted(hits)),str(sorted(prv))))
+ print(row,file=detail)
+ for p,t in sources:
+  lines=[norm(l) for l in t.splitlines() if proof.search(l)]
+  print(' ',p.split(key+'/',1)[-1],len(t),norm(t)[:159],' | '.join(lines[:2])[:285],file=detail)
+ if delta:
+  tag='*'if proof.search(text) or any(re.search(r'audit|proof|review|solved',p.rsplit('/',1)[-1],re.I)for p,t in delta)else '-'
+  print(tag,row,'/'.join(h[10:63]for h in heads[:2]),file=index)
+ elif base=='-' and not hits:print(row,norm(text)[:125],file=other)
+for f in (detail,index,other):f.close()
+
+===== scans/scan3/compare.py =====
+import subprocess as sp, json, pathlib
+D=pathlib.Path
+def git(*args):
+ return sp.run(['git','-C','../../research',*args],capture_output=True,text=True)
+main=D('refs').read_text().split()[0]
+prs=json.load(open('inventory/pullRequests.json'))
+closed=set(r['number'] for r in json.load(open('recent.json')) if r['state']=='closed')
+missing=[]
+for p in prs:
+ if p['baseRefName']!='main':continue
+ n,oid=p['number'],p['headRefOid']
+ issues=[i['number'] for i in p['closingIssuesReferences']['nodes']]
+ if not issues:continue
+ base=git('merge-base',main,oid).stdout.strip()
+ if not base:
+  missing.append(n);continue
+ changes=git('diff','--name-only','--diff-filter=AMR',base,oid,'--','results').stdout.splitlines()
+ sl=sorted(set('/'.join(s.split('/')[:2])for s in changes))
+ data=[]
+ for s in sl:
+  a=git('rev-parse','--verify',oid+':'+s).stdout.strip()
+  b=git('rev-parse','--verify',main+':'+s).stdout.strip()
+  data.append((s[8:],'-' if not b else '=' if a==b else 'delta'))
+ print(n,','.join(str(i)+('C'if i in closed else '') for i in issues),','.join(z+k for k,z in data[:9]))
+print('missing',missing)
+D('missing').write_text(' '.join(map(str,missing)))
+
+===== scans/scan3/fast.py =====
+import pathlib,subprocess as sp,re,collections,json
+from collections import Counter,defaultdict
+P=pathlib.Path
+def load(n):return json.load(open(n+'.json'))
+def git(*a):return sp.check_output(['git','-C','../../research',*a]).decode(errors='replace').strip()
+def tree(ref,sub):return set(git('ls-tree','--name-only','-d',ref+':'+sub).splitlines())
+main,res,batch=P('refs').read_text().split()
+old=P('since').read_text().strip()
+A=tree(main,'results'); B=tree(res,'research'); C=tree(batch,'results')
+issues={r['number']:r for r in load('inventory/issues')};prs={r['number']:r for r in load('inventory/pullRequests')}
+raw={r['number']:r for r in load('allissues')}; recent={r['number']:r for r in load('recent')};raw.update(recent)
+comments=defaultdict(dict)
+for c in load('comments'):
+ n=int(c['url'].rsplit('/',1)[1]);comments[n][c['id']]=c['body']or ''
+for i,r in {**prs,**issues}.items():
+ for c in r['comments']['nodes']: comments[i][c['databaseId']]=c['bodyText'] or ''
+def core(n):
+ r=raw.get(n,{'title':'','body':''})
+ return r['title']+'\n'+(r.get('body')or '')
+def docs(n):return core(n)+'\n'+'\n'.join(comments[n].values())
+def norm(s):return re.sub(r'\s+',' ',s).strip()
+allissues={i:docs(i) for i in issues}
+allprs={i:docs(i)+' '+r['headRefName'] for i,r in prs.items()}
+comn={i:docs(i) for i in recent}
+prmap=defaultdict(set)
+for i,r in prs.items():
+ for j in r.get('closingIssuesReferences',{}).get('nodes',[]): prmap[j['number']].add(i)
+ for j in re.findall(r'(?:#|issues/)(\d{1,5})\b',allprs[i]):prmap[int(j)].add(i)
+def prrefs(n):return prmap[n]
+loweri={i:t.lower()for i,t in allissues.items()}
+lowerp={i:t.lower()for i,t in allprs.items()}
+def latest(n):
+ return norm(list(comments[n].values())[-1]) if comments[n] else ''
+print('refs',main[:10],res[:10],batch[:10])
+print('catalogue',len(A),len(B),len(C),'adds',len(C-A),'removes',A-C)
+print('issues',len(issues),'prs',len(prs),'unique recent',len(recent),'comments',len(load('comments')))
+for b in ['main','research']:
+ sub=[r for r in prs.values() if r['baseRefName']==b]
+ print(b,len(sub),Counter(r['mergeStateStatus'] for r in sub),Counter((r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state','') for r in sub))
+print('closures',[(i,r['title'][:36]) for i,r in recent.items() if r['state']=='closed' and not r['pr']])
+print('merges',[(i,r['title'][:40]) for i,r in recent.items() if r.get('merged_at')])
+print('prior-prs',[(i,r['title'][:55]) for i,r in prs.items() if re.search('withdraw|earlier reso|prior reso|superseded|retraction|correction',r['title'],re.I)])
+print('success',[(i,r['mergeStateStatus'],r['reviewDecision']) for i,r in prs.items() if r['baseRefName']=='main' and (r['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state')=='SUCCESS'][:20])
+out=open('pubclaims','w'); active=open('active','w');unpaired=open('unpaired','w')
+for n,r in issues.items():
+ l=latest(n)
+ tag=','.join(i['name'] for i in r['labels']['nodes'])
+ if re.search(r'\b(claim|active|reserved|progress)\b',tag,re.I):print(n,tag,r['updatedAt'][:16],r['title'][:60],l[:124],file=active)
+ if re.search(r'(?:now|already|landed|present|verified|merged|published|live|included)\s+(?:on|into|to|in)\s+.?(?:origin/)?main\b|issue (?:can|may) .*clos|issue.*should be closed',l,re.I):
+  print(n,r['title'][:62],l[:280],file=out)
+ if n in recent and re.search(r'\b(full proof|full solution|complete solution|resolve[sd] the|proves? the (?:conjecture|full|unrestricted)|publication (?:candidate|ready)|counterexample|prior resolution|prepared (?:for |a )?publication)\b',l,re.I) and not prrefs(n):
+  print(n,r['title'][:55],l[:240],file=unpaired)
+for f in [out,active,unpaired]:f.close()
+with open('prlist','w') as f:
+ for n,p in prs.items():
+  print(n,p['baseRefName'],p['headRefOid'][:9],p['mergeStateStatus'],(p['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('state',''),p['title'],norm(core(n))[len(p['title']):][:150],file=f)
+files=git('ls-tree','-r','--name-only',res,'--','research').splitlines()
+changed=set(git('diff','--diff-filter=AMR','--name-only',old,res,'--','research').splitlines())
+m={n for n in files if n.endswith('.md') and (n in changed or re.search(r'review|audit|proof|prior.art|complete|solved|publication',n.rsplit('/',1)[-1],re.I))}
+log=git('log','--format=@@%h %s','--name-only',old+'..'+res,'--','research/').splitlines()
+titles=defaultdict(list);cur=''
+for l in log:
+ if l.startswith('@@'):cur=l[2:]
+ elif l.startswith('research/'):titles[l.split('/')[1]].append(cur)
+fp=sp.Popen(['git','-C','../../research','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE)
+group=defaultdict(list)
+for n in sorted(m):
+ fp.stdin.write((res+':'+n+'\n').encode());fp.stdin.flush()
+ header=fp.stdout.readline().decode().split()
+ data=fp.stdout.read(int(header[-1])+1).decode(errors='replace')
+ group[n.split('/')[1]].append((n,data))
+fp.stdin.close();fp.wait()
+print('delta',len(changed),'files',len(titles),'campaigns, texts',len(m),len(group))
+proof=re.compile(r'\b(?:full (?:resolution|result|answer|problem|solution|proof|counterexample|conjecture)|(?:original|entire|whole|exact) (?:problem|conjecture|statement)|resolves? (?:the|this|both)|settles?|proof complete|complete (?:resolution|proof|solution)|independently (?:checked|reviewed)|unconditional solution|publish|prior (?:theorem|resolution))\b',re.I)
+print('review/audit groups',sum(any(re.search('audit|review',p.rsplit('/',1)[-1],re.I)for p,t in docs)for docs in group.values()))
+detail=open('artifacts','w');index=open('mapping','w');other=open('other','w')
+for key,fs in sorted(group.items()):
+ delta=[(p,t)for p,t in fs if p in changed]
+ sources=delta or fs
+ text='\n'.join(t for p,t in sources)
+ heads=sorted(set(titles[key]))
+ related={int(i)for i in re.findall(r'(?:#|issues/)(\d{1,4})\b',' '.join(heads))if int(i)in issues}
+ related|={int(i)for i in re.findall(r'issues/(\d+)\b',text) if int(i) in issues}
+ related|={i for i,t in loweri.items() if key.lower() in t}
+ hits={i for i,t in lowerp.items() if key.lower() in t}
+ related.discard(156);related.discard(1138)
+ for n in related:hits.update(prrefs(n))
+ prv={n for n in recent if not recent[n]['pr'] and recent[n]['state']=='closed' and key in docs(n)}
+ base='main' if key in A else '1695' if key in C else '-'
+ row=' '.join((key,base,str(sorted(related)),str(sorted(hits)),str(sorted(prv))))
+ print(row,file=detail)
+ for p,t in sources:
+  lines=[norm(l) for l in t.splitlines() if proof.search(l)]
+  print(' ',p.split(key+'/',1)[-1],len(t),norm(t)[:159],' | '.join(lines[:2])[:285],file=detail)
+ if delta:
+  tag='*'if proof.search(text) or any(re.search(r'audit|proof|review|solved',p.rsplit('/',1)[-1],re.I)for p,t in delta)else '-'
+  print(tag,row,'/'.join(h[10:63]for h in heads[:2]),file=index)
+ elif base=='-' and not hits:print(row,norm(text)[:125],file=other)
+for f in (detail,index,other):f.close()
+
+===== scans/scan3/query.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p inventory
+for kind in pullRequests issues; do
+ if [[ $kind == issues ]]; then fields='number title updatedAt labels(first:12){nodes{name}} comments(last:2){totalCount nodes{databaseId createdAt bodyText}}'; else fields='number title updatedAt labels(first:12){nodes{name}} closingIssuesReferences(first:10){nodes{number}} baseRefName headRefName headRefOid isDraft mergeable mergeStateStatus reviewDecision commits(last:1){nodes{commit{statusCheckRollup{state}}}} comments(last:2){totalCount nodes{databaseId createdAt bodyText}}'; fi
+ after=null
+ page=0
+ while true; do
+   page=$((page+1))
+   gh api graphql -f query="query {repository(owner:\"1337isnot1337\",name:\"solved-conjectures\"){ $kind(first:60,states:OPEN,after:$after,orderBy:{field:CREATED_AT,direction:ASC}){totalCount pageInfo{hasNextPage endCursor} nodes{$fields}}}}" | jq --arg kind "$kind" '.data.repository[$kind]//error("empty")' > "inventory/$kind$page.json"
+   read -r more after < <(jq -r '.pageInfo|[.hasNextPage,(.endCursor|@json)]|@tsv' "inventory/$kind$page.json")
+   if [[ $more != true ]]; then break; fi
+ done
+ jq -s 'map(.nodes) | add|unique_by(.number)' $(for ((p=1;p<=page;p++));do echo "inventory/$kind$p.json";done) > "inventory/$kind.json"
+ jq -r 'length' "inventory/$kind.json"
+done
+
+===== site229.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub229"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+test -s "$log/success"
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 2
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== val-shared-1553.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub295"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck density python3 results/erdos-301-density/check_density.py
+runcheck trees python3 results/erdos-301-density/check_trees.py
+runcheck marginals python3 results/erdos-301-density/ordinary/check_marginals.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 1
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck density python3 results/erdos-301-density/check_density.py
+runcheck trees python3 results/erdos-301-density/check_trees.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate229.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub229"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck divisors python3 results/shallit-divisibility/check_regular_divisors.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate295.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub295"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck sieve python3 results/erdos-295-unit-fraction-length/check_short_intervals.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate301b.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub301b"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck density python3 results/erdos-301-density/check_density.py
+runcheck trees python3 results/erdos-301-density/check_trees.py
+runcheck marginals python3 results/erdos-301-density/ordinary/check_marginals.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate312.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub295"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck original python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+runcheck heavy python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+runcheck curve python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 1
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate312b.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub229"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck original python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+runcheck heavy python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+runcheck curve python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 2
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate312d.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub229"
+export PATH="$RESEARCH_RUN/memo/bin:$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(cat ../base312d)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check "$base" HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck original python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+runcheck heavy python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+runcheck curve python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 2
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse HEAD^2)"
+git status -sb|head -6
+date -u
+
+===== validate312e.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub295"
+export PATH="$RESEARCH_RUN/memo/bin:$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(cat ../base312e)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check "$base" HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck original python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+runcheck heavy python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+runcheck curve python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 2
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse HEAD^2)"
+git status -sb|head -6
+date -u
+
+===== validate312f.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub295"
+export PATH="$RESEARCH_RUN/memo/bin:$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(cat ../base312f)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+(runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 2 && runcheck site python3 scripts/check_site.py _site) &
+site_pid=$!
+runcheck diff git diff --check "$base" HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck original python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+runcheck heavy python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+runcheck curve python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+wait "$site_pid"
+test "$base" = "$(git rev-parse origin/main)"
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse HEAD^2)"
+git status -sb|head -6
+date -u
+
+===== validate467.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub467"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
+
+===== validate467c.sh =====
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/pub467c"
+export PATH="$PWD/../lit/env/bin:$PATH"
+export OMP_NUM_THREADS=1
+head=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+log="../validate-${head:0:10}"
+mkdir -p "$log"
+echo "$head $base $(date -u)" > "$log/refs"
+echo "$head $base"
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -V; python3 -c 'import markdown_it;assert markdown_it.__version__=="4.2.0"'; pandoc --version|head -1
+runcheck() {
+ local slug="$1"
+ shift
+ echo "$(date -u +%T) $slug"
+ if "$@" >"$log/$slug" 2>&1; then echo "passed $slug" >>"$log/success"; tail -3 "$log/$slug" |cut -c1-215; else tail -15 "$log/$slug" |cut -c1-225; echo "failed $slug" >>"$log/success"; return 1; fi
+}
+: > "$log/success"
+runcheck diff git diff --check origin/main HEAD
+runcheck readme python3 scripts/check_readme_verification.py
+runcheck docs python3 scripts/check_lean_docs.py
+runcheck math python3 scripts/check_github_math.py --changed-since origin/main
+runcheck tests python3 scripts/test_build_site.py
+runcheck build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+runcheck site python3 scripts/check_site.py _site
+test "$head" = "$(git rev-parse HEAD)" && test "$base" = "$(git rev-parse origin/main)"
+git status -sb|head -6
+date -u
