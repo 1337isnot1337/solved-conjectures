@@ -2,7 +2,7 @@
 
 [Goodman project](README.md) · [Source record](audit.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1516) · [Rational checks](check_energy.py)
 
-**Research candidate, 12 December 2026.** The author is checking the proof and its dependencies. No independent review or Lean verification.
+**Written proof, 12 December 2026.** [Author review and scope](all-degrees-audit.md). No independent review or Lean verification.
 
 ## Theorem
 
@@ -23,6 +23,31 @@ See also [Grinshpan, Theorems 1 and 2 (1997)](https://www.mathnet.ru/eng/aa788).
 The hypothesis on the composition is essential to the scope of this proof.
 [Goodman's general question (1948), section 3](https://doi.org/10.1090/S0002-9947-1948-0023910-X)
 for all analytic functions of valence at most $`P`$ remains open here.
+
+### The several-variable coefficient conjecture
+
+For clarity, this also resolves the explicit conjecture of
+[Grinshpan, Section 5, Theorem 2(a)](https://www.mathnet.ru/eng/aa788).
+For every $`r,k\ge1`$, $`n\ge r+k`$ and normalized univalent $`f`$,
+the Koebe function maximizes the modulus of the coefficient of
+
+```math
+ z_r^n \prod_{\nu=1}^{r-1} z_\nu^{k+\nu}
+ \qquad\text{in}\qquad
+ \prod_{\nu=1}^r f(z_\nu)^k
+ \prod_{1\le u\lt v\le r}\big(f(z_u)-f(z_v)\big).
+```
+
+Indeed take $`P=k+r-1`$. By the Vandermonde identity the coefficient
+is, up to sign, the determinant formed from the columns
+$`f^k,\ldots,f^P`$ and the coefficient rows $`n,k+1,\ldots,P`$.
+The matrix with rows $`k,\ldots,P`$ instead has determinant one.
+Replacing its first row by row $`n`$ therefore gives the multiplier
+of $`b_k`$ for a composition whose only nonzero initial coefficient
+is $`b_k`$. Such compositions are exactly scalar multiples of
+$`(T_P(g^k))(f)`$ up to an additive constant. The proof of (1)
+establishes the stated extremum, with the weight there as its value.
+
 
 ### Approach
 
@@ -144,7 +169,7 @@ In general $`|B|\le1`$ by the inverse estimate. At Koebe, (4) gives
 
 ### A quantitative bound for the source
 
-For $`p\ge2`$ put $`A=[z^2]f/2`$. We claim
+For $`p\ge2`$ put $`A=[z^2]f/2`$. The source obeys the following inequality.
 
 ```math
  1-|B|^2\ \ge\ \gamma |\lambda-A|^2,\qquad
@@ -182,7 +207,7 @@ which proves (6).
 
 Fix $`p`$ and take $`b=0`$ or $`b=1`$. In the second case require
 $`p\ge3`$. Write $`a=p-b`$, $`d_j=p+j`$, $`e_j=p-2b+j`$.
-Normalize two sets of coefficients by their Koebe values:
+Normalize two sets of coefficients by their Koebe values.
 
 ```math
  [z^j]U^a=A_j \alpha_j,\qquad

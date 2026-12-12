@@ -177,7 +177,80 @@ def formal_checks():
     print(f"Checked {checks} logarithmic evolution coefficients")
 
 
+def kernel_values(s, p, m, b):
+    """Compute (9) and its derivative from the inverse Koebe coefficients."""
+    n = p + m
+    weight = lambda i: 1 if b == 1 else i + 1
+    tau, dtau = [], []
+    for j in range(m + 2):
+        z = [F(0), F(0)]
+        for k in range(p + j, n + 1):
+            # Coefficient of v^k in v^(p+j) / ((1+v)(1-v)^(2b))
+            index = k - p - j
+            mult = index // 2 + 1 if b == 1 else (-1) ** index
+            for l in range(k, n + 1):
+                factor = F(k, l) * (-1) ** (l - k) * comb(2 * l, l - k)
+                entry = factor * mult * s**l
+                for r in range(l, n + 1):
+                    if b and r != n:
+                        continue
+                    w = weight(n - r) * mass(l, r - l)
+                    z[0] += entry * w
+                    z[1] += l * entry * w
+        tau.append(z[0])
+        dtau.append(z[1])
+    for j in range(m + 1):
+        assert tau[j] >= tau[j + 1] >= 0
+        assert dtau[j] + dtau[j + 1] == (
+            (p + j) * tau[j] - (p + j - 2 * b) * tau[j + 1]
+        )
+        if s == 1:
+            assert tau[j] + tau[j + 1] == m - j + 1
+    return tau, dtau
+
+
+def balance(p, m, b, s, direction):
+    """Compare (11) with the evolution in (7) on rational test states."""
+    tau, dtau = kernel_values(s, p, m, b)
+    h = r = dr = F(0)
+    lhs = rhs = 0
+    for j in range(m + 1):
+        d = p + j
+        e = d - 2 * b
+        weight = p * mass(p - b, j)
+        control = F((j + p) % 5 - 2, 2)
+        next_h = (weight + (e - 1) * h) / d
+        next_r = F((p * j + 1) % 7 - 3, 4)
+        next_dr = (
+            weight * control + direction * h * ((e - 1) * r - dr)
+        ) / next_h - d * next_r
+        h, r, dr = next_h, next_r, next_dr
+        z = dr / d
+        q = 1 - weight / (d * h)
+        penalty = (r + z - control) ** 2 / q if j else 0
+        lhs += h * (
+            (dtau[j] + dtau[j + 1]) * (1 - r**2)
+            - 2 * (tau[j] + tau[j + 1]) * r * dr
+        )
+        rhs += weight * tau[j] * (1 - control**2 + penalty)
+        rhs += d * h * (tau[j] - d * tau[j + 1] / e) * z**2
+    assert lhs == rhs
+
+
+def energy_checks():
+    count = 0
+    for p in (1, 2, 3, 4, 7):
+        for b in range(1 + int(p >= 3)):
+            for s in (F(1, 7), F(1, 2), F(4, 5), F(1)):
+                for direction in (-1, 1):
+                    balance(p, 7, b, s, direction)
+                    count += 1
+    print(f"Checked {count} rational energy identities")
+
+
+
 if __name__ == "__main__":
     scalar_test()
     moments()
     formal_checks()
+    energy_checks()

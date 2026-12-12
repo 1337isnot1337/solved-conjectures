@@ -3,9 +3,15 @@
 [Tracking issue #1516](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 · [Sources and scope](audit.md)
 
-**Status on research.** Written partial result, self-checked. It has
-no independent review or Lean verification. The full conjecture remains
-open in this work.
+**All degrees and indices, 12 December 2026.** The [written proof](all-degrees.md)
+establishes the Lyzzaik–Styer determinant inequalities, equivalently
+Grinshpan’s several-variable coefficient conjecture and Goodman's
+sharp bounds for every polynomial composition with a univalent function.
+The general question about arbitrary multivalent functions remains open.
+See the [author review and attribution](all-degrees-audit.md) and
+[exact checker](check_energy.py). No independent review or Lean verification.
+
+## Earlier results
 
 For an analytic function with valence at most $`p`$ in the disk, Goodman
 proposed sharp upper bounds for the modulus of each Taylor coefficient
@@ -14,9 +20,8 @@ after the first $`p`$, in terms of the moduli of those first coefficients.
 The [large-degree theorem](large-degrees.md) proves all the sharp
 weights for **every index above the degree** once the degree
 bound is sufficiently large. This covers polynomials of univalent
-functions. Together with the linear bound below, only finitely many
-pairs of degree and index can remain in that subclass. No numerical
-degree threshold or decision procedure for those cases is given.
+functions. Together with the linear bound below, this left only finitely
+many possible exceptions before the all-degree proof.
 
 The proof uses a [common range near the degree](band.md) and
 [finite differences of the coefficient products](smoothing.md).
@@ -51,9 +56,8 @@ rational comparisons and checks of the splitting weights.
 
 The [earlier large-index theorem](large-indices.md) gave a cubic
 cutoff for $`p\ge5`$ and separate cutoffs for degrees two through four.
-It also characterizes equality in those ranges. Possible exceptional pairs of
-degree and index and the extension to general analytic multivalent
-functions remain open here.
+It also characterizes equality in those ranges. The all-degree argument gives the sharp estimates
+at the remaining pairs.
 
 - The [inverse coefficient estimate](inverse.md) uses a fractional
   power and the ordered integrals of the radial Loewner equation.
