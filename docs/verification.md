@@ -532,6 +532,10 @@ Lean proves the exact Lebesgue areas and maximal four-shape covering scales of t
 
 For every integer maximum degree from eight, Lean constructs a finite simple graph whose real circular chromatic index is strictly between that degree plus one half and that degree plus one. The proof combines the two insertion families, regular circulants and tomdif’s seven exceptional examples. The three-block theorem gives the degree of every labelled vertex for every permitted packing. [Full theorem and verification](../results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md).
 
+## Bell–Skandera conjecture
+
+Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
+
 ## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture
 
 Run `python3 results/ferroni-pagaria-vecchi-type-b/verify.py` to check 132 rational source-series comparisons and 352 exact cancellation and coefficient-sign identities. The [all-rank proof](../results/ferroni-pagaria-vecchi-type-b/PROOF.md) uses Descartes' rule and a weighted Rolle argument; it does not use the finite checks. [Source and audit](../results/ferroni-pagaria-vecchi-type-b/AUDIT.md). No Lean verification is claimed.
