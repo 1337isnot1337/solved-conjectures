@@ -1,7 +1,7 @@
 # The degree forced by planar separators and pairings
 
 **Theorem.** Every path-pairable simple planar graph of even order
-$`n`$ has maximum degree at least $`(2/5-o(1))n`$.
+$`n`$ has maximum degree at least $`2n/5-O(1)`$.
 
 This is a partial result on [Girão, Mészáros, Popielarz and Snyder,
 Problem 16](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=13).
@@ -14,7 +14,8 @@ The proof first reduces the graphs to small pieces supported on at
 most two hubs. Cuts will force almost every possible hub
 incidence to exist and restrict the limiting graph of supports to five
 vertices or the octahedron. A specific pairing will rule out the
-octahedron.
+octahedron. A second application of the separator argument in
+Section 6 will give the constant error term.
 
 ## 1. Reduction to supports
 
@@ -288,4 +289,134 @@ Their total availability in units of $`N`$ is at most
 
 This is strictly below the required $`1/2-o(1)`$, a
 contradiction. Thus only five hubs are possible, proving the
-lower bound.
+asymptotic lower bound.
+
+## 6. A bounded number of exceptional vertices
+
+We strengthen the error term. For every fixed $`c<1/2`$ and all
+sufficiently large orders, any graph under consideration with
+$`\Delta\le cn`$ has five vertices such that all but $`O_c(1)`$
+of the other vertices have exactly two neighbours among the five.
+
+Otherwise take a sequence where the minimum number of exceptions
+over all choices of five tends to infinity. Apply Sections 1–5 and
+pass to the subsequence there. Call the five surviving hubs the
+core. A noncore vertex is good if it has exactly two neighbours in
+the core, and bad otherwise. Let $`b`$ count the bad vertices, so
+$`b\to\infty`$. We have $`b=o(n)`$. Indeed almost all vertices
+belong to pieces supported on two of the five, by Section 3,
+and Section 2 gives only $`o(n)`$ missing incidences on these
+pieces. In particular each edge of the limiting support graph
+occurs as the core neighbourhood of linearly many good vertices.
+
+**Isolating the part to separate a second time.** In a plane
+embedding, retain for the moment just the five core vertices,
+the good vertices and the edges between them. This plane graph
+$`F`$ is connected and has minimum degree at least two. In fact
+the limiting support graph on five vertices has minimum degree
+at least three by the summed edge inequality of Section 4,
+which holds also for five vertices. It is connected.
+
+If there are $`g`$ good vertices then $`F`$ has $`g+5`$
+vertices and $`2g`$ edges. Every face has length at least four,
+and every face of length four is a cycle with two core vertices
+and two good vertices sharing that pair of neighbours. This uses
+simplicity, bipartiteness and the absence of leaves. The sum
+over faces of length minus four is twelve by Euler's formula.
+Thus the faces of length greater than four have bounded total
+boundary length.
+
+Link the two good vertices of each four-sided face. The graph of
+links has maximum degree two, as a good vertex has degree two
+in $`F`$. Each component is a chain of vertices with a common
+core neighbourhood. A cycle of links, including a possible double
+edge, would exhaust the cyclic order at both core neighbours,
+since consecutive links there use consecutive edges. This would
+give a component of $`F`$ containing just two core vertices,
+which is impossible. There are only boundedly many chains,
+including isolated vertices, since every end touches a face
+of length greater than four.
+
+Call a link clean if the corresponding face contains no bad
+vertex in its interior. At most $`b`$ links are unclean.
+For each chain with at least two clean links, take the block
+of good vertices strictly between the first and last clean
+links, including the vertices immediately on the inner side
+of these links. Include in this block all bad vertices in the
+faces between consecutive vertices of the block. Leave chains
+with fewer than two clean links out of the blocks. Let $`U`$
+consist of all noncore vertices outside the blocks.
+Then $`|U|=O(b+1)`$. Indeed, the discarded parts at the ends
+of each chain have at most a constant plus the number of unclean
+links there in good vertices. The same bound holds for a whole
+chain with fewer than two clean links.
+
+Each block has core neighbours only in its defining pair.
+To separate all blocks from the other noncore vertices costs
+only $`O(1)`$ edges. Any such edge must pass through one of
+the clean end faces. There is at most one edge between its two
+good vertices, and no other noncore vertex in its interior.
+This accounts also for any edge between two blocks. These
+statements follow because edges outside $`F`$ must stay in
+faces of $`F`$ except for their endpoints.
+
+**Working on the scale of the exceptions.** We will keep the
+blocks intact and reduce just $`U`$ to small pieces. If
+$`|U|=o(b)`$, discard it and its incident edges, which are
+$`o(b)`$ in number by planarity on the core together with
+$`U`$ and the preceding separation. Otherwise take a subsequence
+where $`|U|`$ is comparable to $`b`$.
+
+In this latter case repeat the degree choice and separator
+procedure of Section 1 on the graph induced by $`U`$, with
+$`|U|`$ in place of $`n`$, taking the maximum of the new
+$`\delta`$ and $`1/|U|`$ so isolated vertices cause no
+difficulty. Add its selected hubs to the five core vertices.
+There are $`o(b)`$ additional hubs. Delete all hub-to-hub edges
+and the separator edges, a total of $`o(b)`$. In applying the
+support count to pieces of $`U`$ use **all** hubs, including
+the core. The same bipartite planar estimate gives $`O(r+5)`$
+pieces touching at least three hubs, where $`r`$ is the new
+number of selected hubs in $`U`$. These pieces have $`o(b)`$
+vertices and incident edges in total, so discard them.
+We retain pieces with zero, one or two neighbours among the hubs.
+
+Thus in both cases, after at most $`o(b)`$ edge deletions we
+have blocks and pieces with supports of size at most two, besides
+the hubs and $`o(b)`$ discarded vertices. In the first case
+delete any edges within the core as well. Include the bounded
+cost of separating the blocks in the edge deletions.
+
+**Five cuts.** For each core vertex $`i`$, put it and all
+additional hubs on one side. Add to that side every block or
+piece touching any of these hubs, and every piece of empty
+support. All other vertices go on the other side. This is the
+smaller side for all large $`n`$. The good vertices of its
+blocks are neighbours of $`i`$, so its size is at most
+$`cn+O(b+1)=cn+o(n)`$.
+
+In the retained graph each included nonhub vertex contributes
+at most one crossing edge. A block or piece meeting the chosen
+hubs has at most one hub outside the chosen set, and no excluded
+block or piece has a neighbour in the chosen set. Moreover, an
+included vertex with no edge to the opposite side contributes
+zero. There can be only $`o(b)`$ such vertices per cut, since
+restoring the deleted edges must bring the cut size up to at
+least the number of vertices on the smaller side.
+
+Every bad vertex in a block or retained piece contributes zero
+to at least one of these five cuts while on its smaller side.
+If its support meets an additional hub, choose the possible
+other core neighbour of the piece as $`i`$, or any $`i`$ if
+there is none. The same conclusion holds for empty support.
+If the support lies in the core and is nonempty, the bad vertex
+has at most one core neighbour. Choose that neighbour, if
+present, and otherwise any member of the support.
+Thus the five cuts account for all but $`o(b)`$ bad vertices,
+including the allowance for discarded vertices and additional
+hubs. This gives $`b=o(b)`$, a contradiction.
+
+Finally take $`c=9/20`$. If $`\Delta\le cn`$, the five
+core degrees sum to at least $`2(n-5-O(1))`$. If
+$`\Delta>cn`$, it already exceeds $`2n/5`$. This proves
+the stated additive bound in all cases.

@@ -18,7 +18,7 @@ sufficiently large even $`n`$.
 For $`n\equiv4\pmod{12}`$ the construction has maximum degree $`n/2+1`$.
 This improves the leading constant in the $`2n/3`$ construction of
 [Theorem 3 of the paper](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=4).
-The [lower bound](LOWER.md) is $`(2/5-o(1))n`$.
+The [lower bound](LOWER.md) is $`2n/5-O(1)`$.
 These bounds leave the exact value open.
 
 ## 1. The graph and its local routes
