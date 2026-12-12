@@ -25,9 +25,19 @@ The [proof](interval.md) uses [Ma's two-column reduction](columns.md).
 When the scalar gradient has a negative entry, we leave that block
 free in a dual matrix and charge a penalty for its norm. The
 [completion theorem](completion.md) gives joint concavity of the
-minimum at dual exponents at least four. The proof uses a
-[positive kernel comparison](kernels.md) to control simultaneous
-variations on the two sides of a matrix.
+minimum for **every** $`q\ge2`$. It controls simultaneous variations
+on the two sides of a matrix by [interpolation](kernels.md) for
+$`q\ge4`$ and a [double boundary integral](mixed.md) and
+[pointwise bound](majorant.md) below four.
+
+## Signed comparisons through two
+
+For two block columns the [signed theorem](signed.md) proves the
+lower comparison for every $`1<p<2`$ whenever the gradient of
+$`\|C_p(T)\|_p^p/p`$ in the scalar table has a negative entry.
+It also handles several such columns with the sign pattern
+specified there. For two columns the full lower and upper
+inequalities at conjugate exponents are equivalent.
 
 ## Trace equality
 
@@ -40,12 +50,14 @@ of the power gap. The proof uses a
 ## Verification
 
 - [Interval audit](interval-audit.md) and [exact interpolation checks](check_completion.py)
+- [Mixed-kernel and double boundary checks](check_mixed.py)
 - [Endpoint audit](audit.md) and [exact resolvent checks](check_entropy.py)
 - [Tracking issue and remaining exponents](https://github.com/1337isnot1337/solved-conjectures/issues/213)
 
-Use Python 3.12 with SymPy 1.14.0 for the second command.
+Use Python 3.12 with SymPy 1.14.0 for the third command.
 
 ```bash
 python3 check_completion.py
+python3 check_mixed.py
 python3 check_entropy.py
 ```

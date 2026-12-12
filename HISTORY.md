@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Two-row Schatten norm compression
 
-The [Audenaert partial theorem](results/audenaert-norm-compression/) proves the lower inequality for all exponents from one to four thirds via joint concavity of a penalized corner minimum. The [first variation theorem](results/audenaert-norm-compression/endpoint.md) treats trace equality. The [source audit](results/audenaert-norm-compression/interval-audit.md) credits Ma’s two-column reduction and separates the new interval from prior results. The full conjecture remains open.
+The [Audenaert partial theorem](results/audenaert-norm-compression/) proves the lower inequality for all exponents from one to four thirds via joint concavity of a penalized corner minimum. The [signed extension](results/audenaert-norm-compression/signed.md) treats negative scalar gradients for two columns and proves two-column dual equivalence. The [first variation theorem](results/audenaert-norm-compression/endpoint.md) treats trace equality. The [source audit](results/audenaert-norm-compression/interval-audit.md) credits Ma’s two-column reduction and separates the new interval from prior results. The full conjecture remains open.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

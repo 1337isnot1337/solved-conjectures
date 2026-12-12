@@ -105,10 +105,11 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 ## Audenaert’s two-row norm-compression conjecture
 
-Read the [uniform comparison](../results/audenaert-norm-compression/interval.md), [trace equality theorem](../results/audenaert-norm-compression/endpoint.md) and [scope](../results/audenaert-norm-compression/). The first check uses rational interpolation and the standard library. The second uses SymPy 1.14.0 for exact operator comparisons. Both are finite diagnostics of the written proofs.
+Read the [uniform comparison](../results/audenaert-norm-compression/interval.md), [trace equality theorem](../results/audenaert-norm-compression/endpoint.md) and [scope](../results/audenaert-norm-compression/). The first two checks use rational interpolation and double boundary differences for the [signed theorem](../results/audenaert-norm-compression/signed.md) and its interpolation lemmas. The third uses SymPy 1.14.0 for exact operator comparisons. All are finite diagnostics of the written proofs.
 
 ```bash
 python3 results/audenaert-norm-compression/check_completion.py
+python3 results/audenaert-norm-compression/check_mixed.py
 python3 results/audenaert-norm-compression/check_entropy.py
 ```
 
