@@ -103,6 +103,22 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Maximum degree in path-pairable planar graphs
+
+Run the following with Python 3.12 and assertions enabled. Only the standard library is used.
+
+```sh
+python3 -I -B results/planar-path-pairable-degree/verify.py
+python3 -I -B results/planar-path-pairable-degree/exact-lower.py
+python3 -I -B results/planar-path-pairable-degree/exact-routing.py
+python3 -I -B results/planar-path-pairable-degree/square.py
+python3 -I -B results/planar-path-pairable-degree/exact-half.py
+python3 -I -B results/planar-path-pairable-degree/fullcells.py
+python3 -I -B results/planar-path-pairable-degree/audit-runs.py
+```
+
+The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The square-metric checker tests the Hall inequalities, prices and terminal imbalances for the [stronger integral lower bound](../results/planar-path-pairable-degree/square.md). The enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The [integral construction](../results/planar-path-pairable-degree/fullcells.md) requires the cycle prices and two-step checks in `fullcells.py`. The run audit stress-tests the repairs on short cycles. The exact integral extremum remains open.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.

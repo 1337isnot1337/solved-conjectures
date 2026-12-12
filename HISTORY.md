@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Planar path-pairability bounds
+
+[The planar degree bounds](results/planar-path-pairable-degree/) determine the answer in Girão, Mészáros, Popielarz and Snyder’s Problem 16 to within a constant. The [square obstruction](results/planar-path-pairable-degree/square.md) and [integral construction](results/planar-path-pairable-degree/fullcells.md) give $4n/9+O(1)$. This separates integral routing from the [half-integral relaxation](results/planar-path-pairable-degree/exact-half.md), whose optimal leading coefficient is $2/5$. The exact integral minimum remains open. [Scope and checks](results/planar-path-pairable-degree/REVIEW.md)
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
