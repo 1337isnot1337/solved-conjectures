@@ -54,14 +54,3 @@ Restrict the maximum defining $`b_L`$ to vectors of denominator $`D`$ and call i
 ```
 
 Taking $`D=L^2`$, for example, gives explicit upper and lower bounds from finite rational searches and square roots. This procedure concerns the limiting coefficient. It provides no practical threshold for the underlying integer construction.
-
-## Restricted counterpart
-
-The [restricted coefficient](restricted.md) admits the same kind of brackets. Put $`b_L^*=L\max_w\min_{0\le k\le2L-2}(w*w)_k`$. Then
-
-```math
- \frac{b_L^*}{(1+4/\sqrt L)^2}\le b_*
- \le \frac{(1+4h/\sqrt L)^2}{1-1/r}\,b_L^* .
-```
-
-For the first inequality use the equal-cell construction and add both the initial singular density and its reflection about $`1/2`$. For the second, start with the restricted optimizing law and take integer parts after scaling by $`K=L-r`$. Add the same noise as before. Each resulting index is at most $`K+r-1=L-1`$, so there is no truncation. The floor of $`K(X+Y)`$ gives mass at least $`b_*/K`$ at each index from zero to $`2K-1`$. The same sum of minima gives the required lower bound $`(1-1/r)b_*/L`$ on the coefficients from $`2r-2`$ to $`2K-1`$. The remaining indices are within $`2r-1`$ of one of the ends zero and $`2L-2`$. Use the radix repair above and its reflection by $`j\mapsto L-1-j`$, observing that the repair covers all indices below $`2r`$. The denominator grid estimate applies unchanged.
