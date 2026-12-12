@@ -36,6 +36,19 @@ bound in this note.
 [Proof](PROOF.md) · [Finite checks](check_restrictions.py) ·
 [Issue and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 
+## An internal codegree condition
+
+[Ordered prefixes and their proof](CODEGREES.md) · [Finite checks](check_codegrees.py)
+
+For $`|H|\le 2^n n^\alpha`$ with fixed $`\alpha\ge0`$, every family
+without Property B contains a subfamily in which every edge has a
+linear-sized set of vertices whose subsets of size
+$`\lfloor cn/\log_2 n\rfloor`$ all lie in exponentially many edges
+of that same subfamily, for sufficiently small fixed $c>0$.
+In particular some pair of distinct edges meets in at least
+$`(1/(\alpha+1/2)-o(1))n/\log_2 n`$ points. The proof counts low
+codegree witnesses at the moment of their last reveal.
+
 ## Where large intersections have to occur
 
 The [neighborhood theorem](CONTACTS.md) gives a second necessary
