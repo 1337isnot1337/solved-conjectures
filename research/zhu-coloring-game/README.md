@@ -12,6 +12,8 @@
 
 [A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner.
 
+[Arbitrary openings in a list reversal](delay.md) show that Bob can delay the new color for as many moves as desired. This holds even on bipartite blank graphs of arbitrarily high vertex connectivity. The initial restrictions remain essential to the construction.
+
 ## One prescribed vertex
 
 Fix $k\ge 1$. The following are equivalent.
