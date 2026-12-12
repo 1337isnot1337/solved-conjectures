@@ -1,6 +1,6 @@
 # A tree construction for the linear independence question
 
-**Conditional result for [issue #836](https://github.com/1337isnot1337/solved-conjectures/issues/836), 12 December 2026.** The graph below has order the continuum and chromatic number exactly $\aleph_1$. Every nonempty finite vertex set of size $n$ contains an independent set of size at least $(n+1)/3$. Thus **under the continuum hypothesis** it answers [Erdős, Hajnal and Szemerédi, Problem 2, p. 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) affirmatively. The specified order in ZFC remains open here.
+**Conditional result for [issue #836](https://github.com/1337isnot1337/solved-conjectures/issues/836), 12 December 2026.** The graph below has order the continuum and chromatic number exactly $\aleph_1$. Every nonempty finite vertex set of size $n$ contains an independent set of size at least $(n+1)/3$. Thus **under the continuum hypothesis** it answers [Erdős, Hajnal and Szemerédi, Problem 2, p. 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) affirmatively. The [iteration proof](iteration.md) gives the opposite consistency direction at the specified order.
 
 ## Construction
 

@@ -11,7 +11,7 @@
 
 for every nonempty finite set $S$ of vertices. Every finite induced subgraph is a Burling graph.
 
-The hypothesis holds under CH and also in models with larger continuum. The [companion obstruction](special.md) shows that under the Proper Forcing Axiom no graph with the stated finite Burling property works. This leaves the unrestricted problem open in ZFC.
+The hypothesis holds under CH and also in models with larger continuum. The [companion obstruction](special.md) shows that under the Proper Forcing Axiom no graph with the stated finite Burling property works. The [forcing proof](coloring.md) removes the representation hypothesis, and the [iteration](iteration.md) gives the negative consistency direction over ZFC.
 
 ## Why a Baire tree suffices
 

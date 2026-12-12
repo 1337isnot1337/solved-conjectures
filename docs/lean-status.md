@@ -94,9 +94,9 @@ Both [all-orders classifications](research-results/README.md#all-orders-graph-cl
 
 The [transversal bounds](../results/erdos-611-clique-transversals/) have written proofs and exact finite checks. The unrestricted conjecture remains open. No formalization is registered for these bounds.
 
-## Written partial results on eleven open problems
+## Written results from the November 26 group
 
-The eleven notes on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces have written proofs. Their landing pages report `none` for formalization. The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) gives each statement, and the [verification record](verification.md#written-results-on-eleven-open-problems) identifies seven executable checks. The [independence-ratio supplement](../results/erdos-hajnal-szemeredi-independence/tree-audit.md) adds written conditional results and two finite checks. Its unrestricted ZFC question remains open.
+The original group includes written results on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces. See the [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) for the remaining cases and the [verification record](verification.md#written-results-from-the-november-26-group) for finite checks. The [independence-ratio problem](../results/erdos-hajnal-szemeredi-independence/) now has a written relative independence proof.
 
 ## Wang–Yang's Fuss–Narayana conjecture
 
@@ -355,6 +355,7 @@ proofs are documented separately in the catalogue and result package.
 | Matijasevick’s odd-target conjecture | Not formalized | Written proof of Conjecture 9.4 and a uniform exact theorem. No independent review. [Proof](../results/erdos-361/PROOF.md) · [Checks and sources](../results/erdos-361/REVIEW.md) |
 | Erdős–Selfridge least-common-multiple exceptions | Not formalized | Exact exception classification by an independently reviewed written proof and integer certificates. [Proof](../results/erdos-1095-uniform-lcm/PROOF.md) · [Verification scope](../results/erdos-1095-uniform-lcm/REVIEW.md). |
 | Shiu’s harmonic denominator counting conjecture | Not formalized | Independently reviewed written disproof of the two-sided estimate. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Scope and checks](../results/shiu-harmonic-denominators/REVIEW.md). |
+| Erdős–Hajnal–Szemerédi independence-ratio problem | Not formalized | [Positive direction](../results/erdos-hajnal-szemeredi-independence/continuum-tree.md) and [negative consistency direction](../results/erdos-hajnal-szemeredi-independence/iteration.md) relative to ZFC. [Author checks](../results/erdos-hajnal-szemeredi-independence/coloring-audit.md). No independent review. |
 | Erdős–Graham’s integer cutoffs for forbidden subset sums | Not formalized | Written proofs of the integer-cutoff formulas, nonconvergence and the optimal inverse range. No independent review. [Proof](../results/erdos-361-critical/PROOF.md) · [Source record](../results/erdos-361-critical/REVIEW.md) |
 | Hegyvári’s conjecture | Not formalized | Proves strong completeness of the two-ray set across the remaining rational ratios that are not powers of two, with exact strong-completeness obstructions. |
 | Ma–Tang’s random subset-sum threshold conjecture | Complete for the original conjecture | Exact real-log limsup, the written third-log correction and convergence on the mixed orders. The separate bounded-remainder refinements remain unformalized. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](../results/ma-tang-random-subset-sums/verification/limsup-receipt.json). |
