@@ -6,6 +6,12 @@ Davis, Entringer, Graham and Simmons prove that every enumeration of all positiv
 
 Further interval arguments rule out alternating intervals whose successive endpoint ratios tend to two, odd fractional-octave bands with unrestricted orders, and every eventual rule in which both binary children have the opposite colour from their parent. A separate computation with variable colour classes and a factor-two ordering bound gives the sharp finite threshold of 85, with a DRAT certificate checked independently. [Interval proof and finite verification](intervals-and-displacement.md).
 
+## Positions and predecessors
+
+The [position theorem](POSITIONS.md) concerns the index of an integer in its own list. For every proposed pair covering a set of logarithmic density one, a positive fraction in upper logarithmic density must appear later than any prescribed multiple of their value, with the fraction independent of the multiple. This also forces divergence of every unbounded increasing penalty for the position ratio in logarithmic averages of finite orders. The [interval argument](INTERVAL-DESCENT.md) removes the common ratio bound in the earlier geometric lemma. [Sources and checks](POSITION-SOURCES.md)
+
+The [bounded-lag obstruction](BOUNDED-LAG.md) controls the largest predecessor and gives a finite supersaturation result. The [recurrence theorem](ANCHOR-RECURRENCE.md) gives arbitrarily long runs of both colours with a common fixed step on a subprogression of every progression. The unrestricted existence question remains open.
+
 ## Finite blocks cannot contain every monochromatic progression
 
 Consider a partition into colours $A,B$. Suppose every fixed endpoint belongs to only finitely many monochromatic three-term progressions. Pick $a\in A$ and $b\in B$ of the same parity. Such a pair exists unless a parity class is monochromatic, in which case there are already infinitely many progressions sharing one endpoint.
