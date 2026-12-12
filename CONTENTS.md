@@ -105,6 +105,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
 
+## Small Davenport constants of extraspecial groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | Disproves the all-rank formula by constructing a list of 3,357 terms where the proposed maximum is 3,356. Gives $`d(E_s\times C_3^r)=4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$, and a general criterion for ternary subset sums. | ⬜ Not formalized | [Explicit proof](results/extraspecial-davenport/PROOF.md) · [Realization theorem](results/extraspecial-davenport/REALIZATION.md) · [Audit](results/extraspecial-davenport/REVIEW.md) · [Verifier](results/extraspecial-davenport/check.py) |
+
 ## Finite subgroups and p-Jordan groups
 
 | Result | Scope | Lean status | Evidence |
