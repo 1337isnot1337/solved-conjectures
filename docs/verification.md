@@ -1315,6 +1315,57 @@ Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertio
 
 Run `python3 results/circular-index-complete-minus-edges/verify.py` and `python3 results/circular-index-complete-minus-edges/verify_seq.py` with assertions enabled. The first standard-library script checks the 32 explicit `(p,q)`-edge-colourings of `K_n-F` in `colourings.json` from the definition and prints the matching lower bound `N/m`. The second searches exhaustively for perfect sequencings of `K_5-e`, `K_7-e`, `K_9-e`, `K_7-P_3` and `K_7-2K_2` and checks Lemmas A2 to A4 and the class counts of A5 on those of `K_5-e`; it takes about 25 seconds. The optional `verify_sat.py` and `drat/mkproof.py` need `python-sat` and are not run by CI, nor are the referee scripts in `review/`. The [written proof](../results/circular-index-complete-minus-edges/PROOF.md) of Theorem A covers every odd `n >= 7`; the exact values for small `n` also rest on exhaustive searches and SAT runs. No Lean verification is included.
 
+## Wild number of complete graphs at orders 37 and 38
+
+Use Python 3.12+, Git, tar and a C++20 compiler with 128-bit integers and the undefined-behaviour sanitizer. The four wild-number checks below can use the same clone of the external counting dependency.
+
+```sh
+git clone --no-checkout https://github.com/NOELOO6/wild-number.git wild-number
+python3 results/wild-number-complete-graphs/order-37/verify_37.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-37/verify_37.py) uses only the pinned dependency revision `94729409d8ef452d4998e4e6e83ae3c95839bf37`. It checks 297 cycle types and 152,024 parameter boxes across all 445 rooted-triple counts. The minimum gap is 948,421,824 units of 10^−12. See the [proof](../results/wild-number-complete-graphs/order-37/) and [audit](../results/wild-number-complete-graphs/order-37/audit.md).
+
+## Wild number of complete graphs at orders 39 and 40
+
+Use the same pinned wild-number checkout as for 37 and 38. This run also needs GCC with C++20 and its undefined-behaviour sanitizer runtime, about 1 GiB of memory and several minutes of CPU time.
+
+```sh
+python3 results/wild-number-complete-graphs/order-39/verify_39.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-39/verify_39.py) rebuilds the [frame inequalities](../results/wild-number-complete-graphs/order-39/frames.md) and the [marked-triple sums](../results/wild-number-complete-graphs/order-39/marks.md) using integers and rationals. It checks all 385 rooted cycle types and 256,985 triple orbits. The [audit](../results/wild-number-complete-graphs/order-39/audit.md) gives the exact coefficient gaps and source information.
+
+## Wild number of complete graphs at orders 43 and 44
+
+Use the same dependency and build requirements as at order 37. With the clone above, run
+
+```sh
+python3 results/wild-number-complete-graphs/order-43/verify_43.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-43/verify_43.py) extracts the `cases` tree at commit `94729409d8ef452d4998e4e6e83ae3c95839bf37` and executes the pinned counting routines. It checks 144 inequalities, enumerates 627 alternating-cycle types and verifies the strict probability gap at all 603 counts. See the [proof](../results/wild-number-complete-graphs/order-43/) and [audit](../results/wild-number-complete-graphs/order-43/audit.md). No Lean run is involved.
+
+## Wild number of complete graphs at orders 19–20, 25–26, 31–32 and 45–46
+
+Use Python 3.12+, Git and tar. With the clone above, run
+
+```sh
+python3 results/wild-number-complete-graphs/subdivision/verify.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/subdivision/verify.py) rebuilds the identities, inequalities and Gram matrices in [four certificates](../results/wild-number-complete-graphs/subdivision/audit.md#certificates). It covers 1,005 cycle types and 1,288 counts. See the [proof](../results/wild-number-complete-graphs/subdivision/) and [audit](../results/wild-number-complete-graphs/subdivision/audit.md) for the pinned revision, exact margins, attribution and checks. No optimizer is needed.
+
+## Wild number of complete graphs at orders 51 and 52
+
+Use the same dependency and build requirements as at order 43. With the clone above, run
+
+```sh
+python3 results/wild-number-complete-graphs/order-51/verify_51.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-51/verify_51.py) checks the integer cover from 1,051 to 1,275 and rebuilds all 187 bounds on twelve intervals. It uses the same pinned commit and no optimizer. The [proof](../results/wild-number-complete-graphs/order-51/) cites the earlier bounds through 1,050 and the finite blocking census as inputs. See the [verification record](../results/wild-number-complete-graphs/order-51/audit.md) for the scope and the [quantitative lemma](../results/wild-number-complete-graphs/surviving-subdivisions.md) for the lower bound on the fraction of successful partitions.
+
 ## Wild number of complete graphs for n ≥ 155
 
 Run `python3 results/wild-number-complete-graphs/verify.py` with assertions enabled. The standard-library script checks in exact rationals the counting inequality for the fixed block, condition (*) of Theorem B for every odd `n` from 155 to 189 with the author's coefficients and with the second referee's independent coefficients, the lopsided local-lemma condition of Theorem A for every odd `n` from 189 to 1201, and the first referee's monotone tail bound at `n = 1201`. It takes a few seconds. The counts themselves are proved in the [written notes](../results/wild-number-complete-graphs/); the scripts in `improvement/`, `review/` and `review2/` are optional cross-checks, and `theorem-a/verify.py` needs NumPy and SciPy. None of these checks decides any `n` in the open range `13 <= n <= 154`. No Lean verification is included.
