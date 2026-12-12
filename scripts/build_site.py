@@ -294,6 +294,7 @@ STATUS_LABEL_SLUGS = {
     "Csordas–Vishnyakova conjecture": "csordas-vishnyakova",
     "Cardon–Forgács–Piotrowski–Sorensen–White conjecture": "cardon-zero-sector",
     "Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture": "ferroni-pagaria-vecchi-type-b",
+    "Bell–Skandera conjecture": "bell-skandera",
     "Caiolo–Ferroni–Hoster conjecture": "caiolo-ferroni-hoster",
     "Higashitani–Kummer–Michałek conjecture": "hkm-ehrhart",
     "Steinke–Zakynthinou’s agnostic VC learning conjecture": "steinke-zakynthinou-agnostic-vc",

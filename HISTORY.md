@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Face polynomials of simplicial complexes
+
+The [Bell–Skandera proof](results/bell-skandera/) gives the ordinary simplicial realization of every real-rooted integer polynomial with nonnegative coefficients and constant term one. A bound on the shadow of a partial simplex and two integer resultants complete the earlier partial estimates. The equivalent Mu–Welker coefficient inequalities are included in the same entry.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
