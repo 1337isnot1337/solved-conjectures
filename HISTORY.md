@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The smallest divisor count in a block
+
+[The mean minimum theorem](results/hall-tenenbaum-minimum/) gives the missing upper bound in [Hall and Tenenbaum's 1984 conjecture](https://tenenb.perso.math.cnrs.fr/PPP/local-behaviour.pdf#page=2). The sieve compares the weighted arithmetic average with an expectation over independent Poisson variables. Requiring the counts to be close after tilting accounts for the full factor $`(\log\log x)^{-(k-1)/2}`$. The proof covers all fixed lengths, arbitrary fixed distinct shifts and unequal powers. It includes a self-audit and finite checks. No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
