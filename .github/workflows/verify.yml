@@ -98,6 +98,11 @@ jobs:
           python3 docs/research-results/stanley-tree-subdivisions/verify_centroid_edge.py
           python3 docs/research-results/stanley-tree-subdivisions/verify_two_branches.py
 
+      - name: Check plateaued APN exclude multiplicities
+        run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
+      - name: Check APN scalar and field-line bounds
+        run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+
       - name: Check the two-token graph cycle certificate
         run: python3 results/fernandes-two-token-chromatic/verify.py
 
