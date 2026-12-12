@@ -2,7 +2,8 @@
 
 **Partial result.** For a polynomial of degree at most $`p`$ in a
 univalent function, the proposed sharp estimate holds for every
-$`n>p`$ when $`p=2`$, and for $`n\ge20(p-1)`$ when $`p\ge3`$.
+$`n>p`$ when $`p\le3`$. For $`p\ge4`$ it holds at the first three
+indices above the degree and for every $`n\ge20(p-1)`$.
 
 Write the composition as $`\sum b_j z^j`$ on the unit disk. In these
 ranges the conclusion is
@@ -14,20 +15,26 @@ ranges the conclusion is
 
 The Koebe function $`z/(1-z)^2`$ gives equality separately in each
 weight. The full 1948 conjecture concerns every analytic function of
-valence at most $`p`$ at every $`n>p`$. The low indices at higher
+valence at most $`p`$ at every $`n>p`$. Intermediate indices at higher
 degrees and the extension beyond polynomial compositions remain open
 in this work.
 
 The [quadratic proof](quadratic.md) estimates a third difference
 using the reciprocal square root of the univalent function divided by
-its argument. The [linear threshold proof](linear.md) extends the
+its argument. The [cubic proof](cubic.md) exploits the slack in
+that estimate. The [near-diagonal proof](diagonal.md) uses a
+[comparison of consecutive inverse coefficients](deletion.md)
+to work down from the highest power. It gives an additional
+range growing linearly with the degree for the first column.
+The [linear threshold proof](linear.md) extends the
 estimate to a split of one part in an ordered composition of $`n`$.
 The [inverse calculation](inverse.md) lets the argument keep the
 cancellation between adjacent powers.
 
 The [source and verification record](audit.md) explains the scope
 of earlier claims and the exact arithmetic in the
-[quadratic](check_quadratic.py) and [linear](check_linear.py) checks.
+[quadratic](check_quadratic.py), [linear](check_linear.py) and
+[deletion](check_deletion.py) checks.
 [Open problem and research history](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
 **Lean status:** none. Written proofs with rational checks. No

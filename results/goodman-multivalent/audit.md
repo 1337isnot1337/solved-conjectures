@@ -4,7 +4,7 @@
 
 ## The problem and the subclass
 
-[A. W. Goodman (1948), `3](https://doi.org/10.1090/S0002-9947-1948-0023910-X)
+[A. W. Goodman (1948), Section 3](https://doi.org/10.1090/S0002-9947-1948-0023910-X)
 proposed the bound on the [landing page](README.md) for analytic
 functions of valence at most $`p`$ in the unit disk. A constant term
 can be subtracted without affecting the claim. At $`p=1`$ this is
@@ -15,7 +15,7 @@ theorem and [radial Loewner theory](inverse.md).
 
 The formula and the polynomial-composition question are stated in
 [Lyzzaik and Styer (1978), Theorem 2](https://doi.org/10.1090/S0002-9939-1978-0460619-7)
-and [Grinshpan (1997), `4](https://www.mathnet.ru/eng/aa788).
+and [Grinshpan (1997), Section 4](https://www.mathnet.ru/eng/aa788).
 The 1978 paper's introductory (3) and (4) are the cases $`n=3,p=2`$
 and $`n=4,p=3`$. [Leach (1978), Theorem 1](https://msp.org/pjm/1978/74-1/pjm-v74-n1-p13-s.pdf#page=4)
 has a real-coefficient hypothesis and uses a different class.
@@ -77,16 +77,34 @@ third differences and the averaging of the ordered merge weights.
 The multiplier after merging is averaged using the full symmetry
 of the other factors. It need not be constant for each ordering.
 
+The [cubic proof](https://github.com/1337isnot1337/solved-conjectures/commit/b5cc8af12d3761b5004d9cfab95915161d23ff1a)
+uses the [first-column recursion](https://github.com/1337isnot1337/solved-conjectures/blob/86f2dc9d568143fb8cb2a0231fbe38b17578133e/research/goodman-multivalent/first-column.md)
+from the earlier research handoff. I checked the positive moment
+weights at index four and the endpoint comparisons at indices six
+and seven. The [last page of the 1978 article](https://scispace.com/pdf/goodman-s-conjecture-and-the-coefficients-of-univalent-2er3o2o2dh.pdf#page=4)
+explicitly leaves the fourth quadratic coefficient in doubt.
+
+For the [near-diagonal theorem](diagonal.md) I checked both ways
+of restoring a deleted factor, the marginal distribution of its
+time, the maximum density ratio on the shorter paths and the
+multinomial counts after merging two ones. The first gap follows
+from the classical inverse coefficient estimate. Searches for
+the second and third gaps at all degrees, including Lyzzaik–Styer
+determinants, returned no matching prior result. This was a
+bounded search.
+
 Run from the repository root with Python 3 and assertions enabled.
 
 ```sh
 python3 -B results/goodman-multivalent/check_quadratic.py
 python3 -B results/goodman-multivalent/check_linear.py
+python3 -B results/goodman-multivalent/check_deletion.py
 ```
 
 The first script verifies the 15 rational comparisons at indices
 5–19. The second verifies the 117 comparisons at 11–127, with
 rounded cost at most nine tenths of the available bound. It also
-checks the inverse and splitting weights through degree 32. These
+checks the inverse and splitting weights through degree 32. The third tests
+36 time densities and 5,120 density ratios at vertices. These
 checks do not verify the analytic inequalities. The proofs have
 been self-checked. There is no independent review or Lean verification.
