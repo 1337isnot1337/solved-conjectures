@@ -70,7 +70,10 @@ jobs:
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
       - name: Check field counts and quotient transfers for Ruzsa stability
-        run: python3 -I -O -B results/ruzsa-slow-bases/check.py
+        run: |
+          python3 -I -O -B results/ruzsa-slow-bases/check.py
+          python3 -I -O -B results/ruzsa-slow-bases/endpoint/check_endpoint.py
+          python3 -I -B results/ruzsa-slow-bases/endpoint/check_solution.py
       - name: Check Fourier dimension and parity query identities
         run: python3 -B results/fourier-sparsity-dimension/check.py
       - name: Check sharp Fourier rank and affine families of bent functions
@@ -227,12 +230,18 @@ jobs:
         run: python3 results/unavoidable-near-complete/check.py
       - name: Check the Babson–Steingrímsson integrality obstruction
         run: python3 results/babson-steingrimsson-integrality/verify.py
+      - name: Check induced-cycle bounds and equality for short factors
+        run: |
+          python3 -B results/induced-cycles-short-factors/check_squares.py
+          python3 -B results/induced-cycles-short-factors/check_short_factors.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Keszegh-Palvolgyi Property S certificate
         run: python3 results/keszegh-palvolgyi-property-s/check.py
       - name: Check selection of summands for the Chae-Lee exponent limit
         run: python3 -I -B -O results/chae-lee-large-order/check_selection.py
+      - name: Check even-order product bounds and rainbow cycles
+        run: python3 -B results/erdos-425-even-products/check_rainbow.py
       - name: Check forbidden subset sum residues and small extremizers
         run: python3 results/erdos-361/check.py
       - name: Check the Ackelsberg–Richter Bohr width examples
@@ -503,6 +512,7 @@ jobs:
           python3 results/blazsik-lemons-one-intersection/check_balance.py
           python3 results/blazsik-lemons-one-intersection/check_four.py
           python3 results/blazsik-lemons-one-intersection/check_two.py
+          python3 results/blazsik-lemons-one-intersection/check_reconfiguration.py
 
       - name: Check the 2K2-free path-perfect counterexamples
         run: python3 results/cameron-clow-twok2-free-path-perfect/verify.py
@@ -629,6 +639,20 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+      - name: Check the Sidon sumset gap distribution and structural bounds
+        run: |
+          python3 -I -B results/erdos-153-sidon-gaps/check_tail.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_transfer.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
+      - name: Check the Erdős–Harzheim constructions and greedy witnesses
+        run: |
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
           python3 results/erdos-85-four-cycle-threshold/check_extensions.py
       - name: Check the Eulerian square determinant identities
         run: |
@@ -673,6 +697,11 @@ jobs:
         run: python3 results/erdos-951-shapiro/check_uniform.py
       - name: Check the seven-vertex reduction and weighted counts for Erdős 813
         run: python3 results/erdos-813-local-triangle/check_two_thresholds.py
+      - name: Check unit-fraction crossings, transfer and four-position threshold
+        run: |
+          python3 -B results/erdos-301-density/crossing/check_common.py
+          python3 -B results/erdos-301-density/transfer/check_transfer.py
+          python3 -B results/erdos-301-density/four/check_four.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: |
           python3 -I -O -B results/erdos-1146-expansion/check.py
@@ -713,6 +742,10 @@ jobs:
           python3 results/conway-99-transport/holonomy/cover_check.py
           python3 results/conway-99-transport/binary-incidence/check.py
           python3 results/conway-99-transport/binary-incidence/check_four.py
+      - name: Check finite states for Sylver Coinage after 4
+        run: python3 -I -B results/sylver-coinage-grundy-four/check.py
+      - name: Check large replies with finite memory after opening 16
+        run: python3 -I -B results/sylver-coinage-16/check_layers.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -785,6 +818,8 @@ jobs:
       - name: Check finite cases from the November 26 group
         run: |
           python3 results/erdos-block-size-multiplicity/check_field.py
+          python3 results/erdos-block-size-multiplicity/check_polynomial_layers.py
+          python3 results/erdos-block-size-multiplicity/check_quadratic_subsets.py
           python3 results/erdos-hajnal-szemeredi-independence/check_trees.py
           python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py
           python3 results/erdos-hammer-838/check_binary.py
@@ -811,6 +846,10 @@ jobs:
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
         run: python3 results/asgarli-ghioca-yip-blocking-pencil/verify.py
+      - name: Check two-representation sets and the rectangle inequalities
+        run: |
+          python3 -I -B results/erdos-158-two-representations/check_power.py
+          python3 -I -B results/erdos-158-two-representations/check_boxes.py
       - name: Check the rare-distance reconstruction calculations
         run: python3 -I -O -B results/erdos-132-rare-distances/verify.py
       - name: Check the angular and separation bounds for rare distances

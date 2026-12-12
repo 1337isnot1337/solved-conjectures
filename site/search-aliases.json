@@ -1,4 +1,6 @@
 {
+  "erdos-158-two-representations": ["Erdős problem 158", "Erdos 158", "Erdos Sarkozy Sos", "infinite generalized Sidon set", "B2[2]", "two representations", "counting exponent", "On sum sets of Sidon sets I", "Problem 9"],
+  "erdos-425-even-products": ["Erdős problem 425", "Erdos 425", "Pach", "multiplicative Sidon", "equal products", "rainbow cycles"],
   "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation", "heavy primes", "cube-root threshold", "simultaneous residue estimate"],
   "davies-kang-occupancy": ["Ewan Davies", "Ross J. Kang", "arXiv:2501.03379", "Conjecture A", "Caro–Wei", "hard-core model", "occupancy fraction", "expected independent set size", "fugacity", "Sah Sawhney Stoner Zhao"],
   "triangle-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 12", "DP-coloring", "packing list-colourings", "independent transversal factor"],
@@ -38,6 +40,9 @@
   "erdos-761-orientations": ["Erdős 761", "Erdos problem 761", "Erdős–Neumann-Lara conjecture", "dichromatic number", "set-defined graphs", "fractional local biclique cover"],
   "goodman-multivalent": ["Grinshpan", "Lyzzaik", "Styer", "Goodman’s coefficient conjecture", "10.1090/S0002-9939-1978-0460619-7", "several-variable coefficient conjecture", "A. W. Goodman", "p-valent functions", "univalent polynomial compositions", "Lyzzaik–Styer determinants", "Bieberbach theorem", "Koebe function", "10.1090/S0002-9947-1948-0023910-X"],
   "gyires-rank-two": ["Gyires", "Minc Conjecture 20", "permanent ratio inequality", "Gram permanent", "rank two doubly stochastic matrices", "third moment condition", "permanents of regular bipartite graphs", "Gyires small entries", "Gyires second singular value", "trace bound for positive semidefinite permanents"],
+  "erdos-153-sidon-gaps": ["Erdős problem 153", "Erdos 153", "Erdős #153", "Erdős Sárközy Sós", "Sidon sumset gaps", "On Sum Sets of Sidon Sets I", "mean square gap", "10.1006/jnth.1994.1040", "Welch Costas arrays", "Ruzsa cyclic Sidon sets"],
+  "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
+  "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
