@@ -27,7 +27,7 @@ In fact $`\pi(U\setminus\{Z\})\le1-r`$ since this entire set misses $`j`$. A sam
 
 ## A second way to count the common neighbors
 
-Take the [exceptional vertex](joint-gap.md) $`u`$, with $`g=q_u-L`$, and use its sets $`V,E`$. Define
+Take the [exceptional vertex](exceptional-vertex.md) $`u`$, with $`g=q_u-L`$, and use its sets $`V,E`$. Define
 ```math
 \begin{aligned}
  R_*&=r\delta-eM-G\alpha/T,
@@ -35,7 +35,7 @@ Take the [exceptional vertex](joint-gap.md) $`u`$, with $`g=q_u-L`$, and use its
                            \ (\mu(S)-m_0)/T\right).
 \end{aligned}
 ```
-When $`u`$ has a neighbor with value above $`P`$, let the highest value of any neighbor be $`M-a`$. Put $`d=g-a`$. As in the [first gap estimate](joint-gap.md#proof-of-the-gap-bounds), $`0\le a\lt J`$ and $`0\lt d\le G`$. For $`I=\int(P-q)_+\,d\pi`$ we have
+When $`u`$ has a neighbor with value above $`P`$, let the highest value of any neighbor be $`M-a`$. Put $`d=g-a`$. As in the [first gap estimate](exceptional-vertex.md#proof-of-the-gap-bounds), $`0\le a\lt J`$ and $`0\lt d\le G`$. For $`I=\int(P-q)_+\,d\pi`$ we have
 ```math
  I-G\alpha/T\ge d A_* . \tag{3}
 ```

@@ -1,6 +1,10 @@
 # How large a degree sum must a triangle have?
 
-**Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
+**Candidate full estimate for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** [Complete argument](PROOF.md) with the [final scalar exclusion](unequal.md), [integer checker](check_unequal.cpp) and [algebra checks](check_identities.py). The claimed lower bound holds for all graphs above the Mantel threshold and matches the optimized example up to an additive constant. Self-audit in progress. No independent review or Lean verification.
+
+## Research history
+
+The entries below record the scope at the time of each intermediate result. The proof above gives the current dependency order.
 
 **A joint gap estimate, 12 December 2026.** [Counting common neighbors with a second measure](joint-gap.md) keeps the full tight triangle count available and bounds the same gap in the price inequality.
 
