@@ -32,7 +32,7 @@ The [publication record for 11–12 December](docs/history-2026-12-11-12.md) lin
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: four-vertex blue list components are tractable, while six suffice for hardness. Unrestricted BEC remains open. The [dense-factor supplement](results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) gives a sharp threshold for local repair of placement lists.
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: four-vertex blue list components are tractable, while six suffice for hardness. Unrestricted BEC remains open. The [dense-factor supplement](results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) gives a sharp threshold for local repair of placement lists. The [higher-degree extension](results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md) gives a deterministic switch and sharp odd-order bounds.
 
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
