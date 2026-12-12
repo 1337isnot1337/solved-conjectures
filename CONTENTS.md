@@ -146,7 +146,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
-| [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | Determines the limiting quadratic range constant by continuous convolution domination. A rational witness gives a ratio above 0.4025. The restricted version also has a limit. | Not formalized | [Exact covering lemma](results/rohrbach-finite-bases/cover.md) · [Restricted bases](results/rohrbach-finite-bases/restricted.md) · [Numerical witness](results/rohrbach-finite-bases/witness.md) · [Sources and self-audit](results/rohrbach-finite-bases/REVIEW.md) |
+| [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | Determines the limiting quadratic range constant by continuous convolution domination. A ratio above 0.40316 refutes the proposed value attributed to Kevin Ford. | Not formalized | [Exact covering lemma](results/rohrbach-finite-bases/cover.md) · [Numerical witness](results/rohrbach-finite-bases/witness.md) · [Sources and self-audit](results/rohrbach-finite-bases/REVIEW.md) |
 
 ## Erdős–Selfridge binomial coefficients
 

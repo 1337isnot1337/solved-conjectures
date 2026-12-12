@@ -10,7 +10,7 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 ## 12 December 2026 — The range of finite additive 2-bases
 
-[Rohrbach’s two-stamp problem](results/rohrbach-finite-bases/) has a variational asymptotic for the minimum basis size and the maximum range. The construction gives exact interval coverage and a [rational lower bound](results/rohrbach-finite-bases/witness.md) above 0.4025 for the range coefficient. The [restricted limit](results/rohrbach-finite-bases/restricted.md) and [finite brackets](results/rohrbach-finite-bases/brackets.md) use the same method. Mrose had already ruled out the proposed coefficient 2 for the minimum. The new work is a written proof with a [self-audit](results/rohrbach-finite-bases/REVIEW.md) and exact finite checks. Independent review and formal verification are outstanding.
+[Rohrbach’s two-stamp problem](results/rohrbach-finite-bases/) has a variational asymptotic for the minimum basis size and the maximum range. The construction gives exact interval coverage and a [rational lower bound](results/rohrbach-finite-bases/witness.md) above 0.40316 for the range coefficient, refuting the value attributed to Kevin Ford by Alzahrani. The [finite brackets](results/rohrbach-finite-bases/brackets.md) converge from both sides. Mrose had already ruled out the proposed coefficient 2 for the minimum. The new work is a written proof with a [self-audit](results/rohrbach-finite-bases/REVIEW.md) and exact finite checks. Independent review and formal verification are outstanding.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 

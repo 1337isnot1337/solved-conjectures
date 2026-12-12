@@ -15,10 +15,10 @@ The inequality is domination of measures, so atoms are allowed. The maximum exis
 
 ```math
  \lim_{N\to\infty}\frac{g(N)^2}{N}=\frac{2}{\beta}\lt\frac52,\qquad
- \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.4025 .
+ \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.40316 .
 ```
 
-The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. The [restricted version](restricted.md), with all elements in the first half of the target interval, has its own limit. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. There has been no independent mathematical review or formal verification.
+The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. There has been no independent mathematical review or formal verification.
 
 For a simpler preliminary bound take density $`1/(2\sqrt{x})`$ on $`(0,1)`$. Its convolution with itself at $`0\lt y\le1`$ equals
 
@@ -29,6 +29,18 @@ For a simpler preliminary bound take density $`1/(2\sqrt{x})`$ on $`(0,1)`$. Its
 This gives range ratio at least $`\pi/8`$, about $`0.39270`$. The rational witness shows that this initial test density is suboptimal. The exact analytic value of $`\beta`$ remains open.
 
 [Rohrbach (1937)](https://doi.org/10.1007/BF01160061) introduced the problem. See [Erdős, printed pp. 130–131](https://users.renyi.hu/~p_erdos/1973-21.pdf) and [Bloom's entry](https://www.erdosproblems.com/791). Mrose had already disproved the proposed $`g(N)\sim2\sqrt N`$. [Kohonen, arXiv v2](https://arxiv.org/abs/1606.04770v2) gives a constructive range ratio of $`85/294`$. The target here is the leading asymptotic and the passage from continuous domination to **complete** integer coverage.
+
+### Ford’s proposed value
+
+[Sultan Alzahrani, printed pp. 1–3](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1479595346428957&disposition=inline#page=6) records an unpublished conjecture of Kevin Ford that
+
+```math
+ \sigma=\limsup_{N\to\infty}\frac{N}{g(N)^2}=\frac{\pi}{8}.
+```
+
+The thesis counts zero in the cardinality. The [certificate](witness.md) and the theorem give $`\sigma=\beta/2\gt0.40316\gt\pi/8`$, disproving the stated equality. For example, $`\pi\lt22/7`$ suffices for the comparison. We have not seen Ford's unpublished note.
+
+The [Discovery Lab manuscript by GPT Astra, version 1.1.0](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/7e6d7095bf8c2e5163e844cbd27347dd651d3528/README.md) already gives the restricted single-row limit and an ordinary lower limit at least $`\pi/8`$. Its restricted result requires all sums through twice the largest allowed element. It explicitly leaves the ordinary limit open. The [source audit](REVIEW.md) discusses the relation between the constructions.
 
 ## Necessity
 
