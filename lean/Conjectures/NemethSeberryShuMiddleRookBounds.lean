@@ -1,9 +1,0 @@
-import Conjectures.NemethSeberryShuMiddleWeights
-import Conjectures.NemethSeberryShuCoreSum
-import Conjectures.NemethSeberryShuMiddlePairing
-import Conjectures.NemethSeberryShuGaussianTail
-import Conjectures.NemethSeberryShuCoreDecomposition
-import Conjectures.NemethSeberryShuCoreCountBounds
-import Conjectures.NemethSeberryShuCoreCycleWords
-
-/-! Verified components of the middle-density rook expansion for the Németh–Seberry–Shu refinement. -/
