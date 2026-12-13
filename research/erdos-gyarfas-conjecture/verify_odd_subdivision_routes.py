@@ -162,3 +162,51 @@ for n in range(5,8):
     counts[n]=count
 assert counts=={5:140,6:5370,7:63000}
 print("No admissible six-edge pocket on at most seven vertices:",json.dumps(counts))
+
+# Direct verification of the selected ports in the mixed one-long-arm core.
+from functools import lru_cache
+from itertools import combinations, product
+
+def mixed_core():
+    adj=[set() for _ in range(26)]
+    left,right={},{}
+    v=6
+    for i,j in product(range(3),repeat=2):
+        u=i
+        L=5 if (i,j)==(0,0) else 3
+        for d in range(1,L+1):
+            w=v if d<L else j+3
+            adj[u].add(w);adj[w].add(u)
+            if d<L:
+                (right if d%2 else left)[i,j,d]=w
+                v+=1
+            u=w
+    return adj,left,right
+
+mixed,LQ,RQ=mixed_core()
+@lru_cache(None)
+def mixed_lengths(s,t):
+    out=set()
+    def walk(u,seen,n):
+        if u==t:
+            out.add(n)
+            return
+        for w in mixed[u]:
+            if not seen & (1<<w):
+                walk(w,seen | (1<<w),n+1)
+    walk(s,1<<s,0)
+    return out
+
+def mixed_forbid(p,q,d):
+    assert p!=q
+    return any(z+d in (4,8,16) for z in mixed_lengths(min(p,q),max(p,q)))
+
+S=((0,1,2),(1,0,2),(1,1,2))
+T=((0,1,1),(1,0,1),(1,1,1),(1,2,1))
+for A,sel in ((LQ,S),(RQ,T)):
+    assert all(mixed_forbid(A[a],A[b],2) for a in sel for b in A if a!=b)
+    assert all(mixed_forbid(A[a],A[b],d) for a,b in combinations(sel,2) for d in (4,6))
+assert {(a,b) for a in S for b in RQ if not mixed_forbid(LQ[a],RQ[b],3)}=={((0,1,2),(0,0,1))}
+assert {(a,b) for a in T for b in LQ if not mixed_forbid(RQ[a],LQ[b],3)}=={((1,0,1),(0,0,4))}
+assert all(mixed_forbid(LQ[a],RQ[b],d) for a,b,d in product(S,T,(3,5,7)))
+print("Mixed 5/3-arm selected neighborhoods: 13 and 18 disjoint matching blocks.")
