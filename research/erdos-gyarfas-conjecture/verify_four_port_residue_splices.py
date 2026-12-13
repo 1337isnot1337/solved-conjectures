@@ -115,3 +115,62 @@ for a,b in product(range(2), repeat=2):
             joined.append((a,b,left,left_edges,right,right_edges))
 assert joined == [(1,1,(0,3,3,3,3,0),0,(0,3,3,3,3,0),0)]
 print("Unique combined profile:", joined[0])
+
+
+# Permit edges among the ports in the 3-1 case. Check profiles with zero
+# or one flexible pair; larger numbers already satisfy the theorem.
+MAJORITY_EDGES = (2, 4, 5)  # pairs 03, 13, 23 are the only potential edges.
+adjacent_splices = {}
+for mask in range(64):
+    if any(mask >> i & 1 and i not in MAJORITY_EDGES for i in range(6)):
+        continue
+    if mask.bit_count() > 2:
+        continue  # All edges meet port 3, of internal degree two.
+    tests = []
+    for perm in permutations(PORTS):
+        mapped = tuple(PAIRS.index(tuple(sorted((perm[a],perm[b]))))
+                       for a,b in PAIRS)
+        for links in range(1,15):
+            duplicates = [0]*4
+            for i,(a,b) in enumerate(PAIRS):
+                if not (links >> a & 1 or links >> b & 1):
+                    if mask >> i & 1 and mask >> mapped[i] & 1:
+                        duplicates[a] += 1
+                        duplicates[b] += 1
+            if max(duplicates) >= 2:
+                continue
+            two = [(i,mapped[i],(links >> a & 1)+(links >> b & 1))
+                   for i,(a,b) in enumerate(PAIRS)]
+            four = [(*first,*(mapped[i] for i in second),links.bit_count())
+                    for first in MATCHINGS for second in MATCHINGS if first != second]
+            tests.append((two,four))
+    adjacent_splices[mask] = tests
+
+counts = [0,0]
+locations = set()
+for mode in product(range(3), repeat=6):
+    num = mode.count(2)
+    if num > 1:
+        continue
+    residue = [((1,3) if i in MAJORITY_EDGES else (0,2)) for i in range(6)]
+    for i,q in enumerate(mode):
+        if q < 2:
+            residue[i] = (residue[i][q],)
+    for mask, tests in adjacent_splices.items():
+        if any(mask >> i & 1 and 1 not in residue[i] for i in range(6)):
+            continue
+        for two,four in tests:
+            if any(any((x+y+d) % 4 == 0 for x,y in product(residue[a],residue[b]))
+                   for a,b,d in two):
+                continue
+            if any(any((sum(z)+d) % 4 == 0 for z in product(*(residue[i] for i in (a,b,c,e))))
+                   for a,b,c,e,d in four):
+                continue
+            break
+        else:
+            counts[num] += 1
+            if num == 1:
+                locations.add(PAIRS[mode.index(2)])
+assert counts == [0,24]
+assert locations == {(0,1),(0,2),(1,2)}
+print("3-1 case, adjacency allowed: 0 rigid profiles and 24 with one flexible majority pair.")
