@@ -36,4 +36,17 @@ Let even a=b, n=b²+2b, and choose even r asymptotic to √b. Take t=br exceptio
 
 For any order of this exception, its last vertex has d earlier neighbors and raw lower bound L_t=1. Using that single worst slot for all t positions would give a bound of order b^(3/2), even though a chosen random order has expected reciprocal cost O(√b log b)=o(a). This is the difference between the product certificate and a uniform fixed-slack insertion test.
 
+## Stratified order certificate
+
+The same calculation allows a small high-pressure prefix, or several stages. Partition E into ordered stages and let T_j be the cumulative number of slots through stage j. For a vertex v in stage j let p_v be its degree into previous stages and q_v its degree within its own stage. Put D_j=⌊(n−T_j)/a⌋. If p_v+q_v≤D_j everywhere and
+
+~~~math
+\sum_j\sum_{v\text{ in stage }j}
+\frac{2}{q_v+1}\sum_{h=0}^{q_v}\frac1{1+D_j-p_v-h}=o(a),
+~~~
+
+then a legal prepack meeting the weighted cap exists. Indeed, independently uniformly order each stage. Its earlier-neighbor count for v is p_v plus a uniform rank in 0,…,q_v, and L_i≥1+a(D_j-p_v-h). This proves exactly the displayed upper bound on the expected reciprocal budget. Positivity holds identically, so one can again fix an order of small cost before sampling labels. This certificate allows an initially booked set of full-degree targets even if their degree violates the final global order/degree test.
+
+For example, at balanced equality take even b and even r asymptotic to √b. Make a first stage A of size b+1, a clique minus a spanning cycle, and a second stage B of size br. Give each A vertex two distinct neighbors in B, without reusing any B endpoint. On B put an arbitrary (b−r−1)-regular graph; the size is even so such graphs exist. The first-stage internal degree is b−2, and the second-stage degree involving either stage is at most b−r. The thresholds D_1 and D_2 are b and b−r, respectively. Within both stages q_v is of order b, so the sum in the criterion is O(r log b)=o(b). Each A vertex has internal exceptional degree b, and |E|≫b, so the global t+ad condition fails. Complete each B vertex to degree b with bulk-core neighbors, distributing the O(br²) incidences cyclically. A regular spectral bulk minus the O(1) attachment allowance verifies the same cut and local-core conditions as above. This exact-product witness illustrates a dense booked prefix with links into a much larger second stage, without a structural assumption on its second-stage graph besides degree.
+
 **Audit and attribution.** The random order is first fixed by averaging; the subsequent uniform legal assignments use the conditional moment argument on that fixed order. The convention t+ad≤n, not n+1, ensures a positive last-slot bound. The construction is a sufficient result, not a nonpacking statement if that inequality fails. Completion follows the prior weighted/legal-board proof and [Kim–Liu's rotation](https://arxiv.org/html/2612.10346v1).
