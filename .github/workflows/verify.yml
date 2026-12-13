@@ -849,10 +849,14 @@ jobs:
         run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
       - name: Check the maximal arcs and repeated-color facet counts
         run: python3 -I -B results/turan-growing-facets/verify.py
+      - name: Check finite fields and exponent bounds for perfect differences
+        run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the two-representation dice identities and difference triples
         run: python3 -I -B results/letac-unfair-dice/check_r2.py
+      - name: Check simultaneous congruences and the layered construction for Erdős 789
+        run: python3 results/erdos-789-simultaneous-congruences/check_extraction.py
       - name: Verify the planar path-pairability bounds and half-integral routing
         run: |
           python3 -I -B results/planar-path-pairable-degree/verify.py
