@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Collection credit
+
+The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
 The [Lean proof](lean/Conjectures/RuzsaUniform.lean) establishes both published theorems and the original Fourier formulation. The [coloring](results/ruzsa-uniform-progressions/coloring.md) and [density](results/ruzsa-uniform-progressions/density.md) arguments now follow the verified construction. The [audit](results/ruzsa-uniform-progressions/audit.md) records the precise scope and the kernel replay.
@@ -104,9 +108,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
+
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
+
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -232,17 +244,33 @@ The [Turán density theorem](results/turan-growing-facets/) gives the sharp asym
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 11 December 2026 — Sidon subsets of cubes
+
+The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
+
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
+
+## 11 December 2026 — Initial intervals of non-jumps
+
+[The five-uniform construction](results/mubayi-initial-interval/) gives an initial interval in uniformities five through nine, building on Gu’s cycle and Li and Liu’s cubic polynomials. The full question of Mubayi remains open. This is an unranked partial result.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — Uniform endpoints in a perfect difference set
+
+For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set represents every positive difference $`n`$ uniquely by height $`O(n^{2.9999})`$. This saves a fixed power over the earlier cubic bound with a logarithmic saving. The [counting estimate](results/erdos-1194-perfect-differences/density.md) answers the subsidiary R1 existence question. The optimal exponent remains open. [Proof and audit](results/erdos-1194-perfect-differences/audit.md)
+
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
+
+## 11 December 2026 — Erdős’s subset-sum cardinality problem
+
+[Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 

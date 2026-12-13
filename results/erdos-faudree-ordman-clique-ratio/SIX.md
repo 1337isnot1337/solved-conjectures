@@ -315,5 +315,5 @@ subsets of active neighbors by monotonicity.
 The check covers 50 ordered overlap patterns, 174 distinct
 comparisons and 10 center and label cases. It is a finite part of
 the proof for [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990)
-by GPT Astra and Cinna Davis. No independent review or Lean
+by OpenAI Codex and Cinna Davis. No independent review or Lean
 verification is claimed.
