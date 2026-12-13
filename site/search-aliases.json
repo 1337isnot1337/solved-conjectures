@@ -53,6 +53,7 @@
   "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
+  "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
   "erdos-263-dyadic": ["Erdős problem 263(i)", "Erdos 263", "Erdős and Graham", "irrationality sequences", "doubly exponential reciprocal sums", "Jongsma square root", "dyadic perturbations"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
@@ -177,6 +178,7 @@
     "Mersenne division"
   ],
   "random-sumset-progressions": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "longest arithmetic progression", "random sumset", "coverage threshold", "missing sums", "Miyazaki", "Talia", "Gumbel", "Gaussian", "Hecke"],
+  "xie-xu-matroid-quotients": ["Yan-Ting Xie", "Shou-Jun Xu", "arXiv:2408.09152", "10.37236/13310", "Conjecture 17", "Conjecture 4.4", "ultra log-concavity", "additive 2-matroid", "matroid quotient", "paired item", "Lorentzian polynomials"],
   "rivero-tail-equivalence": [
     "Víctor Rivero",
     "Jonas Arista",
