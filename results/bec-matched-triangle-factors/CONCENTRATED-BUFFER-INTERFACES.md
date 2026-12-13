@@ -5,9 +5,9 @@
 Continue the [smooth-core, dense-buffer setup](https://github.com/1337isnot1337/solved-conjectures/blob/8b3e8c14a62753aca2d12159acdb1f18ff274d49/research/bec-clustered-blue-buffer-dense-interiors.md). The graphs have order $Ls$ with $s+2\le L\le4s$, and the red maximum degree is at most $s$. The blue buffer $W$ of size $N=Lh$ consists of balanced blocks $W_j$ of minimum size $q\ge3$. Write $b$ for the maximum blue degree from any buffer vertex into the core, and $d$ for the maximum blue degree from a buffer vertex into other buffer blocks combined. Define $`a_*`$ and $`\alpha_*`$ as the maximum single-slot and single-core-cluster mean counts of neighbors into a specified buffer block, as in the preceding theorem. Put $`C=2s\alpha_*+6a_*\log s`$.
 
 Use the preceding conditioned core construction to choose a red reserve $Z$ and a valid core packing $f$. Every red vertex has at most $T$ neighbors in $Z$. For each $z\in Z$ and each block $W_j$, the blue slots in $W_j$ which would collide with a fixed core neighbor of $z$ number at most $C$. Suppose $Z$ is partitioned into independent classes $Z_j$ of sizes matching the $W_j$, with every red vertex having at most $t$ neighbors in any $Z_j$. This includes the already placed core vertices. Then the graphs pack if
-~~~math
+```math
 \frac{\max(C,tb)}{q}+\frac{(q+1)td}{q^2}\le\frac1{16}.
-~~~
+```
 In contrast to the [frugal swap certificate](https://github.com/1337isnot1337/solved-conjectures/blob/7e56a26458408fe5a9c28da818b87d6247e975bd/research/bec-clustered-blue-buffer-frugal-reserve.md), this has no term for the maximum blue degree into one specified other buffer block. A single pair of blocks may carry most or all the interblock incidence.
 
 ## Independent permutations inside the buffer blocks
@@ -25,13 +25,13 @@ For every bad event $E$, assign $x_E=2\Pr(E)<1$. An event names at most four end
 ## Nearly as many classes as the maximum reserve degree
 
 To make the class sizes large, take $M=\lceil5T/4\rceil$ balanced blue buffer blocks and $K=\lfloor T/(1000\log s)\rfloor$. Use the small-width range $h$ of order $\sqrt{s}\log s$ with fixed smoothness parameter, where $T/h\to1$, $T/s\to0$ and $T/\log s\to\infty$. Divide the indices into $K$ groups whose counts $r_\ell$ differ by at most one. As in the frugal-swap proof, distribute red reserve vertices randomly into corresponding groups with total orders $N_\ell$ matching the sums of the blue block sizes. Since $q$ grows linearly with $s$ and $K/M\to0$,
-~~~math
+```math
 N_\ell/N\le \frac{(1+K/M)(1+1/q)}{K}\le 1.01/K
-~~~
+```
 for sufficiently large $s$. Let $t=\lfloor1.2T/K\rfloor$. The same sampling-without-replacement expansion works with any positive exponential parameter. At parameter $1/8$ it gives, for the red neighbor count in that group, probability of exceeding $t$ at most
-~~~math
+```math
 \exp\big((e^{1/8}-1)1.01T/K-t/8\big)\le s^{-6}.
-~~~
+```
 Indeed $e^{1/8}-1<0.134$, the exponent is at most $-0.01466T/K+1/8$, and $T/K\ge1000\log s$. Union bound over the at most $(Ls)^2$ vertex-group pairs. Each group then has induced red maximum degree at most $t$. Since $r_\ell\ge1.25T/K-1\ge t+1$ for large $s$, Hajnal–Szemerédi equitably splits it into the exact block sizes. Every red vertex has at most $t$ neighbors in each resulting class. Finally $t\le2400\log s$ because $K\ge T/(2000\log s)$.
 
 For example, take $L=s+2$ on this width scale and no core-to-buffer edges. Then $q/s\to4/5$, and $d\le s/(100000\log s)$ suffices: the only term in the local-lemma criterion is at most $0.03+o(1)$. The buffer blocks can be cliques. Put a complete bipartite interface of degree $\lfloor s/(100000\log s)\rfloor$ on subsets of two of those blocks. The previous frugal-swap certificate on this partition fails due to its $`Td_*`$ term, where $`d_*=d`$, while the all-in-one uniform-reserve bound fails because its charge for the buffer's internal degree is at least $2T(q-1)>Lh$. This is a separation of sufficient tests, not a counterexample to packing or to all prior techniques. One may take the core blocks to be cliques with a single chosen slot having $h+1$ additional neighbors in distinct other core blocks. Then $\Delta(B)=s$ for large $s$ and a red graph with $\Delta(R)=s$ gives exact BEC equality.

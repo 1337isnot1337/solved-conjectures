@@ -5,31 +5,31 @@
 Let red and blue be graphs on $n=Ls$ vertices. Use the assumptions of the [dense-interior buffer theorem](https://github.com/1337isnot1337/solved-conjectures/blob/8b3e8c14a62753aca2d12159acdb1f18ff274d49/research/bec-clustered-blue-buffer-dense-interiors.md) on the smooth core, with $s+2\le L\le4s$, red maximum degree at most $s$, and a buffer of size $N=Lh$. As there, $T$ bounds the number of reserve neighbors of **every** red vertex, including those assigned to the core. Write $W_1,\ldots,W_M$ for the balanced blue buffer clusters of minimum size $q$. Let $b$ be the largest blue degree from a buffer vertex to the core, and $d$ its largest degree to other buffer clusters, maximized over all buffer vertices. Define $`d_*`$ as the maximum number of blue neighbors a buffer vertex has in any **one other** buffer cluster. Let $`a_*`$ bound the number of blue neighbors of a single core slot in any single buffer cluster; let $`\alpha_*`$ bound the mean of this number over every core cluster, separately for each target buffer cluster.
 
 Partition the indices of the blue buffer clusters into nonempty groups $I_1,\ldots,I_K$. Let $r_\ell$ be the number of indices in $I_\ell$ and $N_\ell$ the sum of the sizes of its blue clusters. Suppose an integer $t\ge0$ satisfies
-~~~math
+```math
 r_\ell\ge t+1,\qquad (e-1)T N_\ell/N+6\log s\le t
 \qquad(1\le\ell\le K).
-~~~
+```
 Then a sufficient condition for packing is
-~~~math
+```math
 2s\alpha_*+6a_*\log s+T d_*+t(b+d)\lt q.
-~~~
+```
 The blue degree inside each buffer cluster is unrestricted by this condition. Compared with the previous bound, $Td$ changes to $`Td_*`$ in the forward count and $T(b+d)$ to $t(b+d)$ in the reverse count. The price is more buffer classes than the minimum needed to guarantee an equitable red coloring.
 
 ## Uniform partition and equitable refinement
 
 First use the preceding theorem's construction up through its fixed core packing. In particular choose the red reserve $Z$ of size $N$ with at most $T$ reserve neighbors at every red vertex, and a core packing $f$ such that for every $z\in Z$ and every buffer block $W_j$,
-~~~math
+```math
 \sum_{v\in N_R(z)\setminus Z}\lvert N_B(f(v))\cap W_j\rvert
 \le 2s\alpha_*+6a_*\log s.
-~~~
+```
 This simultaneous bound is available before any allocation of reserve vertices to buffer clusters.
 
 Uniformly partition $Z$ into ordered subsets $Y_\ell$ of sizes $N_\ell$. For any red vertex $v$, inside or outside $Z$, put $S=N_R(v)\cap Z$. For every $J\subseteq S$, the probability $J\subseteq Y_\ell$ is at most $(N_\ell/N)^{|J|}$, by sampling without replacement (and zero if $|J|>N_\ell$). Expand $`\prod_{u\in S}(1+(e-1)\mathbf 1_{\{u\in Y_\ell\}})`$ to obtain
-~~~math
+```math
 \mathbb E\exp(\lvert S\cap Y_\ell\rvert)
 \le (1+(e-1)N_\ell/N)^{\lvert S\rvert}
 \le \exp((e-1)TN_\ell/N).
-~~~
+```
 Thus the probability that this neighborhood has more than $t$ members in a specified $Y_\ell$ is at most $s^{-6}$. The union bound applies to all $nK\le n^2\le16s^4$ pairs; for sufficiently large $s$ choose a partition where all pass. No independence of different pairs is needed. The maximum degree inside each $Y_\ell$ is then at most $t$. Apply [Hajnal–Szemerédi](https://doi.org/10.1017/S0963548307008619) inside each $Y_\ell$ using $r_\ell$ colors. Its balanced class sizes match those of the corresponding $W_j$, since each is $q$ or $q+1$ and their sum is $N_\ell$. Denote the corresponding independent red classes by $Z_j$. Every red vertex has at most $t$ neighbors in any $Z_j$, since $Z_j$ is a subset of one $Y_\ell$. This also controls red vertices already assigned to core slots.
 
 ## Reverse-walk improvement
