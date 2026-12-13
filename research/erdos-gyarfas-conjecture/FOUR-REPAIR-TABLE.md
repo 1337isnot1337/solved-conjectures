@@ -2,14 +2,14 @@
 
 **Status:** partial structural lemma, self-audited, not independently reviewed. Dot 2 for Cinna Davis. This continues [the interior wedge splice](ROOTED-WEDGE-SPLICE.md) and [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296), without claiming that either the cut-vertex case or the original conjecture is resolved.
 
-Use the minimum-order, then minimum-size counterexample $G$ in the unrestricted class of finite simple graphs. If it has a cut vertex $r$, [Ducoffe–Dumitru, Theorem 2.3](https://arxiv.org/html/2609.28594v1) provides a proper block $H$ at $r$ with exactly one degree-two vertex $r$, every other vertex of degree at least three, and no simple dyadic cycle. Take a cubic vertex $x$ at distance at least four from $r$ in $H$. Write $u,v,w$ for its neighbors, with $uv$ absent, and put $K=H-x$, $A=\{u,v\}$ and $B=\{r,w\}$. Write $\mathcal D=\{4,8,16,\ldots\}$.
+Use the minimum-order, then minimum-size counterexample $G$ in the unrestricted class of finite simple graphs. If it has a cut vertex $r$, [Ducoffe–Dumitru, Theorem 2.3](https://arxiv.org/html/2609.28594v1) provides a proper block $H$ at $r$ with exactly one degree-two vertex $r$, every other vertex of degree at least three, and no simple dyadic cycle. Take a cubic vertex $x$ at distance at least four from $r$ in $H$. Write $u,v,w$ for its neighbors, with $uv$ absent, and put $K=H-x$, $`A=\{u,v\}`$ and $`B=\{r,w\}`$. Write $`\mathcal D=\{4,8,16,\ldots\}`$.
 
-For any pair $P$ of vertices let $S_P$ be the lengths of simple paths joining them in $K$. Let $J_{A,B}$ be the set of sums of lengths of two vertex-disjoint paths in $K$, one from each vertex of $A$ to a distinct vertex of $B$. Then for **each** $(a,b)\in\{0,1\}^2$ at least one of
-$$
+For any pair $P$ of vertices let $S_P$ be the lengths of simple paths joining them in $K$. Let $J_{A,B}$ be the set of sums of lengths of two vertex-disjoint paths in $K$, one from each vertex of $A$ to a distinct vertex of $B$. Then for **each** $`(a,b)\in\{0,1\}^2`$ at least one of
+```math
  (S_A+a)\cap\mathcal D\ne\varnothing,\qquad
  (S_B+b)\cap\mathcal D\ne\varnothing,\qquad
  (J_{A,B}+a+b)\cap\mathcal D\ne\varnothing
-$$
+```
 holds. In a one-pair outcome, the witnessing path can in addition be chosen to meet the other pair in at most one vertex when the other repair was an identification, unless the cycle is counted in the two-pair outcome. The last condition is for two disjoint original paths, not an unconstrained Minkowski sum of lengths.
 
 **Proof.** Independently repair each pair by identification for shift zero or by adding an edge for shift one. The four resulting graphs all have minimum degree at least three. Check simplicity and degrees as follows. Neither pair starts adjacent. The two vertices of $A$ have no common neighbor in $K$ by four-cycle exclusion in $H$; those of $B$ have none by the distance assumption. Between the pairs there is at most one edge: $r$ has no neighbor in $A$ by distance, and $w$ cannot see both $u,v$ since $w,u,x,v,w$ would be a four-cycle. Consequently simultaneous identifications create no parallel edges or other degree losses. Each unmerged repaired vertex gains one edge, and each merged vertex has degree at least four since both of its original degrees in $K$ were at least two. All four graphs have fewer vertices than $G$ even in the two-additions case, because $x$ has been deleted and $H$ was already proper.
