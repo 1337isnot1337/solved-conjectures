@@ -14,6 +14,8 @@ The [defect-charged extension](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) allows no
 
 The [exterior-return interval](EXTERIOR-RETURN-CYCLE-INTERVALS.md) accounts for matching-block overlaps with a fixed return path and bounds two-edge return gaps. This is an unranked result without independent review.
 
+The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack second-layer lemma](SECOND-LAYER-SHORT-EAR-SEPARATION.md), and [arbitrary-depth ladder theorem](SATURATED-STRIP-RETURN-EXCLUSION.md) restrict directed returns to a run of short ears. The hypotheses and lack of independent review are stated in the proofs.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
