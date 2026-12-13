@@ -3450,3 +3450,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing saturated and even ports
 
 [Saturated-core audit](../results/behzad-vizing-total-coloring/AUDIT.md#saturated-core-ports) and [even-port omission audit](../results/behzad-vizing-total-coloring/AUDIT.md#even-port-colour-omissions). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
+
+### Behzad–Vizing clique-hole crossing routes
+
+[Clique-hole audit](../results/behzad-vizing-total-coloring/AUDIT.md#clique-hole-crossing-routes) and [two-sided Hall audit](../results/behzad-vizing-total-coloring/AUDIT.md#two-sided-clique-hall-theorem). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution.
