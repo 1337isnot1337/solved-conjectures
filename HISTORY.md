@@ -1,12 +1,16 @@
 # History
 
-## 13 December 2026 — Exact BEC packing for strongly spectral targets
-
-The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. The [upper-cut theorem](results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) weakens the norm assumption to a one-sided large-cut condition and local neighborhood sparsity. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
-
 ## 13 December 2026 — Robust asymptotic list packing and a cut-free exact BEC transfer
 
 The [written list-packing theorem](results/bec-matched-triangle-factors/ASYMPTOTIC-LIST-PACKING.md) adapts Kim–Liu's large-cap fixed-slack proof to a prescribed sparse forbidden board. At the original exact BEC product it preserves a legal exceptional prepack when the remaining target has a fixed degree gap, without a target cut or neighborhood condition. The unrestricted conjecture remains open. Direct self-audit; no independent review or Lean formalization.
+
+## 13 December 2026 — Upper-cut BEC packing with dense neighborhoods and attached islands
+
+[Exceptional neighborhoods](results/bec-matched-triangle-factors/EXCEPTIONAL-NEIGHBORHOODS.md) concentrate in a small union and permit exact packing under a source-neighborhood alternative. [Attached islands](results/bec-matched-triangle-factors/ATTACHED-DENSE-ISLANDS.md) can be prepacked and completed against arbitrary capped sources when their orders and cross edges meet the stated constraints. [Island prepacking extensions](results/bec-matched-triangle-factors/ISLAND-PREPACKING.md) address oversize and mutual edges separately for arbitrary capped sources, and together under an explicit frugal coloring assumption. The [adaptive reserve](results/bec-matched-triangle-factors/ADAPTIVE-MATCHING-RESERVES.md) permits sublinear excess; [helper repair](results/bec-matched-triangle-factors/ISLAND-HELPER-REPAIR.md) permits excess larger than the per-pair bound times the number of islands, and handles mixtures with short or exactly tight pieces. Written self-audits only; no unrestricted resolution, independent review, or Lean.
+
+## 13 December 2026 — Exact BEC packing for strongly spectral targets
+
+The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. The [upper-cut theorem](results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) weakens the norm assumption to a one-sided large-cut condition and local neighborhood sparsity. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
 
 ## 13 December 2026 — Exact BEC for paired sparse-interface decompositions
 
