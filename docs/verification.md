@@ -1040,6 +1040,22 @@ python3 results/bulinski-rectangular-density/check_rows.py
 
 The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
 
+## Tyomkyn–Uzzell’s question on the number of vertices with twins
+
+The [written results](../results/tyomkyn-uzzell-tradeoff/) give the asymptotic proportion at each fixed rank and the exact count for triangle-free graphs. Use Python with assertions enabled for the following checks.
+
+```sh
+cd results/tyomkyn-uzzell-tradeoff
+python3 check_counts.py
+python3 check_examples.py
+python3 check_exact.py
+python3 check_middle.py
+python3 check_last.py
+python3 check_window.py
+```
+
+They cover the counting inequalities, clique search, integer evaluations, constructions, saturation and twin classes. See the [test scope and source review](../results/tyomkyn-uzzell-tradeoff/REVIEW.md). The general integer problem remains open.
+
 ## Erdős’s problem on perfect difference sets
 
 Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).

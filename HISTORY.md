@@ -144,6 +144,10 @@ Added the [sharp inverse-image inequality for disk covers](results/erdos-509-dis
 
 The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
 
+## 12 December 2026 — The number of vertices with twins near the Turán bound
+
+[Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
+
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
