@@ -878,6 +878,8 @@ jobs:
         run: python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py
       - name: Check the equal-volume exchange examples
         run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
+      - name: Check the seven-summand construction and enlargement criteria
+        run: python3 -I -O -B results/erdos-866-pairwise-sums/verify.py
       - name: Check the maximal arcs and repeated-color facet counts
         run: python3 -I -B results/turan-growing-facets/verify.py
       - name: Check the rectangular density estimates

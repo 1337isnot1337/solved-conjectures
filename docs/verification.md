@@ -1009,6 +1009,10 @@ Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the re
 
 Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
 
+## Erdős’s seven-summand problem
+
+Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
+
 ## Turán density on one more vertex than the uniformity
 
 Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.

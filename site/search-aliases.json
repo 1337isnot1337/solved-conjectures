@@ -56,6 +56,7 @@
   "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
+  "erdos-866-pairwise-sums": ["Erdős problem 866", "Erdos 866", "Choi Erdős Szemerédi", "pairwise sums", "pairwise averages", "Koch", "van Doorn"],
   "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
   "erdos-1194-perfect-differences": ["Erdős problem 1194", "Erdos 1194", "perfect difference sets", "unique difference basis", "Sidon sequences", "representation endpoints"],
   "hhp-restricted-sumset-gaps": ["Hegyvári Hennecart Plagne", "restricted sumsets", "bounded gaps", "distinct summands", "additive basis", "mixed radix", "double logarithm"],

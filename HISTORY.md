@@ -340,6 +340,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 A [random packing of paths](results/szymanski-almost-all/) serves a $`1-o(1)`$ fraction of the weight for any permutation of the bidirected cube. Routing every request remains open. The written proof has finite checks and no independent review or Lean verification.
 
+## 11 December 2026 — Stability for seven summands in Erdős #866
+
+The [reduction](results/erdos-866-pairwise-sums/) sharpens [Koch’s comparison](https://doi.org/10.5281/zenodo.24543678) to bounded additive error for integer summands. The [stability theorem](results/erdos-866-pairwise-sums/rigidity.md) confines all even elements to one residue class modulo four near the maximum. The order of growth remains open. [Sources](results/erdos-866-pairwise-sums/sources.md) · [Proof checks](results/erdos-866-pairwise-sums/REVIEW.md)
+
 ## 11 December 2026 — Universal Gaussian minima on primal type A
 
 A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
