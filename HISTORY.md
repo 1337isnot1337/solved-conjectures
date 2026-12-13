@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Compatible type labels on heavy BEC cycles
+
+[The quotient-gain proof](results/bec-matched-triangle-factors/HEAVY-CYCLE-GAIN-PALETTES.md) handles heavy cycles within the stated prescribed-type model. Written self-audit only, without independent review or Lean.
+
 ## 13 December 2026 — Nonedge factors for red tree palettes
 
 [The three heavy-tree partials](results/bec-matched-triangle-factors/#heavy-red-tree-palettes) move from relative shifts to frozen shifts and then arbitrary nonedge factors, keeping the exact degree threshold in their examples. Direct written self-audit only; no independent review, Lean, or unrestricted resolution.

@@ -53,6 +53,10 @@ The four source notes are [ordered Hall](https://github.com/1337isnot1337/solved
 
 The pinned source notes are [tree congestion](https://github.com/1337isnot1337/solved-conjectures/blob/803dad9b0cf38045ae4dc0b445487d3af71a2852/research/bec-heavy-tree-palette-congestion.md), [frozen shifts](https://github.com/1337isnot1337/solved-conjectures/blob/a2b4ae92cbdcfad974ce8264f22524919e0dfb31/research/bec-frozen-tree-shifts.md), and [nonedge factors](https://github.com/1337isnot1337/solved-conjectures/blob/c595c2ee975af8674715ebb5cb23a01f264f637d/research/bec-permutation-factors-on-heavy-trees.md). Audited the tree transport, conditional chord probabilities, dependency loads, and exact-threshold degree counts. In the nonedge-factor example, Hall-tight blocks have coprime sizes and therefore forbid any pair of cyclic shift matchings in arbitrary coordinates. The [strong-coloring comparison](COMPRESSED-PREFIX-PALETTES.md#strong-coloring-comparison-and-audit) continues to apply to the scope and prior methods. No independent review, Lean, or priority claim.
 
+## Heavy cycles and quotient gains
+
+The [pinned source](https://github.com/1337isnot1337/solved-conjectures/blob/31b179c8099161da83fa9c26a083f99a6637c75c/research/bec-heavy-quotient-gain-palettes.md) credits [Zaslavsky's gain-graph balance criterion](https://www.sciencedirect.com/science/article/pii/0095895689900634). The direct written audit verifies quotient multiplication order, arbitrary lifts of balanced potentials, the light-conflict endpoint counts, and the exact threshold example. The cycle uses prescribed safe type-transition cosets, and so does not settle unrestricted BEC. No independent review, Lean, or priority claim.
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.

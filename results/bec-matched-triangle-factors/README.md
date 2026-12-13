@@ -70,6 +70,10 @@ These are exact-threshold structural partials. The equal-size, low-cross-degree 
 
 The blue graph still has a supplied clustering and an external-degree test. These are structural partials, not unrestricted BEC. Direct written self-audit only.
 
+## Heavy cycles with compatible type labels
+
+The [quotient-gain proof](HEAVY-CYCLE-GAIN-PALETTES.md) keeps dense interfaces on a macroscopic cycle out of the light-conflict budget when the type-transition cosets are balanced. It is a restricted exact-threshold result with prescribed red types and blue clusters, and no independent review or Lean.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
