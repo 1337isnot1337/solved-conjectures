@@ -75,3 +75,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Beyond the original carrier bounds
 
 [Linear exterior allowances](LINEAR-EXTERIOR-FORCED-CARRIERS.md) follow from bounded exposure per other part even at growing carrier loads. [Opposite-sign corridors](OPPOSITE-SIGN-CARRIERS.md) apply at linear deviations when the stated positive and negative classes are large enough.
+
+## Linear deviations and joint routing
+
+[Small deficits](LINEAR-SURPLUS-SMALL-DEFICITS.md) allow linear surpluses; [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) allow linear deficits when surpluses are small. [Joint routing](JOINT-ROUTING-LINEAR-PROFILES.md) handles arbitrary linear deviation profiles on both sides, with the stated exterior conditions.
