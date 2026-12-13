@@ -28,4 +28,4 @@ Below this threshold, even allowing errors whose $r$-fold sum has at most $p^h$ 
 
 **Lean status:** none. These written proofs have had author self-review only, with no independent review.
 
-**Credit.** Cinna Davis and OpenAI Codex. If you use either result, please cite [Cinna Davis](https://itsdavis.com/) and the relevant [signed translates proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1192-quadratic-energy/SIGNED.md) or [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1192-quadratic-energy/PROOF.md), and credit [Erdős’s original question](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=11).
+**Credit.** OpenAI Codex and Cinna Davis. If you use either result, please cite [Cinna Davis](https://itsdavis.com/) and the relevant [signed translates proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1192-quadratic-energy/SIGNED.md) or [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1192-quadratic-energy/PROOF.md), and credit [Erdős’s original question](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=11).

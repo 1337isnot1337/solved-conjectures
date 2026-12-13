@@ -113,7 +113,7 @@ The method builds on [Baber's cube flags](https://arxiv.org/abs/1201.3587), the 
 
 ## Credit and verification
 
-GPT Astra and [Cinna Davis](https://itsdavis.com/) developed this computer-assisted bound in the [research package](https://github.com/1337isnot1337/solved-conjectures/tree/7bca01e1d8d4a0c8bcc3d082db29054c2ffe91db/research/erdos-86-hypercube-turan/toggles). The [audit](audit.md) records the source comparison and verification details. There has been no independent mathematical review and no Lean formalization.
+OpenAI Codex and [Cinna Davis](https://itsdavis.com/) developed this computer-assisted bound in the [research package](https://github.com/1337isnot1337/solved-conjectures/tree/7bca01e1d8d4a0c8bcc3d082db29054c2ffe91db/research/erdos-86-hypercube-turan/toggles). The [audit](audit.md) records the source comparison and verification details. There has been no independent mathematical review and no Lean formalization.
 
 <details>
 <summary>How to cite</summary>

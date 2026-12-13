@@ -18,4 +18,4 @@ The height comes from [Samuel Korsky's reduction](https://drive.google.com/file/
 
 [Proof](PROOF.md) · [Sources and checks](REVIEW.md) · [Finite verifier](check_extraction.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/223)
 
-**Credit.** Cinna Davis and OpenAI Codex. If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-789-simultaneous-congruences/PROOF.md), and credit [Erdős’s original question](https://users.renyi.hu/~p_erdos/1973-21.pdf#page=14) and Korsky’s bound.
+**Credit.** OpenAI Codex and Cinna Davis. If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-789-simultaneous-congruences/PROOF.md), and credit [Erdős’s original question](https://users.renyi.hu/~p_erdos/1973-21.pdf#page=14) and Korsky’s bound.
