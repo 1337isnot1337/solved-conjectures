@@ -73,7 +73,7 @@ lemma card_inside_on {MR : ℕ} (X : Finset (Fin m)) (S : Finset (Fin MR)) :
       · simp
     · intro h j hj
       have := h j
-      rw [if_pos hj] at this
+      rw [ite_eq_left hj] at this
       simpa using this
   rw [this, Fintype.card_piFinset]
   simp only [apply_ite Finset.card]
@@ -476,14 +476,14 @@ theorem exists_rule_of_eps {t x₀ y₀ ML MR : ℕ} (hm : 0 < m) (ht : 1 ≤ t)
     · simp
   · intro X hXs
     have h := hX X hXs
-    simp only [L, dif_pos h]
+    simp only [L, dite_eq_left h]
     rw [Finset.disjoint_left]
     intro z hz hzX
     obtain ⟨c, -, rfl⟩ := Finset.mem_image.mp hz
     exact (Classical.choose_spec h).1 c hzX
   · intro Y hYs
     have h := hY Y hYs
-    simp only [R, dif_pos h]
+    simp only [R, dite_eq_left h]
     rw [Finset.disjoint_left]
     intro z hz hzY
     obtain ⟨c, -, rfl⟩ := Finset.mem_image.mp hz
@@ -491,7 +491,7 @@ theorem exists_rule_of_eps {t x₀ y₀ ML MR : ℕ} (hm : 0 < m) (ht : 1 ≤ t)
   · intro X Y hXs hYs ⟨hLY, hRX⟩
     have hx := hX X hXs
     have hy := hY Y hYs
-    simp only [L, R, dif_pos hx, dif_pos hy] at hLY hRX
+    simp only [L, R, dite_eq_left hx, dite_eq_left hy] at hLY hRX
     set i := Classical.choose hx
     set j := Classical.choose hy
     have hi := Classical.choose_spec hx
@@ -528,7 +528,6 @@ lemma sampleSize_ge {m l t z : ℕ} (hz : z < m) :
   have h2 : ((m ^ l : ℕ) : ℝ) < ((m ^ l / (m - z) ^ l : ℕ) : ℝ) * ((m - z) ^ l : ℕ) +
       ((m - z) ^ l : ℕ) := by exact_mod_cast this
   push_cast at h2
-  push_cast
   nlinarith
 
 lemma sampleSize_le {m l t z : ℕ} (hz : z < m) :
