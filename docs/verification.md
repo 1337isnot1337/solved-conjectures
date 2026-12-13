@@ -3104,3 +3104,7 @@ The [written BEC audit](../results/bec-matched-triangle-factors/AUDIT.md#prescri
 ### Fractional-interface BEC and all part-count regimes
 
 Direct audit: two-sided floor surplus and small-cut estimates; concentrated deficits and protected marked cells; quota-first water-fill, bounded-list conflict repair, few-overflow grid, and normalized injection charges. Seven written partial proofs, no independent mathematical review, no Lean certification or priority claim. The [owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without independent proof review through its stated deadline. See the [direct audit](../results/bec-matched-triangle-factors/AUDIT.md#all-part-counts-deficits-and-fractional-interfaces).
+
+### Balanced red block palettes for BEC
+
+[Direct audit](../results/bec-matched-triangle-factors/AUDIT.md#balanced-red-block-palettes). Structural partial; repository checks do not constitute independent mathematical review.

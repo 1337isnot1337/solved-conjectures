@@ -170,3 +170,7 @@ These are structured results at the exact threshold except where the overflow no
 - [Fractional interfaces at all counts](FRACTIONAL-INTERFACE-ALL-COUNTS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/3a06b735e50dd324f5c55ebb5bae01a3e5b9e5a4/research/bec-fractional-interface-all-counts.md), blob `696a8a964f3d717c7b5bf00fb1f6af23bb5ea949`
 
 Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part fraction, bounded positive overshoots, and small fractional exterior degrees. No count or underfill-distribution condition. The recognition corollary assumes a two-band degree gap and linear missing pairs in high neighborhoods. Unrestricted BEC remains open. Direct self-audits only; not independently reviewed or Lean-certified.
+
+## Balanced red block palettes
+
+[Balanced block palettes](BALANCED-BLOCK-PALETTES.md). The red graph uses equitable block palettes and bounded cross-block interference; the blue quotient can be arbitrary. This is exact AB−1 under the stated component/partition, residue, and exterior-loading hypotheses, not a full BEC resolution. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/4a8604fa3ffc7cbf5a621cbb65aa62c5e85c225f/research/bec-balanced-block-palettes.md), blob ea3ca76f5b26553aab78185bfddf1746aafa5639. Direct self-audit; no independent review, Lean verification, or priority claim.
