@@ -1090,6 +1090,10 @@ Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional l
 
 Run `python3 -I -O -B results/erdos-1158-affine-boxes/verify.py` to compare all permutations fixing zero in dimension three over the two-element field with the [classification](../results/erdos-1158-affine-boxes/classification.md), check the scalar lifts of the normalized examples and test a reflection example in characteristic three. Run `python3 -I -O -B results/erdos-1158-affine-boxes/witness.py` for a [rank-seven example](../results/erdos-1158-affine-boxes/seven.md) over the four-element field. It checks the character sums and all sixteen corners for each of four choices of offset. See [coverage](../results/erdos-1158-affine-boxes/REVIEW.md) and the [general proof](../results/erdos-1158-affine-boxes/).
 
+## Letac’s dice conjecture with at most two representations per sum
+
+Run `python3 -I -B results/letac-unfair-dice/check_r2.py`. The [checker](../results/letac-unfair-dice/check_r2.py) tests the arithmetic, sparse path polynomials and recovery of difference triples on small supports. The [proof](../results/letac-unfair-dice/README.md) works for arbitrary finite supports and is independent of those checks. The [audit](../results/letac-unfair-dice/audit.md) records the scope and limitations.
+
 ## Induced cycles with short factors
 
 Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run

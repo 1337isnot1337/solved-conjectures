@@ -164,6 +164,10 @@ The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coef
 
 [Full entry](docs/history-2026-12-12.md#december-detail-2).
 
+## 12 December 2026 — Letac’s dice conjecture under a representation bound
+
+[The two-representation theorem](results/letac-unfair-dice/) shows that any counterexample to Green’s Problem 28 must give some total in at least three ways. The argument uses return paths between labels of largest probability and counts missing images of the partner maps. This partial result leaves the unrestricted conjecture open.
+
 ## 12 December 2026 — Rigidity near the binary construction for Erdős 85
 
 [Full entry](docs/history-2026-12-12.md#december-detail-3).
