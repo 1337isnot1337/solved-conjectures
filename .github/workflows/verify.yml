@@ -250,6 +250,12 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check generalized star bounds and ordering lemmas
+        run: |
+          python3 results/generalized-stars/examples.py
+          python3 results/generalized-stars/large_check.py
+          python3 results/generalized-stars/order.py z3
+          python3 results/generalized-stars/order.py cvc5
       - name: Check the cut bounds for Erdos problem 23
         run: |
           python3 results/erdos-23-vega/check_three_colours.py

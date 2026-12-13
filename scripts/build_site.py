@@ -131,6 +131,7 @@ PARTIAL_CATEGORIES = {
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "letac-unfair-dice": "Combinatorics",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
+    "generalized-stars": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
     "sylver-coinage-16": "Solitaire and combinatorial games",
     "strong-colorability": "Graph theory and discrete geometry",
