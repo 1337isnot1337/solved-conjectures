@@ -25,6 +25,10 @@ The update repeated searches against [Kim–Liu v1](https://arxiv.org/abs/2612.1
 
 Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcement for orders at least 100 million and reports that no manuscript has appeared. Kun's [2009 conference abstract](https://www.math.cmu.edu/rsa2009/abstracts/Gabor_Kun.pdf) states an asymptotic version; his [December 2009 Princeton seminar abstract](https://www.math.princeton.edu/events/proof-bollobas-catlin-eldridge-conjecture-2009-12-10t193012) explicitly claims the exact integer bound for those orders, as does his [2010 DIMACS seminar announcement](https://archive.dimacs.rutgers.edu/archive/Events/2010/abstracts/kun.html). We found public abstracts, not a full argument. A valid proof of that announcement would subsume the present large-order special case on the exact degree gate. We have not independently validated it or treated the announcement as a written resolution. This is an explicit limit on priority and open-status claims.
 
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
 ## Blue-buffer proofs
 
 The [initial attached-buffer proof](BLUE-BUFFER.md) and its [frugal](FRUGAL-BUFFER.md) and [uniform](UNIFORM-RED-RESERVE.md) strengthenings have a direct written audit only. The audit checks exact reserve sizes, hypergeometric tails at every red vertex, equitable class sizes, the conditioned core endpoint sums, and the directed walk loads when the core is frozen. The fixed-degree and fixed-slack sources, and the unverified Kun announcement, are distinguished in the proofs. No independent review or Lean formalization. No new ranked entry or unrestricted BEC claim.

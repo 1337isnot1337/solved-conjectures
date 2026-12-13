@@ -1234,3 +1234,5 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
 Not formalized. [Cycle factors](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forests](../results/bec-matched-triangle-factors/FORESTS.md) are written structural results within the stated matched-cluster model. No independent review. Unrestricted BEC remains open. The [blue-buffer extension](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) has the same written-only status.
+
+The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) is directly audited in writing, without Lean or independent review.

@@ -92,6 +92,8 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: four-vertex blue list components are tractable, while six suffice for hardness. Unrestricted BEC remains open.
+
 The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds.
 
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
