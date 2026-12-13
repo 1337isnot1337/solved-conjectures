@@ -76,3 +76,19 @@ The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/bl
 ## Prescribed palette feasibility barrier
 
 In the [versioned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/eef33593f8bffa95fd1e3d6157c706b2b748bd71/research/bec-palette-feasibility-triangle-hardness.md), checked both orientations and path sums, the forward and reverse Schaefer reduction, bounded compressed degree, the exact-threshold realization, and the bipartite-support lift. The problem is prescribed palette feasibility, not unrestricted packing. No independent review, Lean, or priority claim.
+
+## Prescribed cactus phase completion
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/37d21583f220e1fae15f6b52e3f70618183bdc32/research/bec-prescribed-cycle-phase-completion.md) checks closure in both groups, propagation at shared cut vertices, signed offsets and matching switches. The local residue audit enumerated 37,376 choices of missing residues and parities over cycles of lengths three through five. This computation checks the local formulas, not the full theorem or unrestricted packing. No independent review or Lean.
+
+## Forest and larger-kernel extensions
+
+The [versioned forest note](https://github.com/1337isnot1337/solved-conjectures/blob/956ca1950af41dfe3c5b7d41abe31b0a77f293c7/research/bec-cactus-rainbow-forest-completion.md) uses the independent transversal theorem; checked rank by component, both directions of the forest certificate, and the high-incidence examples. The [versioned larger-kernel proof](https://github.com/1337isnot1337/solved-conjectures/blob/725969e96fd6f44a379bd6651c96c8319e8168d0/research/bec-large-kernel-clique-obstructions.md) uses the degree-correspondence theorem and gives a direct gain audit for clique covers. Checked the coset equations, noncommutative products, normalization and gluing, and cyclic exact-threshold realization. A local finite replay checked 11,664 all-active four-clique gain tables and coarse states over the symmetric group on three letters. No independent review or Lean.
+
+## Weighted coset-block extension
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/9f9905526edd95cec99838461ed5a53fabb84866/research/bec-weighted-block-coset-obstructions.md) translates the prior degree-cover classification into subgroup and transport checks. Checked the weight-slack argument, subgroup reconstruction from a fiber, clique normalization, cycle closure, and gluing across different cut-vertex subgroup partitions. No independent review, Lean, or priority claim.
+
+## Forest resampling for broad omissions
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/78fbde0e6a31496ea6fc94de7acc5b02a3c8cb8a/research/bec-forest-resampling-broad-omissions.md) applies the established variable local lemma to forest tests and the degree correspondence theorem to the lifts. Checked the actual/maximal weight distinction, arbitrary subgroup quotient offsets, resampling dependency supports, affine-plane incidence count, and exact degree product of the example. No independent review, Lean, or priority claim.
