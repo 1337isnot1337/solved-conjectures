@@ -120,4 +120,4 @@ Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part
 
 ## 13 December 2026 — Perturbed blue parts and balanced donors
 
-[Proof](PERTURBED-BLUE-BALANCED-DONORS.md). Exact AB−1 for log(AB)=o(A): B blue parts may have bounded signed size deviations and bounded exterior degree; red has components of order O(B) divisible by B except the unique short residue. This is not a full BEC resolution.
+[Proof](PERTURBED-BLUE-BALANCED-DONORS.md). Exact AB−1 for log(AB)=o(A): B blue parts may have bounded signed size deviations and bounded exterior degree; red has components of order O(B) divisible by B except the unique short residue. The [unit-deviation companion](UNIT-BLUE-DEVIATIONS.md) allows arbitrary red when blue parts of order A−1, A, A+1 have zero exterior degree. These are not a full BEC resolution.

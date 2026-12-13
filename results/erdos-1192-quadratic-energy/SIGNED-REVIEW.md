@@ -2,7 +2,7 @@
 
 **12 December 2026.** [Proof](SIGNED.md) · [Research version](https://github.com/1337isnot1337/solved-conjectures/blob/98d50f2adf8efea92fd6b48e3e868e08827f21cc/research/erdos-1192-square-mean-bases/SIGNED.md) · [Problem 1192](https://www.erdosproblems.com/1192) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/802) · [Initial proposal](https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7639387220)
 
-Written partial result by Cinna Davis and OpenAI Codex with author checks. No independent review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
+Written partial result by OpenAI Codex and Cinna Davis with author checks. No independent review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
 
 ## What this changes
 

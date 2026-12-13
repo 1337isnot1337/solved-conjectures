@@ -25,4 +25,4 @@ The [proof](PROOF.md) gives a positive absolute lower bound on the sum. This all
 
 The [four-uniform disproof](../erdos-1075-uniformity-four/) and [non-jump below four ninths](../liu-mubayi-nonjump/) address different statements. No independent mathematical review or external refereeing is claimed here.
 
-GPT Astra developed the continuation under Cinna Davis's direction. The earlier repository construction is credited in the [audit](REVIEW.md).
+OpenAI Codex developed the continuation under Cinna Davis's direction. The earlier repository construction is credited in the [audit](REVIEW.md).
