@@ -1,5 +1,25 @@
 # History
 
+## 13 December 2026 — Forest resampling for broad BEC omissions
+
+[Written structural partial](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md): selecting a forest of maximizing edge conditions yields a resampling test even across several omission classes. Exact degree-product affine-plane examples have growing incidence. No independent review or Lean; unrestricted BEC is open.
+
+## 13 December 2026 — Weighted coset-block tests for BEC
+
+[Written structural partial](results/bec-matched-triangle-factors/WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): subgroup-fiber tests classify the exact obstructions in uniformly thickened clique and cycle blocks, with distinct subgroups permitted at a shared cut vertex. No independent review or Lean. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Forest and larger-kernel BEC phase criteria
+
+[Written structural partials](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria): a forest certificate beyond bounded incidence, and an exact local obstruction classification for larger normal-subgroup kernels and blockwise degree bounds. No independent review or Lean. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Exact phase completion for BEC palette cacti
+
+[Written structural partial](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md): exact signed not-all-equal clauses and constructive completion when each affine component touches at most two clause positions. The unrestricted conjecture remains open. No independent review or Lean.
+
+## 13 December 2026 — BEC prescribed-palette feasibility barrier
+
+[Written complexity proof](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md): the prescribed-shift decision is NP-complete even with disjoint residual triangles, and is polynomial for bipartite nonlinear support in the same path language. Not a result on general graph-packing complexity. No independent review or Lean.
+
 ## 13 December 2026 — Affine and kernel completion for BEC palettes
 
 [Two written partials](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion) compress long half-list paths to affine constraints and then handle selected short-path residuals in the kernel. Direct written self-audits only; the unrestricted conjecture remains open.
