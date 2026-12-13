@@ -40,3 +40,7 @@ The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole m
 The [unbalanced-color theorem](ONE-UNBALANCED-COLOR.md) keeps the small pure color in one variable-size block; the [many-pieces theorem](EXCEPTIONAL-COLOR-PIECES.md) instead bounds the total blue interface incidence across a chosen subfamily. The [pinned-subgraph theorem](PINNED-EXCEPTIONAL-SUBGRAPH.md) chooses fixed independent blue slots in distinct clusters and pays for the resulting single-assignment bad events. Each extends the linear-external-degree result under different red-side hypotheses. No independent review, Lean proof, or priority claim.
 
 [Hideto Ishihara's report, §2.240 Theorem 146](https://doi.org/10.11517/jsaisigtwo.2025.AGI-031_01), was read directly. Its stated hypothesis is the strict product inequality and excludes exact equality; its brief proof does not justify existence of two disjoint color-defined spanning copies. It is not evidence of a verified full threshold result. [Allen–Böttcher–Skokan–Sudakov v2](https://arxiv.org/html/2607.17808v2) has a bipartite input and a lower degree range. See the individual proofs and the bounded screens above for further scope and attribution.
+
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.

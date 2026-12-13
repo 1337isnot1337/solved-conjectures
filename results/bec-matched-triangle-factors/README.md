@@ -34,3 +34,7 @@ The unrestricted exact BEC conjecture remains open. These proofs have direct wri
 - [Arbitrary exceptional subgraph](PINNED-EXCEPTIONAL-SUBGRAPH.md): a sufficiently small linear-size exceptional set requires no chromatic bound. Its vertices are placed before the independent block bijections.
 
 These are structural partials at the exact equal-cap BEC threshold, with direct written self-audits only. They do not resolve unrestricted BEC.
+
+## Hard placement-list complexity
+
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
