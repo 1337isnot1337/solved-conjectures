@@ -44,3 +44,7 @@ The [unbalanced-color theorem](ONE-UNBALANCED-COLOR.md) keeps the small pure col
 ## Mesoscopic and chromatic supplements: December 12, 2026
 
 The [mesoscopic proof](MESOSCOPIC-COLORS.md) uses a weighted sampling inequality over distinct blue cluster positions. The [reserve-free proof](RESERVE-FREE-PATH.md) uses Dirac's theorem on low-edge color pairs to pass remainders from one pool to the next. The [growing chromatic proof](GROWING-CHROMATIC-SMOOTH-BLUE.md) handles arbitrarily small original color classes by capacitated independent padding. Its [pinned research copy](https://github.com/1337isnot1337/solved-conjectures/blob/bd94519f97cf04c0ec98b59389db8521e88d8070/research/bec-smooth-blue-linear-degree-growing-red-chromatic.md) records the author audit. These are three sufficient conditions with bounded blue multiplicity into each individual other cluster; neither bounded quotient degree nor bounded external degree is required. The external degree does have a stated linear upper bound. No Lean proof, independent review, or priority claim.
+
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.

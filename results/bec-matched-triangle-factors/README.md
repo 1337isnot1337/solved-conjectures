@@ -52,3 +52,7 @@ The blue hypothesis bounds the number of neighbors of each vertex in each indivi
 - [Bounded dense zones](BOUNDED-DENSE-ZONES.md): no bound on the degree or density of intra-zone interfaces on the permitted small supports. Across zones the blue interface bound remains.
 
 The five proofs are distinct structural partials, not a resolution of BEC. Direct written self-audits only; no independent review or Lean certification.
+
+## Hard placement-list complexity
+
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
