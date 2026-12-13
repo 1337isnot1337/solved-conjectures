@@ -104,10 +104,6 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Quantum Schrijver and Bethe inequalities
-
-[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. The [order-three supplement](results/quantum-schrijver/sharp-three.md) proves the sharp 7/4 lower factor in the first part of Problem 8.2. The [cyclic construction](results/quantum-schrijver/principal-minors.md) gives the limit one in the second part and shows asymptotic sharpness. [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708) · [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
-
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
 The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
@@ -131,6 +127,10 @@ Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-fou
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
+
+## 12 December 2026 — Quantum Schrijver and Bethe inequalities
+
+[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. The [order-three supplement](results/quantum-schrijver/sharp-three.md) proves the sharp 7/4 lower factor in the first part of Problem 8.2. The [cyclic construction](results/quantum-schrijver/principal-minors.md) gives the limit one in the second part and shows asymptotic sharpness. [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708) · [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
 
 ## 12 December 2026 — Third-order minors of the Eulerian square
 
