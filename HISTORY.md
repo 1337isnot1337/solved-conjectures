@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing with fixed-relative-degree interfaces
+
+[Written theorem](results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md): legal-board uniform-marginal fixing and complementary degree counts give a packing across fixed-fraction interfaces. Unrestricted BEC remains open; no independent review or Lean.
+
 ## 13 December 2026 — Exact BEC packing with spectral interfaces
 
 [Written spectral transfer](results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) and [quadratic placement margins](results/bec-matched-triangle-factors/QUADRATIC-SPECTRAL-INTERFACES.md) separate pointwise and cut budgets, with larger exact-degree interfaces in balanced examples. No independent review or Lean; unrestricted BEC remains open.
