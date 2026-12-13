@@ -675,7 +675,7 @@ STATUS_LABEL_SLUGS = {
     "Even orders in the Erdős–Herzog–Piranian distance product problem": "erdos-1045-even",
     "Lonely-runner two insertions": "lonely-runner-two-insertions",
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
-    "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
+    "Shifted lonely runner minimizers and strict covers": "shifted-lonely-runner-counterexamples",
     "Distinct products at even orders": "erdos-425-even-products",
     "Induced cycles with short factors": "induced-cycles-short-factors",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
