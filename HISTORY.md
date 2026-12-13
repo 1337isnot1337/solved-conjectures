@@ -108,9 +108,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 [The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. The [order-three supplement](results/quantum-schrijver/sharp-three.md) proves the sharp 7/4 lower factor in the first part of Problem 8.2. The [cyclic construction](results/quantum-schrijver/principal-minors.md) gives the limit one in the second part and shows asymptotic sharpness. [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708) · [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
 
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
+
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
+
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -251,6 +259,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
+
+## 11 December 2026 — Erdős’s subset-sum cardinality problem
+
+[Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
