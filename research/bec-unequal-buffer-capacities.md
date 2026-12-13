@@ -5,23 +5,23 @@
 Retain the smooth core, width, and uniform red-reserve degree bound $T$ of the [uniform-reserve construction](https://github.com/1337isnot1337/solved-conjectures/blob/718fd0fada0f42aeee43e19b6404a37a74e71c23/research/bec-uniform-red-buffer-reserve.md). The blue buffer has order $N=Lh$. Partition it into arbitrary nonempty blocks $W_i$ of orders $q_i$, not necessarily balanced. All degrees below are in the blue graph unless specified otherwise. The interior of a block can be arbitrary.
 
 For each block, let $a_i$ be the maximum number of neighbors in $W_i$ of any core slot and $\alpha_i$ the maximum, over core clusters, of the mean number of such neighbors. Put $C_i=2s\alpha_i+6a_i\log s$. Group the block indices, writing $G_\ell$ for the total order of the blocks in group $\ell$ and $\tau_i=t_\ell$ for the common red neighbor bound assigned to those blocks. For each group assume
-~~~math
+```math
 t_\ell\ge(e-1)T G_\ell/N+6\log s,\qquad
 G_\ell>2t_\ell\max_{i\in\ell}q_i .
-~~~
+```
 The $t_\ell$ are nonnegative integers. More generally, replace the first inequality by the existence of $\lambda_\ell>0$ such that
-~~~math
+```math
 \lambda_\ell t_\ell-(e^{\lambda_\ell}-1)T G_\ell/N\ge6\log s.
-~~~
+```
 
 For distinct blocks let $e_{ij}$ count their interface edges, and for $x\in W_i$ let $d_j(x)$ count its neighbors in $W_j$ and $b(x)$ its neighbors in the core. A sufficient packing certificate is that the following two loads are at most $1/16$ for every block and every slot in it:
-~~~math
+```math
 \begin{aligned}
 &\frac{C_i}{q_i}+\sum_{j\ne i}\frac{\tau_j e_{ij}}{q_iq_j},
 \\ &\frac{\tau_i b(x)}{q_i}+
   \sum_{j\ne i}d_j(x)\min\left\{\frac{\tau_j}{q_j},\frac{\tau_i}{q_i}\right\}.
 \end{aligned}
-~~~
+```
 Tiny blocks need no separate minimum size if their loads pass.
 
 ## Match the arbitrary capacities

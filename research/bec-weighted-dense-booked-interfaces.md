@@ -7,9 +7,9 @@ Use the [mixed sparse–dense theorem](https://github.com/1337isnot1337/solved-c
 - Each booked clique A has $\sum_{e\ni A}1/\delta_e\le s/256$, summing only over dense interfaces.
 - At every unmarked slot y, $\sum_e\delta_e d_e(y)\le1/4096$, summing only over dense interfaces through y.
 - The capacity inequality is $|A|+H_A+F_A\le s+1$, with
-~~~math
+```math
 F_A=\left\lceil2048\left(\sum_{e\ni A}\sqrt{\delta_e M_e}\right)^2\right\rceil
-~~~
+```
   for its dense interfaces. Empty sums give zero.
 
 There is no separate maximum dense quotient degree. The remaining structural hypotheses, including the sparse-interface ones, are unchanged. The graphs pack against every red graph of maximum degree at most s.
@@ -21,10 +21,10 @@ As before, an interface e may not receive a red prospective pool pair with at le
 ## Spend row budgets in proportion to the interface scale
 
 If A has dense interfaces, allocate a row allowance
-~~~math
+```math
 \beta_{A,e}=\frac{\sqrt{\delta_e M_e}}
  {2048\sum_{f\ni A}\sqrt{\delta_f M_f}}
-~~~
+```
 to each dense interface e through A. In A's prospective pool, forbid any red row whose number of red neighbors in the *whole* prospective pool for the other end of e exceeds $\beta_{A,e}s^2/M_e$. Fewer than $\delta_e M_e/\beta_{A,e}$ rows are excluded by this interface. The sum of those bounds is exactly the expression inside the ceiling for $F_A$. The capacity inequality therefore pays for all pruning alongside the old charges for marked endpoints. The chosen fillers in each pool still satisfy all row tests after any later thinning of the others.
 
 The dense contribution to an unmarked red endpoint's bad-event probability sum is at most $9\sum_{e\ni A}\beta_{A,e}=9/2048$, by the unmarked size bound $s/3$. Its dense contribution at a blue slot y is at most $9\sum_e\delta_e d_e(y)\le9/4096$. Both fit the previous mixed-interface budget. The filler permutations now pack the interfaces and preserve the light rows by the same conditional canonical lemma; the marked, core, and buffer steps are unchanged.

@@ -11,10 +11,10 @@ There is no red hypothesis beyond maximum degree at most s. Use r for the reserv
 By [Hajnal–Szemerédi](https://kostochk.web.illinois.edu/docs/2008/cpc08k.pdf), equitably color the red vertices with $s+1$ colors. The order is at least $(s+1)^2-1$, so at least s classes have at least $s+1$ vertices. Keep a pool of s such classes. Process the marked slots in their stated order, assigning each a red preimage from a class not yet used for any clique.
 
 For a fixed red vertex x, summing the number of common neighbors of x and z over all other red z gives
-~~~math
+```math
 \sum_{z\ne x}|N_R(x)\cap N_R(z)|
 =\sum_{u\in N_R(x)}(\deg_R(u)-1)\le s(s-1).
-~~~
+```
 If $d\ge1$, each earlier marked neighbor can therefore rule out at most $s(s-1)/(2d)$ choices of z with common-neighbor count at least $2d$. The at most d earlier neighbors rule out at most $s(s-1)/2$ vertices in total. Even at the last booking there are more than $s/2$ unused classes, each of size at least $s+1$, and hence more candidates than exclusions. Choose the new preimage and reserve its color class for its clique. If $d=0$, there are no adjacency constraints, so arbitrary unused classes and preimages suffice. At the end, every marked pair that matters has at most $`\lambda_*`$ common red neighbors. This only controls the specified pairs, not global red codegree.
 
 Book each unmarked clique to its own unused class. In each marked clique, fill its exact independent red subset from its reserved class so that the marked preimage is included; all other choices of that subset are arbitrary. Fix the marked preimages and independently randomize the other positions within each clique. The sample of unmarked booked neighbors of a red vertex is uniform over the unmarked slots, conditional on the choices already fixed. Since light edge weights are zero at every marked slot, the weighted sampling proof applies with the unmarked-slot denominator and gives the same simultaneous light row bound. If all slots of a clique are marked (only possible for a singleton), it gives no light events.
