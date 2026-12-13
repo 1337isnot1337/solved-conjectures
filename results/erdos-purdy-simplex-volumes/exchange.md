@@ -1,6 +1,6 @@
 # What changes when two equal-volume products share factors
 
-Cinna Davis and OpenAI GPT-6.3 Astra, 12 December 2026. A written structural result for [issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373), with an author check and [example calculations](check_exchange.py). No independent review or Lean verification.
+GPT Astra and Cinna Davis, 12 December 2026. A written structural result for [issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373), with an author check and [example calculations](check_exchange.py). No independent review or Lean verification.
 
 ## Comparison theorem
 

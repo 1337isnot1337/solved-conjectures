@@ -6,7 +6,7 @@
 
 Write $`P_k=\prod_{i=1}^k p_i`$, where $`p_i`$ is prime number $`i`$. Take consecutive differences of the increasing list of integers in $`[1,P_k)`$ coprime to $`P_k`$. Let $`D_k`$ be the set of these differences, $`M_k=\max D_k`$, and $`f_k`$ the first positive even integer missing from $`D_k`$. We work with $`k\ge3`$. Erdős asked for estimates for $`f_k`$ and whether $`|D_k|\gg M_k`$.
 
-The original density argument and initial interval bound come from the [11 December research package](https://github.com/1337isnot1337/solved-conjectures/tree/13e8bfeb08624aa2610321317efc3f08791d3fd0/research/erdos-854-primorial-gaps). The [same-index estimate](https://github.com/1337isnot1337/solved-conjectures/blob/6a8636188c1b27cf8d6b0437ef028cee5a986c77/research/erdos-854-primorial-gaps/same-level.md) and [shorter transfer](short-transfer.md) are separate 12 December continuations in Cinna Davis’s Astra research campaign.
+The original density argument and initial interval bound come from the [11 December research package](https://github.com/1337isnot1337/solved-conjectures/tree/13e8bfeb08624aa2610321317efc3f08791d3fd0/research/erdos-854-primorial-gaps). The [same-index estimate](https://github.com/1337isnot1337/solved-conjectures/blob/6a8636188c1b27cf8d6b0437ef028cee5a986c77/research/erdos-854-primorial-gaps/same-level.md) and [shorter transfer](short-transfer.md) are separate 12 December continuations by GPT Astra and Cinna Davis.
 
 ## Density-one theorem
 
