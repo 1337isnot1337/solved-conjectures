@@ -2,13 +2,11 @@
 
 ## Bressoud–Goulden’s unimodality conjecture
 
-Complete for the disproof of the conjecture as stated, which asserts unimodality for both statistics. `BressoudGoulden.main` proves `¬ BressoudGoulden.Conjecture` from the explicit tournament on five vertices, with the cardinality 1680 and the three coefficients 234, 232, 234 evaluated by the kernel on a duplicate-free enumeration of the words. `BressoudGoulden.family_not_unimodal`, `family_coeff_diff` and `family_coeff_symm` prove Proposition 4 symbolically for every $`m\ge4`$. The four-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. Unimodality for the major index alone is neither proved nor refuted. [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json).
-
-The [major-index supplement](../docs/research-results/bressoud-goulden-major-index/README.md) has two partial theorems with no Lean verification. The effective criterion is a written proof and the one-vertex proof uses an exact finite certificate. Neither has independent review.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
 
 ## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 
-Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: for every $`n`$, the excedance polynomial of 123-avoiding derangements has natural-number $`\gamma`$-coefficients, and the central one is positive for even $`n\ge2`$. `FtzGamma.main` proves `FtzGamma.Conjecture`. The nine-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. The written lower bound $`\gamma_{2m,m}\ge C_m^2`$ is not formalized. [Lean scope](../results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](../results/fu-tang-han-zeng-gamma/verification/receipt.json).
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-2).
 
 ## Erdős–Selfridge least-common-multiple exceptions
 
@@ -24,25 +22,27 @@ The [uniform bound and signed construction](../results/erdos-951-shapiro/) have 
 
 ## Blázsik–Lemons one-intersection conjecture
 
-The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md) The [reconfiguration theorem](../results/blazsik-lemons-one-intersection/reconfiguration.md) is a written proof with finite checks and no formalization.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-3).
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
-No Lean formalization. The [three-colour theorem](../results/erdos-23-vega/THREE-COLOURS.md) uses an exact computer-assisted proof. Its [domination extension](../results/erdos-23-vega/DOMINATION-THREE.md) uses that theorem and three link inequalities. The [half-weight case](../results/erdos-23-vega/LARGE-INDEPENDENT-SET.md) and the [independence cap](../results/erdos-23-vega/INDEPENDENCE.md) have exact five-draw certificates. These additions have author checks only. The [Vega proof](../results/erdos-23-vega/PROOF.md) has [independent AI review](../results/erdos-23-vega/REVIEW.md).
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-4).
 
 ## Erdős’s triangle threshold at six colors
 
-The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have written proofs with finite computations. No Lean formalization is included. See the [replay instructions](../results/erdos-1011/CONSTANT.md#6-replay) for the Python and C++ checks. The [seven-color coefficient](../results/erdos-1011/SEVEN.md) uses 80 checked colorings and a published graph census. C++ verifiers check the [87-vertex construction](../results/erdos-1011/small_lift.cpp) and the [order-23 bounds](../results/erdos-1011/deletions.cpp) with 88 further certificates. The additional [support](../results/erdos-1011/SUPPORT.md) and [vertex-cover](../results/erdos-1011/COVERS.md) arguments are written proofs.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-5).
 
 ## Tree chromatic Ramsey numbers (partial)
 
 [Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
 
+## Mubayi’s non-jump interval question
+
+Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+
 ## Heinig’s Andrásfai bipartification conjecture
 
-The result has a written proof. No Lean formalization is registered. [Proof and review record](../results/heinig-andrasfai-bipartification/).
-
-The transfinite stable-core reduction for Komjáth’s property B problem has an independently reviewed written proof and finite checks of its recoloring argument. It has no Lean formalization. [Proof](../results/komjath-property-b/LOW-CODEGREE-PEELING.md) · [Review](../results/komjath-property-b/PEELING-REVIEW.md)
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-6).
 
 ## Erdős’s arbitrary-cardinal bipartization conjecture
 
@@ -58,7 +58,7 @@ No formalization is registered.
 
 ## Cioba–Savvas shutout number conjecture
 
-Complete for the global degree inequalities underlying Conjectures 3.2 and 3.3 of Cioba–Savvas (2015). The Lean infima are extended natural numbers. The natural-number corollary assumes a nonempty set of winning host degrees. The source paper supplies finiteness and the local-to-global identification. Lean proves for arbitrary finite simple graphs that Breaker prevents an immediate $s$-shutout whenever $s \ge 2$, $D = \Delta(G) \ge 1$, and $2^{1-s} \le D^D / (D+1)^{D+1}$, and via Bernoulli's inequality deduces $\sigma(s) \ge \tau(s) > 2^{s-3}$ for every $s \ge 3$ and $\sigma(s) \ge 2^s / 8$ for every $s \ge 1$. The four-module closure passed strict compilation, the complete 288-declaration all-owned axiom audit (241 theorems, 54 private declarations), and stock-kernel replay. [Lean scope and receipt](../results/cioba-savvas-shutout-number/FORMALIZATION.md).
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-7).
 
 ## Universal Gaussian cold spots of dual type A
 
@@ -66,21 +66,19 @@ The all-rank theorem, its equality cases and its positive Hessian have a reviewe
 
 ## Gaussian cold spots of type-A root lattices
 
-The [all-rank proof](research-results/root-a-high-rank-cold-spots/CONTOUR.md) and its [complementary parameter range](research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) are written arguments with rational checks and no independent review or Lean formalization. The earlier high-rank theorem, both dimension-independent endpoint intervals, the all-rank ordering of scalar levels, the one-outlier classification and the positive Hessian and paired-displacement estimates have internally reviewed written proofs and exact finite comparisons. These results have no Lean formalization. [All central levels](research-results/root-a-high-rank-cold-spots/ALL-CENTRAL.md) · [One-outlier theorem](research-results/root-a-high-rank-cold-spots/ONE-OUTLIER.md) · [Scope and checks](research-results/root-a-high-rank-cold-spots/README.md)
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-8).
 
 ## Leech lattice cold-spot limit
 
-**Lean status:** none. The written proof establishes the limiting deep-hole type. A Python verifier checks the coefficient comparison over all 23 types. [Proof and verification scope](research-results/leech-cold-spots-asymptotics/README.md)
-
-The mixed-hole stability criterion and the local $`A_{24}`$ expansion have written proofs and no Lean formalization. Rational enumeration verifies the two Leech coefficients. [Supplement and checks](research-results/leech-cold-spots-asymptotics/MIXED-HOLES-REVIEW.md)
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-9).
 
 ## Erdős’s edge-distance problem
 
-The [limit formula and general upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary checks. The [diameter-three classification](../results/erdos-934-line-diameter/REGULAR-THREE.md) and [higher-diameter bound](../results/erdos-934-line-diameter/POWER.md) for distance-regular graphs use exact computations. These partial results have no Lean formalization.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-10).
 
 ## Pattern packing and four-cycle partial results
 
-[Packing cutoff](../results/blitvic-kammoun-steingrimsson-packing-cutoff/), [four-cycle rigidity](../results/erdos-85-four-cycle-threshold/), [Eulerian square](research-results/wang-yang-eulerian-square/) and [cube dissection](research-results/erdos-769-cube-dissection/) have written proofs and checks only, without Lean.
+[Read the full verification receipt](lean-status-selected-receipts.md#receipt-11).
 
 ## Book domination roots and monophonic circulants
 
@@ -343,7 +341,7 @@ proofs are documented separately in the catalogue and result package.
 | Weetman’s finiteness conjecture | Not formalized | [Written proof](../results/weetman-locally-strongly-regular/PROOF.md) of the remaining local parameter case and [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md). No independent review. |
 | Volkmann’s small Davenport conjecture | Not formalized | [Written high-rank disproof](../results/extraspecial-davenport/REALIZATION.md) and [explicit counterexample](../results/extraspecial-davenport/PROOF.md) with a finite computation for the numerical threshold. No independent review. |
 | Kusner’s conjecture in Manhattan space | Not formalized | [General upper bound](../results/kusner-l1/reflection.md) and [equality in two symmetry classes](../results/kusner-l1/). Written proofs with a [residue check](../results/kusner-l1/check.py). |
-| Switching for main eigenvalues on trees | Not formalized | [Simultaneous switching for eigenvalues with rational square](../results/switching-main-eigenvalues/). Written partial theorem using two exact finite checks. |
+| Switching for main eigenvalues | Not formalized | [General bound, finite reductions and tree theorem](../results/switching-main-eigenvalues/). Written partial results. The tree theorem uses two exact finite checks. |
 | Sokal’s little Domb and Domb conjectures | Not formalized | [Low and interior coefficients of arbitrary Hankel minors](../results/sokal-domb/). Written partial theorem with exact diagnostics. |
 | Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) | Not formalized | Independently reviewed written CFSG proof of Kourovka Problem 21.121(b) showing $`e(\Gamma) \le 3`$ (with attainment at $`3`$ via a characteristic abelian $`p'`$-subgroup) for every $`p`$-Jordan group $`\Gamma`$, backed by exact eight-suite Python verification across 2,892 Lie-type groups, all 27 sporadic/Tits groups, unipotent matrix laws, and brute-force subgroup lattices. [Proof](../results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Review and checks](../results/shramov-kourovka-21-121b-p-jordan/REVIEW.md). |
 | Bogo–Li’s partial Hasse self-reciprocity conjecture | Not formalized | Independently reviewed written proof of self-reciprocity of $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ for all primes $`p \neq 2, 17`$ plus the $`p = 31327`$ apparent-singularity degree-drop theorem, backed by exact finite-field Cartier–Manin and Picard–Fuchs verification. [Proof](../results/bogo-li-pi17-partial-hasse/PROOF.md) · [Review and checks](../results/bogo-li-pi17-partial-hasse/REVIEW.md). |
@@ -389,6 +387,7 @@ proofs are documented separately in the catalogue and result package.
 | Erdős–Freud sumsets and quasi-Sidon sets | Not formalized | [Written proof](../results/erdos-819-quasi-sidon/sharp/README.md) for the two leading terms and [Pikhurko's limit](../results/erdos-819-quasi-sidon/sharp/curve.md). [Self-audit and finite checks](../results/erdos-819-quasi-sidon/sharp/REVIEW.md). No independent review. |
 | Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs | Not formalized | [Written lower bound](../results/erdos-805-local-ramsey/LOWER.md) and [upper bounds](../results/erdos-805-local-ramsey/PROOF.md), with finite checks and self-review. No independent review. |
 | Ulam decompositions of triple systems | Not formalized | [Written proof](../results/ulam-triple-decompositions/) for the growth orders at all fixed multiplicities k ≥ 2. [Source check and self-review](../results/ulam-triple-decompositions/sources.md) without independent review. |
+| Erdős’s jump problem for triples | Not formalized | [Computer-assisted partial result](../results/erdos-1075-triples/). |
 | Erdős’s jump conjecture for 4-graphs | Not formalized | [Written disproof](../results/erdos-1075-uniformity-four/PROOF.md) at 3/32. [Optional exact checks](../results/erdos-1075-uniformity-four/REVIEW.md) cover small edge sets, scalar bounds and a polynomial inequality. No independent review. |
 | Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture | Not formalized | [Written counterexample](../results/afkk-random-induced-subgraphs/proof.md) and [finite checks](../results/afkk-random-induced-subgraphs/verify.py). No independent review. |
 | Pikhurko–Yang–Zhu’s augmented pentagon problem | Not formalized | [Written proof](../results/turan-augmented-pentagon/PROOF.md) of order $`1/r`$ for all fixed three-chromatic graphs with a common stem. [Self-audit and finite checks](../results/turan-augmented-pentagon/REVIEW.md). No independent review. |
@@ -528,6 +527,7 @@ proofs are documented separately in the catalogue and result package.
 | Charlton et al.’s distinct D’Arcais zeros question | Not formalized | Infinitely many distinct right-half-plane zero values via scaled entire limits, with the inverse-index scale on a positive-density family. Prior non-Hurwitz theorem credited. |
 | Bonfioli’s double-angle tiling conjecture | Not formalized | [Written disproof](../results/erdos-634-double-angle/) and [exact checks of two dissections](../results/erdos-634-double-angle/REVIEW.md). No independent review. |
 | Lángi–Wang’s disk-average question for convex tilings | Not formalized | Written proofs of the disk-average bounds and logarithmic-density theorem. A floating-point check covers one stage of the construction. [Scope](../results/langi-wang-convex-tiling/) |
+| Blanco–Criado–Santos on cosimple zonotope containment | Not formalized | [Written proof and grid checks](../results/cosimple-zonotope-containment/). |
 | Bétermin’s FCC/BCC cold-spot conjecture | Not formalized | All-scale analytic proof with full equality cases and correction of the printed BCC coordinate. Numerical diagnostic not used in the proof. |
 | Meylender–Thalmaier’s truncated-square conjecture | Partial | Lean proves the exact Lebesgue areas and maximal four-shape covering scales of the parallelogram and rational pentagon, and the strict comparisons with the source’s trapezoid formula. The first comparison also holds near the boundary for every first truncation leg. Identifying this scale with symplectic capacity and proving the full strict bound for every convex body remain open in Lean. [Scope and receipt](../results/meylender-thalmaier-truncated-square/FORMALIZATION.md). |
 | Rossi’s permutohedron characteristic-polynomial conjecture | Complete for Conjecture 6.16 | Lean proves the all-length original equivalent rank enumerator, counting every ordered face, and the exact positive characteristic root split for Rossi’s signed face sum. The q-deformation and a separate re-proof of the evaluated Möbius formula are outside scope. [Proof and receipt](../results/rossi-permutohedron-roots/FORMALIZATION.md). |
@@ -685,6 +685,7 @@ proofs are documented separately in the catalogue and result package.
 | Erdős’s primorial gap problem | Not formalized | Written proofs of the density-one theorem, exceptional count and initial interval bounds. [Scope and finite checks](../results/erdos-854-primorial-gaps/audit.md) |
 | Erdős–Purdy equal-volume simplices | Not formalized | [Written partial theorem](../results/erdos-purdy-simplex-volumes/) with [exact example and endpoint checks](../results/erdos-purdy-simplex-volumes/REVIEW.md). No independent review. |
 | Turán density on one more vertex than the uniformity | Not formalized | [Written proof](../results/turan-growing-facets/PROOF.md) for growing facet counts and a prime-multiple corollary. The finite checks are supplementary. |
+| Erdős’s problem on perfect difference sets | Not formalized | The [power saving](../results/erdos-1194-perfect-differences/proof.md) has a written proof with [finite checks](../results/erdos-1194-perfect-differences/audit.md) of the field tests and exponent margins. |
 | Erdős’s minimum overlap problem | Not formalized | The reviewed window-moment reconstruction and two-prefix exclusion have a written proof and rational checks. [Review and scope](../results/erdos-36-minimum-overlap/REVIEW.md). |
 | Maximum degree in path-pairable planar graphs | Not formalized | Written [lower bound](../results/planar-path-pairable-degree/square.md) and computer-assisted [integral construction](../results/planar-path-pairable-degree/fullcells.md). The half-integral proof also uses a finite computation. [Proofs](../results/planar-path-pairable-degree/) and [author audit](../results/planar-path-pairable-degree/REVIEW.md). |
 | Erdős’s minimum-length unit-fraction conjecture | Not formalized | [Written partial results](../results/erdos-295-unit-fraction-length/short-intervals.md) for Erdős 295. The [finite checker](../results/erdos-295-unit-fraction-length/check_short_intervals.py) covers sieve weights and signed differences. [Scope and attribution](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) |
@@ -692,6 +693,7 @@ proofs are documented separately in the catalogue and result package.
 | Gyires’s inequality under rank, moment or spectral bounds | Not formalized | [Rank-two proof](../results/gyires-rank-two/), [moment theorem](../results/gyires-rank-two/moment/small-entries.md) and [spectral theorem](../results/gyires-rank-two/centered/). Written partial results with [identity checks](../results/gyires-rank-two/moment/AUDIT.md) and [spectral checks](../results/gyires-rank-two/centered/AUDIT.md). No independent review. |
 | Balan–Jiang factorization constant | Not formalized | [Written growth bounds](../results/balan-jiang-factorization/) with [polynomial checks](../results/balan-jiang-factorization/REVIEW.md) and [path and Gaussian checks](../results/balan-jiang-factorization/paths-audit.md). No independent review. |
 | Even orders in the Erdős–Herzog–Piranian distance product problem | Not formalized | Written proof with an external computer-assisted entropy estimate. No Lean formalization. [Scope and checks](../results/erdos-1045-even/) |
+| Erdős’s dissociated-subset problem | Not formalized | Written proofs cover [large sets](../results/erdos-963-dissociated-subsets/DENSE.md), the [uniform estimate](../results/erdos-963-dissociated-subsets/PROOF.md) and the [energy bound](../results/erdos-963-dissociated-subsets/ENERGY.md). The all-size floor bound remains open. |
 | Hadamard order-2396 partial results | Partial overall; automorphism, fixed-border construction and symmetry, and length-598 obstruction complete | The full signed-automorphism group excludes order 479, with both norm proofs checked. The fixed-border common multiplier group is cyclic of order dividing four and every preserving subgroup leaves at least 151 sign orbits. On any finite abelian group with a subgroup of index four, the original four sign rows and raw correlation equations yield an actual bordered Hadamard matrix; normalization, the literal finite border, and all fourteen size-149 baseline patterns are proved. The length-598 order-eleven obstruction is complete. The actual two-row Hadamard construction and quotient transport are checked. For length 1197, the actual common multiplier order is proved to divide 27; exclusion of order 27 and the finite quotient/no-lift certificates remain candidates. |
 | Green’s Problem 12 on the Möbius ladder | Not formalized | Written [quarter-density theorem](../results/green-12-abelian-mobius-ladder/QUARTER.md) and [spectral, rooted and variance bounds](../results/green-12-abelian-mobius-ladder/) with exact checks. The unrestricted problem remains open. |
 | Sparse random Cayley graphs and forbidden sums | Not formalized | Written partial results. Finite checks cover thinning, threshold sums, digit carries, translated intersections and the polynomial lift under resampling. [Scope and audit](../results/random-cayley-independence/AUDIT.md) |
@@ -701,7 +703,7 @@ proofs are documented separately in the catalogue and result package.
 | Seven upper-half circular chromatic index certificates | Complete | Lean checks the seven literal examples and proves the combined upper-half existence theorem for every maximum degree from eight. At degree 15 it establishes the stated bracket. [Complete scope](../results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md). |
 | Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples | Complete for the published range | All 40 rational certificates attain their recorded maxima over all real times. Each explicit configuration gives $\Gamma(n)<1/(n+1)$ for the infimum over configurations at its size $18\le n\le57$. The remaining sizes 58–94 and the minimizer question remain open here. [Lean proof and receipt](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md). |
 | Induced cycles with short factors | Not formalized | [Written partial theorem](../results/induced-cycles-short-factors/) for cubic graphs with a factor of triangles and squares, including the equality classification. [Finite checks](../results/induced-cycles-short-factors/AUDIT.md). |
-| Erdős–Gyárfás abelian covers | Complete for the stated voltage-cover theorem and sharpness | Every seven-label voltage cover of the singly subdivided tetrahedron over every abelian group contains an actual simple cycle of length 4, 8, 16, or 32. The 64-node literal certificate, its collision-branch soundness, and voltage normalization are checked. The connected 95-vertex cyclic cover attains least power-of-two cycle length 32. The general minimum-degree-three conjecture is outside this result. The separate [mixed-seam ring certificate](../results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) is not Lean-formalized. The unranked [saturated-arm interval theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md) is written and self-audited, without Lean verification. |
+| Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean checks the bound 32 over every abelian group for covers of the singly subdivided tetrahedron, seven-label normalization, the 64-node certificate, and the sharp connected 95-vertex example. [Scope and separate written results](../results/erdos-gyarfas-abelian-covers/). The mixed-seam and short-ear results are not Lean-formalized. The general conjecture remains open. |
 | Erdős’s subset-sum cardinality problem | Not formalized | A partial result on simultaneous congruences with [author checks](../results/erdos-789-simultaneous-congruences/REVIEW.md). The square-root lower bound remains open. |
 | Li coefficient sign | Complete for the explicit counterexample | Full coefficients +29 and −6304, all 6,842 partition types, exact count eight, and `2^30` genuine connected partitions. All 44 source checks, 25 literal contracts, owned and raw-occurrence audits, and 44 exact stock replays passed. Alternative Python proof implementations remain outside this Lean scope. |
 | Frankl generating families | Partial: both frequency bounds complete; cyclic span-four pending | The all-point high-girth bound is checked for every `k ≥ 3`: incidence girth at least 16 and exactly three generators through each point imply frequency at least `518208/1000000` among distinct unions. The `k ≥ 15` linear-family bound is also checked with frequency `657/1000`. Both include the empty union. The complete Vaughan shortcut, small-cycle cases, local checker semantics, and conditional all-period assembly are checked. The remaining cyclic span-four graph/transport certificates and unconditional assembly are still being verified. |
