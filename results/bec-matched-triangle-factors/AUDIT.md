@@ -88,3 +88,7 @@ The [versioned forest note](https://github.com/1337isnot1337/solved-conjectures/
 ## Weighted coset-block extension
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/9f9905526edd95cec99838461ed5a53fabb84866/research/bec-weighted-block-coset-obstructions.md) translates the prior degree-cover classification into subgroup and transport checks. Checked the weight-slack argument, subgroup reconstruction from a fiber, clique normalization, cycle closure, and gluing across different cut-vertex subgroup partitions. No independent review, Lean, or priority claim.
+
+## Forest resampling for broad omissions
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/78fbde0e6a31496ea6fc94de7acc5b02a3c8cb8a/research/bec-forest-resampling-broad-omissions.md) applies the established variable local lemma to forest tests and the degree correspondence theorem to the lifts. Checked the actual/maximal weight distinction, arbitrary subgroup quotient offsets, resampling dependency supports, affine-plane incidence count, and exact degree product of the example. No independent review, Lean, or priority claim.
