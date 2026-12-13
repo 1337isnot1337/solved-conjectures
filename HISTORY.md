@@ -232,10 +232,6 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
-## 11 December 2026 — A single coloring below the logarithmic scale in Cohen’s problem
-
-The [construction for Erdős 187](results/erdos-187-cohen/) gives a bound of order $`\log d/\log\log d`$ on the longest monochromatic progression of step $`d`$ for every large $`d`$. This answers the logarithmic rate question. The optimal rate remains open. The [written proof](results/erdos-187-cohen/PROOF.md) adapts ideas from OpenAI’s finite van der Waerden construction. [Author checks and sources](results/erdos-187-cohen/CHECKS.md)
-
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
@@ -251,6 +247,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
+
+## 11 December 2026 — A single coloring below the logarithmic scale in Cohen’s problem
+
+The [construction for Erdős 187](results/erdos-187-cohen/) gives a bound of order $`\log d/\log\log d`$ on the longest monochromatic progression of step $`d`$ for every large $`d`$. This answers the logarithmic rate question. The optimal rate remains open. The [written proof](results/erdos-187-cohen/PROOF.md) adapts ideas from OpenAI’s finite van der Waerden construction. [Author checks and sources](results/erdos-187-cohen/CHECKS.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
