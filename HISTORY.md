@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Erdős–Gyárfás odd-subdivision exterior routes
+
+Added the unranked [odd-subdivision exterior routes](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) partial result and the conditional equal-arm consequence. [Scope and replay](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md).
+
 ## 13 December 2026 — Sharp pivot oversize and asymmetric BEC recognition
 
 [Sharp pivot oversize](results/bec-matched-triangle-factors/SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](results/bec-matched-triangle-factors/HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. Direct written self-audit only; both are structured results and the full conjecture remains open.
