@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC for mixed-axis grids and recognizable near-cliques
+
+[Mixed-axis capacity](results/bec-matched-triangle-factors/MIXED-AXIS-GRID-CAPACITY.md) combines clipped orientation quotas with a forced-pair swap test. [Neighborhood recognition](results/bec-matched-triangle-factors/NEAR-CLIQUE-RECOGNITION.md) derives cap-sized sparse-interface parts directly from local missing-pair bounds. Direct written self-audit only; unrestricted BEC remains open.
+
 ## 13 December 2026 — Exact BEC with rectangular grid-count offsets
 
 [Oversized base grids](results/bec-matched-triangle-factors/OVERSIZED-BASE-GRID.md) use a common deletion layer. [Undersized grids](results/bec-matched-triangle-factors/UNDERSIZED-CAPACITATED-PAIRS.md) use prescribed-size carrier coloring; [mixed quotas](results/bec-matched-triangle-factors/MIXED-UNDERSIZED-QUOTAS.md) also allow [below-grid pieces](results/bec-matched-triangle-factors/UNDERSIZED-BELOW-GRID-PIECES.md) under the stated deletion test. Written self-audit only; unrestricted BEC remains open.
