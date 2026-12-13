@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
+
+[Structural partial](results/meyniel-cop-number/). Matched formations can capture on the quotient, then either freeze a subformation or shadow the robber to seal an interface. Direct written self-audit only.
+
 ## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
 
 [Written structural theorem](results/meyniel-cop-number/). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
