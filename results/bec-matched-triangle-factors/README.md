@@ -14,6 +14,22 @@
 
 Direct written self-audit. No independent review or Lean formalization.
 
+The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth blue core and a buffer combining clique blocks with large sparse blocks. It is a structural partial, not unrestricted packing.
+
+[Prebooking full-size cliques](PREBOOKED-FULL-CLIQUES.md) handles attached clique blocks of order $s$ by fixing them before sampling the red reserve. The remaining buffer is packed using bounds based on its effective width.
+
+## Hard placement-list complexity
+
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
+
+## Blue buffers
+
+[Separated and sparsely attached buffers](BLUE-BUFFER.md), [frugal leftovers with heavier attachments](FRUGAL-BUFFER.md), and [uniform reserves with linear buffer-internal and buffer-to-core degree](UNIFORM-RED-RESERVE.md). These give ordinary packing at the exact red cap under a smooth clustered blue core and the stated directional attachment conditions. Unrestricted BEC remains open.
+
+[Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
+
+[Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
+
 ## Red-side criteria and arbitrary blue interfaces
 
 These are separate sufficient conditions within the equal-size clustered model. They do not impose the even-class assumptions of the cycle and forest theorems above.
@@ -26,10 +42,6 @@ These are separate sufficient conditions within the equal-size clustered model. 
 - Supporting proofs: [bipartite red](BIPARTITE-RED.md), [color pools](COLOR-POOLS.md), [chromatic bound](CHROMATIC-RED.md), [local red criteria](RED-CRITERIA.md), [constant slack](CONSTANT-RED-SLACK.md), and [slot lift](SLOT-LIFT.md).
 
 The unrestricted exact BEC conjecture remains open. These proofs have direct written self-audits only, with no independent review or Lean formalization.
-
-## Hard placement-list complexity
-
-[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
 
 ## Exact packing under robust common-neighborhood cuts
 

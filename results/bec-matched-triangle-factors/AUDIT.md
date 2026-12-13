@@ -25,6 +25,24 @@ The update repeated searches against [Kim–Liu v1](https://arxiv.org/abs/2612.1
 
 Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcement for orders at least 100 million and reports that no manuscript has appeared. Kun's [2009 conference abstract](https://www.math.cmu.edu/rsa2009/abstracts/Gabor_Kun.pdf) states an asymptotic version; his [December 2009 Princeton seminar abstract](https://www.math.princeton.edu/events/proof-bollobas-catlin-eldridge-conjecture-2009-12-10t193012) explicitly claims the exact integer bound for those orders, as does his [2010 DIMACS seminar announcement](https://archive.dimacs.rutgers.edu/archive/Events/2010/abstracts/kun.html). We found public abstracts, not a full argument. A valid proof of that announcement would subsume the present large-order special case on the exact degree gate. We have not independently validated it or treated the announcement as a written resolution. This is an explicit limit on priority and open-status claims.
 
+## Mixed buffer interiors
+
+The [mixed-interior proof](MIXED-BUFFER-INTERIORS.md) uses the pinned unequal-capacity construction and counts canonical events with two assignments in the same permutation. Direct audit checked both orientations, the small-group concentration and size conditions, and the degree product at equality. No independent review, Lean formalization or priority claim.
+
+The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written audit. The initial equitable classes are large enough even at $L=s+2$; the hypergeometric tests use the population remaining after booking, and include red vertices already booked when bounding neighbors into the reserve. No independent review or Lean formalization.
+
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Blue-buffer proofs
+
+The [initial attached-buffer proof](BLUE-BUFFER.md) and its [frugal](FRUGAL-BUFFER.md) and [uniform](UNIFORM-RED-RESERVE.md) strengthenings have a direct written audit only. The audit checks exact reserve sizes, hypergeometric tails at every red vertex, equitable class sizes, the conditioned core endpoint sums, and the directed walk loads when the core is frozen. The fixed-degree and fixed-slack sources, and the unverified Kun announcement, are distinguished in the proofs. No independent review or Lean formalization. No new ranked entry or unrestricted BEC claim.
+
+The [average-attachment extension](AVERAGE-BUFFER-ATTACHMENT.md) additionally checks the canonical pin-release coupling and the conditional exponential moment after enforcing the core packing. It keeps the same written-only scope and does not assume the conditioned permutations remain uniform.
+
+The [global-mean refinement](GLOBAL-BUFFER-ATTACHMENT.md) verifies an extra weighted sampling bound in the same layout as the core collision tests, then applies the conditional moment only after that layout is fixed.
+
 ## Red-side and interface supplements: December 12, 2026
 
 The [issue checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7649620004) and the scoped proofs linked from the [entry](README.md) distinguish the fixed-quotient criteria, sparse-interface case, bipartite red with no quotient bound, and growing external degree with large red color pools. The degree of the blue quotient, the external degree of a blue vertex, and the actual graph maximum degree are different parameters.
@@ -34,10 +52,6 @@ The direct author audits checked that each chosen red class remains independent 
 [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1), posted December 3, and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1), posted December 7, both give exact packing for sufficiently large order with one bounded actual maximum degree. Kim–Liu also give general asymptotic packing with fixed relative slack. Neither statement implies the exact equal-cap instances here with both actual graph maxima growing. [Lu–Székely](https://doi.org/10.37236/981) is the prior source for the canonical-injection local lemma. The qualification concerning Kun's exact large-order announcement above applies to the supplements too.
 
 The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole macroscopic colors against unions of blue clusters and pays separately for the bounded number of padded groups. Its [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8aa4d3f15844f7e4372a960008736f50ab135e6d/research/bec-macroscopic-colors-linear-blue-external-degree.md) audits the weighted counts at small and large blocks.
-
-## Hard placement-list supplement
-
-[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
 
 ## Exact robust-cut packing audit
 

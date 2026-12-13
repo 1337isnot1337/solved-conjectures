@@ -122,6 +122,7 @@ PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
     "holroyd-talbot": "Graph theory and discrete geometry",
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
+    "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -154,14 +155,17 @@ PARTIAL_CATEGORIES = {
     "erdos-854-primorial-gaps": "Number theory, packing and partitions",
     "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
     "turan-growing-facets": "Graph theory and discrete geometry",
+    "mubayi-initial-interval": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "erdos-158-two-representations": "Number theory, packing and partitions",
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
+    "erdos-963-dissociated-subsets": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
     "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
     "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
+    "erdos-1194-perfect-differences": "Number theory, packing and partitions",
     "grunbaum-even-double-torus": "Graph theory and discrete geometry",
     "planar-path-pairable-degree": "Graph theory and discrete geometry",
     "plateaued-apn-exclude-multiplicities": "Combinatorics",
@@ -251,6 +255,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
     "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
     "Turán density on one more vertex than the uniformity": "turan-growing-facets",
+    "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
@@ -258,6 +263,7 @@ STATUS_LABEL_SLUGS = {
     "Lehmer and Lehmer’s problem on consecutive power residues": "erdos-436-power-residue-triples",
     "Erdős’s minimum-length unit-fraction conjecture": "erdos-295-unit-fraction-length",
     "Sokal’s Boros–Moll conjecture": "sokal-boros-moll",
+    "Erdős’s dissociated-subset problem": "erdos-963-dissociated-subsets",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Hart–Rowley’s involution length profile conjectures": "hart-rowley-involution-lengths",
     "Erdős’s problem on Sidon subsets of cubes": "erdos-1206-sidon-cubes",
@@ -297,6 +303,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
     "Bukh’s algebraically independent distance conjecture": "bukh-independent-distances",
@@ -429,7 +436,7 @@ STATUS_LABEL_SLUGS = {
     "Chae–Lee’s dense sumset conjecture": "chae-lee-threefold-sumsets",
     "Weetman’s finiteness conjecture": "weetman-locally-strongly-regular",
     "Kusner’s conjecture in Manhattan space": "kusner-l1",
-    "Switching for main eigenvalues on trees": "switching-main-eigenvalues",
+    "Switching for main eigenvalues": "switching-main-eigenvalues",
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
     "Bogo–Li’s partial Hasse self-reciprocity conjecture": "bogo-li-pi17-partial-hasse",
     "Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture": "djellout-yang-hayashi-yoshida-ldp",
@@ -504,6 +511,7 @@ STATUS_LABEL_SLUGS = {
     "Charlton et al.’s distinct D’Arcais zeros question": "darcais-distinct-right-half-plane-zeros",
     "Bonfioli’s double-angle tiling conjecture": "erdos-634-double-angle",
     "Lángi–Wang’s disk-average question for convex tilings": "langi-wang-convex-tiling",
+    "Blanco–Criado–Santos on cosimple zonotope containment": "cosimple-zonotope-containment",
     "Bétermin’s FCC/BCC cold-spot conjecture": "betermin-fcc-bcc-cold-spots",
     "Meylender–Thalmaier’s truncated-square conjecture": "meylender-thalmaier-truncated-square",
     "Rossi’s permutohedron characteristic-polynomial conjecture": "rossi-permutohedron-roots",
@@ -1120,7 +1128,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Curated by GPT Astra and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
+    <p>Curated by OpenAI Codex and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>
