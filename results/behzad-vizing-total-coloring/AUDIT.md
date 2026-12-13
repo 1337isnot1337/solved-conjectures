@@ -18,4 +18,4 @@ Audit: disjoint crossing palettes, availability at nonisolated internal vertices
 
 ## Independently permuted palettes
 
-Audit: uniform fixed-size samples, negative association on distinct colour coordinates, exact dependency graph, fixed reserve, and saturation of the crossing palette in the obstruction. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/664f210dffef8b989963dd20924319f3825afa47/research/behzad-vizing-permuted-palettes.md), blob 8f34ee5280073ead7d78902d688bd7c7e8c7eb84. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+Audit: uniform fixed-size samples, negative association on distinct colour coordinates, exact dependency graph, fixed reserve, and saturation of the crossing palette in the obstruction. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
