@@ -2,7 +2,7 @@
 
 **Complete for Conjecture 10.1 and the intended finite-domain formulation of Conjecture 10.2.** Lean checks both counterexamples with the uniform stabilization required by the paper.
 
-Brennan Benfield and Oliver Lippard, [Integers That Are Not the Sum of Positive Powers, arXiv:2404.08193v2, Conjecture 10.1](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1), assert the maximum/cardinality equality for the stabilized exception set at power-of-two exponents. This formalization follows the repository's [existing proof](PROOF.md) (Davis / GPT-6.2 Astra attribution), particularly its independent L-shaped Apéry certificate. The original [bounded prior-resolution search and priority caveat](AUDIT.md) remain unchanged.
+Brennan Benfield and Oliver Lippard, [Integers That Are Not the Sum of Positive Powers, arXiv:2404.08193v2, Conjecture 10.1](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1), assert the maximum/cardinality equality for the stabilized exception set at power-of-two exponents. This formalization follows the repository's [existing proof](PROOF.md) (GPT Astra / Cinna Davis attribution), particularly its independent L-shaped Apéry certificate. The original [bounded prior-resolution search and priority caveat](AUDIT.md) remain unchanged.
 
 ## Exact statement and scope
 
