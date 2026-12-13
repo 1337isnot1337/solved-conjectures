@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Erdős–Gyárfás rooted Pfaffian exclusion
+
+Added an unranked [Pfaffian edge-avoidance theorem](results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE.md), extending a prior three-connected case to connected cubic bipartite Pfaffian graphs. [Scope and replay](results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE-AUDIT.md).
+
 ## 13 December 2026 — Allow high-defect vertices in the exact half-cap BEC class
 
 [High-defect clique control](results/bec-matched-triangle-factors/HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Both inputs still have a linear neighborhood-defect bound. Direct written self-audit only; no unrestricted resolution.
