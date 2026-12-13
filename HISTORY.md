@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — restore the Lean status preview
+
+Moved selected narrative receipts to a [linked companion page](docs/lean-status-selected-receipts.md), preserving the [status index](docs/lean-status.md), original anchors, and all status table rows. No theorem or verification scope changed.
+
 ## 13 December 2026 — Collection credit
 
 The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
