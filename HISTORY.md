@@ -1,8 +1,8 @@
 # History
 
-## 13 December 2026 — Erdős–Gyárfás exterior matching normalization
+## 13 December 2026 — Structured exact BEC at all part counts
 
-Adds the unranked [written exterior matching results](results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md): an exact short-cycle intersection rule, a matching descent algorithm and cut thresholds for uniquely matchable shores. No independent review; the general conjecture stays open.
+The [fractional-interface packing theorem](results/bec-matched-triangle-factors/FRACTIONAL-INTERFACE-ALL-COUNTS.md) permits small fixed fractional exterior degrees and gives a degree-gap recognition corollary. The full conjecture stays open.
 
 ## 13 December 2026 — Exact asymmetric and surplus BEC packing
 
@@ -123,6 +123,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 ## 13 December 2026 — Exact BEC packing under robust common-neighborhood cuts
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Erdős–Gyárfás exterior matching normalization
+
+Adds the unranked [written exterior matching results](results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md): an exact short-cycle intersection rule, a matching descent algorithm and cut thresholds for uniquely matchable shores. No independent review; the general conjecture stays open.
 
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
