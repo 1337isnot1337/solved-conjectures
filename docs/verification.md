@@ -3426,3 +3426,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing total colouring (structural partial)
 
 [Written proof and direct scope audit](../results/behzad-vizing-total-coloring/AUDIT.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
+
+### Behzad–Vizing reserved edge palettes
+
+[Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#reserved-edge-palettes). An independent side and a bipartite induced remainder admit ordinary total colouring with Delta+2 colours under the stated reserved-edge flow and matching conditions. Includes the automatic regular-remainder family of arbitrary internal degree. Unrestricted TCC remains open.
