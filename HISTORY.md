@@ -248,6 +248,10 @@ The [Turán density theorem](results/turan-growing-facets/) gives the sharp asym
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 11 December 2026 — Entropy and automatic sequences in Erdős 177
+
+The [discrepancy bounds](results/erdos-177-discrepancy/) characterize when exponentially many colorings can coexist and give restrictions on a possible square-root coloring. The proofs build on Korsky’s signing construction and Shi’s measure rigidity. The [author checks](results/erdos-177-discrepancy/CHECKS.md) include exact finite tests. There is no independent review or Lean verification. The square-root question remains open.
+
 ## 11 December 2026 — Sidon subsets of cubes
 
 The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
