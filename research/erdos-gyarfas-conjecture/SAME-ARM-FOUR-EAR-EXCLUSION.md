@@ -1,5 +1,7 @@
 # A same-arm four-ear exclusion without a disjointness assumption
 
+**Sharper follow-up:** Two consecutive inner starts already conflict in a graph without 4- and 8-cycles, so the three-inner-ear hypothesis below is impossible for that simpler reason. See [the saturated length-three analysis](SAME-ARM-LENGTH-THREE-SATURATION.md). The argument below remains a valid illustration of the overlap/retirement dichotomy, not an independent new obstruction.
+
 Conditional Erdős–Gyárfás research on a least-order conformal odd $`K_{3,3}`$ core $`H`$ in a bipartite graph with no power-of-two cycle. Self-audited only, no independent review or priority claim. The other arm lengths and the length of the marked arm can all vary.
 
 Let $`v_1,\ldots,v_8`$ be eight **consecutive** internal vertices on one old arm, in order. Suppose three exterior $`M`$-alternating ears of length three exist, joining $`(v_2,v_5)`$, $`(v_3,v_6)`$ and $`(v_4,v_7)`$. The matching $`M`$ is fixed in the exterior. Let $`T`$ be the sum of the nine old arm lengths and let $`C`$ be the length of any simple cycle in $`H`$ using the marked arm. Then there is no exterior $`M`$-alternating $`v_1`$–$`v_8`$ ear of length $`L`$ when
