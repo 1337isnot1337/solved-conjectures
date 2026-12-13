@@ -505,3 +505,26 @@ Moreover the $|X|$ initial edges can be routed to distinct exits with no repeate
 If the black interval has length $d$, then $|X|=d/2$. Its own interval has only $d/2-1$ white sites with a free eligible incidence: the endpoints already use their available edge at the detour, and only the even-offset interior sites remain. In the partner interval every white site is exposed and inaccessible. Consequently at least $v+1$ exit sites lie outside **both** intervals of the terminal detour. In particular there is a simple alternating path from an odd-offset site of the black interval to a rail site outside the two intervals, with all interior vertices off the rails. Reverse colors for the dual conclusion at a source detour.
 
 This removes the possibility that all alternating routes just circulate inside a terminal detour. It still does not force an outlet on the opposite rail or control the length of such a route; the route's odd length by itself does not give a power-of-two cycle. Self-audited, no independent review or priority claim.
+
+
+## An exit across the rails must be long in a globally shortest through linkage
+
+For this section choose a matching-complement linkage of minimum total length over **both** possible near-to-far endpoint pairings. At least one such linkage exists by the earlier overlay, so this is a permissible choice; it is stronger than minimizing over an arbitrary fixed pairing. Keep the double-double pair $xy$, with $x$ attaching at $P_i,P_{i+d}$ and $y$ attaching at $Q_j,Q_{j+e}$. Let the indices increase from near to far on both rails. Suppose an alternating outlet of odd length $L$, starting and ending off the matching, runs from an exposed site $P_{i+s}$, $s$ odd, to $Q_b$ outside the partner interval. It has no other rail vertices and uses neither $x$ nor $y$. Let $w$ be the distance from $b$ to the nearer endpoint of the $Q$ interval. Then $w$ is odd: $P_{i+s}$ has the color of $x$, as do $Q_j,Q_{j+e}$, and $Q_b$ is the opposite color.
+
+The outlet is one cross path. A second cross path of length three uses $xy$ and any one endpoint of each detour interval. Its interior is disjoint from the outlet. If $b<j$, take the second path from $P_i$ to $Q_{j+e}$; if $b>j+e$, take it from $P_{i+d}$ to $Q_j$. The two cross paths have opposite endpoint orders on the rails. Delete the two rail segments between their attachment indices and reconnect the four remaining rail tails with the two cross paths. Opposite endpoint orders give the other **near-to-far** pairing. The discarded open segments both have an even number of vertices because their distances are odd. Match them consecutively, and remove the old matching edges on both cross paths (these matched all their interior vertices). The rest of the old matching is unchanged. This is a valid competing linkage, so
+$$
+ L+3\ \ge\
+ \begin{cases}
+    s+w+e & b<j,\\
+    (d-s)+w+e & b>j+e .
+ \end{cases}
+$$
+In particular $L\ge e-1$, since $w,s,d-s$ are positive.
+
+As a consequence **no exposed site of a double-double pair has a direct cross edge**. If the edge lands within the partner interval, the target has the opposite color and must be one of that interval's exposed sites, already ruled out by the one-pair simultaneous detour. If it lands outside, the bound just proved gives $L\ge3$, as $e\ge4$. Exchange the rails (or colors) to apply the argument to either exposed set. There is no same-rail chord in a normalized linkage. Hence all exposed sites attach to ordinary off-rail matching vertices. In a compatible collection with $A$ black exposed sites and $B$ white exposed sites, the number of remaining ordinary matching edges is at least $\max(\lceil A/2\rceil,\lceil B/2\rceil)$, since each ordinary matched endpoint has only two nonmatching incidences. The collection's own matched interiors have no capacity for these attachments because their edges off the matching are already used at their detour endpoints.
+
+There is also an independent cycle-length check. For an exit of length $L$ to the other rail outside the partner interval, take each of the four choices of endpoints for the three-edge bridge. The pair of bridges closes a simple cycle of each length in
+$$
+ L+3+\{s,d-s\}+\{w,w+e\}.
+$$
+This holds even if the linkage was minimized only in one through mode. For example $d=e=4,w=1$ gives $L+5,L+7,L+9,L+11$, so the first positive odd outlet length not excluded by a 4-, 8-, or 16-cycle is $L=13$. The calculation does not make that length realizable. If the exit returns to the same rail outside the source interval, replacing the intervening odd-length rail segment by the outlet preserves a complementary matching, so $L$ is at least the rail distance; its sum with that distance must not be a power of two. These inequalities and tests do not yet force a cross-rail outlet or contradict all longer routes. Self-audited, independently unreviewed; no priority claim.
