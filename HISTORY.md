@@ -148,6 +148,10 @@ Citations now list GPT Astra first and Cinna Davis second.
 
 [Full entry](docs/history-2026-12-12.md#december-detail-5).
 
+## 12 December 2026 — Weighted matroid quotients
+
+The [Xie–Xu partial theorem](results/xie-xu-matroid-quotients/) proves ultra-log-concavity for arbitrary product weights with a paired item or several exclusive markers using two quotient steps. The comparison works in unbounded rank and reaches examples outside the two-matroid intersection theorem. The additive 2-matroid conjecture remains open.
+
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
 [Full entry](docs/history-2026-12-12.md#december-detail-6).
