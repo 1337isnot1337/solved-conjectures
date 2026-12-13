@@ -34,6 +34,10 @@ Direct written self-audit. No independent review or Lean formalization.
 
 Written self-audits only. The general conjecture is not resolved.
 
+## Two-sided grids with sparse interfaces
+
+[Simple incidence-grid theorem](TWO-SIDED-SPARSE-INTERFACES.md): two partitions with sparse interfaces pack at the exact product, with unequal sizes and no quotient restrictions. [Oriented double slots](ORIENTED-DOUBLE-SLOTS.md) and the [asymmetric extension](ASYMMETRIC-DOUBLE-SLOTS.md) accommodate pieces that exceed the single-slot cap. Written self-audit only, not unrestricted BEC.
+
 ## Spectral-host theorem
 
 [Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
