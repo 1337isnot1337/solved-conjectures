@@ -396,6 +396,10 @@ Two [partial results on Erdős 404](results/erdos-404-factorial-sums/) give a su
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
+## 11 December 2026 — Sudakov’s conjecture on degenerate Ramsey numbers
+
+A [layered embedding](results/sudakov-degenerate-ramsey/) gives $`r(H,H)\le n\,2^{O(d^{3/2}\log^2(2d))}`$ for all $`d`$-degenerate graphs $`H`$ of order $`n`$. A [12 December supplement](results/sudakov-degenerate-ramsey/LAYERS.md) proves the logarithmic Ramsey estimate for degeneracy up to a nearly logarithmic threshold. The linear exponent remains open. The written proof has an [author audit and finite checks](results/sudakov-degenerate-ramsey/REVIEW.md), with no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
 
 Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.

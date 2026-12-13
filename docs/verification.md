@@ -946,6 +946,10 @@ python3 results/real-van-der-waerden-radius/verify_signed_unit_ball.py
 
 The first script is needed for the [Gaussian product bound](../results/real-van-der-waerden-radius/limit/phase.md#rational-certificate). It verifies the planar lower bounds, angular mean and transverse loss by rational inequalities. The other scripts cross-check Gaussian pairings, matching expansions, Hall examples and rank-one derivatives. The [entry theorem](../results/real-van-der-waerden-radius/limit/entries.md), [one-sided proof](../results/real-van-der-waerden-radius/limit/one-side.md) and [audit](../results/real-van-der-waerden-radius/limit/audit.md) specify the asymptotic scope.
 
+## Sudakov’s conjecture on degenerate Ramsey numbers
+
+Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent. The conjecture remains open.
+
 ## Orientations of high-chromatic graphs
 
 From the repository root, run both standard-library diagnostics with assertions enabled.
