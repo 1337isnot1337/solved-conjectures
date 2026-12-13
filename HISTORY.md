@@ -2,7 +2,7 @@
 
 ## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
 
-[Structural partial](results/meyniel-cop-number/MOBILE-RESIDUAL-COMPONENTS.md). A quotient pursuit can reuse its teams once the robber is confined; a selected subformation can seal a residual component across fiber boundaries. Direct written self-audit only.
+[Structural partial](results/meyniel-cop-number/). Matched formations can capture on the quotient, then either freeze a subformation or shadow the robber to seal an interface. Direct written self-audit only.
 
 ## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
 
@@ -46,6 +46,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
+
+## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
+
+[Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
 
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
