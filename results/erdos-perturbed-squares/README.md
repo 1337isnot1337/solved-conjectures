@@ -17,4 +17,4 @@ The [proof](PROOF.md) starts with a finite inequality valid in every abelian gro
 
 **Verification.** Written proof with [author self-review, an alternative derivation and prior work](REVIEW.md). [Exact finite checks](check.py) exercise the combinatorial counts and rounding. There is no Lean formalization or independent review.
 
-**Credit.** Cinna Davis and OpenAI Codex. [Research history and checks](https://github.com/1337isnot1337/solved-conjectures/issues/428). If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-perturbed-squares/PROOF.md), and credit the original question above.
+**Credit.** OpenAI Codex and Cinna Davis. [Research history and checks](https://github.com/1337isnot1337/solved-conjectures/issues/428). If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-perturbed-squares/PROOF.md), and credit the original question above.

@@ -109,3 +109,19 @@ The [spectral-host theorem](EXACT-SPECTRAL-HOSTS.md) proves the exact product fo
 ## 13 December 2026 — Exact BEC at all counts with fractional interfaces
 
 Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part fraction, bounded positive overshoots, and small fractional exterior degrees. No count or underfill-distribution condition. The recognition corollary assumes a two-band degree gap and linear missing pairs in high neighborhoods. Unrestricted BEC remains open. See the [audit and proof sources](AUDIT.md#all-part-counts-deficits-and-fractional-interfaces).
+
+## 13 December 2026 — Balanced red block palettes
+
+[Proof](BALANCED-BLOCK-PALETTES.md). The red graph uses equitable block palettes and bounded cross-block interference; the blue quotient can be arbitrary. This is exact AB−1 under the stated component/partition, residue, and exterior-loading hypotheses, not a full BEC resolution. A [signed residue extension](SIGNED-SMALL-PALETTES.md) handles mixed small and near-full residues with explicitly stated pairing conditions.
+
+## 13 December 2026 — Residue-free red block palettes
+
+[Proof](RESIDUE-FREE-BLOCK-PALETTES.md). Exact AB−1 for comparable caps, bounded red block size relative to the red cap and bounded red exterior degree, and small fractional blue exterior degree. All red block residues are allowed. A [local-dependency refinement](PALETTE-LOCAL-DEPENDENCIES.md) removes the cap-ratio condition. The blue parts still have prescribed full sizes except one short part; this is not a full BEC resolution.
+
+## 13 December 2026 — Perturbed blue parts and balanced donors
+
+[Proof](PERTURBED-BLUE-BALANCED-DONORS.md). Exact AB−1 for log(AB)=o(A): B blue parts may have bounded signed size deviations and bounded exterior degree; red has components of order O(B) divisible by B except the unique short residue. The [unit-deviation companion](UNIT-BLUE-DEVIATIONS.md) allows arbitrary red when blue parts of order A−1, A, A+1 have zero exterior degree. These are not a full BEC resolution.
+
+## 13 December 2026 — Paired blue perturbations against arbitrary red
+
+[Proof](PAIRED-BLUE-PERTURBATIONS.md). Exact AB−1 for arbitrary red and mutually anticomplete blue parts with a paired signed size profile after one short part, under the stated cap separation. This is not a full BEC resolution.

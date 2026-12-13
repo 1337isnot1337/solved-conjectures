@@ -106,7 +106,7 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
 
 ## Shifted Lonely Runner counterexamples
 
-Lean verifies the exact maximum at each of the 40 reported sizes, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+Lean verifies the exact maximum at each of the 40 original sizes from 18 through 57, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
 
 ## Chern–Fu–Lin’s three-statistic equidistribution conjecture
 

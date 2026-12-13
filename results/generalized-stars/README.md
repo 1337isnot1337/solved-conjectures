@@ -1,0 +1,34 @@
+# Turán numbers of generalized stars
+
+**Lean status:** none.
+
+**Partial answer to [Bucić, Draganić, Sudakov and Tran, Question 6.4](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28).** [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1893) · [Sources and checks](sources.md)
+
+For positive integers $`d_1,\ldots,d_{r-1}`$ take a rooted tree with r levels and $`d_i`$ children at every node on level i, starting with the root at level one. The r-graph $`St_r(d_1,\ldots,d_{r-1})`$ has the nodes as vertices and the root-to-leaf paths as edges. Let
+```math
+ E_r(n,d)=\mathop{\mathrm{ex}}(n,St_r(d_1,\ldots,d_{r-1}))
+```
+be the largest number of edges in a simple r-graph on n vertices avoiding this star as a subhypergraph. Question 6.4 asks for the order of this quantity for fixed r with arbitrary degrees depending on n. Constants in what follows may depend on r only. If all degrees are one the forbidden pattern is a single edge and the answer is zero.
+
+## Results
+
+* For **uniformities four and five** we obtain the [constant-factor order](small.md) for every degree list, by maximizing an explicit finite list of products and minima. In four, for $`a,b,c\ge2`$ this simplifies to
+```math
+ E_4(n,(a,b,c))\asymp
+ \min\big\{n^4,\max\{n(abc)^3,n^2(bc)^2,n^3c,n^2a^2b\}\big\}.
+```
+  See the [complete rule allowing ones](small.md) and [integer evaluator](examples.py). These bounds use a computer-assisted ordering lemma in exact real arithmetic.
+* In **every uniformity**, with at least two genuine splits, write D for the product of all degrees and B for the larger of the two products obtained by removing the first or last split. For $`D\lt n`$ we give an [explicit maximum of monomials G](large.md) with
+```math
+ G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
+```
+  This yields the constant-factor order whenever $`G\ge n^{r-2}B^2`$. For $`D\ge n`$ the order is always $`n^r`$. The proof is combinatorial. For [two consecutive splits](adjacent.md) one can replace B in the error term by the degree at the second split even when it is smaller.
+* In **every uniformity** we obtain an [entropy formula](entropy.md) for the growth exponent, uniformly for all degree lists with a genuine split. It is a maximization over a fixed number of coordinates, independent of n, allowing subpolynomial losses.
+* If the last split occurs at level t, padding with levels of degree one [stabilizes](stability.md) from $`s=t(t+2)`$ onward. For every fixed $`r\ge s`$, retaining the same degrees through t gives
+```math
+ E_r(n,d)\asymp_r n^{r-s} E_s(n,(d_1,\ldots,d_{s-1})).
+```
+
+The [common reduction](reduction.md) replaces avoidance by a constraint on the possible entries in a list of tuples. A tuple order fails when, after fixing a prefix through an active split, a later coordinate has too few possible values compared with the intervening product of degrees. Every ordering must fail somewhere. A copy need not use the same order of vertex classes on every path. This is why the reverse direction counts paths and treats the smallest branching numbers separately.
+
+The full constant-factor answer for unrestricted r remains open here. This is distinct from [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815), where one optimizes over all patterns, and from the one-split case proved in the literature. No independent mathematical review or Lean verification.
