@@ -164,6 +164,20 @@ Each core vertex has at most $`4\varepsilon b`$ neighbors outside $`C_i`$ and ea
 
 Any union of these blocks has oriented internal count at least $`(1-7\varepsilon)b`$ times its order. If the total union were larger than s/2, a first prefix exceeding s/2 would have size at most $`s/2+(1+4\varepsilon)b\le s`$, contradicting the small-region bound. Thus the whole union is within s and the same bound makes its size $`o(\gamma^6n)`$. This reduction does not yet pack the blocks. In particular they can have order larger than b+1, and nonzero interblock edges prevent a direct independent-color assignment without more work.
 
+## All-residual pointwise reserves can fail at an unfixed clique
+
+The missing exceptional-column step is not a consequence of a better concentration bound for the same method. At $`a=b`$, $`n=b^2+2b`$, let H be b cliques of order b+1 and one clique of order b. Take the target in the equality witness above, with isolated clique Q of order b+1. After **any** legal partial placement leaving some $`u\in Q`$ unfixed, there is a residual bijection under which u has at most $`2b+1`$ candidate source vertices.
+
+Indeed fixed preimages of $`Q\setminus\{u\}`$ must occupy distinct source cliques. Let k be their number, D the number of source cliques having no remaining vertex, and $`k_D\le D`$ the number of those k preimages in depleted cliques. There are $`b+1-D`$ source cliques with remaining vertices, of which $`k-k_D`$ already have a selected preimage. When filling the $`b-k`$ remaining positions of $`Q\setminus\{u\}`$, choose one source vertex from each unrepresented live clique for as long as possible. If there are surplus slots, fill them arbitrarily. At most
+
+~~~math
+\max\{0,(b+1-D)-(k-k_D)-(b-k)\}\le1
+~~~
+
+live clique is unrepresented. Finish the residual bijection arbitrarily. In any represented source clique a candidate for u must avoid adjacency to every preimage of $`Q\setminus\{u\}`$. There can be at most one such candidate in that clique, namely the preimage itself if it is still a remaining source and is unique in its clique. At most b represented cliques can contribute, plus at most b+1 vertices of an unrepresented clique. This proves the upper bound. In particular if almost all positions are still free, order-$`\gamma^2n`$ candidacy at every column for **all** residual bijections is impossible until Q has been protected or fully assigned. This is not nonpacking.
+
+The almost-clique block argument above is related to the dense/sparse decompositions of [Harris, Schneider and Su](https://arxiv.org/abs/1603.01486), especially their common-neighbor criterion. Here the extra conclusion is the small **total** size forced by one-sided degree-centered cut control, and the packing proof uses the source-neighborhood alternative separately.
+
 ## What remains
 
 The upper-cut hypothesis alone gives the pointwise reserve at every high row and every nonexceptional high column, as long as H has a positive fraction of high rows (which can be arranged by augmentation if no source-sparsity conclusion is needed). It gives large-cut reserves regardless of source neighborhood sparsity. For unrestricted sources the only missing part of this method is individual candidate degree at the exceptional columns, unless some other way protects or packs them. The size bound alone does not make these columns an independent-set-sized obligation, so the above does not silently absorb them.
