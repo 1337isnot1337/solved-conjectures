@@ -3100,3 +3100,7 @@ finite-instance probabilities.
 ### Structured BEC extensions
 
 The [written BEC audit](../results/bec-matched-triangle-factors/AUDIT.md#prescribed-quotas-sharp-overflow-and-no-carrier-supply) describes the direct checks of the exact asymmetric, mean-deficit, and surplus packing arguments. These are written structured results, not independent mathematical review, Lean verification, or a solution of the full conjecture. The repository Markdown, GitHub math rendering, and public-site verification gates apply to the publication tree.
+
+### Fractional-interface BEC and all part-count regimes
+
+Direct audit: two-sided floor surplus and small-cut estimates; concentrated deficits and protected marked cells; quota-first water-fill, bounded-list conflict repair, few-overflow grid, and normalized injection charges. Seven written partial proofs, no independent mathematical review, no Lean certification or priority claim. The [owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without independent proof review through its stated deadline. See the [direct audit](../results/bec-matched-triangle-factors/AUDIT.md#all-part-counts-deficits-and-fractional-interfaces).
