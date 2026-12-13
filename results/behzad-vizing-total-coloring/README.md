@@ -35,3 +35,19 @@ For an independent side and a maximum-degree-two induced complement, a maximum-d
 ## Coset-port Type 1 theorem
 
 [Coset-port Type 1 theorem](COSET-PORT-LAMINAR-PALETTES.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4ee9a253fe2eec9d7f173dbbd464f340b00e0a75/research/behzad-vizing-coset-port-laminar-palettes.md), blob 226269c7b64d1cdbaf81bd09b80dcafa5a7f3624. Two laminar families of subgroup cosets attain the Delta+1 bound under the stated odd clique attachments. Direct written self-audit only.
+
+## Saturated core ports
+
+[Proof](SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/248031ebf3e14b5a31b1fc41f9ddcbdfd047ad29/research/behzad-vizing-saturated-core-ports.md), blob c5bb086ed1c52f46983753a1f7367d56547ed967. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Even-port colour omissions
+
+[Even-port omission theorem](EVEN-PORT-COLOUR-OMISSIONS.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/cebfb4dc14689bad4fe17dc85992f71eec9d799b/research/behzad-vizing-even-port-colour-omissions.md), blob 3a7178f3b3ae2dd84f2df76892c7cb6edd40b3ae. Prescribed injections handle collisions at single and multiple tight contacts in a fixed Type 1 palette. Direct written self-audit only.
+
+## Clique-hole crossing routes
+
+[Proof](CLIQUE-HOLE-CROSSING-ROUTES.md). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8d65f68da771520e71834d7b63aa9ba8f413b984/research/behzad-vizing-clique-hole-crossing-routes.md), blob d1b37338187393fbf9e3dde20cadda7fc66999ef. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Two-sided clique Hall theorem
+
+[Two-sided clique Hall theorem](TWO-SIDED-CLIQUE-HALL.md). Strong clique palettes via two-axis concentration give Type 1 in the stated asymmetric class. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md), blob cea672041353d1772e6adbf645ee01d9f37305a3. Direct self-audit only.
