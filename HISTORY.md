@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing for expanding and irregular target blocks
+
+[Separate expanding components](results/bec-matched-triangle-factors/SEPARATE-EXPANDING-COMPONENTS.md), [sparse interfaces](results/bec-matched-triangle-factors/EXPANDING-BLOCKS-SPARSE-INTERFACES.md), [dense islands](results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md), [spectral](results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) and [fixed-relative-degree](results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md) interfaces, [finite unequal blocks](results/bec-matched-triangle-factors/FINITE-BIREGULAR-INTERFACES.md), [irregular interfaces](results/bec-matched-triangle-factors/IRREGULAR-INTERFACES.md) and [growing irregular partitions](results/bec-matched-triangle-factors/GROWING-IRREGULAR-BLOCKS.md) give written exact-product packing theorems under their stated hypotheses. Unrestricted BEC remains open.
+
 ## 13 December 2026 — Logarithmic two-sided Hall for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
