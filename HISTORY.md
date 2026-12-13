@@ -4,6 +4,10 @@
 
 Added an unranked [four-edge conformal crossing criterion](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), including an example that separates conformal and unrestricted crossing lengths. [Scope and replay](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md). The [exact cap transfer](results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER.md) gives the length-preserving decomposition and the Heawood-factor exclusion.
 
+## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
+
+The [Lean proof](lean/Conjectures/RuzsaUniform.lean) establishes both published theorems and the original Fourier formulation. The [coloring](results/ruzsa-uniform-progressions/coloring.md) and [density](results/ruzsa-uniform-progressions/density.md) arguments now follow the verified construction. The [audit](results/ruzsa-uniform-progressions/audit.md) records the precise scope and the kernel replay.
+
 ## 13 December 2026 — Exact BEC with balanced source rows
 
 See the [BEC chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-bec-with-balanced-source-rows).

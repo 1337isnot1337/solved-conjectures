@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Ruzsa’s question on progressions in uniform sets
+
+Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../results/ruzsa-uniform-progressions/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
+
 ## Féray’s conjugate-power word-measure conjectures
 
 For every finite symmetric group, Lean counts the ordered input pairs yielding each pair of factors of Féray’s word when the conjugacy class of στ is fixed. It also proves the exponential cycle moment in every degree. For positive degree, Lean bounds the probability under uniform ordered inputs that the square or the conjugate exceeds its cycle cutoff. The character estimates, parity-coset averaging, cycle limits and sharp total-variation rate remain in the written argument. [Theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).
