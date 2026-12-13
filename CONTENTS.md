@@ -429,7 +429,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of integer patterns of common length at least four. | Not formalized | [Coloring](results/ruzsa-uniform-progressions/coloring.md) · [Density proof](results/ruzsa-uniform-progressions/density.md) · [Audit](results/ruzsa-uniform-progressions/audit.md) · [Sources](results/ruzsa-uniform-progressions/sources.md) · [Earlier sixth-power bound](results/ruzsa-uniform-progressions/proof.md) |
+| [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of integer patterns of common length at least four. | Complete | [Lean](lean/Conjectures/RuzsaUniform.lean) · [Coloring](results/ruzsa-uniform-progressions/coloring.md) · [Density proof](results/ruzsa-uniform-progressions/density.md) · [Audit](results/ruzsa-uniform-progressions/audit.md) · [Sources](results/ruzsa-uniform-progressions/sources.md) · [Earlier sixth-power bound](results/ruzsa-uniform-progressions/proof.md) |
 
 ## Graph packing with bounded common neighborhoods
 
