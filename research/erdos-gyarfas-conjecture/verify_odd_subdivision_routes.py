@@ -136,12 +136,12 @@ def bad_pocket(n,edges,pairs):
                     return True
         return False
     # A path between two roots, plus its two attachments and a core path,
-    # cannot have a forbidden length. These are the relevant even lengths
-    # through 12, using same-row core lengths 4,8,12,14,18.
+    # cannot have length six, since adding the two attachments and a
+    # same-row core path of length eight would give a 16-cycle.
     def path(u,target, mask, length):
         if u==target:
-            return length in (2,6,10,12)
-        return length<12 and any(not mask>>v&1 and
+            return length == 6
+        return length<6 and any(not mask>>v&1 and
             path(v,target,mask|1<<v,length+1) for v in g[u])
     if any(path(a,b,1<<a,0) for a,b in combinations(range(n+6,n+9),2)):
         return True
