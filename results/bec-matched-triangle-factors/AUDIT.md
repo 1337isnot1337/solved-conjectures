@@ -43,6 +43,16 @@ The [average-attachment extension](AVERAGE-BUFFER-ATTACHMENT.md) additionally ch
 
 The [global-mean refinement](GLOBAL-BUFFER-ATTACHMENT.md) verifies an extra weighted sampling bound in the same layout as the core collision tests, then applies the conditional moment only after that layout is fixed.
 
+## Red-side and interface supplements: December 12, 2026
+
+The [issue checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7649620004) and the scoped proofs linked from the [entry](README.md) distinguish the fixed-quotient criteria, sparse-interface case, bipartite red with no quotient bound, and growing external degree with large red color pools. The degree of the blue quotient, the external degree of a blue vertex, and the actual graph maximum degree are different parameters.
+
+The direct author audits checked that each chosen red class remains independent and has the prescribed size, and that the cluster-respecting bijections avoid all intercluster conflicts. The short-list booking argument groups mandatory assignments by their destination class; the local-lemma arguments use the canonical permutation conflicts counted at their red endpoints and blue slots. The large-pool argument conditions the second sample on the exact safe set left by the first. See individual proof files for scope, source inputs, and proof checks. No independent mathematical review, Lean verification, or priority claim.
+
+[Lin–Yang v1](https://arxiv.org/abs/2612.05794v1), posted December 3, and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1), posted December 7, both give exact packing for sufficiently large order with one bounded actual maximum degree. Kim–Liu also give general asymptotic packing with fixed relative slack. Neither statement implies the exact equal-cap instances here with both actual graph maxima growing. [Lu–Székely](https://doi.org/10.37236/981) is the prior source for the canonical-injection local lemma. The qualification concerning Kun's exact large-order announcement above applies to the supplements too.
+
+The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole macroscopic colors against unions of blue clusters and pays separately for the bounded number of padded groups. Its [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8aa4d3f15844f7e4372a960008736f50ab135e6d/research/bec-macroscopic-colors-linear-blue-external-degree.md) audits the weighted counts at small and large blocks.
+
 ## Exact robust-cut packing audit
 
 The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/ec06a2b79b13b48ea6ca13ec75cef7d7a87bb814/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
