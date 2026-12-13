@@ -54,6 +54,7 @@
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
   "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
+  "erdos-1194-perfect-differences": ["Erdős problem 1194", "Erdos 1194", "perfect difference sets", "unique difference basis", "Sidon sequences", "representation endpoints"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
