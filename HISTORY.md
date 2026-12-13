@@ -288,6 +288,10 @@ The [omission bound](results/erdos-423-hofstadter/omissions.md) answers Quanyu T
 
 The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
 
+## 11 December 2026 — Consecutive governors and binomial divisibility
+
+The [two-site theorem](results/erdos-727-governor-pairs/) gives positive lower natural density for the simultaneous length-two tests in Erdős problems 727 and 396. Its extension treats arbitrary fixed powers of two affine factors. A [relative bound](results/erdos-727-governor-pairs/relative-carries.md) reduces the general case to positive logarithmic mass of sufficiently smooth blocks. Both questions remain open for unbounded lengths.
+
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)

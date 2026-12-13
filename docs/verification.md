@@ -1113,6 +1113,10 @@ Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enable
 
 Read the [written argument](../results/erdos-544-ramsey-gaps/PROOF.md). Run `python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py` to compare both sides of the replacement for all 64 families of nonempty contact types. The same program checks the separated construction for degrees three through seven. The [source and review note](../results/erdos-544-ramsey-gaps/REVIEW.md) explains the general proof and the scope of the finite tests. No Lean formalization or independent review.
 
+## Consecutive governors and Erdős’s binomial divisibility problems
+
+Run `python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py` to check the two-sided prime translations, simple-prime boxes, affine substitutions and complete phase periods. The [proof audit](../results/erdos-727-governor-pairs/pair-checks.md) gives the ranges and the analytic steps that require a written argument. The [longer-run audit](../results/erdos-727-governor-pairs/group-audit.md) includes a reproducible residue calculation. The checks use only the Python standard library.
+
 ## Erdős’s edge-distance problem
 
 Read the [limit theorem](../results/erdos-934-line-diameter/LIMIT.md), [spectral proof](../results/erdos-934-line-diameter/GAP.md) and [marked-edge extension](../results/erdos-934-line-diameter/MARKED.md). The [audit](../results/erdos-934-line-diameter/SOURCES.md) lists the commands for reproducing the full suite. The product, moment, edge-marking, lifting, projection, [girth-six](../results/erdos-934-line-diameter/check_girth_six.py), layer and walk checks supplement the written proofs. The [diameter-three computation](../results/erdos-934-line-diameter/check_regular_three.py) and [higher-diameter computation](../results/erdos-934-line-diameter/check_power.py) form part of the distance-regular proofs. Use Python 3.10 or later with assertions enabled.
