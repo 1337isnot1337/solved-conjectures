@@ -8,6 +8,8 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
+The separate [exterior matching normalization and cut certificates](EXTERIOR-NORMALIZATION-AUDIT.md) are written partial results for the cubic bipartite route. They give a one-run rule for shortest exterior cycles and cut-size constraints for uniquely matchable induced shores. They are outside the Lean-verified abelian-cover theorem and have no independent review.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
