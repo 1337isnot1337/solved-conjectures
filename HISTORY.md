@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing with spectral interfaces
+
+[Written spectral transfer](results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) and [quadratic placement margins](results/bec-matched-triangle-factors/QUADRATIC-SPECTRAL-INTERFACES.md) separate pointwise and cut budgets, with larger exact-degree interfaces in balanced examples. No independent review or Lean; unrestricted BEC remains open.
+
 ## 13 December 2026 — Exact BEC packing with dense islands and an expanding core
 
 [Written theorem](results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md): reserve arbitrary small internally dense parts with equitable colors, then pack the expanding core within its product margin. The optional many-island transfer requires simultaneous equitable frugality. No independent review or Lean.
