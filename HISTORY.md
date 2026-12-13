@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Sharp pivot oversize and asymmetric BEC recognition
+
+[Sharp pivot oversize](results/bec-matched-triangle-factors/SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](results/bec-matched-triangle-factors/HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. Direct written self-audit only; both are structured results and the full conjecture remains open.
+
 ## 13 December 2026 — Allow high-defect vertices in the exact half-cap BEC class
 
 [High-defect clique control](results/bec-matched-triangle-factors/HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Both inputs still have a linear neighborhood-defect bound. Direct written self-audit only; no unrestricted resolution.
