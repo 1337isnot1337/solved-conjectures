@@ -1433,8 +1433,14 @@ jobs:
         run: python3 results/erdos-gyarfas-abelian-covers/verify_asynchronous_rails.py
       - name: Check the cover-graph word representation bound
         run: python results/kitaev-word-representation/check_covers.py
+      - name: Replay exact cycles in stretched rail corridors
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
+      - name: Replay bounded-defect contact word obstructions
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_bounded_defect_unique_shores.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
         run: python3 results/erdos-361-critical/check.py
       - name: Check all forbidden subset sum limits in the outer thirds

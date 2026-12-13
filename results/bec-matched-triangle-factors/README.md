@@ -48,6 +48,10 @@ The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the 
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
 
+[Mixed-factor algorithm](MIXED-LIST-REPAIR.md) and [sharp local density threshold](DENSE-FACTOR-SHARP-REPAIR.md). A balanced blue factor with q slots can always be repaired locally when its minimum allowed degree is at least one more than the ceiling of q/2. With one degree less, there are factors that fail even to admit a placement after the external conflicts are removed.
+
+[Degree-load repair](DEGREE-LOAD-REPAIR.md), [odd-order sharpness](DEGREE-PRODUCT-SHARPNESS.md), and [even-order critical cores](EVEN-FACTOR-CORE.md). The sharp odd-order guarantee grows with the product of the red and blue degree caps. The lower even bound suffices when internally saturated vertices on one side are independent; the general large even case is not resolved.
+
 ## Blue buffers
 
 [Separated and sparsely attached buffers](BLUE-BUFFER.md), [frugal leftovers with heavier attachments](FRUGAL-BUFFER.md), and [uniform reserves with linear buffer-internal and buffer-to-core degree](UNIFORM-RED-RESERVE.md). These give ordinary packing at the exact red cap under a smooth clustered blue core and the stated directional attachment conditions. Unrestricted BEC remains open.
@@ -55,6 +59,10 @@ The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the 
 [Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
 
 [Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
+
+### Dense buffer blocks
+
+[Dense interiors](DENSE-BUFFER-BLOCKS.md) let the buffer contain cliques. [Frugal red reserve classes](FRUGAL-BUFFER-BLOCKS.md) reduce the cost of edges between blocks and to the core. [Concentrated buffer interfaces](CONCENTRATED-BUFFER-INTERFACES.md) remove the per-pair external degree cap between buffer blocks while retaining an explicit total degree and attachment bound. The smooth core assumption remains.
 
 ## Red-side criteria and arbitrary blue interfaces
 
@@ -152,6 +160,22 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 - [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
 
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+- [Separate expanding components](SEPARATE-EXPANDING-COMPONENTS.md): uses a small local product margin to pack disconnected targets at the exact global threshold.
+
+- [Expanding blocks with sparse interfaces](EXPANDING-BLOCKS-SPARSE-INTERFACES.md): low-degree links need not be absent; local packings respect earlier cross-block placements.
+
+- [Dense islands and an expanding core](DENSE-ISLANDS-EXPANDING-CORE.md): equitable independent sets handle arbitrary internal island graphs, with a separate many-island transfer for equitably frugal sources.
+
+- [Spectral interfaces](SPECTRAL-INTERFACES.md) and [quadratic placement margins](QUADRATIC-SPECTRAL-INTERFACES.md): separate cut and pointwise budgets permit larger cross-block degrees than arbitrary interfaces.
+
+- [Fixed-relative-degree interfaces](FIXED-RELATIVE-DEGREE-INTERFACES.md): supports uniform marginals on the legal board so that regular spectral interfaces can consume a fixed fraction of the degree cap.
+
+- [Finite biregular interfaces](FINITE-BIREGULAR-INTERFACES.md): the packing transfer works across finitely many unequal expanding blocks.
+
+- [Irregular interfaces](IRREGULAR-INTERFACES.md): the row and cut degree budgets can differ; large-cut discrepancy replaces a spectral norm bound, with no local clustering at a smaller cut scale.
+
+- [Growing irregular partitions](GROWING-IRREGULAR-BLOCKS.md): one weighted fixing test per row handles all earlier interfaces, with nearly square-root many blocks in exact-degree examples.
 
 Written self-audits only. The general conjecture is not resolved.
 
