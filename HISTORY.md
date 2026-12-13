@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact asymmetric and surplus BEC packing
+
+The [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-packing-from-quotas-and-source-surplus) records the completed structured extensions. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — restore the Lean status preview
 
 Moved selected narrative receipts to a [linked companion page](docs/lean-status-selected-receipts.md), preserving the [status index](docs/lean-status.md), original anchors, and all status table rows. No theorem or verification scope changed.
@@ -225,6 +229,8 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
 The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
+
+The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds.
 
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
@@ -3574,6 +3580,7 @@ Added a [proof of both vertex-decomposability conjectures](results/hornak-woznia
 
 Added a [proof of connectivity for tournament domination hypergraphs](results/sonntag-teichert/) on their nonisolated vertices. The argument uses minimal closed in-neighbourhoods and also characterizes the disconnected cases for oriented graphs.
 
-## 13 December 2026 — Exact asymmetric and surplus BEC packing
 
-The [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-packing-from-quotas-and-source-surplus) records the completed structured extensions. The unrestricted conjecture remains open.
+
+
+
