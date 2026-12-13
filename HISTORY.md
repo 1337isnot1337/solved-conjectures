@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing across separate expanding components
+
+[Written theorem](results/bec-matched-triangle-factors/SEPARATE-EXPANDING-COMPONENTS.md): a small product margin absorbs induced degree fluctuations in a random source partition, allowing disconnected targets whose components meet the local expansion bounds. Unrestricted BEC remains open; no independent review or Lean.
+
 ## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
 
 [Written strengthening](results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md): global two-hit expansion forces the small near-cap deficit needed in the column argument. The packing theorem no longer assumes local clustering or pair/triple codegree bounds. Unrestricted BEC remains open; no independent review or Lean.

@@ -32,4 +32,6 @@ Direct written self-audit. No independent review or Lean formalization.
 
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
 
+- [Separate expanding components](SEPARATE-EXPANDING-COMPONENTS.md): uses a small local product margin to pack disconnected targets at the exact global threshold.
+
 Written self-audits only. The general conjecture is not resolved.
