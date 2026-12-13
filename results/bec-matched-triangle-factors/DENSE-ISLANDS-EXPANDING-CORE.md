@@ -20,9 +20,9 @@ For example at $`n=ab+a+b`$ with balanced growing a,b, one may plant a single is
 
 Here is an optional larger-island transfer. Assume exact order $`n=(a+1)(b+1)-1`$ and a proper equitable $`(a+1)`$-coloring of H in which every neighborhood meets any color at most f times, with $`f\le\log n`$. This is an additional joint coloring hypothesis, not a consequence asserted here from either coloring theorem alone. Reserve any number r of islands each of order $`b+1`$, with $`r\le(1-\lambda)a`$ for some fixed positive $`\lambda`$. Let $`n_0=(a+1-r)(b+1)-1`$ and set
 
-~~~math
+```math
 a_0=\left\lceil a-r+f+10f\sqrt{a\log n}\right\rceil .
-~~~
+```
 
 Assume $`a_0\le b`$, $`a_0\ge(\log n_0)^{10}`$ and $`a_0b\ge n_0/2`$. Require the core host conditions at $`(n_0,a_0,b)`$. If cross edges are present, retain $`at\le n_0\gamma_0^6`$. For between-island packing it suffices that $`t(\min(a,rf)+f)\le b+1`$; if there are no between-island edges this condition is unnecessary.
 
@@ -30,10 +30,10 @@ Choose r of the a large color classes uniformly. For each source x, with $`w_0`$
 
 Finally $`a_0=a-r+O(f\sqrt{a\log n})`$. Since $`a-r\ge\lambda a`$ and $`a\ge(\log n)^{10}`$,
 
-~~~math
+```math
 \frac{a_0 b}{n_0}\le 1+O_\lambda\!\big(f\sqrt{\log n/a}\big)
 =1+o(\gamma_0^3).
-~~~
+```
 
 The core theorem with the positive margin and static board now completes the packing. This transfer does not say that every source has the stipulated equitable frugal coloring. The [Molloy–Reed frugal-coloring theorem](https://doi.org/10.1137/1.9781611973068.12) and equitable coloring are separate inputs unless a simultaneous result is supplied.
 

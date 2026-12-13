@@ -8,16 +8,16 @@ The [earlier spectral transfer](SPECTRAL-INTERFACES.md) charges every forbidden 
 
 Let the two graphs have order $`n=2m`$, source cap a and target cap b, with
 
-~~~math
+```math
 (\log n)^{14}\le a\le b,\qquad 0.9n\le ab,\qquad (a+1)(b+1)\le n+1.
-~~~
+```
 
 Split the target F into equal blocks $`F_1,F_2`$ of order m. Let $`b_0=b-t`$, and assume the induced maximum degrees are at most $`b_0`$ while the interface is bipartite t-regular with matrix $`K=(t/m)J+E`$. Here $`t/b`$ lies between two fixed positive constants $`\vartheta_0,\vartheta_1`$, with $`\vartheta_1`$ sufficiently small absolutely. Put
 
-~~~math
+```math
 d=\left\lceil a/2+10\sqrt{a\log n}+10\log n\right\rceil,\qquad
 D=\lceil4\log(2m)\rceil,\qquad \gamma=1/[16(D+1)].
-~~~
+```
 
 Assume $`d\|E\|=o(\gamma^4m)`$. In each induced target block, require the four host conditions of the [balanced two-hit theorem](BALANCED-TWO-HIT-PACKING.md), at local order m, source cap d, target cap $`b_0`$, and the fixing scale $`\gamma`$ specified here. All its other definitions, including the two-hit test set size and exception budgets, use these local parameters. Then H and F pack for large n.
 
@@ -35,9 +35,9 @@ There is a doubly stochastic matrix M supported on L, with every allowed entry b
 
 Use a uniform tentative map $`\phi`$ of the second source block, without conditioning it to be legal on L. Its conflict graph C inside the block has maximum degree at most D with high probability, by the same hypergeometric tail as before. Given this map, select the local minima of independent priorities on C, and retain a provisional vertex x with independent probability
 
-~~~math
+```math
 \gamma m M_{x,\phi(x)}(d_C(x)+1).
-~~~
+```
 
 This is at most one half by the M upper bound. Its conditional marginal for fixing x is $`\gamma m M_{x,\phi(x)}`$. Thus every fixed entry is legal and the fixed set has no internal conflict. Averaging over the tentative map gives uniform marginal $`\gamma`$ on both sides.
 

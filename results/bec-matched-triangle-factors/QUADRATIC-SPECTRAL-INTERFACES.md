@@ -6,9 +6,9 @@
 
 Use the balanced two-hit host conditions, including that every target of degree at least $`b/2`$ has neighborhood edge density at most one half. Write $`\gamma`$ for its local fixing parameter. The theorem still holds with raw product $`ab`$ in the interval
 
-~~~math
+```math
 n/2\le ab\le(1+c_0\gamma^2)n
-~~~
+```
 
 for an absolute small $`c_0>0`$, and with a fixed forbidden-placement matrix satisfying both:
 - all row and column sums are at most $`c_1\gamma^2n`$;
@@ -28,11 +28,11 @@ On cuts of the stated size, the enlarged raw product costs at most $`O(c_0\gamma
 
 As in the spectral-interface theorem, take two locally expanding target blocks and the near-proportional source caps supplied by a random partition. Assume each induced target block has the preceding local clustering bound and the two-hit conditions. For the between-block matrix $`K=pJ+E`$ of the second block, a sufficient set of inequalities is
 
-~~~math
+```math
 at\le c_1\gamma^2n_{\rm block},\qquad
 ap\le(c_2/2)\gamma^2,\qquad
 a\|E\|\le(c_2\theta/2)\gamma^4n_{\rm block}.
-~~~
+```
 
 Here a is the global source cap, t is the maximum interface degree, and the constants can be made smaller if the two blocks use different local scales. The forbidden new-board matrix is bounded entrywise by $`B P K`$, where B is the source adjacency to the earlier packed class and P records its bijection. Since $`\|B\|\le a`$, the error density on the required cuts is at most $`a\|E\|/(\theta\gamma^2 n_{\rm block})`$. The singleton bound follows from at. Sequential packing therefore works as in the earlier theorem.
 

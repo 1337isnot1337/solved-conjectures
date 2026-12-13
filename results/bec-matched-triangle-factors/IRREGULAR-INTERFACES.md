@@ -8,17 +8,17 @@ Retain the global degree regime, fixed number of comparable blocks, local source
 
 Order the blocks. For j<i, let $`s_{ji}=\max_{v\in V_j}|N_F(v)\cap V_i|`$, and for $`u\in V_i`$ put $`c_{ji}(u)=|N_F(u)\cap V_j|`$. Replace biregularity by the two budget inequalities
 
-~~~math
+```math
 B_i+\sum_{j\lt i}\frac{m_j}{m_i}s_{ji}\le b,\qquad
 B_i+\max_{u\in V_i}\sum_{j\lt i}c_{ji}(u)\le b.
-~~~
+```
 
 Let $`K_{ji}`$ be the zero-one matrix of the interface with rows in $`V_j`$ and columns in $`V_i`$. Use the column-centered condition
 
-~~~math
+```math
 E_{ji}=K_{ji}-\mathbf1_{m_j} c_{ji}^{\mathsf T}/m_j,
 \qquad a\|E_{ji}\|=o(\gamma_i^4m_i),
-~~~
+```
 
 where $`\gamma_i=1/[16(D_i+1)]`$ and $`D_i=\lceil4\log(2m_i)\rceil`$. Then H and F pack for sufficiently large n at the exact global BEC product.
 
@@ -32,20 +32,20 @@ Pack the classes in order. At stage i, forbid each placement conflicting with an
 
 For any residual bijection, each row has raw prohibition multiplicity at most
 
-~~~math
+```math
 (1-\gamma_i)\left(d_iB_i+\sum_{j\lt i}d_js_{ji}\right)+\epsilon_i b\sum_{j\le i}d_j
 \le (1-\gamma_i+o(\gamma_i^2)+O(\epsilon_i))m_i.
-~~~
+```
 
 In a column, at most b target neighbors contribute, with at most $`(1-\gamma_i+\epsilon_i)d_i`$ remaining source neighbors per contributor, including preimages from the earlier classes. This gives the same order bound. The existing repetition reserves yield a positive multiple of $`\gamma_i^2m_i`$ candidates at high rows and high columns. A row with internal degree below $`d_i/2`$ has a linear reserve from saving at least $`(1-\gamma_i)d_i B_i/2`$. A column of internal degree below $`B_i/2`$ has at most $`B_i/2+\theta b`$ contributing target neighbors, and so also has a linear reserve. No inequality comparing each individual current column's degree with the earlier-side maximum is needed.
 
 For cuts $`S,T`$ of residual rows and targets of size at least a fixed positive multiple of $`\gamma_i^2m_i`$, internal multiplicity has the usual local singleton estimate. The contribution from each preceding class j is the cut sum of $`A_{ij}P_jK_{ji}`$, with $`A_{ij}`$ the source adjacency across these classes and $`P_j`$ the previously fixed packing. The rank-one part is at most $`d_j|S|\sum_{u\in T}c_{ji}(u)/m_j`$, since each source row has at most $`d_j`$ neighbors in class j. The centered part has absolute value at most $`a\|E_{ji}\|\sqrt{|S||T|}`$, because $`\|A_{ij}\|\le a`$ and $`P_j`$ is a permutation. In total, the centered errors are $`o(\gamma_i^2|S||T|)`$. Combine the singleton part with the rank-one terms using the second budget: before the singleton slack and error, their normalized sum is at most
 
-~~~math
+```math
 (1+\xi)\frac{a}{n}
 \left(B_i+\frac{1}{|T|}\sum_{u\in T}\sum_{j\lt i}c_{ji}(u)\right)
 \le 1+o(\gamma_i^2).
-~~~
+```
 
 The proof of the cut reserve now carries over: if at least half the rows have internal degree below $`d_i/2`$, the internal singleton bound alone improves the displayed budget by a constant. Otherwise the two-hit condition gives repeat credit in at least a third of all rows, avoiding its collective exceptional set. Those repetitions are entirely internal, hence are also repetitions in the combined count. The pointwise and cut reserves and the local degree bound meet [Kim–Liu Lemma 9.7](https://arxiv.org/html/2612.10346v1), which completes this block on its legal board. For the first block the prior sums are empty and the same argument uses a complete placement board. Every cross-class conflict is checked when the later class is packed.
 
@@ -59,18 +59,18 @@ Choose internal caps $`b-t`$ and $`b-2t`$. The earlier balanced binomial constru
 
 The small operator norm is also optional. For each fixed q>0 assume there is an error $`\lambda_i=o(\gamma_i^2)`$, uniform over the finitely many earlier j and all tested rectangles, such that for all $`W\subseteq V_j,T\subseteq V_i`$ with both $`|W|\ge q\gamma_i^2m_j`$ and $`|T|\ge q\gamma_i^2m_i`$,
 
-~~~math
+```math
 \frac{e_F(W,T)}{|W||T|}
 \le \frac{\sum_{u\in T}c_{ji}(u)}{m_j|T|}+\frac{\lambda_i}{a}.
-~~~
+```
 
 This follows from the original norm condition by Cauchy–Schwarz but is strictly weaker. Both original degree budgets are unchanged.
 
 For fixed S,T in the cut argument, the vector $`w=\mathbf1_S^{\mathsf T}A_{ij}P_j`$ has nonnegative entries bounded by $`d_i`$ and total at most $`d_j|S|`$. Put $`f=K_{ji}\mathbf1_T`$. The maximum of $`w\cdot f`$ under these constraints fills the largest coordinates of f to $`d_i`$ first. This follows by transferring weight from a lower coordinate to a higher one, with no decrease. Write $`L=\min\{m_j,\lfloor d_j|S|/d_i\rfloor\}`$. Because $`d_j/d_i=(1+o(1))m_j/m_i`$ and S has size at least a fixed positive multiple of $`\gamma_i^2m_i`$, the top L coordinates meet the rectangular cutoff for a suitably small fixed q. Their average is at most $`\sum_{u\in T}c_{ji}(u)/m_j+(\lambda_i/a)|T|`$. The next coordinate, if present, is no greater than that average. The saturated coordinates and a possible fractional remainder consequently give
 
-~~~math
+```math
 w\cdot f\le d_j|S|\left(\frac{\sum_{u\in T}c_{ji}(u)}{m_j}+\frac{\lambda_i}{a}|T|\right).
-~~~
+```
 
 This also covers $`L=m_j`$, since the sum of weights is then at most $`d_im_j\le d_j|S|`$. The error is $`o(\gamma_i^2|S||T|)`$ after summing over earlier j. This is precisely the required cut estimate, without any assumption on lower discrepancy or on small rectangles. All fixing and pointwise steps are unchanged.
 
@@ -78,9 +78,9 @@ This also covers $`L=m_j`$, since the sum of weights is then at most $`d_im_j\le
 
 On each eligible rectangle the extra upper discrepancy from the edit is at most $`k^2`$ edges, since all new column means are nonnegative increments. After density normalization and multiplication by a this is $`O(a k^2/(\gamma_i^4m^2))=o(\gamma_i^2)`$ at balanced degrees. Yet the column-centered perturbation tested on the two unit planted indicators has bilinear form at least
 
-~~~math
+```math
 k-O(tk/m+\sqrt{t\log m})-k^2/m.
-~~~
+```
 
 Indeed at most $`tk^2/m+O(k\sqrt{t\log m})`$ base entries are present in the planted rectangle, and subtracting the new column means costs at most $`k^2/m`$ on these indicators. The old centered term loses at most another $`O(\sqrt{t\log m})`$. The new centered matrix therefore has norm $`\Omega(k)`$, violating the original norm hypothesis. A dense edit on a small part of an interface can break the operator test even while it has negligible effect on every cut used by the packing proof.
 
@@ -92,9 +92,9 @@ There is a second extension. Retain the degree budgets and assume the upper rect
 
 Suppress the block index and use local order m, source cap d, interior target cap B, and fixing scale $`\gamma`$. The local product $`dB/m`$ is at least a fixed positive constant and at most $`1+o(\gamma^3)`$. Let $`\kappa`$ be the fixed two-hit constant. For a near-cap vertex u, with internal degree $`k\ge(1-2\kappa\gamma)B`$, write $`\beta`$ for the fraction of nonedges among unordered pairs in its internal neighborhood. Then $`\beta\ge\kappa\gamma`$ for large m: the [no-clustering two-hit incidence argument](TWO-HIT-PACKING-NO-CLUSTERING.md) gives
 
-~~~math
+```math
 \ell[B-(1-\beta)(k-1)]\ge \kappa\gamma^2m.
-~~~
+```
 
 Indeed for each $`\ell`$-subset of the neighborhood, at most B of its double-hit targets are inside that neighborhood, and $`B=o(\gamma^2m)`$. Averaging the resulting exterior incidences proves the displayed bound. Since $`\ell\le\gamma d/8`$ and $`dB\le2m`$, the bracket is at least $`4\kappa\gamma B`$. Its upper bound is $`(3\kappa\gamma+\beta)B`$, including the additive one for large m.
 
@@ -112,9 +112,9 @@ Columns below the near-cap threshold need no pair count. The second degree budge
 
 The planted dense interface from the preceding example still satisfies the stronger rectangular condition: replace $`\gamma^4`$ in its perturbation density calculation by $`\gamma^6`$, which is harmless at balanced degrees. One can simultaneously violate the former local clustering condition. In one interior, plant a clique C of size $`\lceil0.8B\rceil`$. On each edge outside C use independent probability $`(B-100\sqrt{B\log m})/(m-1)`$. For each edge from C to its complement use independent probability
 
-~~~math
+```math
 \frac{B-(|C|-1)-100\sqrt{B\log m}}{m-|C|}.
-~~~
+```
 
 For large balanced orders these probabilities lie between $`B/(8m)`$ and $`B/(m-1)`$. Every degree is at most B with high probability by the degree margin and Chernoff bounds; vertices of C already have degree at least $`|C|-1`$. Every such vertex has neighborhood density at least $`\binom{|C|-1}{2}/\binom{B}{2}>1/2`$ for large m.
 

@@ -6,30 +6,30 @@
 
 Let H,F have order n, source and target degree caps $`a\le b`$, $`0.9n\le ab`$, and $`(a+1)(b+1)\le n+1`$. Split F into an ordered partition $`V_1,\dots,V_r`$ of orders $`m_i`$. The number r may depend on n. Suppose
 
-~~~math
+```math
 \frac{a\min_i m_i}{n}\ge(\log n)^{16},\qquad
 \max_i m_i\le(1-2\theta)n
-~~~
+```
 
 for a sufficiently small fixed $`\theta>0`$. As in the [irregular-interface theorem](IRREGULAR-INTERFACES.md), assume the degree outside a vertex's block is at most $`\theta b`$, and take an internal cap $`B_i\ge(1-\theta)b`$ in block i. For j<i let $`s_{ji}`$ be the maximum degree from a vertex in j into i, and let $`c_{ji}(u)`$ be the degree from u in i into j. Require
 
-~~~math
+```math
 B_i+\sum_{j\lt i}(m_j/m_i)s_{ji}\le b,\qquad
 B_i+\max_{u\in V_i}\sum_{j\lt i}c_{ji}(u)\le b.
-~~~
+```
 
 Use local source cap
 
-~~~math
+```math
 d_i=\left\lceil am_i/n+10\sqrt{(am_i/n)\log n}+10\log n\right\rceil
-~~~
+```
 
 and fixing scale $`\gamma_i=1/[16(D_i+1)]`$ for $`D_i=\lceil4\log(2m_i)\rceil`$. In each interior impose the three local host conditions of the [two-hit theorem without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): upper singleton, global lower two-hit, and robust lower two-hit on cuts, at the local order, caps and scale. For every fixed q>0 require some $`\lambda_n=o((\log n)^{-2})`$ such that for every interface j<i and all $`W\subseteq V_j,T\subseteq V_i`$ of sizes $`|W|\ge q\gamma_i^3m_j`$, $`|T|\ge q\gamma_i^3m_i`$,
 
-~~~math
+```math
 \frac{e_F(W,T)}{|W||T|}\le
 \frac{\sum_{u\in T}c_{ji}(u)}{m_j|T|}+\frac{\lambda_n}{a}.
-~~~
+```
 
 Then H and F pack for sufficiently large n. This assumption controls a one-sided discrepancy only on large rectangles; no spectral condition or local clustering bound is required.
 
@@ -43,25 +43,25 @@ Pack in order. At each stage the earlier assignments determine a legal placement
 
 The new step is to replace one test per earlier interface by a single weighted test for each row. Suppress i, with local order m and scale $`\gamma`$. For a source row x, let $`w_u`$ for $`u\in V_i`$ count preimages of earlier target neighbors of u which are adjacent to x in H. These weights are determined before the current tentative permutation. The first degree budget and the source caps give
 
-~~~math
+```math
 0\le w_u\le a,\qquad
 \sum_{u\in V_i}w_u\le\sum_{j\lt i}d_js_{ji}\le (1+\xi)\theta m,\qquad
 \sum_{u\in V_i}w_u^2=O(am).
-~~~
+```
 
 Let M be the legal-board marginal matrix, with entries at most $`2/m`$. For a uniform tentative map $`\phi`$, the conditional expected fixed weight under the weighted fixing rule is
 
-~~~math
+```math
 \gamma\sum_{u\in V_i} w_u\,m M_{\phi^{-1}(u),u}.
-~~~
+```
 
 Its unconditional mean before imposing the tentative conflict-degree event is $`\gamma\sum w_u`$, because M is doubly stochastic. To concentrate this conditional expectation, expose inverse images in decreasing weight order. Coupling two alternatives by a transposition changes the unscaled sum by at most $`4w_u`$ at the step for u: the displaced target has weight at most $`w_u`$. The martingale squared ranges therefore sum to $`O(am)`$. This proves simultaneous errors at most $`\epsilon_i m/2`$ for the conditional means over all source rows, with failure exponent at least $`\Omega(\epsilon_i^2m/a)`$. This step concerns the displayed statistic of the tentative map, so it can be intersected with the high-probability conflict-degree and legal-pair tests without conditioning the permutation.
 
 Given a successful tentative map, color the square of its conflict graph with at most $`D_i^2+1`$ colors. The weighted form of the same Hoeffding–Hölder argument bounds the fixed weight error relative to its conditional mean by $`\epsilon_i m/2`$. In fact the bound uses $`(D_i^2+1)\sum w_u^2`$ in place of the unweighted variance parameter, since each weighted Bernoulli indicator has range $`w_u`$. Its failure exponent is $`\Omega(\epsilon_i^2m/(D_i^2a))\gg\log n`$. Hence simultaneously every source row has total external prohibition multiplicity into the remaining targets at most
 
-~~~math
+```math
 (1-\gamma_i)\sum_{j\lt i}d_js_{ji}+\epsilon_i m_i.
-~~~
+```
 
 This costs just one order-$`\epsilon_i m_i`$ error, even if the row receives prohibitions from an unbounded number of earlier classes.
 

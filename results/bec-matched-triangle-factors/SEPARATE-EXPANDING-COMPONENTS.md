@@ -20,10 +20,10 @@ The proof's worst positive reserve is a fixed positive multiple of $`\gamma^3n`$
 
 Let $`a\le b`$, $`a\ge(\log n)^{14}`$ and assume $`(a+1)(b+1)\le n+1`$ and $`ab\ge n/2`$. Suppose F is a disjoint union of at least two graphs $`F_i`$ with orders $`n_i\ge n/(\log n)^2`$ and degree caps b. Set
 
-~~~math
+```math
 A_i=a n_i/n,\qquad
 a_i=\left\lceil A_i+10\sqrt{A_i\log n}+10\log n\right\rceil.
-~~~
+```
 
 Whenever $`a_i b\ge n_i/2`$, require $`F_i`$ to satisfy the three deterministic host conditions at its own parameters $`(n_i,a_i,b)`$. Then every n-vertex source H of degree at most a packs with F.
 
@@ -31,10 +31,10 @@ To prove this, partition the source uniformly into classes $`X_i`$ of the prescr
 
 Since $`A_i\ge(\log n)^{12}`$, the local lower degree condition holds, and $`a_i=A_i(1+O((\log n)^{-11/2}))`$. Each part leaves at least $`n/(\log n)^2`$ vertices in other parts, so $`a_i\le a\le b`$ for large n. Also
 
-~~~math
+```math
 a_i b\le \frac{n_i}{n}ab(1+O((\log n)^{-11/2}))
 \le n_i(1+o(\gamma_i^3)),
-~~~
+```
 
 where $`\gamma_i`$ is the same local parameter with order $`n_i`$. If $`a_i b<n_i/2`$, use the classical [Sauer–Spencer packing theorem](https://doi.org/10.1016/0095-8956(78)90005-9). Otherwise the positive-margin result applies to the local host conditions and packs the induced source with $`F_i`$. Edges crossing two source classes never conflict because F has no crossing edges between the corresponding components. Gluing the bijections completes the packing.
 

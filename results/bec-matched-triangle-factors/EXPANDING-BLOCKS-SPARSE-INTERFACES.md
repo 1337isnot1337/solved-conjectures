@@ -16,10 +16,10 @@ The cut calculation still works, because for every high row the retained fixed s
 
 Use the degree and order assumptions of the disconnected-host theorem: $`a\le b`$, $`a\ge(\log n)^{14}`$, $`ab\ge n/2`$, and $`(a+1)(b+1)\le n+1`$. Suppose F is partitioned into at least two blocks of orders $`n_i\ge n/(\log n)^2`$. The induced graphs $`F_i`$ have cap b and satisfy the same local two-hit host conditions at caps $`(a_i,b)`$, where
 
-~~~math
+```math
 A_i=a n_i/n,\qquad
 a_i=\left\lceil A_i+10\sqrt{A_i\log n}+10\log n\right\rceil.
-~~~
+```
 
 Let the degree **outside a vertex's own block** be at most t everywhere, and suppose $`at\le n_i\gamma_i^6`$ for every i, with $`\gamma_i`$ the local parameter. The between-block edges may otherwise be arbitrary. Then H and F pack.
 

@@ -12,12 +12,12 @@ To verify this, follow the same tentative bijection and omit its invalid entries
 
 Use the source partition and local caps $`a_i,b`$ of the earlier separated-block theorem. Let $`n_i`$ be the block order and $`\gamma_i`$ its local parameter. Before packing block i, let $`K_i`$ be the rectangular adjacency matrix from previously packed target vertices to that block. Assume that all between-block degrees are at most t and that
 
-~~~math
+```math
 at\le c_1\gamma_i^3 n_i,
 \qquad
 K_i=p_i J+E_i,\quad ap_i\le c_1\gamma_i^3,\quad
 a\|E_i\|\le c_3\gamma_i^5 n_i
-~~~
+```
 
 for every i with a nonempty predecessor set, where $`c_3`$ is sufficiently small. This decomposition is a condition on the target and the processing order and does not depend on the chosen packings.
 
