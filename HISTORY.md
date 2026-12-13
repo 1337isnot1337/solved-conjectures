@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Robust asymptotic list packing and a cut-free exact BEC transfer
+
+The [written list-packing theorem](results/bec-matched-triangle-factors/ASYMPTOTIC-LIST-PACKING.md) adapts Kim–Liu's large-cap fixed-slack proof to a prescribed sparse forbidden board. At the original exact BEC product it preserves a legal exceptional prepack when the remaining target has a fixed degree gap, without a target cut or neighborhood condition. The unrestricted conjecture remains open. Direct self-audit; no independent review or Lean formalization.
+
 ## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
 
 [Written strengthening](results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md): global two-hit expansion forces the small near-cap deficit needed in the column argument. The packing theorem no longer assumes local clustering or pair/triple codegree bounds. Unrestricted BEC remains open; no independent review or Lean.

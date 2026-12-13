@@ -33,3 +33,7 @@ Direct written self-audit. No independent review or Lean formalization.
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
 
 Written self-audits only. The general conjecture is not resolved.
+
+## Robust asymptotic list packing
+
+[Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
