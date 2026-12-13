@@ -1,5 +1,17 @@
 # History
 
+## 13 December 2026 — Forest resampling for broad BEC omissions
+
+[Written structural partial](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md): selecting a forest of maximizing edge conditions yields a resampling test even across several omission classes. Exact degree-product affine-plane examples have growing incidence. No independent review or Lean; unrestricted BEC is open.
+
+## 13 December 2026 — Weighted coset-block tests for BEC
+
+[Written structural partial](results/bec-matched-triangle-factors/WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): subgroup-fiber tests classify the exact obstructions in uniformly thickened clique and cycle blocks, with distinct subgroups permitted at a shared cut vertex. No independent review or Lean. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Forest and larger-kernel BEC phase criteria
+
+[Written structural partials](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria): a forest certificate beyond bounded incidence, and an exact local obstruction classification for larger normal-subgroup kernels and blockwise degree bounds. No independent review or Lean. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — Exact phase completion for BEC palette cacti
 
 [Written structural partial](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md): exact signed not-all-equal clauses and constructive completion when each affine component touches at most two clause positions. The unrestricted conjecture remains open. No independent review or Lean.
