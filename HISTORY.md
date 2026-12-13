@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC with rectangular grid-count offsets
+
+[Oversized base grids](results/bec-matched-triangle-factors/OVERSIZED-BASE-GRID.md) use a common deletion layer. [Undersized grids](results/bec-matched-triangle-factors/UNDERSIZED-CAPACITATED-PAIRS.md) use prescribed-size carrier coloring; [mixed quotas](results/bec-matched-triangle-factors/MIXED-UNDERSIZED-QUOTAS.md) also allow [below-grid pieces](results/bec-matched-triangle-factors/UNDERSIZED-BELOW-GRID-PIECES.md) under the stated deletion test. Written self-audit only; unrestricted BEC remains open.
+
 ## 13 December 2026 — Joint pair-and-deficit routing for linear BEC deviations
 
 [Joint routing](results/bec-matched-triangle-factors/JOINT-ROUTING-LINEAR-PROFILES.md) assigns adds and deletions together, allowing arbitrary sign profiles of linear size on both sides at exact equality. The [linear-surplus](results/bec-matched-triangle-factors/LINEAR-SURPLUS-SMALL-DEFICITS.md) and [linear-deficit](results/bec-matched-triangle-factors/NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) proofs give complementary criteria. Written self-audit only; unrestricted BEC remains open.

@@ -88,3 +88,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Linear deviations and joint routing
 
 [Small deficits with linear surplus](LINEAR-SURPLUS-SMALL-DEFICITS.md), [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md), and [joint routing](JOINT-ROUTING-LINEAR-PROFILES.md). Checked the four separate flow maxima for the first theorem, the double-only interference under weak sign palettes, and the deficit token bijection, reserved intersection, second-orientation vetoes and cancellation for joint routing. All retain structured partition and exterior hypotheses. No independent review or Lean.
+
+## Grid-count offsets
+
+[Oversized base grid](OVERSIZED-BASE-GRID.md), [undersized capacitated pairs](UNDERSIZED-CAPACITATED-PAIRS.md), [mixed undersized quotas](MIXED-UNDERSIZED-QUOTAS.md), and [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md). Checked the common deletion capacity, token balancing, prescribed-size swap count, signed quota totals, and the zero-double endpoint on every common deletion in the unequal-deficit case. These rely on the existing two-sided pin audit and retain explicit capacity, partition and exterior bounds. No independent math review or Lean.
