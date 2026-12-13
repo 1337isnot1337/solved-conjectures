@@ -45,16 +45,16 @@ noncomputable def flog (H x : ℕ) : ℕ :=
   if hH : 1 ≤ H then Nat.find (exists_flog H x hH) else 0
 
 lemma flog_spec {H : ℕ} (hH : 1 ≤ H) (x : ℕ) : x * H ^ flog H x < (H + 1) ^ flog H x := by
-  unfold flog; rw [dif_pos hH]; exact Nat.find_spec (exists_flog H x hH)
+  unfold flog; rw [dite_eq_left hH]; exact Nat.find_spec (exists_flog H x hH)
 
 lemma flog_min {H : ℕ} (hH : 1 ≤ H) (x e : ℕ) (he : e < flog H x) :
     (H + 1) ^ e ≤ x * H ^ e := by
-  unfold flog at he; rw [dif_pos hH] at he
+  unfold flog at he; rw [dite_eq_left hH] at he
   exact not_lt.mp (Nat.find_min (exists_flog H x hH) he)
 
 lemma flog_le {H : ℕ} (hH : 1 ≤ H) (x e : ℕ) (he : x * H ^ e < (H + 1) ^ e) :
     flog H x ≤ e := by
-  unfold flog; rw [dif_pos hH]; exact Nat.find_min' (exists_flog H x hH) he
+  unfold flog; rw [dite_eq_left hH]; exact Nat.find_min' (exists_flog H x hH) he
 
 lemma one_le_flog {H : ℕ} (hH : 1 ≤ H) {x : ℕ} (hx : 1 ≤ x) : 1 ≤ flog H x := by
   by_contra h
