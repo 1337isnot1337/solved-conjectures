@@ -684,6 +684,8 @@ jobs:
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
+      - name: Check small prime assignments and residue tests for Erdos 436
+        run: python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py
       - name: Check the Fourier criterion and signed class period arguments
         run: |
           python3 results/ruzsa-periodic-attainment/verify_criterion.py
