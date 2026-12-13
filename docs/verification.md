@@ -3438,3 +3438,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing independently permuted palettes
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#independently-permuted-palettes). Independent palette permutations give a sufficient colouring condition and an asymptotically sharp logarithmic obstruction for the two-palette method on odd clique cores. Unrestricted TCC remains open.
+
+### Behzad–Vizing typed clique crossing repairs
+
+[Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#typed-clique-crossing-repairs). A joint flow selects all typed crossing repairs and the extra crossing-colour matching. The exact conclusion preserves the stated palette roles; it does not claim an unconstrained large-degree result.
