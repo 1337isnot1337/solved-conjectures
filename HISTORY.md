@@ -2,7 +2,11 @@
 
 ## 13 December 2026 — Erdős–Gyárfás odd-subdivision exterior routes
 
-Added the unranked [odd-subdivision exterior routes](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) partial result: shortcut constraints, two complementary capacity bounds, and a structural restriction on minimum witnesses with two available arm lengths. [Scope and replay](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md).
+Added the unranked [odd-subdivision exterior routes](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) partial result: shortcut and exterior-capacity constraints, a fourth-layer signature criterion, and conditional consequences for specified arm patterns. [Scope and replay](results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md).
+
+## 13 December 2026 — Cap-ratio-free half-cap packing with moderate vertices
+
+See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for cap-ratio-free batch pin balancing.
 
 ## 13 December 2026 — Sublinear moderate populations in exact BEC packing
 

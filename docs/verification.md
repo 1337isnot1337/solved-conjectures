@@ -2192,7 +2192,7 @@ The partial-result entries contain their replay commands for the [Frankl generat
 
 For the unranked mixed-seam Erdős–Gyárfás certificate, run `python3 results/erdos-gyarfas-abelian-covers/verify_ring_window.py`. It cross-checks finite integer interval conditions, not the graph proof or the general conjecture. [Scope and audit](../results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md).
 
-For the unranked [odd-subdivision exterior routes](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) result, run `python3 results/erdos-gyarfas-abelian-covers/verify_odd_subdivision_routes.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md).
+For the unranked [odd-subdivision exterior routes](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) result, run `python3 results/erdos-gyarfas-abelian-covers/verify_odd_subdivision_routes.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md). For the fourth-layer column capacity replay, run `python3 results/erdos-gyarfas-abelian-covers/verify_layer_four_column_capacity.py`.
 
 ## Analytic proofs without computation
 

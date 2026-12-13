@@ -8,7 +8,7 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
-The [odd-subdivision exterior routes](ODD-SUBDIVISION-ROUTES.md) partial result gives general exterior length and layer-capacity bounds. No independent review or Lean formalization. [Scope and replay](ODD-SUBDIVISION-ROUTES-AUDIT.md).
+The [odd-subdivision exterior routes](ODD-SUBDIVISION-ROUTES.md) partial result gives exterior length, layer, and shared-neighbor constraints. No independent review or Lean formalization. [Scope and replay](ODD-SUBDIVISION-ROUTES-AUDIT.md).
 
 ## Checked Lean components
 
