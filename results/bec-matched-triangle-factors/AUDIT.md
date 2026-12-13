@@ -72,3 +72,7 @@ The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/bl
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Prescribed palette feasibility barrier
+
+In the [versioned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/eef33593f8bffa95fd1e3d6157c706b2b748bd71/research/bec-palette-feasibility-triangle-hardness.md), checked both orientations and path sums, the forward and reverse Schaefer reduction, bounded compressed degree, the exact-threshold realization, and the bipartite-support lift. The problem is prescribed palette feasibility, not unrestricted packing. No independent review, Lean, or priority claim.

@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — BEC prescribed-palette feasibility barrier
+
+[Written complexity proof](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md): the prescribed-shift decision is NP-complete even with disjoint residual triangles, and is polynomial for bipartite nonlinear support in the same path language. Not a result on general graph-packing complexity. No independent review or Lean.
+
 ## 13 December 2026 — Affine and kernel completion for BEC palettes
 
 [Two written partials](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion) compress long half-list paths to affine constraints and then handle selected short-path residuals in the kernel. Direct written self-audits only; the unrestricted conjecture remains open.

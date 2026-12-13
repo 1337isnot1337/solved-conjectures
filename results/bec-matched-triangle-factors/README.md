@@ -91,7 +91,8 @@ These are exact-threshold structural partials with prescribed type lists and clu
 ## Affine path compression and kernel completion
 
 - [Affine subdivision gains](AFFINE-SUBDIVISION-GAINS.md): long half-list corridors reduce to parity constraints on the core, including overlapping cycles.
-- [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel.
+- [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel. 
+- [Palette feasibility barrier](PALETTE-FEASIBILITY-HARDNESS.md): prescribing shifts can be NP-complete even with disjoint residual triangles; this is not hardness of ordinary packing.
 
 These are exact-threshold structural partials with supplied red pieces, type lists, and blue clusters. No independent review or Lean; unrestricted BEC remains open.
 
