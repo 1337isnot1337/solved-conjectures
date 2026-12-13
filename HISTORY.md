@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing under robust common-neighborhood cuts
+
+[Written packing theorem](results/bec-matched-triangle-factors/ROBUST-COMMON-NEIGHBORHOOD-PACKING.md): one clean fixing gives both conditions of the published rotation lemma under the explicit robust-cut hypotheses. Infinite examples attain exact degree-product equality with growing degree maxima. No independent review or Lean; unrestricted BEC remains open.
+
 ## 13 December 2026 — Uniform residual candidacy at exact BEC equality
 
 [Written partial estimate](results/bec-matched-triangle-factors/ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md): one legal fixing round ensures the pointwise candidacy bound for every remaining bijection in the stated pseudorandom regime. Infinite families attain exact equality. No independent review or Lean; no cut bound or packing is asserted.

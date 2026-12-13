@@ -104,3 +104,7 @@ The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/0
 ## Uniform residual candidacy after fixing
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/b71391b2180a0a76415d214d88515bc69c43bb79/research/bec-one-round-uniform-residual-candidacy.md) separates the two exact-uniform degree bounds from the still unproved cut condition. Verified the finite-population estimates, nonadjacent local-minimum probability, fixed-endpoint masks, row and column overlap counts, and the regular circulant realization. A supplementary finite audit checked 5,120 graph/nonadjacent-pair priority cases. No independent review or Lean.
+
+## Exact packing under robust common-neighborhood cuts
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/98c39bdd61dcdc489f5b700a2f0e135cd03ffb8b/research/bec-exact-packing-robust-common-neighborhood-cuts.md) verifies the fixed-set overlap on all large cuts, the quantifiers in the published rotation lemma, and existence of examples at actual degree-product equality. Checked the exceptional-vertex multiplicity budget, paired and triple neighborhood contributions, the disjoint-witness Chernoff argument, and the final maximum-degree adjustment. No independent review, Lean, or priority claim.
