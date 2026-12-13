@@ -1060,6 +1060,12 @@ Run `python3 -I -O -B results/erdos-187-cohen/verify.py` to exercise the grid, b
 
 Run `python3 -I -B results/frankl-furedi-zero-two/verify.py` to enumerate all bit-test outputs on the small parents in the [audit](../results/frankl-furedi-zero-two/REVIEW.md) and compare two singleton counts. The [proof](../results/frankl-furedi-zero-two/PROOF.md) establishes the density lower bounds.
 
+## Erdős’s square-mean basis problem
+
+Run `python3 results/erdos-1192-quadratic-energy/check_signed.py` to compare quotient-ring enumeration and interpolation and to check the shared branch equation in three binary fields. The [signed translates audit](../results/erdos-1192-quadratic-energy/SIGNED-REVIEW.md) gives the optional C++ command for larger counts. The limiting densities follow from the written proof.
+
+Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare six moment counts with split-form enumeration, exhaust signed affine frames in a small plane, and check the average energy of a family of cubic graphs. These are checks of the [partial theorem](../results/erdos-1192-quadratic-energy/PROOF.md). They do not test eventual coverage.
+
 ## Induced cycles with short factors
 
 Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run

@@ -260,6 +260,10 @@ The [parity construction](results/frankl-furedi-zero-two/) gives density at leas
 
 [The two-factor case of Erdős and Graham’s question](results/erdos-400-factorial-excess/) has typical and mean coefficient $1/\log 2$. The computer-assisted argument combines a binary construction with entropy bounds for Fourier coefficients in bases 3 and 5. There are also lower bounds for every fixed number of factors. The asymptotics for general $k$ remain open.
 
+## 12 December 2026 — Erdős’s square-mean basis problem
+
+The new [signed translates theorem](results/erdos-1192-quadratic-energy/SIGNED.md) determines the sharp order of the number of copies and the minimum energy among covering unions for Bose–Chowla, Singer and large-characteristic moment curves. It includes a joint density estimate for logarithmically many translated signed sumsets.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
@@ -347,6 +351,10 @@ Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the 
 ## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
 
 Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
+
+## 11 December 2026 — Erdős’s square-mean basis problem
+
+The [polynomial graph theorem](results/erdos-1192-quadratic-energy/) gives a sharp energy obstruction and matching constructions over prime fields. Coverage at linear energy in orders three and higher remains open.
 
 ## 1–8 December 2026
 
