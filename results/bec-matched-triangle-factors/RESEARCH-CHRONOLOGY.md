@@ -117,3 +117,7 @@ Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part
 ## 13 December 2026 — Residue-free red block palettes
 
 [Proof](RESIDUE-FREE-BLOCK-PALETTES.md). Exact AB−1 for comparable caps, bounded red block size relative to the red cap and bounded red exterior degree, and small fractional blue exterior degree. All red block residues are allowed. A [local-dependency refinement](PALETTE-LOCAL-DEPENDENCIES.md) removes the cap-ratio condition. The blue parts still have prescribed full sizes except one short part; this is not a full BEC resolution.
+
+## 13 December 2026 — Perturbed blue parts and balanced donors
+
+[Proof](PERTURBED-BLUE-BALANCED-DONORS.md). Exact AB−1 for log(AB)=o(A): B blue parts may have bounded signed size deviations and bounded exterior degree; red has components of order O(B) divisible by B except the unique short residue. The [unit-deviation companion](UNIT-BLUE-DEVIATIONS.md) allows arbitrary red when blue parts of order A−1, A, A+1 have zero exterior degree. These are not a full BEC resolution.

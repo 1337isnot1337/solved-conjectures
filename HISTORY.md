@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Perturbed blue parts and balanced donors for BEC
+
+[Written structural result](results/bec-matched-triangle-factors/PERTURBED-BLUE-BALANCED-DONORS.md); unrestricted BEC remains open.
+
 ## 13 December 2026 — README and history tidy
 
 Moved the 228 entries dated 18–23 November 2026, unchanged except for relative link paths, to the [18–23 November history](docs/history-2026-11-18-23.md) so that this page stays small enough for GitHub to display. Moved the README’s December 11 proof index to the [11–12 December history](docs/history-2026-12-11-12.md#proofs-and-counterexamples-from-december-11-2026). The README also has shorter verification wording and corrected punctuation in one credit line. No result, ranking, credit or verification status changed.
