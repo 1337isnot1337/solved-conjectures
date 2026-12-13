@@ -1,8 +1,8 @@
 # Rightmost real zeros of ordered-set-partition polynomials
 
-For each fixed threshold $j\ge2$, a positive fraction of the rightmost zeros of the ordered-set-partition polynomials are simple, negative, and strictly interlace between consecutive rows. The fraction is independent of the row length. Their limiting right endpoint and the spacing of every fixed number of extreme zeros can be calculated explicitly. The location of the remaining zeros, including possible nonreal zeros, stays open. Here “rightmost” orders the **real** zeros.
+For each fixed threshold $j\ge2$, a positive fraction of the rightmost zeros of the ordered-set-partition polynomials are simple, negative, and strictly interlace between consecutive rows. The fraction is independent of the row length. Their limiting right endpoint and the spacing of every fixed number of extreme zeros can be calculated explicitly. This argument locates only part of the zero set. See the [later external theorem](PROGRESS.md) for all rows. Here “rightmost” orders the **real** zeros.
 
-Write $O_n(t)=O_{n,j}(t)$ and $P_k(z)=\sum_{s=0}^k z^s/s!$. Put $A=P_{j-1}-1$, $C=e^z-P_{j-1}$ and $D=1-A-tC$. Decomposing an ordered partition at its first block gives $[z^n]D^{-1}=O_n(t)/n!$. The original conjecture asks for every zero and every row. [Author's statement](https://www.symmetricfunctions.com/realRootedOpenProblems.htm#set-partitions-and-trees) · [Initial recurrences and literature](PROGRESS.md)
+Write $O_n(t)=O_{n,j}(t)$ and $P_k(z)=\sum_{s=0}^k z^s/s!$. Put $A=P_{j-1}-1$, $C=e^z-P_{j-1}$ and $D=1-A-tC$. Decomposing an ordered partition at its first block gives $[z^n]D^{-1}=O_n(t)/n!$. The original conjecture asks for every zero and every row. [Author's statement](https://www.symmetricfunctions.com/realRootedOpenProblems.htm#openProblemsSetPartitions) · [Initial recurrences and literature](PROGRESS.md)
 
 Let $r$ be the unique positive solution of
 
