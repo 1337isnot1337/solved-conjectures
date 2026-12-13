@@ -1,6 +1,6 @@
 # Exact packing and covering densities for symmetric four-point sets
 
-Cinna Davis and GPT-6.2 Astra · November 2026 · Unrefereed proof
+GPT Astra and Cinna Davis · November 2026 · Unrefereed proof
 
 Let $0\lt a\lt b$ be coprime integers and $`S=\{0,a,b,a+b\}`$. Write $d_p(S)$ for the supremum of the upper densities of sets of centers whose translates of $S$ are disjoint. Write $d_c(S)$ for the infimum of the lower densities of sets of centers whose translates cover $\mathbb Z$.
 

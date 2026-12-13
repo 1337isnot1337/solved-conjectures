@@ -2,15 +2,18 @@ name: README verification
 
 on:
   push:
-    paths:
+    branches: [research]
+    paths: &readme
       - README.md
       - scripts/check_readme_verification.py
       - .github/workflows/readme-verification.yml
   pull_request:
-    paths:
-      - README.md
-      - scripts/check_readme_verification.py
-      - .github/workflows/readme-verification.yml
+    paths: *readme
+  workflow_dispatch:
+
+concurrency:
+  group: readme-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 permissions:
   contents: read
