@@ -38,6 +38,11 @@ At the original width, two- and three-position phase discrepancies give lower bo
 ## Full-width binary sums and five-term polynomials
 
 At $`n=\lfloor\log_2 p\rfloor`$, ordinary binary sums grow exponentially for every prime-field root of an explicit family of reciprocal polynomials, simultaneously over $`k\le p^\theta`$ for each fixed $`0<\theta<1/2`$, on a set of primes of relative density one. The largest conjugate moduli in this family tend to one. A companion result bounds the primitive exponent width of a nonreciprocal signed pentanomial having a nontorsion reciprocal root. [Full-width bound and its range](reciprocal-factors-with-uniform-binary-growth-after-splitting-over-a-cm-field.md#full-width-growth-for-indices-as-large-as-a-power-of-the-prime) · [Five-term classification](reciprocal-roots-of-nonreciprocal-signed-pentanomials-come-from-finitely-many-lines.md)
+## Counting at a small measure or a large binary atom
+
+The [height-sensitive count](counting-polynomials-of-small-log-mahler-measure.md) bounds the number of integer polynomials through a given degree and log Mahler measure. Its finite-field corollary bounds the number of high-order multipliers with a large binary atom at every sufficiently large prime. The implied growth exponent depends on the size of the family of multipliers.
+
+The [quadratic-residue criterion](quadratic-residues-among-slow-binary-multipliers.md) counts square and nonsquare multipliers with small binary support at each fixed width. At the rate $`u=(\ln 2)/4`$, sublinear mean excess of squares along one sequence of widths would give every nontorsion unit Mahler measure at least $`2^{1/8}`$. Positive mean excess at one width would produce a unit of measure below $`1.0905181`$. For the contribution from all Salem division lines, positivity at one width is equivalent to the existence of a Salem number below $`2^{1/8}`$. Which alternative holds is open. [Finite-width bound](how-close-the-quadratic-character-test-comes-to-the-exact-mahler-threshold.md) · [Exact Salem threshold](the-sharp-signed-prime-threshold-on-all-salem-division-lines.md)
 
 ## The target and earlier work
 
