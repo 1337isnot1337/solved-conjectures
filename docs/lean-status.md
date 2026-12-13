@@ -1266,3 +1266,7 @@ Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-
 ## Behzad–Vizing reserved edge palette supplement
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d6036025afd0dae48d91dac976a3ceb7befad9f7/research/behzad-vizing-reserved-edge-palettes.md), blob 6bafa4ad6b14a3cf89c6a3752819ffbc44169a84. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Behzad–Vizing reserved edge palette supplement
+
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
