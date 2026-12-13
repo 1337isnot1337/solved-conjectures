@@ -51,3 +51,7 @@ Audit: integral slot flow, injective holes, odd-clique rainbow matching, fixed v
 ## Two-sided clique Hall theorem
 
 Audit: row negative association, bounded column martingale conditional variance, two-axis Hall condition, and shared-clique dependencies. [Two-sided clique Hall theorem](TWO-SIDED-CLIQUE-HALL.md). Strong clique palettes via two-axis concentration give Type 1 in the stated asymmetric class. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md), blob cea672041353d1772e6adbf645ee01d9f37305a3. Direct self-audit only.
+
+## Logarithmic two-sided Hall
+
+Audit: conditional full placement exposure, rectangular Hall test, independent-input comparison, read-h metric, exact method obstruction and classification of odd blocks. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/0bd3b191f17682eb0081717c8a729934f848c67a/research/behzad-vizing-logarithmic-two-sided-hall.md), blob 28d29ff2a80ef1f88e4ad85568429ee0760d6156. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
