@@ -268,6 +268,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
 
+## 11 December 2026 — A single coloring below the logarithmic scale in Cohen’s problem
+
+The [construction for Erdős 187](results/erdos-187-cohen/) gives a bound of order $`\log d/\log\log d`$ on the longest monochromatic progression of step $`d`$ for every large $`d`$. This answers the logarithmic rate question. The optimal rate remains open. The [written proof](results/erdos-187-cohen/PROOF.md) adapts ideas from OpenAI’s finite van der Waerden construction. [Author checks and sources](results/erdos-187-cohen/CHECKS.md)
+
 ## 11 December 2026 — Initial intervals of non-jumps
 
 [The five-uniform construction](results/mubayi-initial-interval/) gives an initial interval in uniformities five through nine, building on Gu’s cycle and Li and Liu’s cubic polynomials. The full question of Mubayi remains open. This is an unranked partial result.
