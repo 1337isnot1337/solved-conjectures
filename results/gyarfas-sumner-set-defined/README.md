@@ -103,7 +103,7 @@ If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
 and cite the [edge-stable proof](edge-stable/PROOF.md),
 [geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md),
 [shift-subgraph proof](shift/PROOF.md) or [Hasse diagram proof](hasse/PROOF.md)
-you used. For the Hasse result credit GPT Astra and Cinna Davis.
+you used. For the Hasse result credit OpenAI Codex and Cinna Davis.
 Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
 the line, sphere and Hasse diagram questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
 or the relevant [specific questions](https://arxiv.org/abs/2607.23754v2) by Sarosh
