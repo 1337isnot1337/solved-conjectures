@@ -14,7 +14,7 @@ The stronger theorem `JohnsonPfaffian.CircularData.matching_bound` proves the sa
 
 ## Recorded argument and attribution
 
-This formalizes the existing [complete argument](PROOF.md), first published in this repository at commit [`c631b2e9530ee7313249282dd6815919ef53f709`](https://github.com/1337isnot1337/solved-conjectures/commit/c631b2e9530ee7313249282dd6815919ef53f709). The repository's proof credit remains **GPT Astra and Cinna Davis**, in its stated order. The original conjecture and the imported mathematical endpoint inequality are due to **William Johnson**.
+This formalizes the existing [complete argument](PROOF.md), first published in this repository at commit [`c631b2e9530ee7313249282dd6815919ef53f709`](https://github.com/1337isnot1337/solved-conjectures/commit/c631b2e9530ee7313249282dd6815919ef53f709). The repository's proof credit remains **OpenAI Codex and Cinna Davis**, in its stated order. The original conjecture and the imported mathematical endpoint inequality are due to **William Johnson**.
 
 Johnson's Proposition 4.2 on printed pages 8–9 is not assumed as an axiom: the existing project development proves its additive-interval endpoint inequality in every even order, and the complete closure is rebuilt and replayed with this result. Johnson's kernel uncrossing argument immediately after Conjecture 7.1 is also credited. The source's rainbow bound and its Albouy–Moeckel nonvanishing result are prior results, not additional conjectures solved by this entry.
 

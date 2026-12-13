@@ -122,6 +122,7 @@ PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
     "holroyd-talbot": "Graph theory and discrete geometry",
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
+    "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -137,8 +138,8 @@ PARTIAL_CATEGORIES = {
     "erdos-357-distinct-consecutive-sums": "Number theory, packing and partitions",
     "erdos-425-even-products": "Number theory, packing and partitions",
     "erdos-1146-expansion": "Number theory, packing and partitions",
-    "bulinski-rectangular-density": "Number theory, packing and partitions",
     "erdos-349-geometric-completeness": "Number theory, packing and partitions",
+    "bulinski-rectangular-density": "Number theory, packing and partitions",
     "komornik-upper-gaps": "Number theory, packing and partitions",
     "erdos-810-typical-latin": "Graph theory and discrete geometry",
     "erdos-467-two-prime-covers": "Number theory, packing and partitions",
@@ -155,6 +156,7 @@ PARTIAL_CATEGORIES = {
     "erdos-854-primorial-gaps": "Number theory, packing and partitions",
     "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
     "turan-growing-facets": "Graph theory and discrete geometry",
+    "mubayi-initial-interval": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "erdos-158-two-representations": "Number theory, packing and partitions",
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
@@ -163,6 +165,7 @@ PARTIAL_CATEGORIES = {
     "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
     "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
+    "erdos-1194-perfect-differences": "Number theory, packing and partitions",
     "grunbaum-even-double-torus": "Graph theory and discrete geometry",
     "planar-path-pairable-degree": "Graph theory and discrete geometry",
     "plateaued-apn-exclude-multiplicities": "Combinatorics",
@@ -193,6 +196,7 @@ PARTIAL_CATEGORIES = {
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "gyires-rank-two": "Permanent minima",
     "balan-jiang-factorization": "Matrix analysis",
+    "erdos-789-simultaneous-congruences": "Number theory, packing and partitions",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -230,8 +234,8 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
     "Erdős–Harzheim distinct consecutive sums": "erdos-357-distinct-consecutive-sums",
     "Erdős essential-component conjecture": "erdos-1146-expansion",
-    "Strict growth for rectangular density": "bulinski-rectangular-density",
     "Audenaert’s two-row norm-compression conjecture": "audenaert-norm-compression",
+    "Strict growth for rectangular density": "bulinski-rectangular-density",
     "Erdős–Sós on gaps between triangle Ramsey numbers": "erdos-544-ramsey-gaps",
     "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
@@ -252,6 +256,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
     "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
     "Turán density on one more vertex than the uniformity": "turan-growing-facets",
+    "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
@@ -298,6 +303,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
     "Bukh’s algebraically independent distance conjecture": "bukh-independent-distances",
@@ -603,6 +609,7 @@ STATUS_LABEL_SLUGS = {
     "Induced cycles with short factors": "induced-cycles-short-factors",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
+    "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
@@ -1120,7 +1127,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Curated by GPT Astra and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
+    <p>Curated by OpenAI Codex and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>
