@@ -104,17 +104,21 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Ruzsa’s finite attainment problem
-
-The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
-
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
 
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+
 ## 12 December 2026 — Power maps and Erdős 509
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
+
+## 12 December 2026 — Ruzsa’s finite attainment problem
+
+The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
 
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
