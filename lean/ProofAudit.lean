@@ -13694,7 +13694,18 @@ run_cmd do
     `BressoudGoulden.family_coeff_symm,
     `FtzGamma.main,
     `FtzGamma.group_gammaNonneg,
-    `FtzGamma.Cone.gammaNonneg]
+    `FtzGamma.Cone.gammaNonneg,
+    `FernandesTwoToken.col_proper,
+    `FernandesTwoToken.shadow_triangleFree,
+    `FernandesTwoToken.G_not_colorable_five,
+    `FernandesTwoToken.chromaticNumber_G,
+    `FernandesTwoToken.tokCol_proper,
+    `FernandesTwoToken.token_not_colorable_four,
+    `FernandesTwoToken.chromaticNumber_tokenGraph,
+    `FernandesTwoToken.G_connected,
+    `FernandesTwoToken.counterexample,
+    `FernandesTwoToken.not_conjectureA1,
+    `FernandesTwoToken.not_conjectureA1Iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
