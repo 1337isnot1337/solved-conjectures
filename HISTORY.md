@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Typed crossing repairs for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/TYPED-CLIQUE-CROSSINGS.md). A joint flow selects all typed crossing repairs and the extra crossing-colour matching. The exact conclusion preserves the stated palette roles; it does not claim an unconstrained large-degree result.
+
 ## 13 December 2026 — Permuted palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/PERMUTED-PALETTES.md). Independent palette permutations give a sufficient colouring condition and an asymptotically sharp logarithmic obstruction for the two-palette method on odd clique cores. Unrestricted TCC remains open.
