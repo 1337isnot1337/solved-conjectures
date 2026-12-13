@@ -3462,7 +3462,6 @@ Added a [proof of both vertex-decomposability conjectures](results/hornak-woznia
 
 Added a [proof of connectivity for tournament domination hypergraphs](results/sonntag-teichert/) on their nonisolated vertices. The argument uses minimal closed in-neighbourhoods and also characterizes the disconnected cases for oriented graphs.
 
+## 13 December 2026 — Erdős–Gyárfás four-port residue diversity
 
-
-
-
+Added an unranked [structural partial theorem](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md) about small bipartite four-edge shores of hypothetical minimum counterexamples. [Scope, attribution and replay](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md).

@@ -8,6 +8,8 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
+The [four-port residue theorem](FOUR-PORT-RESIDUES.md) is a separate structural result for small bipartite shores of hypothetical minimum counterexamples. [Scope, self-audit and replay](FOUR-PORT-RESIDUES-AUDIT.md). No independent review or Lean formalization.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
