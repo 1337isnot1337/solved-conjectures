@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact asymmetric and surplus BEC packing
+
+The [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-packing-from-quotas-and-source-surplus) records the completed structured extensions. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — restore the Lean status preview
 
 Moved selected narrative receipts to a [linked companion page](docs/lean-status-selected-receipts.md), preserving the [status index](docs/lean-status.md), original anchors, and all status table rows. No theorem or verification scope changed.
