@@ -244,6 +244,10 @@ The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answ
 
 The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives a guaranteed size exceeding the logarithm by a quantity tending to infinity. The proof combines an [energy estimate](results/erdos-963-dissociated-subsets/ENERGY.md) with an extraction from dense progressions. A [uniform bound](results/erdos-963-dissociated-subsets/PROOF.md) leaves a gap of at most six elements for the remaining sizes. The all-size conjecture stays open.
 
+## 11 December 2026 — Structured perturbations in Erdős–Graham 263(i)
+
+The [dyadic irrationality criteria](results/erdos-263-dyadic/) settle the smooth square-root question for all real coefficients and give obstructions from multiple index scales and from isolated small errors. [Source comparison](results/erdos-263-dyadic/sources.md) and [self-check](results/erdos-263-dyadic/review.md). The index relations also hold for all real algebraic bases above one. The unrestricted question remains open. No independent review or Lean verification.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.

@@ -1015,6 +1015,10 @@ Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the t
 
 Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` to check the mixed-radix costs for orders five to eight and the first-block sumsets for orders five to seven. The [written proof](../results/hhp-restricted-sumset-gaps/PROOF.md) gives the bounds at all scales.
 
+## Erdős–Graham dyadic irrationality problem
+
+Run `python3 -I -O -B results/erdos-263-dyadic/verify.py` for the rational tail product and completed-square identities on 630 seeds. These checks use Python's standard library. The [written proofs](../results/erdos-263-dyadic/) do not depend on this calculation. See the [scope and proof checks](../results/erdos-263-dyadic/review.md).
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)

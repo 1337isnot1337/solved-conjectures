@@ -57,6 +57,7 @@
   "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
   "erdos-1194-perfect-differences": ["Erdős problem 1194", "Erdos 1194", "perfect difference sets", "unique difference basis", "Sidon sequences", "representation endpoints"],
   "hhp-restricted-sumset-gaps": ["Hegyvári Hennecart Plagne", "restricted sumsets", "bounded gaps", "distinct summands", "additive basis", "mixed radix", "double logarithm"],
+  "erdos-263-dyadic": ["Erdős problem 263(i)", "Erdos 263", "Erdős and Graham", "irrationality sequences", "doubly exponential reciprocal sums", "Jongsma square root", "dyadic perturbations"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-187-cohen": ["Erdős problem 187", "Erdos 187", "Cohen", "Beck", "monochromatic arithmetic progressions", "common difference", "van der Waerden numbers"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
