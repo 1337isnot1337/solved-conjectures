@@ -1951,6 +1951,8 @@ Run `python3 results/mallik-diwan-kothari-degree-count/verify.py`. The checker v
 
 Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py` to enumerate APN exponents through dimension nine and verify the [two-square identity](../results/dobbertin-exclude-multiplicities/ALL-POWERS.md) through dimension five. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check.py` for the eight Dobbertin witnesses, the split-coordinate identities on the four-element grid and the sixth moment arithmetic. Both use Python 3.12 or later with assertions enabled. See the [author audit](../results/dobbertin-exclude-multiplicities/AUDIT.md) for the scope of the written proofs. No Lean verification or independent review.
 
+The [exact vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.md) has two Python cross-checks. Run `python3 -I -B results/dobbertin-exclude-multiplicities/check-axis.py` for direct counts in dimensions ten and twenty and tests of the cubic and quadratic identities. Run `python3 -I -B results/dobbertin-exclude-multiplicities/moment_check.py` for the base-field moments through dimension fifty. The [scope and receipts](../results/dobbertin-exclude-multiplicities/AXIS-AUDIT.md) give the dependencies and expected output.
+
 ## Edel–Pott’s APN switching invariant problem
 
 Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switching spaces by binary elimination in the [listed fields](../results/inverse-apn-switching/AUDIT.md). The check compares their dimensions and generators with the [written theorem](../results/inverse-apn-switching/PROOF.md). It requires Python 3.12 or later with assertions enabled.

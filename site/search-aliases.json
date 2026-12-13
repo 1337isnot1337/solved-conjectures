@@ -375,7 +375,7 @@
     "inverse descents",
     "pattern avoiding permutations"
   ],
-  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280"],
+  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280", "Kaleyski Conjecture 21", "vertical triple counts", "Dobbertin multiplicities", "twisted Walsh moment", "arXiv:2611.18907"],
   "dukes-revstack": [
     "Mark Dukes",
     "revstack",

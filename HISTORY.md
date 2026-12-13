@@ -196,9 +196,9 @@ The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coef
 
 [Full entry](docs/history-2026-12-12.md#december-detail-3).
 
-## 12 December 2026 — Quotient bounds for plateaued APN maps
+## 12 December 2026 — APN multiplicities
 
-[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+[Plateaued quotient bounds](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) leave Problem 8.2 open. [Dobbertin vertical counts](results/dobbertin-exclude-multiplicities/TRANSFER.md) are exact.
 
 ## 12 December 2026 — Dukes’s step-two inversion conjecture
 
