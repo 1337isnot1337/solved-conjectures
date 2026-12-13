@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Paired blue perturbations against arbitrary red for BEC
+
+[Written structural result](results/bec-matched-triangle-factors/PAIRED-BLUE-PERTURBATIONS.md); unrestricted BEC remains open.
+
 ## 13 December 2026 — Perturbed blue parts and balanced donors for BEC
 
 [Written structural result](results/bec-matched-triangle-factors/PERTURBED-BLUE-BALANCED-DONORS.md); unrestricted BEC remains open.

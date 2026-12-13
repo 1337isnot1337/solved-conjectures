@@ -3418,3 +3418,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Perturbed blue parts and balanced donors for BEC
 
 [Direct audit](../results/bec-matched-triangle-factors/AUDIT.md#perturbed-blue-parts-and-balanced-donors). Structural partial; repository checks do not constitute independent mathematical review.
+
+### Paired blue perturbations against arbitrary red for BEC
+
+[Direct audit](../results/bec-matched-triangle-factors/AUDIT.md#paired-blue-perturbations-against-arbitrary-red). Structural partial; repository checks do not constitute independent mathematical review.
