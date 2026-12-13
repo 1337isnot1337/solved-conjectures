@@ -422,3 +422,26 @@ For $(8,12)$ there are twenty-two rail vertices, so again at least seven direct 
 If rows zero through three were all used, row zero could not use column six, which conflicts with both choices in row one. Row zero at column zero forces row one at seven, then row two at four, which excludes both choices in row three. Thus this group contributes at most three. Rows six through eight cannot all be used: row six at ten excludes both choices in row seven, while row six at twelve forces row seven at nine, which excludes both choices in row eight. If row five is absent, rows four through eight therefore contribute at most three; if $(5,3)$ is used, row four is excluded, with the same bound. Finally $(5,11)$ excludes row six and leaves only $(7,9),(8,10)$ in rows seven and eight, which conflict. Thus at most six direct cross edges occur in total.
 
 It follows that at order twenty-six a matched through linkage must have same-color lengths $(8,8)$. Even this leaves only the three-direct-cross-edge case: there must be at least three cross edges by the off-rail incidence bound. To take four, the two early edges in the eight-plus-eight candidate list (see 06:38) must be $(2,4),(4,2)$. Among later candidates these leave only $(6,8),(7,7),(8,6)$, and the only compatible pair is $(6,8),(8,6)$. The unused sites in both rails would then be $\{0,1,3,5,7\}$. A bilateral vertex needs an odd difference of magnitude at most three and a sum in $\{5,7,13,15\}$; the only even unused site is zero, which permits no partner. The eight off-rail vertices would supply at most eight attachments instead of ten. With three direct cross edges, all twelve required attachments force precisely four bilateral vertices and four singles. The perfect matching pairs them across these types, and the remaining two off-rail edges then pair the four singles. This last configuration is not yet excluded. Self-audited, independently unreviewed, no resolution or priority claim.
+
+## Exact enumeration closes the last order-twenty-six configuration
+
+The [standalone verifier](verify_order26_core.py) exhausts the remaining configuration in the preceding section. This is a finite check inside the larger proof attempt, not a replacement of the conjecture by a numerical target. The enumeration includes a twelve-cycle attached to the core at its four ports; the rest of the ambient graph is not needed, since any 4- or 8-cycle in the modeled subgraph also occurs in the ambient graph.
+
+The coverage argument is as follows. Label the two eight-edge rails by indices zero through eight, with near ends of opposite colors. Up to reflection of the twelve-cycle, the four endpoints are attached at sites $2,11,10,3$ in the order $P_0,Q_0,P_8,Q_8$ (same-color through pairing). Choose three direct cross edges from the index-sum and offset list of the previous sections, rejecting coincident endpoints or pairs already forcing a 4- or 8-cycle. Choose four bilateral attachment pairs from the list with odd index difference of magnitude at most three and sum in $\{5,7,13,15\}$, with no rail endpoint reused between any of these attachments or the cross edges. Attach one single vertex to each of the four remaining rail sites. In the actual configuration those sites distinguish the singles, and the ordered bilateral attachment pairs distinguish the other four vertices; no extra labeling choices are needed. Enumerate all bijections matching bilaterals to singles and all three partitions of the four singles into two edges, retaining exactly the bipartite choices. These are all edges of the proposed local subgraph. The enumeration can include assignments forbidden by other constraints, which is harmless for exclusion.
+
+The direct run on homelab, using only the listed combinatorial constraints, returned:
+
+| Stage | Count |
+| --- | ---: |
+| Compatible direct cross-edge triples | 10 |
+| Bilateral allocations over those triples | 43 |
+| Bipartite completions with both matching types | 280 |
+| Completions containing a 4-cycle | 250 |
+| Remaining completions containing an 8-cycle | 30 |
+| Survivors | 0 |
+
+The primary detector traverses simple paths from their least-numbered vertex and checks closure. I cross-checked every verdict using a second detector that joins two same-length paths with the same endpoints and disjoint interiors. Reproduce from this directory with:
+
+    python3 verify_order26_core.py --cross-check
+
+No independently operated review is claimed. Consequently the long-distance core has at least twenty-eight vertices, and one original middle layer in a three-seam twelve-cycle has at least thirty-two. This is a lower bound within a conditional configuration. It does not exclude larger cores, force a three-seam cycle, or resolve the conjecture. Next: seek a structural obstruction shared by the two detectors' short cycles rather than relying on successively larger enumerations.
