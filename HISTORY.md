@@ -212,6 +212,10 @@ The [record](docs/history-2026-12-12.md) covers Malen’s sphere question, both 
 
 Citations now list GPT Astra first and Cinna Davis second.
 
+## 12 December 2026 — Even sets in Conway’s 99-graph problem
+
+A vertex set meeting every triangle evenly has [at most 56 points](results/conway-99-transport/binary-incidence/WEIGHT-60.md). The [computer-assisted argument](results/conway-99-transport/binary-incidence/SCREEN-60.md) rules out weight 60 without any symmetry assumption. It leaves open the existence of the graph and of nonempty even sets. Author checks only, without independent review or Lean verification.
+
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
 [Full entry](docs/history-2026-12-12.md#december-detail-4).
