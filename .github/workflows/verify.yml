@@ -15,6 +15,8 @@ on:
       # The strategy checker reads the written proof.
       - 'results/fiscus-grid-game/PROOF.md'
       - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
+      - 'lean/Conjectures/Ruzsa*.lean'
+      - 'docs/verification/ruzsa-uniform-20261213/receipt.json'
       - 'scripts/check_rainbow_star.py'
       - '.github/workflows/verify.yml'
   pull_request:
@@ -109,6 +111,10 @@ jobs:
         run: python3 results/erdos-1032-order/verify.py
       - name: Check the Tyomkyn-Uzzell cover estimates and twin-free graphs
         run: python3 results/tyomkyn-uzzell-twins/check_twins.py
+      - name: Install Boost headers for the Erdős–Tuza verifier
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libboost-dev
       - name: Check the Erdős–Tuza rainbow disjoint-triangles proof
         run: |
           d=results/erdos-tuza-rainbow-triangles
@@ -227,8 +233,16 @@ jobs:
           python3 results/ulam-multiple-decompositions/five_order.py cvc5
           python3 results/ulam-multiple-decompositions/six_order.py z3
           python3 results/ulam-multiple-decompositions/six_order.py cvc5
-      - name: Check the symmetric coloring and uniform progression constructions
+      - name: Check the Ruzsa proof source digests and original finite examples
         run: |
+          python3 -I -B - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          receipt = json.loads(Path("docs/verification/ruzsa-uniform-20261213/receipt.json").read_text())
+          assert receipt["root"] == "Conjectures.RuzsaUniform" and receipt["status"] == "PASS"
+          for path, digest in receipt["source_sha256"].items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest() == digest, path
+          PY
           python3 -I -B results/ruzsa-uniform-progressions/check.py
           python3 -I -B results/ruzsa-uniform-progressions/verify.py
       - name: Check the bounded-codegree packing estimates and switches
