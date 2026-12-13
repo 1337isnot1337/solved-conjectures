@@ -501,6 +501,17 @@ For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three
 
 Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
 
+## Erdős’s jump problem for triples
+
+Read the [uniform separation proof](../results/erdos-1075-triples/PROOF.md) and [audit](../results/erdos-1075-triples/REVIEW.md). The checks cover the link restrictions, pair and triple completions, rational certificates in the two-row case and the masks used in the limit argument. The general question at $`2/9`$ remains open.
+
+```sh
+python3 -I -B results/erdos-1075-triples/three_check.py
+python3 -I -B results/erdos-1075-triples/check.py
+python3 -I -B results/erdos-1075-triples/two.py
+python3 -I -B results/erdos-1075-triples/diffuse.py
+```
+
 ## Erdős’s jump conjecture for 4-graphs
 
 Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source comparison and self-audit](../results/erdos-1075-uniformity-four/REVIEW.md). Run `python3 results/erdos-1075-uniformity-four/four_check.py` for the rational margins and finite edge tests, and `python3 results/erdos-1075-uniformity-four/bernstein.py` for a second proof of the last scalar inequality by nonnegative coefficients. Both use only the standard library. Neither checks the entire argument.
@@ -978,6 +989,10 @@ Run the following from the repository root with assertions enabled.
 
 `python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py` enumerates 26,880 ordered samples in 105 endpoint examples and checks 243 upper sieve and Fourier matrix examples. The [proof audit](../results/erdos-854-primorial-gaps/audit.md) covers the analytic steps and the exceptional set. These finite tests cannot certify the asymptotic estimates.
 
+## Lehmer and Lehmer’s problem on consecutive power residues
+
+Run `python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py` to enumerate the finite extension tests and compare multiplicative prime labels with direct powering. The [author's checks](../results/erdos-436-power-residue-triples/dec-review.md) give the counts, analytic argument checks and limitations. The asymptotic theorems are written proofs.
+
 ## Erdős–Purdy equal-volume simplices
 
 Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. The [exact checks](../results/erdos-purdy-simplex-volumes/REVIEW.md) cover two conic products and the endpoint inequalities in the induction. The geometric classification and counting arguments are [written proofs](../results/erdos-purdy-simplex-volumes/) with no Lean formalization or independent review.
@@ -987,6 +1002,10 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 ## Turán density on one more vertex than the uniformity
 
 Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
+
+## Erdős’s problem on perfect difference sets
+
+Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
 
 ## Erdős’s minimum overlap problem
 
@@ -1010,6 +1029,10 @@ Run `python3 -I -O -B results/erdos-1206-sidon-cubes/check.py` to compare two ex
 ## Erdős’s distinct products problem at even orders
 
 Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
+
+## Erdős’s subset-sum cardinality problem
+
+Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
@@ -1156,6 +1179,10 @@ Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed 
 ## Erdős–Hajnal local triangles and global cliques
 
 Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-local-triangle/TWO-THRESHOLDS.md) with the [weighted degree proof](../results/erdos-813-local-triangle/WEIGHTED.md). Run `python3 results/erdos-813-local-triangle/check_two_thresholds.py` with assertions enabled. This checks the seven-vertex reduction, the counting estimates on finite examples and the exponent arithmetic. The [author checks](../results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) give the limits of this evidence. The asymptotic bound is a written partial theorem with no independent review or Lean formalization.
+## Mubayi’s non-jump interval question
+
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

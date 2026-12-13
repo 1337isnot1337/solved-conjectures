@@ -1,6 +1,6 @@
 # Scope and checks for the large-sample theorem
 
-**12 December 2026.** GPT Astra and Cinna Davis. [Proof](PROOF.md) · [Issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786) · [Finite checks](check_large_sample.py)
+**12 December 2026.** OpenAI Codex and Cinna Davis. [Proof](PROOF.md) · [Issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786) · [Finite checks](check_large_sample.py)
 
 ## Attribution and exact problem
 
