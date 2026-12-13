@@ -118,3 +118,27 @@ Suppose there are exactly twenty vertices, so four exterior vertices of each col
 - **Both colors have a double.** The possibilities for each exterior color are four attachment edges (one double, two singles, one zero), or five (one double, three singles and no zero). For counts five and five, each double must be the sole exterior port of its color, since there is no zero on the opposite side. The six remaining vertices are cubic singles of degree two in the graph on singles, impossible. For counts five and four, the double on the four side must be the sole exterior port of that side, since the five side has no zero. The two singles on the four side are therefore cubic and can only send their four remaining edges to the three singles on the five side. Five singles cannot span four edges. Finally, for counts four and four, all exterior vertices are cubic. Each double must attach to the unique opposite zero, and the zeros must be adjacent: otherwise each zero already adjacent to a double would need two more attached neighbors. Each zero consequently meets precisely one of the two opposite singles, in addition to the opposite double and zero. The four singles need three edges among themselves (their outside degree sum is eight, of which two edges go to zeros). This exceeds the two-edge bound on four singles.
 
 Therefore the order is at least twenty-two, and the first surviving exchange cannot occur in a four-port layer on at most twenty vertices. This closes only the twenty-vertex equality case; it does not force a small layer, or rule out the twelve-cycle in general. Next: apply the same exterior restrictions to the six possible attachment counts in larger layers, or exploit whether a mixed-seam exchange cycle meets any of the ports. Self-audited, independently unreviewed, no resolution or priority claim.
+
+## A counting inequality for the exterior of a twelve-cycle
+
+Keep the notation of the last checkpoint. Write $q$ for the number of exterior vertices in each color, $k$ for the total number of zeros, $s$ for the number of singles, $d$ for the number of doubles, and $T$ for the number of triples. Write $p_Z,p_S,p_D$ for the exterior degree-two ports of the first three types. A triple is necessarily cubic. We have $d\le2$, $T\le1$, and $d=0$ if $T=1$. Then
+
+$$
+2\lceil s/3\rceil+p_Z\le 2q-8+k+2T,\qquad
+s=2q-k-d-T.
+$$
+
+Indeed, the attachment count is $2q-k+d+2T$. The two colors of $C$ each supply six attachments less their ports on $C$, so the total number of exterior ports is that attachment count minus eight. Outside $C$ a single needs two remaining incidences, less one if it is a port. These incidences go only to singles or zeros. The edges among singles supply at most $2(s-\lceil s/3\rceil)$ incidences, and the zeros have at most $2k$ attached neighbors in total. Of that latter budget, exactly $d-p_D$ incidences are occupied by the doubles, which can only have a zero as an exterior neighbor. Thus
+
+$$
+2s-p_S\le 2(s-\lceil s/3\rceil)+2k-d+p_D.
+$$
+
+Substituting the exterior port count gives the claim. Independently the zeros need at least $\lceil(k-p_Z)/2\rceil$ edges among themselves, since their total degree burden is $3k-p_Z$ and at most $2k$ incidences go to attached vertices. These are necessary conditions, not realizability criteria.
+
+For an order-twenty-two layer, take $q=5$. The displayed inequality excludes $k\le1$: without triples there are at least seven singles and the right side is at most three; with a triple there are at least eight singles and the right side is at most five. If $k=2$, there are only these two **necessary** patterns:
+
+- **Two doubles and no triple.** Without a triple the right side is four, so $s\le6$ and both doubles are required, with $p_Z=0$. The two cubic zeros must be adjacent and hence one lies in each color. There are three singles of each color, and equality in the edge bound forces exactly four edges among the six singles. They form two three-vertex paths, one with its center in each color. The two exterior ports are one per color. If one is a single rather than a double, it cannot be adjacent to the opposite zero: it would then have degree zero among the singles, contrary to the two-path decomposition.
+- **One triple and no doubles.** There are seven singles and again $p_Z=0$ by equality. The two cubic zeros must be adjacent. Thus the triple's color has one triple, three singles and one zero; the other has four singles and one zero. The four edges among the seven singles make three paths with orders either $3,3,1$ or $3,2,2$. The two exterior ports lie in the color opposite the triple, and are singles.
+
+The count leaves the larger-$k$ patterns and does not certify that either equality pattern embeds with the required cycle-site labels. Next: exploit the site residues and length-five ears in these equality patterns. Self-audited, independently unreviewed, no resolution or priority claim.
