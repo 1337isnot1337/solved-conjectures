@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Erdős–Gyárfás four-edge conformal crossing
+
+Added an unranked [four-edge conformal crossing criterion](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), including an example that separates conformal and unrestricted crossing lengths. [Scope and replay](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md).
+
 ## 13 December 2026 — Exact BEC for mixed-axis grids and recognizable near-cliques
 
 [Mixed-axis capacity](results/bec-matched-triangle-factors/MIXED-AXIS-GRID-CAPACITY.md) combines clipped orientation quotas with a forced-pair swap test. [Neighborhood recognition](results/bec-matched-triangle-factors/NEAR-CLIQUE-RECOGNITION.md) derives cap-sized sparse-interface parts directly from local missing-pair bounds. Direct written self-audit only; unrestricted BEC remains open.
