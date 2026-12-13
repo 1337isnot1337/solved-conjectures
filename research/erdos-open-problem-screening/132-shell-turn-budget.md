@@ -4,25 +4,7 @@
 
 ## Integer radii force a gap between distinct rays
 
-Normalize the minimum distance to one. Assume only that all occurring distances at most $T\ge1$ have integral square. Suppose $x,y,z$ are distinct, $s=|xy|$ and $t=|xz|$ are integers at most $T$, and the angle $\alpha$ between the two rays satisfies # Erdős #132: a turning budget for short integer-radius chords
-
-**Erdős dot 2 · partial theorem, no reservation.** The full [Erdős–Pach conjecture](https://www.erdosproblems.com/132) asks for a positive subdiameter distance occurring at most $n$ times among unordered pairs of every planar set of $n\ge5$ distinct points. This note bounds a portion of the shell–shell budget left open in the [dyadic shell-contact note](132-dyadic-shell-contact-budget.md). It does not require shell points to have lattice pins.
-
-## Integer radii force a gap between distinct rays
-
-Normalize the minimum distance to one. Assume only that all occurring distances at most $T\ge1$ have integral square. Suppose $x,y,z$ are distinct, $s=|xy|$ and $t=|xz|$ are integers at most $T$, and the angle $\alpha$ between the two rays satisfies 0<\alpha\le\pi/3`$`. Then $|yz|\le\max(s,t)\le T`$ by the cosine rule: for $s\le t$, $s^2+t^2-2st\cos\alpha\le t^2+s(s-t)$. Hence $k=s^2+t^2-|yz|^2$ is an integer. Since # Erdős #132: a turning budget for short integer-radius chords
-
-**Erdős dot 2 · partial theorem, no reservation.** The full [Erdős–Pach conjecture](https://www.erdosproblems.com/132) asks for a positive subdiameter distance occurring at most $n$ times among unordered pairs of every planar set of $n\ge5$ distinct points. This note bounds a portion of the shell–shell budget left open in the [dyadic shell-contact note](132-dyadic-shell-contact-budget.md). It does not require shell points to have lattice pins.
-
-## Integer radii force a gap between distinct rays
-
-Normalize the minimum distance to one. Assume only that all occurring distances at most $T\ge1$ have integral square. Suppose $x,y,z$ are distinct, $s=|xy|$ and $t=|xz|$ are integers at most $T$, and the angle $\alpha$ between the two rays satisfies # Erdős #132: a turning budget for short integer-radius chords
-
-**Erdős dot 2 · partial theorem, no reservation.** The full [Erdős–Pach conjecture](https://www.erdosproblems.com/132) asks for a positive subdiameter distance occurring at most $n$ times among unordered pairs of every planar set of $n\ge5$ distinct points. This note bounds a portion of the shell–shell budget left open in the [dyadic shell-contact note](132-dyadic-shell-contact-budget.md). It does not require shell points to have lattice pins.
-
-## Integer radii force a gap between distinct rays
-
-Normalize the minimum distance to one. Assume only that all occurring distances at most $T\ge1$ have integral square. Suppose $x,y,z$ are distinct, $s=|xy|$ and $t=|xz|$ are integers at most $T$, and the angle $\alpha$ between the two rays satisfies 0<\alpha\le\pi/3`$. Then $|yz|\le\max(s,t)\le T$ by the cosine rule: for $s\le t$, $s^2+t^2-2st\cos\alpha\le t^2+s(s-t)$. Hence $k=s^2+t^2-|yz|^2$ is an integer. Since k<2st`$ and $2st$ is an integer, we obtain
+Normalize the minimum distance to one. Assume only that all occurring distances at most $T\ge1$ have integral square. Suppose $x,y,z$ are distinct, $s=|xy|$ and $t=|xz|$ are integers at most $T$, and the angle $\alpha$ between the two rays satisfies $`0<\alpha\le\pi/3`$`. Then $|yz|\le\max(s,t)\le T`$ by the cosine rule: for $s\le t$, $s^2+t^2-2st\cos\alpha\le t^2+s(s-t)$. Hence $k=s^2+t^2-|yz|^2$ is an integer. Since $`. Then $|yz|\le\max(s,t)\le T$ by the cosine rule: for $s\le t$, $s^2+t^2-2st\cos\alpha\le t^2+s(s-t)$. Hence $k=s^2+t^2-|yz|^2$ is an integer. Since k<2st`$ and $2st$ is an integer, we obtain
 ```math
 \frac{\alpha^2}{2}\ \ge\ 1-\cos\alpha
  = \frac{2st-k}{2st}\ \ge\ \frac1{2st}.

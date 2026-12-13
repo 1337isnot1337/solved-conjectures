@@ -2,23 +2,7 @@
 
 **Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
 
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. There is a sufficiently small # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. \lambda>0`$ such that for any fixed bounds # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. b,b'\ge0`$ there is an # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. \varepsilon>0`$ with the following property for all sufficiently large caps # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. A,B`$. Let $`H,F`$ have order $`n\ge AB-1`$ and maximum degrees at most $`A-1,B-1`$, respectively. Suppose:
+Fix $`0<c\le1`$ and an integer $`u\ge1`$. There is a sufficiently small $`\lambda>0`$ such that for any fixed bounds $`b,b'\ge0`$ there is an $`\varepsilon>0`$ with the following property for all sufficiently large caps $`A,B`$. Let $`H,F`$ have order $`n\ge AB-1`$ and maximum degrees at most $`A-1,B-1`$, respectively. Suppose:
 - The source $`H`$ has $`P=B+p`$ parts of orders $`m_i\in[cA,A]`$. Each vertex has at most $`\varepsilon A`$ neighbors outside its part. There is no balance condition and no upper bound on $`P/B`$.
 - The target $`F`$ has an ordered partition into $`Q`$ parts of orders $`B+t_j`$ with $`0\le t_j\le u`$. Each vertex has at most $`\lambda B+b'`$ neighbors in earlier parts and at most $`b`$ neighbors in later parts.
 - Either $`p=0`$ or $`p\ge\lceil4u/c\rceil`$.
