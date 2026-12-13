@@ -149,3 +149,19 @@ for a,b in combinations(range(4),2):
 assert (len(bip),*[len(group) for group in families],len(bip_covers)) == (91,4,6,12,22)
 assert bip_covers == set.union(*families)
 print(len(bip), "bipartite masks;", len(bip_covers), "four-mask covers (4 + 6 + 12)")
+
+# Remove masks requiring a direct terminal edge. A length-two signature here
+# means a single same-color path, not two separate paths.
+no_edge = sorted(bip - {coverage[(((c,4),),1)] for c in range(4)})
+distance_two = {coverage[(((a,b),),2)] for a,b in combinations(range(4),2)}
+assert all({sig for sig in masks[m] if admissible(*sig)} ==
+           {sig for sig in masks[m] if admissible(*sig) and len(sig[0]) == 1 and sig[1] == 2}
+           for m in distance_two)
+counts = defaultdict(int)
+for a,b,c,d,e in combinations(no_edge,5):
+    group = (a,b,c,d,e)
+    if a | b | c | d | e == full:
+        counts[bool(distance_two.intersection(group))] += 1
+assert (len(no_edge), counts[True], counts[False]) == (87,189,62)
+print("No terminal edges:", sum(counts.values()), "five-mask covers;",
+      counts[False], "without a length-two terminal path")
