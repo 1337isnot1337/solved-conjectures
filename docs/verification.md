@@ -3442,3 +3442,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing typed clique crossing repairs
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#typed-clique-crossing-repairs). A joint flow selects all typed crossing repairs and the extra crossing-colour matching. The exact conclusion preserves the stated palette roles; it does not claim an unconstrained large-degree result.
+
+### Behzad–Vizing fixed-palette clique attachments
+
+[Root-edge audit](../results/behzad-vizing-total-coloring/AUDIT.md#root-edge-clique-attachments), [successive clique audit](../results/behzad-vizing-total-coloring/AUDIT.md#successive-edge-attached-clique-palettes), and [coset-port audit](../results/behzad-vizing-total-coloring/AUDIT.md#coset-port-type-1-theorem). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
