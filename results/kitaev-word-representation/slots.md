@@ -2,7 +2,7 @@
 
 **Theorem.** Every three-colorable finite simple graph on $`n\ge4`$ vertices has a representing word using each letter exactly $`\lfloor n/2\rfloor`$ times.
 
-This proves the [half-order conjecture](README.md) throughout a class containing the sharp examples at all odd orders. The graph obtained by adjoining a universal vertex to the crown on $`2m`$ vertices is three-colorable and needs $`m`$ copies for $`m\ge2`$. The unrestricted question stays open.
+This proves the [half-order conjecture](README.md) throughout a class containing the sharp examples at all odd orders. The graph obtained by adjoining a universal vertex to the crown on $`2m`$ vertices is three-colorable and needs $`m`$ copies for $`m\ge2`$. The [subsequent argument](sharp.md) proves the bound at every order from four on.
 
 The key is to put the three color classes in cyclic order. A letter can move into the next class and pass all its nonneighbors there. The difficulty is that two consecutive moves may demand the same comparison in opposite directions. We use three matchings to fit the moves together. When too many cycles are forced, we replace the moves between two colors by a smaller family built from a vertex cover.
 
