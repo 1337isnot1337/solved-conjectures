@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing with dense islands and an expanding core
+
+[Written theorem](results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md): reserve arbitrary small internally dense parts with equitable colors, then pack the expanding core within its product margin. The optional many-island transfer requires simultaneous equitable frugality. No independent review or Lean.
+
 ## 13 December 2026 — Exact BEC packing across sparse interfaces of expanding blocks
 
 [Written theorem](results/bec-matched-triangle-factors/EXPANDING-BLOCKS-SPARSE-INTERFACES.md): a sparse placement-board transfer handles arbitrary low-degree connections between locally expanding blocks. Unrestricted BEC remains open; no independent review or Lean.
