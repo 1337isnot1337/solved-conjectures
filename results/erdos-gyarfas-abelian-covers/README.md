@@ -8,6 +8,8 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
+The [four-destination exterior exchange](FOUR-DESTINATION-EXCHANGES.md) is a separate unranked partial theorem for alternating paths around conformal cores with arbitrary arm lengths. [Audit and replay](FOUR-DESTINATION-EXCHANGES-AUDIT.md). It has no independent review or Lean formalization.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its

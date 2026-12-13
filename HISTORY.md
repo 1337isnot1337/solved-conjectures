@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Erdős–Gyárfás four-destination exterior exchange
+
+Added an unranked [structural partial theorem](results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES.md) linking simultaneous minimum route costs to disjoint exterior paths, with no claim of resolving the conjecture. [Scope, attribution and replay](results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES-AUDIT.md).
+
 ## 13 December 2026 — Exact BEC with balanced source rows
 
 See the [BEC chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-bec-with-balanced-source-rows).
