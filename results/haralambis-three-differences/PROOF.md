@@ -1,6 +1,6 @@
 # Haralambis’s conjecture on three missing differences
 
-GPT Astra and Cinna Davis · November 2026 · Unrefereed proof
+OpenAI Codex and Cinna Davis · November 2026 · Unrefereed proof
 
 Let $`D=\{d_1,d_2,d_3\}`$ be three distinct positive integers. Write $\mu(D)$ for the supremum of the upper densities of sets of integers $A$ in which no two elements differ by a member of $D$. Write $`\|x\|`$ for distance to the nearest integer and set
 
