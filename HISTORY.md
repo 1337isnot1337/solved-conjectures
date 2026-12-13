@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Cap-ratio-free half-cap packing with moderate vertices
+
+See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for cap-ratio-free batch pin balancing.
+
 ## 13 December 2026 — Sublinear moderate populations in exact BEC packing
 
 See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for the cap-scale asymmetric theorem and the two-sided tradeoff.

@@ -119,3 +119,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Sublinear moderate vertex counts
 
 [Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. [Research chronology](RESEARCH-CHRONOLOGY.md) keeps the detailed historical entries.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+[Batch pin balancing](HALF-CAP-UNBALANCED-MODERATE.md) drops cap comparability in the half-cap/moderate hybrid, with a moderate population scaling as the sum of the two caps. Direct written self-audit only. The unrestricted conjecture remains open.
