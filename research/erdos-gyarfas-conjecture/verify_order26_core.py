@@ -78,3 +78,40 @@ print(sorted(counts.items()))
 assert counts == Counter({'rung triples':10,'bilateral allocations':43,
                           'bipartite completions':280,'hit 4':250,'hit 8':30})
 
+
+def bridge_hits(rs,bs,slots,perm):
+    # A bridge is (P index, Q index, length, internal component).
+    # Rungs have no internal vertices, hence component None.
+    bridges=[(i,j,1,None) for i,j in rs]
+    for k,(i,j) in enumerate(bs):
+        bridges.append((i,j,2,k))
+        x=slots[perm[k]]
+        bridges.append((x,j,3,k) if x<9 else (i,x-9,3,k))
+    hits=set()
+    for (i,j,a,k),(u,v,b,h) in combinations(bridges,2):
+        if i==u or j==v or (k is not None and k==h):
+            continue
+        d=max(abs((i+j)-(u+v)),abs((i-j)-(u-v)))
+        if a+b+d in (4,8):
+            hits.add(tuple(sorted((a,b))))
+    return hits
+
+bridge_counts=Counter()
+bridge_assignments=0
+for rs in combinations(rungs,3):
+    if not separate(rs) or any(abs(i-k)+abs(j-l) in (2,6) for (i,j),(k,l) in combinations(rs,2)):
+        continue
+    for bs in combinations([b for b in bilat if separate([b,*rs])],4):
+        if not separate(bs):
+            continue
+        slots=sorted(set(range(18))-{f(i) for (i,j) in (*rs,*bs) for f,i in ((P,i),(Q,j))})
+        colors=[((i if i<9 else (i-9)+1)%2) for i in range(18)]
+        for perm in permutations(range(4)):
+            if any(colors[i]==colors[slots[perm[k]]] for k,(i,j) in enumerate(bs)):
+                continue
+            bridge_assignments+=1
+            hits=bridge_hits(rs,bs,slots,perm)
+            assert hits, (rs,bs,slots,perm)
+            bridge_counts.update(hits)
+assert bridge_assignments==140
+print("Two-bridge certificate:", bridge_assignments, sorted(bridge_counts.items()))
