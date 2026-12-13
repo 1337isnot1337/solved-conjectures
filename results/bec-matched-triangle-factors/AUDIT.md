@@ -128,3 +128,11 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Sublinear moderate vertex counts
 
 [Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. Audited satellite losses, the fixed and multiplicative flow margins, the unequal-cap offsets, and the special-cell cuts for both order regimes. Both are exact structured packing theorems, not unrestricted BEC; direct written self-audit only.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadic load bounds, the injection local lemma with growing carrier loads, and the deletion cuts at and above the exact product. Scope: strict half-cap neighborhood defect on one side; a fixed linear neighborhood-defect envelope and sufficiently many moderate vertices on the other. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7675836790). No independent mathematical review, Lean formalization, priority claim or unrestricted resolution.
+
+## Balanced source rows
+
+[Written proof](BALANCED-SOURCE-ROWS.md). Checked same-batch special labels, row-demand balancing, the no-exclusion endpoint and the surplus-source cut identity. A finite check of the concavity inequality covered 4,998 sorted degree profiles up to nine rows and five columns (38,604 cuts); it is not a test of the full packing theorem. No independent mathematical review, Lean formalization, priority claim or unrestricted BEC resolution.
