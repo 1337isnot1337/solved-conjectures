@@ -46,3 +46,7 @@ reproduction, strict sources, a 304-theorem standard-axiom audit, and
 independent pinned-kernel replay.
 [Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).
+
+## Written strip supplement
+
+[Sufficiently tall two-permutation strips](TWO-PERMUTATION-STRIP-CYCLES.md) contain a power-of-two cycle, even when the two seam matchings vary arbitrarily. This is a separate unranked written partial with [author audit and exact witness replay](TWO-PERMUTATION-STRIP-AUDIT.md), not part of the Lean result.
