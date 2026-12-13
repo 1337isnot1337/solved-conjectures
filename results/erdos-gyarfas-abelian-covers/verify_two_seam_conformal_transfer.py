@@ -99,3 +99,12 @@ for u,v,swap in product(examples,examples,range(2)):
         assert expected==actual,(u,v,swap,left,expected,actual)
 print("64 oriented boundary-deletion comparisons passed.")
 
+
+# A power-of-two cycle survives deletion of the distinguished endpoints.
+cycle = (1,8,5,12,2,10,3,11)
+assert len(set(cycle)) == 8 and not {0,7}.intersection(cycle)
+for i,u in enumerate(cycle):
+    v=cycle[(i+1)%8]
+    l,r=min(u,v),max(u,v)-7
+    assert 0 <= l < 7 and 0 <= r < 7 and (r-l)%7 in (0,1,3)
+print("Explicit 8-cycle avoids both cap vertices:",cycle)
