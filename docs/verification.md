@@ -1066,6 +1066,10 @@ Run `python3 results/erdos-1192-quadratic-energy/check_signed.py` to compare quo
 
 Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare six moment counts with split-form enumeration, exhaust signed affine frames in a small plane, and check the average energy of a family of cubic graphs. These are checks of the [partial theorem](../results/erdos-1192-quadratic-energy/PROOF.md). They do not test eventual coverage.
 
+## Szymanski’s hypercube routing conjecture
+
+Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md).
+
 ## Induced cycles with short factors
 
 Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run

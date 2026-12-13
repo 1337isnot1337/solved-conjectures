@@ -336,6 +336,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 [Two partial theorems for Erdős 104](results/erdos-104-unit-circles/) give subquadratic bounds when all three sites or just two sites lie on prescribed bounded-degree curves. The unrestricted conjecture remains open. [Review record](results/erdos-104-unit-circles/REVIEW.md)
 
+## 11 December 2026 — Szymanski’s hypercube routing conjecture
+
+A [random packing of paths](results/szymanski-almost-all/) serves a $`1-o(1)`$ fraction of the weight for any permutation of the bidirected cube. Routing every request remains open. The written proof has finite checks and no independent review or Lean verification.
+
 ## 11 December 2026 — Universal Gaussian minima on primal type A
 
 A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
