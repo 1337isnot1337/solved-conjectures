@@ -42,6 +42,8 @@ The [mixed-interface theorem](PREBOOKED-MIXED-INTERFACES.md) handles both growin
 
 The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the uniform dense quotient cap, replacing it with reciprocal, slotwise, and filler budgets.
 
+[Aggregate row pruning](PREBOOKED-AGGREGATE-PRUNING.md) sums the dense conflict loads before charging filler capacity. [Layout-sensitive pruning](PREBOOKED-LAYOUT-PRUNING.md) instead concentrates the actual aggregate load over layouts, certifying examples with growing interface and quotient degrees at the exact threshold. Both retain the booked smooth-core model.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.

@@ -57,6 +57,11 @@ The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked 
 
 The [weighted dense-interface proof](PREBOOKED-WEIGHTED-DENSE.md) was directly checked for nonuniform event counts, optimized local pruning budgets, and the growing dense-quotient equality example. No independent review.
 
+## Layout-sensitive filler charges
+
+The [aggregate proof](PREBOOKED-AGGREGATE-PRUNING.md) replaces separate interface allowances by one row load, and the [layout-sensitive proof](PREBOOKED-LAYOUT-PRUNING.md) uses the same conditioned pool layout for two distinct simultaneous tests. The direct audit checks full-pool versus exact-filler denominators, the conditional product moment, rounded capacity, and strict separation at the exact degree product. See the pinned [aggregate research proof](https://github.com/1337isnot1337/solved-conjectures/blob/71503ca8ec7ae3d74111612ce31c77ba6872d54a/research/bec-aggregate-dense-row-pruning.md) and [layout-sensitive research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4a936148e00646416a2d0963c81a3615fff46931/research/bec-layout-sensitive-interface-pruning.md) for provenance. Unrestricted BEC remains open. No independent review, Lean certification, external refereeing, or priority claim.
+
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
