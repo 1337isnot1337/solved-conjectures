@@ -2,7 +2,7 @@
 
 ## 13 December 2026 — Erdős–Gyárfás short-ear cycle intervals
 
-Added the unranked [saturated-arm theorem](results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md) and its [defect-charged extension](results/erdos-gyarfas-abelian-covers/NEAR-SATURATED-ARM-DEFECT-INTERVALS.md). Both are conditional structural results; the conjecture remains open. [Proof audit and replays](results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md).
+Added the unranked [saturated-arm theorem](results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), [defect-charged extension](results/erdos-gyarfas-abelian-covers/NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) and [exterior-return interval](results/erdos-gyarfas-abelian-covers/EXTERIOR-RETURN-CYCLE-INTERVALS.md). The conjecture remains open.
 
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 

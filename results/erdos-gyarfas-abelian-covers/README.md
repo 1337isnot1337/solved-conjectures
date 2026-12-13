@@ -12,6 +12,8 @@ The [saturated-arm interval theorem](SATURATED-ARM-CYCLE-INTERVALS.md) is a sepa
 
 The [defect-charged extension](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) allows nonsaturated arms. In a uniform odd core of length w≥17, at least two arms must each miss more than the integer part of (w−17)/8 short ears from saturation if the graph has no dyadic cycle. This is conditional, unranked, and not independently reviewed.
 
+The [exterior-return interval](EXTERIOR-RETURN-CYCLE-INTERVALS.md) accounts for matching-block overlaps with a fixed return path and bounds two-edge return gaps. This is an unranked result without independent review.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
