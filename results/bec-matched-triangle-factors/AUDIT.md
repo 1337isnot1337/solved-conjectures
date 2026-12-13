@@ -96,3 +96,7 @@ The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/7
 ## Exact-threshold initial candidacy
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/29ed8ea6a8f95f14b45b0e4a29e5bf3117c0f8b3/research/bec-initial-candidacy-density.md) uses Kim–Liu's candidacy definition and clearly separates their existing first-round lemma from the new one-board estimate. Checked the threshold accounting, finite-population coupling, two-sided probability and local-edit bound. No all-bijections estimate, unrestricted BEC resolution, independent review or Lean.
+
+## Compatible-pair overlap reserve
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/0c2ec7846ecf626b3cc96153fe99e2e4d25abd04/research/bec-compatible-pair-overlap-reserve.md) checks the conditional two-placement exposure, the two mark thresholds, the exclusion of both tested endpoints from the fixed matching, and disjoint counting of exactly-two-hit events. The aggregate reserve is compatible with Kim–Liu's published first-round matrix controls. No statement of uniform row or cut gains, general packing, independent review or Lean.

@@ -111,3 +111,4 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 ## Initial candidacy beyond the clustered model
 
 - [Candidacy density and local edit stability](INITIAL-CANDIDACY-DENSITY.md): the estimate holds for one tentative bijection of arbitrary graphs under the stated logarithmic-degree condition. It does not show that a packing exists.
+- [Compatible-pair overlap reserve](COMPATIBLE-PAIR-OVERLAP-RESERVE.md): establishes an aggregate saving from nonconflicting neighbor pairs after clean fixing, jointly with published first-round concentration estimates.

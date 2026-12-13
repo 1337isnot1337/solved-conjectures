@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Compatible-pair overlap reserve at exact BEC equality
+
+[Written partial estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md): the first clean fixing round saves a quadratic-scale number of repeated prohibitions when the compatible wedge mass is macroscopic. The estimate is aggregate, not pointwise. No independent review or Lean.
+
 ## 13 December 2026 — Initial candidacy density at exact BEC equality
 
 [Written partial estimate](results/bec-matched-triangle-factors/INITIAL-CANDIDACY-DENSITY.md): both sides of a single randomized initial candidate board retain a constant fraction of candidates in the stated degree range. The estimate is locally stable but is not an all-bijections result. No independent review or Lean; unrestricted BEC remains open.
