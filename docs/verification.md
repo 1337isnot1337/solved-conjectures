@@ -3466,3 +3466,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Meyniel’s conjecture: capacitated staging
+
+[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
