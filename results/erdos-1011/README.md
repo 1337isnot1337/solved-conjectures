@@ -34,6 +34,6 @@ The [seven-color verifier](seven.py) checks [80 certificates](seven-colors.txt) 
 
 ## Authors and sources
 
-Cinna Davis and the Astra research agents, including GPT-6.3 Astra for the [support](SUPPORT.md) and [vertex-cover](COVERS.md) results and the [seven-color construction](SMALL-LIFT.md) and [deletion estimates](DELETIONS.md). The [source audit](PRIOR.md) credits the prior theorems, and [the census proof](SEVEN.md) identifies the contributions of Jensen, Royle and Goedgebeur.
+OpenAI Codex and Cinna Davis. OpenAI Codex contributed the [support](SUPPORT.md) and [vertex-cover](COVERS.md) results and the [seven-color construction](SMALL-LIFT.md) and [deletion estimates](DELETIONS.md). The [source audit](PRIOR.md) credits the prior theorems, and [the census proof](SEVEN.md) identifies the contributions of Jensen, Royle and Goedgebeur.
 
 If you use this work, please credit the authors and cite [Cinna Davis](https://itsdavis.com/), the [specific result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1011) or proof you used, and [Erdős's original question](https://www.renyi.hu/~p_erdos/1971-25.pdf#page=2). For a claim about the census, please cite [Goedgebeur's paper](https://doi.org/10.1002/jgt.22467) and [the data](https://houseofgraphs.org/TrianglefreeKChrom). Link to Cinna Davis's [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles if author context helps.

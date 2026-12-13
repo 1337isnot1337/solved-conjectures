@@ -43,4 +43,4 @@ The question is [Sárközy, Problem 1.3](https://real.mtak.hu/162638/1/98.pdf#pa
 
 The matching formulation removes all compatibility conditions between the three pairs of each block. The completion step needs only a linear bound on the total number of matchings, even along a subsequence. The stronger condition of induced matchings would rule out all cross edges of that color and would allow a direct application of the Ruzsa–Szemerédi theorem. The distinction matters here.
 
-Written reduction, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). Cinna Davis and GPT-6.3 Astra. No Lean verification or independent review claimed.
+Written reduction, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). OpenAI Codex and Cinna Davis. No Lean verification or independent review claimed.

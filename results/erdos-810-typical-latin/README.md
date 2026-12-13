@@ -33,7 +33,7 @@ in $`F`$. Variables may coincide. If this maximum is $`P_n`$, then $`R(L)=\Theta
 
 [Burr, Erdős, Graham and Sós, pp. 273 and 277](https://users.renyi.hu/~p_erdos/1989-10.pdf#page=11) ask whether some fixed positive edge density is possible for **every sufficiently large** graph order, with at most as many colors as vertices and every four-cycle rainbow. See [Erdős 810](https://www.erdosproblems.com/810). A Latin square colors a complete bipartite graph, with the entries as colors. The results above leave the possibility of exceptional colorings. They give neither a full answer to Erdős 810 nor a resolution of the linear Brown–Erdős–Sós $`(7,4)`$ problem.
 
-Written by Cinna Davis and GPT-6.3 Astra, December 2026. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/879).
+Written by OpenAI Codex and Cinna Davis, December 2026. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/879).
 
 <details>
 <summary>Citation</summary>

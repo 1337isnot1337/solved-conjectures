@@ -187,6 +187,6 @@ quadratics with rational arithmetic. This completes (4) and hence (1).
 
 The result is local to one clique of the unbounded profile program.
 See [four covers](FOUR-GRAM.md) and [five covers](FIVE.md) for
-applications accounting for overlap. Written work by Cinna Davis and GPT-6.3 Astra on
+applications accounting for overlap. Written work by OpenAI Codex and Cinna Davis on
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.
