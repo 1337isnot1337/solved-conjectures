@@ -1179,6 +1179,10 @@ Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed 
 ## Erdős–Hajnal local triangles and global cliques
 
 Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-local-triangle/TWO-THRESHOLDS.md) with the [weighted degree proof](../results/erdos-813-local-triangle/WEIGHTED.md). Run `python3 results/erdos-813-local-triangle/check_two_thresholds.py` with assertions enabled. This checks the seven-vertex reduction, the counting estimates on finite examples and the exponent arithmetic. The [author checks](../results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) give the limits of this evidence. The asymptotic bound is a written partial theorem with no independent review or Lean formalization.
+## Mubayi’s non-jump interval question
+
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

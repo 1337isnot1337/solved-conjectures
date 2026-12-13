@@ -38,6 +38,10 @@ The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have wr
 
 [Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
 
+## Mubayi’s non-jump interval question
+
+Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 The result has a written proof. No Lean formalization is registered. [Proof and review record](../results/heinig-andrasfai-bipartification/).
