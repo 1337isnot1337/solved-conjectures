@@ -88,6 +88,13 @@ Both retain prescribed pieces, types and blue clusters. They are exact-threshold
 
 These are exact-threshold structural partials with prescribed type lists and clusters. No independent review, Lean, or unrestricted resolution.
 
+## Affine path compression and kernel completion
+
+- [Affine subdivision gains](AFFINE-SUBDIVISION-GAINS.md): long half-list corridors reduce to parity constraints on the core, including overlapping cycles.
+- [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel.
+
+These are exact-threshold structural partials with supplied red pieces, type lists, and blue clusters. No independent review or Lean; unrestricted BEC remains open.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.

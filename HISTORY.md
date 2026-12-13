@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Affine and kernel completion for BEC palettes
+
+[Two written partials](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion) compress long half-list paths to affine constraints and then handle selected short-path residuals in the kernel. Direct written self-audits only; the unrestricted conjecture remains open.
+
 ## 13 December 2026 — Degree-exact and half-list BEC quotients
 
 [Two written partials](results/bec-matched-triangle-factors/#degree-exact-and-half-list-quotient-completion) certify prescribed gain lists using DP-degree covers or half-set products on cactus blocks. Direct self-audits only; the unrestricted problem remains open.

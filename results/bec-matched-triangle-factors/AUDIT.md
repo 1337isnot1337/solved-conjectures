@@ -65,6 +65,10 @@ The pinned [compatible-residue proof](https://github.com/1337isnot1337/solved-co
 
 The pinned [DP-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/22115eebe65815dcf66fa21548b80fa36941fc2a/research/bec-dp-degree-quotient-gain-palettes.md) credits [Bernshteyn–Kostochka–Pron](https://arxiv.org/abs/1609.00763) for the multigraph theorem. The [half-list cactus proof](https://github.com/1337isnot1337/solved-conjectures/blob/146387ec1d33bcbb5316b9a2aa506a0d497f29d0/research/bec-half-list-cactus-gains.md) uses the standard identity-product condition on cycles and an explicit half-set group product argument. The written audit checks the DP-cover multiplicities, the stabilizer argument, right translation at shared vertices, and the exact degree examples. No independent review, Lean, or priority claim.
 
+## Affine paths and kernel lists
+
+The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/blob/ecc756b7748b23f6ce0d44f6ed79106b28660c36/research/bec-subdivision-affine-gains.md) and [kernel proof](https://github.com/1337isnot1337/solved-conjectures/blob/81feb33dd0dd4153cd5482834e656b95340919b0/research/bec-affine-kernel-completion.md) use the earlier half-set product and DP-degree results. The direct audit checked oriented path products, the elementary abelian quotient, the order of lifts in the kernel, and feasibility and degree counts on the exact-threshold examples. The kernel test is for a chosen coarse solution. No independent review, Lean, or priority claim.
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
