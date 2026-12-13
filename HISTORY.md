@@ -252,6 +252,10 @@ The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives 
 
 The [dyadic irrationality criteria](results/erdos-263-dyadic/) settle the smooth square-root question for all real coefficients and give obstructions from multiple index scales and from isolated small errors. [Source comparison](results/erdos-263-dyadic/sources.md) and [self-check](results/erdos-263-dyadic/review.md). The index relations also hold for all real algebraic bases above one. The unrestricted question remains open. No independent review or Lean verification.
 
+## 11 December 2026 — Frankl–Füredi's zero-or-two problem
+
+The [parity construction](results/frankl-furedi-zero-two/) gives density at least of order $`r^{-2}`$ when every $`r+1`$ points must span zero or two edges. This improves the lower bound by a factor of order $`r`$ and extends to every fixed even cap. The exact maximum remains open. The written proof has finite checks and no independent review or Lean verification.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.

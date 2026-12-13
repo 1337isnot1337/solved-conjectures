@@ -911,6 +911,8 @@ jobs:
           python3 -I -B results/erdos-963-dissociated-subsets/checks.py
           python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py
           python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py
+      - name: Check the zero-or-two parity construction
+        run: python3 -I -B results/frankl-furedi-zero-two/verify.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
