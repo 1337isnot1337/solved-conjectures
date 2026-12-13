@@ -31,6 +31,37 @@ The [mixed-interior proof](MIXED-BUFFER-INTERIORS.md) uses the pinned unequal-ca
 
 The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written audit. The initial equitable classes are large enough even at $L=s+2$; the hypergeometric tests use the population remaining after booking, and include red vertices already booked when bounding neighbors into the reserve. No independent review or Lean formalization.
 
+## Clique-to-core attachments
+
+The [diffuse attachment theorem](PREBOOKED-DIFFUSE-ATTACHMENTS.md) was directly checked for the weighted sample bound, the two canonical endpoint loads, and the growing-degree equality examples. Its [marked-slot extension](PREBOOKED-HEAVY-CORE-SLOTS.md) was checked for the order of booking and forced-reserve selection, the changed hypergeometric mean, the complete buffer conflict count, and the linear-star examples. See the [pinned research record](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7660138159). No independent review, Lean, priority claim, or unrestricted resolution.
+
+For the [safe-half proof](PREBOOKED-SPLIT-CORE.md), the written audit checked the marked row count, rounded block sizes, probability multipliers, and equality example outside the earlier capacity tests. Review remains direct and non-independent.
+
+For the [row-specific theorem](PREBOOKED-ROW-LISTS.md), the direct audit checked the overlap reserve, the injection proving conditional event bounds under arbitrary nonneighbor avoidance, and the no-common-safe-slot equality example. No independent review.
+
+For the [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md), the direct written audit checked the unused equitable-class capacity, the common-neighbor exclusion count, the conditional light sample, and the arbitrary-red equality example. No independent review.
+
+The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for the vertex-exclusion and filler-capacity counts, exact independence of each booked red set, and the example with both complementary stars in the same booked clique. No independent review.
+
+The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked for the separation of candidate and filler classes, one lost filler per marked preimage, and the equality example with linearly many marked slots in a near-full clique. No independent review.
+
+For the [connected-clique proof](PREBOOKED-CONNECTED-CLIQUES.md), the direct audit checked the extra candidate and filler exclusions, all booked-region edge types, and the connected exact-threshold example. No independent review.
+
+The [unmarked-interface proof](PREBOOKED-UNMARKED-INTERFACES.md) was directly checked for the strict auxiliary packing bound, canonical endpoint counts, and the conditional concentration estimate. No independent review.
+
+The [growing-degree proof](PREBOOKED-GROWING-UNMARKED-DEGREE.md) was directly checked for the two separate conditional laws, the unconditioned candidate-pair tests, and the equality example. No independent review.
+
+The [dense-interface proof](PREBOOKED-QUADRATIC-INTERFACES.md) was directly checked for the layout product, simultaneous pruning budget, both endpoint loads, and the exact-threshold complete bipartite example. No independent review.
+
+The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked for simultaneous heavy-pair avoidance, distinct column and row load tests, and the equality example using both regimes. No independent review.
+
+The [weighted dense-interface proof](PREBOOKED-WEIGHTED-DENSE.md) was directly checked for nonuniform event counts, optimized local pruning budgets, and the growing dense-quotient equality example. No independent review.
+
+## Layout-sensitive filler charges
+
+The [aggregate proof](PREBOOKED-AGGREGATE-PRUNING.md) replaces separate interface allowances by one row load, and the [layout-sensitive proof](PREBOOKED-LAYOUT-PRUNING.md) uses the same conditioned pool layout for two distinct simultaneous tests. The direct audit checks full-pool versus exact-filler denominators, the conditional product moment, rounded capacity, and strict separation at the exact degree product. See the pinned [aggregate research proof](https://github.com/1337isnot1337/solved-conjectures/blob/71503ca8ec7ae3d74111612ce31c77ba6872d54a/research/bec-aggregate-dense-row-pruning.md) and [layout-sensitive research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4a936148e00646416a2d0963c81a3615fff46931/research/bec-layout-sensitive-interface-pruning.md) for provenance. Unrestricted BEC remains open. No independent review, Lean certification, external refereeing, or priority claim.
+
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.

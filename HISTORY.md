@@ -1,5 +1,8 @@
 # History
 
+## 13 December 2026 — Layout-sensitive filler capacity for booked BEC cliques
+Added [aggregate row pruning](results/bec-matched-triangle-factors/PREBOOKED-AGGREGATE-PRUNING.md) and [layout-sensitive pruning](results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) to the existing unranked partial. Exact-threshold examples distinguish these sufficient conditions from their predecessors. Written self-audit only; no independent review or Lean.
+
 ## 13 December 2026 — Root-edge clique attachments for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
