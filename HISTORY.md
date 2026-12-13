@@ -104,6 +104,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Power-of-two cycles across layered seams
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-CYCLES.md). A width-only height bound works even for arbitrarily changing seam permutations; this does not resolve the general conjecture.
+
 ## 13 December 2026 — Linear exterior bounds and opposite-sign grid corridors
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).

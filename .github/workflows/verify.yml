@@ -1451,6 +1451,8 @@ jobs:
           "$out/four-windows"
           c++ -std=c++17 -O2 transitions.cpp -o "$out/transitions"
           "$out/transitions"
+      - name: Replay actual power-of-two cycles in two-permutation strips
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_repeated_strip_cycles.py
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations
