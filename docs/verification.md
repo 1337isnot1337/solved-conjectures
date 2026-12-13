@@ -205,6 +205,10 @@ Run `python3 -I -B -O results/costello-elvin-interval-limit/check_templates.py`.
 
 Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint convolution checks the signed corner formula on five equations, including the equal-magnitude families of lengths five and seven. The [proof](../results/odd-linear-equations/PROOF.md) handles every odd length and the simultaneous balanced construction. The [audit](../results/odd-linear-equations/AUDIT.md) records the source, previous results and scope.
 
+## Zhu’s vertex coloring game questions
+
+Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).

@@ -128,6 +128,7 @@
   "unavoidable-hypergraphs": ["Bucic Draganic Sudakov Tran", "Chung Erdos", "unavoidable r-graphs", "Conjecture 6.2", "Question 6.1", "five-uniform", "six-uniform", "seven-uniform", "eight-uniform", "first growing interval", "conditional entropy", "generalized stars", "minimum Turan number", "2011.12944", "10.1016/j.jctb.2021.06.010"],
   "erdos-1033-triangle-degree-sums": ["Erdős Problem 1033", "Erdos 1033", "Bollobás Erdős triangle degree sum", "Mantel threshold", "butterfly graphon", "Fan", "Wouter CvB", "1.463877"],
   "unavoidable-near-complete": ["Bucic Draganic Sudakov Tran", "Chung Erdos", "Question 6.5", "almost complete hypergraphs", "universal hypergraphs", "missing edges", "2011.12944", "10.1016/j.jctb.2021.06.010"],
+  "zhu-coloring-game": ["Xuding Zhu", "game chromatic number", "graph coloring game", "vertex colouring game", "palette monotonicity", "Maker Breaker graph colouring", "Lawrence Hollom", "arXiv:2308.03528", "10.1006/jctb.1998.1878", "extra color"],
   "erdos-584-strong-c6": ["Erdős Problem 584", "Erdos 584", "Duke Erdos Rodl", "strongly C6-connected", "cycle-connected subgraphs", "internal four-cycles", "matrix lifts", "short common cycles"],
   "binomial-sidon": ["weighted Sidon sets", "linear forms", "Deng Tidor Zhao", "Nathanson", "binomial equation", "beta 6", "beta 10", "1 5 10"],
   "faust-tait-postage-limit": ["Faust and Tait", "Conjecture 1.5", "2507.23627", "postage stamp problem", "additive h-bases", "restricted bases", "signed denominations", "Rohrbach", "Nathanson", "convolution domination"],

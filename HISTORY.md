@@ -340,6 +340,10 @@ A [partial result](results/off-diagonal-ramsey-order/) bounds $`r(s,t)`$ from be
 
 The [lower bound of ten in three-space](results/three-space-chromatic/ten.md) uses [six measurable colours on the unit sphere](results/three-space-chromatic/sphere.md) and localizes degrees of sphere maps on a totally disconnected set. A [reflection argument at radius √3/2](results/three-space-chromatic/four-space.md) and [localization on the three-sphere](results/three-space-chromatic/fourteen.md) give a lower bound of fourteen in four-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
 
+## 12 December 2026 — Zhu’s vertex coloring game questions
+
+[Arbitrarily long losing intervals](results/zhu-coloring-game/) gives a connected graph for any integers L > k ≥ 6. Its game chromatic number is k, but Bob wins for every palette size from k + 1 through L. This disproves both palette guarantees in Zhu's 1999 paper. The [written proof](results/zhu-coloring-game/reversal.md) has [author checks](results/zhu-coloring-game/audit.md) and no independent review or Lean formalization.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.

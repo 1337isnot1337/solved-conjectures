@@ -499,6 +499,12 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | An explicit mean-spacing-one sequence has Poissonian pair and triple correlations and every gap below three. With correlations through order $`k`$, the optimal limsup gap is asymptotic to $`k/2`$. | ⬜ Not formalized | [Construction](results/poisson-correlations-bounded-gaps/PROOF.md) · [Finite orders](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Sources and checks](results/poisson-correlations-bounded-gaps/REVIEW.md) |
 
+## Graph coloring games
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | For any integers $`6\le k\lt L`$, one connected graph has chromatic number and game chromatic number $k$, yet Bob wins with every palette size from $k+1$ through $L$. | ⬜ Not formalized | [Proof](results/zhu-coloring-game/reversal.md) · [Sources and checks](results/zhu-coloring-game/audit.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
