@@ -1131,6 +1131,10 @@ Run `python3 results/erdos-805-local-ramsey/check.py`. It checks balancing on a 
 
 Run `python3 results/erdos-295-unit-fraction-length/check_short_intervals.py` with assertions enabled for exact checks of the sieve weights and 162,972 signed differences of edited blocks. The [written proof](../results/erdos-295-unit-fraction-length/short-intervals.md) supplies the asymptotic arguments. See the [audit](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) for the distinction between the two-length bound and the remaining pointwise question.
 
+## Erdős–Pomerance distinct multiples
+
+Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
+
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
 For the [three-colour proof](../results/erdos-23-vega/THREE-COLOURS.md), read the [switching estimates](../results/erdos-23-vega/THREE-COLOUR-IMBALANCE-MOMENTS.md) and run `python3 results/erdos-23-vega/check_three_colours.py` without optimization. The exact checker verifies strict negativity on 307 orbits of 622,995 coloured samples. The [audit](../results/erdos-23-vega/THREE-COLOUR-AUDIT.md) records the author checks and absence of independent review.

@@ -316,6 +316,8 @@ jobs:
         run: python3 results/erdos-perturbed-squares/check.py
       - name: Check Erdos-Pomerance mean matching over complete small periods
         run: python3 results/erdos-pomerance-mean-matching/check.py
+      - name: Check the prime reduction for distinct multiples
+        run: python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py
       - name: Check the Chung-Erdos-Graham covering product cases
         run: python3 results/ceg-covering-extrema/verify.py
       - name: Check local Ramsey signals, entropy and merging bounds

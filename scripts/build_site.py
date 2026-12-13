@@ -193,6 +193,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "erdos-1045-even": "Graph theory and discrete geometry",
     "lonely-runner-two-insertions": "Lonely runners",
+    "erdos-711-distinct-multiples": "Number theory, packing and partitions",
     "rainbow-seven-cycle": "Graph theory and discrete geometry",
     "induced-cycles-short-factors": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
@@ -210,6 +211,7 @@ SOURCE_TITLES = {
 }
 STATUS_LABEL_SLUGS = {
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
+    "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
     "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
