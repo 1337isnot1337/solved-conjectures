@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing without triple-neighborhood hypotheses
+
+[Written theorem](results/bec-matched-triangle-factors/LOWER-PAIR-CUT-PACKING.md): bounded tentative multiplicities convert lower pair counts into a reserve without triple-neighborhood control. The smaller degree cap may grow below the square root under the stated host conditions. Unrestricted BEC remains open; no independent review or Lean.
+
 ## 13 December 2026 — Pair-only robust cuts for exact BEC packing
 
 [Written theorem](results/bec-matched-triangle-factors/PAIR-ONLY-ROBUST-CUT-PACKING.md): the quadratic reserve eliminates the cutwise triple condition and extends the smaller cap below the cube root of the order under the stated hypotheses. No independent review or Lean; unrestricted BEC remains open.

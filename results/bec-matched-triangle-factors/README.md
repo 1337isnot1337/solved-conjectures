@@ -26,4 +26,6 @@ Direct written self-audit. No independent review or Lean formalization.
 
 - [Pair-only robust cut packing](PAIR-ONLY-ROBUST-CUT-PACKING.md): no cutwise upper bound on triple neighborhoods is required; the global triple bound remains.
 
+- [Lower-pair-cut packing](LOWER-PAIR-CUT-PACKING.md): uses no triple-neighborhood hypotheses and covers smaller degree caps below the square root, subject to the stated host properties.
+
 Written self-audits only. The general conjecture is not resolved.
