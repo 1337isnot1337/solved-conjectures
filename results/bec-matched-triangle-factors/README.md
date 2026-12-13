@@ -93,3 +93,11 @@ Written self-audits only. The general conjecture is not resolved.
 [Degree-gap recognition](RECOGNITION-LOW-DEGREE.md) permits arbitrary low-degree populations alongside near-clique high vertices. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md) yields pieces within a constant of their nominal sizes. Combine its oversized-count case with [the undersized-count theorem](BOUNDED-ERROR-UNDERSIZED.md) to treat both same-side count directions without input partitions.
 
 [Count-free bounded-error packing](BOUNDED-ERROR-ALL-COUNTS.md) handles the mixed count directions too. In the recognition corollary neither a partition nor its piece count is prescribed.
+
+## Cap-ratio-free recognition and growing error
+
+[Cap-ratio-free bounded errors](BOUNDED-ERROR-NO-CAP-RATIO.md) balance carrier exterior exposures instead of pin count. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md) quantify the same exact structured regime when width and exterior degrees grow slowly with the smaller cap.
+
+## Pivot extraction and moderate degrees
+
+[Pivot extraction](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) finds sparse-interface blocks without a degree gap. [Interval flows](INTERVAL-SIMPLE-GRID.md) give simple grids despite bounded oversize. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) combines the two with a special-piece pinning argument for exact packing in the stated class.

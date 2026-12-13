@@ -2,7 +2,15 @@
 
 ## 13 December 2026 — Erdős–Gyárfás four-edge conformal crossing
 
-Added an unranked [four-edge conformal crossing criterion](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), including an example that separates conformal and unrestricted crossing lengths. [Scope and replay](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md).
+Added an unranked [four-edge conformal crossing criterion](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), including an example that separates conformal and unrestricted crossing lengths. [Scope and replay](results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md). The [exact cap transfer](results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER.md) gives the length-preserving decomposition and the Heawood-factor exclusion.
+
+## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
+
+[Pivot recognition](results/bec-matched-triangle-factors/PIVOT-RECOGNITION-NO-DEGREE-GAP.md) removes the degree-gap assumption from the structure reduction. An [interval grid test](results/bec-matched-triangle-factors/INTERVAL-SIMPLE-GRID.md) uses surplus part counts to handle bounded oversize. [Moderate-degree packing](results/bec-matched-triangle-factors/MODERATE-DEGREE-NEAR-CLIQUES.md) combines them for exact packing under a fixed positive moderate-degree fraction in both graphs. Direct written self-audit only.
+
+## 13 December 2026 — Cap-ratio-free exact BEC with growing near-clique errors
+
+[Balanced exposure routing](results/bec-matched-triangle-factors/BOUNDED-ERROR-NO-CAP-RATIO.md) removes cap comparability in bounded-error packing, and [growing errors](results/bec-matched-triangle-factors/NEAR-CLIQUE-GROWING-ERROR.md) quantify a uniform larger class. Exact structured results, direct self-audit only; unrestricted BEC remains open.
 
 ## 13 December 2026 — Near-clique recognition with low vertices and bounded error
 

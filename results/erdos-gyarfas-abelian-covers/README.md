@@ -8,7 +8,7 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
-The [four-edge conformal crossing criterion](FOUR-EDGE-CONFORMAL.md) is a written partial result. No independent review or Lean formalization. [Scope and audit](FOUR-EDGE-CONFORMAL-AUDIT.md).
+The [four-edge conformal crossing criterion](FOUR-EDGE-CONFORMAL.md) is a written partial result. No independent review or Lean formalization. [Scope and audit](FOUR-EDGE-CONFORMAL-AUDIT.md). See also the [exact cap transfer](CONFORMAL-CAP-TRANSFER.md), a self-audited structural partial result.
 
 ## Checked Lean components
 
