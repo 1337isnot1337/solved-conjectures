@@ -265,7 +265,9 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
 
-## Switching for main eigenvalues on trees
+## Switching for main eigenvalues
+
+Read the [rank proof](../results/switching-main-eigenvalues/KOSZUL.md) for the bound in terms of simple integer eigenvalues. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) proves the deletion criterion, the algorithm for a given graph and the universal reductions at fixed degree. The proofs do not depend on running the resulting universal tests.
 
 Read the [proof for eigenvalues with rational square](../results/switching-main-eigenvalues/SQUARES.md) and run `python3 -I -O -B results/switching-main-eigenvalues/check_squares.py`. The [script](../results/switching-main-eigenvalues/check_squares.py) checks all unlabelled trees of orders three through twelve and the 28 small grids used in the proof.
 
@@ -1011,6 +1013,10 @@ Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the t
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Erdős’s dissociated-subset problem
+
+Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the repository root. The checker uses only the standard library. It verifies rational constants, partitions the circle into exact intervals for small pairs and checks congruence counts. Run `python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py` for the rank, lattice and entropy checks. Run `python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py` for the offsets and cyclic frequencies. The [large-size argument](../results/erdos-963-dissociated-subsets/DENSE.md), [uniform bound](../results/erdos-963-dissociated-subsets/PROOF.md) and [energy estimate](../results/erdos-963-dissociated-subsets/ENERGY.md) have written proofs.
+
 ## Induced cycles with short factors
 
 Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run
@@ -1470,6 +1476,10 @@ Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` 
 ## Bonfioli’s double-angle tiling conjecture
 
 Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repository root. The [integer checks](../results/erdos-634-double-angle/REVIEW.md) cover all 1,600 and 5,577 tiles in two examples, including pairwise separation and coverage. The [general dissection](../results/erdos-634-double-angle/) is a written proof without Lean verification or independent review.
+
+## Cosimple zonotope containment
+
+Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
 
 ## Circular windows in convex tilings
 

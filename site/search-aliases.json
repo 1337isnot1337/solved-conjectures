@@ -58,6 +58,7 @@
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
+  "erdos-963-dissociated-subsets": ["Erdős problem 963", "Erdos 963", "dissociated sets", "distinct subset sums", "additive dimension", "constant loss", "additive energy", "unbounded additive gain"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
   "erdos-1206-sidon-cubes": ["Erdős problem 1206", "Erdos 1206", "Sidon sets of cubes", "equal sums of two cubes", "Fermat cubic surface"],
@@ -69,7 +70,7 @@
   "eventual-additive-complements": ["eventual uniqueness", "almost perfect additive complements", "van Doorn", "Boning Liu", "Quanyu Tang", "Question 5.1", "arXiv:2610.35027", "unique representations", "additive bases"],
   "quadratic-apn-mask-bound": ["almost perfect nonlinear", "APN", "Walsh spectrum", "nonbent components", "quadratic functions", "component radicals", "Bénéteau", "Beneteau", "Goluboff", "Kölsch", "Koelsch", "Vaghasiya", "arXiv:2510.12008", "Open Problem VI.2", "Reed–Muller", "10.1109/TIT.2026.3695003"],
   "kusner-l1": ["Kusner conjecture", "Manhattan distance", "taxicab metric", "equilateral sets", "ℓ₁", "L1", "signed coordinate permutations", "cross-polytope", "arXiv:2606.03987"],
-  "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "arXiv:2609.27046"],
+  "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "simple integer eigenvalues", "Koszul rank criterion", "bounded degree switching", "arXiv:2609.27046"],
   "sokal-domb": ["little Domb polynomials", "Domb polynomials", "Alan Sokal", "Bishal Deb P1.4 P1.5", "Hankel total positivity", "A002893", "A002895"],
   "chen-diameter-conjecture": ["Kaizhe Chen", "2610.36620", "Conjecture 3.4", "Terwilliger graphs", "local intersection numbers", "logarithmic diameter"],
   "shramov-kourovka-21-121b-p-jordan": ["Shramov", "Constantin Shramov", "Kourovka 21.121", "Kourovka 21.121(b)", "21.121(b)", "p-Jordan", "p-Jordan group", "p-Jordan exponent", "arXiv:1401.0300", "Chermak Delgado", "CFSG", "Jordan theorem"],
@@ -272,6 +273,15 @@
     "Croft Falconer Guy C15 convex case",
     "arXiv:2406.10622",
     "10.1093/imrn/rnaf372"
+  ],
+  "cosimple-zonotope-containment": [
+    "Mónica Blanco Francisco Criado Francisco Santos",
+    "Question 1.17",
+    "strong lonely runner zonotope",
+    "sLR zonotope lattice containment",
+    "Lonely Vector Property Gale dual",
+    "arXiv:2603.24784",
+    "10.1007/s13163-026-00609-0"
   ],
   "betermin-fcc-bcc-cold-spots": [
     "Bétermin",

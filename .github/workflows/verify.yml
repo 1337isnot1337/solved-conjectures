@@ -47,7 +47,9 @@ jobs:
         id: certificates
         if: github.event_name == 'pull_request'
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
+          # The merge commit's first parent. pull_request.base.sha goes stale
+          # when the base branch moves and is then absent from this checkout.
+          BASE: HEAD^1
         run: |
           # Keep full replays for changes to existing steps. New results often
           # add independent steps to this workflow alongside their verifier.
@@ -714,10 +716,10 @@ jobs:
           python3 results/erdos-611-clique-transversals/check.py
           python3 results/erdos-611-clique-transversals/check_recursive.py
           python3 results/erdos-611-clique-transversals/check_structure.py
-      - name: Check Fishburn interwoven polygons
-        run: python3 -I -O -B results/fishburn-polygon-rigidity/verify.py
           python3 results/erdos-611-clique-transversals/check_phase_construction.py
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
+      - name: Check Fishburn interwoven polygons
+        run: python3 -I -O -B results/fishburn-polygon-rigidity/verify.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
       - name: Check small prime assignments and residue tests for Erdos 436
@@ -888,6 +890,11 @@ jobs:
         run: python3 results/gyires-rank-two/constants.py
       - name: Check the Gyires spectral constants and Gaussian powers
         run: python3 results/gyires-rank-two/centered/check.py
+      - name: Check the dissociated-subset estimates
+        run: |
+          python3 -I -B results/erdos-963-dissociated-subsets/checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
@@ -1153,6 +1160,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check all-rank type-A cold-spot estimates

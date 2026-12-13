@@ -1,8 +1,16 @@
 # History
 
+## 13 December 2026 — restore the Lean status preview
+
+Moved selected narrative receipts to a [linked companion page](docs/lean-status-selected-receipts.md), preserving the [status index](docs/lean-status.md), original anchors, and all status table rows. No theorem or verification scope changed.
+
 ## 13 December 2026 — Collection credit
 
 The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
+## 13 December 2026 — Switching for main eigenvalues
+
+The [rank bound](results/switching-main-eigenvalues/KOSZUL.md) and [finite tests for bounded degree](results/switching-main-eigenvalues/FINITE.md) extend the partial result on trees. The [general switching conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/306) remains open.
 
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
@@ -235,6 +243,10 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 ## 12 December 2026 — Bounded gaps with Poissonian correlations
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
+
+## 11 December 2026 — Erdős’s dissociated-subset bound for all sufficiently large sets
+
+The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives a guaranteed size exceeding the logarithm by a quantity tending to infinity. The proof combines an [energy estimate](results/erdos-963-dissociated-subsets/ENERGY.md) with an extraction from dense progressions. A [uniform bound](results/erdos-963-dissociated-subsets/PROOF.md) leaves a gap of at most six elements for the remaining sizes. The all-size conjecture stays open.
 
 ## 11 December 2026 — Growing numbers of forbidden facets
 
