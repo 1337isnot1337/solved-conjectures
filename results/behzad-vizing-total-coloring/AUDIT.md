@@ -15,3 +15,7 @@ Audit: disjoint crossing palettes, availability at nonisolated internal vertices
 ## Edge-only colour gluing
 
 Audit: disjoint crossing palettes, availability at nonisolated internal vertices, matching coverage of the full-degree side, a valid missing base vertex colour, and fractional-to-integral bipartite reserve routing. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Independently permuted palettes
+
+Audit: uniform fixed-size samples, negative association on distinct colour coordinates, exact dependency graph, fixed reserve, and saturation of the crossing palette in the obstruction. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
