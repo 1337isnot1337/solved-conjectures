@@ -1023,6 +1023,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026).
 
+## Written matching-period obstruction
+
+The [period-collapse theorem](../results/erdos-gyarfas-abelian-covers/MATCHING-PERIOD-COLLAPSE.md) concerns changing the matching, or one switch outside it, at large prescribed girth. It is separate from the Lean-verified abelian-cover theorem and has no Lean or independent mathematical verification.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).

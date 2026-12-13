@@ -1453,6 +1453,8 @@ jobs:
           "$out/transitions"
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
+      - name: Replay the bipartite matching-period collapse
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_matching_period_collapse.py
       - name: Check Horňák–Woźniak partition allocations
         run: python3 results/hornak-wozniak/verify.py
       - name: Check Sonntag–Teichert domination hypergraphs

@@ -112,6 +112,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Period collapse in large-girth bipartite graphs
+
+[Written unranked Erdős–Gyárfás obstruction](results/erdos-gyarfas-abelian-covers/MATCHING-PERIOD-COLLAPSE.md). An alternative perfect matching of the same cubic bipartite graph can change the contracted period from an arbitrarily prescribed large value to one. The conjecture remains open.
+
 ## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
