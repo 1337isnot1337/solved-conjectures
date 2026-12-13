@@ -88,6 +88,33 @@ def fixture(n, sizes, rng):
     return s, count
 
 
+def replay_three_run():
+    # Rim: 0...7. Short ears use interiors (8,9), (10,11), (12,13).
+    # The five-ear between free sites 1 and 6 uses 14...17.
+    rim = list(range(8))
+    ears = [[0,8,9,3],[2,10,11,5],[4,12,13,7],[1,14,15,16,17,6]]
+    edges = {frozenset(z) for p in [rim]+ears for z in zip(p,p[1:])}
+    witnesses = [
+        rim,
+        [0,8,9,3,2,10,11,5,4,12,13,7],
+        [0,8,9,3,4,5,11,10,2,1,14,15,16,17,6,7],
+    ]
+    for expected,p in zip([7,11,15],witnesses):
+        assert p[0] == 0 and p[-1] == 7
+        assert len(p) == len(set(p)) == expected+1
+        assert all(frozenset(z) in edges for z in zip(p,p[1:]))
+    count = 0
+    for d in range(25):
+        for j in range(13):
+            for s in range(13):
+                measured = {2*b+c+d0 for b in range(s+1)
+                            for c in range(0,4*j+1,2)
+                            for d0 in range(0,d+1,2)}
+                assert measured == set(range(0,d+4*j+2*s+1,2))
+                count += 1
+    return count
+
+
 def main():
     rng = random.Random(296)
     fixtures = witnesses = critical = 0
@@ -112,6 +139,8 @@ def main():
             critical += actual
     print(f"Verified {witnesses} physical cycles in {fixtures} subcubic scaffolds; "
           f"{critical} realized the designated dyadic length.")
+    print(f"Checked physical 7-, 11-, and 15-edge three-run paths and "
+          f"{replay_three_run()} extended gain intervals.")
 
 
 if __name__ == "__main__":
