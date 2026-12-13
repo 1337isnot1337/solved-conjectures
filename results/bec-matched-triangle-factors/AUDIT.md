@@ -53,6 +53,42 @@ The four source notes are [ordered Hall](https://github.com/1337isnot1337/solved
 
 The pinned source notes are [tree congestion](https://github.com/1337isnot1337/solved-conjectures/blob/803dad9b0cf38045ae4dc0b445487d3af71a2852/research/bec-heavy-tree-palette-congestion.md), [frozen shifts](https://github.com/1337isnot1337/solved-conjectures/blob/a2b4ae92cbdcfad974ce8264f22524919e0dfb31/research/bec-frozen-tree-shifts.md), and [nonedge factors](https://github.com/1337isnot1337/solved-conjectures/blob/c595c2ee975af8674715ebb5cb23a01f264f637d/research/bec-permutation-factors-on-heavy-trees.md). Audited the tree transport, conditional chord probabilities, dependency loads, and exact-threshold degree counts. In the nonedge-factor example, Hall-tight blocks have coprime sizes and therefore forbid any pair of cyclic shift matchings in arbitrary coordinates. The [strong-coloring comparison](COMPRESSED-PREFIX-PALETTES.md#strong-coloring-comparison-and-audit) continues to apply to the scope and prior methods. No independent review, Lean, or priority claim.
 
+## Heavy cycles and quotient gains
+
+The [pinned source](https://github.com/1337isnot1337/solved-conjectures/blob/31b179c8099161da83fa9c26a083f99a6637c75c/research/bec-heavy-quotient-gain-palettes.md) credits [Zaslavsky's gain-graph balance criterion](https://www.sciencedirect.com/science/article/pii/0095895689900634). The direct written audit verifies quotient multiplication order, arbitrary lifts of balanced potentials, the light-conflict endpoint counts, and the exact threshold example. The cycle uses prescribed safe type-transition cosets, and so does not settle unrestricted BEC. No independent review, Lean, or priority claim.
+
+## Flexible and noisy type transitions
+
+The pinned [compatible-residue proof](https://github.com/1337isnot1337/solved-conjectures/blob/143a7b3cd30a617f2eec173c5e9db1af68a1650b/research/bec-noisy-quotient-gain-palettes.md) and [rigid/flexible proof](https://github.com/1337isnot1337/solved-conjectures/blob/786308084b7134b7c7bd14f67269563a57481367/research/bec-rigid-flexible-gain-palettes.md) extend the safe-coset model in different ways. Checked uneven bucket sizes, endpoint normalization, right multipliers in the quotient, and intersection of parallel component constraints. The examples reach equality while demonstrating the limitations of requiring zero residue or selecting flexible gains independently. Gain-graph balance and greedy forbidden-difference coloring are prior ingredients. No independent review, Lean, or priority claim.
+
+## Degree-exact and cactus quotient phases
+
+The pinned [DP-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/22115eebe65815dcf66fa21548b80fa36941fc2a/research/bec-dp-degree-quotient-gain-palettes.md) credits [Bernshteyn–Kostochka–Pron](https://arxiv.org/abs/1609.00763) for the multigraph theorem. The [half-list cactus proof](https://github.com/1337isnot1337/solved-conjectures/blob/146387ec1d33bcbb5316b9a2aa506a0d497f29d0/research/bec-half-list-cactus-gains.md) uses the standard identity-product condition on cycles and an explicit half-set group product argument. The written audit checks the DP-cover multiplicities, the stabilizer argument, right translation at shared vertices, and the exact degree examples. No independent review, Lean, or priority claim.
+
+## Affine paths and kernel lists
+
+The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/blob/ecc756b7748b23f6ce0d44f6ed79106b28660c36/research/bec-subdivision-affine-gains.md) and [kernel proof](https://github.com/1337isnot1337/solved-conjectures/blob/81feb33dd0dd4153cd5482834e656b95340919b0/research/bec-affine-kernel-completion.md) use the earlier half-set product and DP-degree results. The direct audit checked oriented path products, the elementary abelian quotient, the order of lifts in the kernel, and feasibility and degree counts on the exact-threshold examples. The kernel test is for a chosen coarse solution. No independent review, Lean, or priority claim.
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Prescribed palette feasibility barrier
+
+In the [versioned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/eef33593f8bffa95fd1e3d6157c706b2b748bd71/research/bec-palette-feasibility-triangle-hardness.md), checked both orientations and path sums, the forward and reverse Schaefer reduction, bounded compressed degree, the exact-threshold realization, and the bipartite-support lift. The problem is prescribed palette feasibility, not unrestricted packing. No independent review, Lean, or priority claim.
+
+## Prescribed cactus phase completion
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/37d21583f220e1fae15f6b52e3f70618183bdc32/research/bec-prescribed-cycle-phase-completion.md) checks closure in both groups, propagation at shared cut vertices, signed offsets and matching switches. The local residue audit enumerated 37,376 choices of missing residues and parities over cycles of lengths three through five. This computation checks the local formulas, not the full theorem or unrestricted packing. No independent review or Lean.
+
+## Forest and larger-kernel extensions
+
+The [versioned forest note](https://github.com/1337isnot1337/solved-conjectures/blob/956ca1950af41dfe3c5b7d41abe31b0a77f293c7/research/bec-cactus-rainbow-forest-completion.md) uses the independent transversal theorem; checked rank by component, both directions of the forest certificate, and the high-incidence examples. The [versioned larger-kernel proof](https://github.com/1337isnot1337/solved-conjectures/blob/725969e96fd6f44a379bd6651c96c8319e8168d0/research/bec-large-kernel-clique-obstructions.md) uses the degree-correspondence theorem and gives a direct gain audit for clique covers. Checked the coset equations, noncommutative products, normalization and gluing, and cyclic exact-threshold realization. A local finite replay checked 11,664 all-active four-clique gain tables and coarse states over the symmetric group on three letters. No independent review or Lean.
+
+## Weighted coset-block extension
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/9f9905526edd95cec99838461ed5a53fabb84866/research/bec-weighted-block-coset-obstructions.md) translates the prior degree-cover classification into subgroup and transport checks. Checked the weight-slack argument, subgroup reconstruction from a fiber, clique normalization, cycle closure, and gluing across different cut-vertex subgroup partitions. No independent review, Lean, or priority claim.
+
+## Forest resampling for broad omissions
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/78fbde0e6a31496ea6fc94de7acc5b02a3c8cb8a/research/bec-forest-resampling-broad-omissions.md) applies the established variable local lemma to forest tests and the degree correspondence theorem to the lifts. Checked the actual/maximal weight distinction, arbitrary subgroup quotient offsets, resampling dependency supports, affine-plane incidence count, and exact degree product of the example. No independent review, Lean, or priority claim.

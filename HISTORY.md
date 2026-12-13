@@ -1,5 +1,41 @@
 # History
 
+## 13 December 2026 — Forest resampling for broad BEC omissions
+
+[Written structural partial](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md): selecting a forest of maximizing edge conditions yields a resampling test even across several omission classes. Exact degree-product affine-plane examples have growing incidence. No independent review or Lean; unrestricted BEC is open.
+
+## 13 December 2026 — Weighted coset-block tests for BEC
+
+[Written structural partial](results/bec-matched-triangle-factors/WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): subgroup-fiber tests classify the exact obstructions in uniformly thickened clique and cycle blocks, with distinct subgroups permitted at a shared cut vertex. No independent review or Lean. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Forest and larger-kernel BEC phase criteria
+
+[Written structural partials](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria): a forest certificate beyond bounded incidence, and an exact local obstruction classification for larger normal-subgroup kernels and blockwise degree bounds. No independent review or Lean. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Exact phase completion for BEC palette cacti
+
+[Written structural partial](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md): exact signed not-all-equal clauses and constructive completion when each affine component touches at most two clause positions. The unrestricted conjecture remains open. No independent review or Lean.
+
+## 13 December 2026 — BEC prescribed-palette feasibility barrier
+
+[Written complexity proof](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md): the prescribed-shift decision is NP-complete even with disjoint residual triangles, and is polynomial for bipartite nonlinear support in the same path language. Not a result on general graph-packing complexity. No independent review or Lean.
+
+## 13 December 2026 — Affine and kernel completion for BEC palettes
+
+[Two written partials](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion) compress long half-list paths to affine constraints and then handle selected short-path residuals in the kernel. Direct written self-audits only; the unrestricted conjecture remains open.
+
+## 13 December 2026 — Degree-exact and half-list BEC quotients
+
+[Two written partials](results/bec-matched-triangle-factors/#degree-exact-and-half-list-quotient-completion) certify prescribed gain lists using DP-degree covers or half-set products on cactus blocks. Direct self-audits only; the unrestricted problem remains open.
+
+## 13 December 2026 — Flexible and noisy gain palettes
+
+[Two written partials](results/bec-matched-triangle-factors/#flexible-type-transitions-and-compatible-red-edges) allow compatible red edges of bounded degree or lists of allowed type transitions. The scope remains a prescribed-type model, without independent review or Lean.
+
+## 13 December 2026 — Compatible type labels on heavy BEC cycles
+
+[The quotient-gain proof](results/bec-matched-triangle-factors/HEAVY-CYCLE-GAIN-PALETTES.md) handles heavy cycles within the stated prescribed-type model. Written self-audit only, without independent review or Lean.
+
 ## 13 December 2026 — Nonedge factors for red tree palettes
 
 [The three heavy-tree partials](results/bec-matched-triangle-factors/#heavy-red-tree-palettes) move from relative shifts to frozen shifts and then arbitrary nonedge factors, keeping the exact degree threshold in their examples. Direct written self-audit only; no independent review, Lean, or unrestricted resolution.
