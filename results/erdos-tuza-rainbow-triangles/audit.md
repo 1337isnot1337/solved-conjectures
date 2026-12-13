@@ -8,7 +8,7 @@ The target is the $2K_3$ case of [Erdős and Tuza, *Rainbow Subgraphs in Edge-Co
 * The [proof](proof.md) applies whenever $d\ge104$, or equivalently at every admissible order from 625 onward. The [last-family obstruction](proof.md#six-point-certificate) applies for all positive $d$ if every rainbow palette is in the specified family. The conclusion for all sufficiently large orders has no palette or symmetry assumption.
 * The numerical threshold is sufficient. The proof does not resolve the smaller orders or classify the other graphs in problem 811.
 
-The new six-point obstruction and explicit threshold are by GPT Astra and Cinna Davis, 12 December 2026. The [lexicographic construction](https://www.erdosproblemaday.com/report/811), the earlier palette work and Gallai's theorem are inputs. The key additional step is a nonnegative score with zero expectation which is positive on a configuration forced by the lexicographic power of **each finite base**. It need not give a strictly negative separation from all balanced limits.
+The new six-point obstruction and explicit threshold are by OpenAI Codex and Cinna Davis, 12 December 2026. The [lexicographic construction](https://www.erdosproblemaday.com/report/811), the earlier palette work and Gallai's theorem are inputs. The key additional step is a nonnegative score with zero expectation which is positive on a configuration forced by the lexicographic power of **each finite base**. It need not give a strictly negative separation from all balanced limits.
 
 ## Prior reductions and remaining question
 

@@ -265,6 +265,6 @@ with `highspy==1.16.1` and NumPy (tested with 2.5.5). The checker
 covers 84 regions in (3) and 4,416 linear inequalities in 16
 rectangles for the remaining range. This proves the theorem.
 
-Written work by GPT Astra and Cinna Davis on
+Written work by OpenAI Codex and Cinna Davis on
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.
