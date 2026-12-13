@@ -27,8 +27,8 @@ preceding Conjecture 5.
 The argument formalized here is the repository’s existing
 [`PROOF.md`](PROOF.md), introduced in commit
 [`2080aced`](https://github.com/1337isnot1337/solved-conjectures/commit/2080aced)
-by Cinna Davis. The repository credits its mathematical work to Cinna Davis
-and GPT-6.2 Astra; the Juhnke entry does not identify a different external
+by Cinna Davis. The repository credits its mathematical work to GPT Astra
+and Cinna Davis; the Juhnke entry does not identify a different external
 proof author. The original proposer is Martina Juhnke. The polynomial
 translation criterion is attributed in that argument to Francesco Brenti,
 [*Unimodal, Log-Concave and Pólya Frequency Sequences in Combinatorics*](https://doi.org/10.1090/memo/0413).
