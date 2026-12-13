@@ -71,3 +71,12 @@ For incident arms with common left branch, the suffix comparison alone requires 
 ## Reproduction
 
 Run `python3 verify_opposite_tight_prisms.py`. The checker directly builds the original arm and both paths, enumerates its simple cycles, and compares their lengths against the weighted prism rule. It verified 22 length-eleven supported-pair fixtures and 1,800 general weighted prism spectra. The equal-promotion exclusions use the written minimum-core argument and are not inferred from absence of a cycle in these local fixtures.
+
+
+## A directed cycle needs at least four orientation changes
+
+Fix any collection of same-arm tight ears; allow both spatial orientations. Label an exterior nonmatching arc by an orientation if it occurs in at least one of the chosen ears of that orientation. An arc may carry both labels. Within either orientation the aligned-track lemma assigns a consistent coordinate to each used block and its two vertices. The arcs go strictly in the permitted spatial direction.
+
+Any directed subpath of arcs of one orientation extends to a tight ear of that orientation: take a prefix of an ear of that orientation containing its first block, use the given subpath, and take a suffix of an ear containing its last block. The coherent coordinate order makes this concatenation simple (the interior coordinates strictly progress in one direction), the entire matched pairs are used, and the physical length equals the old span. The prefix and suffix may originate in different ears; this does not affect the placement of the endpoints, which are the original left and right core ports.
+
+Now take a simple directed cycle entirely made of these arcs and label each of its arcs by either available orientation. It cannot have no sign changes: all arcs of a single orientation progress strictly along that coordinate. If it has two sign changes, the two monochromatic segments go from X to Y and from Y to X. Extend each to a tight ear as above. In that pair of tight ears the common blocks X,Y occur in opposite directed orders, contrary to equal promotion. Thus **every** available labeling of the cycle has at least four changes. This obstruction is about cycles in the contracted matching network, not an assertion that all cycles in the original graph contract to directed ones. It is a next-case filter after the two-ear obstruction: a search for a genuinely mixed tight-ear return can restrict attention to at least four orientation changes.
