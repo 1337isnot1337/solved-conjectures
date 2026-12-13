@@ -38,6 +38,10 @@ The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have wr
 
 [Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
 
+## Mubayi’s non-jump interval question
+
+Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 The result has a written proof. No Lean formalization is registered. [Proof and review record](../results/heinig-andrasfai-bipartification/).
@@ -389,6 +393,7 @@ proofs are documented separately in the catalogue and result package.
 | Erdős–Freud sumsets and quasi-Sidon sets | Not formalized | [Written proof](../results/erdos-819-quasi-sidon/sharp/README.md) for the two leading terms and [Pikhurko's limit](../results/erdos-819-quasi-sidon/sharp/curve.md). [Self-audit and finite checks](../results/erdos-819-quasi-sidon/sharp/REVIEW.md). No independent review. |
 | Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs | Not formalized | [Written lower bound](../results/erdos-805-local-ramsey/LOWER.md) and [upper bounds](../results/erdos-805-local-ramsey/PROOF.md), with finite checks and self-review. No independent review. |
 | Ulam decompositions of triple systems | Not formalized | [Written proof](../results/ulam-triple-decompositions/) for the growth orders at all fixed multiplicities k ≥ 2. [Source check and self-review](../results/ulam-triple-decompositions/sources.md) without independent review. |
+| Erdős’s jump problem for triples | Not formalized | [Computer-assisted partial result](../results/erdos-1075-triples/). |
 | Erdős’s jump conjecture for 4-graphs | Not formalized | [Written disproof](../results/erdos-1075-uniformity-four/PROOF.md) at 3/32. [Optional exact checks](../results/erdos-1075-uniformity-four/REVIEW.md) cover small edge sets, scalar bounds and a polynomial inequality. No independent review. |
 | Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture | Not formalized | [Written counterexample](../results/afkk-random-induced-subgraphs/proof.md) and [finite checks](../results/afkk-random-induced-subgraphs/verify.py). No independent review. |
 | Pikhurko–Yang–Zhu’s augmented pentagon problem | Not formalized | [Written proof](../results/turan-augmented-pentagon/PROOF.md) of order $`1/r`$ for all fixed three-chromatic graphs with a common stem. [Self-audit and finite checks](../results/turan-augmented-pentagon/REVIEW.md). No independent review. |

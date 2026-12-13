@@ -99,6 +99,12 @@ jobs:
         run: python3 -I -B results/erdos-1188-covering-systems/check.py
       - name: Check square-modulus density estimates for Erdos problem 676
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check the three-uniform jump restrictions
+        run: |
+          python3 -I -B results/erdos-1075-triples/three_check.py
+          python3 -I -B results/erdos-1075-triples/check.py
+          python3 -I -B results/erdos-1075-triples/two.py
+          python3 -I -B results/erdos-1075-triples/diffuse.py
       - name: Check the four-uniform non-jump construction and inequality
         run: |
           python3 results/erdos-1075-uniformity-four/four_check.py
@@ -1057,6 +1063,8 @@ jobs:
           "$out/check"
       - name: Check Pantone–Bóna canonical front and tail counts
         run: python3 results/pantone-bona-asymptotic/verify.py
+      - name: Check the five-uniform non-jump interval bounds
+        run: python3 results/mubayi-initial-interval/interval_check.py
       - name: Check FCC/BCC hole distances and finite Gaussian samples
         run: python3 results/betermin-fcc-bcc-cold-spots/verify.py
       - name: Check the Coulangeon–Lazzarini lattice shells
