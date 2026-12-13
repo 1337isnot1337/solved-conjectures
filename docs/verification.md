@@ -882,6 +882,10 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) contains the direct SAT reduction and disjoint-transposition argument. Repository checks cover the artifact and links, not mechanical verification of the proofs.
 
+## Xie–Xu for two successive matroid quotients
+
+Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
 ## Rainbow four-cycles in typical Latin squares
 
 From the repository root run the following checks with Python assertions enabled.
@@ -998,6 +1002,10 @@ python3 -B results/induced-cycles-short-factors/check_short_factors.py
 ```
 
 These standard-library checks compare the written partial theorem with exact induced-cycle optima and bridge-side calculations. They use Python 3.10 or later with assertions enabled.
+
+## Erdős’s problem on Sidon subsets of cubes
+
+Run `python3 -I -O -B results/erdos-1206-sidon-cubes/check.py` to compare two exact enumerations for second-smallest root at most 144. The script checks the arithmetic of the three conic pencils on all 225 collisions. The [collision estimate](../results/erdos-1206-sidon-cubes/two-small-roots.md) and [infinite selection argument](../results/erdos-1206-sidon-cubes/infinite.md) rely on the written proofs. [Sources, scope and audit](../results/erdos-1206-sidon-cubes/audit.md)
 
 ## Erdős’s distinct products problem at even orders
 

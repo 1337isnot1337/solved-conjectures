@@ -152,6 +152,10 @@ Citations now list GPT Astra first and Cinna Davis second.
 
 [Full entry](docs/history-2026-12-12.md#december-detail-5).
 
+## 12 December 2026 — Weighted matroid quotients
+
+The [Xie–Xu partial theorem](results/xie-xu-matroid-quotients/) proves ultra-log-concavity for arbitrary product weights with a paired item or several exclusive markers using two quotient steps. The comparison works in unbounded rank and reaches examples outside the two-matroid intersection theorem. The additive 2-matroid conjecture remains open.
+
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
 [Full entry](docs/history-2026-12-12.md#december-detail-6).
@@ -231,6 +235,10 @@ The [Turán density theorem](results/turan-growing-facets/) gives the sharp asym
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Sidon subsets of cubes
+
+The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
 
 ## 11 December 2026 — A power bound for rare distances in the plane
 
