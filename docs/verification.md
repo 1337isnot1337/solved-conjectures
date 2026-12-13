@@ -175,7 +175,9 @@ Run `python3 results/erdos-1035-spanning-hypercube/check.py` to check the local 
 
 ## Ruzsa’s question on progressions in uniform sets
 
-Run `python3 -I -B results/ruzsa-uniform-progressions/check.py` for the local choice, digit and two-scale examples. Run `python3 -I -B results/ruzsa-uniform-progressions/verify.py` for the earlier interpolation, cubic norm and carry checks. The [coloring proof](../results/ruzsa-uniform-progressions/coloring.md) and [uniform-set proof](../results/ruzsa-uniform-progressions/density.md) give the general argument. The [audit](../results/ruzsa-uniform-progressions/audit.md) and [earlier checks](../results/ruzsa-uniform-progressions/review.md) specify the scope of the examples.
+Run the [target verification command](../results/ruzsa-uniform-progressions/audit.md#lean-verification) to rebuild the 29 project modules, audit their declarations and replay the kernel. The [receipt](verification/ruzsa-uniform-20261213/receipt.json) includes input digests and the [root module](../lean/Conjectures/RuzsaUniform.lean) states the three unconditional results. The full collection uses `scripts/verify_lean.sh`.
+
+For the original finite examples, run `python3 -I -B results/ruzsa-uniform-progressions/check.py` and `python3 -I -B results/ruzsa-uniform-progressions/verify.py`. The [audit](../results/ruzsa-uniform-progressions/audit.md#reproducible-finite-checks) distinguishes these examples from the verified argument and the [earlier construction](../results/ruzsa-uniform-progressions/review.md).
 
 ## Cames van Batenburg–Kang’s bounded-codegree graph packing problem
 
