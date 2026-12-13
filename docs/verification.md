@@ -2783,6 +2783,10 @@ The [checker](../results/wild-number-complete-graphs/order-51/verify_51.py) chec
 
 Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
 
+## The binomial equation conjecture of Deng, Tidor and Zhao
+
+Run `python3 -I -B results/binomial-sidon/verify.py`. The [checker](../results/binomial-sidon/verify.py) reconstructs all 31,250 triples in two small six-term models and 200 longer samples. An exact difference-set test checks the ten-term example on 1,048,576 ordered inputs. The [proof](../results/binomial-sidon/proof.md) is independent of these tests.
+
 ## Wild number of complete graphs for n ≥ 155
 
 Run `python3 results/wild-number-complete-graphs/verify.py` with assertions enabled. The standard-library script checks in exact rationals the counting inequality for the fixed block, condition (*) of Theorem B for every odd `n` from 155 to 189 with the author's coefficients and with the second referee's independent coefficients, the lopsided local-lemma condition of Theorem A for every odd `n` from 189 to 1201, and the first referee's monotone tail bound at `n = 1201`. It takes a few seconds. The counts themselves are proved in the [written notes](../results/wild-number-complete-graphs/); the scripts in `improvement/`, `review/` and `review2/` are optional cross-checks, and `theorem-a/verify.py` needs NumPy and SciPy. None of these checks decides any `n` in the open range `13 <= n <= 154`. No Lean verification is included.

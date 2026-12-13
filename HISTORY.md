@@ -324,6 +324,10 @@ For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
 
+## 11 December 2026 — Six- and ten-term binomial equations
+
+A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives the sharp exponents $`\beta_6=3`$ and $`\beta_{10}=5`$ in the conjecture of Deng, Tidor and Zhao. The construction uses one common set at every input. The general conjecture remains open. [Proof and audit](results/binomial-sidon/review.md)
+
 ## 11 December 2026 — Erdős’s subset-sum cardinality problem
 
 [Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.
