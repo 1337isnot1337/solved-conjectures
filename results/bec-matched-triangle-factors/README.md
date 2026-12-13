@@ -79,3 +79,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Linear deviations and joint routing
 
 [Small deficits](LINEAR-SURPLUS-SMALL-DEFICITS.md) allow linear surpluses; [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) allow linear deficits when surpluses are small. [Joint routing](JOINT-ROUTING-LINEAR-PROFILES.md) handles arbitrary linear deviation profiles on both sides, with the stated exterior conditions.
+
+## Grid-count offsets
+
+[Oversized grids](OVERSIZED-BASE-GRID.md) remove a common deletion layer. [Undersized grids](UNDERSIZED-CAPACITATED-PAIRS.md) color forced pairs into prescribed capacities. [Mixed quotas](MIXED-UNDERSIZED-QUOTAS.md) allow pieces beneath their nominal cap; [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md) allow pieces even smaller than the opposite grid count under the stated capacity test.
