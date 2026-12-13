@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Saturated core ports for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
+
 ## 13 December 2026 — Root-edge clique attachments for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
