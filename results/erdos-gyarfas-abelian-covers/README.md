@@ -8,6 +8,8 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
+The [two-ear core surgery](TWO-EAR-CORE-SURGERY.md) is a separate unranked structural result about odd cores of arbitrary arm lengths. [Audit and replay](TWO-EAR-CORE-SURGERY-AUDIT.md). No independent review, Lean verification, or resolution of the general problem.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
