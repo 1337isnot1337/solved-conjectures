@@ -33,3 +33,9 @@ Direct written self-audit. No independent review or Lean formalization.
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
 
 Written self-audits only. The general conjecture is not resolved.
+
+## Spectral-host theorem
+
+[Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
+
+[Upper-cut extension](UPPER-CUT-HOSTS.md): degree-centered upper discrepancy and local neighborhood sparsity suffice, including exact-degree targets with a planted dense defect that violates the norm bound.
