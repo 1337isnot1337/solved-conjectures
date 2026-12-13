@@ -34,3 +34,7 @@ The direct author audits checked that each chosen red class remains independent 
 [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1), posted December 3, and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1), posted December 7, both give exact packing for sufficiently large order with one bounded actual maximum degree. Kim–Liu also give general asymptotic packing with fixed relative slack. Neither statement implies the exact equal-cap instances here with both actual graph maxima growing. [Lu–Székely](https://doi.org/10.37236/981) is the prior source for the canonical-injection local lemma. The qualification concerning Kun's exact large-order announcement above applies to the supplements too.
 
 The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole macroscopic colors against unions of blue clusters and pays separately for the bounded number of padded groups. Its [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8aa4d3f15844f7e4372a960008736f50ab135e6d/research/bec-macroscopic-colors-linear-blue-external-degree.md) audits the weighted counts at small and large blocks.
+
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
