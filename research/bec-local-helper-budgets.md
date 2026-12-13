@@ -6,7 +6,7 @@
 
 Use the [ordered piece model](bec-weighted-degeneracy-island-prepacking.md): H and F have order n, maximum degrees at most a and b, and (a+1)(b+1)≤n+1. Exceptional target I is partitioned into p ordered pieces V₁,…,Vₚ; wᵢⱼ=wⱼᵢ is an integer upper bound on the maximum degree on either side of the bipartite graph F[Vᵢ,Vⱼ]. Write Dᵢ for the sum of wᵢⱼ over j<i, D for the maximum Dᵢ, and qⱼ for the number of indices i>j with wᵢⱼ>0. Define
 ~~~math
- B_i=\sum_{j<i}w_{ij}D_jq_j.
+ B_i=\sum_{j\lt i}w_{ij}D_jq_j.
 ~~~
 Assume 4p≤a, D=o(b), and Bᵢ=o(bDᵢ) uniformly over i with Dᵢ>0. Zero backward degree gives Bᵢ=0. If |Vᵢ|≤b+1−32Dᵢ for every i, there is a legal prepack of all of I. This result does not require pD=o(b). For example, if the piece quotient has maximum degree q and all positive weights are at most k, it suffices that kq²=o(b), regardless of the number of pieces allowed by 4p≤a.
 

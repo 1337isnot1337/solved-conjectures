@@ -28,7 +28,7 @@ Thus at least ε n/2 labels are eligible in every history until the first abort.
 ~~~math
  \mathbb E\exp\bigl(\widehat Z_i/(\ell Q_i)\bigr)
  \le \exp\left(\frac{64(e-1)}{\epsilon\ell Q_i}
-                   \sum_{j<i}w_{ji}D_j\right).
+                   \sum_{j\lt i}w_{ji}D_j\right).
 ~~~
 When Dᵢ>0 the denominator is positive, and the weighted sum is at most DDᵢ. By D=o(ε b), the exponent's numerator before division by ℓQᵢ is at most bDᵢ/2 for large b. Markov's inequality therefore bounds the probability of a first abort at piece i by exp(−bDᵢ/(2ℓQᵢ)). Since ℓ≤9/ε, the assumed logarithmic condition and a union bound make the probability of any abort o(1). The zero-Dᵢ boards never abort.
 

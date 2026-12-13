@@ -17,8 +17,8 @@ The $t_\ell$ are nonnegative integers. More generally, replace the first inequal
 For distinct blocks let $e_{ij}$ count their interface edges, and for $x\in W_i$ let $d_j(x)$ count its neighbors in $W_j$ and $b(x)$ its neighbors in the core. A sufficient packing certificate is that the following two loads are at most $1/16$ for every block and every slot in it:
 ~~~math
 \begin{aligned}
-&\frac{C_i}{q_i}+\sum_{j\ne i}\frac{\tau_j e_{ij}}{q_iq_j},\\
-&\frac{\tau_i b(x)}{q_i}+
+&\frac{C_i}{q_i}+\sum_{j\ne i}\frac{\tau_j e_{ij}}{q_iq_j},
+\\ &\frac{\tau_i b(x)}{q_i}+
   \sum_{j\ne i}d_j(x)\min\left\{\frac{\tau_j}{q_j},\frac{\tau_i}{q_i}\right\}.
 \end{aligned}
 ~~~

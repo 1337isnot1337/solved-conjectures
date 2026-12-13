@@ -22,7 +22,7 @@ Write $`Q=A-q`$, $`q\ge1`$ bounded, so $`D_F=U-Bq+1`$ and $`U\ge Bq-1`$. The min
 
 ~~~math
 B_0:=\sum_i b_i\le \frac{Q}{A}\sum_i d_i
- =pQ+Q/A<pQ+1 .
+ =pQ+Q/A\lt pQ+1 .
 ~~~
 
 The inequality holds termwise on $`0\le d_i\le A`$, so $`B_0\le pQ`$ by integrality. Use $`pQ-B_0`$ additional F pairs as ordinary row tokens and $`D_F`$ additional pairs as deficit tokens. If row i receives $`e_i`$ ordinary and $`g_i`$ deficit tokens, its double quota is $`f_i=f_i^0+e_i+g_i`$ and deletion demand is $`b_i+e_i+g_i`$. The total double quota is U, using $`U=Bq-1+D_F`$. The sum of row deletion demands is $`pQ+D_F`$ and the ordinary-layer row demands $`b_i+e_i`$ sum to $`pQ`$ exactly.

@@ -12,7 +12,7 @@ T=\min\{s,\lceil (e-1)(h+2)+5t\log s\rceil\}.
 ```
 For $h\le s^{2/3}$ we can additionally take the minimum with $16t$. A sufficient condition for packing is
 ```math
-sa+T\bigl((D-a)_++b+D\bigr)<N.
+sa+T\bigl((D-a)_++b+D\bigr)\lt N.
 ```
 In particular, for $h$ of order $\sqrt{s}(\log s)^{3/2}$, one can take $a\le h/8$ and both $b,D\le h(\log s)^2/1000$ for all sufficiently large $s$. The maximum red degree need not be decreased. Unlike the earlier sufficient condition, the buffer's internal and outgoing degrees can be larger than a constant multiple of $h$ by a factor of order $(\log s)^2$. For $L=s+2$ the theorem applies at the exact BEC threshold when both actual graph degrees are $s$.
 

@@ -13,9 +13,9 @@ Suppose $100\sqrt{sp\log s}\le h\le s/4$ and the **global** mean attachment sati
 ```math
 \frac{1}{L}\sum_C A_C\le \frac{h}{32(e-1)}.
 ```
-Let $b$ be the maximum blue degree from $W$ into $U$, let $D=\Delta(B[W])$, and put $T=\min\{s,\lceil h+10\sqrt{h\log s}\rceil\}$. For sufficiently large $s$, a sufficient condition for packing is
+Let $b$ be the maximum blue degree from $W$ into $U$, let $D=\Delta(B[W])$, and put $`T=\min\{s,\lceil h+10\sqrt{h\log s}\rceil\}`$. For sufficiently large $s$, a sufficient condition for packing is
 ```math
-sh/8+6a\log s+T(b+2D)<Lh.
+sh/8+6a\log s+T(b+2D)\lt Lh.
 ```
 In particular this last inequality holds for $a\le s$ and $b+2D\le3s/4$ at the indicated widths. If $k$ is fixed and $a\le s$, one may take $h=\lceil1000s^{2/3}(\log s)^{2/3}\rceil$ without any restriction on how the total attachment is concentrated into individual clusters: $K\le s/h$, and this width meets the displayed condition for large $s$. The tradeoff permits a smaller buffer when the maximum cluster mean is smaller; for $K,k$ bounded the required width is still of order $\sqrt{s}\log s$. No red degree slack is assumed.
 

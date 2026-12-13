@@ -29,7 +29,7 @@ d,R\le\varepsilon s,\qquad
 0<\varepsilon\le 1/[192(K+1)],\qquad
 P\ge 6\max(K,k)\log(n+1)/\varepsilon
 ```
-and $P$ divides $L$, then there exist size-$P$ supports and color labels admitting a packing. This reaches equality in the BEC degree-product bound when both actual degrees are $s$. For bounded $K,k$ and fixed $\varepsilon$ it permits supports of logarithmic size on sequences of $L$ admitting such a divisor. It does not assume a given dispersion certificate or a bound on the degree of the blue quotient.
+and $P$ divides $L$, then there exist size-$`P`$ supports and color labels admitting a packing. This reaches equality in the BEC degree-product bound when both actual degrees are $s$. For bounded $K,k$ and fixed $\varepsilon$ it permits supports of logarithmic size on sequences of $L$ admitting such a divisor. It does not assume a given dispersion certificate or a bound on the degree of the blue quotient.
 
 Take a uniform balanced partition of the columns, then independently label the colors of each red block by uniformly permuting the support labels, each repeated $P$ times. Use the following tail bound. Suppose a weighted count $X$ sums nonnegative weights at most $M$ over uniform sample subsets of size $P$ drawn from sets of size $L$, independently for distinct sample sets. For any specified $t$ distinct points in one sample set, their joint inclusion probability is at most $(P/L)^t$, including when $t>P$. Expand the product of $1+I_j(\exp(w_j/M)-1)$ and use this bound to obtain $\mathbb E\exp(X/M)\le \exp((e-1)\mu/M)$, where $\mu=(P/L)\sum_j w_j$; this also uses the secant bound for the exponential on $[0,1]$. Hence $X>2\mu+6M\log(n+1)$ has probability at most $(n+1)^{-6}$.
 

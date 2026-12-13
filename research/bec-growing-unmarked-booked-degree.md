@@ -18,7 +18,7 @@ Let $\theta=1/(\delta k)=100000\log s$. Expand the product for $\exp(\theta Y)$ 
 ~~~math
 \exp(\theta a_J b_{\pi(J)})-1\le(e-1)\theta a_J b_{\pi(J)}.
 ~~~
-For a subset of $\ell$ indices J, sum over its possible assignments of distinct positions. Under G every such canonical probability is at most $\exp(\ell/8)$ times its unconditional probability. In the uniform unconditional layout the expected product of the $\ell$ sampled weights is at most the $\ell$th power of their mean, by the elementary symmetric mean inequality for sampling without replacement. Thus the conditional product expansion yields
+For a subset of $\ell$ indices J, sum over its possible assignments of distinct positions. Under G every such canonical probability is at most $\exp(\ell/8)$ times its unconditional probability. In the uniform unconditional layout the expected product of the $\ell$ sampled weights is at most the $`\ell`$th power of their mean, by the elementary symmetric mean inequality for sampling without replacement. Thus the conditional product expansion yields
 ~~~math
 \mathbb E[\exp(\theta Y)\mid G]\le
 \exp\bigl(e^{1/8}(e-1)\theta/8192\bigr).

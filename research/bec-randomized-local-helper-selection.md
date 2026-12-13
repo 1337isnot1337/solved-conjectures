@@ -14,7 +14,7 @@ An empty maximum is zero. If |Vᵢ|≤b+1−32Dᵢ for every i, all pieces admit
 
 Fix the independent classes Cᵢ of order b+1 by the previous greedy weighted reservation: the sum of wᵢⱼ e_H(Cᵢ,Cⱼ) over j<i is at most 2(b+1)Dᵢ. Let A be their union. At stage i let the helper load be
 ~~~math
- Z_i=\sum_{j<i} w_{ij}\sum_{x\in\mathcal H_j}|N_H(x)\cap C_i|,
+ Z_i=\sum_{j\lt i} w_{ij}\sum_{x\in\mathcal H_j}|N_H(x)\cap C_i|,
 ~~~
 where the earlier helpers in piece j form the set ℋⱼ. Abort if Zᵢ>bDᵢ. If not, the forbidden board relative to all prior pieces has at most 2(b+1)Dᵢ+Zᵢ≤4bDᵢ entries for large b. Thus at most 32Dᵢ rows and at most 32Dᵢ columns have defect above b/8.
 
@@ -29,7 +29,7 @@ After preassigning the helpers in Vᵢ, delete the bad rows and all neighbors in
 Fix i with Dᵢ>0. In each earlier piece j pad the number of helper draws to exactly 32Dⱼ slots with zero increments. In particular fill all remaining slots with zeros following an abort. Whether a slot is a real draw or a dummy is determined by its preceding history. We bound the sum of its increments toward piece i. For a real draw from j with wᵢⱼ>0, the increment Y=wᵢⱼ times the number of its H-neighbors in Cᵢ is at most 100wᵢⱼ qⱼ≤100Qᵢ. Its conditional expectation, even given the complete history including earlier placements, is at most 5wᵢⱼ, since the eligible set has size at least n/5 and the sum of Cᵢ degrees over all source labels is at most a(b+1)≤n. The same bounds apply to dummies and to zero weights. Write Rᵢ=100Qᵢ; this is positive if Dᵢ>0, since any positive incoming weight makes j count i among its future linked pieces. On 0≤Y≤Rᵢ use the chord bound exp(Y/Rᵢ)≤1+(exp(1)−1)Y/Rᵢ. Iterating conditional expectations over the fixed slots gives for the stopped-process sum Ẑᵢ
 ~~~math
  \mathbb E \exp(\widehat Z_i/R_i)
- \le \exp\left(\frac{160(e-1)}{R_i}\sum_{j<i}w_{ij}D_j\right).
+ \le \exp\left(\frac{160(e-1)}{R_i}\sum_{j\lt i}w_{ij}D_j\right).
 ~~~
 Since the sum is at most DDᵢ and D=o(b), Markov's inequality gives
 ~~~math

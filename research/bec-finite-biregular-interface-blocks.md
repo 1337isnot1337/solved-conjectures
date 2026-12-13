@@ -31,7 +31,7 @@ All local degree regimes used in the two-block proof hold: $`d_i\le b_i`$ for la
 Pack each class against its block in sequence. At stage i the placement board rules out conflict with already packed classes. Each row has at most $`\sum_{j<i}d_jt_{ji}`$ forbidden entries and each column at most $`d_i\sum_{j<i}t_{ij}`$. Biregularity and the proportional caps give
 
 ~~~math
-\sum_{j<i}d_jt_{ji}\le (1+\varepsilon_n)\frac{a n_i}{n}\sum_{j<i}t_{ij}.
+\sum_{j\lt i}d_jt_{ji}\le (1+\varepsilon_n)\frac{a n_i}{n}\sum_{j\lt i}t_{ij}.
 ~~~
 
 Therefore both forbidden-degree caps are at most $`(1+o(1))\vartheta n_i`$. Apply the legal-board marginal matrix and weighted fixing rule of the two-block proof. The probability arguments for the legal exactly-two rows and localized column overlaps depend only on this small forbidden fraction and the local degree caps, not on the number of earlier blocks. Include tests for every source neighborhood into the current class and every target neighborhood into the current block, even when the tested vertex belongs to an earlier class or block. This increases the number of tests only by a fixed factor. With tolerance $`\epsilon=\zeta\gamma_i^2`$, the resulting fixed-count tests have errors at most $`\epsilon d_i`$ for source tests, $`\epsilon b`$ for target tests, and $`\epsilon n_i`$ for the remaining order. Local pointwise overlap reserves still have order $`\gamma_i^2 n_i`$.
@@ -39,7 +39,7 @@ Therefore both forbidden-degree caps are at most $`(1+o(1))\vartheta n_i`$. Appl
 For every residual bijection of the current block, raw row multiplicity is at most
 
 ~~~math
-(1-\gamma_i)\big(d_i b_i+\sum_{j<i}d_jt_{ji}\big)
+(1-\gamma_i)\big(d_i b_i+\sum_{j\lt i}d_jt_{ji}\big)
 +\epsilon b\sum_{j\le i}d_j
 \le (1-\gamma_i+O_\alpha(\epsilon)+o(\gamma_i^2))n_i.
 ~~~
@@ -49,8 +49,8 @@ The last bound uses $`b_i+\sum_{j<i}t_{ij}\le b`$ and $`\sum_j d_j=O(a)`$. In a 
 On cuts of the required size, internal multiplicity has its usual singleton bound with parameter $`b_i`$. For the contribution from each previous class j, use the matrix product $`B_{ij}P_jK_{ji}`$, where $`B_{ij}`$ records source edges from class i to class j and $`P_j`$ is its completed packing permutation. The constant part on a cut contributes at most $`d_j p_{ji}|S||T|`$, and the spectral part at most $`a\|E_{ji}\|\sqrt{|S||T|}`$ since $`\|B_{ij}\|\le a`$. Summing the constant parts, the biregularity identity gives
 
 ~~~math
-d_i b_i/n_i+\sum_{j<i}d_jp_{ji}
-\le (1+\varepsilon_n)\frac{a}{n}\big(b_i+\sum_{j<i}t_{ij}\big)
+d_i b_i/n_i+\sum_{j\lt i}d_jp_{ji}
+\le (1+\varepsilon_n)\frac{a}{n}\big(b_i+\sum_{j\lt i}t_{ij}\big)
 \le1+o(\gamma_i^2).
 ~~~
 

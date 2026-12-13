@@ -14,7 +14,7 @@ then I has a legal prepacking for arbitrary H. In particular a piece with Dᵢ=0
 
 By the Hajnal–Szemerédi equitable coloring of H, fix a disjoint independent sets of order b+1 by truncating full classes. The degree product inequality guarantees at least a such classes, even at exact equality. Preselect a distinct class Cᵢ for each Vᵢ, before making any placement. At choice i, for every previously reserved Cⱼ, the sum of e_H(C,Cⱼ) over all available classes C is at most a(b+1), by the source degree bound. At least a−p choices remain. Therefore some available Cᵢ satisfies
 ~~~math
- \sum_{j<i}w_{ij}e_H(C_i,C_j)\le 2(b+1)D_i.
+ \sum_{j\lt i}w_{ij}e_H(C_i,C_j)\le 2(b+1)D_i.
 ~~~
 Reserve it. This argument uses no estimates on edges from Cᵢ into later classes. Let A be the union of all p reserved classes.
 
