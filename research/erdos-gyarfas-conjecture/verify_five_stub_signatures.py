@@ -106,3 +106,46 @@ for a,b in combinations(range(5),2):
 assert covers == target
 assert (number_tests, len(coverage), len(masks), len(covers)) == (495,425,180,20)
 print(number_tests, "tests;", len(masks), "masks;", len(covers), "three-mask covers")
+
+# Fixed exterior bipartition: site 4 is opposite to sites 0..3.
+def admissible(p, length):
+    return length % 2 == any(4 in pair for pair in p)
+
+
+bip = {mask for (p, e), mask in coverage.items() if admissible(p,e)}
+bip_covers = set()
+for a,b,c,d in combinations(bip,4):
+    if a | b | c | d == full:
+        bip_covers.add(frozenset((a,b,c,d)))
+
+
+def profile(pairs, lengths):
+    pairs = tuple(sorted(pairs))
+    mask = coverage[(pairs,lengths[0])]
+    expected = {(pairs,e) for e in lengths}
+    assert {sig for sig in masks[mask] if admissible(*sig)} == expected
+    return mask
+
+
+even_tail = (4,12,28)
+odd_tail = (3,11,27)
+families = [set(),set(),set()]
+for c in range(4):
+    rest = [a for a in range(4) if a != c]
+    edge = profile((ordered_pair(c,4),),(1,))
+    families[0].add(frozenset((edge, *(profile((ordered_pair(c,a),),even_tail) for a in rest))))
+    odd = profile((ordered_pair(c,4),),odd_tail)
+    mixed = []
+    for a in rest:
+        side = ordered_pair(*(x for x in rest if x != a))
+        mixed.append(profile((ordered_pair(a,4),side),odd_tail))
+    for a,b in combinations(mixed,2):
+        families[2].add(frozenset((edge,odd,a,b)))
+for a,b in combinations(range(4),2):
+    families[1].add(frozenset((profile(((a,4),),(1,)),
+                               profile(((b,4),),(1,)),
+                               profile(((a,b),),(2,)),
+                               profile(((a,b),),even_tail))))
+assert (len(bip),*[len(group) for group in families],len(bip_covers)) == (91,4,6,12,22)
+assert bip_covers == set.union(*families)
+print(len(bip), "bipartite masks;", len(bip_covers), "four-mask covers (4 + 6 + 12)")
