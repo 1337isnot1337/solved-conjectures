@@ -104,13 +104,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Dukes’s step-two inversion conjecture
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
-The [proposed solution](results/dukes-involution-inversions/) proves log-concavity within each inversion parity over all ordinary involutions. The argument uses a tilted matching distribution and a [certified initial range](results/dukes-involution-inversions/FINITE.md). It also answers Hart–Rowley 6.1(a). The [audit](results/dukes-involution-inversions/AUDIT.md) gives the author checks and records the absence of independent review or Lean verification.
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -135,6 +139,10 @@ Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-fou
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
+## 12 December 2026 — Dukes’s step-two inversion conjecture
+
+The [proposed solution](results/dukes-involution-inversions/) proves log-concavity within each inversion parity over all ordinary involutions. The argument uses a tilted matching distribution and a [certified initial range](results/dukes-involution-inversions/FINITE.md). It also answers Hart–Rowley 6.1(a). The [audit](results/dukes-involution-inversions/AUDIT.md) gives the author checks and records the absence of independent review or Lean verification.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
