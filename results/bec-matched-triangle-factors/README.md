@@ -38,6 +38,16 @@ Written self-audits only. The general conjecture is not resolved.
 
 [Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
 
+## Two-sided grids with sparse interfaces
+
+[Simple incidence-grid theorem](TWO-SIDED-SPARSE-INTERFACES.md): two partitions with sparse interfaces pack at the exact product, with unequal sizes and no quotient restrictions. [Oriented double slots](ORIENTED-DOUBLE-SLOTS.md) and the [asymmetric extension](ASYMMETRIC-DOUBLE-SLOTS.md) accommodate pieces that exceed the single-slot cap. Written self-audit only, not unrestricted BEC.
+
+## Spectral-host theorem
+
+[Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
+
+[Upper-cut extension](UPPER-CUT-HOSTS.md): degree-centered upper discrepancy and local neighborhood sparsity suffice, including exact-degree targets with a planted dense defect that violates the norm bound.
+
 ## Exact packing with a locally sparse input
 
 [Written theorem](LOCALLY-SPARSE-INPUTS.md): with growing degree caps, it suffices that each nearly full neighborhood in one graph has a fixed positive fraction of missing pairs. There is no local or cut hypothesis on the other graph. The [uniform-board list theorem](UNIFORM-FORBIDDEN-BOARD.md) is the completion input. This includes balanced triangle-free examples and remains a structured result only. Direct written self-audit; no independent review or Lean.
