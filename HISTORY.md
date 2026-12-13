@@ -35,6 +35,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
+## 13 December 2026 — Short ears of a least conformal four-divisible cycle
+
+[Written partial](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md). Both ear closings are conformal; rings of short ears give exact even length intervals. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). An independent side and a bipartite induced remainder admit ordinary total colouring with Delta+2 colours under the stated reserved-edge flow and matching conditions. Includes the automatic regular-remainder family of arbitrary internal degree. Unrestricted TCC remains open.

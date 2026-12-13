@@ -1051,6 +1051,8 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#checked-order-11-fiber-component).
 
+Least conformal ears: written proof only.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).
