@@ -115,3 +115,36 @@ for rs in combinations(rungs,3):
             bridge_counts.update(hits)
 assert bridge_assignments==140
 print("Two-bridge certificate:", bridge_assignments, sorted(bridge_counts.items()))
+
+
+def bad(a,b):
+    i,j,l=a;u,v,m=b
+    return i!=u and j!=v and abs(i-u)+abs(j-v)+l+m in (4,8)
+tally=Counter()
+for rs in combinations(rungs,3):
+    if not separate(rs) or any(abs(i-k)+abs(j-l) in (2,6) for (i,j),(k,l) in combinations(rs,2)):
+        continue
+    for bs in combinations([b for b in bilat if separate([b,*rs])],4):
+        if not separate(bs):
+            continue
+        tally["allocations"]+=1
+        f=[(i,j,1) for i,j in rs]+[(i,j,2) for i,j in bs]
+        if any(bad(a,b) for a,b in combinations(f,2)):
+            tally["fixed bridge conflict"]+=1
+            continue
+        ss=sorted(set(range(18))-{g(v) for i,j in (*rs,*bs) for g,v in ((P,i),(Q,j))})
+        def color(x):return (x if x<9 else x-8)%2
+        rows=[]
+        for i,j in bs:
+            rows.append({x for x in ss if color(x)!=color(i) and not any(
+                (u,v,m)!=(i,j,2) and bad(((x,j,3) if x<9 else (i,x-9,3)),(u,v,m)) for u,v,m in f)})
+        def witness():
+            for k in range(1,len(rows)+1):
+                for group in combinations(rows,k):
+                    if len(set().union(*group))<k:return k
+        w=witness()
+        tally["Hall "+str(w)]+=1
+        if not w:print(rs,bs,rows)
+assert tally == Counter({'allocations': 43, 'fixed bridge conflict': 42, 'Hall 1': 1})
+print('Fixed-bridge and Hall checks:', sorted(tally.items()))
+
