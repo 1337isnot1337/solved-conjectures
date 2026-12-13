@@ -63,6 +63,14 @@ The [follow-on](TWO-HIT-PACKING-NO-CLUSTERING.md) derives the near-cap neighborh
 
 The canonical list-packing formulation is credited to [Győri, Kostochka, McConvey and Yager (v1)](https://arxiv.org/abs/1501.02488). A bounded search of their theorem, recent graph-packing preprints, Kim–Liu v1, and open proof registries distinguished previous list regimes and unrestricted BEC. It does not establish priority. No independent mathematical review, Lean formalization, or refereeing. Formatting and site checks are not independent proof checks.
 
+## Mixed signed grids
+
+[Neutral-part routing](MIXED-NEUTRAL-GRIDS.md) and [surplus routing](MIXED-SURPLUS-GRIDS.md) add automatic signed realizations, with no implicit Hall or balance assumptions. Audited the common unit deletion, cyclic sequence slicing, one forbidden-cell cut estimate for each flow, matching capacity, and the weighted conflict charge. See the pinned research sources in the proof pages. Direct self-audit only, no independent review, Lean, general resolution, or priority claim.
+
+The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by its column count and handles square-bound failures with large individual deviations. The [bounded-deviation corollary](BOUNDED-DEVIATION-GRIDS.md) closes the routing dichotomy for all profiles in its scale. Checked the Hall assignment, four profile ranges, integrality, ceiling bounds and neutral-count fallbacks. No independent review or Lean.
+
+[Enlarged nonedge pools](ENLARGED-NONEDGE-POOLS.md) pair existing individual positions without changing occupancy. Checked the mandatory versus optional pair groups, pool sizes, the fixed endpoint order, object-slot charges and the exclusion of same-object edge endpoints. No independent review or Lean.
+
 ## Locally sparse input and uniform-board packing
 
 [Uniform-board theorem](UNIFORM-FORBIDDEN-BOARD.md) and [exact locally sparse theorem](LOCALLY-SPARSE-INPUTS.md). [Pinned uniform-board research](https://github.com/1337isnot1337/solved-conjectures/blob/0569b08d80f6952a9978ad0f25934d8ddf060f2b/research/bec-list-packing-uniform-board-density.md); [pinned exact theorem](https://github.com/1337isnot1337/solved-conjectures/blob/79c9d004def87716801307e0feefc6b6841eff67/research/bec-locally-sparse-source-no-target-cut.md). The direct audit checked uniform board-degree tracking from Lemma 9.5 (S3), separation of graph conflicts from forbidden placements, the three-rectangle contributor survival calculation, capped permutation certificates, conditional opposite-endpoint masks, the rare-state term in Huang–Tropp's polynomial matrix moment, and the strict residual list slack. Cut counts use repeats without endpoint masks. The prior triangle-free logarithmic gain is credited in its stated smaller-degree range. No independent mathematical review, Lean, refereeing, or priority claim. The unrestricted question remains open.
