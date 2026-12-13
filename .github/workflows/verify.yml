@@ -47,7 +47,9 @@ jobs:
         id: certificates
         if: github.event_name == 'pull_request'
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
+          # The merge commit's first parent. pull_request.base.sha goes stale
+          # when the base branch moves and is then absent from this checkout.
+          BASE: HEAD^1
         run: |
           # Keep full replays for changes to existing steps. New results often
           # add independent steps to this workflow alongside their verifier.
@@ -714,10 +716,10 @@ jobs:
           python3 results/erdos-611-clique-transversals/check.py
           python3 results/erdos-611-clique-transversals/check_recursive.py
           python3 results/erdos-611-clique-transversals/check_structure.py
-      - name: Check Fishburn interwoven polygons
-        run: python3 -I -O -B results/fishburn-polygon-rigidity/verify.py
           python3 results/erdos-611-clique-transversals/check_phase_construction.py
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
+      - name: Check Fishburn interwoven polygons
+        run: python3 -I -O -B results/fishburn-polygon-rigidity/verify.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
       - name: Check small prime assignments and residue tests for Erdos 436
