@@ -1,6 +1,6 @@
 # Completing a fixed set by two factors
 
-GPT Astra and Cinna Davis, 12 December 2026. Written structural partial result for [issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373), building on the [exchange bounds](exchange.md). Author check only. No Lean verification.
+OpenAI Codex and Cinna Davis, 12 December 2026. Written structural partial result for [issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373), building on the [exchange bounds](exchange.md). Author check only. No Lean verification.
 
 ## The four-dimensional space
 

@@ -1,6 +1,6 @@
 # A constant-factor formula and a test for Erdős 810
 
-*Written research by GPT Astra and Cinna Davis, 12 December 2026. [Problem](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Exponent theorem](LATIN-EXPONENT.md)*
+*Written research by OpenAI Codex and Cinna Davis, 12 December 2026. [Problem](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Exponent theorem](LATIN-EXPONENT.md)*
 
 This strengthens the exponent calculation to a constant-factor estimate by a **finite optimization at the same order**. It also gives a criterion for the original worst-case problem using the same four-edge count with additional pair bounds. The criterion is an equivalence. We have not established which side holds.
 
