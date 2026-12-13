@@ -24,4 +24,6 @@ Direct written self-audit. No independent review or Lean formalization.
 - [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
 - [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
 
+- [Pair-only robust cut packing](PAIR-ONLY-ROBUST-CUT-PACKING.md): no cutwise upper bound on triple neighborhoods is required; the global triple bound remains.
+
 Written self-audits only. The general conjecture is not resolved.

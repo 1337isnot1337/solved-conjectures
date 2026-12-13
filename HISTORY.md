@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Pair-only robust cuts for exact BEC packing
+
+[Written theorem](results/bec-matched-triangle-factors/PAIR-ONLY-ROBUST-CUT-PACKING.md): the quadratic reserve eliminates the cutwise triple condition and extends the smaller cap below the cube root of the order under the stated hypotheses. No independent review or Lean; unrestricted BEC remains open.
+
 ## 13 December 2026 — Exact BEC packing under robust common-neighborhood cuts
 
 [Written packing theorem](results/bec-matched-triangle-factors/ROBUST-COMMON-NEIGHBORHOOD-PACKING.md): a clean fixing round and robust common-neighborhood bounds verify both hypotheses of Kim–Liu's rotation step at the exact degree product. This treats a restricted deterministic target class, not unrestricted BEC. No independent review or Lean.
