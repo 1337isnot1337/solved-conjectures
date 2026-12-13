@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Initial candidacy density at exact BEC equality
+
+[Written partial estimate](results/bec-matched-triangle-factors/INITIAL-CANDIDACY-DENSITY.md): both sides of a single randomized initial candidate board retain a constant fraction of candidates in the stated degree range. The estimate is locally stable but is not an all-bijections result. No independent review or Lean; unrestricted BEC remains open.
+
 ## 13 December 2026 — Forest resampling for broad BEC omissions
 
 [Written structural partial](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md): selecting a forest of maximizing edge conditions yields a resampling test even across several omission classes. Exact degree-product affine-plane examples have growing incidence. No independent review or Lean; unrestricted BEC is open.

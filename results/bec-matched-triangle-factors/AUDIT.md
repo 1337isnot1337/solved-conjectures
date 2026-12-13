@@ -92,3 +92,7 @@ The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/9
 ## Forest resampling for broad omissions
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/78fbde0e6a31496ea6fc94de7acc5b02a3c8cb8a/research/bec-forest-resampling-broad-omissions.md) applies the established variable local lemma to forest tests and the degree correspondence theorem to the lifts. Checked the actual/maximal weight distinction, arbitrary subgroup quotient offsets, resampling dependency supports, affine-plane incidence count, and exact degree product of the example. No independent review, Lean, or priority claim.
+
+## Exact-threshold initial candidacy
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/29ed8ea6a8f95f14b45b0e4a29e5bf3117c0f8b3/research/bec-initial-candidacy-density.md) uses Kim–Liu's candidacy definition and clearly separates their existing first-round lemma from the new one-board estimate. Checked the threshold accounting, finite-population coupling, two-sided probability and local-edit bound. No all-bijections estimate, unrestricted BEC resolution, independent review or Lean.

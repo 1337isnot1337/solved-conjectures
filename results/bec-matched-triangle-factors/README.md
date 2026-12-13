@@ -107,3 +107,7 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 - [Larger-kernel block obstructions](LARGER-KERNEL-BLOCK-OBSTRUCTIONS.md): the exact blockwise obstruction for single omissions comes from balanced cliques; other blocks under the local degree bound lift. No independent review or Lean.
 - [Weighted coset-block obstructions](WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): classifies the obstructions with several forbidden shifts and distinct subgroup fibers across shared vertices.
 - [Forest resampling for broad omissions](FOREST-RESAMPLING-BROAD-OMISSIONS.md): a constructive coarse-phase test for several maximizing omission classes per edge and growing shared incidence.
+
+## Initial candidacy beyond the clustered model
+
+- [Candidacy density and local edit stability](INITIAL-CANDIDACY-DENSITY.md): the estimate holds for one tentative bijection of arbitrary graphs under the stated logarithmic-degree condition. It does not show that a packing exists.
