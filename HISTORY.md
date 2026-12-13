@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Joint pair-and-deficit routing for linear BEC deviations
+
+[Joint routing](results/bec-matched-triangle-factors/JOINT-ROUTING-LINEAR-PROFILES.md) assigns adds and deletions together, allowing arbitrary sign profiles of linear size on both sides at exact equality. The [linear-surplus](results/bec-matched-triangle-factors/LINEAR-SURPLUS-SMALL-DEFICITS.md) and [linear-deficit](results/bec-matched-triangle-factors/NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) proofs give complementary criteria. Written self-audit only; unrestricted BEC remains open.
+
 ## 13 December 2026 — Linear exterior bounds and opposite-sign grid corridors
 
 [Bounded per-part exposure](results/bec-matched-triangle-factors/LINEAR-EXTERIOR-FORCED-CARRIERS.md) removes the carrier-load exterior penalty at comparable caps. [Opposite-sign corridors](results/bec-matched-triangle-factors/OPPOSITE-SIGN-CARRIERS.md) allow linear deviations by canceling overlapping edits of opposite sign. Structured results with direct written self-audits only.

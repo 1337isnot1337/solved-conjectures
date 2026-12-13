@@ -84,3 +84,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Linear exterior and opposite-sign corridors
 
 [Linear exterior theorem](LINEAR-EXTERIOR-FORCED-CARRIERS.md): checked the sum over pinned neighbors first, one-sided forbidden charges, unchanged coloring/flow inequalities, and constant per-part specialization. [Opposite-sign routing](OPPOSITE-SIGN-CARRIERS.md): checked the first unit deletion, disjoint same-sign supports, cancellation of opposite-sign edits, and release of any canceled pins without shrinking a free pool. Neither result resolves unrestricted BEC; no independent review or Lean.
+
+## Linear deviations and joint routing
+
+[Small deficits with linear surplus](LINEAR-SURPLUS-SMALL-DEFICITS.md), [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md), and [joint routing](JOINT-ROUTING-LINEAR-PROFILES.md). Checked the four separate flow maxima for the first theorem, the double-only interference under weak sign palettes, and the deficit token bijection, reserved intersection, second-orientation vetoes and cancellation for joint routing. All retain structured partition and exterior hypotheses. No independent review or Lean.
