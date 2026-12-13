@@ -54,6 +54,14 @@ Written self-audits only. The general conjecture is not resolved.
 
 [Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
 
+## Mixed signed grids
+
+[Neutral-part routing](MIXED-NEUTRAL-GRIDS.md) uses neutral pieces to balance added and removed positions. [Surplus routing](MIXED-SURPLUS-GRIDS.md) drops the neutral-part condition when the total surplus controls the largest signed incidences. Both statements retain the weighted sparse-interface test.
+
+[Concentrated surplus](CONCENTRATED-SURPLUS-GRIDS.md) can evade the global squared-deviation gate by using the whole demand profile. [Bounded deviations](BOUNDED-DEVIATION-GRIDS.md) require no sign-pattern or routing condition in the square-root scale.
+
+[Enlarged nonedge pools](ENLARGED-NONEDGE-POOLS.md) allow exterior degree on the scale of the part order even when a part needs only one pair, given a large complement matching.
+
 ## Exact packing with a locally sparse input
 
 [Written theorem](LOCALLY-SPARSE-INPUTS.md): with growing degree caps, it suffices that each nearly full neighborhood in one graph has a fixed positive fraction of missing pairs. There is no local or cut hypothesis on the other graph. The [uniform-board list theorem](UNIFORM-FORBIDDEN-BOARD.md) is the completion input. This includes balanced triangle-free examples and remains a structured result only. Direct written self-audit; no independent review or Lean.

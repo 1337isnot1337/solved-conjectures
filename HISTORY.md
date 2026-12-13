@@ -4,6 +4,10 @@
 
 The [locally sparse input theorem](results/bec-matched-triangle-factors/LOCALLY-SPARSE-INPUTS.md) gives exact-product packing when one graph has a fixed nonedge fraction in each nearly full neighborhood, in the growing-cap regime. The other graph needs no cut or local sparsity hypothesis. Its [uniform forbidden board theorem](results/bec-matched-triangle-factors/UNIFORM-FORBIDDEN-BOARD.md) allows fixed normalized forbidden density below the residual product slack. [Fixed product gain](results/bec-matched-triangle-factors/LOCALLY-SPARSE-PRODUCT-GAIN.md) also allows ab≤(1+ρ)n and an arbitrary original o(n)-degree forbidden board for the same locally sparse class. Direct written self-audit; no independent mathematical review or Lean formalization. Unrestricted BEC remains open.
 
+## 13 December 2026 — Exact BEC for mixed-size signed grids
+
+[Neutral-part routing](results/bec-matched-triangle-factors/MIXED-NEUTRAL-GRIDS.md) gives an automatic certificate for mixed underfull and overfull pieces. The [surplus-and-flow theorem](results/bec-matched-triangle-factors/MIXED-SURPLUS-GRIDS.md) needs no neutral parts if its surplus bound holds. Both require weighted sparse interfaces. Written self-audit only; unrestricted BEC remains open. [Concentrated surplus](results/bec-matched-triangle-factors/CONCENTRATED-SURPLUS-GRIDS.md) replaces the global gate by a row profile for a large-outlier family. The [square-root-scale corollary](results/bec-matched-triangle-factors/BOUNDED-DEVIATION-GRIDS.md) removes sign-pattern and cap-ratio assumptions for all profiles in that scale.
+
 ## 13 December 2026 — Robust asymptotic list packing and a cut-free exact BEC transfer
 
 The [written list-packing theorem](results/bec-matched-triangle-factors/ASYMPTOTIC-LIST-PACKING.md) adapts Kim–Liu's large-cap fixed-slack proof to a prescribed sparse forbidden board. At the original exact BEC product it preserves a legal exceptional prepack when the remaining target has a fixed degree gap, without a target cut or neighborhood condition. The unrestricted conjecture remains open. Direct self-audit; no independent review or Lean formalization.
