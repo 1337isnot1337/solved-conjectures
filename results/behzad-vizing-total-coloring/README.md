@@ -13,3 +13,9 @@ For an independent side and a maximum-degree-two induced complement, a maximum-d
 ## Edge-only colour gluing
 
 [Proof](EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Independently permuted palettes
+
+[Proof](PERMUTED-PALETTES.md). Independent palette permutations give a sufficient colouring condition and an asymptotically sharp logarithmic obstruction for the two-palette method on odd clique cores. Unrestricted TCC remains open. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+**Prior-art scope.** Chen, Folz and Shan v66 Theorem 1.2 claims the unconstrained bound at every sufficiently large maximum degree and precedes this note. The scope here is a finite fixed-palette extension criterion and a failure threshold of that method. See the proof for the pinned citation and what was checked.

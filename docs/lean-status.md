@@ -1051,6 +1051,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#checked-order-11-fiber-component).
 
+## Erdős–Gyárfás written strip supplement
+
+The [two-permutation strip proof](../results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-CYCLES.md) and witness checks are separate from the formalized abelian-cover theorem. The strip theorem is not formalized or independently reviewed.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).
@@ -1271,6 +1275,6 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/RESERVED-EDGE-PA
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
 
-## Erdős–Gyárfás written strip supplement
+## Behzad–Vizing permuted palette supplement
 
-The [two-permutation strip proof](../results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-CYCLES.md) and witness checks are separate from the formalized abelian-cover theorem. The strip theorem is not formalized or independently reviewed.
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/PERMUTED-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
