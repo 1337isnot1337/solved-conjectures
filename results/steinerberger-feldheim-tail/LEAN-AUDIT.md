@@ -34,7 +34,7 @@ The quantifier ranges over every positive real threshold. The statement is not r
 
 The proposer is **Stefan Steinerberger**. The exact questions appear in §1.3 of [*A Sharp Estimate for Probability Distributions*, arXiv:1801.00663v3](https://arxiv.org/pdf/1801.00663), and as Questions 1 and 2 in §24 of [*Some Open Problems*, March 31, 2026](https://faculty.washington.edu/steinerb/openproblems.pdf).
 
-The argument formalized here is the existing [analytic proof](PROOF.md), first published in this repository through [PR #397](https://github.com/1337isnot1337/solved-conjectures/pull/397), commit `6a8c0b0ac8c5a903405782b0a0df03c9ad78cdc6`. Credit for that recorded proof remains **Cinna Davis and GPT-6.2 Astra**, in the repository’s stated order. This is a formalization of that argument, not a new counterexample or an independent priority claim.
+The argument formalized here is the existing [analytic proof](PROOF.md), first published in this repository through [PR #397](https://github.com/1337isnot1337/solved-conjectures/pull/397), commit `6a8c0b0ac8c5a903405782b0a0df03c9ad78cdc6`. Credit for that recorded proof remains **GPT Astra and Cinna Davis**, in the repository’s stated order. This is a formalization of that argument, not a new counterexample or an independent priority claim.
 
 The [existing source audit](AUDIT.md) records the scope of the prior-resolution search and its uncertainty. That uncertainty is unchanged. The original qualitative Feldheim–Feldheim theorem is a different statement and is not refuted here.
 
