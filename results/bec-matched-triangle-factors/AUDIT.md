@@ -96,3 +96,9 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Mixed axes and recognizable partitions
 
 [Mixed-axis capacity](MIXED-AXIS-GRID-CAPACITY.md) audits clipped orientation capacities, deletion-aware swap counts, and a geometric family with opposite count offsets. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) checks weak-edge degree, strong-component diameter, missing-pair witness charging, the integer part-size bound, and the distinction between recognition sharpness and failure of BEC. Direct written self-audit only; no independent review, Lean or priority claim.
+
+## Low-degree and bounded-error recognition
+
+[Low-degree recognition](RECOGNITION-LOW-DEGREE.md): checked the one-cell slack in the simple grid and the pinned remainder's effect on every conflict type. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md): checked the two-edge witness counts and the count-offset bounds. [Bounded-error undersized theorem](BOUNDED-ERROR-UNDERSIZED.md): checked the two deficit corridors, their bounded deletion degrees, signed quotas and the small-orientation distinct-column exception. Direct written self-audit only; no independent review, Lean or priority claim.
+
+[All count directions](BOUNDED-ERROR-ALL-COUNTS.md): audited the strict mixed sign branch, its deficit/surplus identities, linear conditional slack, bounded deletion profiles, clipped orientation quotas, and fixed swap margins on the comparable-cap scale. Written self-audit only, not independent review.
