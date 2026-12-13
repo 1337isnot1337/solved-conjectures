@@ -40,5 +40,8 @@ jobs:
       - name: Compare source equations with GitHub Markdown output
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/check_github_math.py --changed-since "$BASE_SHA"
+          # pull_request.base.sha goes stale when the base branch moves and is
+          # then absent from the shallow checkout. HEAD^1 is the base tip the
+          # merge commit was built on. workflow_dispatch checks every file.
+          BASE_REF: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
+        run: python3 scripts/check_github_math.py --changed-since "$BASE_REF"
