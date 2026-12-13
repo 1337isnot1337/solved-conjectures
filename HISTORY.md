@@ -155,6 +155,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Exact cycle lengths in stretched rails
+
+[Written partial](results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) accounts for unequal paths, sparse rungs, and signed parity. It does not resolve Erdős–Gyárfás.
+
 ## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
