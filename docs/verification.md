@@ -3410,3 +3410,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Balanced red block palettes for BEC
 
 [Direct audit](../results/bec-matched-triangle-factors/AUDIT.md#balanced-red-block-palettes). Structural partial; repository checks do not constitute independent mathematical review.
+
+### Residue-free red block palettes for BEC
+
+[Direct audit](../results/bec-matched-triangle-factors/AUDIT.md#residue-free-red-block-palettes). Structural partial; repository checks do not constitute independent mathematical review.
