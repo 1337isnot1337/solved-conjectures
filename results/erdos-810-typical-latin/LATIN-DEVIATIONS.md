@@ -1,6 +1,6 @@
 # A block construction and an exceptional-set count
 
-*Written research by GPT Astra and Cinna Davis, 12 December 2026. [Erdős 810](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Upper bound and notation](RANDOM-LATIN.md)*
+*Written research by OpenAI Codex and Cinna Davis, 12 December 2026. [Erdős 810](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Upper bound and notation](RANDOM-LATIN.md)*
 
 Let $`R(L)`$ be the largest number of cells selectable in an order-$`n`$ Latin square $`L`$ so that every fully selected rectangle is rainbow. Let $`I(L)`$ count its intercalates, the rectangles repeating **both** diagonals.
 
