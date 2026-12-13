@@ -366,3 +366,19 @@ In the opposite-color mode at this order, totals eighteen are forbidden by the t
 Finally $(11,11)$ spans the core, so the extra edge at $P_0$ must be a direct cross edge to $Q_j$. The same-color distance-eight requirements give $j\le4$ (using the path to the far end of $Q$), and color parity gives $j=0,2,4$. For $j=2,4$ the near-port path length $j+1$ is forbidden. For $j=0$ the far-port path through the cross edge has length twenty-three, also forbidden (the far-interface offset nine produces a 32-cycle). This excludes the spanning case.
 
 Thus at core order twenty-four only the two opposite-color pairs seven-plus-seven and seven-plus-nine survive this test, and no same-color through linkage with matching complement can exist there. This is an order reduction, not an exclusion of those two pairs or a conjecture resolution. The chord and matched-detour simplifications apply at arbitrary order. Next: analyze the six- or eight-vertex complementary matching of the remaining pairs. Self-audited, independently unreviewed, no priority claim.
+
+## Near and far path restrictions exclude both pairs at core order twenty-four
+
+Retain the minimum matching-complement linkage and write $P_i,Q_j$ from near to far. Consider the two remaining opposite-color cases.
+
+**Seven plus nine.** A direct cross edge gives two same-color cross-pair paths of lengths $10+i-j$ and $8-i+j$, both at least eight. Thus $0\le j-i\le2$; parity makes the difference even. Also its near and far routes have lengths $i+j+1$ and $17-i-j$. Their forbidden values leave $i+j\in\{0,6,12,14\}$. The full candidate list is
+
+$$
+(0,0),(2,4),(3,3);\qquad (5,7),(6,6),(6,8),(7,7).
+$$
+
+A pair of cross edges with distinct endpoints makes a cycle of length two plus the sum of their two index separations. In the first group $(0,0)$ conflicts with both others by an 8-cycle, and those others conflict with one another by a 4-cycle. In the second group $(5,7)$ conflicts with the two at index six by 4-cycles and with $(7,7)$ by sharing an endpoint. The two at index six also share an endpoint, and each conflicts with $(7,7)$ by a 4-cycle. Thus at most one edge per group can occur. At least fourteen of the eighteen unused rail incidences must go off the rails. Since the off-rail vertices retain a matching, each provides at most two: at least seven, hence at least eight by parity, are required. The core is at least twenty-six.
+
+**Seven plus seven.** Direct cross edges must be aligned. For a rung at index $i$ the near and far paths have lengths $2i+1$ and $15-2i$. Among $0\le i\le7$, avoiding the respective forbidden lengths leaves only indices zero and six. Thus the off-rail vertices must supply at least twelve of the sixteen unused rail incidences. By bilateral independence and the complementary matching their capacity is at most $\lfloor3z/2\rfloor$ at off-rail order $z$. Equality at $z=8$ would require both direct rungs and exactly four bilateral vertices. But for a bilateral pair of sites $(i,j)$ we have $|i-j|=1$, and the near and far paths of lengths $i+j+2$ and $16-i-j$ allow only $i+j\in\{5,11,13\}$. The latter two sums require index six, already occupied by the direct rung. Sum five means $(2,3)$ or $(3,2)$, permitting at most two bilateral vertices because a rail vertex has only one unused incidence. This contradicts equality. Hence $z\ge10$ and the core is at least twenty-six in this case too.
+
+Together with the previous mode reduction this rules out the entire order-twenty-four long-distance core, so the original middle layer has at least thirty vertices if a three-seam twelve-cycle occurs. These direct-cross restrictions apply in the given modes at arbitrary order, but other rail lengths and larger cores remain open. Self-audited, independently unreviewed, no resolution or priority claim.
