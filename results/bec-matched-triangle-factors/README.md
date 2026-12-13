@@ -14,6 +14,10 @@
 
 Direct written self-audit. No independent review or Lean formalization.
 
+The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth blue core and a buffer combining clique blocks with large sparse blocks. It is a structural partial, not unrestricted packing.
+
+[Prebooking full-size cliques](PREBOOKED-FULL-CLIQUES.md) handles attached clique blocks of order $s$ by fixing them before sampling the red reserve. The remaining buffer is packed using bounds based on its effective width.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
