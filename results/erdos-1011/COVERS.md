@@ -87,4 +87,4 @@ For $`s=h`$ this argument alone supplies no polynomial bound on a sufficient bud
 
 ## Scope and attribution
 
-Cinna Davis and GPT-6.3 Astra, 12 December 2026. This continues the [earlier threshold proof](PROOF.md) and its [support bound](SUPPORT.md). [Tyomkyn and Uzzell, Remark 4.6](https://arxiv.org/pdf/1409.8665#page=15) already credit Simonovits for the existence of an exact algorithm. The bounds here concern the cost of computing the two eventual coefficients. See the [source audit](PRIOR.md). This is a written argument with no independent review or Lean verification.
+OpenAI Codex and Cinna Davis, 12 December 2026. This continues the [earlier threshold proof](PROOF.md) and its [support bound](SUPPORT.md). [Tyomkyn and Uzzell, Remark 4.6](https://arxiv.org/pdf/1409.8665#page=15) already credit Simonovits for the existence of an exact algorithm. The bounds here concern the cost of computing the two eventual coefficients. See the [source audit](PRIOR.md). This is a written argument with no independent review or Lean verification.
