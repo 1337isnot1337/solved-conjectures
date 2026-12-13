@@ -16,6 +16,12 @@ I checked indexed papers and forward citations, arXiv, DataCite including Zenodo
 
 The initial nonexistence claim at arXiv:2610.16266 was superseded by [version 2](https://arxiv.org/abs/2610.16266v2). The [J-STAGE audit](https://github.com/1337isnot1337/conway-99/blob/483b97d5f3799a25b64244ab7a628b11eacfd485/STATE.md#unrestricted-outer-edge-moments-and-status-audit) identifies a common-neighbor overcount in equation (88). The [11 December update](https://doi.org/10.5281/zenodo.25077422) concerns automorphisms. I found no general resolution or earlier derivation of these binary bounds in this search.
 
+## Improvement to rank 89
+
+The [four-word argument](FOUR-WORDS.md) uses the weight congruence above and the grid crossing count in [the Conway archive](https://github.com/1337isnot1337/conway-99/blob/483b97d5f3799a25b64244ab7a628b11eacfd485/research/grids-and-triangles/grid_intersections.md). The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1352#issuecomment-7655875568) links the proof and author checks. The graph's existence and the possibility of a nonzero kernel remain open.
+
+Run `python3 -B check_four.py` here. The [checker](check_four.py) tests 84 weight triples and 758 size and edge choices, the grid bound, and the character and Gram comparisons. The final strict inequality has integer margin 377,856.
+
 ## Reproduction
 
 Run `python3 check.py` from this directory. The script evaluates the fifth-degree identity for all 100 weights by direct binomial sums. It checks the spectral and integer cutoffs, enumerates the even profiles of the shortened moments and tests the final subset sum. The output gives the upper bound 3477 before rounding down to a power of two, the shortened weight interval and one extremal profile before the subset-sum contradiction. These checks do not enumerate graphs. No independent review, refereeing or Lean verification is claimed.

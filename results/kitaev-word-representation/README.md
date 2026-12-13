@@ -2,23 +2,31 @@
 
 **Lean status:** none.
 
-**Partial theorem.** Every word-representable graph on $`n\ge3`$ vertices satisfies
+**[Half-order theorem](sharp.md).** Every word-representable graph on $`n\ge4`$ vertices satisfies
 
 ```math
- R(G)\le \left\lfloor\frac{21n+23}{38}\right\rfloor.
+ R(G)\le\lfloor n/2\rfloor.
 ```
+
+For $`n=2m+1`$ this proves that the largest possible representation number is $`m`$. The witness is the complete bipartite graph on two parts of size $`m`$ with a perfect matching removed and one universal vertex added. The result makes no claim of uniqueness or of equality at every even order.
+
+**Proof status.** This is a proposed written proof with [finite checks and an author audit](AUDIT.md). It has had no independent mathematical review or Lean verification.
+
+**Reading guide.** Start with the [full proof](sharp.md). The [ceiling argument](ceiling.md) removes groups of letters until either an order condition applies or a matching covers most of the rest. At odd orders the last copy matters. Reversing those removals preserves an odd cyclic list of letters whose cost is at most half its length rounded down, together with a matching. If a group cannot be restored directly, the proof omits a whole tree from the list. The [final matching argument](fractional.md#an-odd-tour-with-no-cheap-insertion) can then be used whenever the restoration reaches the entire graph.
+
+## Earlier bounds
 
 **The sharp bound holds for all three-colorable graphs.** For $`n\ge4`$ each such graph has a representing word with exactly $`\lfloor n/2\rfloor`$ copies per letter. The [proof](slots.md) uses three matchings to schedule delays and advances of letters in the color classes. The crown graphs with a universal vertex show sharpness at every odd order from five onwards.
 
 **Two further sharp bounds.** For $`n\ge4`$, the same half-order bound holds for every [triangle-free word-representable graph](covers.md) and for every word-representable graph with [independent-set surplus at most two](forest.md). The former includes all cover graphs of finite posets. The latter includes every graph in the problem with a matching missing at most two vertices.
 
-For general word-representable graphs with $`n\ge10`$ one can also use $`R(G)\le\lfloor(5n-1)/9\rfloor`$. These bounds still exceed the conjectured $`\lfloor n/2\rfloor`$ for infinitely many orders. The [full question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open here. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
+The earlier [linear estimate](paired-triangles.md) gave $`R(G)\le\lfloor(21n+23)/38\rfloor`$ for $`n\ge3`$. An additional estimate $`R(G)\le\lfloor(5n-1)/9\rfloor`$ applies for $`n\ge10`$. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
 
 ## Primary statements
 
-A word represents a graph if its alphabet is the vertex set and two distinct letters alternate after all the others are erased exactly when their vertices are adjacent. The representation number $`R(G)`$ is the smallest positive number of copies per letter in such a word with equal multiplicities. [Kitaev, Section 9](https://arxiv.org/pdf/1705.05924#page=35) asks whether more than half the order, rounded down, can be necessary. For $`n=2m+1`$ and $`m\ge2`$, a crown graph with an added universal vertex needs $`m`$. [Akgün, Gent, Kitaev and Zantema, Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf#page=6) ask whether this is the maximum. Their conjecture would also give the even bound by adding an isolate.
+A word represents a graph if its alphabet is the vertex set and two distinct letters alternate after all the others are erased exactly when their vertices are adjacent. The representation number $`R(G)`$ is the smallest positive number of copies per letter in such a word with equal multiplicities. [Kitaev, Section 9](https://arxiv.org/pdf/1705.05924#page=35) asks whether more than half the order, rounded down, can be necessary. For $`n=2m+1`$ and $`m\ge2`$, a crown graph with an added universal vertex needs $`m`$. [Akgün, Gent, Kitaev and Zantema, Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf#page=6) ask whether this is the maximum. This is [Conjecture 2 in the preprint](https://arxiv.org/abs/1808.01215). The odd bound also implies the even bound by adding an isolate.
 
-## How the proof works
+## Development of the constructions
 
 Think of the current counts of all the letters as a vector. Keeping counts on each edge within two prescribed consecutive differences forces alternation. For a missing edge we make the difference take two values at least two apart. A visit to a specially chosen count vector can give one of these values for many pairs at once.
 
@@ -40,7 +48,7 @@ Write $`d=\max_X (|X|-|N(X)|)`$ over independent vertex sets. A matching leaving
 - [Opening a tour](open.md) lets us omit a set of vertices that can all be made sources. A [tree of alternating paths](tree.md) gives either such a set or an odd tour, proving $`d=1`$. The [two-tree proof](forest.md) handles $`d=2`$.
 - At arbitrary surplus, a [condition on the reachability order](splice.md) rules out a shortest cycle of conflicting requests. A different [contraction argument](components.md) works if each component of the bipartite graph between a smallest maximizing set and its neighbors contributes one to the surplus.
 
-The [cover-graph theorem](covers.md) uses a second assignment and the absence of triangles. Its hypotheses do not bound the chromatic number or require a matching.
+The [ceiling proof](ceiling.md) iterates reductions by two, three or four until the order criterion applies or the remaining matching can be absorbed. The [cover-graph theorem](covers.md) uses a second assignment and the absence of triangles. Its hypotheses do not bound the chromatic number or require a matching.
 
 ## Reproduction and attribution
 

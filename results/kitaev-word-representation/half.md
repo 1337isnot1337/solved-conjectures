@@ -148,4 +148,4 @@ An additional seven-vertex test checks a simultaneous ordering conflict and the 
 
 ## Status
 
-Research toward [issue 1451](https://github.com/1337isnot1337/solved-conjectures/issues/1451), 12 December 2026, building on the earlier constructions linked above. The general case with $`q\lt\lceil n/2\rceil`$ remains open here. Written proof only, without independent review or Lean verification.
+Research toward [issue 1451](https://github.com/1337isnot1337/solved-conjectures/issues/1451), 12 December 2026, building on the earlier constructions linked above. The [subsequent argument](sharp.md) proves the bound at every order from four on. Written proof only, without independent review or Lean verification.
