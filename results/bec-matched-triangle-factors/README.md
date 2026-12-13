@@ -34,6 +34,10 @@ Direct written self-audit. No independent review or Lean formalization.
 
 Written self-audits only. The general conjecture is not resolved.
 
+## Robust asymptotic list packing
+
+[Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
+
 ## Two-sided grids with sparse interfaces
 
 [Simple incidence-grid theorem](TWO-SIDED-SPARSE-INTERFACES.md): two partitions with sparse interfaces pack at the exact product, with unequal sizes and no quotient restrictions. [Oriented double slots](ORIENTED-DOUBLE-SLOTS.md) and the [asymmetric extension](ASYMMETRIC-DOUBLE-SLOTS.md) accommodate pieces that exceed the single-slot cap. Written self-audit only, not unrestricted BEC.
