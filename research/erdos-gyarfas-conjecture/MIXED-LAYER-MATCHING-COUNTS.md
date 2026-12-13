@@ -142,3 +142,26 @@ For an order-twenty-two layer, take $q=5$. The displayed inequality excludes $k\
 - **One triple and no doubles.** There are seven singles and again $p_Z=0$ by equality. The two cubic zeros must be adjacent. Thus the triple's color has one triple, three singles and one zero; the other has four singles and one zero. The four edges among the seven singles make three paths with orders either $3,3,1$ or $3,2,2$. The two exterior ports lie in the color opposite the triple, and are singles.
 
 The count leaves the larger-$k$ patterns and does not certify that either equality pattern embeds with the required cycle-site labels. Next: exploit the site residues and length-five ears in these equality patterns. Self-audited, independently unreviewed, no resolution or priority claim.
+
+## Five-edge ears rule out both two-zero patterns
+
+Keep the exterior classifications above. Call a zero **high** if it has two attached neighbors, and **one-attached-neighbor** if it has exactly one. These counts refer to the neighbors of a zero, not to its own attachments to $C$.
+
+For two adjacent zeros $x,y$, each choice of an attached neighbor of $x$, an attached neighbor of $y$, and one cycle site for each, gives a five-edge ear between opposite colors. Its endpoints must have cyclic distance five: distance one closes a 16-cycle along the longer arc, and distance three closes an 8-cycle along the shorter arc. The distance-five graph on the twelve sites is itself a single 12-cycle, since adding five repeatedly visits all twelve residues. In particular it has no 4-cycle. Two distinct sites on one side cannot both have the same two common sites at distance five.
+
+1. Two high zeros cannot be adjacent. Choosing distinct sites from each one's two attached neighbors would require all four pairwise distance-five relations, a 4-cycle in the site graph.
+2. A zero with exactly one attached neighbor cannot be adjacent to two high zeros. Fix one site of its attached neighbor. For each of the two high zeros, its pair of attached neighbors must use the two sites at distance five from the fixed site. Each cycle site has only one exterior neighbor. The two high zeros would thus share an attached neighbor, and with the original zero this gives an actual 4-cycle in $L$.
+
+Let $h,b,z$ count the high zeros, zeros with one attached neighbor, and zeros with no attached neighbor, so $k=h+b+z$. Let $p_H,p_0$ count the ports in the high and no-attached-neighbor types. Each high zero needs one edge to another zero unless it is a port. By (1) those edges go to the latter two types; by (2) the middle type accepts at most one such edge per vertex, while the last type can accept at most its degree. Hence $h-p_H\le b+3z-p_0$, or
+
+$$
+2(2h+b)\le 3k+p_H-p_0\le 3k+p_Z.
+$$
+
+Here $2h+b$ is the number of edges from zeros to attached vertices. Replacing the earlier upper bound $2k$ for this tally by $\lfloor(3k+p_Z)/2\rfloor$ in the incidence proof yields the stronger necessary inequality
+
+$$
+2\lceil s/3\rceil\le 2q-8+2T+\lfloor(k-p_Z)/2\rfloor.
+$$
+
+For order twenty-two, $q=5$. If there is no triple and $k\le3$, there are at least five singles, and the right side is at most three. Hence at least **four** exterior vertices must be zeros if there is no triple. If there is a triple and $k\le2$, there are at least seven singles, and the right side is at most five. Hence at least **three** are required in the triple case. In particular neither of the previous two-zero counting patterns can occur. This does not yet exclude order twenty-two: the three-zero triple case and the larger zero sets require more constraints. Next: analyze the residual zero graph and the positions it can expose to the cycle. Self-audited, independently unreviewed, no resolution or priority claim.
