@@ -105,3 +105,4 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 
 - [Rainbow-forest completion](RAINBOW-FOREST-PHASE-COMPLETION.md): the signed clauses can be solved under a strict expansion test even with high-incidence affine components.
 - [Larger-kernel block obstructions](LARGER-KERNEL-BLOCK-OBSTRUCTIONS.md): the exact blockwise obstruction for single omissions comes from balanced cliques; other blocks under the local degree bound lift. No independent review or Lean.
+- [Weighted coset-block obstructions](WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): classifies the obstructions with several forbidden shifts and distinct subgroup fibers across shared vertices.
