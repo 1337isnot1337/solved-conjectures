@@ -846,12 +846,14 @@ jobs:
         run: python3 results/gyires-rank-two/constants.py
       - name: Check the Gyires spectral constants and Gaussian powers
         run: python3 results/gyires-rank-two/centered/check.py
-      - name: Check the carry translations and phase periods for Erdos 727 and 396
-        run: python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
           python3 results/erz-big-descent-schur/check_review.py
+      - name: Check equal sums of two cubes and the three conic pencils
+        run: python3 -I -O -B results/erdos-1206-sidon-cubes/check.py
+      - name: Check the carry translations and phase periods for Erdos 727 and 396
+        run: python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py
       - name: Verify the Kursungoz generalized q-Bessel unimodality certificates
         working-directory: results/kursungoz-generalized-q-bessel
         run: |
@@ -1328,6 +1330,16 @@ jobs:
           python3 results/circular-index-complete-minus-edges/verify_seq.py
       - name: Check regular divisors and modular endings in automatic relations
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check the cycle identities in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_cycles.py
+      - name: Check the degree and girth bounds in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_scales.py
+      - name: Check the six-common-neighbor estimates in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_six.py
+      - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
+        run: |
+          c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"
+          "$RUNNER_TEMP/terwilliger-seven"
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check the singleton layout for wild numbers at orders 43 and 44
