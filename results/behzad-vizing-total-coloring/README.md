@@ -43,3 +43,11 @@ For an independent side and a maximum-degree-two induced complement, a maximum-d
 ## Even-port colour omissions
 
 [Even-port omission theorem](EVEN-PORT-COLOUR-OMISSIONS.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/cebfb4dc14689bad4fe17dc85992f71eec9d799b/research/behzad-vizing-even-port-colour-omissions.md), blob 3a7178f3b3ae2dd84f2df76892c7cb6edd40b3ae. Prescribed injections handle collisions at single and multiple tight contacts in a fixed Type 1 palette. Direct written self-audit only.
+
+## Clique-hole crossing routes
+
+[Proof](CLIQUE-HOLE-CROSSING-ROUTES.md). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8d65f68da771520e71834d7b63aa9ba8f413b984/research/behzad-vizing-clique-hole-crossing-routes.md), blob d1b37338187393fbf9e3dde20cadda7fc66999ef. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Two-sided clique Hall theorem
+
+[Two-sided clique Hall theorem](TWO-SIDED-CLIQUE-HALL.md). Strong clique palettes via two-axis concentration give Type 1 in the stated asymmetric class. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md), blob cea672041353d1772e6adbf645ee01d9f37305a3. Direct self-audit only.

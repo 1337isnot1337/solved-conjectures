@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Clique-hole crossing routes for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution.
+
 ## 13 December 2026 — Saturated core ports for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.

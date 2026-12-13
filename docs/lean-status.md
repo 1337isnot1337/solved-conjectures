@@ -1286,3 +1286,7 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE
 ## Behzad–Vizing saturated core port and omission supplement
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/248031ebf3e14b5a31b1fc41f9ddcbdfd047ad29/research/behzad-vizing-saturated-core-ports.md), blob c5bb086ed1c52f46983753a1f7367d56547ed967. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Behzad–Vizing clique-hole crossing supplement
+
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8d65f68da771520e71834d7b63aa9ba8f413b984/research/behzad-vizing-clique-hole-crossing-routes.md), blob d1b37338187393fbf9e3dde20cadda7fc66999ef. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
