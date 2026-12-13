@@ -210,3 +210,7 @@ assert {(a,b) for a in S for b in RQ if not mixed_forbid(LQ[a],RQ[b],3)}=={((0,1
 assert {(a,b) for a in T for b in LQ if not mixed_forbid(RQ[a],LQ[b],3)}=={((1,0,1),(0,0,4))}
 assert all(mixed_forbid(LQ[a],RQ[b],d) for a,b,d in product(S,T,(3,5,7)))
 print("Mixed 5/3-arm selected neighborhoods: 13 and 18 disjoint matching blocks.")
+
+# The fourth-layer mixed-arm refinement uses the unique compatible input pair.
+assert { (a,b) for a,b in combinations(S,2) if not mixed_forbid(LQ[a],LQ[b],8) } == {((0,1,2),(1,1,2))}
+print("Mixed one-long-arm fourth-layer compatibility: one input pair.")
