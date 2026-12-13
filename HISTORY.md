@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Upper-cut BEC packing with dense neighborhoods and attached islands
+
+[Exceptional neighborhoods](results/bec-matched-triangle-factors/EXCEPTIONAL-NEIGHBORHOODS.md) concentrate in a small union and permit exact packing under a source-neighborhood alternative. [Attached islands](results/bec-matched-triangle-factors/ATTACHED-DENSE-ISLANDS.md) can be prepacked and completed against arbitrary capped sources when their orders and cross edges meet the stated constraints. Written self-audits only; no unrestricted resolution, independent review, or Lean.
+
 ## 13 December 2026 — Exact BEC packing for strongly spectral targets
 
 The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. The [upper-cut theorem](results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) weakens the norm assumption to a one-sided large-cut condition and local neighborhood sparsity. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.

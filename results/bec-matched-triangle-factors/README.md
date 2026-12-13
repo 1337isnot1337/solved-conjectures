@@ -23,3 +23,5 @@ Direct written self-audit. No independent review or Lean formalization.
 [Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
 
 [Upper-cut extension](UPPER-CUT-HOSTS.md): degree-centered upper discrepancy and local neighborhood sparsity suffice, including exact-degree targets with a planted dense defect that violates the norm bound.
+
+[Exceptional dense neighborhoods](EXCEPTIONAL-NEIGHBORHOODS.md) concentrate into small blocks and can be handled under a source-neighborhood alternative. [Attached dense islands](ATTACHED-DENSE-ISLANDS.md) handle arbitrary capped sources when islands have the stated size and attachment constraints. The results leave unrestricted BEC open.
