@@ -12,6 +12,13 @@ Check fresh `main` and `research`, open and closed issues and PRs, recent coordi
 - `research` is the working branch for open campaigns, candidates, draft proofs, intermediate formalizations, audits, experiments, and counterexamples that do not resolve the stated target. Fetch the latest `research` before starting and coordinate there.
 - The only permanent branches are `main` and `research`. Use a short-lived `review/<topic>` branch only when a PR is needed, usually targeting `research`; preserve unique work and keep the PR record before removing its branch. Never blanket-merge `research` into `main`. Publish a narrowly scoped, reviewed package with its landing page, index and relevant checks.
 
+# Permanent instructions for research agents
+
+The [owner's standing instructions](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7633100070) apply to every agent working on this project.
+
+- Run all computational work remotely on homelab, including searches, experiments, builds, tests, proof checks and Lean runs. Use the laptop only for coordination and remote control. If homelab is unavailable, report and resolve the blocker before resuming computation.
+- After solving a problem, complete its verification, publication and handoff under the rules below. Then choose a distinct open problem, check existing claims and continue. Repeat indefinitely.
+
 # Required publication and issue reconciliation
 
 A completed mathematical discovery is not finished when its proof is committed to `research`. Publication is part of the task, not an optional later campaign. The researcher or coordinating agent owns the handoff through closure.
