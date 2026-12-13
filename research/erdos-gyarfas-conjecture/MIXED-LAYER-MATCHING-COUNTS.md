@@ -966,3 +966,55 @@ For necessity, restrict the cycle to the shores; all seam endpoints have been re
 These sets can be obtained exactly from three matching overlays in each shore. Use the pair of perfect matchings with removed sets (empty, all ports), (the two pairs of $`u`$), or (the two pairs of $`v`$). Their admissible path pairings are respectively $`\{u,v\}`$, $`\{u,s\}`$, and $`\{v,s\}`$: the same deletion status at both endpoints forces an odd path, and different status forces an even path. Conversely any conformal two-path witness of an admissible pairing is an overlay witness. Use its complementary matching in both layers, then alternate the two layers along each path, starting with the layer in which the endpoint is present. The admissible parity gives the required layer at the other endpoint, and each internal vertex gets an edge of each layer. Thus the overlay characterization loses no conformal lengths. It is not asserted to capture every nonconformal cycle length.
 
 This uses Hall's theorem and the alternating-overlay mechanism underlying [Kuo's graphical condensation](https://arxiv.org/abs/math/0304090) (no planar identity invoked here). For prior work on conformal linkage see [Giannopoulou and Wiederrecht, Theorem 1.2](https://doi.org/10.1007/s00493-026-00211-4); it decides existence of alternating linkages, not the required length calibration here. The primary [Ducoffe–Dumitru paper](https://arxiv.org/abs/2609.28594) remains the baseline for contractions and minimum-counterexample structure. No priority or independent review is claimed. The remaining issue is to force $`2^k-4`$ into one of the distinct-pairing sumsets, not merely make a sumset nonempty. This is partial research on Erdős #64, not a resolution.
+
+
+## Conformality alone cannot force a dyadic crossing
+
+**Research checkpoint, 13 December 2026.** The previous characterization is exact for existence and for the lengths within the conformal family. It cannot simply be used to replace unrestricted lengths by conformal lengths. Here is an explicit cubic bipartite example in which a matching four-edge cut is crossed by a 16-cycle, but every conformal cycle crossing that cut has length 14, 18, or 22.
+
+Take two disjoint squares, each with port symbols $`L_1,L_2`$ and $`R_1,R_2`$; the square is the complete bipartite graph on those pairs. Join the two squares by the four seam edges that identify **labels but reverse colors**: the left port of index $`i`$ in either square joins the right port of index $`i`$ in the other. In each square replace the edge from $`L_1`$ to $`R_1`$ by a fresh copy of the Heawood graph $`H`$ with one edge $`xy`$ deleted, where $`x`$ is left and $`y`$ is right. Add the links from $`L_1`$ to $`y`$ and from $`x`$ to $`R_1`$. The graph is simple cubic and bipartite, each shore is connected, and the designated seam is a matching cut. Each gadget is separated from the ambient graph by its two added links, so the example cannot decide the same question in 3-edge-connected graphs.
+
+The only two possible pairings supplied by a shore are the two perfect matchings of its original square: the paths cannot travel via other ports, and the gadget only substitutes internally for one edge. A cycle using all four seams must use distinct pairings on the two sides. The correspondence induced by the seams preserves both pairings, so exactly one of the two gadgets is traversed. If its internal path has length $`d`$, the crossing cycle has length $`9+d`$: there are four seam edges, three unchanged square edges, and two links to the traversed gadget. The untraversed gadget contributes nothing to the cycle. It does contribute to the cycle complement, where it has a perfect matching (for instance, take a nonzero cyclic shift matching in the labeled model below). All original ports are used by the cycle, so neither gadget has an available link in the complement. Thus the cycle is conformal exactly when the traversed internal path has a perfectly matchable vertex complement within its Heawood gadget.
+
+For clarity, take $`H`$ with left vertices $`0,\ldots,6`$, right vertices $`7,\ldots,13`$, and edges from $`i`$ to $`7+((i+d)\bmod 7)`$ for shifts $`d\in\{0,1,3\}`$; delete the edge from $`0`$ to $`7`$. The [matching-covered graph literature](https://arxiv.org/abs/2407.05264) records the Heawood conformal-cycle restriction to lengths congruent to two modulo four. Consequently each conformal gadget path has length one modulo four (restore the deleted edge and close it). The following direct replay also checks the exact spectra without importing that result. It lists simple paths, removes their vertex sets, and checks residual matchability by branching at the least remaining vertex. Both terminal vertices of the deleted edge are removed in every matchability call, so deleting the edge does not affect the residual test.
+
+~~~python
+from functools import lru_cache
+
+adj = [set() for _ in range(14)]
+for i in range(7):
+    for shift in (0, 1, 3):
+        j = 7 + (i + shift) % 7
+        adj[i].add(j)
+        adj[j].add(i)
+adj[0].remove(7)
+adj[7].remove(0)
+full = (1 << 14) - 1
+
+@lru_cache(None)
+def matchable(mask):
+    if not mask:
+        return True
+    i = (mask & -mask).bit_length() - 1
+    return any(mask & (1 << j) and
+               matchable(mask ^ (1 << i) ^ (1 << j))
+               for j in adj[i])
+
+all_lengths, conformal_lengths = set(), set()
+
+def visit(i, used, length):
+    if i == 7:
+        all_lengths.add(length)
+        if matchable(full ^ used):
+            conformal_lengths.add(length)
+        return
+    for j in adj[i]:
+        if not (used & (1 << j)):
+            visit(j, used | (1 << j), length + 1)
+
+visit(0, 1, 0)
+assert sorted(all_lengths) == [5, 7, 9, 11, 13]
+assert sorted(conformal_lengths) == [5, 9, 13]
+~~~
+
+Hence the unrestricted crossing lengths are 14, 16, 18, 20, 22, while the conformal crossing lengths are 14, 18, 22. This is an obstruction to a **conformal route** for cyclic length calibration without extra hypotheses, not a counterexample to Erdős–Gyárfás. The instance relies on a two-edge cut, so the next structural test is whether excluding two-edge cuts rules out this residue obstruction or whether conformality should be dropped from the induction. Self-audited, with no independent review or priority claim.
