@@ -6,7 +6,7 @@
  R(G)\le\left\lfloor\frac{5n-1}{9}\right\rfloor.
 ```
 
-The point of this step is how to resolve conflicting orders at a common neighbor. The [previous construction](half.md) allowed many shortened visits subject to a local order test. Here we can always shorten **two** visits in a specified configuration, even if that test fails. In particular the proof gives several further cases of the [half-order question](README.md). The general question remains open here.
+The point of this step is how to resolve conflicting orders at a common neighbor. The [previous construction](half.md) allowed many shortened visits subject to a local order test. Here we can always shorten **two** visits in a specified configuration, even if that test fails. In particular the proof gives several further cases of the [half-order question](README.md). The [subsequent argument](sharp.md) proves the bound at every order from four on.
 
 ## Choosing an orientation
 

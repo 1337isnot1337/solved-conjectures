@@ -94,7 +94,7 @@ For independent coordinates with laws $`\mu_i`$ and a nonnegative function $f$, 
 Take the laws to be the marginal laws of the uniform point of $E$, restricting each coordinate to its support. Set
 
 ```math
- f(x)={\bf1}_{E}(x)\prod_i\mu_i(x_i)^{-1/2^{k-1}} .
+ f(x)=\mathbf{1}_{E}(x)\prod_i\mu_i(x_i)^{-1/2^{k-1}} .
 ```
 
 Each sampled coordinate enters exactly $`2^{k-1}`$ corner factors, so all probability weights cancel, giving $B(E)$ for the expected product. By the arithmetic-geometric mean inequality on $E$,
