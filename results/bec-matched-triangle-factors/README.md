@@ -93,6 +93,7 @@ These are exact-threshold structural partials with prescribed type lists and clu
 - [Affine subdivision gains](AFFINE-SUBDIVISION-GAINS.md): long half-list corridors reduce to parity constraints on the core, including overlapping cycles.
 - [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel. 
 - [Palette feasibility barrier](PALETTE-FEASIBILITY-HARDNESS.md): prescribing shifts can be NP-complete even with disjoint residual triangles; this is not hardness of ordinary packing.
+- [Prescribed cactus phase completion](PRESCRIBED-CACTUS-PHASE-COMPLETION.md): cycle tests give exact signed clauses and a constructive completion rule under the two-incidence bound.
 
 These are exact-threshold structural partials with supplied red pieces, type lists, and blue clusters. No independent review or Lean; unrestricted BEC remains open.
 

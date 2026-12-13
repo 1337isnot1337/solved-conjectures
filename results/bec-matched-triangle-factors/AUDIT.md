@@ -76,3 +76,7 @@ The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/bl
 ## Prescribed palette feasibility barrier
 
 In the [versioned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/eef33593f8bffa95fd1e3d6157c706b2b748bd71/research/bec-palette-feasibility-triangle-hardness.md), checked both orientations and path sums, the forward and reverse Schaefer reduction, bounded compressed degree, the exact-threshold realization, and the bipartite-support lift. The problem is prescribed palette feasibility, not unrestricted packing. No independent review, Lean, or priority claim.
+
+## Prescribed cactus phase completion
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/37d21583f220e1fae15f6b52e3f70618183bdc32/research/bec-prescribed-cycle-phase-completion.md) checks closure in both groups, propagation at shared cut vertices, signed offsets and matching switches. The local residue audit enumerated 37,376 choices of missing residues and parities over cycles of lengths three through five. This computation checks the local formulas, not the full theorem or unrestricted packing. No independent review or Lean.

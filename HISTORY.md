@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact phase completion for BEC palette cacti
+
+[Written structural partial](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md): exact signed not-all-equal clauses and constructive completion when each affine component touches at most two clause positions. The unrestricted conjecture remains open. No independent review or Lean.
+
 ## 13 December 2026 — BEC prescribed-palette feasibility barrier
 
 [Written complexity proof](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md): the prescribed-shift decision is NP-complete even with disjoint residual triangles, and is polynomial for bipartite nonlinear support in the same path language. Not a result on general graph-packing complexity. No independent review or Lean.
