@@ -1,5 +1,17 @@
 # History
 
+## 13 December 2026 — Short ears of a least conformal four-divisible cycle
+
+[Written partial results](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md) and [scope, supplements and replay](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md). Exact short-ear length and gate constraints, seam and middle-block exclusions, and free-port restrictions through eleven edges apply under the hypotheses of each note. No unrestricted resolution or independent review.
+
+## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
+
+[Written structural theorem](results/meyniel-cop-number/). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+
+## 13 December 2026 — Exact BEC packing for expanding and irregular target blocks
+
+[Separate expanding components](results/bec-matched-triangle-factors/SEPARATE-EXPANDING-COMPONENTS.md), [sparse interfaces](results/bec-matched-triangle-factors/EXPANDING-BLOCKS-SPARSE-INTERFACES.md), [dense islands](results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md), [spectral](results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) and [fixed-relative-degree](results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md) interfaces, [finite unequal blocks](results/bec-matched-triangle-factors/FINITE-BIREGULAR-INTERFACES.md), [irregular interfaces](results/bec-matched-triangle-factors/IRREGULAR-INTERFACES.md) and [growing irregular partitions](results/bec-matched-triangle-factors/GROWING-IRREGULAR-BLOCKS.md) give written exact-product packing theorems under their stated hypotheses. Unrestricted BEC remains open.
+
 ## 13 December 2026 — Logarithmic two-sided Hall for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
@@ -35,9 +47,9 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
-## 13 December 2026 — Short ears of a least conformal four-divisible cycle
+## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
-[Written partial](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md). Both ear closings are conformal; rings of short ears give exact even length intervals. The unrestricted conjecture remains open.
+[Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
 
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
@@ -86,6 +98,10 @@ The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
 ## 13 December 2026 — Switching for main eigenvalues
 
 The [rank bound](results/switching-main-eigenvalues/KOSZUL.md) and [finite tests for bounded degree](results/switching-main-eigenvalues/FINITE.md) extend the partial result on trees. The [general switching conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/306) remains open.
+
+## 13 December 2026 — Erdős–Gyárfás short-ear intervals and ladder returns
+
+Added unranked [arm intervals](results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), [linear defects](results/erdos-gyarfas-abelian-covers/NEAR-SATURATED-ARM-DEFECT-INTERVALS.md), [overlapping returns](results/erdos-gyarfas-abelian-covers/EXTERIOR-RETURN-CYCLE-INTERVALS.md), [local block tests](results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md), and [arbitrary-depth return exclusions](results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md). These are conditional structural theorems; the conjecture remains open.
 
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
@@ -146,6 +162,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 ## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact cycle lengths in stretched rails
+
+[Written partial](results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) accounts for unequal paths, sparse rungs, and signed parity. It does not resolve Erdős–Gyárfás.
 
 ## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
 
@@ -365,7 +385,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open. The [dense-factor supplement](results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) gives a sharp threshold for local repair of placement lists. The [higher-degree extension](results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md) gives a deterministic switch and sharp odd-order bounds.
 
-The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds.
+The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds. The [dense-buffer refinements](results/bec-matched-triangle-factors/CONCENTRATED-BUFFER-INTERFACES.md) allow clique blocks and concentrated interfaces between blocks without a separate per-pair degree cap.
 
 [The same-entry red-side supplement](results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) gives sparse-interface, bipartite-red, and large-color-pool cases, without changing the scope or status of the open conjecture. [An exceptional-red supplement](results/bec-matched-triangle-factors/#linear-blue-external-degree-with-red-exceptions) treats unbalanced colors and exceptional red subgraphs. [The weighted-layout supplement](results/bec-matched-triangle-factors/#growing-red-chromatic-number-with-bounded-blue-multiplicity-per-interface) treats growing red chromatic number with no minimum original color size. [The buffer and dense-zone supplement](results/bec-matched-triangle-factors/#zero-red-slack-and-dense-blue-zones) records exact-threshold constructions under the prescribed structural conditions.
 

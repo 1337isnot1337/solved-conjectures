@@ -2,13 +2,25 @@
 
 **The general problem is unresolved here.** Erdős and Gyárfás asked whether every finite simple graph of minimum degree three contains a cycle of power-of-two length. We prove that every abelian voltage cover of the graph obtained by subdividing one edge of $K_4$ contains a simple cycle of length 4, 8, 16 or 32. A 95-vertex cyclic cover has 32 as its shortest power-of-two cycle. [Proof and definitions](PROOF.md)
 
+[Bounded-defect uniquely matched shores](BOUNDED-DEFECT-UNIQUE-SHORES.md) is a separate written Erdős–Gyárfás partial, not part of the formalized abelian-cover theorem.
+
 The subdivided edge creates a degree-two vertex in the base. A graph obtained by adding edges to one of these covers to bring its minimum degree up to three already contains the cycle from the cover. The result places no restriction on general graphs outside this construction. For the broader problem see [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594). A [working paper claiming a general solution](https://zenodo.org/records/22019344) also exists. We have not verified that claim.
 
 Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The proof is unrefereed and carries no priority claim.
 
-The [least conformal cycle ear constraints](LEAST-CONFORMAL-CYCLE-EARS.md) are a separate unranked structural partial, not part of the abelian-cover proof.
+The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
+
+The [saturated-arm interval theorem](SATURATED-ARM-CYCLE-INTERVALS.md) is a separate unranked result for minimum conformal odd subdivisions in cubic bipartite graphs. [Audit and replay](SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md). No independent review, Lean verification, or resolution of the conjecture.
+
+The [defect-charged extension](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) allows nonsaturated arms. In a uniform odd core of length w≥17, at least two arms must each miss more than the integer part of (w−17)/8 short ears from saturation if the graph has no dyadic cycle. This is conditional, unranked, and not independently reviewed.
+
+The [exterior-return interval](EXTERIOR-RETURN-CYCLE-INTERVALS.md) accounts for matching-block overlaps with a fixed return path and bounds two-edge return gaps. This is an unranked result without independent review.
+
+The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack second-layer lemma](SECOND-LAYER-SHORT-EAR-SEPARATION.md), and [arbitrary-depth ladder theorem](SATURATED-STRIP-RETURN-EXCLUSION.md) restrict directed returns to a run of short ears. The hypotheses and lack of independent review are stated in the proofs.
+
+The separate [least conformal cycle ear theorem](LEAST-CONFORMAL-CYCLE-EARS.md) and [supplements](LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) give written short-ear constraints, sharp-scaffold analysis, and partial routing bounds. They do not resolve the conjecture and are not independently reviewed or Lean-formalized.
 
 ## Checked Lean components
 

@@ -1431,8 +1431,14 @@ jobs:
           python results/erdos-gyarfas-abelian-covers/sharpness.py
       - name: Check the cover-graph word representation bound
         run: python results/kitaev-word-representation/check_covers.py
+      - name: Replay exact cycles in stretched rail corridors
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
+      - name: Replay bounded-defect contact word obstructions
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_bounded_defect_unique_shores.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
         run: python3 results/erdos-361-critical/check.py
       - name: Check all forbidden subset sum limits in the outer thirds
@@ -1453,6 +1459,16 @@ jobs:
           "$out/transitions"
       - name: Replay shortest conformal even-cycle ears
         run: python3 results/erdos-gyarfas-abelian-covers/verify_conformal_cycle_ears.py
+      - name: Replay sharp conformal-ear scaffold supplements
+        run: |
+          cd results/erdos-gyarfas-abelian-covers/
+          python3 verify_adjacent_five_ear_budget.py
+          python3 verify_five_ear_seam_bridges.py
+          python3 verify_seven_ear_middle_block.py
+          python3 verify_nine_ear_scaffold.py
+          python3 verify_shared_nine_ears.py
+          python3 verify_disjoint_eleven_ears.py
+          python3 verify_shared_eleven_ears.py
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations

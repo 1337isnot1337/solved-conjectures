@@ -1,0 +1,12 @@
+# Audit and scope
+
+Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+
+[Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/c6c29f28c10939ccad963765f6635467f3caadbf/research/meyniel-capacitated-two-move-staging.md), blob 79f7d54dc4b29070ac17f68e5d8d41ba7a1acc3a. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+1. The static placements are picked before the response starts. The initial cops can reach them through the ambient graph while the fixed boundary guards retain control; entering a deleted vertex is punished on the following cop turn.
+2. The strict trigger in the integer case deletes at least the old capacity plus one, and in the weighted case the strict mass inequality decreases the ceiling. Each deletion pays for its own stationary domination team; there is no charge for a setup move.
+3. The flow gives one slot to each possible target, with no fractional motion. Every legal walk ending before the final cop turn stays in the induced residual graph unless a guard can capture it earlier. The radius is therefore one less than the cop horizon.
+4. The one-stage degree-deletion strategy adapts [Wagner](https://arxiv.org/abs/1312.7555v3) and the diameter setting of [Lu–Peng](https://doi.org/10.1002/jgt.20642). The ball cover uses the classical [Scott–Sudakov](https://people.maths.ox.ac.uk/~scott/Papers/cops-robbers.pdf) occupation strategy. The [weak general claim by Erde](https://arxiv.org/abs/2611.36721v2) has a different exponent and does not resolve the full problem. No assertion of completeness of the literature search.
+5. The theorem does not manufacture boundary guards or guarantee inexpensive residual-ball domination in arbitrary graphs. The path example limits rapid capture only, not the usual cop number.
+6. In the two-turn setting only, the fractional numerical bound is not necessarily better than optimizing the integral partition: independently choose each vertex’s stage using its weights, and apply Jensen’s inequality to the expected square-root sums. The fractional method instead gives a direct in-place certificate from a supplied mass profile; the longer-horizon version uses different domination hypotheses.
