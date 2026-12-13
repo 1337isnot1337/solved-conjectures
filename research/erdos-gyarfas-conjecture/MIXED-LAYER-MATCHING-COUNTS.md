@@ -230,3 +230,22 @@ There is more information than just the order drop. For the middle layer nearer 
 | The two remaining same-color pairs | 4 | $t+6$, $t+10$ | 4 |
 
 The minima use the bipartite parity of the inner ports, which is the same relative parity as for the outer ones. In particular each adjacent outer through pair has its corresponding inner ports at distance at least seven, and the two same-color inner pairs at distance at least four. This is a structural reduction with exact exclusions, not proof that the restrictions are incompatible. Next: apply inner matching linkages or the two-cut decomposition to these four simultaneous distance constraints. Self-audited, independently unreviewed, no resolution or priority claim.
+
+## Ears in the two cores constrain one another
+
+Use the three-seam cycle labeling from the preceding checkpoint. The left core attaches to cycle sites $2,3,10,11$ and the right core to $4,5,8,9$. Choose a core path on each side, between two chosen inner ports, with lengths $t_L,t_R$. Extend them to exterior ears by adding their attachment edges. Their interiors are disjoint from the cycle and from one another, since the cores are in disjoint layers. We may therefore close them using two disjoint arcs of the twelve-cycle joining the four outer endpoints, whenever those arcs connect the two ears into one cycle.
+
+For the following pairs, the endpoints are nested in the linear order starting at site zero: the left ear has the two outer endpoints and the right ear the two inner endpoints. Use the two arcs from each outer endpoint to the adjacent inner endpoint, on the two sides. The length of the resulting simple cycle is $t_L+t_R+4$ plus the sum of the two arc lengths. It must not be a power of two. In particular:
+
+| Ports paired by the left ear | Ports paired by the right ear | Resulting length |
+| --- | --- | ---: |
+| Either same-color pair | Either same-color pair | $t_L+t_R+8$ |
+| Either same-color pair | Far interface $(4,9)$ | $t_L+t_R+7$ |
+| Far interface $(3,10)$ | Either same-color pair | $t_L+t_R+7$ |
+| Far interface $(3,10)$ | Far interface $(4,9)$ | $t_L+t_R+6$ |
+
+For example, the left same-color pairs $(2,10),(3,11)$ each span eight in the forward order, whereas the right same-color pairs $(4,8),(5,9)$ each span four. The connecting arcs therefore sum to four for any choices of the two same-color pairs.
+
+These checks are joint and do not follow from the two separate one-ear exclusion lists. In particular, a four-edge same-color path on one side rules out **every** four-edge same-color path on the other side and rules out a five-edge far-interface path there: either combination would close a 16-cycle. Nor can both far interfaces have five-edge paths.
+
+Consequently at least one of the two cores has **both** same-color port-pair distances at least eight: its paths of length two and six were already excluded by the single-ear test, and one of the cores has no same-color path of length four on either pair. Apply the earlier cross-deletion matching construction (port trace, 01:50 and 02:38) to that core with the near/far interface split. Its four ports meet the same boundary hypotheses and it admits a disjoint through linkage in at least one of the two color modes. In the same-color mode the two paths each have length at least eight and together use at least eighteen vertices. In the opposite-color mode the paths join the core pairs corresponding to the two outer through edges; each has length at least seven and together they use at least sixteen vertices. Thus at least one core has at least sixteen vertices (and its original middle layer at least twenty). This is conditional on the three-seam twelve-cycle; it neither forces that cycle nor contradicts larger cores. Next: use the two-cut structure inside the core to obtain a sharper restriction on those long disjoint paths. Self-audited, independently unreviewed, no resolution or priority claim.
