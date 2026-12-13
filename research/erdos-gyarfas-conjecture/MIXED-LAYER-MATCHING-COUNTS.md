@@ -553,3 +553,21 @@ $$
  |X^{\ge h}|+|Y^{\le h}|+v_h\le W,
 $$
 where $v_h$ counts edges entering the reachable ordinary set other than its internal edges and edges from $X^{\ge h}$. Distinct exits use distinct rail sites. The reverse argument gives the same inequality with the number of available black sites and the corresponding reverse excess. These constraints do not guarantee a power-of-two cycle if the ordinary complement is large enough or if detour intervals overlap. Self-audited, independently unreviewed, no priority claim.
+
+
+## Opposite-color double detours must be ordered on both rails
+
+Keep the global minimum over the two near-to-far pairings. Consider two distinct double-double matched pairs $A,B$. Use the color of the off-rail vertex attaching to $P$ to color each pair. The four sites on each rail are distinct, since each rail site has only one incidence off its rail. No disjointness of the two intervals on a rail is assumed.
+
+For each rail $R\in\{P,Q\}$ write $I_A^R,I_B^R$ for the two closed rail intervals, and set
+$$
+ u_R=\max I_B^R-\min I_A^R,\qquad
+ v_R=\max I_A^R-\min I_B^R .
+$$
+A positive $u_P$ and $v_Q$ allow us to pick a three-edge cross path through $A$ and one through $B$, with the $A$ attachment first on $P$ and last on $Q$. The rail gaps between the two cross paths then have lengths $u_P,v_Q$. Likewise a positive $v_P$ and $u_Q$ allow the reverse choice. In either case the two disjoint cross paths can be used as the new joins between the four retained rail tails; the result is a linkage in the other near-to-far pairing. Its total length is the old total plus six minus the sum of the two rail gaps.
+
+If the original intervals overlap on both rails, all four signed gaps are positive, and $u_R+v_R$ equals the sum of the two interval lengths on $R$. Since each detour interval has length at least four, at least one of $u_P+v_Q$ and $v_P+u_Q$ is at least eight. If one rail has separate intervals, its positive signed gap exceeds the sum of the two interval lengths and is at least nine. The corresponding signed gap on the other rail is positive if that rail's intervals overlap, or if they are disjoint in the opposite order. Therefore in every case except disjoint intervals in the same order on both rails there is a shorter choice of switched tails.
+
+If $A$ and $B$ have **opposite colors**, the two removed rail gaps in that choice are both odd, by bipartiteness. Their open interiors have even orders and can be matched consecutively. Removing the two old matched edges of $A,B$ and keeping all other old matching edges leaves a perfect matching off the new rails. This contradicts global minimality. Hence opposite-color double-double pairs have disjoint intervals on both rails and occur in the same order on both. This proves compatibility automatically for any two pairs of opposite colors; it does not prove compatibility among more than two pairs if colors repeat.
+
+If $A$ and $B$ have the **same color**, the gaps are even. For the shorter switched choice, take the strictly interior odd-offset sites of each removed gap. There is no direct edge between those two exposed sets, nor a simple alternating path between them whose interior is in the old complement away from the four vertices of $A,B$, starting and ending with nonmatching edges. Such a path would supply a matching by the flip and consecutive-segment argument, again contradicting minimality. This is a restriction even on overlapping same-color intervals, but it does not show the required edge or path exists. The two-color ordering and the same-color obstruction are size-free and conditional on this local structure; neither is a resolution. Self-audited, independently unreviewed, no priority claim.
