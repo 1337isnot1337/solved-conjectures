@@ -18,9 +18,39 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 
 [Prebooking full-size cliques](PREBOOKED-FULL-CLIQUES.md) handles attached clique blocks of order $s$ by fixing them before sampling the red reserve. The remaining buffer is packed using bounds based on its effective width.
 
+The [clique-to-core extension](PREBOOKED-DIFFUSE-ATTACHMENTS.md) allows diffuse edges from the clique blocks into the smooth core. [Marked clique slots](PREBOOKED-HEAVY-CORE-SLOTS.md) may have arbitrarily concentrated core attachments under the stated reserve budget. These are structural partials at the exact degree threshold.
+
+The [safe-half construction](PREBOOKED-SPLIT-CORE.md) handles marked linear-degree attachments even when the ordinary reserve is too small for the earlier forced-reserve budget, provided each core cluster has a common safe half.
+
+The [row-specific attachment theorem](PREBOOKED-ROW-LISTS.md) also works with no universally safe slot in a core cluster, using a reserve charge for overlapping red neighborhoods only.
+
+The [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md) removes the global red codegree restriction under a local marked-pair budget, with at most one marked slot per booked clique.
+
+[Booking several marks per clique](PREBOOKED-MULTIPLE-MARKS.md) preserves arbitrary-red packing when the marked cliques have enough room to choose independent fillers after booking their marked slots.
+
+The [full-capacity variant](PREBOOKED-FULL-CAPACITY-MARKS.md) removes the size loss for multiply marked cliques when fewer cliques need booking.
+
+The [connected-clique extension](PREBOOKED-CONNECTED-CLIQUES.md) allows edges between booked cliques through marked slots, with an explicit charge for affected fillers.
+
+The [unmarked-interface extension](PREBOOKED-UNMARKED-INTERFACES.md) permits edges with neither endpoint marked and preserves the light row bounds after conditioning on packing those interfaces.
+
+The [growing-degree variant](PREBOOKED-GROWING-UNMARKED-DEGREE.md) permits unbounded unmarked external degree by conditioning the layout of whole filler pools before their internal permutations.
+
+The [dense-interface variant](PREBOOKED-QUADRATIC-INTERFACES.md) permits quadratically many unmarked edges in a booked-clique interface by pruning a small number of red candidate fillers.
+
+The [mixed-interface theorem](PREBOOKED-MIXED-INTERFACES.md) handles both growing sparse degree and quadratic dense interfaces in a single booking, charging only the dense interfaces for filler pruning.
+
+The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the uniform dense quotient cap, replacing it with reciprocal, slotwise, and filler budgets.
+
+[Aggregate row pruning](PREBOOKED-AGGREGATE-PRUNING.md) sums the dense conflict loads before charging filler capacity. [Layout-sensitive pruning](PREBOOKED-LAYOUT-PRUNING.md) instead concentrates the actual aggregate load over layouts, certifying examples with growing interface and quotient degrees at the exact threshold. Both retain the booked smooth-core model.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
+
+[Mixed-factor algorithm](MIXED-LIST-REPAIR.md) and [sharp local density threshold](DENSE-FACTOR-SHARP-REPAIR.md). A balanced blue factor with q slots can always be repaired locally when its minimum allowed degree is at least one more than the ceiling of q/2. With one degree less, there are factors that fail even to admit a placement after the external conflicts are removed.
+
+[Degree-load repair](DEGREE-LOAD-REPAIR.md), [odd-order sharpness](DEGREE-PRODUCT-SHARPNESS.md), and [even-order critical cores](EVEN-FACTOR-CORE.md). The sharp odd-order guarantee grows with the product of the red and blue degree caps. The lower even bound suffices when internally saturated vertices on one side are independent; the general large even case is not resolved.
 
 ## Blue buffers
 
@@ -29,6 +59,10 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 [Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
 
 [Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
+
+### Dense buffer blocks
+
+[Dense interiors](DENSE-BUFFER-BLOCKS.md) let the buffer contain cliques. [Frugal red reserve classes](FRUGAL-BUFFER-BLOCKS.md) reduce the cost of edges between blocks and to the core. [Concentrated buffer interfaces](CONCENTRATED-BUFFER-INTERFACES.md) remove the per-pair external degree cap between buffer blocks while retaining an explicit total degree and attachment bound. The smooth core assumption remains.
 
 ## Red-side criteria and arbitrary blue interfaces
 
@@ -43,6 +77,76 @@ These are separate sufficient conditions within the equal-size clustered model. 
 
 The unrestricted exact BEC conjecture remains open. These proofs have direct written self-audits only, with no independent review or Lean formalization.
 
+## Linear blue external degree with red exceptions
+
+- [One unbalanced color](ONE-UNBALANCED-COLOR.md): arbitrary bipartite red is included, with no shore balance requirement; more generally all but one nonempty color pool may be macroscopic.
+- [Many exceptional pieces](EXCEPTIONAL-COLOR-PIECES.md): a linear-size exceptional set may be removed before coloring the core into macroscopic pools, provided the exceptional set has the stated chromatic bound.
+- [Arbitrary exceptional subgraph](PINNED-EXCEPTIONAL-SUBGRAPH.md): a sufficiently small linear-size exceptional set requires no chromatic bound. Its vertices are placed before the independent block bijections.
+
+These are structural partials at the exact equal-cap BEC threshold, with direct written self-audits only. They do not resolve unrestricted BEC.
+
+## Growing red chromatic number with bounded blue multiplicity per interface
+
+- [Many mesoscopic red colors](MESOSCOPIC-COLORS.md): the weighted layout handles growing external degree even with many nondivisible color pools.
+- [Reserve-free remainder routing](RESERVE-FREE-PATH.md): no macroscopic color is required.
+- [Growing red chromatic bound](GROWING-CHROMATIC-SMOOTH-BLUE.md): no lower bound on any red color class. The large-order chromatic bound is proportional to cluster size divided by the fourth power of its logarithm.
+
+The blue hypothesis bounds the number of neighbors of each vertex in each individual other cluster, not the total external degree or quotient degree. These remain author-audited structural partials, not unrestricted BEC.
+
+## Zero red slack and dense blue zones
+
+- [Dense macroscopic zones](DENSE-MACROSCOPIC-ZONES.md): existing blue per-interface bounds can be dropped within zones served by designated large independent red colors.
+- [Equitable frugal palettes](EQUITABLE-FRUGAL-PALETTES.md): deduce packing without a red chromatic bound for the stated component or degree-slack hypotheses.
+- [Attached sublinear buffer](ATTACHED-SUBLINEAR-BUFFER.md): pack arbitrary red at zero degree slack with a smooth blue core and a separate or sparsely attached blue buffer.
+- [Dense sublinear buffer](DENSE-SUBLINEAR-BUFFER.md): allow internal blue buffer degree proportional to cluster size, or concentrated attachment under a global cut bound.
+- [Bounded dense zones](BOUNDED-DENSE-ZONES.md): no bound on the degree or density of intra-zone interfaces on the permitted small supports. Across zones the blue interface bound remains.
+
+The five proofs are distinct structural partials, not a resolution of BEC. Direct written self-audits only; no independent review or Lean certification.
+
+## Frugal red palettes across linked pieces
+
+- [Ordered Hall assignment](LINKED-FRUGAL-PALETTES.md): permits connected red pieces, even with quadratic interfaces, under separate tests for the two size buckets.
+- [Simultaneous assignment](SIMULTANEOUS-FRUGAL-PALETTES.md): a permutation local lemma can certify a complete red piece quotient when the ordered test cannot.
+- [Pinned prefix](PINNED-PREFIX-PALETTES.md): combines a precolored prefix with unary and binary conflicts in the tail.
+- [Compressed prefix](COMPRESSED-PREFIX-PALETTES.md): retains per-piece frugality even with heavier linked pairs; its example exceeds the general strong-coloring degree guarantee.
+
+These are exact-threshold structural partials. The equal-size, low-cross-degree examples also follow from Haxell's strong-coloring theorem. See the [audit](AUDIT.md#linked-red-palettes-and-strong-coloring) for scope and prior work. No independent review or Lean.
+
+## Heavy red tree palettes
+
+- [Tree-path congestion](HEAVY-TREE-PALETTES.md): choose relative shifts along dense tree interfaces and control chord conflicts by their shared tree paths.
+- [Frozen shifts](FROZEN-TREE-SHIFTS.md): condition on forced heavy shifts; only free variables govern the remaining conflicts.
+- [Nonedge factors](NONEDGE-TREE-FACTORS.md): use general nonedge matchings rather than cyclic shifts. The equality example has many perfect matchings on each heavy board but cannot have two allowable cyclic shifts under any indexing.
+
+The blue graph still has a supplied clustering and an external-degree test. These are structural partials, not unrestricted BEC. Direct written self-audit only.
+
+## Heavy cycles with compatible type labels
+
+The [quotient-gain proof](HEAVY-CYCLE-GAIN-PALETTES.md) keeps dense interfaces on a macroscopic cycle out of the light-conflict budget when the type-transition cosets are balanced. It is a restricted exact-threshold result with prescribed red types and blue clusters, and no independent review or Lean.
+
+## Flexible type transitions and compatible red edges
+
+- [Compatible-type residue](NOISY-QUOTIENT-GAIN-PALETTES.md): permits red edges in the selected type pairs when their normalized endpoint loads remain small.
+- [Rigid and flexible gains](RIGID-FLEXIBLE-GAIN-PALETTES.md): contracts balanced rigid components, then chooses allowed transitions jointly by a greedy forbidden-difference test.
+
+Both retain prescribed pieces, types and blue clusters. They are exact-threshold structural partials, not unrestricted BEC. Direct written self-audit only.
+
+## Degree-exact and half-list quotient completion
+
+- [DP-degree completion](DP-DEGREE-QUOTIENT-PALETTES.md): a forbidden difference gives a matching in a correspondence-coloring cover; the degree theorem can certify cases missed by greedy phase assignment.
+- [Half-list cactus completion](HALF-LIST-CACTUS-PALETTES.md): an exact identity-product test handles the stated cyclic blocks, including cases missed by both degree-based tests.
+
+These are exact-threshold structural partials with prescribed type lists and clusters. No independent review, Lean, or unrestricted resolution.
+
+## Affine path compression and kernel completion
+
+- [Affine subdivision gains](AFFINE-SUBDIVISION-GAINS.md): long half-list corridors reduce to parity constraints on the core, including overlapping cycles.
+- [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel. 
+- [Palette feasibility barrier](PALETTE-FEASIBILITY-HARDNESS.md): prescribing shifts can be NP-complete even with disjoint residual triangles; this is not hardness of ordinary packing.
+- [Prescribed cactus phase completion](PRESCRIBED-CACTUS-PHASE-COMPLETION.md): cycle tests give exact signed clauses and a constructive completion rule under the two-incidence bound.
+
+These are exact-threshold structural partials with supplied red pieces, type lists, and blue clusters. No independent review or Lean; unrestricted BEC remains open.
+
 ## Exact packing under robust common-neighborhood cuts
 
 - [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
@@ -56,6 +160,22 @@ The unrestricted exact BEC conjecture remains open. These proofs have direct wri
 - [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
 
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+- [Separate expanding components](SEPARATE-EXPANDING-COMPONENTS.md): uses a small local product margin to pack disconnected targets at the exact global threshold.
+
+- [Expanding blocks with sparse interfaces](EXPANDING-BLOCKS-SPARSE-INTERFACES.md): low-degree links need not be absent; local packings respect earlier cross-block placements.
+
+- [Dense islands and an expanding core](DENSE-ISLANDS-EXPANDING-CORE.md): equitable independent sets handle arbitrary internal island graphs, with a separate many-island transfer for equitably frugal sources.
+
+- [Spectral interfaces](SPECTRAL-INTERFACES.md) and [quadratic placement margins](QUADRATIC-SPECTRAL-INTERFACES.md): separate cut and pointwise budgets permit larger cross-block degrees than arbitrary interfaces.
+
+- [Fixed-relative-degree interfaces](FIXED-RELATIVE-DEGREE-INTERFACES.md): supports uniform marginals on the legal board so that regular spectral interfaces can consume a fixed fraction of the degree cap.
+
+- [Finite biregular interfaces](FINITE-BIREGULAR-INTERFACES.md): the packing transfer works across finitely many unequal expanding blocks.
+
+- [Irregular interfaces](IRREGULAR-INTERFACES.md): the row and cut degree budgets can differ; large-cut discrepancy replaces a spectral norm bound, with no local clustering at a smaller cut scale.
+
+- [Growing irregular partitions](GROWING-IRREGULAR-BLOCKS.md): one weighted fixing test per row handles all earlier interfaces, with nearly square-root many blocks in exact-degree examples.
 
 Written self-audits only. The general conjecture is not resolved.
 
@@ -186,3 +306,10 @@ Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part
 ## Paired blue perturbations against arbitrary red
 
 [Paired blue perturbations against arbitrary red](PAIRED-BLUE-PERTURBATIONS.md). Exact AB−1 for arbitrary red and mutually anticomplete blue parts with a paired signed size profile after one short part, under the stated cap separation. This is not a full BEC resolution. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/5d5b0c0996314da6866a065eb1ab32c75cab41ac/research/bec-paired-blue-perturbations-arbitrary-red.md), blob cfff67ad0db52b582e72a50b358315a34c3550b8. Direct self-audit; no independent review, Lean verification, or priority claim.
+
+## Forest and larger-kernel phase criteria
+
+- [Rainbow-forest completion](RAINBOW-FOREST-PHASE-COMPLETION.md): the signed clauses can be solved under a strict expansion test even with high-incidence affine components.
+- [Larger-kernel block obstructions](LARGER-KERNEL-BLOCK-OBSTRUCTIONS.md): the exact blockwise obstruction for single omissions comes from balanced cliques; other blocks under the local degree bound lift. No independent review or Lean.
+- [Weighted coset-block obstructions](WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): classifies the obstructions with several forbidden shifts and distinct subgroup fibers across shared vertices.
+- [Forest resampling for broad omissions](FOREST-RESAMPLING-BROAD-OMISSIONS.md): a constructive coarse-phase test for several maximizing omission classes per edge and growing shared incidence.

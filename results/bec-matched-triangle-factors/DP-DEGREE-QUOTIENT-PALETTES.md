@@ -1,0 +1,32 @@
+# DP-degree completion for BEC quotient-gain palettes
+
+**Status:** Exact-threshold structural partial of Bollobás–Eldridge–Catlin. Direct written self-audit only. No independent review, Lean certification, unrestricted resolution or priority claim.
+
+Use the [rigid/flexible quotient model](RIGID-FLEXIBLE-GAIN-PALETTES.md). After contracting the balanced rigid components, require its internal flexible constraints as before. Each ordered pair C,D of distinct components with flexible constraints has a combined allowed set $`T_{CD}\subseteq Q`$ for the relative multiplier $`z_Dz_C^{-1}`$ in the quotient group Q. Put $`w_{CD}=|Q\setminus T_{CD}|`$. Form a loopless multigraph M on the rigid components with $`w_{CD}`$ parallel edges for this pair, omitting pairs of weight zero.
+
+The component multipliers can be chosen if every vertex of M has degree at most $`|Q|`$ and each connected component of M satisfies at least one of the following:
+
+1. Some vertex of that component has degree strictly less than $`|Q|`$.
+2. Some block of that component is not obtained from a complete graph or a cycle by replacing each edge with the same positive number of parallel edges.
+
+Here the second condition means that the block is not a uniformly thickened complete graph and is not a uniformly thickened cycle; the multiplicity may vary between distinct blocks in the known exception class. Once the multipliers are chosen, apply the same zero-residue or compatible-type degree test and the frugal packing bridge. The new test is about choosing the quotient labels, not the later packing step.
+
+## Convert forbidden differences to a DP-cover
+
+At C use one copy of all elements of Q as its phase list. For each forbidden difference $`\delta\in Q\setminus T_{CD}`$, put a matching between the lists of C and D that joins z in C's list to $`\delta z`$ in D's list. This is a perfect matching because left multiplication by $`\delta`$ is bijective. Distinct forbidden differences give disjoint matchings, since $`\delta z`$ determines $`\delta`$ at any fixed z. The union is thus a valid cross-list adjacency for $`w_{CD}`$ parallel edges; add the usual clique inside each list. A DP-coloring, meaning an independent transversal of this cover, is exactly a choice of component phases avoiding every forbidden difference. The orientation convention remains valid for noncommutative Q because reversing a relative difference inverts it.
+
+For a connected component with a vertex of strict degree slack, root a spanning tree there and color in an order with every other vertex before its parent. Each nonroot vertex has some uncolored later neighbor, so its already assigned neighbors forbid at most its multidegree minus one choices. The root also has an available choice by its strict slack. For a component satisfying condition 2 use [Bernshteyn–Kostochka–Pron's multigraph DP-degree theorem, Theorem 9](https://arxiv.org/abs/1609.00763): a connected multigraph is DP-degree-colorable unless all its blocks are uniformly thickened complete graphs or cycles. Our lists have size at least the corresponding multidegree, and the cover just constructed is within that theorem's scope. Empty components pose no restriction. This proves the test.
+
+## Exact equality with a nonuniform weighted cycle
+
+Take arbitrarily large $`s\equiv4\pmod{24}`$, $`L=s+2`$, and $`Q=G`$ cyclic of order six acting regularly on six types of size $`r=L/6`$, with H trivial. Partition the s original red pieces into one rigid group of size eight and all other groups of size four. There are $`(s-4)/4`$ groups, an even number. Inside each group prescribe a rigid cycle with alternating gains plus one and minus one modulo six. These cycles are balanced. As in the [rigid/flexible construction](RIGID-FLEXIBLE-GAIN-PALETTES.md#rigid-cycles-with-a-flexible-triangle-at-equality), realize each prescribed singleton by putting a bipartite regular graph of degree $`\lfloor r/10\rfloor`$ in each of its five forbidden type-pair rectangles and no red edges in the allowed rectangles.
+
+Take one cycle on the rigid groups, with alternating forbidden-list sizes two and four on its edges. An edge's forbidden differences can be any sets of those sizes. Realize each flexible group edge by one interface using a distinct original piece for each incident flexible edge. Translate its forbidden differences back through the rigid potentials to forbidden original gains. In their matched type rectangles use red regular bipartite graphs of degree $`\lfloor r/2\rfloor`$; leave all other type-pair rectangles red-free. The corresponding rectangles for different differences are distinct. This realizes exactly the desired lists.
+
+The contracted multigraph is 6-regular, so no order satisfies the earlier strict weighted greedy test at its last vertex. Its sole block is a nonuniformly thickened cycle, neither a uniform thickened cycle nor a uniform thickened complete graph. The DP-degree theorem applies to every one of the specified difference lists.
+
+On original piece pairs not used by the heavy constraints, put the same four light edges per pair with cyclic role allocation. The light degree is at most six. Each original piece meets two rigid interfaces and at most one flexible interface; a vertex therefore sees at most six other pieces overall, and its own piece adds one to the frugality bound. Its red external degree is at most $`10\lfloor r/10\rfloor+4\lfloor r/2\rfloor+6\le3r+6<s`$ for large s. Add a connected circulant in every piece of degree s minus the actual maximum external red degree. This makes the graph connected with actual maximum degree s. The light test holds for large r. Against the usual clustered blue example of degree s and external degree $`2\lfloor s/200\rfloor`$, the bound $`t\le7`$ gives packing at exact equality $`(s+1)^2=Ls+1`$.
+
+## Audit and scope
+
+Checked the orientation and matching multiplicities of the cover, the rooted slack argument, the nonuniform block exception, and compatibility and degree counts in the equality example. The multigraph DP-degree theorem is prior work; the reduction uses it to select coarse type transitions in this prescribed BEC model. [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1) handle fixed slack and bounded actual degree; Kun's exact large-order announcement has not been verified in manuscript form. The example separates sufficient certificates, not packability. No priority claim is made.
