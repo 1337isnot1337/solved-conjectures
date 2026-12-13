@@ -19,6 +19,15 @@ At width $`n=\lfloor\log_2 p\rfloor`$, choose or omit each of the first $`n`$ po
 
 With fresh independent binary choices at every vertex and stage, let $`X`$ count the fixed points after $`n`$ affine steps. Its variance deficit satisfies $`c_n\le1-\mathrm{Var}(X)\le n c_n`$. The probability that the composition fixes no point recovers the same logarithmic collision rate. [Fixed-point and derangement estimates](what-the-fixed-points-of-a-random-affine-composition-count.md)
 
+The finite cyclic group formulation asks for exponential growth of the subset sums of
+the first powers of a high-order multiplier. The [fixed graph of positive plastic
+expansions](how-many-prime-readings-of-positive-representations-of-one-detect-lehmer.md) shows that binary representations of one at the reciprocal
+plastic number already detect that growth. The [prime-circle Laplacian](the-prime-circle-laplacian-for-uniform-positive-plastic-expansions-of-one.md)
+compares the Fourier decay of their readings with an explicit sum of squared
+phase distances. The [small-phase estimate](how-small-phases-accumulate-along-positive-plastic-expansions.md) determines this decay to
+second order even when the total phase energy diverges. An exponential bound on
+the number of frequencies with low energy is still needed for the uniform gap.
+For [reductions of each fixed Salem number of measure below two](counting-decaying-fourier-coefficients-at-reductions-of-a-salem-number.md), the Fourier coefficients admit an asymptotic count in shrinking annuli, while a [lower bound near one prescribed wave](counting-prime-frequencies-near-one-prescribed-unit-circle-wave.md) applies under explicit hypotheses as the degree varies.
 
 ## The target and earlier work
 
