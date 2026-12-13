@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing for strongly spectral targets
+
+The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
+
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.

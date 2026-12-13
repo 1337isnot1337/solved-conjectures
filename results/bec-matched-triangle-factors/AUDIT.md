@@ -28,3 +28,7 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Spectral-host packing
+
+[Statement and proof](EXACT-SPECTRAL-HOSTS.md); [companion host-hypothesis obstructions](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md). The [pinned exact theorem](https://github.com/1337isnot1337/solved-conjectures/blob/efe8377640a62981e6752f0d66afbc0547d22d84/research/bec-exact-packing-spectral-hosts.md) uses Huang–Tropp's matrix Poincaré concentration for the good-cell matrix and the fixed-contributor matrix, then Kim–Liu's rotation. The direct mathematical audit checked transposition rates, the support projection bounds, conditional product resampling, both degree margins, and that the concentrated matrix does not include endpoint masks. The [pinned obstruction proof](https://github.com/1337isnot1337/solved-conjectures/blob/fb79dcc0998d18c3bfccf826c9c6a1e2c5aa6036/research/bec-spectral-two-hit-obstructions.md) keeps actual degree equality and does not claim nonpacking. Exact BEC remains open without the spectral hypothesis. No independent mathematical review, Lean certification, external refereeing, or priority claim.

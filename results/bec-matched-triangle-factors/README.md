@@ -17,3 +17,7 @@ Direct written self-audit. No independent review or Lean formalization.
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
+
+## Spectral-host theorem
+
+[Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
