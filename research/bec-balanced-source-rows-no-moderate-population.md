@@ -41,3 +41,31 @@ Pin the booked pairs and the special labels. Independently permute free labels i
 The new step is a balanced-deletion criterion, including the small terminal pool: when there are exactly $`B`$ capped source rows, all oversized target columns demand zero deletions. The cut calculation no longer needs part-count surplus, permitting F to have all degrees near cap, widely spread, or both. This does not cover an arbitrary source; source recognition may yield more than $`B`$ parts, in which case oversized columns generally demand deletions and can block this argument. The exact $`AB-1`$ short-row correction and the single-batch placement of the special pins are necessary pieces of the proof as written.
 
 Attribution: [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8) and Catlin for the conjecture; [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63) for the injection lemma. [Kim–Liu v1, §§1 and 14.3](https://arxiv.org/html/2612.10346v1) prove the asymptotic theorem and the exact bounded-smaller-degree regime, and distinguish the growing-degree exact problem. The prior-art check did not establish priority. The full conjecture remains open here.
+
+## Extension: a bounded multiple of B balanced source rows
+
+The theorem holds with the following relaxed source and order conditions. Fix $`L\ge1`$; assume $`n\ge AB-1`$ and the supplied source partition has $`P\le LB`$ rows whose sizes differ by at most one and are all at most $`A`$. Keep the same target neighborhood assumption and source exterior hypothesis, with $`\varepsilon`$ now allowed to depend on $`L`$. There is still no target part-count or degree-population requirement. In particular $`P=B+p`$ for $`p\ge0`$, $`n\le LAB`$, and every source row has size at least $`A/(2L)`$ for sufficiently large caps.
+
+Use the same target extraction and pin assignments, but with batches of $`P`$ and injections into all $`P`$ source rows. The one batch of special labels fits since its size is below $`B/8`$. The local-lemma estimates still apply with $`R_0=P\ge B`$. Row pin-object counts $`g_i`$ differ by at most one and are bounded by $`S=\lceil(U+h)/P\rceil=O(1+A/B)=o(A)`$. Relabel the rows to put $`g_i`$ and source orders $`m_i`$ in the same nondecreasing order. The two sets of large values are nested, so $`g_i-m_i`$ differ by at most one.
+
+As before start with one position in every ordinary cell, add a position for every pair, and insert the special column only at its assigned rows. With $`D_0=\sum_j(B-s_j)_+`$ over the ordinary part orders, row demand is $`r_i=Q+g_i-m_i`$ and ordinary column demand is $`d_j=p+(B-s_j)_+`$. The total is
+
+~~~math
+D=\sum_i r_i=\sum_j d_j=pQ+D_0=PQ+U+h-n.
+~~~
+
+The integer row demands differ by at most one and have nonnegative total, so each is nonnegative. Since $`m_i\ge A/(2L)`$ and $`S=o(A)`$, they are at most Q. Only columns of demand p can forbid cells, and at most u cells each; the cut-capacity loss is at most kS for any k selected rows.
+
+1. If $`k\ge p+u`$, each positive-size-error column still offers p deletions to the cut, so forbidding doubles has no effect. The concavity proof above, now with P in place of B, applies to the balanced row demands and arbitrary column demands in $`[0,P]`$. The same proof covers **all** k if p is zero.
+2. If $`1\le k\le p`$, the unrestricted capacity is $`kQ`$, hence at least $`kQ-kS`$ after exclusions. The demand is at most $`k(Q+S-A/(2L))`$, which fits because $`2S=o(A)`$.
+3. If $`p<k<p+u`$ and $`p\ge1`$, put $`q=k-p`$. The unrestricted capacity is at least $`pQ+qD_0/B`$, since the underfills are at most B. The demand is at most $`kD/P+k`$ by balance. Before rounding and exclusions the difference is
+
+~~~math
+pQ+\frac{qD_0}{B}-\frac{k(pQ+D_0)}{P}
+=\frac{p(P-k)(BQ-D_0)}{BP}
+=\frac{p(P-k)(n-U-h)}{BP}.
+~~~
+
+Here $`P-k=B-q\ge B-u`$, $`P\le LB`$, and $`n-U-h\ge AB/2`$ for sufficiently large caps. The margin is at least $`pA/(4L)`$, while the possible loss $`k(S+1)`$ for rounding and exclusions is $`o(pA)`$ because $`k\le(1+u)p`$. This verifies the final range.
+
+Integral flow restores both margins. The random filling changes only in the source exposure bound, now at most $`2L\varepsilon`$, so reduce $`\varepsilon`$ after fixing $`L`$ and the target parameters. The result still requires balanced source parts with a sparse interface; it does not prove unrestricted BEC. The new cut identity was checked symbolically and the local lemma uses the same coordinate charges; there is no independent review.
