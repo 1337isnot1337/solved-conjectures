@@ -42,3 +42,7 @@ These are structural partials at the exact equal-cap BEC threshold, with direct 
 - [Growing red chromatic bound](GROWING-CHROMATIC-SMOOTH-BLUE.md): no lower bound on any red color class. The large-order chromatic bound is proportional to cluster size divided by the fourth power of its logarithm.
 
 The blue hypothesis bounds the number of neighbors of each vertex in each individual other cluster, not the total external degree or quotient degree. These remain author-audited structural partials, not unrestricted BEC.
+
+## Hard placement-list complexity
+
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
