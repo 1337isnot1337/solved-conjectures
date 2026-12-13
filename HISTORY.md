@@ -104,9 +104,9 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Strict growth for rectangular density
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
-The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives strict growth in Bulinski’s rectangular Plünnecke problem and determines the sharp comparison with tableau density. A [row and strip argument](results/bulinski-rectangular-density/ROWS.md) proves the geometric mean under extra hypotheses on the summands, including the basis case on two rows. The general conjecture remains open. [Sources and checks](results/bulinski-rectangular-density/REVIEW.md)
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
@@ -123,6 +123,10 @@ Added the [sharp inverse-image inequality for disk covers](results/erdos-509-dis
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
+
+## 12 December 2026 — Strict growth for rectangular density
+
+The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives strict growth in Bulinski’s rectangular Plünnecke problem and determines the sharp comparison with tableau density. A [row and strip argument](results/bulinski-rectangular-density/ROWS.md) proves the geometric mean under extra hypotheses on the summands, including the basis case on two rows. The general conjecture remains open. [Sources and checks](results/bulinski-rectangular-density/REVIEW.md)
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
