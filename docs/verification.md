@@ -878,7 +878,7 @@ Run `python3 results/gyires-rank-two/centered/check.py` for the [spectral theore
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
 
-The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) contains the direct SAT reduction and disjoint-transposition argument. The [local repair supplement](../results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) adds the exact minimum-degree bound for universal repair under frozen outside placements. Repository checks cover the artifact and links, not mechanical verification of the proofs.
+The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) contains the direct SAT reduction and disjoint-transposition argument. The [local repair supplement](../results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) adds the exact minimum-degree bound for universal repair under frozen outside placements. Repository checks cover the artifact and links, not mechanical verification of the proofs. The [higher-degree proof](../results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md) is also a direct written check, not a formal verification.
 
 ## Rainbow four-cycles in typical Latin squares
 
