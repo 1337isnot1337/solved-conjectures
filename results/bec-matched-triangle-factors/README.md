@@ -62,6 +62,14 @@ The five proofs are distinct structural partials, not a resolution of BEC. Direc
 
 These are exact-threshold structural partials. The equal-size, low-cross-degree examples also follow from Haxell's strong-coloring theorem. See the [audit](AUDIT.md#linked-red-palettes-and-strong-coloring) for scope and prior work. No independent review or Lean.
 
+## Heavy red tree palettes
+
+- [Tree-path congestion](HEAVY-TREE-PALETTES.md): choose relative shifts along dense tree interfaces and control chord conflicts by their shared tree paths.
+- [Frozen shifts](FROZEN-TREE-SHIFTS.md): condition on forced heavy shifts; only free variables govern the remaining conflicts.
+- [Nonedge factors](NONEDGE-TREE-FACTORS.md): use general nonedge matchings rather than cyclic shifts. The equality example has many perfect matchings on each heavy board but cannot have two allowable cyclic shifts under any indexing.
+
+The blue graph still has a supplied clustering and an external-degree test. These are structural partials, not unrestricted BEC. Direct written self-audit only.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.

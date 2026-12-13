@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Nonedge factors for red tree palettes
+
+[The three heavy-tree partials](results/bec-matched-triangle-factors/#heavy-red-tree-palettes) move from relative shifts to frozen shifts and then arbitrary nonedge factors, keeping the exact degree threshold in their examples. Direct written self-audit only; no independent review, Lean, or unrestricted resolution.
+
 ## 13 December 2026 — Frugal palettes for linked red pieces
 
 [Four written partials](results/bec-matched-triangle-factors/#frugal-red-palettes-across-linked-pieces) extend the equitable-frugal construction to linked red pieces, with ordered, simultaneous, pinned, and compressed label assignments. The strong-coloring comparison credits Haxell for the two overlapping examples. No independent review or Lean; BEC remains open.
