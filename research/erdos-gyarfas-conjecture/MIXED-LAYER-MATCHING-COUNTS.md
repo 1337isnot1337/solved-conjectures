@@ -528,3 +528,28 @@ $$
  L+3+\{s,d-s\}+\{w,w+e\}.
 $$
 This holds even if the linkage was minimized only in one through mode. For example $d=e=4,w=1$ gives $L+5,L+7,L+9,L+11$, so the first positive odd outlet length not excluded by a 4-, 8-, or 16-cycle is $L=13$. The calculation does not make that length realizable. If the exit returns to the same rail outside the source interval, replacing the intervening odd-length rail segment by the outlet preserves a complementary matching, so $L$ is at least the rail distance; its sum with that distance must not be a power of two. These inequalities and tests do not yet force a cross-rail outlet or contradict all longer routes. Self-audited, independently unreviewed; no priority claim.
+
+
+## A topological cut separates the matching complement
+
+Use the globally shortest through linkage and a collection of $k$ compatible double-double pairs. Write $X_i,Y_i$ for the black and white exposed sets of pair $i$; these sites all attach to ordinary matched vertices, as above. Order the detour vertices topologically in their directed reachability graph. For $1\le h\le k$ let
+$$
+ X^{\ge h}=\bigcup_{i\ge h}X_i,\qquad
+ Y^{\le h}=\bigcup_{j\le h}Y_j .
+$$
+No alternating route with only ordinary matching edges in its interior runs from $X^{\ge h}$ to $Y^{\le h}$. It would give a positive-length detour arrow from a later index to an earlier one, or a return to the same index. Thus the ordinary matching vertices reachable forward from $X^{\ge h}$ and those reachable backward from $Y^{\le h}$ are disjoint: at a common vertex one could concatenate the two routes to obtain a forbidden walk through ordinary vertices, then remove any loops from that walk. Also no nonmatching edge goes from a forward vertex to a backward one in the black-to-white direction. The claim is directed, not an undirected separation of the original graph.
+
+Write $f(h),b(h)$ for the sizes of these sets and $m$ for the number of ordinary matching edges. Each initial or final site uses a unique edge to a matched vertex; at most two such sites can attach to the relevant black or white endpoint of one matching edge. It follows that
+$$
+ m\ge f(h)+b(h)\ge
+ \left\lceil |X^{\ge h}|/2\right\rceil+
+ \left\lceil |Y^{\le h}|/2\right\rceil
+ \quad \text{for every }h.
+$$
+In particular the exposed sets on the two sides of **one** detour cannot borrow the same ordinary matching edge, even if its two endpoints could each carry two attachments. The two lower bounds for those sets must be **added**, not just maximized. If an interval has length four, its two exposed sites are at rail distance two. They also cannot share one ordinary matched endpoint, because the two attachments would close a 4-cycle with the intervening rail segment. A single double-double pair with both gaps four therefore forces at least four distinct ordinary matching edges and at least ten off-rail vertices including the pair itself. This last assertion is merely one application of the size-free separation and is not a new order bound for cores without such a pair.
+
+There is a second inequality at the same cut using the rail exits, rather than the number of ordinary edges. Apply the balanced-incidence count of the terminal-detour section with $X^{\ge h}$ in place of one terminal set. Reachability still prevents exits to ordinary vertices outside the forward set. The forbidden output sets in this case are $Y^{\le h}$, not necessarily the other $Y_i$. Every accessible exit lies on a white rail site of available incidence and outside $Y^{\le h}$. If $W$ is the number of white rail sites whose non-rail incidence is not already occupied by a selected detour endpoint, the count yields
+$$
+ |X^{\ge h}|+|Y^{\le h}|+v_h\le W,
+$$
+where $v_h$ counts edges entering the reachable ordinary set other than its internal edges and edges from $X^{\ge h}$. Distinct exits use distinct rail sites. The reverse argument gives the same inequality with the number of available black sites and the corresponding reverse excess. These constraints do not guarantee a power-of-two cycle if the ordinary complement is large enough or if detour intervals overlap. Self-audited, independently unreviewed, no priority claim.
