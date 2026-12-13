@@ -105,3 +105,7 @@ The [spectral-host theorem](EXACT-SPECTRAL-HOSTS.md) proves the exact product fo
 ## 13 December 2026 — Exact packing from quotas and source surplus
 
 [Asymmetric exact packing without a target population condition](ASYMMETRIC-EXACT-NO-POPULATION.md); [Sharp pivot overflow and additive slack](SHARP-PIVOT-OVERFLOW.md); [Two-sided mean-deficit packing](TWO-SIDED-MEAN-DEFICITS.md); [Sharp half-cap recognition and degree cutoffs](SHARP-HALF-CAP-BAD-CLIQUE.md); [Source overflow with distinct capped carriers](CAPPED-CARRIER-OVERFLOW.md); [Shared and underfilled carriers](SHARED-CAP-CARRIERS.md); [Exact packing without target carrier supply](NO-TARGET-CARRIER-SUPPLY.md). The latest result removes target carrier-supply assumptions under its bounded source interface and surplus hypotheses. None resolves unrestricted BEC.
+
+## 13 December 2026 — Exact BEC at all counts with fractional interfaces
+
+Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part fraction, bounded positive overshoots, and small fractional exterior degrees. No count or underfill-distribution condition. The recognition corollary assumes a two-band degree gap and linear missing pairs in high neighborhoods. Unrestricted BEC remains open. See the [audit and proof sources](AUDIT.md#all-part-counts-deficits-and-fractional-interfaces).
