@@ -288,6 +288,10 @@ The [classification](results/klotz-logarithmic-density/) establishes the limitin
 
 [A three-list determinant estimate](results/green-27-no-unique-sums/) advances the Granville–Kopparty question for cyclic groups of prime order. It leaves a gap of at most the eighth power of the third iterated logarithm. The [proof](results/green-27-no-unique-sums/proof.md) uses different samples according to the positions of the alternative summands. The exact order remains open.
 
+## 12 December 2026 — Limits for forbidden subset sums in the outer thirds
+
+[The extension](results/erdos-361-critical/TRANSITIONS.md) determines all subsequential limits for cutoff ratios at most one third or at least two thirds in the open unit interval. At ratio 67/220, divisibility by 11 and 13 distinguishes three limits even when the least nondivisor is fixed at eight. See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the prior lower envelope, exact finite calculations and correction at the first crossing. The middle third remains open in general. No independent review or Lean verification.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.

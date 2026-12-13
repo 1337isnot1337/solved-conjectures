@@ -48,4 +48,60 @@ Additional checks on the range proof covered the following points.
 - The translated interval theorem uses $m-2$ in its division step. The fold count is rounded to a multiple of the difference gcd, and the large-minimum case permits the limiting minimum to equal one half.
 - The inverse theorem can have $q(sT)>q(s)$. In the limit formula the least nondivisor of the actual target is used instead. The fixed-$`s`$ optimization need only consider primes not dividing $s$.
 
+## Extending the range of limit sets
+
+[Issue 1512](https://github.com/1337isnot1337/solved-conjectures/issues/1512) tracks the remaining part of Problem 9.3. The [gap proof](GAPS.md) extends Theorem B through the ratios from 7 to 23. It uses the same sources as the range proof, plus the repeated-sum endpoint estimate of ChanTinPing, Lemma 4.4. I rechecked the source versions, the venue results above, both branch catalogues and the issue records. The formal statement of the problem, the known envelope calculations and the variational formula do not give this finite list of limits. I found no matching prior determination in these bounded searches.
+
+For this extension I checked that lowering the extra threshold leaves every full copy in the Apéry inequality intact, that a prefix gcd failing to divide the target leaves enough multiples to finish a representation, and that the two different gaps used to estimate the remaining mass each give valid upper bounds. The numerical screen by itself was insufficient for narrow regions in two parameters. [The exact certificate](gaps.py) uses integer enumeration and rational arithmetic. Each terminal rectangle requires one common convex bound at all four corners. Running `python3 gaps.py` from this directory passed 117 rectangles and 129 residue cases. The proof addresses only the stated ranges and does not settle Problem 9.3 throughout the central interval.
+
+The [sixth-band supplement](SIX.md) gives the same formula down to $x=6$. It uses the same references and their precise scope above, with additional arguments to control stabilizers for sums of two different prefix supports. I checked separately that an order-13 exception is addressed before using sixfold coverage for other moduli, that a deleted summand supplies an entire period, and that the extra class at larger cutoffs can add at most a third of the missing-multiple allowance. The [certificate](six.py) tests ten additional rational rectangles, eight mixed-window cases, the cyclic supports, the endpoints of the excluded bands and the final covering by open intervals.
+
+The [fifth-band supplement](FIVE.md) covers every ratio $5\le x\le6$. It uses [ChanTinPing's crossing and adjustable modulus, supplement S2](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=6). That argument gives the envelope with an error depending on the least nondivisor. Here the least nondivisor can stay bounded. The extra term from three classes modulo thirteen can exceed the envelope even when both seven and eleven divide the target. I checked that the small-support proof only uses fivefold coverage after establishing it, that replacing one summand by a paired sum preserves the target obstruction upon quotienting, and that class minima at the crossing bound both smaller and larger cutoffs. Running `python3 five.py` passed seven rational rectangles, 25 support cases, 215 mixed bounds, the endpoint comparisons and extra-class checks.
+
+The 11 December refresh covered the problem, forum, source version, DataCite, Palomar, Hexagon, arXiv, Semantic Scholar, GitHub issues and repositories and the registry screens above. The source is still v1. The lower-envelope repository is unchanged at `a38a1eef97de`. The Omega tree response was truncated so I checked its relevant note directly against the saved text. OpenAlex again returned HTTP 429 and X returned a client page. I found no prior matching limit-set classification in this search.
+## Fourth band
+
+The [fourth-band supplement](FOUR.md) uses [ChanTinPing's supplement S3](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=8) for the crossing, the two- and three-layer weights, the last gap and the endpoint arguments. The global lower limit through a quarter is prior work. We have to handle projections at bounded orders that can give a positive error there. Section 5 proves a separate gap by interval bounds on the support sizes, including possible periodic sums. Section 6 justifies the final rows at bounded least nondivisor. The two exceptional supports require checking new classes on extending the cutoff.
+
+In the proof audit I restricted (3) of the fifth-band paper to orders in which the support omits the target residue. This is the hypothesis needed to exclude periods of index dividing the target. Every use is in an obstructing sum and at least one full support is retained even after a replacement. This correction leaves the fifth-band theorem unchanged. I also checked the order-eleven four-class case in the fourth-band argument, the order-nine case when multiples are sparse, the restriction to active summands in the interval test, budget equality and the inclusive zero endpoint of a box.
+
+Run the following commands in this directory.
+
+```sh
+python3 four.py
+work=$(mktemp -d)
+c++ -O2 -std=c++17 four-windows.cpp -o "$work/four-windows"
+"$work/four-windows"
+```
+
+[The first program](four.py) checked three rectangles, 52 support and target pairs, 26 weighted row endpoints and the scalar comparisons. [The second](four-windows.cpp) discharged 54 intervals using 20,820 boxes. A separate build with undefined-behavior sanitization, library assertions and immediate failure on a sanitizer error gave the same output. These computations are parts of a written proof, with their assumptions and interpretation given in Sections 1–7.
+
+A new source and registry check on 11 December found no additional matching limit-set theorem. OpenAlex again rate-limited the repeat and X returned its client page.
+
+## Small nondivisors in the third band
+
+The [next argument](THREE.md) uses ChanTinPing's endpoint inequality, complementary identity and residue counts. We derive threefold coverage at the lower bounds for five and seven by controlling the possible periods. A test of sums with both long and short prefixes uses additional capacity constraints at finite orders, including the effect of a period of index seven.
+
+Run `python3 three.py` with assertions enabled in this directory. The [checker](three.py) verifies the list of nine possible order and size pairs, the required support enumerations, the two prime-order inequalities and the rectangle covers. It used 158 terminal rectangles at five and 2,019 at seven. I checked the scale of the holes for multiples at a shorter cutoff, the two kinds of periods in the support test, its tail beyond order 99 and trimming when the budget is sharp. These checks and the proof are by the same author.
+
+## The crossing at 79/280
+
+[The first middle crossing](MIDDLE.md) uses the earlier lower envelope, constructions, crossing reduction and upper-point intervals of [ChanTinPing, supplement S4](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=12). That proof gives the limit as the least nondivisor tends to infinity. The new conclusion holds on all multiples of 420. We also obtain the threefold residue reduction at the next two crossings from S5 and S6. The next proof analyzes the distribution of the elements at those cuts.
+
+Run `python3 middle.py` and `python3 middle-windows.py` with assertions enabled in this directory. [The first](middle.py) uses [integer linear inequalities](linear.py). It checks 263 ordinary cases and 33 additional cases at the first crossing. At each later crossing it checks 192 ordinary cases and 23 additional ones including the reductions and exceptional supports in Sections 2–4. A separate C++ enumeration in the proof development gave the same 263 ordinary pairs up to unit scaling. [The second program](middle-windows.py) certified 53 intervals and 437 boxes. Neither published checker depends on a numerical optimization library.
+
+**Correction of 12 December.** In the initial version of Section 6, substituting into $3R+T\le a$ gives $2w>3-a-v$, and the five-term combination gives $\rho'\le5a/11+v$. The original uses with $v>0$ were invalid. Five additional intervals in Section 5 cover the range through $C/3$ directly, so Section 6 now only uses the inequalities with $v=0$. This leaves the stated limit unchanged.
+
+I checked the sparse branch at equality of the half cutoff, the movement of zero in the support normalization, and the period when the fully occupied cosets omit zero at order eight. A separate argument in Section 2 rules out that last possibility. I also checked the comparison of deficits across the two cutoffs, the active indices in the interval check, and the assumptions needed for the last two layers of S4. This is a self-audit.
+
+## The crossings at 921/3080 and 67/220
+
+[The proof through one third](TRANSITIONS.md) uses the constructions, lower envelope, choice of crossings, adjustable modulus and final two- and three-layer arguments from [ChanTinPing, supplement S5 and S6](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=15). We give the extensions to arbitrary multiples of 420, including bounded orders. We use the exceptional supports from the preceding proof, control small members by interval enclosures and exclude obstructions to the gap and the earliest mass by using a fifth summand in dense windows. The limit in the case of a growing least nondivisor was already known.
+
+Run `python3 transitions.py` with assertions enabled and `c++ -O2 -std=c++17 transitions.cpp -o transitions` followed by `./transitions`. The [arithmetic checks](transitions.py) include 820 support and target pairs modulo eleven, endpoint inequalities and the four vertices in the last interval calculation. The [interval proof](transitions.cpp) covered 397 intervals, including 75 already covered by earlier gaps, and 91,012 boxes. The optimized run and a build with undefined-behavior checks and standard library assertions agreed.
+
+I checked the order of the threshold trims, the use of earlier gaps and their inverse dilates, the sizes of the two window deficits for even and odd orders, and the case where the full support reaches the target but a shorter support does not. The proof keeps the contribution of the third layer in (9) and uses a separate argument at the upper end of the range of (10). This is a self-audit.
+
+The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes the part strictly between one third and one half and its reflection.
+
 No effective threshold, independent review, external refereeing or Lean verification is claimed. The [temporary review waiver](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
