@@ -120,6 +120,7 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "erdos-177-discrepancy": "Combinatorics",
+    "arithmetic-kakeya": "Number theory, packing and partitions",
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
     "holroyd-talbot": "Graph theory and discrete geometry",
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
@@ -218,6 +219,7 @@ SOURCE_TITLES = {
 STATUS_LABEL_SLUGS = {
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
+    "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
     "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",

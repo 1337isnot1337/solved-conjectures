@@ -308,6 +308,10 @@ Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bo
 
 [Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.
 
+## 11 December 2026 — A strict improvement for arithmetic Kakeya
+
+[The finite-slope bound](results/arithmetic-kakeya/) improves the limiting Katz–Tao exponent by ruling out near equality through popular translations and polynomial interpolation. The [quantitative supplement](results/arithmetic-kakeya/gap.md) supplies an explicit gap. This is a partial theorem with a written proof, author audit and arithmetic checks. Independent review and Lean verification are absent.
+
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.

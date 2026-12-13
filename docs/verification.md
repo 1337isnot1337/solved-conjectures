@@ -1034,6 +1034,10 @@ Run `python3 -I -O -B results/erdos-263-dyadic/verify.py` for the rational tail 
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## The arithmetic Kakeya conjecture
+
+Run `python3 -I -B results/arithmetic-kakeya/gap_check.py` with Python 3.12 or later. The [script](../results/arithmetic-kakeya/gap_check.py) checks the polynomial identities and rational bounds on all six steps, 5,760 coefficient tests and 1,024 distinct codes in the interpolation example. The [proof and audit](../results/arithmetic-kakeya/) explain the general entropy and counting arguments. No independent review or Lean verification.
+
 ## Erdős’s dissociated-subset problem
 
 Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the repository root. The checker uses only the standard library. It verifies rational constants, partitions the circle into exact intervals for small pairs and checks congruence counts. Run `python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py` for the rank, lattice and entropy checks. Run `python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py` for the offsets and cyclic frequencies. The [large-size argument](../results/erdos-963-dissociated-subsets/DENSE.md), [uniform bound](../results/erdos-963-dissociated-subsets/PROOF.md) and [energy estimate](../results/erdos-963-dissociated-subsets/ENERGY.md) have written proofs.
