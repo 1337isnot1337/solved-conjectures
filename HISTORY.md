@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
+
+[Forced-pair routing](results/bec-matched-triangle-factors/SIGN-FREE-FORCED-CARRIERS.md) removes neutral-part and extra complement matching requirements in the square-root deviation regime, with load-sensitive interfaces. A [fixed-grid obstruction](results/bec-matched-triangle-factors/FIXED-DOUBLE-GRID-OBSTRUCTION.md) explains why routing matters even when exterior degree is one. Direct written self-audit only; unrestricted BEC remains open.
+
 ## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
 
 The [locally sparse input theorem](results/bec-matched-triangle-factors/LOCALLY-SPARSE-INPUTS.md) gives exact-product packing when one graph has a fixed nonedge fraction in each nearly full neighborhood, in the growing-cap regime. The other graph needs no cut or local sparsity hypothesis. Its [uniform forbidden board theorem](results/bec-matched-triangle-factors/UNIFORM-FORBIDDEN-BOARD.md) allows fixed normalized forbidden density below the residual product slack. [Fixed product gain](results/bec-matched-triangle-factors/LOCALLY-SPARSE-PRODUCT-GAIN.md) also allows ab≤(1+ρ)n and an arbitrary original o(n)-degree forbidden board for the same locally sparse class. Direct written self-audit; no independent mathematical review or Lean formalization. Unrestricted BEC remains open.
