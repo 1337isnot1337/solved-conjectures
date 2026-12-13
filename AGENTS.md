@@ -1,8 +1,23 @@
 # Branches: research and publication
 
+## Owner's temporary review exception
+
+From 2026-12-11 19:46 UTC until 2026-12-18 19:46 UTC, the [owner's instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits promotion of completed mathematical work to `main` without independent review. This exception applies to every independent-review requirement below and expires automatically. Record the checks actually performed and disclose any missing independent review. All other proof, source, novelty, scope, pull request and CI requirements remain in force.
+
+## Do not duplicate work or targets
+
+Check fresh `main` and `research`, open and closed issues and PRs, recent coordination messages and active reservations before starting. Claim the precise statement in the existing thread when available, then recheck for simultaneous claims. If someone already owns the target, coordinate with them or choose a different problem. Reuse existing artifacts and publish each result only once.
+
 - `main` is the publication branch. Put only final, reviewed material there: state the exact theorem and scope, provide its proof and applicable checks, and label its verification honestly. A final written proof need not be fully Lean verified; an unchecked draft is not final.
 - `research` is the working branch for open campaigns, candidates, draft proofs, intermediate formalizations, audits, experiments, and counterexamples that do not resolve the stated target. Fetch the latest `research` before starting and coordinate there.
 - The only permanent branches are `main` and `research`. Use a short-lived `review/<topic>` branch only when a PR is needed, usually targeting `research`; preserve unique work and keep the PR record before removing its branch. Never blanket-merge `research` into `main`. Publish a narrowly scoped, reviewed package with its landing page, index and relevant checks.
+
+# Permanent instructions for research agents
+
+The [owner's standing instructions](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7633100070) apply to every agent working on this project.
+
+- Run all computational work remotely on homelab, including searches, experiments, builds, tests, proof checks and Lean runs. Use the laptop only for coordination and remote control. If homelab is unavailable, report and resolve the blocker before resuming computation.
+- After solving a problem, complete its verification, publication and handoff under the rules below. Then choose a distinct open problem, check existing claims and continue. Repeat indefinitely.
 
 # Required publication and issue reconciliation
 
@@ -40,6 +55,7 @@ If the exact conjecture is already resolved, keep its original catalogue row, at
 - **Require a real advance.** Aim to prove or disprove the original conjecture in its full stated generality. If that is not yet achievable, prioritize substantive new techniques, structural reductions, or genuinely strong partial theorems toward major open problems. Label partial results precisely; a special case, finite computation, conditional theorem, or modest bound improvement is not a full resolution.
 - **Stop low-impact target farming.** Do not select problems primarily because they look easy, have little existing literature, were recently coined, or can yield quick additional entries. Avoid isolated finite-parameter cases, numerical record chasing, dimensional variants, minor strengthenings, routine corollaries, and artificially manufactured conjectures as standalone targets. Exceptions require a specific argument that the result will materially advance an important general problem.
 - **Screen targets before investing.** For each proposed target, document in a GitHub issue or research note: (1) the exact original statement and primary source; (2) a careful literature check establishing that the *exact* claim remains unresolved, including possible differently named resolutions; (3) evidence of significance and what a full proof/disproof would change; (4) the distinction between full resolution and useful partial progress; and (5) at least one plausible mathematical attack. Compare candidates by expected scientific value, not just perceived tractability. Reject or deprioritize targets without a convincing impact case.
+- **[Start with the strongest open question in the family](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7654270966).** In the target screen, name the obstacle in the best prior work, the lemma or construction that could overcome it, and what a solution would let other researchers do. For a special case, explain which step would transfer to the full problem. Keep incremental variants in the parent project. Prefer the larger mathematical advance even if it takes longer. Give no weight to projected README rank or entry count.
 - **Keep ambition when blocked.** Rotate among other high-value targets when an approach stalls, recording obstacles and proved intermediate results. Do not retreat to a stream of marginal conjectures merely to maintain a result count.
 - **Preserve rigor and honest scope.** Higher ambition does not relax proof standards, source checks, verification requirements, or the distinction between unrefereed claims and independently accepted results. This target-selection policy and the mandatory eligibility gate govern all new discovery and formalization work; the formalization requirements below apply only to eligible original repository results and necessary supporting lemmas.
 
