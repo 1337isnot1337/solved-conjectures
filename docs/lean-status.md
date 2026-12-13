@@ -1258,3 +1258,7 @@ Not formalized. The [written packing results](../results/bec-matched-triangle-fa
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) is directly audited in writing, without Lean or independent review.
 
 [The red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) likewise have no Lean formalization or independent review.
+
+## Behzad–Vizing Total Colouring Conjecture (partial)
+
+Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-coloring/PROOF.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.

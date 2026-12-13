@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Odd-cycle matching for ordinary total colouring
+
+[Structural partial](results/behzad-vizing-total-coloring/). For an independent side and a maximum-degree-two induced complement, a maximum-degree-saturating bipartite matching certificate reserves one odd-cycle edge per cycle. Under this certificate the total chromatic number is at most maximum degree plus two. Ordinary Total Colouring remains open.
+
 ## 13 December 2026 — Paired blue perturbations against arbitrary red for BEC
 
 [Written structural result](results/bec-matched-triangle-factors/PAIRED-BLUE-PERTURBATIONS.md); unrestricted BEC remains open.
