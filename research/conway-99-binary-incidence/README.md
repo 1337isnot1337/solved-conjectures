@@ -2,6 +2,12 @@
 
 [Tracking issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Source and scope](SOURCES.md) · [Arithmetic checks](check.py)
 
+**Four-point binary syndromes.** [The octad bound](OCTADS.md) gives at most two weight-eight supports of either binary adjacency eigencode through four fixed sites, and at most three in total.
+
+**Recognition from projections.** The [joint tests](JOINT.md) identify the 99 coordinate pairs among short integral labels. A wrong pair differs from a prescribed closed neighborhood on at least 14 of the combined binary and ternary point residues. The tests apply also when the binary kernel is zero. The existence question remains open.
+
+**Even-set size.** The [weight-60 exclusion](WEIGHT-60.md) reduces the largest possible nonzero weight to **56** by a computer-assisted argument. The [source and audit notes](SCREEN-60.md) distinguish the earlier results and the new calculation. The graph may still have no nonempty even sets.
+
 **Updated bound.** The [four-word argument](FOUR-WORDS.md) raises the binary rank lower bound to **89**. It also determines the three symmetric-difference sizes when four distinct weight-36 words sum to zero and describes the complement of a weight-60 word. The earlier estimates below are preserved for their proof and the shortened bound.
 
 **Partial result, 12 December 2026.** In a hypothetical strongly regular graph with parameters $`(99,14,1,2)`$, let $`B`$ be the point-by-triangle incidence matrix and $`C=\ker_{\mathbb F_2}B^\mathsf T`$. Thus an element of $`C`$ labels the vertices by bits with even sum on every triangle.
