@@ -6,16 +6,33 @@ The [pointwise one-round theorem](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) obtai
 
 ## Statement
 
-Use the degree and common-neighborhood hypotheses of the pointwise theorem, and assume $`a\le n^{1/6-\xi}`$ for a fixed positive $`\xi`$. Put $`\eta=(\log n)^{-3}`$ and $`m=\lceil a^3(\log n)^{12}\rceil`$. In addition assume this property of F: for every $`T\subseteq V(F)`$ of size at least $`\eta n`$, there is a set $`E_T`$ of at most $`6m+1`$ exceptional vertices such that
+Use the degree and common-neighborhood hypotheses of the pointwise theorem **except for its average-degree assumption on H**, and assume $`a\le n^{1/6-\xi}`$ for a fixed positive $`\xi`$. Put $`\eta=(\log n)^{-3}`$ and $`m=\lceil a^3(\log n)^{12}\rceil`$. In addition assume this property of F: for every $`T\subseteq V(F)`$ of size at least $`\eta n`$, there is a set $`E_T`$ of at most $`6m+1`$ exceptional vertices such that
 1. every vertex v outside $`E_T`$ has $`|N_F(v)\cap T|\le(1+\eta)b|T|/n`$;
 2. every distinct pair outside $`E_T`$ has at least $`b^2|T|/(2n^2)`$ common neighbors in T;
 3. every distinct triple outside $`E_T`$ has at most $`2b^3|T|/n^3`$ common neighbors in T.
 
-Then H and F pack for all sufficiently large n. The exceptions may depend on T. The condition is not imposed on all graphs of maximum degree b.
+Then H and F pack for all sufficiently large n, with no regularity or mean-degree requirement on H. Equivalently, for the given n and a, the complement of any F satisfying these conditions is universal for all n-vertex graphs of maximum degree at most a. The exceptions may depend on T. The condition is not imposed on all graphs of maximum degree b.
 
 ## One round and upper bound on multiplicities
 
-Apply the pointwise theorem. Retain its constructed tentative map and clean fixed set A; let X and U be the source and target sets remaining, both of size h. Let $`\gamma=1/[2(\lceil4\log(2n)\rceil+1)]`$. The construction gives $`h=(1-\gamma+O(\gamma^2))n`$, and every remaining candidacy graph has minimum degree at least $`c_0\gamma^2n`$ for an absolute positive constant $`c_0`$. For every x with $`d_H(x)\ge a/2`$, the set $`Y_x=\phi(N_H(x)\cap A)`$ has size between $`\gamma a/3`$ and $`2\gamma a`$. These three properties hold simultaneously by the proof of the pointwise theorem.
+First augment H by adding edges between nonadjacent vertices whose degrees are both below a, until no such pair remains. Vertices still below a form a clique and hence number at most a. The augmented graph has mean degree at least # Exact BEC packing with robust common-neighborhood cuts
+
+**Status:** Packing theorem at the exact Bollobás–Eldridge–Catlin degree product under explicit pseudorandomness and degree hypotheses. It does not resolve unrestricted BEC. Direct written self-audit only; no independent review, Lean certification, or priority claim.
+
+The [pointwise one-round theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b71391b2180a0a76415d214d88515bc69c43bb79/research/bec-one-round-uniform-residual-candidacy.md) obtains positive minimum candidacy degree after one legal fixing for every remaining bijection. Here a condition on large cuts also gives the other hypothesis of [Kim–Liu's rotation lemma](https://arxiv.org/html/2612.10346v1), yielding an actual packing. Infinite examples satisfy the hypotheses with both actual degree maxima growing and with the degree product at equality.
+
+## Statement
+
+Use the degree and common-neighborhood hypotheses of the pointwise theorem **except for its average-degree assumption on H**, and assume $`a\le n^{1/6-\xi}`$ for a fixed positive $`\xi`$. Put $`\eta=(\log n)^{-3}`$ and $`m=\lceil a^3(\log n)^{12}\rceil`$. In addition assume this property of F: for every $`T\subseteq V(F)`$ of size at least $`\eta n`$, there is a set $`E_T`$ of at most $`6m+1`$ exceptional vertices such that
+1. every vertex v outside $`E_T`$ has $`|N_F(v)\cap T|\le(1+\eta)b|T|/n`$;
+2. every distinct pair outside $`E_T`$ has at least $`b^2|T|/(2n^2)`$ common neighbors in T;
+3. every distinct triple outside $`E_T`$ has at most $`2b^3|T|/n^3`$ common neighbors in T.
+
+Then H and F pack for all sufficiently large n, with no regularity or mean-degree requirement on H. Equivalently, for the given n and a, the complement of any F satisfying these conditions is universal for all n-vertex graphs of maximum degree at most a. The exceptions may depend on T. The condition is not imposed on all graphs of maximum degree b.
+
+## One round and upper bound on multiplicities
+
+a(1-a/n)\ge3a/4`$ for large n, since all other vertices have degree a. Apply the pointwise theorem to this supergraph and F. In the remainder of the proof H denotes the supergraph: any packing for it is also a packing for the original H. Retain its constructed tentative map and clean fixed set A; let X and U be the source and target sets remaining, both of size h. Let $`\gamma=1/[2(\lceil4\log(2n)\rceil+1)]`$. The construction gives $`h=(1-\gamma+O(\gamma^2))n`$, and every remaining candidacy graph has minimum degree at least $`c_0\gamma^2n`$ for an absolute positive constant $`c_0`$. For every x with $`d_H(x)\ge a/2`$, the set $`Y_x=\phi(N_H(x)\cap A)`$ has size between $`\gamma a/3`$ and $`2\gamma a`$. These three properties hold simultaneously by the proof of the pointwise theorem.
 
 Fix an arbitrary bijection from X to U, and let $`\bar\phi`$ be the full tentative map obtained by joining it with the fixed placements. Fix any $`S\subseteq X`$ and $`T\subseteq U`$ with sizes at least $`\theta n`$, where $`\theta=c_1\gamma^2`$ and $`c_1`$ is any fixed positive constant. For sufficiently large n, $`\theta>\eta`$. Put $`M=6m+1`$. The total conflict multiplicity on the cut is
 $`B(S,T)=\sum_{x\in S}\sum_{y\in N_H(x)}|N_F(\bar\phi(y))\cap T|.`$
@@ -139,7 +156,7 @@ Choose $`\delta=\min\{c_0,1/5000\}\gamma^2`$ and take the fixed constant $`c_1`$
 
 ## Nonempty exact-equality examples
 
-Take even a and b with $`n=ab+a+b`$, in the stated range, for instance $`a=2j`$ \xi=1/100`$. Choose an a-regular H. Define the initial F by independent binomial edges with probability
+Take even a and b with $`n=ab+a+b`$, in the stated range, for instance $`a=2j`$ \xi=1/100`$. The eventual host complement works for every H of degree at most a simultaneously, in the sense of universality. In particular one may take an a-regular H so that both actual maximum degrees reach the caps. Define the initial F by independent binomial edges with probability
 $`p=\frac{b-100\sqrt{b\log n}}{n-1}.`$
 For large n this is positive and $`p=(1-o(\eta))b/n`$. With probability tending to one, all degrees are below b and within $`O(\sqrt{b\log n})`$ of b. Also all pair and triple common-neighborhood counts are within fixed arbitrarily small relative error of their bare binomial means. For a fixed tuple, targets outside the tuple have independent indicators of joining to all its vertices. The smallest relevant mean $`b^3/n^2`$ grows polynomially, so Chernoff and a union bound apply.
 
@@ -153,4 +170,4 @@ Finally add edges incident only to one designated vertex until its degree is exa
 
 ## Scope and audit
 
-The rotation step is [Kim–Liu v1, Lemma 9.7](https://arxiv.org/html/2612.10346v1), not a new rotation theorem. Their paper proves asymptotic BEC and exact large-order BEC with one bounded maximum degree; its §14.3 also records the exact all-bijections difficulty and the announcement by Kun without a verified manuscript. The deterministic robust-cut condition and proof here are different from fixed-degree random universality, for example [Ferber–Nenadov](https://arxiv.org/abs/1707.07914v1), and the examples do not assert novelty for a random graph packing phenomenon. The audit checked the scale of cuts relative to the minimum-degree parameter, the total loss from exceptional vertices, pair-minus-triple counting against an arbitrary residual bijection, independence after discarding matching endpoints, and the exact maximum degree adjustment. A bounded search did not verify an earlier theorem with this specific deterministic condition. No independent review or priority claim.
+The rotation step is [Kim–Liu v1, Lemma 9.7](https://arxiv.org/html/2612.10346v1), not a new rotation theorem. Their paper proves asymptotic BEC and exact large-order BEC with one bounded maximum degree; its §14.3 also records the exact all-bijections difficulty and the announcement by Kun without a verified manuscript. The deterministic robust-cut condition and proof here are different from fixed-degree random universality, for example [Ferber–Nenadov](https://arxiv.org/abs/1707.07914v1), and the examples do not assert novelty for a random graph packing phenomenon. The audit checked the maximum-degree-preserving augmentation, the scale of cuts relative to the minimum-degree parameter, the total loss from exceptional vertices, pair-minus-triple counting against an arbitrary residual bijection, independence after discarding matching endpoints, and the exact maximum degree adjustment. A bounded search did not verify an earlier theorem with this specific deterministic condition. No independent review or priority claim.
