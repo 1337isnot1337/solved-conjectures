@@ -384,6 +384,10 @@ A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.m
 
 Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the worst-interval problem of Erdős and Pomerance and the arbitrary-modulus problem of Erdős and Surányi. The subpower bounds remain open. The comparison is an unranked partial result.
 
+## 11 December 2026 — Factorial sums and prime-power divisibility
+
+Two [partial results on Erdős 404](results/erdos-404-factorial-sums/) give a superpolynomial lower bound for fixed starts and a density law for integer starts at growing precision. The existence of a fixed pair with unbounded valuation remains open. The package includes the source comparison, author's audit and finite arithmetic checks.
+
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.

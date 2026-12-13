@@ -1,6 +1,7 @@
 {
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "arithmetic-kakeya": ["Katz–Tao", "Katz Tao", "sum-difference exponent", "finite rational slopes", "Green Ruzsa", "Bourgain", "arXiv:math/0102135", "arXiv:1712.02108", "self-powers"],
+  "erdos-404-factorial-sums": ["Erdős problem 404", "Erdos 404", "Erdős–Graham factorial sums", "factorial subsums", "Hankel determinants", "factorial residues", "p-adic cancellation", "valuation of sums of distinct factorials", "consecutive products"],
   "odd-linear-equations": ["Dong Mani Pham Tidor", "Dingding Dong", "Nitya Mani", "Huy Tuan Pham", "Jonathan Tidor", "Conjecture 9", "Conjecture 5.1", "2410.13758", "365375", "odd-length linear equations", "uncommon over the integers", "monochromatic solutions", "commonness", "arithmetic Ramsey multiplicity", "balanced coloring"],
   "costello-elvin-interval-limit": ["Costello Elvin", "Kevin Costello", "Gabriel Elvin", "arithmetic Ramsey multiplicity", "2103.03350", "monochromatic solutions to linear equations", "minimum monochromatic proportion", "common equations", "homogeneous linear systems", "Erdős problem 1186", "Erdos 1186", "progression density", "nilsequences"],
   "erdos-176-proportional": ["Erdős problem 176", "Erdos 176", "Erdos Graham", "progression discrepancy", "van der Waerden numbers", "almost monochromatic arithmetic progressions", "fixed minority fraction", "paired scales", "N(k,ck)", "two-color discrepancy"],

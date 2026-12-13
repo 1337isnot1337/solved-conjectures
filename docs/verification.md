@@ -713,6 +713,10 @@ Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-
 
 The [written proof](../results/klotz-logarithmic-density/proof.md) has no computational dependencies. Check inequality (1) before taking limits, the uniform bound on primitive sets, and the order in which the two thresholds are chosen. The [source notes](../results/klotz-logarithmic-density/prior-art.md) describe the normalization in Klotz and the separate single-equation question.
 
+## Erdős and Graham’s factorial-sum divisibility problem
+
+Run `python3 -I -O -B results/erdos-404-factorial-sums/check-identities.py` to check small Hankel matrices, determinant transitions and the integrated Fourier inequality on translation orbits. The [author's audit](../results/erdos-404-factorial-sums/review.md) gives the counts and limits of these checks. The proofs are written arguments.
+
 ## Erdős–Graham on approximation by unit fractions
 
 Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` to check the lifting of subsums through compression, the count by cofactors, and the mean and variance of the mixture on finite examples. The general bound and the prime reduction use the [written proofs](../results/erdos-312-unit-fractions/).
