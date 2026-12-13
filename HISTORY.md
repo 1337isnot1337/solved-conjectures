@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A smaller set meeting every sail in the chosen colors
+
+The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
 ## 12 December 2026 — Power maps and Erdős 509
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
@@ -68,6 +72,14 @@ Added [partial results on the two triplicate-function conjectures](results/quadr
 
 Partial result for 1,600 or more points.
 
+## 12 December 2026 — [Primorial gaps](results/erdos-854-primorial-gaps/)
+
+Density-one theorem.
+
+## 12 December 2026 — [Simplex volumes](results/erdos-purdy-simplex-volumes/)
+
+Sharp through dimension seven.
+
 ## 11–12 December 2026 — Catalogue additions
 
 [11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
@@ -79,6 +91,8 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
 
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
@@ -3400,6 +3414,6 @@ Added a [proof of both vertex-decomposability conjectures](results/hornak-woznia
 
 Added a [proof of connectivity for tournament domination hypergraphs](results/sonntag-teichert/) on their nonisolated vertices. The argument uses minimal closed in-neighbourhoods and also characterizes the disconnected cases for oriented graphs.
 
-## 12 December 2026 — Erdős–Gyárfás exterior matching criterion
+## 13 December 2026 — Erdős–Gyárfás exterior matching criterion
 
 Adds an unranked [written partial theorem](results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md) giving an exact universal replacement test and polynomial witness bound for bipartite exteriors without degree conditions. [Audit and reproduction](results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md). Not a resolution.
