@@ -182,6 +182,40 @@ def compression(a,b,limit,rng,forced_zero=False):
     return want,positive
 
 
+def phase_test():
+    trials=0
+    for a,g,orbits in [
+        ([2,3,4,5,0,1],[1,0,3,2,5,4],[(0,1),(2,3),(4,5)]),
+        ([1,0,3,4,2],[1,0,3,4,2],[(0,1),(2,3,4)]),
+    ]:
+        b=[a[i] for i in g]
+        orb={i:k for k,o in enumerate(orbits) for i in o}
+        perm=[orb[a[o[0]]] for o in orbits]
+        assert all(orb[a[x]]==perm[k] and orb[g[x]]==k for k,o in enumerate(orbits) for x in o)
+        for c in range(len(a)+1):
+            states,E=infos(a,b,c)
+            for s,S in enumerate(states):
+                count=[int(s==i) for i in range(len(states))]
+                typ=tuple(sum(v in o for v in S) for o in orbits)
+                for n in range(1,17):
+                    moved=[0]*len(typ)
+                    for k,v in enumerate(typ):
+                        moved[perm[k]]=v
+                    typ=tuple(moved)
+                    nxt=[0]*len(states)
+                    for u,cu in enumerate(count):
+                        for v,sgn in E[u]:
+                            nxt[v]=min(2,nxt[v]+cu)
+                    count=nxt
+                    for t,T in enumerate(states):
+                        compatible=typ==tuple(sum(v in o for v in T) for o in orbits)
+                        assert compatible or not count[t]
+                        if n>=12:
+                            assert count[t]==((2 if c else 1) if compatible else 0)
+                        trials+=1
+    return trials
+
+
 def main():
     moves,swaps=slides()
     templates=[
@@ -211,7 +245,7 @@ def main():
     assert moves and swaps and states and two and joins and positive and set(invs)=={0,1,2}
     print(f"{moves} reversal schedules ({swaps} swaps), {states} starts, "
           f"{two} two-thread parity-saturated templates, {joins} virtual joins "
-          f"({positive} positive), caps {sorted(invs.items())}")
+          f"({positive} positive), caps {sorted(invs.items())}; {phase_test()} orbit-phase comparisons")
 
 
 if __name__=="__main__":
