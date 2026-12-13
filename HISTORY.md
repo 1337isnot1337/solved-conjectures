@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Linear exterior bounds and opposite-sign grid corridors
+
+[Bounded per-part exposure](results/bec-matched-triangle-factors/LINEAR-EXTERIOR-FORCED-CARRIERS.md) removes the carrier-load exterior penalty at comparable caps. [Opposite-sign corridors](results/bec-matched-triangle-factors/OPPOSITE-SIGN-CARRIERS.md) allow linear deviations by canceling overlapping edits of opposite sign. Structured results with direct written self-audits only.
+
 ## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
 
 [Forced-pair routing](results/bec-matched-triangle-factors/SIGN-FREE-FORCED-CARRIERS.md) removes neutral-part and extra complement matching requirements in the square-root deviation regime, with load-sensitive interfaces. A [fixed-grid obstruction](results/bec-matched-triangle-factors/FIXED-DOUBLE-GRID-OBSTRUCTION.md) explains why routing matters even when exterior degree is one. Direct written self-audit only; unrestricted BEC remains open.

@@ -80,3 +80,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Forced nonedge carriers
 
 [Fixed-grid obstruction](FIXED-DOUBLE-GRID-OBSTRUCTION.md), [distinct carriers](DISTINCT-FORCED-CARRIERS.md), [bounded-load routing](BOUNDED-LOAD-FORCED-CARRIERS.md), [two-sided pins](TWO-SIDED-FORCED-CARRIERS.md), and [sign-free routing](SIGN-FREE-FORCED-CARRIERS.md). Direct audits check matching capacity, carrier coloring and occupancy, disjoint supports and total demands, independence inside a carrier, at most one pinned label per position, and every type of exterior conflict charge. The obstruction graphs themselves pack on a different carrier assignment. No independent review, Lean, general resolution, or priority claim.
+
+## Linear exterior and opposite-sign corridors
+
+[Linear exterior theorem](LINEAR-EXTERIOR-FORCED-CARRIERS.md): checked the sum over pinned neighbors first, one-sided forbidden charges, unchanged coloring/flow inequalities, and constant per-part specialization. [Opposite-sign routing](OPPOSITE-SIGN-CARRIERS.md): checked the first unit deletion, disjoint same-sign supports, cancellation of opposite-sign edits, and release of any canceled pins without shrinking a free pool. Neither result resolves unrestricted BEC; no independent review or Lean.
