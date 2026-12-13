@@ -1,6 +1,6 @@
 name: verify conjecture results
 on:
-  # main is protected. Check proposed changes once, and direct research edits.
+  # Check proposed changes once, and direct research edits.
   push:
     branches: [research]
     paths: &computations
@@ -12,8 +12,14 @@ on:
       - '!**/*.md'
       - '!**/*.mdx'
       - '!**/*.markdown'
-      # The strategy checker reads the written proof.
+      # Include Markdown read as data when registering a verifier below.
+      - 'results/dobbertin-exclude-multiplicities/FINITE.md'
       - 'results/fiscus-grid-game/PROOF.md'
+      - 'results/hhp-gap-monotonicity/COUNTEREXAMPLE.md'
+      - 'results/hhp-gap-monotonicity/SPECTRUM.md'
+      - 'results/keszegh-palvolgyi-property-s/PROOF.md'
+      - 'results/kusner-l1/axis-pairs.md'
+      - 'results/rosa-skolem-pivots/construction.md'
       - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
       - 'lean/Conjectures/Ruzsa*.lean'
       - 'docs/verification/ruzsa-uniform-20261213/receipt.json'
@@ -35,6 +41,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Select expensive certificate replays
+        id: certificates
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # Keep full replays for changes to existing steps. New results often
+          # add independent steps to this workflow alongside their verifier.
+          set -o pipefail
+          # Only allow pure insertions that start at a named step.
+          if ! git diff -U0 "$BASE" HEAD -- .github/workflows/verify.yml | awk '
+            /^@@ / {
+              if ($2 !~ /^-[0-9]+,0$/) exit 1
+              if (getline != 1 || $0 !~ /^\+      - name: /) exit 1
+            }
+          '; then exit 0; fi
+          if git diff --quiet "$BASE" HEAD -- \
+              'results/*-speed-spectrum/**' 'results/tight-*-speeds/**' \
+              results/distance-graph-densities/ docs/research-results/stanley-tree-subdivisions/; then
+            echo 'unchanged=true' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -70,6 +99,12 @@ jobs:
         run: python3 -I -B results/erdos-1188-covering-systems/check.py
       - name: Check square-modulus density estimates for Erdos problem 676
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check the three-uniform jump restrictions
+        run: |
+          python3 -I -B results/erdos-1075-triples/three_check.py
+          python3 -I -B results/erdos-1075-triples/check.py
+          python3 -I -B results/erdos-1075-triples/two.py
+          python3 -I -B results/erdos-1075-triples/diffuse.py
       - name: Check the four-uniform non-jump construction and inequality
         run: |
           python3 results/erdos-1075-uniformity-four/four_check.py
@@ -371,6 +406,7 @@ jobs:
           python3 docs/research-results/bressoud-goulden-major-index/check_effective.py
           python3 docs/research-results/bressoud-goulden-major-index/check_apex.py
       - name: Check Stanley subdivision and repeated-branch reconstruction
+        if: &replay steps.certificates.outputs.unchanged != 'true'
         run: |
           python3 docs/research-results/stanley-tree-subdivisions/verify_leaf_surplus.py
           python3 docs/research-results/stanley-tree-subdivisions/verify_leaf_deck_length.py
@@ -684,6 +720,8 @@ jobs:
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
+      - name: Check small prime assignments and residue tests for Erdos 436
+        run: python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py
@@ -817,6 +855,8 @@ jobs:
         run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
       - name: Check the maximal arcs and repeated-color facet counts
         run: python3 -I -B results/turan-growing-facets/verify.py
+      - name: Check finite fields and exponent bounds for perfect differences
+        run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
       - name: Verify the Erdős–Graham factorial excess bounds
         run: |
           python3 -m pip install --only-binary=:all: python-flint==0.9.0
@@ -824,6 +864,8 @@ jobs:
           python3 -I -B results/erdos-400-factorial-excess/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
+      - name: Check simultaneous congruences and the layered construction for Erdős 789
+        run: python3 results/erdos-789-simultaneous-congruences/check_extraction.py
       - name: Verify the planar path-pairability bounds and half-integral routing
         run: |
           python3 -I -B results/planar-path-pairable-degree/verify.py
@@ -855,6 +897,8 @@ jobs:
         run: |
           python3 results/erz-big-descent-schur/verify.py
           python3 results/erz-big-descent-schur/check_review.py
+      - name: Check equal sums of two cubes and the three conic pencils
+        run: python3 -I -O -B results/erdos-1206-sidon-cubes/check.py
       - name: Verify the Kursungoz generalized q-Bessel unimodality certificates
         working-directory: results/kursungoz-generalized-q-bessel
         run: |
@@ -1022,6 +1066,8 @@ jobs:
           "$out/check"
       - name: Check Pantone–Bóna canonical front and tail counts
         run: python3 results/pantone-bona-asymptotic/verify.py
+      - name: Check the five-uniform non-jump interval bounds
+        run: python3 results/mubayi-initial-interval/interval_check.py
       - name: Check FCC/BCC hole distances and finite Gaussian samples
         run: python3 results/betermin-fcc-bcc-cold-spots/verify.py
       - name: Check the Coulangeon–Lazzarini lattice shells
@@ -1112,6 +1158,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check all-rank type-A cold-spot estimates
@@ -1267,6 +1315,7 @@ jobs:
           diff -u lean/Conjectures/CutPeriodWeightTables.lean "$RUNNER_TEMP/cut-weight/CutPeriodWeightTables.lean"
           diff -u lean/Conjectures/CutPeriodWeightCoverTables.lean "$RUNNER_TEMP/cut-weight/CutPeriodWeightCoverTables.lean"
       - name: Verify both distance-graph density results
+        if: *replay
         run: |
           c++ -std=c++20 -O3 results/distance-graph-densities/verify.cpp -o /tmp/verify-distance-graphs
           /tmp/verify-distance-graphs
@@ -1294,16 +1343,22 @@ jobs:
       - name: Check tomdif’s seven upper-half graph certificates
         run: python3 results/circular-index-upper-half-remaining-deltas/verify.py
       - name: Verify the five-speed loneliness spectrum
+        if: *replay
         run: python3 results/five-speed-spectrum/verify.py
       - name: Verify tight six-speed sets and seven-coordinate critical planes
+        if: *replay
         run: python3 results/tight-six-speeds/verify.py
       - name: Verify the six-speed loneliness spectrum
+        if: *replay
         run: python3 results/six-speed-spectrum/verify.py
       - name: Verify all equality cases for eight lonely runners
+        if: *replay
         run: python3 results/tight-seven-speeds/verify.py
       - name: Verify the unique equality case for nine lonely runners
+        if: *replay
         run: python3 results/tight-eight-speeds/verify.py
       - name: Verify the unique equality case for ten lonely runners
+        if: *replay
         run: python3 results/tight-nine-speeds/verify.py
       - name: Check Currie's conjecture on complexity 2n+1 and critical exponent
         run: python3 results/currie-conjecture-19/verify.py
@@ -1316,8 +1371,10 @@ jobs:
       - name: Verify the fixed-seed one-runner extension
         run: python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py
       - name: Verify the seven-speed loneliness spectrum
+        if: *replay
         run: python3 results/seven-speed-spectrum/verify.py
       - name: Verify the eight-speed loneliness spectrum
+        if: *replay
         run: python3 results/eight-speed-spectrum/verify.py
       - name: Verify eleven- through fourteen-runner equality cases
         run: |
@@ -1331,6 +1388,16 @@ jobs:
           python3 results/circular-index-complete-minus-edges/verify_seq.py
       - name: Check regular divisors and modular endings in automatic relations
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check the cycle identities in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_cycles.py
+      - name: Check the degree and girth bounds in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_scales.py
+      - name: Check the six-common-neighbor estimates in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_six.py
+      - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
+        run: |
+          c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"
+          "$RUNNER_TEMP/terwilliger-seven"
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check the singleton layout for wild numbers at orders 43 and 44
