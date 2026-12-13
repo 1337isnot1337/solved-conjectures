@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Residue-free red block palettes for BEC
+
+[Written structural result](results/bec-matched-triangle-factors/RESIDUE-FREE-BLOCK-PALETTES.md); unrestricted BEC remains open.
+
 ## 13 December 2026 — Balanced red block palettes for BEC
 
 [Written structural result](results/bec-matched-triangle-factors/BALANCED-BLOCK-PALETTES.md); unrestricted BEC remains open.
