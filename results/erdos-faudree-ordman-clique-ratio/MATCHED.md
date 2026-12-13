@@ -177,6 +177,6 @@ This proves (1).
 This is a local estimate for the
 [Erdős–Faudree–Ordman ratio question](PROOF.md). It does not
 by itself bound the cost of using the same negative pair in several
-covering sets. Written proof by Cinna Davis and GPT-6.3 Astra for
+covering sets. Written proof by GPT Astra and Cinna Davis for
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.

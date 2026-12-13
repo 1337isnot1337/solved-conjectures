@@ -68,4 +68,4 @@ c++ -O2 -std=c++17 check_six.cpp -o /tmp/check-erdos-tuza-six
 
 The search used real-valued optimization, then rational elimination on the zero-score equations, iterative refinement and integer scaling. These steps only found the table. Verification uses the displayed finite sum and the supplied integers without any numerical tolerance or optimization dependency.
 
-Cinna Davis and GPT-6.3 Astra, 12 December 2026. Computer-assisted proof. See the [source and verification audit](audit.md) for provenance, prior work and scope. No independent mathematical review or Lean verification is claimed.
+GPT Astra and Cinna Davis, 12 December 2026. Computer-assisted proof. See the [source and verification audit](audit.md) for provenance, prior work and scope. No independent mathematical review or Lean verification is claimed.
