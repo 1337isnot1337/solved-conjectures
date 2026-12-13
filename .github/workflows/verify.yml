@@ -730,6 +730,14 @@ jobs:
         run: python3 -I -B results/apn-inverse-distance/check.py
       - name: Check small prime assignments and residue tests for Erdos 436
         run: python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py
+      - name: Check the Fourier criterion and signed class period arguments
+        run: |
+          python3 results/ruzsa-periodic-attainment/verify_criterion.py
+          python3 results/ruzsa-periodic-attainment/verify_period.py
+      - name: Check periodic sets avoiding x + y = kz
+        run: |
+          python3 results/ruzsa-periodic-attainment/verify.py
+          python3 results/ruzsa-periodic-attainment/verify_bounds.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py

@@ -128,6 +128,10 @@ Proves [finiteness for amenable graphs of girth at least five](results/terwillig
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
 
+## 12 December 2026 — Ruzsa’s finite attainment problem
+
+The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
+
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
