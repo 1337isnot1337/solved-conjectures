@@ -1074,6 +1074,10 @@ Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare si
 
 Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md).
 
+## Rank and affine obstructions for the Erdős box problem
+
+Run `python3 -I -O -B results/erdos-1158-affine-boxes/verify.py` to compare all permutations fixing zero in dimension three over the two-element field with the [classification](../results/erdos-1158-affine-boxes/classification.md), check the scalar lifts of the normalized examples and test a reflection example in characteristic three. Run `python3 -I -O -B results/erdos-1158-affine-boxes/witness.py` for a [rank-seven example](../results/erdos-1158-affine-boxes/seven.md) over the four-element field. It checks the character sums and all sixteen corners for each of four choices of offset. See [coverage](../results/erdos-1158-affine-boxes/REVIEW.md) and the [general proof](../results/erdos-1158-affine-boxes/).
+
 ## Induced cycles with short factors
 
 Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run
