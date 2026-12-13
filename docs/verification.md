@@ -501,6 +501,17 @@ For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three
 
 Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
 
+## Erdős’s jump problem for triples
+
+Read the [uniform separation proof](../results/erdos-1075-triples/PROOF.md) and [audit](../results/erdos-1075-triples/REVIEW.md). The checks cover the link restrictions, pair and triple completions, rational certificates in the two-row case and the masks used in the limit argument. The general question at $`2/9`$ remains open.
+
+```sh
+python3 -I -B results/erdos-1075-triples/three_check.py
+python3 -I -B results/erdos-1075-triples/check.py
+python3 -I -B results/erdos-1075-triples/two.py
+python3 -I -B results/erdos-1075-triples/diffuse.py
+```
+
 ## Erdős’s jump conjecture for 4-graphs
 
 Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source comparison and self-audit](../results/erdos-1075-uniformity-four/REVIEW.md). Run `python3 results/erdos-1075-uniformity-four/four_check.py` for the rational margins and finite edge tests, and `python3 results/erdos-1075-uniformity-four/bernstein.py` for a second proof of the last scalar inequality by nonnegative coefficients. Both use only the standard library. Neither checks the entire argument.
@@ -978,6 +989,10 @@ Run the following from the repository root with assertions enabled.
 
 `python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py` enumerates 26,880 ordered samples in 105 endpoint examples and checks 243 upper sieve and Fourier matrix examples. The [proof audit](../results/erdos-854-primorial-gaps/audit.md) covers the analytic steps and the exceptional set. These finite tests cannot certify the asymptotic estimates.
 
+## Lehmer and Lehmer’s problem on consecutive power residues
+
+Run `python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py` to enumerate the finite extension tests and compare multiplicative prime labels with direct powering. The [author's checks](../results/erdos-436-power-residue-triples/dec-review.md) give the counts, analytic argument checks and limitations. The asymptotic theorems are written proofs.
+
 ## Erdős–Purdy equal-volume simplices
 
 Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. The [exact checks](../results/erdos-purdy-simplex-volumes/REVIEW.md) cover two conic products and the endpoint inequalities in the induction. The geometric classification and counting arguments are [written proofs](../results/erdos-purdy-simplex-volumes/) with no Lean formalization or independent review.
@@ -988,6 +1003,10 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
 
+## Erdős’s problem on perfect difference sets
+
+Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
@@ -995,6 +1014,10 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 ## The arithmetic Kakeya conjecture
 
 Run `python3 -I -B results/arithmetic-kakeya/gap_check.py` with Python 3.12 or later. The [script](../results/arithmetic-kakeya/gap_check.py) checks the polynomial identities and rational bounds on all six steps, 5,760 coefficient tests and 1,024 distinct codes in the interpolation example. The [proof and audit](../results/arithmetic-kakeya/) explain the general entropy and counting arguments. No independent review or Lean verification.
+
+## Erdős’s dissociated-subset problem
+
+Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the repository root. The checker uses only the standard library. It verifies rational constants, partitions the circle into exact intervals for small pairs and checks congruence counts. Run `python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py` for the rank, lattice and entropy checks. Run `python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py` for the offsets and cyclic frequencies. The [large-size argument](../results/erdos-963-dissociated-subsets/DENSE.md), [uniform bound](../results/erdos-963-dissociated-subsets/PROOF.md) and [energy estimate](../results/erdos-963-dissociated-subsets/ENERGY.md) have written proofs.
 
 ## Induced cycles with short factors
 
@@ -1014,6 +1037,10 @@ Run `python3 -I -O -B results/erdos-1206-sidon-cubes/check.py` to compare two ex
 ## Erdős’s distinct products problem at even orders
 
 Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
+
+## Erdős’s subset-sum cardinality problem
+
+Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
@@ -1160,6 +1187,10 @@ Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed 
 ## Erdős–Hajnal local triangles and global cliques
 
 Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-local-triangle/TWO-THRESHOLDS.md) with the [weighted degree proof](../results/erdos-813-local-triangle/WEIGHTED.md). Run `python3 results/erdos-813-local-triangle/check_two_thresholds.py` with assertions enabled. This checks the seven-vertex reduction, the counting estimates on finite examples and the exponent arithmetic. The [author checks](../results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) give the limits of this evidence. The asymptotic bound is a written partial theorem with no independent review or Lean formalization.
+## Mubayi’s non-jump interval question
+
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
@@ -1448,6 +1479,10 @@ Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` 
 
 Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repository root. The [integer checks](../results/erdos-634-double-angle/REVIEW.md) cover all 1,600 and 5,577 tiles in two examples, including pairwise separation and coverage. The [general dissection](../results/erdos-634-double-angle/) is a written proof without Lean verification or independent review.
 
+## Cosimple zonotope containment
+
+Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
+
 ## Circular windows in convex tilings
 
 Run `python3 results/langi-wang-convex-tiling/check_sectors.py` with standard Python. The script checks one stage with 512 polygon sides, including sector convexity, inball clearance, diameter bounds, annular areas and which tiles lie inside the test disk. The all-scale estimates and the logarithmic-density bound have written proofs. [Construction](../results/langi-wang-convex-tiling/PROOF.md) · [Logarithmic density](../results/langi-wang-convex-tiling/LOG-DENSITY.md) · [Review](../results/langi-wang-convex-tiling/REVIEW.md)
@@ -1676,6 +1711,23 @@ Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switch
 ## Mauldin’s circle subgroup problem
 
 Run `python3 results/mauldin-circle-origami/check.py` from the repository root. The finite check tests missing labels and local extension counts through six stages with short blocks. The [proof](../results/mauldin-circle-origami/PROOF.md) handles arbitrary scales, countable covers and rational images. See the [self-audit](../results/mauldin-circle-origami/REVIEW.md) for the uses of compactness and prior theorems.
+
+## Degree and girth in Terwilliger’s finiteness conjecture
+
+The [spectral gap argument](../results/terwilliger-graph-finiteness/GAP.md) is analytic. The supplementary check `python3 results/terwilliger-graph-finiteness/check_cycles.py` compares every coefficient in the four [cycle identities](../results/terwilliger-graph-finiteness/CYCLES.md#3-rotating-the-cycles) on ten small graphs. It uses only the Python standard library.
+
+For the [bounds across girths](../results/terwilliger-graph-finiteness/SCALES.md), run `python3 results/terwilliger-graph-finiteness/check_scales.py` with assertions enabled. The [exact comparisons](../results/terwilliger-graph-finiteness/FOUR.md) include 105 pairs at scale three with eight determinant tests, 741 and 292,995 pairs at scale four with two and three choices respectively, and 574 additional tests at odd scales five through seventeen. These are part of the proof in the indicated ranges. The [proof for `(s,2,3,k)` at every degree](../results/terwilliger-graph-finiteness/TWO.md) is analytic.
+
+The [proof](../results/terwilliger-graph-finiteness/PROOF.md) for amply regular graphs with seven common neighbors at distance two uses the [integer comparison](../results/terwilliger-graph-finiteness/CERTIFICATE.md). Compile and run the [checker](../results/terwilliger-graph-finiteness/check.cpp) from the repository root.
+
+```sh
+c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o /tmp/terwilliger-seven
+/tmp/terwilliger-seven
+```
+
+It checks 60,347 initial clique sizes for adjacent-pair counts below 1,000. For every larger count, the same 21,024 scaled inequalities suffice. See the [expected output](../results/terwilliger-graph-finiteness/CERTIFICATE.md#4-reproduction) and [source record and self-audit](../results/terwilliger-graph-finiteness/REVIEW.md).
+
+For the [six-common-neighbor argument](../results/terwilliger-graph-finiteness/SIX.md), run `python3 results/terwilliger-graph-finiteness/check_six.py`. The [Python check](../results/terwilliger-graph-finiteness/check_six.py) verifies the bounds in the [label comparison](../results/terwilliger-graph-finiteness/LABELS.md), including 55 strict endpoint inequalities and one equality. It tests the ordered counting identity on halved cubes in dimensions 6 through 12. The theorem is asymptotic in the degree and leaves a finite range of parameter pairs unspecified. The general finiteness problem remains open.
 
 ## The Steiner triple system sail problem
 
