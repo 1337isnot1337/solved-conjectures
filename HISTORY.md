@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC with balanced source rows
+
+See the [BEC chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-bec-with-balanced-source-rows).
+
 ## 13 December 2026 — Cap-ratio-free half-cap packing with moderate vertices
 
 See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for cap-ratio-free batch pin balancing.
