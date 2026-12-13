@@ -1,6 +1,6 @@
 # Strong target spectra do not imply the BEC two-hit tests
 
-**Status:** Two exact-degree obstruction constructions for sufficient hypotheses in the expanding-host method. They are not counterexamples to Bollobás–Eldridge–Catlin and do not assert a failure of packing. Direct written self-audit. No independent review, Lean, or priority claim.
+**Status:** Exact-degree obstruction constructions for sufficient hypotheses in the expanding-host method. They are not counterexamples to Bollobás–Eldridge–Catlin and do not assert a failure of packing. Direct written self-audit. No independent review, Lean, or priority claim.
 
 The [two-hit method](https://github.com/1337isnot1337/solved-conjectures/blob/830de4be9dcebab8ea4454f222bca11c2ccc0a3e/research/bec-balanced-two-hit-without-local-clustering.md) uses three target assumptions: upper singleton counts, global lower two-hit counts, and robust lower two-hit counts on large cuts. A strong centered adjacency norm can replace the upper singleton assumption. The same cannot be inferred for either lower test, even for regular hosts at actual BEC degree-product equality.
 
@@ -28,6 +28,24 @@ The removed donor graph has maximum degree at most $`K_0`$, and each of the two 
 
 Yet no exceptional set $`E_T`$ of size at most $`M\ell`$ can make the lower two-hit test true on T. The remaining $`S\setminus E_T`$ contains an $`\ell`$-set Y, and the number of vertices of T with two neighbors in Y is zero. This directly violates the cut condition, rather than just the sufficient disjoint-witness estimate used to prove it in random graphs.
 
+## A stronger lift obstruction: exceptional budget nearly n
+
+There is also a construction ruling out **any sublinear exceptional budget**, not just the particular $`M\ell`$ bound. Again let a=b be even and $`n=b(b+2)`$. Partition into $`q=b+2`$ groups of size b. On group indices take $`G=K_q`$ minus a perfect matching, a b-regular graph. For each base edge choose an independent uniform perfect matching between its two groups; use no other edges. The lifted graph F is b-regular. Each vertex has at most one neighbor in any group. Therefore every seed Y of size $`\ell`$ contained in one group has no double-hit destination anywhere. For any cut T, avoiding all these failing seeds requires
+
+~~~math
+|E_T|\ge n-|T|-q(\ell-1),
+~~~
+
+because each group may retain at most $`\ell-1`$ vertices outside $`T\cup E_T`$. At $`|T|=\lceil n/(\log n)^4\rceil`$ the lower bound is $`(1-o(1))n`$.
+
+The mean adjacency is $`A_G\otimes(J_b/b)`$. Since $`A_G=J_q-I_q-P`$, with P the perfect-matching permutation, its nontrivial operator norm is at most two. Thus
+
+~~~math
+\left\|A_G\otimes(J_b/b)-(b/n)J_n\right\|\le2.
+~~~
+
+For each base edge the symmetric centered random block has off-diagonal rectangular part $`U-J_b/b`$, where U is a uniform permutation matrix. Its operator norm is at most one, because it is zero on the constant vector and an isometry on its orthogonal complement. Its square has diagonal blocks $`I_b-J_b/b`$ at the two incident groups and is zero elsewhere. The sum of these squares is bounded by b times the full identity, exactly, since each group has b incident base edges. [Tropp's matrix Bernstein inequality](https://arxiv.org/abs/1004.4389) and independence now give $`\|A_F-(b/n)J_n\|=O(\sqrt{b\log n})`$ with high probability. This is again smaller than $`b/(\log n)^K`$ for every fixed K. Consequently the strong norm assumption cannot supply even a cut condition allowing a much larger sublinear exceptional set. This is a host-hypothesis obstruction, not a nonpacking example.
+
 ## Scope and audit
 
-Both constructions have target degree exactly b. With an a-regular source and $`a=b`$, the global BEC degree product is attained exactly. These are failures of host hypotheses, not failures of the conjecture. They can even have small local neighborhood edge density: the same operator bound gives at most $`b^3/n+o(b^2)`$ ordered adjacency incidences on any neighborhood of size b. The work therefore isolates lower small-set incidence information not captured by strong upper or quadratic tests. The switch argument was checked for preservation of simplicity, degrees, load bounds and each spectral error. The source comparison is [Kim–Liu v1](https://arxiv.org/html/2612.10346v1), with related classical spectral input [Alon–Roichman](https://doi.org/10.1002/rsa.3240050203). No priority claim is made.
+All constructions have target degree exactly b. With an a-regular source and $`a=b`$, the global BEC degree product is attained exactly. These are failures of host hypotheses, not failures of the conjecture. They can even have small local neighborhood edge density: the same operator bound gives at most $`b^3/n+o(b^2)`$ ordered adjacency incidences on any neighborhood of size b. The work therefore isolates lower small-set incidence information not captured by strong upper or quadratic tests. The switch argument was checked for preservation of simplicity, degrees, load bounds and each spectral error. The source comparison is [Kim–Liu v1](https://arxiv.org/html/2612.10346v1), with related classical spectral input [Alon–Roichman](https://doi.org/10.1002/rsa.3240050203). No priority claim is made.
