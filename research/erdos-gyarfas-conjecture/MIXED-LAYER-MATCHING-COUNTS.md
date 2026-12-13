@@ -666,3 +666,16 @@ For boundary five, the replacement is a three-vertex path. Its white site carrie
 - Two visits using the white and three black stubs: one visit goes between the middle and the endpoint with one selected stub, the other uses the two selected stubs at the opposite endpoint. The exterior total is $2^t-5$.
 
 The shifts expose a limitation of combining the two caps naively. For example, a four-black interior linkage of total $2^s-2$ and a four-black exterior linkage of total $2^t-4$ in different pairings give an actual cycle of length $2^s+2^t-2$, not a dyadic length: $s,t\ge2$ and that sum is $2\bmod4$ and larger than two. One needs other length information, not merely one favorable pairing on each side. Tree shores, where this operation does not decrease order, are not covered by the minimality argument. This is partial, self-audited and independently unreviewed; no priority claim or resolution.
+
+
+## A seven-vertex replacement can match the first mixed linkage exactly
+
+The three-vertex replacement cannot give an exact lift of either shifted two-path cap witness just from its length formula. A different template can match an actual mixed linkage of total five. Use a theta with branch vertices $u,v$ and three internally disjoint $u$–$v$ paths of lengths one, two and five. Write the latter two as $u,w,v$ and $u,p,q,r,s,v$. There are seven vertices; its cycles have lengths three, six and seven, so none is dyadic. The degree-two sites are exactly $w,p,q,r,s$ and can receive the five stubs injectively, with one per site. This preserves outside degrees and simplicity, even without a bipartite exterior. For an original shore of order greater than seven, the replacement therefore forces a dyadic cycle that visits the template.
+
+There are two useful disjoint visit patterns:
+- $q,r$ and $p,u,w,v,s$ have lengths one and four.
+- $w,u,v,s$ and $r,q,p$ have lengths three and two.
+
+Any mixed linkage of total five in the original shore has an odd minority path and a positive even same-color path, so its length pair is $(1,4)$ or $(3,2)$. Assign its four terminal stubs to the corresponding endpoint sites of these two template paths, and the fifth stub to the remaining degree-two site. The assigned two visits are then exact in endpoint pairing and in the lengths of the two individual paths. If a cycle uses those visits, substitute the two disjoint original paths; the exterior and all stubs are unchanged, and the resulting cycle is simple and has the same length. In fact exact equality of the individual lengths is stronger than needed: equality of their total suffices for a single cycle.
+
+Thus the forced dyadic cycle in this particular smaller graph must take a **different** signature. This is a genuine exact-lift option, unlike the unmatched offsets of the three-vertex path, but neither existence of a mixed linkage of total five nor inevitability of the calibrated visits has been proved. In a direct small audit the displayed theta and a length-three/length-two visit pair also appeared in an enumeration of simple graphs with its internal degree profile; the elementary paths above suffice and no enumeration is needed for the result. Self-audited, independently unreviewed, no priority claim or resolution.
