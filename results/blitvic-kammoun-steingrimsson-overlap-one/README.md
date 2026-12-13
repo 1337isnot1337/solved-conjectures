@@ -4,6 +4,7 @@
 
 Here are the conclusions for patterns whose two endpoints are internal in value and differ by $c\ge3$. These are the cases left by the primary paper.
 
+* [The six-letter theorem](SIX.md) proves the assertion from the first occurrence when the length is six and the endpoints are 2 and 5 in either order. The law is unique. This and the primary paper cover every pattern of length at most six. The proof uses a [positive third-order transfer](TRANSFER.md) and [bounds for its potential](SPEED.md). [Source and audit](SIX-AUDIT.md) · [Exact checks](check_six.py)
 * [The range theorem](FROM-ZERO.md) proves the conjectured property **from the first occurrence** provided $`K-1-c\ge Cc^3\log^2(2c)`$ for an absolute constant $C$. This settles each fixed gap for all sufficiently long patterns. No numerical threshold is claimed. The proof uses a [determinant with nonnegative spectrum](KERNEL.md), a [uniform contour estimate](UNIFORM.md) and [coefficient bounds](COEFFICIENTS.md).
 * [A positive recurrence](ROWS.md) proves a quantitative ratio inequality from the start. In particular every two-by-two minor of the infinite Hankel matrix is strictly positive.
 * [The Hankel theorem](TAIL.md) gives a constant $\epsilon>0$ depending on the pattern such that **every** minor of $`(M_{n+i+j})_{i,j\ge0}`$ of order at most $\epsilon n$ is strictly positive for sufficiently large $n$.
