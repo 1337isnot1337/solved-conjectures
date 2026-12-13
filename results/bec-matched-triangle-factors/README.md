@@ -17,3 +17,11 @@ Direct written self-audit. No independent review or Lean formalization.
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
+
+## Exact packing under robust common-neighborhood cuts
+
+- [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
+- [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
+- [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
+
+Written self-audits only. The general conjecture is not resolved.

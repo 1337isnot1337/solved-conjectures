@@ -28,3 +28,7 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Exact robust-cut packing audit
+
+The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/76376b3b89805a71e6c2fdf19c83f49297ba4bcd/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
