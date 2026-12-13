@@ -127,3 +127,9 @@ Written self-audits only. The general conjecture is not resolved.
 ## Balanced source rows
 
 [Balanced deletion](BALANCED-SOURCE-ROWS.md) proves packing at and above the exact threshold for a cap-scale number of balanced capped source rows with small exterior degree, against a target with the stated linear neighborhood-defect bound. No target piece count, minimum degree or moderate population is required.
+
+## Exact asymmetric, mean-deficit, and carrier extensions
+
+[Asymmetric exact packing without a target population condition](ASYMMETRIC-EXACT-NO-POPULATION.md); [Sharp pivot overflow and additive slack](SHARP-PIVOT-OVERFLOW.md); [Two-sided mean-deficit packing](TWO-SIDED-MEAN-DEFICITS.md); [Sharp half-cap recognition and degree cutoffs](SHARP-HALF-CAP-BAD-CLIQUE.md); [Source overflow with distinct capped carriers](CAPPED-CARRIER-OVERFLOW.md); [Shared and underfilled carriers](SHARED-CAP-CARRIERS.md); [Exact packing without target carrier supply](NO-TARGET-CARRIER-SUPPLY.md).
+
+These are structured results at the exact threshold except where the overflow note expressly states additive slack. The final carrier theorem does not assume a supply of neutral target parts. The mean-deficit theorem is a separate two-sided sufficient condition. The half-cap obstruction concerns partition recognition, not nonpacking. Written self-audits only; no independent mathematical review or Lean verification. Unrestricted BEC remains open.

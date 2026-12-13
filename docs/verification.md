@@ -3061,3 +3061,7 @@ property, the finite spine-record counts, the critical offspring and
 spine weights, the exact Schröder enumeration, and the conditional transfer from hit records to the
 finite-instance probabilities.
 [Lean scope and receipt](../results/separable-derangements-limit/FORMALIZATION.md).
+
+### Structured BEC extensions
+
+The [written BEC audit](../results/bec-matched-triangle-factors/AUDIT.md#prescribed-quotas-sharp-overflow-and-no-carrier-supply) describes the direct checks of the exact asymmetric, mean-deficit, and surplus packing arguments. These are written structured results, not independent mathematical review, Lean verification, or a solution of the full conjecture. The repository Markdown, GitHub math rendering, and public-site verification gates apply to the publication tree.
