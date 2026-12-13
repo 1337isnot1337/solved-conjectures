@@ -52,3 +52,13 @@ d_H^*\ge K_3(1+A/B+A/L)
 for a sufficiently large constant $`K_3`$. In particular, when caps are comparable and the target provides a linear stock of exact-cap carriers, a fixed mean deficit can suffice; a bounded maximum deficit is not required.
 
 Audit: the middle cuts use a source count surplus scaled by the maximum carrier load, not by total overflow. The high cuts explicitly account for both the marked extras and the occupied cells they remove from deletion availability. No lower bound on target minimum degree is involved. The new trade is an absolute source exterior bound and source count surplus in exchange for removing distinctness. The carrier supply and the degree-structured class remain genuine restrictions. Attribution: [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8), Catlin, and [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63). [Kim–Liu v1](https://arxiv.org/html/2612.10346v1) and [Kun's earlier announcement](https://www.math.princeton.edu/events/proof-bollobas-catlin-eldridge-conjecture-2009-12-10t193012) were checked for scope; no priority or unrestricted result is claimed.
+
+## Extension: underfilled carriers
+
+Exact size $`B`$ is not needed for carriers in the surplus-count regime. Take any $`L\ge L_0`$ **ordinary** target pools of sizes at most $`B`$, and let $`d=\max(B-s_j)`$ over those pools. Under the other hypotheses the same conclusion holds with
+~~~math
+p\ge K(1+d+B/L).
+~~~
+This can be used for any chosen collection of carriers; a large group of slightly underfilled columns can be better than a smaller group of exact ones. In the source-recognition corollary it suffices to replace the mean-deficit lower bound by $`K_3(1+A/B+Ad/B+A/L)`$.
+
+The carrier assignment and weighted filling use only that these columns are ordinary and do not host target pairs: they apply without change. A carrier may now have both $`h_j`$ source doubles and an original underfill $`v_j`$. It offers its full deletion demand $`p+v_j+h_j`$ whenever $`k\ge p+d+2T`$. For cuts $`k\ge p+\max(u,d+2T)`$ the same unrestricted base shortfall is covered by the omitted-row floors and all source-mark extras are present. For the middle cuts, the comparison with $`pQ-k(G+w_*)`$ does not require a lower bound on their individual original underfills; each baseline column demand is at least $`p`$, and one charges at most one lost position per excluded cell. The width of the middle interval is now $`O(1+d+B/L)`$. The assumed source surplus again pays $`(k-p)Q`$ with a linear margin. The low cuts are unchanged. This checks every cut even when $`d`$ grows with the caps. The displayed source mean-deficit bound supplies the increased row surplus by the same pivot count.
