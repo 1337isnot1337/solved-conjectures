@@ -277,3 +277,27 @@ Because the remaining rail vertices are matched by aligned cross edges, the four
 **Same-color mode.** The possible rail lengths are $(8,10)$ and $(8,8)$. For $(8,10)$ the rails span the core and again have no chords: on the ten-edge path a chord of span three gives a 4-cycle and a span at least five shortens below eight. The nine and eleven rail vertices cannot all pair across. For $(8,8)$ the two off-rail vertices are adjacent by their perfect matching. Each can meet a rail at most once (a two-edge detour would make a 4-cycle or shorten the eight-edge rail). The first interior vertices $P_1,Q_1$ cannot have a direct cross edge, by the same near-port test as in the eighteen-vertex case; neither can have a chord. They must attach to opposite off-rail vertices, since their colors are opposite. Their two attachments and the matching edge, together with the initial edge in each rail, give a five-edge path between the near ports. This violates the one-ear test.
 
 Thus the long-distance core has at least twenty-two vertices and its middle layer at least twenty-six. The small complementary matching is essential to the incidence bounds, and the larger complement case remains open. Self-audited, independently unreviewed, no resolution or priority claim.
+
+## Size-free replacement tests for disjoint core paths
+
+Let $C$ be the three-seam twelve-cycle. For either middle core, choose a pair of disjoint paths covering its four ports, and let $T$ be their total length. No matching-complement assumption is needed for the following tests. The corresponding two exterior ears add four edges, two to attach each path.
+
+For the left core, the four outer endpoints are in order $2,3,10,11$, with successive cyclic gaps $1,7,1,3$; the other core is the reflection. Two disjoint arcs along $C$ can be chosen from either alternating pair of gaps. If those two arcs pair the endpoints in the same way as the ears they close two separate cycles, not a single cycle incorporating both. Otherwise their union with the ears is one simple cycle. This gives the following exclusions in addition to the one-ear tests:
+
+| Pairing of the two inner paths | Lengths of simple cycles using both ears |
+| --- | --- |
+| Opposite-color through (agrees with the original through edges) | $T+14$ |
+| Same-color through | $T+6$ and $T+14$ |
+| Two interface returns | $T+6$ |
+
+For example, a same-color through linkage has interlaced endpoints, so both gap choices work. The resulting smaller cycle (the one of length $T+6$) uses the original through edges and lies wholly inside that middle layer. These formulas forbid a same-color through linkage of total length eighteen or twenty-six, by the 32-cycle at one of the two offsets, at any core size.
+
+There is also a simultaneous replacement rule across the two cores. If both provide disjoint through linkages, in either color mode and with totals $T_L,T_R$, replace both original through edges in each layer by its two ears. The resulting two strands across the three seams close at the two end edges, so there is exactly one simple cycle of length $16+T_L+T_R$. If both pairs are opposite-color through linkages, each of the four original through edges can instead be replaced independently by its corresponding ear. All four ears have disjoint interiors and agree with the original endpoint pairings. Thus for their four individual inner lengths $t_i$, **every** subset $I$ gives a simple cycle of length
+
+$$
+12+\sum_{i\in I}(t_i+1).
+$$
+
+In particular two different paths of length nine among these four, or a length-seven path together with a length-eleven path, are impossible: the two replacements alone close a 32-cycle. The paths can be in different cores. Thus the separate local length tests cannot be applied independently when searching for short through linkages.
+
+The subset-sum constraints by themselves are insufficient; for example four formal lengths seven produce only $12,20,28,36,44$ in this last test. This does not assert that four length-seven witnesses are geometrically realizable; the previous complementary-matching argument already rules them out in sufficiently small cores. Next: try to force incompatible lengths via exchange paths or along a separating two-cut, rather than imposing an order bound. Self-audited, independently unreviewed, no resolution or priority claim.
