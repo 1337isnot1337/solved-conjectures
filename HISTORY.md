@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Forest and larger-kernel BEC phase criteria
+
+[Written structural partials](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria): a forest certificate beyond bounded incidence, and an exact local obstruction classification for larger normal-subgroup kernels and blockwise degree bounds. No independent review or Lean. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — Exact phase completion for BEC palette cacti
 
 [Written structural partial](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md): exact signed not-all-equal clauses and constructive completion when each affine component touches at most two clause positions. The unrestricted conjecture remains open. No independent review or Lean.
