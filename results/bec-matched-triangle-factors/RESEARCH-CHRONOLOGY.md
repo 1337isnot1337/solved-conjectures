@@ -2,6 +2,10 @@
 
 The entries below preserve the 13 December BEC notes previously kept in the repository-wide history. The original headings remain at their original document so existing links still work. Unrestricted BEC remains open. These results do not have independent mathematical review or Lean formalization.
 
+## 13 December 2026 — Exact BEC with balanced source rows
+
+[Balanced source rows](BALANCED-SOURCE-ROWS.md) remove target piece-count and moderate-population restrictions for a cap-scale number of balanced capped source rows with a sparse interface. Direct written self-audit only.
+
 ## 13 December 2026 — Cap-ratio-free half-cap packing with moderate vertices
 
 [Batch pin balancing](HALF-CAP-UNBALANCED-MODERATE.md) permits either cap ratio to diverge at or above the exact product, without additive near-regularity. Direct written self-audit only.

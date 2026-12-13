@@ -123,3 +123,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Cap-ratio-free half-cap packing with moderate vertices
 
 [Batch pin balancing](HALF-CAP-UNBALANCED-MODERATE.md) drops cap comparability in the half-cap/moderate hybrid, with a moderate population scaling as the sum of the two caps. Direct written self-audit only. The unrestricted conjecture remains open.
+
+## Balanced source rows
+
+[Balanced deletion](BALANCED-SOURCE-ROWS.md) proves packing at and above the exact threshold for a cap-scale number of balanced capped source rows with small exterior degree, against a target with the stated linear neighborhood-defect bound. No target piece count, minimum degree or moderate population is required.
