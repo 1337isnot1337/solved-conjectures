@@ -7,6 +7,7 @@ Use the [mixed sparse–dense theorem](PREBOOKED-MIXED-INTERFACES.md) except rep
 - Each booked clique A has $\sum_{e\ni A}1/\delta_e\le s/256$, summing only over dense interfaces.
 - At every unmarked slot y, $\sum_e\delta_e d_e(y)\le1/4096$, summing only over dense interfaces through y.
 - The capacity inequality is $|A|+H_A+F_A\le s+1$, with
+
 ~~~math
 F_A=\left\lceil2048\left(\sum_{e\ni A}\sqrt{\delta_e M_e}\right)^2\right\rceil
 ~~~
@@ -21,6 +22,7 @@ As before, an interface e may not receive a red prospective pool pair with at le
 ## Spend row budgets in proportion to the interface scale
 
 If A has dense interfaces, allocate a row allowance
+
 ~~~math
 \beta_{A,e}=\frac{\sqrt{\delta_e M_e}}
  {2048\sum_{f\ni A}\sqrt{\delta_f M_f}}
@@ -33,7 +35,7 @@ The dense contribution to an unmarked red endpoint's bad-event probability sum i
 
 Start with the [growing sparse-star example](PREBOOKED-GROWING-UNMARKED-DEGREE.md#equality-with-growing-unmarked-degree), using its $h\sim s/8$, but use the smaller sparse cap from the mixed theorem (its one edge per pair already fits). Take additional booked cliques from the buffer: one center and one large leaf of order $s-t+1$, where $t=\lfloor s/2^{24}\rfloor$, and $j=\lfloor s^{1/4}\rfloor$ smaller leaves of order $s-v+1$, where $v=\lfloor s^{3/5}\rfloor$. Give them no marks. Join the center to the large leaf by a complete bipartite interface with t slots on each side. For each smaller leaf, join a fresh v-slot set in the center to v slots of that leaf, also completely. All these center sets are disjoint, since $t+jv<s-t+1$ for large s. These are the only dense interfaces.
 
-Take $\delta_e=512/s$ for the large interface and $\delta_e=512j/s$ for each medium interface. The center has reciprocal sum exactly $s/256$; each leaf fits this bound as well. Each blue slot in the dense region participates in at most one dense interface. Its weighted degree is at most $512t/s$ or $512jv/s$, both below $1/4096$ for large s. At the center the large interface contributes $\sqrt{512/s}\,t$ to the square-root sum and the others contribute $j\sqrt{512j/s}\,v=O(s^{19/40})=o(\sqrt{s})$. Therefore $F_A/t$ at the center tends to $1/16$, below its slack relative to $s+1$. The large leaf has the same or smaller charge, and each smaller leaf has charge $O(s^{9/20})=o(v)$. The new bookings use $O(s^{5/4})=o(s^2)$ of the existing buffer, which preserves its width and load bounds and the overall cap on booked cliques.
+Take $\delta_e=512/s$ for the large interface and $\delta_e=512j/s$ for each medium interface. The center has reciprocal sum exactly $s/256$; each leaf fits this bound as well. Each blue slot in the dense region participates in at most one dense interface. Its weighted degree is at most $512t/s$ or $512jv/s$, both below $1/4096$ for large s. At the center the large interface contributes $`\sqrt{512/s}\,t`$ to the square-root sum and the others contribute $`j\sqrt{512j/s}\,v=O(s^{19/40})=o(\sqrt{s})`$. Therefore $F_A/t$ at the center tends to $1/16$, below its slack relative to $s+1$. The large leaf has the same or smaller charge, and each smaller leaf has charge $O(s^{9/20})=o(v)$. The new bookings use $O(s^{5/4})=o(s^2)$ of the existing buffer, which preserves its width and load bounds and the overall cap on booked cliques.
 
 Each selected slot on the large interface has blue degree s. Slots on the medium interfaces in the center have degree at most s because $v<t$ for large s, and selected leaf slots have degree s. The old marked slots also retain degree s. With red maximum degree s this gives product $Ls+1$. The new dense quotient has degree of order $s^{1/4}$, contains an interface with quadratically many edges, and also contains medium interfaces of order $s^{6/5}$ edges, too many to move them into the sparse family. The previous uniform dense threshold tied to the maximum dense degree cannot accommodate the large interface in this prescribed booking. This is not a nonpacking example.
 

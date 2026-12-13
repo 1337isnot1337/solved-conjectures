@@ -3,6 +3,7 @@
 **Status:** Structural partial at Bollobás–Eldridge–Catlin equality. Direct written self-audit only; no independent review, Lean certification, unrestricted resolution, or priority claim.
 
 Keep the setup of the [unmarked-interface theorem](PREBOOKED-UNMARKED-INTERFACES.md), including its lower bound $s/3$ on each unmarked part and its light conditions. Modify its unmarked quotient, edge-count and degree tests as follows. Let q and k be positive integers with $2^{22}q^3k<s$. Require that the quotient of blue unmarked interfaces have maximum degree at most q, and that any unmarked slot have at most k unmarked neighbors in any particular other booked clique. There is no cap on interface edge count besides these conditions. If booked clique A touches another clique in this quotient, require the enlarged filler-capacity inequality
+
 ~~~math
 |A|+H_A+\lceil s/1024\rceil\le s+1,
 ~~~
@@ -13,6 +14,7 @@ where $H_A$ is the foreign-mark charge from the connected-clique theorem. For qu
 Use s independent prospective filler pools of size $s+1$ from the large equitable color classes. Call a red pool pair heavy when it has at least $\delta s^2$ red edges, where $\delta=1/(2^{20}q^2k)$. The maximum heavy degree is at most $2/\delta$. Pad the blue unmarked quotient to s vertices. [Sauer–Spencer](https://doi.org/10.1016/0095-8956(78)90006-0) gives a pool layout with no heavy pair on an unmarked quotient edge: twice the product of maximum degrees is at most $4q/\delta=2^{22}q^3k<s$.
 
 Fix the marked preimages exactly as in the connected-clique theorem. When choosing the fillers inside each fixed pool, exclude its old marked constraints, and also exclude any candidate red row x whose number of red neighbors in the **full prospective pool** of any neighboring quotient clique exceeds $s/(1024qk)$. For each one of at most q neighboring pools, the red pair is nonheavy, so fewer than $\delta s^2/(s/(1024qk))$ rows can exceed that degree bound. Taking the union excludes at most
+
 ~~~math
 q\delta s^2\frac{1024qk}{s}=s/1024
 ~~~
@@ -21,6 +23,7 @@ additional rows. The increased capacity allowance pays for them. Every marked- a
 ## Pack the interfaces and preserve the light rows
 
 Use independent uniform filler permutations. At an unmarked red row, each adjacent quotient clique contributes at most $s/(1024qk)$ red neighbors. Its blue interface has at most $(s+1)k$ edges because blue degree into that clique is at most k. Each two-assignment event has denominator at least $(s/3)^2$. The row probability sum is at most
+
 ~~~math
 q\frac{s}{1024qk}\frac{(s+1)k}{(s/3)^2}
 =\frac{9(1+1/s)}{1024}<1/64

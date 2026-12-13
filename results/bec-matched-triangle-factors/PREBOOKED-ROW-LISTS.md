@@ -5,6 +5,7 @@
 Use the [safe-half theorem](PREBOOKED-SPLIT-CORE.md) with the same light-edge restrictions. Replace its two conditions on marked booked slots as follows. Each marked slot has at most $\lfloor w/2\rfloor$ neighbors in any one core cluster, and at most $p/128$ marked slots have neighbors in any one core cluster. Their neighborhoods may cover an entire cluster. Let P count the unordered pairs of distinct marked slots that both touch some common core cluster, counted once per pair, and let $\lambda$ bound the common-neighbor count of any two distinct red vertices (zero when all such counts vanish).
 
 Let the ordinary buffer size be Q, and suppose the integer $r=\lambda P$ is below Q. Define $\mu'=s(Q-r)/(Lw+Q-r)$ and use the usual reserve-width lower bound with this value. In the final buffer-load inequality keep the original Q, a, b and D, and replace T by
+
 ~~~math
 T'=\min\{s,r+\lceil\mu'+10\sqrt{\mu'\log s}\rceil\}.
 ~~~
@@ -21,6 +22,7 @@ No remaining red vertex has two booked marked neighbors that touch a single core
 Fix a layout that bounds the original unrestricted core-core endpoint loads by $1/96$. The single-assignment light loads are at most $1/256$ as in the safe-half theorem. In each core cluster now use the uniform distribution over its bijections respecting the row-specific marked lists, independently between clusters.
 
 Use as bad events the remaining possible one-assignment light collisions and two-assignment core-core collisions. For either kind, an event specifies at most one row-slot assignment in each cluster it touches: a red edge cannot have both vertices inside one independent red class. Join two events if they share any red row or any blue slot. For an event A, impose avoidance of any collection of its nonneighbors, and consider a legal bijection satisfying these avoidance conditions and A. For each assignment $x\mapsto y$ in A, swap the images of x and the current red preimage of a slot $y'$ such that $y'$ is allowed for x and its preimage is untagged. There are at least
+
 ~~~math
 w/2-5s/128\ge(43/96)w\ge4w/9
 ~~~
@@ -29,6 +31,7 @@ choices in each named cluster, using $w\ge3s/4$. The identity choice, if availab
 Given an output, the old permutation is determined by swapping back x and the output preimage of y in each named cluster. The chosen $y'$ is the output image of x. Thus the map from (input, choices) to outputs is injective. With $\ell$ named assignments, this proves the upper bound $(9/(4w))^\ell$ on the conditional probability of A under avoidance of any collection of its nonneighbors, whenever the conditioning event has positive probability.
 
 These bounds replace the unconditional event probabilities in the [asymmetric lopsided local lemma](https://doi.org/10.37236/981). The resulting sum at each endpoint is at most
+
 ~~~math
 \frac{(9/4)^2}{96}+\frac{9/4}{256}=\frac{63}{1024}<\frac1{16}.
 ~~~

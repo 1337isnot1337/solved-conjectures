@@ -30,10 +30,12 @@ Under the distribution conditioned on G, any canonical event A specifying $\ell$
 The standard conditional avoidance estimate in the [asymmetric local lemma](https://doi.org/10.37236/981) bounds the probability of also avoiding the incident events, conditional on the other avoidances, below by the product of one minus their weights. There are at most $2\ell$ endpoints of A, so the sum of incident weights is at most $\ell/16$. Every weight is below $1/2$, whence that product is at least $\exp(-\ell/8)$. Dividing gives the claimed inflation bound.
 
 Fix an unbooked red vertex and a core cluster. In booked clique A let $d_A$ denote the number of neighbors of this red vertex in the chosen filler subset. For any set of unmarked slots S, summing the inflated canonical probabilities of its distinct possible preimage assignments shows that the probability all its preimages are among the tested red neighbors is at most
+
 ~~~math
 \exp(|S|/8)\prod_A(d_A/u_A)^{|S\cap A|}.
 ~~~
 The unconditioned probability has the displayed product as an upper bound by sampling without replacement. The canonical events summed here are disjoint. Expand the same weighted product as in the light-booking argument, now using this bound on each joint inclusion. If X counts incident light edges into the cluster, the chord bound on weights in $[0,k_E]$ gives
+
 ~~~math
 \mathbb E[\exp(X/k_E)\mid G]\le
 \exp\bigl(e^{1/8}(e-1)s/(4096k_E)\bigr).

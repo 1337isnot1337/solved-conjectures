@@ -15,15 +15,18 @@ The conditional canonical estimate proved in the [unmarked-interface theorem](PR
 For each unmarked blue slot y in booked clique A and each candidate red pool I, put $a_J=e_R(I,J)/(s(s+1))$ on nonheavy pairs, and $a_J=0$ for $J=I$ or a heavy pair. These coefficients sum to at most one and have maximum at most $\delta$. Give a blue quotient vertex D the weight $b_D$ equal to the number of unmarked neighbors of y in D, with zero for A and padded vertices. Thus $0\le b_D\le k$ and the average weight over all s positions is at most $1/8192$. For the random pool layout $\pi$, put $Y=\sum_J a_J b_{\pi(J)}$. We test every candidate pair (y,I) without conditioning on I being assigned to A.
 
 Let $\theta=1/(\delta k)=100000\log s$. Expand the product for $\exp(\theta Y)$ and use the chord inequality
+
 ~~~math
 \exp(\theta a_J b_{\pi(J)})-1\le(e-1)\theta a_J b_{\pi(J)}.
 ~~~
-For a subset of $\ell$ indices J, sum over its possible assignments of distinct positions. Under G every such canonical probability is at most $\exp(\ell/8)$ times its unconditional probability. In the uniform unconditional layout the expected product of the $\ell$ sampled weights is at most the $\ell$th power of their mean, by the elementary symmetric mean inequality for sampling without replacement. Thus the conditional product expansion yields
+For a subset of $\ell$ indices J, sum over its possible assignments of distinct positions. Under G every such canonical probability is at most $\exp(\ell/8)$ times its unconditional probability. In the uniform unconditional layout the expected product of the $\ell$ sampled weights is at most the $`\ell`$th power of their mean, by the elementary symmetric mean inequality for sampling without replacement. Thus the conditional product expansion yields
+
 ~~~math
 \mathbb E[\exp(\theta Y)\mid G]\le
 \exp\bigl(e^{1/8}(e-1)\theta/8192\bigr).
 ~~~
 Markov at $1/1024$ gives a tail at most $s^{-60}$, since $100000(1/1024-e^{1/8}(e-1)/8192)>60$. The union bound over at most $s^2(s+1)$ slot/pool pairs fixes a layout in G with all these bounds. Whenever a slot y of A is actually assigned pool I, every booked clique with positive $b_D$ has a nonheavy pair with I by G. Therefore truncation made no change in its true load. The contribution to the unmarked interface event probabilities at any blue endpoint, after the fillers are trimmed, is at most
+
 ~~~math
 9(1+1/s)Y\le 9(1+1/s)/1024<1/64
 ~~~

@@ -3,6 +3,7 @@
 **Status:** Structural partial only. Direct written self-audit; no independent review, Lean certification, unrestricted resolution, or priority claim.
 
 Retain the [full-capacity multiple-mark theorem](PREBOOKED-FULL-CAPACITY-MARKS.md), except that booked cliques may have edges to each other. Every inter-clique edge must have at least one marked endpoint. For a mark x, let $b_x$ be the number of other booked cliques in which it has an unmarked blue neighbor. For a booked clique A put
+
 ~~~math
 H_A=\sum_{x\ {\rm marked\ outside}\ A:\ x\ {\rm touches\ an\ unmarked\ slot\ in}\ A}64b_x.
 ~~~
@@ -16,6 +17,7 @@ Reserve the disjoint sets of $s+1$ prospective fillers from equitable color clas
 2. For a mark x with $b_x>0$, its preimage has at most $64b_x$ red neighbors in the **union** of the prospective filler sets of the foreign cliques counted by $b_x$. That union has $b_x(s+1)$ vertices. Counting all red edges incident to it rules out at most $s(s+1)/64$ candidates with too many neighbors. There is no exclusion for $b_x=0$.
 
 In total the exclusions, including the original distinctness, same-clique independence, own-filler and overlap restrictions, are at most
+
 ~~~math
 \frac{9s^2}{800}+\frac{s(s+1)}{2}+\frac{s(s-1)}{3}
 +\frac{s^2}{100}+\frac{s(s+1)}{64}

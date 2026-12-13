@@ -16,6 +16,7 @@ Then the graphs pack. In particular the conclusion does not charge the full red 
 Fix the disjoint independent red subsets for the cliques by equitable coloring. Randomize their bijections as in the attached prebooking theorem, counting only light edges. For any unbooked red vertex and any core cluster, let X count the light edges into the cluster from the images of booked red neighbors. The same product expansion for weighted sampling gives $\mathbb E\exp(X/k_E)\le\exp((e-1)s/(2048k_E))$. With $w\ge3s/4$, the probability of $X\ge w/256$ is at most $\exp(-s/(512k_E))\le s^{-8}$. The union bound over at most $L^2s$ tests fixes a booking with every light row bound.
 
 Sample the full ordinary reserve, create frugal independent red classes, and choose their layout against the core exactly as in the earlier theorem. In the unsplit uniform core permutations, the sum of probabilities of core-core bad events at any endpoint is at most $1/96$. Include single-assignment light collisions. Their probability sum is at most $1/256$ at a red row by the booking, and also at most $1/256$ at a blue column since
+
 ~~~math
 \frac{(p/2048)(5s/p)}{w}\le\frac{20}{6144}\le\frac1{256}.
 ~~~
@@ -23,6 +24,7 @@ Sample the full ordinary reserve, create frugal independent red classes, and cho
 For each core cluster C, choose a set of exactly $\lfloor w/2\rfloor$ blue slots with no marked neighbor. In the matched red class, tag every red vertex adjacent to any booked preimage of a marked slot that has a neighbor in C. The total tagged is at most $(p/32)(5s/p)=5s/32$. For large s, this is below $\lfloor w/2\rfloor$. Put the tagged vertices into a red subpart of exactly this size, padding it arbitrarily. Pair this subpart to the chosen safe slots and pair the complementary red and blue subparts to one another.
 
 Choose all subpart bijections uniformly and independently. Marked clique-to-core conflicts are impossible: any red vertex that could incur one is sent to a slot with no marked neighbor. A remaining one-assignment event is either impossible or has probability at most three times its original probability. A remaining two-assignment core-core event is either impossible or uses distinct core clusters, since every original red class is independent. Its probability is at most $9/2$ times its original probability for sufficiently large s, by squaring the bound $w/\lfloor w/2\rfloor$. The new event probability sum at every endpoint is thus at most
+
 ~~~math
 \frac{9}{2\cdot96}+\frac{3}{256}=\frac{15}{256}<\frac1{16}.
 ~~~

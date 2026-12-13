@@ -9,6 +9,7 @@ Keep the hypotheses of the [full-size clique prebooking theorem](PREBOOKED-FULL-
 Fix the disjoint independent red subsets of the appropriate sizes given by global equitable coloring, with one subset per clique. Map them uniformly and independently to their respective cliques. These choices do not change which red vertices remain available for the reserve and core.
 
 For any unbooked red vertex u and any core cluster C, let X count, with multiplicity, the blue edges into C from the fixed images of booked red neighbors of u. In a booked clique A, write $m=|A|$, let d be the number of these red neighbors assigned to A, and give a slot x the weight $f_x=\deg_B(x,C)$. Their image set is a uniform size-d sample. With $I_x$ its membership indicators, for any subset S of slots the probability all its elements are sampled is at most $(d/m)^{|S|}$, by multiplying the successive sampling ratios (or zero for an impossible subset). For $v_x=\exp(f_x/k_E)-1\ge0$, expanding the product gives
+
 ~~~math
 \mathbb E\prod_x(1+v_x I_x)\le\prod_x(1+(d/m)v_x).
 ~~~
@@ -19,6 +20,7 @@ The chord bound $v_x\le(e-1)f_x/k_E$ makes the right-hand side at most $\exp((e-
 Sample the residual reserve and make the frugal independent core classes exactly as in the prebooking theorem. Each red vertex, including any booked red preimage, has at most $5s/p$ red neighbors in any core class. The same layout of classes onto clusters bounds the weighted sum of core-core collision probabilities at each row or column by $1/96$.
 
 In the resulting product of core-cluster permutations, add the single-assignment bad event $u\mapsto y$ if some booked red neighbor of u has already been mapped to a blue neighbor of y. Its probability is $1/w$. At a red row the contribution is at most $1/64$ by the good booking. At a blue column it is at most
+
 ~~~math
 \frac{(p/512)(5s/p)}{w}\le\frac{20}{1536}\le\frac1{64}.
 ~~~

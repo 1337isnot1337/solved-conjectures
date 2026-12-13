@@ -7,6 +7,7 @@ Keep the common hypotheses of the [growing-degree](PREBOOKED-GROWING-UNMARKED-DE
 For sparse interfaces fix a constant $k_S\ge1$ and put $\delta_S=1/(100000k_S\log s)$. In their quotient require maximum degree at most $\delta_S s/1024$. Require at most $s/2048$ edges per sparse interface, and for each unmarked slot at most $k_S$ neighbors in one sparse neighbor clique and at most $s/16384$ over all sparse neighbor cliques.
 
 For dense interfaces let q be a positive integer bound on their quotient maximum degree and put $\delta_D=256q/s$. Every unmarked slot may have at most $s/(2^{20}q^2)$ neighbors in any one dense neighbor clique. Write $M_{AD}$ for the number of unmarked blue edges on a dense interface from A to D and define
+
 ~~~math
 F_A=\left\lceil2048q\delta_D\sum_{D\ {\rm dense\ neighbor\ of}\ A} M_{AD}\right\rceil.
 ~~~
@@ -15,6 +16,7 @@ Require the filler capacity $|A|+H_A+F_A\le s+1$, where $H_A$ is the foreign-mar
 ## One random layout, two thresholds
 
 Take the s disjoint independent prospective filler pools of size $s+1$. In a uniform layout onto the booked quotient padded to order s, forbid a sparse quotient edge from receiving a red pool pair with at least $\delta_S s^2$ red edges. Forbid a dense quotient edge from receiving a red pool pair with at least $\delta_D s^2$ red edges. For a threshold $\delta_i$, the corresponding heavy red graph has degree at most $2/\delta_i$. The canonical two-assignment event loads for each of the two prohibitions are bounded by $2\Delta_i/(\delta_i(s-1))$, where $\Delta_i$ is the appropriate blue quotient degree bound. Thus at any row or column their joint load is at most
+
 ~~~math
 \frac{2s}{1024(s-1)}+\frac{2s}{256(s-1)}<1/64
 ~~~
@@ -27,6 +29,7 @@ For a candidate pair comprising a blue unmarked slot and a red source pool, use 
 Choose the marked preimages as before. For each dense neighbor D of A, drop from A's prospective filler pool any row with more than $s^2/(2048q M_{AD})$ red neighbors in the full prospective pool of D. Their number is at most $2048q\delta_D M_{AD}$ because that red pool pair has fewer than $\delta_D s^2$ edges. The union fits in $F_A$, leaving enough exact fillers after also removing those banned by marks.
 
 Under independent uniform filler bijections, sparse interfaces contribute at most $9/2048$ probability at any red row by their per-interface edge cap and the total red degree bound. For each dense interface the pruned row bound contributes at most $9/(2048q)$, hence dense interfaces contribute at most another $9/2048$ in total. For a blue column, the dense contribution is at most
+
 ~~~math
 9q\,\frac{s}{2^{20}q^2}\delta_D=9/4096.
 ~~~
@@ -36,7 +39,7 @@ Together with the sparse column load, all endpoint loads are below $1/64$. Conse
 
 Use the [growing sparse-star example](PREBOOKED-GROWING-UNMARKED-DEGREE.md#equality-with-growing-unmarked-degree) with $h\sim s/8$. Take two additional booked cliques of order $s-t+1$ from the blue buffer, where $t=\lfloor s/2^{24}\rfloor$. Give them no marks and connect two sets of t unmarked slots across that pair by a complete bipartite interface. This is the only dense interface, with $q=1$. Its incident slots have total blue degree s. Each new clique has $F_A=\lceil (524288/s)t^2\rceil$, below t for large s, within the capacity from the reduction in clique order. The original sparse star satisfies the new bounds for $k_S=1$. The total booked clique count remains below $s/8$. The buffer loses only order s slots, so its width and load estimates stay valid, and the red maximum degree s again gives product $Ls+1$.
 
-The prescribed unmarked quotient now has order-$s/\log s$ maximum degree and one quadratic interface. The uniform sparse-interface bound fails on the quadratic edge count. The uniform dense-interface theorem's $2^{22}q^3k<s$ test fails when q and k must simultaneously cover the entire quotient and the quadratic interface. This tests the specified booking, not alternate decompositions.
+The prescribed unmarked quotient now has order-$`s/\log s`$ maximum degree and one quadratic interface. The uniform sparse-interface bound fails on the quadratic edge count. The uniform dense-interface theorem's $2^{22}q^3k<s$ test fails when q and k must simultaneously cover the entire quotient and the quadratic interface. This tests the specified booking, not alternate decompositions.
 
 ## Audit and source comparison
 
