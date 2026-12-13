@@ -1,5 +1,12 @@
 # History
 
+## 13 December 2026 — Saturated core ports for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
+
+## 13 December 2026 — Layout-sensitive filler capacity for booked BEC cliques
+Added [aggregate row pruning](results/bec-matched-triangle-factors/PREBOOKED-AGGREGATE-PRUNING.md) and [layout-sensitive pruning](results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) to the existing unranked partial. Exact-threshold examples distinguish these sufficient conditions from their predecessors. Written self-audit only; no independent review or Lean.
+
 ## 13 December 2026 — Root-edge clique attachments for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
@@ -344,7 +351,7 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open. A later [mixed-interior buffer proof](results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) allows sparse and clique buffer blocks together at equality.
 
-The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open. The [dense-factor supplement](results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) gives a sharp threshold for local repair of placement lists. The [higher-degree extension](results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md) gives a deterministic switch and sharp odd-order bounds.
 
 The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds. The [dense-buffer refinements](results/bec-matched-triangle-factors/CONCENTRATED-BUFFER-INTERFACES.md) allow clique blocks and concentrated interfaces between blocks without a separate per-pair degree cap.
 
