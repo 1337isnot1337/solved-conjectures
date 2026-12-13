@@ -116,6 +116,10 @@ The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) giv
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
 
+## 11–12 December 2026 — Triangle and odd-cycle Ramsey bounds
+
+The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. A [weighted random ordering](results/erdos-554-odd-cycle-ratios/five.md) bounds the five-cycle Ramsey number by the square root of the factorial times a subexponential factor. The five-cycle comparison remains open. The written proofs have author checks only.
+
 ## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
 
 Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
@@ -243,6 +247,10 @@ The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives 
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
+
+## 11 December 2026 — Short monochromatic odd cycles
+
+The [quadratic bound for Erdős 609](results/erdos-609-short-odd-cycles/) replaces the exponential upper estimate at one vertex beyond the binary threshold. The growth order remains open. The written proof is self-checked, without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
