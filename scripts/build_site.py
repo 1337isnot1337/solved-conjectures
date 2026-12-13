@@ -155,6 +155,7 @@ PARTIAL_CATEGORIES = {
     "erdos-854-primorial-gaps": "Number theory, packing and partitions",
     "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
     "turan-growing-facets": "Graph theory and discrete geometry",
+    "mubayi-initial-interval": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "erdos-158-two-representations": "Number theory, packing and partitions",
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",

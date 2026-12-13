@@ -1184,6 +1184,10 @@ Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-l
 
 Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and [source and proof audit](../results/erdos-700-binomial-gcd/audit.md). Run `python3 results/erdos-700-binomial-gcd/check_digits.py` for the Legendre valuation comparisons and three common-index examples. For the [block estimate](../results/erdos-700-binomial-gcd/loss.md), run `python3 -I -O -B results/erdos-700-binomial-gcd/check_loss.py` to test the exact rational boxes and their boundary cases. The [divisor estimates](../results/erdos-700-binomial-gcd/divisors.md) use the common-index argument and the stated exponential sum theorem. Review the asymptotic arguments separately from the finite checks.
 
+## Mubayi’s non-jump interval question
+
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

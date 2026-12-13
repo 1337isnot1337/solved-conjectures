@@ -42,6 +42,10 @@ The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have wr
 
 The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-gcd/) are written partial results with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
 
+## Mubayi’s non-jump interval question
+
+Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 The result has a written proof. No Lean formalization is registered. [Proof and review record](../results/heinig-andrasfai-bipartification/).
