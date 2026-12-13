@@ -4,7 +4,7 @@ Mathematical proofs, counterexamples, and partial results in combinatorics, numb
 
 Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
 
-[Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md) · [December 11 proof index](#proofs-and-counterexamples-from-december-11-2026)
+[Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
 
 ## Results
 
@@ -179,7 +179,7 @@ Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contr
 | **164.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **335.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
 | **164.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ |  |  |
 
-The [December 11 index](#proofs-and-counterexamples-from-december-11-2026) links to 19 written proofs and counterexamples in this table. They await independent mathematical review and Lean verification.
+The [December 11 index](docs/history-2026-12-11-12.md#proofs-and-counterexamples-from-december-11-2026) links to 19 written proofs and counterexamples in this table. They await independent mathematical review and Lean verification.
 
 Read down the left pair of columns, then down the right pair. Numbers are approximate editorial importance ranks based on mathematical significance, breadth, and consequences, not recency or Lean status. Equal numbers indicate no clear distinction in importance; tied ranks use competition ranking (1, 2, 2, 4).
 
@@ -368,34 +368,6 @@ These extend ranked results, give companion theorems to questions answered earli
 
 Open campaigns, intermediate proofs, and experimental checks are on the [research branch](https://github.com/1337isnot1337/solved-conjectures/tree/research/research). Each result page states the scope of the claim and its verification. Several partial results are awaiting independent proof review.
 
-### Proofs and counterexamples from December 11, 2026
-
-All 19 manuscripts are in the catalogue. The answers below summarize the authors’ claims. The proofs have not received independent mathematical review or Lean verification. The pull requests record the checks and revisions.
-
-For the two questions in Erdős #584, β specifies the edge count n^(2−β) on n vertices. The cycles must lie inside the retained subgraph.
-
-| Problem | Proposed answer | Proof and record |
-| :--- | :--- | :--- |
-| [Erdős #1075](https://www.erdosproblems.com/1075) · 4-uniform jump | False for four vertices per edge. The smallest non-jump is 3/32. The three-uniform case remains open. | [Proof](results/erdos-1075-uniformity-four/PROOF.md) · [#1524](https://github.com/1337isnot1337/solved-conjectures/pull/1524) |
-| Biggs–Ito · Moore bounds | The minimum excess grows without bound for every fixed even girth outside 4, 6, 8 and 12 as the degree grows. | [Proof](results/moore-fixed-radius/EVEN.md) · [#1497](https://github.com/1337isnot1337/solved-conjectures/pull/1497) |
-| [Erdős #917](https://www.erdosproblems.com/917) · nine colors | The predicted coefficient 1/3 is too small. A family of nine-critical graphs has edge count asymptotic to 2n²/5. The six-color question remains open. | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [#1386](https://github.com/1337isnot1337/solved-conjectures/pull/1386) |
-| Erdős · perturbed squares | The conjecture holds with sharp constant 1. Through X, every nontrivial sumset differs from the squares in at least (1 − o(1))√X places. | [Proof](results/erdos-perturbed-squares/PROOF.md) · [#1425](https://github.com/1337isnot1337/solved-conjectures/pull/1425) |
-| Chung–Erdős–Graham · Ulam decompositions | The worst-case number of isomorphic pieces is determined up to constant factors for every fixed number of triple systems. | [Proofs](results/ulam-triple-decompositions/) · [#1519](https://github.com/1337isnot1337/solved-conjectures/pull/1519) |
-| [Erdős #584](https://www.erdosproblems.com/584) · strong six-cycles | The proposed bound fails for every fixed 0 < β < 1/2 when incident edges must share a four-cycle inside the subgraph. | [Proof](results/erdos-584-strong-c6/proof.md) · [#1389](https://github.com/1337isnot1337/solved-conjectures/pull/1389) |
-| Green–Ruzsa · sumsets modulo a prime | The number of distinct sumsets A + A exceeds the predicted upper bound by a polynomial factor. | [Proof](results/green-ruzsa-prime-sumsets/PROOF.md) · [#1532](https://github.com/1337isnot1337/solved-conjectures/pull/1532) |
-| Erdős–Pomerance · mean matching | The mean interval length for assigning distinct multiples to 1 through n is at most n times a fixed power of log n. | [Proof](results/erdos-pomerance-mean-matching/PROOF.md) · [#1430](https://github.com/1337isnot1337/solved-conjectures/pull/1430) |
-| Erdős · square-modulus density | For any set of bases m ≥ 2, almost all positive integers have the form am² + b with a ≥ 1 and 0 ≤ b < m exactly when the sum of the reciprocals of the bases diverges. | [Proof](results/erdos-676-square-density/proof.md) · [#1501](https://github.com/1337isnot1337/solved-conjectures/pull/1501) |
-| Chung–Erdős–Graham · covering products | Both extrema of the product of vertex and edge cover numbers are determined for uniform hypergraphs without isolated vertices, for every uniformity at least three. | [Proofs](results/ceg-covering-extrema/) · [#1435](https://github.com/1337isnot1337/solved-conjectures/pull/1435) |
-| [Erdős #584](https://www.erdosproblems.com/584) · eight-cycles | For fixed 0 < β < 1, the quadratic guarantee holds exactly for β ≤ 1/3. The same threshold holds if incident edges must share a cycle of length at most six. | [Proofs](results/fox-sudakov-eight-cycles/) · [#1439](https://github.com/1337isnot1337/solved-conjectures/pull/1439) |
-| Plagne · Conjectures 2 and 28 | Both hold. Deleting one element from a basis of exact order h ≥ 2 leaves order at most h(h + 1)/2 + 1 if the remainder is still a basis. | [Proof](results/plagne-exact-order/PROOF.md) · [#1446](https://github.com/1337isnot1337/solved-conjectures/pull/1446) |
-| Mauldin · matrix rings | The possible Hausdorff dimensions of Borel subrings of real 2 × 2 matrices are exactly [0, 1] ∪ {2, 3, 4}. | [Proof](results/mauldin-matrix-subrings/PROOF.md) · [#1523](https://github.com/1337isnot1337/solved-conjectures/pull/1523) |
-| Alon–Friedgut–Kalai–Kindler · random sampling | Conjectures 2.8, 2.9 and 5.1 fail. Retaining each vertex independently with probability 1/2 can preserve the full independence number with probability tending to one, even when it is linear in the graph order. | [Proof](results/afkk-random-induced-subgraphs/proof.md) · [#1525](https://github.com/1337isnot1337/solved-conjectures/pull/1525) |
-| Hegyvári–Hennecart–Plagne · restricted sums | Monotonicity fails. Requiring one more distinct summand can destroy coverage of all sufficiently large integers. | [Proof](results/hhp-gap-monotonicity/COUNTEREXAMPLE.md) · [#1420](https://github.com/1337isnot1337/solved-conjectures/pull/1420) |
-| Jeffries · dice schedules | One set of fair dice can realize any prescribed finite sequence of pairwise tournaments as the number of rolls varies. | [Proof](results/jeffries-dice-tournaments/proof.md) · [#1473](https://github.com/1337isnot1337/solved-conjectures/pull/1473) |
-| Alon–Pham · random sumsets | The longest arithmetic progression in a random sumset has a limiting description at every density in prime cyclic groups, including thresholds where its length does not concentrate. | [Proofs](results/random-sumset-progressions/) · [#1511](https://github.com/1337isnot1337/solved-conjectures/pull/1511) |
-| Chae–Lee · dense sumsets | The predicted exponent 1/k fails for every fixed k ≥ 3, even in groups of prime order. | [Proofs](results/chae-lee-threefold-sumsets/) · [#1538](https://github.com/1337isnot1337/solved-conjectures/pull/1538) |
-| Jeffries · hypertournaments | One set of fair dice can simultaneously realize any prescribed ranking by win probability for every subset of two or more players, including ties. | [Proof](results/jeffries-hypertournaments/proof.md) · [#1504](https://github.com/1337isnot1337/solved-conjectures/pull/1504) |
-
 ## Layout
 
 - `results/`: individual results, proofs, and computational checks.
@@ -412,7 +384,7 @@ Credit [NHLOCAL](https://github.com/NHLOCAL) for the [planar subtraction-game co
 Credit the [Graffiti.pc 318 result](results/graffiti-pc-318/) and its proof to [@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334), who contributed them.
 Credit the [Zhang deletion-values result](results/zhang-deletion-values/) and the [Oravcová–Soták five-to-eight-distance result](results/oravcova-sotak/) to [@aadrianvv](https://github.com/aadrianvv), who contributed their proofs and verification packages in [PR #143](https://github.com/1337isnot1337/solved-conjectures/pull/143) and [PR #144](https://github.com/1337isnot1337/solved-conjectures/pull/144). The latter result is conditional on the repository's spectrum classifications and does not settle the unrestricted conjecture. Credit the [wild-number result for n ≥ 155](results/wild-number-complete-graphs/) to [@aadrianvv](https://github.com/aadrianvv), who contributed its proofs, verifier, referee passes and continuation material in [PR #245](https://github.com/1337isnot1337/solved-conjectures/pull/245). The conjecture remains open at seven orders below 35.
 
-Credit [@aadrianvv](https://github.com/aadrianvv) for the [proof of Currie’s Conjecture 19](results/currie-conjecture-19/) and its reproducible checks. The contributor prepared the package with Claude Opus 5.5, credited as co-author of the original commit. [PR #154](https://github.com/1337isnot1337/solved-conjectures/pull/154) · [Commit 32efcb11](https://github.com/1337isnot1337/solved-conjectures/commit/32efcb11ade9c76c325ee5fb7089c6c97dc3992c)
+Credit [@aadrianvv](https://github.com/aadrianvv) for the [proof of Currie’s Conjecture 19](results/currie-conjecture-19/) and its reproducible checks. The contributor prepared the package with Claude Opus 5.5, credited as co-author of the original commit. See [PR #154](https://github.com/1337isnot1337/solved-conjectures/pull/154) and [commit 32efcb11](https://github.com/1337isnot1337/solved-conjectures/commit/32efcb11ade9c76c325ee5fb7089c6c97dc3992c).
 
 Suggested BibTeX for the repository:
 
@@ -435,9 +407,8 @@ These notes have no DOI or peer-reviewed publication.
 
 Follow the [new contributor setup](docs/setup.md) to clone the repository, install
 the prerequisites, run the local tests, and build the site. Lean is optional for
-this path; result-specific checks are listed in the [verification guide](docs/verification.md).
-
-The [verification guide](docs/verification.md) gives commands, compiler requirements, and the scope of each check.
+this path. The [verification guide](docs/verification.md) lists the result-specific checks
+and gives the commands, compiler requirements, and scope of each check.
 
 ## Precise scope
 
