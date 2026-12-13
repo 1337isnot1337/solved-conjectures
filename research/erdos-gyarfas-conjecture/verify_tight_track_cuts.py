@@ -49,8 +49,7 @@ def sharp():
     routes=[
         [0,"A1","A2","D3","D4","E5","E6",7],
         [-2,"U-1","V0","A1","A2","D3","D4","E5","E6",7],
-        [-2,"U-1","V0","B1","B2","C3","C4",5],
-        [2,"C3","C4",5],
+        [-2,"U-1","V0","B1","B2",3],
     ]
     rank=lambda x:x if isinstance(x,int) else int(x[1:])
     g=defaultdict(set)
@@ -65,7 +64,7 @@ def sharp():
     for u,v in E:
         cuts[min(rank(u),rank(v))]+=1
     assert max(cuts.values())==4 and max(map(len,g.values()))==3
-    c=[0,"A1","V0","B1","B2","C3",2,1]
+    c=[0,"A1","V0","B1","B2",3,2,1]
     assert len(c)==len(set(c))==8
     assert all(frozenset(e) in E for e in pairwise(c+c[:1]))
     print("Width-four fixture has a simple 8-cycle.")
