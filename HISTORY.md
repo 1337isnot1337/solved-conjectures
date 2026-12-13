@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Permuted palettes for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/PERMUTED-PALETTES.md). Independent palette permutations give a sufficient colouring condition and an asymptotically sharp logarithmic obstruction for the two-palette method on odd clique cores. Unrestricted TCC remains open.
+
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.

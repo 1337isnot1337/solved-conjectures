@@ -1270,3 +1270,7 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/RESERVED-EDGE-PA
 ## Behzad–Vizing reserved edge palette supplement
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Behzad–Vizing permuted palette supplement
+
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/PERMUTED-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/664f210dffef8b989963dd20924319f3825afa47/research/behzad-vizing-permuted-palettes.md), blob 8f34ee5280073ead7d78902d688bd7c7e8c7eb84. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
