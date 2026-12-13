@@ -1007,6 +1007,17 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
 
+## Strict growth for rectangular density
+
+Run both commands from the repository root.
+
+```sh
+python3 results/bulinski-rectangular-density/check.py
+python3 results/bulinski-rectangular-density/check_rows.py
+```
+
+The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
+
 ## Erdős’s problem on perfect difference sets
 
 Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).

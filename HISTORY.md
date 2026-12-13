@@ -132,6 +132,10 @@ Added the [sharp inverse-image inequality for disk covers](results/erdos-509-dis
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
 
+## 12 December 2026 — Strict growth for rectangular density
+
+The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives strict growth in Bulinski’s rectangular Plünnecke problem and determines the sharp comparison with tableau density. A [row and strip argument](results/bulinski-rectangular-density/ROWS.md) proves the geometric mean under extra hypotheses on the summands, including the basis case on two rows. The general conjecture remains open. [Sources and checks](results/bulinski-rectangular-density/REVIEW.md)
+
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
