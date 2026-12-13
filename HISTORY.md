@@ -232,10 +232,6 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
-## 11 December 2026 — Six- and ten-term binomial equations
-
-A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives the sharp exponents $`\beta_6=3`$ and $`\beta_{10}=5`$ in the conjecture of Deng, Tidor and Zhao. The construction uses one common set at every input. The general conjecture remains open. [Proof and audit](results/binomial-sidon/review.md)
-
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
@@ -259,6 +255,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
+
+## 11 December 2026 — Six- and ten-term binomial equations
+
+A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives the sharp exponents $`\beta_6=3`$ and $`\beta_{10}=5`$ in the conjecture of Deng, Tidor and Zhao. The construction uses one common set at every input. The general conjecture remains open. [Proof and audit](results/binomial-sidon/review.md)
 
 ## 11 December 2026 — Erdős’s subset-sum cardinality problem
 
