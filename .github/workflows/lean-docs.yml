@@ -33,6 +33,9 @@ jobs:
         with:
           # The PR merge commit's first parent is the comparison base.
           fetch-depth: 2
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - name: Install Pandoc
         run: sudo apt-get update && sudo apt-get install --no-install-recommends -y pandoc
       - run: python3 -m pip install markdown-it-py==4.2.0
