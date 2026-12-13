@@ -14,8 +14,8 @@ Let H,F have order n, source and target degree caps $`a\le b`$, $`0.9n\le ab`$, 
 for a sufficiently small fixed $`\theta>0`$. As in the [irregular-interface theorem](IRREGULAR-INTERFACES.md), assume the degree outside a vertex's block is at most $`\theta b`$, and take an internal cap $`B_i\ge(1-\theta)b`$ in block i. For j<i let $`s_{ji}`$ be the maximum degree from a vertex in j into i, and let $`c_{ji}(u)`$ be the degree from u in i into j. Require
 
 ~~~math
-B_i+\sum_{j<i}(m_j/m_i)s_{ji}\le b,\qquad
-B_i+\max_{u\in V_i}\sum_{j<i}c_{ji}(u)\le b.
+B_i+\sum_{j\lt i}(m_j/m_i)s_{ji}\le b,\qquad
+B_i+\max_{u\in V_i}\sum_{j\lt i}c_{ji}(u)\le b.
 ~~~
 
 Use local source cap
@@ -45,7 +45,7 @@ The new step is to replace one test per earlier interface by a single weighted t
 
 ~~~math
 0\le w_u\le a,\qquad
-\sum_{u\in V_i}w_u\le\sum_{j<i}d_js_{ji}\le (1+\xi)\theta m,\qquad
+\sum_{u\in V_i}w_u\le\sum_{j\lt i}d_js_{ji}\le (1+\xi)\theta m,\qquad
 \sum_{u\in V_i}w_u^2=O(am).
 ~~~
 
@@ -60,7 +60,7 @@ Its unconditional mean before imposing the tentative conflict-degree event is $`
 Given a successful tentative map, color the square of its conflict graph with at most $`D_i^2+1`$ colors. The weighted form of the same Hoeffding–Hölder argument bounds the fixed weight error relative to its conditional mean by $`\epsilon_i m/2`$. In fact the bound uses $`(D_i^2+1)\sum w_u^2`$ in place of the unweighted variance parameter, since each weighted Bernoulli indicator has range $`w_u`$. Its failure exponent is $`\Omega(\epsilon_i^2m/(D_i^2a))\gg\log n`$. Hence simultaneously every source row has total external prohibition multiplicity into the remaining targets at most
 
 ~~~math
-(1-\gamma_i)\sum_{j<i}d_js_{ji}+\epsilon_i m_i.
+(1-\gamma_i)\sum_{j\lt i}d_js_{ji}+\epsilon_i m_i.
 ~~~
 
 This costs just one order-$`\epsilon_i m_i`$ error, even if the row receives prohibitions from an unbounded number of earlier classes.

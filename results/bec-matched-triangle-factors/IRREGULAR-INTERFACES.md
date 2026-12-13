@@ -9,8 +9,8 @@ Retain the global degree regime, fixed number of comparable blocks, local source
 Order the blocks. For j<i, let $`s_{ji}=\max_{v\in V_j}|N_F(v)\cap V_i|`$, and for $`u\in V_i`$ put $`c_{ji}(u)=|N_F(u)\cap V_j|`$. Replace biregularity by the two budget inequalities
 
 ~~~math
-B_i+\sum_{j<i}\frac{m_j}{m_i}s_{ji}\le b,\qquad
-B_i+\max_{u\in V_i}\sum_{j<i}c_{ji}(u)\le b.
+B_i+\sum_{j\lt i}\frac{m_j}{m_i}s_{ji}\le b,\qquad
+B_i+\max_{u\in V_i}\sum_{j\lt i}c_{ji}(u)\le b.
 ~~~
 
 Let $`K_{ji}`$ be the zero-one matrix of the interface with rows in $`V_j`$ and columns in $`V_i`$. Use the column-centered condition
@@ -33,7 +33,7 @@ Pack the classes in order. At stage i, forbid each placement conflicting with an
 For any residual bijection, each row has raw prohibition multiplicity at most
 
 ~~~math
-(1-\gamma_i)\left(d_iB_i+\sum_{j<i}d_js_{ji}\right)+\epsilon_i b\sum_{j\le i}d_j
+(1-\gamma_i)\left(d_iB_i+\sum_{j\lt i}d_js_{ji}\right)+\epsilon_i b\sum_{j\le i}d_j
 \le (1-\gamma_i+o(\gamma_i^2)+O(\epsilon_i))m_i.
 ~~~
 
@@ -43,7 +43,7 @@ For cuts $`S,T`$ of residual rows and targets of size at least a fixed positive 
 
 ~~~math
 (1+\xi)\frac{a}{n}
-\left(B_i+\frac{1}{|T|}\sum_{u\in T}\sum_{j<i}c_{ji}(u)\right)
+\left(B_i+\frac{1}{|T|}\sum_{u\in T}\sum_{j\lt i}c_{ji}(u)\right)
 \le 1+o(\gamma_i^2).
 ~~~
 
