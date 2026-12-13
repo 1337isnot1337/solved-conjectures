@@ -888,6 +888,11 @@ jobs:
         run: python3 results/gyires-rank-two/constants.py
       - name: Check the Gyires spectral constants and Gaussian powers
         run: python3 results/gyires-rank-two/centered/check.py
+      - name: Check the dissociated-subset estimates
+        run: |
+          python3 -I -B results/erdos-963-dissociated-subsets/checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
@@ -1153,6 +1158,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check all-rank type-A cold-spot estimates
