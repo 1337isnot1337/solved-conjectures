@@ -6,7 +6,7 @@
  r_A(n)\asymp_\alpha\frac{\log n}{(\log\log n)^\alpha}
 ```
 
-through all sufficiently large integers. This extends the [first range](rates.md). It is partial progress on [the particular example in Problem 2.8](https://github.com/1337isnot1337/solved-conjectures/issues/1533).
+through all sufficiently large integers. This extends the [first range](rates.md). The [proof at exponent one](endpoint/solution.md) builds on the construction here.
 
 The proof uses the [field construction](fields.md) and [nearby graphs](near.md). We change the auxiliary coordinates. We need a large cyclic modulus to make the random tests effective, but a **small change** to the modulus at any single step in order to keep the descriptions of the graphs short. A prime power can grow gradually, work as an auxiliary modulus for a long interval, and shrink gradually. Several such moduli together let us handle the times of entry and exit. We call them guards while they have random shifts.
 
