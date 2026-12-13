@@ -51,3 +51,7 @@ For an independent side and a maximum-degree-two induced complement, a maximum-d
 ## Two-sided clique Hall theorem
 
 [Two-sided clique Hall theorem](TWO-SIDED-CLIQUE-HALL.md). Strong clique palettes via two-axis concentration give Type 1 in the stated asymmetric class. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md), blob cea672041353d1772e6adbf645ee01d9f37305a3. Direct self-audit only.
+
+## Logarithmic two-sided Hall
+
+[Proof](LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/0bd3b191f17682eb0081717c8a729934f848c67a/research/behzad-vizing-logarithmic-two-sided-hall.md), blob 28d29ff2a80ef1f88e4ad85568429ee0760d6156. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
