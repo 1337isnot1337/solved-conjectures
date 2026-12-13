@@ -53,6 +53,15 @@ The blue hypothesis bounds the number of neighbors of each vertex in each indivi
 
 The five proofs are distinct structural partials, not a resolution of BEC. Direct written self-audits only; no independent review or Lean certification.
 
+## Frugal red palettes across linked pieces
+
+- [Ordered Hall assignment](LINKED-FRUGAL-PALETTES.md): permits connected red pieces, even with quadratic interfaces, under separate tests for the two size buckets.
+- [Simultaneous assignment](SIMULTANEOUS-FRUGAL-PALETTES.md): a permutation local lemma can certify a complete red piece quotient when the ordered test cannot.
+- [Pinned prefix](PINNED-PREFIX-PALETTES.md): combines a precolored prefix with unary and binary conflicts in the tail.
+- [Compressed prefix](COMPRESSED-PREFIX-PALETTES.md): retains per-piece frugality even with heavier linked pairs; its example exceeds the general strong-coloring degree guarantee.
+
+These are exact-threshold structural partials. The equal-size, low-cross-degree examples also follow from Haxell's strong-coloring theorem. See the [audit](AUDIT.md#linked-red-palettes-and-strong-coloring) for scope and prior work. No independent review or Lean.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
