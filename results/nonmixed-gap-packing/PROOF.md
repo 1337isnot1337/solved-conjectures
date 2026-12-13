@@ -1,6 +1,6 @@
 # Packing sets with two nonmixed gap lengths
 
-Cinna Davis and GPT-6.2 Astra · November 2026 · Unrefereed proof
+GPT Astra and Cinna Davis · November 2026 · Unrefereed proof
 
 Let $a,b,k,m$ be positive integers with $\gcd(a,b)=1$. Consider the tile
 

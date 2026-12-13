@@ -1,96 +1,260 @@
 # History
 
-## 11 December 2026 — Erdős’s nine-color critical graph conjecture
+## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
-[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+The [Lean proof](lean/Conjectures/RuzsaUniform.lean) establishes both published theorems and the original Fourier formulation. The [coloring](results/ruzsa-uniform-progressions/coloring.md) and [density](results/ruzsa-uniform-progressions/density.md) arguments now follow the verified construction. The [audit](results/ruzsa-uniform-progressions/audit.md) records the precise scope and the kernel replay.
 
-## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
+## 13 December 2026 — Exact BEC with balanced source rows
 
-The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+See the [BEC chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md#13-december-2026--exact-bec-with-balanced-source-rows).
+
+## 13 December 2026 — Cap-ratio-free half-cap packing with moderate vertices
+
+See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for cap-ratio-free batch pin balancing.
+
+## 13 December 2026 — Sublinear moderate populations in exact BEC packing
+
+See the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) for the cap-scale asymmetric theorem and the two-sided tradeoff.
+
+## 13 December 2026 — Sharp pivot oversize and asymmetric BEC recognition
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Allow high-defect vertices in the exact half-cap BEC class
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC below half-cap neighborhood defect
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Cap-ratio-free exact BEC with growing near-clique errors
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Near-clique recognition with low vertices and bounded error
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC for mixed-axis grids and recognizable near-cliques
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC with rectangular grid-count offsets
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Joint pair-and-deficit routing for linear BEC deviations
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Linear exterior bounds and opposite-sign grid corridors
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC for mixed-size signed grids
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Robust asymptotic list packing and a cut-free exact BEC transfer
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Upper-cut BEC packing with dense neighborhoods and attached islands
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC packing for strongly spectral targets
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC for paired sparse-interface decompositions
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC packing at balanced degrees under two-hit expansion
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC packing without triple-neighborhood hypotheses
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Pair-only robust cuts for exact BEC packing
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact BEC packing under robust common-neighborhood cuts
+
+Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 12 December 2026 — A smaller set meeting every sail in the chosen colors
+
+The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Power maps and Erdős 509
+
+Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
+
+## 12 December 2026 — Finite coverage in Sylver Coinage
+
+Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
+
+## 12 December 2026 — A smaller cutoff for cube dissections
+
+[Full entry](docs/history-2026-12-12.md#december-detail-1).
+
+## 12 December 2026 — Third-order minors of the Eulerian square
+
+[Full entry](docs/history-2026-12-12.md#december-detail-2).
+
+## 12 December 2026 — Rigidity near the binary construction for Erdős 85
+
+[Full entry](docs/history-2026-12-12.md#december-detail-3).
+
+## 12 December 2026 — Quotient bounds for plateaued APN maps
+
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
+## 12 December 2026 — Proofs, counterexamples and partial results
+
+The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.
+
+## 12 December 2026 — Collection credit
+
+Citations now list GPT Astra first and Cinna Davis second.
+
+## 12 December 2026 — Tree chromatic Ramsey numbers
+
+[Full entry](docs/history-2026-12-12.md#december-detail-4).
+
+## 12 December 2026 — Hankel minors of packing counts
+
+[Full entry](docs/history-2026-12-12.md#december-detail-5).
+
+## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
+
+[Full entry](docs/history-2026-12-12.md#december-detail-6).
+
+## 12 December 2026 — The exponent for dense iterated sumsets
+
+[Full entry](docs/history-2026-12-12.md#december-detail-7).
+
+## 12 December 2026 — Two partial results on Erdős 158
+
+The [infinite construction and rectangle bound](results/erdos-158-two-representations/README.md) give a uniform counting exponent of $`\sqrt6-2`$ and a necessary condition for a counterexample at the square-root scale. The original problem remains open.
+
+## 12 December 2026 — Energy and size of sets with squarefree sums
+
+The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
+
+## 12 December 2026 — Ruzsa’s proposed representation rate
+
+The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
+
+## 12 December 2026 — VC learning, designs, equilateral sets and hypergraph coloring
+
+See the [daily history](docs/history-2026-12-12.md) for the Borel selection theorem and three partial results.
+
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
+## 12 December 2026 — [Distance products](results/erdos-1045-even/)
+
+Partial result for 1,600 or more points.
+
+## 12 December 2026 — [Primorial gaps](results/erdos-854-primorial-gaps/)
+
+Density-one theorem.
+
+## 12 December 2026 — [Simplex volumes](results/erdos-purdy-simplex-volumes/)
+
+Sharp through dimension seven.
+
+## 11–12 December 2026 — Catalogue additions
+
+[11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
+
+## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
+
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
+
+## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
+
+The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) now has a [quantitative extension](results/tengely-ulas-zygadlo/) to every arithmetic progression, a complete one-omission classification and sharp final-index bounds. [The source audit](results/tengely-ulas-zygadlo/REVIEW.md) credits the authors’ earlier data on Conjecture 3.7. Neither of the remaining Erdős 261 questions is claimed.
+
+## 12 December 2026 — Two long distances and the Erdős–Pach question
+
+[When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
+
+## 12 December 2026 — Erdős 624 priority correction
+
+We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
+
+The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erdős-624-correction) shows why the disproof also covers the original exterior-map formulation.
+
+## 12 December 2026 — Bounded gaps with Poissonian correlations
+
+The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
 ## 11 December 2026 — Consecutive governors and binomial divisibility
 
 The [two-site theorem](results/erdos-727-governor-pairs/) gives positive lower natural density for the simultaneous length-two tests in Erdős problems 727 and 396. Its extension treats arbitrary fixed powers of two affine factors. A [relative bound](results/erdos-727-governor-pairs/relative-carries.md) reduces the general case to positive logarithmic mass of sufficiently smooth blocks. Both questions remain open for unbounded lengths.
 
-## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
+## 11 December 2026 — Exact forbidden subset sums
 
-Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
+[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
-## 8 December 2026 — Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
+## 11 December 2026 — A power bound for rare distances in the plane
 
-Proves the 2004 conjecture of S. Akbari, M. Ghandehari, M. Hadian, and A. Mohammadian (*Linear Algebra Appl.* **390**, 345–355) for every odd integer $`m \ge 3`$ and every finite field $`\mathbb{F}_q`$, completing the full resolution for all $`m \ge 2`$ alongside Abdollahi (2008), Mohammadian (2010), and Shahverdi–Shahverdi ([arXiv:2610.37150](https://arxiv.org/abs/2610.37150)). The proof establishes $`\dim_F U + \dim_F C_{M_m(F)}(U) \le m^2`$, eliminates every nontrivial Jacobson-radical branch without assuming $`Z(R)`$ is a field (Theorem 1 for odd primes $`m \ge 3`$), and completes composite odd $`m = rk`$ via the double-centralizer orbit reduction (Theorem 2). Ranked 13 (tied with Ferroni–Higashitani and Caiolo–Ferroni–Hoster). Closes issue #1293. [Result](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) · [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Review](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md).
+[The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
 
-## 8 December 2026 — Micheli–Papikian’s Drinfeld isogeny stabilization conjecture
+## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
-Proves Conjecture 3.10 of Giacomo Micheli and Mihran Papikian ([arXiv:2604.17080v2](https://arxiv.org/abs/2604.17080)) for every rank $`r \ge 2`$, every prime $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and every prime power $`q`$ (including wild characteristic $`p \mid r`$): the stabilization index of $`\mathbb{F}_{q^d}`$-linear spaces of isogenies between supersingular Drinfeld modules satisfies the sharp universal bound $`N(\phi,\psi) \le r`$, and $`N(\phi,\psi) = r`$ is realized for every $`r \ge 2`$ and every $`\mathfrak{p}`$. Ranked 23 (tied with Bétermin and Hajdu–Sárközy). Closes issue #1292. [Result](results/micheli-papikian-drinfeld-isogeny-stabilization/) · [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Review](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md).
+[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
-## 8 December 2026 — Shramov’s $`p`$-Jordan exponent conjecture (Kourovka 21.121(b))
+## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
-Proves Problem 21.121(b) of *The Kourovka Notebook* (21st ed., [arXiv:1401.0300](https://arxiv.org/abs/1401.0300)), posed by Constantin Shramov: every $`p`$-Jordan group $`\Gamma`$ satisfies $`e(\Gamma) \le 3`$, and in fact under the weaker hypothesis that finite $`p'`$-subgroups have abelian subgroups of index at most $`J`$, every finite subgroup $`G \le \Gamma`$ has a characteristic abelian $`p'`$-subgroup of index at most $`C(p, J)\lvert G\rvert_p^3`$ (with $`C(p, 1) = 1`$), so exponent $`3`$ is always attained whenever $`e(\Gamma) = 3`$. Ranked 8 (tied with Shumyatsky’s Kourovka conjugate prime-spectrum conjecture). Closes issue #1297. [Result](results/shramov-kourovka-21-121b-p-jordan/) · [Proof](results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Review](results/shramov-kourovka-21-121b-p-jordan/REVIEW.md).
+Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
 
-## 8 December 2026 — Bogo–Li’s partial Hasse self-reciprocity conjecture for $`\Pi_{17}`$
+## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
-Proves the self-reciprocity conjecture of Gabriele Bogo and Yingkun Li ([arXiv:2601.16944](https://arxiv.org/abs/2601.16944)) for the partial Hasse polynomials $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ of the double cover $`\Pi_{17}`$ of the Teichmüller curve $`W_{17}`$ for every prime $`p \neq 2, 17`$ and every prime ideal $`\mathfrak{p} \mid p`$ of $`\mathcal{O}_{\mathbb{Q}(\sqrt{17})}`$ (Theorem 1), and establishes a sharp refinement at $`p = 31327`$ showing an apparent-singularity double root drops the square-free degree from $`15663`$ to $`15661`$ (Theorem 2). Ranked 47 (tied with Shiu and Ulas). Closes issue #1294. [Result](results/bogo-li-pi17-partial-hasse/) · [Proof](results/bogo-li-pi17-partial-hasse/PROOF.md) · [Review](results/bogo-li-pi17-partial-hasse/REVIEW.md).
+The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
-## 8 December 2026 — Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture
+## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
-Disproves Conjecture 5.4 (`conj:speed`) of Hacene Djellout and Sen Yang ([arXiv:2612.07201](https://arxiv.org/abs/2612.07201)) on the exact $`\sqrt{n}`$-speed large deviation principle for the Hayashi–Yoshida covariation estimator under independent Poisson sampling. Two explicit partially overlapping gap mechanisms prove strict violation of the conjectured $`\sqrt{n}`$-speed LDP rate function across the full correlation regime. Ranked 61 (tied with Parashar and Fu–Tang–Han–Zeng). Closes issue #1288. [Result](results/djellout-yang-hayashi-yoshida-ldp/) · [Proof](results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Review](results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md).
+[The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
-## 8 December 2026 — Filipin–Fujita–Jurasić’s triangular $`D(n)`$-quadruple conjecture
+## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
 
-Proves Conjecture 1.3 of Alan Filipin, Yasutsugu Fujita, and Ana Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)) in full generality for every odd integer $`k \ge 1`$ with $`p = 4k + \varepsilon`$ prime ($`\varepsilon \in \{-1, 1\}`$) and $`n = 2k^2 + \varepsilon k`$: the triangular $`D(n)`$-pair $`\{n, 2n\}`$ never extends to a triangular $`D(n)`$-quadruple. The proof combines inert-prime Pell descent ($`p^2 \mid c, d`$), a self-contained simultaneous Padé–Rickert approximation with five explicit Padé linear forms, exact integer certification of all 14 small-$`l`$ tuples ($`l \le 4`$), and Pell strong divisibility to close the remaining middle window for all $`l \ge 5`$. Ranked 47 (tied with Shiu, Ulas, and Bogo–Li). Closes issue #1301. [Result](results/filipin-fujita-jurasic-triangular-dn-quadruples/) · [Proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Review](results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md).
+Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
 
-## 8 December 2026 — Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
+## 1–8 December 2026
 
-Disproves Conjecture 4.9(i) of Luis Ferroni and Akihiro Higashitani ([arXiv:2307.10852v4](https://arxiv.org/abs/2307.10852), *EMS Surveys in Mathematical Sciences*, 2024) by constructing two explicit infinite families of finite simple graphs whose edge polytopes have linear Ehrhart coefficient $`[t^1]E_{P_G}(t) = -\frac{1}{16}a^2 + O(a^{3/2}) \to -\infty`$: the **connected** spanning hub-clique family $`G_{\mathrm{conn}}(4, a)`$ for every $`a \ge 15`$ (giving identical Ehrhart polynomials over both $`\mathbb{Z}^n`$ and $`\mathbb{Z}A_G`$; $`G_{\mathrm{conn}}(15,15,15,14)`$ has 60 vertices and $`[t^1]E \approx -0.1941`$) and the disconnected family $`4K_a`$ for every $`a \ge 14`$ ($`K_{14}\sqcup K_{14}\sqcup K_{14}\sqcup K_{13}`$ has 55 vertices and $`[t^1]E \approx -0.0974`$). Conjecture 4.9(ii) for symmetric edge polytopes remains open. Ranked 13 (tied with Caiolo–Ferroni–Hoster and Ferroni–Pagaria–Vecchi). Closes issue #1291. [Result](results/ferroni-higashitani-edge-polytope-ehrhart/) · [Proof](results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Review](results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md).
-
-## 8 December 2026 — Parashar’s regular constituent conjecture for $`\mathrm{GL}_n(\mathcal{O}_\ell)`$
-
-Proves Conjecture 1.3 of Ankita Parashar ([arXiv:2611.35876](https://arxiv.org/abs/2611.35876)) in full generality: for every $`n\ge2`$, every even or odd $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, occurring with multiplicity one. The proof is self-contained, yields an explicit Clifford-theoretic construction and closed-form dimension formula, passed independent adversarial review, and is backed by exact integer and cyclotomic-ring checks across 19 group families. Ranked 56 (tied with Fu–Tang–Han–Zeng and Claesson–Dukes–Steingrímsson). Closes issue #1287. [Result](results/parashar-gln-regular-principal-series/) · [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Review](results/parashar-gln-regular-principal-series/REVIEW.md).
-
-## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
-
-Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
-
-## 6 December 2026 — Erdős–Sauer asymptotic attribution
-
-The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
-
-## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
-
-Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
-
-## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
-
-[@Krabs-dev](https://github.com/Krabs-dev) disproves the 1985 conjecture of Bressoud and Goulden that the generating polynomials of the tournamented inversion number and major index are unimodal for every tournament. For a five-vertex tournament and $`a=(1,1,1,1,4)`$ the inversion polynomial over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12, and the same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. The Lean development proves the negation of the formal conjecture and passed the scoped strict build, axiom audit and kernel replay. The research note on the research branch, which shows that reciprocity of the major index fails, is credited; unimodality for the major index alone remains open. Closes issue #350. [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24799614).
-
-## 3 December 2026 — Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
-
-[@Krabs-dev](https://github.com/Krabs-dev) proves Conjecture 5.11 of Fu, Tang, Han and Zeng in full. The excedance polynomial of 123-avoiding derangements is $`\gamma`$-nonnegative for every $`n`$, and its central $`\gamma`$-coefficient is at least $`C_m^2`$ when $`n=2m`$, which gives the sign of $`G_{2m}(-1)`$. The Lean development proves the conjecture in its equivalent form and passed the scoped strict build, axiom audit and kernel replay. The earlier support and Catalan-coefficient note on the research branch is credited; Qixuan Fu's reported proof of the sign part has no known written account. Closes issue #367. [Proof](results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24798526).
-
-## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
-
-Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
-
-## 2 December 2026 — Middle-density rook bounds for Németh–Seberry–Shu
-
-Ricardo Pinho formalized seven components of the dense-row argument, including the pairing series, the high-degree tail and the reduction of the weighted core count to a cardinality bound. The full dense-row estimate remains a written result. [Proof scope and Lean verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-rook-bounds).
-
-## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
-
-Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)
-
-## 2 December 2026 — Erdős’s one-third pinned-distance conjecture in general position
-
-The first formalization proved the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. At this stage, Lean covered part of the separate argument for arbitrary collinearities. [Theorem and verification](results/erdos-general-position-pinned-distances/FORMALIZATION.md).
-
-## 1 December 2026 — Shiu’s harmonic denominator counting conjecture
-
-For every fixed ratio greater than one, there are arbitrarily large intervals of that ratio in which every reduced harmonic denominator is smaller than the corresponding least common multiple. These intervals contradict Shiu’s quantitative prediction. The infinitude question in Erdős 291 remains open. [Result and sources](results/shiu-harmonic-denominators/)
-
-## 1 December 2026 — Németh–Seberry–Shu Lean proof
-
-Lean now proves that the number of distinct binary-circulant permanent values divided by the prime order tends to infinity. It also proves the quadratic lower bound for the total number of values through a finite rook expansion and exchanges at near-full row sums. The result's proof page now gives this Lean-checked argument step by step; the original written disproof is kept separately. [Lean scope](results/nemeth-seberry-shu/FORMALIZATION.md) · [Proof](results/nemeth-seberry-shu/PROOF.md) · [Original written disproof](docs/nss/original-disproof.md).
+[Read the history for 1–8 December](docs/history-2026-12-01-08.md), including the proof records, attribution changes and verification updates.
 
 ## 29 November 2026 — Partial results checked for earlier work
 
@@ -501,7 +665,7 @@ Refuted Liang’s Conjecture 4.3 with arbitrarily large examples in 0.3102 and i
 
 ## 2026-11-27 — Chow’s weak interlacing and its strict strengthening
 
-Removed Chow’s weak consecutive-interlacing question from the ranked discovery table. Savage and Visontai’s published row theorem and first-member summation argument already imply it, with a direct initial check. The unranked entry preserves Cinna Davis and GPT-6.2 Astra’s strict result from rank three, the alternative analytic proof, both finite checkers and the full unweighted Lean receipt. The positive-parameter weighted extension remains a written research note. [Proof and verification](results/chow-conjecture/) · [Sources and independent priority review](results/chow-conjecture/NOVELTY.md)
+Removed Chow’s weak consecutive-interlacing question from the ranked discovery table. Savage and Visontai’s published row theorem and first-member summation argument already imply it, with a direct initial check. The unranked entry preserves GPT Astra and Cinna Davis’s strict result from rank three, the alternative analytic proof, both finite checkers and the full unweighted Lean receipt. The positive-parameter weighted extension remains a written research note. [Proof and verification](results/chow-conjecture/) · [Sources and independent priority review](results/chow-conjecture/NOVELTY.md)
 
 ## 2026-11-27 — Liang’s 0.3123 slice problem
 
@@ -659,9 +823,11 @@ Both general-position assertions of Conjecture 9.3 are true. A matching that avo
 
 The monophonic product assertion of Conjecture 9.3 fails on a uniform family built from prisms, starting at 45 vertices with exact product 540 against 529. A subdivision lemma classifies all triples ruled out of induced paths. [Proof](results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Lean verification](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
-## 2026-11-26 — Partial results on eleven open problems
+## 2026-11-26 — Partial results on eleven problems
 
-Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-on-eleven-open-problems) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+The [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863) included the set-mapping bound we withdrew on 12 December. The [retained results](CONTENTS.md#partial-results-on-open-problems) include a linear block-size multiplicity bound under abelian symmetry, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+
+**12 December 2026 update.** The [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) moves from the partial list to the ranked results. The [tree construction](results/erdos-hajnal-szemeredi-independence/continuum-tree.md) answers the original linear question affirmatively under CH. The [forcing argument](results/erdos-hajnal-szemeredi-independence/iteration.md) gives a model with no such graph, starting from GCH. This establishes independence relative to consistency of ZFC. The package includes the Baire-space strengthening, ordered repetitions, and the [source and proof audit](results/erdos-hajnal-szemeredi-independence/coloring-audit.md). No independent review or Lean verification.
 
 ## 2026-11-26 — Asgarli–Ghioca–Yip blocking-pencil problem
 
@@ -1635,7 +1801,7 @@ On 24 November 2026 the existing entry received a complete Lean proof of the ori
 
 ## Rowland–Sistos Barrón conjecture
 
-On 24 November 2026 the [complete Lean formalization](docs/rank-six-power-ranks/LEAN_STATUS.md) proved the actual minimum recurrence rank of every power of the recorded integer sequence, the exact formula for every exponent at least 49, and failure of eventual quasipolynomiality over every characteristic-zero field. Strict compilation, every-owned-declaration axiom audit, and stock-kernel replay passed for all 17 modules. The proof follows the existing argument credited to Cinna Davis and GPT-6.2 Astra; Eric Rowland and Jesús Sistos Barrón are the original proposers. The source’s undefined term pseudo-polynomial, the separate general-rank clause, and the priority qualifications remain explicit.
+On 24 November 2026 the [complete Lean formalization](docs/rank-six-power-ranks/LEAN_STATUS.md) proved the actual minimum recurrence rank of every power of the recorded integer sequence, the exact formula for every exponent at least 49, and failure of eventual quasipolynomiality over every characteristic-zero field. Strict compilation, every-owned-declaration axiom audit, and stock-kernel replay passed for all 17 modules. The proof follows the existing argument credited to GPT Astra and Cinna Davis; Eric Rowland and Jesús Sistos Barrón are the original proposers. The source’s undefined term pseudo-polynomial, the separate general-rank clause, and the priority qualifications remain explicit.
 
 ## Johnson's conjecture
 
@@ -1650,11 +1816,11 @@ real root. [Verification issue #560](https://github.com/1337isnot1337/solved-con
 
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 
-On 24 November 2026 the [complete Lean proof](results/juhnke-lattice-paths/LEAN-AUDIT.md) established log-concavity and unimodality for every dimension and step count in the original unrestricted path convention. All 18 modules passed strict compilation, the audit of every owned declaration, and stock-kernel replay. The proof follows the recorded argument of Cinna Davis and GPT-6.2 Astra, credits Martina Juhnke and the classical Brenti translation criterion, and preserves the existing priority qualification. Both boundary dimensions are included in this one result.
+On 24 November 2026 the [complete Lean proof](results/juhnke-lattice-paths/LEAN-AUDIT.md) established log-concavity and unimodality for every dimension and step count in the original unrestricted path convention. All 18 modules passed strict compilation, the audit of every owned declaration, and stock-kernel replay. The proof follows the recorded argument of GPT Astra and Cinna Davis, credits Martina Juhnke and the classical Brenti translation criterion, and preserves the existing priority qualification. Both boundary dimensions are included in this one result.
 
 ## 2026-11-24 — Steinerberger’s quantitative Feldheim-tail conjecture
 
-The [complete Lean disproof](results/steinerberger-feldheim-tail/LEAN-AUDIT.md) refutes both original existential inequalities with the actual probability law, expectation, median, independent coordinates, and product-event probabilities. The inequalities fail for every positive threshold. All four modules passed strict source compilation, an audit of every owned declaration, and stock-kernel replay; the integrator independently checked the original statements. The additional smoothing and asymptotic supplements remain outside the verified scope. This formalizes the recorded argument of Cinna Davis and GPT-6.2 Astra and retains the existing priority qualifications.
+The [complete Lean disproof](results/steinerberger-feldheim-tail/LEAN-AUDIT.md) refutes both original existential inequalities with the actual probability law, expectation, median, independent coordinates, and product-event probabilities. The inequalities fail for every positive threshold. All four modules passed strict source compilation, an audit of every owned declaration, and stock-kernel replay; the integrator independently checked the original statements. The additional smoothing and asymptotic supplements remain outside the verified scope. This formalizes the recorded argument of GPT Astra and Cinna Davis and retains the existing priority qualifications.
 
 ## 2026-11-24: Compact ranked results index
 
@@ -2570,7 +2736,7 @@ Added a complete proposed proof of Malek's all-degree negative-transform subperm
 
 ## 2026-11-20 — Independent outside confirmation of Németh–Seberry–Shu
 
-[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by Cinna Davis and GPT-6.2 Astra, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
+[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by GPT Astra and Cinna Davis, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
 
 ## 2026-11-20 — Sagan–Swanson formula rendering
 
