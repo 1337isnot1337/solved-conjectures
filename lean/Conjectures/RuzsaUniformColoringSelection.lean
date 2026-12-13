@@ -445,6 +445,365 @@ theorem exists_good_outcome {ML MR t x₀ y₀ : ℕ} (hm : 0 < m) (ht : 1 ≤ t
       _ = Ω := mul_one Ω
   linarith
 
+/-- A rule from a good outcome. -/
+theorem exists_rule_of_eps {t x₀ y₀ ML MR : ℕ} (hm : 0 < m) (ht : 1 ≤ t) {εL εR : ℝ}
+    (hεL0 : 0 ≤ εL) (hεR0 : 0 ≤ εR)
+    (hL : ∀ X : Finset (Fin m), #X ≤ x₀ →
+      (MR.choose t : ℝ) * ((#X : ℝ) / m) ^ (l * t) +
+        (1 - ((m - #X : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1)) ^ ML ≤ εL)
+    (hR : ∀ Y : Finset (Fin m), #Y ≤ y₀ →
+      (ML.choose t : ℝ) * ((#Y : ℝ) / m) ^ (l * t) +
+        (1 - ((m - #Y : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1)) ^ MR ≤ εR)
+    (hε : 2 ^ m * (εL + εR) < 1) :
+    ∃ L R : Finset (Fin m) → Finset (Fin m),
+      (∀ X, #(L X) ≤ l) ∧ (∀ Y, #(R Y) ≤ l) ∧
+      (∀ X, #X ≤ x₀ → Disjoint (L X) X) ∧ (∀ Y, #Y ≤ y₀ → Disjoint (R Y) Y) ∧
+      (∀ X Y, #X ≤ x₀ → #Y ≤ y₀ → ¬ (L X ⊆ Y ∧ R Y ⊆ X)) := by
+  classical
+  obtain ⟨a, b, o, hX, hY⟩ :=
+    exists_good_outcome (ML := ML) (MR := MR) hm ht hεL0 hεR0 hL hR hε
+  let L : Finset (Fin m) → Finset (Fin m) := fun X =>
+    if h : ∃ i, GoodL a b o X i then univ.image (a (Classical.choose h)) else ∅
+  let R : Finset (Fin m) → Finset (Fin m) := fun Y =>
+    if h : ∃ j, GoodL b a (fun j i => !o i j) Y j then univ.image (b (Classical.choose h))
+    else ∅
+  refine ⟨L, R, ?_, ?_, ?_, ?_, ?_⟩
+  · intro X; simp only [L]; split_ifs
+    · exact (card_image_le).trans (by simp)
+    · simp
+  · intro Y; simp only [R]; split_ifs
+    · exact (card_image_le).trans (by simp)
+    · simp
+  · intro X hXs
+    have h := hX X hXs
+    simp only [L, dif_pos h]
+    rw [Finset.disjoint_left]
+    intro z hz hzX
+    obtain ⟨c, -, rfl⟩ := Finset.mem_image.mp hz
+    exact (Classical.choose_spec h).1 c hzX
+  · intro Y hYs
+    have h := hY Y hYs
+    simp only [R, dif_pos h]
+    rw [Finset.disjoint_left]
+    intro z hz hzY
+    obtain ⟨c, -, rfl⟩ := Finset.mem_image.mp hz
+    exact (Classical.choose_spec h).1 c hzY
+  · intro X Y hXs hYs ⟨hLY, hRX⟩
+    have hx := hX X hXs
+    have hy := hY Y hYs
+    simp only [L, R, dif_pos hx, dif_pos hy] at hLY hRX
+    set i := Classical.choose hx
+    set j := Classical.choose hy
+    have hi := Classical.choose_spec hx
+    have hj := Classical.choose_spec hy
+    have hin1 : Inside (a i) Y := fun c => hLY (Finset.mem_image_of_mem _ (mem_univ c))
+    have hin2 : Inside (b j) X := fun c => hRX (Finset.mem_image_of_mem _ (mem_univ c))
+    have e1 := hi.2 j hin2
+    have e2 := hj.2 i hin1
+    simp only [Bool.not_eq_true'] at e2
+    exact absurd (e1.symm.trans e2) (by simp)
+
+/-! ### Numeric conditions -/
+
+lemma one_sub_pow_le_exp {x : ℝ} (_hx0 : 0 ≤ x) (hx1 : x ≤ 1) (n : ℕ) :
+    (1 - x) ^ n ≤ Real.exp (-(x * n)) := by
+  have h : 1 - x ≤ Real.exp (-x) := by linarith [Real.add_one_le_exp (-x)]
+  calc (1 - x) ^ n ≤ Real.exp (-x) ^ n := pow_le_pow_left₀ (by linarith) h n
+    _ = Real.exp (-(x * n)) := by rw [← Real.exp_nat_mul]; ring_nf
+
+/-- The sample sizes. -/
+def sampleSize (m l t z : ℕ) : ℕ := 2 ^ t * m * (m ^ l / (m - z) ^ l + 1)
+
+lemma sampleSize_ge {m l t z : ℕ} (hz : z < m) :
+    (2 ^ t * m : ℝ) * ((m : ℝ) / (m - z : ℕ)) ^ l ≤ sampleSize m l t z := by
+  unfold sampleSize
+  have hpos : (0 : ℝ) < ((m - z : ℕ) : ℝ) ^ l := by
+    have : 0 < m - z := by omega
+    exact pow_pos (by exact_mod_cast this) l
+  push_cast
+  rw [div_pow]
+  gcongr
+  have := Nat.lt_div_mul_add (a := m ^ l) (b := (m - z) ^ l) (pow_pos (by omega) l)
+  rw [div_le_iff₀ hpos]
+  have h2 : ((m ^ l : ℕ) : ℝ) < ((m ^ l / (m - z) ^ l : ℕ) : ℝ) * ((m - z) ^ l : ℕ) +
+      ((m - z) ^ l : ℕ) := by exact_mod_cast this
+  push_cast at h2
+  push_cast
+  nlinarith
+
+lemma sampleSize_le {m l t z : ℕ} (hz : z < m) :
+    (sampleSize m l t z : ℝ) ≤ 2 * (2 ^ t * m) * ((m : ℝ) / (m - z : ℕ)) ^ l := by
+  unfold sampleSize
+  have hpos : 0 < (m - z) ^ l := by
+    have : 0 < m - z := by omega
+    positivity
+  have hge : 1 ≤ m ^ l / (m - z) ^ l :=
+    (Nat.one_le_div_iff hpos).mpr (Nat.pow_le_pow_left (Nat.sub_le m z) l)
+  have hdiv : ((m ^ l / (m - z) ^ l : ℕ) : ℝ) ≤ ((m : ℝ) / (m - z : ℕ)) ^ l := by
+    rw [div_pow]
+    have := Nat.cast_div_le (α := ℝ) (m := m ^ l) (n := (m - z) ^ l)
+    push_cast at this
+    exact this
+  have h1 : ((m ^ l / (m - z) ^ l : ℕ) : ℝ) + 1 ≤ 2 * ((m : ℝ) / (m - z : ℕ)) ^ l := by
+    have : (1 : ℝ) ≤ ((m ^ l / (m - z) ^ l : ℕ) : ℝ) := by exact_mod_cast hge
+    linarith
+  push_cast
+  have h0 : (0 : ℝ) ≤ 2 ^ t * m := by positivity
+  calc (2 : ℝ) ^ t * m * (((m ^ l / (m - z) ^ l : ℕ) : ℝ) + 1) ≤
+      2 ^ t * m * (2 * ((m : ℝ) / (m - z : ℕ)) ^ l) := by
+        gcongr
+    _ = _ := by ring
+
+/-- One side of the numeric condition. -/
+lemma side_bound {t x₀ y₀ D : ℕ} (hm : 0 < m) (ht : 1 ≤ t) (hD : 1 ≤ D)
+    (hxy : x₀ + y₀ + D ≤ m)
+    (hkey : ((2 : ℝ) ^ (t + 1) * m * Real.exp (-((D : ℝ) * l / m))) ^ t ≤
+      Real.exp (-(2 * m : ℝ)))
+    (X : Finset (Fin m)) (hX : #X ≤ x₀) :
+    ((sampleSize m l t y₀).choose t : ℝ) * ((#X : ℝ) / m) ^ (l * t) +
+      (1 - ((m - #X : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1)) ^ (sampleSize m l t x₀) ≤
+      2 * Real.exp (-(2 * m : ℝ)) := by
+  have hmR : (0 : ℝ) < m := by exact_mod_cast hm
+  have hy : y₀ < m := by omega
+  have hx : x₀ < m := by omega
+  have hmy : (0 : ℝ) < ((m - y₀ : ℕ) : ℝ) := by
+    have : 0 < m - y₀ := by omega
+    exact_mod_cast this
+  -- first term
+  have hratio : (x₀ : ℝ) / (m - y₀ : ℕ) ≤ 1 - (D : ℝ) / m := by
+    rw [div_le_iff₀ hmy]
+    have e : ((m - y₀ : ℕ) : ℝ) = (m : ℝ) - y₀ := by rw [Nat.cast_sub hy.le]
+    rw [e]
+    have hxyR : (x₀ : ℝ) + y₀ + D ≤ m := by exact_mod_cast hxy
+    have : (D : ℝ) / m * ((m : ℝ) - y₀) ≤ D := by
+      rw [div_mul_eq_mul_div, div_le_iff₀ hmR]
+      have : (0 : ℝ) ≤ y₀ := by positivity
+      nlinarith
+    nlinarith
+  have hD1 : (D : ℝ) / m ≤ 1 := by
+    rw [div_le_one hmR]; exact_mod_cast (show D ≤ m by omega)
+  have hfirst : ((sampleSize m l t y₀).choose t : ℝ) * ((#X : ℝ) / m) ^ (l * t) ≤
+      Real.exp (-(2 * m : ℝ)) := by
+    have hc : ((sampleSize m l t y₀).choose t : ℝ) ≤ (sampleSize m l t y₀ : ℝ) ^ t := by
+      exact_mod_cast Nat.choose_le_pow _ _
+    have hXm : ((#X : ℝ) / m) ^ l ≤ ((x₀ : ℝ) / m) ^ l := by
+      gcongr
+    have hbase : (sampleSize m l t y₀ : ℝ) * ((#X : ℝ) / m) ^ l ≤
+        2 ^ (t + 1) * m * Real.exp (-((D : ℝ) * l / m)) := by
+      calc (sampleSize m l t y₀ : ℝ) * ((#X : ℝ) / m) ^ l
+          ≤ (2 * (2 ^ t * m) * ((m : ℝ) / (m - y₀ : ℕ)) ^ l) * ((x₀ : ℝ) / m) ^ l := by
+            gcongr
+            exact sampleSize_le hy
+        _ = 2 ^ (t + 1) * m * ((x₀ : ℝ) / (m - y₀ : ℕ)) ^ l := by
+            have : (m : ℝ) / (m - y₀ : ℕ) * ((x₀ : ℝ) / m) = (x₀ : ℝ) / (m - y₀ : ℕ) := by
+              field_simp
+            rw [← this, mul_pow]; ring
+        _ ≤ 2 ^ (t + 1) * m * (1 - (D : ℝ) / m) ^ l := by
+            gcongr
+        _ ≤ 2 ^ (t + 1) * m * Real.exp (-((D : ℝ) * l / m)) := by
+            gcongr
+            have := one_sub_pow_le_exp (x := (D : ℝ) / m) (by positivity) hD1 l
+            calc _ ≤ _ := this
+              _ = _ := by congr 1; ring
+    calc ((sampleSize m l t y₀).choose t : ℝ) * ((#X : ℝ) / m) ^ (l * t)
+        ≤ (sampleSize m l t y₀ : ℝ) ^ t * (((#X : ℝ) / m) ^ l) ^ t := by
+          rw [← pow_mul]; gcongr
+      _ = ((sampleSize m l t y₀ : ℝ) * ((#X : ℝ) / m) ^ l) ^ t := by rw [mul_pow]
+      _ ≤ (2 ^ (t + 1) * m * Real.exp (-((D : ℝ) * l / m))) ^ t := by gcongr
+      _ ≤ _ := hkey
+  -- second term
+  have hsecond : (1 - ((m - #X : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1)) ^ (sampleSize m l t x₀) ≤
+      Real.exp (-(2 * m : ℝ)) := by
+    have hρ1 := rho_le_one (l := l) hm t X
+    have hmono : ((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) ≤
+        ((m - #X : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) := by
+      gcongr
+    calc _ ≤ (1 - ((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1)) ^ (sampleSize m l t x₀) := by
+          apply pow_le_pow_left₀ (by linarith) (by linarith)
+      _ ≤ Real.exp (-(((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) * sampleSize m l t x₀)) :=
+          one_sub_pow_le_exp (by positivity) (le_trans hmono hρ1) _
+      _ ≤ Real.exp (-(2 * m : ℝ)) := by
+          apply Real.exp_le_exp.mpr
+          have hge := sampleSize_ge (l := l) (t := t) hx
+          have hmx : (0 : ℝ) < ((m - x₀ : ℕ) : ℝ) := by
+            have : 0 < m - x₀ := by omega
+            exact_mod_cast this
+          have hprod : ((m - x₀ : ℕ) / (m : ℝ)) ^ l * ((m : ℝ) / (m - x₀ : ℕ)) ^ l = 1 := by
+            rw [← mul_pow, div_mul_div_comm, mul_comm, div_self (by positivity), one_pow]
+          have h2t : (2 : ℝ) ^ t = 2 * 2 ^ (t - 1) := by
+            rw [← pow_succ']; congr 1; omega
+          have hpos2 : (0 : ℝ) < 2 ^ (t - 1) := by positivity
+          have : 2 * (m : ℝ) ≤ ((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) *
+              sampleSize m l t x₀ := by
+            calc 2 * (m : ℝ) = ((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) *
+                ((2 ^ t * m : ℝ) * ((m : ℝ) / (m - x₀ : ℕ)) ^ l) := by
+                  have e : ((m - x₀ : ℕ) / (m : ℝ)) ^ l / 2 ^ (t - 1) *
+                      ((2 ^ t * m : ℝ) * ((m : ℝ) / (m - x₀ : ℕ)) ^ l) =
+                      (((m - x₀ : ℕ) / (m : ℝ)) ^ l * ((m : ℝ) / (m - x₀ : ℕ)) ^ l) *
+                        (2 ^ t / 2 ^ (t - 1)) * m := by ring
+                  rw [e, hprod, h2t, mul_div_cancel_right₀ _ hpos2.ne']; ring
+              _ ≤ _ := by gcongr
+          linarith
+  linarith
+
 end Rules
+
+section Final
+
+/-- A rule from explicit numeric conditions. -/
+theorem exists_rule {m l t D x₀ y₀ : ℕ} (hm : 3 ≤ m) (ht : 1 ≤ t) (hD : 1 ≤ D)
+    (hxy : x₀ + y₀ + D ≤ m)
+    (hkey : ((2 : ℝ) ^ (t + 1) * m * Real.exp (-((D : ℝ) * l / m))) ^ t ≤
+      Real.exp (-(2 * m : ℝ))) :
+    ∃ L R : Finset (Fin m) → Finset (Fin m),
+      (∀ X, #(L X) ≤ l) ∧ (∀ Y, #(R Y) ≤ l) ∧
+      (∀ X, #X ≤ x₀ → Disjoint (L X) X) ∧ (∀ Y, #Y ≤ y₀ → Disjoint (R Y) Y) ∧
+      (∀ X Y, #X ≤ x₀ → #Y ≤ y₀ → ¬ (L X ⊆ Y ∧ R Y ⊆ X)) := by
+  have hm0 : 0 < m := by omega
+  have hxy' : y₀ + x₀ + D ≤ m := by omega
+  refine exists_rule_of_eps (ML := sampleSize m l t x₀) (MR := sampleSize m l t y₀) hm0 ht
+    (εL := 2 * Real.exp (-(2 * m : ℝ))) (εR := 2 * Real.exp (-(2 * m : ℝ)))
+    (by positivity) (by positivity)
+    (fun X hX => side_bound hm0 ht hD hxy hkey X hX)
+    (fun Y hY => side_bound hm0 ht hD hxy' hkey Y hY) ?_
+  -- `2^m * 4 e^{-2m} < 1`
+  have he : (2 : ℝ) ≤ Real.exp 1 := by linarith [Real.add_one_le_exp (1 : ℝ)]
+  have h1 : (2 : ℝ) ^ m * Real.exp (-(2 * m : ℝ)) ≤ (1 / 2) ^ m := by
+    have : Real.exp (-(2 * m : ℝ)) = (Real.exp (-2)) ^ m := by
+      rw [← Real.exp_nat_mul]; ring_nf
+    rw [this, ← mul_pow]
+    apply pow_le_pow_left₀ (by positivity)
+    have : Real.exp (-2) = (Real.exp 1 ^ 2)⁻¹ := by
+      rw [← Real.exp_nat_mul, ← Real.exp_neg]; norm_num
+    rw [this]
+    have h4 : (4 : ℝ) ≤ Real.exp 1 ^ 2 := by nlinarith
+    rw [← div_eq_mul_inv, div_le_iff₀ (by positivity)]
+    linarith
+  have h2 : ((1 : ℝ) / 2) ^ m ≤ (1 / 2) ^ 3 := pow_le_pow_of_le_one (by norm_num) (by norm_num) hm
+  nlinarith
+
+/-- The parameters at scale `k`: `m = k^30` blocks, gap `k^25`, lists of length `5 k^20`,
+threshold `t = k^15`. -/
+lemma key_k {k : ℕ} (hk : 2 ≤ k) :
+    ((2 : ℝ) ^ (k ^ 15 + 1) * ((k ^ 30 : ℕ) : ℝ) *
+      Real.exp (-(((k ^ 25 : ℕ) : ℝ) * ((5 * k ^ 20 : ℕ) : ℝ) / ((k ^ 30 : ℕ) : ℝ)))) ^ (k ^ 15) ≤
+      Real.exp (-(2 * ((k ^ 30 : ℕ) : ℝ))) := by
+  have hkR : (2 : ℝ) ≤ k := by exact_mod_cast hk
+  have hk0 : (0 : ℝ) < k := by linarith
+  set t : ℕ := k ^ 15 with ht
+  have hDl : ((k ^ 25 : ℕ) : ℝ) * ((5 * k ^ 20 : ℕ) : ℝ) / ((k ^ 30 : ℕ) : ℝ) = 5 * t := by
+    rw [ht]; push_cast
+    field_simp
+  rw [hDl]
+  -- `2^(t+1) ≤ e^(t+1)` and `k^30 ≤ e^(30 k) ≤ e^(2t - 1)`
+  have he : (2 : ℝ) ≤ Real.exp 1 := by linarith [Real.add_one_le_exp (1 : ℝ)]
+  have h2 : (2 : ℝ) ^ (t + 1) ≤ Real.exp (t + 1) := by
+    calc (2 : ℝ) ^ (t + 1) ≤ Real.exp 1 ^ (t + 1) := pow_le_pow_left₀ (by norm_num) he _
+      _ = Real.exp (t + 1) := by rw [← Real.exp_nat_mul]; push_cast; ring_nf
+  have hkexp : (k : ℝ) ≤ Real.exp k := by linarith [Real.add_one_le_exp (k : ℝ)]
+  have hnat : 30 * k + 1 ≤ 2 * t := by
+    have : 2 ^ 14 ≤ k ^ 14 := Nat.pow_le_pow_left hk 14
+    have : t = k * k ^ 14 := by rw [ht]; ring
+    nlinarith
+  have hnatR : (30 * k : ℝ) + 1 ≤ 2 * t := by exact_mod_cast hnat
+  have h3 : ((k ^ 30 : ℕ) : ℝ) ≤ Real.exp (2 * t - 1) := by
+    calc ((k ^ 30 : ℕ) : ℝ) = (k : ℝ) ^ 30 := by push_cast; ring
+      _ ≤ Real.exp k ^ 30 := pow_le_pow_left₀ hk0.le hkexp 30
+      _ = Real.exp (30 * k) := by rw [← Real.exp_nat_mul]; push_cast; ring_nf
+      _ ≤ Real.exp (2 * t - 1) := Real.exp_le_exp.mpr (by linarith)
+  have hbase : (2 : ℝ) ^ (t + 1) * ((k ^ 30 : ℕ) : ℝ) * Real.exp (-(5 * t)) ≤
+      Real.exp (-(2 * t)) := by
+    calc (2 : ℝ) ^ (t + 1) * ((k ^ 30 : ℕ) : ℝ) * Real.exp (-(5 * t))
+        ≤ Real.exp (t + 1) * Real.exp (2 * t - 1) * Real.exp (-(5 * t)) := by gcongr
+      _ = Real.exp (-(2 * t)) := by rw [← Real.exp_add, ← Real.exp_add]; ring_nf
+  calc _ ≤ Real.exp (-(2 * t)) ^ t := pow_le_pow_left₀ (by positivity) hbase t
+    _ = Real.exp (-(2 * ((k ^ 30 : ℕ) : ℝ))) := by
+        rw [← Real.exp_nat_mul]; congr 1; rw [ht]; push_cast; ring
+
+/-- **Selection lemma** at scale `k`: sets `T A` of size at most `10 k^25` such that
+`T A ∪ T B` meets `B \ A` whenever `A ⊆ B` and `|B \ A| ≥ 2 k^25`. -/
+theorem selection (k : ℕ) (hk : 2 ≤ k) :
+    ∃ T : Finset (Fin (k ^ 30)) → Finset (Fin (k ^ 30)),
+      (∀ A, #(T A) ≤ 10 * k ^ 25) ∧
+      ∀ A B, A ⊆ B → 2 * k ^ 25 ≤ #(B \ A) → ((B \ A) ∩ (T A ∪ T B)).Nonempty := by
+  classical
+  set m := k ^ 30 with hm
+  set D := k ^ 25 with hD
+  set l := 5 * k ^ 20 with hl
+  have hk5 : 1 ≤ k ^ 5 := Nat.one_le_pow _ _ (by omega)
+  have hmD : m = k ^ 5 * D := by rw [hm, hD]; ring
+  have hD1 : 1 ≤ D := Nat.one_le_pow _ _ (by omega)
+  have hm3 : 3 ≤ m := by
+    have : 2 ^ 30 ≤ k ^ 30 := Nat.pow_le_pow_left hk 30
+    omega
+  have hrule : ∀ p : Fin (k ^ 5), ∃ L R : Finset (Fin m) → Finset (Fin m),
+      (∀ X, #(L X) ≤ l) ∧ (∀ Y, #(R Y) ≤ l) ∧
+      (∀ X, #X ≤ p.1 * D → Disjoint (L X) X) ∧
+      (∀ Y, #Y ≤ m - (p.1 + 1) * D → Disjoint (R Y) Y) ∧
+      (∀ X Y, #X ≤ p.1 * D → #Y ≤ m - (p.1 + 1) * D → ¬ (L X ⊆ Y ∧ R Y ⊆ X)) := by
+    intro p
+    have hp : (p.1 + 1) * D ≤ m := by
+      rw [hmD]; exact Nat.mul_le_mul_right _ p.2
+    exact exists_rule (l := l) (t := k ^ 15) hm3 (Nat.one_le_pow _ _ (by omega)) hD1
+      (by rw [Nat.add_mul] at hp ⊢; omega) (key_k hk)
+  choose L R hLc hRc hLd hRd hLR using hrule
+  refine ⟨fun A => univ.biUnion fun p => L p A ∪ R p Aᶜ, ?_, ?_⟩
+  · intro A
+    calc #(univ.biUnion fun p => L p A ∪ R p Aᶜ) ≤ ∑ p : Fin (k ^ 5), #(L p A ∪ R p Aᶜ) :=
+          card_biUnion_le
+      _ ≤ ∑ _p : Fin (k ^ 5), 2 * l := by
+          apply sum_le_sum; intro p _
+          calc #(L p A ∪ R p Aᶜ) ≤ #(L p A) + #(R p Aᶜ) := card_union_le _ _
+            _ ≤ 2 * l := by have := hLc p A; have := hRc p Aᶜ; omega
+      _ = 10 * k ^ 25 := by simp [hl]; ring
+  · intro A B hAB hgap
+    have hsd : #(B \ A) = #B - #A := card_sdiff_of_subset hAB
+    have hB : #B ≤ m := by
+      calc #B ≤ #(univ : Finset (Fin m)) := card_le_univ B
+        _ = m := by simp
+    have hAB' : #A + 2 * D ≤ #B := by omega
+    set p := (#A + D - 1) / D with hp
+    have hdm := Nat.div_add_mod (#A + D - 1) D
+    have hmod := Nat.mod_lt (#A + D - 1) (show 0 < D by omega)
+    have h1 : p * D + (#A + D - 1) % D = #A + D - 1 := by rw [mul_comm]; exact hdm
+    have hpA : #A ≤ p * D := by omega
+    have hpA' : p * D ≤ #A + D - 1 := by omega
+    have hpk : p < k ^ 5 := by
+      by_contra hcon
+      push Not at hcon
+      have : k ^ 5 * D ≤ p * D := Nat.mul_le_mul_right _ hcon
+      omega
+    have hBc : #Bᶜ ≤ m - (p + 1) * D := by
+      rw [card_compl, Fintype.card_fin]
+      rw [Nat.add_mul]
+      omega
+    have := hLR ⟨p, hpk⟩ A Bᶜ hpA hBc
+    by_contra hne
+    rw [Finset.not_nonempty_iff_eq_empty] at hne
+    apply this
+    constructor
+    · intro z hz
+      rw [mem_compl]
+      intro hzB
+      have hzA : z ∉ A := Finset.disjoint_left.mp (hLd ⟨p, hpk⟩ A hpA) hz
+      have : z ∈ (B \ A) ∩ ((univ.biUnion fun p => L p A ∪ R p Aᶜ) ∪
+          (univ.biUnion fun p => L p B ∪ R p Bᶜ)) := by
+        simp only [mem_inter, mem_sdiff, mem_union, mem_biUnion, mem_univ, true_and]
+        exact ⟨⟨hzB, hzA⟩, Or.inl ⟨⟨p, hpk⟩, Or.inl hz⟩⟩
+      rw [hne] at this
+      simp at this
+    · intro z hz
+      by_contra hzA
+      have hzB : z ∈ B := by
+        have := Finset.disjoint_left.mp (hRd ⟨p, hpk⟩ Bᶜ hBc) hz
+        simpa using this
+      have : z ∈ (B \ A) ∩ ((univ.biUnion fun p => L p A ∪ R p Aᶜ) ∪
+          (univ.biUnion fun p => L p B ∪ R p Bᶜ)) := by
+        simp only [mem_inter, mem_sdiff, mem_union, mem_biUnion, mem_univ, true_and]
+        exact ⟨⟨hzB, hzA⟩, Or.inr ⟨⟨p, hpk⟩, Or.inr hz⟩⟩
+      rw [hne] at this
+      simp at this
+
+end Final
 
 end RuzsaUniform.Coloring
