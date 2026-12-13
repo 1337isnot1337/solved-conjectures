@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Allow high-defect vertices in the exact half-cap BEC class
+
+[High-defect clique control](results/bec-matched-triangle-factors/HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Both inputs still have a linear neighborhood-defect bound. Direct written self-audit only; no unrestricted resolution.
+
 ## 13 December 2026 — Exact BEC below half-cap neighborhood defect
 
 [Half-cap recognition](results/bec-matched-triangle-factors/HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](results/bec-matched-triangle-factors/HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Direct written self-audit only. Unrestricted BEC remains open.

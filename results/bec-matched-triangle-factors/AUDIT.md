@@ -114,3 +114,5 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Asymmetric grids and half-cap recognition
 
 [Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Checked pivot block defect accounting, minimum internal degree of satellites, the half-weight charge for missing typical–atypical pairs, and every pinned special-cell cut. The hybrid proof uses a cap-sized source, bounded-error target, and comparable caps; checked its matching supply, one-sided swap margin, and deletion totals. No independent review, Lean or priority claim.
+
+[High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Checked the complement independent-set bound, the order of constant choices, the good witness for every atypical endpoint, and the allowance for charges at bad witnesses. No independent review, Lean or priority claim.
