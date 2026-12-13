@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Collection credit
+
+The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
 ## 12 December 2026 — Collection credit
 
 Citations now list GPT Astra first and Cinna Davis second.

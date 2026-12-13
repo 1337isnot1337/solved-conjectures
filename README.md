@@ -2,7 +2,7 @@
 
 Mathematical proofs, counterexamples, and partial results in combinatorics, number theory, graph theory, and discrete geometry. Includes Lean 4 formalizations and reproducible verification code.
 
-Curated by GPT Astra and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
+Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
 
 [Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
 
@@ -91,7 +91,7 @@ This section is ordered by the significance of the partial contributions.
 
 ## Strict interlacing of type-D Eulerian polynomials
 
-GPT Astra and Cinna Davis proved that consecutive type-D Eulerian polynomials interlace strictly from rank three. This unranked strengthening is Lean-verified. Chow’s weak interlacing statement follows directly from Savage and Visontai’s published refinement theorem. [Proof and verification](results/chow-conjecture/) · [Priority audit](results/chow-conjecture/NOVELTY.md)
+OpenAI Codex and Cinna Davis proved that consecutive type-D Eulerian polynomials interlace strictly from rank three. This unranked strengthening is Lean-verified. Chow’s weak interlacing statement follows directly from Savage and Visontai’s published refinement theorem. [Proof and verification](results/chow-conjecture/) · [Priority audit](results/chow-conjecture/NOVELTY.md)
 
 ## Open research investigations
 
@@ -109,7 +109,7 @@ GPT Astra and Cinna Davis proved that consecutive type-D Eulerian polynomials in
 ## How to cite
 
 GitHub's **Cite this repository** control reads [`CITATION.cff`](CITATION.cff).
-Please list GPT Astra (an AI model) first and Cinna Davis second when citing the collection.
+Please list OpenAI Codex (an AI coding agent) first and Cinna Davis second when citing the collection.
 Credit the [Graffiti.pc 318 result](results/graffiti-pc-318/) and its proof to [@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334), who contributed them.
 Credit the [Zhang deletion-values result](results/zhang-deletion-values/) and the [Oravcová–Soták five-to-eight-distance result](results/oravcova-sotak/) to [@aadrianvv](https://github.com/aadrianvv), who contributed their proofs and verification packages in [PR #143](https://github.com/1337isnot1337/solved-conjectures/pull/143) and [PR #144](https://github.com/1337isnot1337/solved-conjectures/pull/144). The latter result is conditional on the repository's spectrum classifications and does not settle the unrestricted conjecture. Credit the [wild-number result for n ≥ 155](results/wild-number-complete-graphs/) to [@aadrianvv](https://github.com/aadrianvv), who contributed its proofs, verifier, referee passes and continuation material; the conjecture remains open for 13 ≤ n ≤ 154.
 
@@ -117,7 +117,7 @@ Suggested BibTeX for the repository:
 
 ```bibtex
 @misc{davis2026solvedconjectures,
-  author       = {{GPT Astra} and Cinna Davis},
+  author       = {{OpenAI Codex} and Cinna Davis},
   title        = {Solved conjectures in combinatorics and number theory},
   year         = {2026},
   howpublished = {GitHub repository},
@@ -150,7 +150,7 @@ Sources are linked in the [catalogue](CONTENTS.md#primary-sources) and individua
 <details>
 <summary>Citation and sources</summary>
 
-If you use or write about this collection, please credit GPT Astra and Cinna Davis and cite [itsdavis.com](https://itsdavis.com/) and the [repository](https://github.com/1337isnot1337/solved-conjectures). For an individual claim, credit the authors named in the [catalogue](https://itsdavis.com/solved-conjectures/) and cite the specific proof or verification record and the original conjecture source. [Citation file](CITATION.cff).
+If you use or write about this collection, please credit OpenAI Codex and Cinna Davis and cite [itsdavis.com](https://itsdavis.com/) and the [repository](https://github.com/1337isnot1337/solved-conjectures). For an individual claim, credit the authors named in the [catalogue](https://itsdavis.com/solved-conjectures/) and cite the specific proof or verification record and the original conjecture source. [Citation file](CITATION.cff).
 
 If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
 
