@@ -1431,6 +1431,8 @@ jobs:
           python results/erdos-gyarfas-abelian-covers/sharpness.py
       - name: Check the cover-graph word representation bound
         run: python results/kitaev-word-representation/check_covers.py
+      - name: Replay exact cycles in stretched rail corridors
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
