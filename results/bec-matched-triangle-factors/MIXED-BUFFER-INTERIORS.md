@@ -5,12 +5,14 @@
 Retain the smooth-core and uniform-reserve hypotheses of the [unequal-capacity theorem](https://github.com/1337isnot1337/solved-conjectures/blob/74cce46703d4c98ba28a2bae0a61f2453f5991f7/research/bec-unequal-buffer-capacities.md). In particular, the order is $Ls$ with $s+2\le L\le4s$, the red degree cap is $s$, the reserve has order $N=Lh$, and every red vertex has at most $T$ neighbors in the reserve. The inherited core construction simultaneously bounds the forbidden placements of each remaining red vertex in each blue block $W_i$ by $C_i=2s\alpha_i+6a_i\log s$, where $a_i$ is the maximum number of neighbors in that block of a core slot and $\alpha_i$ is the maximum core-cluster mean of the same count.
 
 Split the blue buffer into blocks $W_i$ of orders $q_i$ and divide the indices into groups. Each group is either a group of blocks to receive independent red parts, or a singleton group that may receive a red part with edges. Write $G_\ell$ for the total order of group $\ell$. For each group choose a nonnegative integer $t_\ell$ and a positive real $\lambda_\ell$ such that
+
 ~~~math
 \lambda_\ell t_\ell-(e^{\lambda_\ell}-1)T G_\ell/N\ge 6\log s.
 ~~~
 For an independent group require either $G_\ell>2t_\ell\max_{i\in\ell}q_i$, or that its prescribed block sizes differ by at most one and it has at least $t_\ell+1$ blocks. Put $\tau_i=t_\ell$ for the block belonging to group $\ell$. For a singleton allowed to have red edges, let $D_i$ be the maximum degree inside the blue block and set $I_i=\tau_iD_i/(q_i-1)$ when $q_i\ge2$. Set $I_i=0$ for independent parts and singleton vertices.
 
 As before, let $e_{ij}$ count the blue edges between distinct blocks, $d_j(x)$ count the blue neighbors of $x$ in block $j$, and $b(x)$ count its blue neighbors in the core. The graphs pack if both quantities below are at most $1/16$ for each $i$ and each $x\in W_i$:
+
 ~~~math
 \frac{C_i}{q_i}+\sum_{j\ne i}\frac{\tau_j e_{ij}}{q_iq_j}+I_i
 ~~~

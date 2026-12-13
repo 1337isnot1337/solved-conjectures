@@ -8,10 +8,12 @@ Fix positive constants $k\ge1$ and $\eta$ with $(e-1)\eta\le1/256$, and put $p=\
 - The unbooked buffer $W$ has order $Q$. Write $a$ for the maximum degree from a slot of $U\cup E$ into $W$, $b$ for the maximum degree from a slot of $W$ into $U\cup E$, and $D$ for the maximum degree of the induced blue graph on $W$.
 
 Define the effective reserve width $\mu=sQ/(Lw+Q)$ and $`T=\min\{s,\lceil\mu+10\sqrt{\mu\log s}\rceil\}`$. For sufficiently large $s$, it suffices that
+
 ~~~math
 \mu\ge100\sqrt{sp\log s}
 ~~~
 and
+
 ~~~math
 \max(sa,Tb)/Q+TD/(Q-1)\le1/16.
 ~~~
@@ -29,6 +31,7 @@ The unbooked red graph has order $Lw+Q$ and maximum degree at most $s$. Partitio
 For each red vertex, **including the previously booked vertices**, its number of neighbors in $Z$ is a hypergeometric variable with mean at most $\mu$: only its neighbors among the unbooked population enter the sample, and their number is at most $s$. The upper-tail estimate in the [uniform-red-reserve proof](https://github.com/1337isnot1337/solved-conjectures/blob/718fd0fada0f42aeee43e19b6404a37a74e71c23/research/bec-uniform-red-buffer-reserve.md) bounds failure of the cap $T$ by $s^{-25}$ for large $s$, or trivially zero if $T=s$.
 
 The mean neighbor count into group $i$ is at most
+
 ~~~math
 \frac{swq_i}{Lw+Q}=(1-\mu/s)q_i.
 ~~~
