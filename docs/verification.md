@@ -501,6 +501,17 @@ For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three
 
 Run `python3 results/erdos-676-square-density/check.py` for the finite checks of the pair counts, compatible residues, progression bound and truncation losses. The [proof](../results/erdos-676-square-density/proof.md) is analytic and uses no computation. The [audit](../results/erdos-676-square-density/audit.md) records the endpoints and the limits of these checks.
 
+## Erdős’s jump problem for triples
+
+Read the [uniform separation proof](../results/erdos-1075-triples/PROOF.md) and [audit](../results/erdos-1075-triples/REVIEW.md). The checks cover the link restrictions, pair and triple completions, rational certificates in the two-row case and the masks used in the limit argument. The general question at $`2/9`$ remains open.
+
+```sh
+python3 -I -B results/erdos-1075-triples/three_check.py
+python3 -I -B results/erdos-1075-triples/check.py
+python3 -I -B results/erdos-1075-triples/two.py
+python3 -I -B results/erdos-1075-triples/diffuse.py
+```
+
 ## Erdős’s jump conjecture for 4-graphs
 
 Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source comparison and self-audit](../results/erdos-1075-uniformity-four/REVIEW.md). Run `python3 results/erdos-1075-uniformity-four/four_check.py` for the rational margins and finite edge tests, and `python3 results/erdos-1075-uniformity-four/bernstein.py` for a second proof of the last scalar inequality by nonnegative coefficients. Both use only the standard library. Neither checks the entire argument.
@@ -991,6 +1002,10 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 ## Turán density on one more vertex than the uniformity
 
 Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
+
+## Erdős’s problem on perfect difference sets
+
+Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
 
 ## Erdős’s minimum overlap problem
 

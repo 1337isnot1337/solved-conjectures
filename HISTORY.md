@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Collection credit
+
+The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
 The [Lean proof](lean/Conjectures/RuzsaUniform.lean) establishes both published theorems and the original Fourier formulation. The [coloring](results/ruzsa-uniform-progressions/coloring.md) and [density](results/ruzsa-uniform-progressions/density.md) arguments now follow the verified construction. The [audit](results/ruzsa-uniform-progressions/audit.md) records the precise scope and the kernel replay.
@@ -255,6 +259,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11–12 December 2026 — Exceptional integers in the Erdős–Szekeres binomial gcd problem
 
 [The exceptional-set bound](results/erdos-700-binomial-gcd/) saves a power over counting smooth numbers and supplies many small indices for the remaining inputs. The extensions give an arbitrary fixed cumulative loss in the digit test and attain any prescribed logarithmic power after boundedly many prime deletions. These unranked partial results leave the pointwise bound in #700(iii) open. The written proof has a self-audit and finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Uniform endpoints in a perfect difference set
+
+For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set represents every positive difference $`n`$ uniquely by height $`O(n^{2.9999})`$. This saves a fixed power over the earlier cubic bound with a logarithmic saving. The [counting estimate](results/erdos-1194-perfect-differences/density.md) answers the subsidiary R1 existence question. The optimal exponent remains open. [Proof and audit](results/erdos-1194-perfect-differences/audit.md)
 
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
