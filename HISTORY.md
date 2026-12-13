@@ -136,6 +136,10 @@ Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-fou
 
 The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives strict growth in Bulinski’s rectangular Plünnecke problem and determines the sharp comparison with tableau density. A [row and strip argument](results/bulinski-rectangular-density/ROWS.md) proves the geometric mean under extra hypotheses on the summands, including the basis case on two rows. The general conjecture remains open. [Sources and checks](results/bulinski-rectangular-density/REVIEW.md)
 
+## 12 December 2026 — Clusters in the Erdős–Hammer problem
+
+The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coefficient $`1/2`$ for hierarchies with $`N^{o(1)}`$ children per node under a secant condition. Children may be unbalanced and may interleave in horizontal order. The proof also limits the number of groups with few exceptions to the secant condition in any sequence attaining a general lower coefficient below one half. [Source comparison and checks](results/erdos-hammer-838/CLUSTERS-REVIEW.md)
+
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
@@ -339,6 +343,10 @@ A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives
 ## 11 December 2026 — Power savings for linear hashing
 
 [Two partial bounds](results/modular-linear-hashing/) improve the cube-root exponent for real linear hashing and for modular hashing in two ranges of primes. The proofs count coincidences between translated intervals to get a fifth-root bound and track the cancellation of fractions along walks. The unrestricted prime question remains open. Written proofs and finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Counting cups and caps for the Erdős–Hammer problem
+
+The [lower bound](results/erdos-hammer-838/LOWER.md) uses two resolutions for binary paths to improve the general lower coefficient from $`1/4`$ to more than $`0.25054`$. The argument shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
 
 ## 11 December 2026 — Erdős’s subset-sum cardinality problem
 
