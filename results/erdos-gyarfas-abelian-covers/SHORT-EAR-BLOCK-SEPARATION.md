@@ -1,0 +1,34 @@
+# First-layer separation of short-ear blocks
+
+Erdős–Gyárfás research follow-up to [near-saturated arm intervals](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md). In a finite simple cubic bipartite graph with no 4-, 8- or 16-cycle, fix a minimum conformal odd K₃,₃ subdivision H and a perfect matching M outside H. On a fixed arm of odd length w=2k+3≥5, write m for the number of alternating three-edge same-arm ears and d=k−m for the defect. Each ear spans three. By the near-saturation comparison its matching block is distinct from every other such block on the arm, and consecutive start gaps are two or at least four.
+
+**Claim.** An exterior nonmatching edge between two such blocks on one arm requires starts i and i+8. It also requires the start at i+4 to be missing or both starts at i+2 and i+6 to be missing. In particular the induced matching-block digraph on a saturated arm has no edges. More generally it has at most 2d inter-block edges.
+
+## Exact four closures
+
+Let a_x be the left-colored and b_x the right-colored port of the short ear at start x. Call the exterior block's left and right vertices L_x,R_x. The ear is a_x–R_x–L_x–b_x. A nonmatching edge L_xR_y yields four actual exterior paths:
+- a_x to b_y, length five, through both matching edges;
+- b_x to a_y, length three, through neither matching edge;
+- a_x to a_y and b_x to b_y, length four, each through one matching edge.
+
+All endpoints are distinct and each path is simple. Their old-arm separations added to the listed lengths must avoid 4, 8 and 16. Further, the length-five path uses two whole matched pairs and so its old-arm separation is at most five, by the minimum-core segment replacement.
+
+Write i<j and δ=j−i. If the starts have opposite parity, both opposite-color separations are δ whichever way the edge is directed. Thus δ≤5; δ cannot be 1 or 3, and δ=5 closes an 8-cycle with the three-edge path. If they have the same parity, exchange color names if needed so that i and j are right-colored positions. The direction from block j to i has length-five path separation δ+3, so would require δ=2, then its three-edge path has separation one and closes a 4-cycle. In the other direction the separations are |δ−3|, δ+3, δ, δ. Thus δ is even and at most eight. The cases 2,4,6 yield an 8-cycle by, respectively, the three-edge, one of the four-edge, and the five-edge paths. Only δ=8 remains.
+
+The four-edge path from b_i to b_j can be closed by a 12-edge interior path if the ears starting at i+4 and i+6 exist: follow the arm from i to i+4, take its ear to i+7, step back to i+6, take its ear to i+9, and step back to i+8. The four-edge path from a_i to a_j can likewise be closed by a 12-edge path if starts i+2 and i+4 exist: start at i+3, step back to i+2, take its ear to i+5, step back to i+4, take its ear to i+7, and follow the arm to i+11. In both cases the chosen ears have distinct blocks, avoid the two blocks of the four-edge path, and visit no repeated arm position. Both closures would be simple 16-cycles. This proves the two missing-start tests.
+
+## Charging to actual gaps
+
+A gap-eight pair cannot contain an opposite-parity start because it would need distance at least five from both endpoints. If its midpoint is absent, the gap between consecutive actual starts containing that midpoint has length 4, 6 or 8. A gap of length four accommodates at most one eligible midpoint, a gap of length six at most two, and a gap of length eight at most one: in the last case the only two feasible endpoints are the endpoints of the gap. Midpoints determine the pair, and the four-closure test allowed only one direction. If the midpoint is present, its two neighbors at distance two must be absent, giving exactly two consecutive gaps of length four. Charge such an edge to the first of these two gaps; it receives at most one such charge. Counting g₄,g₆,g₈ gaps of the three lengths gives at most 2g₄+2g₆+g₈ edges. The sum of all excess gaps over two is at most (2k−2)−2(m−1)=2d when m>0, so 2g₄+2g₆+g₈≤2d. The empty and single-ear cases are immediate.
+
+## Blocks on different arms
+
+If two retained short-ear blocks have different nonincident owning arms, a nonmatching edge between them would give a length-five alternating path between those arms, and the earlier minimum-core surgery forces its cross corner to have length at most five. Thus on a uniform arm-length core w≥7, all edges between distinct owning arms are incident-arm cases. At a common left branch the right endpoint of the receiving ear is within distance five of that branch; at a common right branch it is the left endpoint of the sending ear that is within five. This gives an injection of the inter-arm edges into the (at most 54) odd-position ports within five of the appropriate branch on the nine arms, because a retained block has only one remaining nonmatching edge at either endpoint after its own attachments are counted.
+
+Consequently, in a uniform core of odd length at least seven choose one owner ear per block from the set of all same-arm short-ear blocks, and let S be the number of retained blocks. Let D be the sum of the nine arm defects. At most 2D+54 exterior nonmatching edges join two retained blocks. The bound applies to omitted arcs between selected ears because the same-arm bound counted *all* ears on each owning arm before pruning. A further core attachment beyond the two selected ports of a block gives a short alternating ear by splicing to the opposite selected port. It cannot be on the same or a nonincident arm, by the prior comparisons. For incident arms charge to the opposite-colored port within three of the common branch. Each charged port is used at most once: additional ports attach to a unique block, while a selected port can be paired with at most one extra port through the other endpoint of its matching edge. The two classes of ports are disjoint. This gives at most 36 extra core attachments. At least max(0,2S−4D−144) residual nonmatching edges therefore join the retained blocks to exterior vertices outside their union. Each new matching block contains at most four endpoints of those edges. This is a first-layer expansion estimate only: it does not bound the order of the graph from above or force a dyadic cycle in the new layer.
+
+The construction uses the short-ear comparisons and actual length bookkeeping, not an inferred equality between a contracted walk and a simple graph cycle. The general conjecture remains unresolved; no independent review, Lean formalization or priority claim.
+
+## Replay
+
+Run `python3 verify_short_ear_block_separation.py`. It tabulates the two equivalent orientations of the only surviving one-edge local closure pattern, verifies both physical 16-cycle walks, and checks the gap charging over 75,626 finite start sets. The unbounded bound is the written proof, not the replay.
