@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing with irregular interfaces and growing partitions
+
+The [finite-block theorem](results/bec-matched-triangle-factors/FINITE-BIREGULAR-INTERFACES.md) extends the regular interface argument to unequal parts. [Irregular interfaces](results/bec-matched-triangle-factors/IRREGULAR-INTERFACES.md) allow one-sided degree variation and one-sided large-cut discrepancy, and remove local clustering at a smaller cut scale. The [growing-block proof](results/bec-matched-triangle-factors/GROWING-IRREGULAR-BLOCKS.md) prevents fixing errors from accumulating across interfaces. Exact-threshold examples have nearly square-root many blocks up to a logarithmic factor. Restricted theorems only; no independent review or Lean certification.
+
 ## 13 December 2026 — Exact BEC packing with fixed-relative-degree interfaces
 
 [Written theorem](results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md): legal-board uniform-marginal fixing and complementary degree counts give a packing across fixed-fraction interfaces. Unrestricted BEC remains open; no independent review or Lean.
@@ -132,7 +136,7 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: four-vertex blue list components are tractable, while six suffice for hardness. Unrestricted BEC remains open.
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
 
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
