@@ -1030,6 +1030,10 @@ Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` to check the
 
 Run `python3 -I -O -B results/erdos-263-dyadic/verify.py` for the rational tail product and completed-square identities on 630 seeds. These checks use Python's standard library. The [written proofs](../results/erdos-263-dyadic/) do not depend on this calculation. See the [scope and proof checks](../results/erdos-263-dyadic/review.md).
 
+## Erdős and Graham’s factorial excess
+
+Use Python 3.12 or later with `python-flint==0.9.0`. Run `python3 -I -B results/erdos-400-factorial-excess/two-factors/verify.py` to certify the binary operator bound and both Fourier entropy bounds. Run `python3 -I -B results/erdos-400-factorial-excess/check.py` for exact small checks of the general lower bounds. Both commands need assertions enabled. [Two-factor proof](../results/erdos-400-factorial-excess/two-factors/README.md) · [Review and scope](../results/erdos-400-factorial-excess/REVIEW.md)
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)

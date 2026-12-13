@@ -256,6 +256,10 @@ The [dyadic irrationality criteria](results/erdos-263-dyadic/) settle the smooth
 
 The [parity construction](results/frankl-furedi-zero-two/) gives density at least of order $`r^{-2}`$ when every $`r+1`$ points must span zero or two edges. This improves the lower bound by a factor of order $`r`$ and extends to every fixed even cap. The exact maximum remains open. The written proof has finite checks and no independent review or Lean verification.
 
+## 11 December 2026 — The factorial excess for two factors
+
+[The two-factor case of Erdős and Graham’s question](results/erdos-400-factorial-excess/) has typical and mean coefficient $1/\log 2$. The computer-assisted argument combines a binary construction with entropy bounds for Fourier coefficients in bases 3 and 5. There are also lower bounds for every fixed number of factors. The asymptotics for general $k$ remain open.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
