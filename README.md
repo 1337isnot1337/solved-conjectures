@@ -12,7 +12,7 @@ Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External cont
 | :--- | :---: | :--- | :---: |
 | **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **158.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | ⬜ |
 | **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ⬜ | **158.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ |
-| **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ⬜ | **158.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ |
+| **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **158.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ |
 | **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ⬜ | **158.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ |
 | **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **158.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ⬜ |
 | **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ⬜ | **158.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ⬜ |
