@@ -1,5 +1,25 @@
 # History
 
+## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
+
+[Written strengthening](results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md): global two-hit expansion forces the small near-cap deficit needed in the column argument. The packing theorem no longer assumes local clustering or pair/triple codegree bounds. Unrestricted BEC remains open; no independent review or Lean.
+
+## 13 December 2026 — Exact BEC packing at balanced degrees under two-hit expansion
+
+[Written theorem](results/bec-matched-triangle-factors/BALANCED-TWO-HIT-PACKING.md): host expansion on small fixed-neighbor sets and localized column concentration yield a full exact-product packing theorem with balanced growing-degree examples. The host conditions are essential to the statement; the unrestricted conjecture remains open. No independent review or Lean.
+
+## 13 December 2026 — Exact BEC packing without triple-neighborhood hypotheses
+
+[Written theorem](results/bec-matched-triangle-factors/LOWER-PAIR-CUT-PACKING.md): bounded tentative multiplicities convert lower pair counts into a reserve without triple-neighborhood control. The smaller degree cap may grow below the square root under the stated host conditions. Unrestricted BEC remains open; no independent review or Lean.
+
+## 13 December 2026 — Pair-only robust cuts for exact BEC packing
+
+[Written theorem](results/bec-matched-triangle-factors/PAIR-ONLY-ROBUST-CUT-PACKING.md): the quadratic reserve eliminates the cutwise triple condition and extends the smaller cap below the cube root of the order under the stated hypotheses. No independent review or Lean; unrestricted BEC remains open.
+
+## 13 December 2026 — Exact BEC packing under robust common-neighborhood cuts
+
+[Written packing theorem](results/bec-matched-triangle-factors/ROBUST-COMMON-NEIGHBORHOOD-PACKING.md): a clean fixing round and robust common-neighborhood bounds verify both hypotheses of Kim–Liu's rotation step at the exact degree product. This treats a restricted deterministic target class, not unrestricted BEC. No independent review or Lean.
+
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
