@@ -71,3 +71,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Forced nonedge carriers
 
 [Fixed routing can fail](FIXED-DOUBLE-GRID-OBSTRUCTION.md) even for exterior degree one. [Distinct carriers](DISTINCT-FORCED-CARRIERS.md) and [bounded-load carriers](BOUNDED-LOAD-FORCED-CARRIERS.md) route mandatory source pairs without a surplus matching reserve. [Two-sided pins](TWO-SIDED-FORCED-CARRIERS.md) allow mandatory pairs in both graphs, and [sign-free routing](SIGN-FREE-FORCED-CARRIERS.md) removes the neutral-piece requirement at the stated deviation and load scales.
+
+## Beyond the original carrier bounds
+
+[Linear exterior allowances](LINEAR-EXTERIOR-FORCED-CARRIERS.md) follow from bounded exposure per other part even at growing carrier loads. [Opposite-sign corridors](OPPOSITE-SIGN-CARRIERS.md) apply at linear deviations when the stated positive and negative classes are large enough.
