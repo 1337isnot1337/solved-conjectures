@@ -886,6 +886,10 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) contains the direct SAT reduction and disjoint-transposition argument. Repository checks cover the artifact and links, not mechanical verification of the proofs.
 
+## Xie–Xu for two successive matroid quotients
+
+Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
 ## Rainbow four-cycles in typical Latin squares
 
 From the repository root run the following checks with Python assertions enabled.
@@ -978,11 +982,19 @@ Run the following from the repository root with assertions enabled.
 
 `python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py` enumerates 26,880 ordered samples in 105 endpoint examples and checks 243 upper sieve and Fourier matrix examples. The [proof audit](../results/erdos-854-primorial-gaps/audit.md) covers the analytic steps and the exceptional set. These finite tests cannot certify the asymptotic estimates.
 
+## Lehmer and Lehmer’s problem on consecutive power residues
+
+Run `python3 -I -O -B results/erdos-436-power-residue-triples/check-conditioning.py` to enumerate the finite extension tests and compare multiplicative prime labels with direct powering. The [author's checks](../results/erdos-436-power-residue-triples/dec-review.md) give the counts, analytic argument checks and limitations. The asymptotic theorems are written proofs.
+
 ## Erdős–Purdy equal-volume simplices
 
 Run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the repository root. The [exact checks](../results/erdos-purdy-simplex-volumes/REVIEW.md) cover two conic products and the endpoint inequalities in the induction. The geometric classification and counting arguments are [written proofs](../results/erdos-purdy-simplex-volumes/) with no Lean formalization or independent review.
 
 Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` for the two-edge examples.
+
+## Turán density on one more vertex than the uniformity
+
+Run `python3 -I -B results/turan-growing-facets/verify.py` for the small-field arcs, projection counts, deletion patterns with repeated colors and exact lower estimates at five scales. The [proof](../results/turan-growing-facets/PROOF.md) establishes the asymptotic. The [audit](../results/turan-growing-facets/REVIEW.md) gives the expected counts and source comparison.
 
 ## Erdős’s minimum overlap problem
 
@@ -999,9 +1011,17 @@ python3 -B results/induced-cycles-short-factors/check_short_factors.py
 
 These standard-library checks compare the written partial theorem with exact induced-cycle optima and bridge-side calculations. They use Python 3.10 or later with assertions enabled.
 
+## Erdős’s problem on Sidon subsets of cubes
+
+Run `python3 -I -O -B results/erdos-1206-sidon-cubes/check.py` to compare two exact enumerations for second-smallest root at most 144. The script checks the arithmetic of the three conic pencils on all 225 collisions. The [collision estimate](../results/erdos-1206-sidon-cubes/two-small-roots.md) and [infinite selection argument](../results/erdos-1206-sidon-cubes/infinite.md) rely on the written proofs. [Sources, scope and audit](../results/erdos-1206-sidon-cubes/audit.md)
+
 ## Erdős’s distinct products problem at even orders
 
 Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
+
+## Erdős’s subset-sum cardinality problem
+
+Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
@@ -1064,9 +1084,10 @@ Run these standard-library checks with assertions enabled.
 python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
 python3 -I -B results/komornik-upper-gaps/check-squares.py
 python3 -I -B results/komornik-upper-gaps/check-sparse.py
+python3 -I -B results/komornik-upper-gaps/check-universal.py
 ```
 
-The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The linked written proofs establish the infinite claims.
+The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The linked written proofs establish the infinite claims.
 
 ## Audenaert’s two-row norm-compression conjecture
 
@@ -1443,7 +1464,9 @@ Run `python3 results/langi-wang-convex-tiling/check_sectors.py` with standard Py
 
 Run `python3 docs/research-results/dual-a-universal-cold-spots/verify.py` with standard Python. The verifier compares thirty degrees of the exact theta and product series in ranks one through ten. Direct lattice sums separately check the value, the directional Hessian and a displaced point for nine choices of rank and parameter. [Mathematical proof](research-results/dual-a-universal-cold-spots/PROOF.md) · [Review and reproduction details](research-results/dual-a-universal-cold-spots/REVIEW.md)
 
-## Gaussian cold spots of high-rank type-A root lattices
+## Gaussian cold spots of type-A root lattices
+
+Run `python3 -I -O -B docs/research-results/root-a-high-rank-cold-spots/check_universal.py` to check the scalar inequalities in the all-rank proof using rational arithmetic. The [self-review](research-results/root-a-high-rank-cold-spots/ALL-RANK-REVIEW.md) explains the analytical steps and scope. The scripts below test the earlier results.
 
 Run `python3 docs/research-results/root-a-high-rank-cold-spots/check_central.py` and `python3 docs/research-results/root-a-high-rank-cold-spots/check_displaced.py`. The first script certifies 700 strict central-class comparisons across ranks 4 through 23 and ten more in ranks 4 and 5 at large scales that test both parities. The second compares four noncentral translates and two origin translates with the deep classes in ranks 5 and 9 at four times the natural logarithm of two. Both use explicit bounds on omitted Gaussian tails. The uniform all-translation theorem has a written proof. [Combined theorem](research-results/root-a-high-rank-cold-spots/README.md) · [Small-scale review](research-results/root-a-high-rank-cold-spots/SMALL-SCALE-REVIEW.md) · [Half-line review](research-results/root-a-high-rank-cold-spots/HALF-LINE-REVIEW.md)
 
@@ -1661,6 +1684,23 @@ Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switch
 ## Mauldin’s circle subgroup problem
 
 Run `python3 results/mauldin-circle-origami/check.py` from the repository root. The finite check tests missing labels and local extension counts through six stages with short blocks. The [proof](../results/mauldin-circle-origami/PROOF.md) handles arbitrary scales, countable covers and rational images. See the [self-audit](../results/mauldin-circle-origami/REVIEW.md) for the uses of compactness and prior theorems.
+
+## Degree and girth in Terwilliger’s finiteness conjecture
+
+The [spectral gap argument](../results/terwilliger-graph-finiteness/GAP.md) is analytic. The supplementary check `python3 results/terwilliger-graph-finiteness/check_cycles.py` compares every coefficient in the four [cycle identities](../results/terwilliger-graph-finiteness/CYCLES.md#3-rotating-the-cycles) on ten small graphs. It uses only the Python standard library.
+
+For the [bounds across girths](../results/terwilliger-graph-finiteness/SCALES.md), run `python3 results/terwilliger-graph-finiteness/check_scales.py` with assertions enabled. The [exact comparisons](../results/terwilliger-graph-finiteness/FOUR.md) include 105 pairs at scale three with eight determinant tests, 741 and 292,995 pairs at scale four with two and three choices respectively, and 574 additional tests at odd scales five through seventeen. These are part of the proof in the indicated ranges. The [proof for `(s,2,3,k)` at every degree](../results/terwilliger-graph-finiteness/TWO.md) is analytic.
+
+The [proof](../results/terwilliger-graph-finiteness/PROOF.md) for amply regular graphs with seven common neighbors at distance two uses the [integer comparison](../results/terwilliger-graph-finiteness/CERTIFICATE.md). Compile and run the [checker](../results/terwilliger-graph-finiteness/check.cpp) from the repository root.
+
+```sh
+c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o /tmp/terwilliger-seven
+/tmp/terwilliger-seven
+```
+
+It checks 60,347 initial clique sizes for adjacent-pair counts below 1,000. For every larger count, the same 21,024 scaled inequalities suffice. See the [expected output](../results/terwilliger-graph-finiteness/CERTIFICATE.md#4-reproduction) and [source record and self-audit](../results/terwilliger-graph-finiteness/REVIEW.md).
+
+For the [six-common-neighbor argument](../results/terwilliger-graph-finiteness/SIX.md), run `python3 results/terwilliger-graph-finiteness/check_six.py`. The [Python check](../results/terwilliger-graph-finiteness/check_six.py) verifies the bounds in the [label comparison](../results/terwilliger-graph-finiteness/LABELS.md), including 55 strict endpoint inequalities and one equality. It tests the ordered counting identity on halved cubes in dimensions 6 through 12. The theorem is asymptotic in the degree and leaves a finite range of parameter pairs unspecified. The general finiteness problem remains open.
 
 ## The Steiner triple system sail problem
 
