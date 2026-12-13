@@ -1,0 +1,61 @@
+# Bollobás–Eldridge–Catlin: asymmetric packing with no moderate-population requirement
+
+**Status:** Proved a new exact hybrid packing theorem. One graph is below the half-cap neighborhood-defect line and can have arbitrary degrees; the other is additively near-regular and may have any fixed linear neighborhood defect. No moderate-degree population, mean degree-deficit lower bound, degree gap, part count or input partition is required. The caps are comparable, the theorem holds for $`n\ge AB-1`$, and the local hypotheses remain. Direct written self-audit only; no independent review, Lean, priority claim or unrestricted resolution.
+
+Let $`A,B`$ be comparable growing degree caps plus one and first take $`n=AB-1`$ (the larger orders are handled below). Use [half-cap recognition](bec-half-cap-neighborhood-defect.md) on H, assuming open-neighborhood defect at most $`\rho A`$ with fixed $`0\le\rho<1/2`$. Its regular parts have orders $`m_i\in[\kappa A,A]`$ and there is at most one smaller (special) part. Use [bounded-error recognition](bec-bounded-error-recognition.md) on F, assuming minimum degree at least $`B-1-D`$ and neighborhood defect at most $`CB`$, with fixed $`D,C`$. Its part sizes are $`n_j=B+t_j`$, $`|t_j|\le w`$, and exterior degree is at most a fixed E. The weighted exterior exposures in H can be made arbitrarily small using the pivot parameters, as in the half-cap proof. In the whole proof below only F supplies complement-pair objects. Their maximum carrier load is bounded in terms of $`w`$ and the cap ratio, *independent of the pivot parameters and the source minimum regular part fraction*.
+
+Let the part counts be $`P=B+p`$ and Q. Since H parts are at most A, $`p\ge0`$. Since F sizes are $`B\pm w`$ and the caps are comparable, $`Q-A=O(1)`$. Write $`d_i=A-m_i`$. Then $`\sum_i d_i=Ap+1`$. Put $`U=\sum_j(t_j)_+`$ and $`D_F=\sum_j(t_j)_-`$. Book all U F nonedge pairs from the nominal positive parts using the usual short augmenting-path supply proof. Use one position per grid cell plus one additional position at each selected F double cell, and delete single cells to restore degrees. If F doubles are apportioned among H rows in counts $`f_i`$, the deletion demands in the target columns are always
+
+~~~math
+c_j=p+(t_j)_- .
+~~~
+
+The selected pairs from a target column are all in positive columns, whose deletion demand is p. Distinctness of cells and independence of all F pins in each H row follow from the [fixed-size swap lemma](bec-undersized-grid-capacitated-pairs.md) whenever U is above a fixed threshold: pair conflicts have maximum degree $`w+2E`$ and the load limit $`f_i`$ will always be bounded. If U is below that threshold in the case $`Q\ge A`$, assign at most one pair per row to distinct chosen rows. In the case $`Q<A`$, U grows linearly and the swap threshold is automatic. The H special row receives no double.
+
+## Choose row loads when the target count is at least nominal
+
+Write $`Q=A+z`$, $`z\ge0`$, so $`D_F=U+Bz+1`$. The deletion demand of H row i will be $`d_i+z+f_i`$. Its sum is $`Ap+1+zP+U=pQ+D_F`$. Allocate U objects with a bounded load to regular rows. If p is large (above a fixed threshold chosen below), distribute them as evenly as possible over all regular rows. If p is bounded, use only regular rows with $`d_i\le L`$ for a fixed sufficiently large L: because $`\sum_i d_i=Ap+1=O(A)`$ and $`P\ge B`$, at least half the rows are regular and satisfy this bound. Thus the maximum $`f_i=S`$ can be bounded without reference to $`\kappa`$ or the threshold for p, by choosing L large enough after choosing that threshold. When $`D_F`$ is bounded, large caps force $`z=0`$ and U is bounded as well; use distinct carrier rows. If $`p=0`$, avoid the sole row with $`d_i=1`$. If $`p=1`$ and there is a special row, choose all carrier rows among zero-deficit regular rows if enough such rows exist.
+
+## Choose row loads when the target count is below nominal
+
+Write $`Q=A-q`$, $`q\ge1`$ bounded, so $`D_F=U-Bq+1`$ and $`U\ge Bq-1`$. The minimum F load in row i is $`f_i^0=(q-d_i)_+`$. Let $`b_i=(d_i-q)_+`$. There is a useful bound even with very small parts:
+
+~~~math
+B_0:=\sum_i b_i\le \frac{Q}{A}\sum_i d_i
+ =pQ+Q/A<pQ+1 .
+~~~
+
+The inequality holds termwise on $`0\le d_i\le A`$, so $`B_0\le pQ`$ by integrality. Use $`pQ-B_0`$ additional F pairs as ordinary row tokens and $`D_F`$ additional pairs as deficit tokens. If row i receives $`e_i`$ ordinary and $`g_i`$ deficit tokens, its double quota is $`f_i=f_i^0+e_i+g_i`$ and deletion demand is $`b_i+e_i+g_i`$. The total double quota is U, using $`U=Bq-1+D_F`$. The sum of row deletion demands is $`pQ+D_F`$ and the ordinary-layer row demands $`b_i+e_i`$ sum to $`pQ`$ exactly.
+
+Distribute the tokens with bounded loads over regular rows, using all regular rows when p is large; when p is bounded, use only regular rows with $`d_i\le L`$, increasing L to exceed q. Then every row with an F double in this latter case has bounded d_i. If $`D_F`$ is bounded, give its tokens to distinct such regular rows. The special row has $`f_i^0=0`$, and it receives no tokens. The loads can again be bounded by a constant independent of the H size fraction, since total object supply is at most $`wQ`$ and the eligible row count is a fixed fraction of $`P\ge B`$.
+
+## Audit every deletion cut, with double cells forbidden
+
+For a subset of k rows, the capacity of a column is the smaller of its demand $`c_j`$ and the number of selected rows in which it has no double. Without double exclusions, when $`k\le p`$ the total is $`kQ`$, and when $`k>p`$ the total is
+
+~~~math
+pQ+T_k,\qquad T_k=\sum_j\min(k-p,(t_j)_-)\ge\min(k-p,D_F).
+~~~
+
+Deleting the double cells from availability loses at most the number of F doubles from the selected rows, at most $`Sk`$. If $`k\ge p+w`$, no capacity is lost and the full total $`pQ+D_F`$ is available: a positive column has demand p and at most w exclusions, and a nonpositive column has no exclusions and demand at most $`p+w`$. Only the following ranges need attention.
+
+**If $`1\le k\le p`$:** each regular row needs at most $`Q-\kappa A+S`$, the special row at most Q. When $`k=1`$ and it is special, there are no excluded cells from that row. Otherwise the $`\kappa A`$ saving per regular row dominates both bounded load terms for large A. Thus the $`kQ`$ cut, with exclusions, holds.
+
+**If $`p<k<p+w`$ and p is large:** the threshold for “large” can be chosen in terms of $`\kappa,w`$, independent of the loads. There is at most one special row, and every regular row needs at most $`Q-\kappa A+S`$. Hence relative to $`pQ-Sk`$ the row demand has a margin at least $`(k-1)\kappa A-(k-p)Q-2Sk>0`$ once $`p`$ is above a fixed threshold and A is large. Here $`k-p<w`$ and $`Q=A+O(1)`$.
+
+**If $`p<k<p+w`$ and p is bounded:** k is bounded. If $`D_F`$ is larger than a sufficiently large fixed threshold the cuts are automatic: $`T_k\ge D_F/w`$, and the demand is at most $`pQ+O(1)`$ in the upper-count case by summing the original deficits and adding $`kz+Sk`$, and at most $`pQ+Sk`$ in the lower-count case by the ordinary-layer total. The exclusion loss is bounded. It remains to check bounded $`D_F`$.
+
+- **Lower count, bounded deficit.** Let $`\ell`$ be the number of carrier rows in the subset (rows with any F double). If $`\ell\le k-p`$, no positive-column capacity is lost, since each positive column loses at most $`\ell`$ rows. The demand is at most $`pQ+\min(\ell,D_F)`$: the ordinary total is $`pQ`$, and the deficit tokens are on distinct carrier rows. This fits $`pQ+T_k`$. Otherwise the subset has at most $`p-1`$ noncarrier rows; its demand is at most $`(p-1)Q+O(1)`$ since carriers are light and k is bounded, so the cut holds even after exclusions.
+- **Upper count, bounded deficit.** Here $`z=0`$, $`Q=A`$, $`D_F=U+1`$, and carriers are distinct rows, one object each. If the subset contains at least $`p+1`$ noncarrier rows, then $`\ell+1\le k-p`$, so no column loses capacity and $`T_k\ge\ell+1`$. Demand is at most $`pQ+1+\ell`$. If it has at most $`p-1`$ noncarrier rows, their contribution is at most $`(p-1)Q`$, with $`O(1)`$ light carrier contribution. If it has exactly p noncarrier rows and at least one is regular, a $`\kappa A`$ saving from that row suffices. If $`p=0`$ and there are no noncarrier rows the chosen carriers have zero base deficit, and demand $`\ell`$ fits $`T_k\ge\ell`$. The remaining exception is $`p=1`$ with only the special row among the noncarriers. Here $`k-p=\ell`$ so no column loses capacity. If carriers were put in zero-deficit rows, the base deficit in the subset is at most A. If not, fewer than U regular rows had zero deficit, so regular deficit mass is at least $`P-1-U=\Omega(A)`$. That mass equals $`m_{\rm special}+1`$ by the total $`A+1`$, hence the special row saves $`\Omega(A)`$ from A while the included light carriers' base deficit is bounded. In both instances the demand is at most $`A+\ell`$, and $`T_k\ge\ell`$.
+
+All integral-flow cuts hold. The resulting deletion graph avoids every double, gives the exact row and column sizes, and does not affect independence of pins. The H special labels can now be pinned in distinct opposite columns because the special row has no doubles; the same columns' F-oriented double positions are elsewhere, so no position is pinned twice.
+
+## Pack after the grid is fixed
+
+Use the [weighted carrier calculation](bec-hybrid-pivot-oversize.md). On the H side the only pins are the special labels, at most one per F column; their exposure and the H free-label unary bounds are arbitrarily small from half-cap extraction. On F, each opposite row receives at most $`2S`$ pins and the F exterior degree is E, so the F unary and free exterior weights are $`o(1)`$. Every double contains an F nonedge; the ordinary positions, pair positions, and special pins satisfy the no-doubly-pinned and opposite-part independence conditions. The two-sided pinned local lemma packs the graphs. No loading constant on either side depends on the source exposure parameter, so those parameters can be selected before the caps grow.
+
+## Larger orders
+
+If $`n\ge A(B+w)`$, a simple grid exists immediately from the maximum row and column orders: for $`k<B+w`$ the total column capacity is at least $`kn/(B+w)\ge kA`$, and for $`k\ge B+w`$ it is n. There is no special column on F. Pin the possible H remainder and use the same weighted audit. Otherwise write $`\delta=n-AB`$, so $`-1\le\delta<Aw`$ and $`Q-A`$ remains bounded. The preceding proof changes only through its totals: $`\sum d_i=Ap-\delta`$, and $`D_F=U+Bz-\delta`$ in the upper-count case, or $`U=Bq+\delta+D_F`$ in the lower-count case. In the latter case the bound $`B_0\le pQ`$ is preserved (because $`\delta\ge-1`$). The ordinary plus deficit token totals and all lower-count cuts are unchanged. In the upper-count case with large $`D_F`$, use $`\sum d_i\le Ap+1`$ as before. If $`D_F`$ is bounded and $`z\ge1`$, then $`\delta=Bz+U-D_F=\Omega(A)`$, so for the only critical bounded k the row demand is at most $`pQ-\delta+O(1)`$ and the cut holds. If $`D_F`$ is bounded and $`z=0`$, either U is large enough that $`\delta=U-D_F`$ similarly pays the bounded cut terms, or U is bounded and we again use distinct light carrier rows. The endpoint $`\delta=-1`$ was checked above. For $`\delta\ge0`$, a subset with $`\ell\le k-p`$ carriers loses no positive-column capacity; its demand is at most $`pQ-\delta+\ell`$, which fits because $`\ell-\delta\le\min(k-p,D_F)`$ using $`\ell\le U=D_F+\delta`$. A subset with more carriers has fewer than p noncarriers, so its demand is at most $`(p-1)Q+O(1)`$ as before. All other cuts are unaffected.
+
+**Audit and attribution.** The key case is a column with no nominal deletion room: taking *all* available nominal F pairs creates deletion degrees $`p+(t_j)_-`$, and the row allocations make the remaining cuts possible without asking for a positive source part-count surplus. This is still a structured subcase. See [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8) and Catlin for the conjecture, [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63) for the injection method, and [Kim–Liu](https://arxiv.org/html/2612.10346v1) for the general asymptotic and bounded-cap exact theorems. No priority or unrestricted claim.
