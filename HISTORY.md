@@ -1,5 +1,13 @@
 # History
 
+## 13 December 2026 — Root-edge clique attachments for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
+
+## 13 December 2026 — Typed crossing repairs for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/TYPED-CLIQUE-CROSSINGS.md). A joint flow selects all typed crossing repairs and the extra crossing-colour matching. The exact conclusion preserves the stated palette roles; it does not claim an unconstrained large-degree result.
+
 ## 13 December 2026 — BEC red-palette and phase-completion supplements
 
 Written structural partials in the existing BEC entry: [frugal palettes for linked red pieces](results/bec-matched-triangle-factors/#frugal-red-palettes-across-linked-pieces), [heavy red trees](results/bec-matched-triangle-factors/#heavy-red-tree-palettes), [heavy cycles](results/bec-matched-triangle-factors/HEAVY-CYCLE-GAIN-PALETTES.md), [flexible gains](results/bec-matched-triangle-factors/#flexible-type-transitions-and-compatible-red-edges), [degree-exact and cactus quotients](results/bec-matched-triangle-factors/#degree-exact-and-half-list-quotient-completion), [affine and kernel completion](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion), the [prescribed-palette feasibility barrier](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md), [cactus phase completion](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md), [forest and larger-kernel criteria](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria), [weighted coset-block tests](results/bec-matched-triangle-factors/WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md) and [forest resampling](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md). Direct self-audits only; unrestricted BEC remains open.
