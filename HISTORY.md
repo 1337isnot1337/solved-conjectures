@@ -308,6 +308,10 @@ The [classification](results/klotz-logarithmic-density/) establishes the limitin
 
 [The extension](results/erdos-361-critical/TRANSITIONS.md) determines all subsequential limits for cutoff ratios at most one third or at least two thirds in the open unit interval. At ratio 67/220, divisibility by 11 and 13 distinguishes three limits even when the least nondivisor is fixed at eight. See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the prior lower envelope, exact finite calculations and correction at the first crossing. The middle third remains open in general. No independent review or Lean verification.
 
+## 12 December 2026 — Fixed off-diagonal Ramsey numbers
+
+A [partial result](results/off-diagonal-ramsey-order/) bounds $`r(s,t)`$ from below within a factor $`O_s((\log\log t)^{s-2})`$ of the classical upper estimate for each fixed $`s\ge4`$. The [proof](results/off-diagonal-ramsey-order/proof.md) uses ordered projective flags, entropy, smoothed estimates for empty hyperplanes and a common projection for ordered lists. A [matching lower bound on independence](results/off-diagonal-ramsey-order/flag-obstruction.md) applies to every ordering in the stated length range. A [field size estimate](results/off-diagonal-ramsey-order/field-sizes.md) establishes optimality within this construction across all lengths over prime fields. The [self-review](results/off-diagonal-ramsey-order/review.md) distinguishes the written argument from the finite checks. No independent review or Lean verification.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
