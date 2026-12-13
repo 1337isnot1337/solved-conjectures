@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Near-clique recognition with low vertices and bounded error
+
+[Low-degree remainders](results/bec-matched-triangle-factors/RECOGNITION-LOW-DEGREE.md) need no minimum part size. [Bounded-error recognition](results/bec-matched-triangle-factors/BOUNDED-ERROR-RECOGNITION.md) handles arbitrary fixed linear coefficients and oversized counts; [undersized packing](results/bec-matched-triangle-factors/BOUNDED-ERROR-UNDERSIZED.md) handles bounded deviations on the other count side. Written self-audits only; unrestricted BEC remains open. [Count-free recognition](results/bec-matched-triangle-factors/BOUNDED-ERROR-ALL-COUNTS.md) handles the remaining mixed count direction and removes the count condition.
+
 ## 13 December 2026 — Exact BEC for mixed-axis grids and recognizable near-cliques
 
 [Mixed-axis capacity](results/bec-matched-triangle-factors/MIXED-AXIS-GRID-CAPACITY.md) combines clipped orientation quotas with a forced-pair swap test. [Neighborhood recognition](results/bec-matched-triangle-factors/NEAR-CLIQUE-RECOGNITION.md) derives cap-sized sparse-interface parts directly from local missing-pair bounds. Direct written self-audit only; unrestricted BEC remains open.

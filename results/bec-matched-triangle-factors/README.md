@@ -87,3 +87,9 @@ Written self-audits only. The general conjecture is not resolved.
 ## Mixed axes and recognizable partitions
 
 [Mixed-axis grids](MIXED-AXIS-GRID-CAPACITY.md) allow one oversized and one undersized count under a capacity test. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) derives appropriate pieces from local neighborhood defects, with no input partition or part count.
+
+## Low-degree and bounded-error recognition
+
+[Degree-gap recognition](RECOGNITION-LOW-DEGREE.md) permits arbitrary low-degree populations alongside near-clique high vertices. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md) yields pieces within a constant of their nominal sizes. Combine its oversized-count case with [the undersized-count theorem](BOUNDED-ERROR-UNDERSIZED.md) to treat both same-side count directions without input partitions.
+
+[Count-free bounded-error packing](BOUNDED-ERROR-ALL-COUNTS.md) handles the mixed count directions too. In the recognition corollary neither a partition nor its piece count is prescribed.
