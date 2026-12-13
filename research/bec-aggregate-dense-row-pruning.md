@@ -3,6 +3,7 @@
 **Status:** Exact-threshold structural partial; direct written self-audit, no independent review, Lean certification, unrestricted resolution or priority claim.
 
 Use the [weighted dense-interface theorem](https://github.com/1337isnot1337/solved-conjectures/blob/7674db8d36ed72f658a3dc52c66f8b482bcc72e2/research/bec-weighted-dense-booked-interfaces.md) with all its hypotheses except replace the dense pruning charge in the capacity condition by
+
 ~~~math
 F_A^{\rm agg}=\left\lceil2048\sum_{e\ni A}\delta_e M_e\right\rceil .
 ~~~
@@ -11,6 +12,7 @@ Only dense interfaces are summed. The graphs still pack against every red graph 
 ## Proof
 
 Choose the same whole-pool layout: a dense interface e from A to D sees fewer than $\delta_e s^2$ red edges between full prospective pools $P_A,P_D$, and the sparse column bounds are simultaneous. No change in the layout event or its conditional law is needed. For each red row x in $P_A$, let $d_R(x,P_D)$ count its red neighbors in $P_D$. Use a single nonnegative load for the row:
+
 ~~~math
 T_A(x)=s^{-2}\sum_{e=AD\ {\rm dense}} M_e d_R(x,P_D).
 ~~~
