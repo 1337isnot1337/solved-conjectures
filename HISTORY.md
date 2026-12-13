@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Logarithmic two-sided Hall for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
 ## 13 December 2026 — Clique-hole crossing routes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution.
