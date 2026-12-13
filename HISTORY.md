@@ -104,13 +104,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Letac’s dice conjecture under a representation bound
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
-[The two-representation theorem](results/letac-unfair-dice/) shows that any counterexample to Green’s Problem 28 must give some total in at least three ways. The argument uses return paths between labels of largest probability and counts missing images of the partner maps. This partial result leaves the unrestricted conjecture open.
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -127,6 +131,10 @@ Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-fou
 ## 12 December 2026 — Third-order minors of the Eulerian square
 
 [Full entry](docs/history-2026-12-12.md#december-detail-2).
+
+## 12 December 2026 — Letac’s dice conjecture under a representation bound
+
+[The two-representation theorem](results/letac-unfair-dice/) shows that any counterexample to Green’s Problem 28 must give some total in at least three ways. The argument uses return paths between labels of largest probability and counts missing images of the partner maps. This partial result leaves the unrestricted conjecture open.
 
 ## 12 December 2026 — Rigidity near the binary construction for Erdős 85
 
@@ -151,6 +159,10 @@ Citations now list GPT Astra first and Cinna Davis second.
 ## 12 December 2026 — Hankel minors of packing counts
 
 [Full entry](docs/history-2026-12-12.md#december-detail-5).
+
+## 12 December 2026 — Weighted matroid quotients
+
+The [Xie–Xu partial theorem](results/xie-xu-matroid-quotients/) proves ultra-log-concavity for arbitrary product weights with a paired item or several exclusive markers using two quotient steps. The comparison works in unbounded rank and reaches examples outside the two-matroid intersection theorem. The additive 2-matroid conjecture remains open.
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
@@ -231,6 +243,10 @@ The [Turán density theorem](results/turan-growing-facets/) gives the sharp asym
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Sidon subsets of cubes
+
+The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
 
 ## 11 December 2026 — A power bound for rare distances in the plane
 
