@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
+
+[Structural partial](results/meyniel-cop-number/MOBILE-RESIDUAL-COMPONENTS.md). A quotient pursuit can reuse its teams once the robber is confined; a selected subformation can seal a residual component across fiber boundaries. Direct written self-audit only.
+
 ## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
 
 [Written structural theorem](results/meyniel-cop-number/). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
