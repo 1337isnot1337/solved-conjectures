@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
+
+[Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.
+
 ## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
 
 [Structural partial](results/meyniel-cop-number/). Matched formations can capture on the quotient, then either freeze a subformation or shadow the robber to seal an interface. Direct written self-audit only.
