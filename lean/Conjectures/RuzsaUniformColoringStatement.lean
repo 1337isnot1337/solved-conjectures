@@ -11,7 +11,7 @@ with at most `exp (C_H log N / log log N)` colors such that, for every progressi
 `u + j d` with `d ≠ 0`, among the positions `0 ≤ j ≤ H` whose terms lie in `[1, N]`
 at most one unordered pair of distinct positions receives equal colors.
 
-The proof is in `RuzsaUniformColoringMain.lean`.
+The proof is in `RuzsaUniform.lean`.
 -/
 
 namespace RuzsaUniform

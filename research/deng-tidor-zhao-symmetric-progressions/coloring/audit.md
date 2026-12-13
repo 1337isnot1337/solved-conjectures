@@ -1,17 +1,48 @@
 # Audit of the coloring and density arguments
 
-**12 December 2026.** This is an author audit of the [coloring theorem](proof.md) and [quantitative transfer](density.md). The arguments are written proofs. There is no Lean verification, external refereeing or independent mathematical review. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication on this basis. See the [source and scope record](sources.md) for the comparison with earlier results.
+**13 December 2026.** The [coloring theorem](proof.md) and [quantitative transfer](density.md) are verified in Lean. There has been no independent mathematical review or external refereeing. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to independent review. See the [source comparison](sources.md) for the original statements and earlier work.
 
-## Checks on the argument
+## Lean verification
 
-1. **Dependence in the selection lemma.** List indices remain distinct even if lists coincide. The families are fixed before any orientation is drawn. For a fixed left input, each eligible index uses its own row of edges, independent of the other rows. For a fixed right input the same holds for columns. Between different inputs we only use a union bound. The number of trials is at least $`\exp(m^{7/12}/6)/2`$ and the reciprocal success probability at most $`2^{O(m^{5/12})}`$. Thus the failure probability beats the number of inputs. An empty set of required neighbors gives success automatically.
-2. **One-sided information.** The two operands in (1) need not know each other’s sizes. Each includes every applicable choice on the size grid, on both sides. Rounding up consumes at most a quarter of the available density gap. The selected positions and their ordering can be reconstructed from the norms before inspecting the stored blocks.
-3. **Carries.** A pair spacing is at most $`H`$, so it divides $`H!`$ and is a unit modulo $`q`$. The former gives an integer slope and the latter permits descent to the next digit. The disjoint pairs may be interleaved. After reflecting a negative slope, a wrap would force $`w>s`$ and two positive distances of sum $`(w-s)h+1`$. Even when one distance equals one, the larger is at most $`(w-s)h`$. The two-sided bounds on the logarithmic ratio follow. Reflection needs only the distance inequalities and the exchange of boundary tests.
-4. **Two pairs.** The intersection case gives three equal norms on one nonconstant line. In the disjoint case equal norms force a common midpoint. For every block in which the step is nonzero both pairs change, and the squared norms increase strictly from inner to outer. At least $`m^{49/50}`$ blocks change. Division by the number of thresholds loses at most $`m^{1/25}`$, leaving exponent $`47/50>11/12`$. The full blocks stored per word number at most $`O(m^{3/4+1/25})`$. Even the Hamming coloring costs only $`O(m)+O(m^{49/50}(\log m)^2)`$ in the logarithm.
-5. **Two scales.** Vanishing per fine label implies vanishing per bin at each scale, and per half of the circle after multiplication by $`L`$. The lift spans less than one quarter. A cut at an integer, including an endpoint equal to an integer, would split the nodes into two nonempty consecutive groups in opposite halves. This contradicts the proper prefix condition. If the original nodes have a nontrivial common divisor of their differences, dividing the differences by it preserves the span bound and makes the digit step integral.
-6. **Density.** In the height test, repeated labels are grouped before conditioning on one height. The number of tests is finite at each fixed density. The interval error after clearing the modulus is strictly less than one and the height sum has absolute value less than half the modulus. Hence the required congruence becomes an exact zero. The step count allows a bounded kernel even for composite orders. The polynomial cube argument takes the group order to infinity with the number of translates fixed. Its character coefficients are fixed integers. Changing a vanishing proportion of the set affects every fixed pattern and cube average by a vanishing amount.
+The [root module](../../../lean/Conjectures/RuzsaUniform.lean) proves all three statements below without an assumed coloring or transfer theorem.
+
+| Theorem in `Conjectures.Ruzsa` | What Lean checks |
+| --- | --- |
+| `coloring` | [At most one repeated pair](../../../lean/Conjectures/RuzsaUniformColoringStatement.lean) among positions in the interval, for every nonzero signed step and fixed span at least three, with the stated exponential upper bound for all large intervals. |
+| `uniformProgressions` | [One sequence](../../../lean/Conjectures/RuzsaUniformDensityTransfer.lean) of sets of the exact ceiling size for every positive cyclic order. The centered cube average tends to zero. Every member of the fixed nonempty finite family satisfies the bound eventually, and so does the limit superior of the maximum. |
+| `ruzsa` | [Problem 3.2](../../../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) for every real exponent and every sufficiently small positive density. The sum of fourth powers over all nonzero frequencies, normalized by the fourth power of the order, tends to zero. The four-term count eventually satisfies the strict power bound, including zero steps. |
+
+The [receipt](../../../docs/verification/ruzsa-uniform-20261213/receipt.json) records the pinned Lean 4.35.0 inputs and commands. The local check rebuilt all 29 project modules reachable from the root with warnings treated as errors, ran the [declaration audit](../../../docs/verification/ruzsa-uniform-20261213/TargetAudit.lean) and [replayed the kernel](../../../docs/verification/ruzsa-uniform-20261213/replay.log). The [audit log](../../../docs/verification/ruzsa-uniform-20261213/audit.log) covers 488 declarations, including 415 theorems and 58 private declarations, with 12 required names. The permitted transitive axioms are `propext`, `Classical.choice` and `Quot.sound`. This receipt covers the Ruzsa proof. The full collection has a separate build and audit.
+
+With the pinned Mathlib dependencies installed, run the following from the repository root with a fresh output directory.
+
+```sh
+python3 scripts/verify_lean_target.py --root Conjectures.RuzsaUniform \
+  --require Conjectures.Ruzsa.coloring \
+  --require Conjectures.Ruzsa.uniformProgressions \
+  --require Conjectures.Ruzsa.ruzsa \
+  --require Conjectures.Ruzsa.fourth_moment \
+  --require Conjectures.Ruzsa.transfer \
+  --require Conjectures.Ruzsa.sampleUniform \
+  --require Conjectures.Ruzsa.smallStep \
+  --require Conjectures.Ruzsa.centeredMoments \
+  --require Conjectures.Ruzsa.selector \
+  --require RuzsaUniform.Coloring.selection \
+  --require RuzsaUniform.Blocks.finiteColoring \
+  --require RuzsaUniform.Blocks.cost_interpolate \
+  --out /tmp/ruzsa-uniform-audit
+```
+
+## Correspondence with the written proof
+
+1. **Selection.** For one input, condition on the opposite family of lists. Each trial uses a fresh list and a fresh row or column of orientation bits. The failure estimate sums the two bad events, then takes a union bound over inputs. The grid has $`k^5`$ rules. The selector uses at most $`10k^{25}`$ entries, padded to $`10k^{26}`$ slots per threshold in the coloring.
+2. **Digits and blocks.** Both distance labels use the first strict power comparison modulo $`2H^2+1`$. Coprimality lets the affine relation descend through every digit. On a block with a nonzero slope, equal energies force the same midpoint and strictly larger outer energy. Each threshold difference has fewer than $`2k^{25}`$ elements. Their union fits inside the Hamming radius $`k^{29}`$.
+3. **Torus labels.** Two cuts at each scale supply four charts. One chart avoids the cut simultaneously for all nodes. Repeated labels exclude a nonzero affine digit step. Grouping interpolation weights by label before choosing heights makes a singleton impossible in any sampled pattern. The step count works for composite orders as well as primes.
+4. **Uniformity.** Two independent cubes share one random polynomial coefficient. Successive differences isolate a nonzero integer at one vertex, so each nontrivial character average tends to zero. Taking mean squares gives one coefficient per order for both density and uniformity. Changing a vanishing fraction of points to get the exact size preserves the bounds. The four-term argument uses Parseval for the autocorrelation.
 
 ## Reproducible finite checks
+
+These are the original examples from 12 December. The digit example uses the earlier logarithm modulus and the two-scale example uses prefix separation. The Lean argument above is independent of those choices.
 
 Run `python3 -I -B check.py` with Python 3.12 and assertions enabled. The [script](check.py) uses integer arithmetic. On the homelab it printed
 

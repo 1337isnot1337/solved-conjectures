@@ -11,8 +11,7 @@ Section 2 of `results/ruzsa-uniform-progressions/coloring.md`.
 We work in base `q` with `q` coprime to `H!`. A digit `z ∈ [0, q)` gets the digit color
 `(z mod H!, ⌊4 H z / q⌋, ℓ(z + 1) mod P, ℓ(q - z) mod P)`, where `ℓ` is an integer
 logarithm to base `γ = 1 + 1/H` (`flog` below; it is the first index `e` with
-`x H^e < (H+1)^e`) and `P = 2 H² + 1`. The written proof uses the real floor logarithm
-and a smaller modulus; the only property used is that two positive integers with ratio
+`x H^e < (H+1)^e`) and `P = 2 H² + 1`. The only property used is that two positive integers with ratio
 between `γ` and `1 + 2H` get different values modulo `P` (`flog_mod_ne`).
 
 The main results are `digits_affine_triple` and `digits_affine_pairs`: if the terms of an

@@ -19,8 +19,7 @@ The proof is the probabilistic argument of the written proof, carried out by cou
 For one size rule we sample a left family of lists, a right family of lists and an
 orientation of the complete bipartite graph between their indices. A left index is good
 for `X` if its list avoids `X` and it beats every right index whose list lies inside `X`.
-The written proof first fixes families with many lists outside every set and then
-randomizes the orientation; here the left lists and the orientation rows are sampled
+The left lists and the orientation rows are sampled
 together, so the event that no left index is good for `X` factors over the left indices
 once the right family is fixed. This avoids the binomial lower tail.
 -/

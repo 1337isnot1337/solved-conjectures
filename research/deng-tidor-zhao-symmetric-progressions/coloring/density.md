@@ -24,7 +24,7 @@ The Gowers norm uses normalized averages. The progression count includes every s
 
 We give the quantitative transfer from the [coloring theorem](proof.md). The qualitative implications are due to [Deng, Tidor and Zhao, Theorems 1.7, 1.15 and 1.22](https://doi.org/10.1017/S0305004125000106). We use their idea of a vertical interval over each point of the circle and the interpolation weights from our [earlier sixth-power construction](../proof.md). Two choices of cut at each scale let us dispense with the prefix-sum lemma. Averaging a polynomial coefficient makes it possible to prove uniformity for arbitrary choices of the interval centers.
 
-The Lean implication [`density_of_coloring`](../../../lean/Conjectures/RuzsaUniformDensity.lean) takes the [exact coloring statement](../../../lean/Conjectures/RuzsaUniformColoringStatement.lean) as a hypothesis. Its conclusion [`Realizes`](../../../lean/Conjectures/RuzsaUniformDensityTransfer.lean) uses order $`N=n+1`$ and the normalized cube average, the $`2^s`$-th power of the displayed norm. It also gives the stated bound simultaneously for all patterns at all sufficiently large orders.
+The [Lean proof](../../../lean/Conjectures/RuzsaUniform.lean) supplies [the coloring](../../../lean/Conjectures/RuzsaUniformColoringStatement.lean) to [`density_of_coloring`](../../../lean/Conjectures/RuzsaUniformDensity.lean), proving `Conjectures.Ruzsa.uniformProgressions`. Its conclusion [`Realizes`](../../../lean/Conjectures/RuzsaUniformDensityTransfer.lean) uses order $`N=n+1`$ and the normalized cube average, the $`2^s`$-th power of the displayed norm. It also gives the stated bound simultaneously for all patterns at all sufficiently large orders.
 
 ## 1. Two cuts at two scales
 
@@ -138,6 +138,23 @@ Finally add or remove points to reach $`\lceil\alpha N\rceil`$. The changed frac
 
 ## Consequences and quantifiers
 
-For $`k=4`$ and $`a=(0,1,2,3)`$ the centered $`U^2`$ fourth power bounds the sum of the fourth powers of the nonzero Fourier coefficients normalized by $`N`$. Thus the sets meet [Ruzsa’s uniformity requirement, Problem 3.2 in Croot and Lev](https://ecroot.math.gatech.edu/E2S-01-11.pdf). For each fixed power choose the density sufficiently small that the displayed upper bound is strictly less than that power of the density. Discarding finitely many orders gives the requested coefficient one. In particular, taking densities tending to zero and sufficiently large orders at each density makes the ratio to the hundredth power tend to zero while all nonconstant normalized Fourier coefficients tend uniformly to zero. This answers [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9) negatively.
+Take $`k=4`$ and $`a=(0,1,2,3)`$. For real $`f=1_A-\alpha`$ define
+
+```math
+\widehat f(r)=\mathbb E_x f(x)\exp(2\pi i xr/N),\qquad
+R(d)=\mathbb E_x f(x+d)f(x).
+```
+
+Changing variables from $`(x,d)`$ to $`(x,x+d)`$ gives $`\widehat R(r)=|\widehat f(r)|^2`$. Character orthogonality gives Parseval for $`R`$, and centering leaves the nonzero frequencies unchanged. Therefore
+
+```math
+\sum_{r\ne0}|\widehat{1_A}(r)|^4
+\le \sum_r|\widehat R(r)|^2
+=\mathbb E_d R(d)^2=\|f\|_{U^2}^4.
+```
+
+For the last equality expand the square using two independent starting points, written as $`x`$ and $`x+h`$. This is [`fourth_moment`](../../../lean/Conjectures/RuzsaUniformDensityFourTerm.lean). Thus the entire sum tends to zero as required in [Ruzsa’s Problem 3.2 in Croot and Lev](https://ecroot.math.gatech.edu/E2S-01-11.pdf).
+
+For each fixed real $`b`$ choose the density sufficiently small that $`c_{\mathcal A}\log\log(1/\alpha)>b`$. Then for all sufficiently large orders the four-term density is strictly less than $`\alpha^b`$. This is [`Conjectures.Ruzsa.ruzsa`](../../../lean/Conjectures/RuzsaUniform.lean). In particular, taking densities tending to zero and sufficiently large orders at each density makes the ratio to the hundredth power tend to zero while all nonconstant normalized Fourier coefficients tend uniformly to zero. This answers [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9) negatively.
 
 In the notation of [Deng, Tidor and Zhao](https://arxiv.org/pdf/2307.06914v2), this proves Conjectures 1.4, 1.12 and 1.18. Each upper bound on the limit superior bounds the corresponding guaranteed density from above, by applying the guarantee with arbitrarily small fixed error and then taking $`N`$ large. The previously open cases in the extension to general patterns were the even symmetric ones. Their Theorem 1.20 already covers odd or nonsymmetric patterns individually. We claim no new individual resolution in those cases.

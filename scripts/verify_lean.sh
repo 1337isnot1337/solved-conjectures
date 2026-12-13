@@ -27,6 +27,35 @@ PY
 trap 'rm -f "$verification_config"' EXIT
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.RuzsaUniformColoringDigits
+  Conjectures.RuzsaBlocksHamming
+  Conjectures.RuzsaBlocksNorm
+  Conjectures.RuzsaBlocksColor
+  Conjectures.RuzsaBlocksDigits
+  Conjectures.RuzsaUniformColoringStatement
+  Conjectures.RuzsaBlocksFinite
+  Conjectures.RuzsaBlocksCost
+  Conjectures.RuzsaBlocksAssembly
+  Conjectures.RuzsaUniformColoringSelection
+  Conjectures.RuzsaUniformDensityRare
+  Conjectures.RuzsaUniformDensityCube
+  Conjectures.RuzsaUniformDensityFourier
+  Conjectures.RuzsaUniformDensityWeyl
+  Conjectures.RuzsaUniformDensityMoments
+  Conjectures.RuzsaHeights
+  Conjectures.RuzsaUniformDensityWeights
+  Conjectures.RuzsaUniformDensityCharts
+  Conjectures.RuzsaUniformDensityLabels
+  Conjectures.RuzsaUniformDensityPatterns
+  Conjectures.RuzsaUniformDensityCount
+  Conjectures.RuzsaUniformDensitySample
+  Conjectures.RuzsaUniformDensityAdjust
+  Conjectures.RuzsaUniformDensityTransfer
+  Conjectures.RuzsaUniformDensityBudget
+  Conjectures.RuzsaUniformDensityColor
+  Conjectures.RuzsaUniformDensity
+  Conjectures.RuzsaUniformDensityFourTerm
+  Conjectures.RuzsaUniform
   Conjectures.FerayConjugatePowerWordFibers
   Conjectures.FerayConjugatePowerWordCounting
   Conjectures.FerayWordCycleFixedSubsets

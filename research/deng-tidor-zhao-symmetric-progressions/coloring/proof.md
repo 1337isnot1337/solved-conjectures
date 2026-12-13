@@ -16,71 +16,66 @@ The proof has two parts. A squared norm detects that the outer pair of a symmetr
 
 ## 1. Choosing positions from one set at a time
 
-**Lemma.** For all large $`m`$ one can assign to each subset $`A\subseteq[m]`$ a set $`T(A)\subseteq[m]`$ of size $`O(m^{3/4})`$, so that
+We use $`k`$ as an integer scale parameter throughout the construction, independently of the progression length. For $`k\ge2`$ put
 
 ```math
-A\subseteq B,\qquad |B\setminus A|\ge m^{11/12}
+m=k^{30},\qquad D=k^{25},\qquad \ell=5k^{20},\qquad t=k^{15}.
+```
+
+**Selection lemma.** To each $`A\subseteq[m]`$ one can assign a set $`T(A)\subseteq[m]`$ of size at most $`10k^{25}`$ such that
+
+```math
+A\subseteq B,\qquad |B\setminus A|\ge 2D
 \quad\Longrightarrow\quad
 (B\setminus A)\cap(T(A)\cup T(B))\ne\varnothing .
 \tag{1}
 ```
 
-The union in (1) matters. Neither side needs to find a difference by itself.
+The union matters. Neither side needs to find a difference by itself.
 
-**Proof.** Put $`\delta=m^{-1/12}`$ and $`l=\lceil m^{2/3}\rceil`$. First fix $`\alpha,\beta\ge0`$ with $`\alpha+\beta=1-\delta/2`$. We will provide a choice of a length-$`l`$ list $`L(X)`$ outside each set $`X`$ of size at most $`\alpha m`$, and a length-$`l`$ list $`R(Y)`$ outside each set $`Y`$ of size at most $`\beta m`$. These choices will have the property
+**Proof.** First fix nonnegative integers $`x_0,y_0`$ with $`x_0+y_0+D\le m`$. For each $`X`$ of size at most $`x_0`$ we want a list $`L(X)`$ of length $`\ell`$ outside $`X`$. Similarly we want $`R(Y)`$ outside $`Y`$ when $`|Y|\le y_0`$. We require
 
 ```math
 L(X)\not\subseteq Y\quad\text{or}\quad R(Y)\not\subseteq X .
 \tag{2}
 ```
 
-Containment of a list means containment of every entry. Repetitions are allowed.
-
-Sample independently
+Containment means that every entry belongs to the set. Sample $`M(x_0)`$ left lists and $`M(y_0)`$ right lists, where
 
 ```math
-M_L=\left\lceil (1-\alpha)^{-l}\exp(\delta l/6)\right\rceil
+M(z)=2^t m\left(\left\lfloor\frac{m^\ell}{(m-z)^\ell}\right\rfloor+1\right).
 ```
 
-left lists, each made of $`l`$ independent uniform elements of $`[m]`$. Make a right family in the same way with $`\beta`$ in place of $`\alpha`$. Retain the indices even for identical lists.
+Choose all entries independently and uniformly from $`[m]`$, allowing repetitions. Orient every edge between the two index sets independently and fairly. Even identical lists keep distinct indices.
 
-For fixed $`X`$ the expected number of left lists entirely outside $`X`$ is at least $`\exp(\delta l/6)`$. By the binomial lower tail, the probability that there are fewer than $`\exp(\delta l/6)/2`$ is at most $`\exp(-\exp(\delta l/6)/8)`$. For fixed $`Y`$ the expected number of left lists entirely inside $`Y`$ is at most
+Fix $`X`$ with $`|X|\le x_0`$. The probability that at least $`t`$ right lists lie inside $`X`$ is at most
 
 ```math
-2\exp(\delta l/6)\left(\frac{\beta}{1-\alpha}\right)^l
-\le 2\exp(-\delta l/3),
+\binom{M(y_0)}{t}(|X|/m)^{\ell t}
+\le \left(2^{t+1}m\,e^{-D\ell/m}\right)^t
+\le e^{-2m}.
 ```
 
-since $`\beta/(1-\alpha)\le1-\delta/2`$. For $`t=\lceil8m/(\delta l)\rceil`$, the probability of at least $`t`$ such lists is at most
+Indeed $`M(y_0)\le 2^{t+1}m(m/(m-y_0))^\ell`$ and $`x_0/(m-y_0)\le1-D/m`$. For the last bound use $`D\ell/m=5t`$, $`2^{t+1}\le e^{t+1}`$ and $`m\le e^{30k}\le e^{2t-1}`$, so the expression is at most $`e^{-2t^2}`$.
+
+Now fix a right family with fewer than $`t`$ lists inside $`X`$. A left index succeeds if its list avoids $`X`$ and all edges from it to these right indices point right. Its success probability is at least
 
 ```math
-\big(2\exp(-\delta l/3)\big)^t
-\le \exp(-\delta lt/4)\le e^{-2m}
+p=2^{-(t-1)}((m-|X|)/m)^\ell .
 ```
 
-for large $`m`$, by a union bound over sets of $`t`$ indices. The same estimates hold on the other side with the roles interchanged. Since there are at most $`2^m`$ sets per test, fix families satisfying all four bounds simultaneously.
+The trials are independent because each uses its own list and row of edges. Since $`M(x_0)p\ge2m`$, the probability of no success is at most $`e^{-2m}`$. Exchanging sides gives the same two bounds for each $`Y`$. The union bound over both sides is at most $`4\cdot2^m e^{-2m}\lt1`$. Choose a successful index for each admissible input. If both containments excluded by (2) held, the edge between the chosen indices would have to point both ways.
 
-Orient every edge between the two index sets independently and fairly. For each $`X`$ we want a left index whose list lies outside $`X`$ and whose edges to **all right indices with list inside** $`X`$ point to the right. Each available left index succeeds with probability at least $`2^{-t}`$. For this fixed $`X`$ these trials use disjoint edges, so the probability of no choice is at most
-
-```math
-\exp\left(-2^{-t}\exp(\delta l/6)/2\right).
-```
-
-Here $`\delta l\ge m^{7/12}`$ and $`t=O(m^{5/12})`$. The same bound holds for each $`Y`$ wanting a right index pointing to all left indices inside $`Y`$. A union bound over all sets on both sides gives one orientation with choices for everyone. Choose one such index per set. If both containments excluded by (2) held, the edge between the chosen indices would have to point in both directions. This proves (2).
-
-Use these fixed rules for every $`\alpha`$ that is a nonnegative multiple of $`\delta/4`$ at most $`1-\delta/2`$, setting $`\beta=1-\delta/2-\alpha`$. Let $`T(A)`$ contain the entries of $`L(A)`$ and $`R([m]\setminus A)`$ for all rules where the respective choice is defined. Its size is $`O(l/\delta)=O(m^{3/4})`$.
-
-For (1), take $`X=A`$ and $`Y=[m]\setminus B`$. Round $`|X|/m`$ up to a multiple of $`\delta/4`$ for $`\alpha`$. Since $`|X|+|Y|\le(1-\delta)m`$, both choices exist for this rule. By (2) at least one list contains an element outside both sets. This element belongs to $`B\setminus A`$, proving the lemma.
+For each $`0\le p\lt k^5`$ use this rule with $`x_0=pD`$, $`y_0=m-(p+1)D`$. Form $`T(A)`$ by taking the union of the entries of $`L(A)`$ and $`R([m]\setminus A)`$ over the rules, choosing a successful index whenever one exists and the empty set otherwise. Its size is at most $`2k^5\ell=10k^{25}`$. Given (1)'s hypotheses take $`p=\lceil |A|/D\rceil`$. Then $`p\lt k^5`$ and $`(p+1)D\le|B|`$. Both choices apply to $`X=A`$ and $`Y=[m]\setminus B`$, so (2) supplies a point outside both sets. This proves [`selection`](../../../lean/Conjectures/RuzsaUniformColoringSelection.lean).
 
 ## 2. Keeping equal pairs affine in digits
 
 Take any base $`q`$ relatively prime to $`H!`$. We give a digit color from a bounded palette depending only on $`H`$. For $`0\le z\lt q`$ record
 
 * $`z\bmod H!`$ and $`\lfloor4Hz/q\rfloor`$,
-* $`\lfloor\log_\gamma(z+1)\rfloor`$ and $`\lfloor\log_\gamma(q-z)\rfloor`$, each reduced modulo $`P`$, where
-  $`\gamma=1+1/H`$ and $`P=2+\lceil\log_\gamma(1+2H)\rceil`$.
+* $`g(z+1)`$ and $`g(q-z)`$ reduced modulo $`P=2H^2+1`$, where $`g(x)`$ is the least nonnegative integer $`e`$ with $`xH^e\lt(H+1)^e`$.
 
-The last two tests use the idea of measuring distance to the end of the digit interval in [Shi and Dong, Lemma 5.3](https://arxiv.org/pdf/2607.20752v2). In particular two positive distances with ratio between $`\gamma`$ and $`1+2H`$ cannot have the same recorded logarithm. The larger minus the smaller floored logarithm is at least one and less than $`P`$.
+The last two tests use the idea of measuring distance to the ends of the digit interval in [Shi and Dong, Lemma 5.3](https://arxiv.org/pdf/2607.20752v2). Write $`\gamma=1+1/H`$. For $`x\ge1`$ we have $`g(x)=1+\lfloor\log_\gamma x\rfloor`$. If $`\gamma\le y/x\le1+2H`$, then $`1\le g(y)-g(x)\le2H^2`$ by $`\gamma^{2H^2}\ge1+2H`$. Thus the residues differ. See [`flog_mod_ne` and the digit lemmas](../../../lean/Conjectures/RuzsaUniformColoringDigits.lean).
 
 Suppose the numbers on an integer progression are written with the same number of base-$`q`$ digits. We only need the terms at the indicated positions in $`[0,H]`$. Suppose the digits of these terms agree in digit color at every place within a triple of positions, or within each of two disjoint pairs. We claim that **at every digit place the actual digits of the indicated terms are affine in their position indices over the integers**.
 
@@ -113,52 +108,57 @@ In either case the units digits have integer intercept and slope. Subtracting th
 
 ## 3. The coloring
 
-Let $`m`$ tend to infinity with $`H`$ fixed. Put
+Set $`F=H!`$, $`V=F+1`$ and take the scale $`k`$ sufficiently large. Put
 
 ```math
-n=\lceil\log m\rceil,\qquad
-q=1+H!\left\lfloor\frac{m^{1/100}}{H!}\right\rfloor,\qquad
-N_m=q^{mn}.
+m=k^{30},\quad n=k,\quad q=1+Fk,\quad
+N_k=q^{mn},\quad J=nq^2+1,\quad r=k^{29}.
 ```
 
-Translate $`[1,N_m]`$ to $`[0,N_m-1]`$. Use $`mn`$ digits including leading zeros, arranged in $`m`$ blocks of $`n`$ digits. Denote the block vectors by $`x_i`$, and put
+Translate $`x`$ to $`x-1`$ on $`[1,N_k]`$. Write its $`mn`$ base-$`q`$ digits, including leading zeros, in $`m`$ blocks of length $`n`$. The energy $`E_i`$ of block $`i`$ is the sum of its squared digits, an integer in $`[0,J-1]`$. Use the following data as the color.
+
+1. Record the digit colors of Section 2 at all places and the energies of all blocks.
+2. Use an [auxiliary coloring](../../../lean/Conjectures/RuzsaBlocksHamming.lean) distinguishing distinct words that differ in at most $`r`$ blocks. A closed ball has size at most $`2^m(q^n)^r`$. Encode a neighbor by its set of differing indices and the replacements at those indices, padded to length $`r`$. Greedy coloring thus works with $`2^m(q^n)^r+1`$ colors.
+3. For each integer $`0\le j\lt J`$ form $`A(j)=\{i:E_i\ge j\}`$. Record the **full blocks** at positions in $`T(A(j))`$ separately for this threshold. Use a fixed enumeration of each selected set and pad to $`10k^{26}`$ slots, sufficient by Section 1. Equal energies determine the same slots.
+
+Suppose two distinct pairs $`(a,b),(c,e)`$ have equal colors within each pair, where $`a\lt b`$, $`c\lt e`$ and $`a\le c`$. If they meet we have an equal-color triple. In either case Section 2 puts the digits at each place on an integer affine line in the position index.
+
+Consider one block. Its energy as a function of position $`z`$ is $`Qz^2+Rz+S`$ with $`Q`$ the sum of the squared slopes. If $`Q=0`$, all indicated blocks coincide. Otherwise both pairs change in this block, and equality of energies within each pair gives
 
 ```math
-A_i=\|x_i\|_2^2,\qquad K=n(q-1)^2\le m^{1/25}
+(a+b)Q+R=(c+e)Q+R=0 .
 ```
 
-for large $`m`$. Use the following information as the color.
-
-1. Record all the digit colors of Section 2 and all $`m`$ block norms squared.
-2. On the words of $`m`$ blocks, use an auxiliary coloring that distinguishes any two distinct words differing in at most $`r=\lfloor m^{49/50}\rfloor`$ blocks. Greedy coloring suffices with at most $`2^m(q^n)^r`$ colors, by bounding the size of each closed ball in the block Hamming distance.
-3. For each integer $`1\le j\le K`$ form $`A(j)=\{i:A_i\ge j\}`$. Record the **full digit blocks** at the positions in the union of all $`T(A(j))`$ from Section 1, in increasing order. The positions are determined by the recorded norms. There are at most $`O(Km^{3/4})`$ of them.
-
-Suppose there are two different equal-color pairs. If they meet, there is an equal-color triple. By Section 2 its three digit vectors have the form $`u_0+jv`$ with $`v\ne0`$. Their total squared norms are equal, which is impossible for a quadratic polynomial with positive leading coefficient at three distinct inputs.
-
-Otherwise use the notation $`(a,b),(c,e)`$ of Section 2. The four digit vectors are again $`u_0+jv`$ for a single $`v\ne0`$. Equality of the total squared norms within each pair forces $`a+b=c+e`$ by subtraction. Thus $`a\lt c\lt e\lt b`$. Write $`A_i`$ for the inner pair's common block norms squared, $`B_i`$ for the outer pair's, and $`v_i`$ for the block slopes. Applying the same quadratic identity within each block gives
+Thus $`a+b=c+e`$. Distinctness and the ordering force $`a\lt c\lt e\lt b`$. Writing $`B_i`$ for the energy at $`a`$ and $`A_i`$ for that at $`c`$, we have
 
 ```math
-B_i-A_i=\frac{(b-a)^2-(e-c)^2}{4}\,\|v_i\|_2^2 .
-\tag{3}
+B_i-A_i=(c-a)(b-c)Q>0 .
 ```
 
-Consequently $`A_i\le B_i`$, with strict inequality exactly at the blocks where **both** pairs change. There are more than $`r`$ such blocks by the auxiliary coloring on the inner pair. Each contributes to at least one difference $`B(j)\setminus A(j)`$, where $`B(j)`$ is defined as in step 3. For some $`j`$,
+This [block comparison](../../../lean/Conjectures/RuzsaBlocksNorm.lean) gives $`A(j)\subseteq B(j)`$ for every threshold. Each block changed in the first pair belongs to at least one $`B(j)\setminus A(j)`$, and every block in any such difference changes in both pairs. A difference of size at least $`2k^{25}`$ would, by (1), give a changed block stored by one of the pairs. This contradicts equality of that pair’s [recorded colors](../../../lean/Conjectures/RuzsaBlocksColor.lean).
 
-```math
-|B(j)\setminus A(j)|\ge (r+1)/K
-\ge m^{49/50-1/25}\ge m^{11/12}.
-```
-
-By (1), at least one changed block was recorded in full by the inner pair or by the outer pair. The colors within that pair differ, a contradiction.
+The first pair therefore differs in at most $`J\cdot 2k^{25}\le r`$ blocks, since $`J\le(V^2+1)k^3`$ and we take $`k\ge2(V^2+1)`$. The auxiliary coloring forces identical words. Uniqueness of the digit expansion contradicts the nonzero step. This proves [`finiteColoring`](../../../lean/Conjectures/RuzsaBlocksFinite.lean) on every interval of length at most $`N_k`$ starting at one.
 
 ## 4. Cost and interpolation
 
-The logarithm of the number of colors is at most
+With $`D_H=H!(4H+1)(2H^2+1)^2`$ digit colors available, the full palette has size
 
 ```math
-O_H(mn)+m\log(K+1)+m\log 2
-+\big(r+O(Km^{3/4})\big)n\log q
-=O_H(m\log m).
+D_H^{mn}\left(2^m(q^n)^r+1\right)J^m
+\left((q^n)^{10k^{26}}\right)^J .
 ```
 
-Here the last term is $`o(m\log m)`$ because $`K\le m^{1/25}`$ and $`r\le m^{49/50}`$. The words recorded in step 3 can be padded to the common upper bound on their length. We have $`\log N_m\sim m(\log m)^2/100`$. In particular $`\log N_{m+1}/\log N_m\to1`$ and the sizes eventually increase. Restricting the next available coloring to the desired interval proves the theorem for every sufficiently large $`N`$.
+Use $`D_H\le 2^{D_H}`$, $`q\le Vk\le 2^{Vk}`$, $`J\le2kq^2\le2^{(2+2V)k}`$ and $`2^m(q^n)^r+1\le 2^{2m}(q^n)^r`$. Using also $`J\le(V^2+1)k^3`$ in the last factor, the [palette bound](../../../lean/Conjectures/RuzsaBlocksCost.lean) is $`2^{A k^{31}}`$, where
+
+```math
+A=D_H+2+V+(2+2V)+10V(V^2+1).
+```
+
+For large $`N`$ choose $`k`$ with $`N_k\lt N\le N_{k+1}`$. Then $`\log N\ge k^{31}\log k`$. For $`k\ge\max(V,3)`$ we have $`k+1\le k^2`$ and $`1+F(k+1)\le k^3`$, so $`\log N\le k^{65}`$. Thus $`0\lt\log\log N\le65\log k`$. Restrict the coloring at scale $`k+1`$ to the desired interval. The logarithm of its palette size is at most
+
+```math
+A(k+1)^{31}\le A\,2^{31} k^{31}
+\le 65\cdot 2^{31} A\frac{\log N}{\log\log N}.
+```
+
+The [assembly](../../../lean/Conjectures/RuzsaBlocksAssembly.lean) uses the padded selector bound from Section 3. The [final theorem](../../../lean/Conjectures/RuzsaUniform.lean) supplies this selector from Section 1 and proves `Conjectures.Ruzsa.coloring`.

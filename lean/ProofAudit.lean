@@ -9,6 +9,18 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `Conjectures.Ruzsa.coloring,
+    `Conjectures.Ruzsa.uniformProgressions,
+    `Conjectures.Ruzsa.ruzsa,
+    `Conjectures.Ruzsa.fourth_moment,
+    `Conjectures.Ruzsa.transfer,
+    `Conjectures.Ruzsa.sampleUniform,
+    `Conjectures.Ruzsa.smallStep,
+    `Conjectures.Ruzsa.centeredMoments,
+    `Conjectures.Ruzsa.selector,
+    `RuzsaUniform.Coloring.selection,
+    `RuzsaUniform.Blocks.finiteColoring,
+    `RuzsaUniform.Blocks.cost_interpolate,
     `FerayConjugatePowerWord.class_preserved,
     `FerayConjugatePowerWord.fibers_equinumerous,
     `FerayConjugatePowerWord.fiber_nonempty,
