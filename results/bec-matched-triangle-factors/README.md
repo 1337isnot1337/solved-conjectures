@@ -27,3 +27,5 @@ Direct written self-audit. No independent review or Lean formalization.
 [Exceptional dense neighborhoods](EXCEPTIONAL-NEIGHBORHOODS.md) concentrate into small blocks and can be handled under a source-neighborhood alternative. [Attached dense islands](ATTACHED-DENSE-ISLANDS.md) handle arbitrary capped sources when islands have the stated size and attachment constraints. The results leave unrestricted BEC open.
 
 [Island prepacking extensions](ISLAND-PREPACKING.md): Brandt's forest theorem handles oversized disconnected islands; trimmed color classes and within-island swaps handle shorter connected islands; a frugal source coloring or an internal target matching reserve gives simultaneous cases.
+
+[Adaptive reserves](ADAPTIVE-MATCHING-RESERVES.md) trim the source classes by an absolute budget. [Helper repair](ISLAND-HELPER-REPAIR.md) handles rare badly constrained target columns and reduces the matching reserve needed for connected oversized islands.
