@@ -5,10 +5,10 @@
 **Partial result, 12 December 2026.** In a hypothetical strongly regular graph with parameters $`(99,14,1,2)`$, let $`B`$ be the point-by-triangle incidence matrix and $`C=\ker_{\mathbb F_2}B^\mathsf T`$. Thus an element of $`C`$ labels the vertices by bits with even sum on every triangle.
 
 1. The code $`C`$ is doubly even and hence self-orthogonal. Every word has weight divisible by four.
-2. The binary rank of $`B`$ is at least **88**, or equivalently $`\dim C\le 11`$.
+2. The binary rank of $`B`$ is at least [**89**](FOUR-WORDS.md), or equivalently $`\dim C\le 10`$.
 3. For **every** vertex, the subcode vanishing on its closed neighborhood has dimension at most **four**. Equivalently, after restriction to the other 84 rows, $`B`$ has binary rank at least **80**. Every nonzero word in that subcode has weight between 40 and 52.
 
-The proofs are by hand. There is no independent review or Lean verification. They do not determine the existence of the graph, or even whether a nonzero word must exist.
+Section 2 first gives rank at least 88. The [four-word argument](FOUR-WORDS.md) rules out dimension eleven by comparing nonedge counts with the real rank of a Gram matrix. The written proof uses [small integer enumerations](check_four.py). There is no independent review or Lean verification. They do not determine the existence of the graph, or even whether a nonzero word must exist.
 
 ## 1. The overlap of two even sets
 

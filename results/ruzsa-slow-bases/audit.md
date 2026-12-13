@@ -8,7 +8,7 @@ Imre Z. Ruzsa, [*On a probabilistic method in additive number theory*](https://w
 
 The [argument](proof.md) gives an affirmative answer to the existence question. The [first extension](rates.md) reaches below one half. The [second](guards.md) gives each fixed exponent strictly between zero and one in the denominator. For each one the function is fixed in advance, there is one set, both constants are positive, and the inequalities apply on the **whole** tail. Counting unordered pairs or excluding diagonal pairs changes only a factor of two and an additive error of at most one, immaterial here.
 
-The particular exponent one is [a separate open target](https://github.com/1337isnot1337/solved-conjectures/issues/1533). Nothing here gives a limit of the quotient by the prescribed function. [Problem 2.7](https://github.com/1337isnot1337/solved-conjectures/issues/1382) asks for a positive limit at the logarithmic scale. A [basis with bounded counts](https://github.com/1337isnot1337/solved-conjectures/issues/379) is a different objective.
+This audit concerns the [earlier argument](https://github.com/1337isnot1337/solved-conjectures/issues/1559) with exponent below one. The [subsequent proof for exponent one](endpoint/solution.md) has a [separate audit](endpoint/review.md). Nothing here gives a limit of the quotient by the prescribed function. [Problem 2.7](https://github.com/1337isnot1337/solved-conjectures/issues/1382) asks for a positive limit at the logarithmic scale. A [basis with bounded counts](https://github.com/1337isnot1337/solved-conjectures/issues/379) is a different objective.
 
 ## Comparisons and credit
 

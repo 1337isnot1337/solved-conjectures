@@ -22,97 +22,139 @@ There exists $`c_{\mathcal A}>0`$ such that for each sufficiently small fixed $`
 
 The Gowers norm uses normalized averages. The progression count includes every step, even zero. One sequence works for the entire fixed family.
 
-The [coloring theorem](coloring.md) and [Deng–Tidor–Zhao, Theorems 1.7, 1.15 and 1.22](https://doi.org/10.1017/S0305004125000106) already yield the qualitative conclusions in their formulation. We give the quantitative transfer here. We use their two-dimensional torus construction and two ingredients from the [earlier sixth-power proof](proof.md) in this project. We replace its field norm by the new coloring and a finite assignment of interval heights.
+We give the quantitative transfer from the [coloring theorem](coloring.md). The qualitative implications are due to [Deng, Tidor and Zhao, Theorems 1.7, 1.15 and 1.22](https://doi.org/10.1017/S0305004125000106). We use their idea of a vertical interval over each point of the circle and the interpolation weights from our [earlier sixth-power construction](proof.md). Two choices of cut at each scale let us dispense with the prefix-sum lemma. Averaging a polynomial coefficient makes it possible to prove uniformity for arbitrary choices of the interval centers.
 
-## 1. A coloring on the circle
+The [Lean proof](../../lean/Conjectures/RuzsaUniform.lean) supplies [the coloring](../../lean/Conjectures/RuzsaUniformColoringStatement.lean) to [`density_of_coloring`](../../lean/Conjectures/RuzsaUniformDensity.lean), proving `Conjectures.Ruzsa.uniformProgressions`. Its conclusion [`Realizes`](../../lean/Conjectures/RuzsaUniformDensityTransfer.lean) uses order $`N=n+1`$ and the normalized cube average, the $`2^s`$-th power of the displayed norm. It also gives the stated bound simultaneously for all patterns at all sufficiently large orders.
 
-Represent $`\mathbb T=\mathbb R/\mathbb Z`$ by $`[0,1)`$, write $`\{x\}`$ for fractional part and $`\|x\|_{\mathbb T}`$ for distance to an integer. Let $`H`$ be the maximum span of a tuple, $`L`$ the least common multiple of all positive within-tuple differences, and $`B=4H`$. For each tuple fix nonzero integers
+## 1. Two cuts at two scales
 
-```math
-\lambda_i=\frac{D}{\prod_{j\ne i}(a_i-a_j)}
-```
+Translate each tuple so its first entry is zero. This just translates the starting point for each fixed step. Let $`H`$ be three plus the maximum translated entry, $`L=H!`$ and $`B=4HL`$. Write $`\{x\}`$ for fractional part. For a sufficiently large integer $`M`$, apply the coloring on $`[1,M+1]`$ and translate it to a coloring $`\chi`$ of $`[0,M]`$ with $`K`$ colors. In any nonconstant affine copy of a tuple inside this interval, at least one term has a color appearing exactly once. Otherwise at least two distinct pairs repeat, which the coloring excludes. This is [`separates_of_coloring`](../../lean/Conjectures/RuzsaUniformDensityColor.lean).
 
-with $`D`$ a positive common multiple of the absolute values of the denominator products. They annihilate every polynomial in $`a_i`$ of degree at most $`s`$ upon weighted summation, by interpolation. Every nonempty proper prefix has nonzero sum of weights. This is the [separation property, Section 1](proof.md#1-weights-and-a-separation-property). Indeed, up to the factor $`D`$, the sum through $`t`$ is the divided difference at the first $`t`$ nodes of $`\prod_{j>t}(z-a_j)^{-1}`$. Its derivative of order $`t-1`$ has constant nonzero sign there, so the divided difference is nonzero.
-
-For a large integer $`M`$ take the coloring $`\chi`$ of $`[0,M-1]`$ from the theorem with parameter $`H`$. Give $`x\in\mathbb T`$ the label
+Label a real number $`x`$ by the two bins $`b(x),b(Mx)`$, where $`b(x)=\lfloor B\{x\}\rfloor`$, and the four colors
 
 ```math
-F(x)=\left(b(x),b(Mx),\chi(\lfloor M\{Lx\}\rfloor)\right),
-\qquad b(x)=\lfloor LB\{x\}\rfloor .
+\chi(z_{e,f}(x)),\qquad
+z_{e,f}(x)=\left\lfloor M\{Lx+e\}+f\right\rfloor,\qquad
+e,f\in\{0,1/2\}.
 ```
 
-Its number $`R`$ of labels satisfies $`\log R=O_{\mathcal A}(\log M/\log\log M)`$.
+The digits are in $`[0,M]`$ and the labels are periodic modulo one. Denote the label by $`F(x)`$. Allowing one spare value per bin gives a label space of size $`R=(B+1)^2K^4`$.
 
-**Claim.** Suppose $`x_i=x+a_i t`$ on the circle and for every label the sum of $`\lambda_i`$ over the indices carrying that label is zero. Then
+**Claim.** If no label occurs just once on $`x+a_i t`$, then for some integer $`p`$,
 
 ```math
-\|(a_2-a_1)Lt\|_{\mathbb T}\lt 1/M .
-\tag{1}
+M|Lt-p|\lt 1.
 ```
 
-Here and below the weights are those of the tuple under consideration.
-
-For clarity we recall the lifting argument of [Section 2 of the earlier proof](proof.md#2-keeping-the-digits-affine). At either scale $`u=1,M`$, the weight sum in every bin $`b(ux_i)`$ vanishes. There are two indices in a common bin, since no individual weight is zero. If their node difference is $`q`$ then $`\|qut\|_{\mathbb T}\lt1/(LB)`$, so $`\|Lut\|_{\mathbb T}\lt1/B`$ as $`q\mid L`$. Using the shortest signed lift of this step, the points $`Lux_i`$ lift to a monotone affine sequence in the nodes with total span less than $`1/4`$. If the integer part changes, the two groups on opposite sides of that cut have fractional parts in opposite halves of the circle. Each half is determined by the bin since $`B`$ is even. This would give a nonempty proper prefix of weight zero. Thus $`\{Lux_i\}`$ is affine over the reals in $`a_i`$ at both scales.
-
-It follows by subtraction that the integers
+Take a repeated label and let $`q`$ be the positive difference of its indices in the pattern, meaning the difference of the corresponding integers $`a_i`$. At either scale $`u=1,M`$, equality of bins gives an integer within $`1/B`$ of $`qut`$. Multiplying by $`L/q`$ gives integers $`p,r`$ with
 
 ```math
-z_i=M\{Lx_i\}-\{MLx_i\}=\lfloor M\{Lx_i\}\rfloor
+H|Lt-p|\lt 1/4,\qquad H|LMt-r|\lt 1/4.
 ```
 
-are affine in the nodes. If nonconstant, these are terms of a progression of nonzero integer step at indices in $`[0,H]`$. Indeed divide all $`a_i-a_1`$ by their positive greatest common divisor and multiply the slope by it. The new slope is integral by Bézout's identity. The coloring theorem gives at least $`k-1`$ distinct colors on the $`z_i`$. There is a singleton, which cannot have weight zero even after refining the color to $`F`$. Thus the $`z_i`$ are constant and the $`\{Lx_i\}`$ occupy one interval of length $`1/M`$. This proves (1).
+Choose $`e`$ so that $`\{Lx+e\}`$ lies in $`[1/4,3/4]`$. Then $`\{L(x+a_i t)+e\}`$ equals $`\{Lx+e\}+a_i(Lt-p)`$ for every index. Choose $`f`$ so that $`\{M\{Lx+e\}+f\}`$ lies in the same middle half. Now the fractional parts at this second scale vary by $`a_i(LMt-r)`$. Subtraction gives
 
-## 2. Encoding the labels
+```math
+z_{e,f}(x+a_i t)=z_{e,f}(x)+a_i(r-Mp).
+```
 
-Let $`W=\max_{a\in\mathcal A}\sum_i|\lambda_i|`$ and $`J=1+|\mathcal A|R^k`$. Assign an integer $`h(f)\in[0,J-1]`$ to each label $`f`$ such that, for every tuple and every ordered string of labels $`f_1,\ldots,f_k`$,
+If the integer step were nonzero, a singleton color in this chart would give a singleton full label. Thus $`r=Mp`$, proving the claim. See [`affine_digits`](../../lean/Conjectures/RuzsaUniformDensityCharts.lean) and [`smallStep`](../../lean/Conjectures/RuzsaUniformDensityLabels.lean).
+
+## 2. Weights, heights and the choice of scale
+
+For each tuple use nonzero integer weights
+
+```math
+c_i=\prod_{j\ne i}(a_i-a_j),\qquad \lambda_i=\prod_{j\ne i}c_j .
+```
+
+Lagrange interpolation at the distinct nodes gives $`\sum_i\lambda_i(n+a_i d)^s=0`$. Indeed, divide by $`\prod_j c_j`$ to get the coefficient of degree $`k-1`$ in a polynomial of degree at most $`k-2`$. See [`interpolationWeights`](../../lean/Conjectures/RuzsaUniformDensityWeights.lean).
+
+Let $`W=1+\max_a\sum_i|\lambda_i|`$, $`U=1+|\mathcal A|(B+1)^{2k}`$ and $`J=UK^{4k}`$. Assign to each label an integer height in $`[0,J-1]`$ so that for every tuple and every string of labels,
 
 ```math
 \sum_i\lambda_i h(f_i)=0
 \quad\Longrightarrow\quad
-\sum_{i:\,f_i=f}\lambda_i=0\quad\text{for every } f .
-\tag{2}
+\sum_{i:\,f_i=f}\lambda_i=0\quad\text{for every }f .
 ```
 
-Choose the integers independently and uniformly. If one coefficient after grouping is nonzero, fix all other integers. The probability of the equality is at most $`1/J`$. There are fewer than $`J`$ tests, giving (2).
+There are $`|\mathcal A|R^k\lt J`$ tests. For a test with a nonzero grouped coefficient, fix such a label. Once the other heights are given, at most one value of this height can make the sum zero. Thus each test excludes at most $`1/J`$ of all assignments. This is the counting argument in [`chooseHeights`](../../lean/Conjectures/RuzsaHeights.lean).
 
-Put $`T=\log(1/\alpha)`$ and $`M=\lfloor\exp(\eta T\log T)\rfloor`$ for a sufficiently small fixed $`\eta>0`$ depending on the family. Since $`\log J\le O_{\mathcal A}(1)+k\log R`$ and $`\log\log M\sim\log T`$, we can take $`J\le e^{T/2}`$ for large $`T`$. Put $`D_0=2WJ`$ and
+Take $`D=2WJ`$. We need $`DW\alpha\lt1`$ and a bound on the fraction of permitted steps. Write $`T=\log(1/\alpha)`$, let $`C>0`$ be the coloring constant for $`H`$, and take
 
 ```math
-I_x=[h(F(x))/D_0,\ h(F(x))/D_0+\alpha).
+\eta=\frac1{4C(4k+1)},\qquad X=\eta T\log T,\qquad M=\lceil\exp X\rceil .
 ```
 
-These intervals are inside $`[0,1)`$ and $`D_0 W\alpha\lt1`$ for small $`\alpha`$. If $`y_i\in I_{x_i}`$ satisfy $`\sum_i\lambda_i y_i=0`$ on the circle then the integer $`\sum_i\lambda_i h(F(x_i))`$ has distance less than one from a multiple of $`D_0`$. Its absolute value is at most $`W(J-1)\lt D_0`$. It is zero. By (2) the hypothesis of (1) holds.
-
-## 3. Passing to finite cyclic groups
-
-Use the preliminary sets
+For large $`T`$, we have $`T\le X\le\log(M+1)\le2X`$. Hence $`\log K\le2C\eta T`$ and $`K^{4k}\le e^{T/2}`$. Consequently $`DW\alpha\le 2W^2Ue^{-T/2}\lt1`$ and
 
 ```math
-A'_N=\{n\in G_N:\ \{n^s/N\}\in I_{n/N}\}.
+(L+1)\frac2M\lt e^{-X/2}=\alpha^{(\eta/2)\log\log(1/\alpha)}.
 ```
 
-These are well defined since changing an integer representative leaves both coordinates unchanged on the circle. If all $`n+a_i d`$ belong to the set, take $`x_i=(n+a_i d)/N`$ and $`y_i=(n+a_i d)^s/N`$ modulo one. The vertical relation holds by interpolation. By (1),
+These inequalities are [`densityBudget`](../../lean/Conjectures/RuzsaUniformDensityBudget.lean). From now on fix such an $`\alpha`$.
+
+## 3. Counting progressions in the preliminary sets
+
+For any $`b\in G_N`$ take the set of $`n\in G_N`$ satisfying
 
 ```math
-\|(a_2-a_1)Ld/N\|_{\mathbb T}\lt1/M.
+\left\|\frac{bn^s}{N}-c(n)\right\|_{\mathbb R/\mathbb Z}\lt\frac{\alpha}{2},
+\qquad c(n)=\frac{h(F(n/N))}{D}+\frac{\alpha}{2}.
 ```
 
-The fraction of such steps is at most $`2/M+O_{\mathcal A}(1/N)`$, by the equally spaced image of multiplication by a fixed nonzero integer on $`G_N`$. This bounds $`\Lambda_a(A'_N)`$ for every tuple, irrespective of the starting point.
+Here the double bars mean distance to the nearest integer. Take a copy of a pattern in this set. For each term choose a real lift $`y_i`$ of $`b(n+a_i d)^s/N`$ in the open interval of length $`\alpha`$ starting at $`h_i/D`$, where $`h_i=h(F((n+a_i d)/N))`$. Interpolation makes $`\sum_i\lambda_i y_i`$ an integer. Hence $`\sum_i\lambda_i h_i`$ is an integer at distance less than $`DW\alpha\lt1`$ from a multiple of $`D`$. Its absolute value is less than $`D`$, so it is zero. Every grouped coefficient vanishes, and no label is a singleton. By Section 1 the step satisfies $`M|Ld/N-p|\lt1`$ for some integer $`p`$. See [`patternStep`](../../lean/Conjectures/RuzsaUniformDensityPatterns.lean).
 
-The region $`y\in I_x`$ is a finite union of rectangles with constant vertical slice length $`\alpha`$. The [cube equidistribution argument, Section 5](proof.md#5-equidistribution-and-uniformity), applies unchanged. In brief, for uniform $`n,h_1,\ldots,h_s\in G_N`$ the joint vector
+For $`0\le d\lt N`$, this forces $`0\le p\le L`$. The pair $`(p,Ld-pN)`$ determines $`d`$, and the second entry lies between $`-\lceil N/M\rceil`$ and $`\lceil N/M\rceil`$. Allowing every starting point gives the bound $`(L+1)(2/M+3/N)`$ on every pattern density. This [count](../../lean/Conjectures/RuzsaUniformDensityCount.lean) includes zero steps and requires no coprimality.
+
+## 4. Simultaneous density and uniformity
+
+Here $`c:G_N\to\mathbb R/\mathbb Z`$ can be arbitrary, even varying with $`N`$. Take two independent random cubes with independent uniform origins and steps,
 
 ```math
-\left(\frac nN,\frac{h_1}N,\ldots,\frac{h_s}N,
-\left(\frac{(n+\omega\cdot h)^s}{N}\right)_{\omega\in\{0,1\}^s}\right)
-\pmod 1
+v_{j,\omega}=n_j+\sum_{i=1}^s\omega_i h_{j,i},
+\qquad j\in\{0,1\},\quad\omega\in\{0,1\}^s .
 ```
 
-converges in distribution to Haar measure on the full torus. A nontrivial character yields a nonconstant integer polynomial in the numerator. Indeed, in a linear combination of the degree-$`s`$ forms, comparing coefficients of $`n^{s-|S|}\prod_{j\in S}h_j`$ for subsets $`S`$ in descending size forces each coefficient of the combination to vanish if the forms cancel. Since $`s\ge2`$, the linear terms are separate. The exponential average of any fixed nonconstant such polynomial divided by $`N`$ tends to zero. For degree one this is orthogonality. Otherwise average over a fixed number $`Q`$ of translates along a variable present in the highest part, then apply Cauchy–Schwarz. The squared mean is bounded by $`1/Q+o(1)`$ by induction on degree applied to the nonconstant differences of distinct translates. Let $`Q`$ grow after $`N`$.
+Choose one independent uniform $`b\in G_N`$ for both cubes. We show that the joint vector with entries $`bv_{j,\omega}^s/N-c(v_{j,\omega})`$ converges in law to Haar measure on the full torus.
 
-The rectangle boundaries have Haar measure zero. Conditional on the limiting horizontal coordinates, the vertical coordinates are independent uniform points. This gives density $`\alpha+o(1)`$ and a vanishing centered cube average, so $`\|1_{A'_N}-\alpha\|_{U^s}=o(1)`$. Altering $`o(N)`$ points to obtain $`\lceil\alpha N\rceil`$ points preserves both limits and changes each pattern density by $`o(1)`$, since every individual vertex in the averages is uniform. Finally $`2/M\le\alpha^{(\eta/2)\log\log(1/\alpha)}`$ for all sufficiently small $`\alpha`$. This proves the statement.
+For a fixed nonzero integer frequency vector $`w`$, averaging the character over $`b`$ gives zero unless
+
+```math
+\sum_{j,\omega}w_{j,\omega}v_{j,\omega}^s=0\pmod N .
+```
+
+The center factors have modulus one. We prove that the exceptional probability tends to zero. Fix a vertex with nonzero weight. For each coordinate $`i`$, a translation by $`q`$ can add $`q`$ to exactly the vertices in its cube with the same bit at $`i`$. For a one bit increase the step by $`q`$. For a zero bit increase the origin by $`q`$ and decrease the step by $`q`$.
+
+For any congruence test, if every two distinct fixed translates in a direction have vanishing collision probability, the zero probability tends to zero. Indeed among $`Q`$ translates the number of zeros is at most one plus the number of ordered collisions of distinct translates. Take expectations, divide by $`Q`$, let $`N`$ grow and then let $`Q`$ grow. See [`rare_of_differences`](../../lean/Conjectures/RuzsaUniformDensityRare.lean).
+
+Apply this argument successively in the $`s`$ directions above. Each collision tests the difference of two translates. Unselected vertices cancel and the common integer polynomial at the selected vertices changes from $`P(z)`$ to $`P(z+q)-P(z+q')`$. For distinct fixed shifts its degree decreases by exactly one, since the new leading coefficient is the old one times the old degree times $`q-q'`$. After all directions only the chosen vertex survives and its contribution is a fixed nonzero integer. This cannot vanish modulo any sufficiently large $`N`$. This proves [`rareCube`](../../lean/Conjectures/RuzsaUniformDensityCube.lean) and thus [character convergence](../../lean/Conjectures/RuzsaUniformDensityFourier.lean).
+
+Uniform density of trigonometric polynomials on the torus gives [weak convergence](../../lean/Conjectures/RuzsaUniformDensityWeyl.lean). The interval about zero of radius $`\alpha/2`$ has Haar measure $`\alpha`$ and null boundary. The probability that any fixed subset of coordinates lies in this interval therefore tends to $`\alpha`$ raised to the number of selected coordinates. Expanding products shows that every nonempty product of distinct centered indicators has expectation tending to zero. See [`centeredMoments`](../../lean/Conjectures/RuzsaUniformDensityMoments.lean).
+
+Given $`b`$, the cubes are independent. Taking one origin from each cube gives the mean square over $`b`$ of the density error. Taking every vertex gives the mean square of the centered cube average. Both tend to zero, so choose one coefficient at each order for which the sum of the squares is at most its mean. This gives density $`\alpha+o(1)`$ and centered $`U^s`$ norm tending to zero by [`sampleUniform`](../../lean/Conjectures/RuzsaUniformDensitySample.lean).
+
+Finally add or remove points to reach $`\lceil\alpha N\rceil`$. The changed fraction tends to zero. For products of factors of absolute value at most one, the change is bounded by the sum of the individual changes. Every vertex is uniform, so each cube average changes by at most $`2^s`$ times the changed fraction and each pattern density by at most $`k`$ times that fraction. These [bounds](../../lean/Conjectures/RuzsaUniformDensityAdjust.lean) preserve uniformity and the strict slack from Section 2 gives the required simultaneous upper bound with $`c_{\mathcal A}=\eta/2`$.
 
 ## Consequences and quantifiers
 
-For $`k=4`$ and $`a=(0,1,2,3)`$ the centered $`U^2`$ fourth power bounds the sum of the fourth powers of the nonzero Fourier coefficients normalized by $`N`$. Thus the sets meet [Ruzsa’s uniformity requirement, Problem 3.2 in Croot and Lev](https://ecroot.math.gatech.edu/E2S-01-11.pdf). For each fixed power choose the density sufficiently small that the displayed upper bound is strictly less than that power of the density. Discarding finitely many orders gives the requested coefficient one. In particular, taking densities tending to zero and sufficiently large orders at each density makes the ratio to the hundredth power tend to zero while all nonconstant normalized Fourier coefficients tend uniformly to zero. This answers [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9) negatively.
+Take $`k=4`$ and $`a=(0,1,2,3)`$. For real $`f=1_A-\alpha`$ define
+
+```math
+\widehat f(r)=\mathbb E_x f(x)\exp(2\pi i xr/N),\qquad
+R(d)=\mathbb E_x f(x+d)f(x).
+```
+
+Changing variables from $`(x,d)`$ to $`(x,x+d)`$ gives $`\widehat R(r)=|\widehat f(r)|^2`$. Character orthogonality gives Parseval for $`R`$, and centering leaves the nonzero frequencies unchanged. Therefore
+
+```math
+\sum_{r\ne0}|\widehat{1_A}(r)|^4
+\le \sum_r|\widehat R(r)|^2
+=\mathbb E_d R(d)^2=\|f\|_{U^2}^4.
+```
+
+For the last equality expand the square using two independent starting points, written as $`x`$ and $`x+h`$. This is [`fourth_moment`](../../lean/Conjectures/RuzsaUniformDensityFourTerm.lean). Thus the entire sum tends to zero as required in [Ruzsa’s Problem 3.2 in Croot and Lev](https://ecroot.math.gatech.edu/E2S-01-11.pdf).
+
+For each fixed real $`b`$ choose the density sufficiently small that $`c_{\mathcal A}\log\log(1/\alpha)>b`$. Then for all sufficiently large orders the four-term density is strictly less than $`\alpha^b`$. This is [`Conjectures.Ruzsa.ruzsa`](../../lean/Conjectures/RuzsaUniform.lean). In particular, taking densities tending to zero and sufficiently large orders at each density makes the ratio to the hundredth power tend to zero while all nonconstant normalized Fourier coefficients tend uniformly to zero. This answers [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9) negatively.
 
 In the notation of [Deng, Tidor and Zhao](https://arxiv.org/pdf/2307.06914v2), this proves Conjectures 1.4, 1.12 and 1.18. Each upper bound on the limit superior bounds the corresponding guaranteed density from above, by applying the guarantee with arbitrarily small fixed error and then taking $`N`$ large. The previously open cases in the extension to general patterns were the even symmetric ones. Their Theorem 1.20 already covers odd or nonsymmetric patterns individually. We claim no new individual resolution in those cases.
