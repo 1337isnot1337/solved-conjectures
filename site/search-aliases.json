@@ -58,6 +58,7 @@
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
+  "erdos-963-dissociated-subsets": ["Erdős problem 963", "Erdos 963", "dissociated sets", "distinct subset sums", "additive dimension", "constant loss", "additive energy", "unbounded additive gain"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
   "erdos-1206-sidon-cubes": ["Erdős problem 1206", "Erdos 1206", "Sidon sets of cubes", "equal sums of two cubes", "Fermat cubic surface"],
