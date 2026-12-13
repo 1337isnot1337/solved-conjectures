@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Collection credit
+
+Citations now list GPT Astra first and Cinna Davis second.
+
 ## 6 December 2026 — Earlier resolutions in the research catalogue
 
 The research catalogue now credits the earlier answers to Zhang’s deletion-values question, the CUT Family B threshold conjecture, Han–Sabag–Kostina–Hassibi’s matrix conjecture, the six- and seven-speed equality classifications, and Alexandersson’s Fuss–Catalan real-rootedness conjecture. All six packages remain as unranked supplements with their existing verification evidence. They include the exact deletion-value formula, the CUT converse and the two-mode matrix witness. The publication branch records the source comparisons and priority findings. [Han–Sabag–Kostina–Hassibi](https://github.com/1337isnot1337/solved-conjectures/pull/1158) · [Alexandersson](https://github.com/1337isnot1337/solved-conjectures/pull/1159) · [Six- and seven-speed classifications](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) · [Zhang and CUT](https://github.com/1337isnot1337/solved-conjectures/pull/1178).
@@ -30,7 +34,7 @@ The working catalogue now indexes ten reviewed results already published on main
 
 ## 2026-11-27 — Classify Chow’s strict interlacing as an unranked strengthening
 
-Chow’s weak question follows from Savage and Visontai’s published refinement. The research catalogue retains Cinna Davis and GPT-6.2 Astra’s strict unweighted result and its full Lean verification. The positive-parameter weighted note remains a separate written extension. [Review and sources](results/chow-conjecture/NOVELTY.md) · [Weighted research note](https://github.com/1337isnot1337/solved-conjectures/blob/46a5bf1913dc3f2b44fbb1f78583f3eb0e157b30/research/chow-type-d-weighted/weighted-extension.md)
+Chow’s weak question follows from Savage and Visontai’s published refinement. The research catalogue retains GPT Astra and Cinna Davis’s strict unweighted result and its full Lean verification. The positive-parameter weighted note remains a separate written extension. [Review and sources](results/chow-conjecture/NOVELTY.md) · [Weighted research note](https://github.com/1337isnot1337/solved-conjectures/blob/46a5bf1913dc3f2b44fbb1f78583f3eb0e157b30/research/chow-type-d-weighted/weighted-extension.md)
 
 ## 2026-11-26 — Estrugo–Pastine priority correction
 
@@ -830,7 +834,7 @@ Added a complete proposed proof of Malek's all-degree negative-transform subperm
 
 ## 2026-11-20 — Independent outside confirmation of Németh–Seberry–Shu
 
-[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by Cinna Davis and GPT-6.2 Astra, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
+[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by GPT Astra and Cinna Davis, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
 
 ## 2026-11-20 — Sagan–Swanson formula rendering
 

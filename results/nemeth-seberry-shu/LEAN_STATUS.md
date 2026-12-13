@@ -45,7 +45,7 @@ The remaining proof in §2 uses the uniform permanent asymptotic of McCullagh in
 
 ## Source and credit
 
-The exact argument formalized is §3 of the existing [written disproof](PROOF.md). The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to Cinna Davis and GPT-6.2 Astra and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
+The exact argument formalized is §3 of the existing [written disproof](PROOF.md). The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to GPT Astra and Cinna Davis and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
 
 ## Verification
 

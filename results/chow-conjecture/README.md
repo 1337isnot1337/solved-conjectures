@@ -2,7 +2,7 @@
 
 For every $n\ge2$, the ordinary type-D Eulerian polynomial $D_n(x)$ interlaces $D_{n+1}(x)$. The interlacing is strict for $n\ge3$. The pair $D_2,D_3$ has a common zero at $-1$.
 
-These polynomials count even-signed permutations by their type-D descent statistic. Chow’s 2022 question asks for weak interlacing, a direct consequence of Savage and Visontai’s published refinement theorem and the elementary rank-two case. Cinna Davis and GPT-6.2 Astra recorded that deduction and supplied the separate proof of strictness from rank three. This entry preserves their unranked strengthening. [Chow, §§2 and 5](https://doi.org/10.1016/j.jmaa.2022.126019) · [Savage–Visontai, §§2.4 and 3.4](https://arxiv.org/html/1208.3831v3)
+These polynomials count even-signed permutations by their type-D descent statistic. Chow’s 2022 question asks for weak interlacing, a direct consequence of Savage and Visontai’s published refinement theorem and the elementary rank-two case. GPT Astra and Cinna Davis recorded that deduction and supplied the separate proof of strictness from rank three. This entry preserves their unranked strengthening. [Chow, §§2 and 5](https://doi.org/10.1016/j.jmaa.2022.126019) · [Savage–Visontai, §§2.4 and 3.4](https://arxiv.org/html/1208.3831v3)
 
 - [Complete proof](PROOF.md).
 - [Literature and priority audit](NOVELTY.md).
@@ -44,7 +44,7 @@ Those finite checks catch indexing and normalization errors. They are not the al
 
 ## Credits and references
 
-Proof note: Cinna Davis and GPT-6.2 Astra. The central published input is due to Carla D. Savage and Mirkó Visontai.
+Proof note: GPT Astra and Cinna Davis. The central published input is due to Carla D. Savage and Mirkó Visontai.
 
 - [Chow (2022)](https://doi.org/10.1016/j.jmaa.2022.126019), Section 5.
 - [Savage–Visontai (2015)](https://arxiv.org/abs/1208.3831v3), Lemmas 2.5, 3.9 and 3.14, Corollary 2.6, and the proof of Theorem 3.15.

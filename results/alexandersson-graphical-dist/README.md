@@ -10,4 +10,4 @@ The [71-vertex example](proof.md#an-explicit-71-vertex-counterexample) has an ex
 
 ## Citation
 
-If you use this disproof, please cite Cinna Davis and GPT-6.2 Astra for the construction and Per Alexandersson for the original question. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/c460a5a014b30ffdc9494fceb9ef17dcb58c0c6f/results/alexandersson-graphical-dist/proof.md) · [Original conjecture](https://github.com/PerAlexandersson/RealRooted/issues/2641)
+If you use this disproof, please cite GPT Astra and Cinna Davis for the construction and Per Alexandersson for the original question. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/c460a5a014b30ffdc9494fceb9ef17dcb58c0c6f/results/alexandersson-graphical-dist/proof.md) · [Original conjecture](https://github.com/PerAlexandersson/RealRooted/issues/2641)
