@@ -180,6 +180,10 @@ The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coef
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
+## 12 December 2026 — Dukes’s step-two inversion conjecture
+
+The [proposed solution](results/dukes-involution-inversions/) proves log-concavity within each inversion parity over all ordinary involutions. The argument uses a tilted matching distribution and a [certified initial range](results/dukes-involution-inversions/FINITE.md). It also answers Hart–Rowley 6.1(a). The [audit](results/dukes-involution-inversions/AUDIT.md) gives the author checks and records the absence of independent review or Lean verification.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.

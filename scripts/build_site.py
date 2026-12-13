@@ -304,6 +304,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Erdős’s Sidon subset problem": "erdos-757-sidon-subsets",
+    "Dukes’s step-two inversion conjecture": "dukes-involution-inversions",
     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
     "Dukes’s parity conjectures for signed involutions": "dukes-signed-involutions",

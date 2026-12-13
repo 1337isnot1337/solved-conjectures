@@ -343,6 +343,22 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
 
+## Dukes’s step-two inversion conjecture
+
+The [proof](../results/dukes-involution-inversions/INVERSION.md) uses an integer enclosure for sizes through 4,095 and [rational inequalities](../results/dukes-involution-inversions/AUDIT.md) in the remaining argument. Use a C++20 compiler with unsigned 128-bit integers and Python 3.12 or later. The last command is an additional check against small involutions and exact coefficient rows.
+
+```bash
+(
+  set -e
+  cd results/dukes-involution-inversions
+  out=$(mktemp -d)
+  g++ -std=c++20 -O3 -Wall -Wextra -Wpedantic check_determinants.cpp -o "$out/det"
+  "$out/det"
+  python3 check_inversion_bounds.py
+  python3 check_inversions.py
+)
+```
+
 ## Kurşungöz’s generalized q-Bessel unimodality conjecture
 
 The [computer-assisted proof](../results/kursungoz-generalized-q-bessel/PROOF.md)

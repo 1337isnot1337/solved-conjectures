@@ -795,6 +795,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | Answers Kourovka Notebook Question 17.125 affirmatively for every finite group. | Partial Lean | [Lean scope](results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md) · [Proof](results/shumyatsky-conjugate-prime-spectrum/PROOF.md) · [Audit](results/shumyatsky-conjugate-prime-spectrum/AUDIT.md) |
 
+## Inversion numbers of involutions
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | Proposed proof of Conjecture 4.1(ii). The ordinary inversion counts on involutions are log-concave within each parity. Only sizes 4 and 6 have ties in the step-two inequalities. | Not formalized. Computer-assisted proof. | [Proof](results/dukes-involution-inversions/INVERSION.md) · [Checks and scope](results/dukes-involution-inversions/AUDIT.md) |
+
 ## Signed permutation statistics
 
 | Problem | Result | Formalization | Evidence |
@@ -1226,6 +1232,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 - **Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture.** [Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorem 4.15](https://arxiv.org/html/2603.01956v3). [Bérczi–Kiem's type A proof](https://arxiv.org/html/2605.29151v2) supplies the model for the moving-root argument, not the type B zero count.
 
 - **Erdős–Graham’s integer cutoffs for forbidden subset sums.** [Old and New Problems and Results in Combinatorial Number Theory, p. 59](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) and [Matijasevick, Section 9](https://arxiv.org/pdf/2611.17205v1#page=15).
+- **Dukes’s step-two inversion conjecture.** [W. M. B. Dukes, *Permutation statistics on involutions*, Conjecture 4.1(ii), p. 11](https://arxiv.org/pdf/math/0412222#page=11), [European Journal of Combinatorics 28 (2007), 186–198](https://doi.org/10.1016/j.ejc.2005.07.014). [Hart and Rowley, Conjecture 6.1(a)](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=17).
 - **Kurşungöz’s generalized q-Bessel unimodality conjecture.** [Kağan Kurşungöz, *An Alternative Generating Function for k-Regular Partitions*, arXiv:2502.17117v1, Theorem 3 and Conjecture 4](https://arxiv.org/pdf/2502.17117v1#page=8) and [Palestine Journal of Mathematics 15, Special Issue III (2026), Theorem 1.3 and conjecture, pp. 23–24](https://pjm.ppu.edu/sites/default/files/papers/PJM_15%28Special%20Issue%20III%29_2026_17_to_24.pdf#page=7).
 - **Dukes’s parity conjectures for signed involutions.** [W. M. B. Dukes, *Permutation statistics on involutions*, Conjecture 4.1(iv) and (v), p. 11](https://arxiv.org/pdf/math/0412222#page=11), [European Journal of Combinatorics 28 (2007), 186–198](https://doi.org/10.1016/j.ejc.2005.07.014). [Hart and Rowley, Corollary 4.1 and Conjecture 6.1(c)](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=13).
 - **Bressoud–Goulden’s unimodality conjecture.** [Bressoud–Goulden, *Constant term identities extending the $`q`$-Dyson theorem*, Trans. Amer. Math. Soc. 291 (1985), §3, p. 216](https://doi.org/10.1090/S0002-9947-1985-0797055-8); stated again as [Problem 9 of Bressoud, *Problems on the $`Z`$-statistic*, Discrete Math. 73 (1988/89)](https://doi.org/10.1016/0012-365X(88)90131-8). The repository's research note on reciprocity is [here](https://github.com/1337isnot1337/solved-conjectures/tree/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/bressoud-goulden).
