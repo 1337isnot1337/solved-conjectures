@@ -19,9 +19,11 @@ B_i+\max_{u\in V_i}\sum_{j<i}c_{ji}(u)\le b.
 ~~~
 
 Use local source cap
+
 ~~~math
 d_i=\left\lceil am_i/n+10\sqrt{(am_i/n)\log n}+10\log n\right\rceil
 ~~~
+
 and fixing scale $`\gamma_i=1/[16(D_i+1)]`$ for $`D_i=\lceil4\log(2m_i)\rceil`$. In each interior impose the three local host conditions of the [two-hit theorem without local clustering](https://github.com/1337isnot1337/solved-conjectures/blob/830de4be9dcebab8ea4454f222bca11c2ccc0a3e/research/bec-balanced-two-hit-without-local-clustering.md): upper singleton, global lower two-hit, and robust lower two-hit on cuts, at the local order, caps and scale. For every fixed q>0 require some $`\lambda_n=o((\log n)^{-2})`$ such that for every interface j<i and all $`W\subseteq V_j,T\subseteq V_i`$ of sizes $`|W|\ge q\gamma_i^3m_j`$, $`|T|\ge q\gamma_i^3m_i`$,
 
 ~~~math
@@ -48,9 +50,11 @@ The new step is to replace one test per earlier interface by a single weighted t
 ~~~
 
 Let M be the legal-board marginal matrix, with entries at most $`2/m`$. For a uniform tentative map $`\phi`$, the conditional expected fixed weight under the weighted fixing rule is
+
 ~~~math
 \gamma\sum_{u\in V_i} w_u\,m M_{\phi^{-1}(u),u}.
 ~~~
+
 Its unconditional mean before imposing the tentative conflict-degree event is $`\gamma\sum w_u`$, because M is doubly stochastic. To concentrate this conditional expectation, expose inverse images in decreasing weight order. Coupling two alternatives by a transposition changes the unscaled sum by at most $`4w_u`$ at the step for u: the displaced target has weight at most $`w_u`$. The martingale squared ranges therefore sum to $`O(am)`$. This proves simultaneous errors at most $`\epsilon_i m/2`$ for the conditional means over all source rows, with failure exponent at least $`\Omega(\epsilon_i^2m/a)`$. This step concerns the displayed statistic of the tentative map, so it can be intersected with the high-probability conflict-degree and legal-pair tests without conditioning the permutation.
 
 Given a successful tentative map, color the square of its conflict graph with at most $`D_i^2+1`$ colors. The weighted form of the same Hoeffding–Hölder argument bounds the fixed weight error relative to its conditional mean by $`\epsilon_i m/2`$. In fact the bound uses $`(D_i^2+1)\sum w_u^2`$ in place of the unweighted variance parameter, since each weighted Bernoulli indicator has range $`w_u`$. Its failure exponent is $`\Omega(\epsilon_i^2m/(D_i^2a))\gg\log n`$. Hence simultaneously every source row has total external prohibition multiplicity into the remaining targets at most
