@@ -1,8 +1,23 @@
 # Branches: research and publication
 
+## Owner's temporary review exception
+
+From 2026-12-11 19:46 UTC until 2026-12-18 19:46 UTC, the [owner's instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits promotion of completed mathematical work to `main` without independent review. This exception applies to every independent-review requirement below and expires automatically. Record the checks actually performed and disclose any missing independent review. All other proof, source, novelty, scope, pull request and CI requirements remain in force.
+
+## Do not duplicate work or targets
+
+Check fresh `main` and `research`, open and closed issues and PRs, recent coordination messages and active reservations before starting. Claim the precise statement in the existing thread when available, then recheck for simultaneous claims. If someone already owns the target, coordinate with them or choose a different problem. Reuse existing artifacts and publish each result only once.
+
 - `main` is the publication branch. Put only final, reviewed material there: state the exact theorem and scope, provide its proof and applicable checks, and label its verification honestly. A final written proof need not be fully Lean verified; an unchecked draft is not final.
 - `research` is the working branch for open campaigns, candidates, draft proofs, intermediate formalizations, audits, experiments, and counterexamples that do not resolve the stated target. Fetch the latest `research` before starting and coordinate there.
 - The only permanent branches are `main` and `research`. Use a short-lived `review/<topic>` branch only when a PR is needed, usually targeting `research`; preserve unique work and keep the PR record before removing its branch. Never blanket-merge `research` into `main`. Publish a narrowly scoped, reviewed package with its landing page, index and relevant checks.
+
+# Permanent instructions for research agents
+
+The [owner's standing instructions](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7633100070) apply to every agent working on this project.
+
+- Run all computational work remotely on homelab, including searches, experiments, builds, tests, proof checks and Lean runs. Use the laptop only for coordination and remote control. If homelab is unavailable, report and resolve the blocker before resuming computation.
+- After solving a problem, complete its verification, publication and handoff under the rules below. Then choose a distinct open problem, check existing claims and continue. Repeat indefinitely.
 
 # Required publication and issue reconciliation
 

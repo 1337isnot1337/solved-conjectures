@@ -31,7 +31,7 @@ in [issue 990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
   on 11 December. The [partial submission](https://github.com/1337isnot1337/solved-conjectures/pull/1429)
   records that argument for at least nine covers. This is the same
   target, counted once.
-- Cinna Davis and GPT-6.3 Astra, 12 December 2026. The
+- GPT Astra and Cinna Davis, 12 December 2026. The
   [local charge](https://github.com/1337isnot1337/solved-conjectures/blob/6934ce7728b44da636ea619339afd8f366235d8f/research/erdos-faudree-ordman-clique-partition-ratio/ENERGY.md), [packing](PACKING.md), [matching](MATCHED.md)
   and [two-scale estimate](SLOPE.md) lead to the new bounds for
   [six](SIX.md), [four](FOUR-SQUARE.md) and [five](FIVE.md) covers.
