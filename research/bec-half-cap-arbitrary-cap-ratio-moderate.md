@@ -24,10 +24,12 @@ We claim a choice of these injections simultaneously ensures:
 In item 2, order is the original pivot order, with all residual labels last. Before grouping the residual, a booked endpoint is always extracted. The maximum object degree for item 1 is at most $`u+2(\lambda B+O(1))`$. In item 2 each y is incident to at most $`\lambda B+b'`$ objects, and each object is involved in at most $`2b`$ such vertex coordinates (count from the earlier endpoint). Item 3 uses the directional incidence thresholds below. An object meets at most $`2B`$ part coordinates.
 
 Here are details of the canonical local lemma. For every forbidden subset of $`h`$ objects in a common row, use the event specifying those assignments; discard subsets with two objects in a batch. Its probability is $`R_0^{-h}`$. Use weights $`x=(2/R_0)^h`$ and the canonical injection dependency graph in the product of the batch injections. At a fixed object, item 1 gives weight at most $`4[u+2(\lambda B+O(1))]/R_0`$. A vertex or part coordinate incident with that object, with candidate list length M and threshold h, contributes at most
+
 ~~~math
 R_0 \binom{M-1}{h-1}(2/R_0)^h
  \le 2\left(\frac{2eM}{R_0(h-1)}\right)^{h-1}
 ~~~
+
 for $`h\ge2`$, interpreted as zero if $`M<h`$. For item 2 choose $`h=t+1`$. Once $`\lambda`$ and hence b are fixed, sufficiently large fixed t makes the sum over $`2b`$ coordinates small. For item 3 the dyadic thresholds below give an $`o(1/B)`$ contribution per coordinate, even after allowing the two directions. Each object belongs to only one weight class per direction and part, so all these contributions sum to $`o(1)`$. Choose all bounds so the total at each object is at most $`1/8`$. By symmetry in the eligible rows, the weight at a given range coordinate (batch, row) is the sum of that batch's object weights divided by $`R_0`$, hence also at most $`1/8`$, including in the short final batch. Neighbors of an h-object event touch its h domain or h range coordinates. Their total weight is at most $`h/4`$, and all weights are at most $`1/2`$. The product of $`1-x`$ over neighbors is at least $`\exp(-h/2)\ge 2^{-h}`$. The [Lu–Székely injection lemma](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63) and the lopsided local lemma now prove the claim.
 
 An important distinction is that item 2 bounds pin-neighbor multiplicity for one fixed F label in one carrier, even when S grows. Each vertex has at most b later booked neighbors in total, or none if it was residual. Thus its full exterior pin-neighbor multiplicity in a carrier is at most $`2t+b`$. Item 3 gives the incidence bound needed for unary probability mass, rather than a bound on the number of pins that have at least one neighbor.
@@ -37,24 +39,30 @@ An important distinction is that item 2 bounds pin-neighbor multiplicity for one
 Fix a final F part j, and let $`s=s_j`$. First count incidences with a booked endpoint earlier than the vertex of j, referring to original extraction order. The weight $`a_x`$ of an object x in this coordinate is at most $`2b`$ and the total over objects is at most $`s(\lambda B+b')`$ by the earlier-neighbor bound at each vertex of j. In the other direction $`a_x\le 2(\lambda B+b')`$. The total is at most $`L_0s`$, using the [uniform normalized forward cut](bec-directional-source-pin-balancing.md) on every original extracted constituent of j and summing their orders. Residual constituents contribute zero in this direction, because no booked endpoints occur in the residual. Edges inside a final part are omitted throughout.
 
 For each direction and each power of two w, let $`M_w`$ count objects of weight in $`[w,2w)`$; ignore empty classes. Forbid $`h_w`$ such objects in a common row, where
+
 ~~~math
 h_w=1+\left\lceil 8eM_w/R_0+10+\sqrt{s/w}\right\rceil .
 ~~~
+
 In the local lemma bound the base is at most $`1/4`$. For $`w<\sqrt B`$ the exponent grows at least as a fixed positive multiple of $`B^{1/4}`$, because $`s\ge\kappa_F B`$. For $`w\ge\sqrt B`$ only the later-pin direction is possible for large B, and $`M_w\le L_0s/w`$, so the base is $`O(B^{-1/2})`$, while the exponent is at least 10. In both cases the contribution at an incident object is $`o(1/B)`$ as asserted. The maximum permitted weight of all objects in one row in one direction is at most
+
 ~~~math
 \sum_w 2w(h_w-1)
  =O\!\left(\frac{\sum_x a_x}{R_0}+w_{\max}+\sqrt{s w_{\max}}\right),
 ~~~
+
 using the geometric sums of w and its square root. The constants here are absolute. For earlier pins this is $`O(\lambda s)+o(s)`$ since $`w_{\max}\le2b`$. For later pins this is $`O(s/B)+O(\lambda B)+O(\sqrt{s\lambda B})+o(s)`$, smaller than $`\eta s/2`$ for small enough $`\lambda`$ after fixing $`\kappa_F,\eta`$. This proves item 3 with the needed order of choices; in particular no assumption of small $`b\lambda`$ is used.
 
 ## Grid cuts and random filling
 
 Use a double cell for each booked pair and apply the same deletion flow as in the [one-sided-ratio proof](bec-half-cap-one-sided-cap-ratio.md). Its cuts only require $`S=o(A)`$, $`Q\le 2A/\kappa_F`$, and $`z\ge K_0(1+A/B)`$ here: for $`k\le p`$ use the regular row savings $`(k-1)\kappa_H A`$ versus $`2Sk`$, handling the sole special row separately; for $`k>p`$ and $`q=k-p\ge (1-\kappa_F)B`$, all demand is available. For $`0<q<(1-\kappa_F)B`$, the two lower bounds on margin used there are
+
 ~~~math
 qz\,\frac{\kappa_F}{1-\kappa_F}-1-2Sk,
 \qquad
 (k-1)\kappa_H A-qQ-2Sk.
 ~~~
+
 Use the first for $`q\ge\varepsilon k`$, with $`\varepsilon=\kappa_F\kappa_H/16`$, by choosing $`K_0`$ large compared with the coefficient in $`S=O(1+A/B)`$. Use the second for $`q<\varepsilon k`$ by $`S=o(A)`$ and $`k\ge2`$. The big-order offset costs at most one, as $`\delta\ge-1`$. This verifies all cuts.
 
 Pin F pair endpoints in the doubled cells and H special labels in the special row, where every cell is single. Independently permute free labels within their own parts. F free pools have size at least $`s_j-2u`$; H pools are their full regular row orders. Use the canonical conflict estimates in the [earlier weighted packing audit](bec-half-cap-with-subcap-target-population.md#weighted-packing) with these substitutions:
