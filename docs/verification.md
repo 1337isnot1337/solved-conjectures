@@ -2844,6 +2844,10 @@ Run `python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_construction.p
 
 Run `python3 -I -O -B results/permutation-group-expanders/check.py` to test recovery of Johnson coordinates, orbit growth, dependent simple factors and the spectral effect of removing repetitions. Run `python3 -I -O -B results/permutation-group-expanders/check_accuracy.py` to test word collisions, inversion weights and rational trace estimates. See the [construction](../results/permutation-group-expanders/), [prescribed-accuracy proof](../results/permutation-group-expanders/accuracy.md) and [author audit](../results/permutation-group-expanders/REVIEW.md). These tests cover small examples.
 
+## Eriksson’s dimension-free Bapat–Gurvits stability question
+
+Run `python3 -I -B results/bapat-gurvits-stability/check_stability.py` from the repository root. The script uses the standard library. It checks the trace identities, rescalings and constants, computes mixed discriminants of complex Hermitian tuples by inclusion-exclusion, and tests elementary symmetric examples. The [proof](../results/bapat-gurvits-stability/stability.md) works in all dimensions and is independent of the examples. See the [source and proof audit](../results/bapat-gurvits-stability/AUDIT.md).
+
 ## Perron root of permanental compounds
 
 Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. They do not implement the permanent approximation sampler or prove the FPRAS's unbounded scope; those claims depend on the [written proof](../results/perron-root-permanental-compounds/proof.md), Gurvits's theorem and the Jerrum–Sinclair–Vigoda theorem. The result has no Lean verification or computer-assisted proof badge.

@@ -1232,6 +1232,8 @@ jobs:
         run: |
           python3 -I -O -B results/permutation-group-expanders/check.py
           python3 -I -O -B results/permutation-group-expanders/check_accuracy.py
+      - name: Check mixed-discriminant stability identities and Hermitian examples
+        run: python3 -I -B results/bapat-gurvits-stability/check_stability.py
       - name: Check permanental-compound trace and support identities
         run: python results/perron-root-permanental-compounds/verify.py
       - name: Check Wright disproof curvature identities

@@ -632,6 +632,7 @@ STATUS_LABEL_SLUGS = {
     "Pula–Song–Wanless conjecture": "pula-song-wanless",
     "Jalan–Moshkovitz’s constant-bias problem": "jalan-moshkovitz-abelian-bias",
     "Expanding generators for arbitrary permutation groups": "permutation-group-expanders",
+    "Eriksson’s dimension-free Bapat–Gurvits stability question": "bapat-gurvits-stability",
     "Perron root of permanental compounds": "perron-root-permanental-compounds",
     "Ferreira–Simon's Wright log-concavity conjecture": "ferreira-simon-wright",
     "Karp–Vishnyakova–Zhang's gamma-quotient conjecture": "kvz-gamma-quotient",

@@ -116,6 +116,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 The [maximum independent set construction](results/bollobas-erdos-tuza-maximum-sets/logarithms.md) gives a hitting number of order at least $`n/(\log n)^{75}`$ at any fixed independence ratio below one half. A [regular completion and weighted count of tuples](results/bollobas-erdos-tuza-maximum-sets/regular.md) locate the threshold for a power saving in regular graphs at independence ratio one quarter. The Bollobás–Erdős–Tuza sublinearity conjecture remains open. The [network review](results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree review](results/bollobas-erdos-tuza-maximum-sets/regular-review.md) record author checks. No independent review or Lean verification.
 
+## 12 December 2026 — Dimension-free stability for mixed discriminants
+
+[The written proof](results/bapat-gurvits-stability/stability.md) answers Eriksson’s [Section 8, problem 1](https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15) with constant 1/50, including noncommuting complex tuples. A trace estimate inside the capacity infimum gives the stronger exponential bound for balanced real stable polynomials. The [audit](results/bapat-gurvits-stability/AUDIT.md) records the earlier permanent result, sources and exact checks. No independent review or Lean verification. [Issue 1698](https://github.com/1337isnot1337/solved-conjectures/issues/1698)
+
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
 The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
