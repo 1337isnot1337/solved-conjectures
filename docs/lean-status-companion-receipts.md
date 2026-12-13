@@ -49,9 +49,3 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/SATURATED-CORE-P
 **Behzad–Vizing clique-hole crossing supplement**
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8d65f68da771520e71834d7b63aa9ba8f413b984/research/behzad-vizing-clique-hole-crossing-routes.md), blob d1b37338187393fbf9e3dde20cadda7fc66999ef. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
-
-## Receipt 9
-
-**Behzad–Vizing logarithmic two-sided Hall supplement**
-
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/0bd3b191f17682eb0081717c8a729934f848c67a/research/behzad-vizing-logarithmic-two-sided-hall.md), blob 28d29ff2a80ef1f88e4ad85568429ee0760d6156. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
