@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Collection credit
+
+The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
 The [Lean proof](lean/Conjectures/RuzsaUniform.lean) establishes both published theorems and the original Fourier formulation. The [coloring](results/ruzsa-uniform-progressions/coloring.md) and [density](results/ruzsa-uniform-progressions/density.md) arguments now follow the verified construction. The [audit](results/ruzsa-uniform-progressions/audit.md) records the precise scope and the kernel replay.
@@ -248,13 +252,17 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
 
+## 11 December 2026 — Initial intervals of non-jumps
+
+[The five-uniform construction](results/mubayi-initial-interval/) gives an initial interval in uniformities five through nine, building on Gu’s cycle and Li and Liu’s cubic polynomials. The full question of Mubayi remains open. This is an unranked partial result.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
-## 11 December 2026 — Prime reduction for distinct multiples
+## 11 December 2026 — Uniform endpoints in a perfect difference set
 
-Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the worst-interval problem of Erdős and Pomerance and the arbitrary-modulus problem of Erdős and Surányi. The subpower bounds remain open. The comparison is an unranked partial result.
+For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set represents every positive difference $`n`$ uniquely by height $`O(n^{2.9999})`$. This saves a fixed power over the earlier cubic bound with a logarithmic saving. The [counting estimate](results/erdos-1194-perfect-differences/density.md) answers the subsidiary R1 existence question. The optimal exponent remains open. [Proof and audit](results/erdos-1194-perfect-differences/audit.md)
 
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
@@ -271,6 +279,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 ## 11 December 2026 — Universal Gaussian minima on primal type A
 
 A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
+
+## 11 December 2026 — Prime reduction for distinct multiples
+
+Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the worst-interval problem of Erdős and Pomerance and the arbitrary-modulus problem of Erdős and Surányi. The subpower bounds remain open. The comparison is an unranked partial result.
 
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 

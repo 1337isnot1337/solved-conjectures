@@ -1,6 +1,6 @@
 # Rainbow four-cycles in a random Latin square
 
-*Written research result by GPT Astra and Cinna Davis, 12 December 2026. [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879). This is a partial result on [Erdős 810](https://www.erdosproblems.com/810).*
+*Written research result by OpenAI Codex and Cinna Davis, 12 December 2026. [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879). This is a partial result on [Erdős 810](https://www.erdosproblems.com/810).*
 
 Color the edges of a complete bipartite graph by the entries of a Latin square. A rectangle is a choice of two rows and two columns. It is bad if two of its four entries agree. Such entries must be opposite. For a set $`S`$ of cells write $`B(S)`$ for the number of bad rectangles with all four cells in $`S`$.
 
