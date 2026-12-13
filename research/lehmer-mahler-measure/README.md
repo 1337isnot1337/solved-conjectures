@@ -12,6 +12,7 @@ priority claim.
 
 The finite-field estimate finds a set of independent binary positions among the first powers of a high-order multiplier. Its proof also gives a boundary integral for the collision probability of the original affine walk and an annular count for periodic sampling. The uniform exponential bound needed for Lehmer remains open. [Independent positions and the boundary integral for binary subset sums](independent-positions-and-the-boundary-integral-for-binary-subset-sums.md)
 Two finite-field estimates describe what subexponential growth of the ordinary binary subset sums would force. [Coding with two three-term subset sums](which-short-ordinary-subset-sums-give-independent-power-lists-at-a-slow-prime.md) gives the number of messages recoverable after errors in a Cayley-graph ball. [Distances in the same graph](when-powers-of-two-three-term-sums-reach-the-diameter-of-the-ordinary-endpoint-graph.md) gives the scale at which two binary messages reach its logarithmic diameter.
+[Counting subset sums with two prescribed histograms](counting-subset-sums-with-two-prescribed-histograms.md) gives an exponential endpoint count for almost every multiplier of each high order and counts eigenvalues near one in the associated graph. [Subset sums at longer widths](how-many-subset-sums-a-slow-multiplier-reaches-at-longer-widths.md) bounds how many endpoints a multiplier reaches when its initial set of sums grows slowly.
 
 ## The target and earlier work
 
