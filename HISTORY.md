@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Saturated core ports for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
+
 ## 13 December 2026 — Layout-sensitive filler capacity for booked BEC cliques
 Added [aggregate row pruning](results/bec-matched-triangle-factors/PREBOOKED-AGGREGATE-PRUNING.md) and [layout-sensitive pruning](results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) to the existing unranked partial. Exact-threshold examples distinguish these sufficient conditions from their predecessors. Written self-audit only; no independent review or Lean.
 

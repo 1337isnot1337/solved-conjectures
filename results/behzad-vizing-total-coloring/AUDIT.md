@@ -35,3 +35,11 @@ Audit: inherited degree counts, local lists, alternating-path parity and exact b
 ## Coset-port Type 1 theorem
 
 Audit: compatible group labels, exact complementary palettes at each port, and disjoint prefix/suffix intervals. The three-port counterexample only obstructs the fixed palette method. [Coset-port Type 1 theorem](COSET-PORT-LAMINAR-PALETTES.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4ee9a253fe2eec9d7f173dbbd464f340b00e0a75/research/behzad-vizing-coset-port-laminar-palettes.md), blob 226269c7b64d1cdbaf81bd09b80dcafa5a7f3624. Two laminar families of subgroup cosets attain the Delta+1 bound under the stated odd clique attachments. Direct written self-audit only.
+
+## Saturated core ports
+
+Audit: the classical embedding is kept distinct from the new combined theorem; verify local port spectra, exact cross-edge capacities, and prefix/suffix palette allocation. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/248031ebf3e14b5a31b1fc41f9ddcbdfd047ad29/research/behzad-vizing-saturated-core-ports.md), blob c5bb086ed1c52f46983753a1f7367d56547ed967. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Even-port colour omissions
+
+Audit: injectivity via perfect-factor completion, one-colour borrowing checks, and the tight-contact list-colouring reduction. [Even-port omission theorem](EVEN-PORT-COLOUR-OMISSIONS.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/cebfb4dc14689bad4fe17dc85992f71eec9d799b/research/behzad-vizing-even-port-colour-omissions.md), blob 3a7178f3b3ae2dd84f2df76892c7cb6edd40b3ae. Prescribed injections handle collisions at single and multiple tight contacts in a fixed Type 1 palette. Direct written self-audit only.

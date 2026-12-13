@@ -3446,3 +3446,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing fixed-palette clique attachments
 
 [Root-edge audit](../results/behzad-vizing-total-coloring/AUDIT.md#root-edge-clique-attachments), [successive clique audit](../results/behzad-vizing-total-coloring/AUDIT.md#successive-edge-attached-clique-palettes), and [coset-port audit](../results/behzad-vizing-total-coloring/AUDIT.md#coset-port-type-1-theorem). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
+
+### Behzad–Vizing saturated and even ports
+
+[Saturated-core audit](../results/behzad-vizing-total-coloring/AUDIT.md#saturated-core-ports) and [even-port omission audit](../results/behzad-vizing-total-coloring/AUDIT.md#even-port-colour-omissions). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
