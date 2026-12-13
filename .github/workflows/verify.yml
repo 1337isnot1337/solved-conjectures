@@ -109,6 +109,10 @@ jobs:
         run: python3 results/erdos-1032-order/verify.py
       - name: Check the Tyomkyn-Uzzell cover estimates and twin-free graphs
         run: python3 results/tyomkyn-uzzell-twins/check_twins.py
+      - name: Install Boost headers for the Erdős–Tuza verifier
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libboost-dev
       - name: Check the Erdős–Tuza rainbow disjoint-triangles proof
         run: |
           d=results/erdos-tuza-rainbow-triangles

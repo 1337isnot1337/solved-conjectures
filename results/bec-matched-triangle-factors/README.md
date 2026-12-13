@@ -18,6 +18,22 @@ Direct written self-audit. No independent review or Lean formalization.
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
 
+## Exact packing under robust common-neighborhood cuts
+
+- [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
+- [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
+- [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
+
+- [Pair-only robust cut packing](PAIR-ONLY-ROBUST-CUT-PACKING.md): no cutwise upper bound on triple neighborhoods is required; the global triple bound remains.
+
+- [Lower-pair-cut packing](LOWER-PAIR-CUT-PACKING.md): uses no triple-neighborhood hypotheses and covers smaller degree caps below the square root, subject to the stated host properties.
+
+- [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
+
+- [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+Written self-audits only. The general conjecture is not resolved.
+
 ## Spectral-host theorem
 
 [Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
