@@ -120,6 +120,10 @@ The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus
 
 The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. A [weighted random ordering](results/erdos-554-odd-cycle-ratios/five.md) bounds the five-cycle Ramsey number by the square root of the factorial times a subexponential factor. The five-cycle comparison remains open. The written proofs have author checks only.
 
+## 12 December 2026 — Primitivity of generalized doubly nonnegative matrices
+
+The [new bounds](results/gdn-primitivity/) give a growing deficit from the old upper bound, a sharp theorem for a class of supports and computer-assisted exact maxima for orders 10 through 15. The general question of Han, Johnson and Paparella remains open.
+
 ## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
 
 Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)

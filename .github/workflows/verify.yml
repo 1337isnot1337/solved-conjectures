@@ -375,6 +375,12 @@ jobs:
         run: python3 -I -B results/eventual-additive-complements/checks.py
       - name: Check Shiu's overlapping harmonic cancellation intervals
         run: python3 results/shiu-harmonic-denominators/check_example.py
+      - name: Verify the index bounds for generalized doubly nonnegative matrices
+        run: |
+          python3 -I -B results/gdn-primitivity/check_walks.py
+          python3 -B results/gdn-primitivity/check_general.py
+          python3 -m pip install python-sat==1.9.dev27
+          python3 -B results/gdn-primitivity/verify_cover.py
       - name: Check the rectangular Kneser counterexample
         run: python3 results/rectangular-kneser/check.py
       - name: Check the extraspecial Davenport counterexample
