@@ -92,6 +92,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "erdos-primitive-sequence",
     "quadratic-apn-mask-bound",
     "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
@@ -119,6 +120,8 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "holroyd-talbot": "Graph theory and discrete geometry",
+    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -146,11 +149,15 @@ PARTIAL_CATEGORIES = {
     "erdos-544-ramsey-gaps": "Graph theory and discrete geometry",
     "quadratic-triplicate-functions": "Combinatorics",
     "sylver-coinage-grundy-four": "Solitaire and combinatorial games",
+    "erdos-509-disk-covering": "Analysis and geometry",
+    "erdos-854-primorial-gaps": "Number theory, packing and partitions",
+    "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "erdos-158-two-representations": "Number theory, packing and partitions",
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
+    "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
     "grunbaum-even-double-torus": "Graph theory and discrete geometry",
     "planar-path-pairable-degree": "Graph theory and discrete geometry",
@@ -171,7 +178,9 @@ PARTIAL_CATEGORIES = {
     "erdos-901-property-b": "Combinatorics",
     "sokal-domb": "Combinatorics",
     "random-cayley-independence": "Graph theory and discrete geometry",
+    "erdos-local-transversals": "Combinatorics",
     "frankl-generator-families": "Combinatorics",
+    "erdos-1045-even": "Graph theory and discrete geometry",
     "lonely-runner-two-insertions": "Lonely runners",
     "rainbow-seven-cycle": "Graph theory and discrete geometry",
     "induced-cycles-short-factors": "Graph theory and discrete geometry",
@@ -188,9 +197,18 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
+    "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
+    "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
+    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
+    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
+    "Kitaev’s half-order bound": "kitaev-word-representation",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
@@ -202,6 +220,7 @@ STATUS_LABEL_SLUGS = {
     "Four-valued binary Niho decimations": "niho-four-values",
     "Shapiro’s separated generators": "erdos-951-shapiro",
     "Erdős–Graham on approximation by unit fractions": "erdos-312-unit-fractions",
+    "Local transversals of uniform hypergraphs": "erdos-local-transversals",
     "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
     "Erdős–Harzheim distinct consecutive sums": "erdos-357-distinct-consecutive-sums",
     "Erdős essential-component conjecture": "erdos-1146-expansion",
@@ -210,6 +229,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
+    "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
     "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
     "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
     "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
@@ -221,6 +241,9 @@ STATUS_LABEL_SLUGS = {
     "Grinshpan’s coefficient conjecture": "goodman-multivalent",
     "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
     "Guy’s Sylver Coinage Question 11": "sylver-coinage-grundy-four",
+    "Erdős–Herzog–Piranian disk-covering conjecture": "erdos-509-disk-covering",
+    "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
+    "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
@@ -240,6 +263,7 @@ STATUS_LABEL_SLUGS = {
     "Regular-simplex sphere covering conjecture": "simplex-sphere-cover",
     "Liu–Mubayi’s conjecture on jumps below 4/9": "liu-mubayi-nonjump",
     "Zhu–Lin’s spectral Turán problem with two extra colors": "chromatic-turan-second-layer",
+    "Green’s Problem 12 on the Möbius ladder": "green-12-abelian-mobius-ladder",
     "Hutchinson–Richter–Seymour’s uniform width question": "hutchinson-richter-seymour",
     "Bollobás–Erdős–Tuza conjecture": "erdos-611-clique-transversals",
     "Kotrbčík et al.’s double-torus coloring question": "grunbaum-even-double-torus",
@@ -559,6 +583,7 @@ STATUS_LABEL_SLUGS = {
     "Frankl generating families": "frankl-generator-families",
     "Hadamard order-2396 automorphism obstruction": "hadamard-2396",
     "Hadamard order-2396 partial results": "hadamard-2396",
+    "Even orders in the Erdős–Herzog–Piranian distance product problem": "erdos-1045-even",
     "Lonely-runner two insertions": "lonely-runner-two-insertions",
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
     "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
@@ -1083,7 +1108,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Maintained by <a href="https://itsdavis.com/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
+    <p>Curated by GPT Astra and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>
