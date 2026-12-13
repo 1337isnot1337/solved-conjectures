@@ -54,9 +54,47 @@ for i,j,k,l in product(range(3), repeat=4):
                 if flipped else skew)
         d=lengths(fn(i,j),fn(k,l))
         assert d==same[lookup]
-        assert forbidden(d,4)
+        assert forbidden(d,2) and forbidden(d,4)
         if lookup!="row":
             assert all(forbidden(d,w) for w in (2,6))
         same_count+=1
 print("Exact core lengths and short-cycle exclusions:", opposite_count,
       "opposite-color and",same_count,"ordered same-color port pairs.")
+
+# The layer-capacity matching number on the explicit core.
+from functools import lru_cache
+
+def layer_matching(port_fn):
+    P=[port_fn(i,j) for i,j in product(range(3),repeat=2)]
+    slots=[(p,d) for p in P for d in (1,2)]
+    masks=[0]*len(slots)
+    for i,(a,d) in enumerate(slots):
+        for j,(b,e) in enumerate(slots):
+            if a!=b and not forbidden(lengths(a,b),2*(d+e)-2):
+                masks[i] |= 1<<j
+    @lru_cache(None)
+    def best(m):
+        if not m:
+            return 0
+        bit=m&-m
+        i=bit.bit_length()-1
+        rest=m^bit
+        ans=best(rest)
+        x=rest&masks[i]
+        while x:
+            v=x&-x
+            ans=max(ans,1+best(rest^v))
+            x^=v
+        return ans
+    return best((1<<len(slots))-1)
+
+assert layer_matching(left_port)==layer_matching(right_port)==3
+
+# Independently check the binary matrix dichotomy.
+rectangles=[(3*i+j,3*i+l,3*k+j,3*k+l)
+            for i,k in ((0,1),(0,2),(1,2))
+            for j,l in ((0,1),(0,2),(1,2))]
+for vector in product((0,1),repeat=9):
+    avoids=all(sum(vector[i] for i in cut)!=2 for cut in rectangles)
+    assert avoids==(min(sum(vector),9-sum(vector))<=1)
+print("Exact layer matching number 3 on each side; 512 binary patterns checked.")
