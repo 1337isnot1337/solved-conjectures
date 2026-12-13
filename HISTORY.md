@@ -104,13 +104,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Even sets in Conway’s 99-graph problem
+## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
-A vertex set meeting every triangle evenly has [at most 56 points](results/conway-99-transport/binary-incidence/WEIGHT-60.md). The [computer-assisted argument](results/conway-99-transport/binary-incidence/SCREEN-60.md) rules out weight 60 without any symmetry assumption. It leaves open the existence of the graph and of nonempty even sets. Author checks only, without independent review or Lean verification.
+The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -143,6 +147,10 @@ The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Che
 ## 12 December 2026 — Collection credit
 
 Citations now list GPT Astra first and Cinna Davis second.
+
+## 12 December 2026 — Even sets in Conway’s 99-graph problem
+
+A vertex set meeting every triangle evenly has [at most 56 points](results/conway-99-transport/binary-incidence/WEIGHT-60.md). The [computer-assisted argument](results/conway-99-transport/binary-incidence/SCREEN-60.md) rules out weight 60 without any symmetry assumption. It leaves open the existence of the graph and of nonempty even sets. Author checks only, without independent review or Lean verification.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
