@@ -1471,6 +1471,10 @@ Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` 
 
 Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repository root. The [integer checks](../results/erdos-634-double-angle/REVIEW.md) cover all 1,600 and 5,577 tiles in two examples, including pairwise separation and coverage. The [general dissection](../results/erdos-634-double-angle/) is a written proof without Lean verification or independent review.
 
+## Cosimple zonotope containment
+
+Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
+
 ## Circular windows in convex tilings
 
 Run `python3 results/langi-wang-convex-tiling/check_sectors.py` with standard Python. The script checks one stage with 512 polygon sides, including sector convexity, inball clearance, diameter bounds, annular areas and which tiles lie inside the test disk. The all-scale estimates and the logarithmic-density bound have written proofs. [Construction](../results/langi-wang-convex-tiling/PROOF.md) · [Logarithmic density](../results/langi-wang-convex-tiling/LOG-DENSITY.md) · [Review](../results/langi-wang-convex-tiling/REVIEW.md)

@@ -509,6 +509,7 @@ STATUS_LABEL_SLUGS = {
     "Charlton et al.’s distinct D’Arcais zeros question": "darcais-distinct-right-half-plane-zeros",
     "Bonfioli’s double-angle tiling conjecture": "erdos-634-double-angle",
     "Lángi–Wang’s disk-average question for convex tilings": "langi-wang-convex-tiling",
+    "Blanco–Criado–Santos on cosimple zonotope containment": "cosimple-zonotope-containment",
     "Bétermin’s FCC/BCC cold-spot conjecture": "betermin-fcc-bcc-cold-spots",
     "Meylender–Thalmaier’s truncated-square conjecture": "meylender-thalmaier-truncated-square",
     "Rossi’s permutohedron characteristic-polynomial conjecture": "rossi-permutohedron-roots",
