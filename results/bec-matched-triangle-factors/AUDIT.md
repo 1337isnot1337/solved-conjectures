@@ -84,3 +84,51 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Linear exterior and opposite-sign corridors
 
 [Linear exterior theorem](LINEAR-EXTERIOR-FORCED-CARRIERS.md): checked the sum over pinned neighbors first, one-sided forbidden charges, unchanged coloring/flow inequalities, and constant per-part specialization. [Opposite-sign routing](OPPOSITE-SIGN-CARRIERS.md): checked the first unit deletion, disjoint same-sign supports, cancellation of opposite-sign edits, and release of any canceled pins without shrinking a free pool. Neither result resolves unrestricted BEC; no independent review or Lean.
+
+## Linear deviations and joint routing
+
+[Small deficits with linear surplus](LINEAR-SURPLUS-SMALL-DEFICITS.md), [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md), and [joint routing](JOINT-ROUTING-LINEAR-PROFILES.md). Checked the four separate flow maxima for the first theorem, the double-only interference under weak sign palettes, and the deficit token bijection, reserved intersection, second-orientation vetoes and cancellation for joint routing. All retain structured partition and exterior hypotheses. No independent review or Lean.
+
+## Grid-count offsets
+
+[Oversized base grid](OVERSIZED-BASE-GRID.md), [undersized capacitated pairs](UNDERSIZED-CAPACITATED-PAIRS.md), [mixed undersized quotas](MIXED-UNDERSIZED-QUOTAS.md), and [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md). Checked the common deletion capacity, token balancing, prescribed-size swap count, signed quota totals, and the zero-double endpoint on every common deletion in the unequal-deficit case. These rely on the existing two-sided pin audit and retain explicit capacity, partition and exterior bounds. No independent math review or Lean.
+
+## Mixed axes and recognizable partitions
+
+[Mixed-axis capacity](MIXED-AXIS-GRID-CAPACITY.md) audits clipped orientation capacities, deletion-aware swap counts, and a geometric family with opposite count offsets. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) checks weak-edge degree, strong-component diameter, missing-pair witness charging, the integer part-size bound, and the distinction between recognition sharpness and failure of BEC. Direct written self-audit only; no independent review, Lean or priority claim.
+
+## Low-degree and bounded-error recognition
+
+[Low-degree recognition](RECOGNITION-LOW-DEGREE.md): checked the one-cell slack in the simple grid and the pinned remainder's effect on every conflict type. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md): checked the two-edge witness counts and the count-offset bounds. [Bounded-error undersized theorem](BOUNDED-ERROR-UNDERSIZED.md): checked the two deficit corridors, their bounded deletion degrees, signed quotas and the small-orientation distinct-column exception. Direct written self-audit only; no independent review, Lean or priority claim.
+
+[All count directions](BOUNDED-ERROR-ALL-COUNTS.md): audited the strict mixed sign branch, its deficit/surplus identities, linear conditional slack, bounded deletion profiles, clipped orientation quotas, and fixed swap margins on the comparable-cap scale. Written self-audit only, not independent review.
+
+## Cap-ratio-free recognition and growing error
+
+[No ratio restriction](BOUNDED-ERROR-NO-CAP-RATIO.md): audited the per-carrier exterior load, weighted swap exclusions, the forced nominal count on the large-cap side, the small-cap quota bound and the revised pin charges. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md): checked the scale split, largest deletion and quota profiles, the two swap reserves, and the recognition witness bound. The exponent is a sufficient margin, not a sharp claim. No independent review, Lean or priority claim.
+
+## Pivot extraction and moderate degrees
+
+[Pivot recognition](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) audits the bounded number of satellites, constant later degree, and global earlier-edge charge. [Interval simple grid](INTERVAL-SIMPLE-GRID.md) audits the crossing and secant bounds. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) audits the part-count gains, modified special-part cut, weighted pin charges, and restrictions on both inputs. The first is a structural reduction, not a packing theorem by itself. No independent review, Lean or priority claim.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Checked pivot block defect accounting, minimum internal degree of satellites, the half-weight charge for missing typical–atypical pairs, and every pinned special-cell cut. The hybrid proof uses a cap-sized source, bounded-error target, and comparable caps; checked its matching supply, one-sided swap margin, and deletion totals. No independent review, Lean or priority claim.
+
+[High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Checked the complement independent-set bound, the order of constant choices, the good witness for every atypical endpoint, and the allowance for charges at bad witnesses. No independent review, Lean or priority claim.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. The first is structural and its sharp family is not a nonpacking example. Checked common-neighbor charge, matching augmentation, and minimal forced oversize; then checked the two orientations, orientation collisions, special part, Gale–Ryser margin, and constant choice using the sharp bound in the asymmetric recognition theorem. No independent review, Lean or priority claim.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. Checked normalizing the earlier piece's forward cut, all load exclusions, the asymmetric one-pin bounds and the extension to orders above the exact threshold. No independent review, Lean or priority claim.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. Audited satellite losses, the fixed and multiplicative flow margins, the unequal-cap offsets, and the special-cell cuts for both order regimes. Both are exact structured packing theorems, not unrestricted BEC; direct written self-audit only.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadic load bounds, the injection local lemma with growing carrier loads, and the deletion cuts at and above the exact product. Scope: strict half-cap neighborhood defect on one side; a fixed linear neighborhood-defect envelope and sufficiently many moderate vertices on the other. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7675836790). No independent mathematical review, Lean formalization, priority claim or unrestricted resolution.
