@@ -284,6 +284,10 @@ The [Turán density theorem](results/turan-growing-facets/) gives the sharp asym
 
 The [quadratic bound for Erdős 609](results/erdos-609-short-odd-cycles/) replaces the exponential upper estimate at one vertex beyond the binary threshold. The growth order remains open. The written proof is self-checked, without independent review or Lean verification.
 
+## 11 December 2026 — Sharp GTZ bound for six equal-norm rows
+
+Determines the [exact best-triple constant](results/gtz-real-submatrices/) for six equal-norm rows and three orthonormal columns. This sharpens Evko’s bound for that class. The general real conjecture remains open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

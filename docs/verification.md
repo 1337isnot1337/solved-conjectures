@@ -1314,6 +1314,10 @@ python3 -I -B results/kmm-subspace-perturbation/stress.py
 
 The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review or Lean formalization.
 
+## Sharp GTZ bound for six equal-norm rows
+
+The [written proof](../results/gtz-real-submatrices/sharp.md) includes an attaining frame. Run `python3 -I -B results/gtz-real-submatrices/check_sharp.py` for the rational estimates and `python3 -I -B results/gtz-real-submatrices/check_identities.py` with SymPy 1.14.0 for the paired block identities. These checks cover the algebra and bounds. The spectral and combinatorial arguments have no independent review or Lean verification.
+
 ## Bourin’s crossed-Heinz inequality
 
 The [bounded-input-rank review](../results/bourin-crossed-heinz/INPUT-RANK-REVIEW.md) records two independent rational checks of the resolvent and the comparison budget. Run `python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py` and `python3 results/bourin-crossed-heinz/verify_input_rank_schur.py`.
