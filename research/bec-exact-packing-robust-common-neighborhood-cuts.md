@@ -2,7 +2,7 @@
 
 **Status:** Packing theorem at the exact Bollobás–Eldridge–Catlin degree product under explicit pseudorandomness and degree hypotheses. It does not resolve unrestricted BEC. Direct written self-audit only; no independent review, Lean certification, or priority claim.
 
-The [pointwise one-round theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b71391b2180a0a76415d214d88515bc69c43bb79/research/bec-one-round-uniform-residual-candidacy.md) obtains positive minimum candidacy degree after one legal fixing for every remaining bijection. Here a condition on large cuts also gives the other hypothesis of [Kim–Liu's rotation lemma](https://arxiv.org/html/2612.10346v1), yielding an actual packing. Infinite examples satisfy the hypotheses with both actual degree maxima growing and with the degree product at equality.
+The [pointwise one-round theorem](https://github.com/1337isnot1337/solved-conjectures/blob/f7b546bd83e215a1709f108b9c9902375a16a7e6/research/bec-one-round-uniform-residual-candidacy.md) obtains positive minimum candidacy degree after one legal fixing for every remaining bijection. Here a condition on large cuts also gives the other hypothesis of [Kim–Liu's rotation lemma](https://arxiv.org/html/2612.10346v1), yielding an actual packing. Infinite examples satisfy the hypotheses with both actual degree maxima growing and with the degree product at equality.
 
 ## Statement
 
