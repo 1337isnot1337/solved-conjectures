@@ -54,3 +54,64 @@ for colors, expected in zip(((0,0,0,0), (0,0,0,1), (0,0,1,1)), EXPECTED, strict=
     if colors == (0,0,1,1):
         assert rigid == {(0,3,3,3,3,0), (2,1,1,1,1,2)}
     print(colors, count)
+
+print("Same-color split; allowing adjacency among the induced ports:")
+# In each half, ports 0,1 are old ports of the same color.  Ports 2,3
+# are the internal endpoints of the two cut edges, matched by label.
+def rigid_shores(colors):
+    out = []
+    for bits in product(range(2), repeat=6):
+        residue = tuple((colors[a] ^ colors[b]) + 2 * q
+                        for (a,b), q in zip(PAIRS, bits, strict=True))
+        for mask in range(64):
+            if any(mask >> i & 1 and residue[i] != 1 for i in range(6)):
+                continue
+            degree = [sum(mask >> i & 1 for i, pair in enumerate(PAIRS) if a in pair)
+                      for a in PORTS]
+            if max(degree) > 2 or mask.bit_count() >= 4:
+                continue  # A bipartite four-port graph of maximum degree two
+                          # with at least four edges is a forbidden four-cycle.
+            valid = True
+            for perm in permutations(PORTS):
+                mapped = tuple(PAIRS.index(tuple(sorted((perm[a],perm[b]))))
+                               for a,b in PAIRS)
+                for links in range(1,15):
+                    duplicates = [0] * 4
+                    for i,(a,b) in enumerate(PAIRS):
+                        if not (links >> a & 1 or links >> b & 1):
+                            if mask >> i & 1 and mask >> mapped[i] & 1:
+                                duplicates[a] += 1
+                                duplicates[b] += 1
+                    if max(duplicates) >= 2:
+                        continue  # This splice might lower a merged degree below three.
+                    d = links.bit_count()
+                    ok_two = any((residue[i]+residue[mapped[i]] +
+                                  (links >> a & 1)+(links >> b & 1)) % 4 == 0
+                                 for i,(a,b) in enumerate(PAIRS))
+                    ok_four = any((residue[a]+residue[b]+residue[mapped[c]]+
+                                   residue[mapped[e]]+d) % 4 == 0
+                                  for a,b in MATCHINGS for c,e in MATCHINGS
+                                  if (a,b) != (c,e))
+                    if not (ok_two or ok_four):
+                        valid = False
+                        break
+                if not valid:
+                    break
+            if valid:
+                out.append((residue, mask))
+    return out
+
+
+joined = []
+for a,b in product(range(2), repeat=2):
+    profiles = rigid_shores((0,0,a,b))
+    assert len(profiles) == (16 if (a,b) == (1,1) else 0)
+    for (left, left_edges), (right, right_edges) in product(profiles, repeat=2):
+        if left[0] != right[0]:
+            continue
+        cross = 3-left[0]
+        if all((left[PAIRS.index((i,k))]+1+right[PAIRS.index((j,k))]) % 4 == cross
+               for k in (2,3) for i in (0,1) for j in (0,1)):
+            joined.append((a,b,left,left_edges,right,right_edges))
+assert joined == [(1,1,(0,3,3,3,3,0),0,(0,3,3,3,3,0),0)]
+print("Unique combined profile:", joined[0])
