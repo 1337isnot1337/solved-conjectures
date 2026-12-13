@@ -110,3 +110,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Pivot extraction and moderate degrees
 
 [Pivot recognition](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) audits the bounded number of satellites, constant later degree, and global earlier-edge charge. [Interval simple grid](INTERVAL-SIMPLE-GRID.md) audits the crossing and secant bounds. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) audits the part-count gains, modified special-part cut, weighted pin charges, and restrictions on both inputs. The first is a structural reduction, not a packing theorem by itself. No independent review, Lean or priority claim.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Checked pivot block defect accounting, minimum internal degree of satellites, the half-weight charge for missing typical–atypical pairs, and every pinned special-cell cut. The hybrid proof uses a cap-sized source, bounded-error target, and comparable caps; checked its matching supply, one-sided swap margin, and deletion totals. No independent review, Lean or priority claim.

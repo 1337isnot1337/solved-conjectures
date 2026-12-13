@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC below half-cap neighborhood defect
+
+[Half-cap recognition](results/bec-matched-triangle-factors/HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](results/bec-matched-triangle-factors/HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Direct written self-audit only. Unrestricted BEC remains open.
+
 ## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
 
 [Pivot recognition](results/bec-matched-triangle-factors/PIVOT-RECOGNITION-NO-DEGREE-GAP.md) removes the degree-gap assumption from the structure reduction. An [interval grid test](results/bec-matched-triangle-factors/INTERVAL-SIMPLE-GRID.md) uses surplus part counts to handle bounded oversize. [Moderate-degree packing](results/bec-matched-triangle-factors/MODERATE-DEGREE-NEAR-CLIQUES.md) combines them for exact packing under a fixed positive moderate-degree fraction in both graphs. Direct written self-audit only.

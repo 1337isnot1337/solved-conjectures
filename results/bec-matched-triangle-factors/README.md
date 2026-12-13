@@ -101,3 +101,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Pivot extraction and moderate degrees
 
 [Pivot extraction](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) finds sparse-interface blocks without a degree gap. [Interval flows](INTERVAL-SIMPLE-GRID.md) give simple grids despite bounded oversize. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) combines the two with a special-piece pinning argument for exact packing in the stated class.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides.
