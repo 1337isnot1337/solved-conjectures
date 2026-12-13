@@ -28,7 +28,7 @@ The [Lean proof](../../lean/Conjectures/RuzsaUniform.lean) supplies [the colorin
 
 ## 1. Two cuts at two scales
 
-Translate each tuple so its first entry is zero. This just translates the starting point for each fixed step. Let $`H`$ be three plus the maximum translated entry, $`L=H!`$ and $`B=4HL`$. Write $`\{x\}`$ for fractional part. For an integer $`M\ge1`$, apply the coloring on $`[1,M+1]`$ and translate it to a coloring $`\chi`$ of $`[0,M]`$ with $`K`$ colors. In any nonconstant affine copy of a tuple inside this interval, at least one term has a color appearing exactly once. Otherwise at least two distinct pairs repeat, which the coloring excludes. This is [`separates_of_coloring`](../../lean/Conjectures/RuzsaUniformDensityColor.lean).
+Translate each tuple so its first entry is zero. This just translates the starting point for each fixed step. Let $`H`$ be three plus the maximum translated entry, $`L=H!`$ and $`B=4HL`$. Write $`\{x\}`$ for fractional part. For a sufficiently large integer $`M`$, apply the coloring on $`[1,M+1]`$ and translate it to a coloring $`\chi`$ of $`[0,M]`$ with $`K`$ colors. In any nonconstant affine copy of a tuple inside this interval, at least one term has a color appearing exactly once. Otherwise at least two distinct pairs repeat, which the coloring excludes. This is [`separates_of_coloring`](../../lean/Conjectures/RuzsaUniformDensityColor.lean).
 
 Label a real number $`x`$ by the two bins $`b(x),b(Mx)`$, where $`b(x)=\lfloor B\{x\}\rfloor`$, and the four colors
 

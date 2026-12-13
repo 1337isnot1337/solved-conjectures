@@ -1,4 +1,11 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Exp
+import Mathlib.Analysis.Complex.Exponential
+import Mathlib.Data.Nat.Choose.Bounds
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Tactic
 
 /-!
 # Ruzsa uniform progressions: choosing positions from one set at a time

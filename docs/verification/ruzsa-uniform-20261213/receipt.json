@@ -1,7 +1,7 @@
 {
   "schema": "target-complete-closure-verification-v1",
-  "started_at": "2026-12-13T17:21:16.637707+00:00",
-  "finished_at": "2026-12-13T17:26:11.397222+00:00",
+  "started_at": "2026-12-13T17:27:02.492439+00:00",
+  "finished_at": "2026-12-13T17:30:39.914666+00:00",
   "root": "Conjectures.RuzsaUniform",
   "project_modules": [
     "Conjectures.RuzsaBlocksAssembly",
@@ -58,9 +58,9 @@
     "lean/Conjectures/RuzsaBlocksNorm.lean": "47e9374a3db056f1d20fdda7fda2e1cec322ad28b08ed57fb70f38ab70d3aefe",
     "lean/Conjectures/RuzsaHeights.lean": "5080e87ceb955be08b803dcb434f375a065f5be4840a1ac875685945f4606283",
     "lean/Conjectures/RuzsaUniform.lean": "363dacd8b75fe30b508029ca8f4607617180a45c80bf8a82023e0c6f531c17fc",
-    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "ec3e3d7749bc12b3ceaf29544ede82579cce486740dcc83b420afb07aa8bd48a",
-    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "0cb1e3c2984f118097319a4e4f53849eb48b0177ffc2a50dd8ed9d3f7269bbc3",
-    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "313fa90e6cd875169923a186432130ea0868131486e5fb11acee73cd76d677c5",
+    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "7bdbb03c56bad5bf282a6959b43a2b481c2bd108189adceb5cd811d50efc5598",
+    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "05e4eb5c83217c83aa6f2ed3813222c6a40d72f4edbee0eeb0f4e134cbc33640",
+    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "d8fe4471faba6a12ad4e0c2c749f27f55601d596c708ae56fcd69382271e75dc",
     "lean/Conjectures/RuzsaUniformDensity.lean": "9d5e8148455c6e7e58b6adb4f60fc92e6b9fc1a020c75a976ec6d2572f230125",
     "lean/Conjectures/RuzsaUniformDensityAdjust.lean": "31ae2570bb781e83e9b64e0f90cf9b590c827e7c644c13d382188165480b7ddb",
     "lean/Conjectures/RuzsaUniformDensityBudget.lean": "19c1420a10b56dd9ec86ca4367921c06e3222850f099759dce3fe193333b3470",
@@ -89,9 +89,9 @@
     "lean/Conjectures/RuzsaBlocksNorm.lean": "47e9374a3db056f1d20fdda7fda2e1cec322ad28b08ed57fb70f38ab70d3aefe",
     "lean/Conjectures/RuzsaHeights.lean": "5080e87ceb955be08b803dcb434f375a065f5be4840a1ac875685945f4606283",
     "lean/Conjectures/RuzsaUniform.lean": "363dacd8b75fe30b508029ca8f4607617180a45c80bf8a82023e0c6f531c17fc",
-    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "ec3e3d7749bc12b3ceaf29544ede82579cce486740dcc83b420afb07aa8bd48a",
-    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "0cb1e3c2984f118097319a4e4f53849eb48b0177ffc2a50dd8ed9d3f7269bbc3",
-    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "313fa90e6cd875169923a186432130ea0868131486e5fb11acee73cd76d677c5",
+    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "7bdbb03c56bad5bf282a6959b43a2b481c2bd108189adceb5cd811d50efc5598",
+    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "05e4eb5c83217c83aa6f2ed3813222c6a40d72f4edbee0eeb0f4e134cbc33640",
+    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "d8fe4471faba6a12ad4e0c2c749f27f55601d596c708ae56fcd69382271e75dc",
     "lean/Conjectures/RuzsaUniformDensity.lean": "9d5e8148455c6e7e58b6adb4f60fc92e6b9fc1a020c75a976ec6d2572f230125",
     "lean/Conjectures/RuzsaUniformDensityAdjust.lean": "31ae2570bb781e83e9b64e0f90cf9b590c827e7c644c13d382188165480b7ddb",
     "lean/Conjectures/RuzsaUniformDensityBudget.lean": "19c1420a10b56dd9ec86ca4367921c06e3222850f099759dce3fe193333b3470",
@@ -532,7 +532,7 @@
         "lean",
         "-j1",
         "-DwarningAsError=true",
-        "/tmp/ruzsa1129/audit7/TargetAudit.lean"
+        "/tmp/ruzsa1129/audit8/TargetAudit.lean"
       ],
       "exit_code": 0,
       "log": "audit.log"

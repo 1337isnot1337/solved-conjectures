@@ -119,7 +119,7 @@ Translate $`x`$ to $`x-1`$ on $`[1,N_k]`$. Write its $`mn`$ base-$`q`$ digits, i
 
 1. Record the digit colors of Section 2 at all places and the energies of all blocks.
 2. Use an [auxiliary coloring](../../lean/Conjectures/RuzsaBlocksHamming.lean) distinguishing distinct words that differ in at most $`r`$ blocks. A closed ball has size at most $`2^m(q^n)^r`$. Encode a neighbor by its set of differing indices and the replacements at those indices, padded to length $`r`$. Greedy coloring thus works with $`2^m(q^n)^r+1`$ colors.
-3. For each integer $`0\le j\lt J`$ form $`A(j)=\{i:E_i\ge j\}`$. Record the **full blocks** at positions in $`T(A(j))`$ separately for this threshold. Use a fixed enumeration of each selected set and pad to $`10k^{26}`$ slots, sufficient by Section 1. Equal energies determine the same slots.
+3. For each integer $`0\le j\lt J`$ form $`A(j)=\{i:E_i\ge j\}`$. Record the **full blocks** at positions in $`T(A(j))`$ separately for this threshold. For each selected set fix an injection of its subwords into strings of $`10k^{26}`$ blocks. Such an injection exists by Section 1, for instance by enumeration and padding. Equal energies determine the same selected set and injection.
 
 Suppose two distinct pairs $`(a,b),(c,e)`$ have equal colors within each pair, where $`a\lt b`$, $`c\lt e`$ and $`a\le c`$. If they meet we have an equal-color triple. In either case Section 2 puts the digits at each place on an integer affine line in the position index.
 
@@ -135,7 +135,7 @@ Thus $`a+b=c+e`$. Distinctness and the ordering force $`a\lt c\lt e\lt b`$. Writ
 B_i-A_i=(c-a)(b-c)Q>0 .
 ```
 
-This [block comparison](../../lean/Conjectures/RuzsaBlocksNorm.lean) gives $`A(j)\subseteq B(j)`$ for every threshold. Each block changed in the first pair belongs to at least one $`B(j)\setminus A(j)`$, and every block in any such difference changes in both pairs. A difference of size at least $`2k^{25}`$ would, by (1), give a changed block stored by one of the pairs. This contradicts equality of that pair’s [recorded colors](../../lean/Conjectures/RuzsaBlocksColor.lean).
+This [block comparison](../../lean/Conjectures/RuzsaBlocksNorm.lean) gives $`A(j)\subseteq B(j)`$ for every threshold. Each block changed in the first pair belongs to at least one $`B(j)\setminus A(j)`$, and every block in any such difference changes in both pairs. A difference of size greater than $`2k^{25}`$ would, by (1), give a changed block stored by one of the pairs. This contradicts equality of that pair’s [recorded colors](../../lean/Conjectures/RuzsaBlocksColor.lean).
 
 The first pair therefore differs in at most $`J\cdot 2k^{25}\le r`$ blocks, since $`J\le(V^2+1)k^3`$ and we take $`k\ge2(V^2+1)`$. The auxiliary coloring forces identical words. Uniqueness of the digit expansion contradicts the nonzero step. This proves [`finiteColoring`](../../lean/Conjectures/RuzsaBlocksFinite.lean) on every interval of length at most $`N_k`$ starting at one.
 
