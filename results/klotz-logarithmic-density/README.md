@@ -20,7 +20,7 @@ Every such triple occurs even when the forbidden sets are just pairs of differen
 
 ## What this answers
 
-[Klotz, pp. 19–22](https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=3), gives sufficient conditions for agreement and raises the question of its generality. The classification settles the unrestricted range. The separate question about one fixed linear equation on p. 23 remains open here.
+[Klotz, pp. 19–22](https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa3213.pdf#page=3), gives sufficient conditions for agreement and raises the question of its generality. The classification settles the unrestricted range. The separate question about one fixed linear equation on p. 23 is answered in [Klotz’s logarithmic density question for one linear equation](../klotz-linear-equation/).
 
 The proof compares reciprocal weights before and after admitting new primes. To separate the limits, one family of forbidden ratios applies permanently and a second applies on alternating intervals. A third rule lets us vary the finite optimum without changing either density of individual sets.
 
