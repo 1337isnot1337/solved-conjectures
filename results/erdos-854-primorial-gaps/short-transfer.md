@@ -1,6 +1,6 @@
 # A shorter transfer of almost all primorial gaps
 
-Cinna Davis and OpenAI GPT-6.3 Astra, 12 December 2026. Written partial result toward [Erdős 854(ii)](https://www.erdosproblems.com/854) and [issue 1351](https://github.com/1337isnot1337/solved-conjectures/issues/1351). Author check only. No Lean verification.
+OpenAI Codex and Cinna Davis, 12 December 2026. Written partial result toward [Erdős 854(ii)](https://www.erdosproblems.com/854) and [issue 1351](https://github.com/1337isnot1337/solved-conjectures/issues/1351). Author check only. No Lean verification.
 
 ## Results
 

@@ -7,6 +7,7 @@
 1. The code $`C`$ is doubly even and hence self-orthogonal. Every word has weight divisible by four.
 2. The binary rank of $`B`$ is at least [**89**](FOUR-WORDS.md), or equivalently $`\dim C\le 10`$.
 3. For **every** vertex, the subcode vanishing on its closed neighborhood has dimension at most **four**. Equivalently, after restriction to the other 84 rows, $`B`$ has binary rank at least **80**. Every nonzero word in that subcode has weight between 40 and 52.
+4. The nonempty even sets have sizes in **36, 40, 44, 48, 52, 56**. The [exclusion of weight 60](WEIGHT-60.md) uses the integral projection of five triangles and an [exhaustive check](check_sixty.py) of cubic graphs on sixteen vertices. See the [source comparisons and replay](SCREEN-60.md).
 
 Section 2 first gives rank at least 88. The [four-word argument](FOUR-WORDS.md) rules out dimension eleven by comparing nonedge counts with the real rank of a Gram matrix. The written proof uses [small integer enumerations](check_four.py). There is no independent review or Lean verification. They do not determine the existence of the graph, or even whether a nonzero word must exist.
 

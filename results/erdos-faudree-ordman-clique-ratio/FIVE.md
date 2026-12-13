@@ -455,6 +455,6 @@ The check verifies six neighbor cliques up to the choice of center,
 then covers the five high-pair systems by 1,081, 721, 1,901, 103 and
 50 accepted rectangles and the mixed systems by 8,294 and 94.
 
-Written work by Cinna Davis and GPT-6.3 Astra on
+Written work by OpenAI Codex and Cinna Davis on
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.

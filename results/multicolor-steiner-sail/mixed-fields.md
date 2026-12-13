@@ -90,4 +90,4 @@ In one of the first 20 colors a center must be on the source side, since two hel
 
 The [check script](check_mixed.py) checks all 252 cell labels at powers two and three, both interpolation rules, the no-triangle condition directly in two small vector spaces, and all pairs of translated nonzero group labels. The all-orders argument uses the decomposition theorem, with no effective order threshold asserted here.
 
-The argument leaves the within-cell matching problem unresolved. In particular the tenth color can create sails. This is a written partial result by Cinna Davis and GPT-6.3 Astra, 12 December 2026. No independent mathematical review or Lean verification is claimed.
+The argument leaves the within-cell matching problem unresolved. In particular the tenth color can create sails. This is a written partial result by OpenAI Codex and Cinna Davis, 12 December 2026. No independent mathematical review or Lean verification is claimed.

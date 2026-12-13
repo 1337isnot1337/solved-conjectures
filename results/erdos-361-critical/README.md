@@ -2,7 +2,7 @@
 
 **Written proof · No Lean verification · No independent review**
 
-[Integer cutoffs](PROOF.md) · [Inverse range and limit sets](RANGE.md) · [Sources and verification](REVIEW.md) · [Finite checks](check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1412)
+[Integer cutoffs](PROOF.md) · [Inverse range and limit sets](RANGE.md) · [Two windows and a gap](GAPS.md) · [The sixth band](SIX.md) · [The fifth band](FIVE.md) · [The fourth band](FOUR.md) · [Small nondivisors](THREE.md) · [Through two sevenths](MIDDLE.md) · [Through one third](TRANSITIONS.md) · [Sources and verification](REVIEW.md) · [Finite checks](check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1412)
 
 How many positive integers strictly below $t/k$ can one select without any subset summing to $t$? [Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) asked this on printed page 59 of their 1980 book. The following answer is exact for each fixed positive **integer** $k$ and all sufficiently large positive integers $t$.
 
@@ -31,8 +31,16 @@ Even fixing $q$ does not always force convergence. For fixed $c$ sufficiently cl
 \theta_q=\max\{q-2+1/q,\ (p-1)(2-p/q)\}.
 ```
 
-For instance, this gives $25/4$ for $q=8$ and $70/9$ for $q=9$. The companion also describes all subsequential limits when $`0<c\le1/23`$ or $`22/23\le c<1`$. The results supply no effective starting threshold. The [general real-cutoff problem](https://www.erdosproblems.com/361) and a classification of all limit sets are outside this result.
+For instance, this gives $25/4$ for $q=8$ and $70/9$ for $q=9$. [The gap argument](GAPS.md), [the sixth band](SIX.md), [the fifth band](FIVE.md) and [the fourth band](FOUR.md) determine all subsequential limits for $`0<c\le1/4`$ and $`3/4\le c<1`$. At $c=7/30$ the maximum divided by $t$ has exactly three limits even with $q(t)=8$ fixed. They are $2/55$, $9/260$ and $1/30$, according to divisibility by eleven and thirteen. The [two-window](gaps.py), [sixth-band](six.py), [fifth-band](five.py) and [fourth-band](four.py) checks use exact arithmetic, including the [interval certificate](four-windows.cpp).
+
+[Small nondivisors in the third band](THREE.md) gives the limit on each class $q(t)=5,7$ throughout $`1/4\le c\le1/3`$ and determines **all** limits on $[1/4,31/120]$, $[19/60,1/3]$ and the reflected intervals. Its [certificate](three.py) uses exact fractions.
+
+[The first middle crossing](MIDDLE.md) extends the complete lists to $`0<c\le2/7`$ and $`5/7\le c<1`$. In $[1/4,2/7]$ all multiples of 420 give the same limit $\max(1/20,c-13/56)$. The proof includes the residue reduction for two more crossings. See the [residue checks](middle.py), [exact solver](linear.py) and [interval checks](middle-windows.py).
+
+[The next two crossings](TRANSITIONS.md) complete the lists for $`0<c\le1/3`$ and $`2/3\le c<1`$. At $c=67/220$ even targets with least nondivisor eight can give three different limits, namely $34/605$, $79/1430$ and $3/55$, depending on divisibility by eleven and thirteen. See the [exact arithmetic checks](transitions.py) and [interval checks](transitions.cpp).
+
+The results supply no effective starting threshold. The [general real-cutoff problem](https://www.erdosproblems.com/361) and a classification of all limit sets are outside this result.
 
 ## Credit
 
-OpenAI Codex developed this argument for Cinna Davis’s project. The [source record](REVIEW.md) credits the earlier results, constructions and methods used here. If you use this work, please credit its authors and cite both [Cinna Davis’s project](https://itsdavis.com/) and the [integer-cutoff proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/PROOF.md) or [range proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/RANGE.md) you used. For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+OpenAI Codex developed this argument for Cinna Davis’s project. The [source record](REVIEW.md) credits the earlier results, constructions and methods used here. If you use this work, please credit its authors and cite both [Cinna Davis’s project](https://itsdavis.com/) and the [integer-cutoff proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/PROOF.md), [range proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/RANGE.md), [gap proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/GAPS.md), [sixth-band proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/SIX.md), [fifth-band proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/FIVE.md), [fourth-band proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/FOUR.md), [small-nondivisor proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/THREE.md), [middle proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/MIDDLE.md) or [proof through one third](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/TRANSITIONS.md) you used. For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

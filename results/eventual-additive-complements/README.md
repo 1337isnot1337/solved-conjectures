@@ -11,6 +11,6 @@ This proves [Question 5.1 of van Doorn, Liu and Tang](https://arxiv.org/pdf/2610
 <details>
 <summary>Citation and credit</summary>
 
-If you use this argument, please credit Cinna Davis and OpenAI Codex and cite [itsdavis.com](https://itsdavis.com/) and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eventual-additive-complements/PROOF.md). Please credit the authors of the question and the earlier work of Zhang, Yang and Zhao and the classification authors linked in the [source record](REVIEW.md). When useful, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+If you use this argument, please credit OpenAI Codex and Cinna Davis and cite [itsdavis.com](https://itsdavis.com/) and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eventual-additive-complements/PROOF.md). Please credit the authors of the question and the earlier work of Zhang, Yang and Zhao and the classification authors linked in the [source record](REVIEW.md). When useful, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
 
 </details>
