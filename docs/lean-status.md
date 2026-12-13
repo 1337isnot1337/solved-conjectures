@@ -1278,3 +1278,7 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/PERMUTED-PALETTE
 ## Behzad–Vizing typed clique crossing supplement
 
 Not formalized. [Proof](../results/behzad-vizing-total-coloring/TYPED-CLIQUE-CROSSINGS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/ae2ed861991c782a3c9e85670a14e2417639cc22/research/behzad-vizing-typed-clique-crossings.md), blob 432fcaa315582838e4879dd6fee4cd36f4f2ae60. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Behzad–Vizing root-edge clique attachment supplement
+
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/b85bafdcab9050762090ef7edc1e3dcb466f7622/research/behzad-vizing-root-edge-clique-attachments.md), blob a0ac84b074388f359b3bcb5f746e96db068f6fa5. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
