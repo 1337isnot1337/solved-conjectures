@@ -784,10 +784,13 @@ These check reconstructions, incidence ranks, congruences, samples for all graph
 
 Read the [general proof](../results/erdos-local-transversals/GROWING.md) and [quantitative two-point proof](../results/erdos-local-transversals/PROOF.md) with the [general](../results/erdos-local-transversals/GROWING-CHECKS.md) and [two-point](../results/erdos-local-transversals/AUDIT.md) audits. Read the [partition proof](../results/erdos-local-transversals/PARTITIONS.md) with its [matching lemma](../results/erdos-local-transversals/MATCHING.md) and [audit](../results/erdos-local-transversals/CHECKS.md). The programs check finite examples of the group construction, interpolation, estimates, conditional survival probabilities and partition choices. The asymptotic claims rely on the written proofs.
 
+The [fixed-seven proof](../results/erdos-local-transversals/fixed-seven/README.md) uses additive scores on blocks. The fourth program checks the slot patterns, local pricing inequalities and finite switches between tied deletion choices. [Scope and audit](../results/erdos-local-transversals/fixed-seven/audit.md)
+
 ```sh
 python3 -I -B results/erdos-local-transversals/check_large_sample.py
 python3 -I -B results/erdos-local-transversals/check_growing.py
 python3 -I -B results/erdos-local-transversals/check_partitions.py
+python3 -I -B results/erdos-local-transversals/fixed-seven/check.py
 ```
 
 ## Erdős–Hajnal–Tuza local transversal problem

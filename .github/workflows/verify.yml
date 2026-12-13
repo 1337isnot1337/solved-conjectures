@@ -579,6 +579,7 @@ jobs:
           python3 -I -B results/erdos-local-transversals/check_large_sample.py
           python3 -I -B results/erdos-local-transversals/check_growing.py
           python3 -I -B results/erdos-local-transversals/check_partitions.py
+          python3 -I -B results/erdos-local-transversals/fixed-seven/check.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
