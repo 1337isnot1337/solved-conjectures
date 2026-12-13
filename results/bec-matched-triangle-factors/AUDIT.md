@@ -106,3 +106,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Cap-ratio-free recognition and growing error
 
 [No ratio restriction](BOUNDED-ERROR-NO-CAP-RATIO.md): audited the per-carrier exterior load, weighted swap exclusions, the forced nominal count on the large-cap side, the small-cap quota bound and the revised pin charges. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md): checked the scale split, largest deletion and quota profiles, the two swap reserves, and the recognition witness bound. The exponent is a sufficient margin, not a sharp claim. No independent review, Lean or priority claim.
+
+## Pivot extraction and moderate degrees
+
+[Pivot recognition](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) audits the bounded number of satellites, constant later degree, and global earlier-edge charge. [Interval simple grid](INTERVAL-SIMPLE-GRID.md) audits the crossing and secant bounds. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) audits the part-count gains, modified special-part cut, weighted pin charges, and restrictions on both inputs. The first is a structural reduction, not a packing theorem by itself. No independent review, Lean or priority claim.
