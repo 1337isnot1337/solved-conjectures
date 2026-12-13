@@ -266,6 +266,7 @@ proofs are documented separately in the catalogue and result package.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Meyniel’s conjecture (partial) | Not formalized | Capacitated staging under guarded territory and residual-ball hypotheses. [Proof](../results/meyniel-cop-number/PROOF.md). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |
 | Erdős–Tuza’s rainbow disjoint-triangles problem | Not formalized | [Computer-assisted proof](../results/erdos-tuza-rainbow-triangles/proof.md) for degree at least 104 per color. The [integer certificates](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) have standalone checks. |
@@ -1293,4 +1294,4 @@ Not formalized. [Proof](../results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROS
 
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/0bd3b191f17682eb0081717c8a729934f848c67a/research/behzad-vizing-logarithmic-two-sided-hall.md), blob 28d29ff2a80ef1f88e4ad85568429ee0760d6156. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+Not formalized. The [audit and immutable research receipt](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall) retain the full checkpoint.

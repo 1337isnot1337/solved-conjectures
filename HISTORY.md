@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
+
+[Written structural theorem](results/meyniel-cop-number/). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+
 ## 13 December 2026 — Logarithmic two-sided Hall for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
