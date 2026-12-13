@@ -36,7 +36,7 @@ a_i b\le \frac{n_i}{n}ab(1+O((\log n)^{-11/2}))
 \le n_i(1+o(\gamma_i^3)),
 ~~~
 
-where $`\gamma_i`$ is the same local parameter with order $`n_i`$. If $`a_i b<n_i/2`$, use the classical Sauer–Spencer packing theorem. Otherwise the positive-margin result applies to the local host conditions and packs the induced source with $`F_i`$. Edges crossing two source classes never conflict because F has no crossing edges between the corresponding components. Gluing the bijections completes the packing.
+where $`\gamma_i`$ is the same local parameter with order $`n_i`$. If $`a_i b<n_i/2`$, use the classical [Sauer–Spencer packing theorem](https://doi.org/10.1016/0095-8956(78)90005-9). Otherwise the positive-margin result applies to the local host conditions and packs the induced source with $`F_i`$. Edges crossing two source classes never conflict because F has no crossing edges between the corresponding components. Gluing the bijections completes the packing.
 
 For example take even a,b with $`a=b`$, $`n=ab+a+b`$, and two equal parts. Each local order is of order n and each cap $`a_i`$ is asymptotic to $`a/2`$. The binomial construction and final maximum-degree adjustment from the balanced two-hit proof give both required host components of actual maximum degree b. With an a-regular source, the global degree product is exactly n plus one. Such a disconnected target cannot satisfy the whole-graph robust cutwise two-hit condition: take T within one full component and Y in the other outside the exceptional set. The latter component has linear size, while the exceptional set and Y are sublinear. That yields zero two-hit targets on T.
 
