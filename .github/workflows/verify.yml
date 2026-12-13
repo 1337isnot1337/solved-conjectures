@@ -381,6 +381,16 @@ jobs:
           python3 -B results/gdn-primitivity/check_general.py
           python3 -m pip install python-sat==1.9.dev27
           python3 -B results/gdn-primitivity/verify_cover.py
+      - name: Check density Folkman numbers and maximum independent set transversals
+        run: |
+          python3 results/bollobas-erdos-tuza-maximum-sets/check.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_network.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_assignment.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_regular.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_coloring.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_lines.py
       - name: Check the rectangular Kneser counterexample
         run: python3 results/rectangular-kneser/check.py
       - name: Check the extraspecial Davenport counterexample

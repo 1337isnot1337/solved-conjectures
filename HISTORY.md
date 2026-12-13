@@ -108,6 +108,14 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 12 December 2026 — Density Folkman numbers
+
+[Hàn–Rödl–Szabó Conjecture 1](results/bollobas-erdos-tuza-maximum-sets/density-folkman.md) fails. For fixed $`r\ge2`$ the density Folkman number has exponent one in the clique size. The [uniform Erdős–Rogers bound](results/bollobas-erdos-tuza-maximum-sets/lines.md) places copies of a [graph with few colors](results/bollobas-erdos-tuza-maximum-sets/coloring.md) on a generalized quadrangle. This complements the lower bound at fixed independence ratio, which remains a partial result. [Source comparison and checks](results/bollobas-erdos-tuza-maximum-sets/lines-review.md). No independent review or Lean verification.
+
+## 12 December 2026 — Hitting maximum independent sets
+
+The [maximum independent set construction](results/bollobas-erdos-tuza-maximum-sets/logarithms.md) gives a hitting number of order at least $`n/(\log n)^{75}`$ at any fixed independence ratio below one half. A [regular completion and weighted count of tuples](results/bollobas-erdos-tuza-maximum-sets/regular.md) locate the threshold for a power saving in regular graphs at independence ratio one quarter. The Bollobás–Erdős–Tuza sublinearity conjecture remains open. The [network review](results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree review](results/bollobas-erdos-tuza-maximum-sets/regular-review.md) record author checks. No independent review or Lean verification.
+
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
 The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
