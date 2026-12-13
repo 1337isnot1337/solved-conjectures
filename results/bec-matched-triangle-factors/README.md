@@ -112,3 +112,4 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 
 - [Candidacy density and local edit stability](INITIAL-CANDIDACY-DENSITY.md): the estimate holds for one tentative bijection of arbitrary graphs under the stated logarithmic-degree condition. It does not show that a packing exists.
 - [Compatible-pair overlap reserve](COMPATIBLE-PAIR-OVERLAP-RESERVE.md): establishes an aggregate saving from nonconflicting neighbor pairs after clean fixing, jointly with published first-round concentration estimates.
+- [Uniform residual candidacy](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md): the pointwise reserve holds on both sides for every residual bijection after one fixing round, subject to the common-neighborhood and degree hypotheses.

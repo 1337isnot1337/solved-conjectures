@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Uniform residual candidacy at exact BEC equality
+
+[Written partial estimate](results/bec-matched-triangle-factors/ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md): one legal fixing round ensures the pointwise candidacy bound for every remaining bijection in the stated pseudorandom regime. Infinite families attain exact equality. No independent review or Lean; no cut bound or packing is asserted.
+
 ## 13 December 2026 — Compatible-pair overlap reserve at exact BEC equality
 
 [Written partial estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md): the first clean fixing round saves a quadratic-scale number of repeated prohibitions when the compatible wedge mass is macroscopic. The estimate is aggregate, not pointwise. No independent review or Lean.

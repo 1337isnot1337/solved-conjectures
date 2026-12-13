@@ -100,3 +100,7 @@ The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/2
 ## Compatible-pair overlap reserve
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/0c2ec7846ecf626b3cc96153fe99e2e4d25abd04/research/bec-compatible-pair-overlap-reserve.md) checks the conditional two-placement exposure, the two mark thresholds, the exclusion of both tested endpoints from the fixed matching, and disjoint counting of exactly-two-hit events. The aggregate reserve is compatible with Kim–Liu's published first-round matrix controls. No statement of uniform row or cut gains, general packing, independent review or Lean.
+
+## Uniform residual candidacy after fixing
+
+The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/b71391b2180a0a76415d214d88515bc69c43bb79/research/bec-one-round-uniform-residual-candidacy.md) separates the two exact-uniform degree bounds from the still unproved cut condition. Verified the finite-population estimates, nonadjacent local-minimum probability, fixed-endpoint masks, row and column overlap counts, and the regular circulant realization. A supplementary finite audit checked 5,120 graph/nonadjacent-pair priority cases. No independent review or Lean.
