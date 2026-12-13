@@ -1,0 +1,32 @@
+# Almost every request in an arbitrary hypercube permutation
+
+[Proof](PROOF.md) · [Audit and sources](REVIEW.md) · [Finite checks](verify.py) · [Issue 1479](https://github.com/1337isnot1337/solved-conjectures/issues/1479)
+
+Give every binary word of length $`n`$ a different destination. A step
+changes one bit. Two paths may travel in opposite directions on an edge,
+but they may never share the same directed step.
+
+[Szymanski's conjecture](https://dwest.web.illinois.edu/regs/szymanski.html)
+asks whether all requests can always travel together.
+[Gu and Tamaki](https://doi.org/10.1006/jpdc.1997.1358) showed that
+one can always route half of them simultaneously.
+
+**Partial theorem.** For every permutation one can route a fraction
+$`1-O(n^{-\gamma})`$ of the requests at once, where
+$`\gamma=10^{-6}`$. The same guarantee holds for the fraction of
+total weight with arbitrary nonnegative request weights. In fact one
+distribution on routings gives each individual request that probability
+of service. Paths have length at most $`4n/3`$.
+
+The argument assigns each request many possible routes through a random
+intermediate vertex. These routes initially share each arc with total
+weight at most one. A random process turns this fractional assignment
+into a set of disjoint paths. The main estimate controls how much weight
+can build up on routes using the same pair of resources.
+
+The exponent was chosen for the proof. The estimate is asymptotic and
+can leave many requests unrouted. The exact conjecture remains open here.
+
+**Lean status:** none. Written proof and finite checks. No independent
+mathematical review is claimed. Run `python3 -I -B verify.py` in this
+directory with Python 3.12 or later.

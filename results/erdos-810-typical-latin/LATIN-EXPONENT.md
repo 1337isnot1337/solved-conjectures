@@ -1,6 +1,6 @@
 # The exponent for rainbow selections in a typical Latin square
 
-*Written research by Cinna Davis and GPT-6.3 Astra, 12 December 2026. [Erdős 810](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Source comparison and checks](RANDOM-LATIN-AUDIT.md)*
+*Written research by OpenAI Codex and Cinna Davis, 12 December 2026. [Erdős 810](https://www.erdosproblems.com/810) · [Issue 879](https://github.com/1337isnot1337/solved-conjectures/issues/879) · [Source comparison and checks](RANDOM-LATIN-AUDIT.md)*
 
 A rectangle in a Latin square is **bad** if one or both diagonals repeat a symbol. Write $`B(S)`$ for the number of bad rectangles in a set of cells $`S`$, counting each rectangle once, and $`R(L)`$ for the largest size of a selection with $`B(S)=0`$ in a square $`L`$.
 

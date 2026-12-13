@@ -124,6 +124,6 @@ already sum to at least 0.835. Otherwise raise every entry below
 0.425 to 0.425. The squared norm is then at most
 $`2(0.425)^2+3(0.455)^2\lt1`$. This proves the proposition.
 
-Written work by Cinna Davis and GPT-6.3 Astra on
+Written work by OpenAI Codex and Cinna Davis on
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.
