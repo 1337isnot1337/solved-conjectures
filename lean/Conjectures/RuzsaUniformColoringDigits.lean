@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.RingTheory.Coprime.Lemmas
+import Mathlib.Data.Int.GCD
+import Mathlib.Tactic
 
 /-!
 # Ruzsa uniform progressions: digits of equal-color pairs are affine

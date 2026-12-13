@@ -1,4 +1,4 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Ruzsa's question on uniform sets: the coloring statement
