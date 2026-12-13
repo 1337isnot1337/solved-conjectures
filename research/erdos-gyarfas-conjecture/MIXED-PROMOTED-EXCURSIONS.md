@@ -31,3 +31,13 @@ The conclusion extends the one-orientation zone obstruction without assuming an 
 ## Replay
 
 Run `python3 verify_mixed_promoted_excursions.py` beside the earlier strip verifier (for its cap constructor). The replay independently checks edge membership and vertex distinctness for 11,935 mixed-orientation dyadic closures, and verifies that each of 1,705 excluded fixtures is the earlier-earlier residue exception. The written argument, not the finite fixture range, supplies the threshold and all orientations.
+
+
+## Residual flow with both orientations
+
+For B≥24 define a potential Φ on the six zone-sign states: its values (positive, negative) are (1,0) at left, (2,2) at middle, and (4,5) at right. Delete the two chosen core terminal arcs at each selected short-ear block, and decompose the remaining balanced network into simple terminal paths and simple directed cycles, as in the protected-strip count. Let S count selected blocks, P count terminal paths meeting them, ΔΦ sum the last-minus-first potential on those paths, N count unselected exterior blocks and C₃ count directed triangles meeting a selected block. Then
+```text
+N ≥ 2(S−P) + 2ΔΦ − C₃ − 10h₋ .
+```
+
+For a transition of r arcs between distinct selected blocks, r−1 is the number of fresh visits. Use the inequality r−1≥4+4ΔΦ except for the following charges. If r>B, then r−1≥B≥24 covers the greatest possible increase in Φ, namely five. If r≤B, every cross-arm transition strictly decreases Φ: a strict zone drop loses at least one, and a same-zone mixed switch also loses one by the allowed sign directions. Thus even a one-edge transition meets the inequality. Same-arm short transitions are predecessors of length at least five, so they meet it whenever Φ does not increase. The only exceptions are left-to-middle and middle-to-right predecessors along a negative run, at most one each across this entire decomposition (each chosen block has one remaining visit). Since r−1≥4, these two exceptional steps lose at most eight and twelve respectively from the proposed inequality, a total of twenty per negative run. The other terms telescope along each path and vanish on multi-block cycles. Single-block cycles contribute at least four fresh visits except directed triangles, which contribute two. Every unselected block counts at most twice, proving the bound. As in the earlier routing count, a triangle's 6-cycle gives a possible seven-edge alternative detour. The inequality alone does not force a contradiction.
