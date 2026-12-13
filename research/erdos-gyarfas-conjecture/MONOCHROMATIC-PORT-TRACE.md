@@ -1378,3 +1378,30 @@ Construction and audit: regard the marks as leaves of an outside tree. Join two 
 There are five new vertices. Adding an edge between two of the three new defects creates only odd cycles using that edge. If the capped graph had no dyadic cycle, doubling after that addition at the remaining defect would give order $2(|W|+5)-1<N$. Thus the capped graph has a simple dyadic cycle. For a proper consecutive chain block the size bound holds because $F$ consists of the whole interior and precisely five cap vertices. The cycle cannot be contained in $W$ or in the outside tree. Outside it uses either one leaf-to-leaf tree path, or two vertex-disjoint ones. One path gives exactly the distances in the lists. In either type of cap the only disjoint pair of outside paths is to join the two leaves at each hub separately, since any cross-hub path consumes both hubs. Their total length is six. The complementary pairing inside $W$ must differ from the outside pairing for the union to be a single cycle. This gives precisely the listed alternatives. The tree paths cannot meet another mark internally since the marks are leaves in the tree.
 
 This gives forced tests on both sides of each four-cut block with no assumption that its original exterior realizes a specified pairing. It does not make the six witnessing powers or path choices agree. The result is an unfinished closure comparison, not an obstruction to every block. Self-audited, no independent review or priority claim; see [Ducoffe–Dumitru](https://arxiv.org/abs/2609.28594) for the minimum-order method.
+
+## An infinite abstract two-block signature passes the closure and compression tests, 01:14 UTC
+
+The length tests in 23:50–01:02 cannot by themselves finish the doubled-chain argument. In a chain with two formal four-port blocks, the following assignments pass the six tree caps on each block and the dyadic tests on every nonempty proper compression, yet never allow a dyadic cycle in the uncompressed graph. This is a countermodel to the **length-only inference**, not a graph or a counterexample to Erdős–Gyárfás. It does not assert that these jointly prescribed path spectra can be realized in a cubic graph.
+
+Use scales $2^t$ and $2^T$, where $t\ge5$ and $T\ge t+3$. For either block, write $s=t$ or $s=T$. Assign both same-color pairs the path length $2^s$. For each of the four mixed pairs assign single-path lengths
+$$
+2^s-5,\qquad 2^{s-1}-3,\qquad 2^{s-1}-1,\qquad 2^{s-1}+1 .
+$$
+For each of the two mixed port bijections declare that disjoint paths are available with the following pairs of lengths, in either order:
+$$
+(2^{s-1}-1,2^{s-1}-1),\quad
+(2^{s-1}-3,2^{s-1}-1),\quad
+(2^{s-1}-1,2^{s-1}+1).
+$$
+There are no other allowed disjoint-pair traces and no internal dyadic cycle trace. Each declared individual length also belongs to its stated single-path spectrum. The pairs realize the totals $2^s-2$, $2^s-4$, and $2^s$, so they pass the earlier shifted-linkage and mixed-identification tests as well as the unshifted same-color tests. In each mixed or separated tree cap, some mixed pair has exterior distance five, and its interior length $2^s-5$ gives the required dyadic total $2^s$. This includes the compression retaining just this block: a two-block chain has only the two single-block deletions as nonempty proper selections, and either induced exterior pairing gives a mixed tree cap.
+
+To check exclusion in the uncompressed trace model, connect the two blocks by their two-edge seam and surround their end ports by the original five-vertex mixed tree cap. Count its four terminal attachment edges and four edges between outside vertices, and count both seam edges: at most ten edges of a simple cycle lie outside the interiors. A simple cycle meeting just one block and at least one exterior edge can only use the same-color return at its end of the chain: the two seam edges lead to distinct ports on the absent block and cannot form an exterior return there. The end cap return lengths are four and six. Thus such a trace has length $2^s+4$ or $2^s+6$, neither dyadic for $s\ge5$.
+
+For a simple cycle meeting both block interiors, the contribution of the large block is $Q+\delta$ where $Q$ is $2^{T-1}$ or $2^T$, and $-5\le\delta\le1$: a simple cycle can use at most two disjoint paths in a four-port block when it leaves the block. The contribution of the small block is at least $2^{t-1}-3>5$ and at most $2^t$. Therefore with $0\le e\le10$ exterior edges, the total is strictly between $Q$ and $2Q$, since
+$$
+0<(2^{t-1}-3)-5\le \delta+\text{small contribution}+e
+\le 2^t+11<2^{T-1}\le Q .
+$$
+The exterior graph alone cannot form a cycle. This proves the promised exclusion for all abstract traces and for arbitrarily separated scales.
+
+The model deliberately discards constraints tying different witnesses together inside one block, including possible closure under intersecting paths and degree-three structure. To obtain a contradiction after these tests, the next argument must use a further constraint of that kind, a new repair not captured by these transcripts, or a bound coupling the block scales. This is self-audited unfinished work with no independent review or priority claim.
