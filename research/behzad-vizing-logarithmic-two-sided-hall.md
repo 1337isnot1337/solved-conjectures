@@ -2,11 +2,7 @@
 
 **Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
 
-Let $`X,Y`$ each induce a disjoint union of cliques of the same order # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques q\ge3`$, and let $`F`$ be the crossing graph. For each right clique $`C`$, a left vertex has at most $`h`$ neighbours in $`C`$ ($`h\ge1`$). For each $`y\in Y`$ put $`k_i(y)=|N_F(y)\cap X_i|`$ where $`X_i`$ ranges over left cliques, and let
+Let $`X,Y`$ each induce a disjoint union of cliques of the same odd order $`q\ge3`$, and let $`F`$ be the crossing graph. For each right clique $`C`$, a left vertex has at most $`h`$ neighbours in $`C`$ ($`h\ge1`$). For each $`y\in Y`$ put $`k_i(y)=|N_F(y)\cap X_i|`$ where $`X_i`$ ranges over left cliques, and let
 ```math
 L(y)=\sum_i-\log(1-k_i(y)/q).
 ```
@@ -15,58 +11,7 @@ Let $`D`$ be the maximum degree of the graph on the right cliques, joined when t
 \alpha=\lambda\,\frac{1-\rho}{1-\rho-\theta},\qquad
 A=\max(1,\lambda/(1-\theta)).
 ```
-For $`h=1`$ let $`\kappa=(\theta/4)q^{1-\alpha}`$. For general $`h`$ one may instead use $`\kappa=(\theta/(16A))q^{1-2\alpha}/(h^2\log q)`$. If $`\kappa\ge1+3\log q+\log(D+1)`$, the graph is Type 1 if # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques of the same order # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques q\ge3`$, and let $`F`$ be the crossing graph. For each right clique $`C`$, a left vertex has at most $`h`$ neighbours in $`C`$ ($`h\ge1`$). For each $`y\in Y`$ put $`k_i(y)=|N_F(y)\cap X_i|`$ where $`X_i`$ ranges over left cliques, and let
-```math
-L(y)=\sum_i-\log(1-k_i(y)/q).
-```
-Let $`D`$ be the maximum degree of the graph on the right cliques, joined when they meet a common left clique. All logarithms are natural. Fix $`0\le\rho<1`$, $`\lambda\ge0`$ and $`0<\theta<1-\rho`$ with $`\theta q\ge2`$. Assume $`k_i(y)\le\rho q`$ and $`L(y)\le\lambda\log q`$ everywhere. Define
-```math
-\alpha=\lambda\,\frac{1-\rho}{1-\rho-\theta},\qquad
-A=\max(1,\lambda/(1-\theta)).
-```
-For $`h=1`$ let $`\kappa=(\theta/4)q^{1-\alpha}`$. For general $`h`$ one may instead use $`\kappa=(\theta/(16A))q^{1-2\alpha}/(h^2\log q)`$. If $`\kappa\ge1+3\log q+\log(D+1)`$, q`$ is odd and has a # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques of the same order # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques q\ge3`$, and let $`F`$ be the crossing graph. For each right clique $`C`$, a left vertex has at most $`h`$ neighbours in $`C`$ ($`h\ge1`$). For each $`y\in Y`$ put $`k_i(y)=|N_F(y)\cap X_i|`$ where $`X_i`$ ranges over left cliques, and let
-```math
-L(y)=\sum_i-\log(1-k_i(y)/q).
-```
-Let $`D`$ be the maximum degree of the graph on the right cliques, joined when they meet a common left clique. All logarithms are natural. Fix $`0\le\rho<1`$, $`\lambda\ge0`$ and $`0<\theta<1-\rho`$ with $`\theta q\ge2`$. Assume $`k_i(y)\le\rho q`$ and $`L(y)\le\lambda\log q`$ everywhere. Define
-```math
-\alpha=\lambda\,\frac{1-\rho}{1-\rho-\theta},\qquad
-A=\max(1,\lambda/(1-\theta)).
-```
-For $`h=1`$ let $`\kappa=(\theta/4)q^{1-\alpha}`$. For general $`h`$ one may instead use $`\kappa=(\theta/(16A))q^{1-2\alpha}/(h^2\log q)`$. If $`\kappa\ge1+3\log q+\log(D+1)`$, (\Delta+2)`$ total colouring if # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques of the same order # Behzad–Vizing Total Colouring Conjecture: logarithmic exposure in two-sided clique Hall matrices
-
-**Status: finite Type 1 theorem with a sharp leading logarithmic threshold for a specified palette method, under the stated one-neighbour board condition.** Direct written audit only; no independent review, formal verification, priority or unrestricted resolution.
-
-Let $`X,Y`$ each induce a disjoint union of cliques q\ge3`$, and let $`F`$ be the crossing graph. For each right clique $`C`$, a left vertex has at most $`h`$ neighbours in $`C`$ ($`h\ge1`$). For each $`y\in Y`$ put $`k_i(y)=|N_F(y)\cap X_i|`$ where $`X_i`$ ranges over left cliques, and let
-```math
-L(y)=\sum_i-\log(1-k_i(y)/q).
-```
-Let $`D`$ be the maximum degree of the graph on the right cliques, joined when they meet a common left clique. All logarithms are natural. Fix $`0\le\rho<1`$, $`\lambda\ge0`$ and $`0<\theta<1-\rho`$ with $`\theta q\ge2`$. Assume $`k_i(y)\le\rho q`$ and $`L(y)\le\lambda\log q`$ everywhere. Define
-```math
-\alpha=\lambda\,\frac{1-\rho}{1-\rho-\theta},\qquad
-A=\max(1,\lambda/(1-\theta)).
-```
-For $`h=1`$ let $`\kappa=(\theta/4)q^{1-\alpha}`$. For general $`h`$ one may instead use $`\kappa=(\theta/(16A))q^{1-2\alpha}/(h^2\log q)`$. If $`\kappa\ge1+3\log q+\log(D+1)`$, q`$ is even. In particular, for fixed $`\rho`$ and polynomial $`D`$, $`h=1`$ admits any exposure bound $`(1-\varepsilon)\log q`$ with fixed $`0<\varepsilon<1`$ and sufficiently large odd $`q`$. In the general case, fixed $`h`$ permits exposure below $`(1/2-\varepsilon)\log q`$ by the second formula. Statements with growing $`h`$ are supplied by the displayed inequality.
+For $`h=1`$ let $`\kappa=(\theta/4)q^{1-\alpha}`$. For general $`h`$ one may instead use $`\kappa=(\theta/(16A))q^{1-2\alpha}/(h^2\log q)`$. If $`\kappa\ge1+3\log q+\log(D+1)`$, the graph is Type 1. In particular, for fixed $`\rho`$ and polynomial $`D`$, $`h=1`$ admits any exposure bound $`(1-\varepsilon)\log q`$ with fixed $`0<\varepsilon<1`$ and sufficiently large odd $`q`$. In the general case, fixed $`h`$ permits exposure below $`(1/2-\varepsilon)\log q`$ by the second formula. Statements with growing $`h`$ are supplied by the displayed inequality.
 
 ## Probability of a Hall obstruction
 
@@ -102,7 +47,7 @@ For fixed $`0<\rho<1`$ and $`\varepsilon>0`$ and arbitrarily large odd $`q`$, th
 
 ## Attribution and audit
 
-The [two-axis Hall proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md) uses minimum degrees in the random availability graph; this proof replaces that step by a rectangle estimate, allowing logarithmic exposure. [Haxell](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/on-the-strong-chromatic-number/943BC5E191E2E3ED8624880CA2962604) and [Johansson–Johansson–Markström](https://doi.org/10.1002/jgt.20300) are prior strong colouring. [Loh–Sudakov's random-host strong colouring proof](https://www.math.cmu.edu/~ploh/docs/research/2008-cpc-strongchrom-number.pdf) already uses Hall rectangles. Here the host and its boards are fixed; a sequential exposure of colours gives conditional covering bounds from the specific intersection counts, and all right blocks are coupled only in the Local Lemma. The standard palette and local lemma inputs are not claimed as new. The bounded prior-art search did not verify this exact asymmetric logarithmic Hall statement or an earlier two-sided palette instance of its obstruction; no priority claim. [Chen–Folz–Shan v66](https://github.com/Altifina-Dev/total-coloring/blob/16f42ff999eb0c38d1dfbb62b8aaff3a3d9acfc6/manuscript/total_coloring.tex#L164-L174) claims the ordinary large-degree Delta+2 bound, not this finite Type 1 property.
+The [two-axis Hall proof](https://github.com/1337isnot1337/solved-conjectures/blob/dc42896c3a9ea1a120abe74c18d6756b172b313f/research/behzad-vizing-two-sided-clique-hall.md) uses minimum degrees in the random availability graph; this proof replaces that step by a rectangle estimate, allowing logarithmic exposure. [Haxell](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/on-the-strong-chromatic-number/943BC5E191E2E3ED8624880CA2962604) and [Johansson–Johansson–Markström](https://doi.org/10.1002/jgt.20300) are prior strong colouring. [Loh–Sudakov](https://www.math.cmu.edu/~ploh/docs/research/2008-cpc-strongchrom-number.pdf) already use Hall rectangles for strong colouring of a random host. Here the host and the blocks are fixed, and the conditional exposure estimates come from its specified boards. The standard palette and local lemma inputs are not claimed as new. The bounded prior-art search did not verify this exact asymmetric logarithmic Hall statement or an earlier two-sided palette instance of its obstruction; no priority claim. [Chen–Folz–Shan v66](https://github.com/Altifina-Dev/total-coloring/blob/16f42ff999eb0c38d1dfbb62b8aaff3a3d9acfc6/manuscript/total_coloring.tex#L164-L174) claims the ordinary large-degree Delta+2 bound, not this finite Type 1 property.
 
 Direct audit: conditional independence is used only after exposing exact positions; partially revealed colours are not assumed independent. Both probability arguments apply to one colour at a time, and are multiplied by uniform conditional bounds. The rectangle cardinality and union counts hold for small row sets as well as small colour sets. The lower bound does not apply to a total colouring whose vertex colours are not kept in the common palette.
 
