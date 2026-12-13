@@ -57,6 +57,10 @@ The pinned source notes are [tree congestion](https://github.com/1337isnot1337/s
 
 The [pinned source](https://github.com/1337isnot1337/solved-conjectures/blob/31b179c8099161da83fa9c26a083f99a6637c75c/research/bec-heavy-quotient-gain-palettes.md) credits [Zaslavsky's gain-graph balance criterion](https://www.sciencedirect.com/science/article/pii/0095895689900634). The direct written audit verifies quotient multiplication order, arbitrary lifts of balanced potentials, the light-conflict endpoint counts, and the exact threshold example. The cycle uses prescribed safe type-transition cosets, and so does not settle unrestricted BEC. No independent review, Lean, or priority claim.
 
+## Flexible and noisy type transitions
+
+The pinned [compatible-residue proof](https://github.com/1337isnot1337/solved-conjectures/blob/143a7b3cd30a617f2eec173c5e9db1af68a1650b/research/bec-noisy-quotient-gain-palettes.md) and [rigid/flexible proof](https://github.com/1337isnot1337/solved-conjectures/blob/786308084b7134b7c7bd14f67269563a57481367/research/bec-rigid-flexible-gain-palettes.md) extend the safe-coset model in different ways. Checked uneven bucket sizes, endpoint normalization, right multipliers in the quotient, and intersection of parallel component constraints. The examples reach equality while demonstrating the limitations of requiring zero residue or selecting flexible gains independently. Gain-graph balance and greedy forbidden-difference coloring are prior ingredients. No independent review, Lean, or priority claim.
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.

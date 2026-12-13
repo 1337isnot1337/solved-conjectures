@@ -74,6 +74,13 @@ The blue graph still has a supplied clustering and an external-degree test. Thes
 
 The [quotient-gain proof](HEAVY-CYCLE-GAIN-PALETTES.md) keeps dense interfaces on a macroscopic cycle out of the light-conflict budget when the type-transition cosets are balanced. It is a restricted exact-threshold result with prescribed red types and blue clusters, and no independent review or Lean.
 
+## Flexible type transitions and compatible red edges
+
+- [Compatible-type residue](NOISY-QUOTIENT-GAIN-PALETTES.md): permits red edges in the selected type pairs when their normalized endpoint loads remain small.
+- [Rigid and flexible gains](RIGID-FLEXIBLE-GAIN-PALETTES.md): contracts balanced rigid components, then chooses allowed transitions jointly by a greedy forbidden-difference test.
+
+Both retain prescribed pieces, types and blue clusters. They are exact-threshold structural partials, not unrestricted BEC. Direct written self-audit only.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.

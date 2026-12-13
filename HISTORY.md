@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Flexible and noisy gain palettes
+
+[Two written partials](results/bec-matched-triangle-factors/#flexible-type-transitions-and-compatible-red-edges) allow compatible red edges of bounded degree or lists of allowed type transitions. The scope remains a prescribed-type model, without independent review or Lean.
+
 ## 13 December 2026 — Compatible type labels on heavy BEC cycles
 
 [The quotient-gain proof](results/bec-matched-triangle-factors/HEAVY-CYCLE-GAIN-PALETTES.md) handles heavy cycles within the stated prescribed-type model. Written self-audit only, without independent review or Lean.
