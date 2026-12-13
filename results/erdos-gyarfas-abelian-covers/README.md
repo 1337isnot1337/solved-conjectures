@@ -10,6 +10,14 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
+The [saturated-arm interval theorem](SATURATED-ARM-CYCLE-INTERVALS.md) is a separate unranked result for minimum conformal odd subdivisions in cubic bipartite graphs. [Audit and replay](SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md). No independent review, Lean verification, or resolution of the conjecture.
+
+The [defect-charged extension](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) allows nonsaturated arms. In a uniform odd core of length w≥17, at least two arms must each miss more than the integer part of (w−17)/8 short ears from saturation if the graph has no dyadic cycle. This is conditional, unranked, and not independently reviewed.
+
+The [exterior-return interval](EXTERIOR-RETURN-CYCLE-INTERVALS.md) accounts for matching-block overlaps with a fixed return path and bounds two-edge return gaps. This is an unranked result without independent review.
+
+The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack second-layer lemma](SECOND-LAYER-SHORT-EAR-SEPARATION.md), and [arbitrary-depth ladder theorem](SATURATED-STRIP-RETURN-EXCLUSION.md) restrict directed returns to a run of short ears. The hypotheses and lack of independent review are stated in the proofs.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its

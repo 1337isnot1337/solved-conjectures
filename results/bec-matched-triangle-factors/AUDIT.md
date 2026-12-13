@@ -31,6 +31,37 @@ The [mixed-interior proof](MIXED-BUFFER-INTERIORS.md) uses the pinned unequal-ca
 
 The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written audit. The initial equitable classes are large enough even at $L=s+2$; the hypergeometric tests use the population remaining after booking, and include red vertices already booked when bounding neighbors into the reserve. No independent review or Lean formalization.
 
+## Clique-to-core attachments
+
+The [diffuse attachment theorem](PREBOOKED-DIFFUSE-ATTACHMENTS.md) was directly checked for the weighted sample bound, the two canonical endpoint loads, and the growing-degree equality examples. Its [marked-slot extension](PREBOOKED-HEAVY-CORE-SLOTS.md) was checked for the order of booking and forced-reserve selection, the changed hypergeometric mean, the complete buffer conflict count, and the linear-star examples. See the [pinned research record](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7660138159). No independent review, Lean, priority claim, or unrestricted resolution.
+
+For the [safe-half proof](PREBOOKED-SPLIT-CORE.md), the written audit checked the marked row count, rounded block sizes, probability multipliers, and equality example outside the earlier capacity tests. Review remains direct and non-independent.
+
+For the [row-specific theorem](PREBOOKED-ROW-LISTS.md), the direct audit checked the overlap reserve, the injection proving conditional event bounds under arbitrary nonneighbor avoidance, and the no-common-safe-slot equality example. No independent review.
+
+For the [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md), the direct written audit checked the unused equitable-class capacity, the common-neighbor exclusion count, the conditional light sample, and the arbitrary-red equality example. No independent review.
+
+The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for the vertex-exclusion and filler-capacity counts, exact independence of each booked red set, and the example with both complementary stars in the same booked clique. No independent review.
+
+The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked for the separation of candidate and filler classes, one lost filler per marked preimage, and the equality example with linearly many marked slots in a near-full clique. No independent review.
+
+For the [connected-clique proof](PREBOOKED-CONNECTED-CLIQUES.md), the direct audit checked the extra candidate and filler exclusions, all booked-region edge types, and the connected exact-threshold example. No independent review.
+
+The [unmarked-interface proof](PREBOOKED-UNMARKED-INTERFACES.md) was directly checked for the strict auxiliary packing bound, canonical endpoint counts, and the conditional concentration estimate. No independent review.
+
+The [growing-degree proof](PREBOOKED-GROWING-UNMARKED-DEGREE.md) was directly checked for the two separate conditional laws, the unconditioned candidate-pair tests, and the equality example. No independent review.
+
+The [dense-interface proof](PREBOOKED-QUADRATIC-INTERFACES.md) was directly checked for the layout product, simultaneous pruning budget, both endpoint loads, and the exact-threshold complete bipartite example. No independent review.
+
+The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked for simultaneous heavy-pair avoidance, distinct column and row load tests, and the equality example using both regimes. No independent review.
+
+The [weighted dense-interface proof](PREBOOKED-WEIGHTED-DENSE.md) was directly checked for nonuniform event counts, optimized local pruning budgets, and the growing dense-quotient equality example. No independent review.
+
+## Layout-sensitive filler charges
+
+The [aggregate proof](PREBOOKED-AGGREGATE-PRUNING.md) replaces separate interface allowances by one row load, and the [layout-sensitive proof](PREBOOKED-LAYOUT-PRUNING.md) uses the same conditioned pool layout for two distinct simultaneous tests. The direct audit checks full-pool versus exact-filler denominators, the conditional product moment, rounded capacity, and strict separation at the exact degree product. See the pinned [aggregate research proof](https://github.com/1337isnot1337/solved-conjectures/blob/71503ca8ec7ae3d74111612ce31c77ba6872d54a/research/bec-aggregate-dense-row-pruning.md) and [layout-sensitive research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4a936148e00646416a2d0963c81a3615fff46931/research/bec-layout-sensitive-interface-pruning.md) for provenance. Unrestricted BEC remains open. No independent review, Lean certification, external refereeing, or priority claim.
+
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
@@ -98,6 +129,18 @@ The [lower-pair-cut proof](LOWER-PAIR-CUT-PACKING.md) has a [pinned written audi
 The [balanced two-hit theorem](BALANCED-TWO-HIT-PACKING.md) has a [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/50aeb35671bce9fe02a57ac7d70532cf0d417a3d/research/bec-exact-packing-balanced-two-hit-expansion.md). Its self-audit checks the column influence budget localized to contributor neighborhoods, the collective exception budget across high rows, simultaneous cut and pointwise bounds, and the disjoint-witness argument for exact balanced examples. No independent review, Lean, priority, or general resolution is claimed.
 
 The [follow-on](TWO-HIT-PACKING-NO-CLUSTERING.md) derives the near-cap neighborhood deficit instead of assuming it. Checked the averaging, thin column reserve, smaller cutoff for the rotation, and optional spectral multiplicity estimate. See the [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/830de4be9dcebab8ea4454f222bca11c2ccc0a3e/research/bec-balanced-two-hit-without-local-clustering.md). No independent review or Lean.
+
+The [component theorem](SEPARATE-EXPANDING-COMPONENTS.md) has a [pinned proof](https://github.com/1337isnot1337/solved-conjectures/blob/70ec2431f02fa0dfc36dc002dccf62be06e31856/research/bec-exact-packing-separate-expanding-components.md). The written audit checks the first-round parameters with a positive product margin and the simultaneous finite-population degree bounds in the source partition. No independent review or Lean.
+
+The [interface theorem](EXPANDING-BLOCKS-SPARSE-INTERFACES.md) has a [pinned proof](https://github.com/1337isnot1337/solved-conjectures/blob/e58a4e8208f7fb592d83c91c057f540d56b82a26/research/bec-packing-expanding-blocks-sparse-interfaces.md). Checked invalid-entry exposure in both directions, overlap and cut losses, and the sequential cross-block placement restrictions. No independent review or Lean.
+
+The [dense-island proof](DENSE-ISLANDS-EXPANDING-CORE.md), with [pinned research source](https://github.com/1337isnot1337/solved-conjectures/blob/d5b36339eb747000c6a62ccddfb801990ec149bb/research/bec-dense-islands-expanding-core.md), checks the one short color class at equality, asymmetric Hall bounds, the core product margin, and the extra hypothesis needed for many islands. No independent review or Lean.
+
+The spectral placement notes have pinned proofs [without clustering](https://github.com/1337isnot1337/solved-conjectures/blob/122d6b6104747a8723239f46bf482e57e493e161/research/bec-packing-spectral-interfaces.md) and [with clustering control](https://github.com/1337isnot1337/solved-conjectures/blob/f1532101cef697536646cf83bd3fbf02795f2069/research/bec-quadratic-spectral-interfaces.md). The written audit checked row/column bounds, the arbitrary-prior-permutation spectral estimate, the separate cut and degree constants, and exact-degree circulant examples. No independent review or Lean.
+
+The [fixed-relative interface theorem](FIXED-RELATIVE-DEGREE-INTERFACES.md) has a [pinned audit](https://github.com/1337isnot1337/solved-conjectures/blob/400e1b6b42d4ebb717b32fd58381105e41f6d5bf/research/bec-fixed-relative-degree-interfaces.md). Checked marginal lower and upper bounds by rotations of board matchings, localized fixing, both complementary degree budgets and the arbitrary-residual cut estimate. No independent review or Lean.
+
+The [finite biregular extension](FINITE-BIREGULAR-INTERFACES.md), [irregular-interface argument](IRREGULAR-INTERFACES.md) and [growing-block theorem](GROWING-IRREGULAR-BLOCKS.md) have pinned [finite](https://github.com/1337isnot1337/solved-conjectures/blob/5c1fd8ab64e39febd246c70b1112bb42d8f14d75/research/bec-finite-biregular-interface-blocks.md), [irregular](https://github.com/1337isnot1337/solved-conjectures/blob/dfe3fae242f60eefc57561e7c0e756a59327e9f6/research/bec-packing-one-sided-irregular-interfaces.md) and [growing](https://github.com/1337isnot1337/solved-conjectures/blob/b0a616902bace2767510c9b48e8194fb6b38761f/research/bec-packing-growing-irregular-blocks.md) written proofs. The self-audit checked unequal-block orientation, the separate row and column budgets, the saturation maximum for weighted cut sums, legal triple counts per compatible pair, weighted inverse exposure and exact-degree examples. These are deterministic host-class results, not unrestricted BEC. [Kim–Liu v1](https://arxiv.org/html/2612.10346v1) and [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1) establish exact regimes with a bounded degree, not these growing-degree cases. No priority, independent review, Lean or external refereeing is claimed.
 
 ## Two-sided grids and oriented doubles
 
@@ -248,3 +291,17 @@ The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/9
 ## Forest resampling for broad omissions
 
 The [versioned proof](https://github.com/1337isnot1337/solved-conjectures/blob/78fbde0e6a31496ea6fc94de7acc5b02a3c8cb8a/research/bec-forest-resampling-broad-omissions.md) applies the established variable local lemma to forest tests and the degree correspondence theorem to the lifts. Checked the actual/maximal weight distinction, arbitrary subgroup quotient offsets, resampling dependency supports, affine-plane incidence count, and exact degree product of the example. No independent review, Lean, or priority claim.
+
+## Mixed list factors and sharp local repair
+
+The [mixed-factor proof](MIXED-LIST-REPAIR.md) and [sharp threshold](DENSE-FACTOR-SHARP-REPAIR.md) are pinned in the [research handoff](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7656167803). The direct audit checks that the external deletions form a matching, that the colliding rows and columns are untouched by them, and that the even case can avoid a new collision on each of the three moved sources. It also checks the realization of the Hall rectangle by disjoint external matching edges. The 756 size-four states are a supporting check, not a proof of the general theorem. The [one-bijection list-packing paper](https://arxiv.org/abs/1501.02488) supplies a scope comparison only. No independent review, Lean formalization, priority claim or resolution of unrestricted BEC.
+
+## Higher-degree local repair and the parity threshold
+
+[Higher-degree repair series](DEGREE-LOAD-REPAIR.md). Direct checks cover the two-step walk union, multiplicity at the pivot, cyclic realization of the external Hall witness, and degree saturation at the even boundary. The 784 finite checks support the construction, but the proof is algebraic. Prior packing tools are credited at the point of use. No independent mathematical review, formal verification, or novelty claim. This does not settle unrestricted BEC.
+
+## Dense interiors and concentrated interfaces
+
+The three source checkpoints are [dense interiors](https://github.com/1337isnot1337/solved-conjectures/blob/8b3e8c14a62753aca2d12159acdb1f18ff274d49/research/bec-clustered-blue-buffer-dense-interiors.md), [frugal reserve classes](https://github.com/1337isnot1337/solved-conjectures/blob/7e56a26458408fe5a9c28da818b87d6247e975bd/research/bec-clustered-blue-buffer-frugal-reserve.md), and [concentrated interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/314fe9df10ea706e104f421eb0835365125cba28/research/bec-dense-buffer-lll.md).
+
+The same author checked conditional control of core attachments before buffer assignment, exemption of within-block blue edges using red independence, control of red neighborhoods even outside the reserve, and exact class capacities. The final audit checked both types of bad events in independent buffer permutations, the endpoint loads for unequal block sizes, the conditional pin-release argument, and the explicit separation from the earlier sufficient tests. Prior-art limits, source links, and attribution are recorded in the scope statements. These are unranked written structural partials, with no independent mathematical review or Lean verification. They do not resolve unrestricted BEC.

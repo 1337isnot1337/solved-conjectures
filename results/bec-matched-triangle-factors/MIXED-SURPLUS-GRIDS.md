@@ -2,15 +2,7 @@
 
 **Status:** Proved structured case at the exact degree product. Direct written self-audit only; no independent mathematical review, Lean, or priority claim. Unrestricted BEC remains open.
 
-Use the notation and weighted exterior test of the [neutral-part theorem](MIXED-NEUTRAL-GRIDS.md). Thus graphs with degree caps a and b have order AB−1, with A=a+1 and B=b+1. There are B source parts of sizes # Bollobás–Eldridge–Catlin: mixed grids without neutral parts
-
-**Status:** Proved structured case at the exact degree product. Direct written self-audit only; no independent mathematical review, Lean, or priority claim. Unrestricted BEC remains open.
-
-Use the notation and weighted exterior test of the [neutral-part theorem](MIXED-NEUTRAL-GRIDS.md). Thus graphs with degree caps a and b have order AB−1, with A=a+1 and B=b+1. There are B source parts A+x_i`$ and A target parts of sizes # Bollobás–Eldridge–Catlin: mixed grids without neutral parts
-
-**Status:** Proved structured case at the exact degree product. Direct written self-audit only; no independent mathematical review, Lean, or priority claim. Unrestricted BEC remains open.
-
-Use the notation and weighted exterior test of the [neutral-part theorem](MIXED-NEUTRAL-GRIDS.md). Thus graphs with degree caps a and b have order AB−1, with A=a+1 and B=b+1. There are B source parts B+y_j`$. The absolute deviations are bounded by $`D_H`$ and $`D_F`$, respectively, with $`D_H`$≤A/2 and $`D_F`$≤B/2. Write $`U_H`$ and $`U_F`$ for the sums of positive deviations. Their deficit sums are $`U_H`$+1 and $`U_F`$+1. No part has to be neutral.
+Use the notation and weighted exterior test of the [neutral-part theorem](MIXED-NEUTRAL-GRIDS.md). Thus graphs with degree caps a and b have order AB−1, with A=a+1 and B=b+1. There are B source parts of sizes $`A+x_i`$ and A target parts of sizes $`B+y_j`$. The absolute deviations are bounded by $`D_H`$ and $`D_F`$, respectively, with $`D_H`$≤A/2 and $`D_F`$≤B/2. Write $`U_H`$ and $`U_F`$ for the sums of positive deviations. Their deficit sums are $`U_H`$+1 and $`U_F`$+1. No part has to be neutral.
 
 Define h=ceil($`U_H`$/A), f=ceil($`U_F`$/B), X=$`D_H`$+f and Y=$`D_F`$+h. If
 

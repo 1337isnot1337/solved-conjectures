@@ -18,9 +18,39 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 
 [Prebooking full-size cliques](PREBOOKED-FULL-CLIQUES.md) handles attached clique blocks of order $s$ by fixing them before sampling the red reserve. The remaining buffer is packed using bounds based on its effective width.
 
+The [clique-to-core extension](PREBOOKED-DIFFUSE-ATTACHMENTS.md) allows diffuse edges from the clique blocks into the smooth core. [Marked clique slots](PREBOOKED-HEAVY-CORE-SLOTS.md) may have arbitrarily concentrated core attachments under the stated reserve budget. These are structural partials at the exact degree threshold.
+
+The [safe-half construction](PREBOOKED-SPLIT-CORE.md) handles marked linear-degree attachments even when the ordinary reserve is too small for the earlier forced-reserve budget, provided each core cluster has a common safe half.
+
+The [row-specific attachment theorem](PREBOOKED-ROW-LISTS.md) also works with no universally safe slot in a core cluster, using a reserve charge for overlapping red neighborhoods only.
+
+The [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md) removes the global red codegree restriction under a local marked-pair budget, with at most one marked slot per booked clique.
+
+[Booking several marks per clique](PREBOOKED-MULTIPLE-MARKS.md) preserves arbitrary-red packing when the marked cliques have enough room to choose independent fillers after booking their marked slots.
+
+The [full-capacity variant](PREBOOKED-FULL-CAPACITY-MARKS.md) removes the size loss for multiply marked cliques when fewer cliques need booking.
+
+The [connected-clique extension](PREBOOKED-CONNECTED-CLIQUES.md) allows edges between booked cliques through marked slots, with an explicit charge for affected fillers.
+
+The [unmarked-interface extension](PREBOOKED-UNMARKED-INTERFACES.md) permits edges with neither endpoint marked and preserves the light row bounds after conditioning on packing those interfaces.
+
+The [growing-degree variant](PREBOOKED-GROWING-UNMARKED-DEGREE.md) permits unbounded unmarked external degree by conditioning the layout of whole filler pools before their internal permutations.
+
+The [dense-interface variant](PREBOOKED-QUADRATIC-INTERFACES.md) permits quadratically many unmarked edges in a booked-clique interface by pruning a small number of red candidate fillers.
+
+The [mixed-interface theorem](PREBOOKED-MIXED-INTERFACES.md) handles both growing sparse degree and quadratic dense interfaces in a single booking, charging only the dense interfaces for filler pruning.
+
+The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the uniform dense quotient cap, replacing it with reciprocal, slotwise, and filler budgets.
+
+[Aggregate row pruning](PREBOOKED-AGGREGATE-PRUNING.md) sums the dense conflict loads before charging filler capacity. [Layout-sensitive pruning](PREBOOKED-LAYOUT-PRUNING.md) instead concentrates the actual aggregate load over layouts, certifying examples with growing interface and quotient degrees at the exact threshold. Both retain the booked smooth-core model.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
+
+[Mixed-factor algorithm](MIXED-LIST-REPAIR.md) and [sharp local density threshold](DENSE-FACTOR-SHARP-REPAIR.md). A balanced blue factor with q slots can always be repaired locally when its minimum allowed degree is at least one more than the ceiling of q/2. With one degree less, there are factors that fail even to admit a placement after the external conflicts are removed.
+
+[Degree-load repair](DEGREE-LOAD-REPAIR.md), [odd-order sharpness](DEGREE-PRODUCT-SHARPNESS.md), and [even-order critical cores](EVEN-FACTOR-CORE.md). The sharp odd-order guarantee grows with the product of the red and blue degree caps. The lower even bound suffices when internally saturated vertices on one side are independent; the general large even case is not resolved.
 
 ## Blue buffers
 
@@ -29,6 +59,10 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 [Average attachment per cluster](AVERAGE-BUFFER-ATTACHMENT.md) can replace a uniform bound on the attachments of individual core vertices.
 
 [Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
+
+### Dense buffer blocks
+
+[Dense interiors](DENSE-BUFFER-BLOCKS.md) let the buffer contain cliques. [Frugal red reserve classes](FRUGAL-BUFFER-BLOCKS.md) reduce the cost of edges between blocks and to the core. [Concentrated buffer interfaces](CONCENTRATED-BUFFER-INTERFACES.md) remove the per-pair external degree cap between buffer blocks while retaining an explicit total degree and attachment bound. The smooth core assumption remains.
 
 ## Red-side criteria and arbitrary blue interfaces
 
@@ -126,6 +160,22 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 - [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
 
 - [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+- [Separate expanding components](SEPARATE-EXPANDING-COMPONENTS.md): uses a small local product margin to pack disconnected targets at the exact global threshold.
+
+- [Expanding blocks with sparse interfaces](EXPANDING-BLOCKS-SPARSE-INTERFACES.md): low-degree links need not be absent; local packings respect earlier cross-block placements.
+
+- [Dense islands and an expanding core](DENSE-ISLANDS-EXPANDING-CORE.md): equitable independent sets handle arbitrary internal island graphs, with a separate many-island transfer for equitably frugal sources.
+
+- [Spectral interfaces](SPECTRAL-INTERFACES.md) and [quadratic placement margins](QUADRATIC-SPECTRAL-INTERFACES.md): separate cut and pointwise budgets permit larger cross-block degrees than arbitrary interfaces.
+
+- [Fixed-relative-degree interfaces](FIXED-RELATIVE-DEGREE-INTERFACES.md): supports uniform marginals on the legal board so that regular spectral interfaces can consume a fixed fraction of the degree cap.
+
+- [Finite biregular interfaces](FINITE-BIREGULAR-INTERFACES.md): the packing transfer works across finitely many unequal expanding blocks.
+
+- [Irregular interfaces](IRREGULAR-INTERFACES.md): the row and cut degree budgets can differ; large-cut discrepancy replaces a spectral norm bound, with no local clustering at a smaller cut scale.
+
+- [Growing irregular partitions](GROWING-IRREGULAR-BLOCKS.md): one weighted fixing test per row handles all earlier interfaces, with nearly square-root many blocks in exact-degree examples.
 
 Written self-audits only. The general conjecture is not resolved.
 

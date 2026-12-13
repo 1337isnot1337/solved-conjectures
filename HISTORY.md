@@ -1,5 +1,32 @@
 # History
 
+## 13 December 2026 — Exact BEC packing for expanding and irregular target blocks
+
+[Separate expanding components](results/bec-matched-triangle-factors/SEPARATE-EXPANDING-COMPONENTS.md), [sparse interfaces](results/bec-matched-triangle-factors/EXPANDING-BLOCKS-SPARSE-INTERFACES.md), [dense islands](results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md), [spectral](results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) and [fixed-relative-degree](results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md) interfaces, [finite unequal blocks](results/bec-matched-triangle-factors/FINITE-BIREGULAR-INTERFACES.md), [irregular interfaces](results/bec-matched-triangle-factors/IRREGULAR-INTERFACES.md) and [growing irregular partitions](results/bec-matched-triangle-factors/GROWING-IRREGULAR-BLOCKS.md) give written exact-product packing theorems under their stated hypotheses. Unrestricted BEC remains open.
+
+## 13 December 2026 — Logarithmic two-sided Hall for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+## 13 December 2026 — Clique-hole crossing routes for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). Finite crossing certificates use prescribed clique holes, a Hall flow, and local-size lists with either common or movable right vertex colours. These are constrained palette extensions, not an unrestricted resolution.
+
+## 13 December 2026 — Saturated core ports for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). The classical complete-graph embedding supplies a new saturated-core attachment certificate; prescribed omissions handle even clique attachments in exact finite Type 1 regimes. No unrestricted or priority claim.
+
+## 13 December 2026 — Layout-sensitive filler capacity for booked BEC cliques
+Added [aggregate row pruning](results/bec-matched-triangle-factors/PREBOOKED-AGGREGATE-PRUNING.md) and [layout-sensitive pruning](results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) to the existing unranked partial. Exact-threshold examples distinguish these sufficient conditions from their predecessors. Written self-audit only; no independent review or Lean.
+
+## 13 December 2026 — Root-edge clique attachments for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). An exact fixed-palette scheme on cliques attached to a root clique is equivalent to edge-colouring a weighted attachment multigraph. Successive gluing handles inherited colour conflicts, and compatible coset ports give a finite Type 1 theorem. None is an unrestricted or priority claim.
+
+## 13 December 2026 — Typed crossing repairs for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/TYPED-CLIQUE-CROSSINGS.md). A joint flow selects all typed crossing repairs and the extra crossing-colour matching. The exact conclusion preserves the stated palette roles; it does not claim an unconstrained large-degree result.
+
 ## 13 December 2026 — BEC red-palette and phase-completion supplements
 
 Written structural partials in the existing BEC entry: [frugal palettes for linked red pieces](results/bec-matched-triangle-factors/#frugal-red-palettes-across-linked-pieces), [heavy red trees](results/bec-matched-triangle-factors/#heavy-red-tree-palettes), [heavy cycles](results/bec-matched-triangle-factors/HEAVY-CYCLE-GAIN-PALETTES.md), [flexible gains](results/bec-matched-triangle-factors/#flexible-type-transitions-and-compatible-red-edges), [degree-exact and cactus quotients](results/bec-matched-triangle-factors/#degree-exact-and-half-list-quotient-completion), [affine and kernel completion](results/bec-matched-triangle-factors/#affine-path-compression-and-kernel-completion), the [prescribed-palette feasibility barrier](results/bec-matched-triangle-factors/PALETTE-FEASIBILITY-HARDNESS.md), [cactus phase completion](results/bec-matched-triangle-factors/PRESCRIBED-CACTUS-PHASE-COMPLETION.md), [forest and larger-kernel criteria](results/bec-matched-triangle-factors/#forest-and-larger-kernel-phase-criteria), [weighted coset-block tests](results/bec-matched-triangle-factors/WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md) and [forest resampling](results/bec-matched-triangle-factors/FOREST-RESAMPLING-BROAD-OMISSIONS.md). Direct self-audits only; unrestricted BEC remains open.
@@ -59,6 +86,10 @@ The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
 ## 13 December 2026 — Switching for main eigenvalues
 
 The [rank bound](results/switching-main-eigenvalues/KOSZUL.md) and [finite tests for bounded degree](results/switching-main-eigenvalues/FINITE.md) extend the partial result on trees. The [general switching conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/306) remains open.
+
+## 13 December 2026 — Erdős–Gyárfás short-ear intervals and ladder returns
+
+Added unranked [arm intervals](results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), [linear defects](results/erdos-gyarfas-abelian-covers/NEAR-SATURATED-ARM-DEFECT-INTERVALS.md), [overlapping returns](results/erdos-gyarfas-abelian-covers/EXTERIOR-RETURN-CYCLE-INTERVALS.md), [local block tests](results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md), and [arbitrary-depth return exclusions](results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md). These are conditional structural theorems; the conjecture remains open.
 
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 
@@ -340,9 +371,9 @@ The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexand
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open. A later [mixed-interior buffer proof](results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) allows sparse and clique buffer blocks together at equality.
 
-The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open.
+The [hard placement-list supplement](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) records a polynomial/NP-complete boundary for two matchings: blue allowed cycles of at most four vertices are tractable, while allowed cycles of at most six vertices on both sides suffice for hardness. Allowing two-edge paths in the blue graph already permits hardness with four-vertex allowed cycles. Unrestricted BEC remains open. The [dense-factor supplement](results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) gives a sharp threshold for local repair of placement lists. The [higher-degree extension](results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md) gives a deterministic switch and sharp odd-order bounds.
 
-The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds.
+The [buffer extensions](results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) give ordinary exact-threshold packing for smooth clustered blue cores with a sublinear attached buffer under explicit directional load bounds. The [dense-buffer refinements](results/bec-matched-triangle-factors/CONCENTRATED-BUFFER-INTERFACES.md) allow clique blocks and concentrated interfaces between blocks without a separate per-pair degree cap.
 
 [The same-entry red-side supplement](results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) gives sparse-interface, bipartite-red, and large-color-pool cases, without changing the scope or status of the open conjecture. [An exceptional-red supplement](results/bec-matched-triangle-factors/#linear-blue-external-degree-with-red-exceptions) treats unbalanced colors and exceptional red subgraphs. [The weighted-layout supplement](results/bec-matched-triangle-factors/#growing-red-chromatic-number-with-bounded-blue-multiplicity-per-interface) treats growing red chromatic number with no minimum original color size. [The buffer and dense-zone supplement](results/bec-matched-triangle-factors/#zero-red-slack-and-dense-blue-zones) records exact-threshold constructions under the prescribed structural conditions.
 
