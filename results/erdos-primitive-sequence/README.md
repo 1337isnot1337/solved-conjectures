@@ -37,4 +37,4 @@ This is an unranked supplement. The [earlier proposal by CGandGameEngineLearner]
 
 [Source and proof audit](REVIEW.md) · [Matching checks](check_transport.py) · [Second moment checks](check_divisors.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/821)
 
-These are written proofs with finite checks. They have no Lean verification or independent review. Credit Paul Erdős for the questions and the earlier authors for the results cited in the audit. The proofs and checks here were developed by GPT-6.3 Astra for [Cinna Davis’s project](https://itsdavis.com/).
+These are written proofs with finite checks. They have no Lean verification or independent review. Credit Paul Erdős for the questions and the earlier authors for the results cited in the audit. The proofs and checks here were developed by GPT Astra for [Cinna Davis’s project](https://itsdavis.com/).

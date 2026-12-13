@@ -38,3 +38,111 @@ The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole m
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Exact robust-cut packing audit
+
+The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/ec06a2b79b13b48ea6ca13ec75cef7d7a87bb814/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
+
+The [pair-only strengthening](PAIR-ONLY-ROBUST-CUT-PACKING.md) uses a quadratic reserve instead of subtracting the triple term. The [pinned research audit](https://github.com/1337isnot1337/solved-conjectures/blob/52445c7b8bf2a3e4ebebe67e3b2f5b8e2ced2adb/research/bec-exact-packing-pair-only-cuts.md) checks the distinct cut-size and density parameters, global triple counting, disjoint witnesses, and the exact-degree adjustment by hypergeometric sampling. No independent review or Lean.
+
+The [lower-pair-cut proof](LOWER-PAIR-CUT-PACKING.md) has a [pinned written audit](https://github.com/1337isnot1337/solved-conjectures/blob/bf7dbce737f27a6d53eb8ec89f994d3d982e0485/research/bec-exact-packing-lower-pair-cuts.md). Checked bounded tentative multiplicities, the good-column conditioning, both cut and pointwise reserves, and exact-degree examples with no triple conditions. Related prior binomial packing is credited to Bollobás–Janson–Scott; the deterministic host condition here is simultaneous for all source graphs up to the cap.
+
+The [balanced two-hit theorem](BALANCED-TWO-HIT-PACKING.md) has a [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/50aeb35671bce9fe02a57ac7d70532cf0d417a3d/research/bec-exact-packing-balanced-two-hit-expansion.md). Its self-audit checks the column influence budget localized to contributor neighborhoods, the collective exception budget across high rows, simultaneous cut and pointwise bounds, and the disjoint-witness argument for exact balanced examples. No independent review, Lean, priority, or general resolution is claimed.
+
+The [follow-on](TWO-HIT-PACKING-NO-CLUSTERING.md) derives the near-cap neighborhood deficit instead of assuming it. Checked the averaging, thin column reserve, smaller cutoff for the rotation, and optional spectral multiplicity estimate. See the [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/830de4be9dcebab8ea4454f222bca11c2ccc0a3e/research/bec-balanced-two-hit-without-local-clustering.md). No independent review or Lean.
+
+## Two-sided grids and oriented doubles
+
+[Simple grid](TWO-SIDED-SPARSE-INTERFACES.md), [oriented doubles](ORIENTED-DOUBLE-SLOTS.md), and [two asymmetric flows](ASYMMETRIC-DOUBLE-SLOTS.md). Direct audits check the exact integer slot criterion, all label and slot charges for the injection local lemma, pair capacity on an oriented double cell, weighted permutation-pool charges, and disjointness of the two asymmetric degree realizations. Internal–internal conflicts are excluded structurally rather than by a probability estimate. [Ryser](https://doi.org/10.4153/CJM-1957-044-3) and [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63) supply the classical matrix criterion and the injection lemma. [Kim–Liu v1](https://arxiv.org/html/2612.10346v1) is prior art on asymptotic and bounded-cap BEC. A bounded search did not identify these exact interface statements as prior results; no priority claim or independent review, Lean, or refereeing. The source links pin the directly checked research versions.
+
+## Spectral-host packing
+
+[Statement and proof](EXACT-SPECTRAL-HOSTS.md); [companion host-hypothesis obstructions](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md). The [pinned exact theorem](https://github.com/1337isnot1337/solved-conjectures/blob/efe8377640a62981e6752f0d66afbc0547d22d84/research/bec-exact-packing-spectral-hosts.md) uses Huang–Tropp's matrix Poincaré concentration for the good-cell matrix and the fixed-contributor matrix, then Kim–Liu's rotation. The direct mathematical audit checked transposition rates, the support projection bounds, conditional product resampling, both degree margins, and that the concentrated matrix does not include endpoint masks. The [pinned obstruction proof](https://github.com/1337isnot1337/solved-conjectures/blob/fb79dcc0998d18c3bfccf826c9c6a1e2c5aa6036/research/bec-spectral-two-hit-obstructions.md) keeps actual degree equality and does not claim nonpacking. Exact BEC remains open without the spectral hypothesis. No independent mathematical review, Lean certification, external refereeing, or priority claim.
+
+[Upper-cut extension](UPPER-CUT-HOSTS.md) and [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/2230ffd6a2a244e6559356b30d2e5cbe17f00fd0/research/bec-exact-packing-upper-cut-hosts.md). The direct audit checked weighted prefix saturation and oriented counts on overlapping cuts; either low rows or low columns give a raw density deficit. The equality witness retains large-rectangle upper control while its centered norm is linear in the cap. No independent mathematical review, Lean, or priority claim.
+
+[Exceptional-neighborhood proof](EXCEPTIONAL-NEIGHBORHOODS.md) and [attached-island packing](ATTACHED-DENSE-ISLANDS.md) extend the one-sided upper-cut theorem. The [pinned exceptional proof](https://github.com/1337isnot1337/solved-conjectures/blob/1a4f9aa2f74bf359d174c23858898653d5676227/research/bec-upper-cut-exceptional-neighborhoods.md) checks the random-superset incidence bound, near-clique blocks, and the all-bijections barrier. The [pinned attached-island proof](https://github.com/1337isnot1337/solved-conjectures/blob/0a7d8cbc7999dba0c6f3f4d65bffdf14cc2bc9ca/research/bec-upper-cut-attached-islands.md) checks the equitable prepacking, weighted legality, expected illegal-cell bound, and split low-row cut estimate. Harris–Schneider–Su provide related almost-clique decomposition ideas; the packing and matrix inputs are Kim–Liu and Huang–Tropp. No independent math review, Lean, external refereeing, or priority claim.
+
+[Extended island prepacking](ISLAND-PREPACKING.md) has a [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8e7922c316cd759e0335c611d08b79d54f5c8388/research/bec-oversized-and-connected-islands.md). The direct audit checked the two-color star forest, Brandt's exact complement degree condition, the class and vertex deletions and both sides of the within-island swap, and the matching-list Hall test for the conditional hybrid. These results retain the core hypotheses; they make no unrestricted claim. No independent math review or Lean. The arbitrary-source hybrid uses a matching reserve in the target complement and a matching of light color-class pairs to preserve prepacking legality. The shortfall audit uses Tutte–Berge to locate saturated cliques at exact matching tightness and reserves a disjoint source color for each.
+
+[Adaptive matching reserves](ADAPTIVE-MATCHING-RESERVES.md) and [helper repair](ISLAND-HELPER-REPAIR.md) have [pinned adaptive](https://github.com/1337isnot1337/solved-conjectures/blob/ec4af81a06610ab77ef19c97f6bb3f159ea6fbe8/research/bec-adaptive-island-matching-reserve.md) and [pinned helper](https://github.com/1337isnot1337/solved-conjectures/blob/7f20f09da43af9df27d32bb35b3ced51b722d891/research/bec-island-helper-repair.md) source proofs. Checked absolute trimming, short-tail injections, the aggregate illegal-entry bound, helper eligibility, saturation accounting and both Hall tests. The abstract-board obstruction does not assert nonpacking for BEC. Direct written self-audit only; no independent review, Lean, or priority claim.
+
+## Asymptotic list packing and degree-gap transfer
+
+[Statement and proof](ASYMPTOTIC-LIST-PACKING.md); [pinned research provenance](https://github.com/1337isnot1337/solved-conjectures/blob/37f25f38013697d5941205bae28d75b434d5b067/research/bec-asymptotic-list-packing-robustness.md). The direct audit checked the changes to Kim–Liu v1 Definition 10.1, Lemmas 10.2–10.3, and the final rotation. Their original conflict statistics are unchanged. The modified balance matrix is supported only on allowed placements, while the tentative bijection is still uniform on all residual pairs. Both the pointwise eligibility bound and the cut bound absorb the external vetoes with the residual slack. For the exact-product corollary, the fixed target degree gap supplies that slack after exceptional prepacking. This is not unrestricted exact BEC.
+
+The canonical list-packing formulation is credited to [Győri, Kostochka, McConvey and Yager (v1)](https://arxiv.org/abs/1501.02488). A bounded search of their theorem, recent graph-packing preprints, Kim–Liu v1, and open proof registries distinguished previous list regimes and unrestricted BEC. It does not establish priority. No independent mathematical review, Lean formalization, or refereeing. Formatting and site checks are not independent proof checks.
+
+## Mixed signed grids
+
+[Neutral-part routing](MIXED-NEUTRAL-GRIDS.md) and [surplus routing](MIXED-SURPLUS-GRIDS.md) add automatic signed realizations, with no implicit Hall or balance assumptions. Audited the common unit deletion, cyclic sequence slicing, one forbidden-cell cut estimate for each flow, matching capacity, and the weighted conflict charge. See the pinned research sources in the proof pages. Direct self-audit only, no independent review, Lean, general resolution, or priority claim.
+
+The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by its column count and handles square-bound failures with large individual deviations. The [bounded-deviation corollary](BOUNDED-DEVIATION-GRIDS.md) closes the routing dichotomy for all profiles in its scale. Checked the Hall assignment, four profile ranges, integrality, ceiling bounds and neutral-count fallbacks. No independent review or Lean.
+
+[Enlarged nonedge pools](ENLARGED-NONEDGE-POOLS.md) pair existing individual positions without changing occupancy. Checked the mandatory versus optional pair groups, pool sizes, the fixed endpoint order, object-slot charges and the exclusion of same-object edge endpoints. No independent review or Lean.
+
+## Locally sparse input and uniform-board packing
+
+[Uniform-board theorem](UNIFORM-FORBIDDEN-BOARD.md) and [exact locally sparse theorem](LOCALLY-SPARSE-INPUTS.md). [Pinned uniform-board research](https://github.com/1337isnot1337/solved-conjectures/blob/0569b08d80f6952a9978ad0f25934d8ddf060f2b/research/bec-list-packing-uniform-board-density.md); [pinned exact theorem](https://github.com/1337isnot1337/solved-conjectures/blob/79c9d004def87716801307e0feefc6b6841eff67/research/bec-locally-sparse-source-no-target-cut.md). The direct audit checked uniform board-degree tracking from Lemma 9.5 (S3), separation of graph conflicts from forbidden placements, the three-rectangle contributor survival calculation, capped permutation certificates, conditional opposite-endpoint masks, the rare-state term in Huang–Tropp's polynomial matrix moment, and the strict residual list slack. Cut counts use repeats without endpoint masks. The prior triangle-free logarithmic gain is credited in its stated smaller-degree range. No independent mathematical review, Lean, refereeing, or priority claim. The unrestricted question remains open.
+
+[Product gain and sparse initial lists](LOCALLY-SPARSE-PRODUCT-GAIN.md); [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d03f331fac2abece6942548c8f91127e86993025/research/bec-locally-sparse-supercritical-lists.md). The direct audit checked the dense allowed regular factor, exact fixing marginals, the forbidden-contributor loss matrix, and the strict residual slack inequality when the original product exceeds n by a small fixed fraction. The statement is not an unrestricted improvement; the stronger triangle-free logarithmic range is referenced separately. No independent review or Lean.
+
+## Forced nonedge carriers
+
+[Fixed-grid obstruction](FIXED-DOUBLE-GRID-OBSTRUCTION.md), [distinct carriers](DISTINCT-FORCED-CARRIERS.md), [bounded-load routing](BOUNDED-LOAD-FORCED-CARRIERS.md), [two-sided pins](TWO-SIDED-FORCED-CARRIERS.md), and [sign-free routing](SIGN-FREE-FORCED-CARRIERS.md). Direct audits check matching capacity, carrier coloring and occupancy, disjoint supports and total demands, independence inside a carrier, at most one pinned label per position, and every type of exterior conflict charge. The obstruction graphs themselves pack on a different carrier assignment. No independent review, Lean, general resolution, or priority claim.
+
+## Linear exterior and opposite-sign corridors
+
+[Linear exterior theorem](LINEAR-EXTERIOR-FORCED-CARRIERS.md): checked the sum over pinned neighbors first, one-sided forbidden charges, unchanged coloring/flow inequalities, and constant per-part specialization. [Opposite-sign routing](OPPOSITE-SIGN-CARRIERS.md): checked the first unit deletion, disjoint same-sign supports, cancellation of opposite-sign edits, and release of any canceled pins without shrinking a free pool. Neither result resolves unrestricted BEC; no independent review or Lean.
+
+## Linear deviations and joint routing
+
+[Small deficits with linear surplus](LINEAR-SURPLUS-SMALL-DEFICITS.md), [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md), and [joint routing](JOINT-ROUTING-LINEAR-PROFILES.md). Checked the four separate flow maxima for the first theorem, the double-only interference under weak sign palettes, and the deficit token bijection, reserved intersection, second-orientation vetoes and cancellation for joint routing. All retain structured partition and exterior hypotheses. No independent review or Lean.
+
+## Grid-count offsets
+
+[Oversized base grid](OVERSIZED-BASE-GRID.md), [undersized capacitated pairs](UNDERSIZED-CAPACITATED-PAIRS.md), [mixed undersized quotas](MIXED-UNDERSIZED-QUOTAS.md), and [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md). Checked the common deletion capacity, token balancing, prescribed-size swap count, signed quota totals, and the zero-double endpoint on every common deletion in the unequal-deficit case. These rely on the existing two-sided pin audit and retain explicit capacity, partition and exterior bounds. No independent math review or Lean.
+
+## Mixed axes and recognizable partitions
+
+[Mixed-axis capacity](MIXED-AXIS-GRID-CAPACITY.md) audits clipped orientation capacities, deletion-aware swap counts, and a geometric family with opposite count offsets. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) checks weak-edge degree, strong-component diameter, missing-pair witness charging, the integer part-size bound, and the distinction between recognition sharpness and failure of BEC. Direct written self-audit only; no independent review, Lean or priority claim.
+
+## Low-degree and bounded-error recognition
+
+[Low-degree recognition](RECOGNITION-LOW-DEGREE.md): checked the one-cell slack in the simple grid and the pinned remainder's effect on every conflict type. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md): checked the two-edge witness counts and the count-offset bounds. [Bounded-error undersized theorem](BOUNDED-ERROR-UNDERSIZED.md): checked the two deficit corridors, their bounded deletion degrees, signed quotas and the small-orientation distinct-column exception. Direct written self-audit only; no independent review, Lean or priority claim.
+
+[All count directions](BOUNDED-ERROR-ALL-COUNTS.md): audited the strict mixed sign branch, its deficit/surplus identities, linear conditional slack, bounded deletion profiles, clipped orientation quotas, and fixed swap margins on the comparable-cap scale. Written self-audit only, not independent review.
+
+## Cap-ratio-free recognition and growing error
+
+[No ratio restriction](BOUNDED-ERROR-NO-CAP-RATIO.md): audited the per-carrier exterior load, weighted swap exclusions, the forced nominal count on the large-cap side, the small-cap quota bound and the revised pin charges. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md): checked the scale split, largest deletion and quota profiles, the two swap reserves, and the recognition witness bound. The exponent is a sufficient margin, not a sharp claim. No independent review, Lean or priority claim.
+
+## Pivot extraction and moderate degrees
+
+[Pivot recognition](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) audits the bounded number of satellites, constant later degree, and global earlier-edge charge. [Interval simple grid](INTERVAL-SIMPLE-GRID.md) audits the crossing and secant bounds. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) audits the part-count gains, modified special-part cut, weighted pin charges, and restrictions on both inputs. The first is a structural reduction, not a packing theorem by itself. No independent review, Lean or priority claim.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Checked pivot block defect accounting, minimum internal degree of satellites, the half-weight charge for missing typical–atypical pairs, and every pinned special-cell cut. The hybrid proof uses a cap-sized source, bounded-error target, and comparable caps; checked its matching supply, one-sided swap margin, and deletion totals. No independent review, Lean or priority claim.
+
+[High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Checked the complement independent-set bound, the order of constant choices, the good witness for every atypical endpoint, and the allowance for charges at bad witnesses. No independent review, Lean or priority claim.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. The first is structural and its sharp family is not a nonpacking example. Checked common-neighbor charge, matching augmentation, and minimal forced oversize; then checked the two orientations, orientation collisions, special part, Gale–Ryser margin, and constant choice using the sharp bound in the asymmetric recognition theorem. No independent review, Lean or priority claim.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. Checked normalizing the earlier piece's forward cut, all load exclusions, the asymmetric one-pin bounds and the extension to orders above the exact threshold. No independent review, Lean or priority claim.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. Audited satellite losses, the fixed and multiplicative flow margins, the unequal-cap offsets, and the special-cell cuts for both order regimes. Both are exact structured packing theorems, not unrestricted BEC; direct written self-audit only.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadic load bounds, the injection local lemma with growing carrier loads, and the deletion cuts at and above the exact product. Scope: strict half-cap neighborhood defect on one side; a fixed linear neighborhood-defect envelope and sufficiently many moderate vertices on the other. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7675836790). No independent mathematical review, Lean formalization, priority claim or unrestricted resolution.
+
+## Balanced source rows
+
+[Written proof](BALANCED-SOURCE-ROWS.md). Checked same-batch special labels, row-demand balancing, the no-exclusion endpoint and the surplus-source cut identity. A finite check of the concavity inequality covered 4,998 sorted degree profiles up to nine rows and five columns (38,604 cuts); it is not a test of the full packing theorem. No independent mathematical review, Lean formalization, priority claim or unrestricted BEC resolution.

@@ -30,3 +30,113 @@ The unrestricted exact BEC conjecture remains open. These proofs have direct wri
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
+
+## Exact packing under robust common-neighborhood cuts
+
+- [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
+- [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
+- [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
+
+- [Pair-only robust cut packing](PAIR-ONLY-ROBUST-CUT-PACKING.md): no cutwise upper bound on triple neighborhoods is required; the global triple bound remains.
+
+- [Lower-pair-cut packing](LOWER-PAIR-CUT-PACKING.md): uses no triple-neighborhood hypotheses and covers smaller degree caps below the square root, subject to the stated host properties.
+
+- [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
+
+- [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+Written self-audits only. The general conjecture is not resolved.
+
+## Two-sided grids with sparse interfaces
+
+[Simple incidence-grid theorem](TWO-SIDED-SPARSE-INTERFACES.md): two partitions with sparse interfaces pack at the exact product, with unequal sizes and no quotient restrictions. [Oriented double slots](ORIENTED-DOUBLE-SLOTS.md) and the [asymmetric extension](ASYMMETRIC-DOUBLE-SLOTS.md) accommodate pieces that exceed the single-slot cap. Written self-audit only, not unrestricted BEC.
+
+## Spectral-host theorem
+
+[Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
+
+[Upper-cut extension](UPPER-CUT-HOSTS.md): degree-centered upper discrepancy and local neighborhood sparsity suffice, including exact-degree targets with a planted dense defect that violates the norm bound.
+
+[Exceptional dense neighborhoods](EXCEPTIONAL-NEIGHBORHOODS.md) concentrate into small blocks and can be handled under a source-neighborhood alternative. [Attached dense islands](ATTACHED-DENSE-ISLANDS.md) handle arbitrary capped sources when islands have the stated size and attachment constraints. The results leave unrestricted BEC open.
+
+[Island prepacking extensions](ISLAND-PREPACKING.md): Brandt's forest theorem handles oversized disconnected islands; trimmed color classes and within-island swaps handle shorter connected islands; a frugal source coloring or an internal target matching reserve gives simultaneous cases.
+
+[Adaptive reserves](ADAPTIVE-MATCHING-RESERVES.md) trim the source classes by an absolute budget. [Helper repair](ISLAND-HELPER-REPAIR.md) handles rare badly constrained target columns and reduces the matching reserve needed for connected oversized islands.
+
+## Robust asymptotic list packing
+
+[Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
+
+## Mixed signed grids
+
+[Neutral-part routing](MIXED-NEUTRAL-GRIDS.md) uses neutral pieces to balance added and removed positions. [Surplus routing](MIXED-SURPLUS-GRIDS.md) drops the neutral-part condition when the total surplus controls the largest signed incidences. Both statements retain the weighted sparse-interface test.
+
+[Concentrated surplus](CONCENTRATED-SURPLUS-GRIDS.md) can evade the global squared-deviation gate by using the whole demand profile. [Bounded deviations](BOUNDED-DEVIATION-GRIDS.md) require no sign-pattern or routing condition in the square-root scale.
+
+[Enlarged nonedge pools](ENLARGED-NONEDGE-POOLS.md) allow exterior degree on the scale of the part order even when a part needs only one pair, given a large complement matching.
+
+## Exact packing with a locally sparse input
+
+[Written theorem](LOCALLY-SPARSE-INPUTS.md): with growing degree caps, it suffices that each nearly full neighborhood in one graph has a fixed positive fraction of missing pairs. There is no local or cut hypothesis on the other graph. The [uniform-board list theorem](UNIFORM-FORBIDDEN-BOARD.md) is the completion input. This includes balanced triangle-free examples and remains a structured result only. Direct written self-audit; no independent review or Lean.
+
+[Fixed product gain](LOCALLY-SPARSE-PRODUCT-GAIN.md): the same local condition permits a fixed multiplicative gain above the BEC product and an arbitrary initial forbidden board of maximum degree o(n). The earlier logarithmic triangle-free theorem is stronger in its stated smaller-degree range.
+
+## Forced nonedge carriers
+
+[Fixed routing can fail](FIXED-DOUBLE-GRID-OBSTRUCTION.md) even for exterior degree one. [Distinct carriers](DISTINCT-FORCED-CARRIERS.md) and [bounded-load carriers](BOUNDED-LOAD-FORCED-CARRIERS.md) route mandatory source pairs without a surplus matching reserve. [Two-sided pins](TWO-SIDED-FORCED-CARRIERS.md) allow mandatory pairs in both graphs, and [sign-free routing](SIGN-FREE-FORCED-CARRIERS.md) removes the neutral-piece requirement at the stated deviation and load scales.
+
+## Beyond the original carrier bounds
+
+[Linear exterior allowances](LINEAR-EXTERIOR-FORCED-CARRIERS.md) follow from bounded exposure per other part even at growing carrier loads. [Opposite-sign corridors](OPPOSITE-SIGN-CARRIERS.md) apply at linear deviations when the stated positive and negative classes are large enough.
+
+## Linear deviations and joint routing
+
+[Small deficits](LINEAR-SURPLUS-SMALL-DEFICITS.md) allow linear surpluses; [nonnegative carriers](NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) allow linear deficits when surpluses are small. [Joint routing](JOINT-ROUTING-LINEAR-PROFILES.md) handles arbitrary linear deviation profiles on both sides, with the stated exterior conditions.
+
+## Grid-count offsets
+
+[Oversized grids](OVERSIZED-BASE-GRID.md) remove a common deletion layer. [Undersized grids](UNDERSIZED-CAPACITATED-PAIRS.md) color forced pairs into prescribed capacities. [Mixed quotas](MIXED-UNDERSIZED-QUOTAS.md) allow pieces beneath their nominal cap; [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md) allow pieces even smaller than the opposite grid count under the stated capacity test.
+
+## Mixed axes and recognizable partitions
+
+[Mixed-axis grids](MIXED-AXIS-GRID-CAPACITY.md) allow one oversized and one undersized count under a capacity test. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) derives appropriate pieces from local neighborhood defects, with no input partition or part count.
+
+## Low-degree and bounded-error recognition
+
+[Degree-gap recognition](RECOGNITION-LOW-DEGREE.md) permits arbitrary low-degree populations alongside near-clique high vertices. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md) yields pieces within a constant of their nominal sizes. Combine its oversized-count case with [the undersized-count theorem](BOUNDED-ERROR-UNDERSIZED.md) to treat both same-side count directions without input partitions.
+
+[Count-free bounded-error packing](BOUNDED-ERROR-ALL-COUNTS.md) handles the mixed count directions too. In the recognition corollary neither a partition nor its piece count is prescribed.
+
+## Cap-ratio-free recognition and growing error
+
+[Cap-ratio-free bounded errors](BOUNDED-ERROR-NO-CAP-RATIO.md) balance carrier exterior exposures instead of pin count. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md) quantify the same exact structured regime when width and exterior degrees grow slowly with the smaller cap.
+
+## Pivot extraction and moderate degrees
+
+[Pivot extraction](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) finds sparse-interface blocks without a degree gap. [Interval flows](INTERVAL-SIMPLE-GRID.md) give simple grids despite bounded oversize. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) combines the two with a special-piece pinning argument for exact packing in the stated class.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides.
+
+[High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. [Research chronology](RESEARCH-CHRONOLOGY.md) keeps the detailed historical entries.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+[Batch pin balancing](HALF-CAP-UNBALANCED-MODERATE.md) drops cap comparability in the half-cap/moderate hybrid, with a moderate population scaling as the sum of the two caps. Direct written self-audit only. The unrestricted conjecture remains open.
+
+## Balanced source rows
+
+[Balanced deletion](BALANCED-SOURCE-ROWS.md) proves packing at and above the exact threshold for a cap-scale number of balanced capped source rows with small exterior degree, against a target with the stated linear neighborhood-defect bound. No target piece count, minimum degree or moderate population is required.
