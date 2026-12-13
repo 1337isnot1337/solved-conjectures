@@ -276,6 +276,10 @@ The new [signed translates theorem](results/erdos-1192-quadratic-energy/SIGNED.m
 
 The [classification](results/klotz-logarithmic-density/) establishes the limiting coefficient of the maximum reciprocal sum for every homogeneous system. It realizes every possible triple of lower, upper and finite logarithmic densities by divisibility pairs. [Proof](results/klotz-logarithmic-density/proof.md) · [Sources and checks](results/klotz-logarithmic-density/prior-art.md)
 
+## 12 December 2026 — Green 27 and sets without unique sums
+
+[A three-list determinant estimate](results/green-27-no-unique-sums/) advances the Granville–Kopparty question for cyclic groups of prime order. It leaves a gap of at most the eighth power of the third iterated logarithm. The [proof](results/green-27-no-unique-sums/proof.md) uses different samples according to the positions of the alternative summands. The exact order remains open.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.

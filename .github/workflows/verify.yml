@@ -949,6 +949,10 @@ jobs:
         run: python3 results/erdos-1192-quadratic-energy/check_algebra.py
       - name: Compare signed products and rational interpolation for Erdős 1192
         run: python3 results/erdos-1192-quadratic-energy/check_signed.py
+      - name: Check sampling and determinants for sets without unique sums
+        run: python3 -I -B results/green-27-no-unique-sums/check.py
+      - name: Check repeated outputs and signed paths for Green 27
+        run: python3 -I -B results/green-27-no-unique-sums/sampling_check.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
