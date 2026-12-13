@@ -1262,3 +1262,7 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Behzad–Vizing Total Colouring Conjecture (partial)
 
 Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-coloring/PROOF.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
+
+## Behzad–Vizing reserved edge palette supplement
+
+Not formalized. [Proof](../results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d6036025afd0dae48d91dac976a3ceb7befad9f7/research/behzad-vizing-reserved-edge-palettes.md), blob 6bafa4ad6b14a3cf89c6a3752819ffbc44169a84. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.

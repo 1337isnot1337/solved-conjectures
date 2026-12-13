@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Reserved palettes for ordinary total colouring
+
+[Written structural theorem](results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). An independent side and a bipartite induced remainder admit ordinary total colouring with Delta+2 colours under the stated reserved-edge flow and matching conditions. Includes the automatic regular-remainder family of arbitrary internal degree. Unrestricted TCC remains open.
+
 ## 13 December 2026 — Odd-cycle matching for ordinary total colouring
 
 [Structural partial](results/behzad-vizing-total-coloring/). For an independent side and a maximum-degree-two induced complement, a maximum-degree-saturating bipartite matching certificate reserves one odd-cycle edge per cycle. Under this certificate the total chromatic number is at most maximum degree plus two. Ordinary Total Colouring remains open.
