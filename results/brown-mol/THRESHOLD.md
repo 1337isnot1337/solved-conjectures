@@ -119,3 +119,53 @@ uses integers or rational numbers. The four counts are 100, 22, 121 and
 23, respectively, counting a cell once per applicable range in the last
 two tests. [Regression tests](test_threshold.py) independently check the
 boundary expansions, cell bounds and rejection of invalid certificates.
+
+## Review status, attribution and prior-resolution search
+
+- **Review status.** Direct written self-audit backed by the exact integer and
+  rational checks in [threshold.py](threshold.py) and
+  [test_threshold.py](test_threshold.py) only. **No independent mathematical
+  review has taken place**, and no Lean formalization or external refereeing is
+  claimed for this supplement. The existing Lean formalization and independent
+  reviews ([ANALYSIS_REVIEW.md](ANALYSIS_REVIEW.md),
+  [ROOT_REVIEW.md](ROOT_REVIEW.md)) cover the original disproof and its
+  1,001-vertex witness in [PROOF.md](PROOF.md), not this sharp threshold.
+- **Target, scope and attribution.** The target is strictly the exact threshold
+  within the diameter-four counterfamily $`T_r`$ introduced in
+  [PROOF.md](PROOF.md) ([issue #210](https://github.com/1337isnot1337/solved-conjectures/issues/210))
+  for [Brown and Mol, Conjecture 4.2](https://arxiv.org/pdf/1810.08655#page=14)
+  (restated as Conjecture 5.1 in
+  [Jin, Ma and Wang, arXiv:2608.07898v2](https://arxiv.org/pdf/2608.07898v2#page=16)):
+  excluding interior forbidden roots for $`1\le r\le 40`$ and establishing a
+  conjugate pair for every integer $`r\ge 41`$. Credit for the first certified
+  $`r=41`$ (206-vertex) instance belongs to
+  [the-omega-institute/trureturing#34386](https://github.com/the-omega-institute/trureturing/pull/34386)
+  ([preregistration #34339](https://github.com/the-omega-institute/trureturing/issues/34339)).
+  Direct inspection of that pull request, its preregistration, its problem and
+  blueprint records (`Problems/brown-mol-2018-conjecture-4-2.md`,
+  `Blueprint/D5/S3/Combinatorics/Graph/SubtreePolynomial/BrownMolConjecture42Refutation.md`,
+  `Library/Zeros/brownmol2018subtree.md`), and its Lean file
+  (`BrownMolConjecture42Refutation.lean`) confirms that the trureturing record
+  certifies **only the single $`r=41`$ witness tree** via a Gaussian-integer
+  Rouché rectangle bound and does not prove exclusion for $`1\le r\le 40`$ or
+  the full $`r\ge 41`$ if-and-only-if characterization. Likewise, its cited
+  sources ([arXiv:1810.08655v1](https://arxiv.org/abs/1810.08655v1),
+  [arXiv:2605.03583v1](https://arxiv.org/abs/2605.03583v1),
+  [arXiv:2608.07898v2](https://arxiv.org/abs/2608.07898v2)) do not state or
+  prove this threshold. This supplement makes no claim of minimality among trees
+  outside $`T_r`$ and leaves the separate outer annulus inequality untouched.
+- **Bounded prior-resolution search (13 December 2026).** Building on the
+  existing package audit ([ALGEBRA_PRIOR_AUDIT.md](ALGEBRA_PRIOR_AUDIT.md)), a
+  bounded search for the full $`r\ge 41`$ if-and-only-if threshold in $`T_r`$
+  checked `1337isnot1337/solved-conjectures` issues and pull requests,
+  `the-omega-institute/trureturing` issues and pull requests (#34339, #34386 and
+  #34398), `PrincipiaMathOrg/math-solutions` code search for `subtree`,
+  `google-deepmind/formal-conjectures`, `LeeMarshall1113/ai-math-results`,
+  DataCite DOI queries (`"subtree polynomial"`, `Brown Mol subtree`,
+  `subtree polynomial annulus`), and OpenAlex
+  (`subtree polynomial annulus Brown Mol`). Within this bounded coverage, only
+  the single $`r=41`$ witness in trureturing and this repository's eventual-$`r`$
+  disproof were found; no earlier proof of the full $`r\ge 41`$ if-and-only-if
+  threshold appeared. This check is bounded by those public indexes and does not
+  claim exhaustive worldwide coverage or semantic inspection of paywalled or
+  unindexed work.

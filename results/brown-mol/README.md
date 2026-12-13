@@ -4,9 +4,11 @@ Proposed full disproof of the translated-annulus conjecture for subtree roots. T
 
 **Sharp threshold in this family.** The [written supplement](THRESHOLD.md)
 shows that a forbidden root occurs exactly for branch counts of 41 or more.
-The first tree has 206 vertices. The [exact checker](threshold.py) and
+The first tree has 206 vertices, matching the single certified witness at 41
+branches in trureturing. The [exact checker](threshold.py) and
 [regression tests](test_threshold.py) support the boundary estimates.
-The threshold has no Lean formalization here.
+The threshold supplement has direct written self-audit and exact rational
+checks only, with no independent review or Lean formalization here.
 
 ## Files
 
