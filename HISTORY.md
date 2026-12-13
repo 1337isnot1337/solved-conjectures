@@ -152,6 +152,18 @@ The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes 
 
 [Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
 
+## 12 December 2026 — Billey–Konvalinka–Swanson on rectangular tableaux
+
+The [proposed proof](results/bks-rectangular-tableaux/RECTANGLES.md) gives near unimodality for the major index of rectangular tableaux throughout the range of Conjecture 8.3(1). The proof centers a tilted distribution between consecutive coefficients and uses the rectangular grid of hooks to control the tails. [Four computer checks](results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md) are required. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau local limit conjecture
+
+The [proposed proof](results/bks-tableau-local-limit/PROOF.md) bounds the error when replacing each major-index probability by the corresponding Gaussian density. The estimate holds uniformly over all nondegenerate straight shapes. It uses [weighted subsets](results/bks-tableau-local-limit/ROWS.md) and [a relation between hooks and contents](results/bks-tableau-local-limit/HOOKS.md). The [audit](results/bks-tableau-local-limit/AUDIT.md) records the author checks and scope. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
+
+The [proposed proof](results/bks-tableau-log-concavity/PROOF.md) gives two-sided exponential bounds in the square root of the partition size for the fraction of shapes failing log-concavity. A [short-hook estimate](results/bks-tableau-log-concavity/SHAPES.md) and Fourier inversion control all interior comparisons for a typical shape. The [audit](results/bks-tableau-log-concavity/AUDIT.md) records the author checks. No independent review or Lean verification.
+
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
