@@ -2,7 +2,7 @@
 
 ## 13 December 2026 — Exact BEC packing for strongly spectral targets
 
-The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
+The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. The [upper-cut theorem](results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) weakens the norm assumption to a one-sided large-cut condition and local neighborhood sparsity. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
