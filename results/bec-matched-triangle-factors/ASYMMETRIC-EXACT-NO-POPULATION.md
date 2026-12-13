@@ -13,10 +13,10 @@ Apply [original-pivot extraction](https://github.com/1337isnot1337/solved-conjec
 Coarsen the source partition as in the [prescribed-quota theorem](https://github.com/1337isnot1337/solved-conjectures/blob/f52e727c57ef280aad19fb710d14456380355463/research/bec-prescribed-pin-quotas.md#extension-no-source-part-size-lower-bound). With $`c=1/4`$, keep parts of size at least $`cA`$ and group smaller ones greedily up to that threshold. The resulting parts are capped, all but at most one have size at least $`cA`$, and exterior degrees do not increase. Write $`P=B+p`$ for the number of rows; $`p\ge0`$ follows from $`n\ge AB-1`$. A special source row has order below $`cA`$ and is ineligible for target pins. If $`p=0`$ there is no special source row since $`n\ge AB-1`$. Denote the size of row $`i`$ by $`m_i`$ and put $`x_i=A-m_i`$.
 
 Let $`Q`$ be the number of ordinary target columns, with $`t_j=(s_j-B)_+`$ and $`v_j=(B-s_j)_+`$. Book $`t_j`$ disjoint complement pairs in every oversized part as in the prescribed-quota theorem. These are objects, together with each of the $`h`$ target-special labels as singleton objects. Set
-~~~math
+```math
 U=\sum_j t_j,\qquad N=U+h,\qquad D_0=\sum_j v_j,\qquad
 \delta=n-AB,\qquad e=Q-A .
-~~~
+```
 Then $`D_0=Be+N-\delta`$. Write $`D_0=aB+v`$ with $`a\ge0`$ and $`0\le v\lt B`$, and set $`s=a-e=\lfloor(N-\delta)/B\rfloor`$. We have $`Q\ge A/2`$ for sufficiently large caps and $`Q\le PA/(\gamma B)`$. The positive part of $`s`$ is $`O(1+A/B)`$, even when $`P/B`$ is unbounded: use $`N\le uQ+h\le u n/(\gamma B)+h`$, and bound $`N-\delta`$ by its resulting affine upper bound at $`n=AB-1`$ (its slope is negative for large $`B`$). If $`p`$ is bounded, then also $`|s|=O(1+A/B)`$, since $`\delta\le pA`$.
 
 ## Integer quotas that cover the missing column capacity
@@ -24,9 +24,9 @@ Then $`D_0=Be+N-\delta`$. Write $`D_0=aB+v`$ with $`a\ge0`$ and $`0\le v\lt B`$,
 Aim for row demands $`r_i=Q+g_i-m_i=e+x_i+g_i`$ where $`g_i`$ is the number of assigned objects. Choose the smallest order statistics of $`x_i`$ (the $`B-v`$ largest source rows, breaking ties arbitrarily) to have floor $`r_i\ge a`$. Give the other rows floor $`r_i\ge a+1`$. Let $`\ell_i`$ be the least nonnegative integer $`g_i`$ meeting its floor.
 
 **Quota cost.** The total $`\sum_i\ell_i`$ is at most $`N`$. For $`s\le-1`$ it vanishes. Otherwise let $`T`$ count rows with $`x_i\le s`$, and let $`X`$ sum their $`x_i`$. The cost is
-~~~math
+```math
 sT-X+\max(0,T-(B-v)).
-~~~
+```
 If $`T>B-v`$, its difference from $`N=sB+v+\delta`$ is $`(s+1)(T-B)-X-\delta`$. For $`T\ge B`$, this is nonpositive because $`s+1\le A`$ at large caps and $`A(T-B)-X\le\delta`$ by the total vertex count. For $`T\lt B`$ the first term is at most minus one, while $`\delta\ge-1`$. If $`T\le B-v`$, the cost is at most $`sB`$, which fits unless $`\delta=-1`$ and $`v=0`$. In that exceptional case $`N=sB-1\ge0`$ so $`s\ge1`$; either $`T\lt B`$ saves one, or $`T=B`$ forces $`X\ge1`$ by the total vertex count. This proves the claim, including the one-vertex rounding at the BEC threshold.
 
 The special source row, if present, has zero lower quota since $`x_i>(1-c)A`$ whereas $`s+1=o(A)`$. Let $`R_0\ge B`$ count eligible source rows. For large $`p\ge p_0:=\lceil8u/(\gamma c)\rceil+1`$, use upper quota $`G=\max(\lceil N/R_0\rceil,\max_i\ell_i)`$ on eligible rows. For $`p<p_0`$, freeze the $`p`$ smallest rows at their lower quotas, and take $`G=\max(\lceil N/B\rceil,\max_i\ell_i)`$ on the other $`B`$ rows. This frozen set includes the special source row if present; all other frozen quotas are already fixed. In either case choose the eligible quotas to sum to $`N`$, which is possible by the lower bound just proved and the indicated upper capacity. These choices give $`G=O(1+A/B)=o(A)`$. If $`0<N<B-1`$, then $`s\le0`$ and $`G\le1`$; if $`N\ge B-1`$, then $`G\le4N/B`$ since $`s+1\le (N+1)/B+1`$. If $`N=0`$, all quotas are zero.
@@ -42,9 +42,9 @@ Here the directional dyadic bounds continue to apply to pair objects in every or
 Start with a single position in every ordinary cell, add a position for each booked pair, and use the special column only at its singleton positions. Its positions are never deleted. Required row deletions are the $`r_i`$ above; ordinary column deletions are $`d_j=p+v_j`$. Their common total is $`D=pQ+D_0`$. Booked cells are unavailable and occur only in columns with $`v_j=0`$, at most $`u`$ per column and $`G`$ per row. The demands are nonnegative by their floors and at most $`Q`$ since $`g_i\le m_i`$ (use $`G=o(A)`$ on regular rows and zero on the special row).
 
 Consider a set of $`k`$ selected rows. If $`k\le p`$, the capacity is at least $`kQ-\sum_{\mathrm{selected}}g_i`$, and the row demands fit since $`m_i\ge2g_i`$ for every row. In the remaining cuts put $`q=k-p`$ and $`L=B-q=P-k`$. Without booked exclusions, capacity is $`pQ+\sum_j\min(q,v_j)`$. Its shortfall from $`D`$ is $`\sum_j(v_j-q)_+`$. Since each $`v_j\in[0,B]`$ and their total is $`aB+v`$, convexity of $`z\mapsto(z-q)_+`$ bounds this shortfall above by $`aL+(v-q)_+`$: transfer mass from one interior coordinate to another until the first or second reaches a boundary, without decreasing the convex sum. The omitted rows' floors sum to at least
-~~~math
+```math
 aL+\max(0,L-(B-v))=aL+(v-q)_+ .
-~~~
+```
 Thus the unrestricted cut holds. This also proves all cuts for $`p=0`$, because excluded cells are then in columns demanding zero deletions. For $`p>0`$ and $`k\ge p+u`$, each affected column supplies its full demand $`p`$ despite its booked cells; again the unrestricted check suffices.
 
 It remains only to pay for exclusions at $`p<k\lt p+u`$.

@@ -20,9 +20,9 @@ Apply target pivot extraction with stopping fraction $`\mu`$, group the residual
 Let $`w_i=(m_i-A)_+`$ be the overflow of source row $`i`$ and let $`W=\sum_iw_i`$. In each source row take $`w_i`$ disjoint complement pairs by the [matching argument](https://github.com/1337isnot1337/solved-conjectures/blob/f52e727c57ef280aad19fb710d14456380355463/research/bec-prescribed-pin-quotas.md#prescribe-the-row-loads). Assign those objects to the $`L`$ exact-$`B`$ carriers. With $`T=\max(1,\lceil2W/L\rceil)`$, greedily give each carrier at most $`T`$ objects. Never assign two objects of the same source row or two objects with adjacent endpoints in the source to the same carrier. Maintain an incidence bound $`\Lambda`$ from the objects carried by any fixed column into any fixed source part, counting exterior edges only.
 
 At an assignment, fewer than $`L/2`$ carriers can be full. At most $`w_*+2E`$ carriers are forbidden by same-row or endpoint conflicts. Each object affects at most $`2E`$ receiving source parts, with weight at most $`2E`$ in a part. Summed over all objects, the exterior incidence into a given original part is at most $`E(A+w_*)`$. Hence excluding bins already above $`\Lambda-2E`$ at one of an object's affected coordinates excludes at most
-~~~math
+```math
 \frac{2E^2(A+w_*)}{\Lambda-2E}
-~~~
+```
 further carriers. Choose $`\Lambda=2E+1+\lceil32(E+1)^2(A+w_*)/L\rceil`$ and $`L_0`$ large compared with $`w_*+2E`$. The assignment always succeeds. This is the weighted incidence strategy of the [bounded-error proof](https://github.com/1337isnot1337/solved-conjectures/blob/20b3df55d3c473e2fa68ffef4434531b0e70289b/research/bec-bounded-error-no-cap-ratio.md) rather than a bounded carrier population: $`T=O(1+B/L)`$ may grow. Each marked carrier has distinct rows for its source pairs, and the source pins in it are mutually independent. Enlarge $`L_0`$ if needed so that $`2T\le B`$ for large caps, using $`W\le w_* P\le2w_*B/c`$.
 
 ## Target quotas and both orientations of the deletion grid
@@ -34,9 +34,9 @@ Begin with a single slot per ordinary cell, add one for each source or target pa
 - If a cut uses $`k\le p`$ rows, its capacity is at least $`kQ`$ minus the sum of $`g_i+w_i`$ on those rows. The demands fit since $`m'_i\ge2g_i+w_i`$.
 - If $`k\ge p+\max(u,2T)`$, all doubled columns offer their entire demand in the cut: a target-oversize column has at most $`u`$ unavailable cells and demand $`p`$; a source carrier has $`h_j\le T`$ unavailable and demand $`p+h_j`$. Ignoring the unused restrictions, capacity is $`pQ+W+\sum_j\min(k-p,v_j)`$. The omitted-row floors pay the entire underfill shortfall as in the [asymmetric cut calculation](https://github.com/1337isnot1337/solved-conjectures/blob/efdb666130a9e593f4b13de092360655b8bfd2a2/research/bec-underfilled-target-prescribed-quotas.md#deletion-cuts). No marked extra is missing.
 - For the middle cuts, use the weaker base capacity $`pQ-k(G+w_*)`$, ignoring every potential extra and paying one for every excluded cell. Since selected row demand is at most $`k(Q+G-cA)`$, the resulting margin is at least
-~~~math
+```math
 kcA-(k-p)Q-k(2G+w_*).
-~~~
+```
 Here $`k-p<\max(u,2T)=O(1+B/L)`$, $`Q=O(A)`$, and $`k>p\ge K(1+B/L)`$. Taking $`K`$ sufficiently large gives $`(k-p)Q\le kcA/2`$. The remaining margin is positive for large caps.
 
 All cuts hold, so integral flow restores the margins without touching either orientation's doubles.
@@ -46,9 +46,9 @@ All cuts hold, so integral flow restores the margins without touching either ori
 Pin source and target pairs on their respective slots, and target special labels in their designated cells. No position is pinned on both sides. All source free pools have size at least $`cA-2w_*`$; all target ordinary free pools have size at least $`\gamma B-2u`$. A free source label's exterior weight is $`O(E/A)`$. At a fixed source free position, the external source pins in its target carrier send at most $`\Lambda`$ incidences into its own source part, so the unary charge is $`O(\Lambda/A)=O(1/L)+o(1)`$. Per-label exterior source pin-neighbor multiplicity is at most $`E`$, regardless of $`T`$. The target free, unary, and pin-neighbor estimates are just those of the asymmetric proof. Therefore the [two-sided weighted audit](https://github.com/1337isnot1337/solved-conjectures/blob/20b3df55d3c473e2fa68ffef4434531b0e70289b/research/bec-bounded-error-no-cap-ratio.md#balance-the-exterior-incidences-of-pins-rather-than-their-number) and the [directional target audit](https://github.com/1337isnot1337/solved-conjectures/blob/efdb666130a9e593f4b13de092360655b8bfd2a2/research/bec-underfilled-target-prescribed-quotas.md#filling-audit-and-scope) apply together. In the two-exterior term each side with a free label contributes its small weighted exterior degree; with the other label pinned, restrict its pin neighbors to the carrier determined by that free label. The per-label multiplicity, not $`T`$, controls this term. Same-carrier pins are independent, and a double has a nonedge on its marked side. Taking $`L_0`$ large and the target parameters small gives packing by the canonical-injection local lemma.
 
 One may recognize the source hypotheses automatically. Suppose all source vertices have degree at least $`\sigma_H A`$ for a fixed $`\sigma_H>0`$, and miss at most $`C_H A`$ unordered pairs in any open neighborhood. Run source pivot extraction with stopping and satellite fractions whose sum is less than $`\sigma_H/2`$. No vertex remains residual at large $`A`$, since its degree would be at most $`(\mu_H+\lambda_H)A+O(1)`$. Extracted orders are in $`[cA,A+w_*]`$, and their exterior degrees are bounded by the [absolute interface refinement](https://github.com/1337isnot1337/solved-conjectures/blob/9400eb2b908795e86d5228370dc22f75c46b2af1/research/bec-two-sided-average-deficit.md#extracted-pieces-also-have-bounded-absolute-exterior-degree). The same note gives $`P\ge n/A+(n/A^2)(d_H^*-K_2)`$ with $`d_H^*=A-1-2|E(H)|/n`$ the source mean degree deficit. Thus the required source count holds if
-~~~math
+```math
 d_H^*\ge K_3(1+A/B+A/L)
-~~~
+```
 for a sufficiently large constant $`K_3`$. In particular, when caps are comparable and the target provides a linear stock of exact-cap carriers, a fixed mean deficit can suffice; a bounded maximum deficit is not required.
 
 Audit: the middle cuts use a source count surplus scaled by the maximum carrier load, not by total overflow. The high cuts explicitly account for both the marked extras and the occupied cells they remove from deletion availability. No lower bound on target minimum degree is involved. The new trade is an absolute source exterior bound and source count surplus in exchange for removing distinctness. The carrier supply and the degree-structured class remain genuine restrictions. Attribution: [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8), Catlin, and [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63). [Kim–Liu v1](https://arxiv.org/html/2612.10346v1) and [Kun's earlier announcement](https://www.math.princeton.edu/events/proof-bollobas-catlin-eldridge-conjecture-2009-12-10t193012) were checked for scope; no priority or unrestricted result is claimed.
@@ -56,9 +56,9 @@ Audit: the middle cuts use a source count surplus scaled by the maximum carrier 
 ## Extension: underfilled carriers
 
 Exact size $`B`$ is not needed for carriers in the surplus-count regime. Take any $`L\ge L_0`$ **ordinary** target pools of sizes at most $`B`$, and let $`d=\max(B-s_j)`$ over those pools. Under the other hypotheses the same conclusion holds with
-~~~math
+```math
 p\ge K(1+d+B/L).
-~~~
+```
 This can be used for any chosen collection of carriers; a large group of slightly underfilled columns can be better than a smaller group of exact ones. In the source-recognition corollary it suffices to replace the mean-deficit lower bound by $`K_3(1+A/B+Ad/B+A/L)`$.
 
 The carrier assignment and weighted filling use only that these columns are ordinary and do not host target pairs: they apply without change. A carrier may now have both $`h_j`$ source doubles and an original underfill $`v_j`$. It offers its full deletion demand $`p+v_j+h_j`$ whenever $`k\ge p+d+2T`$. For cuts $`k\ge p+\max(u,d+2T)`$ the same unrestricted base shortfall is covered by the omitted-row floors and all source-mark extras are present. For the middle cuts, the comparison with $`pQ-k(G+w_*)`$ does not require a lower bound on their individual original underfills; each baseline column demand is at least $`p`$, and one charges at most one lost position per excluded cell. The width of the middle interval is now $`O(1+d+B/L)`$. The assumed source surplus again pays $`(k-p)Q`$ with a linear margin. The low cuts are unchanged. This checks every cut even when $`d`$ grows with the caps. The displayed source mean-deficit bound supplies the increased row surplus by the same pivot count.

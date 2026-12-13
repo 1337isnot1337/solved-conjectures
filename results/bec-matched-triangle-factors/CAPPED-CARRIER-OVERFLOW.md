@@ -3,9 +3,9 @@
 **Status.** Written theorem for a structured exact-threshold class, directly self-audited. No independent mathematical review, Lean verification, priority claim, or unrestricted BEC resolution.
 
 Fix $`0<c\lt1`$, $`C\ge0`$, and let $`A,B`$ tend to infinity with no ratio restriction. There are fixed $`\varepsilon,\delta>0`$ such that the following holds. The graphs $`H,F`$ have common order $`n\ge AB-1`$ and maximum degrees at most $`A-1,B-1`$, respectively. The source has a supplied partition into parts of orders $`m_i\ge cA`$, each vertex has at most $`\varepsilon A`$ exterior neighbors, and the total overflow
-~~~math
+```math
 W=\sum_i(m_i-A)_+
-~~~
+```
 is $`o(\min(A,B))`$. The target has at most $`CB`$ missing pairs in each open neighborhood at vertices of degree at least $`\delta B`$. In the target pivot extraction specified below, suppose there are at least $`W`$ ordinary pieces of size exactly $`B`$. Then $`H,F`$ pack. In particular the target condition is automatic if at least $`WB+K n/B`$ target vertices have degree below $`\mu B/4`$, where $`\mu>0`$ is the fixed target stopping fraction and $`K`$ is a suitable fixed constant.
 
 This extends the [one-sided arbitrary-quota theorem](https://github.com/1337isnot1337/solved-conjectures/blob/efdb666130a9e593f4b13de092360655b8bfd2a2/research/bec-underfilled-target-prescribed-quotas.md) to source parts above their cap. It preserves arbitrary target deficits and target piece counts. The supply of exact-cap carriers and the lower bound on source part sizes are extra restrictions.
@@ -17,13 +17,13 @@ Use the target pivot extraction and small-residual pinning of the [asymmetric th
 Write $`w_i=(m_i-A)_+`$ and $`m'_i=m_i-w_i\le A`$. In each row book $`w_i`$ disjoint source nonedges as pairs, using the minimum-complement-degree matching argument of the [prescribed-quota theorem](https://github.com/1337isnot1337/solved-conjectures/blob/f52e727c57ef280aad19fb710d14456380355463/research/bec-prescribed-pin-quotas.md#prescribe-the-row-loads). The augmenting-path proof applies since $`w_i=o(A)`$. Assign each of these $`W`$ objects to a different one of the exact-$`B`$ target carriers. These are the source-oriented doubles; there is no target pair in any of these columns.
 
 Let $`P=B+p`$ be the source row count and $`Q`$ the ordinary target column count. We have $`P\ge B`$ for large caps: $`n=\sum_i m'_i+W\le PA+W`$, whereas $`n\ge AB-1`$ and $`W=o(A)`$. In target column $`j`$ book $`t_j=(s_j-B)_+`$ target nonedge pairs, and put $`v_j=(B-s_j)_+`$. Include each target special label as one more, singleton object. Write
-~~~math
+```math
 N=\sum_jt_j+h,\qquad D_0=\sum_jv_j,\qquad \delta_0=n-AB,\qquad e=Q-A.
-~~~
+```
 As before $`D_0=Be+N-\delta_0`$. Write $`D_0=aB+v`$ with $`0\le v\lt B`$ and put $`s=a-e`$. The new row demands are
-~~~math
+```math
 r_i=Q+g_i+w_i-m_i=Q+g_i-m'_i.
-~~~
+```
 Here $`g_i`$ counts target objects assigned to row $`i`$. Give floor $`a`$ to the $`B-v`$ largest clipped row sizes and floor $`a+1`$ to the other rows. The same integer floor-cost argument applies: with $`x_i=A-m'_i`$ we still have $`x_i\ge0`$ and $`\sum_i m'_i=n-W\le n`$. In particular every subset of $`T`$ rows with total clipped deficit $`X`$ still satisfies $`A(T-B)-X\le\delta_0`$. All other steps in the cost calculation use only $`D_0=Be+N-\delta_0`$ and $`\delta_0\ge-1`$. Thus the lower quotas $`\ell_i`$ that enforce these floors sum to at most $`N`$.
 
 Choose quotas $`g_i`$ meeting those lower bounds and summing to $`N`$. Use three rules:

@@ -15,9 +15,9 @@ Put $`D=\lceil K_0(1+B/A)\rceil`$ and call an ordinary target pool high if its s
 ### Few high pools: a simple grid is enough
 
 Use the actual source and target part sizes, with no double cells, and include the special target column if present. For a cut of $`k\le B-D`$ source rows, each high column contributes $`k`$ to the capacity, and any other column of size $`z`$ contributes at least $`kz/(B-D)`$. Thus the full column capacity is at least
-~~~math
+```math
 k\,\frac{n-L(D+u)}{B-D}.
-~~~
+```
 This is at least $`k(A+w_*)`$: indeed $`D(A+w_*)-L(D+u)\ge Bw_*+1`$ by the choice of $`K_0`$ and $`L\le c A/4`$. For $`k>B-D`$, only high columns can have unmet capacity, totaling at most $`L(B+u-k)_+`$. The omitted source rows have total demand at least $`cA(P-k)`$, which is at least that shortfall since $`p\ge u`$ and $`L\le c A/4`$. This proves all bipartite demand cuts.
 
 For the filling, pin the possible target special labels in their assigned positions, at most one per source row, and use the [simple-grid weighted filling](https://github.com/1337isnot1337/solved-conjectures/blob/51fde7786e25f21600aa4da57a4ba87f8af4d190/results/bec-matched-triangle-factors/HALF-CAP-NEIGHBORHOOD-DEFECT.md#packing-the-recognized-pieces). Source exterior free weight is at most $`E/(cA)`$; target weighted bounds and singleton pin bounds come from the pivot decomposition. There are no source pins. Thus this branch packs.

@@ -37,13 +37,13 @@ A partition into parts of size at most $`A`$ must use at least two parts. A smal
 ## Robust form just above half
 
 Put $`\rho=1/2+\xi`$ with $`\xi\lt1/6`$. Applying the same [sharp overflow bound](https://github.com/1337isnot1337/solved-conjectures/blob/be9b087832e20d512ad053ba8bed8403fff99959/research/bec-sharp-pivot-overflow.md#the-overflow-bound), a hypothetical oversized pivot piece again has order $`A+1`$. Let $`g`$ be the number of its vertices with defect at most $`\tau A`$. With $`U,V`$ counting typical-typical and typical-atypical complement edges in that proof, $`2U+V\ge A-O(\sqrt A)`$, and the total number of pair charges is at least $`(1-\rho)A^2-O(A^{3/2})`$. On the other hand, the actual charges in the piece are at most $`\rho A(A+1)-(\rho-\tau)Ag`$. Each charged pair lies inside the neighborhood of its witness. Therefore
-~~~math
+```math
 g\le \frac{2\rho-1}{\rho-\tau}A+O(\sqrt A).
-~~~
+```
 The number of typical-typical complement edges also satisfies $`U\le\rho A+O(\sqrt A)`$, by counting their common neighbors alone. Discard the $`O(\sqrt A)`$ atypical vertices and the $`g`$ vertices with defect at most $`\tau A`$. Delete one endpoint from each remaining complement edge. This leaves an original clique of bad vertices of order at least
-~~~math
+```math
 \left(1-\rho-\frac{2\rho-1}{\rho-\tau}\right)A-O(\sqrt A).
-~~~
+```
 The coefficient tends to $`1/2`$ as $`\xi\downarrow0`$ with $`\tau`$ fixed. Choose $`\xi`$ with the coefficient strictly above the desired $`\beta`$. The resulting clique rules out oversize. This robust form does not claim an optimal cutoff above half.
 
 ## Consequences and verification boundary
