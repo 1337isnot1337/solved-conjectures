@@ -101,3 +101,21 @@ Written self-audits only. The general conjecture is not resolved.
 ## Pivot extraction and moderate degrees
 
 [Pivot extraction](PIVOT-RECOGNITION-NO-DEGREE-GAP.md) finds sparse-interface blocks without a degree gap. [Interval flows](INTERVAL-SIMPLE-GRID.md) give simple grids despite bounded oversize. [Moderate-degree packing](MODERATE-DEGREE-NEAR-CLIQUES.md) combines the two with a special-piece pinning argument for exact packing in the stated class.
+
+## Asymmetric grids and half-cap recognition
+
+[Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides.
+
+[High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. [Research chronology](RESEARCH-CHRONOLOGY.md) keeps the detailed historical entries.
