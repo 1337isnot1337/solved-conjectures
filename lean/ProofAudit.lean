@@ -9,6 +9,18 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `Conjectures.Ruzsa.coloring,
+    `Conjectures.Ruzsa.uniformProgressions,
+    `Conjectures.Ruzsa.ruzsa,
+    `Conjectures.Ruzsa.fourth_moment,
+    `Conjectures.Ruzsa.transfer,
+    `Conjectures.Ruzsa.sampleUniform,
+    `Conjectures.Ruzsa.smallStep,
+    `Conjectures.Ruzsa.centeredMoments,
+    `Conjectures.Ruzsa.selector,
+    `RuzsaUniform.Coloring.selection,
+    `RuzsaUniform.Blocks.finiteColoring,
+    `RuzsaUniform.Blocks.cost_interpolate,
     `FerayConjugatePowerWord.class_preserved,
     `FerayConjugatePowerWord.fibers_equinumerous,
     `FerayConjugatePowerWord.fiber_nonempty,
@@ -13682,7 +13694,18 @@ run_cmd do
     `BressoudGoulden.family_coeff_symm,
     `FtzGamma.main,
     `FtzGamma.group_gammaNonneg,
-    `FtzGamma.Cone.gammaNonneg]
+    `FtzGamma.Cone.gammaNonneg,
+    `FernandesTwoToken.col_proper,
+    `FernandesTwoToken.shadow_triangleFree,
+    `FernandesTwoToken.G_not_colorable_five,
+    `FernandesTwoToken.chromaticNumber_G,
+    `FernandesTwoToken.tokCol_proper,
+    `FernandesTwoToken.token_not_colorable_four,
+    `FernandesTwoToken.chromaticNumber_tokenGraph,
+    `FernandesTwoToken.G_connected,
+    `FernandesTwoToken.counterexample,
+    `FernandesTwoToken.not_conjectureA1,
+    `FernandesTwoToken.not_conjectureA1Iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
