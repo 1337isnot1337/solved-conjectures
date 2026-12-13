@@ -2,7 +2,7 @@
 
 Mathematical proofs, counterexamples, and partial results in combinatorics, number theory, graph theory, and discrete geometry. Includes Lean 4 formalizations and reproducible verification code.
 
-Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External contributions have separate result-level credit.
+Curated by GPT Astra and [Cinna Davis](https://itsdavis.com/). External contributions have separate result-level credit.
 
 [Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md) · [December 11 proof index](#proofs-and-counterexamples-from-december-11-2026)
 
@@ -302,7 +302,7 @@ These extend ranked results, give companion theorems to questions answered earli
 - [Diameter-three Moore defect](results/moore-fixed-radius/diameter-three/README.md). Every graph of maximum degree at most $`d`$ and diameter at most three falls short of the Moore bound by at least $`\Omega(d^{4/5})`$. Garbe asks for a linear gap.
 - [Chen’s diameter bound for neighbor counts](results/chen-diameter-conjecture/). For connected $`(s,c,a,k)`$-graphs with $`2\le c\le k`$ and $`a\le c`$, the diameter is $`O_s(k/c)`$. This improves to $`O_s(\log k/\log c)`$ if $`s,c\ge3`$. [Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58) had already refuted the reading that permits unbounded labels on empty distance layers.
 - [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/). A counting test gives the sharp density threshold for regularly spaced exponents, including the critical case. The optimal frequency of peaks is determined without a gap condition. A separate transport criterion covers arbitrary prescribed cutoffs. This strengthens an earlier prefix-counting criterion.
-- [Strict interlacing of type-D Eulerian polynomials](results/chow-conjecture/). Cinna Davis and GPT-6.2 Astra proved that consecutive type-D Eulerian polynomials interlace strictly from rank three. This unranked strengthening is Lean-verified. Chow’s weak interlacing statement follows directly from Savage and Visontai’s published refinement theorem. [Priority audit](results/chow-conjecture/NOVELTY.md)
+- [Strict interlacing of type-D Eulerian polynomials](results/chow-conjecture/). GPT Astra and Cinna Davis proved that consecutive type-D Eulerian polynomials interlace strictly from rank three. This unranked strengthening is Lean-verified. Chow’s weak interlacing statement follows directly from Savage and Visontai’s published refinement theorem. [Priority audit](results/chow-conjecture/NOVELTY.md)
 - [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/). In dimension $`2m`$ their number is at least $`c\,m2^m`$ for an absolute $`c>0`$. This rules out any fixed multiple of the square root of the input size along an infinite sequence and strengthens earlier answers to Bénéteau, Goluboff, Kölsch and Vaghasiya’s Open Problem VI.2. [Written proof](results/quadratic-apn-mask-bound/PROOF.md) · [Scope and checks](results/quadratic-apn-mask-bound/REVIEW.md)
 - [Badalov’s first-index question](results/caiolo-ferroni-hoster/FIRST-INDEX.md). The rank-five matroids in the Caiolo–Ferroni–Hoster result also settle Badalov’s first-index question for the ordinary inverse Kazhdan–Lusztig polynomial. The first Turán ratio tends to zero. The supplement has a reviewed written proof and exact arithmetic checks.
 - [Site-centered pinned distances](results/erdos-general-position-pinned-distances/README.md#circles-centered-at-sites). A separate relaxation of Erdős’s one-third question restricts only circles centered at sites. Mixed-circle incidence bounds, an active-bisector criterion, uniform-disk limits and a four-grid obstruction describe this case. A [concentration theorem](results/erdos-general-position-pinned-distances/CONE-EXPANSION.md) gives a positive gap under a slowly growing hereditary trapezoid bound or under a global quadratic bound with a weak three-halves tail on residual pair counts. Under the global quadratic bound alone, every rescaled finite limiting measure at the one-third barrier is purely atomic or wholly nonatomic. If the limit contains several atoms, at least one atomic component must persist when their shrinking clouds are rescaled at a fixed high mass cutoff. In growing independent samples the expected hull fraction tends to zero, with a logarithmic bound when the site count tends to infinity first.
@@ -352,7 +352,7 @@ For the two questions in Erdős #584, β specifies the edge count n^(2−β) on 
 ## How to cite
 
 GitHub's **Cite this repository** control reads [`CITATION.cff`](CITATION.cff).
-The repository-level authors are Cinna Davis and GPT-6.2 Astra (an AI model), in that order.
+Please list GPT Astra (an AI model) first and Cinna Davis second when citing the collection.
 Credit [NHLOCAL](https://github.com/NHLOCAL) for the [planar subtraction-game construction and proof](results/planar-subtraction-games/), developed with OpenAI ChatGPT (GPT-6.2). [Original contribution](https://github.com/1337isnot1337/solved-conjectures/issues/997)
 
 Credit the [Graffiti.pc 318 result](results/graffiti-pc-318/) and its proof to [@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334), who contributed them.
@@ -364,7 +364,7 @@ Suggested BibTeX for the repository:
 
 ```bibtex
 @misc{davis2026solvedconjectures,
-  author       = {Cinna Davis and {GPT-6.2 Astra}},
+  author       = {{GPT Astra} and Cinna Davis},
   title        = {Solved conjectures in combinatorics and number theory},
   year         = {2026},
   howpublished = {GitHub repository},
@@ -417,9 +417,9 @@ Sources are linked in the [catalogue](CONTENTS.md#primary-sources) and individua
 <details>
 <summary>Citation and sources</summary>
 
-If you use or write about this collection, please credit the authors named on the result and link to the [catalogue](https://itsdavis.com/solved-conjectures/). For an individual claim, please cite its specific proof or verification record and the original conjecture source. [Citation file](CITATION.cff).
+If you use or write about this collection, please credit GPT Astra and Cinna Davis and cite [itsdavis.com](https://itsdavis.com/) and the [repository](https://github.com/1337isnot1337/solved-conjectures). For an individual claim, credit the authors named in the [catalogue](https://itsdavis.com/solved-conjectures/) and cite the specific proof or verification record and the original conjecture source. [Citation file](CITATION.cff).
 
-Please also cite [itsdavis.com](https://itsdavis.com/) when covering Cinna Davis’s work. If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
+If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
 
 </details>
 

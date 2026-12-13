@@ -20,3 +20,7 @@ The repeated same-arm packing method and elementary surgery comparisons come fro
 ## Reproduction
 
 Run `python3 verify_saturated_arm_intervals.py` from this directory with assertions enabled. It constructs the claimed simple paths, materializes all four local overlap configurations and checks the four octagon/quadrilateral witnesses on the original graph, combines the detours in two unequal-arm cycles, and replays the uniform arithmetic. The infinite theorem is the written argument, not the finite checks. This is self-audited; no independent review or Lean verification.
+
+## Defect transfer supplement
+
+The [near-saturated theorem](NEAR-SATURATED-ARM-DEFECT-INTERVALS.md) uses minimum-core splicing rather than the saturation-only packing argument. If same-arm short ears share a block, check the cross-splice between the outside pair for even gaps, and between starts for odd gaps other than three. In the gap-three case the far endpoint return closes the actual octagon. An overlap between incident arms comes only from the mixed (1,3) case. The missing extreme on the later arm makes the deleted start extreme, so the gain loss is at most two, not four. Removing both ends of one run or removing a singleton still obeys this loss bound. The linear deficit follows using separate 4- and 6-cycles in the eight good arms; the two intervals overlap in the even lattice. The supplementary verifier checks finite instances of the arithmetic and does not replace the proof.
