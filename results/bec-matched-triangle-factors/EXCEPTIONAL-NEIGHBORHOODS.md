@@ -52,7 +52,7 @@ For each class choose a representative $`v_i`$ and let $`C_i=C_{v_i}`$. These re
 (1-2\varepsilon)b\le |D_i|\le(1+4\varepsilon)b.
 ~~~
 
-Each core vertex has at most $`4\varepsilon b`$ neighbors outside $`C_i`$, and each class vertex has at most $`7\varepsilon b`$ neighbors outside $`C_i`$. Thus every block has internal minimum degree at least $`(1-7\varepsilon)b`$ on class vertices and at least $`(1-4\varepsilon)b`$ on core vertices. 
+Each core vertex has at most $`4\varepsilon b`$ neighbors outside $`C_i`$, and each class vertex has at most $`7\varepsilon b`$ neighbors outside $`C_i`$. Thus every block has internal minimum degree at least $`(1-7\varepsilon)b`$ on class vertices and at least $`(1-4\varepsilon)b`$ on core vertices.
 
 Any union of these blocks has oriented internal count at least $`(1-7\varepsilon)b`$ times its order. If the total union were larger than s/2, a first prefix exceeding s/2 would have size at most $`s/2+(1+4\varepsilon)b\le s`$, contradicting the small-region bound. Thus the whole union is within s and the same bound makes its size $`o(\gamma^6n)`$. This reduction does not yet pack the blocks. In particular they can have order larger than b+1, and nonzero interblock edges prevent a direct independent-color assignment without more work.
 

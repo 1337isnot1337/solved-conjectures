@@ -18,6 +18,26 @@ Direct written self-audit. No independent review or Lean formalization.
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). When both edge sets are matchings, hard-list packing is polynomial-time solvable if every blue allowed cycle has at most four vertices, even with longer red allowed cycles. A six-vertex cap on both sides already allows NP-complete instances. If the blue edge set can contain two-edge paths, hardness already occurs with four-vertex allowed cycles. This does not resolve unrestricted BEC.
 
+## Exact packing under robust common-neighborhood cuts
+
+- [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
+- [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
+- [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
+
+- [Pair-only robust cut packing](PAIR-ONLY-ROBUST-CUT-PACKING.md): no cutwise upper bound on triple neighborhoods is required; the global triple bound remains.
+
+- [Lower-pair-cut packing](LOWER-PAIR-CUT-PACKING.md): uses no triple-neighborhood hypotheses and covers smaller degree caps below the square root, subject to the stated host properties.
+
+- [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
+
+- [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
+Written self-audits only. The general conjecture is not resolved.
+
+## Two-sided grids with sparse interfaces
+
+[Simple incidence-grid theorem](TWO-SIDED-SPARSE-INTERFACES.md): two partitions with sparse interfaces pack at the exact product, with unequal sizes and no quotient restrictions. [Oriented double slots](ORIENTED-DOUBLE-SLOTS.md) and the [asymmetric extension](ASYMMETRIC-DOUBLE-SLOTS.md) accommodate pieces that exceed the single-slot cap. Written self-audit only, not unrestricted BEC.
+
 ## Spectral-host theorem
 
 [Exact packing](EXACT-SPECTRAL-HOSTS.md) holds for the stated growing degree caps when the target's centered adjacency norm is sufficiently small. No lower expansion, codegree, or block-partition hypothesis is required. [Regular obstruction examples](SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) distinguish this from the earlier lower-test approach. Direct written self-audit; unrestricted BEC remains open.
@@ -29,3 +49,7 @@ Direct written self-audit. No independent review or Lean formalization.
 [Island prepacking extensions](ISLAND-PREPACKING.md): Brandt's forest theorem handles oversized disconnected islands; trimmed color classes and within-island swaps handle shorter connected islands; a frugal source coloring or an internal target matching reserve gives simultaneous cases.
 
 [Adaptive reserves](ADAPTIVE-MATCHING-RESERVES.md) trim the source classes by an absolute budget. [Helper repair](ISLAND-HELPER-REPAIR.md) handles rare badly constrained target columns and reduces the matching reserve needed for connected oversized islands.
+
+## Robust asymptotic list packing
+
+[Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
