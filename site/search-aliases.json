@@ -118,6 +118,7 @@
   "tengely-ulas-zygadlo": ["Tengely Ulas Zygadlo", "Conjecture 3.3", "arXiv:2008.01501", "10.1016/j.jnt.2020.05.006", "Erdos 261 related fixed term problem", "Borwein Loring", "Erdős–Graham equation", "one omission"],
   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],
   "erdos-104-unit-circles": ["Erdős Problem 104", "Erdos 104", "three-rich unit circles", "triple points", "algebraic curves", "Elekes–Szabó", "A003829"],
+  "erdos-436-power-residue-triples": ["Erdős Problem 436", "Erdos 436", "Lehmer–Lehmer", "power residue triples", "exceptional primes", "consecutive kth powers", "logarithmically averaged Elliott conjecture", "Tao and Teräväinen", "pretentious distance", "odd-order correlations", "logarithmic Banach density"],
   "fishburn-polygon-rigidity": ["Fishburn", "Convex polygons with few intervertex distances", "regular polygon containment", "concentric circles"],
   "erdos-934-line-diameter": ["Erdős Problem 934", "Erdos 934", "truncated Witt graph", "distance-regular graphs", "Kumar Mohar Pragada", "Erdős–Nešetřil", "line graph diameter", "strong clique", "edge degree diameter", "Cambie", "Cames van Batenburg", "Korsky", "Pragada", "arXiv:2103.11898", "arXiv:2607.02698", "arXiv:2608.03965"],
   "erdos-901-property-b": ["Erdős Problem 901", "Erdos 901", "Erdos Lovasz", "property B", "non-two-colorable hypergraphs", "internal codegrees", "partial Steiner systems"],
