@@ -83,3 +83,7 @@ Written self-audits only. The general conjecture is not resolved.
 ## Grid-count offsets
 
 [Oversized grids](OVERSIZED-BASE-GRID.md) remove a common deletion layer. [Undersized grids](UNDERSIZED-CAPACITATED-PAIRS.md) color forced pairs into prescribed capacities. [Mixed quotas](MIXED-UNDERSIZED-QUOTAS.md) allow pieces beneath their nominal cap; [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md) allow pieces even smaller than the opposite grid count under the stated capacity test.
+
+## Mixed axes and recognizable partitions
+
+[Mixed-axis grids](MIXED-AXIS-GRID-CAPACITY.md) allow one oversized and one undersized count under a capacity test. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) derives appropriate pieces from local neighborhood defects, with no input partition or part count.

@@ -92,3 +92,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Grid-count offsets
 
 [Oversized base grid](OVERSIZED-BASE-GRID.md), [undersized capacitated pairs](UNDERSIZED-CAPACITATED-PAIRS.md), [mixed undersized quotas](MIXED-UNDERSIZED-QUOTAS.md), and [below-grid deletions](UNDERSIZED-BELOW-GRID-PIECES.md). Checked the common deletion capacity, token balancing, prescribed-size swap count, signed quota totals, and the zero-double endpoint on every common deletion in the unequal-deficit case. These rely on the existing two-sided pin audit and retain explicit capacity, partition and exterior bounds. No independent math review or Lean.
+
+## Mixed axes and recognizable partitions
+
+[Mixed-axis capacity](MIXED-AXIS-GRID-CAPACITY.md) audits clipped orientation capacities, deletion-aware swap counts, and a geometric family with opposite count offsets. [Near-clique recognition](NEAR-CLIQUE-RECOGNITION.md) checks weak-edge degree, strong-component diameter, missing-pair witness charging, the integer part-size bound, and the distinction between recognition sharpness and failure of BEC. Direct written self-audit only; no independent review, Lean or priority claim.
