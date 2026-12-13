@@ -2,10 +2,12 @@
 
 **Lean status:** none.
 
-Let $k$ be even and positive. Cover the edges of a finite hypergraph by $k$ types, each with no one-point intersections between its edges. All edges have size at least two. A proper weak $k$-coloring exists in either of the following cases.
+Let $k$ be even and positive. Cover the edges of a finite hypergraph by $k$ types, each with no one-point intersections between its edges. All edges have size at least two. A proper weak $k$-coloring exists in each of the following cases.
 
+- The number $k$ is sufficiently large and the maximum edge size $r$ satisfies $`r^{200r}\le k`$. In particular, this covers each fixed rank for all sufficiently large even $k$.
+- In at least one type, deleting at most $`(k-2)/2`$ edges makes the remaining family pairwise intersecting. The other types may be arbitrary.
 - In each type, the minimal edges constitute the circuit family of a matroid.
-- In at least $k-r$ of the types, a matching can be chosen so that every edge contains a matched pair. The remaining $r$ types are unrestricted. This suffices for $r\le 2$, and more generally for $2^r\le k$.
+- In at least $k-s$ of the types, a matching can be chosen so that every edge contains a matched pair. The remaining $s$ types are unrestricted. This suffices for $s\le 2$, and more generally for $2^s\le k$.
 
 For even $k\ge 6$, any counterexample to the full bound has at least $3k+1$ vertices. There is also an independent-transversal theorem for a single type. Any partition into equal blocks of size $b\ge 2$ admits a proper weak $b$-coloring that is rainbow on every block.
 
@@ -15,6 +17,8 @@ The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has m
 
 ## Proofs
 
+- [Rank growing with the number of colors](bounded-rank.md) and [the clique reduction](dense-blocks.md)
+- [Recoloring one vertex or swapping two colors](reconfiguration.md) and [small-board checks](check_reconfiguration.py)
 - [The matroid case and a common independent set lemma](balance.md)
 - [Strong colorings with a growing number of unrestricted types](strong-blocks.md)
 - [Two unrestricted types](two-unrestricted.md), [projection of a complete graph minus a matching](projection.md) and [matching support from four parts](four-parts.md)
