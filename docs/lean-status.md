@@ -1023,6 +1023,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026).
 
+## Written bounded-defect shore theorem
+
+The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md) and bounded-matching-count corollary are separate written partials, not Lean-formalized or independently reviewed.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
