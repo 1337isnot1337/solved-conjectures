@@ -796,6 +796,10 @@ jobs:
         run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_tail.py
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check modular linear hashing and rational walks
+        run: |
+          python3 -I -B results/modular-linear-hashing/check.py
+          python3 -I -B results/modular-linear-hashing/walk_check.py
       - name: Check reciprocal subsums and prime activation
         run: |
           python3 -I -O -B results/erdos-312-unit-fractions/verify.py

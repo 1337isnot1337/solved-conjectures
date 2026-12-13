@@ -332,6 +332,10 @@ Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bo
 
 A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives the sharp exponents $`\beta_6=3`$ and $`\beta_{10}=5`$ in the conjecture of Deng, Tidor and Zhao. The construction uses one common set at every input. The general conjecture remains open. [Proof and audit](results/binomial-sidon/review.md)
 
+## 11 December 2026 — Power savings for linear hashing
+
+[Two partial bounds](results/modular-linear-hashing/) improve the cube-root exponent for real linear hashing and for modular hashing in two ranges of primes. The proofs count coincidences between translated intervals to get a fifth-root bound and track the cancellation of fractions along walks. The unrestricted prime question remains open. Written proofs and finite checks, without independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s subset-sum cardinality problem
 
 [Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.

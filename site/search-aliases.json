@@ -70,6 +70,7 @@
   "erdos-963-dissociated-subsets": ["Erdős problem 963", "Erdos 963", "dissociated sets", "distinct subset sums", "additive dimension", "constant loss", "additive energy", "unbounded additive gain"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "erdos-423-hofstadter": ["Erdős problem 423", "Erdos 423", "A005243", "Hofstadter sequence", "sums of consecutive earlier terms", "omitted integers"],
+  "modular-linear-hashing": ["Or Zamir", "Knudsen", "linear hashing", "real linear hashing", "maximum load", "largest bucket", "fifth-root bound", "density arithmetic Kakeya", "uniformly distributed dilates", "arXiv:2608.23502", "arXiv:2608.24866"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
   "erdos-1206-sidon-cubes": ["Erdős problem 1206", "Erdos 1206", "Sidon sets of cubes", "equal sums of two cubes", "Fermat cubic surface"],
   "erdos-727-governor-pairs": ["Erdős 727", "Erdos 727", "Erdős 396", "Erdos 396", "Erdős Graham Ruzsa Straus", "governor set", "central binomial coefficient", "factorial divisibility", "Kummer carries", "A375077", "prime slopes"],
