@@ -30,6 +30,19 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 
 [Global mean attachment](GLOBAL-BUFFER-ATTACHMENT.md) can replace the per-cluster bound at a width that depends on how concentrated the blue attachments are.
 
+## Red-side criteria and arbitrary blue interfaces
+
+These are separate sufficient conditions within the equal-size clustered model. They do not impose the even-class assumptions of the cycle and forest theorems above.
+
+- [Bounded external degree and bounded quotient degree](BOUNDED-INTERFACES.md): arbitrary interface shapes; red may be bipartite, have the stated chromatic bound, have constant degree slack, or satisfy the stated local degree or component criterion.
+- [Unrestricted blue quotient, bipartite red](BIPARTITE-UNRESTRICTED-QUOTIENT.md): bounded blue external degree is enough, without an interface-size or red divisibility hypothesis.
+- [Sparse blue interfaces, arbitrary red](SPARSE-INTERFACES.md): the quotient degree may be proportional to its order under the stated per-interface edge and external-degree bounds.
+- [Large red color pools, growing blue external degree](LARGE-COLOR-POOLS.md): unrestricted quotient and interface shapes, no divisibility, and both actual graph maxima may grow.
+- [Macroscopic red colors, linear blue external degree](LINEAR-EXTERNAL-DEGREE.md): a fixed positive fraction of blue neighbors may lie outside each vertex's own cluster.
+- Supporting proofs: [bipartite red](BIPARTITE-RED.md), [color pools](COLOR-POOLS.md), [chromatic bound](CHROMATIC-RED.md), [local red criteria](RED-CRITERIA.md), [constant slack](CONSTANT-RED-SLACK.md), and [slot lift](SLOT-LIFT.md).
+
+The unrestricted exact BEC conjecture remains open. These proofs have direct written self-audits only, with no independent review or Lean formalization.
+
 ## Exact packing under robust common-neighborhood cuts
 
 - [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
@@ -139,3 +152,37 @@ Written self-audits only. The general conjecture is not resolved.
 ## Balanced source rows
 
 [Balanced deletion](BALANCED-SOURCE-ROWS.md) proves packing at and above the exact threshold for a cap-scale number of balanced capped source rows with small exterior degree, against a target with the stated linear neighborhood-defect bound. No target piece count, minimum degree or moderate population is required.
+
+## Exact asymmetric, mean-deficit, and carrier extensions
+
+[Asymmetric exact packing without a target population condition](ASYMMETRIC-EXACT-NO-POPULATION.md); [Sharp pivot overflow and additive slack](SHARP-PIVOT-OVERFLOW.md); [Two-sided mean-deficit packing](TWO-SIDED-MEAN-DEFICITS.md); [Sharp half-cap recognition and degree cutoffs](SHARP-HALF-CAP-BAD-CLIQUE.md); [Source overflow with distinct capped carriers](CAPPED-CARRIER-OVERFLOW.md); [Shared and underfilled carriers](SHARED-CAP-CARRIERS.md); [Exact packing without target carrier supply](NO-TARGET-CARRIER-SUPPLY.md).
+
+These are structured results at the exact threshold except where the overflow note expressly states additive slack. The final carrier theorem does not assume a supply of neutral target parts. The mean-deficit theorem is a separate two-sided sufficient condition. The half-cap obstruction concerns partition recognition, not nonpacking. Written self-audits only; no independent mathematical review or Lean verification. Unrestricted BEC remains open.
+
+## All part counts, deficits, and fractional interfaces
+
+- [One mean deficit](ONE-MEAN-DEFICIT.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d3caba65a288c533fb24df50f351ebc172b2442b/research/bec-one-mean-deficit.md), blob `1dbfb266b00778c9f6608919926eac9d13d1a36a`
+- [Overflow-sensitive simple grid](OVERFLOW-SENSITIVE-SIMPLE-GRID.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/59962c3bea350128d0df87d66d814d6b41a861d2/research/bec-overflow-sensitive-simple-grid.md), blob `ec6d0b3461dc56cd287f499d433a55cba38d8479`
+- [Nonnegative counts](NONNEGATIVE-OFFSET-WATERFILL.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8e579ffe2aecab3baae79788ca77f7de221f82de/research/bec-nonnegative-offset-waterfill.md), blob `daeb358b8eddf0f54738d44e747c4e21faf8c78e`
+- [Mixed counts](MIXED-OFFSET-WATERFILL.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/040206b7b6c9b6d3cd9cd7524af7c242573f751e/research/bec-mixed-offset-waterfill.md), blob `1ced01e6e7684e6cef784746b81b644661c16c65`
+- [Two undersized counts with dispersed deficits](DOUBLE-NEGATIVE-DISPERSED-DEFICITS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/adc18829aa335eb729c3a245ca4cc0089c06c820/research/bec-double-negative-dispersed-deficits.md), blob `bfcff9cf3ba4040a890f7808d13da9693eb95510`
+- [Bounded interfaces at all counts](BOUNDED-INTERFACE-ALL-COUNTS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/bfea3ded2da765d77a29122a8ac11811ab4e5480/research/bec-bounded-interface-all-counts.md), blob `3ce55e878d3a109105eb6fccb424a6e6d9361920`
+- [Fractional interfaces at all counts](FRACTIONAL-INTERFACE-ALL-COUNTS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/3a06b735e50dd324f5c55ebb5bae01a3e5b9e5a4/research/bec-fractional-interface-all-counts.md), blob `696a8a964f3d717c7b5bf00fb1f6af23bb5ea949`
+
+Exact AB−1 for sufficiently large comparable caps, a fixed positive lower part fraction, bounded positive overshoots, and small fractional exterior degrees. No count or underfill-distribution condition. The recognition corollary assumes a two-band degree gap and linear missing pairs in high neighborhoods. Unrestricted BEC remains open. Direct self-audits only; not independently reviewed or Lean-certified.
+
+## Balanced red block palettes
+
+[Balanced block palettes](BALANCED-BLOCK-PALETTES.md). The red graph uses equitable block palettes and bounded cross-block interference; the blue quotient can be arbitrary. This is exact AB−1 under the stated component/partition, residue, and exterior-loading hypotheses, not a full BEC resolution. A [signed residue extension](SIGNED-SMALL-PALETTES.md) handles mixed small and near-full residues with explicitly stated pairing conditions. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/4a8604fa3ffc7cbf5a621cbb65aa62c5e85c225f/research/bec-balanced-block-palettes.md), blob ea3ca76f5b26553aab78185bfddf1746aafa5639. Direct self-audit; no independent review, Lean verification, or priority claim. Signed extension: [research source](https://github.com/1337isnot1337/solved-conjectures/blob/1774383d72b6977b7eace2edb07b42a94ed38f85/research/bec-signed-small-palettes.md), blob b940466032ca00ef3d2d040f84c3766928dc6b25. Audit: signed residue cancellation, Hall pairing, random palette degree and incoming-load bounds, and Haxell strong colouring.
+
+## Residue-free red block palettes
+
+[Residue-free block palettes](RESIDUE-FREE-BLOCK-PALETTES.md). Exact AB−1 for comparable caps, bounded red block size relative to the red cap and bounded red exterior degree, and small fractional blue exterior degree. All red block residues are allowed. A [local-dependency refinement](PALETTE-LOCAL-DEPENDENCIES.md) removes the cap-ratio condition. The blue parts still have prescribed full sizes except one short part; this is not a full BEC resolution. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/5ed3456bfd9f790e3669885b85ccd652ecc18bf8/research/bec-residue-free-block-palettes.md), blob 6c9e82618209224dcd8da643e90eaac03064d825. Direct self-audit; no independent review, Lean verification, or priority claim. Local-dependency refinement: [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/f2ee397b48d3657cf70cff25fe9ba43c0c9cdd04/research/bec-block-palettes-local-dependencies.md), blob 70fc4907d0653b641e139ea5ffb0e35f27da339c; independent group variables yield polynomial maximum dependence despite arbitrary order.
+
+## Perturbed blue parts and balanced donors
+
+[Perturbed blue parts and balanced donors](PERTURBED-BLUE-BALANCED-DONORS.md). Exact AB−1 for log(AB)=o(A): B blue parts may have bounded signed size deviations and bounded exterior degree; red has components of order O(B) divisible by B except the unique short residue. The [unit-deviation companion](UNIT-BLUE-DEVIATIONS.md) allows arbitrary red when blue parts of order A−1, A, A+1 have zero exterior degree. These are not a full BEC resolution. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/47fbb7d2bf5b27c976cd26384c22830761f8b514/research/bec-perturbed-blue-balanced-donors.md), blob a4342b2c777e494a2ca96985774c645017309deb. Direct self-audit; no independent review, Lean verification, or priority claim. Unit-deviation companion: [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/67d48eac0e83d9e178636cade5fb5798a95364c8/research/bec-unit-blue-deviations-arbitrary-red.md), blob 1c72925e204c846fc56ff703ebaab15adae06676. Audit: dense colour-board graph, exact saturation and the two Tutte obstruction repairs.
+
+## Paired blue perturbations against arbitrary red
+
+[Paired blue perturbations against arbitrary red](PAIRED-BLUE-PERTURBATIONS.md). Exact AB−1 for arbitrary red and mutually anticomplete blue parts with a paired signed size profile after one short part, under the stated cap separation. This is not a full BEC resolution. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/5d5b0c0996314da6866a065eb1ab32c75cab41ac/research/bec-paired-blue-perturbations-arbitrary-red.md), blob cfff67ad0db52b582e72a50b358315a34c3550b8. Direct self-audit; no independent review, Lean verification, or priority claim.

@@ -17,6 +17,6 @@ For every integer $d\ge1$, every $\varepsilon\gt0$ and every prescribed girth bo
 <details>
 <summary>Citation and credit</summary>
 
-If you use this result, please credit Cinna Davis and OpenAI Codex and cite [itsdavis.com](https://itsdavis.com/) and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/PROOF.md). Please also cite the original question and the Phal–Gemini construction above. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+If you use this result, please credit OpenAI Codex and Cinna Davis and cite [itsdavis.com](https://itsdavis.com/) and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/PROOF.md). Please also cite the original question and the Phal–Gemini construction above. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
 
 </details>

@@ -43,6 +43,16 @@ The [average-attachment extension](AVERAGE-BUFFER-ATTACHMENT.md) additionally ch
 
 The [global-mean refinement](GLOBAL-BUFFER-ATTACHMENT.md) verifies an extra weighted sampling bound in the same layout as the core collision tests, then applies the conditional moment only after that layout is fixed.
 
+## Red-side and interface supplements: December 12, 2026
+
+The [issue checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7649620004) and the scoped proofs linked from the [entry](README.md) distinguish the fixed-quotient criteria, sparse-interface case, bipartite red with no quotient bound, and growing external degree with large red color pools. The degree of the blue quotient, the external degree of a blue vertex, and the actual graph maximum degree are different parameters.
+
+The direct author audits checked that each chosen red class remains independent and has the prescribed size, and that the cluster-respecting bijections avoid all intercluster conflicts. The short-list booking argument groups mandatory assignments by their destination class; the local-lemma arguments use the canonical permutation conflicts counted at their red endpoints and blue slots. The large-pool argument conditions the second sample on the exact safe set left by the first. See individual proof files for scope, source inputs, and proof checks. No independent mathematical review, Lean verification, or priority claim.
+
+[Lin–Yang v1](https://arxiv.org/abs/2612.05794v1), posted December 3, and [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1), posted December 7, both give exact packing for sufficiently large order with one bounded actual maximum degree. Kim–Liu also give general asymptotic packing with fixed relative slack. Neither statement implies the exact equal-cap instances here with both actual graph maxima growing. [Lu–Székely](https://doi.org/10.37236/981) is the prior source for the canonical-injection local lemma. The qualification concerning Kun's exact large-order announcement above applies to the supplements too.
+
+The [linear external-degree theorem](LINEAR-EXTERNAL-DEGREE.md) permutes whole macroscopic colors against unions of blue clusters and pays separately for the bounded number of padded groups. Its [pinned research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8aa4d3f15844f7e4372a960008736f50ab135e6d/research/bec-macroscopic-colors-linear-blue-external-degree.md) audits the weighted counts at small and large blocks.
+
 ## Exact robust-cut packing audit
 
 The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/ec06a2b79b13b48ea6ca13ec75cef7d7a87bb814/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
@@ -150,3 +160,37 @@ The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadi
 ## Balanced source rows
 
 [Written proof](BALANCED-SOURCE-ROWS.md). Checked same-batch special labels, row-demand balancing, the no-exclusion endpoint and the surplus-source cut identity. A finite check of the concavity inequality covered 4,998 sorted degree profiles up to nine rows and five columns (38,604 cuts); it is not a test of the full packing theorem. No independent mathematical review, Lean formalization, priority claim or unrestricted BEC resolution.
+
+## Prescribed quotas, sharp overflow, and no carrier supply
+
+[Asymmetric exact packing without a target population condition](ASYMMETRIC-EXACT-NO-POPULATION.md); [Sharp pivot overflow and additive slack](SHARP-PIVOT-OVERFLOW.md); [Two-sided mean-deficit packing](TWO-SIDED-MEAN-DEFICITS.md); [Sharp half-cap recognition and degree cutoffs](SHARP-HALF-CAP-BAD-CLIQUE.md); [Source overflow with distinct capped carriers](CAPPED-CARRIER-OVERFLOW.md); [Shared and underfilled carriers](SHARED-CAP-CARRIERS.md); [Exact packing without target carrier supply](NO-TARGET-CARRIER-SUPPLY.md).
+
+Direct audit: integer rounding and clipped source quota cost; both omitted-row and small-cut cases; parity in the complement matching/path classification; genuine part-count surplus from mean deficiencies; weighted incidence and distinct pin positions; the simple-grid alternative when high pools are scarce; the reverse assignment order and unavailable cells when both orientations use one target column. No independent mathematical review or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits promotion without independent review, not a change in theorem scope.
+
+## All part counts, deficits, and fractional interfaces
+
+Direct audit: two-sided floor surplus and small-cut estimates; concentrated deficits and protected marked cells; quota-first water-fill, bounded-list conflict repair, few-overflow grid, and normalized injection charges. Seven written partial proofs, no independent mathematical review, no Lean certification or priority claim. The [owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without independent proof review through its stated deadline.
+
+- [One mean deficit](ONE-MEAN-DEFICIT.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d3caba65a288c533fb24df50f351ebc172b2442b/research/bec-one-mean-deficit.md), blob `1dbfb266b00778c9f6608919926eac9d13d1a36a`
+- [Overflow-sensitive simple grid](OVERFLOW-SENSITIVE-SIMPLE-GRID.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/59962c3bea350128d0df87d66d814d6b41a861d2/research/bec-overflow-sensitive-simple-grid.md), blob `ec6d0b3461dc56cd287f499d433a55cba38d8479`
+- [Nonnegative counts](NONNEGATIVE-OFFSET-WATERFILL.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8e579ffe2aecab3baae79788ca77f7de221f82de/research/bec-nonnegative-offset-waterfill.md), blob `daeb358b8eddf0f54738d44e747c4e21faf8c78e`
+- [Mixed counts](MIXED-OFFSET-WATERFILL.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/040206b7b6c9b6d3cd9cd7524af7c242573f751e/research/bec-mixed-offset-waterfill.md), blob `1ced01e6e7684e6cef784746b81b644661c16c65`
+- [Two undersized counts with dispersed deficits](DOUBLE-NEGATIVE-DISPERSED-DEFICITS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/adc18829aa335eb729c3a245ca4cc0089c06c820/research/bec-double-negative-dispersed-deficits.md), blob `bfcff9cf3ba4040a890f7808d13da9693eb95510`
+- [Bounded interfaces at all counts](BOUNDED-INTERFACE-ALL-COUNTS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/bfea3ded2da765d77a29122a8ac11811ab4e5480/research/bec-bounded-interface-all-counts.md), blob `3ce55e878d3a109105eb6fccb424a6e6d9361920`
+- [Fractional interfaces at all counts](FRACTIONAL-INTERFACE-ALL-COUNTS.md) · [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/3a06b735e50dd324f5c55ebb5bae01a3e5b9e5a4/research/bec-fractional-interface-all-counts.md), blob `696a8a964f3d717c7b5bf00fb1f6af23bb5ea949`
+
+## Balanced red block palettes
+
+Direct audit: cyclic residue balance, independent slice permutations, anchored canonical events including the fixed singleton, hypergeometric palette partition for small residues, and the blue slot-lift charges. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/4a8604fa3ffc7cbf5a621cbb65aa62c5e85c225f/research/bec-balanced-block-palettes.md), blob ea3ca76f5b26553aab78185bfddf1746aafa5639. Direct self-audit; no independent review, Lean verification, or priority claim. Signed extension: [research source](https://github.com/1337isnot1337/solved-conjectures/blob/1774383d72b6977b7eace2edb07b42a94ed38f85/research/bec-signed-small-palettes.md), blob b940466032ca00ef3d2d040f84c3766928dc6b25. Audit: signed residue cancellation, Hall pairing, random palette degree and incoming-load bounds, and Haxell strong colouring.
+
+## Residue-free red block palettes
+
+Direct audit: bounded-stock merging with a fixed enlarged red block constant, opposite-sign Hall matching, strong palette colouring and incoming-load bounds, cyclic alignment of medium residue increments, exact deficits, and canonical filling charges. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/5ed3456bfd9f790e3669885b85ccd652ecc18bf8/research/bec-residue-free-block-palettes.md), blob 6c9e82618209224dcd8da643e90eaac03064d825. Direct self-audit; no independent review, Lean verification, or priority claim. Local-dependency refinement: [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/f2ee397b48d3657cf70cff25fe9ba43c0c9cdd04/research/bec-block-palettes-local-dependencies.md), blob 70fc4907d0653b641e139ea5ffb0e35f27da339c; independent group variables yield polynomial maximum dependence despite arbitrary order.
+
+## Perturbed blue parts and balanced donors
+
+Direct audit: exact equitable board sizes, independent component palette tail, donor supply and unique internal neighbor, nonedge matching, sequential pinned-neighbor moment, and the pin/free injection charges. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/47fbb7d2bf5b27c976cd26384c22830761f8b514/research/bec-perturbed-blue-balanced-donors.md), blob a4342b2c777e494a2ca96985774c645017309deb. Direct self-audit; no independent review, Lean verification, or priority claim. Unit-deviation companion: [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/67d48eac0e83d9e178636cade5fb5798a95364c8/research/bec-unit-blue-deviations-arbitrary-red.md), blob 1c72925e204c846fc56ff703ebaab15adae06676. Audit: dense colour-board graph, exact saturation and the two Tutte obstruction repairs.
+
+## Paired blue perturbations against arbitrary red
+
+Direct audit: multi-vertex transfer boards, dense partner matching and Tutte barriers, quantitative leakage bounds, clean-label exchanges, preservation of proper colour sizes, and packing into complement nonedges. [Research commit](https://github.com/1337isnot1337/solved-conjectures/blob/5d5b0c0996314da6866a065eb1ab32c75cab41ac/research/bec-paired-blue-perturbations-arbitrary-red.md), blob cfff67ad0db52b582e72a50b358315a34c3550b8. Direct self-audit; no independent review, Lean verification, or priority claim.
