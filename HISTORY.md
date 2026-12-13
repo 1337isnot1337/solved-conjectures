@@ -1,8 +1,16 @@
 # History
 
+## 13 December 2026 — restore the Lean status preview
+
+Moved selected narrative receipts to a [linked companion page](docs/lean-status-selected-receipts.md), preserving the [status index](docs/lean-status.md), original anchors, and all status table rows. No theorem or verification scope changed.
+
 ## 13 December 2026 — Collection credit
 
 The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
+## 13 December 2026 — Switching for main eigenvalues
+
+The [rank bound](results/switching-main-eigenvalues/KOSZUL.md) and [finite tests for bounded degree](results/switching-main-eigenvalues/FINITE.md) extend the partial result on trees. The [general switching conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/306) remains open.
 
 ## 13 December 2026 — Lean verification of Ruzsa’s question on uniform sets
 

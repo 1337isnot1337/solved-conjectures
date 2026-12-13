@@ -273,7 +273,9 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
 
-## Switching for main eigenvalues on trees
+## Switching for main eigenvalues
+
+Read the [rank proof](../results/switching-main-eigenvalues/KOSZUL.md) for the bound in terms of simple integer eigenvalues. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) proves the deletion criterion, the algorithm for a given graph and the universal reductions at fixed degree. The proofs do not depend on running the resulting universal tests.
 
 Read the [proof for eigenvalues with rational square](../results/switching-main-eigenvalues/SQUARES.md) and run `python3 -I -O -B results/switching-main-eigenvalues/check_squares.py`. The [script](../results/switching-main-eigenvalues/check_squares.py) checks all unlabelled trees of orders three through twelve and the 28 small grids used in the proof.
 

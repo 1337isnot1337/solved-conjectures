@@ -89,7 +89,7 @@
   "eventual-additive-complements": ["eventual uniqueness", "almost perfect additive complements", "van Doorn", "Boning Liu", "Quanyu Tang", "Question 5.1", "arXiv:2610.35027", "unique representations", "additive bases"],
   "quadratic-apn-mask-bound": ["almost perfect nonlinear", "APN", "Walsh spectrum", "nonbent components", "quadratic functions", "component radicals", "Bénéteau", "Beneteau", "Goluboff", "Kölsch", "Koelsch", "Vaghasiya", "arXiv:2510.12008", "Open Problem VI.2", "Reed–Muller", "10.1109/TIT.2026.3695003"],
   "kusner-l1": ["Kusner conjecture", "Manhattan distance", "taxicab metric", "equilateral sets", "ℓ₁", "L1", "signed coordinate permutations", "cross-polytope", "arXiv:2606.03987"],
-  "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "arXiv:2609.27046"],
+  "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "simple integer eigenvalues", "Koszul rank criterion", "bounded degree switching", "arXiv:2609.27046"],
   "sokal-domb": ["little Domb polynomials", "Domb polynomials", "Alan Sokal", "Bishal Deb P1.4 P1.5", "Hankel total positivity", "A002893", "A002895"],
   "chen-diameter-conjecture": ["Kaizhe Chen", "2610.36620", "Conjecture 3.4", "Terwilliger graphs", "local intersection numbers", "logarithmic diameter"],
   "shramov-kourovka-21-121b-p-jordan": ["Shramov", "Constantin Shramov", "Kourovka 21.121", "Kourovka 21.121(b)", "21.121(b)", "p-Jordan", "p-Jordan group", "p-Jordan exponent", "arXiv:1401.0300", "Chermak Delgado", "CFSG", "Jordan theorem"],

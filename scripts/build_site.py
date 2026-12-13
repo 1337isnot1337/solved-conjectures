@@ -506,7 +506,7 @@ STATUS_LABEL_SLUGS = {
     "Chae–Lee’s dense sumset conjecture": "chae-lee-threefold-sumsets",
     "Weetman’s finiteness conjecture": "weetman-locally-strongly-regular",
     "Kusner’s conjecture in Manhattan space": "kusner-l1",
-    "Switching for main eigenvalues on trees": "switching-main-eigenvalues",
+    "Switching for main eigenvalues": "switching-main-eigenvalues",
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
     "Billey–Konvalinka–Swanson’s tableau log-concavity conjecture": "bks-tableau-log-concavity",
     "Billey–Konvalinka–Swanson’s tableau local limit conjecture": "bks-tableau-local-limit",
