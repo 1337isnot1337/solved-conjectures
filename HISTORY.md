@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Exact BEC packing at balanced degrees under two-hit expansion
+
+[Written theorem](results/bec-matched-triangle-factors/BALANCED-TWO-HIT-PACKING.md): host expansion on small fixed-neighbor sets and localized column concentration yield a full exact-product packing theorem with balanced growing-degree examples. The host conditions are essential to the statement; the unrestricted conjecture remains open. No independent review or Lean.
+
 ## 13 December 2026 — Exact BEC packing without triple-neighborhood hypotheses
 
 [Written theorem](results/bec-matched-triangle-factors/LOWER-PAIR-CUT-PACKING.md): bounded tentative multiplicities convert lower pair counts into a reserve without triple-neighborhood control. The smaller degree cap may grow below the square root under the stated host conditions. Unrestricted BEC remains open; no independent review or Lean.

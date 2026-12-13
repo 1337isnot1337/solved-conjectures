@@ -28,4 +28,6 @@ Direct written self-audit. No independent review or Lean formalization.
 
 - [Lower-pair-cut packing](LOWER-PAIR-CUT-PACKING.md): uses no triple-neighborhood hypotheses and covers smaller degree caps below the square root, subject to the stated host properties.
 
+- [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
+
 Written self-audits only. The general conjecture is not resolved.
