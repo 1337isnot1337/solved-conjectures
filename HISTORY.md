@@ -1,8 +1,8 @@
 # History
 
-## 13 December 2026 — Short ears of a least conformal four-divisible cycle
+## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
 
-[Written partial results](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md) and [scope, supplements and replay](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md). Exact short-ear length and gate constraints, seam and middle-block exclusions, and free-port restrictions through eleven edges apply under the hypotheses of each note. No unrestricted resolution or independent review.
+[Structural partial](results/meyniel-cop-number/). Matched formations can capture on the quotient, then either freeze a subformation or shadow the robber to seal an interface. Direct written self-audit only.
 
 ## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
 
@@ -46,6 +46,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
+
+## 13 December 2026 — Short ears of a least conformal four-divisible cycle
+
+[Written partial results](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md) and [scope, supplements and replay](results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md). Sharp free-port restrictions, a five-route bound for the exceptional scaffold, and a long-path obstruction to purely local tests. No unrestricted resolution or independent review.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 

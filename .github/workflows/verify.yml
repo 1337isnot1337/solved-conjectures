@@ -1469,6 +1469,8 @@ jobs:
           python3 verify_shared_nine_ears.py
           python3 verify_disjoint_eleven_ears.py
           python3 verify_shared_eleven_ears.py
+          python3 verify_exceptional_ear_exit_routing.py
+          python3 verify_exceptional_ear_pair_gluings.py
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations

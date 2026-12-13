@@ -3475,6 +3475,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Meyniel’s conjecture: mobile quotient endgames
+
+[Formations](../results/meyniel-cop-number/MOBILE-FORMATIONS.md), [residual components](../results/meyniel-cop-number/MOBILE-RESIDUAL-COMPONENTS.md), [moving shadow guards](../results/meyniel-cop-number/MOBILE-SHADOW-GUARDS.md), and [direct written audit](../results/meyniel-cop-number/AUDIT.md#mobile-results). These structural results do not resolve the unrestricted conjecture. No independent review or Lean formalization.
+
 ### Meyniel’s conjecture: capacitated staging
 
 [Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
