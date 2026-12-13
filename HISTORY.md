@@ -124,6 +124,18 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 12 December 2026 — Density Folkman numbers
+
+[Hàn–Rödl–Szabó Conjecture 1](results/bollobas-erdos-tuza-maximum-sets/density-folkman.md) fails. For fixed $`r\ge2`$ the density Folkman number has exponent one in the clique size. The [uniform Erdős–Rogers bound](results/bollobas-erdos-tuza-maximum-sets/lines.md) places copies of a [graph with few colors](results/bollobas-erdos-tuza-maximum-sets/coloring.md) on a generalized quadrangle. This complements the lower bound at fixed independence ratio, which remains a partial result. [Source comparison and checks](results/bollobas-erdos-tuza-maximum-sets/lines-review.md). No independent review or Lean verification.
+
+## 12 December 2026 — Hitting maximum independent sets
+
+The [maximum independent set construction](results/bollobas-erdos-tuza-maximum-sets/logarithms.md) gives a hitting number of order at least $`n/(\log n)^{75}`$ at any fixed independence ratio below one half. A [regular completion and weighted count of tuples](results/bollobas-erdos-tuza-maximum-sets/regular.md) locate the threshold for a power saving in regular graphs at independence ratio one quarter. The Bollobás–Erdős–Tuza sublinearity conjecture remains open. The [network review](results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree review](results/bollobas-erdos-tuza-maximum-sets/regular-review.md) record author checks. No independent review or Lean verification.
+
+## 12 December 2026 — Dimension-free stability for mixed discriminants
+
+[The written proof](results/bapat-gurvits-stability/stability.md) answers Eriksson’s [Section 8, problem 1](https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15) with constant 1/50, including noncommuting complex tuples. A trace estimate inside the capacity infimum gives the stronger exponential bound for balanced real stable polynomials. The [audit](results/bapat-gurvits-stability/AUDIT.md) records the earlier permanent result, sources and exact checks. No independent review or Lean verification. [Issue 1698](https://github.com/1337isnot1337/solved-conjectures/issues/1698)
+
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
 The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
@@ -131,6 +143,14 @@ The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) giv
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 11–12 December 2026 — Triangle and odd-cycle Ramsey bounds
+
+The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. A [weighted random ordering](results/erdos-554-odd-cycle-ratios/five.md) bounds the five-cycle Ramsey number by the square root of the factorial times a subexponential factor. The five-cycle comparison remains open. The written proofs have author checks only.
+
+## 12 December 2026 — Primitivity of generalized doubly nonnegative matrices
+
+The [new bounds](results/gdn-primitivity/) give a growing deficit from the old upper bound, a sharp theorem for a class of supports and computer-assisted exact maxima for orders 10 through 15. The general question of Han, Johnson and Paparella remains open.
 
 ## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
 
@@ -140,33 +160,77 @@ Proves [finiteness for amenable graphs of girth at least five](results/terwillig
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
 
+## 12 December 2026 — Ruzsa’s finite attainment problem
+
+The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
+
+## 12 December 2026 — The number of vertices with twins near the Turán bound
+
+[Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
+
+## 12 December 2026 — Billey–Konvalinka–Swanson on rectangular tableaux
+
+The [proposed proof](results/bks-rectangular-tableaux/RECTANGLES.md) gives near unimodality for the major index of rectangular tableaux throughout the range of Conjecture 8.3(1). The proof centers a tilted distribution between consecutive coefficients and uses the rectangular grid of hooks to control the tails. [Four computer checks](results/bks-rectangular-tableaux/RECTANGLE-AUDIT.md) are required. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau local limit conjecture
+
+The [proposed proof](results/bks-tableau-local-limit/PROOF.md) bounds the error when replacing each major-index probability by the corresponding Gaussian density. The estimate holds uniformly over all nondegenerate straight shapes. It uses [weighted subsets](results/bks-tableau-local-limit/ROWS.md) and [a relation between hooks and contents](results/bks-tableau-local-limit/HOOKS.md). The [audit](results/bks-tableau-local-limit/AUDIT.md) records the author checks and scope. No independent review or Lean verification.
+
+## 12 December 2026 — Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
+
+The [proposed proof](results/bks-tableau-log-concavity/PROOF.md) gives two-sided exponential bounds in the square root of the partition size for the fraction of shapes failing log-concavity. A [short-hook estimate](results/bks-tableau-log-concavity/SHAPES.md) and Fourier inversion control all interior comparisons for a typical shape. The [audit](results/bks-tableau-log-concavity/AUDIT.md) records the author checks. No independent review or Lean verification.
+
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
 Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
+
+## 12 December 2026 — Strict growth for rectangular density
+
+The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives strict growth in Bulinski’s rectangular Plünnecke problem and determines the sharp comparison with tableau density. A [row and strip argument](results/bulinski-rectangular-density/ROWS.md) proves the geometric mean under extra hypotheses on the summands, including the basis case on two rows. The general conjecture remains open. [Sources and checks](results/bulinski-rectangular-density/REVIEW.md)
+
+## 12 December 2026 — Clusters in the Erdős–Hammer problem
+
+The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coefficient $`1/2`$ for hierarchies with $`N^{o(1)}`$ children per node under a secant condition. Children may be unbalanced and may interleave in horizontal order. The proof also limits the number of groups with few exceptions to the secant condition in any sequence attaining a general lower coefficient below one half. [Source comparison and checks](results/erdos-hammer-838/CLUSTERS-REVIEW.md)
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
 
+## 12 December 2026 — Quantum Schrijver and Bethe inequalities
+
+[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. The [order-three supplement](results/quantum-schrijver/sharp-three.md) proves the sharp 7/4 lower factor in the first part of Problem 8.2. The [cyclic construction](results/quantum-schrijver/principal-minors.md) gives the limit one in the second part and shows asymptotic sharpness. [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708) · [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
+
 ## 12 December 2026 — Third-order minors of the Eulerian square
 
 [Full entry](docs/history-2026-12-12.md#december-detail-2).
+
+## 12 December 2026 — Letac’s dice conjecture under a representation bound
+
+[The two-representation theorem](results/letac-unfair-dice/) shows that any counterexample to Green’s Problem 28 must give some total in at least three ways. The argument uses return paths between labels of largest probability and counts missing images of the partner maps. This partial result leaves the unrestricted conjecture open.
 
 ## 12 December 2026 — Rigidity near the binary construction for Erdős 85
 
 [Full entry](docs/history-2026-12-12.md#december-detail-3).
 
-## 12 December 2026 — Quotient bounds for plateaued APN maps
+## 12 December 2026 — APN multiplicities
 
-[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+[Plateaued quotient bounds](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) leave Problem 8.2 open. [Dobbertin vertical counts](results/dobbertin-exclude-multiplicities/TRANSFER.md) are exact.
+
+## 12 December 2026 — Dukes’s step-two inversion conjecture
+
+The [proposed solution](results/dukes-involution-inversions/) proves log-concavity within each inversion parity over all ordinary involutions. The argument uses a tilted matching distribution and a [certified initial range](results/dukes-involution-inversions/FINITE.md). It also answers Hart–Rowley 6.1(a). The [audit](results/dukes-involution-inversions/AUDIT.md) gives the author checks and records the absence of independent review or Lean verification.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.
+The [record](docs/history-2026-12-12.md) covers Malen’s sphere question, both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), independence ratios, [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.
 
 ## 12 December 2026 — Collection credit
 
 Citations now list GPT Astra first and Cinna Davis second.
+
+## 12 December 2026 — Even sets in Conway’s 99-graph problem
+
+A vertex set meeting every triangle evenly has [at most 56 points](results/conway-99-transport/binary-incidence/WEIGHT-60.md). The [computer-assisted argument](results/conway-99-transport/binary-incidence/SCREEN-60.md) rules out weight 60 without any symmetry assumption. It leaves open the existence of the graph and of nonempty even sets. Author checks only, without independent review or Lean verification.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -260,29 +324,105 @@ The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answ
 
 The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives a guaranteed size exceeding the logarithm by a quantity tending to infinity. The proof combines an [energy estimate](results/erdos-963-dissociated-subsets/ENERGY.md) with an extraction from dense progressions. A [uniform bound](results/erdos-963-dissociated-subsets/PROOF.md) leaves a gap of at most six elements for the remaining sizes. The all-size conjecture stays open.
 
+## 11 December 2026 — Structured perturbations in Erdős–Graham 263(i)
+
+The [dyadic irrationality criteria](results/erdos-263-dyadic/) settle the smooth square-root question for all real coefficients and give obstructions from multiple index scales and from isolated small errors. [Source comparison](results/erdos-263-dyadic/sources.md) and [self-check](results/erdos-263-dyadic/review.md). The index relations also hold for all real algebraic bases above one. The unrestricted question remains open. No independent review or Lean verification.
+
+## 11 December 2026 — Frankl–Füredi's zero-or-two problem
+
+The [parity construction](results/frankl-furedi-zero-two/) gives density at least of order $`r^{-2}`$ when every $`r+1`$ points must span zero or two edges. This improves the lower bound by a factor of order $`r`$ and extends to every fixed even cap. The exact maximum remains open. The written proof has finite checks and no independent review or Lean verification.
+
+## 11 December 2026 — The factorial excess for two factors
+
+[The two-factor case of Erdős and Graham’s question](results/erdos-400-factorial-excess/) has typical and mean coefficient $1/\log 2$. The computer-assisted argument combines a binary construction with entropy bounds for Fourier coefficients in bases 3 and 5. There are also lower bounds for every fixed number of factors. The asymptotics for general $k$ remain open.
+
+## 12 December 2026 — Erdős’s square-mean basis problem
+
+The new [signed translates theorem](results/erdos-1192-quadratic-energy/SIGNED.md) determines the sharp order of the number of copies and the minimum energy among covering unions for Bose–Chowla, Singer and large-characteristic moment curves. It includes a joint density estimate for logarithmically many translated signed sumsets.
+
+## 11 December 2026 — Rank and affine obstructions for the Erdős box problem
+
+[A rank theorem](results/erdos-1158-affine-boxes/paired.md) rules out reaching the conjectured exponent by pairing arbitrary seven-dimensional arrays with any pair offsets in the additive scalar model. [The three-part result](results/erdos-1158-affine-boxes/) rules out odd characteristic for the full affine template of [Menezes’s sharp three-dimensional construction](https://arxiv.org/abs/2609.22381v2). The [classification](results/erdos-1158-affine-boxes/classification.md) identifies all coefficient arrays that work with a suitable offset in characteristic two. Other odd-characteristic constructions and the four-dimensional exponent in Erdős #1158 remain open. [Sources](results/erdos-1158-affine-boxes/sources.md) · [Checks](results/erdos-1158-affine-boxes/REVIEW.md)
+
+## 11 December 2026 — Klotz’s logarithmic densities
+
+The [classification](results/klotz-logarithmic-density/) establishes the limiting coefficient of the maximum reciprocal sum for every homogeneous system. It realizes every possible triple of lower, upper and finite logarithmic densities by divisibility pairs. [Proof](results/klotz-logarithmic-density/proof.md) · [Sources and checks](results/klotz-logarithmic-density/prior-art.md)
+
+## 12 December 2026 — Green 27 and sets without unique sums
+
+[A three-list determinant estimate](results/green-27-no-unique-sums/) advances the Granville–Kopparty question for cyclic groups of prime order. It leaves a gap of at most the eighth power of the third iterated logarithm. The [proof](results/green-27-no-unique-sums/proof.md) uses different samples according to the positions of the alternative summands. The exact order remains open.
+
+## 12 December 2026 — Limits for forbidden subset sums in the outer thirds
+
+[The extension](results/erdos-361-critical/TRANSITIONS.md) determines all subsequential limits for cutoff ratios at most one third or at least two thirds in the open unit interval. At ratio 67/220, divisibility by 11 and 13 distinguishes three limits even when the least nondivisor is fixed at eight. See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the prior lower envelope, exact finite calculations and correction at the first crossing. The middle third remains open in general. No independent review or Lean verification.
+
+## 12 December 2026 — Fixed off-diagonal Ramsey numbers
+
+A [partial result](results/off-diagonal-ramsey-order/) bounds $`r(s,t)`$ from below within a factor $`O_s((\log\log t)^{s-2})`$ of the classical upper estimate for each fixed $`s\ge4`$. The [proof](results/off-diagonal-ramsey-order/proof.md) uses ordered projective flags, entropy, smoothed estimates for empty hyperplanes and a common projection for ordered lists. A [matching lower bound on independence](results/off-diagonal-ramsey-order/flag-obstruction.md) applies to every ordering in the stated length range. A [field size estimate](results/off-diagonal-ramsey-order/field-sizes.md) establishes optimality within this construction across all lengths over prime fields. The [self-review](results/off-diagonal-ramsey-order/review.md) distinguishes the written argument from the finite checks. No independent review or Lean verification.
+
+## 12 December 2026 — Unit-distance colourings in three and four dimensions
+
+The [lower bound of ten in three-space](results/three-space-chromatic/ten.md) uses [six measurable colours on the unit sphere](results/three-space-chromatic/sphere.md) and localizes degrees of sphere maps on a totally disconnected set. A [reflection argument at radius √3/2](results/three-space-chromatic/four-space.md) and [localization on the three-sphere](results/three-space-chromatic/fourteen.md) give a lower bound of fourteen in four-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
+
+## 12 December 2026 — Zhu’s vertex coloring game questions
+
+[Arbitrarily long losing intervals](results/zhu-coloring-game/) gives a connected graph for any integers L > k ≥ 6. Its game chromatic number is k, but Bob wins for every palette size from k + 1 through L. This disproves both palette guarantees in Zhu's 1999 paper. The [written proof](results/zhu-coloring-game/reversal.md) has [author checks](results/zhu-coloring-game/audit.md) and no independent review or Lean formalization.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
+
+## 11 December 2026 — Short monochromatic odd cycles
+
+The [quadratic bound for Erdős 609](results/erdos-609-short-odd-cycles/) replaces the exponential upper estimate at one vertex beyond the binary threshold. The growth order remains open. The written proof is self-checked, without independent review or Lean verification.
+
+## 11 December 2026 — Sharp GTZ bound for six equal-norm rows
+
+Determines the [exact best-triple constant](results/gtz-real-submatrices/) for six equal-norm rows and three orthonormal columns. This sharpens Evko’s bound for that class. The general real conjecture remains open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 11 December 2026 — Entropy and automatic sequences in Erdős 177
+
+The [discrepancy bounds](results/erdos-177-discrepancy/) characterize when exponentially many colorings can coexist and give restrictions on a possible square-root coloring. The proofs build on Korsky’s signing construction and Shi’s measure rigidity. The [author checks](results/erdos-177-discrepancy/CHECKS.md) include exact finite tests. There is no independent review or Lean verification. The square-root question remains open.
+
+## 11 December 2026 — Two bounds for Hofstadter’s consecutive-sum sequence
+
+The [omission bound](results/erdos-423-hofstadter/omissions.md) answers Quanyu Tang’s question about a positive power of the logarithm. The [local counting argument](results/erdos-423-hofstadter/growth.md) gives growth exponent $`(5+\sqrt{517})/20+\epsilon`$. These are partial results on [Erdős 423](results/erdos-423-hofstadter/). Density one remains open.
+
 ## 11 December 2026 — Sidon subsets of cubes
 
 The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
+
+## 11 December 2026 — Consecutive governors and binomial divisibility
+
+The [two-site theorem](results/erdos-727-governor-pairs/) gives positive lower natural density for the simultaneous length-two tests in Erdős problems 727 and 396. Its extension treats arbitrary fixed powers of two affine factors. A [relative bound](results/erdos-727-governor-pairs/relative-carries.md) reduces the general case to positive logarithmic mass of sufficiently smooth blocks. Both questions remain open for unbounded lengths.
 
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
 
+## 11 December 2026 — A single coloring below the logarithmic scale in Cohen’s problem
+
+The [construction for Erdős 187](results/erdos-187-cohen/) gives a bound of order $`\log d/\log\log d`$ on the longest monochromatic progression of step $`d`$ for every large $`d`$. This answers the logarithmic rate question. The optimal rate remains open. The [written proof](results/erdos-187-cohen/PROOF.md) adapts ideas from OpenAI’s finite van der Waerden construction. [Author checks and sources](results/erdos-187-cohen/CHECKS.md)
+
 ## 11 December 2026 — Initial intervals of non-jumps
 
 [The five-uniform construction](results/mubayi-initial-interval/) gives an initial interval in uniformities five through nine, building on Gu’s cycle and Li and Liu’s cubic polynomials. The full question of Mubayi remains open. This is an unranked partial result.
 
+## 11 December 2026 — Bounded gaps for restricted sums
+
+Records the [double-logarithmic growth estimate](results/hhp-restricted-sumset-gaps/) for the threshold in the question after Conjecture 2 of Hegyvári, Hennecart and Plagne. The lower bound repeats Gao’s denominations in growing blocks. The estimate appears among partial results. The earlier finiteness implication and Erdős problems 338 and 880 receive no new ranking.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+
+## 11–12 December 2026 — Exceptional integers in the Erdős–Szekeres binomial gcd problem
+
+[The exceptional-set bound](results/erdos-700-binomial-gcd/) saves a power over counting smooth numbers and supplies many small indices for the remaining inputs. The extensions give an arbitrary fixed cumulative loss in the digit test and attain any prescribed logarithmic power after boundedly many prime deletions. These unranked partial results leave the pointwise bound in #700(iii) open. The written proof has a self-audit and finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Uniform endpoints in a perfect difference set
 
@@ -292,25 +432,69 @@ For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
 
+## 11 December 2026 — Six- and ten-term binomial equations
+
+A [recursive construction of weighted Sidon sets](results/binomial-sidon/) gives the sharp exponents $`\beta_6=3`$ and $`\beta_{10}=5`$ in the conjecture of Deng, Tidor and Zhao. The construction uses one common set at every input. The general conjecture remains open. [Proof and audit](results/binomial-sidon/review.md)
+
+## 11 December 2026 — Power savings for linear hashing
+
+[Two partial bounds](results/modular-linear-hashing/) improve the cube-root exponent for real linear hashing and for modular hashing in two ranges of primes. The proofs count coincidences between translated intervals to get a fifth-root bound and track the cancellation of fractions along walks. The unrestricted prime question remains open. Written proofs and finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Counting cups and caps for the Erdős–Hammer problem
+
+The [lower bound](results/erdos-hammer-838/LOWER.md) uses two resolutions for binary paths to improve the general lower coefficient from $`1/4`$ to more than $`0.25054`$. The argument shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
+
 ## 11 December 2026 — Erdős’s subset-sum cardinality problem
 
 [Simultaneous congruences](results/erdos-789-simultaneous-congruences/) give a sufficient condition for square-root extraction. The proof also gives a matching obstruction for this method on a fixed list. The general problem remains open.
+
+## 11 December 2026 — A strict improvement for arithmetic Kakeya
+
+[The finite-slope bound](results/arithmetic-kakeya/) improves the limiting Katz–Tao exponent by ruling out near equality through popular translations and polynomial interpolation. The [quantitative supplement](results/arithmetic-kakeya/gap.md) supplies an explicit gap. This is a partial theorem with a written proof, author audit and arithmetic checks. Independent review and Lean verification are absent.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 11 December 2026 — Three-rich unit circles on algebraic supports
+
+[Two partial theorems for Erdős 104](results/erdos-104-unit-circles/) give subquadratic bounds when all three sites or just two sites lie on prescribed bounded-degree curves. The unrestricted conjecture remains open. [Review record](results/erdos-104-unit-circles/REVIEW.md)
+
+## 11 December 2026 — Szymanski’s hypercube routing conjecture
+
+A [random packing of paths](results/szymanski-almost-all/) serves a $`1-o(1)`$ fraction of the weight for any permutation of the bidirected cube. Routing every request remains open. The written proof has finite checks and no independent review or Lean verification.
+
+## 11 December 2026 — Stability for seven summands in Erdős #866
+
+The [reduction](results/erdos-866-pairwise-sums/) sharpens [Koch’s comparison](https://doi.org/10.5281/zenodo.24543678) to bounded additive error for integer summands. The [stability theorem](results/erdos-866-pairwise-sums/rigidity.md) confines all even elements to one residue class modulo four near the maximum. The order of growth remains open. [Sources](results/erdos-866-pairwise-sums/sources.md) · [Proof checks](results/erdos-866-pairwise-sums/REVIEW.md)
+
 ## 11 December 2026 — Universal Gaussian minima on primal type A
 
 A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
+
+## 11 December 2026 — Prime reduction for distinct multiples
+
+Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the worst-interval problem of Erdős and Pomerance and the arbitrary-modulus problem of Erdős and Surányi. The subpower bounds remain open. The comparison is an unranked partial result.
+
+## 11 December 2026 — Factorial sums and prime-power divisibility
+
+Two [partial results on Erdős 404](results/erdos-404-factorial-sums/) give a superpolynomial lower bound for fixed starts and a density law for integer starts at growing precision. The existence of a fixed pair with unbounded valuation remains open. The package includes the source comparison, author's audit and finite arithmetic checks.
 
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
+## 11 December 2026 — Sudakov’s conjecture on degenerate Ramsey numbers
+
+A [layered embedding](results/sudakov-degenerate-ramsey/) gives $`r(H,H)\le n\,2^{O(d^{3/2}\log^2(2d))}`$ for all $`d`$-degenerate graphs $`H`$ of order $`n`$. A [12 December supplement](results/sudakov-degenerate-ramsey/LAYERS.md) proves the logarithmic Ramsey estimate for degeneracy up to a nearly logarithmic threshold. The linear exponent remains open. The written proof has an [author audit and finite checks](results/sudakov-degenerate-ramsey/REVIEW.md), with no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
 
 Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
+
+## 11 December 2026 — Erdős’s square-mean basis problem
+
+The [polynomial graph theorem](results/erdos-1192-quadratic-energy/) gives a sharp energy obstruction and matching constructions over prime fields. Coverage at linear energy in orders three and higher remains open.
 
 ## 1–8 December 2026
 

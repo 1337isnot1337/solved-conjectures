@@ -40,8 +40,12 @@ in random graphs with the order of limits in Section 4.
 [Issue 1883](https://github.com/1337isnot1337/solved-conjectures/issues/1883).
 The upper bound still has $`\log x`$ in place of $`\log\log x`$.
 
+## A fixed sample of seven
+
+For $`r=2`$ and $`p=7`$, a [separate theorem](fixed-seven/README.md) proves the leading coefficient $`3/4`$ when containment of a member is determined by $`d`$ additive score thresholds on disjoint blocks and $`d^2`$ times the largest block size is $`o(k)`$. In particular a block can have its own arbitrary hereditary system of permitted subsets. The argument balances three disjoint choices across seven slots and reserves a few blocks for rounding. [Source comparison and checks](fixed-seven/audit.md)
+
 ## Remaining fixed-sample questions
 
-Neither the proposed coefficient $`3/4`$ for seven members nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
+Neither the proposed coefficient $`3/4`$ for **arbitrary** families at seven members nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
 
 **Lean status:** none. The arguments are written proofs with author checks. There has been no independent mathematical review or external refereeing.
