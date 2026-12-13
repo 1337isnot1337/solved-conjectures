@@ -160,3 +160,9 @@ The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadi
 ## Balanced source rows
 
 [Written proof](BALANCED-SOURCE-ROWS.md). Checked same-batch special labels, row-demand balancing, the no-exclusion endpoint and the surplus-source cut identity. A finite check of the concavity inequality covered 4,998 sorted degree profiles up to nine rows and five columns (38,604 cuts); it is not a test of the full packing theorem. No independent mathematical review, Lean formalization, priority claim or unrestricted BEC resolution.
+
+## Prescribed quotas, sharp overflow, and no carrier supply
+
+[Asymmetric exact packing without a target population condition](ASYMMETRIC-EXACT-NO-POPULATION.md); [Sharp pivot overflow and additive slack](SHARP-PIVOT-OVERFLOW.md); [Two-sided mean-deficit packing](TWO-SIDED-MEAN-DEFICITS.md); [Sharp half-cap recognition and degree cutoffs](SHARP-HALF-CAP-BAD-CLIQUE.md); [Source overflow with distinct capped carriers](CAPPED-CARRIER-OVERFLOW.md); [Shared and underfilled carriers](SHARED-CAP-CARRIERS.md); [Exact packing without target carrier supply](NO-TARGET-CARRIER-SUPPLY.md).
+
+Direct audit: integer rounding and clipped source quota cost; both omitted-row and small-cut cases; parity in the complement matching/path classification; genuine part-count surplus from mean deficiencies; weighted incidence and distinct pin positions; the simple-grid alternative when high pools are scarce; the reverse assignment order and unavailable cells when both orientations use one target column. No independent mathematical review or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits promotion without independent review, not a change in theorem scope.
