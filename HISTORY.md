@@ -1,5 +1,41 @@
 # History
 
+## 13 December 2026 — Joint pair-and-deficit routing for linear BEC deviations
+
+[Joint routing](results/bec-matched-triangle-factors/JOINT-ROUTING-LINEAR-PROFILES.md) assigns adds and deletions together, allowing arbitrary sign profiles of linear size on both sides at exact equality. The [linear-surplus](results/bec-matched-triangle-factors/LINEAR-SURPLUS-SMALL-DEFICITS.md) and [linear-deficit](results/bec-matched-triangle-factors/NONNEGATIVE-CARRIERS-LINEAR-DEFICITS.md) proofs give complementary criteria. Written self-audit only; unrestricted BEC remains open.
+
+## 13 December 2026 — Linear exterior bounds and opposite-sign grid corridors
+
+[Bounded per-part exposure](results/bec-matched-triangle-factors/LINEAR-EXTERIOR-FORCED-CARRIERS.md) removes the carrier-load exterior penalty at comparable caps. [Opposite-sign corridors](results/bec-matched-triangle-factors/OPPOSITE-SIGN-CARRIERS.md) allow linear deviations by canceling overlapping edits of opposite sign. Structured results with direct written self-audits only.
+
+## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
+
+[Forced-pair routing](results/bec-matched-triangle-factors/SIGN-FREE-FORCED-CARRIERS.md) removes neutral-part and extra complement matching requirements in the square-root deviation regime, with load-sensitive interfaces. A [fixed-grid obstruction](results/bec-matched-triangle-factors/FIXED-DOUBLE-GRID-OBSTRUCTION.md) explains why routing matters even when exterior degree is one. Direct written self-audit only; unrestricted BEC remains open.
+
+## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
+
+The [locally sparse input theorem](results/bec-matched-triangle-factors/LOCALLY-SPARSE-INPUTS.md) gives exact-product packing when one graph has a fixed nonedge fraction in each nearly full neighborhood, in the growing-cap regime. The other graph needs no cut or local sparsity hypothesis. Its [uniform forbidden board theorem](results/bec-matched-triangle-factors/UNIFORM-FORBIDDEN-BOARD.md) allows fixed normalized forbidden density below the residual product slack. [Fixed product gain](results/bec-matched-triangle-factors/LOCALLY-SPARSE-PRODUCT-GAIN.md) also allows ab≤(1+ρ)n and an arbitrary original o(n)-degree forbidden board for the same locally sparse class. Direct written self-audit; no independent mathematical review or Lean formalization. Unrestricted BEC remains open.
+
+## 13 December 2026 — Exact BEC for mixed-size signed grids
+
+[Neutral-part routing](results/bec-matched-triangle-factors/MIXED-NEUTRAL-GRIDS.md) gives an automatic certificate for mixed underfull and overfull pieces. The [surplus-and-flow theorem](results/bec-matched-triangle-factors/MIXED-SURPLUS-GRIDS.md) needs no neutral parts if its surplus bound holds. Both require weighted sparse interfaces. Written self-audit only; unrestricted BEC remains open. [Concentrated surplus](results/bec-matched-triangle-factors/CONCENTRATED-SURPLUS-GRIDS.md) replaces the global gate by a row profile for a large-outlier family. The [square-root-scale corollary](results/bec-matched-triangle-factors/BOUNDED-DEVIATION-GRIDS.md) removes sign-pattern and cap-ratio assumptions for all profiles in that scale.
+
+## 13 December 2026 — Robust asymptotic list packing and a cut-free exact BEC transfer
+
+The [written list-packing theorem](results/bec-matched-triangle-factors/ASYMPTOTIC-LIST-PACKING.md) adapts Kim–Liu's large-cap fixed-slack proof to a prescribed sparse forbidden board. At the original exact BEC product it preserves a legal exceptional prepack when the remaining target has a fixed degree gap, without a target cut or neighborhood condition. The unrestricted conjecture remains open. Direct self-audit; no independent review or Lean formalization.
+
+## 13 December 2026 — Upper-cut BEC packing with dense neighborhoods and attached islands
+
+[Exceptional neighborhoods](results/bec-matched-triangle-factors/EXCEPTIONAL-NEIGHBORHOODS.md) concentrate in a small union and permit exact packing under a source-neighborhood alternative. [Attached islands](results/bec-matched-triangle-factors/ATTACHED-DENSE-ISLANDS.md) can be prepacked and completed against arbitrary capped sources when their orders and cross edges meet the stated constraints. [Island prepacking extensions](results/bec-matched-triangle-factors/ISLAND-PREPACKING.md) address oversize and mutual edges separately for arbitrary capped sources, and together under an explicit frugal coloring assumption. The [adaptive reserve](results/bec-matched-triangle-factors/ADAPTIVE-MATCHING-RESERVES.md) permits sublinear excess; [helper repair](results/bec-matched-triangle-factors/ISLAND-HELPER-REPAIR.md) permits excess larger than the per-pair bound times the number of islands, and handles mixtures with short or exactly tight pieces. Written self-audits only; no unrestricted resolution, independent review, or Lean.
+
+## 13 December 2026 — Exact BEC packing for strongly spectral targets
+
+The [spectral-host theorem](results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves the exact product for its host class with neither lower two-hit test. [Regular matching lifts](results/bec-matched-triangle-factors/SPECTRAL-TWO-HIT-OBSTRUCTIONS.md) show the change is substantive: the centered norm can be small even when a lower cut test would need to exclude nearly all vertices. The [upper-cut theorem](results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) weakens the norm assumption to a one-sided large-cut condition and local neighborhood sparsity. This does not resolve unrestricted BEC. Direct written self-audit; no independent mathematical review or Lean.
+
+## 13 December 2026 — Exact BEC for paired sparse-interface decompositions
+
+[Simple grids](results/bec-matched-triangle-factors/TWO-SIDED-SPARSE-INTERFACES.md) pack two arbitrary large-piece partitions with sparse exterior incidence, including unequal orders. [Oriented double slots](results/bec-matched-triangle-factors/ORIENTED-DOUBLE-SLOTS.md) and [asymmetric flows](results/bec-matched-triangle-factors/ASYMMETRIC-DOUBLE-SLOTS.md) permit overfull pieces by reserving a nonedge on the designated side of each double cell. All results are structured; unrestricted BEC remains open. Direct written self-audits only, no independent review or Lean.
+
 ## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
 
 [Written strengthening](results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md): global two-hit expansion forces the small near-cap deficit needed in the column argument. The packing theorem no longer assumes local clustering or pair/triple codegree bounds. Unrestricted BEC remains open; no independent review or Lean.
