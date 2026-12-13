@@ -248,6 +248,10 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
+## 11 December 2026 — Erdős’s dissociated-subset bound for all sufficiently large sets
+
+The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives a guaranteed size exceeding the logarithm by a quantity tending to infinity. The proof combines an [energy estimate](results/erdos-963-dissociated-subsets/ENERGY.md) with an extraction from dense progressions. A [uniform bound](results/erdos-963-dissociated-subsets/PROOF.md) leaves a gap of at most six elements for the remaining sizes. The all-size conjecture stays open.
+
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
@@ -263,6 +267,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
+
+## 11 December 2026 — Initial intervals of non-jumps
+
+[The five-uniform construction](results/mubayi-initial-interval/) gives an initial interval in uniformities five through nine, building on Gu’s cycle and Li and Liu’s cubic polynomials. The full question of Mubayi remains open. This is an unranked partial result.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

@@ -58,6 +58,7 @@
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
+  "erdos-963-dissociated-subsets": ["Erdős problem 963", "Erdos 963", "dissociated sets", "distinct subset sums", "additive dimension", "constant loss", "additive energy", "unbounded additive gain"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
   "erdos-1206-sidon-cubes": ["Erdős problem 1206", "Erdos 1206", "Sidon sets of cubes", "equal sums of two cubes", "Fermat cubic surface"],
@@ -93,6 +94,7 @@
   "babson-steingrimsson-integrality": ["Eric Babson", "Einar Steingrimsson", "Question 7", "Remark 6", "arXiv:2612.05763", "open vincular patterns", "nonnegative integral representation", "Mahonian pattern functions", "NSXSHINOBI"],
   "fu-tang-han-zeng-gamma": ["Fu Tang Han Zeng", "Conjecture 5.11", "arXiv:1805.08945", "(-1)-phenomenon", "123-avoiding derangements", "excedance polynomial", "gamma-positivity", "gamma-nonnegativity", "Catalan numbers", "ballot numbers", "A318233", "A318232", "Vatter", "Qixuan Fu"],
   "audenaert-norm-compression": ["Koenraad M. R. Audenaert", "arXiv:math/0702186", "10.1016/j.laa.2007.08.007", "On a Norm Compression Inequality for 2XN Partitioned Block Matrices", "Conjecture 1", "Schatten norm", "two block rows", "penalized corner completion", "trace norm equality", "four thirds"],
+  "erdos-1075-triples": ["Erdős Problem 1075", "Erdos 837", "2/9", "jumping constant", "3-uniform hypergraphs", "hypergraph Lagrangian", "minimal witness", "Baber Talbot"],
   "erdos-1075-uniformity-four": ["Erdős Problem 1075", "Erdos 1075", "Erdős 837", "3/32", "1/256", "four-uniform hypergraphs", "jumping constant", "non-jump", "Lagrangian", "Turán density", "Qiyuan Gu"],
   "afkk-random-induced-subgraphs": ["AFKK", "Alon Friedgut Kalai Kindler", "random vertex sampling", "independence number", "arXiv:2208.06858", "Conjecture 2.9", "bounded blockers", "Conjecture 5.1"],
   "path-pairable-degree": ["Faudree Gyarfas Lehel", "Faudree Gyárfás Lehel", "Győri Mezei Mészáros", "path pairability", "edge-disjoint paths", "minimum maximum degree", "rearrangeable network"],
@@ -274,6 +276,15 @@
     "Croft Falconer Guy C15 convex case",
     "arXiv:2406.10622",
     "10.1093/imrn/rnaf372"
+  ],
+  "cosimple-zonotope-containment": [
+    "Mónica Blanco Francisco Criado Francisco Santos",
+    "Question 1.17",
+    "strong lonely runner zonotope",
+    "sLR zonotope lattice containment",
+    "Lonely Vector Property Gale dual",
+    "arXiv:2603.24784",
+    "10.1007/s13163-026-00609-0"
   ],
   "betermin-fcc-bcc-cold-spots": [
     "Bétermin",

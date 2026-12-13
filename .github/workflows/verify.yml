@@ -99,6 +99,12 @@ jobs:
         run: python3 -I -B results/erdos-1188-covering-systems/check.py
       - name: Check square-modulus density estimates for Erdos problem 676
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check the three-uniform jump restrictions
+        run: |
+          python3 -I -B results/erdos-1075-triples/three_check.py
+          python3 -I -B results/erdos-1075-triples/check.py
+          python3 -I -B results/erdos-1075-triples/two.py
+          python3 -I -B results/erdos-1075-triples/diffuse.py
       - name: Check the four-uniform non-jump construction and inequality
         run: |
           python3 results/erdos-1075-uniformity-four/four_check.py
@@ -882,6 +888,11 @@ jobs:
         run: python3 results/gyires-rank-two/constants.py
       - name: Check the Gyires spectral constants and Gaussian powers
         run: python3 results/gyires-rank-two/centered/check.py
+      - name: Check the dissociated-subset estimates
+        run: |
+          python3 -I -B results/erdos-963-dissociated-subsets/checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py
+          python3 -I -B results/erdos-963-dissociated-subsets/template-checks.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
@@ -1069,6 +1080,8 @@ jobs:
           "$out/check"
       - name: Check Pantone–Bóna canonical front and tail counts
         run: python3 results/pantone-bona-asymptotic/verify.py
+      - name: Check the five-uniform non-jump interval bounds
+        run: python3 results/mubayi-initial-interval/interval_check.py
       - name: Check FCC/BCC hole distances and finite Gaussian samples
         run: python3 results/betermin-fcc-bcc-cold-spots/verify.py
       - name: Check the Coulangeon–Lazzarini lattice shells
@@ -1159,6 +1172,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check all-rank type-A cold-spot estimates
