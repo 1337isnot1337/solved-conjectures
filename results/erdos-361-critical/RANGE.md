@@ -43,6 +43,8 @@ We will also obtain the formula
 
 if $q(t)=q\ge8$ is fixed and $`q-2+1/q\le x\le q-1`$.
 
+The [two-window supplement](GAPS.md) extends Theorem B to $x\ge7$.
+
 ## 2. The structural assertion
 
 We prove a single assertion with two sets of parameters. Let $Q$ be fixed and let $t/N\to x$, with all positive integers strictly smaller than $Q$ dividing $t$. Use either of the following hypotheses.
