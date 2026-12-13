@@ -1,0 +1,27 @@
+# BEC quotient gains with red edges on compatible types
+
+**Status:** Exact-threshold structural partial of Bollobás–Eldridge–Catlin. Direct written self-audit only. No independent review, Lean certification, unrestricted resolution or priority claim.
+
+Keep the red pieces, global label blocks, and blue clusters of the [quotient-gain palette theorem](HEAVY-CYCLE-GAIN-PALETTES.md). The type sizes $`r_a`$ need not all agree: they must sum to L, and the type permutations in G must preserve the size profile. Use a normal subgroup H and balanced prescribed gains in $`G/H`$. Now, however, a transition in a prescribed coset need not be completely free of red edges.
+
+Take lifts of the quotient potentials and use them to assign one global label block to each local type. For each red vertex x, let $`w(x)`$ count its red neighbors in other pieces assigned the same label block as x, regardless of whether the edge is on a heavy interface. Write $`r(x)`$ for the size of that block. If the lifts can be chosen with $`w(x)\le r(x)/32`$ for every x, there is a proper equitable palette. Consequently the existing frugal bridge gives packing if $`4e dt<s`$, with t an upper bound on the number of pieces met by any red neighborhood.
+
+One sufficient numerical test, independent of the lifts, is the following. For each x in local type a of piece i and each heavy neighbor j, count at most the largest number of its neighbors in any one target type $`g(a)`$ as g ranges over the prescribed coset on $`ij`$. Add these maxima and all of x's light external red neighbors. Require the total to be at most $`r_a/32`$. Balanced quotient gains produce the lifts as before. Any heavy edge between different chosen global label blocks is automatically safe; the bounded residue inside compatible blocks is carried by the final test.
+
+## Weighted row and column certificate
+
+Independently assign each local type to its r labels by a uniform bijection, where r is that type's assigned global block size. If a red edge crosses pieces with the same assigned block of size r, each of its r possible common labels gives a canonical two-assignment bad event of probability $`1/r^2`$. Edges with disjoint assigned blocks do not conflict. The probability sum at the row of x is at most $`w(x)/r(x)\le1/32`$. At a column specifying one of the r labels in a given type it is at most the sum of its r row degrees divided by $`r^2`$, again at most $`1/32`$. The events share independent bucket permutations and satisfy the same [canonical local-lemma test](SIMULTANEOUS-FRUGAL-PALETTES.md). This simultaneously avoids light conflicts and the compatible heavy residue. Every original piece still contains all L labels once, so balance and the frugality calculation are unchanged. This proof also works with fixed assignments of label blocks when no gains are used; gains are a way to find the assignment.
+
+## Exact equality with no red-edge-free heavy type transition
+
+Use the four equal types and two halves from the [heavy-cycle example](HEAVY-CYCLE-GAIN-PALETTES.md#an-exact-threshold-family-with-a-macroscopic-heavy-cycle), where $`L=s+2`$ is divisible by four, and $`r=L/4`$. The heavy quotient is a cycle with a half-swap prescription on every edge, balanced since s is even. Put $`k=\lfloor r/100\rfloor`$ and $`h=L/2-2k-10`$.
+
+On each cycle interface put an h-regular bipartite graph inside each of the two corresponding-half rectangles. Also put a k-regular bipartite graph inside **each** individual type-pair rectangle between opposite halves. These graphs exist by cyclic shifts in their equal-sized sides and are on disjoint rectangles. For large s, a vertex in a corresponding half has fewer than r nonneighbors there, so each type pair within corresponding halves contains a red edge. Each opposite-half type pair contains red edges as well, since k is positive. Thus no permutation of the four types is a red-edge-free type transition across this interface.
+
+Nevertheless, under any prescribed swap, a vertex has exactly k neighbors in its one eligible matched type on each of the two cycle interfaces. Among noncycle pairs use the four light edges per pair as before; any vertex has at most six such neighbors. Its total compatible red degree is therefore at most $`2k+6\le r/32`$ for sufficiently large s. The noisy palette test works even though the zero-residue test fails at every heavy edge for every type transition.
+
+The total heavy degree is $`2(h+2k)=L-20`$. With the light degree at most six, add connected internal circulants of degree s minus the actual maximum external degree, as in the earlier construction. The red graph is connected and has actual maximum degree s. The same clustered blue graph of actual degree s and external degree $`2\lfloor s/200\rfloor`$ works since $`t\le6`$. This gives exact equality $`(s+1)^2=Ls+1`$. The separation concerns the two certificates on the supplied type partition, not nonpackability or the absence of some other useful partition.
+
+## Audit and scope
+
+Checked the size-preserving lifts, the different row and column counts, the residual degree across opposite halves, and exact equality with all heavy type pairs nonempty. The balanced gain-graph step and the bucket-permutation local lemma are earlier ingredients. [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1) concern fixed slack and bounded actual degree in the cited cases; a manuscript for Kun's announced exact large-order result remains unverified. No priority claim is made.

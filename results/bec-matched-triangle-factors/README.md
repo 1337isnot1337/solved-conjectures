@@ -74,6 +74,36 @@ The blue graph still has a supplied clustering and an external-degree test. Thes
 
 The [quotient-gain proof](HEAVY-CYCLE-GAIN-PALETTES.md) keeps dense interfaces on a macroscopic cycle out of the light-conflict budget when the type-transition cosets are balanced. It is a restricted exact-threshold result with prescribed red types and blue clusters, and no independent review or Lean.
 
+## Flexible type transitions and compatible red edges
+
+- [Compatible-type residue](NOISY-QUOTIENT-GAIN-PALETTES.md): permits red edges in the selected type pairs when their normalized endpoint loads remain small.
+- [Rigid and flexible gains](RIGID-FLEXIBLE-GAIN-PALETTES.md): contracts balanced rigid components, then chooses allowed transitions jointly by a greedy forbidden-difference test.
+
+Both retain prescribed pieces, types and blue clusters. They are exact-threshold structural partials, not unrestricted BEC. Direct written self-audit only.
+
+## Degree-exact and half-list quotient completion
+
+- [DP-degree completion](DP-DEGREE-QUOTIENT-PALETTES.md): a forbidden difference gives a matching in a correspondence-coloring cover; the degree theorem can certify cases missed by greedy phase assignment.
+- [Half-list cactus completion](HALF-LIST-CACTUS-PALETTES.md): an exact identity-product test handles the stated cyclic blocks, including cases missed by both degree-based tests.
+
+These are exact-threshold structural partials with prescribed type lists and clusters. No independent review, Lean, or unrestricted resolution.
+
+## Affine path compression and kernel completion
+
+- [Affine subdivision gains](AFFINE-SUBDIVISION-GAINS.md): long half-list corridors reduce to parity constraints on the core, including overlapping cycles.
+- [Kernel completion](AFFINE-KERNEL-COMPLETION.md): solve coarse parity constraints first and apply a DP-degree test to the remaining lists inside the kernel. 
+- [Palette feasibility barrier](PALETTE-FEASIBILITY-HARDNESS.md): prescribing shifts can be NP-complete even with disjoint residual triangles; this is not hardness of ordinary packing.
+- [Prescribed cactus phase completion](PRESCRIBED-CACTUS-PHASE-COMPLETION.md): cycle tests give exact signed clauses and a constructive completion rule under the two-incidence bound.
+
+These are exact-threshold structural partials with supplied red pieces, type lists, and blue clusters. No independent review or Lean; unrestricted BEC remains open.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
+
+## Forest and larger-kernel phase criteria
+
+- [Rainbow-forest completion](RAINBOW-FOREST-PHASE-COMPLETION.md): the signed clauses can be solved under a strict expansion test even with high-incidence affine components.
+- [Larger-kernel block obstructions](LARGER-KERNEL-BLOCK-OBSTRUCTIONS.md): the exact blockwise obstruction for single omissions comes from balanced cliques; other blocks under the local degree bound lift. No independent review or Lean.
+- [Weighted coset-block obstructions](WEIGHTED-BLOCK-COSET-OBSTRUCTIONS.md): classifies the obstructions with several forbidden shifts and distinct subgroup fibers across shared vertices.
+- [Forest resampling for broad omissions](FOREST-RESAMPLING-BROAD-OMISSIONS.md): a constructive coarse-phase test for several maximizing omission classes per edge and growing shared incidence.
