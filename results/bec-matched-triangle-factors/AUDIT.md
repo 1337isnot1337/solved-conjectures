@@ -120,3 +120,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Sharp pivot oversize and asymmetric recognition
 
 [Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. The first is structural and its sharp family is not a nonpacking example. Checked common-neighbor charge, matching augmentation, and minimal forced oversize; then checked the two orientations, orientation collisions, special part, Gale–Ryser margin, and constant choice using the sharp bound in the asymmetric recognition theorem. No independent review, Lean or priority claim.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. Checked normalizing the earlier piece's forward cut, all load exclusions, the asymmetric one-pin bounds and the extension to orders above the exact threshold. No independent review, Lean or priority claim.
