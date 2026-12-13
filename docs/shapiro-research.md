@@ -120,6 +120,10 @@ because each omitted prime costs at most a fixed multiple of $X V(z_0)/p$. Choos
 
 [Proof using prime ideals and the logarithmic unit lattice](shapiro-contracting-fields.md). If the generators are algebraic integers in one fixed real number field and the other conjugates have absolute value at most one, their count is at most $(1-c_K)\pi(x)$ eventually. The proof only needs multiplicative independence within this class.
 
+## Uniformity over totally real fields
+
+[The uniform bound and signed construction](../results/erdos-951-shapiro/) give one cutoff across all totally real fields of degree at least two in the absolute conjugate window. The construction has asymptotically about 71 percent as many generators as ordinary primes.
+
 ## Open step
 
 The theorem constrains attempts to extend a finite nonintegral counterexample by including almost all ordinary primes. The appearance of a positive proportion of omitted primes does not compare the total of the noninteger and integer generalised generators. A proof of the eventual inequality or a single counterexample violating it for arbitrarily large $x$ remains open.
