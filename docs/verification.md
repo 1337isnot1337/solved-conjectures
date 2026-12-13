@@ -1091,6 +1091,10 @@ Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and ar
 
 Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
 
+## Hofstadter’s consecutive-sum sequence
+
+Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
+
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
 Read the [written argument](../results/erdos-544-ramsey-gaps/PROOF.md). Run `python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py` to compare both sides of the replacement for all 64 families of nonempty contact types. The same program checks the separated construction for degrees three through seven. The [source and review note](../results/erdos-544-ramsey-gaps/REVIEW.md) explains the general proof and the scope of the finite tests. No Lean formalization or independent review.

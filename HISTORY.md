@@ -276,6 +276,10 @@ The [quadratic bound for Erdős 609](results/erdos-609-short-odd-cycles/) replac
 
 The [discrepancy bounds](results/erdos-177-discrepancy/) characterize when exponentially many colorings can coexist and give restrictions on a possible square-root coloring. The proofs build on Korsky’s signing construction and Shi’s measure rigidity. The [author checks](results/erdos-177-discrepancy/CHECKS.md) include exact finite tests. There is no independent review or Lean verification. The square-root question remains open.
 
+## 11 December 2026 — Two bounds for Hofstadter’s consecutive-sum sequence
+
+The [omission bound](results/erdos-423-hofstadter/omissions.md) answers Quanyu Tang’s question about a positive power of the logarithm. The [local counting argument](results/erdos-423-hofstadter/growth.md) gives growth exponent $`(5+\sqrt{517})/20+\epsilon`$. These are partial results on [Erdős 423](results/erdos-423-hofstadter/). Density one remains open.
+
 ## 11 December 2026 — Sidon subsets of cubes
 
 The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
