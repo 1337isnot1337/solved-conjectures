@@ -104,13 +104,17 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — Clusters in the Erdős–Hammer problem
-
-The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coefficient $`1/2`$ for hierarchies with $`N^{o(1)}`$ children per node under a secant condition. Children may be unbalanced and may interleave in horizontal order. The proof also limits the number of groups with few exceptions to the secant condition in any sequence attaining a general lower coefficient below one half. [Source comparison and checks](results/erdos-hammer-838/CLUSTERS-REVIEW.md)
-
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+
+## 12 December 2026 — Clusters in the Erdős–Hammer problem
+
+The [cluster theorem](results/erdos-hammer-838/CLUSTERS.md) gives the sharp coefficient $`1/2`$ for hierarchies with $`N^{o(1)}`$ children per node under a secant condition. Children may be unbalanced and may interleave in horizontal order. The proof also limits the number of groups with few exceptions to the secant condition in any sequence attaining a general lower coefficient below one half. [Source comparison and checks](results/erdos-hammer-838/CLUSTERS-REVIEW.md)
 
 ## 12 December 2026 — Power maps and Erdős 509
 
@@ -228,10 +232,6 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
-## 11 December 2026 — Counting cups and caps for the Erdős–Hammer problem
-
-The [lower bound](results/erdos-hammer-838/LOWER.md) uses two resolutions for binary paths to improve the general lower coefficient from $`1/4`$ to more than $`0.25054`$. The argument shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
-
 ## 11 December 2026 — Growing numbers of forbidden facets
 
 The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
@@ -247,6 +247,10 @@ The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) give
 ## 11 December 2026 — A power bound for rare distances in the plane
 
 [The partial theorem for Erdős–Pach](results/erdos-132-rare-distances/) gives a lower bound of $`c n^{1/32768}`$ on the number of rare distances. It builds on [Dwij Mehta's proof of divergence](https://doi.org/10.5281/zenodo.24765427). The all-orders question and nearly linear growth remain open. [Proof audit](results/erdos-132-rare-distances/REVIEW.md)
+
+## 11 December 2026 — Counting cups and caps for the Erdős–Hammer problem
+
+The [lower bound](results/erdos-hammer-838/LOWER.md) uses two resolutions for binary paths to improve the general lower coefficient from $`1/4`$ to more than $`0.25054`$. The argument shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
