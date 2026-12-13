@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Degree-exact and half-list BEC quotients
+
+[Two written partials](results/bec-matched-triangle-factors/#degree-exact-and-half-list-quotient-completion) certify prescribed gain lists using DP-degree covers or half-set products on cactus blocks. Direct self-audits only; the unrestricted problem remains open.
+
 ## 13 December 2026 — Flexible and noisy gain palettes
 
 [Two written partials](results/bec-matched-triangle-factors/#flexible-type-transitions-and-compatible-red-edges) allow compatible red edges of bounded degree or lists of allowed type transitions. The scope remains a prescribed-type model, without independent review or Lean.

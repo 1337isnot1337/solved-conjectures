@@ -81,6 +81,13 @@ The [quotient-gain proof](HEAVY-CYCLE-GAIN-PALETTES.md) keeps dense interfaces o
 
 Both retain prescribed pieces, types and blue clusters. They are exact-threshold structural partials, not unrestricted BEC. Direct written self-audit only.
 
+## Degree-exact and half-list quotient completion
+
+- [DP-degree completion](DP-DEGREE-QUOTIENT-PALETTES.md): a forbidden difference gives a matching in a correspondence-coloring cover; the degree theorem can certify cases missed by greedy phase assignment.
+- [Half-list cactus completion](HALF-LIST-CACTUS-PALETTES.md): an exact identity-product test handles the stated cyclic blocks, including cases missed by both degree-based tests.
+
+These are exact-threshold structural partials with prescribed type lists and clusters. No independent review, Lean, or unrestricted resolution.
+
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.

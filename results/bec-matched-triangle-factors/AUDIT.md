@@ -61,6 +61,10 @@ The [pinned source](https://github.com/1337isnot1337/solved-conjectures/blob/31b
 
 The pinned [compatible-residue proof](https://github.com/1337isnot1337/solved-conjectures/blob/143a7b3cd30a617f2eec173c5e9db1af68a1650b/research/bec-noisy-quotient-gain-palettes.md) and [rigid/flexible proof](https://github.com/1337isnot1337/solved-conjectures/blob/786308084b7134b7c7bd14f67269563a57481367/research/bec-rigid-flexible-gain-palettes.md) extend the safe-coset model in different ways. Checked uneven bucket sizes, endpoint normalization, right multipliers in the quotient, and intersection of parallel component constraints. The examples reach equality while demonstrating the limitations of requiring zero residue or selecting flexible gains independently. Gain-graph balance and greedy forbidden-difference coloring are prior ingredients. No independent review, Lean, or priority claim.
 
+## Degree-exact and cactus quotient phases
+
+The pinned [DP-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/22115eebe65815dcf66fa21548b80fa36941fc2a/research/bec-dp-degree-quotient-gain-palettes.md) credits [Bernshteyn–Kostochka–Pron](https://arxiv.org/abs/1609.00763) for the multigraph theorem. The [half-list cactus proof](https://github.com/1337isnot1337/solved-conjectures/blob/146387ec1d33bcbb5316b9a2aa506a0d497f29d0/research/bec-half-list-cactus-gains.md) uses the standard identity-product condition on cycles and an explicit half-set group product argument. The written audit checks the DP-cover multiplicities, the stabilizer argument, right translation at shared vertices, and the exact degree examples. No independent review, Lean, or priority claim.
+
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
