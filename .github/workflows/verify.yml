@@ -15,6 +15,8 @@ on:
       # The strategy checker reads the written proof.
       - 'results/fiscus-grid-game/PROOF.md'
       - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
+      - 'lean/Conjectures/Ruzsa*.lean'
+      - 'docs/verification/ruzsa-uniform-20261213/receipt.json'
       - 'scripts/check_rainbow_star.py'
       - '.github/workflows/verify.yml'
   pull_request:
@@ -49,6 +51,17 @@ jobs:
           "$RUNNER_TEMP/positive-five"
           clang++ -std=c++20 -O3 -Wall -Wextra -Werror -fsanitize=undefined -fsanitize-trap=undefined crosscheck.cpp -o "$RUNNER_TEMP/positive-five-crosscheck"
           "$RUNNER_TEMP/positive-five-crosscheck"
+      - name: Check transport and divisor identities for primitive density peaks
+        run: |
+          python3 results/erdos-primitive-sequence/check_transport.py
+          python3 results/erdos-primitive-sequence/check_divisors.py
+          python3 results/erdos-primitive-sequence/check_intervals.py
+      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
+      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
       - name: Check Plagne's exact-order bound for additive bases
         run: python3 results/plagne-exact-order/verify.py
       - name: Check the matching and path estimates for the linear chord question
@@ -98,6 +111,10 @@ jobs:
         run: python3 results/erdos-1032-order/verify.py
       - name: Check the Tyomkyn-Uzzell cover estimates and twin-free graphs
         run: python3 results/tyomkyn-uzzell-twins/check_twins.py
+      - name: Install Boost headers for the Erdős–Tuza verifier
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libboost-dev
       - name: Check the Erdős–Tuza rainbow disjoint-triangles proof
         run: |
           d=results/erdos-tuza-rainbow-triangles
@@ -216,8 +233,16 @@ jobs:
           python3 results/ulam-multiple-decompositions/five_order.py cvc5
           python3 results/ulam-multiple-decompositions/six_order.py z3
           python3 results/ulam-multiple-decompositions/six_order.py cvc5
-      - name: Check the symmetric coloring and uniform progression constructions
+      - name: Check the Ruzsa proof source digests and original finite examples
         run: |
+          python3 -I -B - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          receipt = json.loads(Path("docs/verification/ruzsa-uniform-20261213/receipt.json").read_text())
+          assert receipt["root"] == "Conjectures.RuzsaUniform" and receipt["status"] == "PASS"
+          for path, digest in receipt["source_sha256"].items():
+              assert hashlib.sha256(Path(path).read_bytes()).hexdigest() == digest, path
+          PY
           python3 -I -B results/ruzsa-uniform-progressions/check.py
           python3 -I -B results/ruzsa-uniform-progressions/verify.py
       - name: Check the bounded-codegree packing estimates and switches
@@ -234,6 +259,12 @@ jobs:
         run: |
           python3 -B results/induced-cycles-short-factors/check_squares.py
           python3 -B results/induced-cycles-short-factors/check_short_factors.py
+      - name: Check paired scales for arithmetic progression discrepancy
+        run: python3 -I -B -O results/erdos-176-proportional/check_scales.py
+      - name: Check the arithmetic Ramsey multiplicity calculations
+        run: python3 -I -B -O results/costello-elvin-interval-limit/check_templates.py
+      - name: Check odd-length equation slice integrals
+        run: python3 -I -B -O results/odd-linear-equations/check_odd.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Keszegh-Palvolgyi Property S certificate
@@ -323,6 +354,10 @@ jobs:
           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
       - name: Check Property B codegrees and rank integrals
         run: python3 results/erdos-901-property-b/check_codegrees.py
+      - name: Check the diameter graph trace and Fourier constants for Erdős 1045
+        run: |
+          python3 -I -B results/erdos-1045-even/check_trace.py
+          python3 -I -B results/erdos-1045-even/check_fourier.py
       - name: Check the protected recoloring step in Komjáth’s problem
         run: python3 results/komjath-property-b/verify_core_repair.py
       - name: Check Bourin matrix identities and finite-witness bounds
@@ -408,6 +443,8 @@ jobs:
           python3 results/kitaev-word-representation/check_forest.py
           python3 results/kitaev-word-representation/check_splice.py
           python3 results/kitaev-word-representation/check_components.py
+          python3 results/kitaev-word-representation/check_ceiling.py
+          python3 results/kitaev-word-representation/check_sharp.py
 
       - name: Check path-perfect crossing detours and final color partitions
         run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
@@ -476,6 +513,11 @@ jobs:
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
       - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
         run: python3 results/gyarfas-tree-ramsey/check_linear.py
+      - name: Check the local-transversal arrays and sampling estimates
+        run: |
+          python3 -I -B results/erdos-local-transversals/check_large_sample.py
+          python3 -I -B results/erdos-local-transversals/check_growing.py
+          python3 -I -B results/erdos-local-transversals/check_partitions.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -617,6 +659,8 @@ jobs:
         run: python3 results/lower-oriented-general-position-np-hardness/verify.py
       - name: Check the counterexamples to the lower general position product bound
         run: python3 results/welton-khudairi-tuite-lower-gp-product/verify.py
+      - name: Check the Yan–Peng disjoint-union calculations
+        run: python3 results/yan-peng-disjoint-unions/check.py
       - name: Check the independent general-position inequalities
         run: python3 results/general-position-nordhaus-gaddum/verify.py
       - name: Check the Moore walk polynomials and excess matrices
@@ -625,6 +669,12 @@ jobs:
           python3 -B results/moore-fixed-radius/check_even.py
           python3 -B results/moore-fixed-radius/diameter-three/check.py
           python3 -B results/moore-fixed-radius/diameter-three/check_lists.py
+      - name: Check the Yan–Peng linear hypergraph calculations
+        run: |
+          python3 results/yan-peng-linear-perfection/full_check.py
+          python3 results/yan-peng-linear-perfection/exact_check.py
+          python3 results/yan-peng-linear-perfection/quadratic_check.py
+          python3 results/yan-peng-linear-perfection/robust_check.py
       - name: Check the Bollobás–Erdős–Tuza transversal bounds
         run: |
           python3 results/erdos-611-clique-transversals/check.py
@@ -716,6 +766,8 @@ jobs:
           python3 results/fox-sudakov-eight-cycles/polynomial.py
           python3 results/fox-sudakov-eight-cycles/center.py
           python3 results/fox-sudakov-eight-cycles/strong.py
+      - name: Check finite comparisons in the two-list proof for Erdős 197
+        run: python3 -I -B results/erdos-197-two-set-permutations/check_phase.py
       - name: Check the field and quotient identities for Erdős 66
         run: python3 -I -O -B results/erdos-66-logarithmic-bases/check.py
       - name: Check the earlier row rotations and carries for Erdős 66
@@ -748,6 +800,27 @@ jobs:
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
       - name: Check large replies with finite memory after opening 16
         run: python3 -I -B results/sylver-coinage-16/check_layers.py
+      - name: Check inverse power maps and disk covers
+        run: python3 -I -B results/erdos-509-disk-covering/check_power_maps.py
+      - name: Check Green 12 spectral estimates and cyclic counts
+        run: python3 -I -O -B results/green-12-abelian-mobius-ladder/verify.py
+      - name: Check Green 12 rooted estimates and weight comparisons
+        run: python3 -I -O -B results/green-12-abelian-mobius-ladder/check_moment.py
+      - name: Check Green 12 quarter-density certificates and sparse examples
+        run: |
+          python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
+          python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+      - name: Check primorial gap repairs, sample translations and sieve identities
+        run: |
+          python3 -I -B results/erdos-854-primorial-gaps/check.py
+          python3 -B results/erdos-854-primorial-gaps/check_spares.py
+          python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py
+      - name: Check equal-volume simplex examples and link estimates
+        run: python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py
+      - name: Check the equal-volume exchange examples
+        run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
+      - name: Check the maximal arcs and repeated-color facet counts
+        run: python3 -I -B results/turan-growing-facets/verify.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -762,12 +835,15 @@ jobs:
       - name: Check the short-interval sieve and signed unit-fraction sums
         run: python3 results/erdos-295-unit-fraction-length/check_short_intervals.py
       - name: Check the local transversal estimates for Erdos problem 616
-        run: python3 -I -B results/erdos-616-local-transversals/check.py
+        run: |
+          python3 -I -B results/erdos-616-local-transversals/check.py
+          python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py
       - name: Check geometric floor residues and upper gap examples
         run: |
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
+          python3 -I -B results/komornik-upper-gaps/check-universal.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
       - name: Check the rank-two Gyires estimates
@@ -778,6 +854,8 @@ jobs:
         run: |
           python3 results/erz-big-descent-schur/verify.py
           python3 results/erz-big-descent-schur/check_review.py
+      - name: Check equal sums of two cubes and the three conic pencils
+        run: python3 -I -O -B results/erdos-1206-sidon-cubes/check.py
       - name: Verify the Kursungoz generalized q-Bessel unimodality certificates
         working-directory: results/kursungoz-generalized-q-bessel
         run: |
@@ -827,6 +905,9 @@ jobs:
           python3 results/erdos-hammer-838/check_binary.py
           python3 results/erdos-bounded-blocking-set/check_spread.py
           python3 results/multicolor-steiner-sail/check_mixed.py
+          python3 results/multicolor-steiner-sail/check_modulus.py
+          python3 results/multicolor-steiner-sail/check_common_labels.py
+          python3 results/multicolor-steiner-sail/check_products.py
       - name: Check Gyárfás's five-vertex bound and the earlier grid case
         run: |
           python3 results/gyarfas-nearly-bipartite/check_eleven.py
@@ -1034,6 +1115,8 @@ jobs:
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
+      - name: Check all-rank type-A cold-spot estimates
+        run: python3 -I -O -B docs/research-results/root-a-high-rank-cold-spots/check_universal.py
       - name: Check high-rank root type-A examples
         run: |
           python3 docs/research-results/root-a-high-rank-cold-spots/check_central.py
@@ -1141,6 +1224,8 @@ jobs:
         run: python3 results/sonntag-teichert/verify.py
       - name: Check finite prime-order circulant permanent examples
         run: python3 docs/nss/sanity_check.py --output "$RUNNER_TEMP/nss-sanity-results.json"
+      - name: Check the weighted matroid quotient comparisons
+        run: python3 -I -B results/xie-xu-matroid-quotients/check.py
       - name: Cross-check the Sylver Coinage column obstruction
         run: python3 results/sylver-coinage-16/check_columns.py
       - name: Verify L-solitaire exhaustive finite checks
@@ -1247,6 +1332,16 @@ jobs:
           python3 results/circular-index-complete-minus-edges/verify_seq.py
       - name: Check regular divisors and modular endings in automatic relations
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check the cycle identities in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_cycles.py
+      - name: Check the degree and girth bounds in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_scales.py
+      - name: Check the six-common-neighbor estimates in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_six.py
+      - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
+        run: |
+          c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"
+          "$RUNNER_TEMP/terwilliger-seven"
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check the singleton layout for wild numbers at orders 43 and 44
