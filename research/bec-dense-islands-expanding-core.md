@@ -37,6 +37,12 @@ Finally $`a_0=a-r+O(f\sqrt{a\log n})`$. Since $`a-r\ge\lambda a`$ and $`a\ge(\lo
 
 The core theorem with the positive margin and static board now completes the packing. This transfer does not say that every source has the stipulated equitable frugal coloring. The [Molloy–Reed frugal-coloring theorem](https://doi.org/10.1137/1.9781611973068.12) and equitable coloring are separate inputs unless a simultaneous result is supplied.
 
+## An unconditional source family for the many-island transfer
+
+The simultaneous coloring hypothesis is realizable for arbitrary repeated source modules. Let B be any graph on $`b+1`$ vertices with maximum degree a, and take $`a+1`$ disjoint copies of B, deleting one vertex from one copy. On B use a $`(a+1)`$-coloring with frugality $`O(\log a/\log\log a)`$ from [Molloy–Reed](https://doi.org/10.1137/1.9781611973068.12). Cyclically permute color labels across the copies, so every color appears exactly $`b+1`$ times before the deletion. Afterwards the coloring is equitable with one class of size b, and local frugality is unchanged. Its bound is at most $`\log n`$ for large a. The remaining full copies preserve actual maximum degree a, and the source order is $`n=(a+1)(b+1)-1`$.
+
+Consequently one may take a fixed positive fraction of full dense islands with this source class and a suitable expanding core. For example with $`a=b`$ growing, take $`r=\lfloor a/2\rfloor`$. Then $`a_0\sim a/2`$ and $`n_0\sim ab/2`$. The binomial host construction for the core has the needed strict expansion bounds with the small positive raw product margin. Taking its actual maximum degree b, or using full clique islands, gives exact global equality. This construction makes no assertion of simultaneous equitable frugality for a single arbitrary source graph.
+
 ## Audit and attribution
 
 The equitable coloring input is classical Hajnal–Szemerédi. The core argument uses the stated sparse-placement result and Kim–Liu's earlier rotation. The audit checked the single deficient color at equality, Hall with asymmetric missing degrees, the absolute versus relative increase in the core product, and the distinction between a frugal coloring and an equitable frugal coloring. The theorem does not cover arbitrary hosts containing dense islands or resolve unrestricted BEC.
