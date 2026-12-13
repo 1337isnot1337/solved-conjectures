@@ -19,3 +19,19 @@ Audit: disjoint crossing palettes, availability at nonisolated internal vertices
 ## Independently permuted palettes
 
 Audit: uniform fixed-size samples, negative association on distinct colour coordinates, exact dependency graph, fixed reserve, and saturation of the crossing palette in the obstruction. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Typed clique crossing repairs
+
+Audit: exact max-flow cut contributions by type, colour-disjoint matching shifts, invariant type colours, and the component-dependency Local Lemma. Chen–Fu–Ko already proved the ordinary bound on [split graphs](https://www.researchgate.net/publication/265985199_Total_chromatic_number_and_chromatic_index_of_split_graphs); this certificate allows multiple cliques, and concerns specified palette roles rather than the unqualified limit. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/ae2ed861991c782a3c9e85670a14e2417639cc22/research/behzad-vizing-typed-clique-crossings.md), blob 432fcaa315582838e4879dd6fee4cd36f4f2ae60. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Root-edge clique attachments
+
+Audit: explicit strong clique colouring with mutually protected boundary vertex colours, exact attachment-multigraph reduction, and distinctions from split, rooted path, strongly and dually chordal families. [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/b85bafdcab9050762090ef7edc1e3dcb466f7622/research/behzad-vizing-root-edge-clique-attachments.md), blob a0ac84b074388f359b3bcb5f746e96db068f6fa5. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+
+## Successive edge-attached clique palettes
+
+Audit: inherited degree counts, local lists, alternating-path parity and exact boundary colour alignment. [Successive-clique theorem](SUCCESSIVE-CLIQUE-PALETTES.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/e1bcc5b7a3a052d6115c1567a804417b535c0588/research/behzad-vizing-successive-clique-palettes.md), blob 5bfc0886acee6c4be7be74d3d67ce355b5945369. Three explicit inherited-boundary tests extend the method to arbitrary-height edge-attached clique trees. Direct written self-audit only, no independent review or formalization.
+
+## Coset-port Type 1 theorem
+
+Audit: compatible group labels, exact complementary palettes at each port, and disjoint prefix/suffix intervals. The three-port counterexample only obstructs the fixed palette method. [Coset-port Type 1 theorem](COSET-PORT-LAMINAR-PALETTES.md) and [immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/4ee9a253fe2eec9d7f173dbbd464f340b00e0a75/research/behzad-vizing-coset-port-laminar-palettes.md), blob 226269c7b64d1cdbaf81bd09b80dcafa5a7f3624. Two laminar families of subgroup cosets attain the Delta+1 bound under the stated odd clique attachments. Direct written self-audit only.
