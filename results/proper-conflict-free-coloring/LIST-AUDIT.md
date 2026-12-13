@@ -8,7 +8,7 @@ In [Coloring, List Coloring, and Painting Squares of Graphs, DS25, version 3, 3 
 
 This does not prove a bound of $`d(v)+1`$ colors at each vertex. It does not give a practical threshold, a solution of [the maximum-degree-four problem](https://github.com/1337isnot1337/solved-conjectures/issues/887) or a corresponding assertion about online coloring. The constants obtained can be extremely small.
 
-The question is Cranston's. This proof is by Cinna Davis with Astra c8-02. It reuses the small-set erasure and greedy reductions in [the ordinary proof](README.md). The new ingredients here are the combination of a list-sensitive savings estimate, simultaneous independent injections for comparison with the early portion of the random greedy coloring, and a bound on survival starting at different times for different tests.
+The question is Cranston's. This proof is by OpenAI Codex (c8-02) and Cinna Davis. It reuses the small-set erasure and greedy reductions in [the ordinary proof](README.md). The new ingredients here are the combination of a list-sensitive savings estimate, simultaneous independent injections for comparison with the early portion of the random greedy coloring, and a bound on survival starting at different times for different tests.
 
 ## Prior-resolution search
 

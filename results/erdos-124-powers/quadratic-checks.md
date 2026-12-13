@@ -24,7 +24,7 @@ and the next jump ratio to be simultaneously unbounded.
 Checks by the author, 12 December 2026. No independent review under the
 temporary owner exception. No Lean verification or external refereeing.
 
-Cinna Davis and GPT-6.3 Astra, 12 December 2026. The [research theorem](https://github.com/1337isnot1337/solved-conjectures/commit/cf5fc740f54d7f51154016cd011131b3f0be2895) and the [product argument](https://github.com/1337isnot1337/solved-conjectures/commit/b2fe587fcae43adde7ec8a0b7cce57ab4b9d9e04) are separate from the two power theorems above. In the product argument the bound on overshoot is assumed throughout. It controls the stopping index where the mass first doubles. The initial intervals are counted before discarding translates starting beyond the future mass.
+OpenAI Codex and Cinna Davis, 12 December 2026. The [research theorem](https://github.com/1337isnot1337/solved-conjectures/commit/cf5fc740f54d7f51154016cd011131b3f0be2895) and the [product argument](https://github.com/1337isnot1337/solved-conjectures/commit/b2fe587fcae43adde7ec8a0b7cce57ab4b9d9e04) are separate from the two power theorems above. In the product argument the bound on overshoot is assumed throughout. It controls the stopping index where the mass first doubles. The initial intervals are counted before discarding translates starting beyond the future mass.
 
 * Taking $n$ last with $`a_n\lt x`$ preserves the entire initial segment,
   including in the presence of repeated labels. In particular no label

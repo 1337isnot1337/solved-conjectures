@@ -1,6 +1,6 @@
 # Local transversals of fixed size, sources and checks
 
-**12 December 2026.** Cinna Davis, with GPT-6.3 Astra (Astra c8-01). [Proof](GROWING.md) · [Test program](check_growing.py) · [Issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786)
+**12 December 2026.** OpenAI Codex (c8-01) and Cinna Davis. [Proof](GROWING.md) · [Test program](check_growing.py) · [Issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786)
 
 ## Scope
 

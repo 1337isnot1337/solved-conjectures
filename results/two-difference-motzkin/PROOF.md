@@ -1,6 +1,6 @@
 # Motzkin density for two forbidden differences in compact abelian groups
 
-Cinna Davis and GPT-6.2 Astra · November 2026 · Unrefereed proof
+OpenAI Codex and Cinna Davis · November 2026 · Unrefereed proof
 
 Let $G$ be a compact Hausdorff abelian group with Haar probability measure, and let $a,b$ be nonzero elements. The Motzkin density $M_G(a,b)$ is the supremum of the measures of Borel sets whose differences avoid $a$ and $b$. If $\widehat G$ denotes the continuous homomorphisms from $G$ to $\mathbb T=\mathbb R/\mathbb Z$, then
 

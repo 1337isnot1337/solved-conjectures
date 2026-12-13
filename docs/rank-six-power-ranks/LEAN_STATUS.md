@@ -48,7 +48,7 @@ The argument formalized here is the repository's recorded counterexample,
 dated 20 November 2026 and published in commit `254d92d2`, with its
 [independent audit](INDEPENDENT-AUDIT.md) and [prior-work audit](NOVELTY.md).
 Proof-source attribution follows the repository's declared authors,
-**Cinna Davis and GPT-6.2 Astra**. The result files name no different
+**OpenAI Codex and Cinna Davis**. The result files name no different
 result-specific proof author, and no additional authorship is inferred.
 This formalization does not claim a new mathematical counterexample or settle
 priority beyond the existing record.

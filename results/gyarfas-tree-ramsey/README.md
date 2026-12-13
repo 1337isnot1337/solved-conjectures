@@ -10,6 +10,14 @@ For $`r,k\ge2`$ our [written proof](PROOF.md) gives
 
 where $b$ is the maximum number of vertices on one edge of $T$ that are also on other edges. This is linear in the number of edge colors, uniformly over all edge sizes and tree shapes with $k$ edges. An absolute $O(tk)$ bound remains open here.
 
+**A linear bound for a class of trees.** Root the tree at an edge. Write $h$ for the greatest distance of another edge from the root, counting steps between incident edges. The [second proof](HEIGHT.md) gives
+
+```math
+ \chi(T,t)\le 2+8192 b^2(h+1)^6 tk.
+```
+
+At fixed $b,h$ this is linear in both parameters. For example, take an ordinary tree of bounded diameter and enlarge every edge to size $r$ with new vertices used only there. Vertex degrees can be arbitrarily large. The [choice of which edge to add next](HEIGHT.md#1-choosing-the-order-of-extensions) keeps unfinished branches from blocking each other. See the [additional checks](check_height.py).
+
 ## Why the edge size drops out
 
 As we assign vertex colors we can ignore an edge as soon as it has two differently colored vertices. When just $b$ vertices of a remaining edge are uncolored, all its other vertices use a single color. We can remember this whole block by its color, however large it is.
@@ -22,4 +30,4 @@ We use these descriptions to store copies of smaller branches. The [probability 
 
 Cinna Davis directed the research. OpenAI Codex developed the argument and checks. András Gyárfás, Alexander W. N. Riasanovsky and Melissa U. Sherman-Bennett posed the question. The argument for small uniformity uses work of Tom Bohman, Alan Frieze and Dhruv Mubayi.
 
-If you use this result, please credit the authors and cite [Cinna Davis](https://itsdavis.com/), the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/PROOF.md) and the [original paper](https://doi.org/10.1016/j.disc.2016.08.029). When discussing the finite checks, link to [their source](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/check_linear.py). If author context is helpful, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+If you use this result, please credit the authors and cite [Cinna Davis](https://itsdavis.com/), the proof used ([general](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/PROOF.md) or [bounded depth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/HEIGHT.md)) and the [original paper](https://doi.org/10.1016/j.disc.2016.08.029). When discussing the finite checks, link to the [general](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/check_linear.py) or [bounded-depth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/check_height.py) checks. If author context is helpful, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
