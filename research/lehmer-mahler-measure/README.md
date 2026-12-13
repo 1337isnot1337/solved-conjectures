@@ -247,3 +247,6 @@ separation is insufficient relative to their exterior-root count.
 ## A strict threshold from a single prime
 
 For any $`1<B<2`$, a successful binary subset-sum test at one prime yields an explicit nontorsion unit of measure below $`B`$. Conversely, such a unit forces arbitrarily large multiples of $`\ln p`$ successes on a positive proportion of primes. The worked example at $`B=1.9`$ recovers the golden ratio. Whether any prime succeeds at Lehmer’s degree-ten number remains open. [Finite criterion and proof](a-single-prime-certificate-for-a-unit-below-any-prescribed-mahler-measure.md) · [Reproduce the example](verify_single_prime_mahler_certificate.py)
+## Short collisions among slow multipliers
+
+At sufficiently small absolute height, each short zero sum splits into vanishing subsums whose term ratios are roots of unity. On a density-one set of primes this gives an exact product formula in the stated degree ranges. Any $`t`$ distinct eligible multipliers within the allowed arity have at least $`\exp(t/5)`$ subset sums. The logarithmic bound on the total number of slow multipliers remains open. [Collision theorem](which-short-subset-sum-collisions-among-slow-multipliers-come-from-roots-of-unity.md) · [Entropy proof](an-exponential-lower-bound-for-subset-sums-of-distinct-roots-of-unity.md) · [Finite verifier](verify_cyclotomic_entropy_constant.py)
