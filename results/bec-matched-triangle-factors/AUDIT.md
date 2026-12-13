@@ -35,6 +35,14 @@ The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written aud
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
 
+## Blue-buffer proofs
+
+The [initial attached-buffer proof](BLUE-BUFFER.md) and its [frugal](FRUGAL-BUFFER.md) and [uniform](UNIFORM-RED-RESERVE.md) strengthenings have a direct written audit only. The audit checks exact reserve sizes, hypergeometric tails at every red vertex, equitable class sizes, the conditioned core endpoint sums, and the directed walk loads when the core is frozen. The fixed-degree and fixed-slack sources, and the unverified Kun announcement, are distinguished in the proofs. No independent review or Lean formalization. No new ranked entry or unrestricted BEC claim.
+
+The [average-attachment extension](AVERAGE-BUFFER-ATTACHMENT.md) additionally checks the canonical pin-release coupling and the conditional exponential moment after enforcing the core packing. It keeps the same written-only scope and does not assume the conditioned permutations remain uniform.
+
+The [global-mean refinement](GLOBAL-BUFFER-ATTACHMENT.md) verifies an extra weighted sampling bound in the same layout as the core collision tests, then applies the conditional moment only after that layout is fixed.
+
 ## Exact robust-cut packing audit
 
 The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/ec06a2b79b13b48ea6ca13ec75cef7d7a87bb814/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
