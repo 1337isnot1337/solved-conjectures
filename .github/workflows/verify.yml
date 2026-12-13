@@ -580,8 +580,10 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
-      - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
-        run: python3 results/gyarfas-tree-ramsey/check_linear.py
+      - name: Check tree chromatic Ramsey estimates
+        run: |
+          python3 results/gyarfas-tree-ramsey/check_linear.py
+          python3 results/gyarfas-tree-ramsey/check_height.py
       - name: Check the local-transversal arrays and sampling estimates
         run: |
           python3 -I -B results/erdos-local-transversals/check_large_sample.py

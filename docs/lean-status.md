@@ -36,7 +36,7 @@ The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have wr
 
 ## Tree chromatic Ramsey numbers (partial)
 
-[Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
+[Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. A [second proof](../results/gyarfas-tree-ramsey/HEIGHT.md) gives linear dependence on both parameters at bounded edge depth and bounded numbers of shared vertices per edge. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
 
 ## Erdős–Szekeres on the least binomial gcd
 
