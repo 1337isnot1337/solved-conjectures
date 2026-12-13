@@ -287,3 +287,9 @@ The [mixed-factor proof](MIXED-LIST-REPAIR.md) and [sharp threshold](DENSE-FACTO
 ## Higher-degree local repair and the parity threshold
 
 [Higher-degree repair series](DEGREE-LOAD-REPAIR.md). Direct checks cover the two-step walk union, multiplicity at the pivot, cyclic realization of the external Hall witness, and degree saturation at the even boundary. The 784 finite checks support the construction, but the proof is algebraic. Prior packing tools are credited at the point of use. No independent mathematical review, formal verification, or novelty claim. This does not settle unrestricted BEC.
+
+## Dense interiors and concentrated interfaces
+
+The three source checkpoints are [dense interiors](https://github.com/1337isnot1337/solved-conjectures/blob/8b3e8c14a62753aca2d12159acdb1f18ff274d49/research/bec-clustered-blue-buffer-dense-interiors.md), [frugal reserve classes](https://github.com/1337isnot1337/solved-conjectures/blob/7e56a26458408fe5a9c28da818b87d6247e975bd/research/bec-clustered-blue-buffer-frugal-reserve.md), and [concentrated interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/314fe9df10ea706e104f421eb0835365125cba28/research/bec-dense-buffer-lll.md).
+
+The same author checked conditional control of core attachments before buffer assignment, exemption of within-block blue edges using red independence, control of red neighborhoods even outside the reserve, and exact class capacities. The final audit checked both types of bad events in independent buffer permutations, the endpoint loads for unequal block sizes, the conditional pin-release argument, and the explicit separation from the earlier sufficient tests. Prior-art limits, source links, and attribution are recorded in the scope statements. These are unranked written structural partials, with no independent mathematical review or Lean verification. They do not resolve unrestricted BEC.
