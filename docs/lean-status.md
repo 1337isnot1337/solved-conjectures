@@ -38,6 +38,10 @@ The [six-color theorem and sharp deletion bound](../results/erdos-1011/) have wr
 
 [Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
 
+## Erdős–Szekeres on the least binomial gcd
+
+The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-gcd/) are written partial results with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
+
 ## Mubayi’s non-jump interval question
 
 Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)

@@ -737,6 +737,10 @@ jobs:
         run: python3 -I -O -B results/erdos-177-discrepancy/verify.py
       - name: Check the arithmetic Kakeya exponent and interpolation
         run: python3 -I -B results/arithmetic-kakeya/gap_check.py
+      - name: Check common binomial indices in several prime bases
+        run: |
+          python3 results/erdos-700-binomial-gcd/check_digits.py
+          python3 -I -O -B results/erdos-700-binomial-gcd/check_loss.py
       - name: Check the Sidon sumset gap distribution and structural bounds
         run: |
           python3 -I -B results/erdos-153-sidon-gaps/check_tail.py

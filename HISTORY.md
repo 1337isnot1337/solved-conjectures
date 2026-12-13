@@ -304,6 +304,10 @@ Records the [double-logarithmic growth estimate](results/hhp-restricted-sumset-g
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11–12 December 2026 — Exceptional integers in the Erdős–Szekeres binomial gcd problem
+
+[The exceptional-set bound](results/erdos-700-binomial-gcd/) saves a power over counting smooth numbers and supplies many small indices for the remaining inputs. The extensions give an arbitrary fixed cumulative loss in the digit test and attain any prescribed logarithmic power after boundedly many prime deletions. These unranked partial results leave the pointwise bound in #700(iii) open. The written proof has a self-audit and finite checks, without independent review or Lean verification.
+
 ## 11 December 2026 — Uniform endpoints in a perfect difference set
 
 For [Erdős problem 1194](results/erdos-1194-perfect-differences/), a single set represents every positive difference $`n`$ uniquely by height $`O(n^{2.9999})`$. This saves a fixed power over the earlier cubic bound with a logarithmic saving. The [counting estimate](results/erdos-1194-perfect-differences/density.md) answers the subsidiary R1 existence question. The optimal exponent remains open. [Proof and audit](results/erdos-1194-perfect-differences/audit.md)
