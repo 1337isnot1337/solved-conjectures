@@ -35,6 +35,7 @@ jobs:
           fetch-depth: 2
       - name: Install Pandoc
         run: sudo apt-get update && sudo apt-get install --no-install-recommends -y pandoc
+      - run: python3 -m pip install markdown-it-py==4.2.0
       - run: python3 scripts/test_check_github_math.py
       - name: Compare source equations with GitHub Markdown output
         env:
