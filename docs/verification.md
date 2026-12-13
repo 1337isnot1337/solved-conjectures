@@ -1145,6 +1145,10 @@ For the [independence cap](../results/erdos-23-vega/INDEPENDENCE.md) and the [ha
 
 For the Vega theorem, read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. None of these results has a Lean formalization.
 
+## Erdős’s unit-circle problem
+
+Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALGEBRAIC.md) for the monodromy and tangency argument. For [two supported sites](../results/erdos-104-unit-circles/TWO-SITES.md), check the geometric generic fiber and the poles at antipodal positions before applying the incidence bound. The [review record](../results/erdos-104-unit-circles/REVIEW.md) gives the exponent calculations and distinguishes independent review from an author check. These are written partial results with no computational dependency or Lean formalization.
+
 ## Erdős’s triangle threshold at six colors
 
 Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.

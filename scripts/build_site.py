@@ -324,6 +324,7 @@ STATUS_LABEL_SLUGS = {
     "Mihaila–Thornburgh’s APN inverse-distance question": "apn-inverse-distance",
     "Unavoidable hypergraphs near complete density": "unavoidable-near-complete",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
+    "Erdős’s unit-circle problem": "erdos-104-unit-circles",
     "Ulam decompositions of two odd-uniform hypergraphs": "ulam-odd-decompositions",
     "Keszegh–Pálvölgyi’s Property S conjecture": "keszegh-palvolgyi-property-s",
     "Erdős–Faudree–Ordman’s clique-partition ratio": "erdos-faudree-ordman-clique-ratio",
