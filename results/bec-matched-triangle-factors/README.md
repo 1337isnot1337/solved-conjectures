@@ -107,3 +107,23 @@ Written self-audits only. The general conjecture is not resolved.
 [Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides.
 
 [High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. [Research chronology](RESEARCH-CHRONOLOGY.md) keeps the detailed historical entries.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+[Batch pin balancing](HALF-CAP-UNBALANCED-MODERATE.md) drops cap comparability in the half-cap/moderate hybrid, with a moderate population scaling as the sum of the two caps. Direct written self-audit only. The unrestricted conjecture remains open.
+
+## Balanced source rows
+
+[Balanced deletion](BALANCED-SOURCE-ROWS.md) proves packing at and above the exact threshold for a cap-scale number of balanced capped source rows with small exterior degree, against a target with the stated linear neighborhood-defect bound. No target piece count, minimum degree or moderate population is required.

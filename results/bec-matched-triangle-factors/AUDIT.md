@@ -116,3 +116,23 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 [Half-cap recognition](HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. Checked pivot block defect accounting, minimum internal degree of satellites, the half-weight charge for missing typical–atypical pairs, and every pinned special-cell cut. The hybrid proof uses a cap-sized source, bounded-error target, and comparable caps; checked its matching supply, one-sided swap margin, and deletion totals. No independent review, Lean or priority claim.
 
 [High-defect clique control](HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. Checked the complement independent-set bound, the order of constant choices, the good witness for every atypical endpoint, and the allowance for charges at bad witnesses. No independent review, Lean or priority claim.
+
+## Sharp pivot oversize and asymmetric recognition
+
+[Sharp pivot oversize](SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. The first is structural and its sharp family is not a nonpacking example. Checked common-neighbor charge, matching augmentation, and minimal forced oversize; then checked the two orientations, orientation collisions, special part, Gale–Ryser margin, and constant choice using the sharp bound in the asymmetric recognition theorem. No independent review, Lean or priority claim.
+
+## Directional pin balancing
+
+[Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. Checked normalizing the earlier piece's forward cut, all load exclusions, the asymmetric one-pin bounds and the extension to orders above the exact threshold. No independent review, Lean or priority claim.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. Audited satellite losses, the fixed and multiplicative flow margins, the unequal-cap offsets, and the special-cell cuts for both order regimes. Both are exact structured packing theorems, not unrestricted BEC; direct written self-audit only.
+
+## Cap-ratio-free half-cap packing with moderate vertices
+
+The [written proof](HALF-CAP-UNBALANCED-MODERATE.md) verifies the directed dyadic load bounds, the injection local lemma with growing carrier loads, and the deletion cuts at and above the exact product. Scope: strict half-cap neighborhood defect on one side; a fixed linear neighborhood-defect envelope and sufficiently many moderate vertices on the other. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7675836790). No independent mathematical review, Lean formalization, priority claim or unrestricted resolution.
+
+## Balanced source rows
+
+[Written proof](BALANCED-SOURCE-ROWS.md). Checked same-batch special labels, row-demand balancing, the no-exclusion endpoint and the surplus-source cut identity. A finite check of the concavity inequality covered 4,998 sorted degree profiles up to nine rows and five columns (38,604 cuts); it is not a test of the full packing theorem. No independent mathematical review, Lean formalization, priority claim or unrestricted BEC resolution.
