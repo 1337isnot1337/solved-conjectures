@@ -1023,6 +1023,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026).
 
+## Written full-rail strip theorem
+
+The [full rail strip theorem](../results/erdos-gyarfas-abelian-covers/FULL-RAIL-STRIP-CYCLES.md) is a separate unranked written partial with a physical-witness replay. It is not Lean-formalized or independently reviewed.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).

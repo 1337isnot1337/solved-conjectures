@@ -104,6 +104,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Full rail strips force dyadic cycles
+
+[Written partial](results/erdos-gyarfas-abelian-covers/FULL-RAIL-STRIP-CYCLES.md). One perfect matching per seam and one per level suffice above a width-only height bound, without bipartiteness or periodicity. The general conjecture remains open.
+
 ## 13 December 2026 — Exact BEC with rectangular grid-count offsets
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
