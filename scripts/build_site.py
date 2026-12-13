@@ -151,6 +151,7 @@ PARTIAL_CATEGORIES = {
     "quadratic-triplicate-functions": "Combinatorics",
     "sylver-coinage-grundy-four": "Solitaire and combinatorial games",
     "erdos-509-disk-covering": "Analysis and geometry",
+    "erdos-436-power-residue-triples": "Number theory, packing and partitions",
     "erdos-854-primorial-gaps": "Number theory, packing and partitions",
     "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
     "turan-growing-facets": "Graph theory and discrete geometry",
@@ -193,6 +194,7 @@ PARTIAL_CATEGORIES = {
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "gyires-rank-two": "Permanent minima",
     "balan-jiang-factorization": "Matrix analysis",
+    "erdos-789-simultaneous-congruences": "Number theory, packing and partitions",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -257,6 +259,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
     "Dukes’s parity conjectures for signed involutions": "dukes-signed-involutions",
+    "Lehmer and Lehmer’s problem on consecutive power residues": "erdos-436-power-residue-triples",
     "Erdős’s minimum-length unit-fraction conjecture": "erdos-295-unit-fraction-length",
     "Sokal’s Boros–Moll conjecture": "sokal-boros-moll",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
@@ -603,6 +606,7 @@ STATUS_LABEL_SLUGS = {
     "Induced cycles with short factors": "induced-cycles-short-factors",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
+    "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
