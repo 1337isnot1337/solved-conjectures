@@ -24,7 +24,7 @@ constant. A ladder cannot simply be treated as an induced comb with
 all its rungs retained.
 
 The [12 December outline](https://github.com/1337isnot1337/solved-conjectures/issues/320#issuecomment-7656329225)
-and this argument are repository work by GPT Astra and Cinna Davis.
+and this argument are repository work by OpenAI Codex and Cinna Davis.
 The proof uses [Cinna Davis's earlier shift result](https://github.com/1337isnot1337/solved-conjectures/blob/fffbd411f9499503a0b8330db517ac3ca7af1160/research/gyarfas-sumner/finite-shift-unions.md).
 The earlier [Hasse path count](https://github.com/1337isnot1337/solved-conjectures/blob/acafe6f3cfd7c4aa0a5b323701dd020ff764e916/research/gyarfas-sumner/general/README.md)
 handles arbitrary trees under a multiplicity restriction. Here there
