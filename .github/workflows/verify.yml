@@ -819,6 +819,8 @@ jobs:
         run: |
           python3 results/bulinski-rectangular-density/check.py
           python3 results/bulinski-rectangular-density/check_rows.py
+      - name: Check the maximal arcs and repeated-color facet counts
+        run: python3 -I -B results/turan-growing-facets/verify.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -841,6 +843,7 @@ jobs:
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
+          python3 -I -B results/komornik-upper-gaps/check-universal.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
       - name: Check the rank-two Gyires estimates
@@ -851,6 +854,8 @@ jobs:
         run: |
           python3 results/erz-big-descent-schur/verify.py
           python3 results/erz-big-descent-schur/check_review.py
+      - name: Check equal sums of two cubes and the three conic pencils
+        run: python3 -I -O -B results/erdos-1206-sidon-cubes/check.py
       - name: Verify the Kursungoz generalized q-Bessel unimodality certificates
         working-directory: results/kursungoz-generalized-q-bessel
         run: |
@@ -1110,6 +1115,8 @@ jobs:
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
+      - name: Check all-rank type-A cold-spot estimates
+        run: python3 -I -O -B docs/research-results/root-a-high-rank-cold-spots/check_universal.py
       - name: Check high-rank root type-A examples
         run: |
           python3 docs/research-results/root-a-high-rank-cold-spots/check_central.py
@@ -1217,6 +1224,8 @@ jobs:
         run: python3 results/sonntag-teichert/verify.py
       - name: Check finite prime-order circulant permanent examples
         run: python3 docs/nss/sanity_check.py --output "$RUNNER_TEMP/nss-sanity-results.json"
+      - name: Check the weighted matroid quotient comparisons
+        run: python3 -I -B results/xie-xu-matroid-quotients/check.py
       - name: Cross-check the Sylver Coinage column obstruction
         run: python3 results/sylver-coinage-16/check_columns.py
       - name: Verify L-solitaire exhaustive finite checks
@@ -1323,6 +1332,16 @@ jobs:
           python3 results/circular-index-complete-minus-edges/verify_seq.py
       - name: Check regular divisors and modular endings in automatic relations
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check the cycle identities in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_cycles.py
+      - name: Check the degree and girth bounds in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_scales.py
+      - name: Check the six-common-neighbor estimates in Terwilliger's finiteness problem
+        run: python3 results/terwilliger-graph-finiteness/check_six.py
+      - name: Check the seven-common-neighbor case of Terwilliger's finiteness problem
+        run: |
+          c++ -std=c++17 -O2 -Wall -Wextra results/terwilliger-graph-finiteness/check.cpp -o "$RUNNER_TEMP/terwilliger-seven"
+          "$RUNNER_TEMP/terwilliger-seven"
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check the singleton layout for wild numbers at orders 43 and 44

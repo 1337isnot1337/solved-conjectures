@@ -112,6 +112,10 @@ The [growth estimate](results/bulinski-rectangular-density/PROOF.md) gives stric
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
 
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
+
+Proves [finiteness for amenable graphs of girth at least five](results/terwilliger-graph-finiteness/GAP.md) using a [spectral gap from short cycles](results/terwilliger-graph-finiteness/CYCLES.md). Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+
 ## 12 December 2026 — Power maps and Erdős 509
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
@@ -151,6 +155,10 @@ Citations now list GPT Astra first and Cinna Davis second.
 ## 12 December 2026 — Hankel minors of packing counts
 
 [Full entry](docs/history-2026-12-12.md#december-detail-5).
+
+## 12 December 2026 — Weighted matroid quotients
+
+The [Xie–Xu partial theorem](results/xie-xu-matroid-quotients/) proves ultra-log-concavity for arbitrary product weights with a paired item or several exclusive markers using two quotient steps. The comparison works in unbounded rank and reaches examples outside the two-matroid intersection theorem. The additive 2-matroid conjecture remains open.
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
@@ -224,9 +232,17 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
+## 11 December 2026 — Growing numbers of forbidden facets
+
+The [Turán density theorem](results/turan-growing-facets/) gives the sharp asymptotic for every growing number of forbidden facets, with a corollary on prime multiples. It is listed as partial progress because the general problem also includes fixed edge counts. The written proof has finite checks and no independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Sidon subsets of cubes
+
+The [construction for Erdős problem 1206](results/erdos-1206-sidon-cubes/) gives one infinite set of roots with distinct pairwise cube sums. It reaches the exponent $`8/9`$ up to logarithmic factors in every sufficiently large doubling interval. The [estimate for two small roots](results/erdos-1206-sidon-cubes/two-small-roots.md) controls collisions between different scales. The linear bound remains open. [Sources and checks](results/erdos-1206-sidon-cubes/audit.md)
 
 ## 11 December 2026 — A power bound for rare distances in the plane
 
@@ -243,6 +259,10 @@ Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bo
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
+## 11 December 2026 — Universal Gaussian minima on primal type A
+
+A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
 
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
