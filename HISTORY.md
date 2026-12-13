@@ -104,10 +104,6 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
-## 12 December 2026 — The number of vertices with twins near the Turán bound
-
-[Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
-
 ## 12 December 2026 — Three consecutive power residues and multiplicative correlations
 
 The [partial result on Erdős 436](results/erdos-436-power-residue-triples/) gives an exceptional-prime density bound with exponents arbitrarily close to one for each fixed odd prime order. Its [correlation criterion](results/erdos-436-power-residue-triples/dec-entropy.md) replaces weak pretence by finite distance in the obstruction to logarithmic cancellation. The package includes the ordinary-average consequence, source comparison and finite conditioning checks.
@@ -123,6 +119,10 @@ Proves [finiteness for amenable graphs of girth at least five](results/terwillig
 ## 12 December 2026 — Power maps and Erdős 509
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
+
+## 12 December 2026 — The number of vertices with twins near the Turán bound
+
+[Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
 
 ## 12 December 2026 — Finite coverage in Sylver Coinage
 
