@@ -1051,6 +1051,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#checked-order-11-fiber-component).
 
+## Written asynchronous rail extraction and routing
+
+The [asynchronous rail results](../results/erdos-gyarfas-abelian-covers/ASYNCHRONOUS-RAIL-CYCLES.md) are separate written partials with a witness replay, not part of the Lean-verified voltage-cover theorem.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).

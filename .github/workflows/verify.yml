@@ -1429,6 +1429,8 @@ jobs:
           python results/lonely-runner-two-insertions/two_additions.py
           python results/erdos-gyarfas-abelian-covers/verify.py
           python results/erdos-gyarfas-abelian-covers/sharpness.py
+      - name: Replay asynchronous rail extraction and exact cycles
+        run: python3 results/erdos-gyarfas-abelian-covers/verify_asynchronous_rails.py
       - name: Check the cover-graph word representation bound
         run: python results/kitaev-word-representation/check_covers.py
       - name: Check conditional lonely-runner examples
