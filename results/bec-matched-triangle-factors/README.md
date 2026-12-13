@@ -30,4 +30,6 @@ Direct written self-audit. No independent review or Lean formalization.
 
 - [Balanced two-hit expansion theorem](BALANCED-TWO-HIT-PACKING.md): handles exact equality with equal growing degree maxima in its explicit host class, using neither pair nor triple codegree bounds.
 
+- [Two-hit expansion without local clustering](TWO-HIT-PACKING-NO-CLUSTERING.md): removes the local neighborhood-density assumption and gives a spectral alternative to the singleton cut hypothesis.
+
 Written self-audits only. The general conjecture is not resolved.

@@ -1,5 +1,9 @@
 # History
 
+## 13 December 2026 — Two-hit exact BEC packing without local triangle bounds
+
+[Written strengthening](results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md): global two-hit expansion forces the small near-cap deficit needed in the column argument. The packing theorem no longer assumes local clustering or pair/triple codegree bounds. Unrestricted BEC remains open; no independent review or Lean.
+
 ## 13 December 2026 — Exact BEC packing at balanced degrees under two-hit expansion
 
 [Written theorem](results/bec-matched-triangle-factors/BALANCED-TWO-HIT-PACKING.md): host expansion on small fixed-neighbor sets and localized column concentration yield a full exact-product packing theorem with balanced growing-degree examples. The host conditions are essential to the statement; the unrestricted conjecture remains open. No independent review or Lean.
