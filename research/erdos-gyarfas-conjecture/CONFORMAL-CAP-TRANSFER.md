@@ -52,3 +52,14 @@ There are two further structural consequences.
 A flexible profile remains flexible through a split in the upward direction: for a flexible opposite-color label use the opposite-color transfer, and for a flexible same-color label use its sum with any opposite-color partner label. The required opposite-color partners never vanish. Now combine a profile of the second kind with any other factor or combined remainder. If the partner's supported opposite-color residues are not all one value, the opposite-color transfer gives both residues for each output label, since the original profile has both opposite-color labels with residue $`c`$. If the partner's opposite-color residues are all $`d`$, both output opposite-color labels are rigid with residue $`2+c+d`$. The output same-color sumset includes $`2+(c+2)+d`$, which has the other residue. Therefore the output either becomes flexible or remains of the second kind. Following the path from the one Heawood factor to the root proves the assertion.
 
 The remaining cyclic four-edge-connected search can now exclude any cap decomposition containing a Heawood factor, not just an all-Heawood decomposition. The statement still concerns residue zero modulo four rather than an exact power of two.
+
+
+## In fact a Heawood factor forces an actual 8-cycle
+
+A direct witness strengthens the residue exclusion for Erdős–Gyárfás. The Heawood remainder with the distinguished adjacent vertices 0 and 7 deleted contains the simple cycle
+```math
+1,8,5,12,2,10,3,11,1.
+```
+In the standard bipartite labeling of the Heawood graph, the right-minus-left edge differences in this cyclic list, with right indices shifted down by seven, are respectively 0, 3, 0, 3, 1, 0, 1, 3 modulo seven. These are all permitted, and the eight distinct vertices avoid 0 and 7. The explicit edge transitivity in the preceding note sends any distinguished edge to 0–7, so its deletion always leaves an 8-cycle.
+
+Each primitive cap remainder embeds as an ordinary subgraph in the original shore: reversing a split joins the remainders by only two new edges and never identifies or removes vertices from either remainder. Iterating this observation shows that if either standard-cap decomposition has any Heawood primitive factor, the ambient graph contains an actual 8-cycle, wholly within the corresponding shore. This conclusion does not require conformality, and the cycle need not cross the designated four-edge cut. In particular every cyclically four-edge-connected cubic bipartite counterexample to Erdős–Gyárfás with such a cut must have non-Heawood primitive factors throughout both cap decompositions. No general counterexample or resolution is claimed; the small explicit witness is used only to prove this all-order exclusion, not as a numeric case of the conjecture.
