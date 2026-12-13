@@ -1233,6 +1233,6 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
-Not formalized. The [written packing results](../results/bec-matched-triangle-factors/) and [audit](../results/bec-matched-triangle-factors/AUDIT.md) index the matched-cluster, cut, list and signed-grid subcases. The [forced-carrier proofs](../results/bec-matched-triangle-factors/README.md#forced-nonedge-carriers) are also written only, without independent review or Lean. Unrestricted BEC remains open. The [low-degree and bounded-error recognition extensions](../results/bec-matched-triangle-factors/README.md#low-degree-and-bounded-error-recognition) are also written only.
+Not formalized. The [written packing results](../results/bec-matched-triangle-factors/) and [audit](../results/bec-matched-triangle-factors/AUDIT.md) index the matched-cluster, cut, list and signed-grid subcases. The [forced-carrier proofs](../results/bec-matched-triangle-factors/README.md#forced-nonedge-carriers) are also written only, without independent review or Lean. Unrestricted BEC remains open. The [cap-ratio-free and growing-error extensions](../results/bec-matched-triangle-factors/README.md#cap-ratio-free-recognition-and-growing-error) are also written only.
 
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) is directly audited in writing, without Lean or independent review.

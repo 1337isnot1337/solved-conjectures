@@ -102,3 +102,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 [Low-degree recognition](RECOGNITION-LOW-DEGREE.md): checked the one-cell slack in the simple grid and the pinned remainder's effect on every conflict type. [Bounded-error recognition](BOUNDED-ERROR-RECOGNITION.md): checked the two-edge witness counts and the count-offset bounds. [Bounded-error undersized theorem](BOUNDED-ERROR-UNDERSIZED.md): checked the two deficit corridors, their bounded deletion degrees, signed quotas and the small-orientation distinct-column exception. Direct written self-audit only; no independent review, Lean or priority claim.
 
 [All count directions](BOUNDED-ERROR-ALL-COUNTS.md): audited the strict mixed sign branch, its deficit/surplus identities, linear conditional slack, bounded deletion profiles, clipped orientation quotas, and fixed swap margins on the comparable-cap scale. Written self-audit only, not independent review.
+
+## Cap-ratio-free recognition and growing error
+
+[No ratio restriction](BOUNDED-ERROR-NO-CAP-RATIO.md): audited the per-carrier exterior load, weighted swap exclusions, the forced nominal count on the large-cap side, the small-cap quota bound and the revised pin charges. [Growing errors](NEAR-CLIQUE-GROWING-ERROR.md): checked the scale split, largest deletion and quota profiles, the two swap reserves, and the recognition witness bound. The exponent is a sufficient margin, not a sharp claim. No independent review, Lean or priority claim.
