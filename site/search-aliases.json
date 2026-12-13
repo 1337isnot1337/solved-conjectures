@@ -54,11 +54,13 @@
   "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
+  "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
+  "erdos-1206-sidon-cubes": ["Erdős problem 1206", "Erdos 1206", "Sidon sets of cubes", "equal sums of two cubes", "Fermat cubic surface"],
   "kmm-subspace-perturbation": ["Kostrykin Makarov Motovilov", "Seelmann", "SP-01", "SP-02", "Davis Kahan", "subspace rotation", "half gap", "maximal angle", "spectral projections", "off-diagonal perturbation", "1310.4360", "1412.6294"],
   "grekos-group-orders": ["translatable semigroups", "S_T(h)", "Grekos S function", "typical deletion order", "S_T(h,k)", "X_T(h,k)", "regular subsets", "Nash Nathanson", "positive diameter", "faces of monoids", "translatability", "ordered group density", "S_G(h)", "Lambert Le Plagne", "Bienvenu Girard Le", "additive bases", "arXiv:2002.03919", "arXiv:1508.02662"],
   "apn-inverse-distance": ["almost perfect nonlinear", "APN", "binary inversion", "inverse function", "Hamming distance", "Sidon graph", "Kloosterman sums", "Mihaila", "Thornburgh", "Open Problem 8.5", "Theorem 1.3", "arXiv:2509.02280", "10.1007/s12095-026-00908-9"],
@@ -177,6 +179,7 @@
     "Mersenne division"
   ],
   "random-sumset-progressions": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "longest arithmetic progression", "random sumset", "coverage threshold", "missing sums", "Miyazaki", "Talia", "Gumbel", "Gaussian", "Hecke"],
+  "xie-xu-matroid-quotients": ["Yan-Ting Xie", "Shou-Jun Xu", "arXiv:2408.09152", "10.37236/13310", "Conjecture 17", "Conjecture 4.4", "ultra log-concavity", "additive 2-matroid", "matroid quotient", "paired item", "Lorentzian polynomials"],
   "rivero-tail-equivalence": [
     "Víctor Rivero",
     "Jonas Arista",
