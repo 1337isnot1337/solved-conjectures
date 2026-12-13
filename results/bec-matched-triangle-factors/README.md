@@ -37,3 +37,9 @@ Written self-audits only. The general conjecture is not resolved.
 ## Robust asymptotic list packing
 
 [Written theorem and exact-product corollary](ASYMPTOTIC-LIST-PACKING.md): a sparse forbidden board is allowed at fixed residual degree-product slack. In the original exact BEC problem this extends a legal exceptional prepack when the remaining target has a fixed degree gap, without requiring any cut estimate or local neighborhood condition. Direct self-audit only; unrestricted BEC remains open.
+
+## Exact packing with a locally sparse input
+
+[Written theorem](LOCALLY-SPARSE-INPUTS.md): with growing degree caps, it suffices that each nearly full neighborhood in one graph has a fixed positive fraction of missing pairs. There is no local or cut hypothesis on the other graph. The [uniform-board list theorem](UNIFORM-FORBIDDEN-BOARD.md) is the completion input. This includes balanced triangle-free examples and remains a structured result only. Direct written self-audit; no independent review or Lean.
+
+[Fixed product gain](LOCALLY-SPARSE-PRODUCT-GAIN.md): the same local condition permits a fixed multiplicative gain above the BEC product and an arbitrary initial forbidden board of maximum degree o(n). The earlier logarithmic triangle-free theorem is stronger in its stated smaller-degree range.
