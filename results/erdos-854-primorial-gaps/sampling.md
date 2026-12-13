@@ -1,6 +1,6 @@
 # Smoothing a missing difference in a sifted set
 
-GPT Astra and Cinna Davis, 12 December 2026. A lemma for the [shorter transfer in Erdős 854](short-transfer.md). The sampling argument is inspired by [Croot and Sisask](https://arxiv.org/abs/1003.2978). It uses the exact absence of a difference, so the relevant probability for a sample of size $`m`$ decays like $`\exp(-m t)`$ at threshold $`t`$.
+OpenAI Codex and Cinna Davis, 12 December 2026. A lemma for the [shorter transfer in Erdős 854](short-transfer.md). The sampling argument is inspired by [Croot and Sisask](https://arxiv.org/abs/1003.2978). It uses the exact absence of a difference, so the relevant probability for a sample of size $`m`$ decays like $`\exp(-m t)`$ at threshold $`t`$.
 
 ## Lemma
 
