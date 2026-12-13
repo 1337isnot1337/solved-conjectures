@@ -55,6 +55,35 @@ Take a=b through multiples of four and $`n=ab+a+b=2m`$, so m is even. Let t be a
 
 Choose internal caps $`b-t`$ and $`b-2t`$. The earlier balanced binomial construction works at these caps with the same two-hit tests because the local raw products remain close to one. In the earlier block attain its cap at one vertex, so the total maximum degree is exactly b; the later degree bound also holds. Use an a-regular source to attain exact product equality. The fixed target partition is outside the biregular theorem, with linear variation in later-side degrees. Moreover centering at the uniform density cannot replace column centering here: applied to the sign vector that is positive on the distinguished half and negative on the other, the uniformly centered matrix has norm at least t. In this family $`at`$ is of order m, so the old spectral error scale fails.
 
+## Rectangular upper discrepancy suffices
+
+The small operator norm is also optional. For each fixed q>0 assume there is an error $`\lambda_i=o(\gamma_i^2)`$, uniform over the finitely many earlier j and all tested rectangles, such that for all $`W\subseteq V_j,T\subseteq V_i`$ with both $`|W|\ge q\gamma_i^2m_j`$ and $`|T|\ge q\gamma_i^2m_i`$,
+
+~~~math
+\frac{e_F(W,T)}{|W||T|}
+\le \frac{\sum_{u\in T}c_{ji}(u)}{m_j|T|}+\frac{\lambda_i}{a}.
+~~~
+
+This follows from the original norm condition by Cauchy–Schwarz but is strictly weaker. Both original degree budgets are unchanged.
+
+For fixed S,T in the cut argument, the vector $`w=\mathbf1_S^{\mathsf T}A_{ij}P_j`$ has nonnegative entries bounded by $`d_i`$ and total at most $`d_j|S|`$. Put $`f=K_{ji}\mathbf1_T`$. The maximum of $`w\cdot f`$ under these constraints fills the largest coordinates of f to $`d_i`$ first. This follows by transferring weight from a lower coordinate to a higher one, with no decrease. Write $`L=\min\{m_j,\lfloor d_j|S|/d_i\rfloor\}`$. Because $`d_j/d_i=(1+o(1))m_j/m_i`$ and S has size at least a fixed positive multiple of $`\gamma_i^2m_i`$, the top L coordinates meet the rectangular cutoff for a suitably small fixed q. Their average is at most $`\sum_{u\in T}c_{ji}(u)/m_j+(\lambda_i/a)|T|`$. The next coordinate, if present, is no greater than that average. The saturated coordinates and a possible fractional remainder consequently give
+
+~~~math
+w\cdot f\le d_j|S|\left(\frac{\sum_{u\in T}c_{ji}(u)}{m_j}+\frac{\lambda_i}{a}|T|\right).
+~~~
+
+This also covers $`L=m_j`$, since the sum of weights is then at most $`d_im_j\le d_j|S|`$. The error is $`o(\gamma_i^2|S||T|)`$ after summing over earlier j. This is precisely the required cut estimate, without any assumption on lower discrepancy or on small rectangles. All fixing and pointwise steps are unchanged.
+
+**Exact-degree examples that violate the norm bound.** Start with an equal-block t-regular circulant interface $`K_0`$ with centered norm $`O(\sqrt{t\log m})`$, and add all missing edges between sets of size k in the two blocks. Take $`a=b`$, $`n=2m=ab+a+b`$, and t,k small fixed positive fractions of b, rounded. Each interface degree is at most $`t+k`$. Choose the right-hand planted set disjoint from the base neighbors of one vertex x in the left-hand planted set. Then x attains $`t+k`$. Give the blocks internal cap $`b-t-k`$, attained at x by the binomial construction and adjustment above. Both degree budgets hold, including the maximum-incoming budget. An a-regular source and this target attain the exact BEC product.
+
+On each eligible rectangle the extra upper discrepancy from the edit is at most $`k^2`$ edges, since all new column means are nonnegative increments. After density normalization and multiplication by a this is $`O(a k^2/(\gamma_i^4m^2))=o(\gamma_i^2)`$ at balanced degrees. Yet the column-centered perturbation tested on the two unit planted indicators has bilinear form at least
+
+~~~math
+k-O(tk/m+\sqrt{t\log m})-k^2/m.
+~~~
+
+Indeed at most $`tk^2/m+O(k\sqrt{t\log m})`$ base entries are present in the planted rectangle, and subtracting the new column means costs at most $`k^2/m`$ on these indicators. The old centered term loses at most another $`O(\sqrt{t\log m})`$. The new centered matrix therefore has norm $`\Omega(k)`$, violating the original norm hypothesis. A dense edit on a small part of an interface can break the operator test even while it has negligible effect on every cut used by the packing proof.
+
 ## Audit and prior art
 
-The new steps are the two different degree budgets for row maxima and cut averages, and the use of rank-one centering by actual incoming degrees. Checked the orientation of each matrix, the row and column legal-board bounds, the exact coefficient cancellation before rotations, and the irregular equality construction. The uniform-marginal and rotation inputs build on Kim–Liu; their v1, Section 14.3, still separates the unrestricted exact case with both degrees growing from the results proved there. [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1) also treats the large-order bounded-degree exact regime. [Győri–Kostochka–McConvey–Yager](https://doi.org/10.1016/j.disc.2016.03.001) is prior work on list packing. The specific sufficient host conditions here do not cover arbitrary irregular interfaces; a bounded source check does not establish priority.
+The new steps are separate degree budgets for row maxima and cut averages, centering by actual incoming degrees, and an upper-discrepancy criterion derived by sorting saturated source cut weights. Checked the orientation of each matrix, the row and column legal-board bounds, the exact coefficient cancellation before rotations, and the irregular equality construction. The uniform-marginal and rotation inputs build on Kim–Liu; their v1, Section 14.3, still separates the unrestricted exact case with both degrees growing from the results proved there. [Lin–Yang v1](https://arxiv.org/abs/2612.05794v1) also treats the large-order bounded-degree exact regime. [Győri–Kostochka–McConvey–Yager](https://doi.org/10.1016/j.disc.2016.03.001) is prior work on list packing. The specific sufficient host conditions here do not cover arbitrary irregular interfaces; a bounded source check does not establish priority.
