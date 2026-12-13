@@ -12,7 +12,7 @@ Then
 $`\mathbb E\big[(Z_{xu}-1)_+\mathbf 1_{E_{xu}}\big]
 \ge
 \frac{\mathrm e^{-8}\gamma^2}{2n(n-1)}C_{xu}.`$
-In particular, an edge count within one neighborhood penalizes the lower bound only when the other neighborhood also has edges. If either graph is triangle-free, the subtraction vanishes for all entries. If both neighborhoods are cliques, the compatible-pair count is zero, as it must be.
+In particular, an edge count within one neighborhood penalizes the lower bound only when the other neighborhood also has edges. If either graph is triangle-free, the subtraction vanishes for all entries. If both neighborhoods are cliques, the compatible-pair count is zero. More generally, a zero count means overlap is impossible for every conflict-free partial fixing, since any two contributors produce a compatible pair. Conversely, a positive count gives positive probability of two contributors even with both endpoints of the tested entry still unfixed.
 
 ## Single and joint clean probabilities
 
