@@ -146,3 +146,14 @@ The exact core replay checks the following path-based tests against 4, 8 and 16:
 - All selected opposite-color pairs forbid lengths 3, 5 and 7. There is no overlap penalty.
 
 Hence the three left roots certify at least $`5+5+3=13`$ blocks (a clean singleton contributes five and an exposed singleton at least three); the four right roots certify at least $`5+5+5+3=18`$ blocks. The exterior has at least 62 vertices, giving total order at least **88** with the 26-vertex core. This uses actual exposure counts rather than assuming that the uniform 156 bound survives unchanged. The theorem still gives structural sufficient exclusions, not a bound on all possible odd subdivisions and not a solution to Erdős–Gyárfás. Current replay and written argument are self-audited, not independently reviewed; no claim of priority.
+
+
+## Further robustness: roots with omitted neighbors and shared children
+
+The preceding certificate still works when length-two connections to *omitted* ports are allowed, or when length-four connections between selected ports are allowed. Require length two to be forbidden only between pairs of selected same-color ports so their roots are distinct. Let $`\rho_p`$ count omitted same-color core ports attached to the selected root of $`p`$. Each such omitted port can be charged once, and only to a selected port for which the length-two exterior connection is allowed. Moreover $`\rho_p\le1`$: the exterior perfect matching gives the root an exterior neighbor in addition to its selected core neighbor. Thus this root has $`2-\rho_p`$ exterior children before dealing with possible shared children.
+
+Let $`J_4`$ here denote the **compatibility graph**, not a cycle: its vertices are the selected ports, and its edges are pairs for which an exterior path of length four is not forbidden. Discard every child adjacent to two or more selected roots. If two roots shared two children they would create an ambient 4-cycle, so for fixed $`p`$ each discarded child of that root accounts for a distinct neighbor in $`J_4`$ (choose any other root of the child). It follows that root $`p`$ retains at least
+```math
+\max\{0,2-\rho_p-\deg_{J_4}(p)\}
+```
+private children before exposure to the opposite core color is charged. The private children have no selected root neighbor other than their parent. Consequently the group proof applies after summing the retained-child lower bounds in each group and subtracting the length-three exposure losses $`\delta_i`$ as before. Overlap is charged by the same short opposite-color compatibility cover. This is a relaxation of the port hypotheses, not stronger numerical output in every example; the simpler 88-vertex mixed certificate does not need these extra debits. The resulting bounds concern realizability of exterior neighborhoods of a given core, and do not force an exact dyadic cycle in general.
