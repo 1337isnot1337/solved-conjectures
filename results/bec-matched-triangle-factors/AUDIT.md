@@ -124,3 +124,7 @@ The [row-profile test](CONCENTRATED-SURPLUS-GRIDS.md) checks every rectangle by 
 ## Directional pin balancing
 
 [Directional pin balancing](DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. Checked normalizing the earlier piece's forward cut, all load exclusions, the asymmetric one-pin bounds and the extension to orders above the exact threshold. No independent review, Lean or priority claim.
+
+## Sublinear moderate vertex counts
+
+[Asymmetric cap-scale recognition](ASYMMETRIC-CAP-SCALE-MODERATE.md) needs a fixed surplus of regular pieces. [Two-sided sublinear recognition](TWO-SIDED-SUBLINEAR-MODERATE.md) uses the product of part-count surpluses. Audited satellite losses, the fixed and multiplicative flow margins, the unequal-cap offsets, and the special-cell cuts for both order regimes. Both are exact structured packing theorems, not unrestricted BEC; direct written self-audit only.
