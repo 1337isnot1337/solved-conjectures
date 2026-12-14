@@ -23,11 +23,11 @@ For bipartite $`Q`$, decompose the 5-regular bipartite multigraph into five perf
 ## The first possible nonbipartite cases
 
 At $`p=2,q=3`$, the two-side values are at least 4 and at most 5, and the three-side values are between 3 and 4. Equality of the two totals leaves just
-\[
+```math
 \{4,5\}\text{ versus }\{3,3,3\}
 \quad\text{or}\quad
 \{5,5\}\text{ versus }\{4,3,3\}.
-\]
+```
 Call these types A and B, respectively. In either type the total of the positive increments is at most ten, so any cyclic port order extends to cycle-edge values in $`[-5,5]`$ by the prefix construction. Thus assigning edge magnitudes and orientations so that these local signatures hold is both necessary and sufficient for a prescribed pair. At magnitudes three and five each edge must join opposite two-side signs; at magnitude four it joins opposite signs for equal types A/A or B/B, and equal signs for unlike A/B. Each vertex has exactly one magnitude-four incidence.
 
 For an explicit quotient use four vertices $`A_+,A_-,B_+,B_-`$, where the subscript is the two-side sign. Start with three magnitude-three and one magnitude-five edge between the $`A`$'s, and two magnitude-three and two magnitude-five edges between the $`B`$'s. Of the magnitude-three edges, replace one $`A_+A_-`$ and one $`B_+B_-`$ by $`A_+B_-`$ and $`B_+A_-`$. Add a magnitude-four edge from $`A_+`$ to $`B_+`$ and one from $`B_-`$ to $`A_-`$. Orient all magnitude-five edges from the plus vertex to the minus vertex, and all magnitude-three edges from minus to plus. Each block has precisely its type A or B signature. The quotient contains the triangle $`A_+A_-B_+`$, so is nonbipartite. Its pentagon expansion gives a simple cubic graph: distinct parallel quotient edges use distinct original endpoint ports, and there are no quotient loops.

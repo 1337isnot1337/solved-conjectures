@@ -5,18 +5,18 @@
 ## 1. Unconditionally recover the omitted induced-graph histogram
 
 Let $G$ have order $n\ge3$, fix $1\le k<n$, and let $F$ be an exact isomorphism type of order $n-k$. For every graph $Q$ of order $k$, the ordinary deck determines the number of sets $S$ with
-$$
+```math
  |S|=k,\qquad G-S\cong F,\qquad G[S]\cong Q.
-$$
+```
 
 Here is a general intersection-count version of the usual induced-cover counting principle. Hold fixed any induced motif $Q$ of order strictly below $n$. For $0\le j\le k$, sum
-$$
+```math
  T_j=\sum_{S:\ G-S\cong F}\ \sum_{\substack{J\subseteq S\\ |J|=j}} N_Q(G-J),
-$$
+```
 where the outer summation is over sets of size $k$, and $N_Q$ counts induced copies by vertex subset. Group the inner $j$-deletions by the exact type $H=G-J$. This gives the observable formula
-$$
+```math
  T_j=\sum_H m_j(H)\,N_F(H)\,N_Q(H),
-$$
+```
 where $m_j(H)$ is the $j$-deletion multiplicity (successive ordinary deletions yield it), and for $j=0$ the expression is $N_F(G)N_Q(G)$, known by Kelly averaging. Every pair of an occurrence of $F$ and a copy of $Q$ in the parent contributes $\binom{k-r}{j}$, where $r$ is the size of the intersection of the copy's vertex set with the omitted set of the $F$ occurrence. Therefore these data give all intersection-size totals by the triangular binomial transform. In particular the number of pairs where the copy of $Q$ contains all $k$ omitted vertices is $\sum_j(-1)^jT_j$. If $|Q|=k$, this is exactly the claimed joint histogram. This first step is an instance of classical Kocay/induced-cover counting (no novelty claim for it).
 
 Consequently for each $F$ the ordinary deck knows the exact histogram, over all its deletion occurrences, of the **sum of the original degrees of its omitted vertices**: a summand is $|E(G)|-|E(F)|+|E(G[S])|$, and the omitted edge histogram follows above. This is joint information conditional on $F$, not just the pooled frequency of omitted edge counts across all cards.
@@ -30,10 +30,10 @@ Induct on $k$. The $k=1$ case is the edge deficit of each card. Suppose the resu
 Suppose two such symmetric tables agree on these data. Represent their difference as a polynomial in $x_1,\ldots,x_k$, with the original degrees as the exponents. Let $W$ be the single-slot space spanned by the degree monomials and $U$ its coefficient-sum-zero subspace. Zero marginal in every coordinate says the difference lies in $U^{\otimes k}$: take a basis of $U$ plus one vector with coefficient sum one and note that marginalizing coordinate $i$ kills exactly the terms with a $U$ factor there. Equality of sum histograms says the polynomial vanishes when all variables equal $t$.
 
 For three degrees $a<b<c$, the adjacent differences $f(x)=x^b-x^a$ and $g(x)=x^c-x^b$ form a basis of $U$. Symmetry means the table difference is a linear combination of the orbit sums of products with $h$ copies of $g$ and $k-h$ of $f$, one orbit for each $h=0,\ldots,k$. On setting all variables equal, these become
-$$
+```math
  \binom{k}{h}(t^b-t^a)^{k-h}(t^c-t^b)^h .
-$$
-Their lowest nonzero exponents are $(k-h)a+hb$, strictly increasing in $h$, so they are linearly independent. The table difference must vanish. For two degrees there is only one adjacent difference and its $k$th power is nonzero; for one degree the zero-marginal space is zero. This completes the induction. All operations can be done with finite integer or rational linear systems; no numerical interpolation is needed.
+```
+Their lowest nonzero exponents are $(k-h)a+hb$, strictly increasing in $h$, so they are linearly independent. The table difference must vanish. For two degrees there is only one adjacent difference and its $`k`$th power is nonzero; for one degree the zero-marginal space is zero. This completes the induction. All operations can be done with finite integer or rational linear systems; no numerical interpolation is needed.
 
 The same argument works at a particular deletion level for more degree values whenever distinct allowed **symmetric adjacent-box types** have distinct lower-corner degree sums. If the lower sums collide, one can compute the exact remaining linear kernel by taking the diagonal specializations of the allowed symmetric boxes. This test can be combined with the [interval support theorem](HIGHER-DELETION-TAGS.md), which identifies which boxes can occur before imposing the sum histogram.
 

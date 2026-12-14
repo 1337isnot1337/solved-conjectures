@@ -16,10 +16,10 @@ An irreducible reduced instance can still have $q>t+2$ and arbitrary high signat
 
 The relative-gap contraction remains valid when $A$ is not tight, but finding all such families was not established above. The following extension remains polynomial. Fix $i\in A$, $j_0\notin A$, and let $m$ be the min-surplus value for families containing $i$ and avoiding $j_0$. Write $g>0$ for the internal gap above $s(A)$. If $s(A)<m+g$, then $A$ is determined by a threshold on single-extra-anchor optima.
 
-For each $j\notin\{i,j_0\}$ let $v_j$ be the minimum surplus of a family containing $i$ and avoiding both $j_0,j$. If $j\notin A$, the choice $A$ proves $v_j\le s(A)$. If $j\in A$, take a minimizer $B$. Its intersection with $A$ is nonempty and proper in $A$, and its union with $A$ satisfies the baseline anchors. Thus
-$$
+For each $`j\notin\{i,j_0\}`$ let $v_j$ be the minimum surplus of a family containing $i$ and avoiding both $j_0,j$. If $j\notin A$, the choice $A$ proves $v_j\le s(A)$. If $j\in A$, take a minimizer $B$. Its intersection with $A$ is nonempty and proper in $A$, and its union with $A$ satisfies the baseline anchors. Thus
+```math
 s(A)+v_j
 \ge s(A\cap B)+s(A\cup B)
 \ge s(A)+g+m.
-$$
-So $v_j\ge g+m>s(A)$. This recovers $A$ as $\{i\}$ together with the labels whose values exceed threshold $s(A)$, never including $j_0$. For each anchor pair, sweep the sorted distinct values (and the threshold below all values) to enumerate at most $q$ candidates. Verify the relative gap of each by mincuts as above. Since $m\ge t$, the sufficient discoverability condition $g>s(A)-t$ follows directly. This does not guarantee recovery of every relative-gap contraction when its excess is larger.
+```
+So $v_j\ge g+m>s(A)$. This recovers $A$ as $`\{i\}`$ together with the labels whose values exceed threshold $s(A)$, never including $j_0$. For each anchor pair, sweep the sorted distinct values (and the threshold below all values) to enumerate at most $q$ candidates. Verify the relative gap of each by mincuts as above. Since $m\ge t$, the sufficient discoverability condition $g>s(A)-t$ follows directly. This does not guarantee recovery of every relative-gap contraction when its excess is larger.

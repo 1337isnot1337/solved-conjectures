@@ -5,10 +5,10 @@
 ## 1. Degree moments are proper-support counts
 
 Let $G$ have $n\ge3$ vertices, let $F$ be a labelled induced motif on $k$ positions, and mark any subset $I$ of those positions to receive original degrees. Write $d$ for degrees in $G$, not in $F$ or in a card. For nonnegative exponents $\alpha_i$ with $k+\sum_{i\in I}\alpha_i<n$, the ordinary vertex deck determines
-$$
+```math
  \sum_{\phi:F\hookrightarrow G\text{ induced}}
     \prod_{i\in I}d(\phi(i))^{\alpha_i}.
-$$
+```
 
 Each degree power counts ordered choices of $\alpha_i$ neighbors of $\phi(i)$, allowing repeats. Record the equality partition of these auxiliary positions and all original positions. Retain only partitions in which the core positions remain distinct and no required incidence makes a loop. Each partition gives a finitely specified injective pattern on at most $k+\sum\alpha_i$ positions, with its original core induced, auxiliary incidences required, and other edges free. For each such pattern, counts follow from Kelly averaging: an injection with support of size $m<n$ appears in exactly $n-m$ cards. Count each equality partition once, including partitions with an auxiliary neighbor coinciding with a different core vertex. Thus overlaps between neighbor lists preserve the degree-power identity rather than requiring new disjoint neighbors. Linear combinations allow every polynomial in the marked original degrees within the support budget.
 
@@ -17,9 +17,9 @@ Each degree power counts ordered choices of $\alpha_i$ neighbors of $\phi(i)$, a
 The degree multiset itself is already known by the edge deficit of each single card. Order its distinct values $d_1,\ldots,d_s$. Let $\mathcal A\subseteq\lbrace 1,\ldots,s\rbrace^I$ be a deck-known set containing every admissible ordered degree-index tuple for embeddings of $F$. At minimum respect the multiplicity of each original degree, and for each marked position its internal degree and its maximum possible degree after adding the $n-k$ other vertices. One can use any further proven support restrictions.
 
 **Theorem.** The ordinary deck determines the exact number of induced embeddings of $F$ with every marked original-degree tuple in $\mathcal A$ whenever
-$$
- k+\max_{\mathbf j\in\mathcal A}\sum_{i\in I}(j_i-1)<n .
-$$
+```math
+ k+\max_{\mathbf j\in\mathcal A}\sum_{i\in I}(j_i-1)\lt n .
+```
 If the support is empty all counts are zero. Any order of distinct degree values is valid; one can choose the order that gives the best stated bound.
 
 To prove this, use the univariate Newton polynomials $p_j(X)=\prod_{h<j}(X-d_h)$ and the tensor products $p_{\mathbf j}=\prod_{i\in I}p_{j_i}$. The degree of $p_{\mathbf j}$ is the stated sum. Its evaluation at tuple $\mathbf q$ vanishes unless $q_i\ge j_i$ for every marked position, and its evaluation at $\mathbf j$ is nonzero because the degree values are distinct. Thus in any linear extension of the coordinatewise order on $\mathcal A$, the square evaluation matrix is triangular after ordering its rows and columns alike, with nonzero diagonal. Apply Section 1 to each Newton polynomial and invert this exact system. No independence or uniformity among embedding degrees is assumed.

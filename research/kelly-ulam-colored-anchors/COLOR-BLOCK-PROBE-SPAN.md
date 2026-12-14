@@ -9,18 +9,18 @@ Let a simple graph of order at least three have a named vertex coloring, with it
 For each unordered pair of colors choose independently one of four maps on off-diagonal Seidel entries: keep the sign, negate it, make it $+1$, or make it $-1$. The last two choices erase or complete all possible edges in the block. Keep all diagonal entries zero, even within a completed color. Call a choice of maps a probe $\theta$. It yields a simple colored graph and commutes with induced deletion, so its transformed exact colored deck is known. Let $C_\theta$ be the transformed Seidel matrix of the fixed card. The transformed missing column has the form $D_\theta a+e_\theta$, with a known diagonal matrix $D_\theta$ and known vector $e_\theta$ determined by the original color of each surviving coordinate and the missing color $r$. The diagonal entries of $D_\theta$ are $+1$, $-1$ or $0$; the last case has the corresponding constant in $e_\theta$.
 
 **Theorem.** For any finite chosen family of probes, the deck determines the orthogonal projection of $a$ onto
-$$
- \mathcal V=\operatorname{span}_{\mathbb Q}
+```math
+ \mathcal V=\mathop{\mathrm{span}}_{\mathbb Q}
  \lbrace D_\theta C_\theta^k Y_j:
  \theta\text{ in the family},\ j\text{ a color},\ 0\le k<\text{card order}\rbrace .
-$$
+```
 If this span is full for any one card, the colored graph is reconstructible. Without full span, all genuine candidates differ in $\mathcal V^\perp$ and satisfy one observed scalar quadratic resolvent identity per probe.
 
 **Proof.** Apply the [colored Seidel profile theorem](COLORED-SEIDEL-PROFILES.md) to each transformed deck, tracking the image of the fixed card, not matching arbitrary isomorphism classes between decks. The [missing-row transfer identity](MISSING-ROW-FACTOR-SIGNS.md) gives the two functions
-$$
+```math
  \ell_\theta=(D_\theta a+e_\theta)^{\mathsf T}(zI-C_\theta)^{-1}Y,\qquad
  g_\theta=(D_\theta a+e_\theta)^{\mathsf T}(zI-C_\theta)^{-1}(D_\theta a+e_\theta).
-$$
+```
 Subtract the known contribution of $e_\theta$ in $\ell_\theta$ and expand at infinity. Since $D_\theta$ is real diagonal, the coefficients are precisely the inner products of $a$ with the displayed generators. Cayley–Hamilton bounds the powers. The Gram system on any rational basis of the span determines the projection, and full rank forces the unique row. For smaller span the observed $g_\theta$ can still filter binary candidates. This asserts a necessary filter, not that a row satisfying all the spectral tests gives an equal deck.
 
 ## 2. Singleton missing color and simple color paths

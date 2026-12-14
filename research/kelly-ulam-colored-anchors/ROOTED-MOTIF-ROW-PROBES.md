@@ -5,10 +5,10 @@
 ## 1. Cross-color incidence from one rooted motif
 
 Fix a card $H=G-v$ of an exact named-color vertex deck, write $r$ for the missing color, and let $a(w)$ be the unknown adjacency bit from $v$ to a card vertex $w$. Put $H_0=H[\lbrace w:c(w)\ne r\rbrace]$. For any finite colored motif $F$ using no color $r$, with one distinguished position $q$ and $|F|+1<|G|$, put
-$$
+```math
  f_F(w)=\#\{\text{color-preserving induced embeddings }\phi:F\to H_0
                   \text{ with }\phi(q)=w\}.
-$$
+```
 
 The deck determines the linear probe $\sum_{w\in H_0}a(w)f_F(w)$. Indeed, add a new position of color $r$ to $F$, prescribe its edge to $q$, and leave its edges to the other positions unconstrained. A partially specified motif count is covered by the usual deck averaging: each injective embedding with $k$ positions lies in exactly $n-k$ cards; optional edges neither affect this multiplicity nor vertex injectivity. Subtract the count in the fixed card $H$ from the parent count. Every lost embedding uses $v$ and must use it at the new $r$ position, whether or not $r$ is a singleton in the parent. The rest of the embedding is exactly counted by the displayed probe. The proof also works with prescribed additional edges/nonedges to the new position, giving corresponding multilinear tests. In particular no global labeling of card vertices is needed.
 
@@ -19,9 +19,9 @@ If the cross-color probe vectors span the coordinates of $H_0$, these probes uni
 Suppose the bits $a(w)$ for $w\in H_0$ are determined in the chosen card coordinates. Use any induced colored motif $F$ in $H_0$, now allowing the empty motif, with $|F|+2<|G|$. Add two distinct labelled positions of color $r$, require an edge between them, and prescribe respective binary adjacency patterns $p,q$ to the positions of $F$. For a card vertex $u$ of color $r$ define $W_{p,q}(u)$ to count induced color-preserving embeddings of $F$ into $H_0$ for which $v$ and $u$ have the prescribed profiles $(p,q)$, **plus** the count for $(q,p)$. The profiles for $v$ use only the already known cross-color row. If $p=q$, count both orders, as the two positions are labelled.
 
 Subtract the card count from the parent count of this partly prescribed motif. The only lost embeddings are those with $v$ at one of the two positions of color $r$. Their count is exactly
-$$
+```math
  \sum_{u\in H:\ c(u)=r} a(u) W_{p,q}(u).
-$$
+```
 For the empty motif this is twice the same-color degree, which verifies the normalization. Thus a full span on the same-color coordinates forces the rest of the row. If both stages are injective on the allowed binary candidates, the whole colored graph is reconstructible from the colored deck: every equal-deck competitor has the same chosen card and satisfies these same exact probes. The full-span conditions are sufficient, not necessary. Tests based on color-preserving card automorphisms can also certify cases where multiple candidate rows all give isomorphic extensions.
 
 This is a proper-subgraph method. It does not assume that arbitrary rooted subgraph counts are ordinary-deck reconstructible: in stage one the root role is forced by its color, and in stage two the two possible roles are added rather than individually estimated.

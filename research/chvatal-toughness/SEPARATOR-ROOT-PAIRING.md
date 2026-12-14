@@ -13,12 +13,12 @@ To prove necessity, take a connected even graph realizing the lift, contract eac
 ## An explicit symmetric completion certificate
 
 For any chosen pairing, require a nonempty intersection $P\cap Q$ per pair and restrict both virtual endpoints to this intersection. This produces an ordinary balanced complete port system, possibly stronger than necessary for the exact asymmetric problem. Write $w(I)$ for the available-seat capacity visible to a family $I\subset A$, and define
-$$
+```math
 \lambda(I)=
 \sum_{\text{paired }(P,Q)}
 \left(\frac{\mathbf{1}_{P\cap I\ne\varnothing}+\mathbf{1}_{Q\cap I\ne\varnothing}}{2}
 -\mathbf{1}_{P\cap Q\cap I\ne\varnothing}\right).
-$$
+```
 Its neighborhood count is exactly $w(I)/2-\lambda(I)$ (an interior slot contributes one, and a paired exterior slot accounts for the displayed difference). Every term is between zero and one. If all proper nonempty $I$ in the original tight family have surplus at least $t+g$, the available-seat count is at least $2d(I)+2g$ because exactly $2t$ of the original seats at $N(A)$ are unavailable. Hence the virtual reserve is at least $g-\lambda(I)$ for each such family. In particular, even multiplicity of every A-eligibility signature **at each root separately** allows a no-loss pairing with $\lambda=0$. Pairing identical types first and pairing the remaining compatible types loses at most the number of mismatched pairs, with the displayed formula usually giving a smaller loss. Counts pooled across different roots do not give this inference.
 
 Any certified connected solution of the reduced system gives a valid fixed-exterior lift. For example, when the virtual reserve is at least $h\ge1$, there are at most $2h+1$ local labels, and the virtual post-private-loop excess is less than $4h$, the rank-three path/low-excess theorem applies. Exact pair-only connected boundaries and the previous hub certificates can also be used. Thus certain large tight families can already be lifted at a gap below $a-2$, although a general all-lifts bound at half the block size remains open. The linear obstruction remains valid because equal-signature pairing there recovers an auxiliary model with $2g+2$ labels at gap $g$, beyond the current range.

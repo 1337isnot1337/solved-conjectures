@@ -9,17 +9,17 @@ Suppose $G$ has at most three distinct degree values and contains an induced gra
 The anchor and uniqueness can be verified by proper induced-subgraph counting. Every larger induced card containing $A$ contains its unique copy, and identification of that copy with the fixed anchor is canonical by asymmetry. From the [all-level degree-tag theorem](THREE-DEGREE-ALL-LEVEL-TAGS.md), for each exact card type the ordinary deck gives the original degree multiset of its survivors: subtract the omitted multiset from the parent degree multiset. The unique anchor supplies its one original degree multiset. For an anchor extension by one or two vertices, subtract this common anchor multiset to get the original degree multiset of the extension vertices alone. It matters that occurrences and their tags are retained jointly in that theorem; pooling original degrees across different card types would not suffice.
 
 In particular the one-vertex extensions name exactly the outside vertices $u_{P,d}$. Their incident edges to $A$ are already known. The two-vertex extensions give the edge bit jointly with the two shadows and the unordered pair of original degrees. If the shadows coincide, this identifies the pair of names. The same is true if their degrees coincide. For distinct shadows $P,Q$ and distinct degrees $d,e$, there are at most two candidates for pairing shadows and degrees:
-$$
+```math
  \{u_{P,d},u_{Q,e}\},\qquad \{u_{P,e},u_{Q,d}\}.
-$$
+```
 If only one exists, its bit is known. If both exist, the two-vertex extension data give the sum of their edge bits; both bits are forced when that sum is zero or two. Otherwise exactly one of the two edges is present. Call this an ambiguous block, indexed by the unordered shadow pair and degree pair. These blocks use disjoint sets of outside edges.
 
 ## 2. Exact residual-degree equations
 
 Subtract from each known original degree its incidences to the anchor and all forced outside-edge incidences. In an ambiguous block fix orders $P<Q$ and $d<e$; use binary variable $x$ for the choice of edge $u_{P,d}u_{Q,e}$, with the opposite edge then having bit $1-x$. Relative to choosing all opposite edges, the residual degree contribution of this variable is the column
-$$
+```math
  (\mathbf e_P-\mathbf e_Q)\otimes(\mathbf e_d-\mathbf e_e).
-$$
+```
 Rows for missing names $(P,d)$ can be omitted, as no ambiguous block can involve one. Thus all deck-compatible completions lie in an explicit system $Mx=b$ with one binary variable per ambiguous block. Conversely each binary solution preserves the anchor, every degree, and all tagged one- and two-vertex extensions of the anchor. This last statement is not equivalence to full deck equality: larger proper cards can impose more constraints.
 
 **Reconstruction criterion.** If the system has a unique binary solution, the graph is reconstructible from its ordinary deck. It suffices that its columns be independent over the rationals. If multiple solutions can all be shown isomorphic as complete graphs, this also suffices, but uniqueness is the simple test used here. An equal-deck competitor must exhibit the recognized unique anchor and the same shadow-degree names, so it belongs to this system regardless of whether it was initially presented with an anchor.

@@ -8,7 +8,7 @@ A rooted labeling of a tree is consistent if its vertex labels are distinct nonn
 
 A seed assigns some prescribed new leaves at the nonroot vertices to distinct unused labels in [1,N], with their differences as a multiset equal to those seed labels. Suppose that after seeding the deficit at each nonroot vertex is even, 2c_a. For each a define P_a as the number of unordered pairs of *distinct* unused integers {x,Ka−x} with 0<x<Ka, after excluding all scaled core and seed labels. The pairs counted by P_a form a matching on their label set. If for every positive c_a one has
 ```math
-c_a+2\sum_{b<a}c_b\le P_a,
+c_a+2\sum_{b\lt a}c_b\le P_a,
 ```
 then the prescribed target is graceful with the originally given root still labeled zero.
 

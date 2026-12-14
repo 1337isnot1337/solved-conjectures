@@ -40,15 +40,15 @@ For a destination label in the triangle/digon case, a loop or digon option prove
 ## A quantitative cycle switch can allow some fragmentation
 
 Fix an Euler orientation of a balanced even support and make the tail-owner exchange digraph (each physical slot may move from its current tail to any eligible label). Consider a simple directed cycle of labels touching $k$ old support components and selecting one physical slot per tail. For each touched component $C$, let $r_C$ be the number of chosen slots it owns, and let $h_C$ be the number of components left inside $C$ after deleting those slots as support edges. If
-$$
-1+\sum_{C}(h_C-1)<k,
-$$
+```math
+1+\sum_{C}(h_C-1)\lt k,
+```
 then rotating the tail assignment along this exchange cycle strictly decreases the component count, even though some old components fragment. No special choice of new orientation is needed in this version.
 
 After the switch, identify the $h_C$ residual pieces inside each old component to a single vertex. The changed physical slots project to the directed exchange cycle on the touched old components with its direction forgotten and repetitions allowed, hence a connected graph. Actual connectivity before those identifications can lose at most $h_C-1$ components per old component, because each identification can reduce the component count by at most one. Untouched components are unchanged.
 
 Every old even support is bridgeless once loops are ignored, so deleting $r_C\ge1$ slots can create at most $r_C$ components. In particular any crossing exchange cycle of total length at most $2k-2$ gives a strict improvement. For a nonsingleton component of edge-connectivity $\kappa_C$, the bound sharpens to
-$$
+```math
 h_C\le\max(1,\lfloor 2r_C/\kappa_C\rfloor),
-$$
+```
 since if it fragments each piece has at least $\kappa_C$ original edges to the other pieces, and every such crossing edge was removed and counts twice. This supplies an inexpensive certificate for a given short exchange cycle. It is not established that proper Hall reserve always supplies a cycle satisfying the inequality.

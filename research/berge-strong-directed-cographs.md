@@ -15,7 +15,9 @@ In an ordered join, a maximum $r$-pack projects onto maximum $r$-packs on both s
 ## 2. Ordered joins and disjoint unions preserve the strong conclusion
 
 For $J=A\to B$, let $\mathcal P$ be any $k$-optimal partition and project it to partitions $\mathcal P_A,\mathcal P_B$; every path contributes at most one run per factor. Universal profiles of the factors give
-$$\pi_k(J)=\max_{0\le j\le k}(\pi_j(A)+\pi_{k-j}(B)).$$
+```math
+\pi_k(J)=\max_{0\le j\le k}(\pi_j(A)+\pi_{k-j}(B)).
+```
 Choose a maximizing $j$. If a path of $\mathcal P$ has segment sizes $a,b$, its contribution $\min(k,a+b)$ is at least $\min(j,a)+\min(k-j,b)$. Summing yields a lower bound of $\pi_j(A)+\pi_{k-j}(B)$, which is already the optimum. Thus both projections are optimal at their respective parameters and equality holds on **each** original path. Apply the inductive strong result on the projections and use disjoint palettes. A zero parameter means use no colors and needs no theorem. For a disjoint union, restrict the optimal partition and use the same $k$ labels on both sides; there are no cross edges.
 
 ## 3. Bidirected joins preserve the strong conclusion

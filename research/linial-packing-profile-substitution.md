@@ -7,7 +7,9 @@ For a quotient digraph $R$, the substitution $R[D_i]$ replaces vertex $i$ by $D_
 ## 1. Exact invariance for arbitrary quotients
 
 Suppose two module families satisfy $|V(D_i)|=|V(E_i)|$ and $\lambda_s(D_i)\ge\lambda_s(E_i)$ for every $i,s$. Then
-$$\lambda_t(R[D_i])\ge\lambda_t(R[E_i]),\qquad \pi_k(R[D_i])\le\pi_k(R[E_i]).$$
+```math
+\lambda_t(R[D_i])\ge\lambda_t(R[E_i]),\qquad \pi_k(R[D_i])\le\pi_k(R[E_i]).
+```
 In particular exact equality of module packing profiles gives exact equality of both composite profiles, even if $R$ has directed cycles.
 
 Take any pack on $R[E_i]$ and mark each maximal consecutive run inside a single module. A composite path may contribute several runs to the same module; do not assume the projected walk is simple. If there are $r_i$ runs in module $i$, they form an $r_i$-pack there. Choose an optimum pack of at most $r_i$ paths in $D_i$. It covers at least as many vertices as the old runs, hence at least $r_i$ vertices. If necessary split its paths to get **exactly** $r_i$ nonempty runs. For $r_i=0$ use no vertices. Insert these runs into the original run positions in arbitrary bijection. Complete interfaces supply the directed arcs regardless of endpoints, and the disjoint runs ensure no repeated vertex even if a path revisits the same module. This proves the first inequality; the truncated-cost transform from the companion note and equality of total order prove the second.
