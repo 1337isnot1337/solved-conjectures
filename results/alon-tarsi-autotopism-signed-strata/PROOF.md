@@ -5,8 +5,11 @@
 ## 1. Sign on a fixed autotopism stratum
 
 Write $`\rho_i`$ for the column-to-symbol permutation of row $`i`$, and $`\kappa_j`$ for the row-to-symbol permutation of column $`j`$. If $`(\alpha,\beta,\gamma)`$ fixes the Latin square, then
-$$\rho_{\alpha i}=\gamma\circ\rho_i\circ\beta^{-1},\qquad
-\kappa_{\beta j}=\gamma\circ\kappa_j\circ\alpha^{-1}.$$
+
+```math
+\rho_{\alpha i}=\gamma\circ\rho_i\circ\beta^{-1},\qquad \kappa_{\beta j}=\gamma\circ\kappa_j\circ\alpha^{-1}.
+```
+
 Put $`f=\mathop{\mathrm{sgn}}(\beta)\mathop{\mathrm{sgn}}(\gamma)`$ and $`g=\mathop{\mathrm{sgn}}(\alpha)\mathop{\mathrm{sgn}}(\gamma)`$. On an $`\alpha`$-cycle of length $`q`$, multiplying all row signs gives
 $`(\mathop{\mathrm{sgn}}\rho_i)^q f^{q(q-1)/2}`$ for a cycle representative $`i`$. The analogous column factor uses $`g`$. Thus only odd-length row and column cycles require a representative sign; all other factors are explicit from the cycle lengths. If an odd $`\alpha`$-cycle exists then $`f=1`$ by following its sign recurrence around the orbit, and similarly an odd $`\beta`$-cycle forces $`g=1`$.
 
@@ -39,7 +42,9 @@ One explicit valid skeleton for every even $`m`$ uses $`K_{ij0}=i+j`$, $`K_{ij1}
 Let $`m`$ be even, let $`P`$ be any labeled Latin square of order $`m`$, and let $`\tau`$ permute its rows. Take $`K_{ij0}=P_{ij}`$ and $`K_{ij1}=P_{\tau(i),j}`$. For a fixed color, its label-zero edges define a bijection $`f`$ from row orbits to column orbits. The label-one edges use $`f\circ\tau`$, so alternating a one-edge and a zero-edge traverses $`\tau`$ (or $`\tau^{-1}`$ in the other direction). The colored components therefore have exactly the cycle lengths of $`\tau`$, counted in label-one edges. The skeleton is viable exactly when all cycles of $`\tau`$ are even, and contributes $`2^{m c(\tau)}`$ squares, with $`c(\tau)`$ its cycle count. Distinct $`(P,\tau)`$ give distinct skeletons: recover $`P`$ from the zero layer and match the distinct ordered rows of $`P`$ to the one layer to recover $`\tau`$.
 
 Writing $`\mathcal L_m`$ for all labeled Latin squares of order $`m`$, the exact positive contribution of this particular subclass is
-$`|\mathcal L_m|\, m!\,{2^{m-1}+m/2-1\choose m/2}.`$
+```math
+|\mathcal L_m|\, m!\,\binom{2^{m-1}+m/2-1}{m/2}.
+```
 The permutation cycle enumerator is $`\sum_{\tau\,:\,\text{all cycles even}}x^{c(\tau)}=m![z^m](1-z^2)^{-x/2}`$ by the ordinary cycle-index exponential formula for labeled permutations. Take $`x=2^m`$. This counts only the explicitly aligned pairs of layers, not every viable quotient skeleton or every Latin square of order $`2m`$, and supplies no upper bound on cancellation outside the stratum.
 
 ## Prior work and remaining obstruction
