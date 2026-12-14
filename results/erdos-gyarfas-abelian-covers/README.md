@@ -125,3 +125,5 @@ independent pinned-kernel replay.
 ### Selected five-root singleton exclusions
 
 [Written partial](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) excludes the thin tight cases, thin planar cases with two or three deletions, and Heawood in the two-plus-one against three-short-stars forest.
+
+[Thick continuations](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) and [cubic trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) are also excluded. Thin noncubic simple braces remain only partly covered.
