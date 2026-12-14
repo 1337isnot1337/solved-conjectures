@@ -36,6 +36,25 @@ If the pairings can be chosen so that $`Q`$ is bipartite, a compatible half-flow
 
 Conversely, among compatible witnesses whose matching data cancel in consecutive pairs at each even block, suppression necessarily gives a bipartite strand quotient: each strand carries a single magnitude and the two terminal incidence signs are opposite, so the pentagon type argument applies. This conditional converse is not claimed for all compatible half-flow pairs.
 
+## Balanced segments on factor cycles of arbitrary lengths
+
+There is a complementary construction in which even the odd cycles of the prescribed 2-factor can be arbitrarily long. Partition each cyclically ordered factor cycle into successive segments of lengths 2 or 5. At the 2-segments pair and smooth the two matching incidences as above. Regard each 5-segment as a virtual pentagon block with five ports $`1,\ldots,5`$ in linear order. The matching strands between virtual blocks give a 5-regular multigraph $`Q`$, with closed strands omitted.
+
+Suppose $`Q`$ is bipartite. At each virtual block form two slots, the first containing ports $`1,2`$, the second containing ports $`4,5`$; port 3 is in neither. Form a slot graph by retaining only strands whose two ends lie in slots, and join the two corresponding slots for each retained strand. If this graph has a perfect matching, the original graph has a compatible half-flow pair. The criterion is a low-degree matching test once the partition is specified: each slot has degree at most two, so each of its components is a path or an even cycle (parallel edges are allowed); a perfect matching exists exactly when every path component has even order. Equivalently it is a Hall test on the natural slot bipartition.
+
+For a proof, give the selected strands magnitude 3, directed from the first quotient part to the second, and give the other strands magnitude 2 in the opposite direction. Assign each omitted closed strand a consistently oriented magnitude-two flow. Exactly one of ports $`1,2`$ and exactly one of ports $`4,5`$ then have magnitude 3. The four possible positive-3 positions, with increments $`+3`$ on them and $`-2`$ elsewhere, yield the prefix sequences
+```math
+\begin{array}{c|rrrrrr}
+(1,4)&0&3&1&-1&2&0\\
+(1,5)&0&3&1&-1&-3&0\\
+(2,4)&0&-2&1&-1&2&0\\
+(2,5)&0&-2&1&-1&-3&0
+\end{array}
+```
+At opposite-type blocks the signs reverse, so all prefixes are still in $`[-3,3]`$. At a paired 2-segment they also remain in $`[-3,3]`$ and reset to zero. Hence all factor-cycle prefixes, concatenating every segment from a boundary, stay in the same fixed range. The preceding extension supplies the 4-flow.
+
+The slot condition is also necessary among witnesses of this prescribed reset type: in a 5-segment with total zero and all prefixes in $`[-3,3]`$, the pentagon calculation forces two magnitude-3 ports with the same sign; checking the two positions gives exactly the four rows above or their negatives. Opposite types at both ends of every strand imply quotient bipartiteness. The magnitude-3 strands give the slot matching. This conditional equivalence does not assert that an arbitrary half-flow pair has zero resets at the prescribed boundaries.
+
 ## The parity obstruction
 
 If $`(5\alpha+\beta)/2`$ is integral, then $`\alpha`$ and $`\beta`$ have equal edgewise parities. When $`\alpha=0`$, the pair condition makes $`\beta\ne0`$. When $`\alpha\ne0`$, $`\beta`$ is odd and thus also nonzero. So $`\beta`$ itself is a nowhere-zero 4-flow.
