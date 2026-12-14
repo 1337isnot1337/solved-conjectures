@@ -19,7 +19,7 @@ There is also separation from the small cycles. Let $`C_n`$ collect all cycle co
 
 For instance, the limits for $`u`$ and $`u^2`$ share a partition. The square splits precisely the even-tagged parts in half. Words $`u,v`$ with distinct root classes have independent limiting partitions, even if the same generators occur many times in both.
 
-This is a written supplement to the [positive-word theorem](PROOF.md). Féray mentions inverse letters in [Problem 5](https://ems.press/content/serial-article-files/53596?nt=1#page=66) and sets them aside. The joint and power statements here are extensions. See the [scope and audit](JOINT-AUDIT.md). Lean verifies the original positive two-letter theorem. The [Lean progress report](JOINT-LEAN.md) covers the uniform phase lemma with a common palette, signed switches and endpoint colors.
+This is a written supplement to the [positive-word theorem](PROOF.md). Féray mentions inverse letters in [Problem 5](https://ems.press/content/serial-article-files/53596?nt=1#page=66) and sets them aside. The joint and power statements here are extensions. See the [scope and audit](JOINT-AUDIT.md). Lean verifies the original positive two-letter theorem. The [Lean progress report](JOINT-LEAN.md) covers the uniform phase lemma with a common palette, signed switches, endpoint colors and marginal stationarity.
 
 ## 1. A joint law for the phases
 

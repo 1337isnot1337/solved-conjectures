@@ -40,6 +40,28 @@ MODULES = [
     "Conjectures.NonpowerWordCollisions",
     "Conjectures.JointWordEndpoints",
     "Conjectures.JointWordOrdered",
+    "Conjectures.NonpowerWordComparison",
+    "Conjectures.NonpowerWordDrift",
+    "Conjectures.JointWordRestrict",
+    "Conjectures.JointWordComparison",
+    "Conjectures.JointWordDrift",
+    "Conjectures.FerayWordCycleFixedSubsets",
+    "Conjectures.NonpowerWordCycleSwap",
+    "Conjectures.NonpowerWordRegions",
+    "Conjectures.NonpowerWordBlocks",
+    "Conjectures.NonpowerWordPacking",
+    "Conjectures.NonpowerWordColors",
+    "Conjectures.NonpowerWordStep",
+    "Conjectures.NonpowerWordIteration",
+    "Conjectures.NonpowerWordSquareMass",
+    "Conjectures.NonpowerWordProbes",
+    "Conjectures.NonpowerWordSamples",
+    "Conjectures.NonpowerWordPartition",
+    "Conjectures.NonpowerWordVariance",
+    "Conjectures.NonpowerWordRanks",
+    "Conjectures.NonpowerWordContinuity",
+    "Conjectures.NonpowerWordRankedStationarity",
+    "Conjectures.JointWordRanked",
 ]
 ENDPOINTS = [
     "FerayNonpower.Joint.projected_submodular",
@@ -125,6 +147,28 @@ ENDPOINTS = [
     "FerayNonpower.Joint.Circuits.Roots.cut_mark",
     "FerayNonpower.Joint.Circuits.Roots.ordered",
     "FerayNonpower.Joint.Circuits.Roots.switched_word",
+    "FerayNonpower.Joint.refresh_twice",
+    "FerayNonpower.Joint.mean_restrict",
+    "FerayNonpower.Joint.Circuits.Roots.phase_injective",
+    "FerayNonpower.Joint.Circuits.Roots.phase_next",
+    "FerayNonpower.Joint.Circuits.Roots.align",
+    "FerayNonpower.Joint.Circuits.lifted_color",
+    "FerayNonpower.Joint.Circuits.lifted_source",
+    "FerayNonpower.Joint.Circuits.sample_test",
+    "FerayNonpower.Joint.Circuits.pair_test",
+    "FerayNonpower.Joint.Circuits.sample_estimate",
+    "FerayNonpower.Joint.Circuits.Roots.align_marks",
+    "FerayNonpower.Joint.Circuits.mean_actual",
+    "FerayNonpower.Joint.Circuits.allowed_single",
+    "FerayNonpower.Joint.Circuits.Roots.good",
+    "FerayNonpower.Joint.Circuits.Roots.pointwise",
+    "FerayNonpower.Joint.Circuits.Roots.drift_bound",
+    "FerayNonpower.Joint.Circuits.Roots.drift_limit",
+    "FerayNonpower.Joint.Circuits.drift_iterated",
+    "FerayNonpower.Joint.Circuits.Roots.count_stationary",
+    "FerayNonpower.Joint.Circuits.Roots.sample_rank_drift",
+    "FerayNonpower.Joint.Circuits.drift_difference",
+    "FerayNonpower.Joint.Circuits.Roots.ranked_stationary",
 ]
 
 
@@ -141,7 +185,7 @@ def main():
     for module in MODULES:
         gate.run(*strict, module.replace(".", "/") + ".lean")
 
-    prefixes = ["FerayNonpower."]
+    prefixes = ["FerayNonpower.", "FerayConjugatePowerWord."]
     spec = {"modules": MODULES, "required": ENDPOINTS, "legacy_prefixes": prefixes}
     audit_file = gate.LEAN / ".lake" / f"AllOwnedAudit-{TASK}.lean"
     audit_file.write_text(owned.audit_source(MODULES, ENDPOINTS, prefixes))

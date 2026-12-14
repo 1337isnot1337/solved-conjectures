@@ -36,8 +36,21 @@ The theorem `Roots.phase_limit` in [JointWordPhase.lean](../../lean/Conjectures/
 
 [The joint endpoint theorem](../../lean/Conjectures/JointWordEndpoints.lean) compares the two lists of colors obtained from a single pair of uniform labels to those obtained from fresh independent labels at every occurrence. For every fixed positive tolerance, the probability that some allowed coloring and some test bounded in absolute value by one distinguish these laws by at least the tolerance tends to zero. The test may use the entire pair of lists. [The ordered formula](../../lean/Conjectures/JointWordOrdered.lean) connects the actual endpoints to the same transposition operator as in the original proof.
 
+## What the switches imply for an individual circuit
+
+Fix one circuit and one generator. Let the number of cuts be the total number of times that generator occurs, counting both signs. Start at the permutation produced by the word. Independently for each cut, multiply on the right by a transposition with two fresh uniform labels, sampled with replacement. Use the identity at coincident labels.
+
+The [two stationarity estimates](../../lean/Conjectures/JointWordRanked.lean) say that the expected change tends to zero for the following statistics.
+
+* The total number of cycles, without any normalization. The argument only bounds its change.
+* Any continuous real test of the decreasing normalized cycle lengths in the product topology.
+
+[Restriction to a circuit](../../lean/Conjectures/JointWordRestrict.lean) completes the source map to a permutation of its positions. This supplies extra labels at positions the selected generator never uses. [The comparison](../../lean/Conjectures/JointWordComparison.lean) controls observables on pairs of cut lists by their variation at matching colors and by collisions in the independent colors. [The drift bound](../../lean/Conjectures/JointWordDrift.lean) then uses exact stationarity of the true update. Colorings, cycle geometry and finite-sample approximation are reused from the positive-word proof.
+
+These estimates hold for a chosen circuit of a fixed family. They do not yet identify a limiting measure or show independence between the ranked lists of different circuits.
+
 ## Scope and reproduction
 
-Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordOrdered.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordRanked.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
 
-The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The endpoint comparison is for colors. Transferring it to changes of cycle lengths and counts, deriving the marked joint limit, handling powers and separating short counts still require Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
+The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The joint comparison is for colors. The count and ranked estimates are marginal. Identifying the joint law, including residues, powers and separation from short counts, still requires Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
