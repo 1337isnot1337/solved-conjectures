@@ -168,3 +168,36 @@ console.log('Two overlapping ternary merges: '+tested+' large five-part models, 
  A(pairs>0&&moves>0);
  console.log('Pair-adapted robust trees: '+pairs+' eligible overlap comparisons and '+moves+' two-flip transitions audited on mixed-depth profiles.');
 }
+
+for(const sizes of [[1,1,8,1,1],[8,1,1,1,1]]){
+ const n=12,t=6,U=bit(n)-1n;
+ let cur=0;const parts=sizes.map(s=>Array.from({length:s},()=>cur++)),a=sizes.indexOf(8),L=parts[a];
+ const mask=P=>P.reduce((m,v)=>m|bit(v),0n),pm=parts.map(mask),I=mask(L.filter((_,i)=>i%2===0)),O=U^I;
+ const group=[[0,1,2],[2,3,4]],types=group.map(g=>g.reduce((m,i)=>m|pm[i],0n)),S=[],E=[],d=Array(n).fill(0),cross=[[],[]];
+ function add(e,v,p){A(e&bit(v));const z=E.length;E.push(e);S.push(p||[e,e]);d[v]++;return z;}
+ for(let j=1;j<L.length;j++){
+  const x=bit(L[j-1]),y=bit(L[j]);
+  add(x|y,(x&I)?L[j-1]:L[j],[x,y]);
+ }
+ for(let v=0;v<n;v++)for(let k=0;k<2;k++)if(types[k]&bit(v)){
+   for(let w=0;w<t+1;w++)cross[k].push(add(types[k]&(bit(v)&I?U:O),v));
+ }
+ const k=group.findIndex(P=>P.includes(a));
+ for(let j=0;j<t;j++)cross[k].push(add(types[k],L[1]));
+ const tight=[];
+ for(let X=1n;X<U;X++){
+  const req=d.reduce((s,p,v)=>s+((X&bit(v))?p:0),0),sur=E.filter(e=>e&X).length-req;
+  A(sur>=t);if(sur===t)tight.push(X);
+ }
+ A.deepEqual(tight,[I]);
+ for(let k=0;k<2;k++){
+   const z=cross[k].find(j=>!(E[j]&I)),rest=cross[k].filter(j=>j!==z);
+   A(z!==undefined);
+   [z,...rest.slice(0,2)].forEach((j,v)=>{const g=group[k][v];S[j]=[E[j]&pm[g],E[j]&~pm[g]];});
+ }
+ const actual=matching(S.flat(),d),p=Array.from({length:n},(_,v)=>v);
+ function root(v){while(p[v]!==v)v=p[v];return v;}
+ for(let j=0;j<E.length;j++)p[root(actual[2*j])]=root(actual[2*j+1]);
+ A(p.every((_,v)=>root(v)===root(0)));
+}
+console.log('One-width slack: both placements of a sole nonsingleton part passed literal Hall with a planted tight family seeing no singleton.');
