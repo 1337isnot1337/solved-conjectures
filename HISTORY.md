@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.
+
 ## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
 
 [Structural partial](results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md). A weighted matching optimizes two-request repairs of a fixed packing without assuming a bipartite missing-pair graph.
