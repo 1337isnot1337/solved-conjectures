@@ -4,9 +4,21 @@
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
+
+## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
+
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Compatible pairs at the BEC threshold
+
+The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) gives an aggregate saving when many compatible neighbor pairs are available. Uniform gains over individual rows or cuts and general packing remain open.
 
 ## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
 
