@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Unused Lean certificates moved to a release
+
+The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
 ## 14 December 2026 — External Lean proofs and prior work
 
 [The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
