@@ -1799,6 +1799,17 @@ The [sharp-maximum checker](../results/barrett-evans-hall-kempton-dandelion/chec
 
 Run `python3 results/liang-slice-period/check.py` for the exact recurrence on 684 transfer representatives. The [audit](../results/liang-slice-period/AUDIT.md) gives instructions for the independent labeled C++ evaluator. The [all-three-heap supplement](../results/liang-slice-period/THREE-HEAPS.md) has its own [exact checker](../results/liang-slice-period/all_three.py).
 
+The scoped Lean gate rebuilds `Conjectures.LiangSlicePeriod` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.LiangSlicePeriod \
+  --require LiangSlicePeriod.bulk_formula_and_failure \
+  --require LiangSlicePeriod.exact_periods \
+  --require LiangSlicePeriod.not_diagonalPeriod_five \
+  --out /tmp/liang-slice-period-check
+```
+
 ## Liang’s 0.3123 slice problem
 
 Run `python3 results/liang-03123-slice/verify.py` for the exact recurrence closure and 169 bulk cases. The [audit](../results/liang-03123-slice/AUDIT.md) gives instructions for the independent C++ verifier.
@@ -3499,6 +3510,38 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: matched hole covers
+
+[Matched hole covers](../results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#matched-hole-covers). A fixed missing-pair cover can be tested by bipartite matching; no algorithm for selecting such a cover or result for unrestricted inputs is claimed.
+
+### Bermond–Thomassen: joint degree and digon structure
+
+[Two-degree digon shell](../results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](../results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#joint-degree-digon-obstructions). The exact obstruction concerns digons only; the ordinary cycle-packing consequence through order three times the target plus two requires the extra degree hypothesis.
+
+### Bermond–Thomassen: heterogeneous two-interface closure
+
+[Heterogeneous two-interface closure](../results/bermond-thomassen-digons/HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#heterogeneous-two-interface-closure). Exact worst-case matching for prescribed endpoints and arbitrary four omission profiles, with an explicit sharp uniform-cap formula and a transfer using fixed matchings elsewhere. Written self-audit only.
+
+### Bermond–Thomassen: witness selection and loss barriers
+
+[Private-repair robustness complexity](../results/bermond-thomassen-digons/PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](../results/bermond-thomassen-digons/INDEPENDENT-WITNESS-LABEL-HARDNESS.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#witness-selection-and-loss-barriers). Includes a polynomial surplus criterion for all-unit deficits, a polynomial test for fixed total private-repair demand, and hardness with one variable deficit or with two identical-neighborhood witness choices. These are decision problems about the supplied suppression cut, not the unrestricted conjecture.
+
+### Bermond–Thomassen: rank-sensitive length-two repair cuts
+
+[Rank-sensitive length-two repair cuts](../results/bermond-thomassen-digons/LENGTH-TWO-REPAIR-FLOW.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#rank-sensitive-length-two-repair-cuts). Exact flow and cut certificate under the specified length and witness constraints, including a characterization after witness losses; not unrestricted suppression or a general packing theorem.
+
+### Bermond–Thomassen: choosing a shared-port repair
+
+[Shared-port certificate complexity](../results/bermond-thomassen-digons/SHARED-PORT-COMPLEXITY.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#choosing-a-shared-port-repair). Two listed choices reduce to 2-SAT, while exactly three actual choices are NP-complete in the stated oriented family. The written argument is self-audited; no independent review or conjecture resolution.
+
+### Bermond–Thomassen: shared-path and guarded repairs
+
+[Shared-port suppression](../results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](../results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](../results/bermond-thomassen-digons/GUARDED-REPAIRS.md). The matching test detects co-occurrence in some packing, while the weighted path criterion is exact only for fractional separate-cycle linkage. The guard test assumes fixed routes and protected cycles. [Audit](../results/bermond-thomassen-digons/AUDIT.md#shared-path-and-guarded-repairs). Written self-audit only.
+
+### Bermond–Thomassen: fractional bounds and rounding
+
+[Strict bound](../results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](../results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local certificate](../results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](../results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#fractional-bounds-and-rounding). Direct self-audit only. No general integer rounding or half-unit fractional gap claimed. The [greedy deletion obstruction](../results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) refutes an intermediate strategy, not the conjecture.
+
 ### Bermond–Thomassen: cut and boundary criteria
 
 [Two-sided cuts](../results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid gates](../results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](../results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#two-sided-cuts-and-paid-gates). Scoped packing restrictions and a characterization of local predecessor positivity. Direct self-audit, no independent review.
@@ -3558,3 +3601,5 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 
 The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) and [Pfaffian witness](../results/erdos-gyarfas-abelian-covers/ODD-THREE-MARK-PFAFFIAN-WITNESSES.md) are written structural arguments. No Lean verification or independent review is claimed.
+
+[The two-nonplanar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and [occupied-slot switching](../results/erdos-gyarfas-abelian-covers/EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md) are written structural partials. No Lean or independent review.

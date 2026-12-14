@@ -2207,5 +2207,6 @@ import Conjectures.FuTangHanZengGamma.GroupSum
 import Conjectures.FuTangHanZengGamma.Main
 import Conjectures.FuTangHanZengGamma
 import Conjectures.FernandesTwoTokenChromatic
+import Conjectures.LiangSlicePeriod
 import Conjectures.BevanTwoCoin
 import Conjectures.LSYFigure17

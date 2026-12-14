@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
+
+[The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.
+
 ## 14 December 2026 — Larsson–Saha–Yokoo’s Figure 17 question
 
 Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open after Definition 48 of their paper on subtraction games in more than one dimension. The colouring rules of their Figure 17 give the losing positions of the two-heap game with moves (1,2), (3,4), (4,6), and an explicit formula gives every Sprague–Grundy value of every positive scaling. NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2), and the repository ported the Lean to its toolchain. Jiaheng Jin’s later proof of the same answer cites NHLOCAL’s post. The review was by a repository agent, with no independent human review. [Result](results/lsy-figure-17-arithmetic-additive/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
@@ -20,13 +24,53 @@ Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, dev
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
 
+## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
+
+The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
+
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
 [Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.
 
+## 14 December 2026 — Lean verification of Liang’s slice-period counterexample
+
+The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the fixed-heap-two slice formula, the period-five failure and the least periods 4 and 5, contributed by [@Jaaaayden](https://github.com/Jaaaayden). The all-three-heap supplement keeps written-proof status. [Lean scope](results/liang-slice-period/README.md#lean-verification).
+
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Matched covers of missing pairs for Bermond–Thomassen
+
+[Matched hole covers](results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) let one delete every remaining missing pair while removing a maximum digon barrier without additional vertex cost. This gives the exact packing conclusion under the stated matchable-cover hypothesis.
+
+## 14 December 2026 — Joint degree thresholds for digon packings
+
+[Two-degree digon shell](results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) give the exact obstruction for simultaneous out-degree and total-degree floors, and a two-degree structural transfer for ordinary directed cycles near order three times the packing target.
+
+## 14 December 2026 — Sharp heterogeneous closure in layered digraphs
+
+[Heterogeneous two-interface closure](results/bermond-thomassen-digons/HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md) computes the guaranteed number of prescribed pairs that can be routed across two consecutive interfaces using separate incoming/outgoing omission budgets. The formula is exact for the prescribed closure problem; it does not claim optimal unrestricted packing.
+
+## 14 December 2026 — Complexity boundaries for Bermond–Thomassen witness selection
+
+[Private-repair robustness complexity](results/bermond-thomassen-digons/PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](results/bermond-thomassen-digons/INDEPENDENT-WITNESS-LABEL-HARDNESS.md) separate robust private repair from ordinary matching and show that independent identical-neighborhood witnesses can still encode shared-port label choices, including on out-regular inputs.
+
+## 14 December 2026 — Distinct-head cuts for Bermond–Thomassen repairs
+
+[Rank-sensitive length-two repair cuts](results/bermond-thomassen-digons/LENGTH-TWO-REPAIR-FLOW.md) give the exact flow test for length-two repairs with private witnesses or preassigned shared heads, and the exact cut condition for surviving arbitrary loss of a bounded number of private witnesses.
+
+## 14 December 2026 — Complexity of shared-port repairs for Bermond–Thomassen
+
+[Shared-port certificate complexity](results/bermond-thomassen-digons/SHARED-PORT-COMPLEXITY.md) shows two supplied choices admit a 2-SAT reduction, whereas three choices are NP-complete at every fixed degree floor at least five, even on strongly connected oriented inputs. The decision problem is the certificate for a prescribed cut, not cycle packing.
+
+## 14 December 2026 — Shared-path and guarded repairs for Bermond–Thomassen
+
+[Shared-port suppression](results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](results/bermond-thomassen-digons/GUARDED-REPAIRS.md) permit fixed lifts to overlap when the packed cycles do not conflict, and permit budgeted discards paid for by protected cycles. This is a structural certificate for supplied repairs, not an unrestricted proof.
+
+## 14 December 2026 — Fractional refinements for Bermond–Thomassen
+
+[Strict fractional bound](results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local probability certificate](results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md). The strict gap gives exact rounding for the stated cycle supports, not in general. The [greedy obstruction](results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) shows why loss-bounded cycle deletion cannot replace general rounding.
 
 ## 14 December 2026 — Cut and boundary criteria for Bermond–Thomassen
 
