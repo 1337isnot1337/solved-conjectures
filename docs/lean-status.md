@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and balanced Cartesian strips, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
 ## Erdős Matching Conjecture: matroid basis families
 
 [Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
