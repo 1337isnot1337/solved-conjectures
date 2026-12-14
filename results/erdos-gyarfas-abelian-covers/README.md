@@ -124,4 +124,4 @@ independent pinned-kernel replay.
 
 The [mixed-color two-higher-root minimal cap](SIX-SINGLETONS-SIX-SHORT-MIXED-TWO-HIGHER.md) is excluded in the six-short tight-leaf layout. The one- and three-higher-root mixed caps are not covered.
 
-The [all-three-higher mixed planar cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER-EXCLUSION.md) is also excluded. The one-higher-root mixed case remains open.
+The [all-three-higher mixed planar cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER-EXCLUSION.md) is also excluded. The [one-higher-root mixed cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ONE-HIGHER-EXCLUSION.md) is also excluded. This does not close the conjecture.
