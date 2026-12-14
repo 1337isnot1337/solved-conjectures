@@ -1,6 +1,6 @@
 # Lean progress on joint cycle laws
 
-The first step of the [joint proof](JOINT-CYCLES.md#1-a-joint-law-for-the-phases) concerns a single random row. Even far apart, its entries can be dependent because all the words use the same permutations. The following deterministic estimate controls that dependence. The [verification issue](https://github.com/1337isnot1337/solved-conjectures/issues/2433) tracks the remaining work.
+The first step of the [joint proof](JOINT-CYCLES.md#1-a-joint-law-for-the-phases) concerns a single random row. Even far apart, its entries can be dependent because all the words use the same permutations. The [phase limit](../../lean/Conjectures/JointWordPhase.lean) controls that dependence in probability, even if one chooses the colorings after seeing the permutations. The [verification issue](https://github.com/1337isnot1337/solved-conjectures/issues/2433) tracks the remaining work.
 
 ## What the estimate says
 
@@ -18,8 +18,18 @@ Fix a finite disjoint union of cyclically reduced circuits, a finite nonempty pa
 3. [Transport](../../lean/Conjectures/JointWordTransport.lean) pulls a splitting of a target list back along the signed edge bijection. Two positions no splitting can distinguish must [read the same periodic string](../../lean/Conjectures/JointWordSeparation.lean) going forward or backward. The [finite root tests](../../lean/Conjectures/JointWordRoots.lean) rule this out. A reflection of the same circuit would either reverse a letter into itself or force adjacent inverse letters.
 4. [Compactness](../../lean/Conjectures/JointWordStability.lean) turns this equality argument into the uniform estimate. The comparison product uses each position's own marginal, so different circuits need not have the same color proportions.
 
+## From signed words to random rows
+
+For a fixed finite common palette, choose a palette permutation at each circuit start. Allow its coloring to disagree with the prescribed change under the entire word at a bounded number of labels. At a position, read the starting color through the inverse of the prefix leading to it. Use the **same uniform label** at all positions on all circuits.
+
+The theorem `Roots.phase_limit` in [JointWordPhase.lean](../../lean/Conjectures/JointWordPhase.lean) proves that for any fixed positive tolerance, the fraction of generator tuples admitting even one such family of colorings whose row law differs from product by at least that tolerance tends to zero. The fraction counts independent uniform input permutations, one per generator. The lemma `row_marginal` identifies each factor as the empirical color law at its circuit start.
+
+* [Edge tests](../../lean/Conjectures/JointWordEdges.lean) allow both directions of an edge to constrain the same permutation. Only one direction contributes a factor in the probability bound.
+* [Counting](../../lean/Conjectures/JointWordCounting.lean) sums over all arrays of each type and then over histograms. For any fixed number of generators this bound tends to zero at every fixed positive entropy threshold. [The array limit](../../lean/Conjectures/JointWordArrayLimit.lean) combines it with deterministic stability.
+* [Signed traversal](../../lean/Conjectures/JointWordOriented.lean) transports the exceptional set of labels along a reversed edge and inverts the palette map. The [offset calculation](../../lean/Conjectures/JointWordOffsets.lean) locates the wrap at which the full-word coloring constraint is needed. The [prefix calculation](../../lean/Conjectures/JointWordPhase.lean) then applies the result to all allowed colorings together.
+
 ## Scope and reproduction
 
-Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordRoots.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordPhase.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
 
-This checkpoint assumes the finite root tests and the two numerical bounds. It does not establish the probability estimate for random permutations, the marked joint limit, the reduction of powers or separation from short counts. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
+The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The switch comparison, marked joint limit, reduction of powers and separation from short counts still require Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
