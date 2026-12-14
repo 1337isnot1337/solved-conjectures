@@ -4,4 +4,4 @@ The source is [Féray, Oberwolfach Reports 2/2026, pp. 146–147](https://ems.pr
 
 Independent review checked the word substitution, conditional conjugacy-class independence, parity-coset transfer, character bounds and Witten zeta, and both cycle-statistic implications. The sharp supplement was separately audited, including the standard character, sign twists, exceptional ranks and summation of the remaining Fourier tail. The class-product estimates and existing word-measure results are cited; bounded primary, code and public result searches located no earlier resolution for this exact word.
 
-No Lean verification, external peer review or absolute priority claim is made.
+This audit concerns the written proofs. The [subsequent Lean proof](MIXING-REDUCTION.md#unconditional-conclusions) verifies the two cycle limits, mixing and the sharp asymptotic by a different estimate on the intermediate characters. That formalization has had no separate independent review. No external peer review or absolute priority claim is made.

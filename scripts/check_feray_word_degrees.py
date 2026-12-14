@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the pair and column identities in Féray's word reduction at small n.
+"""Check pair, column and support estimates for Féray's word at small n.
 
 This is a separate exact calculation using symmetric-group character tables.
 The Lean proof itself does not assume their partition parametrization.
@@ -7,7 +7,7 @@ The Lean proof itself does not assume their partition parametrization.
 from collections import Counter
 from fractions import Fraction
 from functools import cache
-from math import factorial, prod
+from math import comb, factorial, prod
 
 
 def partitions(n, cap):
@@ -58,6 +58,70 @@ def low_values(cycles):
     return (1, f - 1, (f*f - 4*f + p) // 2, (f*f - 2*f + 2 - p) // 2)
 
 
+def support_sizes(n, columns):
+    """Average both twists over S_(n-r) to find the first nonzero fixed space."""
+    sizes = [None] * len(columns)
+    for r in range(n + 1):
+        order = factorial(n - r)
+        types = [(c + (1,) * r, order // centralizer(c), sign(c))
+                 for c in partitions(n - r, n - r)]
+        for j, size in enumerate(sizes):
+            if size is not None:
+                continue
+            for twist in (0, 1):
+                total = sum(columns[c][j] * count * s**twist for c, count, s in types)
+                assert total >= 0 and total % order == 0
+                if total:
+                    sizes[j] = r
+                    break
+    assert None not in sizes
+    return sizes
+
+
+def overlap_sums(cycles):
+    """Enumerate subsets for one representative, with one bit per letter."""
+    n = sum(cycles)
+    starts = []
+    offset = 0
+    for length in cycles:
+        starts.extend([1 << (offset + (j + 1) % length) for j in range(length)])
+        offset += length
+    images = [0] * (1 << n)
+    counts = Counter()
+    for mask in range(1 << n):
+        if mask:
+            bit = mask & -mask
+            images[mask] = images[mask ^ bit] | starts[bit.bit_length() - 1]
+        exits = (images[mask] & ~mask).bit_count()
+        counts[mask.bit_count(), exits] += 1
+    sums = [Fraction(0) for _ in range(n + 1)]
+    for (r, m), count in counts.items():
+        assert count <= (r * (m + len(cycles)))**r * n**m
+        sums[r] += Fraction(count, comb(n - r, m))
+    return sums
+
+
+def check_support(n, classes, columns, degree):
+    sizes = support_sizes(n, columns)
+    for r, count in Counter(sizes).items():
+        assert count <= 2 * r**r
+    for s, d, r in zip(classes, degree, sizes, strict=True):
+        assert r == n - max(s[0], len(s))
+        assert 2**((r + 1) // 2) <= d <= n**r
+        if 2*r <= n:
+            assert comb(n, r) <= (r + 1) * d
+    trials = 0
+    for c, row in columns.items():
+        sums = overlap_sums(c)
+        for x, d, r in zip(row, degree, sizes, strict=True):
+            assert comb(n, r) * abs(x) <= d * sums[r]
+            if 0 < 4*r <= n:
+                assert sums[r] <= (4 * (r + len(c) + 1)**3)**r
+                assert abs(x) <= (8 * (r + len(c) + 1)**4)**r
+            trials += 1
+    return trials
+
+
 def check_degree(n):
     classes = list(partitions(n, n))
     smaller = list(partitions(n - 2, n - 2))
@@ -88,16 +152,18 @@ def check_degree(n):
                 excluded.add(shape)
     assert excluded == {s for s in classes if max(len(s), s[0]) >= n - 2}
     assert len(excluded) == 8
-    return len(classes), tests
+    return len(classes), tests, check_support(n, classes, columns, degree)
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions to run this check.")
-    columns = tails = 0
+    columns = tails = subsets = traces = 0
     for n in range(6, 15):
-        count, tested = check_degree(n)
+        count, tested, checked = check_degree(n)
+        subsets += (1 << n) * count
+        traces += checked
         columns += count
         tails += tested
     print(f"Degrees 6–14 passed. {columns} columns, {2*columns} pair multiplicities, "
-          f"{tails} nonempty partial tails.")
+          f"{tails} nonempty partial tails, {subsets} subsets, {traces} trace bounds.")
