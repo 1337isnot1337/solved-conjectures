@@ -59,6 +59,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
+## 14 December 2026 — Conformal cycles at residual contacts
+
+[Signed suppression proof](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md). Two- and three-contact components force a conformal four-divisible cycle except for the bare hexagon. No dyadic or general conclusion.
+
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
 [Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.

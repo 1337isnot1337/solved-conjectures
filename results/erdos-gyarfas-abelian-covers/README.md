@@ -22,6 +22,8 @@ The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack secon
 
 The separate [exterior matching normalization and cut certificates](EXTERIOR-NORMALIZATION-AUDIT.md) give a one-run rule for shortest exterior cycles, matching descent, and cut-size constraints for uniquely matchable induced shores. These written partials have no independent review and are outside the Lean-verified abelian-cover theorem.
 
+[Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) gives separate written structural results, with [scope and attribution](SIGNED-SUPPRESSION-AUDIT.md). A conformal cycle divisible by four need not have dyadic length.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
