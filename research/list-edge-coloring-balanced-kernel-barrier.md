@@ -26,6 +26,28 @@ Otherwise take a nonempty proper source component with vertex set S. A good cros
 
 Let s be the sum of positive excess outdegrees above k−1, and let τ be the minimum number of edges whose deletion makes G bipartite. Since the total signed excess is zero, the absolute excess sums to 2s and |B|≤2s. The preceding alternative gives s≥min(τ/2, λ/4). This is a bound on the slack required by this specific certificate method, not a lower bound on the list chromatic index.
 
+## Sharpened slack by keeping edges with unequal balanced signs
+
+The auxiliary digraph need not discard every edge whose two centered ranks fail to sum to zero. Keep every edge whose endpoint signs are opposite, directed from the negative end to the positive end, and every edge with one zero and one nonzero sign, directing it so that the head is nonnegative and the tail nonpositive. Two zero ranks give both arcs. Delete only the edges with two strictly positive signs or two strictly negative signs. Call these sets P and M. Every strong component of the remaining digraph is bipartite by the same odd-cycle argument, since the two incidences at a vertex along a simple directed cycle cannot both be its sole zero rank.
+
+Take a proper source component S if there is more than one strong component. At each original vertex the sign sum is zero. A deleted P edge contributes one at each incidence to the new divergence, and a deleted M edge contributes minus one at each incidence. A kept edge with distinct signs and one zero changes the neutral endpoint's contribution from zero to +1 if the other end is positive and to −1 if the other end is negative. Thus the number of good outgoing arcs of the source cut equals this summed divergence. Adding the deleted crossing edges cancels the contribution of crossing M edges and makes the contribution of each P edge that touches S at most two. It follows that the full cut has size at most 2|P| plus the number of zero/positive edges, with no zero term when k is even.
+
+For even k, centered ranks are half-integers and every edge of P contributes at least one to the positive excess s. Hence the source cut costs at most 2s. The total absolute excess is 2s, and each deleted edge has absolute excess at least one, so at most 2s edges are deleted. If the auxiliary digraph is strongly connected, these deletions make G bipartite. Combining the cases gives
+
+```math
+s\ge \frac{1}{2}\min(\lambda,\tau)
+\quad\text{when k is even}.
+```
+
+For odd k, nonzero ranks are integers. Every P edge contributes at least two to s, and every zero/positive edge contributes at least one. So the source cut costs at most s. Every deleted edge has absolute excess at least two, so at most s are deleted. In this case the conclusion strengthens to
+
+```math
+s\ge \min(\lambda,\tau)
+\quad\text{when k is odd}.
+```
+
+This refinement still concerns an ordinary kernel-perfect orientation of the simple line graph, not a bound on list edge colours. In particular it counts global slack, not individual list sizes.
+
 ## Prior art and audit
 
 [Galvin's original proof](https://kostochk.web.illinois.edu/math581/galvin.pdf) supplies the bipartite orientation and the stable marriage interpretation. [Borodin, Kostochka and Woodall](https://doi.org/10.1016/S0012-365X(98)00091-0) characterize kernel-perfect line orientations by clique kernels and chords or pseudochords of directed odd cycles. [McDonald, arXiv:1508.01820](https://arxiv.org/abs/1508.01820), studies orientations given by a vertex partition and an ordinary edge-colouring, and already exhibits failures on particular classes. The argument here concerns arbitrary line-graph orientations at the exact balanced budget and gives a quantitative defect alternative. Current research includes class-specific advances, for example [arXiv:2608.22895v2](https://arxiv.org/abs/2608.22895v2), and [Bonamy, Delcourt, Lang and Postle](https://arxiv.org/abs/2007.14944) treat local list sizes. A targeted search identified no exact earlier statement of the rank-centered barrier, but priority is uncertain.
