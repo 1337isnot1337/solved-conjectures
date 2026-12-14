@@ -2235,3 +2235,8 @@ jobs:
         run: |
           node results/chvatal-toughness/check_two_owner_bundles.js
           node results/chvatal-toughness/check_slot_decomposition.js
+      - name: Replay complete-interface universal-label fans
+        if: ${{ !contains(steps.scope.outputs.skip, ',v495,') }}
+        run: |
+          node results/chvatal-toughness/check_universal_hub.js
+          node results/chvatal-toughness/check_universal_hub_full_width.js
