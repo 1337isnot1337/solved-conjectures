@@ -1,0 +1,9 @@
+# Caccetta–Häggkvist conjecture
+
+**Status:** Partial result on an open problem.
+
+**Lean status:** none.
+
+Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic and its underlying graph is triangle-free. This is a structural partial result over all r; the full conjecture remains open.
+
+[Proof and direct audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/302)

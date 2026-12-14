@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality
+
+[Written partial](results/caccetta-haggkvist/PROOF.md) proves the exact triangle threshold under the stated degree and deficient-set conditions. No new conjecture is counted, and the proof has no independent review or formal verification.
+
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) records the clean tight-cut and thick root-triple exclusions in the specified disjoint 2+1+1+1+1 case.

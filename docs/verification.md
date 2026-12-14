@@ -1,5 +1,9 @@
 # Verification
 
+## Caccetta–Häggkvist deficient-vertex equality
+
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md). Check the weighted second-neighborhood inequality, the equality after summation, and the out-neighborhood count for the putative star support. Self-audited; no independent review or Lean formalization.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.

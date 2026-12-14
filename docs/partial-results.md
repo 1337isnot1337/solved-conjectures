@@ -32,6 +32,8 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Caccetta–Häggkvist conjecture.** Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic and its underlying graph is triangle-free. This is a structural partial result over all r; the full conjecture remains open. [Proof and audit](../results/caccetta-haggkvist/PROOF.md).
+
 This section is ordered by the significance of the partial contributions.
 
 - [Erdős–Sós on gaps between triangle Ramsey numbers](../results/erdos-544-ramsey-gaps/). For every $`k\ge4`$, $`R(3,k+1)-R(3,k)\ge4`$. The gap at $`k=5`$ is four. Whether the gaps tend to infinity remains open.
