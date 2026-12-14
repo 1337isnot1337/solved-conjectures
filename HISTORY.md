@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Bevan’s two-coin asymptotic
+
+Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
+
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
