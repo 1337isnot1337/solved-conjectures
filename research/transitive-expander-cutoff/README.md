@@ -10,6 +10,9 @@ measures, throughout the same interval. In particular, finitely piecewise affine
 limiting entropy profiles suffice for cutoff, even with multiple changes of
 slope before saturation. We do not establish that restriction in general.
 
+A [second argument](endpoint-commutator.md) bounds the mixing window by
+the discrepancy between extending a common segment at its two ends.
+
 ## Question and notation
 
 Consider finite connected undirected vertex-transitive graphs of order
