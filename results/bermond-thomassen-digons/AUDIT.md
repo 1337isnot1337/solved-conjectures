@@ -161,3 +161,27 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Paired conflict colors
 
 [Paired conflict colors](PAIRED-CONFLICT-COLORS.md). Checked signed bipartite incidence integrality, zero-extension of block packings, independent costing of the union, sharp complete-conflict controls, and the adaptive promise algorithm. Planarity is on cycle conflicts, not on vertex-cycle incidence. No unrestricted resolution or independent mathematical review.
+
+## Balanced cycle blocks
+
+[Balanced cycle blocks](BALANCED-CYCLE-BLOCKS.md). Checked how covering TDI supplies an integral packing for a fixed integer capacity objective, the union of the per-block transversals, the three-trace VC obstruction, the inherited labelling algorithm, and the strong high-clique example. No claim of finding an arbitrary two-balanced decomposition in polynomial time.
+
+## Arbitrary quotient amplification
+
+[Arbitrary quotient amplification](ARBITRARY-QUOTIENT-AMPLIFICATION.md). Checked strictness, zero-capacity quotient corners, both common denominator bounds, quotient projection and lifting, the finite module-size reduction, and the one-sided missing-arc lift. Supplemental exact rational checks sampled 507 corners and direct lifting checks used 500 templates. No independent review or unrestricted resolution.
+
+## Outgoing neighborhood types
+
+[Outgoing neighborhood types](OUTGOING-NEIGHBORHOOD-TYPES.md). Checked the rank bound on normalized profiles, compression of repeated-type walks, exact fractional realization, circulation-column rank, and integral destination assignments after flooring. Numerical LP checks used 296 models. No independent review or unrestricted resolution.
+
+## Cycle-promise recognition hardness
+
+[Promise recognition hardness](CYCLE-PROMISE-RECOGNITION-HARDNESS.md). Audited the line-graph and two-color-bit equivalences, weighted packing versus recognition scope, the private-return oriented construction, and its exact minimal triangles. The hardness assertion is not about solving the packing problem on promised inputs.
+
+## Arc rectangle amplification and feedback rectangles
+
+[Arc rectangle amplification](ARC-RECTANGLE-AMPLIFICATION.md) uses a compact anchored-circulation LP, integer pooling, and a weighted missing-arc reserve. Checked closed-walk shortening for repeated physical vertices and batching with capacities in binary. [Feedback rectangles](FEEDBACK-RECTANGLES.md) uses vertex-split flows, residual source exchange and a complete sink row to resolve the odd parity case of one missing incidence per tail. Both are restricted all-target theorems and neither has independent mathematical review.
+
+## Minimal outgoing cores
+
+[Minimal outgoing cores](MINIMAL-OUTGOING-CORES.md). Checked nonnegative capacities, the zero test for the unique minimal family, keeping each original minimal row, and applying the outgoing-type theorem after trimming. No new claim of priority for neighborhood trimming.

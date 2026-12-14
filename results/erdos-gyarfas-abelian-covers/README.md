@@ -106,6 +106,11 @@ independent pinned-kernel replay.
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) for the disjoint 2+1+1+1+1 branch when the retract is a simple planar brace before parallel deletion. This is a self-audited partial, not a conjecture resolution.
 
+### Clean tight leaves and a thick triple
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+
 ### Marked planar double-overlap contact
 
 [Marked planar double-overlap contact theorem](TWO-ONE-ONE-ONE-ONE-PLANAR-CONTACT.md) excludes the simple planar brace with the two specified five-port modules and a visible mark, under the virtual facial residue condition. The final two hub contact patterns give explicit physical 16-cycles. No independent review or full conjecture claim.
