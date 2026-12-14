@@ -32,4 +32,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Flexible excursions](FLEXIBLE-EXCURSION-ROUTING.md) replace the logarithmic visit budget by a linear one when the exterior order may change. [Matched expander blocks](MATCHED-EXPANDER-BLOCKS.md) separate quotient port packing from receiver routing.
 
+[Non-universal core routing](ROUTED-CORE.md) and [parity-block compression](PARITY-BLOCKS.md) relax core incidence and raw rank constraints. [Matching separators](MATCHING-SEPARATOR.md) and [path/cycle separator packets](SEAM-SEPARATOR.md) permit physical edges within the separator. [Local seam load](SEAM-LOAD.md) permits unbounded individual seam degrees and nonclique segments under the stated excess budget.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
