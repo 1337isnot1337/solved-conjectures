@@ -47,3 +47,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Core return repair](SEPARATOR-CORE-REPAIR.md) allows heterogeneous return eligibility by balancing each color through reserved core slots. This is a written partial theorem, not independently reviewed.
 
 [Joint direct routing](SEPARATOR-CORE-DIRECT-JOINT.md) characterizes when direct sources and heterogeneous returns can be chosen together while sharing core slot capacity. This is a written partial theorem, not independently reviewed.
+
+[Ordered core passages](SEPARATOR-CORE-ORDERED-PASSAGE.md) give exact flow tests for fixed-order passage and identify an NP-completeness barrier to choosing the order. This is a written partial theorem, not independently reviewed.
