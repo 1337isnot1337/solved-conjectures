@@ -3475,7 +3475,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Bermond–Thomassen: tournament-completion transfer
 
-[Proof](../results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#tournament-completion). No independent review or formalization. The exact threshold here assumes matching control on missing pairs.
+[Completion proof](../results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md), [bridge repair](../results/bermond-thomassen-digons/BRIDGE-RESERVOIR.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#tournament-completion). No independent review or formalization. The exact threshold here assumes matching control on missing pairs.
 
 ### Bermond–Thomassen: exact digon threshold
 

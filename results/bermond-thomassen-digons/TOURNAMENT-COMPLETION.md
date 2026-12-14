@@ -9,10 +9,22 @@ Let $`D`$ be a nonempty finite simple loopless digraph. Let $`M`$ be its undirec
 For an integer $`g\ge0`$, put $`r_v=\max(0,g-a(v))`$. An orientation of $`F`$ together with all original one-way arcs is a tournament of minimum out-degree at least $`g`$ if and only if
 ```math
 \sum_{v\in X}r_v\le
-\bigl|\{e\in E(F):e\cap X\ne\varnothing\}\bigr|
-\quad\hbox{for every }X\subseteq V(D).
+\bigl|\{e\in E(F):e\cap X\ne\varnothing\}\bigr|.
 ```
-Indeed, make $`r_v`$ identical demands for edges incident with $`v`$, one per further outgoing arc needed. A matching from all demands to distinct edges exists by Hall: for a subset of demand copies, its adjacency set is exactly the set of edges touching the vertices represented by at least one copy, and its size requirement is strongest when all copies at those vertices are selected. Orient matched edges away from their assigned vertex and all other edges arbitrarily. Conversely every completing orientation assigns distinct witnessing edges to the demands.
+This must hold for every # Bermond–Thomassen: tournament completion with a missing-pair matching charge
+
+**Status: structural partial.** The exact unrestricted conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
+
+Let $`D`$ be a nonempty finite simple loopless digraph. Let $`M`$ be its undirected graph of missing pairs (neither arc is present), and write $`\mu`$ for the matching number of $`M`$. Let $`a(v)`$ be the number of outgoing arcs at $`v`$ whose opposite arc is absent. Let $`F`$ be the undirected graph consisting of all missing pairs and all reciprocal pairs. The following transfer can be applied after keeping aside any collection of $`b`$ disjoint digons: compute every parameter below in the remaining digraph and add the $`b`$ saved digons at the end. If the remaining digraph is empty, only the saved digons are used.
+
+## Completion and error charge
+
+For an integer $`g\ge0`$, put $`r_v=\max(0,g-a(v))`$. An orientation of $`F`$ together with all original one-way arcs is a tournament of minimum out-degree at least $`g`$ if and only if
+```math
+\sum_{v\in X}r_v\le
+\bigl|\{e\in E(F):e\cap X\ne\varnothing\}\bigr|.
+```
+X\subseteq V(D)`$. Indeed, make $`r_v`$ identical demands for edges incident with $`v`$, one per further outgoing arc needed. A matching from all demands to distinct edges exists by Hall: for a subset of demand copies, its adjacency set is exactly the set of edges touching the vertices represented by at least one copy, and its size requirement is strongest when all copies at those vertices are selected. Orient matched edges away from their assigned vertex and all other edges arbitrarily. Conversely every completing orientation assigns distinct witnessing edges to the demands.
 
 Suppose every tournament of minimum out-degree $`g`$ has $`t`$ disjoint directed triangles. From any such packing in the completion, remove triangles containing an artificially added arc (an arc on a missing pair, not a selected direction on an original reciprocal pair). Choose one missing pair per removed triangle. Those pairs are a matching in $`M`$, so at most $`\mu`$ triangles were removed. The original digraph therefore has at least $`t-\mu`$ disjoint directed triangles, in addition to the saved digons if used. In particular, no estimate on the total number or maximum degree of the missing pairs is needed in the error term.
 
