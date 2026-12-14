@@ -19,3 +19,13 @@ A fixed-exterior lift would assign $2t-1$ exterior incidences to $x$ and one to 
 Put $j=m+1$ for the number of leaves. If $j$ is even, give each leaf one nonloop edge to each hub. If $j$ is odd, give one special leaf two nonloop edges to $z$ and all other leaves one to each hub. This support is connected. A neutral leaf, using one slot at each hub, has $t-1$ unused slots at each hub. Give it $t-1$ loops, leaving any desired $0,\dots,t-1$ of its former $x$ slots as loops at $x$ and the remainder of its surplus at $z$. The special leaf, if present, has $t$ unused slots at $x$ and $t-2$ at $z$, so it can leave exactly one as an $x$ loop while using $t-1$ loops at the leaf. In the even case the number of $x$ loops required is $t-j/2$, in the odd case $t-(j-1)/2$; the latter is at least one since $m\le2t-2$. The neutral leaves provide enough choices to attain these numbers (the required number is at most $t-1$). All leaf demands and the $x$ demand are then met, and balance gives the $z$ demand. Thus the no-lift conclusion is about exterior endpoint choices only.
 
 This extends the earlier all-lifts obstruction in a different direction: all signatures here are pairs and both contracted sides are tight, so the issue is genuine visibility-degree drift, not a broad-slot artifact. It persists for unbounded $t$ inside the relevant $q\le2t+1$ regime.
+
+## Exact threshold on every connected quotient choice in the family
+
+The obstruction has an exact queue-side description. For any connected quotient assignment in this family, let $c_x$ be its number of A incidences at physical $x$–$r$ slots. The internal net supply that must be transferred from $x$ to $z$ is $(m-2)t+c_x$. A connected lift is possible **if and only if**
+$$
+c_x\le 2t-m.
+$$
+Necessity: each branch must have net transfer at most $t-1$, since equality to $t$ isolates its intermediate leaf. Sum the $m$ bounds. Sufficiency: the transfer supply is nonnegative and at most $m(t-1)$ under the inequality, so distribute it as integer values in $0,\dots,t-1$ over the branches. On each branch transfer that many copies in each bundle from $x$ through its leaf to $z$. Each bundle retains at least one nonloop exact-pair edge, so the whole interior is connected and the existing quotient cross slots connect $r$. No exterior choice changes.
+
+In particular when $m>t$, even splitting every crossing slot fails (it gives $c_x=t$), although a differently biased quotient choice lifts. This is a quota on the exterior assignment, not merely a parity obstruction. For $m=2t-2$ the exact upper bound is two, independently of how large $t$ is.
