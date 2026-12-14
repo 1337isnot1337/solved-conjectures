@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the uniform phase lemma for Féray's positive non-power words."""
+"""Check the phase lemma and independent cut transfer for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -20,6 +20,11 @@ MODULES = [
     "Conjectures.NonpowerWordTests",
     "Conjectures.NonpowerWordUnion",
     "Conjectures.NonpowerWordPhaseLimit",
+    "Conjectures.NonpowerWordSwitch",
+    "Conjectures.NonpowerWordAverages",
+    "Conjectures.NonpowerWordCollisions",
+    "Conjectures.NonpowerWordComparison",
+    "Conjectures.NonpowerWordDrift",
 ]
 ENDPOINTS = [
     "FerayNonpower.cylinder_empty",
@@ -99,6 +104,45 @@ ENDPOINTS = [
     "FerayNonpower.phase_estimate",
     "FerayNonpower.exceptionFraction_nonneg",
     "FerayNonpower.phase_lemma",
+    "FerayNonpower.changeInput_twice",
+    "FerayNonpower.prefix_switches",
+    "FerayNonpower.word_switches",
+    "FerayNonpower.switch_stationary",
+    "FerayNonpower.mean_const",
+    "FerayNonpower.mean_mono",
+    "FerayNonpower.mean_add",
+    "FerayNonpower.mean_sub",
+    "FerayNonpower.mean_neg",
+    "FerayNonpower.mean_smul",
+    "FerayNonpower.mean_comm",
+    "FerayNonpower.mean_abs",
+    "FerayNonpower.mean_bound",
+    "FerayNonpower.mean_diff",
+    "FerayNonpower.mean_event",
+    "FerayNonpower.row_mean",
+    "FerayNonpower.independent_row",
+    "FerayNonpower.phase_test",
+    "FerayNonpower.double_test",
+    "FerayNonpower.phase_pair_test",
+    "FerayNonpower.mean_equiv",
+    "FerayNonpower.mean_product",
+    "FerayNonpower.exchangeAt_twice",
+    "FerayNonpower.refresh_mean",
+    "FerayNonpower.pair_collision",
+    "FerayNonpower.collisions",
+    "FerayNonpower.bothRows_comp",
+    "FerayNonpower.both_collisions",
+    "FerayNonpower.color_envelope",
+    "FerayNonpower.pairMean_mono",
+    "FerayNonpower.pairMean_add_cost",
+    "FerayNonpower.pairMean_neg",
+    "FerayNonpower.one_sided_comparison",
+    "FerayNonpower.cut_comparison",
+    "FerayNonpower.actual_stationary",
+    "FerayNonpower.pairMean_bound",
+    "FerayNonpower.drift_pointwise",
+    "FerayNonpower.drift_estimate",
+    "FerayNonpower.drift_tendsto_zero",
 ]
 
 
