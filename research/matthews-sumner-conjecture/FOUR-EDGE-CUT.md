@@ -443,13 +443,26 @@ the deficient pairs of the removed piece, so solve that piece first.
 Positive witnesses lift as proved above. A failed local test does not
 certify a counterexample to Thomassen's conjecture.
 
-The target is stated in [Kaiser and Vrána](https://arxiv.org/abs/1009.3754).
+The target originates in
+[Thomassen, *Reflections on graph theory* (1986)](https://doi.org/10.1002/jgt.3190100308)
+and is stated explicitly in [Kaiser and Vrána](https://arxiv.org/abs/1009.3754).
 Their five-connectivity result concerns **line graphs** with minimum degree
 at least six. The hypothesis here concerns cyclic cuts in **cubic graphs**.
 [Broersma et al., Section 3](https://doi.org/10.1016/j.disc.2007.11.026)
 give the general fragment replacement framework. The
 [two prescribed edges and four-terminal formulations](https://doi.org/10.1002/jgt.20578)
-are prior work. The contribution proposed here is the descent with a
+are prior work. The [2026 Tutte path reformulation](https://doi.org/10.1002/jgt.70113)
+gives another equivalent problem.
+
+The [9 December four-cut examples archived by Isaac-Eris-Ixhis-Gothegi](https://github.com/Isaac-Eris-Ixhis-Gothegi/independent-math-research-results/blob/a34e5a7a76f9fac4646532bb3d8ca0878e75b589/README.md)
+already test terminal-covering paths and pairings for specific replacements
+on 34 and 36 vertices. The present descent does not assert that one can
+cap an arbitrary shore by an edge. The two-link case is handled first and
+maximality within the fragment is used in the boundary check. The
+[11 December bond results](https://github.com/Isaac-Eris-Ixhis-Gothegi/independent-math-research-results/blob/a34e5a7a76f9fac4646532bb3d8ca0878e75b589/THOMASSEN-VERIFIED-BONDS-2026-12-11.md)
+address a different compression problem.
+
+The contribution proposed here is the descent with a
 matching of possible deficiencies and the three-cut count giving a
 cyclically 5-edge-connected completion. Priority is provisional. This is a
 written research argument without independent review or formal verification.
