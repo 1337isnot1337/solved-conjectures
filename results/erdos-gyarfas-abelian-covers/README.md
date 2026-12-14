@@ -121,3 +121,5 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+The [two-cube endpoint brace proof](SIX-SINGLETONS-TWO-CUBES-ENDPOINT-BRACE.md) excludes the remaining connection between two cube leaves in the marked-free six-short tight-cut branch. The corresponding simple planar frame is separate.
