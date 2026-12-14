@@ -1,6 +1,6 @@
 # Prior art and formalizations, 14 December 2026
 
-[Per-record search ledger](screen.tsv) · [Lean evidence and chronology](lean-credit.md) · [Catalogue](../../../CONTENTS.md) · [29 November audit](../prior-art-audit-20261129/README.md)
+[Per-record search ledger](../../prior-art-screen-20261214.tsv) · [Lean evidence and chronology](lean-credit.md) · [Catalogue](../../../CONTENTS.md) · [29 November audit](../prior-art-audit-20261129/README.md)
 
 **One additional earlier resolution changes the ranking.** The signed-set strictness theorem for a common alphabet had already appeared in a paper by thriller1982. The [earlier preprint](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) and [deposit](https://doi.org/10.5281/zenodo.25055371) date to 10 December. The [local research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2278) began on 14 December. The ranked catalogue loses one entry, going from 341 to 340 in this snapshot.
 

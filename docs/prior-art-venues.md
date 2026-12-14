@@ -4,6 +4,8 @@ Before claiming a target, and again before publishing, check every venue on this
 
 The audits behind this list are the [26 November audit](https://github.com/1337isnot1337/solved-conjectures/pull/891) and the [29 November audit](verification/prior-art-audit-20261129/README.md). The withdrawals are recorded in [HISTORY.md](../HISTORY.md).
 
+The [14 December review](verification/prior-art-audit-20261214/README.md) includes a [per-record ledger of queries, matches and scope decisions](prior-art-screen-20261214.tsv).
+
 ## Venues where earlier resolutions were found
 
 **Zenodo, figshare and ResearchGate, through DataCite.** This is where most misses were found.
