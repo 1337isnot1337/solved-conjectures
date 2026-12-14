@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Parallel and base-brace Erdős–Gyárfás exclusions
 
-[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SEPARATED-DECAGONS.md) records the two-double planar, discarded-mark, and small base-brace exclusions in the specified disjoint 2+1+1+1+1 case.
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-ONE-DOUBLE-COMPLETE.md) records the planar parallel, discarded-mark, and small base-brace exclusions in the specified disjoint 2+1+1+1+1 case.
 
 ## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
 
@@ -43,6 +43,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Safe substitution and completion complexity for Bermond–Thomassen
+
+[Substitution closure](results/bermond-thomassen-digons/SUBSTITUTION-CLOSURE.md) and [Packing-safe completion complexity](results/bermond-thomassen-digons/PACKING-SAFE-COMPLETION.md) preserve the packing count on each induced subset in one recognized class and locate the polynomial versus NP-complete boundary for the broader certificate at missing degree two versus three. The exact out-degree condition follows for all weakly quasi-transitive digraphs by Huang and Ye's structural theorem. No new conjecture is counted.
 
 ## 14 December 2026 — Conservative closure and domination for Bermond–Thomassen
 
@@ -111,6 +115,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
+
+## 14 December 2026 — Erdős–Gyárfás cuts, conformal cycles and rails
+
+The [written supplements](results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) give criteria for local replacements, restrictions on conformal cores and power-of-two cycle bounds in several strip models. They also include examples of matching-period collapse. The [replay guide](docs/verification.md#checking-cuts-conformal-cycles-and-rails) records the checks. The general conjecture remains open and the Lean scope is unchanged.
 
 ## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
 

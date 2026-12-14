@@ -2,7 +2,7 @@
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Structural partial with a reproducible local Heawood replay. Directly self-audited; no independent review or priority claim. This does not resolve the conjecture or assert a finite-order result about general graphs.
 
-Use the same six-defect matching-covered conformal block and partition 2+1+1+1+1 as in [the marked planar branch](https://github.com/1337isnot1337/solved-conjectures/blob/efcb26b5d08aa4ce2c7c549f77adda391a10880a/research/erdos-gyarfas-conjecture/TWO-ONE-ONE-ONE-ONE-PLANAR-INCIDENCES.md), and assume the marked three-path and four short stars are disjoint and that there are no physical 4- or 8-cycles. The simplified brace cannot be the four-vertex brace or the Heawood graph.
+Use the same six-defect matching-covered conformal block and partition 2+1+1+1+1 as in [the marked planar branch](https://github.com/1337isnot1337/solved-conjectures/blob/385b8fb22745c2dfd3b1fb814e0a934c2e60a07f/research/erdos-gyarfas-conjecture/TWO-ONE-ONE-ONE-ONE-PLANAR-INCIDENCES.md), and assume the marked three-path and four short stars are disjoint and that there are no physical 4- or 8-cycles. The simplified brace cannot be the four-vertex brace or the Heawood graph.
 
 ## The four-vertex brace
 
