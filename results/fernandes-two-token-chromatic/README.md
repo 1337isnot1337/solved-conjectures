@@ -14,6 +14,10 @@ of both parities.
 - [Exact checker](verify.py)
 - [Discovery and review issue #991](https://github.com/1337isnot1337/solved-conjectures/issues/991)
 
-Lean status: none. This is a written proof with finite regression
-checks on the counterexample and join family. The proof has independent
-project review, not external refereeing.
+Lean status: complete for the refutation of Conjecture A.1.
+[`FernandesTwoTokenChromatic.lean`](../../lean/Conjectures/FernandesTwoTokenChromatic.lean)
+builds the graph from the five cycle factors and proves it is connected
+and not complete, with chromatic number six, while its two-token graph has
+chromatic number five. The theorem `not_conjectureA1` refutes the statement
+for all finite graphs. The arbitrarily large join counterexamples are not
+formalized. The proof has independent project review, not external refereeing.

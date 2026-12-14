@@ -1,0 +1,47 @@
+# Source, scope and checks
+
+## Question and earlier work
+
+M. Bucić, N. Draganić, B. Sudakov and T. Tran, [*Unavoidable hypergraphs*](https://doi.org/10.1016/j.jctb.2021.06.010), J. Combin. Theory Ser. B **151** (2021), 307–338. See [the recursive definition](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=4) and [Question 6.4](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28), also [arXiv v2](https://arxiv.org/pdf/2011.12944v2#page=21). The paper treats the three-uniform order in Theorem 5.1 and uses four-uniform stars with selected branching numbers. The authors indicate that they expect the methods to extend to arbitrary degrees in four. I found no general four- or five-uniform answer there.
+
+A single branching level is a sunflower with prescribed kernel size. See [Bradač, Bucić and Sudakov](https://doi.org/10.1090/proc/16160) for the general sunflower theorem. Also see the [later work on the Duke–Erdős problem](https://arxiv.org/abs/2511.17142). Those results do not prescribe several branching levels at once. The multiple-level results here are proposed by the Codex research effort in [Cinna Davis's project](https://itsdavis.com/). The sampling argument builds on that of the [dense-range proof](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/embedding.md). The [earlier use of entropy vectors](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/entropy.md) was for the optimal pattern problem.
+
+## Bounded earlier-resolution check, 12 December 2026
+
+The [source search on the same paper](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/sources.md) includes author publication lists and the venue checks for both spellings of generalized stars. I extended it with the question number, generalized and generalised stars, forbidden intersections, nested sunflowers and Turán numbers of higher-uniformity stars. See the [scope record](https://github.com/1337isnot1337/solved-conjectures/issues/1815#issuecomment-7655053679).
+
+* I checked both branch catalogues, open and closed issues and PRs, and searched GitHub, the Omega tracker, Principia Math, formal-conjectures, Mathlib, the AI result registries, OpenAI's collection and the graph theory repositories. The work on unavoidable hypergraphs in the dense, intermediate and near-complete ranges concerns the largest size over patterns. The decomposition problem asks for isomorphic pieces across a prescribed list of hosts.
+* The DataCite searches covering Zenodo, figshare, ResearchGate and Valency yielded the paper and unrelated work on hypergraph regularity. I checked Hexagon, Palomar, the Justin Sun Prize repository, recent arXiv work, indexed forum and social searches and the Wikipedia list. I did not identify a numbered Erdős problem for this exact statement.
+* OpenCitations gave the two sunflower papers above. The Semantic Scholar arXiv query returned the related work on [graphs](https://arxiv.org/abs/1912.04889). OpenAlex rate-limited the forward query. Some forum pages and social posts are unindexed or inaccessible. This was a bounded search. I found no earlier resolution of these multiple-level results.
+
+## Author checks
+
+I checked the treatment of orders that vary from path to path, including the first level with only two children. I also checked that the entropy lower bound permits a zero limiting conditional entropy and that the stabilization proof preserves **all** target identities in the first t positions. The polynomial construction counts all distinct words of evaluations, with the correct rank even for a constant polynomial. In the small cases the normalized inequalities use a strictly positive slack before the rates are increased. The solver is asked about the entire continuous parameter region after that increase.
+
+Run here with Python and the pinned solvers.
+
+```sh
+python3 examples.py
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 order.py z3
+python3 order.py cvc5
+```
+
+The [examples](examples.py) compared the finite formula with a separate enumeration of nonincreasing conditional bounds for 108 inputs in four and 324 in five. The four-uniform short list was checked as well. There were 124 checks on polynomial systems over the field of five elements.
+
+The [order checker](order.py) returned `unsat` in each case on homelab with each solver.
+
+| Uniformity | Nonempty sets of active splits | Choices of blocks over all cases | Trial orders over all cases |
+| --- | --- | --- | --- |
+| 4 | 7 | 80 | 74 |
+| 5 | 15 | 452 | 540 |
+
+The solvers share the enumeration, normalization and relabelling and use different expressions for the elementary squares and the failed interval constraints. cvc5 enables proof production and internal proof checking. No independent mathematical review, external refereeing or Lean verification is claimed.
+
+### Large products
+
+The [argument for all uniformities at large products](large.md) uses the Frankl–Katona intersection lemma as stated in [Bradač, Bucić and Sudakov, Proposition 6](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=7). Our application allows a range of sizes. I checked the ordering when only one coordinate in the selected set has small full conditional support and when the last split is at the penultimate level. In extending a minimal safe set, one of its positions is specified freely. The stronger bound on the final position pays for the loss.
+
+Run `python3 large_check.py`. The [direct checks](large_check.py) verified 9,865 instances of the set selection conclusion on union-closed families with up to four points and 82,251 extension inequalities through uniformity 40. The script compared the estimates with the lower construction in the small-uniformity formula on 4,141 degree lists with specified n in uniformities three through seven. In 3,063 cases the new upper and lower bounds coincide at the level of the monomials. These are sample and arithmetic checks of a written proof.
+
+The [consecutive-split proof](adjacent.md) also uses Frankl–Katona. I checked the equality case when the last block has size one more than the first. In the final selection the interval must allow both possible sizes. The argument reserves a specified coordinate outside the selected set.
