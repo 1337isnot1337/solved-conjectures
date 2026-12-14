@@ -1,5 +1,9 @@
 # Verification
 
+## Kelly–Ulam reconstruction conjecture: three-vertex color classes
+
+[Proof and audit](../results/reconstruction-three-vertex-colors/PROOF.md). Reconstructs named-color decks with class sizes at most three and enough nonsingleton deletion classes, with an ordinary-graph anchored consequence. No unrestricted reconstruction claim. Direct self-audit only; no independent mathematical review or Lean verification.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.

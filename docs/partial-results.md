@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Kelly–Ulam reconstruction conjecture: three-vertex color classes.** Reconstructs named-color decks with class sizes at most three and enough nonsingleton deletion classes, with an ordinary-graph anchored consequence. No unrestricted reconstruction claim. [Proof and audit](../results/reconstruction-three-vertex-colors/PROOF.md)
 - **Hadamard conjecture: sparse cut certificates and compression.** Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md)
 - **Friedgut–Kalai Fourier entropy–influence conjecture (partial).** [Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open.
 - **Gilbreath’s conjecture (partial).** [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open.
