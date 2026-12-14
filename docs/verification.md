@@ -2570,6 +2570,8 @@ The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-N
 
 The [residual matched-core audit](../results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md) records the written cactus classification and explicit three-chain witnesses. No computer search is required by that proof.
 
+[Two-mark determinant condensation](../results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The proof uses exact matching overlays and determinant identities, not numerical certification.
+
 The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](../results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](../results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution. The proofs are structural, with no computer certification premise.
 
 The [conformal-contact audit](../results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md) records the signed suppression, planar seam argument, one-chain proof, and attribution. No computer search is required by the proofs.
