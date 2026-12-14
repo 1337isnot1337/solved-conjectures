@@ -126,4 +126,4 @@ independent pinned-kernel replay.
 
 [Written partial](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) excludes the thin tight cases, thin planar cases with two or three deletions, and Heawood in the two-plus-one against three-short-stars forest.
 
-[Thick continuations](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) and [cubic trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) are also excluded. Thin noncubic simple braces remain only partly covered.
+[Thick continuations](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) and [cubic trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) are also excluded. [Two-deletion shared](SIX-SINGLETONS-TWO-ONE-THREE-STARS-SHARED-TRISUM.md), [two-deletion disjoint](SIX-SINGLETONS-TWO-ONE-THREE-STARS-DISJOINT-TRISUM.md) and [lower-deletion trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-LOW-TRISUMS.md) now complete the thin nonplanar branch. Thin planar frames with zero or one deletion remain open here.

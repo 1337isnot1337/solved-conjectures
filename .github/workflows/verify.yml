@@ -1847,6 +1847,9 @@ jobs:
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_heawood.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_thick.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_cubic_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_shared_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_disjoint_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_low_deletion_trisums.py
       - name: Check the cover-graph word representation bound
         if: ${{ !contains(steps.scope.outputs.skip, ',v385,') }}
         run: python results/kitaev-word-representation/check_covers.py
@@ -1966,6 +1969,9 @@ jobs:
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
+      - name: Check independent triples and multiple colourings for integer distance graphs
+        if: ${{ !contains(steps.scope.outputs.skip, ',v476,') }}
+        run: python3 results/oravcova-sotak/check_packing.py
       - name: Check the Johnson–Kaya–Matzke path spectra
         if: ${{ !contains(steps.scope.outputs.skip, ',v415,') }}
         run: python3 results/babai-spectrum-paths/verify.py

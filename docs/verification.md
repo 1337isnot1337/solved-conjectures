@@ -5,6 +5,8 @@
 
 [Thick-state test](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) replays 90 planar and 24 Heawood signatures; the [cubic trisum test](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) checks shared-corner paths.
 
+[Lower-deletion trisum tests](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-LOW-TRISUMS.md) check 3,458 ordered slot records and 38,128 three-parent combinations after the pair screens; the linked two-deletion tests use actual corner returns and no artificial seam edges.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. Self-audited; no independent review or Lean verification.
@@ -3207,6 +3209,8 @@ The existing result package's standard-library diagnostic is `python3 results/ba
 ## Oravcová–Soták distance-graph classification
 
 Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+
+Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It checks all sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
 
 ## Johnson–Kaya–Matzke path spectra
 
