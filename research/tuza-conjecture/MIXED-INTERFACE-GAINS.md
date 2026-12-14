@@ -13,17 +13,17 @@ Allow two types of pieces.
 
 Write H for the union of the signature families. The glued graph satisfies Tuza if each signature uses at most two ports. A more general compatible-cover version is given below. The two types of pieces may appear together in arbitrary numbers.
 
-Take a maximum disjoint family of g_H signatures of H and assign each selected signature to any piece that owns it. When several are assigned to one piece they are still disjoint, so its gain on the allocated ports is at least their number. Choose a transversal C of H of size at most 2g_H. We need C to be compatible with a packing for the lower bound, so the following argument applies when C can be chosen inside the union of a maximum disjoint signature family. This compatibility holds automatically for signatures of size at most two: use the whole union of the chosen signatures, which meets every signature by maximality and costs at most 2g_H.
+Take a maximum disjoint family of g_H signatures of H and assign each selected signature to any piece that owns it. Let U be their union. The allocation realizes at least g_H gain, since all assigned signatures for each piece are disjoint. When each signature uses at most two ports, U is a transversal of H because the family is maximal, and |U|≤2g_H.
 
-More generally, to avoid that compatibility issue one can replace g_H by the size of a disjoint signature family whose union contains such a transversal C. On the remaining ports outside C the signature profiles vanish. To obtain the packing lower bound, remove all ports of the selected signature family, not merely C, before allocating matroid gains; if these sets are different the proof below uses their entire union in the cut. Consequently the sufficient hypothesis actually used is that the union of the selected maximum signatures has size at most 2g_H, or a stronger matching/cover compatibility statement that guarantees equal matroid-union rank outside C and outside the union. We make no unconditional claim for arbitrary signature families merely satisfying the auxiliary cover bound.
+Apply Edmonds' matroid union to the matroid pieces restricted to S minus U. Write g_M for its rank and select a minimizing cut D in that complement, so that
+g_M = |D| + sum over matroid pieces of f_i(S minus (U union D)).
+The signature allocation on U and the matroid allocation outside U combine into a global packing of at least B+g_H+g_M. To cover, buy U and D. Signature pieces now have only their baseline packings, and matroid pieces have the gains in the displayed cut. Unite the local Tuza covers. The cost is at most
+|U| + |D| + 2B + 2(g_M−|D|) ≤ 2(B+g_H+g_M) ≤ 2nu.
+The two-stage allocation need not be globally optimal.
 
-For the stated at-most-two-port theorem, put C equal to the union of the chosen maximum signatures. Apply Edmonds' matroid union to the matroid pieces restricted to the complement of C. Write g_M for its rank, and choose a cut D in that complement with
-g_M = |D| + sum over matroid pieces of f_i(S minus (C union D)).
-The signature allocation on C and the matroid allocation outside C combine into a global packing of at least B+g_H+g_M. To cover, buy C and D. Signature pieces now have only baseline packing; matroid pieces have the gains in the displayed rank cut. Apply their local Tuza covers and unite them. The cost is at most
-|C| + |D| + 2B + 2(g_M−|D|) ≤ 2(B+g_H+g_M) ≤ 2nu.
-No assumption of optimality for the two-stage allocation is needed.
-
-In the more general compatible case let U be the union of the selected signature family, require C contained in U to hit all signatures with |C|≤2g_H, and require that the restricted matroid-union ranks on S minus C and S minus U are equal. Drive the cover cut with the former rank and the packing allocation with the latter; the same inequalities prove factor two. In general the cover bound has an explicit additive penalty twice the difference between those ranks.
+For arbitrary signatures let C be any transversal of H. Write g_M(C) and g_M(U) for the matroid-union ranks outside C and U respectively. Use the cut formula on S minus C for the cover and still allocate the signature packing on U and the matroid packing outside U. With D a minimizing rank cut outside C, the excess over 2nu is at most
+|C|−2g_H + 2(g_M(C)−g_M(U))−|D|.
+In particular, |C|≤2g_H and g_M(C)≤g_M(U) suffice. If no matroid pieces exist, the rank terms vanish and a cheap signature transversal alone suffices. When there are matroid pieces, ignoring the rank gap would not be justified.
 
 ## The first higher-order barrier
 
