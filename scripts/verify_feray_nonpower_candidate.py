@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the phase, cycle drift and ranked stationarity theorems for Féray's positive non-power words."""
+"""Check the phase and ranked stationarity theorems and marked-limit reduction for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -70,10 +70,18 @@ MODULES = [
     "Conjectures.FerayWordHistogram",
     "Conjectures.FerayWordRankedCycles",
     "Conjectures.NonpowerWordRankedCycles",
+    "Conjectures.NonpowerWordMark",
+    "Conjectures.NonpowerWordSizeBias",
+    "Conjectures.NonpowerWordCutoff",
+    "Conjectures.NonpowerWordMarkedComparison",
+    "Conjectures.NonpowerWordMarkedLimit",
 ]
 ENDPOINTS = [
     "FerayConjugatePowerWord.Cycles.card_fixedSubsets",
     "FerayConjugatePowerWord.Mixture.histogramRanks_perm",
+    "FerayConjugatePowerWord.Mixture.uniform_marked_cdf",
+    "FerayConjugatePowerWord.Mixture.tendsto_gridRankedTest",
+    "FerayConjugatePowerWord.Mixture.uniformRankedTest_eq_grid",
     "FerayNonpower.cylinder_empty",
     "FerayNonpower.cylinder_univ",
     "FerayNonpower.joint_shift",
@@ -295,6 +303,34 @@ ENDPOINTS = [
     "FerayNonpower.cycle_threshold",
     "FerayNonpower.blockRanks_eq_rankedCycles",
     "FerayNonpower.original_ranked_stationarity",
+    "FerayNonpower.localMass_bounds",
+    "FerayNonpower.conjugated_mark",
+    "FerayNonpower.prefix_map",
+    "FerayNonpower.fixed_mark_word",
+    "FerayNonpower.mean_mark_word",
+    "FerayNonpower.fixed_mark_uniform",
+    "FerayNonpower.mean_mark_uniform",
+    "FerayNonpower.mass_by_first",
+    "FerayNonpower.mean_by_first",
+    "FerayNonpower.ranked_list_sum",
+    "FerayNonpower.mean_by_ranks",
+    "FerayNonpower.ranked_zero",
+    "FerayNonpower.blockRanks_tail",
+    "FerayNonpower.ranked_tail",
+    "FerayNonpower.continuous_headMass",
+    "FerayNonpower.cutoff_mark",
+    "FerayNonpower.cube_extension",
+    "FerayNonpower.uniform_ranks_grid",
+    "FerayNonpower.ranked_comparison",
+    "FerayNonpower.marked_comparison",
+    "FerayNonpower.continuous_softCut",
+    "FerayNonpower.softCut_one",
+    "FerayNonpower.softCut_bounds",
+    "FerayNonpower.uniform_grid",
+    "FerayNonpower.uniform_grid_limit",
+    "FerayNonpower.word_softCut",
+    "FerayNonpower.marked_interior",
+    "FerayNonpower.marked_of_ranked",
 ]
 
 
