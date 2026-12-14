@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Physical receivers for independent cut lifting
+
+[Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Degree-bounded separator quotient lifting
 
 [Rank-two and bounded-rank proofs](results/chvatal-toughness/BOUNDED-RANK.md) give uniform clique receiver criteria with no support restriction. Rank two allows arbitrary clique sizes at toughness four. No independent review or resolution of Chvátal’s conjecture.
