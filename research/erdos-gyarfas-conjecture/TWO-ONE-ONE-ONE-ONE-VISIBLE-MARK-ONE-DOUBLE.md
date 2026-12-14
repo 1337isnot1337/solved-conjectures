@@ -15,3 +15,15 @@ If i=0 the single possible long face is a decagon. The two faces of the doubled 
 If there are only two long faces and an interleaver, both faces must contain it. Its long sectors must be adjacent because the other two cannot be opposite short sectors. The fourth spoke missed by those faces must reach a vertex of one of them, by the neighbor condition. That edge would be a chord of that induced face. Thus an interleaver requires three long faces in this branch. The excess for i=1 is only eight, so i=1 is impossible. For i=2 the excess is twelve, and the three long faces must all lift to length ten.
 
 The exact distribution of the two interleavers on the three decagons and the location of the mark remain to be determined.
+
+## The two interleavers are adjacent
+
+At any cubic root or degree-four interleaver the patch formula is 8+4t-4(k+q), where t is its number of long faces, k is incidence with the mark, and q counts far roots whose incident spoke contributes a shared return (any spoke at an interleaver, or the singleton spoke at a cubic root). The shared-return accounting is as above. In particular, at t=1 we require k+q=0, and at t=2 we require k+q=1, by exclusion of 4, 8, 16 and nonpositive lengths.
+
+Suppose the interleavers R,S are nonadjacent. Each has at least two long faces; if one had three they would share two, forcing adjacency by proper intersections. Thus both have two. Each must receive exactly one charge from the mark or an incoming cubic singleton. When A's cubic singleton joins an interleaver, both faces of that edge switch at both ends and thus are long. In particular A belongs to the same two long faces as the interleaver.
+
+If neither R nor S touches the mark, the two cubic seam roots must charge R and S separately. If the interleavers' pairs of long faces coincide, both faces would contain at least three of the four roots, violating proper intersections. Otherwise the pairs have a common face, which therefore contains the two interleavers and the two cubic roots, all switching there. Its lift is at least twelve, not ten.
+
+If R touches the mark, S cannot also touch that edge since R and S are assumed nonadjacent. S must receive a cubic singleton from some A; A and S share both long faces. The two side faces of the mark are long (the mark and the interleaver R each add two), hence this is R's pair. It cannot be the same pair as at S, since the two faces would then have all of R,S,A in common. The common face of the two distinct pairs contains the mark and three switches at R,S,A, so lifts to at least twelve. Again impossible.
+
+This proves adjacency. In particular both interleavers share the two long side faces of their edge, and at most one can also lie on the third decagon. If both have exactly two long faces, their respective fourth spokes leave these two faces and land on the third decagon; neither can be marked or receive a cubic singleton, since they already charge each other. These configurations still need analysis.
