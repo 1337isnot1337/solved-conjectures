@@ -31,6 +31,8 @@ then $`\rho`$ is transcendental. The weaker requirement that $r-5p$ be unbounded
 
 7. **Growth on every long digit window.** The [window theorem](digit-windows.md) shows that algebraicity forces $`(q_{m+L}/q_m)^{1/L}`$ to tend to infinity uniformly in $m$ as $L$ tends to infinity, where $q_i$ are the convergent denominators. In fact even the averages of $`(\log(1+a_k))^{199/200}`$ must diverge uniformly. This covers slopes with no arbitrarily long runs under a fixed digit bound. The growth of the actual logarithm ratio is unknown. Run `python3 check_windows.py` for the mark and mediant checks.
 
+8. **Exact approximation rates.** The [three rates](two-scales.md) for the error in the rational-order approximations, on the negative base-two logarithm scale divided by the numerator times the next digit, are 1 in case 5, and 3 or 3/2 in case 6 according as the convergent is below or above the true slope. Either hypothesis would make the density a Liouville number. Even a [fixed next digit of 23 or more](two-scales.md#a-fixed-threshold-at-nonexceptional-convergents) infinitely often at nonexceptional convergents would force transcendence. The [quantitative consequence](two-scales.md#consequences-for-rational-approximation) relates very small errors for the logarithm ratio to those for the density. Run `python3 -B check_scales.py` for direct event comparisons.
+
 The key is to preserve the original weights even when changing the ordering. Rational ordering slopes have short periods unless the two coordinates of the slope sum to zero modulo three. Precisely that exceptional congruence allows an explicit calculation of the first change of value when moving away from the rational order.
 
 ## 1. Replace the boundary correction by fixed labels
