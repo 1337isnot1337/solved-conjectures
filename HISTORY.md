@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Vizing representative-cross projections
 
-[Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. No solved count changes.
+[Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. No solved count changes.
 
 ## 14 December 2026 — Reed chromatic substitution surplus
 

@@ -4,6 +4,6 @@
 
 **Lean status:** none.
 
-The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open.
+The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number.
 
 [Proof, sources and written audit](PROOF.md) · [Coordination issue #594](https://github.com/1337isnot1337/solved-conjectures/issues/594)
