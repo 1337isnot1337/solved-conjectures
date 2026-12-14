@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Tuza's shared-edge interface criterion (partial theorem)
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).

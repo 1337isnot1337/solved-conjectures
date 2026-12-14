@@ -1,5 +1,9 @@
 # Verification
 
+## Tuza's shared-edge interface criterion
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. Self-audited; no independent review or Lean verification.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.

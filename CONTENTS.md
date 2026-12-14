@@ -30,6 +30,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Tuza's conjecture (partial).** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](results/tuza-conjecture/).
+
 - **Erdős–Sós on gaps between triangle Ramsey numbers.** Replacing a four-cycle by the Wagner graph or separating the neighbors of a vertex gives $`R(3,k+1)-R(3,k)\ge4`$ for every $`k\ge4`$. The bound is sharp at $`k=5`$. The limit in [Erdős 544(i)](https://www.erdosproblems.com/544) remains open. [Proof](results/erdos-544-ramsey-gaps/PROOF.md) · [Sources and checks](results/erdos-544-ramsey-gaps/REVIEW.md)
 
 - **Fixed off-diagonal Ramsey numbers (partial).** For each fixed $`s\ge4`$ the [lower bound](results/off-diagonal-ramsey-order/) is $`\Omega_s(t^{s-1}/((\log t)^{s-2}(\log\log t)^{s-2}))`$. The iterated-logarithm factor remains. [Proof](results/off-diagonal-ramsey-order/proof.md) · [Optimality for this construction](results/off-diagonal-ramsey-order/field-sizes.md) · [Unavoidable independent sets](results/off-diagonal-ramsey-order/flag-obstruction.md) · [Smoothed estimator](results/off-diagonal-ramsey-order/short-rows.md) · [Sources](results/off-diagonal-ramsey-order/sources.md) · [Audit and checks](results/off-diagonal-ramsey-order/review.md).

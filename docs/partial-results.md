@@ -32,6 +32,8 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Tuza's conjecture.** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](../results/tuza-conjecture/PROOF.md).
+
 This section is ordered by the significance of the partial contributions.
 
 - [Erdős–Sós on gaps between triangle Ramsey numbers](../results/erdos-544-ramsey-gaps/). For every $`k\ge4`$, $`R(3,k+1)-R(3,k)\ge4`$. The gap at $`k=5`$ is four. Whether the gaps tend to infinity remains open.

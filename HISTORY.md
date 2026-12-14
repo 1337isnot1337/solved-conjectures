@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Tuza's edge-interface packing profiles
+
+[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.
+
 ## 14 December 2026 — README shows the top-ranked results first
 
 The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
