@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Parallel and base-brace Erdős–Gyárfás exclusions
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SEPARATED-DECAGONS.md) records the two-double planar, discarded-mark, and small base-brace exclusions in the specified disjoint 2+1+1+1+1 case.
+
 ## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
 
 [The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.
