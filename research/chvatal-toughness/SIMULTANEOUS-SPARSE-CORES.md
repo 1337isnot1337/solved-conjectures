@@ -79,9 +79,7 @@ the added clique edges, that drives the switch.
 There is also an automatic pooled budget. For every distinct
 inclusion-maximal actual boundary B, group all pockets with that exact
 boundary. Suppose
-\[
-\sum_{i:B_i=B}(k_i-1)\ \ge\ lpha(G[B])-1
-\]
+the sum of (k_i−1) over all pockets in the group is at least α(G[B])−1
 in every such group. Smaller-boundary pockets require just their one
 mandatory visit. Then every Hamiltonian torso lifts.
 Indeed, choose the same minimizing Hamilton cycle as above and send each
@@ -164,6 +162,30 @@ own expansion pays d|X|. Otherwise edge counting gives at least
 (2d+1)|X∩B| neighbors of the B-part in A, from which deleting X∩A
 still leaves at least d|X|. These are structural sufficient conditions,
 not consequences of arbitrary toughness.
+
+## When the torso theorem is already known: chordal skeletons
+
+The same lifting proof works for a Hamilton path of J whose two specified
+endpoints are in S. Each z_i is then internal, so it still requests one
+pair. After orienting the path, the independent-start exchanges retain the
+specified endpoints: take the prefix to x, join xy, reverse the middle
+segment from y to u, join uv, then keep the suffix. Thus the independence
+and pooled budgets apply unchanged.
+
+Let S⁺ be the graph on S obtained by completing each B_i. If S⁺ is
+chordal, then J is chordal: every new z_i is simplicial and the z_i
+are pairwise nonadjacent. By [Kabela–Kaiser’s theorem](https://doi.org/10.1016/j.jctb.2016.07.002),
+every 10-tough chordal graph is Hamilton-connected. Hence a 10-tough G
+satisfying the local sparse-pocket assumptions and either automatic budget
+is Hamiltonian, and has a spanning path between any prescribed distinct
+skeleton vertices. This is a theorem about a generally nonchordal original
+G, not a new theorem for chordal graphs. A purely combinatorial check for
+S⁺ to be chordal is that all B_i are intervals in a common linear order
+and each original skeleton edge either has consecutive endpoints or spans
+an interval already made a clique. Then each edge xy has all intervening
+vertices in a clique with x,y; the smallest vertex of any proposed induced
+cycle of length at least four would have adjacent cycle neighbors. No
+global joinedness condition on G is used.
 
 ## Sources and seam
 
