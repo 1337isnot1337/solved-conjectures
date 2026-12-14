@@ -3,6 +3,7 @@
 ## 14 December 2026 — Unused Lean certificates moved to a release
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
