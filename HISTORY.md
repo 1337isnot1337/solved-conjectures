@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Gyárfás–Lehel nested-label tree packings
 
-[Proof and audit](results/gyarfas-lehel-nested-label-packing/PROOF.md). Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open. No solved count changes.
+[Proof and audit](results/gyarfas-lehel-nested-label-packing/PROOF.md). Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open. No solved count changes. [Double brooms, spiders, and rooted switches](results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Zigzag path switches pack any largest double broom or spider with all smaller paths, and handle further branching families.
 
 ## 14 December 2026 — Woodall balanced single-sink interfaces
 

@@ -4,6 +4,8 @@
 
 [Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
 
+[Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
+
 ## Woodall’s conjecture: balanced single-sink interfaces
 
 [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Check cuts after capping, equality of incoming and outgoing cap color sets, and removal of the port sink from a missing-color shore. Direct written self-audit only.
