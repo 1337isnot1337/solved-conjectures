@@ -52,6 +52,8 @@
 
 [Written proof and audit](../results/caccetta-haggkvist/PROOF.md); no Lean formalization. The original conjecture remains open.
 
+[Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). No Lean formalization or independent mathematical review.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
