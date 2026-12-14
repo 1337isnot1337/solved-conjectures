@@ -6,7 +6,7 @@
 
 ## 1/3–2/3 conjecture: comparison windows
 
-[Written proof and audit](../results/one-third-two-thirds/PROOF.md). Check the ideal-order reset injection, the forward and backward coupling margins, the local description of feasible boundary ideals, and the finite-state characterization. No computation is a premise and no independent review or Lean formalization is claimed.
+[Written proof and audit](../results/one-third-two-thirds/PROOF.md). Check the ideal-order reset injection, the forward and backward coupling margins, the local description of feasible boundary ideals, and the finite-state characterization. For the [rank-one refinement](../results/one-third-two-thirds/RANK-ONE-BOUNDARY.md), check the product count over nested ideals. For the [one-sided limit](../results/one-third-two-thirds/ONE-SIDED-LIMIT.md), check the uniform backward comparison and connected-prefix extraction. For the [chain-star criterion](../results/one-third-two-thirds/CHAIN-STAR-SEAM.md), check the exact prefix insertion count and the discrete crossing-probability sweep. No computation is a premise and no independent review or Lean formalization is claimed.
 
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
