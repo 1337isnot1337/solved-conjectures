@@ -1,9 +1,12 @@
 # History
 
+## 14 December 2026 — Berge–Fulkerson parity-switch forests
+
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion.
+
 ## 14 December 2026 — Erdős–Gyárfás six-short nonplanar braces
 
 [Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) records the nonplanar brace exclusion for the six separate true short stars.
-
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
 [Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. The [mixed construction](results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) allows pair synergies, and the [anti-Gallai criterion](results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) gives a separate graph class and certificates. No new conjecture is counted; no independent review or formal verification is claimed.
@@ -79,6 +82,10 @@ Added the [colour-pool packing theorem](results/bec-matched-triangle-factors/COL
 ## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
 
 The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
+
+## 14 December 2026 — Conway–99 two-cross-edge triangle-pair lower bound
+
+[Conway–99 crossing notes](docs/conway-99-crossings/README.md), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). Any strongly regular graph with parameters $`(99,14,1,2)`$ has at least 1,224 unordered pairs of disjoint triangles joined by exactly two edges (with equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, sharpening Cinna Davis’s 1,188 bound (and Tom Maciejewski’s 495 / 209,781-hexagon bound). Written proof with exact Python and $`2^{21}`$-mask C++20 local checks; existence remains open, with no Lean verification or independent review.
 
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
