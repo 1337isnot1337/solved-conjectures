@@ -44,6 +44,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Conservative closure and domination for Bermond–Thomassen
+
+[Digon-deletion domination](results/bermond-thomassen-digons/DIGON-DOMINATION.md) and [Triangle-preserving completion](results/bermond-thomassen-digons/TRIANGLE-PRESERVING-CLOSURE.md) give a barrier-sensitive flow precheck and a cubic-time exact detector for semicomplete completion preserving every digon and directed triangle. The original packing threshold holds on the certified classes; the full conjecture remains open.
+
 ## 14 December 2026 — Tournament remainders for Bermond–Thomassen
 
 [Component–block flow](results/bermond-thomassen-digons/COMPONENT-BLOCK-FLOW.md) computes the excess survivors per missing-pair block after maximum digon deletion. [Tournament-remainder complexity](results/bermond-thomassen-digons/TOURNAMENT-REMAINDER-HARDNESS.md) gives the sharp boundary from missing-degree one to two even at the exact two-sided degree threshold. Both results concern a sufficient certificate, not general cycle packing. No new conjecture is counted.
