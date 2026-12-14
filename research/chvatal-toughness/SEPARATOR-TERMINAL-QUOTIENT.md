@@ -52,3 +52,40 @@ Suppose b−k≤2t−2. For any initial F and any single additionally forbidden 
 ## Finite replay
 
 The [standalone replay](check_terminal_quotient.js) tests 15 whole-reserve figure-eight constructions (10 with the retained-side cycle, five with the exterior-side cycle), 203,874 proper reserve inequalities, and both safe two-edge release routes. Each of the 15 mixed cycles is checked for physical-slot uniqueness, endpoint eligibility, exact quotas and actual connection. This supplements the written proof and is not independent review.
+
+## Complete-interface corollaries for small excess of labels
+
+Under the same hypotheses, the support is connected for q≤min(2t+1,t+3). In fact, write b_out and k_out for the number of bricks and old components outside the terminal host C. The canonical quotient is simple and (2,3)-sparse (see [brick departures](SEPARATOR-BRICK-DEPARTURES.md)); a host has more than one brick. Hence
+```text
+|P| = |E(Q_C)| + b_out - k_out
+    ≤ 2 b_C - 3 + b_out - k_out
+    = 2b - b_out - k_out - 3
+    ≤ 2q - 5.
+```
+For q≤t+3 this contradicts |P|≥2t+2.
+
+**For t≥5, connectivity also holds for q≤t+4.** Suppose otherwise. The preceding inequalities give |P|∈{2t+2,2t+3}. If b_out+k_out≥4 they give |P|≤2t+1. If b_out+k_out=3, it must be b_out=2 and k_out=1, impossible because a connected simple even quotient cannot have two vertices. Thus the outside consists of one brick and P is exactly the host quotient's complete edge set. Write |P|=2t+s, s∈{2,3}; choose the exterior brick z and terminal K reached from it in the fully protected digraph, and again let W be the predecessor set of z, O the complement of K in C. Set
+```text
+|δ_Q(K)| = 2r with r≥1,
+d_P(K) = 2(t+a) with a≥0,
+h = s-a-r,
+|E(Q[O])| = t+h.
+```
+As in the main argument no slot incident to K can be visible to W. The predecessor bound ensures that at least t edges in Q[O] are visible to W, so h≥0 and at most h≤2 edges of Q[O] are invisible to W. Call a brick A-good if it lies in O and is incident with a W-visible edge of Q[O], and let A be all such bricks, B=O−A. A is nonempty. All edges within B or between A and B are among the at most h invisible edges. Since the proper cut of A has at least two edges,
+```text
+d_P(B)/2
+ = |E(B)| + |E(A,B)|/2 + |E(K,B)|/2
+ ≤ h + r - (|E(A,B)| + |E(K,A)|)/2
+ ≤ h+r-1.
+```
+Also d_P(O)/2=t+h+r, so d_P(A)/2≥t+1. At least 2t+1 protected slots are visible to predecessors of A; no more than two protected slots can be hidden from that predecessor set.
+
+If Q[K] has a cycle (length at least three by simplicity), some edge f on it sees a predecessor of A. Release f and reach A. At the reached brick use a W-visible edge e of Q[O] as the second release and return via z to K. The cycle containing f stays in K and avoids e, so release is safe as before.
+
+If Q[K] is acyclic, Q[O] contains a cycle. Otherwise both sides are forests with at least two components combined, so b_C≥|P|−2r+2≥2t−s+2≥2t−1>t+3, contrary to b_C≤q−1. We claim that Q[O] has some cycle with at least two W-visible edges. If h≤1, any cycle works. If h=2, then s=3, a=0 and r=1, the cut has size two, both sides are connected, and Q[K] is a tree. In this case the host cycle rank is at least t+1 since b_C≤t+3, and the cycle rank of Q[O] is one less, so there are at least two distinct cycles. A cycle with at most one W-visible edge must be a triangle containing both invisible edges. A simple graph has at most one triangle containing two given distinct edges. Therefore some cycle has at least two W-visible edges.
+
+Let J be the endpoints of the W-visible edges of that cycle. Then |J|≥3; each brick of the connected even quotient has degree at least two. Thus d_P(J)/2≥3, and at least t+3 protected slots are visible to predecessors of J. Only t+h≤t+2 protected slots are not incident with K. Choose a visible slot f incident to K and release it to reach J. There use an incident W-visible edge e of the selected cycle to reach W and close the mixed walk via z. The cycle containing e stays in O and avoids f, so the two-edge release keeps a spanning tree. The protected-forest switch gives the contradiction.
+
+This proves connected realizability in a larger range of the complete-interface model. It still does not resolve the model at the full equality-shore width q≤2t+1 for general t, much less the original graph conjecture.
+
+Supplemental direct replay covers six further near-budget constructions and 107,508 proper reserve inequalities. This exercises both the four-cut/retained-side-cycle release and the two-cut case in which both invisible edges lie on one triangle, so a second exterior cycle supplies the route. The replay tests the release mechanism, not the finite exhaustion of the small-width assumptions.

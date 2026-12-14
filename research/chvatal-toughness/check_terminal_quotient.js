@@ -82,3 +82,74 @@ for(let t=3;t<=7;t++) for(const type of ['K','O'])for(let pathlen=0;pathlen<=Mat
 const summary={cases,cuts,kCycle,oCycle,links,witnessed};
 
 console.log(JSON.stringify(summary));
+
+let nearCases=0, nearCuts=0, nearK=0, nearO=0, nearLinks=0;
+for(let t=5;t<=7;t++)for(const type of ['four','two-triangle']){
+ const k=type==='four'?t-2:t, o=type==='four'?t+1:t+1, n=k+o+1,z=n-1,
+   K=ar(0,k), O=ar(k,n-1), KS=bits(K),OS=bits(O), out=1<<z, full=(1<<n)-1, L=2*t;
+ const strong=type==='four'?K:O.slice(2);
+ const kEdges=type==='four'?cycle(K):K.slice(1).map((v,i)=>[K[i],v]);
+ const oEdges=type==='four'?cycle(O):[...cycle(O.slice(0,3)),...cycle(O.slice(2))];
+ const seam=type==='four'?[[K[0],O[0]],[O[0],K[1]],[K[1],O[1]],[O[1],K[0]]]
+                      :[[K[0],O[2]],[K[k-1],O[2]]];
+ const slots=[],P=new Set();
+ const add=(x,y,s,m=1)=>{slots.push({x,y,s,m});return slots.length-1};
+ for(const [x,y] of kEdges)P.add(add(x,y,OS|(1<<x)|(1<<y)));
+ for(let i=0;i<oEdges.length;i++){
+  const [x,y]=oEdges[i], hidden=type==='four'?(i===0):(i===0||i===1);
+  P.add(add(x,y,OS|(hidden?0:out)));
+ }
+ for(const [x,y] of seam)P.add(add(x,y,OS|(1<<x)|(1<<y)));
+ assert(P.size===2*t+3,{t,type,size:P.size});
+ for(const x of K)add(x,x,KS,L);
+ for(const x of O)add(x,x,OS,L);
+ add(z,z,KS|out,L);
+ const p=Array(n).fill(0);for(const {x,y,m} of slots){p[x]+=m/2;p[y]+=m/2;}
+ for(let I=1;I<full;I++){
+  let demand=0,visible=0;
+  for(let v=0;v<n;v++)if(I>>v&1)demand+=p[v];
+  for(const e of slots)if(e.s&I)visible+=e.m;
+  assert(visible-demand>=t,{t,type,I,demand,visible});nearCuts++;
+ }
+ function graph(H){
+  const g=Array.from({length:n},()=>[]);
+  for(let i=0;i<slots.length;i++){
+   if(H.has(i))continue;
+   const {x,y,s}=slots[i];for(const v of new Set([x,y]))for(let w=0;w<n;w++)if(v!==w&&(s>>w&1))g[v].push({x:v,y:w,i});
+  }
+  return g;
+ }
+ const A=new Set();
+ for(const i of P){const {x,y,s}=slots[i];if(s&out){A.add(x);A.add(y);}}
+ const dA=Array.from(P,i=>slots[i]).reduce((d,{x,y})=>d+Number(A.has(x))+Number(A.has(y)),0);
+ assert(dA>=2*t+2,{t,type,dA});
+ const S=new Set(strong);
+ const f=type==='four'?Array.from(P).find(i=>{const {x,y}=slots[i];return S.has(x)&&S.has(y)})
+   :Array.from(P).find(i=>{const {x,y,s}=slots[i];return (KS>>x&1||KS>>y&1)&&strong.some(v=>s>>v&1)});
+ const e=Array.from(P).find(i=>{const {x,y,s}=slots[i];return (s&out)&&(type==='four'||S.has(x)&&S.has(y));});
+ assert(f!==undefined&&e!==undefined&&f!==e,{t,type,f,e});
+ const R=new Set(P);R.delete(f);R.delete(e);
+ const qg=Array.from({length:n-1},()=>[]);
+ for(const i of R){const {x,y}=slots[i];qg[x].push({x,y});qg[y].push({x:y,y:x});}
+ assert(paths(qg,0).filter(v=>v!==undefined).length===n-1,{t,type,f,e});
+ const next=graph(R), pred=paths(next,z);let best=null;
+ for(let v=0;v<z;v++)if(pred[v]!==undefined)for(const a of next[v]){
+  if(a.y!==z)continue;
+  const C=[a];for(let w=v;w!==z;){C.push(pred[w]);w=pred[w].x}
+  if(!best||C.length<best.length)best=C;
+ }
+ assert(best&&new Set(best.map(a=>a.i)).size===best.length,{t,type,best});
+ const G=Array.from({length:n},()=>[]), D=Array(n).fill(0);
+ function push(x,y,m){if(!m)return;G[x].push({x,y});G[y].push({x:y,y:x});D[x]+=m;D[y]+=m;}
+ for(let i=0;i<slots.length;i++){
+  const a=best.find(a=>a.i===i),{x,y,s,m}=slots[i];
+  if(!a){push(x,y,m);continue;}
+  const [u,v]=x===a.x?[a.y,y]:[x,a.y];
+  assert((s>>u&1)&&(s>>v&1),{t,type,i,u,v});
+  push(x,y,m-1);push(u,v,1);
+ }
+ assert(D.every((v,i)=>v===2*p[i])&&paths(G,z).filter(v=>v!==undefined).length===n,{t,type,D,p,best});
+ nearCases++;nearLinks+=best.length;if(type==="four")nearK++;else nearO++;
+}
+const near={nearCases,nearCuts,nearK,nearO,nearLinks};
+console.log(JSON.stringify(near));
