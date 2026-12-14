@@ -1,5 +1,9 @@
 # Verification
 
+## Vizing’s domination conjecture: representative-cross projections
+
+[Written proof and audit](../results/vizing-representative-projections/PROOF.md). Check witness retention, macro-cell occupancies, binary sign conditions, and the explicit Aliabadi–Krop 2/3 premise. No independent review.
+
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
 [Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
