@@ -56,6 +56,11 @@ EXTERNAL_CREDIT = {
         "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
         "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
     ),
+    "lsy-figure-17-arithmetic-additive": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
@@ -453,6 +458,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
     "Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question": "cyclic-additive-steiner-511",
