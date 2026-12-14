@@ -70,27 +70,29 @@ Let $m\ge 1000$, $n=4m^9$, $T=m^8$, and let $A$ be an optimal two-coin set, so $
 
 Suppose instead that $S<6m^{12}-1000m^{11}$, so in particular $S<6m^{12}$.
 
-1. By (c), $L\le S/m^8<6m^4$, so $L^2\le 36m^8$.
-2. Insert this and $2T\le 3m^8$ into (a), doubled: $n(n+1)\le 2n(3m^8+36m^8)+2KH$. With $n=4m^9$ this gives
+**Step 1.** By (c), $L\le S/m^8<6m^4$, so $L^2\le 36m^8$.
 
-   ```math
-   16m^{18}\le 312\,m^{17}+2KH .
-   ```
+**Step 2.** Insert this and $2T\le 3m^8$ into (a), doubled: $n(n+1)\le 2n(3m^8+36m^8)+2KH$. With $n=4m^9$ this gives
 
-3. $K\ge m^6$. Otherwise $KH<m^6\cdot S<6m^{18}$ because $H\le S$, and then $16m^{18}<312m^{17}+12m^{18}$, which is false for $m\ge 1000$.
-4. By (b), $2H\le 2S+K-K^2$. Multiplying by $K>0$ and combining with step 2,
+```math
+16m^{18}\le 312\,m^{17}+2KH .
+```
 
-   ```math
-   16m^{18}-312m^{17}\le 2KH\le 2SK+K^2-K^3 .
-   ```
+**Step 3.** $K\ge m^6$. Otherwise $KH\le KS\le m^6 S<6m^{18}$ because $H\le S$, and then $16m^{18}<312m^{17}+12m^{18}$, which is false for $m\ge 1000$.
 
-5. The cubic inequality $K^3+16m^{18}\ge 12m^{12}K$ holds for all $K\ge 0$, because $K^3-12m^{12}K+16m^{18}=(K-2m^6)^2(K+4m^6)$. Adding it to step 4 gives
+**Step 4.** By (b), $2H\le 2S+K-K^2$. Multiplying by $K>0$ and combining with step 2,
 
-   ```math
-   12m^{12}K\le 2SK+K^2+312m^{17}.
-   ```
+```math
+16m^{18}-312m^{17}\le 2KH\le 2SK+K^2-K^3 .
+```
 
-6. Divide by $K$, using $K\ge m^6$ from step 3 and $K\le 2S/K+1\le 2S/m^6+1$ from (b): this yields $12m^{12}\le 2S+K+312m^{11}$, and $K\le 12m^6+1\le m^{11}$. So $6m^{12}\le S+157m^{11}$, contradicting the assumption.
+**Step 5.** The cubic inequality $K^3+16m^{18}\ge 12m^{12}K$ holds for all $K\ge 0$, because $K^3-12m^{12}K+16m^{18}=(K-2m^6)^2(K+4m^6)$. Adding it to step 4 gives
+
+```math
+12m^{12}K\le 2SK+K^2+312m^{17}.
+```
+
+**Step 6.** Divide by $K$, using $K\ge m^6$ from step 3 and $K\le 2S/K+1\le 2S/m^6+1$ from (b): this yields $12m^{12}\le 2S+K+312m^{11}$, and $K\le 12m^6+1\le m^{11}$. So $6m^{12}\le S+157m^{11}$, contradicting the assumption.
 
 The Lean proof carries out steps 1 to 6 as one integer inequality, `lower_algebra`, with the constant 1000 for convenience.
 
