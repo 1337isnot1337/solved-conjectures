@@ -1,5 +1,7 @@
 # Decoding and error detection below the critical rate
 
+**Lean status:** none.
+
 **Written partial theorem · [ProofAtlas 189](https://www.proofatlas.ai/open-problems/#problem-binary-symmetric-channel-low-rate-reliability) · [Issue 2461](https://github.com/1337isnot1337/solved-conjectures/issues/2461)**
 
 [Proof](PROOF.md) · [Sources and audit](AUDIT.md) · [Finite checks](check.py)
