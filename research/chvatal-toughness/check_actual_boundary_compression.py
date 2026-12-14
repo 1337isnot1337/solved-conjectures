@@ -113,3 +113,51 @@ for case in range(240):
     assert room==0 and len(cycle)==len(set(cycle))==s+len(edges)+best
     assert all(frozenset((x,y)) in edge_set for x,y in zip(cycle,cycle[1:]+cycle[:1]))
 print('240 exhaustive maximum common-port-gap instances with literal insertions')
+
+def model(S,Q,edges):
+    F=set(Q)|{frozenset(S)}|{frozenset([x]) for x in S}
+    root=frozenset(S)
+    a=lambda B: sum(e<=B for e in edges)
+    cB=lambda B:sum(len(e&B)==1 for e in edges)
+    D=lambda B:sum(k for P,k in Q.items() if P<=B)
+    if len(S)-len(edges)<D(root): return False
+    adj={B:set() for B in F}
+    def edge(A,B):adj[A].add(B);adj[B].add(A)
+    for e in edges:
+        x,y=tuple(e);edge(frozenset([x]),frozenset([y]))
+    for B in F-{root}:
+        c_=cB(B);U=len(B)-a(B)-D(B)
+        if U<max(1,(c_+1)//2):return False
+        if c_==0 or c_%2 or U>=c_//2+1:
+            P=min((A for A in F if B<A),key=len);edge(B,P)
+    todo=[frozenset([min(S)])];seen=set(todo)
+    while todo:
+        for B in adj[todo.pop()]-seen:seen.add(B);todo.append(B)
+    return all(frozenset([x]) in seen for x in S)
+
+def brute(S,Q,edges):
+    root=min(S)
+    for L in permutations(S-{root}):
+        A=(root,)+L;allE={frozenset((i,j)) for i,j in zip(A,A[1:]+A[:1])}
+        if not edges<=allE:continue
+        L=allE-edges
+        if all(sum(e<=B for e in L)>=sum(p for C,p in Q.items() if C<=B) for B in Q):
+            return True
+    return False
+
+for _ in range(330):
+    n=r.randrange(4,8);S=set(range(n));labels=list(S);r.shuffle(labels)
+    edges={frozenset(labels[2*i:2*i+2]) for i in range(r.randrange(n//2+1))}
+    def split(L):
+        if len(L)<2:return []
+        k=r.randrange(1,len(L))
+        return [frozenset(L),*split(L[:k]),*split(L[k:])]
+    Q={B:r.randrange(0,3) for B in split(list(S))}
+    assert model(S,Q,edges)==brute(S,Q,edges)
+S=set(range(8))
+edges=set(map(frozenset,[(0,4),(1,5),(2,6),(3,7)]))
+Q={frozenset(range(j)):1 for j in [2,4,6]}
+assert not model(S,Q,edges) and not brute(S,Q,edges)
+Q[frozenset(range(2))]=0
+assert model(S,Q,edges) and brute(S,Q,edges)
+print('330 exact laminar-route criteria and a disconnected baseline obstruction with a repair')
