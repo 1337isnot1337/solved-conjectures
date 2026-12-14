@@ -2,7 +2,7 @@
 
 ## Berge–Fulkerson parity-switch forests
 
-[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest.
+[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover.
 
 ## Tuza's shared-edge interface criterion
 
@@ -3206,6 +3206,8 @@ The existing result package's standard-library diagnostic is `python3 results/ba
 ## Oravcová–Soták distance-graph classification
 
 Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+
+Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It checks all sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
 
 ## Johnson–Kaya–Matzke path spectra
 

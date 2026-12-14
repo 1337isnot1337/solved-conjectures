@@ -11,3 +11,5 @@ Four packed matchings in the doubled graph can be completed using a copy-disjoin
 [Matching alternatives for competing ports](PORT-MATCHING.md) finds a minimum-cost repair within a supplied rectangle system and gives a barrier for larger all-or-none matching gadgets.
 
 [Optional multiway optimization](SWITCH-FOREST-OPTIMIZATION.md) finds or rules out a minimum-cost compatible repair on a supplied incidence forest.
+
+[Pentad projections and even defects](PENTAD-DEFECTS.md) applies to a supplied cover and characterizes the defect paths in every complementary factor.

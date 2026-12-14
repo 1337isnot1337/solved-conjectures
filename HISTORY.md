@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
-[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest.
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover.
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
@@ -59,6 +59,10 @@ Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
+
+## 14 December 2026 — Multiple colourings and local reduction for Oravcová–Soták
+
+[Supplement](results/oravcova-sotak/PACKING.md) contributed by [@orda-aska](https://github.com/orda-aska): classifies $`b`$-fold chromatic excess and shortest non-$`kb`$-colourable intervals unconditionally under the local independent-triple hypothesis on $`[0,2k-1]`$ for all $`k\ge 5`$, shows equivalence of Conjecture 2.7 to that local exclusion, and extends the $`b`$-fold classification globally for $`5\le k\le 8`$ conditional on R5–R8. Direct written self-audit and finite Python checks ([check_packing.py](results/oravcova-sotak/check_packing.py)) only; no independent review or Lean verification. No new conjecture is counted.
 
 ## 14 December 2026 — Fishburn priority correction
 

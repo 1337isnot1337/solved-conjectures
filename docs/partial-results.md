@@ -32,7 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
-- **Berge–Fulkerson conjecture.** Four packed matchings in the doubled graph can be completed using a copy-disjoint, parity-balanced forest of alternating switches. A minimum-cost certificate for compatible rectangles and a parity test for synchronizing provisional switch colors are included. The full conjecture remains open. [Proof and audit](../results/berge-fulkerson/PROOF.md). [Port-matching supplement](../results/berge-fulkerson/PORT-MATCHING.md).
+- **Berge–Fulkerson conjecture.** Four packed matchings in the doubled graph can be completed using a copy-disjoint, parity-balanced forest of alternating switches. A minimum-cost certificate for compatible rectangles and a parity test for synchronizing provisional switch colors are included. The full conjecture remains open. [Proof and audit](../results/berge-fulkerson/PROOF.md). [Port-matching supplement](../results/berge-fulkerson/PORT-MATCHING.md). [Pentad defect parity](../results/berge-fulkerson/PENTAD-DEFECTS.md).
 
 - **Tuza's conjecture.** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](../results/tuza-conjecture/PROOF.md).
 
