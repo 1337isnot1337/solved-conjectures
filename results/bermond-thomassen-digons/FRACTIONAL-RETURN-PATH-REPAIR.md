@@ -1,0 +1,47 @@
+# The sharpened fractional bound: a quadratic kernel and exact return-path repair
+
+**Status:** necessary conditions for the unproved bound `ν*(D) ≥ (d+1)/2`, where d is minimum out-degree and ν* is fractional vertex-disjoint directed cycle packing. This is not a resolution of integral Bermond–Thomassen or of the sharpened fractional statement. Direct self-audit only; no independent review, formal certification or priority claim.
+
+## Quadratic order bound
+
+Take a violation of smallest order across all positive minimum out-degrees. Let d be its out-degree threshold, and choose feasible feedback weights y with sum Y less than (d+1)/2. The known weak bound gives d/2 ≤ Y, and the strictness refinement gives strict inequality. Retain exactly d outgoing arcs per vertex, which preserves the violation with the same weights and threshold; denote this graph by D. There is no violation at d=1. Thus if some y_v is at least one half, deleting v leaves degree at least d−1 and weight less than d/2, contradicting minimal order. All y_v are less than one half, so D is oriented. A zero-weight vertex could be bypassed without losing degree or cover feasibility, by the usual zero-weight suppression argument. In particular all y_v are positive.
+
+Each arc uv has a common in-neighbor. If not, contract u into v, retain the outgoing arcs from v, and redirect all exterior arcs into u or v to the contracted vertex. Each exterior predecessor loses zero outgoing neighbors and no loop is formed, as D is oriented. Assign the contracted vertex weight y_u+y_v. A cycle entering the contracted vertex can be lifted via the path uv if it entered at u and via v alone if it entered at v. Thus its new cost is at least the weight of its lift, and cycles avoiding the contracted vertex are unchanged. The total weight stays Y. This gives a smaller violation, so the common in-neighbor property holds.
+
+Every vertex has a predecessor (otherwise deleting it leaves degrees unchanged). For each arc xv, a common in-neighbor of x and v belongs to the in-neighborhood of v and points to x. Therefore every in-neighborhood contains a directed cycle; its total weight is at least one. Summing over vertices counts each weight precisely d times. Since the graph is oriented and d-out-regular, the order n satisfies
+`2d+1 ≤ n ≤ dY < d(d+1)/2`.
+This bound concerns a least-order violation across all d, not every hypothetical failure at an individually prescribed d.
+
+## Near-regular order range for the stronger fractional target
+
+A d-out-regular oriented graph of order n=2d+1+s with 0≤s≤(d+1)/16 already satisfies the stronger fractional bound by a direct triangle certificate. This is an order range for the fractional problem, not a statement about integral triangle factors.
+
+Let O_v be the d out-neighbors of v, let I_v be its in-neighbors, and let M_v be the vertices nonadjacent to v. Write m_v=|M_v|, and L=(d+1)/2. The number T_v of directed triangles through v is the number of arcs from O_v to I_v. The d vertices of O_v send exactly d² arcs in total, none to v. Counting their internal arcs and those going to M_v gives
+`dL−d m_v ≤ T_v ≤ dL + ns/2`.
+For the lower bound, O_v spans at most d(d−1)/2 arcs and loses at most d m_v to M_v. For the upper bound, it is missing at most the total ns/2 unordered pairs that are nonadjacent in the whole graph. Since sum_v m_v=ns, there are at least nd(L−s)/3 directed triangles. Give every directed triangle weight 1/(dL+ns/2), which is feasible by the upper bound. The packing size is at least nd(L−s)/(3(dL+ns/2)).
+
+If s=0 this is n/3, and n/3≥L. Otherwise d≥15. Rearranging the required inequality gives
+`2d(L−s)/(d+1) ≥ 3d(d+1)/(2n)+3s/2`.
+The left side is at least 7d/8. The right side is at most 27d/32+15/32, which is at most 7d/8 when d≥15. This proves the certificate. The algebra is simply the comparison of the displayed triangle packing size with L. Related prior work on near-regular triangle packing often concerns edge rather than vertex capacities; see [Akaria and Yuster](https://doi.org/10.1016/j.disc.2014.09.010) for that different problem.
+
+## Exact repair objective at the fractional ball cut
+
+Use the known ball-growing reduction and the [strictness and cut checkpoint](STRICT-FRACTIONAL.md). It yields a nonempty acyclic U of weight a<1/2, exactly d allowed exterior successors S, no arcs from S into U, and every sink of D[U] sends arcs to all of S. Let W be the exterior of U and D0=D[W]. Any deficit after deleting U is at a vertex outside S pointing into U. A repair F adds the exact deficit at each such tail, using distinct missing arcs to S, as in the [repair-matching checkpoint](FRACTIONAL-REPAIR-COST.md). Write ε=(d+1)/2−Y>0.
+
+Every vertex v of U has a directed cycle of predecessors entirely in the set P of deficient exterior tails. Its in-neighborhood contains a cycle by the common-predecessor reduction. None of its predecessors belongs to S (no returns). A cycle avoiding S cannot cross from U to its exterior, and U itself is acyclic. Thus the predecessor cycle lies entirely outside U∪S. After trimming to d outgoing arcs, each vertex on it loses an outgoing neighbor v when U is deleted, so it belongs to P. In particular y(P)≥1. This uses the same local witness idea as the published arc-dominated boundary note but gives a cycle of predecessors of each individual vertex of the acyclic ball.
+
+For an arc e=(u,s) of F, use every simple directed return path P from s to u in D0. Its cost is the sum of y on its vertices, including endpoints. The minimum extra vertex weight needed to make the original exterior weights into a fractional feedback vertex set of D0+F is **exactly** the minimum sum of nonnegative increments z on W subject to
+`sum_{v in P} z_v ≥ max(0,1−y(P))`
+for every such original return path of every e∈F. This exact equality follows by classifying a simple directed cycle by its number of repair arcs. Cycles with zero are already covered. A cycle with one is exactly a repair arc and one of the listed return paths, so gives the displayed constraint. For a cycle with t≥2 repair arcs, remove those arcs. The resulting t original path segments have pairwise disjoint vertex sets. Each segment begins in S and ends at a deficient tail u outside S. The ordered pair consisting of that segment’s tail u and its initial vertex s need not be a repair arc: nevertheless there is a route from u through U to s, since u has an entrance to U and a sink in U reaches all of S. A simple choice of that route, together with the segment, makes a simple directed cycle of D. Its interior through U costs at most a. Thus every original segment has weight at least 1−a>1/2, and the original weight on the repaired cycle already exceeds one. No constraint from such a cycle is needed.
+
+This LP has a polynomial separation oracle: for each repair arc find a least-weight directed return path in D0 under weights y+z, charging both endpoints. A path of cost below one violates a listed constraint; a repeated vertex is unnecessary under nonnegative weights, so ordinary shortest-path algorithms suffice. By LP duality, the exact optimal cost equals the maximum of
+`sum_P (1−y(P)) x_P`
+over nonnegative coefficients on positive-deficit return paths, with total load at most one per exterior vertex. Duplicate paths from different repair arcs may be treated as distinct labels; their capacities are still shared. These weights are actual return deficits and are each at most a, since the same original path can always close through U. In particular the dual may be smaller than the earlier upper bound from endpoint repair matching, which priced each arc by its worst necessary interior allowance and did not test return paths.
+
+For a least-order violation this exact cost is at least a+ε for **every** degree-restoring repair, by applying the strengthened bound to the smaller digraph D0+F. In particular its positive-deficit return paths cannot all meet one exterior vertex (increasing that coordinate by a would repair them). An arc for which the cheapest original return path costs at least one can be used for free. More generally, ruling out a violation by this route requires finding a repair whose path LP has cost less than a+ε. A proof that such a repair always exists remains missing.
+
+## Attribution and audit
+
+The fractional threshold d/2 and ball-growing cut are from [Bang-Jensen, Wang and Wang, Theorem 5.2 and Lemma 5.1](https://arxiv.org/html/2610.11517v1#S5). The common-predecessor count follows their minimum-order argument at the stronger, still-open target. The earlier repository repair note uses endpoint prices; the exact path formulation here discards all multi-repair cycle constraints. Checked the out-regular reduction, preservation of weight under pair contraction, count over in-neighborhoods, the path decomposition even for unmatched crossed endpoint pairs, short-return separation, and the weighted LP dual. In a direct small-model check, 1,045 feasible weight assignments yielded 2,248 repaired cycles, including 138 multi-repair cycles and 513 one-repair cycles of cost below one. The computational check is supplementary only. Targeted search did not establish priority.
+
+Research provenance: [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/5be1d1888f6dc1f4f15a7038e089eb2041a500ce/research/bermond-thomassen-fractional-return-path-repair.md), blob `d0d95870cc73560269379b9b994b0e40569cf768`.
