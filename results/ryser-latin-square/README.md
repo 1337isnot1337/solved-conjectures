@@ -29,3 +29,5 @@ The [local deletion theorem](resilience.md) gives a complementary result in a ca
 Written work by OpenAI Codex for Cinna Davis's project. Self-reviewed, with no independent mathematical review, refereeing or Lean verification. Four finite checks test the formulas used in the proof. None proves an asymptotic claim. See the audits of [label balancing](many-audit.md), [information and words](phase-audit.md), [walks](mixing-audit.md) and [local deletions](resilience-audit.md). The [corrected research package](https://github.com/1337isnot1337/solved-conjectures/tree/776053ce21f382ec607750c992c414d5ab7c6bc0/research/ryser-latin-square) records the earlier checkpoints.
 
 The [near-transversal problem](https://github.com/1337isnot1337/solved-conjectures/issues/2443) asks for $`n-1`$ cells at every order. The [rainbow rectangle problem](https://www.erdosproblems.com/810) concerns subarrays, and the Ryser conjecture about covers concerns multipartite hypergraphs. These have different targets. This result is unranked and does not add a solved conjecture.
+
+**Lean status:** none.
