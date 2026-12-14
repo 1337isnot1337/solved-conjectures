@@ -1,6 +1,6 @@
 # Finite boxes and the connective constant
 
-[Issue 2462](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · [Source and scope](SOURCES.md) · [Small checks](check.py)
+[Issue 2462](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · [Locality and quantitative rate](LOCALITY.md) · [Source and scope](SOURCES.md) · [Small checks](check.py)
 
 **Partial result, 14 December 2026.** [ProofAtlas 405](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-connective-constant-of-the-square-lattice) asks for the exact square-lattice connective constant. Its value remains open here. We bound the error of replacing the whole lattice by a tube or a finite collection of box polynomials. The proof applies to every fixed dimension $d\ge2$.
 
