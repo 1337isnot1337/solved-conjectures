@@ -6,13 +6,15 @@
 
 Can integer vertex capacities always be handled by testing ordinary disjoint
 packing on every minor? For clutters with edges of size at most three, the
-[proof](PROOF.md) gives two sufficient conditions. Either three vertices
+[proof](PROOF.md) gives two conditions for arbitrary ground-set size. Either three vertices
 meet all triples, or no vertex belongs to four triples that are otherwise
-pairwise disjoint. Neither condition limits the size of the ground set.
+pairwise disjoint. The theorem also covers all ground sets of at most
+15 vertices in this rank.
 
 The proof also narrows the search for a counterexample. One would have
 to find a family of triples in which every vertex has even degree and
-distinct triples share at most one vertex. Half of each degree gives the
+distinct triples share at most one vertex. Three triples cannot
+meet in pairs at three different vertices. Half of each degree gives the
 capacity to test in the original clutter. The proof gives additional
 minimality and covering conditions.
 

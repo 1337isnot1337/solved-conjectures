@@ -16,7 +16,7 @@
 
 ## Conforti–Cornuéjols replication in rank three
 
-The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, the parity argument and the final vertex deletions. There is no numerical or Lean dependency.
+The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
 
 ## Tuza’s conjecture: single-spine triangles
 

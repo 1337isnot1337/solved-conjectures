@@ -13,7 +13,7 @@ give the minor and capacity formulations. The
 uses infinite capacities for contractions. A packing in a contraction
 lifts to original edges because the contracted coordinates have no upper
 bound. The published question puts no bound on edge size. The
-[theorem here](PROOF.md) imposes rank at most three and gives two
+[theorem here](PROOF.md) imposes rank at most three and gives three
 sufficient conditions and a restriction on all counterexamples of that rank.
 
 The input on idealness is due to [Cornuéjols, Guenin and Margot](https://doi.org/10.1007/PL00011389).
@@ -24,8 +24,10 @@ The additional argument uses the two endpoint packings of a pair of
 vertices indistinguishable by minimum covers. The
 [first research proof](https://github.com/1337isnot1337/solved-conjectures/commit/93680de505f5a11c579ffd1312c9c5c128299230)
 required an ordinary three-vertex cover. The
-[stronger research proof](https://github.com/1337isnot1337/solved-conjectures/commit/479cdb592e1db57c346b39c6233cfc39424c383c)
-has Git blob `1ce2ddeefc97a7a665c5835aa2d5c98c4d8cad8e`.
+[second proof](https://github.com/1337isnot1337/solved-conjectures/commit/479cdb592e1db57c346b39c6233cfc39424c383c)
+introduced the link bound. The [triangle exclusion and dimension argument](https://github.com/1337isnot1337/solved-conjectures/commit/30e6660d8d6048b6e104efc08d996253a87629b8)
+complete this package. The proof has Git blob
+`7a0ed6c490ae4db881b203e6617c569ef390877b`.
 
 ## What was checked
 
@@ -44,11 +46,22 @@ has Git blob `1ce2ddeefc97a7a665c5835aa2d5c98c4d8cad8e`.
    linearity before the parity argument uses smaller weight sums.
 4. When splitting an even family into two even parts, one original minimum
    cover certifies both fractional packing values. An ambient integral
-   packing is allowed to use other edges. Likewise the final two disjoint
-   packings come from vertex deletions, which really are minors.
+   packing is allowed to use other edges. The two disjoint edges in the
+   triangle argument come from a vertex deletion, which is a minor.
 5. The unit bound in the link criterion alone cannot rule out ordinary
    nonpacking examples. The packing property is used at the all-ones
-   vector and again at the two final restrictions.
+   vector and again on the six vertices of the proposed triangle.
+6. The six-vertex argument uses the three old minimum covers to force
+   every surviving edge to take one vertex in each of three pairs. The
+   three original mates forbid three of the four complementary pairs
+   of transversals. The fourth would require at least three excess
+   incidences on the half-packing support, exceeding its budget of two.
+7. The dimension count uses a real basis of minimum covers. A strict
+   containment of labels stays strict on this basis, since equality on
+   a basis implies equality on the span. With at most four basis covers,
+   each triple has at most one heavy vertex. The four endpoint triples
+   contribute none. The resulting bound handles even equality at the
+   fifteen-vertex cutoff.
 
 ## Bounded prior-resolution screen
 

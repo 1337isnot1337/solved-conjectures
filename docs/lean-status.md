@@ -22,7 +22,7 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 ## Conforti–Cornuéjols replication in rank three
 
-The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the two classes it settles have a written proof only. See the [written status table](lean-status-written.md).
+The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the three sufficient conditions have a written proof only. See the [written status table](lean-status-written.md).
 
 ## Tuza’s conjecture: single-spine triangles
 

@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Replication in rank three
 
-A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size. The general question remains open.
+A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size and for all rank-three instances on at most 15 vertices. The general question remains open.
 
 ## 14 December 2026 — Stability for graph packing
 
