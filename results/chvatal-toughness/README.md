@@ -22,4 +22,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Outerplanar support](OUTERPLANAR-SUPPORT.md) shows that 1-toughness suffices for Hamiltonicity in the uniformly attached clique model when the support is outerplanar, with no minimum clique-size requirement.
 
+[Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

@@ -2196,3 +2196,8 @@ jobs:
       - name: Replay tough outerplanar support
         if: ${{ !contains(steps.scope.outputs.skip, ',v485,') }}
         run: python3 -B results/chvatal-toughness/check_outerplanar_support.py
+      - name: Replay bounded-rank tough separator lifting
+        if: ${{ !contains(steps.scope.outputs.skip, ',v486,') }}
+        run: |
+          python3 -B results/chvatal-toughness/check_bounded_quotient.py
+          python3 -B results/chvatal-toughness/check_bounded_rank.py
