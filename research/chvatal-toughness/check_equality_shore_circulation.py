@@ -121,6 +121,24 @@ def main():
     mixed=[c for n in range(2,5) for c in permutations(range(4),n)
            if set(c)&K and set(c)-K and all(y in D[x] for x,y in zip(c,c[1:]+c[:1]))]
     assert mixed and all(len(set(c)&K)==2 for c in mixed)
+    for t in range(2,8):
+        P=parts(t+2,t)
+        B=[set.union(*P)]+[P[i]|P[0] for i in range(1,t+2)]
+        assert reserve(B,P)==t
+        incoming=[support(B,P)[i][0] for i in range(1,t+2)]
+        assert len(set().union(*map(set,incoming)))==t<len(incoming)
+        P=parts(2*t+3,t)
+        B=[set.union(*(P[j] for j in (i-1,i,i+1) if 0<=j<len(P))) for i in range(len(P))]
+        assert reserve(B,P)>=t
+        D=support(B,P); arcs=[]
+        for j in range(len(P)):
+            used=set()
+            for i in (j-1,j+1):
+                if 0<=i<len(P):
+                    v=next(v for v in D[i][j] if v not in used)
+                    used.add(v); arcs.append((i,j,v))
+        physical(B,P,arcs)
+    print('6 long path-support Hamilton cycles and 6 sharp star bottlenecks')
     print(f'{n} fully enumerated admissible three-shore interfaces ({trees} bidirected path certificates); {replay} balanced augmentations and literal cycles; one premature-ear failure')
 
 if __name__=='__main__':
