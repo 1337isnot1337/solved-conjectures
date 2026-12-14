@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds and uniform weighted limit, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
 [Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
