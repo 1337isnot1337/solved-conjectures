@@ -1,5 +1,9 @@
 # Verification
 
+## Hajós cycle decomposition: routed even cuts
+
+[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, and disjointness of all insertions in one cycle. No independent review or Lean formalization.
+
 ## Tutte 3-flow terminal pairing and residual cuts
 
 [Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, and the low-support and acyclic-incidence algorithms, and the girth obstruction. Direct self-audit only; no independent review or Lean verification.
