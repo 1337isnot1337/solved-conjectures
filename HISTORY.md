@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Exact three-mark Hall obstructions for Erdős–Gyárfás
+## 14 December 2026 — Erdős’s barrier heights
 
-[Three-mark Hall analysis](results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md) classifies all missing exact matching strata by oriented cuts, eliminates the bridge doubleton in the 3-edge-connected case, and gives an exceptional determinant-sign obstruction. Written partial; no independent review.
+[Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
@@ -43,6 +43,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+## 14 December 2026 — Exact three-mark Hall obstructions for Erdős–Gyárfás
+
+[Proof and scope](results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md) classifies missing exact matching patterns by oriented cuts and excludes the doubleton bridge in a 3-edge-connected completion. Written partial; no independent review.
 
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
