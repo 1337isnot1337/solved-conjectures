@@ -185,3 +185,11 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Minimal outgoing cores
 
 [Minimal outgoing cores](MINIMAL-OUTGOING-CORES.md). Checked nonnegative capacities, the zero test for the unique minimal family, keeping each original minimal row, and applying the outgoing-type theorem after trimming. No new claim of priority for neighborhood trimming.
+
+## Two-omission feedback rectangle addendum
+
+[Proof](FEEDBACK-RECTANGLES.md#addendum-two-omissions-with-three-spare-targets) · [Immutable research source](https://github.com/1337isnot1337/solved-conjectures/blob/a58c743a6ef11b904930e6bca544e9021135c462/research/bermond-thomassen-two-omissions.md), blob `c2af7bb296633f4b19e7181f00f1475d3b45a3e0`. A maximum matching leaves at most three noncloseable paths; exactly three force a directed triangle. The source exchange preserves the chosen terminals, and the two cases handle the parity gap. The minimum degree bound and the three-spare-target condition both transfer to integer-capacity blow-ups. Direct written self-audit only; no independent review, formal proof, or priority claim. The full conjecture remains open.
+
+## Residual oriented-closure addendum
+
+[Proof](FEEDBACK-RECTANGLES.md#addendum-packing-the-unmatched-return-paths) · [Immutable research source](https://github.com/1337isnot1337/solved-conjectures/blob/68db565a84584e8b2382efb99a33ff8cf72a8d1a/research/bermond-thomassen-residual-oriented-closure.md), blob `9d7f95fcf123a7abb89c05c4590d4677323ae5ed`. Maximum matching rules out opposite arcs in the residual, and its order bound makes the order-dependent estimate of Bang-Jensen, Wang and Wang, Theorem 5.6, uniform in the size of the original graph. The count charges two units for each recovered directed cycle. Checked the small residual and small linkage cases separately. Direct written self-audit only; no independent review, formal proof, or priority claim.

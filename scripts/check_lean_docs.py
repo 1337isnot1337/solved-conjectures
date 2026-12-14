@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Check Markdown that GitHub can silently truncate or misrender.
 
-Every tracked Markdown file is checked, not only Lean reports. Run with --fix to
+Every tracked Markdown file is checked, not only Lean reports. With
+--changed-since, only the Markdown changed since that commit is checked, unless
+the change deletes a Lean file that unchanged Markdown may link to or changes
+this checker or its test. Run with --fix to
 repair the mechanical cases in place before checking: legacy TeX delimiters,
 dollar-sign math that GitHub runs through Markdown escaping, control characters
 left where a string escape swallowed a TeX command, and the named operators,
@@ -347,16 +350,48 @@ def repair_document(source):
     return "\n".join(lines)
 
 
+MARKDOWN_GLOBS = ("*.md", "*.markdown", "*.mdx")
+FULL_CHECK_INPUTS = {"scripts/check_lean_docs.py", "scripts/test_check_lean_docs.py",
+                     ".github/workflows/lean-docs.yml"}
+
+
+def changed_markdown(status):
+    """Markdown to check for a NUL-separated name-status diff, or None for all.
+
+    Only a deleted Lean file can break Markdown that the change leaves alone,
+    through the relative source-link check, so that and a change to the checker
+    itself check every file.
+    """
+    fields = status.split("\0")
+    names = []
+    for code, name in zip(fields[0::2], fields[1::2]):
+        if name in FULL_CHECK_INPUTS or (code == "D" and name.endswith(".lean")):
+            return None
+        if code != "D" and Path(name).suffix in (".md", ".markdown", ".mdx"):
+            names.append(name)
+    return [name for name in names if (ROOT / name).is_file()]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--fix", action="store_true",
                         help="repair legacy delimiters, dollar-sign math, damaged TeX escapes and "
                              "GitHub-rejected math in place, then check")
+    parser.add_argument("--changed-since", metavar="COMMIT",
+                        help="check only Markdown changed between this commit and HEAD "
+                             "(empty: every file)")
     arguments = parser.parse_args()
-    tracked = subprocess.check_output(
-        ["git", "ls-files", "-z", "--", "*.md", "*.markdown", "*.mdx"], cwd=ROOT
-    ).decode("utf-8").split("\0")
-    paths = [Path(name) for name in tracked if name]
+    names = None
+    if arguments.changed_since and arguments.changed_since.strip("0"):
+        status = subprocess.check_output(
+            ["git", "diff", "--no-renames", "--name-status", "-z", arguments.changed_since, "HEAD"],
+            cwd=ROOT).decode("utf-8").rstrip("\0")
+        names = changed_markdown(status) if status else []
+    if names is None:
+        names = subprocess.check_output(
+            ["git", "ls-files", "-z", "--", *MARKDOWN_GLOBS], cwd=ROOT
+        ).decode("utf-8").split("\0")
+    paths = [Path(name) for name in names if name]
     if arguments.fix:
         rewritten = []
         for path in paths:
