@@ -48,3 +48,9 @@ The elementary two-edge safety is a cut-class fact, consistent with [Pritchardâ€
 ## Replay
 
 Run `node check_core_defect.js`. The checker replayed 464 subdivided core profiles, 16,284 literal distinct-channel deletion checks, 60,320 terminal/mark masks, and 167,716 integer arithmetic profiles. These are finite audit supplements, not premises of the theorem.
+
+## Refined charge for marked internal intervals
+
+The loss term for middle marks can be reduced using the [joint cut-pair reserve](SEPARATOR-JOINT-SERIES-RESERVE.md). On channel i, number its marked middle edges x_i and their nonempty path components c_i; their endpoints number a_i=x_i+c_i and all have protected degree two. Let f_i count protected channel slots touching K. Define Lambda as the sum over channels of max(0,a_iâˆ’f_i). Then both the sharp and rounded inequalities above hold with an additional 4 Lambda on their right-hand sides.
+
+To see this, choose any set I of first-release channels. Use the predecessors of the rich hubs B together with the middle marked endpoints on channels not in I. These endpoint families and B are disjoint. Every K-incident slot on a channel in I is invisible to the chosen predecessors: at a rich hub select a different tagged channel; at an internal marked endpoint its channel is already outside I. Thus reverse reserve simultaneously charges t, the half degree of B, every a_i outside I and every f_i in I. For an empty target family the same numeric bound follows from reverse reserve at W. Choosing separately for each channel the larger of a_i and f_i yields the stronger inequality. This refinement is helpful precisely when marks on some long channels substantially outnumber the K-touching slots there; it does not remove the large-defect branch in general.
