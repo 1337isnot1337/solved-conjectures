@@ -16,7 +16,7 @@ local notation "S" n:arg => Equiv.Perm (Fin n)
 
 variable {n : ℕ}
 
-private theorem classProduct_conj {G : Type} [Group G] [Fintype G] (q r : ConjClasses G)
+theorem classProduct_conj {G : Type} [Group G] [Fintype G] (q r : ConjClasses G)
     (t z : G) : classProductAtom q r (t * z * t⁻¹) = classProductAtom q r z := by
   let e := MulAut.conj t
   have he (x : G) : ConjClasses.mk (e x) = ConjClasses.mk x :=
@@ -31,7 +31,7 @@ private theorem classProduct_conj {G : Type} [Group G] [Fintype G] (q r : ConjCl
   rw [Nat.card_congr F]
   rfl
 
-private theorem same_inverse {A : Type*} (f : S n → A)
+theorem same_inverse {A : Type*} (f : S n → A)
     (hf : ∀ t g, f (t * g * t⁻¹) = f g) (g : S n) : f g⁻¹ = f g := by
   have hg : IsConj g g⁻¹ := Equiv.Perm.isConj_iff_cycleType_eq.mpr (Equiv.Perm.cycleType_inv g).symm
   obtain ⟨t, ht⟩ := isConj_iff.mp hg
@@ -80,7 +80,7 @@ private theorem linearCharacter_sign (V : FDRep ℂ (S n)) (hd : Module.finrank 
 
 local notation "P" c:arg z:arg => classProductAtom (ConjClasses.mk (c ^ 2)) (ConjClasses.mk c) z
 
-private theorem linearCharacter_centered (V : FDRep ℂ (S n))
+theorem linearCharacter_centered (V : FDRep ℂ (S n))
     [Representation.IsIrreducible V.ρ] (hd : Module.finrank ℂ V = 1) (c : S n) :
     (∑ z, ((P c z : ℂ) - (parityAtom c z : ℂ)) * V.character z) = 0 := by
   have hq : (∑ z, (parityAtom c z : ℂ) * V.character z) = V.character c := by

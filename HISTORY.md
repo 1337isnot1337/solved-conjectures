@@ -36,6 +36,10 @@
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+## 14 December 2026 — A common reduction for Féray’s word
+
+Lean [bounds the remaining signed mass](results/feray-conjugate-power-word/MIXING-REDUCTION.md#four-conclusions-from-two-estimates) after removing the fixed-point term. The sharp asymptotic, total-variation mixing and both cycle limits now follow from the same two hypotheses on the higher characters. The growth estimate and restricted dimension sum remain open in Lean.
+
 ## 14 December 2026 — Leading term for Féray’s word
 
 Lean [identifies the standard character and computes its exact coefficient](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-leading-term-in-total-variation). It verifies sign cancellation and the derangement error. The sharp total-variation estimate follows in Lean conditional on a quadratic bound for the remaining mass. Verification stays partial.
