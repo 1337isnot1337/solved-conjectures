@@ -8,4 +8,6 @@
 
 [Proof, prior-art receipt and scope](PROOF.md) · [Replay](check_port_substitution.py) · [Tracking issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
 
-Written self-audit, 645 exact cut comparisons; no independent mathematical review, Lean verification, or priority claim.
+The [Hall padding theorem](HALL-PADDING.md) gives a separate exact extension test for a specified skeletal walk. It excludes an identical-block obstruction over a 2-tough skeleton whenever a terminal cover with at least three paths exists, or when both one and two paths are feasible.
+
+Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
