@@ -1,12 +1,12 @@
 # History
 
-## 14 December 2026 — Cut condensation for Erdős–Gyárfás
-
-[Matchable four-cut proof](results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [Four-to-six cut theorems](results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) eliminate the stated missing-signature obstructions. Direct audit only; neither exact powers of two nor the unrestricted conjecture is claimed.
-
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Deletion budgets for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/DELETION-BUDGET.md). Cycles inside the deleted patch must be fewer than the degree-repair vertices. A minimum counterexample at the first failing integer is strongly 3-connected. The first-failure argument also halves the separator packing bound.
 
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
@@ -102,6 +102,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 14 December 2026 — Conformal cycles at residual contacts
 
 [Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Cut condensation for Erdős–Gyárfás
+
+[Four-cut analysis](results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-cut analysis](results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) eliminate the stated matching-signature obstructions. Direct audit only; neither exact powers of two nor the unrestricted conjecture is claimed.
 
 ## 14 December 2026 — Unmarked Erdős–Gyárfás components
 
