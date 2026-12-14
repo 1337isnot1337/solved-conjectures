@@ -9,3 +9,7 @@
 5. The threshold construction rules out only a packing consisting entirely of digons. The 2026 asymptotic result and the near-directed relaxation solve different statements; the registry's empty-graph refutation is a mistranslation, not prior disproof. See the [proof note](PROOF.md#prior-art-and-remaining-scope) for primary links and uncertainty about priority.
 
 Direct written self-audit only. No independent review or Lean formalization.
+
+## Exact degree–order threshold
+
+[Proof](DIGON-DEGREE-ORDER.md); [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/96493290e794e84de747599e4b97efa3168ef6ff/research/bermond-thomassen-digon-degree-order.md) blob `c9f4c91714d50df6b6969eb609443b0363e76030`. The deficiency inequality applies for every deletion-set size from zero to one fewer than the desired matching size. A convex quadratic is maximal at an endpoint; the two constructions realize those endpoints. In the balanced tournament construction, the capacity and cyclic block argument ensures that no ordered pair is used twice and every out-degree requirement is met. The theorem deliberately does not claim to exclude longer cycles. Direct written self-audit only; no independent review.

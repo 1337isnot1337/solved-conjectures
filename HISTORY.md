@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Exact Bermond–Thomassen digon threshold
+
+[Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.
+
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
