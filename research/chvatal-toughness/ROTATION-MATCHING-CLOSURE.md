@@ -40,6 +40,23 @@ t\lvert I\rvert
 ```
 a contradiction. Therefore all slots match distinct actual vertices of S. They turn each path of H into a path between distinct separator vertices. Link them and all unused separator vertices cyclically using edges of the clique. This is a Hamilton cycle. The complete graph and H empty are immediate.
 
+## Refinement by counting terminal vertices
+
+The sufficient threshold above improves to the positive root of
+```math
+t=3(k-1)+6/(t+1).
+```
+In particular the bipartite-complement threshold from this proof is at most 1+sqrt(10), rather than 5. This is still a condition on a prescribed clique complement, not a toughness threshold for arbitrary graphs.
+
+For the proof retain the notation of an unmatched state. Let r=|R|, let s be the number of initial slots at R, let u be the number of initially unassigned slots there (so u≥1), and let a be the independence number of G[R]. Two terminals of different paths in a minimum path cover cannot be adjacent, since they would merge the paths. Hence the initial ordinary terminals in R induce at most a matching, and singleton terminals have no terminal neighbors. Choose all the singleton terminals and at least half the ordinary terminals. This gives s≤2a, with a singleton counted twice in s. The earlier boundary bound gives (t+1)a≤3r−1.
+
+Now sum the independent-neighborhood lower bounds over the k colour classes of R (empty classes contribute zero). A vertex of R can be counted in at most k−1 internal color-neighborhoods. An exterior vertex of H is likewise counted at most k−1 times because H is properly k-colored. The H-boundary bound is at most 2r−s. A separator vertex can be counted in at most k colors and the S-boundary bound is at most s−u. Therefore
+```math
+tr\le (k-1)r+(k-1)(2r-s)+k(s-u)
+=3(k-1)r+s-ku.
+```
+Combining with s≤2a≤(6r−2)/(t+1) gives a strict contradiction at or above the stated root. This bound uses only the proper colouring of H and terminal-slot information; it does not require any singleton-free covering assumption.
+
 ## Attribution and exact scope
 
 [Pósa’s rotation technique](https://doi.org/10.1016/0012-365X(76)90068-6) is the starting operation; here the active endpoint is tracked jointly with reassignment at a separator and can move between paths of a minimum cover. [Kratsch–Lehel–Müller](https://doi.org/10.1016/0012-365X(95)00190-8) already gives the sharper split-graph special case. [Shan](https://arxiv.org/abs/2611.12519) works with dense nearly regular graphs via robust linkages, and [Chen–Fan–Liu](https://arxiv.org/abs/2612.05315) require an induced matching prohibition. Searches for tough graphs with a clique and bipartite complement, terminal path-cover rotations and related clique separators located no matching general graph class theorem, but priority is not certified. The criterion has not established that a general tough graph has a clique with this kind of complement.
