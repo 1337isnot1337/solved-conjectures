@@ -4,17 +4,11 @@
 
 Let $`D`$ be a finite strongly connected simple loopless digraph with at least two vertices. For a nonempty proper set $`S`$, write $`I(S)`$ and $`O(S)`$ for its exterior in- and out-neighbors, and $`K(S)`$ for the sinks of $`D[S]`$. For every nonempty independent set $`X`$, write $`\lambda(X)`$ for the maximum number of pairwise vertex-disjoint directed paths in $`D-X`$ from $`O(X)`$ to $`I(X)`$. A path may have length zero when its vertex belongs to both endpoint sets; these represent genuine directed two-edge returns through that vertex.
 
-Let # Bermond–Thomassen: an exact stable-return formulation of sink-boundary surplus
-
-**Status: structural reduction only.** The unrestricted conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
-
-Let $`D`$ be a finite strongly connected simple loopless digraph with at least two vertices. For a nonempty proper set $`S`$, write $`I(S)`$ and $`O(S)`$ for its exterior in- and out-neighbors, and $`K(S)`$ for the sinks of $`D[S]`$. For every nonempty independent set $`X`$, write $`\lambda(X)`$ for the maximum number of pairwise vertex-disjoint directed paths in $`D-X`$ from $`O(X)`$ to $`I(X)`$. A path may have length zero when its vertex belongs to both endpoint sets; these represent genuine directed two-edge returns through that vertex.
-
-\mathcal I`$ be the family of nonempty independent sets. Then
+Let $`\mathcal I`$ be the family of nonempty independent sets. Then
 ```math
 \min_{S:\,K(S)\ne\varnothing}\bigl(|I(S)|-|K(S)|\bigr)
 =
-\min_{X:\,X\ {m independent},\ X\ne\varnothing}
+\min_{X\in\mathcal I}
 \bigl(\lambda(X)-|X|\bigr).
 ```
 The first minimum is over nonempty proper sets. In particular, by the [sink-boundary reduction](SINK-BOUNDARY.md), every minimum-order counterexample at the Bermond–Thomassen degree threshold has at least $`|X|+1`$ vertex-disjoint such outside paths for every nonempty independent $`X`$. It can also never have fewer than $`|K(S)|+1`$ exterior **out**-neighbors for a nonempty proper set $`S`$.
