@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Tutte 3-flow terminal pairing (partial theorem)
+
+[Written proof and audit](../results/tutte-three-flow/PROOF.md); no Lean formalization. This includes the forest-incidence transfer and girth barrier. [Fixed-routing hardness](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) is also a written proof only. The unrestricted conjecture remains open.
+
 ## Berge–Fulkerson parity-switch forests (partial theorem)
 
 [Written proof and audit](../results/berge-fulkerson/PROOF.md); no Lean formalization. The original conjecture remains open. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
