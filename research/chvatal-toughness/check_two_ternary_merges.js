@@ -85,3 +85,58 @@ for(const sizes of [[8,8,9,8,8],[9,8,9,8,9]])for(const second of [true,false]){
  tested++;
 }
 console.log('Two overlapping ternary merges: '+tested+' large five-part models, all zero/one-miss cuts and actual connected seat matchings replayed.');
+
+// Plant a tight alternating cut Z and a tight cut Z-minus-one-center-leaf.
+// Deliberately fragile ternary choices fail their one-miss cut unless one
+// block is protected by a qualifying slot visible after the removal.
+{
+ const sizes=[3,3,3,3,3],n=15,U=bit(n)-1n,t=7,parts=sizes.map((_,i)=>[3*i,3*i+1,3*i+2]);
+ const mask=P=>P.reduce((m,v)=>m|bit(v),0n), pm=parts.map(mask), x=parts[2][0], y=parts[2][1];
+ const Z=mask(parts.flatMap(P=>[P[0],P[2]])), H=Z^bit(x), O=U^Z;
+ const type=[pm[0]|pm[1]|pm[2],pm[2]|pm[3]|pm[4]], cross=[[],[]];
+ const E=[],S=[],d=Array(n).fill(0),F=[];
+ function add(m,v,p){A(m&bit(v));const j=E.length;E.push(m);S.push(p||[m,m]);d[v]++;return j;}
+ for(const P of parts)for(let j=1;j<P.length;j++){
+   const u=P[j-1],v=P[j],a=bit(u),b=bit(v);
+   F.push(add(a|b,(a&Z)?u:v,[a,b]));
+ }
+ for(let j=0;j<t-1;j++)add(bit(x)|bit(y),x);
+ for(let j=0;j<t;j++)add(bit(x)|bit(parts[2][2]),parts[2][2]);
+ for(let u=0;u<n;u++)if(u!==x)for(let k=0;k<2;k++)if(bit(u)&type[k]){
+  const m=type[k]&(bit(u)&H?H:O);
+  for(let j=0;j<t+1;j++)cross[k].push(add(m,u));
+ }
+ for(let j=0;j<t;j++){
+  const k=j%2,v=parts[k===0?0:4][1];cross[k].push(add(type[k]&~bit(x),v));
+ }
+ const f0=bit(parts[0][0])|bit(parts[1][1])|bit(x), f1=bit(parts[3][0])|bit(parts[4][1])|bit(x);
+ const e0=add(f0,parts[0][0]),e1=add(f1,parts[3][0]);cross[0].push(e0);cross[1].push(e1);
+ const deficit=[];
+ for(let X=1n;X<U;X++){
+   const req=d.reduce((a,z,v)=>a+((X&bit(v))?z:0),0);
+   const sur=E.filter(e=>e&X).length-req;A(sur>=t);
+   const miss=F.filter(j=>Boolean(S[j][0]&X)===Boolean(S[j][1]&X)).length;
+   if(sur===t&&miss<=1)deficit.push(X);
+ }
+ A(deficit.includes(H)&&deficit.includes(Z));
+ const safe=cross[1].find(j=>(E[j]&pm[3]&H)&&(E[j]&pm[2]&H));
+ A(safe!==undefined&&safe!==e1);
+ function splitBlock(k,j,iso){
+  const family=k===0?[0,1,2]:[2,3,4];
+  const used=new Set([j]);S[j]=[E[j]&pm[iso],E[j]&~pm[iso]];
+  for(const z of family)if(z!==iso){
+   const g=cross[k].find(e=>!used.has(e)&&e!==(k===0?e0:e1));
+   used.add(g);S[g]=[E[g]&pm[z],E[g]&~pm[z]];
+  }
+ }
+ splitBlock(0,e0,0);splitBlock(1,safe,3);
+ for(let X=1n;X<U;X++){
+  const req=d.reduce((a,z,v)=>a+((X&bit(v))?z:0),0);
+  A(S.flat().filter(e=>e&X).length>=2*req);
+ }
+ const M=matching(S.flat(),d),p=Array.from({length:n},(_,v)=>v);
+ function root(v){while(p[v]!==v)v=p[v];return v;}
+ for(let j=0;j<E.length;j++)p[root(M[2*j])]=root(M[2*j+1]);
+ A(p.every((_,v)=>root(v)===root(0)));
+ console.log('Center-fragility replay: planted tight Z and Z-minus-leaf; the repaired choices pass every literal Hall cut.');
+}
