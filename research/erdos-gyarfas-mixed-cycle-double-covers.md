@@ -4,9 +4,9 @@
 
 Let $`H`$ be a finite connected simple cubic graph equipped with a fractional cycle double cover, nonnegative weights on simple cycles with total weight two through each edge. Let $`F`$ be the total cycle weight, $`n=|V(H)|`$, and $`\chi=F-n/2`$. For every edge of $`H`$, independently choose either to join its two corresponding triangle ports by an edge or to identify those ports to one vertex. Each vertex of $`H`$ has one triangle, with one separate port for each incident edge. Call the two choices linked and fused. If the resulting graph has no cycle of length 4, 8, or 16, then
 ```math
-7\,|V(H)|\le -90\chi.
+11\,|V(H)|\le -130\chi.
 ```
-Equivalently, in the absence of these lengths, every fractional cycle double cover of the skeleton has total weight at most $`19n/45`$ in cycle weights. Any cellular embedding on a closed surface in which every face boundary is a simple cycle supplies a cycle double cover, with $`\chi`$ its Euler characteristic. Thus all such blow-ups for $`\chi\ge0`$ have a power-of-two cycle; for each fixed surface the same conclusion holds once the skeleton is large enough. No face-intersection or orientability condition is required. The conclusion concerns the mixed blow-up, not the arbitrary cubic skeleton itself.
+Equivalently, in the absence of these lengths, every fractional cycle double cover of the skeleton has total weight at most $`27n/65`$ in cycle weights. Any cellular embedding on a closed surface in which every face boundary is a simple cycle supplies a cycle double cover, with $`\chi`$ its Euler characteristic. Thus all such blow-ups for $`\chi\ge0`$ have a power-of-two cycle; for each fixed surface the same conclusion holds once the skeleton is large enough. No face-intersection or orientability condition is required. The conclusion concerns the mixed blow-up, not the arbitrary cubic skeleton itself.
 
 ## Lifting a cycle, with fused chords accounted for
 
@@ -37,9 +37,29 @@ n=2(F-\chi)\le-\frac{90}{7}\chi.
 ```
 Equivalently $`7n\le90(n/2-F)`$, so $`F\le19n/45`$. A cellular embedding with simple facial cycles has $`F-n/2`$ equal to its Euler characteristic by the cubic degree sum and Euler's formula.
 
+## A parity improvement for weighted nonagons
+
+Write $`S=5f_5+6f_6`$ and $`f_9`$ for the total weight of 9-cycles. Mark the edges of all short cycles with positive weight. Distinct such cycles are vertex-disjoint. At a vertex on a short cycle there are two marked incident edges and one unmarked edge. Hence a long cycle which uses only those vertices, and never uses the two marked edges at a vertex as its turn, must alternate between marked and unmarked edges, and have even length.
+
+At a vertex on a short cycle of weight $`w`$, the total weight of long cycles using the two marked edges as a turn is at most $`1-w`$, by the turn equation. At an uncovered vertex the total cycle weight through it is three. Each nonagon must have at least one of these two types of defects. If $`U`$ counts uncovered vertices, summing defect weights gives $`f_9\le n-S+2U\le3(n-S)`$, since $`U\le n-S`$. A cycle with more than one defect may be counted several times, which preserves this upper bound.
+
+The total weighted length is $`3n`$, so
+```math
+S+9f_\star\le3n,\qquad S+10f_\star-f_9\le3n,\qquad 4S+10f_\star\le6n.
+```
+Because every short cycle has length at least five, $`F\le S/5+f_\star`$. For $`S\le12n/13`$, the first inequality gives
+```math
+F\le \frac{S}{5}+\frac{3n-S}{9}\le\frac{27n}{65}.
+```
+For $`S\ge12n/13`$, the last inequality gives
+```math
+F\le \frac{S}{5}+\frac{6n-4S}{10}\le\frac{27n}{65}.
+```
+Thus $`\chi=F-n/2\le-11n/130`$, as claimed. The earlier $`19n/45`$ bound follows without the parity argument.
+
 ## A cover source that does not require the Cycle Double Cover conjecture
 
-In a bridgeless cubic skeleton, choose an even subgraph uniformly in the binary cycle space. Every edge has probability $`1/2`$ of being used: it is in some cycle, and symmetric difference with that cycle pairs the even subgraphs using the edge with those not using it. Every even subgraph is a vertex-disjoint union of simple cycles, since degrees are zero or two. Give each cycle four times the probability that it occurs as a component. These weights form a fractional cycle double cover. The main bound in particular says that the expected number of components in a uniform random even subgraph is at most $`19n/180`$ if the mixed blow-up has no cycle of length 4, 8 or 16. This probabilistic corollary does not assume any integral cycle double cover.
+In a bridgeless cubic skeleton, choose an even subgraph uniformly in the binary cycle space. Every edge has probability $`1/2`$ of being used: it is in some cycle, and symmetric difference with that cycle pairs the even subgraphs using the edge with those not using it. Every even subgraph is a vertex-disjoint union of simple cycles, since degrees are zero or two. Give each cycle four times the probability that it occurs as a component. These weights form a fractional cycle double cover. The main bound in particular says that the expected number of components in a uniform random even subgraph is at most $`27n/260`$ if the mixed blow-up has no cycle of length 4, 8 or 16. This probabilistic corollary does not assume any integral cycle double cover.
 
 ## Prior art and remaining scope
 
