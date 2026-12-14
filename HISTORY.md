@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Poset comparison locality
 
-[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. Follow-ups describe [rank-one boundary factors](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and a [one-sided limit obstruction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md). A [chain-star seam](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) transfers a half-balanced side comparison or supplies a balanced cross comparison. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open.
+[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. Follow-ups describe [rank-one boundary factors](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and a [one-sided limit obstruction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md). A [chain-star seam](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) transfers a half-balanced side comparison or supplies a balanced cross comparison. The [golden chain-star](results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam chain](results/one-third-two-thirds/SEAM-CHAINS.md) follow-ups obtain the stronger adaptive two-comparison property under their respective hypotheses. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open.
 
 ## 14 December 2026 — Szymanski repetition cosets
 
