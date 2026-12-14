@@ -4,9 +4,9 @@ The theorem, the window certificates and the sharp witness are NHLOCAL’s, deve
 
 ## The game and the question
 
-A position is an integer $n\ge 0$. From $n>0$ a player may move to $n-1$, to $n/2$ if $n$ is even, and to $n/3$ if $3$ divides $n$. Position $0$ has no moves. Let $G$ be the Sprague–Grundy function, so $G(0)=0$ and $G(n)$ is the least nonnegative integer that is not the value of an option of $n$. A position has at most three options, so $G(n)\in\{0,1,2,3\}$.
+A position is an integer $n\ge 0$. From $n>0$ a player may move to $n-1$, to $n/2$ if $n$ is even, and to $n/3$ if $3$ divides $n$. Position $0$ has no moves. Let $G$ be the Sprague–Grundy function, so $G(0)=0$ and $G(n)$ is the least nonnegative integer that is not the value of an option of $n$. A position has at most three options, so $`G(n)\in\{0,1,2,3\}`$.
 
-Friman and Nivasch observed that each value $i$ seems to have a constant $c_i$ such that every interval $[n+1,n+c_i]$ contains a position of value $i$. They proved this for $i=0,1,2$ and left the existence of $c_3$ open. Their computations, extended by a referee to $943\,700\,000\,000$ positions, found largest gap $240$.
+Friman and Nivasch observed that each value $i$ seems to have a constant $c_i$ such that every interval $[n+1,n+c_i]$ contains a position of value $i$. They proved this for $i=0,1,2$ and left the existence of $c_3$ open. Their computations, extended by a referee to $`943\,700\,000\,000`$ positions, found largest gap $240$.
 
 **Theorem.**
 
@@ -31,7 +31,7 @@ G(sk+j)=\mathop{\mathrm{mex}}\left\{G(sk+j-1),\ G(\tfrac s2k+\tfrac j2)\ [2\mid 
 
 The bracketed options occur only under the stated divisibility. This identity does not depend on $k$. Progressions $(s',j')$ with $6\nmid s'$ can occur as options, but no equation is written for them.
 
-A **window** is a finite list $E$ of progressions $(s,j)$ with $6\mid s$ and $j\ge 1$, together with a list $C$ of candidate progressions $(1296,j)$. Consider the finite constraint system with one unknown $x_p\in\{0,1,2,3\}$ for each progression $p$ that occurs. It has the equation above for each $p\in E$ and $x_c\ne 3$ for each $c\in C$. Unknowns for progressions outside $E$ are unconstrained. For each fixed $k$, the actual values $x_p=G(p(k))$ satisfy every equation of $E$. So if the system has no solution, then for **every** $k\ge 0$ some candidate $c\in C$ has $G(c(k))=3$. The candidate may depend on $k$.
+A **window** is a finite list $E$ of progressions $(s,j)$ with $6\mid s$ and $j\ge 1$, together with a list $C$ of candidate progressions $(1296,j)$. Consider the finite constraint system with one unknown $`x_p\in\{0,1,2,3\}`$ for each progression $p$ that occurs. It has the equation above for each $p\in E$ and $x_c\ne 3$ for each $c\in C$. Unknowns for progressions outside $E$ are unconstrained. For each fixed $k$, the actual values $x_p=G(p(k))$ satisfy every equation of $E$. So if the system has no solution, then for **every** $k\ge 0$ some candidate $c\in C$ has $G(c(k))=3$. The candidate may depend on $k$.
 
 ## Covering all large positions
 
