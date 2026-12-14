@@ -1,5 +1,29 @@
 # Lean verification status
 
+## Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
+## Friedgut–Kalai conjecture: gated Fourier phase extensions
+
+[Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## Féray’s cycle limits for positive non-power words
+
+Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems.
+
+## Tuza’s conjecture: single-spine triangles
+
+[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## Five-cycle double cover conjectures: exact cubic boundary replacements
+
+[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
@@ -61,6 +85,8 @@
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.
 
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). No Lean formalization or independent review.
+
+[Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
 
 ## Illumination conjecture: mixed smooth products
 
@@ -127,6 +153,8 @@
 ## Berge–Fulkerson parity-switch forests (partial theorem)
 
 [Written proof and audit](../results/berge-fulkerson/PROOF.md); no Lean formalization. The original conjecture remains open. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
+
+[Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
 ## Tuza's shared-edge interface criterion (partial theorem)
 
@@ -418,6 +446,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Hajdu–Sárközy’s shifted-product total primitivity conjecture | Complete original conjecture, summable-family theorem and two-variable perturbations | Every exponent pair, every nonzero shift, actual real-threshold counts and every finite modification. Twenty-four modules passed strict compilation, complete axiom audit and stock replay; thirteen modules are new. The optional extension to more than two variables is not separately formalized. [Scope](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md). |
 | Ruzsa’s question on progressions in uniform sets | Complete | [Both theorems and Problem 3.2](../lean/Conjectures/RuzsaUniform.lean), including exact cardinalities, the simultaneous limit superior and the nonzero Fourier fourth moment. [Proof and audit](../results/ruzsa-uniform-progressions/audit.md) · [Receipt](verification/ruzsa-uniform-20261213/receipt.json). |
 | Ma–Tang’s random subset-sum threshold conjecture | Complete for the original conjecture | Exact real-log limsup, the written third-log correction and convergence on the mixed orders. The separate bounded-remainder refinements remain unformalized. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](../results/ma-tang-random-subset-sums/verification/limsup-receipt.json). |
+| Féray’s cycle limits for positive non-power words | Complete | Lean proves the uniform marked-cycle limit and the ranked Poisson–Dirichlet limit for every fixed positive non-power word. [Checked statements](../results/feray-nonpower-words/FORMALIZATION.md#the-checked-statements) and [reproduction](../results/feray-nonpower-words/FORMALIZATION.md#reproduction). |
 | Féray’s conjugate-power word-measure conjectures | Complete | Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Theorems and verification](../results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions). |
 | Larsson–Saha–Yokoo’s Figure 17 question | Complete | `LSYFigure17.figure_17` identifies the losing positions of every scaled game with the three families, and `LSYFigure17Grundy.complete_value` gives the unique Sprague–Grundy function. [Port record](../results/lsy-figure-17-arithmetic-additive/AUDIT.md#lean-port). |
 | Fernandes et al.’s two-token chromatic conjecture | Complete for Conjecture A.1 | [Lean](../lean/Conjectures/FernandesTwoTokenChromatic.lean) builds the eleven-vertex graph from the five cycle factors and proves it is connected and not complete, with `χ(G) = 6` and `χ(F₂(G)) = 5`. It refutes both the only-if direction and the two-sided classification over all finite graphs. The supplementary [join family](../results/fernandes-two-token-chromatic/JOINS.md) is not formalized. |

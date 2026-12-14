@@ -2224,3 +2224,34 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v491,') }}
         run: |
           python3 -B results/chvatal-toughness/check_separator_signature_circuits.py
+      - name: Check Féray phase colors and simultaneous cycle cuts
+        if: ${{ !contains(steps.scope.outputs.skip, ',v492,') }}
+        run: python3 -I -B results/feray-nonpower-words/check.py
+      - name: Replay arbitrary two-pole terminal protections
+        if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
+        run: node results/chvatal-toughness/check_theta_host.js
+      - name: Replay complete-interface separator slot decompositions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v494,') }}
+        run: |
+          node results/chvatal-toughness/check_two_owner_bundles.js
+          node results/chvatal-toughness/check_slot_decomposition.js
+      - name: Replay complete-interface universal-label fans
+        if: ${{ !contains(steps.scope.outputs.skip, ',v495,') }}
+        run: |
+          node results/chvatal-toughness/check_universal_hub.js
+          node results/chvatal-toughness/check_universal_hub_full_width.js
+      - name: Replay connected-core separator fans
+        if: ${{ !contains(steps.scope.outputs.skip, ',v496,') }}
+        run: node results/chvatal-toughness/check_connected_core_fans.js
+      - name: Replay separator core return repair
+        if: ${{ !contains(steps.scope.outputs.skip, ',v497,') }}
+        run: node results/chvatal-toughness/check_core_repair.js
+      - name: Replay separator joint direct routing
+        if: ${{ !contains(steps.scope.outputs.skip, ',v498,') }}
+        run: node results/chvatal-toughness/check_core_direct_joint.js
+      - name: Replay separator ordered core passages
+        if: ${{ !contains(steps.scope.outputs.skip, ',v499,') }}
+        run: node results/chvatal-toughness/check_core_ordered_passage.js
+      - name: Replay separator inward branching
+        if: ${{ !contains(steps.scope.outputs.skip, ',v500,') }}
+        run: node results/chvatal-toughness/check_core_branching.js

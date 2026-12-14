@@ -1,5 +1,65 @@
 # History
 
+## 14 December 2026 — Lean verification of Féray’s general cycle limits
+
+The [formal proof](results/feray-nonpower-words/FORMALIZATION.md) establishes both cycle limits for every fixed positive non-power word, including convergence of the ranked lengths in the sum norm. It proves stationary uniqueness directly by comparing matched and unmatched parts. This upgrades the existing result from [#2388](https://github.com/1337isnot1337/solved-conjectures/issues/2388) without changing its rank or scope. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
+
+## 14 December 2026 — Chvátal’s toughness conjecture: inward branching
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) gives exact branching cuts and a sufficient reserve bound with dedicated gates. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: ordered core passages
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) gives fixed-order cut tests and a high-reserve obstruction to imposing acyclicity. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: joint direct routing
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) chooses direct sources and heterogeneous returns jointly without disjoint repair slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: core return repair
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) repairs heterogeneous return destinations using disjoint core slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: connected-core fans
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) routes from an already connected core and assigns returns to their actual origins. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): full universal-label width at arbitrary quotas and exact prescribed-star fan cuts. No rank or status change.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: exact slot decomposition
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-SLOT-DECOMPOSITION.md): sharp two-hub bundles, exact common-boundary and shared-anchor splices, and laminar realizations at arbitrary width. No rank or status change.
+
+## 14 December 2026 — Campaign steps stay on the research branch
+
+At the owner's direction, steps toward an open target that do not resolve it now stay on `research`: case exclusions, reductions and restricted or conditional lemmas, even when each is proved and checked. A campaign reaches `main` once, as a consolidated, independently reviewed package, when it resolves its target or proves a partial theorem that merits its own entry. Each campaign keeps at most one open pull request and updates its branch instead of replacing the pull request. Packages already on `main` are unchanged. See [`AGENTS.md`](AGENTS.md).
+
+## 14 December 2026 — Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
+
+[Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
+
+## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
+
+[Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Tuza’s conjecture: single-spine triangles
+
+[Proof and audit](results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Five-cycle double cover conjectures: exact cubic boundary replacements
+
+[Ordinary boundary proof](results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
@@ -52,6 +112,10 @@
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+## 14 December 2026 — Féray’s cycle limits for non-power words
+
+The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
+
 ## 14 December 2026 — Féray’s two cycle limits and sharp rate verified in Lean
 
 The [completed formalization](results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions) proves the two cycle limits, total-variation mixing and the sharp leading asymptotic for στσ²τ². Counting marked subsets supplies the character estimate. Counting their possible coefficient restrictions bounds the reciprocal dimensions. This changes the verification status of the existing entry and preserves its scope, rank and attribution.
@@ -90,7 +154,7 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 
 ## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
 
-[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration.
+[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration. [Quota bounds and equality](results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes.
 
 ## 14 December 2026 — Exact mixed-product illumination
 
@@ -226,7 +290,7 @@ The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHI
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
-[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and full-span criterion. [Cycle completion](results/berge-fulkerson/CYCLE-COMPLETION.md) handles partially labeled cycles and gives matching-span rigidity.
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and full-span criterion. [Cycle completion](results/berge-fulkerson/CYCLE-COMPLETION.md) handles partially labeled cycles and gives matching-span rigidity. [Universal boundary replacement](results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity.
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
