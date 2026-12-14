@@ -39,6 +39,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Matched hole covers](MATCHED-HOLE-COVER.md)
 - [Component–block flow](COMPONENT-BLOCK-FLOW.md)
 - [Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md)
+- [Digon-deletion domination](DIGON-DOMINATION.md)
+- [Triangle-preserving completion](TRIANGLE-PRESERVING-CLOSURE.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.

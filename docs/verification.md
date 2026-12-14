@@ -3497,6 +3497,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: conservative closure and domination
+
+[Digon-deletion domination](../results/bermond-thomassen-digons/DIGON-DOMINATION.md) and [Triangle-preserving completion](../results/bermond-thomassen-digons/TRIANGLE-PRESERVING-CLOSURE.md), with [written audit](../results/bermond-thomassen-digons/AUDIT.md#conservative-closure-and-domination). These are sufficient certificates for the cycle packing result at the exact degree threshold. No independent review.
+
 ### Bermond–Thomassen: tournament remainders
 
 [Component–block flow](../results/bermond-thomassen-digons/COMPONENT-BLOCK-FLOW.md), [Tournament-remainder complexity](../results/bermond-thomassen-digons/TOURNAMENT-REMAINDER-HARDNESS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#componentblock-flow). The exact Hall criterion for clique blocks and the degree-two hardness boundary concern the tournament-remainder certificate only; no independent review.

@@ -111,3 +111,9 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Tournament-remainder complexity
 
 [Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md). Audited the Tovey sign-occurrence bound, disjoint short missing paths, forced sentinels, exact two-sided degree floors, and both reductions. Checked 193 small SAT instances against survivor selection and 37,777 vertices for the degree construction. Every hardness instance already has the required cycles: this is a complexity result for the certificate only. No independent review, Lean formalization, or priority claim.
+
+## Conservative closure and domination
+
+[Digon-deletion domination](DIGON-DOMINATION.md). Audited the exact transversal reduction, preservation of matched components during augmentation, the token-clique subtraction from the Haxell constellation, and the min-cut form of the capacity surplus. Across 2,452 small saturable incidence models, all 659 failed certificates had the stated dominating obstruction and all 748 models passing the scalar precheck had a valid certificate. This is a sufficient test, not a detector for packing.
+
+[Triangle-preserving completion](TRIANGLE-PRESERVING-CLOSURE.md). Audited forced-chord soundness, the conflict certificate and queue bookkeeping, the strong-case missing-pair components, and why adding cross-component arcs in topological order cannot create triangles. Exhaustive comparisons on 63,145 labelled inputs agree. No independent review, Lean formalization, priority claim, or general resolution.
