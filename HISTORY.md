@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Szymanski residual rematching
+
+The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHING.md) constructs a Boolean family of realizable terminal matchings in the unused arcs. It counts alternative matchings and does not prove that a prescribed one is feasible. Written self-audit; no independent review or formal verification.
+
 ## 14 December 2026 — Szymanski endpoint-switch obstruction
 
 [Written partial](results/szymanski-almost-all/ENDPOINT-SWITCH.md) proves that a natural one-coordinate induction certificate is exponentially rare and gives the sharp exponent. This does not rule out unrestricted paths. No independent review or formal verification.
