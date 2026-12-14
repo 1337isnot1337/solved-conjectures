@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Szymanski residual rematching
 
-The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHING.md) constructs a Boolean family of realizable terminal matchings in the unused arcs. It counts alternative matchings and does not prove that a prescribed one is feasible. Written self-audit; no independent review or formal verification.
+The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHING.md) constructs a Boolean family of realizable terminal matchings in the unused arcs. It counts alternative matchings and does not prove that a prescribed one is feasible. A [separate construction](results/szymanski-almost-all/EXCHANGE-DISTORTION.md) proves that distances in the feasible exchange graph can be twice the ambient transposition distance. Written self-audit; no independent review or formal verification.
 
 ## 14 December 2026 — Szymanski endpoint-switch obstruction
 
