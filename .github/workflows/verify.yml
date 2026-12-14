@@ -1851,6 +1851,13 @@ jobs:
         run: |
           python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
+          eg_positive_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver_extension.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_layout.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_extension.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_sync.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_positive.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_two_extension.js "$eg_positive_dir/"
+          (cd "$eg_positive_dir" && sh replay_six_short_planar_positive.sh)
+          for profile in 32 33; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver.js 2 "$profile" --stream; done > "$eg_positive_dir/one.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver_extension.js "$eg_positive_dir/one.jsonl"
+          for roots in 01 03; do for profile in 222 321 322 33 331 332 333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_layout.js 1 "$profile" 10,10,10 "$roots" --stream; done; done > "$eg_positive_dir/two.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_two_extension.js "$eg_positive_dir/two.jsonl"
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py

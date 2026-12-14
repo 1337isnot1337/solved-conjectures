@@ -121,3 +121,5 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+The [stable-excess audit](SIX-SINGLETONS-SIX-SHORT-PLANAR-STABLE-EXCESS.md) rules out two deletions with no interleaver. At one deletion, [zero or one](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-ONE-INTERLEAVER.md) and [exactly two](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-TWO-INTERLEAVERS.md) interleavers are excluded. Other positive-deletion cases remain.
