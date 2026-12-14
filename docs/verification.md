@@ -1,5 +1,8 @@
 # Verification
 
+
+[Five-root singleton partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) has exact parent-interface replays and a 512-placement physical Heawood check. No independent review or Lean verification.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.

@@ -121,3 +121,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Nonplanar six-short singleton exclusion
+
+[Written partial](SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) excludes nonplanar simple braces in the mark-free six-short singleton forest, including ordinary-seam trisums and Heawood.

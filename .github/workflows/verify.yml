@@ -1840,6 +1840,12 @@ jobs:
           python3 verify_seven_ear_middle_block.py
           python3 verify_shared_eleven_ears.py
           python3 verify_shared_nine_ears.py
+      - name: Check nonplanar six-short Erdős–Gyárfás frames
+        if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_trisums.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_heawood.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_ordinary_residual.py
       - name: Check the cover-graph word representation bound
         if: ${{ !contains(steps.scope.outputs.skip, ',v385,') }}
         run: python results/kitaev-word-representation/check_covers.py
