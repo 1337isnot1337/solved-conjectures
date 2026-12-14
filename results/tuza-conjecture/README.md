@@ -4,6 +4,6 @@
 
 **Lean status:** none.
 
-The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. A quantitative deficiency bound and a composition rule are also given.
+The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. A quantitative rank-deficiency bound, composable profiles, and a necessary obstruction for arbitrary three-edge interfaces are also given.
 
 [Proof and audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/312)

@@ -14,6 +14,20 @@ dependencies and proof scope are separate from the site checks.
 
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
+## Caccetta–Häggkvist deficient-vertex equality
+
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md) and [cyclic-core supplement](../results/caccetta-haggkvist/CYCLE-CORES.md). Check the weighted second-neighborhood equalities, the source-cycle weight sum and the degree count around a putative four-vertex support. Direct written self-audit only; no independent review or Lean formalization.
+
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
