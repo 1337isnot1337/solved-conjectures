@@ -9,5 +9,6 @@
 - [Vertex-substitution source audit](VERTEX-SUBSTITUTION-AUDIT.md): a classical pseudosimilarity obstruction to the stronger original printed implication; the corrected text was not verified.
 - [Two-deletion incidence](TWO-DELETION-INCIDENCE.md): factor support for repeated cards and a sparse adjacency-ambiguity criterion through triangle participation.
 - [Matched deletion-lattice profiles](MATCHED-DELETION-LATTICE.md): exact colored neighborhood-overlap histograms, with factor tests and classwise degree constraints.
+- [Spectral paired-degree reconstruction](SPECTRAL-PAIRED-DEGREES.md): indexed signed principal polynomials and individual cycle-sign recovery without an anchor.
 
 These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
