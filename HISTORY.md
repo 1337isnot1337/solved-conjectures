@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Tournament completion for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md). Near-tournament oriented graphs with bounded missing-pair matching number meet the exact threshold for large packings. The unrestricted conjecture remains open.
+
 ## 14 December 2026 — Exact Bermond–Thomassen digon threshold
 
 [Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.

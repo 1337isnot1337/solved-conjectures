@@ -3475,6 +3475,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: tournament-completion transfer
+
+[Completion proof](../results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md), [bridge repair](../results/bermond-thomassen-digons/BRIDGE-RESERVOIR.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#tournament-completion). No independent review or formalization. The exact threshold here assumes matching control on missing pairs.
+
 ### Bermond–Thomassen: exact digon threshold
 
 [Proof](../results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#exact-degreeorder-threshold). This classifies the all-digon guarantee only. No independent review or formalization.
