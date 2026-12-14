@@ -32,6 +32,23 @@ This criterion can hold without the exterior rows of the named roots and one spa
 
 If the lattice has full real rank but finite index, the same data recover the abstract operator A and the distinguished ones and roots. Any competing graph arises by an isometry to a cubic integral vertex lattice containing this computed lattice, preserving the distinguished vectors and the integral zero-one adjacency conditions. A proposed lattice realization need not have the full original deck. However, the [difference-root switching argument](LATTICE-TO-SWITCHING.md) applies to this **whole** rooted lattice as well: its isometry fixes ones and in addition fixes each labeled root axis. A possible switch support must therefore avoid those axes. The arithmetic classifications are sufficient restrictions on competitors, not a guarantee that the listed switch actually preserves a deck.
 
+## 4. A binary quotient certificate without full rank
+
+A deficient rooted lattice can still certify reconstruction when it contains the indicators of a suitable homogeneous partition. In the abstract Gram lattice let
+
+> H = { z in the lattice : inner product(z,z) = inner product(z,e) }.
+
+This is a finite, deck-determined set. It lies on the sphere centered at e/2 with squared radius n/4. In each genuine realization into the integer vertex lattice, the displayed equation says that the sum of z_i(z_i-1) is zero. Every term is nonnegative, so it holds exactly for the zero-one vectors of the lattice. Thus any genuine competing graph realizes the same abstract elements of H as binary vectors, without any full-rank assumption.
+
+Suppose one can find a nonzero orthogonal family z_1,...,z_t in H summing to e such that all interblock edge counts are extreme:
+
+- for i≠j the known adjacency form on (z_i,z_j) is either zero or the product of their squared norms;
+- for i=j that form is either zero or the squared norm times one less than the squared norm.
+
+Then the graph is reconstructible. Indeed the binary vectors are indicators of a partition into disjoint classes of sizes given by their squared norms. For distinct classes the form counts cross edges once, and internally it counts edges twice. The extreme values force each class to be empty or complete internally, and every cross block to be empty or complete. Thus the size list and the fixed zero/full block pattern specify the whole graph. Any competitor has the same binary partition certificate and the same adjacency form on it. If named roots are present, their incidences with the partition are given by the same Gram data, and vertices within each homogeneous block can be matched to respect the individually named roots.
+
+This criterion can be checked by a finite enumeration in the recovered lattice. For example it applies if the lattice is only the span over the integers of indicators of homogeneous twin blocks, with no way to generate individual axes inside a nonsingleton block. It neither assumes nor asserts that the full binary-vector set is closed under intersection. The certificate does not merely test equality of quotient edge counts at arbitrary densities; it needs the specified extremes to eliminate hidden within-block choices.
+
 ## Attribution and audit
 
 [Lu, arXiv:2611.01838v1](https://arxiv.org/html/2611.01838v1) studies saturation of the adjacency-degree word lattice, identification from pointed moments, and admissible overlattices. The walk-space Gram method and rigidity of a cubic integer lattice are established tools. The distinguishing input here is extraction of the **whole rooted Krylov Gram and adjacency form from actual ordinary deletion cards**, via exact pair tags, the complement inverse update, and Tutte's theorem. It does not assume that counts of all long walks are directly proper-subgraph counts. The ordinary characteristic-polynomial result of Tutte is also distinct from computation from a polynomial-only deck.
