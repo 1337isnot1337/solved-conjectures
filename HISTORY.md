@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás double-overlap contact
+
+[Marked planar double-overlap contact theorem](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-PLANAR-CONTACT.md) excludes the specified marked simple planar brace.
+
 ## 14 December 2026 — Marked simple planar Erdős–Gyárfás brace exclusion
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) excludes the specified disjoint 2+1+1+1+1 subcase, not the whole conjecture.
