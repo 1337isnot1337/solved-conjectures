@@ -34,6 +34,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Plurality Is Stablest (partial).** [Local stability of the Gaussian tetrahedron](results/standard-simplex/) gives a dimension-independent quadratic deficit in Gaussian L¹ distance for four balanced cells at every fixed positive correlation below one. The global Gaussian and discrete bounds remain open. [Proof](results/standard-simplex/TETRAHEDRAL_STABILITY.md) · [Audit](results/standard-simplex/AUDIT.md).
 - **Hadamard conjecture: sparse cut certificates and compression.** Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. [Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md)
 - **Friedgut–Kalai Fourier entropy–influence conjecture (partial).** [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open.
 - **Gilbreath’s conjecture (partial).** [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open.

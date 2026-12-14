@@ -2273,3 +2273,6 @@ jobs:
           node results/chvatal-toughness/check_one_ternary_merge.js
           node results/chvatal-toughness/check_four_singleton_bridge.js
           node results/chvatal-toughness/check_five_reserve_excess.js
+      - name: Check tetrahedral stability constants and folded kernels
+        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
+        run: python3 results/standard-simplex/check_tetrahedron.py

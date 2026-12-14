@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Local stability of the Gaussian tetrahedron
+
+The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. It is an unranked partial result on Plurality Is Stablest. The global problem remains open.
+
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
