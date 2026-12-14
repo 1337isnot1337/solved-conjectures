@@ -9,3 +9,5 @@ An elementary Hall criterion tiles a bipartite grid by square blocks respecting 
 [Proof, attribution and written audit](PROOF.md) · [Coordination issue #298](https://github.com/1337isnot1337/solved-conjectures/issues/298)
 
 [Irregular block factors](IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. Neither resolves arbitrary one-copy instances.
+
+The [last-row cofactor transfer](UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. The unrestricted one-copy conjecture remains open.
