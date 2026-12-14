@@ -95,6 +95,8 @@ def cactus_replay():
                    (((0,1),(1,2),(0,2),(2,3),(3,4),(2,4)),5)]:
         for _ in range(170):
             edges=tuple(e for e in base for j in range(rng.randint(1,3)))
+            if (0,2) in base: edges+=((0,1,2),)*rng.randint(0,3)
+            if (2,4) in base: edges+=((2,3,4),)*rng.randint(0,3)
             edges+=tuple((rng.randrange(d),) for j in range(rng.randint(0,2)))
             sizes=tuple(rng.randint(1,3) for j in range(d))
             colors=[i for i in range(d) for _ in range(sizes[i])]
