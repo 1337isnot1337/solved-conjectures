@@ -4,9 +4,17 @@
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../results/ruzsa-uniform-progressions/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
 
+## Liang’s slice-period conjecture
+
+Complete for the fixed-heap-two slice, on the definitions of the Prove2Me mission. `Rb_box` checks a packed outcome table on a 3 × 32 × 32 box with `decide +kernel`; shift lemmas and induction on the number of counters extend it to all heap sizes. Contributed by [@Jaaaayden](https://github.com/Jaaaayden); the proof was found by Claude Opus 5.5. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification)
+
 ## Féray’s conjugate-power word-measure conjectures
 
 For every finite symmetric group, Lean counts the ordered input pairs yielding each pair of factors of Féray’s word when the conjugacy class of στ is fixed. It also proves the exponential cycle moment in every degree. For positive degree, Lean bounds the probability under uniform ordered inputs that the square or the conjugate exceeds its cycle cutoff. The character estimates, parity-coset averaging, cycle limits and sharp total-variation rate remain in the written argument. [Theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).
+
+## Jin–Nebel’s unimodality conjecture
+
+Complete for the conjecture. The statement defines the Gaussian binomial coefficient in `ℕ[X]` by the $`q`$-Pascal rule, $`[j]_q`$ and unimodality, and asks for both parts for every $`m\ge n\ge1`$ and every even $`j\ge2`$. `JinNebel.main` proves `JinNebel.Conjecture` through a reduction to rectangles and four regimes: explicit formulas for small heights, a quasi-polynomial kernel with B-spline concavity for heights five to ten, Fourier estimates for larger heights, and a finite certificate over 14 888 rectangles evaluated by the kernel. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24805380](https://doi.org/10.5281/zenodo.24805380). [Lean scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification).
 
 ## Bressoud–Goulden’s unimodality conjecture
 

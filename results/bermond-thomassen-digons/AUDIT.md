@@ -61,3 +61,135 @@ Direct written self-audit only. No independent review or Lean formalization.
 ## Multiple common predecessors
 
 [Proof](FOLDED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/d2cc6c11e203b9d873ee7e2337decfdc97c23f4c/research/bermond-thomassen-folded-boundary.md), blob `cc4bd04da4107296bae2782dccba3d40bae2b2aa`. Checked core monotonicity, the bound on exterior witness count, and the strengthened counterextension. The lower bound is asserted sharp only for the question of zero versus positive in-degree. No independent review.
+
+## Publication-text correction
+
+Five previously published proofs in this dossier contained duplicated prefixes after a string replacement interpreted an inline-math delimiter as a replacement token. The recovery uses intact text at the original research revisions where possible. For the deletion-budget and arc-dominated-boundary extensions, the updated arguments are written out and directly rechecked, rather than treating expanded blobs as proof receipts. The original attribution and open-conjecture status are unchanged; these remain written self-audits without independent review.
+
+## Fractional bounds and rounding
+
+[Proof 1](STRICT-FRACTIONAL.md) and [research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/5ea336ef4bc6790176a5e2b7f26cee152d4a6678/research/bermond-thomassen-strict-fractional.md), blob `8f662f15492655d382841e96c4f5535893a2345a`; [Proof 2](FRACTIONAL-REPAIR-COST.md) and [research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/b7532c04b8cba0c9fe469d99df332880e3cc90d3/research/bermond-thomassen-fractional-repair-cost.md), blob `d57b163fe423bc09841361f3c667e53cf33e42a1`; [Proof 3](FRACTIONAL-LOCAL-CERTIFICATE.md) and [research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/790df2065cc52bc45e67c522622ae017122a5039/research/bermond-thomassen-fractional-local-certificate.md), blob `fc3e35d4798ceee41feb5bd9248db56d4548f1da`; [Proof 4](THIN-FRACTIONAL-ROUNDING.md) and [research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/91d2cc687d81d6531509dc26ecb85acbb8e875fe/research/bermond-thomassen-thin-fractional-rounding.md), blob `39fa6aeb7ca2dc9d4d0866033dcd3474e1bb4325`. The strictness proof separates the induced cut of degree zero. The repair estimate charges each synthetic arc's interior only to disjoint tail and head classes. The local certificate checks internal and mixed cycles before minimax. The thin-support theorem verifies half-integrality, the rounding cost and the six-branch obstruction. Direct written self-audit only; no independent review, formal verification or general integral resolution.
+
+## Greedy deletion obstruction
+
+[Proof](GREEDY-DELETION-OBSTRUCTION.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/c7e3f6d5eec9cfedec04b94daae286d0ebe0d759/research/bermond-thomassen-greedy-deletion-obstruction.md), blob `e64f5b9c82d4924a9345688a768dab78974b3ea7`. In the random-circulant calculation, discard midpoint conflicts and use independent sign-variable families. The regular cut count and the small-deletion predecessor argument cover complementary deletion-size ranges. This refutes a greedy degree-loss rule, not Bermond–Thomassen. Direct written self-audit; no independent review.
+
+## Shared-path and guarded repairs
+
+[Shared-port suppression](SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](GUARDED-REPAIRS.md). Audited split-tail/head conflicts, real versus idle loops, same-cycle overlap and cycle extraction, the fractional linkage separation, and charging discarded cycles to distinct retained guard vertices. Matching is not an exact integral separate-cycle linkage test. No independent review, priority claim, formalization or unrestricted resolution.
+
+## Choosing a shared-port repair
+
+[Shared-port certificate complexity](SHARED-PORT-COMPLEXITY.md). The hardness reduction uses bounded-occurrence three-literal SAT, gives unit deficits at exactly the clause tails, and excludes new detours through the padding tournament. The two-option criterion uses 2-SAT on supplied menus. Checked both directions, the degree floor, strong connectivity and orientation, and the loop convention. Supplementary direct audit compared Boolean satisfiability with actual route compatibility for all subsets of eight three-variable clauses at degree floors five and seven (512 comparisons, including the empty formula); the finite check is not the proof. The original conjecture and the complexity of general cycle packing are not decided. No independent review or priority claim.
+
+## Rank-sensitive length-two repair cuts
+
+[Rank-sensitive length-two repair cuts](LENGTH-TWO-REPAIR-FLOW.md). The network distinguishes head uniqueness at each tail from capacity at each witness. The cut projection and robustness criterion agreed with direct enumeration on 2,304 small two-tail menus and demands. This is supplementary to the written integral flow proof. No independent review, formalization, priority claim, or general integer-packing assertion.
+
+## Witness selection and loss barriers
+
+[Private-repair robustness complexity](PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](INDEPENDENT-WITNESS-LABEL-HARDNESS.md). Rechecked the one-sided loss budget, initial matching and odd-floor orientation, unit surplus and fixed total-demand enumeration, shared label conflicts, and unit-deficient sentinels in the out-regular construction. Supplementary direct checks compared 106 small grouped loss instances, all four loss budgets on 512 unit-demand incidence graphs, 189 identical-neighborhood encodings and 189 out-regular sentinel encodings. These checks do not replace the general reductions. No independent review, formalization, priority claim, or full conjecture resolution.
+
+## Heterogeneous two-interface closure
+
+[Heterogeneous two-interface closure](HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md). Verified the zero-rectangle characterization, the orientation of both omission budgets, integral lower/upper flow bounds, balanced rectangle coloring, and the fixed matching composition needed to close the routed paths. Supplementary exhaustive matrix checks agreed for 625 four-budget profiles on small rectangular and square interfaces. The regular uniform consequence is attributed to Schubr's December edition. No independent review, formalization, priority claim, or unrestricted conjecture assertion.
+
+## Joint degree digon obstructions
+
+[Two-degree digon shell](TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](JOINT-DEGREE-DIGON-PROFILE.md). Audited the total-degree identity, maximum matching lower bound, transfer to smaller packing parameters, and the odd-component excess bound. For the joint floors, checked barrier saturation, the integer Hall criterion, and the exchange minimizing the active-part ratio. Direct supplementary audits verified 333,300 shell parameter triples and all six smallest nontrivial minimum-degree obstructions, the joint criterion against exhaustive digraphs through order four, and 8,660 concentrated-profile settings. The results do not decide ordinary Bermond–Thomassen without the additional degree assumptions. No independent review, formalization or priority claim.
+
+The shell proof also gives a conditional triangle rescue. The audit checks the degree losses after balancing the digons, matching charges for new tournament arcs, and the independent supply of surviving singleton vertices for hub digons. This does not assert that all shell configurations meet either rescue condition.
+
+## Matched hole covers
+
+[Matched hole covers](MATCHED-HOLE-COVER.md). Audited the maximum-barrier restoration count, alternating-path argument for jointly saturating the barrier and cover, and inherited semicomplete degree floor. Supplementary enumeration checked 5,168 simultaneous-saturation cases, 3,835 maximum-barrier instances, and 10,725 local mutual-degree cover instances. These are checks, not a substitute for the written proof. No independent review, formalization, priority claim, or unrestricted resolution.
+
+## Component–block flow
+
+[Component–block flow](COMPONENT-BLOCK-FLOW.md). Checked both directions of the Gallai–Edmonds assignment, the alternating-path exchange that keeps maximum cardinality while saturating the barrier, the deficit identity, and the exact scope of the clique-block case. Exhaustive assignment comparison agreed on 6,170 small deterministic incidence patterns, including 2,816 with positive deficiency. Only the written proof supports the general statement. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Tournament-remainder complexity
+
+[Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md). Audited the Tovey sign-occurrence bound, disjoint short missing paths, forced sentinels, exact two-sided degree floors, and both reductions. Checked 193 small SAT instances against survivor selection and 37,777 vertices for the degree construction. Every hardness instance already has the required cycles: this is a complexity result for the certificate only. No independent review, Lean formalization, or priority claim.
+
+## Conservative closure and domination
+
+[Digon-deletion domination](DIGON-DOMINATION.md). Audited the exact transversal reduction, preservation of matched components during augmentation, the token-clique subtraction from the Haxell constellation, and the min-cut form of the capacity surplus. Across 2,452 small saturable incidence models, all 659 failed certificates had the stated dominating obstruction and all 748 models passing the scalar precheck had a valid certificate. This is a sufficient test, not a detector for packing.
+
+[Triangle-preserving completion](TRIANGLE-PRESERVING-CLOSURE.md). Audited forced-chord soundness, the conflict certificate and queue bookkeeping, the strong-case missing-pair components, and why adding cross-component arcs in topological order cannot create triangles. Exhaustive comparisons on 63,145 labelled inputs agree. No independent review, Lean formalization, priority claim, or general resolution.
+
+## Safe substitution and completion complexity
+
+[Substitution closure](SUBSTITUTION-CLOSURE.md). Audited the first-divergence cases in the quotient tree and the hereditary prime-quotient criterion with three base tests, and the deduction from Huang and Ye's weakly quasi-transitive decomposition. A direct check compared cycle presence on 67,792 subsets from 512 expression trees; in 69 trees the constructed completion created a triangle but still supplied the stipulated same-vertex digon replacement. No claim about the complexity of arbitrary cycle packing.
+
+[Packing-safe completion complexity](PACKING-SAFE-COMPLETION.md). Audited isolation of missing triangles at degree two, wire and clause constraints, occurrence synchronization, maximum degrees, and the unit-free obstruction. Enumerated 32,768 completions in the obstruction and compared constructed constraints on 129 small SAT instances. Missing independent review, Lean formalization and priority determination are explicit.
+
+## Packing profiles and weighted quotient transversals
+
+[Cycle-packing profiles](CYCLE-PACKING-PROFILES.md). Checked closed-walk compression, independent slots, fractional marginals, both degree calculations, the exact hybrid template, and the parity restriction. Tests agreed on 1,396 entries of 375 small substitutions, 3,954 parity capacity models, and 185 hybrid-template entries.
+
+[Weighted-transversal substitution](WEIGHTED-TRANSVERSAL-SUBSTITUTION.md). Checked the min–max handoff, nonempty pivot, exact degree loss on the residual pivot, hereditary induction, and total unimodularity for forest incidence. Exact enumeration checked the packing, cover, and pivot bound in 2,025 directed-cactus capacity models. No independent mathematical review, Lean formalization, priority assertion, or unrestricted resolution.
+
+## Quotient avoidance and pseudoforest rounding
+
+[Weighted quotient avoidance](WEIGHTED-QUOTIENT-AVOIDANCE.md). Audited the two types of feedback covers under an altered quota, exact minimum use and degree credit, multi-pivot quotas, the one-feedback-vertex node-splitting model, and acyclic module substitution. Exhaustive quota comparisons checked 9,900 pivot choices.
+
+[Pseudoforest rounding](PSEUDOFOREST-FRACTIONAL-ROUNDING.md). Audited full rank on fractional columns, the incidence count forcing unicyclic support, parity and half-integrality, the tight-conflict structure, sink-component inheritance, and the tree packing recurrence. Supplementary enumeration checked 2,231 feasible positive basic supports on 192 pseudoforest models. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Incidence treewidth two
+
+[Incidence treewidth two](INCIDENCE-TREEWIDTH-TWO.md). Checked twin and private incidence reductions, degree-two suppression as a minor, packing and transversal preservation, and deferred weighted covers. The capacity witness and final charge bound were checked on 2,433 weighted instances; 2,420 additional unweighted instances checked the greedy construction. Proofs are direct self-audits. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Adaptive incidence packing and local conflicts
+
+[Adaptive incidence packing](ADAPTIVE-INCIDENCE-PACKING.md). Checked the sharp incidence counting step, minimal-cycle extraction, blocking by the current cover, and the obstruction when minor suppression stalls. The quotient version uses weighted out-degree at an internal sink.
+
+[Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md). Audited the residual degree loss and the set-shrinking argument that permits reservation of cycles even if the transversal meets them. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Planar sparse incidence
+
+[Planar sparse incidence](PLANAR-SPARSE-INCIDENCE.md). Checked the degree-two suppression lift, face-walk Euler inequalities with bridges and leaves, the shared-row saturation invariant, and the discovery count. The subdivided-grid digon construction shows that incidence treewidth is not bounded. The earlier adaptive width-two algorithm also passed 252 direct supplemental examples, with 304 cycle-discovery calls. These checks do not replace independent mathematical review.
+
+## Closed-set contraction and bootstrap closure
+
+[Closed-set contraction](CLOSED-SET-CONTRACTION.md). Checked fixed-degree loop conversion, exterior losses, segment lifting, canonical closure, the first-counterexample quantifier, and the component packing argument for predecessor cuts. Independent mathematical review is absent. The 2,926 computational cases only stress-test degree and lifting claims.
+
+## Fractional return-path repair
+
+[Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md). Checked the least-order quantification across degrees, the cost-preserving pair contraction, path segment disjointness, and the repair LP and its dual. The stronger fractional target and the integral conjecture both remain unresolved.
+
+## Paired conflict colors
+
+[Paired conflict colors](PAIRED-CONFLICT-COLORS.md). Checked signed bipartite incidence integrality, zero-extension of block packings, independent costing of the union, sharp complete-conflict controls, and the adaptive promise algorithm. Planarity is on cycle conflicts, not on vertex-cycle incidence. No unrestricted resolution or independent mathematical review.
+
+## Balanced cycle blocks
+
+[Balanced cycle blocks](BALANCED-CYCLE-BLOCKS.md). Checked how covering TDI supplies an integral packing for a fixed integer capacity objective, the union of the per-block transversals, the three-trace VC obstruction, the inherited labelling algorithm, and the strong high-clique example. No claim of finding an arbitrary two-balanced decomposition in polynomial time.
+
+## Arbitrary quotient amplification
+
+[Arbitrary quotient amplification](ARBITRARY-QUOTIENT-AMPLIFICATION.md). Checked strictness, zero-capacity quotient corners, both common denominator bounds, quotient projection and lifting, the finite module-size reduction, and the one-sided missing-arc lift. Supplemental exact rational checks sampled 507 corners and direct lifting checks used 500 templates. No independent review or unrestricted resolution.
+
+## Outgoing neighborhood types
+
+[Outgoing neighborhood types](OUTGOING-NEIGHBORHOOD-TYPES.md). Checked the rank bound on normalized profiles, compression of repeated-type walks, exact fractional realization, circulation-column rank, and integral destination assignments after flooring. Numerical LP checks used 296 models. No independent review or unrestricted resolution.
+
+## Cycle-promise recognition hardness
+
+[Promise recognition hardness](CYCLE-PROMISE-RECOGNITION-HARDNESS.md). Audited the line-graph and two-color-bit equivalences, weighted packing versus recognition scope, the private-return oriented construction, and its exact minimal triangles. The hardness assertion is not about solving the packing problem on promised inputs.
+
+## Arc rectangle amplification and feedback rectangles
+
+[Arc rectangle amplification](ARC-RECTANGLE-AMPLIFICATION.md) uses a compact anchored-circulation LP, integer pooling, and a weighted missing-arc reserve. Checked closed-walk shortening for repeated physical vertices and batching with capacities in binary. [Feedback rectangles](FEEDBACK-RECTANGLES.md) uses vertex-split flows, residual source exchange and a complete sink row to resolve the odd parity case of one missing incidence per tail. Both are restricted all-target theorems and neither has independent mathematical review.
+
+## Minimal outgoing cores
+
+[Minimal outgoing cores](MINIMAL-OUTGOING-CORES.md). Checked nonnegative capacities, the zero test for the unique minimal family, keeping each original minimal row, and applying the outgoing-type theorem after trimming. No new claim of priority for neighborhood trimming.
+
+## Two-omission feedback rectangle addendum
+
+[Proof](FEEDBACK-RECTANGLES.md#addendum-two-omissions-with-three-spare-targets) · [Immutable research source](https://github.com/1337isnot1337/solved-conjectures/blob/a58c743a6ef11b904930e6bca544e9021135c462/research/bermond-thomassen-two-omissions.md), blob `c2af7bb296633f4b19e7181f00f1475d3b45a3e0`. A maximum matching leaves at most three noncloseable paths; exactly three force a directed triangle. The source exchange preserves the chosen terminals, and the two cases handle the parity gap. The minimum degree bound and the three-spare-target condition both transfer to integer-capacity blow-ups. Direct written self-audit only; no independent review, formal proof, or priority claim. The full conjecture remains open.
+
+## Residual oriented-closure addendum
+
+[Proof](FEEDBACK-RECTANGLES.md#addendum-packing-the-unmatched-return-paths) · [Immutable research source](https://github.com/1337isnot1337/solved-conjectures/blob/68db565a84584e8b2382efb99a33ff8cf72a8d1a/research/bermond-thomassen-residual-oriented-closure.md), blob `9d7f95fcf123a7abb89c05c4590d4677323ae5ed`. Maximum matching rules out opposite arcs in the residual, and its order bound makes the order-dependent estimate of Bang-Jensen, Wang and Wang, Theorem 5.6, uniform in the size of the original graph. The count charges two units for each recovered directed cycle. Checked the small residual and small linkage cases separately. Direct written self-audit only; no independent review, formal proof, or priority claim.

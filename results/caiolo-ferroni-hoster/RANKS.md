@@ -16,7 +16,8 @@ Let r be a nonnegative integer.
   polynomial and dual right augmented polynomial are both not real-rooted.
 
 So real-rootedness of the dual Chow polynomial holds for all matroids of rank r exactly when r ≤ 4. For the augmented
-polynomial and for interlacing, rank four is not decided here.
+polynomial, rank four is not decided here. For interlacing, rank four was later settled negatively by an outside
+counterexample; see [Rank-four interlacing counterexample](#rank-four-interlacing-counterexample).
 
 Everything above is verified in Lean except the interlacing clause. See
 [the main file](../../lean/Conjectures/CaioloFerroniHosterRanks.lean), theorems
@@ -105,8 +106,36 @@ audit of 1,162 declarations with only `propext`, `Classical.choice` and `Quot.so
 were also accepted by [Tenet](https://github.com/keithadler/tenet) 0.11.5, a separate kernel. The repository-wide gate was
 not run.
 
+## Rank-four interlacing counterexample
+
+In rank four, Theorem 4.9 gives H* = a(1+x)³ + bx(1+x) and F* = a(1+x)⁴ + (b+c)x(1+x)² + dx², where a = β(123),
+b = β(13)+β(23), c = β(12) and d = β(2). Interlacing is equivalent to β(123)β(2) ≤ β(12)(β(13)+β(23)), that is ad ≤ bc.
+
+silverdolphin863's preprint
+[*Failure of Interlacing for Dual Chow Polynomials of Rank-Four Matroids*](https://doi.org/10.5281/zenodo.24934444)
+(Zenodo 10.5281/zenodo.24934444, 7 December 2026, with
+[source and scripts](https://github.com/silverdolphin863/rank4-dual-chow-interlacing-disproof)) gives a simple rank-four
+matroid where this inequality fails. Its matroid M₄₆₁ has 2·461⁵ + 549·461⁴ = 66,437,973,073,711 points. It is a
+restriction of an incidence geometry over GF(461) and GF(461³) whose lines are cosets of a partition of GF(461³)² into
+subspaces at each height, together with graphs of affine maps. Its seven flag numbers give bc − ad ≈ −1.734·10⁵⁶. Both
+polynomials still have distinct negative roots, but they come in the order x₁ < y₁ < y₂ < x₂ = −1 < y₃ < y₄ < x₃ < 0,
+so not even weak interlacing holds. With the theorem above, interlacing holds for all matroids of rank r exactly when
+r ≤ 3.
+
+Checked by a repository agent (Claude Opus 5.5) on 14 December 2026; no independent human review. The check covered:
+
+- the incidence axioms that make the construction a simple rank-four matroid: two points lie on one line, three
+  noncollinear points lie on one plane, and a plane containing two points of a line contains the line;
+- the preprint's closed-form flag counts, against a separate brute-force count from the definition. Over GF(5) they
+  agree in all seven flag numbers for eight sets of retained cells, with each noncollinear triple in exactly one plane.
+  Over GF(7) they agree for points, lines and point-line incidences;
+- the closed form at 461, which reproduces the preprint's seven counts. Exact integer arithmetic gives a, b, c, d > 0,
+  bc − ad < 0, (b+c)² − 4ad > 0 and b > c, and exact signs of H* and F* at rational points confirm the root order.
+
+The preprint's Lean formalization and its infinite families, which rely on the Keevash–Sah–Sawhney subspace designs,
+were not checked. M₄₆₁ satisfies none of the four hypotheses of [RANK-FOUR.md](RANK-FOUR.md), so the two results agree.
+
 ## Not settled
 
-- Rank four for the augmented polynomial and for interlacing. In terms of flag h-numbers, interlacing is equivalent to
-  β(123)β(2) ≤ β(12)(β(13)+β(23)). A limited search found no violation, which is not a proof.
+- Rank four for the augmented polynomial. The counterexample above does not decide it: its F* is real-rooted.
 - An explicit bound on q in the Lean statement.

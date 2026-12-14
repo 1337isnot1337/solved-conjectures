@@ -1,6 +1,6 @@
 # Rank-four interlacing for special classes of matroids
 
-This supplements the [exact rank threshold](RANKS.md), which leaves open whether the dual Chow polynomial interlaces the dual right augmented Chow polynomial in rank four. It proves strict interlacing for four classes of rank-four matroids. It is not a separate resolution of [Caiolo–Ferroni–Hoster Conjecture 7.3](https://arxiv.org/html/2605.28474v1#S7.SS2) and does not change the entry's count or attribution.
+This supplements the [exact rank threshold](RANKS.md). The dual Chow polynomial does not interlace the dual right augmented Chow polynomial for every rank-four matroid, by a [later counterexample](RANKS.md#rank-four-interlacing-counterexample). This supplement proves strict interlacing for four classes of rank-four matroids. It is not a separate resolution of [Caiolo–Ferroni–Hoster Conjecture 7.3](https://arxiv.org/html/2605.28474v1#S7.SS2) and does not change the entry's count or attribution.
 
 **Credit.** The theorems and arguments below are by Sri Nesan ([@snesan821](https://github.com/snesan821)), who developed them with OpenAI ChatGPT (Atlas) and posted them in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675) on 25–27 November 2026. The rank-five counterexample is Cinna Davis's and the rank threshold is Keith Adler's. The gamma expansion is Theorem 4.9 of Caiolo–Ferroni–Hoster.
 
@@ -17,7 +17,7 @@ Let $`M`$ be a finite simple matroid of rank four. Call a line (rank-two flat) *
 
 Then the dual right augmented Chow polynomial $`F^*_M`$ has four simple negative roots, the dual Chow polynomial $`H^*_M`$ has three simple negative roots, and the roots alternate strictly, $`y_1\lt x_1\lt y_2\lt x_2\lt y_3\lt x_3\lt y_4\lt 0`$ with $`x_2=-1`$.
 
-Interlacing in general rank four is not settled here. The issue thread contains further claims that were not reviewed; see [Scope](#scope).
+Interlacing fails in general rank four. silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026), checked by a repository agent with no independent human review, is described in [RANKS.md](RANKS.md#rank-four-interlacing-counterexample). It has 66,437,973,073,711 points and satisfies none of the four hypotheses above. The issue thread contains further claims that were not reviewed; see [Scope](#scope).
 
 ## The rank-four criterion
 
@@ -184,6 +184,6 @@ A bounded search on 14 December 2026 covered arXiv and web search for rank-four 
 - Paving matroids are a special case of case 1. They were already covered in all ranks by Cinna Davis's note on the `research` branch (24 November 2026, `research/caiolo-ferroni-hoster-paving/PAVING.md`) and by [Liu–Wang–Xiao, arXiv:2611.40956](https://arxiv.org/abs/2611.40956) (30 November 2026).
 - Rank-four matroids with all lines of one size were treated earlier by [Stefanowicz](https://github.com/p1337/lieb-stefanowicz-dual-chow/blob/main/notes/RANK-FOUR.md) (26 November) and [Yenalda](https://github.com/Yenalda/rank4-dual-chow) (27 November). That case is not claimed here.
 - [silverdolphin863's dense finite-field theorem](https://github.com/silverdolphin863/rank4-dual-chow-finite-fields) (29 November) covers $`\mathbb F_q`$-representable rank-four matroids with at least $`q^2+q+1`$ points. It overlaps cases 2 and 3 for $`q=2,3`$ and was posted after them.
-- A later preprint by silverdolphin863, [Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444) (7 December 2026), claims rank-four matroids where interlacing fails. By its own account all of its examples have far more than 69 points, and it cites issue #675 for the 69-point claim. It was not reviewed here.
+- A later preprint by silverdolphin863, [Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444) (7 December 2026), gives rank-four matroids where interlacing fails. Its explicit example was checked by a repository agent and is described in [RANKS.md](RANKS.md#rank-four-interlacing-counterexample). By its own account all of its examples have far more than 69 points, and it cites issue #675 for the 69-point claim.
 
 Source: G. Caiolo, L. Ferroni and E. Hoster, *Dual Chow polynomials of matroids and posets*, [arXiv:2605.28474v1](https://arxiv.org/abs/2605.28474), Conjecture 7.3, the remark following it, and [Theorem 4.9](https://arxiv.org/html/2605.28474v1#Thmtheorem4.9).
