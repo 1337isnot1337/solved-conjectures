@@ -10,7 +10,7 @@ Fix integers $`n\ge2k\ge2`$, $`0\le d\le n-1`$ and $`0\le\tau\le2(n-1)`$. Consid
 ```math
 \sum_{i\in I}a_i g_i
 \le
-\sum_{i\in I}a_i(m-a_i)-\sum_{\substack{i,j\in I\\i<j}}a_i a_j.
+\sum_{i\in I}a_i(m-a_i)-\sum_{\substack{i,j\in I\\i\lt j}}a_i a_j.
 ```
 It suffices to test one concentrated profile per separator size: let the smaller parts all have the least positive odd size obeying condition 1, and place all excess in one remaining part. The cross-orientation condition then reduces to a single inequality. This gives a test with at most $`k`$ profiles.
 
@@ -24,7 +24,7 @@ In a saturated obstruction of this form, every vertex of part $`i`$ has total de
 
 In the complete multipartite undirected graph of cross edges, regard each vertex in part $`i`$ as making $`g_i`$ identical demands for distinct incident edges. A matching of all demands to distinct edges lets each matched edge point away from the vertex receiving it, with unmatched directions arbitrary. Conversely any feasible orientation provides such a matching. By [Hall](https://doi.org/10.1112/jlms/s1-10.37.26) one must check every group of vertices with all their demands: taking only some demand copies does not enlarge the incident set and only reduces demand.
 
-If the vertex group has $`x_i`$ vertices of part $`i`$, the incident edge count is $`\sum_i x_i(m-a_i)-\sum_{i<j}x_ix_j`$, since an edge with two selected endpoints was counted twice. Subtract $`\sum_i x_i g_i`$ to get the slack. For fixed other coordinates the slack is affine in $`x_i`$, so a minimum over $`0\le x_i\le a_i`$ occurs at a corner: round one coordinate at a time to an endpoint without increasing slack. Thus it suffices to check groups consisting of entire parts, exactly condition 2. This proves necessity and sufficiency of the stated obstruction.
+If the vertex group has $`x_i`$ vertices of part $`i`$, the incident edge count is $`\sum_i x_i(m-a_i)-\sum_{i\lt j}x_ix_j`$, since an edge with two selected endpoints was counted twice. Subtract $`\sum_i x_i g_i`$ to get the slack. For fixed other coordinates the slack is affine in $`x_i`$, so a minimum over $`0\le x_i\le a_i`$ occurs at a corner: round one coordinate at a time to an endpoint without increasing slack. Thus it suffices to check groups consisting of entire parts, exactly condition 2. This proves necessity and sufficiency of the stated obstruction.
 
 For a profile test, either build the incidence matching network or use the following size-indexed dynamic program. If $`T=\sum_{i\in I}a_i`$, twice the slack is
 ```math
@@ -36,7 +36,7 @@ At each reachable $`T`$ compute the maximum weight of a subset of parts of total
 
 For a fixed $`s`$, put $`\theta=d-s+1`$ and $`B=m-\theta=n-d-1`$. Call a part active if $`a_i\lt\theta`$, so its quota is positive. Zero-quota vertices need not be included in a Hall test: deleting them from a tested set leaves the demand unchanged and cannot increase its incident-edge count. For a nonempty subset of active whole parts with total $`T`$, the displayed inequality is precisely
 ```math
-F(a_i:i\in I):=\frac{\sum_{i<j,\ i,j\in I}a_i a_j}{T}\le B.
+F(a_i:i\in I):=\frac{\sum_{i\lt j,\ i,j\in I}a_i a_j}{T}\le B.
 ```
 Take $`F=0`$ for the empty list. Adding a nonnegative coordinate or increasing an existing coordinate cannot decrease $`F`$: with all other coordinates fixed, it has the form $`(xT_0+C_0)/(x+T_0)`$, where $`T_0`$ is their sum and $`C_0`$ their pair-product sum, and $`T_0^2\ge C_0`$. Thus the strongest test is the single sum over all active parts.
 
@@ -48,4 +48,4 @@ If $`m\ge2\theta`$, every ratio is at most $`T/2\le m/2\le B`$ and every profile
 
 This extends the [out-degree-only digon profile](DIGON-DEGREE-ORDER.md) and the [minimum-total-degree threshold](TWO-DEGREE-DIGON-SHELL.md) by imposing both hypotheses together. The concentrated-profile reduction is exact for the joint floors, but the saturated obstruction may still have many longer directed cycles. The named conjecture therefore remains open in this work. Classical Tutte–Berge, Hall, and prescribed orientation methods are credited; no priority claim is made for the joint profile. Audit checked parity during mergers, the sharp degree counts after saturation, demand copies, and the corner test for cross edges.
 
-Research provenance: [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/68c0b11356db6b297b2af3a1779442b903174cd4/research/bermond-thomassen-joint-degree-digon-profile.md), blob `a1d2605ff027d26d551c325031faa230f982d92e`.
+Research provenance: [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/957d1e42bb295b55883f2a5fee2ce7cb3913179f/research/bermond-thomassen-joint-degree-digon-profile.md), blob `462a1eaf3fdf3539ba83808655798858ffabba67`.
