@@ -1,12 +1,16 @@
 # History
 
-## 14 December 2026 — Markov uniqueness
+## 14 December 2026 — Stability for graph packing
 
-[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
+The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
 
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
+
+## 14 December 2026 — Markov uniqueness
+
+[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
 
 ## 14 December 2026 — Tutte limits of regular graphs
 
