@@ -24,4 +24,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
 
+[Pruned expander cores](PRUNED-EXPANDER-CORE.md) give a non-partition Hamiltonicity criterion and a unique-geodesic obstruction to preserving excluded terminals. [Clique-boundary compression](CLIQUE-BOUNDARY-COMPRESSION.md) reduces joined tough counterexamples under an explicit routing budget.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
