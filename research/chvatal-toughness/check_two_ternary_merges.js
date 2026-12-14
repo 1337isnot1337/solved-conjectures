@@ -29,7 +29,7 @@ function matching(prof,d){
  return prof.map((_,i)=>G[i].find(e=>e.b>=prof.length&&e.b<prof.length+n&&!e.c).b-prof.length);
 }
 let tested=0;
-for(const sizes of [[8,8,9,8,8],[9,8,9,8,9]])for(const second of [true,false]){
+for(const sizes of [[2,2,5,2,4],[3,3,2,3,4],[8,8,9,8,8],[9,8,9,8,9]])for(const second of [true,false]){
  const n=sizes.reduce((x,y)=>x+y,0),t=(n-1)/2,U=bit(n)-1n;
  let cur=0;const parts=sizes.map(s=>Array.from({length:s},()=>cur++));
  const mask=P=>P.reduce((m,v)=>m|bit(v),0n), pm=parts.map(mask), I=mask(parts.flatMap(P=>P.filter((_,i)=>!(i%2)))),J=U^I;
