@@ -3486,6 +3486,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: shared-path and guarded repairs
+
+[Shared-port suppression](../results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](../results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](../results/bermond-thomassen-digons/GUARDED-REPAIRS.md). The matching test detects co-occurrence in some packing, while the weighted path criterion is exact only for fractional separate-cycle linkage. The guard test assumes fixed routes and protected cycles. [Audit](../results/bermond-thomassen-digons/AUDIT.md#shared-path-and-guarded-repairs). Written self-audit only.
+
 ### Bermond–Thomassen: fractional bounds and rounding
 
 [Strict bound](../results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](../results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local certificate](../results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](../results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#fractional-bounds-and-rounding). Direct self-audit only. No general integer rounding or half-unit fractional gap claimed. The [greedy deletion obstruction](../results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) refutes an intermediate strategy, not the conjecture.

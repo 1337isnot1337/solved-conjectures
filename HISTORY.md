@@ -32,6 +32,10 @@ The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Shared-path and guarded repairs for Bermond–Thomassen
+
+[Shared-port suppression](results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](results/bermond-thomassen-digons/GUARDED-REPAIRS.md) permit fixed lifts to overlap when the packed cycles do not conflict, and permit budgeted discards paid for by protected cycles. This is a structural certificate for supplied repairs, not an unrestricted proof.
+
 ## 14 December 2026 — Fractional refinements for Bermond–Thomassen
 
 [Strict fractional bound](results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local probability certificate](results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md). The strict gap gives exact rounding for the stated cycle supports, not in general. The [greedy obstruction](results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) shows why loss-bounded cycle deletion cannot replace general rounding.
