@@ -73,3 +73,43 @@ for d in range(1,7):
     assert set(v for v in V if edge(c,v) in E)=={b,z}
     assert all(edge(x,y) in E for x,y in [(a,b),(b,c),(c,z),(z,a)])
 print(f"Checked {paths} local interface weaves and {cert} actual sparse-separator cycle closures; six sharp local no-path patterns.")
+
+
+# Literal global cut comparison for sparse entrances, two three-vertex
+# components, seven clique vertices, and one missing exit port per shore.
+def count_components(V,E):
+    V=set(V);k=0
+    while V:
+        Q={V.pop()};k+=1
+        while Q:
+            R=V&({a for a,b in E if b in Q}|{b for a,b in E if a in Q})
+            V-=R;Q=R
+    return k
+passed=0
+for _ in range(55):
+    ns=7;S=set(range(ns));E=set(combinations(range(ns),2));lists=[]
+    for i in range(2):
+        a,b,c=[ns+3*i+j for j in range(3)]
+        T=set(rng.sample(sorted(S),rng.randint(5,7)))
+        L=set(rng.sample(sorted(T),rng.randint(3,len(T))))
+        U=T-{rng.choice(sorted(T))}
+        E|={edge(a,b),edge(b,c)}|{edge(a,v) for v in L}|{edge(b,v) for v in T}|{edge(c,v) for v in U}
+        lists.extend([L,T,T])
+    V=range(ns+6)
+    tough=True
+    for bits in range(1<<(ns+6)):
+        k=count_components([v for v in V if not (bits>>v)&1],E)
+        if k>=2 and bits.bit_count()<2*k:tough=False;break
+    if not tough:continue
+    P=assign(lists);assert P is not None
+    C=[]
+    for i in range(2):
+        a,b,c=[ns+3*i+j for j in range(3)]
+        x,y,z=P[3*i:3*i+3]
+        D=next(v for v in (y,z) if edge(c,v) in E)
+        Z=next(v for v in (y,z) if v!=D)
+        C+= [Z,x,a,b,c,D]
+    C+=sorted(S-set(P))
+    assert sorted(C)==list(V) and all(edge(a,b) in E for a,b in zip(C,C[1:]+C[:1]))
+    passed+=1
+print(f"Verified {passed} literal 2-tough asymmetric-entrance assemblies.")

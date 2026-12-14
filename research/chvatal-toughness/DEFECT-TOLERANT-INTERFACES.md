@@ -124,3 +124,48 @@ sparse-interface criterion. One can even choose separately per
 shore between a local cycle/opening that uses all its allocated
 ports and a weave that may leave unused ports. Only the number
 of actual objects left matters at the final closure.
+
+## Asymmetric ports: one end of each path may be very sparse
+
+For the clique-separator conclusion one need not bound the number
+of missed ports at both endpoints. Orient each minimum cover path.
+Assume every exit in H_i misses at most d_i actual boundary ports,
+and each *entrance* has internal degree at most t−1 in H_i.
+Entrances may miss arbitrarily many boundary vertices.
+With b_i=p_i+d_i+1, the same sufficient budget as above works:
+either δ_i≥b_i separately, or |S|≥sum b_i and the sum of positive
+deficits max(0,b_i−δ_i) is at most t.
+
+To prove the allocation, each entrance requests one slot from its own
+actual S-neighborhood. Give each component d_i+1 further generic
+slots, all with list B_i. For a Hall test, let Y be the union of
+the chosen lists and let J index components with any chosen generic
+slot. For i∈J, we have B_i⊆Y and may count its δ_i by deleting a
+local maximizing set. Chosen entrances outside J form an independent
+set X: entrances from two different paths of a minimum cover cannot
+be adjacent, or those two paths could be joined. Delete their internal
+neighbors, at cost at most (t−1)|X|. All vertices of X now survive
+as isolated vertices when Y is removed, because their actual S-lists
+lie in Y. Other deletions were confined to components in J, disjoint
+from X. If Y≠S, a surviving vertex of S gives one extra component;
+the Hall test is nonempty so this is a disconnecting cut. It follows
+that |Y|≥sum_{i∈J}δ_i+|X|+t≥sum_{i∈J}b_i+|X|. If Y=S, use
+the total-space condition (which follows from δ_i≥b_i in the
+componentwise version). Hence all entrance and generic slots can
+be assigned to distinct actual vertices. Each exit sees at least
+b_i−d_i=p_i+1 of the assigned ports; the assigned entrance slots
+are already a matching. The fixed-orientation local lift and
+spanning-path assembly finish exactly as before.
+
+The internal-degree assumption is used only to pay isolation of
+chosen entrances, not for exits or all vertices of H_i. For
+h-missing separator edges one can similarly use the
+fixed-orientation near-clique upgrade with
+b_i=p_i+max(4h+1,d_i+h+1), and impose enough final directed objects
+as in the preceding construction. This is an endpoint-specific
+charge; it is related to the earlier
+[separator attachment flow](SEPARATOR-ATTACHMENTS.md) but the
+generic slots here are paid by the scaled shore defect and the
+local closing criterion needs only exit density. It does not
+prove the existence of an appropriate minimum cover in arbitrary
+tough components.
