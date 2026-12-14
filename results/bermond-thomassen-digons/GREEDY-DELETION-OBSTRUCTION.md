@@ -8,16 +8,6 @@ Call the common-predecessor property $`S_q`$: each set of $`q`$ vertices has a c
 
 On $`\mathbb Z/n\mathbb Z`$, choose independently one of each pair $`\{a,-a\}`$ of nonzero differences, uniformly, and send an arc $`u\to v`$ if $`v-u`$ is chosen. This is a tournament of constant out-degree $`d=(n-1)/2`$.
 
-Fix a $`q`$-set $`T`$. Exclude its members and the solutions to $`2u=t+t'`$ for distinct # Regular tournaments obstruct loss-bounded greedy cycle deletion
-
-**Status:** complete counterexample family to a stronger greedy deletion claim, not to Bermond–Thomassen. Direct written self-audit; no independent review, formalization or priority claim.
-
-Call the common-predecessor property $`S_q`$: each set of $`q`$ vertices has a common predecessor outside it (Schütte's property). For fixed $`q\ge2`$ and every sufficiently large odd $`n`$ there is a regular circulant tournament on $`n`$ vertices in which deleting any proper set of at least $`q`$ vertices lowers minimum out-degree by at least $`q`$. The same construction can handle a logarithmically growing $`q`$. Thus even at the exact Bermond–Thomassen degree there need not be a cycle that can be deleted at a cost of only two outgoing edges per remaining vertex.
-
-## Random regular circulants
-
-On $`\mathbb Z/n\mathbb Z`$, choose independently one of each pair $`\{a,-a\}`$ of nonzero differences, uniformly, and send an arc $`u\to v`$ if $`v-u`$ is chosen. This is a tournament of constant out-degree $`d=(n-1)/2`$.
-
 Fix a $`q`$-set $`T`$. Exclude its members and the solutions to $`2u=t+t'`$ for distinct $`t,t'\in T`$. This rules out at most $`q+\binom q2`$ candidates, since $`n`$ is odd. For each remaining $`u`$, its $`q`$ demands use distinct sign variables, and it dominates $`T`$ with probability $`2^{-q}`$. For a fixed candidate $`u`$ the variables overlap those of at most $`2q^2`$ other candidates: each overlap has the form $`t-u=\pm(t'-w)`$ with $`t,t'\in T`$ and determines $`w`$. Greedily select at least $`(n-q-\binom q2)/(2q^2+1)`$ candidates with no overlaps. Their trials are independent. The union bound gives failure probability at most
 ```math
 \binom nq(1-2^{-q})^{(n-q-\binom q2)/(2q^2+1)}.
