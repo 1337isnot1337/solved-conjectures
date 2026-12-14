@@ -2178,3 +2178,6 @@ jobs:
       - name: Replay exact residual Tutte inequalities for Chvatal
         if: ${{ !contains(steps.scope.outputs.skip, ',v480,') }}
         run: python3 -B results/chvatal-toughness/check_tutte_padding.py
+      - name: Check real separator attachment allocation
+        if: ${{ !contains(steps.scope.outputs.skip, ',v481,') }}
+        run: python3 -B results/chvatal-toughness/check_separator_attachments.py

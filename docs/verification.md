@@ -1,5 +1,9 @@
 # Verification
 
+## Integral separator stitching
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) compares a min-cut with the real vertex cut and uses matching-preserving closure. Run `python3 -B results/chvatal-toughness/check_separator_attachments.py` for 1,600 direct assignment comparisons. The [written rotation audit](../results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) checks immutable initial path edges and slot accounting separately. No independent review or Lean verification.
+
 ## Chvátal port substitution
 
 [Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. The [Hall padding supplement](../results/chvatal-toughness/HALL-PADDING.md) checks prescribed visit counts; run `python3 -B results/chvatal-toughness/check_hall_padding.py`. The [split-graph exact-walk proof](../results/chvatal-toughness/EXACT-SPLIT-WALKS.md) has a separate replay `python3 -B results/chvatal-toughness/check_exact_spider.py`. [Tree completion](../results/chvatal-toughness/TUTTE-PADDING.md) uses a projected Tutte criterion; run `python3 -B results/chvatal-toughness/check_tutte_padding.py` for 5,721 direct clone-matching comparisons. No independent review or Lean verification.
