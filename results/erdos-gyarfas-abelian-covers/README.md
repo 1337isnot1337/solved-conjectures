@@ -69,6 +69,11 @@ independent pinned-kernel replay.
 [Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).
 
+
+### One-block reduction
+
+[Two-nonplanar-block exclusion](NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) · [Occupied-slot switching](EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md). Directly audited written partials. The companion planar-block theorem is needed for the joint reduction to a single odd-interaction block. Unsupported signatures and exact dyadic lengths are open.
+
 ### Cut condensation
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
@@ -77,6 +82,6 @@ independent pinned-kernel replay.
 
 [Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
 
-### Two-block witnesses and planar-block elimination
+### Further written structural partials (#2151)
 
-[Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Full exceptional signature](PLANAR-BLOCK-FULL-EXCEPTION.md) · [Planar-block elimination](NO-PLANAR-BLOCK-ODD-RESIDUAL.md). Directly audited written partials only; exact dyadic lengths and other branches remain open.
+[Planar-block exclusion](NO-PLANAR-BLOCK-ODD-RESIDUAL.md) · [Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Exceptional signature](PLANAR-BLOCK-FULL-EXCEPTION.md). No independent review.
