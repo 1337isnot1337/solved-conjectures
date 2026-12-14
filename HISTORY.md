@@ -4,6 +4,10 @@
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Cut and boundary criteria for Bermond–Thomassen
+
+[Two-sided cuts](results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid private gates](results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md). Indegree strengthens the connectivity bound; the boundary results delimit the available augmentation arguments.
+
 ## 14 December 2026 — Deletion budgets for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/DELETION-BUDGET.md). Cycles inside the deleted patch must be fewer than the degree-repair vertices. A minimum counterexample at the first failing integer is strongly 3-connected. The first-failure argument also halves the separator packing bound.
