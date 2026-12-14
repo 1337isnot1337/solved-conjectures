@@ -1,6 +1,6 @@
 # A 0.8169 upper bound for online bipartite matching in random vertex order
 
-**Partial theorem, 14 December 2026.** For unweighted online bipartite matching on a fixed graph with one side arriving in uniformly random order, the supremum competitive ratio is at most $0.8169$. In fact the bound below is strictly smaller. It holds even for balanced graphs. We also give an [exact optimal policy for nested hidden sets](policy.md).
+**Partial theorem, 14 December 2026.** For unweighted online bipartite matching on a fixed graph with one side arriving in uniformly random order, the supremum competitive ratio is at most $0.8169$. In fact the bound below is strictly smaller. It holds even for balanced graphs. We also give an [exact optimal policy for nested hidden sets](policy.md). The [bounded-degree and information extension](information.md) keeps the 0.8169 bound when every arrival has at most 256 neighbors and the algorithm receives sublinear advice.
 
 [ProofAtlas importance rank 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals) · [Issue 2442](https://github.com/1337isnot1337/solved-conjectures/issues/2442) · [Integer certificate and proof](bounds.md) · [Sources and checks](audit.md)
 
@@ -18,7 +18,7 @@ Take $n$ divisible by 100. Uniformly permute the offline labels into three strat
  a=0.90,\qquad b=0.06,\qquad c=0.04,\qquad \ell=a+b.
 ```
 
-Call the strata $A,B,C$. Conditional on this permutation generate $n$ independent requests. The following polynomials encode **unconditional** probabilities of the request types, with degree equal to the number of draws.
+Call the strata $A,B,C$. Conditional on this permutation generate $n$ independent requests. The following polynomials encode probabilities per arrival of the request types, with degree equal to the number of draws.
 
 ```math
 \begin{aligned}
