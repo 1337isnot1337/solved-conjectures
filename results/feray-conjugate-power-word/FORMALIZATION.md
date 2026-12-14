@@ -38,9 +38,11 @@ An independent review matched the ordered factors and conditioning event to Fér
 
 The moment is 1 in degree zero. In degree one, the event in the probability bound has probability 1 and the stated bound is 2. The cutoff is strict. At degree 16 the identity attains the cutoff and there are no exceptions. At degree 17 the identity is the sole exception. An independent calculation using unsigned Stirling numbers checked both boundaries.
 
-The general nonzero powers in Section 1, character and Witten-zeta estimates, parity-coset mixing and averaging, the two limiting cycle laws and the sharp total-variation asymptotic remain in the written proofs. [Proof](PROOF.md) · [Sharp rate](SHARP-RATE.md) · [Formalization tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
+At this checkpoint, the general powers, character and Witten-zeta estimates, parity-coset mixing and averaging, the two limiting cycle laws and the sharp total-variation asymptotic remained in the written proofs. The [subsequent conditional mixing theorem](MIXING-REDUCTION.md) formalizes the averaging step, computes the class-product character moment and derives the rate from three spectral estimates. [Proof](PROOF.md) · [Sharp rate](SHARP-RATE.md) · [Formalization tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
 
 ## Local verification
+
+This seven-module receipt belongs to commit `cfd2bed35`. To reproduce it, use that revision of the sources, configuration and verifier. The [current verification instructions](MIXING-REDUCTION.md#verification) cover the expanded development. [Seven-module verification source](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/scripts/verify_feray_word_fibers_candidate.py).
 
 The scoped local verifier strictly compiled seven modules, audited 167 owned declarations including 111 theorems and 53 private declarations, and checked 18 required theorem endpoints. The stock kernel replayed the two modules for the conditional counts and the five modules for the cycle bound. The verifier recorded hashes for all 56 compiled output files. The audit found only `propext`, `Classical.choice` and `Quot.sound`.
 
@@ -59,16 +61,16 @@ python3 scripts/verify_feray_word_fibers_candidate.py
 
 | Verification input | SHA-256 |
 | --- | --- |
-| [FerayConjugatePowerWordFibers.lean](../../lean/Conjectures/FerayConjugatePowerWordFibers.lean) | `765495e3450e7956fe70768eb4ac7773363d3930447169bb40e92fb177bc5251` |
-| [FerayConjugatePowerWordCounting.lean](../../lean/Conjectures/FerayConjugatePowerWordCounting.lean) | `01fac3ce94935ab11b400e05a3eab80ac75f07497b6c551f3fb8e9271ef4bcb6` |
-| [FerayWordCycleFixedSubsets.lean](../../lean/Conjectures/FerayWordCycleFixedSubsets.lean) | `377ed56eff8b9f777338b06e510a93bc73e77d0c79888fa2800328fe923e3f0c` |
-| [FerayWordSubsetOrbits.lean](../../lean/Conjectures/FerayWordSubsetOrbits.lean) | `bb74ca8eae2affdcc69e93fea2de6ecf26b00dcfd030bc13ae4a2025abadab22` |
-| [FerayWordCycleTail.lean](../../lean/Conjectures/FerayWordCycleTail.lean) | `f2f1885c9577f065ccdc5273b0f9548d45b17586bb7bd21dc11c0be921a6e9e9` |
-| [FerayWordFactorCycles.lean](../../lean/Conjectures/FerayWordFactorCycles.lean) | `eefc08177b1bda611aa46e76b53db356e932843508f48365a1bb50ba949a4cde` |
-| [FerayWordInputTail.lean](../../lean/Conjectures/FerayWordInputTail.lean) | `2fd741ef5bc66f7b202fcccda4f04603b2d99a89c4419084ade3289b4a835d37` |
-| [verify_feray_word_fibers_candidate.py](../../scripts/verify_feray_word_fibers_candidate.py) | `179059a541d1f3e9768fb81ff2b85f97e48a994f41cd8b3c195b104a3d410fee` |
-| [lean-toolchain](../../lean/lean-toolchain) | `ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c` |
-| [lakefile.toml](../../lean/lakefile.toml) | `609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089` |
-| [lake-manifest.json](../../lean/lake-manifest.json) | `02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953` |
+| [FerayConjugatePowerWordFibers.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayConjugatePowerWordFibers.lean) | `765495e3450e7956fe70768eb4ac7773363d3930447169bb40e92fb177bc5251` |
+| [FerayConjugatePowerWordCounting.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayConjugatePowerWordCounting.lean) | `01fac3ce94935ab11b400e05a3eab80ac75f07497b6c551f3fb8e9271ef4bcb6` |
+| [FerayWordCycleFixedSubsets.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayWordCycleFixedSubsets.lean) | `377ed56eff8b9f777338b06e510a93bc73e77d0c79888fa2800328fe923e3f0c` |
+| [FerayWordSubsetOrbits.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayWordSubsetOrbits.lean) | `bb74ca8eae2affdcc69e93fea2de6ecf26b00dcfd030bc13ae4a2025abadab22` |
+| [FerayWordCycleTail.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayWordCycleTail.lean) | `f2f1885c9577f065ccdc5273b0f9548d45b17586bb7bd21dc11c0be921a6e9e9` |
+| [FerayWordFactorCycles.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayWordFactorCycles.lean) | `eefc08177b1bda611aa46e76b53db356e932843508f48365a1bb50ba949a4cde` |
+| [FerayWordInputTail.lean](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/Conjectures/FerayWordInputTail.lean) | `2fd741ef5bc66f7b202fcccda4f04603b2d99a89c4419084ade3289b4a835d37` |
+| [verify_feray_word_fibers_candidate.py](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/scripts/verify_feray_word_fibers_candidate.py) | `179059a541d1f3e9768fb81ff2b85f97e48a994f41cd8b3c195b104a3d410fee` |
+| [lean-toolchain](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/lean-toolchain) | `ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c` |
+| [lakefile.toml](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/lakefile.toml) | `609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089` |
+| [lake-manifest.json](https://github.com/1337isnot1337/solved-conjectures/blob/cfd2bed3559d997ea1de5bfcdfe94c0fb0586200/lean/lake-manifest.json) | `02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953` |
 
-The verifier writes `declaration-inventory.json` in `.candidate-artifacts/feray-conjugate-power-word-fibers/`. Its SHA-256 was `47631ef32d81fd83630493a9d0142583da7122f84ea5dd07a88355ddbe21d931` in both the research and publication builds.
+That revision of the verifier writes `declaration-inventory.json` in `.candidate-artifacts/feray-conjugate-power-word-fibers/`. Its SHA-256 was `47631ef32d81fd83630493a9d0142583da7122f84ea5dd07a88355ddbe21d931` in both the research and publication builds.

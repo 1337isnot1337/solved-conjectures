@@ -1,5 +1,8 @@
 # Verification
 
+
+[Coupled tight-leaf proof](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-COMPLETE.md) replays all 135 capped switch profiles and 7,228 boundary-position trials with no surviving interface. Witness cycles avoid the artificial cap. No independent review or Lean verification.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. Self-audited; no independent review or Lean verification.
@@ -3526,7 +3529,7 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.
 
-For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned Lean toolchain and Mathlib. It compiles seven modules, audits all their declarations and replays both project import closures with the stock kernel. The checked results include conditional factor counts and the cycle moment in every degree, and the logarithmic cutoff for both factors of the original uniform input pair in positive degree. [Setup, exact scope and verification receipt](../results/feray-conjugate-power-word/FORMALIZATION.md).
+For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root using the pinned Lean toolchain and Mathlib. The scoped verifier checks the factor counts, cycle cutoff, word and parity measures, class averages and class-product character moment. It also checks the deduction of the word’s total-variation rate and limit from the energy, character and zeta estimates. It audits the project declarations and replays the compiled modules with the stock Lean kernel. [Setup, theorem and receipt](../results/feray-conjugate-power-word/MIXING-REDUCTION.md).
 
 ## Fractional powers of geometric sums and sharp coefficient-segment bounds
 

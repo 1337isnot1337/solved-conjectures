@@ -8,9 +8,9 @@
 
 [Written equality criterion](results/caccetta-haggkvist/PROOF.md) and [cyclic-core criterion](results/caccetta-haggkvist/CYCLE-CORES.md) prove the exact triangle bound under the stated structural hypotheses. No new conjecture is counted, and the proofs have no independent review or formal verification.
 
-## 14 December 2026 — Four-root Erdős–Gyárfás singleton exclusions
+## 14 December 2026 — Four-root Erdős–Gyárfás singleton forest partition
 
-[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md) records the planar-cubic resolved subcase and links the companion scoped proofs.
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-COMPLETE.md) excludes the specified four-root forest partition, including planar and nonplanar braces and tight leaves.
 ## 14 December 2026 — README shows the top-ranked results first
 
 The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
@@ -150,6 +150,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Partial Lean verification of Féray’s word law
+
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). The three estimates, the sharp asymptotic and the two cycle limits remain open in Lean.
 
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 
