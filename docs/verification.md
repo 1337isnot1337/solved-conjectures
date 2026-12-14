@@ -371,6 +371,26 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
 
+## Erdős’s barrier heights for prime factors and divisors
+
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md)
+
+## Friman–Nivasch’s Grundy-value-three gap question for i-Mark
+
+Run `python3 -I -B results/imark-grundy-three-gap/check_imark_gap.py` from the repository root (requires python-sat; CI uses 1.9.dev27). It checks the gap directly for every position below 3,888, verifies the SHA-256 of the [thirteen window certificates](../results/imark-grundy-three-gap/imark_windows.json) and decides each with CaDiCaL, then computes the first 147,707,821 values to confirm that the gap 240 is attained. It takes about a minute; `--skip-sharp` omits the last computation. [Proof](../results/imark-grundy-three-gap/PROOF.md) · [Audit](../results/imark-grundy-three-gap/AUDIT.md)
+
+## Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question
+
+Run `python3 -I -B results/cyclic-additive-steiner-511/check_steiner_511.py` from the repository root. It uses only the standard library and runs in under a second. It builds the 6,205 blocks from the twelve base blocks and the 73 cosets of the subgroup of order 7, then checks the difference family, that every block sums to zero, that each of the 130,305 pairs of points lies in exactly one block, and that multiplication by a primitive element and squaring preserve the blocks. [Proof](../results/cyclic-additive-steiner-511/PROOF.md) · [Audit](../results/cyclic-additive-steiner-511/AUDIT.md)
+
+## van Doorn–Monticone–Nathanson’s signed three-stamp problem, h ≡ 59 (mod 60)
+
+Run `python3 -I -B results/signed-three-stamp-exceptional-class/check_signed_stamps.py` from the repository root. It uses only the standard library and runs in about a second. It compares the interval criterion with direct sumsets on 5,236 small triples, recomputes the maximum range and every extremal set for h = 60k − 1 (k = 1, …, 14 by full search, and k = 22, 77 and 154 by a band search), and confirms the extremal sets for h = 59, 419 and 839 from their sumsets. The theorem for every k is the [written proof](../results/signed-three-stamp-exceptional-class/PROOF.md). [Audit](../results/signed-three-stamp-exceptional-class/AUDIT.md)
+
+## Larsson–Saha–Yokoo’s Figure 17 question
+
+The Lean module [`LSYFigure17.lean`](../lean/Conjectures/LSYFigure17.lean) proves the answer on the whole board and is part of the `scripts/verify_lean.sh` package gate. For an independent finite cross-check, run `python3 -I -B results/lsy-figure-17-arithmetic-additive/check_figure_17.py` from the repository root. For a = 1, 2 and 3 it compares brute-force Sprague–Grundy values on a 240 × 480 box with the closed formula. For a = 1 it also runs the Figure 17 colouring rules from their seeds and checks that they give exactly the 31,592 losing positions. Pass a width as the argument for a larger box. [Proof](../results/lsy-figure-17-arithmetic-additive/PROOF.md) · [Audit](../results/lsy-figure-17-arithmetic-additive/AUDIT.md)
+
 ## Dukes’s step-two inversion conjecture
 
 The [proof](../results/dukes-involution-inversions/INVERSION.md) uses an integer enclosure for sizes through 4,095 and [rational inequalities](../results/dukes-involution-inversions/AUDIT.md) in the remaining argument. Use a C++20 compiler with unsigned 128-bit integers and Python 3.12 or later. The last command is an additional check against small involutions and exact coefficient rows.
@@ -2410,6 +2430,8 @@ For the [ordinary inverse-KL first-index supplement](../results/caiolo-ferroni-h
 python3 results/caiolo-ferroni-hoster/verify_first_index.py
 python3 results/caiolo-ferroni-hoster/check_first_index_incidence.py
 ```
+
+For the [rank-four interlacing supplement](../results/caiolo-ferroni-hoster/RANK-FOUR.md), run `python3 -I -B results/caiolo-ferroni-hoster/verify_rank_four.py` from the repository root. It uses only the standard library and exact arithmetic. It checks every spanning subset of PG(3,2) (all 31,232 simple binary rank-four matroids), seeded subsets of PG(3,3) and PG(3,5), the affine identities that give the flag formulas, and the margins for ternary matroids and planes of at most 11 points. These checks support the written proof; they do not replace it.
 
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 

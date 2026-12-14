@@ -40,7 +40,7 @@ The original worker (OpenAI Codex in Cinna Davis’s research session) self-chec
 
 ## Checks
 
-Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with Python 3.12 and assertions enabled. The script refuses to run under `-O`. It passes all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1000 Bonferroni product cases and 2401 weighted moving-threshold vectors, and prints the divisor exponents. These are finite identities and bounds. Neither proof depends on them. The command is not yet a `verify.yml` step because the verification workflow was being reworked when this package was published.
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with Python 3.12 and assertions enabled. The script refuses to run under `-O`. It passes all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1000 Bonferroni product cases and 2401 weighted moving-threshold vectors, and prints the divisor exponents. These are finite identities and bounds. Neither proof depends on them. The `verify.yml` workflow runs this command.
 
 ## Credit
 
