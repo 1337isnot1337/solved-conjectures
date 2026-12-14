@@ -2,7 +2,7 @@
 
 ## Féray’s positive non-power words
 
-**Partial Lean verification on research.** Lean now removes the phase average for arbitrary letter counts and verifies that the ranked uniform stick law is stationary. Both general limits depend only on [uniqueness of the stationary law](../research/feray-nonpower-words/FORMALIZATION.md#the-remaining-uniqueness-statement).
+**Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
 ## Féray’s conjugate-power word-measure conjectures
 

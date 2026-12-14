@@ -1,6 +1,6 @@
 # Féray’s cycle limits for positive non-power words
 
-**Proposed written solution of the general cycle question.** Choose two independent uniform permutations of $`[n]`$ and substitute them throughout any fixed nonempty word in two letters that is not a repetition of a shorter word. The normalized cycle containing 1 tends in law to a uniform point of the unit interval. The decreasing normalized cycle lengths converge jointly to the Poisson–Dirichlet law with parameter 1.
+**Both cycle limits have complete Lean proofs.** Choose two independent uniform permutations of $`[n]`$ and substitute them throughout any fixed nonempty word in two letters that is not a repetition of a shorter word. The normalized cycle containing 1 tends in law to a uniform point of the unit interval. The decreasing normalized cycle lengths converge jointly to the Poisson–Dirichlet law with parameter 1.
 
 - [Statement and proof](PROOF.md)
 - [Source, scope, prior work and audit](AUDIT.md)
@@ -11,4 +11,4 @@ Valentin Féray posed this extension in [Problem 5, pp. 146–147 of Oberwolfach
 
 The [specific word στσ²τ²](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/feray-conjugate-power-word) also has a sharp total-variation theorem and a complete Lean verification. The present theorem concerns the two cycle limits for the entire positive non-power family. It gives no general total-variation estimate or result about words with inverses.
 
-**Verification.** The written solution has finite cross-checks and [partial Lean verification on research](FORMALIZATION.md). Lean now verifies the merger argument for all letter counts, stationarity of the reference law and the deduction of the marked limit from the ranked limit. [One-step uniqueness](FORMALIZATION.md#the-remaining-uniqueness-statement) remains open in Lean in [#2394](https://github.com/1337isnot1337/solved-conjectures/issues/2394). The general argument has no independent review or external refereeing. Run `python3 check.py` in this directory with Python 3.12 or newer. The finite checks are supplementary and the proof does not rely on their output.
+**Verification.** The [Lean guide](FORMALIZATION.md) explains the [two general conclusions](../../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../../lean/Conjectures/NonpowerWordNormLimit.lean). The proof handles all letter counts. It establishes uniqueness of the stationary split–merge law by a direct comparison. Run `python3 scripts/verify_feray_nonpower_candidate.py` from the repository root with the pinned Lean environment. Run `python3 check.py` here with Python 3.12 or newer for the separate finite checks. No independent mathematical review or external refereeing has been performed.

@@ -6,7 +6,7 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 ## Féray’s positive non-power words
 
-[The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) treats arbitrary fixed positive non-power words. The [merger argument](../lean/Conjectures/NonpowerWordStickRigidity.lean) now removes the phase average without any coprimality assumption. The [reference law](../lean/Conjectures/NonpowerWordStationaryReference.lean) has unit mass and is stationary. Uniqueness of that stationary law remains the explicit hypothesis of both conclusions in [#2394](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
+[The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) proves both cycle limits for all fixed positive non-power words. [The proof](../lean/Conjectures/NonpowerWordConclusions.lean) combines the direct uniqueness comparison with the merger argument for every positive period. [The sum-norm extension](../lean/Conjectures/NonpowerWordNormLimit.lean) uses unit mass on both sides. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
 
 ## Féray’s conjugate-power word-measure conjectures
 
