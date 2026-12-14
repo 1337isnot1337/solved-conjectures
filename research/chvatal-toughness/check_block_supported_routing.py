@@ -9,7 +9,7 @@ def assemble(blocks, k, rng, core=()):
     ports=[set(range(i*(k+2),(i+1)*(k+2))) for i in range(q)]
     boundary=[P.copy() for P in ports]
     children=[[] for _ in range(q)]
-    arcs=set()
+    arcs=set(); weak={}; folded=0;
     if core:
         for a,b in zip(core,core[1:]+core[:1]):
             arcs.add((a,b))
@@ -20,11 +20,16 @@ def assemble(blocks, k, rng, core=()):
         if kind=='clique':
             arcs.update((a,b) for a in cyc for b in cyc if a!=b)
         else:
+            if kind=='mixed':
+                arcs.add((L[0],x))
+                weak[L[-1],x]=k-1
+                for a,b in zip(L,L[1:]):
+                    arcs.add((b,a));weak[b,a]=1
             for a,b in zip(cyc,cyc[1:]+cyc[:1]):
                 arcs.add((a,b))
                 if kind in ('ring','bridge'): arcs.add((b,a))
     for a,b in sorted(arcs):
-        boundary[a].update(rng.sample(sorted(ports[b]),k))
+        boundary[a].update(rng.sample(sorted(ports[b]),weak.get((a,b),k)))
     paths=[]
     for i,P in enumerate(ports):
         n=rng.randint(1,len(P))
@@ -50,20 +55,39 @@ def assemble(blocks, k, rng, core=()):
         if kind=='bridge' or kind=='directed': return {L[-1]:L}
         if kind=='ring': return {L[-1]:L,L[0]:L[::-1]}
         return {v:tuple(w for w in L if w!=v)+(v,) for v in L}
-    def weave(x, incoming):
+    def weave(x, incoming, extra=None):
+        nonlocal folded
         free=ports[x]-{incoming}
-        opts=[options(L,kind) for L,kind in children[x]]
+        opts=[({L[0]:L,L[-1]:L} if kind=='mixed' else options(L,kind))
+              for L,kind in children[x]]
         lists=[set().union(*(boundary[i]&free for i in O)) for O in opts]
+        if extra is not None: lists.append({extra[0]})
         sol=choices(lists,free)
         bins={s:[] for s in free}
+        if extra is not None: bins[sol[len(opts)]].append(extra[1])
         for j,O in enumerate(opts):
             slot=sol[j]
             final=next(i for i in O if slot in boundary[i])
             order=O[final]
-            seq=[]
-            for prev,v in zip((x,*order),order):
-                w=min(boundary[prev]&ports[v])
-                seq += [w,*weave(v,w)]
+            kind=children[x][j][1]
+            if kind=='mixed' and final==order[0]:
+                folded+=1
+                arrivals=[];back=[]
+                for pos,(prev,v) in enumerate(zip((x,*order),order)):
+                    A=boundary[prev]&ports[v]
+                    if pos+1==len(order):
+                        arrivals.append(min(A));break
+                    Z=boundary[order[pos+1]]&ports[v]
+                    a,z=next((a,z) for a in sorted(A) for z in sorted(Z) if a!=z)
+                    arrivals.append(a);back.append(z)
+                seq=[arrivals[-1],*weave(order[-1],arrivals[-1])]
+                for pos in range(len(order)-2,-1,-1):
+                    seq=[arrivals[pos],*weave(order[pos],arrivals[pos],(back[pos],seq))]
+            else:
+                seq=[]
+                for prev,v in zip((x,*order),order):
+                    w=min(boundary[prev]&ports[v])
+                    seq += [w,*weave(v,w)]
             bins[slot].append(seq)
         walk=[]
         for path,s in zip(paths[x],sorted(free)):
@@ -93,6 +117,9 @@ def assemble(blocks, k, rng, core=()):
                for a,b in zip(cyc,cyc[1:]+cyc[:1]))
 
 
+    return folded
+
+
 def negative(k):
     P=[set(range(i*k,(i+1)*k)) for i in range(3)]
     B=[P[0]|P[1],P[0]|P[1]|P[2],{min(P[0])}|P[1]|P[2]]
@@ -109,25 +136,26 @@ def negative(k):
 
 def main():
     rng=Random(2317)
-    balanced=unicycle=non=0
+    balanced=unicycle=non=folded=0
     for k in range(2,8):
         negative(k);non+=1
         for trial in range(85):
-            modes=('bridge','ring','clique','directed')
+            modes=('bridge','ring','clique','directed','mixed')
             q=1;blocks=[];cnt=[0]
             for b in range(1+trial%16):
-                x=rng.choice([i for i in range(q) if cnt[i]<(2*k if i==0 else 2*k-2)])
+                x=rng.choice([i for i in range(q) if cnt[i]<(2*k if i==0 else 2*k-3)])
                 kind=rng.choice(modes)
                 sz=1 if kind=='bridge' else rng.randint(2,5)
                 blocks.append((x,tuple(range(q,q+sz)),kind))
                 q+=sz;cnt[x]+=1;cnt.extend([0]*sz)
-            assemble(blocks,k,rng);balanced+=1
+            folded+=assemble(blocks,k,rng);balanced+=1
             q=3+trial%14;core=tuple(range(q));blocks=[];cnt=[0]*q
             for b in range(trial%24):
                 x=rng.choice([i for i in range(q) if cnt[i]<2*k-2])
                 blocks.append((x,(q,),'bridge'));cnt[x]+=1;q+=1;cnt.append(0)
             assemble(blocks,k,rng,core);unicycle+=1
-    print(f'{balanced} block-cut literal Hamilton cycles; {unicycle} asymmetric ring-core assemblies; {non} strict legal-return obstructions')
+    assert folded>0
+    print(f'{balanced} block-cut literal Hamilton cycles using {folded} folded blocks; {unicycle} asymmetric ring-core assemblies; {non} strict legal-return obstructions')
 
 if __name__=='__main__':
     main()
