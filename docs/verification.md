@@ -54,6 +54,10 @@ The [finite replay](../results/chvatal-toughness/check_simultaneous_sparse_cores
 
 The [excursion replay](../results/chvatal-toughness/check_flexible_excursion_routing.py) checks the adaptive budget and cyclic reassembly. The [cover replay](../results/chvatal-toughness/check_matched_expander_blocks.py) checks cut repair and conflict explosions. Neither replaces the written proofs.
 
+### Chvátal equality shore anchors
+
+The [finite replay](../results/chvatal-toughness/check_equality_shore_anchors.py) checks anchor flow, directed assemblies and two-equality routing. It does not replace the written cut proof.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.
