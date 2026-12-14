@@ -4,7 +4,7 @@
 
 ## Binary symmetric channel reliability
 
-Run `python3 results/bsc-reliability/check.py` for the one-bit remainder and parity-extended distance-shell checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
+Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
 
 ## Hadamard conjecture: sparse cut certificates and compression
 

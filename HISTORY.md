@@ -18,7 +18,7 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 
 ## 14 December 2026 — Decoding and detection on binary symmetric channels
 
-The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
+The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
 
 ## 14 December 2026 — Joint cycles of free-group words
 

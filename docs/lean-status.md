@@ -2,7 +2,7 @@
 
 ## Binary symmetric channel reliability
 
-The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the two unconditional statements from an application using a proposed linear programming bound.
+The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
 
 ## Hadamard conjecture: sparse cut certificates and compression
 

@@ -65,7 +65,7 @@ jobs:
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
-      - name: Check BSC pair and shell identities
+      - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 results/bsc-reliability/check.py
       - name: Check correspondence packing probabilities and multiplier tails
