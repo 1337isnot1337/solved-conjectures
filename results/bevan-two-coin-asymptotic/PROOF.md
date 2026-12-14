@@ -4,7 +4,7 @@ The argument is NHLOCAL’s, developed with OpenAI ChatGPT (GPT-6.2). This expos
 
 ## Statement
 
-For $n\ge 0$, call a finite set $A$ of positive integers a *two-coin set for $n$* if every integer $j$ with $0\le j\le n$ can be written as $j=a+b$ with $a,b\in A\cup\{0\}$. Repetition is allowed, so $a=b$ is permitted, and $b=0$ covers payments with a single coin. Let $a(n)$ be the least value of $\sum_{x\in A}x$ over all two-coin sets for $n$. This is the sequence [A165885](https://oeis.org/A165885): “minimum sum of a set of positive integers such that every positive integer $\le n$ is the sum of 1 or 2 elements of the set”, with $a(0)=0$.
+For $n\ge 0$, call a finite set $A$ of positive integers a *two-coin set* for $n$ if every integer $j$ with $0\le j\le n$ can be written as $j=a+b$ with $`a,b\in A\cup\{0\}`$. Repetition is allowed, so $a=b$ is permitted, and $b=0$ covers payments with a single coin. Let $a(n)$ be the least value of $\sum_{x\in A}x$ over all two-coin sets for $n$. This is the sequence [A165885](https://oeis.org/A165885): “minimum sum of a set of positive integers such that every positive integer $\le n$ is the sum of 1 or 2 elements of the set”, with $a(0)=0$.
 
 **Theorem.** As $n\to\infty$,
 
@@ -22,7 +22,7 @@ For integers $r,s\ge 1$ let
 G_{r,s}=\{1,2,\dots,r-1\}\cup\{r,2r,\dots,sr\}.
 ```
 
-Every $j\le rs$ equals $(j \bmod r)+r\lfloor j/r\rfloor$, and both summands lie in $G_{r,s}\cup\{0\}$. So $G_{r,s}$ is a two-coin set for $rs$. Its sum is at most $\frac{r(r-1)}2+\frac{rs(s+1)}2$, since the two parts may overlap only at $r$. This is Bevan’s construction from the OEIS entry.
+Every $j\le rs$ equals $(j \bmod r)+r\lfloor j/r\rfloor$, and both summands lie in $`G_{r,s}\cup\{0\}`$. So $G_{r,s}$ is a two-coin set for $rs$. Its sum is at most $\frac{r(r-1)}2+\frac{rs(s+1)}2$, since the two parts may overlap only at $r$. This is Bevan’s construction from the OEIS entry.
 
 Take $r=2m^6$ and $s=2m^3$, so that $rs=4m^9$. Then
 
@@ -32,7 +32,7 @@ a(4m^9)\le \frac{r^2+rs(s+1)}2 = 6m^{12}+2m^9 \le 6m^{12}+3m^9 \qquad (m\ge 1).
 
 ## Three estimates for any two-coin set
 
-Fix $n$, a two-coin set $A$ for $n$ with sum $S$, and a threshold $T\ge 0$. Put $A_0=A\cup\{0\}$ and split it into
+Fix $n$, a two-coin set $A$ for $n$ with sum $S$, and a threshold $T\ge 0$. Put $`A_0=A\cup\{0\}`$ and split it into
 
 ```math
 \mathrm{Small}=\{x\in A_0: x\le T\},\qquad \mathrm{Large}=\{x\in A_0: x>T\}.

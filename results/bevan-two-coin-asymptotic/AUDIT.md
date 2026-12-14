@@ -8,11 +8,11 @@
 - Comment: “If it is possible to make every value from 1 to n using at most 2 of the coins used in a country, what is the minimum possible value of the sum of the coins in this country?”
 - Comment: “By considering sets {1, 2, ..., r, 2r, 3r, ..., (s-1)r}, it is conjectured that the asymptotic behavior is a(n) ~ 3/4 * 2^(1/3) * n^(4/3).”
 
-The offset is 0 with $a(0)=0$, and the example $a(8)=8$ uses $\{1,3,4\}$. The Mathematica program adds each element to itself, so a coin may be used twice.
+The offset is 0 with $a(0)=0$, and the example $a(8)=8$ uses $`\{1,3,4\}`$. The Mathematica program adds each element to itself, so a coin may be used twice.
 
 The [revision history](https://oeis.org/history?seq=A165885) shows the conjecture in the first imported revision (N. J. A. Sloane, 1 June 2010, from Bevan’s submission). Its only later change is the spelling “behaviour” to “behavior” (Jon E. Schoenfield, 14 September 2013). Martin Fuller extended the data to $n=100$ and added a slightly better upper-bound family on 26 July 2025. No revision claims a proof, adds a proof reference or changes the constant, and no draft was pending on 13 December 2026.
 
-**Statement match.** The Lean definition `Covers n A` requires every $0\le j\le n$ to be $a+b$ with $a,b\in A\cup\{0\}$. `cost n` is the least sum of a `Finset` of naturals with $0\notin A$ that covers $n$. A `Finset` has distinct elements, $b=0$ is a single coin, and $a=b$ uses one denomination twice. The extra case $j=0$ is $0+0$. This is the OEIS definition, including $a(0)=0$. Denominations above $n$ are allowed but never help, so this matches the OEIS search over subsets of $\{1,\dots,n\}$. The theorem `bevan_two_coin_asymptotic` states `Tendsto (fun n : ℕ => (cost n : ℝ) / (n : ℝ) ^ (4/3 : ℝ)) atTop (nhds ((3/4 : ℝ) * (2 : ℝ) ^ (1/3 : ℝ)))`, with real exponents. Since the constant is positive, this is Bevan’s $a(n)\sim\frac34\sqrt[3]{2}\,n^{4/3}$.
+**Statement match.** The Lean definition `Covers n A` requires every $0\le j\le n$ to be $a+b$ with $`a,b\in A\cup\{0\}`$. `cost n` is the least sum of a `Finset` of naturals with $0\notin A$ that covers $n$. A `Finset` has distinct elements, $b=0$ is a single coin, and $a=b$ uses one denomination twice. The extra case $j=0$ is $0+0$. This is the OEIS definition, including $a(0)=0$. Denominations above $n$ are allowed but never help, so this matches the OEIS search over subsets of $`\{1,\dots,n\}`$. The theorem `bevan_two_coin_asymptotic` states `Tendsto (fun n : ℕ => (cost n : ℝ) / (n : ℝ) ^ (4/3 : ℝ)) atTop (nhds ((3/4 : ℝ) * (2 : ℝ) ^ (1/3 : ℝ)))`, with real exponents. Since the constant is positive, this is Bevan’s $`a(n)\sim\frac34\sqrt[3]{2}\,n^{4/3}`$.
 
 ## Bounded prior-resolution search (13 December 2026)
 
@@ -28,7 +28,7 @@ No source dated before the submission proves the limit. The searches covered:
   - Rohrbach’s and Kohonen’s two-stamp problems concern cardinality.
   - None states this limit or gives a lower bound with the sharp constant.
 
-**Later work.** On 29 November 2026 a Lean statement of A165885 was added to `lefttosolve2/open-math-agents` (commit `c77d853333`). A proof by the GitHub user Mapika was opened there as [pull request 96244](https://github.com/lefttosolve2/open-math-agents/pull/96244) at 14:07 UTC that day and merged on 30 November. It claims $a(n)=\frac34\sqrt[3]{2}\,n^{4/3}+O(n^{7/6})$ and does not cite this repository. NHLOCAL’s submission was filed here at 05:58 UTC on 27 November 2026, about 56 hours earlier.
+**Later work.** On 29 November 2026 a Lean statement of A165885 was added to `lefttosolve2/open-math-agents` (commit `c77d853333`). A proof by the GitHub user Mapika was opened there as [pull request 96244](https://github.com/lefttosolve2/open-math-agents/pull/96244) at 14:07 UTC that day and merged on 30 November. It claims $`a(n)=\frac34\sqrt[3]{2}\,n^{4/3}+O(n^{7/6})`$ and does not cite this repository. NHLOCAL’s submission was filed here at 05:58 UTC on 27 November 2026, about 56 hours earlier.
 
 ## Attribution and the Lean port
 
