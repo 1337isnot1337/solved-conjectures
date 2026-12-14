@@ -78,6 +78,29 @@ private theorem linearCharacter_sign (V : FDRep ℂ (S n)) (hd : Module.finrank 
     _ = χ (z * c⁻¹ * c) := by rw [inv_mul_cancel_right]
     _ = _ := by rw [map_mul, he, one_mul]
 
+/-- Identify either linear mode on the nose, to compare it with the
+low-degree exceptions in the Féray sum. -/
+theorem linearCharacter_formula (V : FDRep ℂ (S n)) (hd : Module.finrank ℂ V = 1)
+    {x y : Fin n} (h : x ≠ y) :
+    ∃ b : Bool, ∀ g : S n, V.character g = if b then ((g.sign : ℤ) : ℂ) else 1 := by
+  have hs : V.character (Equiv.swap x y) ^ 2 = 1 := by
+    have he := linearCharacter_square V hd (Equiv.swap x y)
+    rw [map_pow] at he
+    exact he
+  have hp (g : S n) (hg : g.sign = 1) : V.character g = 1 := by
+    rw [linearCharacter_sign V hd g 1 (by simp [hg]), FDRep.char_one, hd, Nat.cast_one]
+  have hm (g : S n) (hg : g.sign = -1) : V.character g = V.character (Equiv.swap x y) :=
+    linearCharacter_sign V hd _ _ (hg.trans (Equiv.Perm.sign_swap h).symm)
+  rcases sq_eq_one_iff.mp hs with hs | hs
+  · refine ⟨false, fun g => ?_⟩
+    rcases Int.units_eq_one_or g.sign with hg | hg
+    · exact hp g hg
+    · exact (hm g hg).trans hs
+  · refine ⟨true, fun g => ?_⟩
+    rcases Int.units_eq_one_or g.sign with hg | hg
+    · simp [hp g hg, hg]
+    · simp [hm g hg, hg, hs]
+
 local notation "P" c:arg z:arg => classProductAtom (ConjClasses.mk (c ^ 2)) (ConjClasses.mk c) z
 
 theorem linearCharacter_centered (V : FDRep ℂ (S n))

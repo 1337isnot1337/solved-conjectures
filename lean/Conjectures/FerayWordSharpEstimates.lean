@@ -42,9 +42,10 @@ theorem sharp_rate_of_higher_estimates (hg : HigherCharacterGrowth A)
       |wordTV n - Real.exp (-1) / ((n : ℝ)-1)| ≤ C / (n : ℝ)^2 :=
   sharp_rate_of_residual _ (by positivity) (residual_of_higher_estimates hg hz)
 
-theorem wordTV_of_higher_estimates (hg : HigherCharacterGrowth A)
-    (hz : HigherDimensionEstimate B) : Tendsto wordTV atTop (𝓝 0) := by
-  obtain ⟨C, N, _, _, h⟩ := sharp_rate_of_higher_estimates hg hz
+theorem wordTV_of_sharp_estimate
+    (hs : ∃ (C : ℝ) (N : ℕ), 0 < C ∧ 2 ≤ N ∧ ∀ n ≥ N,
+      |wordTV n - Real.exp (-1) / ((n : ℝ)-1)| ≤ C / (n : ℝ)^2) : Tendsto wordTV atTop (𝓝 0) := by
+  obtain ⟨C, N, _, _, h⟩ := hs
   have ht : Tendsto (fun n : ℕ => (n : ℝ) - 1) atTop atTop := by
     apply tendsto_atTop.2
     intro b
@@ -62,6 +63,10 @@ theorem wordTV_of_higher_estimates (hg : HigherCharacterGrowth A)
   refine squeeze_zero' (Eventually.of_forall (fun n => by unfold wordTV; positivity)) ?_ hu
   filter_upwards [eventually_ge_atTop N] with n hn
   exact sub_le_iff_le_add'.mp ((le_abs_self _).trans (h n hn))
+
+theorem wordTV_of_higher_estimates (hg : HigherCharacterGrowth A)
+    (hz : HigherDimensionEstimate B) : Tendsto wordTV atTop (𝓝 0) :=
+  wordTV_of_sharp_estimate (sharp_rate_of_higher_estimates hg hz)
 
 theorem marked_cycle_of_higher_estimates (hg : HigherCharacterGrowth A)
     (hz : HigherDimensionEstimate B) (x : ℝ) :

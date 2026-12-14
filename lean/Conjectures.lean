@@ -69,6 +69,15 @@ import Conjectures.FerayWordLowModes
 import Conjectures.FerayWordHigherModes
 import Conjectures.FerayWordResidualBound
 import Conjectures.FerayWordSharpEstimates
+import Conjectures.FerayWordPairMoments
+import Conjectures.FerayWordPairStabilizers
+import Conjectures.FerayWordSignedCharacters
+import Conjectures.FerayWordQuadraticCharacters
+import Conjectures.FerayWordPairMultiplicity
+import Conjectures.FerayWordCharacterReality
+import Conjectures.FerayWordColumnEnergy
+import Conjectures.FerayWordLargeDegrees
+import Conjectures.FerayWordMiddleDegrees
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet

@@ -13,15 +13,15 @@ noncomputable section
 local notation "S" n:arg => Equiv.Perm (Fin n)
 variable {n : ℕ}
 
-private theorem bound_by_modes (hn : 6 ≤ n) (h : sixthBound n) (i : IrredChar (S n)) :
+private theorem bound_by_modes (hn : 6 ≤ n) (i : IrredChar (S n)) :
     ‖characterMoment typicalResidual i‖ ≤
       (if firstMatch i then 4 / (n : ℝ)^2 else 0) +
       (if quadraticMatch i then 4 * 20^4 / (n : ℝ)^2 else 0) +
-      (if higherMode i then (Module.finrank ℂ i.rep : ℝ) ^ (-(2/3) : ℝ) else 0) := by
+      (if higherMode i then ‖characterMoment typicalResidual i‖ else 0) := by
   have ha : 0 ≤ (if firstMatch i then 4 / (n : ℝ)^2 else 0) := by split <;> positivity
   have hb : 0 ≤ (if quadraticMatch i then 4 * 20^4 / (n : ℝ)^2 else 0) := by
     split <;> positivity
-  have hc : 0 ≤ (if higherMode i then (Module.finrank ℂ i.rep : ℝ) ^ (-(2/3) : ℝ)
+  have hc : 0 ≤ (if higherMode i then ‖characterMoment typicalResidual i‖
       else 0) := by split <;> positivity
   by_cases hf : firstMatch i
   · apply le_add_of_le_of_nonneg _ hc
@@ -37,14 +37,15 @@ private theorem bound_by_modes (hn : 6 ≤ n) (h : sixthBound n) (i : IrredChar 
     · have hi : higherMode i := ⟨hd, hf, hq⟩
       apply le_add_of_nonneg_of_le (add_nonneg ha hb)
       rw [ite_eq_left hi]
-      exact higher_moment_le (by omega) h hi
-  · rw [linear_moment_zero (by omega) hf hd, norm_zero]
-    exact add_nonneg (add_nonneg ha hb) hc
+  · exact (show ‖characterMoment typicalResidual i‖ = 0 by
+      rw [linear_moment_zero (by omega) hf hd, norm_zero]).le.trans (add_nonneg (add_nonneg ha hb) hc)
 
-theorem typical_norm_bound (hn : 6 ≤ n) (h : sixthBound n) :
-    (∑ z : S n, |typicalResidual z|) ≤ (8 + 16 * 20^4) / (n : ℝ)^2 + higherWeight n := by
+theorem typical_norm_by_higher_sum (hn : 6 ≤ n) :
+    (∑ z : S n, |typicalResidual z|) ≤ (8 + 16 * 20^4) / (n : ℝ)^2 +
+      ∑ i ∈ Finset.univ.filter (fun i : IrredChar (S n) => higherMode i),
+        ‖characterMoment typicalResidual i‖ := by
   apply (typicalResidual_norm_le n).trans
-  apply (Finset.sum_le_sum (fun i _ => bound_by_modes hn h i)).trans
+  apply (Finset.sum_le_sum (fun i _ => bound_by_modes hn i)).trans
   rw [Finset.sum_add_distrib, Finset.sum_add_distrib, ← Finset.sum_filter,
     ← Finset.sum_filter, ← Finset.sum_filter]
   apply add_le_add _ le_rfl
@@ -55,6 +56,12 @@ theorem typical_norm_bound (hn : 6 ≤ n) (h : sixthBound n) :
     by exact_mod_cast quadraticMatch_count n
   exact (add_le_add (mul_le_mul_of_nonneg_right ha (by positivity))
     (mul_le_mul_of_nonneg_right hb (by positivity))).trans_eq (by ring)
+
+theorem typical_norm_bound (hn : 6 ≤ n) (h : sixthBound n) :
+    (∑ z : S n, |typicalResidual z|) ≤ (8 + 16 * 20^4) / (n : ℝ)^2 + higherWeight n := by
+  apply (typical_norm_by_higher_sum hn).trans
+  apply add_le_add le_rfl
+  exact Finset.sum_le_sum fun _ hi => higher_moment_le (by omega) h (Finset.mem_filter.mp hi).2
 
 /-- The last summand is the reciprocal dimension sum at the fixed exponent
 two thirds, restricted by the explicit exceptional character functions. -/
