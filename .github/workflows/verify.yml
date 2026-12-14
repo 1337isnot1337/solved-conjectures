@@ -894,6 +894,7 @@ jobs:
         run: |
           python3 results/erdos-761-orientations/checks/check-forbidden-colour-record.py
           python3 results/erdos-761-orientations/recursive/check_covers.py
+          python3 results/erdos-761-orientations/recursive/check_nested.py
       - name: Check the shutout risk updates and Breaker strategy
         if: ${{ !contains(steps.scope.outputs.skip, ',v174,') }}
         run: python3 results/cioba-savvas-shutout-number/verify.py

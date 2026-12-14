@@ -114,7 +114,7 @@ At the owner's direction, steps toward an open target that do not resolve it now
 
 ## 14 December 2026 — Erdős matching bound for matroid bases and covers
 
-The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The general conjecture remains open.
+The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The [chain argument](results/erdos-matching-matroid-bases/NESTED.md) handles Schubert matroid nonbases and unions of two tests without that bound. The general conjecture remains open.
 
 ## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
 

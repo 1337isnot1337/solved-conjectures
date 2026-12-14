@@ -44,11 +44,12 @@
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs establish the two-endpoint formula in these classes. The unrestricted conjecture remains open. No Lean verification or independent review. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. No Lean verification or independent review. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
 
 ```sh
 python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
 python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 ```
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
