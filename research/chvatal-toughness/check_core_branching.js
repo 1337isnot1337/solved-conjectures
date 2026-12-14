@@ -65,3 +65,41 @@ console.log('Inward branching: 6000 cuts vs concrete move enumeration ('+pass+' 
 const outward=[{u:0,p:1,h:3},{u:0,p:2,h:5},{u:1,h:7},{u:2,h:7}];
 assert(cut(3,outward)&&brute(3,outward));
 for(let s=1;s<7;s++)assert(outward.some(({u,h})=>(s&(1<<u))&&(h&(7^s))));
+
+function components(n,edges){
+ const p=Array.from({length:n},(_,i)=>i);
+ function root(v){while(p[v]!==v)v=p[v];return v;}
+ for(const [a,b] of edges)p[root(a)]=root(b);
+ return new Set(p.map((_,i)=>root(i))).size;
+}
+function minTree(n,moves){
+ let best=Infinity;
+ function choose(j,edges,cost){
+  if(cost>=best)return;
+  if(edges.length===n-1){if(components(n,edges)===1)best=cost;return;}
+  if(j===moves.length||edges.length+moves.length-j<n-1)return;
+  choose(j+1,edges,cost);
+  for(const [a,b,w] of moves[j])choose(j+1,[...edges,[a,b]],cost+w);
+ }
+ choose(0,[],0);
+ return best;
+}
+let strong=0;
+for(let i=0;i<1500;i++){
+ const n=3+rand(3),c=1+rand(2),m=3+rand(6),G=[];
+ for(let k=0;k<m;k++){
+  const u=rand(n),v=rand(n);G.push({u,h:(1<<u)|(1<<v)|(k%2?0:rand(1<<n))});
+ }
+ let positive=true;
+ for(let s=1;s<(1<<n)-1;s++)if(!G.some(({u,h})=>(s&(1<<u))&&(h&(((1<<n)-1)^s))))positive=false;
+ if(!positive)continue;
+ const label=v=>Math.max(0,v-c+1),mv=G.map(({u,h})=>{
+  const heads=Array.from({length:n},(_,x)=>x).filter(v=>v!==u&&(h&(1<<v)));
+  return heads.filter(v=>label(v)!==label(u)).map(v=>[label(u),label(v),Number(heads.length!==1)]);
+ });
+ const d=components(n-c+1,mv.flat().filter(x=>x[2]===0));
+ assert.equal(minTree(n-c+1,mv),d-1);
+ strong++;
+}
+assert(strong>0);
+console.log('Dedicated component formula matched exhaustive minimum-forest search on '+strong+' positive-reserve profiles.');
