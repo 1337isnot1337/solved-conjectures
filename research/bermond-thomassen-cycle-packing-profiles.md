@@ -37,3 +37,20 @@ For example, take a module on an induced directed four-cycle and one vertex bidi
 The framework of substitutions and known results on paths and cycle factors is standard; see [Sun, *Semicomplete compositions of digraphs*](https://arxiv.org/abs/2005.01050). The tournament bound is already established, as is the extended-tournament special case (empty modules), explicitly noted by [Gutin, Li, Wang, Yeo and Zhou](https://doi.org/10.1016/j.disc.2024.114126). The recorded deductions are the exact minimal cycle-size profile rule and the profile-based virtual template transfer. A primary-source search did not verify an earlier identical theorem; priority is uncertain. The profile comparison is a hypothesis, not an efficient algorithm for testing internal cycle packing in arbitrary modules.
 
 A supplementary audit compared the profile recurrence with exhaustive packings on 375 small substitutions, giving agreement for 1,396 packing-count entries including infeasible ones. This does not replace the written argument.
+
+
+## Fractional profile and a parity specialization
+
+Define the fractional profile $`\beta_H(\lambda)`$ to be the least $`\sum_C |C|w_C`$ over fractional cycle packings of weight $`\lambda`$ and unit vertex capacities; use infinity when infeasible. The same exact profile rule holds for the least total fractional vertex load using $`\beta`$ in place of $`b`$ and nonnegative real variables $`j_i,x_C`$. In the forward direction shortening crossing cycles only decreases their vertex loads, and the normalized weight remains $`\lambda`$. In the other direction, first realize each internal fractional profile. In module $`i`$ distribute its cross-cycle requirements $`x_C`$ among residual vertex capacities. This is possible by total supply, because every vertex in the module is eligible for every crossing occurrence there. For each quotient cycle $`C`$ with $`x_C>0`$, normalize those allocations separately inside each module to probability distributions. Lift $`C`$ by taking the product distribution of one vertex from each of its modules, with total weight $`x_C`$. The marginal at every module is its prescribed allocation, so unit vertex capacities hold. This gives the fractional objective exactly. Zero-weight quotient cycles require no distributions. This is an equivalence of profile optimizations, not an integrality assertion.
+
+If all modules have ground profiles $`b_i(j)=2j`$ for $`0\le j\le \lfloor n_i/2\rfloor`$, the integer rule can also be written as
+```math
+n-2\nu(D)=\min_x\left(
+\sum_C (|C|-2)x_C+\left|\left\{i:n_i-\sum_{C\ni i}x_C\ \text{is odd}\right\}\right|
+\right),
+```
+with integer $`x_C\ge0`$ and induced module loads at most $`n_i`$. This follows by maximizing internal digons over the residual budgets. Among optima choose one with the fewest quotient-cycle copies. No chosen cycle touches a module with an odd residual budget: removing that cycle increases the internal digon count by one in each of its odd-residual modules, and hence either improves or preserves the objective while using fewer crossing cycles. Also any two selected quotient-cycle copies intersect in at most one module: removing both recovers at least one digon for each common module, giving the same contradiction. In particular no quotient cycle is repeated. More generally for every nonempty subfamily $`F`$ of the selected cycles, removing it would recover $`\sum_i\lfloor d_F(i)/2\rfloor`$ digons, where $`d_F(i)`$ is the number of its cycles meeting module $`i`$. Therefore
+```math
+\left|\{i:d_F(i)\ \text{is odd}\}\right|>\sum_{C\in F}(|C|-2).
+```
+This is an exact restriction on profiles using internal digons, even when the quotient has long cycles. Neither the fractional equivalence nor this parity restriction is a rounding theorem on arbitrary digraphs.
