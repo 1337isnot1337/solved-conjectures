@@ -1,6 +1,6 @@
 """Exact spot checks for the random-cluster argument. No packages required."""
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations, permutations, product
 from math import prod
 
 
@@ -124,8 +124,136 @@ def scalar_checks():
     print("Degree-four angular value", angular, "exceeds", 4*q)
 
 
+def signed_checks():
+    """Sections 1 to 6. Enumerate the signed sums before any cancellation."""
+    graphs = [
+        [(0, 1), (0, 2), (2, 3)],
+        [(0, 1), (1, 2), (2, 3), (3, 0)],
+        [(u, v) for u in range(4) for v in range(u)],
+    ]
+    vertices = set(range(4))
+    count = 0
+    for edges, x, w, z in product(graphs, [Q(0), Q(1, 2), Q(9, 10)],
+                                   [Q(1, 2), Q(5)], [Q(1, 3), Q(9, 10)]):
+        c = (x-1)*w-1
+        a, b = (w+c)/c, 1/(1+w)
+        neighbors = {u+v for u, v in edges if 0 in (u, v)}
+        rest = [e for e in edges if 0 not in e]
+        data = [(w**len(f), components(vertices, f)) for f, _ in subsets(edges, Q(1, 2))]
+        for mark in (Q(0), a, b, Q(1)):
+            def theta(s):
+                return z**len(s)*(mark if 3 in s else 1)
+
+            direct = [Q(0), Q(0)]
+            deleted = [Q(0), Q(0)]
+            for weight, parts in data:
+                root = next(s for s in parts if 0 in s)
+                other = weight*prod(1+c*theta(s) for s in parts if 0 not in s)
+                direct[0] += other
+                direct[1] += other*theta(root)
+            for f, _ in subsets(rest, Q(1, 2)):
+                parts = components(vertices-{0}, f)
+                factors = [((1+w)**len(s & neighbors), theta(s)) for s in parts]
+                deleted[0] += w**len(f)*prod(h+c*t for h, t in factors)
+                deleted[1] += z*w**len(f)*prod(1+(c+h-1)*t for h, t in factors)
+            assert direct == deleted
+            count += 1
+        pins = {}
+        for flags in product((0, 1), repeat=3):
+            p = frozenset([0] + [i+1 for i, flag in enumerate(flags) if flag])
+            pins[p] = sum(weight*(1+c)**sum(s.isdisjoint(p) for s in parts)
+                          for weight, parts in data)
+            assert pins[p] >= 0
+        for p, value in pins.items():
+            for v in vertices-p:
+                larger = pins[p | {v}]
+                assert larger >= value
+                if any(set(e) & p and v in e for e in edges) and (x or len(edges) >= 4):
+                    assert larger*w*(x or 1) <= value*(1+w)
+        mixed = sum(val*z**(4-len(p))*(1-z)**(len(p)-1) for p, val in pins.items())
+        assert mixed == sum(weight*prod(1+c*z**len(s) for s in parts if 0 not in s)
+                            for weight, parts in data)
+    print(count, "signed root deletions and", count//4, "pin comparisons and mixtures")
+
+
+def coefficient_checks():
+    """Section 3. Check coarsening against differences on contracted paths."""
+    # Three labelled leaves of a tree with a two-edge arm at label 1.
+    edges = [(1, 4), (4, 0), (0, 2), (0, 3)]
+    vertices, labels = set(range(5)), {1, 2, 3}
+    w, z, c = Q(5), Q(4, 5), Q(-3)
+    terms = [(set(f), w**len(f), components(vertices, f))
+             for f, _ in subsets(edges, Q(1, 2))]
+    count = 0
+    for active, _ in subsets(sorted(labels), Q(1, 2)):
+        pinned = labels-set(active)
+        if not active:
+            continue
+        partitions = {}
+        for _, weight, parts in terms:
+            if any(s.intersection(active) and s & pinned for s in parts):
+                continue
+            pi = frozenset(frozenset(s & labels) for s in parts if s.intersection(active))
+            value = weight*prod(z**len(s) if s & labels else 1+c*z**len(s)
+                                for s in parts if not (s & pinned))
+            partitions[pi] = partitions.get(pi, 0)+value
+        for pi in partitions:
+            forced = set()
+            for block in pi:
+                if len(block) > 1:
+                    forced.update(e for e in edges if set(e) & block)
+                    if 1 in block:
+                        forced.add((4, 0))
+            lhs = Q(0)
+            for on, _ in subsets(active, Q(1, 2)):
+                # Forced edges already paid for. Their endpoints act as one vertex.
+                val = sum(weight*prod(1+c*z**len(s) for s in parts if (s & labels) <= set(on))
+                          for f, weight, parts in terms if forced <= f)
+                lhs += (-1)**(len(active)-len(on))*val
+            rhs = sum(c**len(tau)*value for tau, value in partitions.items()
+                      if all(any(block <= group for group in tau) for block in pi))
+            assert lhs == rhs
+            count += 1
+    print(count, "terminal partition identities")
+
+
+def activity_checks():
+    """Test both changes of order on every tree of a square with a diagonal."""
+    edges = [(0, 1), (1, 2), (2, 3), (3, 0), (0, 2)]
+    count = 0
+    for tree in combinations(edges, 3):
+        if len(components(range(4), tree)) != 1:
+            continue
+        outside = set(edges)-set(tree)
+        cuts = {}
+        for edge in tree:
+            side = components(range(4), set(tree)-{edge})[0]
+            cuts[edge] = {f for f in outside if len(side.intersection(f)) == 1}
+        paths = {f: {e for e in tree if f in cuts[e]} for f in outside}
+
+        def activities(order):
+            def active(e, rivals):
+                return all(order.index(e) < order.index(f) for f in rivals)
+            return ({e for e in tree if active(e, cuts[e])},
+                    {f for f in outside if active(f, paths[f])})
+
+        hits = {min(path) for path in paths.values()}
+        reps = {min(cuts[e]) for e in hits}
+        for order in permutations(edges):
+            old, _ = activities(order)
+            internal, external = activities(sorted(order, key=lambda e: (e not in reps, e not in hits)))
+            assert internal <= old and external <= reps
+            internal, external = activities(sorted(order, key=lambda e: e not in hits))
+            assert internal <= old | hits and not external
+            count += 1
+    print(count, "tree and order pairs for both activity comparisons")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     finite_checks()
     scalar_checks()
+    signed_checks()
+    coefficient_checks()
+    activity_checks()

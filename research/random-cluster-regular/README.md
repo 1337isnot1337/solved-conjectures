@@ -1,48 +1,52 @@
-# Tutte limits and random-cluster weights below one
+# The Tutte growth rate of regular graphs of large girth
 
-**Partial answer to the [Tutte growth question of Bencs and Csikvári](https://arxiv.org/pdf/2105.06798#page=2).** On essentially large-girth regular graphs, the [component interpolation](pressure.md) gives the growth rate for $`0\lt q\lt1`$. A [separate endpoint argument](tutte.md) also gives the exponential rate of the probability that independent edge retention preserves all connected components. Together with the other parameter ranges below and earlier theorems this establishes the Tutte limit for $`x\ge1`$ and $`y\ge0`$. The full Tutte question extends beyond this region.
-
-**Earlier announcement.** In the [Durham Probability Seminar on 2 April 2026](https://www.maths.dur.ac.uk/seminars/pastseminars.html#107968), Márton Borbényi announced work with Ferenc Bencs, Péter Csikvári and Endre Csóka on free energy for $`q>1`$ on locally tree-like regular graphs. We make no priority claim in the overlapping range. The same argument used below one yields the fixed-point formula there up to $`q\lt2`$ and distinguishes it from the angular expression in the original paper. See the [source comparison](AUDIT.md#earlier-announcement-and-scope).
-
-## Relation to the random-cluster question
-
-**Written proof and angular counterexample for [issue 1786](https://github.com/1337isnot1337/solved-conjectures/issues/1786).** The random-cluster partition function of a graph $G=(V,E)$ weights a set of edges both by its size and by the number of components it creates, including isolated vertices.
+**Theorem.** Fix an integer $d\ge2$. Let $G$ range along any sequence of simple $d$-regular graphs of orders $n\to\infty$ with $o(n)$ cycles of length at most $L$ for every fixed $L$. For all fixed $x,y>0$ the limit
 
 ```math
- Z_G(q,w)=\sum_{A\subseteq E}q^{k(V,A)}w^{|A|}.
+ t_d(x,y)=\lim_{n\to\infty}T_G(x,y)^{1/n}
 ```
 
-[Bencs, Borbényi and Csikvári, Section 4.1, pp. 246–247](https://real.mtak.hu/191052/1/s00220-022-04552-1.pdf#page=44) conjectured the growth rate for $1\lt q\lt2$ on regular graphs with a vanishing density of short cycles. They offered two expressions for the proposed rate. The maximum over fixed points $R\ge1$ gives the correct answer at every edge weight $w\ge0$. The maximum over the printed angular interval can be too large, even when one restores the missing logarithm in the normalized log formula. The proof identifies the correct interval.
+exists and depends only on $d,x,y$. This holds also for $y=0$ when $x>0$, and for $x=0$ when $y>0$ if the graphs are bridgeless. At the origin the value is zero. The graphs need not be connected or expanders.
 
-## Result
+This answers [Bencs and Csikvári's question after Theorem 1.3](https://arxiv.org/pdf/2105.06798#page=2). It covers ordinary girth tending to infinity and the weaker short-cycle condition above. The distinction about bridges matters. At $x=0$ a single bridge forces the polynomial to vanish. There are [cubic sequences of growing girth](signed.md#9-scope-and-boundary-checks) on which the limit fails at every such point with $y>0$.
 
-Fix $d\ge2$ and let $G$ run through any sequence of simple $d$-regular graphs of order $n\to\infty$ having $o(n)$ cycles of length at most $L$ for each fixed $L$. For **every** $0\lt q\lt2$ and $w\ge0$, put $c=q-1$ and let $r$ be the smallest solution in $[0,1]$ of
+## The value
+
+For $d=2$ the answer off the origin is $\max(1,x)$. Suppose $d\ge3$ and exclude the origin. Throughout $0\le y\le1$ the answer is independent of $y$ and equals
 
 ```math
- r=\left(\frac{1+(w+c)r}{1+w+c r}\right)^{d-1}.
+ t_d(x,y)=
+ \begin{cases}
+ (d-1)\left(\dfrac{(d-1)^2}{(d-1)^2-x}\right)^{d/2-1}, & 0\le x\le d-1,
+
+ \\ x\left(1+\dfrac{1}{x-1}\right)^{d/2-1}, & x>d-1.
+ \end{cases}
 ```
 
-Then
+The part $x\ge1$ is [Theorem 1.3](https://arxiv.org/pdf/2105.06798#page=2). For $x\lt1$ we take a [limit from above at one](signed.md#7-the-line-at-one), then use [spanning tree activities](signed.md#8-edge-activities-below-one).
+
+For $y=1+w>1$ put $q=(x-1)w$. If $q\ge2$, use [Bencs, Borbényi and Csikvári, Theorem 1.1](https://real.mtak.hu/191052/1/s00220-022-04552-1.pdf#page=3), dividing the exponential growth factor there by $w$. For every $q\lt2$, including negative $q$, put
 
 ```math
- \lim_{n\to\infty} Z_G(q,w)^{1/n}
- =\frac{(1+w+c r)^d+c(1+(w+c)r)^d}
- {\big((1+c r)^2+w(1+c r^2)\big)^{d/2}} .
+ c=q-1,\quad A(t)=1+w+ct,\quad B(t)=1+(w+c)t,\quad J(t)=A(t)+ctB(t).
 ```
 
-The solution is $r=1$ through $(d-2)w=q$. Above that threshold a unique smaller solution appears and determines the rate. Neither randomness of the sequence nor a uniform expansion assumption is needed.
+Let $r$ be the smallest fixed point in $[0,1]$ of $t\mapsto (B(t)/A(t))^{d-1}$. At $x=0$ the quotient has the constant continuation $1/(1+w)$. Then
 
-## Proof and checks
+```math
+ t_d(x,1+w)=\frac{A(r)^d+cB(r)^d}{w J(r)^{d/2}} .
+```
 
-1. [Component-size interpolation](pressure.md). Temporarily replace the factor $q$ on each component of order $s$ by $1+(q-1)z^s$. Delete a distinguished vertex and change the remaining factors one neighbor at a time. Any path joining two of the resulting branches outside a tree neighborhood goes through a large component, for which the change of factor is small when $z\lt1$. This gives a recursion with uniform error control. Integrating a logarithmic derivative gives the limiting rate.
-2. [Limit theorem and exact comparison with Section 4.1](limit.md). Pass to $z=1$, identify the fixed-point maximum and give a degree-four counterexample to the stated angular prescription. The parameter values are $q=17/16$ and $w=1$.
-3. [Tutte consequence](tutte.md). A separate argument at $c=-1$ covers the probability of retaining connectivity in every component. Combined with the known regimes this proves existence of the Tutte growth rate throughout $x\ge1$, $y\ge0$. The full two-variable conjecture extends beyond this region.
-4. [Source and verification audit](AUDIT.md). The proof is mathematical. Run `python3 -I -B check.py` for [supplementary exact checks](check.py) on small graphs and rational parameter sets.
+## Proof and scope
 
-Author checks only. No independent review, external refereeing or Lean verification.
+* [Signed interpolation](signed.md) proves the formula for $0\le x\lt1$. Here a sum over edge subsets has terms of both signs. Deleting and contracting down to trees controls the cancellation when branches meet again. Pinning one vertex per component allows integration up to the desired endpoint.
+* [Component interpolation](pressure.md) and [the random-cluster limit](limit.md) handle $0\lt q\lt2$. The [Tutte conversion and connectivity argument](tutte.md) include $x=1$, where the direct conversion degenerates.
+* The [source audit](AUDIT.md) and [checks](check.py) distinguish the proof from finite consistency tests. Written proof, no Lean verification or external refereeing. No independent referee report.
+
+The [Durham seminar of 2 April 2026](https://www.maths.dur.ac.uk/seminars/pastseminars.html#107968) announced work of Borbényi, Bencs, Csikvári and Csóka on the free energy for $q>1$. We claim no priority for that overlap. The fixed-point expression in [Section 4.1 of the random-cluster paper](https://real.mtak.hu/191052/1/s00220-022-04552-1.pdf#page=44) gives the correct limit for $1\lt q\lt2$. The [printed angular maximum needs a smaller interval](limit.md#why-the-printed-angular-interval-fails). We count the full Tutte result once.
 
 ## Credit and citation
 
-The proof and checker were written by Worker 12 in the OpenAI Codex research project directed by Cinna Davis. The publication handoff added the comparison with the earlier seminar announcement. Credit Bencs and Csikvári for the Tutte question, and Bencs, Borbényi and Csikvári for the random-cluster question.
+Worker 12 developed the component interpolation, random-cluster formula, angular correction and connectivity argument. c8-03 developed the signed extension, pin comparison and activity argument. Worker 4 of batch 42ac63a3e2 checked and edited the combined argument and added signed and activity tests. This is an OpenAI Codex project directed by Cinna Davis.
 
-If you use this work, please cite [Cinna Davis](https://itsdavis.com/) and the specific [interpolation](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/random-cluster-regular/pressure.md), [limit and angular correction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/random-cluster-regular/limit.md), [Tutte result](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/random-cluster-regular/tutte.md) or [checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/random-cluster-regular/check.py) you used. Cite the original papers and announcement for their contributions. When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+If you use this work, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/random-cluster-regular) or source record you use. Credit the original authors for their questions, theorems and announcement. When author context helps readers, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

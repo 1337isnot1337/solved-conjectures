@@ -54,4 +54,4 @@ The limiting upper bound for the logarithm of the parenthesis divided by $n$ ten
 
 For $d=2$ each component is a cycle. A cycle of length $s$ has $T(1,1+w)=s+w$, by omitting at most one edge. Concavity of the logarithm gives $n^{-1}\log T_G(1,1+w)\le(\kappa/n)\log(n/\kappa+w)\to0$, hence the limit of the $`n`$th root is one.
 
-Together with [Bencs and Csikvári, Theorem 1.3](https://arxiv.org/pdf/2105.06798#page=2) for $x\ge1$ and $0\le y\le1$, these results establish existence throughout $x\ge1$, $y\ge0$. The remaining part of their general conjecture with $x\lt1$ is outside this conclusion.
+Together with [Bencs and Csikvári, Theorem 1.3](https://arxiv.org/pdf/2105.06798#page=2) for $x\ge1$ and $0\le y\le1$, these results establish existence throughout $x\ge1$, $y\ge0$. The [signed extension](signed.md) supplies the remaining range $x\lt1$ with the stated bridge condition at zero.
