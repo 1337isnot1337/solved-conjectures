@@ -1,5 +1,13 @@
 # History
 
+## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
+
+[The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.
+
+## 14 December 2026 — Larsson–Saha–Yokoo’s Figure 17 question
+
+Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open after Definition 48 of their paper on subtraction games in more than one dimension. The colouring rules of their Figure 17 give the losing positions of the two-heap game with moves (1,2), (3,4), (4,6), and an explicit formula gives every Sprague–Grundy value of every positive scaling. NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2), and the repository ported the Lean to its toolchain. Jiaheng Jin’s later proof of the same answer cites NHLOCAL’s post. The review was by a repository agent, with no independent human review. [Result](results/lsy-figure-17-arithmetic-additive/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
 ## 14 December 2026 — The signed three-stamp range for h ≡ 59 (mod 60)
 
 Published NHLOCAL’s partial result on van Doorn, Monticone and Nathanson’s signed postage-stamp problem, developed with OpenAI ChatGPT (GPT-6.2). Earlier results left only the odd class $`h\equiv 59 \pmod{60}`$ for three-element sets. For $`h=60k-1`$ the largest initial interval is Stöhr’s optimum minus 4, or minus 6 when $`7\mid k`$, and all extremal sets are classified. The review was by a repository agent, with no independent human review. [Result](results/signed-three-stamp-exceptional-class/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
@@ -15,6 +23,10 @@ Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, dev
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
+
+## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
+
+The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
 
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
@@ -71,10 +83,6 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
-
-## 14 December 2026 — One-block reduction in the fully supported Erdős–Gyárfás residual
-
-[One-block reduction](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) excludes two nonplanar blocks by localized Hall caps; the occupied-slot parity argument excludes even interaction in the surviving nonplanar block. Written partials, no independent review.
 
 ## 14 December 2026 — Sharp threshold for the Brown–Mol family
 
@@ -134,6 +142,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 14 December 2026 — Conformal cycles at residual contacts
 
 [Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Matching-block reduction for Erdős–Gyárfás
+
+[Matching-block reduction](results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) leaves at most two components in the fully supported residual. An odd single-component sign table gives a constrained conformal subdivision witness. Written partial; no independent review.
 
 ## 14 December 2026 — Cut condensation for Erdős–Gyárfás
 
