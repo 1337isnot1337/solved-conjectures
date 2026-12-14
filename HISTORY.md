@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Tutte 3-flow terminal pairing and residual cuts
 
-[Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion a residual phase-cut test, an acyclic component-phase transfer, and a girth barrier. No new conjecture is counted; no independent review or formal verification is claimed.
+[Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion, a residual phase-cut test, an acyclic component-phase transfer, and a girth barrier. [Fixed-routing hardness](results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) shows the limit of this method even on graphs with a known 3-flow. No new conjecture is counted; no independent review or formal verification is claimed.
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
