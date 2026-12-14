@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
