@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Aharoni–Berger two-pattern cycle blocks
+
+[Written proof](results/aharoni-berger-cycle-blocks/PROOF.md). The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open. No solved count changes.
+
 ## 14 December 2026 — Borg common-mode and higher-intersection supplements
 
 [Support-dependent modal labels](results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. The general higher-intersection conjecture remains open.
