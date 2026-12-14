@@ -4,7 +4,7 @@
 
 Let n labeled matchings in a bipartite multigraph each have at least n+1 edges. Collapse parallel support edges but keep all available labels on a simple edge. Assume the simple support is a pseudoforest (each connected component has at most one cycle). On every original cycle of length 2m, each color restricts either to nothing or to a subset of one of the two alternating perfect matchings that omits at most one edge of that perfect matching. The omitted edge may vary freely by color and cycle. Forest portions are unrestricted. Then a full rainbow matching exists, and one is found in polynomial time.
 
-This extends the [whole-pattern case](https://github.com/1337isnot1337/solved-conjectures/pull/2297) and uses its numerical Hall inequality unchanged. We replace both the local mixed packing and the full cycle reduction.
+The original exact statement is [Conjecture 2.4 in Aharoni and Berger (2009)](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v16i1r119/pdf#page=3), not their distinct degree-condition Conjecture 2.5. This extends the [whole-pattern case](https://github.com/1337isnot1337/solved-conjectures/pull/2297) and uses its numerical Hall inequality unchanged. We replace both the local mixed packing and the full cycle reduction.
 
 ## 1. Same-pattern and mixed local assignments
 
