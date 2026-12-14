@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Tuza’s conjecture: single-spine triangles
 
 [Proof and audit](results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
