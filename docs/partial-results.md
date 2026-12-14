@@ -32,7 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
-- **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. This is not a counterexample to the conjecture. [Proof and audit](../results/list-edge-coloring/PROOF.md).
+- **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](../results/list-edge-coloring/PROOF.md).
 
 - **Hajós’ cycle decomposition conjecture (partial).** A weighted splice handles even cuts of unbounded size with routable boundary pairings, allowing omitted pairs. This rules out dispersed global and certain next-to-minimum cuts in a minimum counterexample. The unrestricted conjecture remains open. [Proof and audit](../results/hajos-cycle-decomposition/PROOF.md).
 
