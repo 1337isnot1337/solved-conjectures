@@ -1033,3 +1033,173 @@ def verify_pair_drift_and_series():
     assert thresholds and blocked and states
     print("Drift-quota lifts/failures and series-parallel exact comparisons:",thresholds,blocked,instances,states)
 verify_pair_drift_and_series()
+# Heterogeneous exchange layers and physical-slot-conflict hypertrees.
+def verify_exchange_constructions():
+    import random,itertools
+    from collections import defaultdict,Counter
+    rng=random.Random(1614)
+    counts={"layers":0,"two-swap-merge":0,"directed-cycle-merge":0,"trees":0,"hypertrees":0,"conflicts":0}
+    def identity(n):
+        R=list(range(n))
+        def root(i):
+            while R[i]!=i:
+                R[i]=R[R[i]]
+                i=R[i]
+            return i
+        def link(i,j):
+            R[root(i)]=root(j)
+        return root,link
+    def replay(home,B,rot,which,link):
+        assign=[home.copy(),home.copy()]
+        for I,k in which:
+            for s,j in rot[I]:
+                assert assign[k][s]==home[s]
+                assert j in B[s] and j!=home[s]
+                assign[k][s]=j
+        assert all(Counter(A)==Counter(home) for A in assign)
+        for x,y in zip(*assign):link(x,y)
+    for q in range(2,14):
+        for trial in range(9):
+            g=q//2
+            root,link=identity(q)
+            p_hist=[]
+            for h in range(g):
+                home=[]; B=[]; rot=[]
+                def build(C):
+                    D=[]
+                    for x,y in zip(C,C[1:]+C[:1]):
+                        D.append((len(home),y));home.append(x);B.append({x,y})
+                    rot.append(D)
+                cycle_mode=q>2 and (h+trial)%4==0
+                if cycle_mode:
+                    # Merge only three new components in this particular mode is not needed:
+                    # take one full cycle through all labels, and validate the earlier group joins.
+                    C=rng.sample(list(range(q)),q);build(C)
+                else:
+                    for j in range(1,q):build([j,rng.randrange(j)])
+                for _ in range(h+trial):
+                    x=rng.randrange(q);home.append(x);B.append({x})
+                p_hist.append(Counter(home))
+                before=len({root(i) for i in range(q)})
+                candidates=[(k,{root(home[s]) for s,_ in T}) for k,T in enumerate(rot)]
+                candidates=[(k,I) for k,I in candidates if len(I)>=2]
+                if before==1:chosen=[]
+                elif cycle_mode:
+                    chosen=[(0,1)]; counts["directed-cycle-merge"]+=1
+                elif before==2:
+                    chosen=[(candidates[0][0],1)]
+                else:
+                    U,V=next((u,v) for u,v in itertools.combinations(candidates,2) if u[1]&v[1] and len(u[1]|v[1])==3)
+                    chosen=[(U[0],0),(V[0],1)]
+                    counts["two-swap-merge"]+=1
+                replay(home,B,rot,chosen,link)
+                assert len({root(i) for i in range(q)})<=max(1,before-2)
+            assert len({root(i) for i in range(q)})==1
+            counts["layers"]+=1
+    for trial in range(150):
+        q=1
+        cycles=[]
+        tree=trial%2==0
+        for j in range(2+trial%14):
+            x=rng.randrange(q)
+            add=1 if tree else rng.randrange(1,5)
+            cycles.append([x]+list(range(q,q+add)));q+=add
+        owners=defaultdict(list)
+        for j,C in enumerate(cycles):
+            for u,v in zip(C,C[1:]+C[:1]):owners[u].append((j,v))
+        B=[]; home=[]; rot=[[] for _ in cycles];conf=[set() for _ in cycles]
+        for u,A in owners.items():
+            rng.shuffle(A)
+            for k in range(0,len(A),2):
+                block=A[k:k+2]
+                s=len(B);home.append(u);B.append({u}|{v for _,v in block})
+                for j,v in block:rot[j].append((s,v))
+                if len(block)==2:
+                    p,q1=sorted(j for j,_ in block)
+                    conf[p].add(q1);conf[q1].add(p);counts["conflicts"]+=1
+        color={}
+        for j in range(len(cycles)):
+            if j in color:continue
+            color[j]=0;Q=[(j,-1)]
+            for u,prev in Q:
+                for v in conf[u]-{prev}:
+                    assert v not in color
+                    color[v]=1-color[u];Q.append((v,u))
+        root,link=identity(q)
+        replay(home,B,rot,sorted(color.items()),link)
+        assert len({root(i) for i in range(q)})==1
+        counts["trees" if tree else "hypertrees"]+=1
+    assert all(counts.values()),counts
+    print("Exchange rotations on heterogeneous layers, swap trees and cycle hypertrees:",counts)
+verify_exchange_constructions()
+
+# Non-disconnecting departure tests in even cactus and packed supports.
+def verify_component_departures():
+    import random,itertools
+    rng=random.Random(1626)
+    count={"cactus":0,"two-trees":0,"triples":0,"merge":0,"entries":0}
+    def connected(E,n,gone=()):
+        seen={0};Q=[0]
+        for i in Q:
+            for s,(x,y) in enumerate(E):
+                if s in gone:continue
+                j=y if x==i else x if y==i else -1
+                if j>=0 and j not in seen:seen.add(j);Q.append(j)
+        return len(seen)==n
+    def usable(E,n,s,entry):
+        target=set(E[s])
+        def dfs(i,path,gone):
+            if i in target and connected(E,n,gone):return True
+            for h,(x,y) in enumerate(E):
+                if h in gone:continue
+                j=y if x==i else x if y==i else -1
+                if j>=0 and j not in path and dfs(j,path|{j},gone|{h}):return True
+            return False
+        count["entries"]+=1
+        return dfs(entry,{entry},{s})
+    for trial in range(40):
+        n=1;E=[];kinds=[]
+        for k in range(1+trial%4):
+            length=rng.randrange(2,4 if trial%2 else 6)
+            V=[rng.randrange(n)]+list(range(n,n+length-1))
+            n+=length-1
+            E+=list(zip(V,V[1:]+V[:1]))
+            kinds += [length]*length
+        for _ in range(2):
+            v=rng.randrange(n);E.append((v,v));kinds.append(0)
+        for s,k in enumerate(kinds):
+            actual=all([usable(E,n,s,i) for i in range(n)])
+            assert actual==(max(kinds)<4 and k<3), (kinds,s)
+        count["cactus"]+=1
+    for n in range(2,9):
+        for trial in range(6):
+            E=[]
+            for k in range(2):
+                P=rng.sample(list(range(n)),n)
+                E+=list(zip(P,P[1:]+P[:1]))
+            assert all(usable(E,n,s,i) for s in range(len(E)) for i in range(n))
+            count["two-trees"]+=1
+    for a,b,c in itertools.product(range(5),repeat=3):
+        if (a+b)%2 or (a+c)%2 or (b+c)%2:continue
+        E=[(0,1)]*a+[(0,2)]*b+[(1,2)]*c+[(0,0),(1,1),(2,2)]
+        if not connected(E,3):continue
+        for s,(x,y) in enumerate(E):
+            assert all([usable(E,3,s,i) for i in range(3)]) != ((a==b==c==1) and x!=y)
+        count["triples"]+=1
+    for k in range(2,11):
+        # Every old component has a triangle plus a loop at its departure;
+        # focal targets enter the opposite label of the next component.
+        oldA=[];oldB=[];S=[];rot={}
+        for j in range(k):
+            a,b,c=3*j,3*j+1,3*j+2
+            for x,y in ((b,a),(a,c),(c,b),(a,a)):
+                oldA.append(x);oldB.append(y);S.append({x,y})
+            v=3*((j+1)%k)+1
+            rot[4*j]=a;rot[4*j+3]=v;S[4*j+3].add(v)
+        newA=[rot.get(s,x) for s,x in enumerate(oldA)]
+        assert sorted(newA)==sorted(oldA)==sorted(oldB)
+        assert all({x,y}<=P for x,y,P in zip(newA,oldB,S))
+        assert connected(list(zip(newA,oldB)),3*k)
+        count["merge"]+=1
+    print("Adaptive Euler departures and completed quotient cycles:",count)
+verify_component_departures()
