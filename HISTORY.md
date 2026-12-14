@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Reed chromatic substitution surplus
+
+[Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes.
+
 ## 14 December 2026 — Flexible expander excursions and port trees
 
 [Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
