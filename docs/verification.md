@@ -106,6 +106,8 @@ dependencies and proof scope are separate from the site checks.
 
 [Written proof and audit](../results/caccetta-haggkvist/PROOF.md) and [cyclic-core supplement](../results/caccetta-haggkvist/CYCLE-CORES.md). Check the weighted second-neighborhood equalities, the source-cycle weight sum and the degree count around a putative four-vertex support. Direct written self-audit only; no independent review or Lean formalization.
 
+[Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). Check the orbit lift, Kneser quotient and period saturation, integer lap bound, and projection. No independent mathematical review.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.

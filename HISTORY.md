@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Caccetta–Häggkvist abelian cyclic layers
+
+[Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes.
+
 ## 14 December 2026 — Vizing representative-cross projections
 
 [Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate. No solved count changes.
