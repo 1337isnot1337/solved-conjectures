@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Reservation estimate corrections for BEC
+
+Corrected two reservation estimates in [CUTS.md](results/bec-matched-triangle-factors/CUTS.md) and [CYCLE-FACTORS.md](results/bec-matched-triangle-factors/CYCLE-FACTORS.md), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). The sparse-cut ledger now accounts for all eight vertices moved by two double-wide exchanges using their residual degree outside the removed classes, and the macroscopic cycle-reserve branch with lengths at least eight raises its smaller-core cutoff $`\beta`$ to cover the last partly filled cycle. Direct written self-audit only, with no independent review or Lean.
+
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
