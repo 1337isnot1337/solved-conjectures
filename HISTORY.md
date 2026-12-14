@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
+
+[Proof and audit](results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions. Direct written audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
