@@ -1,6 +1,6 @@
 # Chvátal's toughness conjecture: degree-bounded quotient trees
 
-**Scope.** In the independent-cut model of [uniformly attached clique components](INDEPENDENT-CUT-HYPERTREES.md), assume each separator vertex sees at most two components. No restriction is placed on the topology or order of the support. If the original graph is 3-tough and every clique has at least three vertices, it is Hamiltonian. If it is 4-tough, two vertices per clique suffice. More generally, with toughness $t\ge2$ and clique sizes $m_i$, it suffices that
+**Scope.** In the independent-cut model of [uniformly attached clique components](INDEPENDENT-CUT-HYPERTREES.md), assume each separator vertex sees at most two components. No restriction is placed on the topology or order of the support. If the original graph is 3-tough and every clique has at least three vertices, it is Hamiltonian. If it is 4-tough, there is no lower bound on clique size (see the final section). More generally, with toughness $t\ge2$ and clique sizes $m_i$, it suffices that
 ```math
 f_i=2(m_i-\lceil m_i/t\rceil)+1,\qquad f_i-2\ge 2m_i/t
 ```
@@ -33,4 +33,9 @@ This is bounded by the asserted right side by the hypothesis on $f_i$. It remain
 
 For $t=3$ the elementary inequality on $f_i$ holds at $m_i=3,4,5$ and then increases in slack by two under $m_i\mapsto m_i+3$. For $t=4$ it holds at $m_i=2,3,4,5$ and slack increases by four under $m_i\mapsto m_i+4$. For any $t>2$ the linear term $2(1-2/t)m_i$ dominates the ceiling loss. The argument uses rank two in identifying physical crossing labels with literal multiedges; a general hyperedge has no fixed pair that necessarily crosses every needed partition. That simultaneous trimming, or a degree-bounded hypergraphic substitute, remains a genuine gap.
 
-[Exact replay](check_bounded_quotient.py) compared 432 literal compressed vertex-deletion checks with the partition tests and independently found Euler lifts in all 78 qualifying bounded-size quotient instances. The finite comparisons are cross-checks, not premises of the proof.
+[Exact replay](check_bounded_quotient.py) compared 432 literal compressed vertex deletion checks with partition tests and independently found Euler lifts in all 78 qualifying bounded-size instances.
+## Removing the clique-size bound at toughness four
+
+All clique sizes, including one, are allowed in the same rank-two model at $t=4$. For a singleton clique use degree cap $f_i=3$; for a larger clique choose $f_i=2(m_i-\lceil m_i/3\rceil)+1$. The degree-packing part of the proof above only needs $f_i-2\ge m_i/2$ (the connection to loop reserve is used later). This holds for a singleton and for $m_i=2,3,4$ by direct substitution, and for larger sizes by increasing $m_i$ in steps of three, which raises $f_i-2$ by four and $m_i/2$ by only one and a half. Thus the same degree-bounded two-tree theorem produces a connected even backbone. A singleton is visited exactly once, and every larger clique has at least $m_i/3$ slots remaining.
+
+Any separator label has degree at least eight: deleting its full neighbor set isolates it and leaves at least one other separator vertex. As it sees at most two cliques, it cannot touch two singleton cliques and cannot see a singleton alone. For a nonempty set $X$ of unused labels, the sum of the sizes of their neighboring singleton cliques is therefore at most $|X|$. Deleting all neighboring cliques costs at least $4|X|$ as previously, so the neighboring larger cliques alone have total size at least $3|X|$. Their residual capacity of at least a third suffices by Hall. This completes the physical lift at toughness four without any minimum clique-size assumption. The use of rank two is essential both for the cut-to-packing comparison and for this particular singleton charge.
