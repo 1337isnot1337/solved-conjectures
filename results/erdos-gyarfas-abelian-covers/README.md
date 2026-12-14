@@ -81,3 +81,7 @@ independent pinned-kernel replay.
 ### Fully supported three-mark residual
 
 [Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
+
+### Disjoint paths in the 3+1+1+1 layout
+
+[Disjoint 3+1+1+1 exclusion](THREE-ONE-ONE-ONE-DISJOINT-COMPLETE.md) · [Parallel planar braces](FOUR-PLANAR-ROOTS-PARALLEL-SEAMS.md). Written scope only; includes no independent review or conjecture resolution.
