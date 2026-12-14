@@ -19,10 +19,10 @@ S(C)=\frac1M\sum_{x\in C}\sum_{x'\in C\setminus\{x\}} z^{d(x,x')}.
 **Theorem 1.** Fix $p$ and $\eta>0$. For all sufficiently large $n$, every such code with $`P_m\le 2^{-n(E_c+\eta)}`$ satisfies
 
 ```math
-\frac{\epsilon}{2}\,2^{-K\sqrt n} S(C)\le P\le S(C)/2,
+c_1 S(C)/\sqrt n\le P\le c_2 S(C)/\sqrt n,
 ```
 
-where $\epsilon>0$ and $K$ depend only on $p,\eta$. There is no linearity or rate hypothesis.
+where $c_1,c_2>0$ depend only on $p,\eta$. There is no linearity or rate hypothesis.
 
 **Theorem 2.** For $`0\lt R\le R_c`$, put $`M_n=\lceil 2^{nR}\rceil`$. Minimize $P$ and $S$ separately over codes of size $M_n$ to obtain $`P_n^*`$ and $`S_n^*`$. Then
 
@@ -73,73 +73,101 @@ To verify it, expand $`(r-p)^2/(r(1-r))=p^2/r+(1-p)^2/(1-r)-1`$ around $t$. The 
 
 using $`\ln((1-t)/t)\ge 2(1-2t)`$. Finally $`D(r\Vert t)\le(r-t)^2/(t(1-t)\ln 2)`$ by $\ln u\le u-1$. Multiplying the remainder identity by $\lambda$ proves (1).
 
-## 2. A pair and an output
+## 2. Why ties suffice
 
-Let $W_x(y)$ be the channel probability of $y$ given $x$, and $g(y)$ the decoder. The usual upper bound follows by summing over outputs. Each likelihood except the largest is bounded by its geometric mean with the largest, and $`\sum_y\sqrt{W_x(y)W_{x'}(y)}=z^{d(x,x')}`$.
+Write $W_x$ for the channel output law given $x$. The usual pair bound $P\le S(C)/2$ follows by summing over outputs. Every likelihood except the largest is at most its geometric mean with the largest, and $`\sum_y\sqrt{W_x(y)W_{x'}(y)}=z^{d(x,x')}`$.
 
-For the lower bound, define a probability law $Q$ on ordered **distinct** words $X,X'$ and an output $Y$ by
-
-```math
-Q(x,x',y)=\frac{\sqrt{W_x(y)W_{x'}(y)}}{M S(C)}\qquad(x\ne x').
-```
-
-Given the pair, the bits of $Y$ are independent. On agreeing coordinates they follow the original channel, and on differing coordinates they are fair. Let $`\alpha=Q(g(Y)=X)`$. We will show that small $\alpha$ forces the actual maximum error to be large.
-
-For fixed $y$, normalize the weights $`\sqrt{W_x(y)}`$ over the code to probabilities $u_x$, and write $`m=\max_x u_x`$. The pair given $y$ consists of independent draws from $u$ conditioned to differ. Hence
+First consider a code all of whose pair distances are even. Allow any deterministic decoder satisfying the maximum error hypothesis. Form a probability law $Q_0$ on ordered **distinct** words $X,X'$ and an output $Y$ by
 
 ```math
-Q(X=g(y)\mid Y=y)=\frac{m(1-m)}{1-\sum_x u_x^2}
-\ge \frac{m}{1+m}\ge m/2. \tag{2}
+Q_0(x,x',y)=\frac{\sqrt{W_x(y)W_{x'}(y)}}{M S(C)}\qquad(x\ne x').
 ```
 
-Conditional on $X,Y$, draw $X''$ independently with the same law as $X'$. At fixed $y$, the law of $`(X',X'')`$ differs from $`u\otimes u`$ in total variation by at most $2m$. Indeed, given $X=x$, each draw omits $x$, at cost $u_x$ in total variation. The law of $`(X,X')`$ given $y$ differs from $`u\otimes u`$ by $`\sum_x u_x^2\le m`$. Applying these bounds to $d/n$ and averaging (2) yields
+Given the pair, the bits of $Y$ are independent. On agreeing coordinates they follow the original channel and on differing coordinates they are fair. Condition $Q_0$ on the event $`d(X,Y)=d(X',Y)`$ to get $Q$. For distance $2j$ this event has probability $`4^{-j}\binom{2j}j\ge 1/(2\sqrt j)`$, by induction from $j=1$ using the successive ratio $`(2j+1)/(2j+2)`$. It follows that
 
 ```math
-\mathbb E_Q d(X',X'')\ge \mathbb E_Q d(X,X')-6n\alpha. \tag{3}
+T:=\frac1M\sum_{x\ne x'}\sum_{y:\ d(x,y)=d(x',y)}W_x(y)
+\ge S(C)/\sqrt{2n},\qquad
+D(Q\Vert Q_0)=\log(S(C)/T)\le \tfrac12\log(2n)=:b_n.
 ```
 
-This comparison includes highly uneven likelihoods and arbitrary ties.
+Given $Y=y$ and the common distance, the pair under $Q$ is uniform over ordered distinct members of the corresponding shell of codewords. Let $k$ be its size and $`\alpha=\mathbb E_Q[1/k]`$. The decoder can choose at most one shell member, so the probability under $Q$ of an error on $X$ is at least $1-\alpha$. Moreover
+
+```math
+P\ge T\alpha. \tag{2}
+```
+
+Indeed, a shell of size $k\ge 2$ and common likelihood $w$ contributes $k(k-1)w/M$ to $T$ and at least $(k-1)w/M$ to $P$. This counts even ties below the maximum likelihood.
+
+Under $Q$, given $X,Y$, independently resample the second word as $X''$. Both draws are uniform among the other $k-1$ members. Conditional on the shell, $X',X''$ coincide with probability $1/(k-1)$ and the distinct outcomes have equal mass by symmetry. Thus
+
+```math
+\mathbb E_Q[d(X,X')-d(X',X'')]
+=\mathbb E_Q\frac{d(X,X')}{k-1}\le 2n\alpha. \tag{3}
+```
 
 ## 3. Revealing the output in order
 
-For bit $i$, define three conditional probabilities under $Q$ of the same event $`X'_i\ne X_i`$. Denote them by $v_i$ given $`(X,Y_{\lt i})`$, by $w_i$ given $`(X,Y_{\le i})`$, and by $`u_i^*`$ given $`(X,Y)`$. Put $r_i=p+cv_i$. The conditional probability of $`Y_i\ne X_i`$ before revealing bit $i$ is $r_i$. Bayes' rule gives $`w_i=v_i/(2r_i)`$ on a flip and $`w_i=v_i/(2(1-r_i))`$ otherwise. Consequently
+The tie constraint makes the bits dependent. We will charge its entire cost to $b_n$.
+
+Write $`A_i=\mathbf1\{X'_i\ne X_i\}`$ and $`F_i=\mathbf1\{Y_i\ne X_i\}`$. For history $`H_i=(X,Y_{\lt i})`$, let $`v_i=Q(A_i=1\mid H_i)`$. Compare the actual conditional law $J_i$ of $`(A_i,F_i)`$ given $H_i$ to a law $`\widehat J_i`$ using the same $v_i$ but flipping with probability $p$ on agreement and $1/2$ on disagreement. Put $`r_i=p+cv_i`$, the latter law's flip probability, and write $s_i$ for the actual flip probability. Define
 
 ```math
-\mathbb E_Q[w_i^2\mid X,Y_{\lt i}]=\frac{v_i^2}{4r_i(1-r_i)}.
+e_i=D(J_i\Vert\widehat J_i),\qquad
+\delta_i=\tfrac12\lVert J_i-\widehat J_i\rVert_1.
 ```
 
-Conditional Jensen gives $`\mathbb E_Q w_i^2\le\mathbb E_Q (u_i^*)^2`$. Since $X',X''$ are conditionally independent given $X,Y$, the probability that their bits differ given this information is $`2u_i^*(1-u_i^*)`$. Thus (3) implies
+By the chain rule with $X,X'$ revealed first,
+
+```math
+\sum_i\mathbb E_Q e_i\le D(Q\Vert Q_0)\le b_n,\qquad
+\sum_i\mathbb E_Q\delta_i\le \sqrt{n b_n(\ln 2)/2}=:u_n. \tag{4}
+```
+
+For the first inequality, at each history compare the joint laws that both draw $X'$ from its actual conditional distribution and then draw $F_i$ respectively from the actual conditional channel and from the $Q_0$ channel given the pair. Projecting $X'$ to $A_i$ can only reduce divergence. The initial pair divergence is nonnegative. The second estimate follows by Pinsker's inequality in bits and Cauchy–Schwarz.
+
+For a law $J$ of these two bits let $`f(J)=\mathbb E_J[J(A=1\mid F)^2]`$. The contribution of each value of $F$ is $`a_1^2/(a_1+a_0)`$, where $a_j$ are its joint masses with $A=j$, with zero contribution at zero mass. Both partial derivatives have absolute value at most one, so $`|f(J_i)-f(\widehat J_i)|\le 2\delta_i`$ by continuity. Bayes' rule gives
+
+```math
+f(\widehat J_i)=\frac{v_i^2}{4r_i(1-r_i)}.
+```
+
+Let $`w_i=Q(A_i=1\mid X,Y)`$. Conditional Jensen gives $`\mathbb E_Q f(J_i)\le\mathbb E_Q w_i^2`$. Since $X',X''$ are conditionally independent given $X,Y$, the probability that their bits differ given this information is $`2w_i(1-w_i)`$. By (3) and (4),
 
 ```math
 \begin{aligned}
 \sum_i\mathbb E_Q B(v_i)
-&\le \sum_i\mathbb E_Q[(u_i^*)^2-u_i^*/2] \\[3pt]
-&=\tfrac12\mathbb E_Q[d(X,X')-d(X',X'')]\le 3n\alpha.
+&\le \sum_i\mathbb E_Q[w_i^2-w_i/2]+2u_n \\[3pt]
+&=\tfrac12\mathbb E_Q[d(X,X')-d(X',X'')]+2u_n\le n\alpha+2u_n.
 \end{aligned}
 ```
 
-Compare $`Q_{X,Y}`$ to the law $Q_X W$ that keeps the same first-word marginal but uses the true channel. The chain rule for relative entropy and (1) give
+## 4. A lower bound for the average reciprocal shell size
+
+Compare $`Q_{X,Y}`$ to the law $Q_X W$ that keeps the same first-word marginal but uses the true channel. Since $`p\le r_i\le 1/2`$ and $`|s_i-r_i|\le\delta_i`$, we have
 
 ```math
-D(Q_{X,Y}\Vert Q_X W)=\sum_i\mathbb E_Q D(r_i\Vert p)
-\le n E_c+3n\lambda\alpha.
+D(s_i\Vert p)=D(r_i\Vert p)+D(s_i\Vert r_i)
+ +(s_i-r_i)\log\frac{r_i(1-p)}{p(1-r_i)}
+\le D(r_i\Vert p)+e_i+L\delta_i.
 ```
 
-Under $Q_X W$ the error probability is at most $P_m$, even if $Q_X$ is very far from uniform. Data processing to the error event bounds this divergence below by $`(1-\alpha)\log(1/P_m)-1`$. Under the hypothesis of Theorem 1, for $n\ge2/\eta$ this gives
+Here $`D(s_i\Vert r_i)\le e_i`$ by projection to $F_i$. The chain rule, (1) and the preceding bounds give
 
 ```math
-\alpha\ge\epsilon:=\frac{\eta}{2(E_c+\eta+3\lambda)}.
+D(Q_{X,Y}\Vert Q_X W)=\sum_i\mathbb E_Q D(s_i\Vert p)
+\le n E_c+\lambda n\alpha+b_n+(2\lambda+L)u_n.
 ```
 
-## 4. Returning to ordinary decoding
-
-Given the pair under $Q$, the log likelihood ratio $`\log(W_X(Y)/W_{X'}(Y))`$ is a sum of $d(X,X')$ independent fair signs times $L$. Its variance is at most $nL^2$. With $`K=L/\sqrt\epsilon`$, the event that the decoder chooses $X$ and this ratio in log units is at most $`2K\sqrt n`$ has probability at least $\epsilon/2$ by Chebyshev's inequality. On that event
+Under $Q_X W$ the error probability is at most $P_m$, even if $Q_X$ is far from uniform. Data processing to the error event bounds this divergence below by $`(1-\alpha)\log(1/P_m)-1`$. As $b_n+u_n=o(n)$, the maximum error hypothesis gives, for all sufficiently large $n$,
 
 ```math
-\sqrt{W_x(y)W_{x'}(y)}\le 2^{K\sqrt n} W_{x'}(y).
+\alpha\ge\frac{\eta}{2(E_c+\eta+\lambda)}.
 ```
 
-For each $y$ only $x=g(y)$ contributes, and each $x'\ne x$ incurs an error. Summing gives $`\epsilon/2\le 2^{K\sqrt n} P/S(C)`$, proving Theorem 1.
+Equation (2) now gives the lower bound in Theorem 1 for even distances. For arbitrary codes append one parity bit to every word. This makes all distances even and reduces $S$ by at most a factor $1/z$. Ignore the extra output bit when decoding, so both error probabilities stay unchanged. For large $n$ the extended code satisfies the hypothesis at length $n+1$ with margin $\eta/2$. This proves the general lower bound.
+
+For the upper bound take an ML decoder. Any two words at distance $l$ have sum of conditional errors at least the sum of their pointwise minimum likelihoods, hence at least $p^l$ by considering outputs agreeing with the first word on the differing positions. Thus $`p^l\le 2P_m`$ and all pair distances grow at least linearly in $n$. The chance that the second word is at least as likely as the transmitted first is $`\Pr(\mathrm{Bin}(l,p)\ge l/2)`$. Its tail is at most the first term times $`(1-p)/(1-2p)`$ by the successive ratio bound. That term is $`O(z^l/\sqrt l)`$ by the central binomial coefficient estimate. Summing over competitors and averaging proves Theorem 1.
 
 ## 5. Optimization at exact rate
 
@@ -153,12 +181,12 @@ S_n^*\le (M_n-1)\frac{(1+z)^n-1}{2^n-1}
 \le 2^{-n(a-R)+O(1)}.
 ```
 
-Suppose first $R\lt R_c$, so $a-R>E_c$. In an optimal ML code at length $n$ retain at least half the words with conditional error at most $`2P_n^*`$. Resolve ML ties consistently with the old decisions whenever they survive. The new maximum error is at most $`2P_n^*`$. Apply Theorem 1 with $`\eta=(R_c-R)/2`$ for all large $n$. The retained code has energy at most $`2^{O(\sqrt n)}P_n^*`$.
+Suppose first $R\lt R_c$, so $a-R>E_c$. In an optimal ML code at length $n$ retain at least half the words with conditional error at most $`2P_n^*`$. Resolve ML ties consistently with the old decisions whenever they survive. The new maximum error is at most $`2P_n^*`$. Apply Theorem 1 with $`\eta=(R_c-R)/2`$ for all large $n$. The retained code has energy at most $`O(\sqrt n)P_n^*`$.
 
 Fix an integer $k$ with $`2^{-kR}\lt 1/4`$. Delete the first $k$ coordinates. Before removing duplicates the ordered energy, still counting distinct indices, increases by at most a factor $`z^{-k}`$. It is exponentially small. A group of $l$ identical punctured words contributes $l(l-1)$ to the unnormalized sum, so discarding all but one from each group removes an exponentially small fraction. Renormalization costs a factor $1+o(1)$. For large $n$ there are at least $M_{n-k}$ survivors. Uniform subsampling to that size cannot increase the expected energy per word. Therefore
 
 ```math
-S_{n-k}^*\le 2^{O(\sqrt n)} P_n^*.
+S_{n-k}^*\le O(\sqrt n) P_n^*.
 ```
 
 The fixed shift preserves each limit convention, and both exponent sequences are bounded (even one distinct pair gives a lower bound exponential in $-n$). Together with the opposite inequality at length $n$ this proves the asserted identities for $R\lt R_c$.
