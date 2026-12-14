@@ -2230,3 +2230,6 @@ jobs:
       - name: Replay arbitrary two-pole terminal protections
         if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
         run: node results/chvatal-toughness/check_theta_host.js
+      - name: Replay arbitrary single-hub cycle bouquets
+        if: ${{ !contains(steps.scope.outputs.skip, ',v494,') }}
+        run: node results/chvatal-toughness/check_bouquet_host.js

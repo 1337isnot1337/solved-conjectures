@@ -3966,3 +3966,7 @@ The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abeli
 ### Chvátal’s toughness conjecture: two-pole protections
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-THETA-HOST.md) and [Node replay](../results/chvatal-toughness/check_theta_host.js) check the two-channel deletion property and the counting bounds. This is a scoped structural exclusion, not a general resolution or independent review.
+
+### Chvátal’s toughness conjecture: cycle bouquets
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-BOUQUET-HOST.md) and [Node replay](../results/chvatal-toughness/check_bouquet_host.js) check the two-cycle deletion property and the counting bounds. This is a scoped structural exclusion, not a general resolution or independent review.

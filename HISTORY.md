@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary cycle bouquets
+
+[Proof and replay](results/chvatal-toughness/SEPARATOR-BOUQUET-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning cycle bouquet, with arbitrary cycle lengths. Unranked partial theorem, not independently reviewed.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.

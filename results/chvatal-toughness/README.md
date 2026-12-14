@@ -37,3 +37,5 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
 
 [Arbitrary two-pole protections](SEPARATOR-THETA-HOST.md) cannot span a failed terminal quotient under the width bound in the balanced complete-interface model. No length bound on the channels, no independent review, and no resolution of the general conjecture.
+
+[Arbitrary single-hub cycle bouquets](SEPARATOR-BOUQUET-HOST.md) cannot span a failed terminal quotient under the width bound in the balanced complete-interface model. No length bound on the cycles, no independent review, and no resolution of the general conjecture.
