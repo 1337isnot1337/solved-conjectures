@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Cereceda’s conjecture: weighted recoloring fibers
+
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.
+
 ## Vizing’s domination conjecture: representative-cross projections
 
 [Written proof and audit](../results/vizing-representative-projections/PROOF.md). No Lean formalization or independent review. Exact restricted theorem, not an unrestricted resolution.
