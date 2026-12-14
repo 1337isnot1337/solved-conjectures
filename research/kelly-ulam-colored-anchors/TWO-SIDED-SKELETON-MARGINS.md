@@ -34,7 +34,7 @@ Use the CFI-side example in [ROW-PARITY-BOUNDARY.md](ROW-PARITY-BOUNDARY.md) and
 
 ## Ordinary-deck transfer and prior art
 
-As before, take the named shaded side colors from a unique asymmetric anchor when working from an ordinary deck. Exactly the anchor-preserving cards give the colored residue deck. The reconstructed colored residue determines its edges to the anchor, hence the ordinary graph. Not all ordinary graphs are asserted to admit an eligible anchor or skeleton.
+As before, take the named shadow colors from a unique asymmetric anchor when working from an ordinary deck. Exactly the anchor-preserving cards give the colored residue deck. The reconstructed colored residue determines its edges to the anchor, hence the ordinary graph. Not all ordinary graphs are asserted to admit an eligible anchor or skeleton.
 
 [Kelly-style group-action deck counting, Alon–Caro–Krasikov–Roditty](https://www.sciencedirect.com/science/article/pii/0095895689900166), [Radcliffe–Scott](https://ora.ox.ac.uk/objects/uuid%3A8555d213-8675-47bb-b0e1-b8de5977c903), and the distinct [bipartite incidence-deletion problem of Tsoukalas et al.](https://arxiv.org/html/2605.22763v2) provide relevant context. The present two-sided criterion is for vertex deletion with a recoverable skeleton: the extra data are an entire aligned column marginal and not merely a degree sequence. The proof uses the weight-slice property of fixed-total binary arrays. Exact priority for the criterion is unverified.
 
