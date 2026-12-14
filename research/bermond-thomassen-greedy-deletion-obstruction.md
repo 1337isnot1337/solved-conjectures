@@ -52,7 +52,7 @@ If $`q\le s\le2q-2`$, choose a vertex with at least $`\lceil(s-1)/2\rceil`$ **ou
 
 For cycle deletion take $`q=3`$ and choose the infinitely many available orders congruent to 3 modulo 4, so $`d=(n-1)/2`$ is odd and equals $`2k-1`$ for an integer $`k`$. Every directed cycle in a tournament has at least three vertices. The construction therefore refutes the strategy “always remove one cycle while losing at most two out-neighbors per surviving vertex” even on a class for which [Bang-Jensen, Bessy and Thomassé](https://doi.org/10.1002/jgt.21740) proved the desired cycle packing. More generally for fixed $`t\ge1`$ take $`q=2t+1`$; any proper union of $`t`$ disjoint cycles is large enough that deletion loses more than the $`2t`$ units permitted by a first-failure induction.
 
-q=\lfloor(\log_2 n)/2\rfloor`$ in the same bound. Indeed # Regular tournaments obstruct loss-bounded greedy cycle deletion
+q=\lfloor\log_2 n-5\log_2\log_2 n\rfloor`$ in the same bound. Indeed # Regular tournaments obstruct loss-bounded greedy cycle deletion
 
 **Status:** complete counterexample family to a stronger greedy deletion statement, not to Bermond–Thomassen. Direct written self-audit; no independent review, formalization or priority claim.
 
@@ -79,7 +79,7 @@ For cycle deletion take $`q=3`$ and choose the infinitely many available orders 
 \log\binom nq\le q\log n=O((\log n)^2)`$ whereas
 ```math
 2^{-q}\frac{n-q-\binom q2}{2q^2+1}
-\ \ge\ c\,\frac{\sqrt n}{(\log n)^2}
+\ \ge\ c\,(\log n)^3
 ```
 for some positive absolute constant and large odd # Regular tournaments obstruct loss-bounded greedy cycle deletion
 
