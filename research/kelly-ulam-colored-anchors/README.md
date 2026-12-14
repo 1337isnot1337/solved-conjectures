@@ -1,0 +1,9 @@
+# Kelly–Ulam reconstruction conjecture
+
+**Status:** Working research, not a catalogue publication. The ordinary conjecture for all finite simple graphs of order at least three is unresolved in this campaign. Direct written self-audit only; no independent mathematical review, formal verification, or priority claim.
+
+- [Paired shadow classes](PAIRED-SHADOWS.md): named colors of multiplicity at most two; transfer through a rigid anchor or an involutive anchor with a multiplicity gap.
+- [Frames and markers](FRAMES-AND-MARKERS.md): unrestricted class sizes with structural frame transport; free persistent markers, finite-group count moments, and recursive refinement.
+- [Triple shadow classes](TRIPLE-SHADOWS.md): named colors of multiplicity at most three with a deletion reservoir; local block classification, full matching-link transport, and paired switch invariants.
+
+These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
