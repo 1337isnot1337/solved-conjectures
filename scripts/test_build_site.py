@@ -123,6 +123,20 @@ class RankedReadme(unittest.TestCase):
         self.assertEqual(b.readme_result_entries(), expected)
         self.assertEqual(parse_results("\n" + self.markdown), expected)
 
+    def test_partial_guide_preserves_unranked_order_after_ranked_pairs(self):
+        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+        b.documents = {
+            "README.md": doc("README.md", self.markdown + "\n[Credit](results/d/)"),
+            "docs/partial-results.md": doc("docs/partial-results.md", """
+- [First](../results/e/PROOF.md)
+- [Already ranked](../results/b/)
+- [Second](../results/d/)
+- [First again](../results/e/)
+"""),
+        }
+        self.assertEqual(b.catalogue_order(["a", "b", "c", "d", "e", "f"]),
+                         ["a", "b", "c", "e", "d", "f"])
+
     def test_invalid_rank_duplicate_and_missing_pair(self):
         for markdown in [
             self.markdown.replace("**3.**", "**2.**"),
