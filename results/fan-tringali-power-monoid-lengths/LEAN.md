@@ -65,7 +65,7 @@ cd lean
 lake env python3 ../scripts/verify_fan_tringali.py
 ```
 
-The [dedicated workflow](../../.github/workflows/lean-fan-tringali.yml) performs this same scoped gate. The modules and endpoints are also registered in the aggregate `scripts/verify_lean.sh` gate. Scoped success does not assert an aggregate repository pass: the local full-script attempt encounters missing dependency archive artifacts in the read-only shared Mathlib cache, tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). Hosted verification and live deployment are reported separately in [#414](https://github.com/1337isnot1337/solved-conjectures/issues/414) and the publication PR.
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/858e21895be44fa5efaaf506d905574270da9eee/.github/workflows/lean-fan-tringali.yml), now retired, performed this same scoped gate. The modules and endpoints are also registered in the aggregate `scripts/verify_lean.sh` gate. Scoped success does not assert an aggregate repository pass: the local full-script attempt encounters missing dependency archive artifacts in the read-only shared Mathlib cache, tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). Hosted verification and live deployment are reported separately in [#414](https://github.com/1337isnot1337/solved-conjectures/issues/414) and the publication PR.
 
 ## Scope limits and attribution
 

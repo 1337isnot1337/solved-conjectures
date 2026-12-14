@@ -53,7 +53,7 @@ For jointly Borel evaluation on standard Borel spaces, a written proof obtains b
 
 ## Proof and verification
 
-[![Lean build, axiom audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml/badge.svg?branch=main)](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml)
+[![Lean build, axiom audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean.yml/badge.svg?branch=main&event=schedule)](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean.yml?query=branch%3Amain+event%3Aschedule)
 
 The learner gives each training mistake a random weight and regularizes the entropy of predictions on subsets of several sizes. Controlling the change in its output law when one example is removed bounds the information revealed by the selector. [Weighted loss estimate](../../lean/Conjectures/AgnosticVC/ProjectionWeightIntegral.lean) · [Deletion bound and rates](../../lean/Conjectures/AgnosticVC/Rates.lean)
 
