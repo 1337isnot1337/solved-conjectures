@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
+
+[Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
 ## 14 December 2026 — Alon–Tarsi conjecture: fixed autotopism strata
 
 [Proof and audit](results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
