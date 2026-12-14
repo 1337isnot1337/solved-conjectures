@@ -194,3 +194,23 @@ The fixed shift preserves each limit convention, and both exponent sequences are
 At $R=R_c$, take any fixed $t\lt s\lt 1/2$ and condition the noise on weight $`\lfloor ns\rfloor`$. At most $2^n$ of the $`M_n\binom n{\lfloor ns\rfloor}`$ equally likely input and noise pairs can decode correctly. Their fraction tends to zero. The shell has probability $`2^{-n(D(s\Vert p)+o(1))}`$ by the binomial formula and Stirling's estimate. Let $s$ decrease to $t$. This caps the error exponent at $E_c$, and the random subset and pair bounds squeeze both exponents to $E_c$.
 
 Finally the probability of receiving a particular other word under crossover $q$ equals $`(1-q)^n z^{d(x,x')}`$. Summation gives $`U_n^*=(1+z)^{-n}S_n^*`$, proving the detection statement.
+
+## 6. Conditional consequence for the known linear interval
+
+This section alone uses an external, unverified result. Assume the energy formula in [Agentic Information Theory, 12 December 2026, Claim 2](https://github.com/gokhanmergen/agentic-information-theory/blob/c47d6eab75d1b6cc0be94bf94e6717323bde902e/attempts/bsc-reliability-function/2026-12-12-codex-parallel-r1-b.md). It uses the function $J$ of [Salmon, equation (1.1)](https://arxiv.org/pdf/2610.21263v1), the asymptotic rate of the binary Delsarte linear program for minimum distance. Put
+
+```math
+G(x)=1-h(x)-x\log z,\qquad d_R=J^{-1}(R).
+```
+
+The assumed result gives $`G(\max\{q,d_R\})-R`$ as the exponent of the minimum of $`\tfrac12\sum_{i>0}A_i z^i`$ over Delsarte-feasible distance distributions of mass $M_n$. Every code supplies such a distribution. Take $A_i$ to be the number of ordered pairs at distance $i$ divided by $M_n$, including $A_0=1$. The degree-$`j`$ Krawtchouk constraint follows by summing the squares of the code's character sums over all $j$-subsets of the coordinates and dividing by $M_n$.
+
+The relaxed minimum is at most $`S_n^*/2`$. By Theorem 2, for every $`0\lt p\lt 1/2`$ and $`0\lt R\le R_c`$ we therefore have the conditional bound
+
+```math
+E(R,p)\le G(\max\{q,d_R\})-R.
+```
+
+Since $J$ is decreasing and $G(q)=a$, the random subset lower bound in Section 5 matches this throughout $`J(q)\le R\le R_c`$. The limit exists there and equals $a-R$. This implication dispenses with the additional noise condition in Claim 3 of the linked note. It does not assert that the relaxed optimum comes from codes below $J(q)$.
+
+For scale, taking modulus $0.7$ on Salmon's minus branch gives approximately $q=0.311580$, $p=0.054144$, $J(q)=0.226062$ and $R_c=0.292164$. [Burnashev, equations (11)–(15) and (18)](https://arxiv.org/pdf/1603.04564) starts the line at about $0.227709$ here. These rounded values illustrate the comparison only. The two main theorems use neither the linear program nor these numerical estimates.
