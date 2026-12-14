@@ -1862,6 +1862,10 @@ jobs:
           eg_five_planar_layouts="$RUNNER_TEMP/eg-five-long-layouts.jsonl"
           node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_four.js 2 4332 --stream > "$eg_five_planar_layouts"
           node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_four_extension.js "$eg_five_planar_layouts"
+          for profile in 32222 33221 33222 33311 3332 33321 33322 3333 33331 33332 33333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons.js 2 "$profile"; done
+          eg_final_five_planar_layouts="$RUNNER_TEMP/eg-five-long-layouts.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons.js 2 32222 --stream > "$eg_final_five_planar_layouts"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons_extension.js "$eg_final_five_planar_layouts"
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py

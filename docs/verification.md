@@ -8,6 +8,8 @@
 
 [Five-interleaver audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-FOUR.md) checks seven sign profiles and all 48 residual short-square extensions.
 
+[Five-decagon audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-DECAGONS.md) checks eleven switch profiles and all 72 residual signed extensions.
+
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
@@ -1263,7 +1265,7 @@ Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare si
 
 ## Szymanski’s hypercube routing conjecture
 
-Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons.
+Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons. The [residual rematching proof](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) uses Euler circuit insertion and a spanning forest, with no computational premise. Check the forest-component invariant and the adjacent-setting successor exchange; neither has independent review or Lean verification.
 
 ## Rank and affine obstructions for the Erdős box problem
 
