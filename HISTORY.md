@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
 
-[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes.
+[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration.
 
 ## 14 December 2026 — Exact mixed-product illumination
 

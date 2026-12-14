@@ -4,6 +4,8 @@
 
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.
 
+[Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). No Lean formalization or independent review.
+
 ## Illumination conjecture: mixed smooth products
 
 [Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). No Lean formalization or independent review. Restricted product result only.
