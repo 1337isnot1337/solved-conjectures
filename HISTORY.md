@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Circular boundary routing
+
+[Circular boundary routing](results/chvatal-toughness/CIRCULAR-BOUNDARY-ROUTING.md) gives mixed terminal routing, tight pure circular closure, and a charge-paid fragmented extension.
+
 ## 14 December 2026 — Exact mixed-product illumination
 
 [Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes.
