@@ -1,0 +1,17 @@
+# Closing the six-hexagon zero-deletion planar residual
+
+Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)). Scoped exclusion closes the simple planar **zero-deletion** alternative of the marked-free six-genuine-short singleton conformal block, using the separately documented lower-interleaver and other long-face exclusions. No claim about positive deletions, the full conjecture, independent review, formal verification or priority.
+
+Use [the six-hexagon reduction](SIX-SINGLETONS-SIX-SHORT-PLANAR-SIX-HEXAGON-RESIDUAL.md). Every long face is a compressed hexagon and contains precisely two true interleavers. Each root appears in two such faces, which share a spoke there since the only two long sectors must be consecutive. The multigraph whose vertices are the six faces and whose edges are the true interleavers is 2-regular. A parallel two-face component is excluded in the previous note: its two-hexagon rim and three exterior short squares give a physical sixteen-cycle. The remaining abstract types are one six-face component or two three-face components; the final test below covers both, without needing to assume the latter independent exclusion.
+
+The [joint long-face verifier](verify_six_short_planar_hex_final.js) enumerates the marked face-pair multiset, up to true root label permutations preserving or exchanging the two color classes. It processes the faces in order along each marked component. Each hexagon anchors one marked vertex, then places the other at distance two, three or four in its cyclic indexing as allowed by color. They cannot be adjacent, since an edge joining interleavers must see two long faces, which would place them in a previously excluded two-face component. When a neighboring long face is already present, the two possible orientations of the shared spoke at their common marked vertex supply the required ordinary vertex of the new hexagon. All other ordinary positions may reuse an earlier vertex of matching color or introduce a fresh one. A pair of long faces cannot meet in just one ordinary vertex: at a cubic vertex every pair of facial sectors shares an edge. Proper oriented face intersections, ordinary degrees, and consistent root rotations/phase assignments are checked throughout. This is a joint union check, not separate feasibility tests at individual roots.
+
+There are 103 labeled marked profiles, eight color-symmetry orbits, and five orbits without two-face components. The long-face audit considers 9,344 exact expanded layouts. Of these, 8,962 already have a physical 4-, 8- or 16-cycle. The remaining 382 signed records pass unchanged to the [short-square extension verifier](verify_six_short_planar_hex_final_extension.js). Each marked root has two switched sectors still to place, necessarily compressed squares with that root as the sole switch. Each exterior square is extended with named old or new vertices, common cyclic ports, and full proper face intersection. This test excludes every record by incompatibility or by an exact physical short-cycle witness, without accepting a normalization failure or a capped search.
+
+Reproduce:
+```sh
+node verify_six_short_planar_hex_final.js 2 222222 10,10,10,10,10,10 --stream >layouts.jsonl
+node verify_six_short_planar_hex_final_extension.js layouts.jsonl
+```
+
+Combining the planar zero-deletion proof chain, this branch cannot have a simple planar frame with zero deleted doubles. This does not exclude the simple planar positive-deletion cases.
