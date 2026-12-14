@@ -18,7 +18,10 @@ Run from the repository root:
 
 ```bash
 python3 results/six-speed-spectrum/verify.py
+python3 results/six-speed-spectrum/test_fields.py
 ```
+
+The second command checks the field interface at 223, including empty and truncated input, malformed rows and damaged prime manifests.
 
 See [the verification guide](../../docs/verification.md) for dependencies and the distinction between computational checks and formal proofs.
 
