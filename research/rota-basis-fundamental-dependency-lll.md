@@ -35,6 +35,10 @@ For any fixed residue the same bound holds: one length-$`k`$ cycle uses that res
 ```
 since $`4>\mathrm e^{5/4}`$. The lemma gives a row shift permutation with no bad event. Every column dependency graph is then acyclic, giving the desired arrangement. If $`D=0`$, every column is already acyclic with any shifts.
 
+## Why the condition is distinct
+
+For a concrete unbounded family, use a vector reference basis indexed by residues modulo n, and in each row i replace the entries in the cyclic window of length m starting at i by $`e_x+e_{x+1}`$ in their original positions. For $`m<n`$, the dependency chain of those replacements within any row has no cycle, so each row is a basis. Every reference label is special in exactly m rows, and each replacement has exactly one other fundamental label, giving $`D\le m`$. With $`m=\lfloor\sqrt n/17\rfloor`$, for all sufficiently large n the bound $`n\ge(256m+4)D`$ holds. The total number of special entries is $`nm=\Theta(n^{3/2})`$. Choosing the special cell at position x from row x shows a directed cycle in the global dependency graph, so global acyclicity is not being assumed.
+
 ## Provenance and limits
 
 - The cyclic shift table is a standard Latin square, and the permutation local lemma is classical; neither is a novelty claim. The points here are the column fundamental-circuit acyclicity criterion and a sufficient bound based on local directed outdegree, not on a global forest or common flag.
