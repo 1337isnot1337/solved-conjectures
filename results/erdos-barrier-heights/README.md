@@ -10,13 +10,7 @@ He writes that it would not be very difficult to prove $`H_\nu(n)/\log\log n(\lo
 
 **Partial result.**
 
-- **Prime factors.** Let $`n`$ be uniform up to $`X`$ and $`L=\log\log X`$. After centering at $`L+\sqrt L\,u_L`$ and scaling by $`\sqrt L/u_L`$, where $`u_L\sim\sqrt{\log L}`$ is defined in the proof, the heights for $`\omega`$ and $`\Omega`$ converge jointly to one standard Gumbel variable. The maximizing distance on the same scale is an independent mean-one exponential. Both are asymptotically independent of the quarter-root Gaussian crossing count from [Pomerance–Sárközy’s fluctuation conjecture](../pomerance-sarkozy-fluctuations/). With probability tending to one the two heights are attained uniquely at the same integer. Consequently
-
-  ```math
-  H_f(n)=\log\log n+(1+o(1))\sqrt{(\log\log n)(\log\log\log n)}\qquad(f=\omega,\Omega)
-  ```
-
-  in natural density. Neither grouping of the printed normalization has a finite positive limit. No claim is made about what Erdős intended.
+- **Prime factors.** Let $`n`$ be uniform up to $`X`$ and $`L=\log\log X`$. After centering at $`L+\sqrt L\,u_L`$ and scaling by $`\sqrt L/u_L`$, where $`u_L\sim\sqrt{\log L}`$ is defined in the proof, the heights for $`\omega`$ and $`\Omega`$ converge jointly to one standard Gumbel variable. The maximizing distance on the same scale is an independent mean-one exponential. Both are asymptotically independent of the quarter-root Gaussian crossing count from [Pomerance–Sárközy’s fluctuation conjecture](../pomerance-sarkozy-fluctuations/). With probability tending to one the two heights are attained uniquely at the same integer. Consequently $`H_f(n)=\log\log n+(1+o(1))\sqrt{(\log\log n)(\log\log\log n)}`$ in natural density for $`f=\omega,\Omega`$. Neither grouping of the printed normalization has a finite positive limit. No claim is made about what Erdős intended.
 - **Divisors.** For the divisor function, and for every multiplicative $`f`$ with $`f(p)=b\gt1`$ and $`b\le f(p^j)\le C(j+1)^C`$, the height has order $`(\log X)^{\kappa}(\log\log X)^{-\beta}`$ in probability, with explicit exponents. For $`d`$ they are $`\kappa\approx2.988206`$ and $`\beta\approx0.451245`$. In particular $`H_d(n)\to\infty`$ in natural density. The lower bound in probability already follows from [Goudout’s Theorem 1](https://arxiv.org/pdf/1607.08666#page=2), so no priority is claimed for it. The new part is the matching upper bound with the exact power of $`\log\log X`$.
 
 **Still open.** Whether $`H_d(n)\to\infty`$ along every sequence of integers, whether $`\nu`$ (or $`\Omega`$, or $`d`$) has infinitely many barriers ([Erdős #413](https://www.erdosproblems.com/413)), and conjectures (3) and (4) on the same page ([Erdős #679](https://www.erdosproblems.com/679)) are not addressed.
