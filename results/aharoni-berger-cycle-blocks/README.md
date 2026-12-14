@@ -9,3 +9,5 @@ The exact full-rainbow threshold holds on pseudoforest supports when every color
 The proof gives a polynomial-time algorithm by safe deletion, a sharp counting inequality, and capacitated Hall. No independent mathematical review or priority claim.
 
 [Proof, sources and audit](PROOF.md) · [Coordination issue #2296](https://github.com/1337isnot1337/solved-conjectures/issues/2296)
+
+The [one-hole theorem](ONE-HOLE-PATTERNS.md) allows one unrestricted missing edge per offered alternating pattern and shows why two holes break the local packing capacity. The [cactus-pivot theorem](CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under a bounded per-color pivot loss.

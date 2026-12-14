@@ -2,7 +2,7 @@
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
-[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). Check the leaf deletion invariant, local one-spare packing, the residual capacitated Hall inequality, and the attribution to Ma et al. for the all-present perfect-block case. No computation or independent review.
+[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). Check the leaf deletion invariant, local one-spare packing, the residual capacitated Hall inequality, and the attribution to Ma et al. for the all-present perfect-block case. No computation or independent review. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows one unrestricted missing edge per offered alternating pattern and shows why two holes break the local packing capacity. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under a bounded per-color pivot loss.
 
 ## Rota’s basis conjecture: prescribed blocks
 

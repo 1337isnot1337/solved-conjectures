@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Aharoni–Berger two-pattern cycle blocks
 
-[Written proof](results/aharoni-berger-cycle-blocks/PROOF.md). The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open. No solved count changes.
+[Written proof](results/aharoni-berger-cycle-blocks/PROOF.md). The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open. No solved count changes. The [one-hole theorem](results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows one unrestricted missing edge per offered alternating pattern and shows why two holes break the local packing capacity. The [cactus-pivot theorem](results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under a bounded per-color pivot loss.
 
 ## 14 December 2026 — Borg common-mode and higher-intersection supplements
 

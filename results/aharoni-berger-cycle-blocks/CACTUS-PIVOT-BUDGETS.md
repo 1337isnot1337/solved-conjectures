@@ -1,0 +1,27 @@
+# Aharoni–Berger conjecture: cycle-pivot budgets on cactus supports
+
+14 December 2026. Exact-threshold restricted theorem, not a resolution of [Aharoni and Berger's Conjecture 2.4](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v16i1r119/pdf#page=3). Direct written self-audit; no independent review, formal verification or priority claim.
+
+Consider n labeled matchings M_c in a bipartite multigraph whose simple support is a cactus: in each connected component every edge lies on at most one simple cycle. Simple edges retain all available labels when parallel copies are collapsed. Arbitrary matching slices are allowed on cycles, including sparse or mixed-parity slices.
+
+For each original cycle C choose a nonempty pool P_C of its edges, called pivots. Require that for every vertex v of C incident to an original support edge outside C, at least one pivot in P_C avoids v. This requirement is automatic for two vertex-disjoint pivots. For each pivot p, let T(C,p) be the set of labels available on both of its two adjacent cycle edges. Let T_C be the union over the pool P_C. Count a color only once per cycle.
+
+**Theorem.** A full rainbow matching exists if
+
+```
+|M_c| ≥ n + number of cycles C for which c belongs to T_C
+```
+
+for every color c. In particular, at the conjectured n+1 threshold it suffices to choose allowed pools whose T_C are pairwise disjoint. No bound is imposed on the number of cycles or on cactus degree.
+
+**Proof.** Retain only unused colors and unused vertices in the active simple support. If a leaf edge exists, select it in any available color, deleting its endpoints and its color. Every other active color loses at most one edge, since all support edges touching either selected endpoint must touch the nonleaf endpoint. If there is an active edge but no leaf edge, choose a leaf block of any active component with an edge. The block–cut tree of a connected graph is a tree; a cactus block is either an edge or a simple cycle. An edge block with at most one articulation would have a leaf endpoint, so the chosen block is a cycle. If the component consists of a single block, the same argument applies with no articulation. The chosen intact cycle is one of the original cycles, since taking subgraphs cannot create cycles. If it has an active articulation v, then v is incident with a surviving original support edge outside the cycle. Use a pivot from its pool avoiding v. If there is no articulation, use any pivot in the pool. In both cases each pivot endpoint has active degree two. Select the pivot in any available color, then delete its endpoints and its color. Another color loses at most one edge unless it appears on both of the adjacent cycle edges, when it may lose two. A color containing the pivot contains neither adjacent edge. The selected cycle is destroyed permanently.
+
+After j selections, an unselected color has lost at most j edges plus one per consumed dangerous cycle. A cycle is consumed at most once. Thus every unused color has at least n−j edges left and, if any color remains, the active support has an edge. The process ends with n disjoint rainbow edges.
+
+**Pseudoforest version.** If each component has at most one cycle, then in the no-leaf step every positive-degree component is a single intact cycle and has no attached edges. One designated pivot per original cycle suffices, without its having to avoid any original attachment vertices. If each color can be on both neighbors of a pivot on at most one original cycle, any pivot selection works at the exact threshold.
+
+**Polynomial sufficient recognizer.** For each cycle and color c, test whether a permitted pool exists using only pivots with T(C,p) contained in {c}: collect all these pivots, and check nonemptiness and the avoidance condition for every possible original attachment vertex. For the pseudoforest version just check nonemptiness. Test the same condition with the empty set in place of {c}. Use a free option on every cycle admitting one. Build a bipartite graph connecting the remaining cycles to each color whose singleton option passes, and give color c capacity |M_c|−n (assuming these are nonnegative). A capacitated matching covering the cycle side is equivalent to a budget-respecting choice among pools with T_C of size at most one. On success, each matched incidence supplies the corresponding pool. Failure rules out only this kind of pool, not the full theorem or the conjecture. Everything after pool selection is direct greedy and polynomial.
+
+**Attribution and audit.** The leaf step is closely related to the greedy path method in [Ma et al., §2](https://arxiv.org/pdf/2108.02520); [Pokrovskiy](https://arxiv.org/abs/1609.06346) proves the n+o(n) bound in general. The extra information here is a per-color budget for deleting from leaf cycles in arbitrary cactus supports with arbitrary color slices. This is separate from the whole-pattern and one-hole packing criteria. In the leaf-block step an intact cycle has all its original edges active, so there is always an available pivot color. Repeated support edges across colors do not affect the bound, because each individual color is a matching. Removing labels may break cycles for free and does not invalidate the budget for any surviving cycle. The exact general conjecture remains open in the primary sources checked.
+
+[Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/608fe9a93a2ea9f2de0bcf0d1b8d763d482c4a0b/research/aharoni-berger-cycle-pivot-budgets.md).
