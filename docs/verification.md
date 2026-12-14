@@ -4000,3 +4000,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: inward branching
 
 [Proof](../results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) and [Node replay](../results/chvatal-toughness/check_core_branching.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: full-width low-excess separator theorem
+
+[Consolidated proof](../results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) and [six Node replays](../results/chvatal-toughness/check_five_reserve_excess.js) cover the balanced model only. The entry is unranked and has no independent mathematical review.

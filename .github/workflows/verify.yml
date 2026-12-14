@@ -2255,3 +2255,12 @@ jobs:
       - name: Replay separator inward branching
         if: ${{ !contains(steps.scope.outputs.skip, ',v500,') }}
         run: node results/chvatal-toughness/check_core_branching.js
+      - name: Replay consolidated five-reserve separator package
+        if: ${{ !contains(steps.scope.outputs.skip, ',v501,') }}
+        run: |
+          node results/chvatal-toughness/check_split_seat_trees.js
+          node results/chvatal-toughness/check_three_terminal_parts.js
+          node results/chvatal-toughness/check_four_terminal_parts.js
+          node results/chvatal-toughness/check_one_ternary_merge.js
+          node results/chvatal-toughness/check_four_singleton_bridge.js
+          node results/chvatal-toughness/check_five_reserve_excess.js

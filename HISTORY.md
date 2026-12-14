@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: low-excess separator theorem
+
+[Consolidated written partial theorem](results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the full-width slot-model incidence-excess limit to 5t−1 for t≥4. No change to the unrestricted target or ranking.
+
 ## 14 December 2026 — Lean verification of Féray’s general cycle limits
 
 The [formal proof](results/feray-nonpower-words/FORMALIZATION.md) establishes both cycle limits for every fixed positive non-power word, including convergence of the ranked lengths in the sum norm. It proves stationary uniqueness directly by comparing matched and unmatched parts. This upgrades the existing result from [#2388](https://github.com/1337isnot1337/solved-conjectures/issues/2388) without changing its rank or scope. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
