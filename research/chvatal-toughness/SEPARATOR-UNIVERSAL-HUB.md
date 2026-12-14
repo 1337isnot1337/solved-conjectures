@@ -33,3 +33,7 @@ This is a parity matching argument using [Tutte’s classical factorization theo
 ## Replay
 
 Run `node check_universal_hub.js`. Across generated profiles, the replay checked 50,920 Hall cuts, found valid covers and explicit connected assignments on 1,274 reserve-feasible inputs (598 of odd leaf count), and audited 19,110 auxiliary vertex deletions. These finite checks supplement the proof.
+
+## Why a small fixed hub cannot always use a t-slot cover
+
+Let t≥2. Take two universal labels h,x, with p_h=t and p_x=2t(t−1), and 2t−1 other labels y_i of quota t. For each i use 2t slots seeing {h,x,y_i} and no other slots. The quota total is the slot count. A family containing h or x sees everything and omits at least one quota t when proper. A family containing only y labels has disjoint slot neighborhoods, each contributing surplus t. Thus the full reserve holds and there are 2t+1 labels, but at least 2t−1 slots are needed even to hit all y labels: each slot sees just one of them. So the t-slot construction for the particular hub h fails when the equal-quota hypothesis is dropped. This is not a counterexample to connected realization: differently arranged endpoints, or a different choice of hub, are not ruled out.
