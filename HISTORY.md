@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Loebl–Komlós–Sós conjecture: high-degree cores
+
+[Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
 ## 14 December 2026 — Separator signature circuits
 
 [Separator signature circuits](results/chvatal-toughness/SEPARATOR-SIGNATURE-CIRCUITS.md) gives exact endpoint-signature circuits and connected reserve closures under stated conditions.
