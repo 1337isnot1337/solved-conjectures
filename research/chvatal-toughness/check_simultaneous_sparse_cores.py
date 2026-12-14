@@ -37,25 +37,34 @@ for rep in range(350):
             base=set(S)|set().union(*map(set,As))
             assert comp(base-(W&set(S)),G)>=c,(S,As,B,W)
             cuts+=1
+    best=None
     for Q in permutations(range(1,s+j)):
         C=(0,)+Q
-        if not all(e(a,b) in J for a,b in zip(C,C[1:]+C[:1])):continue
+        EC=[e(a,b) for a,b in zip(C,C[1:]+C[:1])]
+        if not all(ab in J for ab in EC):continue
+        loss=sum(ab not in G and set(ab)<=set(S) for ab in EC)
+        if best is None or loss<best[0]:best=(loss,C)
+        if loss==0:break
+    if best is not None:
+        C=best[1]
         assigned=[[] for i in range(j)]
+        starts=[[] for i in range(j)]
         for i,z in enumerate(Z):
             f=C.index(z)
             a,b=C[f-1],C[(f+1)%len(C)]
             assert a in B[i] and b in B[i] and a!=b
-            assigned[i].append(e(a,b))
+            assigned[i].append(e(a,b)); starts[i].append(a)
         for a,b in zip(C,C[1:]+C[:1]):
             if a not in S or b not in S or e(a,b) in G:continue
             elig=[i for i,W in enumerate(B) if {a,b}<=W]
             assert elig
-            assigned[rng.choice(elig)].append(e(a,b));virtual+=1
+            i=rng.choice(elig); assigned[i].append(e(a,b)); starts[i].append(a); virtual+=1
         for i,P in enumerate(assigned):
             assert len(P)<=len(B[i])
+            assert len(starts[i])==len(P)==len(set(starts[i]))
+            assert all(e(a,b) not in G for a,b in combinations(starts[i],2)), (G,C,i,starts[i])
             assert max(Counter(v for ab in P for v in ab).values())<=2
             repeated+=len(P)-len(set(P))
         valid+=1
-        break
-print(f"Checked {cuts} torso cuts, {valid} Hamiltonian torso layouts, "
+print(f"Checked {cuts} torso cuts, {valid} minimum-virtual-edge torso layouts, "
       f"{virtual} virtual assignments and {repeated} repeated pairs.")

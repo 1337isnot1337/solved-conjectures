@@ -41,8 +41,38 @@ matching of virtual edges to eligible pockets with capacity k_i−1.
 Thus if a non-Hamiltonian t-tough G has such pockets with the automatic
 budget, J is a smaller t-tough non-Hamiltonian graph (assume |V(J)|≥3).
 In particular even *one* induced pocket with these local hypotheses and
-budget k=|N_G(A)| cannot appear in an order-minimal counterexample.
+budget k=α(G[N_G(A)]) cannot appear in an order-minimal counterexample.
 This does not assume G globally joined or the skeleton complete.
+
+## A stronger automatic budget from the real boundary independence number
+
+The condition k_i≥|B_i| can be replaced by k_i≥α(G[B_i]); the latter
+uses the original skeleton before filling any clique. Pick a Hamilton
+cycle C of J minimizing its total number of nonreal skeleton edges,
+orient it, and assign each such edge to any eligible pocket. For pocket
+i, mark the oriented arc entering z_i and all virtual edges assigned to
+i. Their starts are distinct actual vertices of B_i. They are independent
+in G[B_i]. Indeed if two starts x,y are adjacent by a real edge, the
+two marked arcs cannot be consecutive: arcs between starts of consecutive
+marks would be a marked nonreal skeleton edge (and an arc entering z_i
+cannot be followed by another marked arc starting in B_i). Thus the
+marked arcs x→u and y→v have four distinct vertices. Remove them and
+add xy and uv, making one Hamilton cycle by reversing one of the two
+remaining segments. Here uv exists in J: if neither end is z_i it
+lies in the B_i clique, and if one end is z_i the other is a boundary
+vertex. This replaces at least one nonreal skeleton edge by a real
+one, even in the case where the other removed edge met z_i (then uv
+is incident to z_i and is not a nonreal skeleton edge). It contradicts
+minimality of C. Therefore the one mandatory pair plus all assigned pairs
+number at most α(G[B_i]), simultaneously for every i and for every
+eligible assignment on the minimizing cycle.
+
+For example, a boundary that misses at most δ internal neighbors
+per vertex has α≤δ+1, so the required local budget is independent of
+its order when δ is bounded. More generally the same independent-start
+argument bounds demand even with intersecting boundary cliques and an
+arbitrarily sparse skeleton. It is the *real* boundary adjacency, not
+the added clique edges, that drives the switch.
 
 ## Toughness of the simultaneous torso
 
