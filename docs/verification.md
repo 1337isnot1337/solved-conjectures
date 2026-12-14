@@ -38,6 +38,10 @@ The [finite replay](../results/chvatal-toughness/check_pruned_expander_core.py) 
 
 The [finite replay](../results/chvatal-toughness/check_simultaneous_sparse_cores.py) checks torso cuts, repeated ports and the independent-start accounting. It does not replace the linkage or expander arguments.
 
+### Chvátal flexible excursions and matched blocks
+
+The [excursion replay](../results/chvatal-toughness/check_flexible_excursion_routing.py) checks the adaptive budget and cyclic reassembly. The [cover replay](../results/chvatal-toughness/check_matched_expander_blocks.py) checks cut repair and conflict explosions. Neither replaces the written proofs.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.

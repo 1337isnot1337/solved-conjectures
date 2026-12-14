@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Flexible expander excursions and port trees
+
+[Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
+
 ## 14 December 2026 — Simultaneous sparse expander cores
 
 [Simultaneous sparse cores](results/chvatal-toughness/SIMULTANEOUS-SPARSE-CORES.md) give a conditional contraction and lifting theorem without global joinedness or a clique skeleton. No general resolution or independent review.
