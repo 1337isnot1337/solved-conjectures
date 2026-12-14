@@ -30,7 +30,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **1/3–2/3 conjecture (method theorem).** [Local reset and exact boundary tests](results/one-third-two-thirds/) give exponential locality for bounded incomparability degree and a finite-state criterion for a cutoff, conditional on covering the avoiding language. [Rank-one boundary weights](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and the [one-sided compactness reduction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md) sharpen the method. The conjecture remains open.
+- **1/3–2/3 conjecture (method theorem).** [Local reset and exact boundary tests](results/one-third-two-thirds/) give exponential locality for bounded incomparability degree and a finite-state criterion for a cutoff, conditional on covering the avoiding language. [Rank-one boundary weights](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and the [one-sided compactness reduction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md) sharpen the method. The [chain-star seam theorem](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) proves exact balance across the indicated cuts. The conjecture remains open.
 
 - **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](results/list-edge-coloring/).
 
