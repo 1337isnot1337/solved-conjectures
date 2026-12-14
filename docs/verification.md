@@ -3557,3 +3557,5 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 
 The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) and [Pfaffian witness](../results/erdos-gyarfas-abelian-covers/ODD-THREE-MARK-PFAFFIAN-WITNESSES.md) are written structural arguments. No Lean verification or independent review is claimed.
+
+[The two-nonplanar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and [occupied-slot switching](../results/erdos-gyarfas-abelian-covers/EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md) are written structural partials. No Lean or independent review.
