@@ -144,3 +144,17 @@ for(const pure of [false,true]){
  A(root.every((_,v)=>head(v)===head(0)));
  console.log('Full-width t=12, D=6t−1, H+G=t: '+(pure?'pure-triple':'active-attachment backbone')+' fixture checked.');
 }
+
+let fixed=0;
+for(let i=0;i<8000;i++){
+ const Z=(1+rng(3))*4|(1+rng(3))*16;
+ const E=Array.from({length:4+rng(6)},()=>64|(1+rng(3))*4|(1+rng(3))*16);
+ const I=Array.from({length:6},(_,j)=>bit(j)).filter(x=>Z&x)
+  .map(x=>Z^x).filter(J=>E.filter(e=>roles(e,J).length).length>=2);
+ const base=E.flatMap((e,i)=>roles(e,Z).length?[i]:[]);
+ if(base.length<2||!I.length)continue;
+ A(base.some(i=>base.some(j=>j!==i&&I.every(C=>protects(E[i],1,C)||protects(E[j],2,C)))));
+ fixed++;
+}
+A(fixed>0);
+console.log('Fixed two-role, triple of singleton parts: '+fixed+' deletion menus checked.');
