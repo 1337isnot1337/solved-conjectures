@@ -2,7 +2,7 @@
 
 ## Féray’s positive non-power words
 
-**Partial Lean verification on research.** Every subsequential limit has unit mass and is invariant under the split–merge operator raised to the greatest common divisor of the letter counts. The phase average is stationary under one step. [Two remaining hypotheses](../research/feray-nonpower-words/FORMALIZATION.md#the-stationary-average-and-the-remaining-identification) concern uniqueness of the stationary law and equality of the phases.
+**Partial Lean verification on research.** Lean now removes the phase average for arbitrary letter counts and verifies that the ranked uniform stick law is stationary. Both general limits depend only on [uniqueness of the stationary law](../research/feray-nonpower-words/FORMALIZATION.md#the-remaining-uniqueness-statement).
 
 ## Féray’s conjugate-power word-measure conjectures
 
