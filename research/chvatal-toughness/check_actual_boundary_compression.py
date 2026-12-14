@@ -28,3 +28,23 @@ for trial in range(320):
     actual=all(c(J,A)<=1 or n+q-len(A)>=t*c(J,A) for A in subsets(n+q))
     assert bool(pred)==actual
 print('320 exact actual-port cut equivalences')
+
+for t in [2,3,4]:
+    n=t*t;R=t-1;full=(1<<n)-1
+    H=[{j for j in range(n) if 0<min((i-j)%n,(j-i)%n)<=R} for i in range(n)]
+    adj=[sum(1<<j for j in s) for s in H]
+    def cc(m):
+        k=0
+        while m:
+            q=m&-m;m^=q;k+=1
+            while q:
+                v=q&-q;q^=v;z=adj[v.bit_length()-1]&m;m^=z;q|=z
+        return k
+    best=0
+    for A in range(1,full+1):
+        k=cc(A);best=max(best,t*k-n+A.bit_count());nb=0;m=A
+        while m:
+            v=m&-m;m^=v;nb|=adj[v.bit_length()-1]
+        assert 2*A.bit_count()>=t*(k+1)-(nb&~A).bit_count()
+    assert best==t
+print('3 completely enumerated cycle-power charge and retained-port thresholds')
