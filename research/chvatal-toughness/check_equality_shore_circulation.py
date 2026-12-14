@@ -89,6 +89,41 @@ def physical(B,P,arcs):
 def parts(q,p):
     return [set(range(i*p,(i+1)*p)) for i in range(q)]
 
+
+def star_literal(p0, c, d):
+    P=parts(d+1,1)
+    P[0]=set(range(d+1,d+1+p0))
+    C=set(sorted(P[0])[:c])
+    B=[set.union(*P)]+[P[i]|C for i in range(1,d+1)]
+    center=[('h',0,a) for a in range(p0)]
+    leaves=[('h',i,0) for i in range(1,d+1)]
+    vertices=set(center+leaves)|set.union(*P)
+    def legal(u,v):
+        if isinstance(u,int) and isinstance(v,int): return u!=v
+        if isinstance(v,int): u,v=v,u
+        return isinstance(u,int) and u in B[v[1]]
+    if d<=2*c:
+        gaps=[leaves[i:i+2] for i in range(0,d,2)]
+        active=sorted(C)[:len(gaps)]; free=iter(sorted(P[0]-set(active)))
+        cyc=[]
+        for j,u in enumerate(center):
+            cyc.append(u)
+            if j>=len(gaps): cyc.append(next(free)); continue
+            a,*tail=gaps[j]; cyc += [next(iter(P[a[1]])),a,active[j]]
+            if tail:
+                (b,)=tail;cyc += [b,next(iter(P[b[1]]))]
+        assert len(cyc)==len(vertices)==len(set(cyc)) and set(cyc)==vertices
+        assert all(legal(u,v) for u,v in zip(cyc,cyc[1:]+cyc[:1]))
+    if len(vertices)<=12:
+        V=center+leaves+sorted(set.union(*P))
+        adj=[[j for j,v in enumerate(V) if legal(u,v)] for u in V]
+        states=[set() for _ in range(1<<len(V))];states[1].add(0)
+        for m,ends in enumerate(states):
+            for i in ends:
+                for j in adj[i]:
+                    if not m>>j&1: states[m|1<<j].add(j)
+        assert bool(states[-1] & set(adj[0]))==(d<=2*c)
+
 def main():
     P=parts(3,2); links=[(i,j) for i in range(3) for j in range(3) if i!=j]
     n=trees=0
@@ -138,6 +173,12 @@ def main():
                     v=next(v for v in D[i][j] if v not in used)
                     used.add(v); arcs.append((i,j,v))
         physical(B,P,arcs)
+    stars=0
+    for p0 in range(1,9):
+        for c in range(p0+1):
+            for d in range(1,2*c+2):
+                star_literal(p0,c,d);stars+=1
+    print(f'{stars} exact star instances, literal positive cycles and small exhaustive checks')
     print('6 long path-support Hamilton cycles and 6 sharp star bottlenecks')
     print(f'{n} fully enumerated admissible three-shore interfaces ({trees} bidirected path certificates); {replay} balanced augmentations and literal cycles; one premature-ear failure')
 
