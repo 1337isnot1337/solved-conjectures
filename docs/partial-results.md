@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Tuza’s conjecture (single-spine partial).** [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open.
 - **Five-cycle double cover conjectures (partial).** [Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open.
 - **Rota’s basis conjecture (partial).** [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Arbitrary-matroid basis arrangements within total exchange distance n of one reference basis, or under sparse fundamental dependencies, with an online last-row refinement. Unrestricted conjecture open.
 - **Tutte’s 5-flow conjecture (partial).** [Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Prescribed pentagon/hexagon boundary states, even-cycle smoothing, a Hall slot test, and the integral half-pair obstruction, and simultaneous odd-cycle routing. Unrestricted conjecture open.
