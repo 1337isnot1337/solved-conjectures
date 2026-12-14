@@ -1124,6 +1124,9 @@ jobs:
       - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
         if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
         run: python3 docs/conway-99-crossings/check_all.py
+      - name: Check signed interpolation and Tutte growth identities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
+        run: python3 -I -B results/random-cluster-regular/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
