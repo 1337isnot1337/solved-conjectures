@@ -1255,7 +1255,7 @@ Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare si
 
 ## Szymanski’s hypercube routing conjecture
 
-Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md).
+Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons.
 
 ## Rank and affine obstructions for the Erdős box problem
 
