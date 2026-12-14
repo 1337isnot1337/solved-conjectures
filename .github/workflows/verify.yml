@@ -1968,6 +1968,9 @@ jobs:
       - name: Check the Johnson–Kaya–Matzke path spectra
         if: ${{ !contains(steps.scope.outputs.skip, ',v415,') }}
         run: python3 results/babai-spectrum-paths/verify.py
+      - name: Check caterpillars packed with all smaller paths
+        if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
+        run: python3 -I -B results/gyarfas-lehel-nested-label-packing/check_caterpillars.py
       - name: Check the two-difference Motzkin formula
         if: ${{ !contains(steps.scope.outputs.skip, ',v416,') }}
         run: python3 results/two-difference-motzkin/verify.py
@@ -2224,6 +2227,3 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v491,') }}
         run: |
           python3 -B results/chvatal-toughness/check_separator_signature_circuits.py
-      - name: Check caterpillars packed with all smaller paths
-        if: ${{ !contains(steps.scope.outputs.skip, ',v492,') }}
-        run: python3 -I -B results/gyarfas-lehel-nested-label-packing/check_caterpillars.py
