@@ -4,11 +4,15 @@
 
 ## Setup and usable operations
 
-Use the protected switch digraph, degree and reverse reserves from the [terminal-host argument](SEPARATOR-BRIDGELESS-HOST.md). Let R be a spanning two-pole protection with poles a,b and m channels. R is simple, so there are d∈{0,1} direct channels; write p=m−d. Write J for the number of internal vertices. The m=2 case is an already excluded spanning cycle; assume m≥3. A protected exterior forest has u edges, one spanning tree per old exterior quotient. Thus
+Use the protected switch digraph and degree and reverse reserves of the [cut-class width argument](SEPARATOR-SERIES-WIDTH.md). With one protected tree per old quotient, the total protected count is at most 2t−1. A terminal SCC lies wholly in one old component by the switching lemma and has degree sum at least 2t, so its host C has at least t+1 bricks and is unique by the width bound. Enlarge protection only in C, to all edges of a bridgeless spanning R: an exterior terminal would already have been terminal before enlargement, because no outgoing arc from an exterior brick was removed and a terminal cannot mix old components. Thus every exterior brick reaches a terminal inside C, and the exterior forest has u≤t−1 edges.
+
+Let R be a spanning two-pole protection with poles a,b and m channels. R is simple, so there are d∈{0,1} direct channels; write p=m−d. Write J for the number of internal vertices. Since the exterior forest protects one spanning tree per old exterior quotient,
 ```text
 J+u ≤ 2t−2,     |P|=J+m+u,     m=p+d.
 ```
 Indeed the host has J+2 bricks and the exterior at least u+1. Each exterior brick reaches some terminal SCC in the host. For an exterior group reaching the same terminal K, use W=Pred(group) and mark a host edge when its physical slot has an eligible label in W. There are at least t−u+ceil(d_P(W)/2) marks. Here d_P is the sum of degree incidences, not cut size. Also d_R(K)≥2t by the forward reserve.
+
+If m=2, then R is a spanning cycle and |P|≤2t. No mark can touch K, since a single release from R retains connectivity and returns via W. If K=C this leaves no host marks, contrary to t−u>0. Otherwise K's cut in R has at least two edges, so at least t+1 protected slots touch K (half the sum of protected degree and cut size). Reverse reserve needs at least t visible protected slots, disjoint from those touching K. This would force |P|≥2t+1. We may therefore assume m≥3.
 
 A pair of distinct releases on different channels is safe: each broken channel's remaining portions attach to the poles, and at least one intact channel connects them. In particular no mark touches K (a single direct departure then returns via W and the exterior into K). Also, if a pole is in K or is adjacent in R to a K vertex, no mark can touch that pole. Arrive by one edge on another channel and depart along the mark; when the arrival uses the same channel, the arrival vertex is already an endpoint of the marked end edge and needs no arrival release. This also applies to the direct pole edge. Say K *covers* a pole if it belongs to K or has such a neighbor.
 
