@@ -1,5 +1,7 @@
 # Stanley's pure O-sequence conjecture
 
+**14 December 2026.** The [flat construction](flat.md) extends the hyperplane argument to flats of arbitrary corank when the contraction is a direct sum of matroids with uniform simplifications. In particular every rank-two contraction qualifies. The size or cogirth condition is imposed on the restriction to the flat. See the [scope and checks](flat-audit.md) and [verifier](check_flat.py). The full [ProofAtlas problem 486](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) remains open.
+
 The [small-flat and large-cogirth theorem](cogirth.md) proves the conjecture for every finite rank $`r\ge2`$ matroid with sufficiently large cogirth in terms of $`r`$, with an explicit bound and no representability assumption. A separate criterion uses hyperplane sizes in a restriction. See the [source record](cogirth-sources.md) and [supporting checks](check_cogirth.py). The unrestricted problem remains open.
 
 The [hyperplane extension](hyperplane.md) allows an arbitrary cocircuit, provided the restriction on its complement has sufficiently large cogirth or suitably small hyperplane intersections. In particular a sufficiently long uniform restriction of rank one below full rank suffices. It uses [fixed-exponent differences](hyperplane.md#a-fixed-exponent) and a [direct monomial construction](hyperplane.md#the-remaining-variables). [Supporting checks](check_hyperplane.py).
