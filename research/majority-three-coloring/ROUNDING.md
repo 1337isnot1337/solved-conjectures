@@ -5,8 +5,8 @@
 ```math
 h(d)=
 \begin{cases}
-\lceil d/2\rceil & d\lt 59,\\
-\lfloor d/2\rfloor & d\ge 59.
+\lceil d/2\rceil & d\lt 59,
+\\ \lfloor d/2\rfloor & d\ge 59.
 \end{cases}
 ```
 
