@@ -88,6 +88,10 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay of one summand. The [exact checks](../results/erdos-120-similarity/check_sumsets.py) illustrate the argument. No independent review or Lean verification. Erdős 120 remains open.
 
+## Online bipartite matching in random vertex order
+
+The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. No independent mathematical review or Lean verification.
+
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.
