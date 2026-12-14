@@ -1851,6 +1851,11 @@ jobs:
         run: |
           python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
+          eg_six_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_six_layouts.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_six_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_six_layouts.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final_extension.js "$eg_six_dir/"
+          (cd "$eg_six_dir" && sh replay_six_short_planar_six_layouts.sh)
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final.js 2 222222 10,10,10,10,10,10 --stream > "$eg_six_dir/hex.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final_extension.js "$eg_six_dir/hex.jsonl"
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py

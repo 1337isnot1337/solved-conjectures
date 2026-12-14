@@ -121,3 +121,5 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+The [six-hexagon audit](SIX-SINGLETONS-SIX-SHORT-PLANAR-HEX-FINAL.md) closes the simple planar zero-deletion branch with the other scoped reductions. Positive-deletion profiles remain.
