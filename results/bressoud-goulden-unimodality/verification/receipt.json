@@ -1,7 +1,7 @@
 {
   "schema": "target-complete-closure-verification-v1",
-  "started_at": "2026-12-09T09:28:16.278120+00:00",
-  "finished_at": "2026-12-09T09:30:19.913376+00:00",
+  "started_at": "2026-12-14T02:50:16.543798+00:00",
+  "finished_at": "2026-12-14T02:55:15.180687+00:00",
   "root": "Conjectures.BressoudGoulden",
   "project_modules": [
     "Conjectures.BressoudGoulden",
@@ -20,14 +20,14 @@
   "source_sha256": {
     "lean/Conjectures/BressoudGoulden.lean": "0218318e3beb5ce03fa35b7f3d3e7bdfa4f079e16bd03d07b2daae96b9917774",
     "lean/Conjectures/BressoudGoulden/Counterexample.lean": "ceadc01484ceab7bedac40fbe6faafe6f25adfc8a2d9b85b7621db2bb2372435",
-    "lean/Conjectures/BressoudGoulden/Family.lean": "23b848ed1dcf73606117ea080d0bc212a9bbd28abb45a3ce2d4fe2ba8b9c26b7",
+    "lean/Conjectures/BressoudGoulden/Family.lean": "9c3208a9e3034b46fcb011f7c274ee397b819d720e388fb373c154fc7c6e2e83",
     "lean/Conjectures/BressoudGoulden/Lemmas.lean": "c959e76c92ac341a0a82ac5490af3877f1aecd17d71347cd9c2909f9c3b5cb69",
     "lean/Conjectures/BressoudGoulden/Statement.lean": "181166edfcb9e29757d75ff6408930881c6c2749d242b69f434aec08559cc6b7"
   },
   "input_sha256": {
     "lean/Conjectures/BressoudGoulden.lean": "0218318e3beb5ce03fa35b7f3d3e7bdfa4f079e16bd03d07b2daae96b9917774",
     "lean/Conjectures/BressoudGoulden/Counterexample.lean": "ceadc01484ceab7bedac40fbe6faafe6f25adfc8a2d9b85b7621db2bb2372435",
-    "lean/Conjectures/BressoudGoulden/Family.lean": "23b848ed1dcf73606117ea080d0bc212a9bbd28abb45a3ce2d4fe2ba8b9c26b7",
+    "lean/Conjectures/BressoudGoulden/Family.lean": "9c3208a9e3034b46fcb011f7c274ee397b819d720e388fb373c154fc7c6e2e83",
     "lean/Conjectures/BressoudGoulden/Lemmas.lean": "c959e76c92ac341a0a82ac5490af3877f1aecd17d71347cd9c2909f9c3b5cb69",
     "lean/Conjectures/BressoudGoulden/Statement.lean": "181166edfcb9e29757d75ff6408930881c6c2749d242b69f434aec08559cc6b7",
     "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -48,7 +48,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Statement.olean",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Statement.olean",
         "Conjectures/BressoudGoulden/Statement.lean"
       ],
       "exit_code": 0,
@@ -62,7 +62,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Lemmas.olean",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Lemmas.olean",
         "Conjectures/BressoudGoulden/Lemmas.lean"
       ],
       "exit_code": 0,
@@ -76,7 +76,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Counterexample.olean",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Counterexample.olean",
         "Conjectures/BressoudGoulden/Counterexample.lean"
       ],
       "exit_code": 0,
@@ -90,7 +90,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Family.olean",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Family.olean",
         "Conjectures/BressoudGoulden/Family.lean"
       ],
       "exit_code": 0,
@@ -104,7 +104,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden.olean",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden.olean",
         "Conjectures/BressoudGoulden.lean"
       ],
       "exit_code": 0,
@@ -117,7 +117,7 @@
         "lean",
         "-j1",
         "-DwarningAsError=true",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/results/bressoud-goulden-unimodality/verification/TargetAudit.lean"
+        "<repo>-replay/TargetAudit.lean"
       ],
       "exit_code": 0,
       "log": "audit.log"
@@ -127,10 +127,9 @@
         "lake",
         "env",
         "python3",
-        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/scripts/replay_lean.py",
+        "<repo>/scripts/replay_lean.py",
         "--root",
-        "Conjectures.BressoudGoulden",
-        "--per-module"
+        "Conjectures.BressoudGoulden"
       ],
       "exit_code": 0,
       "log": "replay.log"
@@ -142,13 +141,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "declarations": 408,
+    "declarations": 407,
     "modules": 5,
     "private_declarations": 8,
-    "raw_declarations": 408,
+    "raw_declarations": 407,
     "required": 5,
     "tag": "passed",
-    "theorems": 348
+    "theorems": 347
   },
   "full_repository_gate": "not run by this target-scoped helper",
   "status": "PASS"

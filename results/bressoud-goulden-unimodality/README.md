@@ -49,7 +49,7 @@ The [major-index supplement](../../docs/research-results/bressoud-goulden-major-
 
 The formal statement `BressoudGoulden.Conjecture` in [Statement.lean](../../lean/Conjectures/BressoudGoulden/Statement.lean) defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$ as the distinct permutations of the sorted word, $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over the two-letter subwords, the generating polynomials in $`\mathbb N[X]`$ and unimodality. It asserts that for every $`n`$, every tournament and every $`a`$ both polynomials are unimodal. The theorem `BressoudGoulden.main : ¬ BressoudGoulden.Conjecture` refutes it. The cardinality $`1680`$ and the coefficients $`234`$, $`232`$, $`234`$ are evaluated by the Lean kernel (`decide +kernel`) on an explicit enumeration that is proved to be duplicate-free and to equal $`\mathcal M(a)`$. The theorems `BressoudGoulden.family_coeff_symm`, `BressoudGoulden.family_coeff_diff` and `BressoudGoulden.family_not_unimodal` prove Proposition 4 symbolically in $`m`$. The remarks of the paper, including the computer search, are not formalized.
 
-The repository adapts the import paths of Smara’s archived development. His [general counting lemma](../../lean/Conjectures/BressoudGoulden/Lemmas.lean), `BressoudGoulden.inv_eq_invPair`, proves for every tournament and every word that the sum over two-letter subwords equals the direct count of inverted pairs. The [coefficient checks](../../lean/Conjectures/BressoudGoulden/Counterexample.lean) use this identity before evaluating the three counts in the kernel.
+This version narrows the imports of Smara’s archived development and uses his general inversion identity for both the counterexample and the family. The [general counting lemma](../../lean/Conjectures/BressoudGoulden/Lemmas.lean), `BressoudGoulden.inv_eq_invPair`, proves for every tournament and every word that the sum over two-letter subwords equals the direct count of inverted pairs. The [coefficient checks](../../lean/Conjectures/BressoudGoulden/Counterexample.lean) use this identity before evaluating the three counts in the kernel.
 
 From the repository root, with the pinned Mathlib installed, run:
 
@@ -64,9 +64,9 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/bressoud-goulden-unimodality-check
 ```
 
-The [receipt](verification/receipt.json) records the 9 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 408 declarations, including 348 theorems, eight private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
+The [receipt](verification/receipt.json) records the 14 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 407 declarations, including 347 theorems, 8 private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
 
-After running the target verifier, check the coefficient and family modules at the package memory limit.
+Both the coefficient and family modules passed the strict `-M4500` checks below. [Smara reported](https://github.com/1337isnot1337/solved-conjectures/pull/1309) a peak resident memory of 2.90 GB for the coefficient module after narrowing its imports.
 
 ```sh
 cd lean
