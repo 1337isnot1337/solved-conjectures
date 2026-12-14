@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Joint path and port repair
+
+[Template port repair](results/chvatal-toughness/TEMPLATE-PORT-PERMUTATIONS.md) gives conditional incomplete-interface lifts with real port and path assignments.
+
 ## 14 December 2026 — Cereceda weighted recoloring through independent fibers
 
 [Proof and audit](results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. No solved count changes. [Chordal substitution theorem](results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Nested chordal substitutions have quadratic diameter at one spare color for bounded chromatic number.
