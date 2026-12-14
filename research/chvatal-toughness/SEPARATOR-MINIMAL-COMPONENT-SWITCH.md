@@ -36,3 +36,19 @@ For a cactus even support (its nonloop blocks are cycles, allowing a two-edge pa
 Consequently, a cactus with a cycle of length at least four has **no single uniformly usable departure slot**: if the departure is itself in that cycle, a non-endpoint cycle vertex is a forbidden entry; if the departure is elsewhere, choose a cycle vertex nonadjacent to the attachment toward that departure. When all cycle blocks are triangles or digons, each loop and each digon slot is uniformly usable. A triangle slot is usable at exactly the entries outside the subtree attached to its third vertex.
 
 For a destination label in the triangle/digon case, a loop or digon option proves uniform accessibility immediately. Otherwise the forbidden sets of its admissible triangle slots are connected subtrees of the block incidence tree. Their intersection is exactly the set of entries for which none of those slots works. The tree-subtree Helly property shows that a uniform destination exists via those triangle slots exactly when two of the forbidden subtrees are disjoint. In applying the Helly property to the tree including block nodes, a nonempty intersection containing a block node also contains an original vertex: a forbidden subtree is an entire branch of the tree after cutting its defining block edge, so if it contains a different block node it includes every original vertex adjacent to that node. This makes the test exact on entry labels, not only on artificial nodes. This criterion can certify adaptable merging even when no individual outward slot is usable everywhere. It is not shown that reserve forces a uniformly accessible destination in every fragile component.
+
+## A quantitative cycle switch can allow some fragmentation
+
+Fix an Euler orientation of a balanced even support and make the tail-owner exchange digraph (each physical slot may move from its current tail to any eligible label). Consider a simple directed cycle of labels touching $k$ old support components and selecting one physical slot per tail. For each touched component $C$, let $r_C$ be the number of chosen slots it owns, and let $h_C$ be the number of components left inside $C$ after deleting those slots as support edges. If
+$$
+1+\sum_{C}(h_C-1)<k,
+$$
+then rotating the tail assignment along this exchange cycle strictly decreases the component count, even though some old components fragment. No special choice of new orientation is needed in this version.
+
+After the switch, identify the $h_C$ residual pieces inside each old component to a single vertex. The changed physical slots project to the directed exchange cycle on the touched old components with its direction forgotten and repetitions allowed, hence a connected graph. Actual connectivity before those identifications can lose at most $h_C-1$ components per old component, because each identification can reduce the component count by at most one. Untouched components are unchanged.
+
+Every old even support is bridgeless once loops are ignored, so deleting $r_C\ge1$ slots can create at most $r_C$ components. In particular any crossing exchange cycle of total length at most $2k-2$ gives a strict improvement. For a nonsingleton component of edge-connectivity $\kappa_C$, the bound sharpens to
+$$
+h_C\le\max(1,\lfloor 2r_C/\kappa_C\rfloor),
+$$
+since if it fragments each piece has at least $\kappa_C$ original edges to the other pieces, and every such crossing edge was removed and counts twice. This supplies an inexpensive certificate for a given short exchange cycle. It is not established that proper Hall reserve always supplies a cycle satisfying the inequality.
