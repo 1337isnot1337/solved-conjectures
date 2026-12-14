@@ -114,3 +114,55 @@ for(const [n,E] of graphs)for(let rep=0;rep<384;rep++){
 }
 const rado={radoChecks,satisfied,failed};
 console.log(JSON.stringify({...result,...rado}));
+
+let cycleVariant=0, cycleReserveCuts=0, cycleSwitches=0;
+for(let t=3;t<=8;t++)for(let size=1;size<=2;size++)for(let mode=0;mode<3;mode++){
+ const k=t+size,n=k+1,r=k,L=2*t,full=(1<<n)-1,K=(1<<t)-1,C=(1<<k)-1,slots=[],F=new Set();
+ const add=(x,y,s,m=1)=>{slots.push({x,y,s,m});return slots.length-1};
+ for(let i=0;i<k;i++){
+  const outer=i>=t;
+  add(i,i,outer?K|(1<<i)|(1<<r):K,L);
+  F.add(add(i,(i+1)%k,C|(mode===1&&i===t&&size===2?1<<r:0)));
+ }
+ add(r,r,(1<<r)|(mode===0?1:mode===1?1<<(t-1):K),L);
+ const p=Array(n).fill(0);
+ for(const {x,y,m} of slots){p[x]+=m/2;p[y]+=m/2}
+ for(let I=1;I<full;I++){
+  let D=0,N=0;for(let v=0;v<n;v++)if(I>>v&1)D+=p[v];
+  for(const {s,m} of slots)if(s&I)N+=m;
+  assert(N-D>=t,{t,size,mode,I,D,N});cycleReserveCuts++;
+ }
+ function arcs(H){
+  const g=Array.from({length:n},()=>[]);
+  for(let i=0;i<slots.length;i++){
+   if(H.has(i))continue;
+   const {x,y,s}=slots[i];for(const a of new Set([x,y]))for(let j=0;j<n;j++)if(j!==a&&(s>>j&1))g[a].push({x:a,y:j,i})
+  }return g;
+ }
+ const before=arcs(F);
+ assert(reaches(before,r).filter(a=>a!==undefined).length===t+1,{t,size,mode,type:'initial sink'});
+ let got=false;
+ for(const e of F){
+  const tree=new Set(F);tree.delete(e);
+  const g=arcs(tree), rr=reaches(g,r);
+  for(let i=0;i<k;i++)if(rr[i]!==undefined)for(const a of g[i])if(a.y===r){
+   const path=[];for(let v=i;v!==r;){path.push(rr[v]);v=rr[v].x}
+   const moves=[a,...path.reverse()]; if(new Set(moves.map(a=>a.i)).size!==moves.length)continue;
+   const degrees=Array(n).fill(0),adj=Array.from({length:n},()=>[]);
+   for(let q=0;q<slots.length;q++){
+    const z=moves.find(m=>m.i===q),{x,y,s,m}=slots[q];
+    const [u,v]=!z?[x,y]:z.x===x?[z.y,y]:[x,z.y];
+    assert((s>>u&1)&&(s>>v&1),{t,size,mode,type:'eligibility'});
+    const moved=z?1:m;degrees[u]+=moved;degrees[v]+=moved;adj[u].push({x:u,y:v});adj[v].push({x:v,y:u});
+    if(z&&m>1){degrees[x]+=m-1;degrees[y]+=m-1;adj[x].push({x,y});adj[y].push({x:y,y:x});}
+   }
+   assert(degrees.every((d,v)=>d===2*p[v]),{t,size,mode,type:'quotas'});
+   assert(reaches(adj,r).every((e)=>e!==undefined)&&reaches(adj,r).filter(e=>e!==undefined).length===n,{t,size,mode,type:'connected'});
+   got=true;cycleSwitches++;
+  }
+ }
+ assert(got,{t,size,mode,type:'no protected swap'});
+ cycleVariant++;
+}
+const extraCycle={cycleVariant,cycleReserveCuts,cycleSwitches};
+console.log(JSON.stringify(extraCycle));
