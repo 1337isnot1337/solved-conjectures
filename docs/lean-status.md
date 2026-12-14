@@ -434,7 +434,7 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [caterpillar supplement to Gyárfás–Sumner](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof with finite checks. The general conjecture remains open.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
