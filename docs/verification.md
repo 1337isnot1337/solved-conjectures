@@ -3497,6 +3497,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: virtual modules
+
+[Cycle-packing profiles](../results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#packing-profiles-and-virtual-modules). The formulas are exact for arbitrary specified substitutions; the minimum-degree application requires the stated profile-dominating templates. No independent review.
+
 ### Bermond–Thomassen: safe substitution and completion complexity
 
 [Substitution closure](../results/bermond-thomassen-digons/SUBSTITUTION-CLOSURE.md), [Packing-safe completion complexity](../results/bermond-thomassen-digons/PACKING-SAFE-COMPLETION.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#safe-substitution-and-completion-complexity). Cycle counts are preserved on induced subsets in the recognized substitution class; hardness applies to detecting a completion certificate only.
