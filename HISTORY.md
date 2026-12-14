@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
+
+The [window theorem](results/erdos-124-powers/window.md) extends the written density supplement. It bounds the total weight below any cutoff with a fixed positive density excess. See the [scope and checks](results/erdos-124-powers/window-audit.md). The [unrestricted Erdős question](https://github.com/1337isnot1337/solved-conjectures/issues/1813) remains open.
+
 ## 14 December 2026 — Joint cycles of free-group words
 
 The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gives the joint macroscopic law for fixed words in the same random permutations, including inverse letters and powers. See the [audit](results/feray-nonpower-words/JOINT-AUDIT.md) and [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428). The original Lean status and catalogue rank remain unchanged.
