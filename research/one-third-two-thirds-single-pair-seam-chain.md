@@ -2,6 +2,12 @@
 
 **Scope.** A finite structural criterion for exact one-third balance, with an exact transfer formula. The blocks may have arbitrary size and width. This does not settle the 1/3–2/3 conjecture. Direct written self-audit only; no independent review, formalization, or priority claim.
 
+## Canonical seam chains from nonpendant incomparability bridges
+
+Let the incomparability graph be connected. An edge whose deletion separates two components each having at least two vertices always supplies a single-pair seam across an ordinal cut. In fact, call the endpoints x in A and y in B. For any b in B other than y, every vertex of A is comparable with b. The orientation of those comparisons is constant on the connected incomparability graph of A: two incomparable adjacent vertices cannot lie on opposite sides of b by transitivity. Dually every a in A other than x compares in one direction to all of B. Choose a and b other than the respective marked endpoints; their comparison fixes the same cross orientation for all pairs except x,y. Orient the cut so this direction is from A to B.
+
+All these oriented cuts have nested earlier sides. If two earlier sides were not nested, choose a in the first but not the second, and b in the second but not the first. The two cuts prescribe opposite comparison directions for a,b; hence a,b would have to be the unique exceptional incomparable pair of both cuts. Distinct bridges cannot have that same pair. The nested sides therefore give an ordered partition into successive differences. All interblock pairs are forward except the bridge pair at each adjacent seam: any incomparable pair spanning two seams would have to be the exceptional pair at both. These ordered blocks are exactly the components left after removing the nonpendant bridges. In particular, if an end block of this canonical chain has a half-balanced pair, then the full poset has a golden partition. A bridge with a singleton on one side is not covered by this standalone orientation proof.
+
 ## Model and extension correspondence
 
 Partition a finite poset into an ordered sequence of nonempty blocks. Across nonadjacent blocks every earlier element precedes every later element. Across adjacent blocks i and i+1 the only missing comparison is the pair x_i,y_(i+1), with x_i in block i and y_(i+1) in block i+1. All other cross pairs are forward. The marked x_i is necessarily maximal in its block and y_(i+1) minimal in the next: an internal comparison beyond either would make the missing pair comparable by transitivity.
