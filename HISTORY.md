@@ -90,7 +90,7 @@ At the owner's direction, steps toward an open target that do not resolve it now
 
 ## 14 December 2026 — Relay channels, initial slope and exponential converse
 
-The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/EXPONENT.md) bounds correct decoding above the El Gamal–Gohari–Nair auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has a written author audit only.
+The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/TWO-AUXILIARIES.md) bounds correct decoding above the El Gamal–Gohari–Nair two-auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has a written author audit only.
 
 ## 14 December 2026 — Tuza’s conjecture: single-spine triangles
 

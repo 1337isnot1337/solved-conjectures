@@ -26,7 +26,7 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 ## Relay channels, initial slope and exponential converse
 
-The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/EXPONENT.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
+The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 

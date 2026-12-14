@@ -20,7 +20,7 @@
 
 ## Relay channels, initial slope and exponential converse
 
-The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and [exponential converse](../results/relay-initial-slope/EXPONENT.md) are analytic. The latter uses entropy expansions conditional on correct decoding. Neither has a computational dependency or independent review.
+The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and the exponential converses with [one auxiliary](../results/relay-initial-slope/EXPONENT.md) and [two auxiliaries](../results/relay-initial-slope/TWO-AUXILIARIES.md) are analytic. The latter uses causal coupling after conditioning on correct decoding. These results have no computational dependency or independent review.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
