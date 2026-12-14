@@ -2,7 +2,11 @@
 
 ## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality
 
-[Written partial](results/caccetta-haggkvist/PROOF.md) proves the exact triangle threshold under the stated degree and deficient-set conditions. No new conjecture is counted, and the proof has no independent review or formal verification.
+[Written partial](results/caccetta-haggkvist/PROOF.md) proves the exact triangle threshold under the stated degree and acyclic deficient-set conditions, with a nonregular monotone extension. No new conjecture is counted, and the proof has no independent review or formal verification.
+
+## 14 December 2026 — README shows the top-ranked results first
+
+The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
 
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 
