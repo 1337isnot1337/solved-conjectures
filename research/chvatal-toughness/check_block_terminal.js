@@ -121,3 +121,65 @@ for(let k=2;k<=4;k++)for(let same=0;same<=1;same++){
  }
 }
 console.log(JSON.stringify({bagEntries,bagDepartures,bagWorst}));
+
+let fptCases=0,fptTrue=0,fptFalse=0;
+for(let seed=0;seed<576;seed++){
+ const size=seed%2?3:4,n=size*2, E=[];
+ const side=x=>Math.floor(x/size);
+ for(let c=0;c<2;c++)for(let i=0;i<size;i++)E.push([c*size+i,c*size+(i+1)%size]);
+ const P=[],g=2,cols=[];
+ for(let i=0;i<E.length;i++){
+  const c=Math.floor(i/size),unprotect=(seed>>c&1)&&i%size===0;
+  if(!unprotect)P.push(i);
+  cols[i]=(seed>>c&1)?0:1<<c;
+ }
+ for(let i=0;i<n;i++)E.push([i,i]);
+ const A=Array.from({length:n},()=>[]), marked=new Set(P);
+ let r=(seed+183)*2654435761>>>0;
+ const rnd=()=>{r=(r*1664525+1013904223)>>>0;return r>>>24;};
+ E.forEach(([a,b],i)=>{
+  let S=(1<<a)|(1<<b);
+  for(let x=0;x<n;x++)if(rnd()<((seed%3)*22+14))S|=1<<x;
+  if(seed%5===0) S&=((1<<size)-1)<<(side(a)*size);
+  for(const u of new Set([a,b]))for(let v=0;v<n;v++)if(u!==v&&(S>>v&1))A[u].push({u,v,i});
+ });
+ const cross=A.flat().filter(({u,v})=>side(u)!==side(v));
+ function brute(){
+  for(let D=0;D<1<<P.length;D++){
+   const removed=new Set(P.filter((_,i)=>D>>i&1));
+   const S=Array.from({length:n},()=>[]);
+   for(const i of P)if(!removed.has(i)){const [u,v]=E[i];S[u].push(v);S[v].push(u);}
+   function reach(G,st){
+    const Q=[st],V=new Set(Q);
+    for(let q=0;q<Q.length;q++)for(const y of G[Q[q]])if(!V.has(y)){V.add(y);Q.push(y);}
+    return V;
+   }
+   if(reach(S,0).size!==size||reach(S,size).size!==size)continue;
+   const G=A.map(aa=>aa.filter(a=>!marked.has(a.i)||removed.has(a.i)).map(a=>a.v));
+   if(cross.some(({u,v,i})=>(!marked.has(i)||removed.has(i))&&reach(G,v).has(u)))return true;
+  }
+  return false;
+ }
+ function wedge(w,col){
+  let z=0;
+  for(let mask=0;mask<1<<g;mask++)if(w>>mask&1)for(let j=0;j<g;j++)if((col>>j&1)&&!(mask>>j&1))z^=1<<(mask|(1<<j));
+  return z;
+ }
+ function compressed(){
+  for(const a of cross){
+   const rows=Array.from({length:n},()=>Array(1<<g).fill(0)),queue=[];
+   const add=(v,w)=>{
+    const raw=w;
+    for(let i=(1<<g)-1;i>=0;i--)if(w>>i&1){if(rows[v][i])w^=rows[v][i];else{rows[v][i]=w;queue.push([v,raw]);return;}}
+   };
+   add(a.v,marked.has(a.i)?wedge(1,cols[a.i]):1);
+   for(let t=0;t<queue.length;t++){const [v,w]=queue[t];if(v===a.u)return true;
+    for(const x of A[v])add(x.v,marked.has(x.i)?wedge(w,cols[x.i]):w);
+   }
+  }
+  return false;
+ }
+ const b=brute(),c=compressed();
+ assert(b===c,{seed,n,A,P,b,c});fptCases++;if(c)fptTrue++;else fptFalse++;
+}
+console.log(JSON.stringify({fptCases,fptTrue,fptFalse}));
