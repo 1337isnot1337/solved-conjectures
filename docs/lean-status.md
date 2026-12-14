@@ -14,7 +14,7 @@
 
 ## Féray’s cycle limits for positive non-power words
 
-Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems.
+Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a written proof and no Lean verification.
 
 ## Tuza’s conjecture: single-spine triangles
 

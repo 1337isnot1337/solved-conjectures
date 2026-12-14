@@ -3747,6 +3747,8 @@ Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository ro
 
 Run `python3 scripts/verify_feray_nonpower_candidate.py` with the pinned toolchain. The [scoped checker](../scripts/verify_feray_nonpower_candidate.py) builds the 140-module import closure, requires 658 theorems, audits every declaration and replays the kernel. The [Lean guide](../results/feray-nonpower-words/FORMALIZATION.md) explains the direct uniqueness argument, the [two cycle limits](../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean). The full-library workflow includes these modules through `scripts/verify_lean.sh`.
 
+For the [written joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks. This extension has no Lean verification or independent review.
+
 ## Permutation word mixing and small eigenfunction norms
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.
