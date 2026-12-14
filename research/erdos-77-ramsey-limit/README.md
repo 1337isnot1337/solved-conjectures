@@ -39,3 +39,16 @@ B(n)=(\log n)\sqrt{\frac{f(n)}{n}}.
 The second relation says that in an optimal colouring the average class size is asymptotic to the clique number. Under any of these conditions the two existence questions are equivalent, and the limit in problem 627 is the square of the base-two logarithm of the diagonal growth constant. The conditions allow subexponential losses and require no comparison of individual finite Ramsey numbers.
 
 **Remaining obstacle.** We have neither proved the existence of the balanced near-optimizers above nor established convergence for either covering statistic. Even a proof of the comparison alone would still leave a convergence problem. A failure of comparison would force whole intervals of graph orders, of the form $`[N,N^{1+c}]`$ for fixed $c>0$, on which every sufficiently near-optimal chromatic ratio has class size separated from clique size. The proof gives this obstruction without a regularity assumption on the inverse Ramsey functions.
+
+## Stability and a one-sided test
+
+The [stability theorem](stability.md) applies unconditionally to any graph sequence attaining the upper limit of $B$. Removing $o(n)$ vertices leaves a graph in which every induced subgraph of order $`n^{1-o(1)}`$ has independence number asymptotic to the original average class size and clique number asymptotic to the original clique number. The complements of all these induced graphs also attain the upper limit.
+
+Let $L$ be the lower diagonal exponent and $m,M$ the lower and upper limits of $B$. For $`-1\lt p\lt1`$ put
+
+```math
+M_p=\limsup_{n\to\infty}(\log n)\max_{|G|=n}
+\frac{(\chi(G)/n)^{(1+p)/2}}{\omega(G)^{(1-p)/2}}.
+```
+
+Then $`M_0=M`$, $`\ln M_p`$ is even and convex, and $`L\ge m(m/M_p)^{1/p}`$ for positive $p$. Thus if the normalized ratio in problem 627 converges but the diagonal exponent fails to converge, the right derivative of $`\ln M_p`$ at zero is at least $`\ln(M/L)>0`$. The [last section](stability.md#two-opposite-choices-at-the-same-order) gives intervals in which near-optimal graphs occur on both sides of balance but none close to balance. Differentiability at zero and convergence in problem 627 are both unproved here.
