@@ -2028,6 +2028,9 @@ jobs:
       - name: Verify shifted lonely runner covers at 81 and 84
         if: ${{ !contains(steps.scope.outputs.skip, ',v435,') }}
         run: python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
+      - name: Check the phase bounds for 64 and 66 shifted runners
+        if: ${{ !contains(steps.scope.outputs.skip, ',v475,') }}
+        run: python3 results/shifted-lonely-runner-counterexamples/check_ma_profile.py
       - name: Verify the fixed-seed one-runner extension
         if: ${{ !contains(steps.scope.outputs.skip, ',v436,') }}
         run: python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py

@@ -1,6 +1,6 @@
 # Shifted lonely runner minimizers and strict covers
 
-[Catalogue](../../CONTENTS.md) · [Minimizers](MINIMIZERS.md) · [Six speeds](SIX.md) · [Six-speed shifts](SIX-PHASES.md) · [81 and 84](ANCHORS.md) · [18–57](PROOF.md) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+[Catalogue](../../CONTENTS.md) · [Minimizers](MINIMIZERS.md) · [Six speeds](SIX.md) · [Six-speed shifts](SIX-PHASES.md) · [81 and 84](ANCHORS.md) · [Ma phase profiles](MA_PROFILE.md) · [18–57](PROOF.md) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
 
 **Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [updated source record](SOURCE-CHECK.md) for later cases.
 
@@ -54,6 +54,8 @@ Please read this section before building on the result.
 
 The [fixed-seed extension theorem](FROZEN_EXTENSION.md) gives the exact optimum for adding one runner to tomdif’s 57-runner certificate. It also bounds how far the old phases must move to make a strict 58-runner counterexample possible.
 
+The [phase perturbation supplement](MA_PROFILE.md), contributed by [@orda-aska](https://github.com/orda-aska), gives the exact minimum over all phase changes up to $`1/1000`$ turn around Zehao Ma’s 64- and 66-runner covers ([doi:10.5281/zenodo.25010443](https://doi.org/10.5281/zenodo.25010443)), allowing arbitrary covering-order changes. Direct written self-audit and exact rational checks ([check_ma_profile.py](check_ma_profile.py)) only; no independent review or Lean verification.
+
 ## Verification
 
 The [general recursion](MINIMIZERS.md) is a written proof. Its [Python checks](check_minimizers.py) cover the worked examples. The six-speed classification uses a [small-case test](check_six_small.py) and the [six-speed tail verifier](check_six.cpp). Run from the repository root with Python 3 and a C++20 compiler.
@@ -72,6 +74,12 @@ python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
 ```
 
 For each configuration the script checks closed arc coverage at its stated maximum, equality at its stated time and strict coverage at every right endpoint for the target radius.
+
+Check the exact phase perturbation profiles for Ma’s 64- and 66-runner covers with
+
+```sh
+python3 results/shifted-lonely-runner-counterexamples/check_ma_profile.py
+```
 
 For the earlier forty cases run
 
