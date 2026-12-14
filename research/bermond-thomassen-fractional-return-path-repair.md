@@ -12,6 +12,18 @@ Every vertex has a predecessor (otherwise deleting it leaves degrees unchanged).
 `2d+1 ≤ n ≤ dY < d(d+1)/2`.
 This bound concerns a least-order violation across all d, not every hypothetical failure at an individually prescribed d.
 
+## Near-regular order range for the stronger fractional target
+
+A d-out-regular oriented graph of order n=2d+1+s with 0≤s≤(d+1)/16 already satisfies the stronger fractional bound by a direct triangle certificate. This is an order range for the fractional problem, not a statement about integral triangle factors.
+
+Let O_v be the d out-neighbors of v, let I_v be its in-neighbors, and let M_v be the vertices nonadjacent to v. Write m_v=|M_v|, and L=(d+1)/2. The number T_v of directed triangles through v is the number of arcs from O_v to I_v. The d vertices of O_v send exactly d² arcs in total, none to v. Counting their internal arcs and those going to M_v gives
+`dL−d m_v ≤ T_v ≤ dL + ns/2`.
+For the lower bound, O_v spans at most d(d−1)/2 arcs and loses at most d m_v to M_v. For the upper bound, it is missing at most the total ns/2 unordered pairs that are nonadjacent in the whole graph. Since sum_v m_v=ns, there are at least nd(L−s)/3 directed triangles. Give every directed triangle weight 1/(dL+ns/2), which is feasible by the upper bound. The packing size is at least nd(L−s)/(3(dL+ns/2)).
+
+If s=0 this is n/3, and n/3≥L. Otherwise d≥15. Rearranging the required inequality gives
+`2d(L−s)/(d+1) ≥ 3d(d+1)/(2n)+3s/2`.
+The left side is at least 7d/8. The right side is at most 27d/32+15/32, which is at most 7d/8 when d≥15. This proves the certificate. The algebra is simply the comparison of the displayed triangle packing size with L. Related prior work on near-regular triangle packing often concerns edge rather than vertex capacities; see [Akaria and Yuster](https://doi.org/10.1016/j.disc.2014.09.010) for that different problem.
+
 ## Exact repair objective at the fractional ball cut
 
 Use the known ball-growing reduction and the [strictness and cut checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/471679f96a20072d6e1e65e04d7422dbc4ed3c83/results/bermond-thomassen-digons/STRICT-FRACTIONAL.md). It yields a nonempty acyclic U of weight a<1/2, exactly d allowed exterior successors S, no arcs from S into U, and every sink of D[U] sends arcs to all of S. Let W be the exterior of U and D0=D[W]. Any deficit after deleting U is at a vertex outside S pointing into U. A repair F adds the exact deficit at each such tail, using distinct missing arcs to S, as in the [repair-matching checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/471679f96a20072d6e1e65e04d7422dbc4ed3c83/results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md). Write ε=(d+1)/2−Y>0.
