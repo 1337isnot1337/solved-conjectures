@@ -97,6 +97,19 @@ cover the subset caps, sparse matching estimate and conditional draws.
 This continues [ProofAtlas 433](https://www.proofatlas.ai/open-problems/#problem-erdos-lovasz-property-b-hypergraph-size-problem).
 The unrestricted order remains open.
 
+## Simultaneous choices across centers
+
+The [cross-center theorem](CROSS-CENTERS.md) makes all the selected
+neighbors distinct across exponentially many centers. It also requires
+repeated agreement on the **exact intersections**. For example, at
+most $`n2^n`$ edges in a family without Property B force a linear
+number of disjoint contacts per selected center, each with $n$
+neighbors. Select any $`\lfloor n/(8\log_2 n)\rfloor`$ of those neighbors
+at one center. At least $`2^{n/3}`$ other selected centers have exactly
+the same intersection with each chosen neighbor. This holds for all
+sufficiently large $n$. The [finite checks](check_cross_centers.py)
+cover weighted row selection, repeated labels and the deletion count.
+
 ## What the condition measures
 
 The factor $`2^{-|e\cup f|}`$ is the probability that both edges
