@@ -24,6 +24,8 @@ The separate [exterior matching normalization and cut certificates](EXTERIOR-NOR
 
 [Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
 
+[Two-mark determinant condensation](TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
+
 The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
 
 [Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
@@ -66,3 +68,16 @@ reproduction, strict sources, a 304-theorem standard-axiom audit, and
 independent pinned-kernel replay.
 [Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).
+
+
+### One-block reduction
+
+[Two-nonplanar-block exclusion](NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) · [Occupied-slot switching](EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md). Directly audited written partials. The companion planar-block theorem is needed for the joint reduction to a single odd-interaction block. Unsupported signatures and exact dyadic lengths are open.
+
+### Cut condensation
+
+[Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
+
+### Fully supported three-mark residual
+
+[Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.

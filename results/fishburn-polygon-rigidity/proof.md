@@ -1,5 +1,7 @@
 # The regular-polygon threshold for intervertex distances
 
+**Prior work (noted 14 December 2026).** [jeanfelixM](https://github.com/jeanfelixM) proved the same eventual threshold, its sharpness and the same extremizers earlier, in a [manuscript](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) made public on 2 December 2026. Its large-circle and bounded-radius input is in a [companion note](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/sharp/extremal.md) and its [finite-rank circle lemma](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/continue-finite/large-circle.md). Cite that manuscript for the theorem below. This page, written on 11 December 2026, is a later proof by a different argument. It is unranked and is not counted as a new resolution. The inverse theorem in Sections 1–4 has different hypotheses: $`D\le Cn`$ with $`n^{1-1/4096}`$ points in convex position, where the companion note assumes $`D\le n`$ with $`An^{47/48}`$ such points. See [sources](sources.md#earlier-proof).
+
 ## Statement
 
 For a set $`P`$ of $`n`$ distinct points in the Euclidean plane write $`D=D(P)`$ for its number of distinct positive distances. Convex position means that every point is a vertex of the convex hull. Call $`P`$ **regularly contained** if it is a subset of the vertices of some regular polygon, of any finite order.
