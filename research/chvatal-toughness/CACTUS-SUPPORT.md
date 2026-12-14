@@ -19,3 +19,5 @@ Let $X$ be a nonempty set of unused labels; every such label will become a loop.
 The same inequality is immediate for empty $X_U$, because the capacities are nonnegative. Summing, then applying Hall with capacity copies, assigns each unused label a loop at an incident clique. Now the exact Euler quotient criterion yields a Hamilton cycle.
 
 This extension spends real toughness cuts at entire clique neighborhoods instead of applying the earlier global bound on minimum clique order. It still needs the two-component support restriction, cactus structure and uniform attachments; it does not solve Chvátal's conjecture. The proof uses the classical Hall theorem and the preceding Euler lifting criterion. No priority claim or independent review. For a noncactus support a connected complement component may meet $U$ in three or more edges, destroying the key identity for the same backbone construction.
+
+[Exact replay](check_cactus_support.py) compares literal vertex-deletion toughness against Hamiltonian subset search on small cactus-support examples.
