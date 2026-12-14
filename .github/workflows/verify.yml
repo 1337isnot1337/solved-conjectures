@@ -2136,3 +2136,21 @@ jobs:
       - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v466,') }}
         run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py
+      - name: Check the barrier-height sieve and extreme-value identities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v468,') }}
+        run: python3 -I -B results/erdos-barrier-heights/check.py
+      - name: Check the rank-four dual Chow interlacing supplement
+        if: ${{ !contains(steps.scope.outputs.skip, ',v469,') }}
+        run: python3 -I -B results/caiolo-ferroni-hoster/verify_rank_four.py
+      - name: Check the i-Mark value-3 gap certificates and sharp witness
+        if: ${{ !contains(steps.scope.outputs.skip, ',v470,') }}
+        run: python3 -I -B results/imark-grundy-three-gap/check_imark_gap.py
+      - name: Check the cyclic EA(512)-additive 2-(511,7,1) design
+        if: ${{ !contains(steps.scope.outputs.skip, ',v471,') }}
+        run: python3 -I -B results/cyclic-additive-steiner-511/check_steiner_511.py
+      - name: Check the signed three-stamp range for h = 60k - 1
+        if: ${{ !contains(steps.scope.outputs.skip, ',v472,') }}
+        run: python3 -I -B results/signed-three-stamp-exceptional-class/check_signed_stamps.py
+      - name: Check the Larsson–Saha–Yokoo Figure 17 Grundy formula and colouring
+        if: ${{ !contains(steps.scope.outputs.skip, ',v473,') }}
+        run: python3 -I -B results/lsy-figure-17-arithmetic-additive/check_figure_17.py
