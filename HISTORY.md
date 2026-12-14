@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Gallai signed endpoint absorption
+
+[Proof and audit](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
 ## 14 December 2026 — Parity-coset energy for Féray’s word
 
 Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-finite-energy-bound) for every degree. The conditional mixing theorem now needs only the uniform character and reciprocal-dimension estimates. The verification status remains partial.

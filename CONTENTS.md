@@ -36,7 +36,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **Gallai’s path decomposition conjecture (partial).** [Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open.
+- **Gallai’s path decomposition conjecture (partial).** [Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. A [signed endpoint supplement](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md) gives an exact allocation test and absorbs specified edges inside the fibers.
 
 - **Erdős–Szekeres convex polygon conjecture (partial).** [Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration.
 
