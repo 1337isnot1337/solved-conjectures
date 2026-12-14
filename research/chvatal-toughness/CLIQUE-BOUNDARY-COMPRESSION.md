@@ -23,6 +23,14 @@ cannot be joined at that scale. Joinedness with such a scale is not
 known to hold for general tough graphs, or necessarily to persist at
 the same relative scale after this compression.
 
+The budget also follows from the sharper toughness-dependent condition
+(L+2)(d+1)m ≤ (t+1)n/4. Indeed, with an independent I⊆X of maximum
+size, deleting B∪(X−I) leaves the p isolated vertices of I and the
+nonempty deep interior. Hence (t+1)p ≤ |B|+|X|−t < (d+1)m.
+The [pair-budget obstruction](PAIR-BUDGET-BARRIER.md) shows that one cannot
+replace the logarithmic budget with a uniform linear bound for arbitrary
+prescribed pairings, even when all small sets expand outside the ports.
+
 ## Proof
 
 For m≤|U|≤2m, joinedness implies |N_G(U)|≥n−|U|−m+1> d|U|.
