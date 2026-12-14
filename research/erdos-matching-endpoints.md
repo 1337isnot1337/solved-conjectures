@@ -1,6 +1,6 @@
 # The Erdős matching bound for matroid bases
 
-[Problem and research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2357) · [Matroid reduction](erdos-matching-matroid-bases.md) · [Exact checks](erdos-matching-endpoints.py)
+[Problem and research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2357) · [Several cores](erdos-matching-covers.md) · [Matroid reduction](erdos-matching-matroid-bases.md) · [Exact checks](erdos-matching-endpoints.py)
 
 **Theorem.** Let $`p\ge2`$, $`r\ge1`$ and $`n\ge pr-1`$. Among rank-$`r`$ matroids on $`n`$ elements without $`p`$ disjoint bases, the maximum number of bases is
 
