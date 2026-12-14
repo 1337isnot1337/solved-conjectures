@@ -8,6 +8,8 @@ The [repeated-turn theorem](pooled-turns.md) reaches even stabilizer orbits of p
 
 The [path-to-cycle theorem](path-to-cycle.md) removes the degree bound when the quotient with equal-stabilizer edges discarded has a Hamilton path and the prime is at least five. In particular, if a smallest counterexample has a group transitive on vertices and edges, every abelian normal subgroup of that group has point stabilizers with no prime divisor above three.
 
+The [two-graph lifting theorem](mixed-steps.md) removes edge transitivity for large primes. In **any** smallest counterexample, for every transitive automorphism group, every abelian normal subgroup has point stabilizers whose prime divisors are below 1536. The proof handles disconnected components of both edge types by choosing compatible cycles on affine planes.
+
 **Prior result.** [Maghsoudi, Marušič and Miraftab, Lemma 2.4](https://arxiv.org/pdf/2611.13415#page=3), submitted 10 November 2026, already proved the cyclic-layer statement for arbitrary finite groups of prime-power order. The November 24 homocyclic argument below is retained for context. Connectedness of the underlying graph suffices for strong connectivity here, because each allowed arc belongs to a permutation obtained by choosing one shift per layer.
 
 A connected cyclic layered graph with a deck group that is a product of copies of one cyclic prime-power group has a Hamilton cycle that advances around the layers. Each interface can have its own family of allowable translations. This gives Hamilton cycles in vertex-transitive graphs whenever a Hamilton cycle in a suitable quotient has a connected lift. The unrestricted Hamilton-path conjecture remains open. [Issue #404](https://github.com/1337isnot1337/solved-conjectures/issues/404)
