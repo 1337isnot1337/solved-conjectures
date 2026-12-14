@@ -157,7 +157,7 @@ def survive(ed,a,b,c):
     return A,B,C
  return None
 for i,(core,slots,sign,_) in enumerate(paths+claws):
- for d,cuts in enumerate(((2,2,2),(2,2,1),(2,1,1))):
+ for d,cuts in enumerate(((2,2,2),(2,2,1),(2,1,1),(1,1,1))):
   stats=Counter()
   seen=set()
   for selection in set(permutations(slots,6-d)):

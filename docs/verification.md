@@ -1,5 +1,19 @@
 # Verification
 
+## Tuza's shared-edge interface criterion
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. Self-audited; no independent review or Lean verification.
+
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
 ## Caccetta–Häggkvist deficient-vertex equality
 
 [Written proof and audit](../results/caccetta-haggkvist/PROOF.md) and [cyclic-core supplement](../results/caccetta-haggkvist/CYCLE-CORES.md). Check the weighted second-neighborhood equalities, the source-cycle weight sum and the degree count around a putative four-vertex support. Direct written self-audit only; no independent review or Lean formalization.
@@ -380,6 +394,8 @@ Run `python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py` from the repos
 
 Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py` from the repository root (requires Python 3.12+). It verifies all five exact Padé Taylor identities, Rickert integrality/determinant/contour bounds ($`k = 1, \dots, 8`$), certified 80-digit `Decimal` ratio and window-overlap bounds, Zone 2 Pell-divisibility constants and exact integer elimination of $`(6, 21)`$, all 14 small-$`l`$ tuples (489 candidate pairs from raw triangularity), and 2,821 pairs across 42 primes. [Proof](../results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review](../results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md)
 
+Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/check_inert.py` for the [composite supplement](../results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md). It checks 583 pairs at small indices, 540 separated index bounds and 13 consecutive cases, using only integers and rational numbers.
+
 ## Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
 
 Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It certifies exact rational primal/Farkas convex-hull lattice membership on small graphs, independently interpolates the full degree-$`d`$ Ehrhart polynomials of all six headline counterexamples through $`t = d + 4`$, checks $`[t^1]E \lt 0`$ in exact rational arithmetic for all $`14 \le a \le 160`$ and $`15 \le a \le 180`$, and certifies the pure-rational monotonic tail bounds at $`a = 160, 180`$. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md)
@@ -387,6 +403,26 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 ## Parashar’s regular constituent conjecture
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
+
+## Erdős’s barrier heights for prime factors and divisors
+
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md)
+
+## Friman–Nivasch’s Grundy-value-three gap question for i-Mark
+
+Run `python3 -I -B results/imark-grundy-three-gap/check_imark_gap.py` from the repository root (requires python-sat; CI uses 1.9.dev27). It checks the gap directly for every position below 3,888, verifies the SHA-256 of the [thirteen window certificates](../results/imark-grundy-three-gap/imark_windows.json) and decides each with CaDiCaL, then computes the first 147,707,821 values to confirm that the gap 240 is attained. It takes about a minute; `--skip-sharp` omits the last computation. [Proof](../results/imark-grundy-three-gap/PROOF.md) · [Audit](../results/imark-grundy-three-gap/AUDIT.md)
+
+## Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question
+
+Run `python3 -I -B results/cyclic-additive-steiner-511/check_steiner_511.py` from the repository root. It uses only the standard library and runs in under a second. It builds the 6,205 blocks from the twelve base blocks and the 73 cosets of the subgroup of order 7, then checks the difference family, that every block sums to zero, that each of the 130,305 pairs of points lies in exactly one block, and that multiplication by a primitive element and squaring preserve the blocks. [Proof](../results/cyclic-additive-steiner-511/PROOF.md) · [Audit](../results/cyclic-additive-steiner-511/AUDIT.md)
+
+## van Doorn–Monticone–Nathanson’s signed three-stamp problem, h ≡ 59 (mod 60)
+
+Run `python3 -I -B results/signed-three-stamp-exceptional-class/check_signed_stamps.py` from the repository root. It uses only the standard library and runs in about a second. It compares the interval criterion with direct sumsets on 5,236 small triples, recomputes the maximum range and every extremal set for h = 60k − 1 (k = 1, …, 14 by full search, and k = 22, 77 and 154 by a band search), and confirms the extremal sets for h = 59, 419 and 839 from their sumsets. The theorem for every k is the [written proof](../results/signed-three-stamp-exceptional-class/PROOF.md). [Audit](../results/signed-three-stamp-exceptional-class/AUDIT.md)
+
+## Larsson–Saha–Yokoo’s Figure 17 question
+
+The Lean module [`LSYFigure17.lean`](../lean/Conjectures/LSYFigure17.lean) proves the answer on the whole board and is part of the `scripts/verify_lean.sh` package gate. For an independent finite cross-check, run `python3 -I -B results/lsy-figure-17-arithmetic-additive/check_figure_17.py` from the repository root. For a = 1, 2 and 3 it compares brute-force Sprague–Grundy values on a 240 × 480 box with the closed formula. For a = 1 it also runs the Figure 17 colouring rules from their seeds and checks that they give exactly the 31,592 losing positions. Pass a width as the argument for a larger box. [Proof](../results/lsy-figure-17-arithmetic-additive/PROOF.md) · [Audit](../results/lsy-figure-17-arithmetic-additive/AUDIT.md)
 
 ## Dukes’s step-two inversion conjecture
 
@@ -2428,6 +2464,8 @@ python3 results/caiolo-ferroni-hoster/verify_first_index.py
 python3 results/caiolo-ferroni-hoster/check_first_index_incidence.py
 ```
 
+For the [rank-four interlacing supplement](../results/caiolo-ferroni-hoster/RANK-FOUR.md), run `python3 -I -B results/caiolo-ferroni-hoster/verify_rank_four.py` from the repository root. It uses only the standard library and exact arithmetic. It checks every spanning subset of PG(3,2) (all 31,232 simple binary rank-four matroids), seeded subsets of PG(3,3) and PG(3,5), the affine identities that give the flag formulas, and the margins for ternary matroids and planes of at most 11 points. These checks support the written proof; they do not replace it.
+
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 
 The [complete target receipt](verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
@@ -3490,7 +3528,7 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.
 
-For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned Lean toolchain and Mathlib. It compiles seven modules, audits all their declarations and replays both project import closures with the stock kernel. The checked results include conditional factor counts and the cycle moment in every degree, and the logarithmic cutoff for both factors of the original uniform input pair in positive degree. [Setup, exact scope and verification receipt](../results/feray-conjugate-power-word/FORMALIZATION.md).
+For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root using the pinned Lean toolchain and Mathlib. The scoped verifier checks the factor counts, cycle cutoff, word and parity measures, class averages and class-product character moment. It also checks the deduction of the word’s total-variation rate and limit from the energy, character and zeta estimates. It audits the project declarations and replays the compiled modules with the stock Lean kernel. [Setup, theorem and receipt](../results/feray-conjugate-power-word/MIXING-REDUCTION.md).
 
 ## Fractional powers of geometric sums and sharp coefficient-segment bounds
 

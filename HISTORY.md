@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Tuza's edge-interface packing profiles
+
+[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.
+
 ## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality and cyclic cores
 
 [Written equality criterion](results/caccetta-haggkvist/PROOF.md) and [cyclic-core criterion](results/caccetta-haggkvist/CYCLE-CORES.md) prove the exact triangle bound under the stated structural hypotheses. No new conjecture is counted, and the proofs have no independent review or formal verification.
@@ -38,6 +42,10 @@ Corrected two reservation estimates in [CUTS.md](results/bec-matched-triangle-fa
 ## 14 December 2026 — The signed three-stamp range for h ≡ 59 (mod 60)
 
 Published NHLOCAL’s partial result on van Doorn, Monticone and Nathanson’s signed postage-stamp problem, developed with OpenAI ChatGPT (GPT-6.2). Earlier results left only the odd class $`h\equiv 59 \pmod{60}`$ for three-element sets. For $`h=60k-1`$ the largest initial interval is Stöhr’s optimum minus 4, or minus 6 when $`7\mid k`$, and all extremal sets are classified. The review was by a repository agent, with no independent human review. [Result](results/signed-three-stamp-exceptional-class/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 14 December 2026 — Composite parameters and estimate corrections for Filipin–Fujita–Jurasić
+
+[Supplement](results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md) contributed by [@orda-aska](https://github.com/orda-aska): extends non-extendibility of the triangular $`D(n)`$-pair $`\{n,2n\}`$ to products of inert primes $`p`$ ($`3, 5 \pmod 8`$), including even $`n`$. Direct written self-audit and exact integer/rational checks only; no independent review or Lean verification. This change also corrects two lines in the published [prime proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md): identifying the sole Zone 2 survivor $`(l,j)=(6,21)`$ of the coarse gcd inequalities and stating that the rational Taylor prefactors equal $`2`$ in (1)–(2). No new conjecture is counted.
 
 ## 14 December 2026 — The sharp i-Mark gap and a cyclic additive (511, 7, 1)-design
 
@@ -146,6 +154,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Partial Lean verification of Féray’s word law
+
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). The three estimates, the sharp asymptotic and the two cycle limits remain open in Lean.
 
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 
