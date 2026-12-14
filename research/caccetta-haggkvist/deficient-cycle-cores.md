@@ -4,7 +4,7 @@
 
 ## Theorem
 
-Let D be an oriented graph on 3r vertices, each of outdegree r and indegree at least r−1, with r positive. In the induced digraph on vertices of indegree r−1, repeatedly delete vertices with indegree zero until none remain. Suppose every nontrivial strongly connected component of the remaining digraph is a directed cycle and each outside vertex receives at most three arcs from any such component. Then D has a directed triangle. In particular this holds whenever the remaining underlying undirected graph is a pseudoforest (each weak component has at most one undirected cycle). The deficient vertices may induce directed cycles, unlike the earlier acyclicity criterion.
+Let D be an oriented graph on 3r vertices, each of outdegree r and indegree at least r−1, with r positive. In the induced digraph on vertices of indegree r−1, repeatedly delete vertices with indegree zero until none remain. Suppose every nontrivial strongly connected component of the remaining digraph is a directed cycle and each vertex of the remaining digraph outside such a component receives at most three arcs from it. Then D has a directed triangle. In particular this holds whenever the remaining underlying undirected graph is a pseudoforest (each weak component has at most one undirected cycle). The deficient vertices may induce directed cycles, unlike the earlier acyclicity criterion.
 
 ## Reduction to a directed four-cycle
 
