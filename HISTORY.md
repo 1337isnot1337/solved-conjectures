@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Gallai signed endpoint absorption
+
+[Proof and audit](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
 ## 14 December 2026 — Gallai uniform independent blow-ups
 
 [Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. No solved count changes.

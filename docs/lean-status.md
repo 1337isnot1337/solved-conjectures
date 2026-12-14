@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Gallai’s path decomposition conjecture: signed endpoint absorption
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
