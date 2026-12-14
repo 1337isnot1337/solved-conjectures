@@ -24,4 +24,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
 
+[Dense receivers](DENSE-RECEIVERS.md) preserve prescribed actual port pairs in nonclique components. [Universal-core capacity](UNIVERSAL-CORE.md) gives a rank-free sufficient theorem when universally seen cliques can pool enough capacity.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
