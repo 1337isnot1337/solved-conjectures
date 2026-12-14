@@ -12,7 +12,7 @@ Fix integers $`n\ge2k\ge2`$, $`0\le d\le n-1`$ and $`0\le\tau\le2(n-1)`$. Consid
 \le
 \sum_{i\in I}a_i(m-a_i)-\sum_{\substack{i,j\in I\\i<j}}a_i a_j.
 ```
-This is a certificate over profiles of all orders, not a claimed polynomial-time search over all partitions. A proposed size profile can be tested in polynomial time by flow or a size-indexed dynamic program.
+It suffices to test one concentrated profile per separator size: let the smaller parts all have the least positive odd size obeying condition 1, and place all excess in one remaining part. The cross-orientation condition then reduces to a single inequality. This gives a test with at most $`k`$ profiles.
 
 ## Saturating a Tutte barrier
 
@@ -32,6 +32,18 @@ For a profile test, either build the incidence matching network or use the follo
 ```
 At each reachable $`T`$ compute the maximum weight of a subset of parts of total size $`T`$ with part weights $`a_i^2+2a_i g_i`$ by the usual include/exclude recurrence; the number of states is at most $`m+1`$ per step. This yields an $`O(qm)`$ arithmetic test for all group inequalities once the profile is fixed.
 
+## One active-part sum and one profile per separator size
+
+For a fixed $`s`$, put $`\theta=d-s+1`$ and $`B=m-\theta=n-d-1`$. Call a part active if $`a_i\lt\theta`$, so its quota is positive. Zero-quota vertices need not be included in a Hall test: deleting them from a tested set leaves the demand unchanged and cannot increase its incident-edge count. For a nonempty subset of active whole parts with total $`T`$, the displayed inequality is precisely
+```math
+F(a_i:i\in I):=\frac{\sum_{i<j,\ i,j\in I}a_i a_j}{T}\le B.
+```
+Take $`F=0`$ for the empty list. Adding a nonnegative coordinate or increasing an existing coordinate cannot decrease $`F`$: with all other coordinates fixed, it has the form $`(xT_0+C_0)/(x+T_0)`$, where $`T_0`$ is their sum and $`C_0`$ their pair-product sum, and $`T_0^2\ge C_0`$. Thus the strongest test is the single sum over all active parts.
+
+Let $`L`$ be the least positive odd integer at least $`\tau-n-s+2`$. If $`qL\gt m`$ there is no admissible size profile. Otherwise the concentrated profile is $`q-1`$ parts of size $`L`$ and one of size $`P=m-(q-1)L`$. The latter is odd because $`m`$ and $`q`$ have equal parity. This profile minimizes the active-part ratio among all allowed profiles, as follows.
+
+If $`m\ge2\theta`$, every ratio is at most $`T/2\le m/2\le B`$ and every profile is feasible, including the concentrated one. Otherwise $`m\lt2\theta`$, so at most one part can be inactive. In any starting profile, transfer units in pairs from any nonlargest part above $`L`$ into a largest part. Odd sizes and all lower bounds are preserved. As long as all current parts stay active, $`T`$ is fixed and the sum of squares increases (or stays equal), so $`F=(T^2-\sum a_i^2)/(2T)`$ cannot increase. If an enlarged largest part becomes inactive, first compute the ratio hypothetically including it after the transfer, then drop it: dropping a coordinate cannot increase the ratio. From then on only the largest part is inactive, and each later transfer just decreases an active coordinate, again not increasing $`F`$. The same argument starting from an already inactive largest part skips the first stage. Continuing until all other parts have size $`L`$ gives the concentrated profile with no larger active ratio. This proves the exact reduction. Per separator size, the sum, the sum of squares and their ratio for the concentrated profile use only the two distinct sizes $`L,P`$, so only a constant number of arithmetic operations is needed.
+
 ## Scope
 
-This extends the [out-degree-only digon profile](bermond-thomassen-digon-degree-order.md) and the [minimum-total-degree threshold](bermond-thomassen-two-degree-digon-shell.md) by imposing both hypotheses together. It does not show how to choose an optimal profile without a search, and the saturated obstruction may still have many longer directed cycles. The named conjecture therefore remains open in this work. Classical Tutte–Berge, Hall, and prescribed orientation methods are credited; no priority claim is made for the joint profile. Audit checked parity during mergers, the sharp degree counts after saturation, demand copies, and the corner test for cross edges.
+This extends the [out-degree-only digon profile](bermond-thomassen-digon-degree-order.md) and the [minimum-total-degree threshold](bermond-thomassen-two-degree-digon-shell.md) by imposing both hypotheses together. The concentrated-profile reduction is exact for the joint floors, but the saturated obstruction may still have many longer directed cycles. The named conjecture therefore remains open in this work. Classical Tutte–Berge, Hall, and prescribed orientation methods are credited; no priority claim is made for the joint profile. Audit checked parity during mergers, the sharp degree counts after saturation, demand copies, and the corner test for cross edges.
