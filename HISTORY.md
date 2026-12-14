@@ -1,8 +1,16 @@
 # History
 
-## 14 December 2026 — Six-defect layouts for Erdős–Gyárfás
+## 14 December 2026 — Erdős–Gyárfás structural partial (#2165)
 
-[Two-two-one-one](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) and [three-two-one](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-THREE-PLUS-TWO-PLUS-ONE.md) exclude two port layouts for a matching-covered conformal-cycle block. Unranked written partials.
+[The 2+2+1+1 and 3+2+1 layouts are excluded for the stated six-defect conformal-cycle block.](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) Direct audit only; not a conjecture resolution.
+
+## 14 December 2026 — Erdős–Gyárfás structural partial (#2151)
+
+[The planar-block exclusion is a written structural partial in the full-support residual.](results/erdos-gyarfas-abelian-covers/NO-PLANAR-BLOCK-ODD-RESIDUAL.md) Direct audit only; not a conjecture resolution.
+
+## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
+
+[The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.
 
 ## 14 December 2026 — Larsson–Saha–Yokoo’s Figure 17 question
 
@@ -35,6 +43,18 @@ The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Complexity boundaries for Bermond–Thomassen witness selection
+
+[Private-repair robustness complexity](results/bermond-thomassen-digons/PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](results/bermond-thomassen-digons/INDEPENDENT-WITNESS-LABEL-HARDNESS.md) separate robust private repair from ordinary matching and show that independent identical-neighborhood witnesses can still encode shared-port label choices, including on out-regular inputs.
+
+## 14 December 2026 — Distinct-head cuts for Bermond–Thomassen repairs
+
+[Rank-sensitive length-two repair cuts](results/bermond-thomassen-digons/LENGTH-TWO-REPAIR-FLOW.md) give the exact flow test for length-two repairs with private witnesses or preassigned shared heads, and the exact cut condition for surviving arbitrary loss of a bounded number of private witnesses.
+
+## 14 December 2026 — Complexity of shared-port repairs for Bermond–Thomassen
+
+[Shared-port certificate complexity](results/bermond-thomassen-digons/SHARED-PORT-COMPLEXITY.md) shows two supplied choices admit a 2-SAT reduction, whereas three choices are NP-complete at every fixed degree floor at least five, even on strongly connected oriented inputs. The decision problem is the certificate for a prescribed cut, not cycle packing.
 
 ## 14 December 2026 — Shared-path and guarded repairs for Bermond–Thomassen
 

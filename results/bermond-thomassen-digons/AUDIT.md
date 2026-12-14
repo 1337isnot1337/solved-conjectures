@@ -77,3 +77,15 @@ Five previously published proofs in this dossier contained duplicated prefixes a
 ## Shared-path and guarded repairs
 
 [Shared-port suppression](SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](GUARDED-REPAIRS.md). Audited split-tail/head conflicts, real versus idle loops, same-cycle overlap and cycle extraction, the fractional linkage separation, and charging discarded cycles to distinct retained guard vertices. Matching is not an exact integral separate-cycle linkage test. No independent review, priority claim, formalization or unrestricted resolution.
+
+## Choosing a shared-port repair
+
+[Shared-port certificate complexity](SHARED-PORT-COMPLEXITY.md). The hardness reduction uses bounded-occurrence three-literal SAT, gives unit deficits at exactly the clause tails, and excludes new detours through the padding tournament. The two-option criterion uses 2-SAT on supplied menus. Checked both directions, the degree floor, strong connectivity and orientation, and the loop convention. Supplementary direct audit compared Boolean satisfiability with actual route compatibility for all subsets of eight three-variable clauses at degree floors five and seven (512 comparisons, including the empty formula); the finite check is not the proof. The original conjecture and the complexity of general cycle packing are not decided. No independent review or priority claim.
+
+## Rank-sensitive length-two repair cuts
+
+[Rank-sensitive length-two repair cuts](LENGTH-TWO-REPAIR-FLOW.md). The network distinguishes head uniqueness at each tail from capacity at each witness. The cut projection and robustness criterion agreed with direct enumeration on 2,304 small two-tail menus and demands. This is supplementary to the written integral flow proof. No independent review, formalization, priority claim, or general integer-packing assertion.
+
+## Witness selection and loss barriers
+
+[Private-repair robustness complexity](PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](INDEPENDENT-WITNESS-LABEL-HARDNESS.md). Rechecked the one-sided loss budget, initial matching and odd-floor orientation, unit surplus and fixed total-demand enumeration, shared label conflicts, and unit-deficient sentinels in the out-regular construction. Supplementary direct checks compared 106 small grouped loss instances, all four loss budgets on 512 unit-demand incidence graphs, 189 identical-neighborhood encodings and 189 out-regular sentinel encodings. These checks do not replace the general reductions. No independent review, formalization, priority claim, or full conjecture resolution.
