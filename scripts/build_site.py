@@ -117,6 +117,7 @@ UNRANKED_SUPPLEMENTS = {
     "byrne-tait-odd-sidon",
     "cut-family-b",
     "erdos-hajnal-ordinal-square-chromatic",
+    "fishburn-polygon-rigidity",
     "han-sabag-kostina-hassibi",
     "heim-neuhauser-ordinary-darcais-root",
     "hkm-ehrhart",
