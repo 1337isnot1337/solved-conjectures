@@ -7,7 +7,9 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 
 ## Signed sets and extremal intersection
 
-- **Borg’s signed-set strictness conjecture.** The [written proof](results/borg-signed-set-strictness/) gives the exact binary exception for arbitrary base families. The weak star inequality is a prior consequence of Borg and Chang–Liu–Liu, not claimed here. [Heterogeneous label alphabets](results/borg-signed-set-strictness/HETEROGENEOUS.md) satisfy the same binary-triple criterion. No Lean or independent review.
+| Problem | Result | Lean status |
+| --- | --- | --- |
+| [Borg’s signed-set strictness conjecture](results/borg-signed-set-strictness/) | Exact binary exception for arbitrary base families; the weak bound is a prior consequence of Borg and Chang–Liu–Liu. Includes heterogeneous and biased product labels and all equality cases for heterogeneous alphabets. | ⬜ Not formalized |
 
 ## Major theorem consequences (not separately solved conjectures)
 
