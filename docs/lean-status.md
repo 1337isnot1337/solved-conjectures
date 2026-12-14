@@ -2,7 +2,7 @@
 
 ## Szymanski endpoint-switch certificate (method boundary)
 
-[Written proof and audit](../results/szymanski-almost-all/ENDPOINT-SWITCH.md); no Lean formalization. The [residual rematching theorem](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) is also written only. Unrestricted routing remains open.
+[Written proof and audit](../results/szymanski-almost-all/ENDPOINT-SWITCH.md); no Lean formalization. The [residual rematching theorem](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) is also written only, as is its [exchange-distance follow-up](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md). Unrestricted routing remains open.
 
 ## List Edge-Coloring (method barrier)
 
