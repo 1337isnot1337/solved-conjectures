@@ -6,6 +6,10 @@ the existence of a natural density. See
 [I. Z. Ruzsa (1991), p. 169, (2)](https://www.impan.pl/shop/publication/transaction/download/product/107061)
 and [Hegyvári, Hennecart and Pach (2019), Section 3(ii)](https://ajc.maths.uq.edu.au/pdf/74/ajc_v74_p001.pdf#page=5).
 
+The [window argument](window.md) also proves density when the next
+term is at most a constant times the preceding sum divided by its
+logarithm. It gives a joint criterion allowing both types of growth.
+
 ## Theorem
 
 Let $`a_1\le a_2\le\cdots`$ be positive integers tending to infinity.
