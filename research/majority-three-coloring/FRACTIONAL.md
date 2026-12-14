@@ -1,6 +1,6 @@
 # A fractional majority bound from pairs, triples and the acyclic remainder
 
-A set $S$ of vertices of a finite loopless digraph is **majority-stable** if each $v\in S$ has at most half of its out-neighbors in $S$. We use the original outdegrees, allow opposite arcs and exclude repeated arcs. A fractional majority coloring assigns nonnegative masses to majority-stable sets, covering each vertex to total mass at least one. Write $\chi^*_{\rm maj}$ for the minimum sum of the masses.
+A set $S$ of vertices of a finite loopless digraph is **majority-stable** if each $v\in S$ has at most half of its out-neighbors in $S$. We use the original outdegrees, allow opposite arcs and exclude repeated arcs. A fractional majority coloring assigns nonnegative masses to majority-stable sets, covering each vertex to total mass at least one. Write $`\chi^*_{\rm maj}`$ for the minimum sum of the masses.
 
 **Theorem.** Every such digraph $D$ satisfies
 
@@ -14,7 +14,7 @@ If $D$ has a directed cycle factor, meaning vertex-disjoint directed cycles cove
 \chi^*_{\rm maj}(D)\le \frac{4100625}{1244386}\lt 3.296.
 ```
 
-For any nonnegative vertex weights, a cover of cost $K$ guarantees a majority-stable set of at least $1/K$ of the total weight, by averaging. Integral three-colorability would imply $\chi^*_{\rm maj}\le 3$. The converse is not used. The bounds here leave both [the integral question](https://arxiv.org/pdf/1608.03040v1#page=1) and the fractional questions of $3$ and $8/3$ in [Ben-Ameur and Maddaloni, §7](https://arxiv.org/pdf/2610.11997v1#page=19) open.
+For any nonnegative vertex weights, a cover of cost $K$ guarantees a majority-stable set of at least $1/K$ of the total weight, by averaging. Integral three-colorability would imply $`\chi^*_{\rm maj}\le 3`$. The converse is not used. The bounds here leave both [the integral question](https://arxiv.org/pdf/1608.03040v1#page=1) and the fractional questions of $3$ and $8/3$ in [Ben-Ameur and Maddaloni, §7](https://arxiv.org/pdf/2610.11997v1#page=19) open.
 
 ## Strategy and prior work
 
@@ -47,7 +47,7 @@ Call a vertex a **preliminary survivor** if it is in $X$ and at most half of its
 
 **Lemma.** Given the decomposition, for any fixed $n$ vertices and integer $t\gt n/2$, the chance that at least $t$ are in $X$ is at most $\Pr(\mathrm{Bin}(n,b)\ge t)$.
 
-An intersection of size one contributes a Bernoulli trial of parameter $b$. For two vertices from a triple, the count has mean $2b$ and probability $w_{ij}$ of two. It is a mixture of two independent trials and an exclusive pair, with weight $w_{ij}/b^2$ on the independent trials. A whole triple contributes $1+\operatorname{Bernoulli}(3b-1)$.
+An intersection of size one contributes a Bernoulli trial of parameter $b$. For two vertices from a triple, the count has mean $2b$ and probability $w_{ij}$ of two. It is a mixture of two independent trials and an exclusive pair, with weight $w_{ij}/b^2$ on the independent trials. A whole triple contributes $`1+\mathop{\mathrm{Bernoulli}}(3b-1)`$.
 
 First replace whole triples, one at a time, by an exclusive pair and an independent singleton. The probabilities of counts zero and two each increase by $\delta=(1-2b)(1-b)$, while that of one decreases by $2\delta$. Next replace each exclusive pair by two independent trials, with the same change for $\delta=b^2$. In either replacement, if $W$ is the contribution from the other blocks, the change in the upper tail is
 
