@@ -4,9 +4,9 @@
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
 
-## 14 December 2026 — Sharp positive-root counts for two products
+## 14 December 2026 — Superlinear root counts for two products
 
-The [partial theorem for Koiran’s real τ-conjecture](results/koiran-real-tau/) gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. A separate argument allows both signs on dyadic scales at a cost depending on the ladder length. The unrestricted real-root question remains open.
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
 
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 

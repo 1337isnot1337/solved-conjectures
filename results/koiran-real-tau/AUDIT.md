@@ -33,3 +33,11 @@ I checked the following points in the argument.
 - A negative real pole of the rational term may reverse residue signs. This is why the degree calculation includes a separate negative-root term. Complex poles are cleared before passing to a locally uniform limit.
 - Common positive roots are excluded from Rolle intervals and counted separately. A constant ratio can only give common roots unless the original difference vanishes identically.
 - The sharp example uses reciprocal pairs of positive roots, since positive and negative values of the logarithmic coordinate both map to the positive half-line. The leading alternating sum is a signed sum of slopes. Its error estimate includes the constant term.
+
+## Additional lower-bound audit
+
+The [unit-binomial construction](LOWER.md) concerns Koiran's original size measure. It rules out exponent one, with no claim against a larger polynomial. I screened products of binomials, positive roots, superlinear bounds, logistic dilations, high derivatives and sigmoidal zero counts through the above searches, including OpenAlex, GitHub issues and PRs, arXiv, DataCite, Hexagon and Palomar. I found no matching lower bound. Some DataCite follow-up requests timed out. [Bounds on Newton polygons of products with collinear factors](https://hexagonmath.org/pdf/2611.01388v1) concern a different invariant. Earlier work on Wronskian upper estimates and random coefficients does not supply these deterministic examples.
+
+I checked that the contours separate consecutive pole pairs uniformly up to the moving cutoff, that the number of alternating samples is counted interval by interval, and that the integer parameters are taken in order for each finite sample set. The reciprocal pairing uses equal degrees, which follows from the finite-difference weights. The exact example checks the last step without relying on floating-point root counts.
+
+[Research version of the lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/ac002fa2bbbff565852f10a657ddcda4395db02c/research/koiran-real-tau/LOWER.md). I rechecked the target and the branch catalogues through main 68de898c8 and research ac002fa2b.

@@ -1,5 +1,6 @@
 """Exact cross-checks for the root-count note. Run with Python 3 and SymPy."""
 from itertools import product
+from math import comb, prod
 
 from sympy import Poly, QQ, oo, symbols
 
@@ -27,7 +28,30 @@ def sharp(p):
     return positive_count(left - right)
 
 
+def unit_binomials():
+    """Integer exponent shifts, equal degrees and exact rational sign witnesses."""
+    n, M, L = 3, 3, 8
+    b = [L*M**(n-i)*(M+1)**i for i in range(n+1)]
+    a = [v + (-1)**(n-i)*comb(n, i) for i, v in enumerate(b)]
+    assert a == [215, 291, 381, 513] and b == [216, 288, 384, 512]
+    assert sum(a) == sum(b) and len(set(a+b)) == 2*(n+1)
+    for gaps in (a, b):
+        sums = {0}
+        for d in gaps:
+            sums |= {s+d for s in sums}
+        assert len(sums) == 2**(n+1)
+    for s, sign in ((6, 1), (7, -1), (8, 1)):
+        q = 2**s
+
+        def cleared(gaps):
+            return prod(q**d + (q-1)**d for d in gaps)
+
+        assert sign*(cleared(a) - cleared(b)) > 0
+
+
 def main():
+    unit_binomials()
+    print("Unit-binomial degree, subset-sum and rational sign checks passed.")
     for p in (1, 2):
         assert sharp(p) == 2*p
 

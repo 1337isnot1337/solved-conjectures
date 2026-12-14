@@ -10,7 +10,7 @@
 
 ## Koiran’s real τ-conjecture for two products
 
-The [sharp positive-root bound](../results/koiran-real-tau/PROOF.md) is a written partial result with no Lean formalization. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
+The [superlinear construction](../results/koiran-real-tau/LOWER.md) and [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md) are written partial results with no Lean formalization. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 

@@ -1,10 +1,14 @@
-# Koiran’s real τ-conjecture for two products of binomial powers
+# Koiran’s real τ-conjecture for two products of binomials
 
-**Partial theorem.** The exact maximum is $2p$ distinct positive roots for the following class. Take the nonzero difference of two products with $p\ge1$ powered binomial bases in total. Allow real nonzero constant and monomial factors on either side. After removing monomials and constants, each base must be $x^d+a$ with $a>0$, and each distinct exponent gap $d$ must divide the next in increasing order. Count a powered base once, regardless of its positive integer multiplicity.
+**Unrestricted gaps.** Two products of $k$ binomials each can have a difference with at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. Every factor is $1+x^d$. Even the ratio between the largest and smallest exponents can be arbitrarily close to one. The products have equal degree and coefficients in $`\{0,1\}`$. This rules out a linear root bound in expression size for this class.
 
-[Proof and matching construction](PROOF.md) · [Source comparison and audit](AUDIT.md) · [Exact example checks](check.py) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2458)
+[Superlinear construction](LOWER.md) · [Exact example checks](check.py)
 
-The proof tracks sign changes of a measure as the exponent scale increases. A logarithmic derivative turns multiplication into addition, so a new binomial introduces a single atom. The same argument covers some nonintegral ratios between consecutive gaps and allows an additional polynomial in the largest power on each side.
+**Divisibility chains.** The exact maximum is $2p$ distinct positive roots for the following class. Take the nonzero difference of two products with $p\ge1$ powered binomial bases in total. Allow real nonzero constant and monomial factors on either side. After removing monomials and constants, each base must be $x^d+a$ with $a>0$, and each distinct exponent gap $d$ must divide the next in increasing order. Count a powered base once, regardless of its positive integer multiplicity.
+
+[Upper bound and matching examples](PROOF.md) · [Source comparison and audit](AUDIT.md) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2458)
+
+The upper-bound proof tracks sign changes of a measure as the exponent scale increases. A logarithmic derivative turns multiplication into addition, so a new binomial introduces a single atom. The same argument covers some nonintegral ratios between consecutive gaps and allows an additional polynomial in the largest power on each side.
 
 When the gaps belong to a dyadic ladder $d,2d,4d,\ldots,2^L d$, either sign is allowed in every binomial. The real-root bound in this case depends on $L$ as well as the number of bases.
 
