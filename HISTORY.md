@@ -4,6 +4,10 @@
 
 The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
 
+## 14 December 2026 — Stability for graph packing
+
+The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
+
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
