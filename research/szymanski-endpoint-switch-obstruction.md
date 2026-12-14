@@ -28,6 +28,21 @@ For the complementary tail, if there are more than L exceptional positions then 
 
 For the stricter split requiring the middle demands to be permutations even after including trivial requests as demand ports, the same count simplifies to at most 3^M(M!)^2 per coordinate, without the tail. The relaxed obstruction is not a finite-dimension phenomenon.
 
+## The exponential rate is sharp
+
+For a fixed coordinate the following count also supplies a lower bound, even for the stricter port model. Choose independently two middle permutations of the M projected positions, one per half, and at every projected position choose one of the three allowed pairs of pre/post switches (no swap, pre only, or post only). Each of the 3^M(M!)² configurations yields a permutation that meets the strict port certificate. This lower bound concerns the same port certificate; it does not assume the inner permutations are routable.
+
+For a fixed resulting permutation, form the degree-two bipartite multigraph between projected source positions and projected target positions, with one labelled edge per original request. A strict middle-half assignment must properly alternate on each even cycle of this multigraph. There are at most 2 to the power c such assignments, where c is the number of cycles, including double edges as cycles. Once the assignment is fixed, the switches and two inner permutations are determined. Thus the configuration multiplicity is at most 2^c.
+
+Under uniform independent middle permutations, this projected multigraph is the union of their two matchings, regardless of the chosen switches. Its number of cycles has the distribution of the number of cycles in a uniform permutation of M elements. The expected number of cycles of a given length j is 1/j, by counting possible labelled j-cycles and their occurrence probabilities. Therefore the probability c exceeds the square root of M is o(1) by Markov's inequality. At least (1−o(1)) of all strict configurations thus project to permutations with multiplicity at most 2 to the power square root of M. Dividing their count by this multiplicity and by (2M)! gives
+
+```math
+\mathbb P[\text{fixed coordinate has a strict certificate}]
+\ge \exp\bigl(-(\log(4/3)+o(1))M\bigr).
+```
+
+Together with the relaxed upper bound, the strict and relaxed certificate probabilities have the same exponential rate log(4/3) on the M scale. The rate is unchanged when any coordinate is allowed, since one coordinate supplies the lower bound and the factor d in the union bound is exp(o(M)). This sharp statement is about the endpoint-switch certificate, not unrestricted route existence.
+
 ## Attribution and audit
 
 [Szymanski’s original formulation and references](https://dwest.web.illinois.edu/regs/szymanski.html), [Baudon, Fertin and Havel](https://doi.org/10.1016/S0166-218X(00)00386-3), and [Gu and Tamaki](https://doi.org/10.1006/jpdc.1997.1358) distinguish unrestricted single-round routing, shortest-path routing, and two-set routability. The middle-half construction is the classical Beneš matching setup, and the one-sided cross-first construction in Baudon–Fertin–Havel instead admits repeated demand sources in a half. The exact relaxed 2-SAT condition and counting claim here apply only to the partial-permutation endpoint model. The repository’s [earlier checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/1479#issuecomment-7635554425) constructs explicit exceptional permutations blocking all small outer blocks, including one coordinate. The result here does not claim priority for the existence of obstructions: it proves instead that one-coordinate certificates are exponentially rare for a uniform permutation and supplies the explicit relaxed port constraints. The targeted search did not establish priority for these claims.
