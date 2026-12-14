@@ -11,9 +11,17 @@ Fix the subset $S$ of the marks we want used, and let $s=|S|$. Assume no two sel
 **Proof.** Delete the endpoints $A_S,B_S$ of the selected marks from $J$. If a perfect matching remains, adding $S$ gives the required exact stratum. Otherwise Hall supplies $X\subset A\setminus A_S$ with neighbor set $Y$ in the reduced graph and $d=|X|-|Y|\ge1$. Let $U=X\cup Y$, and let $V$ consist of the other surviving vertices. We first show both induced shores have cycles. Every $a\in X$ has at most one $H$-edge outside $U$: an incident unselected mark, or a $J$-edge to $B_S$. The two possibilities cannot coexist by the empty port grid, and the second occurs at most once by the shared-neighbor assumption. So the internal $H[U]$ has at least $2|X|>|X|+|Y|$ edges. For $b\in B\setminus(Y\cup B_S)$ the same count uses at most one unselected mark to $X$ or one $J$-edge to $A_S$; there is no $J$-edge to $X$ by the definition of $Y$. The black/white imbalance is reversed on $V$, since the surviving color classes have equal size. Thus $H[V]$ also has a cycle.
 
 Write $t$ for edges from $X$ to $B\cap V$, so $t\le3-s$, and $r$ for edges from $Y$ to $A\cap V$. For a selected pair $a_i,b_i$ let $x_i$ count $J$-neighbors of $b_i$ in $X$ and $y_i$ count $J$-neighbors of $a_i$ in $Y$. Degree counting on $U$ gives
-$$t-r+\sum_{i\in S}(x_i-y_i)=3d.$$
+
+```math
+t-r+\sum_{i\in S}(x_i-y_i)=3d.
+```
+
 Place each deleted pair on the shores in whichever way makes the fewest new crossing edges. Its four placement costs are $x_i+y_i$, $4-x_i-y_i$, $3-x_i+y_i$, $3+x_i-y_i$. These count its four unmarked incidences and, in split placements only, its selected edge. They are additive because the port grid is empty. In particular the minimum is at most $3-x_i+y_i$. The resulting cut is therefore at most
-$$t+r+\sum_{i\in S}(3-x_i+y_i)=2t-3d+3s\le 3+s.$$
+
+```math
+t+r+\sum_{i\in S}(3-x_i+y_i)=2t-3d+3s\le 3+s.
+```
+
 The original cycles on $U,V$ survive the placements. This proves the claim, including $s=0$. For $s=0$ one also has $t-r=3d$, so failure forces $d=1,t=3,r=0$. The cut in this case comprises precisely the three marks and disconnects $J$. Thus connected $J$ always supplies the empty stratum, even without a cyclic-connectivity assumption.
 
 This is a simultaneous **prescribe and forbid** statement, not a new claim for pure extension. For $s=3$ it recovers the cubic, distance-separated pure-extension case of [Aldred, Jackson and Plummer](https://doi.org/10.1002/jgt.22961); compare [Fujisawa, Koizumi and Suzuki, Theorems 4–6](https://doi.org/10.1016/j.disc.2026.115182). The direct cut proof records what happens when some of the three marked edges must instead be excluded. These sources do not establish priority for the mixed formulation.
@@ -41,7 +49,11 @@ This strengthens §1 and removes its empty-grid and port-distance hypotheses ent
 In each row the listed unmarked edges are the entire unmarked cut. In particular, if $J$ is bridgeless every singleton occurs; if a singleton is missing, a complementary doubleton is missing across the same bridge. The location of the ports among themselves is irrelevant.
 
 **Necessity.** Use the deficient $X,Y,d$ from §1, but now place every selected $b_i$ in the shore $W=X\cup Y\cup B_S$, leaving every selected $a_i$ outside. Every selected mark enters. Every unmarked cut edge enters too: the only $A$-vertices of $W$ are in $X$, and all their $J$-neighbors lie in $Y\cup B_S$. Write $m$ for the unmarked cut size and $u,v$ for the counts of unused marks that leave and enter, respectively. Both shores are nonempty (there is a surviving $A$-vertex in $X$ and at least $d$ surviving $B$-vertices outside), so $m\ge1$. The color imbalance of $W$ is $d-s$, and cubic degree counting gives
-$$3(d-s)=u-v-s-m,\qquad m=u-v+2s-3d.$$
+
+```math
+3(d-s)=u-v-s-m,\qquad m=u-v+2s-3d.
+```
+
 Here $u+v\le3-s$. In particular $m\le s$, and $d\ge2$ would give $m\le s-3\le0$. Thus $d=1$. For $s=0$ there is no positive $m$; for $s=1$ one needs $u=2,v=0,m=1$; for $s=2$ one needs $v=0$ and either $u=0,m=1$ or $u=1,m=2$; for $s=3$ one gets $u=v=0,m=3$. This proves exhaustiveness without any independence assumptions on unmarked port edges.
 
 **Sufficiency.** For a cut in the table, the same cubic degree identity gives imbalance $1-s$. Any matching using exactly $S$ has to use all $s$ entering selected marks and has no outgoing edge across the cut, so its number of entering edges would be at least $s$, whereas balance demands exactly $s-1$. For the complementary doubleton in the singleton row, both prescribed edges would leave the balanced shore and at most one unmarked edge can enter; this is likewise impossible. The table concerns exact membership, not existence or independence of arbitrary paths. It does not exclude low cuts or force an exact dyadic cycle.
