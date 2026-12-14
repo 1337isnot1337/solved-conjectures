@@ -6,9 +6,9 @@ A direct observation and an independent relay observation can have the same marg
 
 Use finite alphabets, base-two logarithms and relative entropy in bits. At each use the input $`x`$ gives independent observations with distribution $`W(y\mid x)V(z\mid x)`$ at the destination and relay respectively. Across uses the channel is memoryless. The relay can send an index of at most $`nR`$ bits after observing $`Z^n`$. Write $`C(R)`$ for average-error capacity in bits per use. A separate noiseless pipe operated with strictly causal relay encoding gives the same rates by sending the previous block's index during the next block. One extra block suffices to flush any fixed number of blocks, then that number can tend to infinity.
 
-Assume that every entry of $`V`$ is positive and $`V=WT`$ for a stochastic matrix $`T`$. Only the marginals obey this factorization. The destination and relay noises in the actual experiment are independent given the input.
+Assume $`V=WT`$ for a stochastic matrix $`T`$. Only the marginals obey this factorization. The destination and relay noises in the actual experiment are independent given the input.
 
-Let $`C=C(0)`$, let $`P_*`$ achieve the capacity of $`W`$, and set $`q=P_*W`$, $`b=qT`$. Drop impossible direct output symbols. Put
+Let $`C=C(0)`$, let $`P_*`$ achieve the capacity of $`W`$, and set $`q=P_*W`$, $`b=qT`$. Drop impossible output symbols on each side. Since $`V=WT`$, positivity of $`q`$ on the retained alphabet also implies positivity of $`b`$. Put
 
 ```math
 g(x)=C-D(W_x\Vert q),\qquad
@@ -18,20 +18,22 @@ F(P)=D(PW\Vert q),\qquad G(P)=D(PV\Vert b).
 
 Here $`W_x`$ denotes row $`x`$. The distribution $`q`$ is positive on the remaining alphabet. Otherwise mixing in a row charging a missing symbol with probability $`t`$ increases output entropy by a positive multiple of $`t\log(1/t)`$ up to $`O(t)`$, while conditional entropy changes by $`O(t)`$. Differentiating mutual information from $`P_*`$ towards each point mass gives $`g\ge0`$. Its mean under $`P_*`$ is zero, so $`P_*`$ is supported on $`\mathcal A`$. The identity $`I_P(X;Y)=C-Pg-F(P)`$ also gives uniqueness of the optimal output.
 
-**Theorem.** We have $`C'(0+)=1`$ if and only if there exists a probability vector $`P`$ supported on $`\mathcal A`$ with
+**Theorem.** We have $`C'(0+)=1`$ if and only if there exists a probability vector $`P`$ supported on $`\mathcal A`$ satisfying two conditions. First, the two divergences satisfy
 
 ```math
 F(P)=G(P)>0. \tag{1}
 ```
 
-When (1) fails, some $`s\lt1`$ satisfies $`C(R)\le C+sR`$ for every $`R\ge0`$. For binary symmetric channels with direct crossover $`p_1`$ and relay crossover $`p_2`$, where $`0\lt p_1\lt p_2\lt 1/2`$, one may take
+Second, the ratio $`(PV)(z)/b(z)`$ is nonconstant on the support of at least one row $`V_x`$. This row may be inactive.
+
+When the test fails, some $`s\lt1`$ satisfies $`C(R)\le C+sR`$ for every $`R\ge0`$. For binary symmetric channels with direct crossover $`p_1`$ and relay crossover $`p_2`$, where $`0\lt p_1\lt p_2\lt 1/2`$, one may take
 
 ```math
 \rho=\frac{1-2p_2}{1-2p_1},\qquad
-s=\frac{2\rho^2}{1+\rho^2}. \tag{2}
+s=\rho^2. \tag{2}
 ```
 
-Once $`q`$ and the active rows are given, (1) can be tested by linear programming. Under the reference joint law $`q(y)T(z\mid y)`$, the likelihood ratio $`(PV)(z)/b(z)`$ is the conditional mean of $`(PW)(y)/q(y)`$ given $`z`$. Strict convexity of $`t\log t`$ shows that equality holds exactly when the two ratios agree on every edge where $`T(z\mid y)>0`$. Impose these linear equalities and maximize and minimize each coordinate of $`PW-q`$ to test whether a nonzero vector occurs.
+Once $`q`$ and the active rows are given, both conditions can be tested by linear programming. Under the reference joint law $`q(y)T(z\mid y)`$, the likelihood ratio $`(PV)(z)/b(z)`$ is the conditional mean of $`(PW)(y)/q(y)`$ given $`z`$. Strict convexity of $`t\log t`$ shows that equality holds exactly when the two ratios agree on every edge where $`T(z\mid y)>0`$. Impose these linear equalities and maximize each difference $`(PV)(z)/b(z)-(PV)(z')/b(z')`$ over ordered pairs sharing an input row. A positive optimum for any pair suffices.
 
 ## Block identities
 
@@ -58,17 +60,29 @@ Time sharing gives concavity, so the right derivative is the supremum of the slo
 
 arbitrarily small with positive denominator.
 
+## Which relay symbols can be confused?
+
+On the relay alphabet join $`z,z'`$ if some row used by $`P_*`$ gives both symbols positive probability. Denote the connected component of $`z`$ by $`k(z)`$. For each $`y`$ there is a used row with $`W_x(y)>0`$, so all letters in the support of $`T(\cdot\mid y)`$ belong to one component $`k_Y(y)`$. On every input row the labels $`k_Y(Y), k(Z)`$ have the same distribution by the marginal simulation. Under $`P_*`$ they agree almost surely even in the actual independent experiment, since each is determined by the input.
+
+**A row spanning two components.** Suppose $`V_{x_0}`$ charges two components. The test holds. Condition $`P_*`$ on one of those components, which is a function of its input. Both ratios are then the same normalized component indicator on simulation edges, and the relay ratio varies on row $`x_0`$.
+
+Use input law $`(1-\epsilon)P_*+\epsilon\delta_{x_0}`$ and report $`J=k(Z)`$. Then $`\Delta=O(\epsilon)`$ by (3) and $`H(J\mid X)=O(\epsilon)`$. Choose $`y`$ charged by $`W_{x_0}`$ and a component $`j\ne k_Y(y)`$ charged by $`V_{x_0}`$. By conditional independence $`\Pr(Y=y,J=j)`$ is a positive constant times $`\epsilon`$, while $`\Pr(Y=y)\to q(y)>0`$. This term alone in $`H(J\mid Y)`$ is of order $`\epsilon\log(1/\epsilon)`$. The block argument gives unit slope.
+
+**No spanning row.** Now the component is determined by the input for every row and seen exactly at both outputs. If the test holds, its ratio varies within some component and hence on a row used by $`P_*`$ along a path. Replace $`P`$ by $`(P+P_*)/2`$. The edge equalities and variation persist, and this varying row now has positive probability under the alternative. We prove achievability below.
+
+If the test fails, restrict to a component of mass $`w`$ under $`b`$, conditioning both references and $`P_*`$ accordingly. Each direct row there has divergence $`C+\log w-g(x)`$ from the conditional reference. The conditioned input achieves $`C+\log w`$, and the row identity bounds every input by this value. The gaps are unchanged. No active mixture in this restriction can have equal positive divergences. Otherwise the relay ratio varies within the component and hence along a graph edge. Extending the mixture by zero multiplies both ratios there by $`1/w`$, giving a witness for the original test.
+
 ## The strict converse
 
-### A comparison that survives correlated inputs
+### A one-coordinate comparison
 
-Suppose (1) fails. We first show that for some $`\eta\lt1`$ and every input distribution,
+Use the notation $`W,V,q,b,C`$ within one of the restricted components where no active mixture has equal positive divergences. We first show that for some $`\eta\lt1`$ and every input distribution,
 
 ```math
 G(P)\le\eta\big(F(P)+Pg\big). \tag{5}
 ```
 
-Data processing gives $`G\le F`$. If the ratio with positive denominator could approach one, take a convergent subsequence of the inputs. A positive limiting denominator would give (1). Otherwise $`F\to0`$ and $`Pg=o(F)`$, with $`F>0`$ along the tail. The mass outside $`\mathcal A`$ is $`o(F)`$ by finiteness. Transfer this mass to $`P_*`$. Both divergences change by $`o(F)`$ since the limiting output laws are positive. We can therefore assume all inputs in the sequence are supported on $`\mathcal A`$.
+Data processing gives $`G\le F`$. If the ratio with positive denominator could approach one, take a convergent subsequence of the inputs. A positive limiting denominator would give equal positive divergences on active rows. Otherwise $`F\to0`$ and $`Pg=o(F)`$, with $`F>0`$ along the tail. The mass outside $`\mathcal A`$ is $`o(F)`$ by finiteness. Transfer this mass to $`P_*`$. Both divergences change by $`o(F)`$ since the limiting output laws are positive. We can therefore assume all inputs in the sequence are supported on $`\mathcal A`$.
 
 Put $`v=PW-q`$ and normalize it to Euclidean length one. Every limit direction $`u`$ belongs to the closed polyhedral cone generated by $`W_x-q`$ for active $`x`$. Taylor expansion of both divergences at the reference gives
 
@@ -77,75 +91,85 @@ Put $`v=PW-q`$ and normalize it to Euclidean length one. Every limit direction $
 =\sum_z\frac{(uT)(z)^2}{b(z)}.
 ```
 
-Equality of these second moments forces $`u(y)/q(y)=(uT)(z)/b(z)`$ on every reference edge by conditional variance. Normalizing the nonnegative coefficients of a cone representation gives an active mixture with $`PW=q+t u`$ for some $`t>0`$. The linear equality test gives (1), a contradiction.
+Equality of these second moments forces $`u(y)/q(y)=(uT)(z)/b(z)`$ on every reference edge by conditional variance. Normalizing the nonnegative coefficients of a cone representation gives an active mixture with $`PW=q+t u`$ for some $`t>0`$. The linear equality test gives equal positive divergences, a contradiction.
 
-Choose $`\epsilon>0`$ small enough that the stochastic matrix $`B`$ with rows $`B_x=(V_x-\epsilon b)/(1-\epsilon)`$ satisfies
-
-```math
-D(PB\Vert b)\le F(P)+Pg \qquad\text{for all }P. \tag{6}
-```
-
-Indeed positivity of $`V`$ permits this extrapolation. The ratio of the new divergence to $`G(P)`$ tends uniformly to one where $`G(P)>0`$. Away from $`b`$ this follows by compactness, and as $`PV\to b`$ the quadratic expansion gives ratio $`(1-\epsilon)^{-2}+o(1)`$ uniformly for small $`\epsilon`$. At $`PV=b`$ both sides of the comparison of divergences vanish. Now apply (5).
-
-Let $`A^n`$ be the output of $`B^{\otimes n}`$ from the actual input law. Then
+It follows that some finite $`L\ge1`$ works for every input law $`P`$ and every relay output law $`r`$ within the component:
 
 ```math
-D(P_{A^n}\Vert b^{\otimes n})\le\Delta. \tag{7}
+D(r\Vert b)\le F(P)+Pg+L D(r\Vert PV). \tag{6}
 ```
 
-To see this, start with all direct outputs and replace one coordinate at a time by a $`B`$ output, also replacing its reference $`q`$ by $`b`$. The other outputs have the same joint law across that step. Conditional on them, use (6) with the posterior law of $`X_i`$. The divergence chain rule bounds the increase by $`\mathbb E g(X_i)`$. Summing proves (7) without any product assumption on the input.
-
-### Noise and the entropy of a relay message
-
-Pass each $`A_i`$ independently through the kernel $`K=(1-\epsilon)I+\epsilon\mathbf 1 b`$ that refreshes from $`b`$ with probability $`\epsilon`$. This simulates the correct relay marginal since $`BK=V`$. In this coupling $`X^n\to A^n\to Z^n\to J`$ is a Markov chain. We use it only for $`H(J\mid X^n)`$.
-
-For some $`1\lt r\lt2`$, the averaging operator $`K`$ satisfies
+Indeed, for any $`\delta>0`$ we have $`D(r\Vert b)\le(1+\delta)D(v\Vert b)+L D(r\Vert v)`$ uniformly over laws $`r,v`$ for sufficiently large $`L`$. Otherwise along violations with $`L\to\infty`$, boundedness on the left gives $`D(r\Vert v)\to0`$. Passing to a subsequence, the common limit must be $`b`$ by continuity and the factor $`1+\delta`$. Near $`b`$ each divergence equals the corresponding squared distance in the norm $`\|u\|_b^2=\sum_z u(z)^2/b(z)`$ times $`(1+o(1))/(2\ln2)`$, by integrating the negative entropy Hessian along the segment. This contradicts
 
 ```math
-\|K f\|_{2,b}\le\|f\|_{r,b}\qquad(f\ge0). \tag{8}
+\|r-b\|_b^2\le (1+\delta/2)\|v-b\|_b^2+(1+2/\delta)\|r-v\|_b^2.
 ```
 
-Here is a proof including the constant needed for the binary case. Write $`m=\mathbb E_b f`$ and $`h=f-m`$. For $`m>0`$, differentiate $`\|m+t h\|_{r,b}^2`$ twice for $`0\le t\lt1`$. With $`w=m+t h`$, dropping a nonnegative square gives the lower bound
+Take $`v=PV`$ and $`(1+\delta)\eta\le1`$ to obtain (6).
+
+### From one coordinate to the whole message
+
+Condition on a fixed component sequence of positive probability. This only restricts the inputs and keeps the conditional channels in the specified components. Use their respective references $`q_i,b_i`$ and the maximum $`L`$ over all components.
+
+Set $`S_i=(J,Z^{i-1},Y_{i+1}^n)`$. Apply (6) to the input distribution given $`S_i`$ and to $`r=P_{Z_i\mid S_i}`$. Given $`S_i`$ the direct output law is $`P_{X_i\mid S_i}W`$ by conditional independence. The relay law can change on conditioning. By the log-sum inequality,
 
 ```math
-2(r-1)(\mathbb E_b w^r)^{(2-r)/r}\mathbb E_b(w^{r-2}h^2)
-\ \ge\ 2(r-1)\|h\|_{r,b}^2
+\mathbb E D(P_{Z_i\mid S_i}\Vert P_{X_i\mid S_i}V)
+\le \mathbb E D(P_{Z_i\mid X^n,S_i}\Vert V_{X_i})
+= I(Z_i;J\mid X^n,Z^{i-1}).
 ```
 
-by Hölder. The first derivative vanishes at zero. Integrating and using continuity gives $`\|f\|_{r,b}^2\ge m^2+(r-1)\|h\|_{r,b}^2`$. Choose $`r`$ close enough to two that $`(r-1)\|h\|_{r,b}^2\ge(1-\epsilon)^2\|h\|_{2,b}^2`$ uniformly by compactness on the unit sphere. This proves (8), with the zero function immediate. For uniform binary $`b`$, $`|h|`$ is constant and $`r=1+(1-\epsilon)^2`$ works.
+The equality holds because given the input the direct future is independent of the relay block and its message. Summing costs at most $`H(J\mid X^n)`$.
 
-The bound tensorizes. For two factors apply (8) in the first variable at fixed second output, interchange the mixed norms by Minkowski in the direction $`L^2_z(L^r_y)\le L^r_y(L^2_z)`$, then apply (8) in the second variable. Induction gives every block length.
-
-Write $`\mu=b^{\otimes n}`$, $`f_j`$ for the indicator of the relay cell for index $`j`$, $`a_j=\mu(f_j)`$, and $`h_j=K^{\otimes n}f_j`$. Ignore empty cells. With $`c=2/r-1>0`$, (8) yields
+Compare the divergences conditional on $`J`$ of $`(Z^i,Y_{i+1}^n)`$ and $`(Z^{i-1},Y_i^n)`$ from their respective product references. The chain rule cancels the common coordinates. Thus summing the averaged inequalities (6) telescopes to
 
 ```math
-\mathbb E_\mu L\le1,\qquad
-L(a)=\sum_j h_j(a)^2 a_j^{-c},
+D(P_{Z^n}\Vert\textstyle\prod_i b_i)+H(J)
+\le D(P_{Y^n}\Vert\textstyle\prod_i q_i)+I(Y^n;J)
++\sum_i\mathbb E g(X_i)+L H(J\mid X^n).
 ```
 
-because $`\sum_j a_j^{2/r-c}=1`$. For the actual simulated law $`\nu=P_{A^n}`$, the entropy inequality $`\mathbb E_\nu\log L\le D(\nu\Vert\mu)+\log\mathbb E_\mu L`$ follows by Jensen. Applying Jensen also to the conditional weights $`h_j(a)`$ gives
+Drop the first term and average over component sequences. Both $`X^n`$ and $`Y^n`$ determine that sequence, and the average conditional direct divergence is at most the full direct divergence by the chain rule. Thus in the original law
 
 ```math
--H(J\mid A^n)+cH(J)
-\le\mathbb E_\nu\sum_j h_j\log(h_j/a_j^c)
-\le\mathbb E_\nu\log L
-\le\Delta.
+H(J\mid Y^n)\le\Delta+L H(J\mid X^n). \tag{7}
 ```
 
-The first step uses cross-entropy with reference $`(a_j)_j`$. Hence $`H(J\mid X^n)\ge cH(J)-\Delta`$. In (4) this gives a gain at most $`(1-c)H(J)`$, proving the strict converse with $`s=1-c`$. Private code randomness can be fixed by averaging.
+By (4) the gain over $`nC`$ is at most $`(1-1/L)H(J\mid Y^n)`$. This proves the strict converse with $`s=1-1/L`$. Private code randomness can be fixed by averaging.
 
-For the binary pair choose $`B=W`$, $`b=q`$ uniform and $`1-\epsilon=\rho`$ directly. Then (7) holds with equality. The binary choice of $`r`$ above gives (2).
+### Explicit binary bound
+
+In the binary case the references are uniform by symmetry and the gaps vanish. Use bias, the mean of a sign in $`\{-1,1\}`$, to index binary distributions. If $`PW`$ has bias $`t`$, then $`PV`$ has bias $`\rho t`$. Let $`d(r)`$ denote divergence from uniform in **nats** at bias $`r`$, and $`d(r\Vert v)`$ the divergence in nats between the indicated biases. We claim
+
+```math
+(1-\rho^2)(d(r)-d(t))\le d(r\Vert\rho t). \tag{8}
+```
+
+Only $`|r|>|t|`$ matters. For fixed magnitudes the right side is smallest with equal signs. Take $`0\le t\lt r\le1`$. Integrate $`d''(u)=1/(1-u^2)`$ over $`[0,r]`$. The weights multiplying this curvature in $`d(r\Vert\rho t)`$ and $`d(r)-d(t)`$ are respectively
+
+```math
+(r-u)\mathbf1_{\{u\ge\rho t\}},\qquad (r-u)-(t-u)_+.
+```
+
+This follows by Taylor's integral remainder and $`d'(0)=0`$, with endpoints by continuity. Subtract $`1-\rho^2`$ times the second weight from the first. The result is nonpositive below $`\rho t`$ and nonnegative above. Replacing the increasing curvature by its value at $`\rho t`$ can therefore only decrease the integral. The integral of the weight difference alone is
+
+```math
+\frac{(r-\rho t)^2-(1-\rho^2)(r^2-t^2)}2
+=\frac{(\rho r-t)^2}2\ge0.
+```
+
+This proves (8), hence (6) with $`L=1/(1-\rho^2)`$ after changing log base. Equation (7) proves (2).
 
 ## Achieving unit slope
 
-Assume (1), write $`D=F(P)=G(P)`$, and use $`P`$ as the alternative to the usual capacity-achieving input $`P_*`$. The construction uses a single binary switch for a whole block. Under the alternative, define the one-symbol log likelihoods
+In the remaining unit-slope case take the modified witness above, with variation on a row of positive $`P`$-mass. Write $`D=F(P)=G(P)`$, and use $`P`$ as the alternative to the usual capacity-achieving input $`P_*`$. The construction uses a single binary switch for a whole block. Under the alternative, define the one-symbol log likelihoods
 
 ```math
 L_Y=\log\frac{(PW)(Y)}{q(Y)},\qquad
 L_Z=\log\frac{(PV)(Z)}{b(Z)}.
 ```
 
-These have the same distribution because the ratios agree on every edge of the simulation $`T`$. Their common mean is $`D`$ and their variance $`\sigma^2`$ is positive, since $`PV`$ has full support and differs from $`b`$. In the *actual* joint law under $`P`$ their correlation $`\gamma`$ is strictly less than one. Indeed, $`L_Z`$ has positive conditional variance in each input row by positivity of $`V`$, and conditional independence implies $`\mathbb E (L_Z-L_Y)^2>0`$.
+These are finite and have the same distribution because the ratios agree on every edge of the simulation $`T`$ and the modified witness contains $`P_*`$ with positive weight. Their common mean is $`D`$ and their variance $`\sigma^2`$ is positive by the variation condition. In the *actual* joint law under $`P`$ their correlation $`\gamma`$ is strictly less than one. Indeed, $`L_Z`$ has positive conditional variance on a row of positive probability, and conditional independence implies $`\mathbb E (L_Z-L_Y)^2>0`$.
 
 Fix $`a>0`$. Set $`t_n=nD+a\sigma\sqrt n`$ and $`\alpha=2^{-t_n}`$. Draw a bit $`B_0`$ of mean $`\alpha`$. Given zero use input law $`P_*^{\otimes n}`$, and given one use $`P^{\otimes n}`$. Denote these experiments by subscripts 0 and 1. Let $`S_Y,S_Z`$ be the respective sums of log likelihoods and let the relay send the decision
 
@@ -201,8 +225,9 @@ The last step drops the positive part and uses normal regression. Integration by
 ## Examples and limits
 
 * For two identical positive channels of positive capacity take any active row as $`P`$ in (1), meaning the point mass on its input. In particular this recovers the equal-crossover result of [Mergen, Theorem 2](https://doi.org/10.5281/zenodo.25173659). The argument above uses no random inner codebook.
+* For two conditionally independent copies of the same binary erasure channel with erasure probability strictly between zero and one, take the point mass at input zero. The ratio on its output row is two at zero and one at erasure, so the slope is one. For two noiseless copies every row is a singleton and the gain vanishes.
 * For binary symmetric channels with $`0\lt p_2\lt p_1\lt1/2`$ the relay is stronger. It can decode the whole message at any rate below $`1-h_2(p_2)`$ using uniform random coding and send a bin index. The destination needs rate below $`1-h_2(p_1)`$ within each bin. Thus the initial slope is one. Together with (2) and the equal case, this locates the entire unit-slope region for crossovers strictly between zero and one half.
 * A disconnected simulation alone does not suffice. Let the input be a uniform binary sign at capacity, and let the destination see two conditionally independent binary symmetric observations of crossovers $`1/5`$ and $`1/4`$. Project onto the first to simulate the relay marginal. Uniform input achieves capacity by symmetry and concavity. For a biased input the likelihood ratio varies with the second symbol even with the first fixed, since the posterior odds under the reference multiply by different factors. Hence (1) fails. If the second observation is replaced by an independent fair coin, (1) holds.
-* The bound (2) need not be sharp. The theorem determines when the derivative equals one. It leaves the value in the strict regime and the general capacity function open. For example, at $`p_1=1/8`$, $`p_2=1/4`$ it gives $`\rho=2/3`$ and $`s=8/13`$.
+* The bound (2) need not be sharp. The theorem determines when the derivative equals one. It leaves the value in the strict regime and the general capacity function open. For example, at $`p_1=1/8`$, $`p_2=1/4`$ it gives $`\rho=2/3`$ and $`s=4/9`$.
 
 [Scope and source audit](AUDIT.md)

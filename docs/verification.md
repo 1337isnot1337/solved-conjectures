@@ -20,7 +20,7 @@
 
 ## Initial capacity slope of primitive relay channels
 
-The [author audit](../results/relay-initial-slope/AUDIT.md) checks the simulated channel, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [proof](../results/relay-initial-slope/PROOF.md) is analytic. It has no computational dependency or independent review.
+The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [proof](../results/relay-initial-slope/PROOF.md) is analytic. It has no computational dependency or independent review.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
