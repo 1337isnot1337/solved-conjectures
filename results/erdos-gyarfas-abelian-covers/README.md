@@ -10,6 +10,14 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.
 
+The unranked [four-port residue theorem](FOUR-PORT-RESIDUES.md) and [matched-shore peeling](MATCHED-FOUR-EDGE-SHORE-PEELING.md) are written partials for small shores, not a general result. [Scope and verification](FOUR-PORT-RESIDUES-AUDIT.md).
+
+[Port-free Pfaffian barrier](PORT-FREE-PFAFFIAN-BARRIER.md) and [theta crossing gate](UNMARKED-THETA-CROSS-EARS.md) are separate written reductions. [Scope, attribution and replay](PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md). They do not resolve the conjecture.
+
+The [isolated-center tight-cut path](ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution.
+
+The [four-defect allowed-component restriction](NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review.
+
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
 The [saturated-arm interval theorem](SATURATED-ARM-CYCLE-INTERVALS.md) is a separate unranked result for minimum conformal odd subdivisions in cubic bipartite graphs. [Audit and replay](SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md). No independent review, Lean verification, or resolution of the conjecture.
@@ -29,6 +37,18 @@ The separate [exterior matching normalization and cut certificates](EXTERIOR-NOR
 The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
 
 [Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
+
+## Cuts, conformal cycles and rails
+
+These partial results have written proofs and finite checks by the authors. They have no independent review or Lean formalization. The general conjecture remains open.
+
+**Cuts and replacements.** The [exterior matching criterion](EXTERIOR-MATCHING.md) characterizes when a replacement preserves power-of-two-cycle avoidance for every bipartite exterior with fixed attachment colors. The [four-edge crossing criterion](FOUR-EDGE-CONFORMAL.md) and [cap transfer](CONFORMAL-CAP-TRANSFER.md) treat conformal crossings of a cut. The [Pfaffian edge-avoidance theorem](PFAFFIAN-EDGE-AVOIDANCE.md) finds a 4- or 8-cycle avoiding both endpoints of a chosen edge.
+
+**Conformal cores.** The proofs give constraints on [exterior routes](ODD-SUBDIVISION-ROUTES.md), [four-destination exchanges](FOUR-DESTINATION-EXCHANGES.md) and [two-ear replacements](TWO-EAR-CORE-SURGERY.md) for odd subdivisions. The [least conformal cycle theorem](LEAST-CONFORMAL-CYCLE-EARS.md) and [supplementary audit](LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) treat short ears and exit routes.
+
+**Rails and strips.** For fixed width, sufficiently tall [two-permutation strips](TWO-PERMUTATION-STRIP-CYCLES.md) and [full rail strips](FULL-RAIL-STRIP-CYCLES.md) contain a power-of-two cycle. The [asynchronous rail criteria](ASYNCHRONOUS-RAIL-CYCLES.md) handle routes without common levels. At arbitrarily large girth, switching perfect matchings can [reduce a long matching period to one](MATCHING-PERIOD-COLLAPSE.md).
+
+The [verification guide](../../docs/verification.md#checking-cuts-conformal-cycles-and-rails) links the audits and replay commands.
 
 ## Checked Lean components
 
@@ -69,6 +89,15 @@ independent pinned-kernel replay.
 [Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).
 
+
+### One-block reduction
+
+[Two-nonplanar-block exclusion](NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) · [Occupied-slot switching](EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md). Directly audited written partials. The companion planar-block theorem is needed for the joint reduction to a single odd-interaction block. Unsupported signatures and exact dyadic lengths are open.
+
 ### Cut condensation
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
+
+### Fully supported three-mark residual
+
+[Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.

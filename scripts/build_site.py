@@ -56,10 +56,35 @@ EXTERNAL_CREDIT = {
         "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
         "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
     ),
+    "lsy-figure-17-arithmetic-additive": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
         "NHLOCAL developed the construction and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "imark-grundy-three-gap": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and its certificates with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "cyclic-additive-steiner-511": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the construction with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "signed-three-stamp-exceptional-class": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "bevan-two-coin-asymptotic": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/992",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
     ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
@@ -244,8 +269,12 @@ SOURCE_TITLES = {
     "HISTORY.md": "Research history",
     "docs/verification.md": "Verification and reproducible checks",
     "docs/lean-status.md": "Lean formalization status",
+    "docs/lean-status-written.md": "Written results without Lean formalization",
     "docs/formalization.md": "Lean formalization guide",
 }
+# Rows with Lean work live in the first page; `Not formalized` rows live in the second.
+LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
+LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
@@ -433,7 +462,11 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
+    "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
+    "Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question": "cyclic-additive-steiner-511",
+    "Bevan’s two-coin asymptotic (OEIS A165885)": "bevan-two-coin-asymptotic",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow path-perfectness with a forbidden path and three isolates": "cameron-clow-path-perfect-cut",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",
@@ -696,6 +729,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
+    "van Doorn–Monticone–Nathanson’s signed three-stamp problem": "signed-three-stamp-exceptional-class",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
@@ -1061,27 +1095,33 @@ class Builder:
         self.result_map = found
 
     def check_authoritative_statuses(self, results: dict[str, Result]):
-        table = next((block for block in self.documents["docs/lean-status.md"].ast["blocks"] if block.get("t") == "Table"), None)
-        if table is None:
-            raise ValueError("The Lean status report has no summary table")
         checked = set()
-        for body in table["c"][4]:
-            for row in body[3]:
-                cells = row[1]
-                label = clean_text(plain(cells[0][-1]))
-                slug = next((slug for name, slug in STATUS_LABEL_SLUGS.items() if label == name or label.startswith(name + " (")), None)
-                if slug is None or slug not in results:
-                    raise ValueError(f"Map the Lean summary label to its result slug: {label!r}")
-                if slug in checked:
-                    raise ValueError(f"Duplicate authoritative Lean summary row for {slug}")
-                text = clean_text(plain(cells[1][-1]))
-                status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
-                if status is None:
-                    raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
-                if results[slug].status != status:
-                    raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; docs/lean-status.md says {status}. Reconcile the source indexes before publishing.")
-                results[slug].checked_scope = clean_text(plain(cells[2][-1]))
-                checked.add(slug)
+        for page in LEAN_STATUS_PAGES:
+            if page not in self.documents:
+                raise ValueError(f"Missing Lean status page: {page}")
+            table = next((block for block in self.documents[page].ast["blocks"] if block.get("t") == "Table"), None)
+            if table is None:
+                raise ValueError(f"The Lean status page {page} has no summary table")
+            for body in table["c"][4]:
+                for row in body[3]:
+                    cells = row[1]
+                    label = clean_text(plain(cells[0][-1]))
+                    slug = next((slug for name, slug in STATUS_LABEL_SLUGS.items() if label == name or label.startswith(name + " (")), None)
+                    if slug is None or slug not in results:
+                        raise ValueError(f"Map the Lean summary label to its result slug: {label!r}")
+                    if slug in checked:
+                        raise ValueError(f"Duplicate authoritative Lean summary row for {slug}")
+                    text = clean_text(plain(cells[1][-1]))
+                    status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
+                    if status is None:
+                        raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
+                    expected_page = LEAN_STATUS_WRITTEN if status == "none" else LEAN_STATUS_PAGES[0]
+                    if page != expected_page:
+                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {expected_page}")
+                    if results[slug].status != status:
+                        raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; {page} says {status}. Reconcile the source indexes before publishing.")
+                    results[slug].checked_scope = clean_text(plain(cells[2][-1]))
+                    checked.add(slug)
         ranked = {slug for slug, result in results.items() if result.scope == "result"}
         # Unranked work with a Lean claim also needs an authoritative status.
         summary_required = ranked | {slug for slug, result in results.items() if result.status != "none"}
@@ -1339,7 +1379,7 @@ class Builder:
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
             }:
                 page_status = "none"
-            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""
