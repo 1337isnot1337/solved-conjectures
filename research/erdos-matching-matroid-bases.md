@@ -1,0 +1,46 @@
+# Erdős Matching Conjecture: a sharp matroid-basis subproblem
+
+**Structural partial result.** For basis families of matroids, the extremal matching problem reduces exactly to the full list of one-capacity Frankl families. For ordinary uniformity, comparing those candidates to the two Erdős endpoints reduces further to two adjacent ground-set sizes for each pair of parameters. This is not a proof that the intermediate candidates always lie below the endpoints, or a resolution for arbitrary uniform families. Direct written audit; no independent review, formal verification, or priority claim.
+
+## Exact rainbow optimization on basis families
+
+Let $p\ge2$, let $M_1,\dots,M_p$ be matroids of ranks $r_1,\dots,r_p$ on an $n$-element set $V$, with $n\ge\sum_i r_i-1$. Let $\mathcal B_i$ be their basis families. If there are no pairwise disjoint representatives $B_i\in\mathcal B_i$, then there is a set $U\subseteq V$ and integers $t_i\in[0,r_i]$ such that
+$$|U|=\sum_i t_i-1,\qquad
+\mathcal B_i\subseteq\{B\in\binom V{r_i}:|B\cap U|\ge t_i\}\quad\hbox{for all }i.$$
+Conversely the displayed containing families themselves are basis families, and cannot have a rainbow matching, for every feasible tuple $t_i$ with $m=\sum_i t_i-1\ge0$ and $t_i\le m$ for all $i$.
+
+Indeed [Edmonds' matroid union theorem](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p147_A1b.pdf) gives a subset $X\subseteq V$ with
+$$|V\setminus X|+\sum_i\mathop{\rm rank}_{M_i}(X)<\sum_i r_i.$$
+Otherwise the union matroid has rank $\sum_i r_i$, achieved by independent subfamilies of the maximum possible total size. They are disjoint bases (overlap would make the union smaller than the sum). Set $t_i=r_i-\mathop{\rm rank}_{M_i}(X)$. Every basis must use at least $t_i$ elements outside $X$. Its existence also shows $t_i\le |V\setminus X|$. Enlarge $V\setminus X$ to $U$ of size $m$; the inequality permits this and $m\le n$. For the converse, take the direct sum of a uniform matroid on $V\setminus U$ of rank $r_i-t_i$ and the free matroid on $U$, then truncate at rank $r_i$. The ranks are feasible because $n-m\ge\sum_i(r_i-t_i)$ and $m\ge t_i$. The bases are precisely the stated sets. They cannot have disjoint representatives because those would use $\sum_i t_i=m+1$ distinct elements of $U$.
+
+Therefore the feasible containing-families above give the exact optimum of **any coordinatewise nondecreasing objective** of the basis counts, not just the minimum in the uniform rainbow problem: maximize over the finitely many feasible tuples, with coordinate
+$$B_i(t_1,\ldots,t_p)=\sum_{j=t_i}^{r_i}\binom mj\binom{n-m}{r_i-j}.$$
+The word exact here concerns the optimum, not a claim that every smaller vector of counts is realized by matroids.
+
+## Uniform ordinary and rainbow consequences
+
+For a common rank $r\ge1$ and $n\ge pr-1$, define
+$$F_t(n)=\sum_{j=t}^r\binom{pt-1}{j}\binom{n-pt+1}{r-j},\qquad 1\le t\le r.$$
+The maximum number of bases of an $r$-rank matroid with no matching of size $p$ is exactly $\max_t F_t(n)$. So is the largest possible **minimum** number of bases among $p$ rank-$r$ matroids without a rainbow matching. For the upper bound in the rainbow case, take the largest $t_i=t\ge1$ in the certificate and use $m=\sum t_i-1\le pt-1$; enlarging the common core to size $pt-1$ only enlarges that factor's containing family. For equality take all factors equal to a maximizing threshold matroid. The ordinary case is the equal-factor special case, and the threshold families have the desired matching obstruction by the same count. In the ordinary case equality forces the basis set to be one of the maximizing threshold families, since the containment certificate then has no room for a strict subset.
+
+The Erdős endpoints are $F_1(n)=\binom nr-\binom{n-p+1}r$ and $F_r(n)=\binom{pr-1}r$. Their dominance over every intermediate $F_t$ is precisely what remains to derive the conjectured formula on this class; no such dominance is assumed here.
+
+## Two sizes suffice for the endpoint comparison
+
+Fix $p,r\ge2$ and $1<t<r$. Set $m=pt-1$, $N=n-m$, and $d=r-t+1$. For $n\ge pr-1$, $N\ge p(r-t)\ge d$. In the binomial basis $\binom Nj$, express the difference using the same core of size $m$ for both candidates:
+$$F_1(n)-F_t(n)=
+\sum_{j=0}^r
+\left(\binom mj-\binom{m-p+1}{j}-{\boldsymbol 1}_{j\ge t}\binom mj\right)\binom N{r-j}.$$
+This counts the ordinary star by designating a $(p-1)$-subset of the same core. Coefficients with $j<t$ are nonnegative and multiply degrees $r-j\ge d$; coefficients with $j\ge t$ are nonpositive and multiply degrees $r-j<d$.
+
+Consequently $(F_1(n)-F_t(n))/\binom Nd$ is nondecreasing in integer $n$. For $a\ge d$, $\binom Na/\binom Nd$ is nondecreasing in $N$: it is zero up to $N=a-1$ if $a>d$, then the elementary product has increasing nonnegative factors. For $a<d$ its ratio is the reciprocal of a product of positive increasing factors and is nonincreasing. Multiplying by the corresponding coefficient signs gives the claim term by term. Thus the star cannot lose to an intermediate family after it first meets or beats it.
+
+Let $n_0$ be the first integer at least $pr-1$ where $F_1(n_0)\ge F_r(n_0)$; it exists since the star grows unboundedly with $n$ for $r\ge2$. To show a given $F_t(n)$ never exceeds both endpoints anywhere on $n\ge pr-1$, it suffices (and is necessary) to check
+$$F_t(n_0-1)\le F_r(n_0-1),\qquad F_t(n_0)\le F_1(n_0),$$
+omitting the first check if $n_0=pr-1$. For smaller $n$, $F_t$ is nondecreasing in $n$ by inclusion and the clique size is constant. For larger $n$, use the normalized single-crossing inequality. The reduction is uniform in the rank and matching parameter and does not assert the checks succeed.
+
+## Attribution and limits
+
+The threshold families are standard Frankl families. See [Frankl–Tokushige’s account](https://www.renyi.hu/~pfrankl/F_T_Invitation.pdf) and [A Generalization of Erdős’ Matching Conjecture](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v25i2p21). The packing input is Edmonds' classical theorem. Recent primary work includes [Chi–Sun–Wang, large matchings for fixed rank](https://arxiv.org/abs/2610.16203), [matching number two for sufficiently large uniformity](https://arxiv.org/abs/2612.18564) and [specified small matching-number-two uniformities](https://arxiv.org/abs/2612.17085). The [nonuniform Erdős–Kleitman result](https://arxiv.org/abs/2612.09792) is a separate problem. Searches did not verify an identical matroid optimization and two-size comparison theorem or an unrestricted solution. This is not a priority claim.
+
+Audit: no coloring or intersection-of-two-matroids packing result is substituted for matroid union. Strict deficiency is integral, giving the minus one in the core. The binomial denominator is positive on the entire claimed range, including $n=pr-1$ for intermediate $t$. Ranks $r=1$ have no intermediate candidates or crossover issue.
