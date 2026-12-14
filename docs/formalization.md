@@ -1,5 +1,13 @@
 # Full formalization campaign
 
+## Ruzsa’s question on progressions in uniform sets
+
+Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../results/ruzsa-uniform-progressions/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
+
+## Féray’s conjugate-power word-measure conjectures
+
+For every finite symmetric group, Lean counts the ordered input pairs yielding each pair of factors of Féray’s word when the conjugacy class of στ is fixed. It also proves the exponential cycle moment in every degree. For positive degree, Lean bounds the probability under uniform ordered inputs that the square or the conjugate exceeds its cycle cutoff. The character estimates, parity-coset averaging, cycle limits and sharp total-variation rate remain in the written argument. [Theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 Complete for the disproof. The statement defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$, the statistics $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over two-letter subwords, the generating polynomials in $`\mathbb N[q]`$ and unimodality. `BressoudGoulden.main` proves the negation of the conjecture by evaluating the 1680-word enumeration with the kernel, and `BressoudGoulden.family_not_unimodal` proves the symbolic family $`a=(1,1,1,1,m)`$, $`m\ge4`$. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713). [Lean scope and receipt](../results/bressoud-goulden-unimodality/README.md#lean-verification).
@@ -98,7 +106,7 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
 
 ## Shifted Lonely Runner counterexamples
 
-Lean verifies the exact maximum at each of the 40 reported sizes, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+Lean verifies the exact maximum at each of the 40 original sizes from 18 through 57, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
 
 ## Chern–Fu–Lin’s three-statistic equidistribution conjecture
 
@@ -384,6 +392,10 @@ $(0,1/(k-1)]$. The witnesses have strictly increasing interleaved digits.
 The development verifies both the convergence of the source's series and the half-open
 digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_decomposition`.
 
+## Ackelsberg–Richter’s density sumset stability problem
+
+The [written solution](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md) also derives the local input directly using Fourier estimates and arithmetic removal. No part is registered as Lean verified. The [finite checks](../results/ackelsberg-richter-density-stability/check.py) cover illustrations of the gap and deficit arguments.
+
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
 The [complete Lean formalization](../results/hajdu-sarkozy-shifted-power-perturbations/FORMALIZATION.md) proves the original conjecture for every exponent at least two and the stronger nonzero-shift symmetric-difference theorem. The actual real-threshold error is little-o of the root scale; arbitrary nontrivial positive-integer product decompositions are excluded after every finite modification. The original root-zero convention is included.
@@ -415,7 +427,7 @@ r exactly when r ≤ 4. [Scope and correspondence](../results/caiolo-ferroni-hos
 
 `Juhnke.juhnke_conjecture` proves both original conclusions for the actual path counts in every dimension `d ≥ 2`. The representation is explicitly equivalent to ordered lists of positive east/north steps, with original start `(2,1)` and both original endpoints. The run decomposition, exact positive-composition counts, optional-cut polynomial, coefficient inequalities, translation, and unimodality are all proved. The 18-module closure contains no assumed enumeration or analytic theorem.
 
-The [entry audit](../results/juhnke-lattice-paths/LEAN-AUDIT.md) records the precise source, original proposer Martina Juhnke, proof credit to Cinna Davis and GPT-6.2 Astra, the Brenti translation criterion, and unchanged priority uncertainty. This is Conjecture 6; the separate coherent-path Conjecture 5 is not asserted. The complete [verification receipt](verification/juhnke-20261124/receipt.json) records 577 owned declarations, 502 theorems, 11 required endpoints, and stock-kernel replay.
+The [entry audit](../results/juhnke-lattice-paths/LEAN-AUDIT.md) records the precise source, original proposer Martina Juhnke, proof credit to OpenAI Codex and Cinna Davis, the Brenti translation criterion, and unchanged priority uncertainty. This is Conjecture 6; the separate coherent-path Conjecture 5 is not asserted. The complete [verification receipt](verification/juhnke-20261124/receipt.json) records 577 owned declarations, 502 theorems, 11 required endpoints, and stock-kernel replay.
 
 ## Steinerberger’s quantitative Feldheim-tail conjecture
 

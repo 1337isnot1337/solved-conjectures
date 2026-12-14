@@ -3,7 +3,7 @@
 from unittest import TestCase, main
 from unittest.mock import patch
 
-from check_github_math import check_document
+from check_github_math import check_document, render_chunks
 
 
 class GitHubMathTests(TestCase):
@@ -38,6 +38,33 @@ class GitHubMathTests(TestCase):
         run.side_effect = [CompletedProcess([], 1, '', 'HTTP 404: Not Found')]
         with self.assertRaises(CalledProcessError):
             check_github_math.github_markdown('x')
+
+    def test_chunks_preserve_fences_and_utf8_budget(self):
+        source = ("## Intro\n\n" + "é" * 30 + "\n\n"
+                  + "```math\n## not a heading\nx=y\n```\n\n"
+                  + "## End\n\n" + "é" * 30 + "\n")
+        pieces = render_chunks(source, budget=110)
+        self.assertGreater(len(pieces), 1)
+        self.assertEqual(''.join(pieces), source)
+        self.assertTrue(any("```math\n## not a heading\nx=y\n```" in p
+                            for p in pieces))
+        with self.assertRaisesRegex(ValueError, 'top-level'):
+            render_chunks("é" * 100, budget=110)
+
+    @patch('check_github_math.MARKDOWN_REQUEST_BUDGET', 110)
+    @patch('check_github_math.github_markdown')
+    def test_large_file_checks_all_chunks_including_last(self, render):
+        source = ('## One\n\n' + 'a' * 40 + ' $`x`$.\n\n'
+                  + '## Two\n\n' + 'b' * 40 + ' $`y`$.\n')
+        def html_for(chunk):
+            return ''.join('<math-renderer class="js-inline-math">$'
+                           + tex + '$</math-renderer>'
+                           for tex in ('x', 'y') if '$`' + tex + '`$' in chunk)
+        render.side_effect = html_for
+        self.assertIsNone(check_document(source))
+        self.assertGreaterEqual(render.call_count, 2)
+        render.side_effect = lambda text: html_for(text).replace('$y$', '$z$')
+        self.assertIn('formula 2', check_document(source))
 
 
 if __name__ == '__main__':
