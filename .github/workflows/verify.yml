@@ -2252,3 +2252,6 @@ jobs:
       - name: Replay separator ordered core passages
         if: ${{ !contains(steps.scope.outputs.skip, ',v499,') }}
         run: node results/chvatal-toughness/check_core_ordered_passage.js
+      - name: Replay separator inward branching
+        if: ${{ !contains(steps.scope.outputs.skip, ',v500,') }}
+        run: node results/chvatal-toughness/check_core_branching.js

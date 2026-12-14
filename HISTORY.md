@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: inward branching
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) gives exact branching cuts and a sufficient reserve bound with dedicated gates. No change to target status or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: ordered core passages
 
 [Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) gives fixed-order cut tests and a high-reserve obstruction to imposing acyclicity. No change to target status or ranking.
