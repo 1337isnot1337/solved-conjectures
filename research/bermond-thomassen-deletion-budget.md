@@ -1,6 +1,6 @@
 # A deletion budget for minimum cycle-packing counterexamples
 
-**Status:** completed structural reduction, including the absence of strong cut vertices in a smallest Bermond–Thomassen counterexample. The full conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
+**Status:** completed structural reduction, including 2-strong connectivity for a minimum-order counterexample and 3-strong connectivity at the first failing integer. The full conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
 
 Fix $`d\ge k\ge1`$ and let $`D`$ be a smallest-order finite simple loopless digraph with minimum out-degree at least $`d`$ and fewer than $`k`$ vertex-disjoint directed cycles. Let $`\nu(J)`$ denote the maximum cycle-packing size in a digraph $`J`$.
 
@@ -512,7 +512,9 @@ Consequently two prescribed arcs with distinct tails and heads in a smallest cou
 
 If $`k`$ is the first failing integer at $`d=2k-1`$, the minimum counterexample has no digon. Deleting a digon leaves minimum out-degree at least $`2k-3=2(k-1)-1`$ and therefore $`k-1`$ disjoint cycles, to which the digon can be added. For a directed cycle with nonempty complement, the same first-failing argument excludes it whenever each remaining vertex has deficit at most two. In particular, every directed triangle in the minimum counterexample has a common exterior predecessor of out-degree exactly $`d`$: failing that, no remaining vertex has deficit more than two. This last observation uses the first-failing-$`k`$ hypothesis, not the repair theorem.
 
-A`$; each other terminal component contributes one cycle in the cut inequality. If there is just one component, the bound is immediate. In the orientation reduction at the first failing # A deletion budget for minimum cycle-packing counterexamples
+A`$; each other terminal component contributes one cycle in the cut inequality. If there is just one component, the bound is immediate. 
+
+**At the first failing integer, a minimum-order Bermond–Thomassen counterexample is 3-strong.** Suppose $`D-W`$ is not strong for a set $`W`$ of two vertices. By the digon reduction above, $`D[W]`$ is acyclic. Choose a sink component $`A`$ and a source component outside $`A`$. Such a source exists in any condensation with at least two vertices: within the complement of the sink choose a source, and the sink has no outgoing arcs to prevent it from remaining a source of the full condensation. That source component contains a directed cycle by the in-neighborhood argument. On the other hand, all vertices of $`A`$ lose at most two outgoing neighbors to $`W`$ and none to other components. Hence $`D[A]`$ has minimum out-degree at least $`d-2=2(k-1)-1`$ and has $`k-1`$ disjoint cycles by the choice of $`k`$. These cycles and the source cycle give $`k`$ disjoint cycles in $`D`$, a contradiction. Together with the one-cut result this proves 3-strong connectivity. The same proof shows that any acyclic separator leaving at least two components forces every sink component to contain a vertex with at least three out-neighbors in the separator, since otherwise that sink retains the threshold for $`k-1`$.
 
 **Status:** completed structural reduction, including the absence of strong cut vertices in a smallest Bermond–Thomassen counterexample. The full conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
 
