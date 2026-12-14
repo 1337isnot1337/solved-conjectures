@@ -35,6 +35,8 @@ can leave many requests unrouted. The exact conjecture remains open here.
 
 [Four-start routing](FOUR-START.md) uses repeated-coordinate lifting and exact routing certificates to handle every perturbation on at most four starts in any dimension, releasing at most seven additional baseline paths.
 
+[Repetition cosets](REPETITION-COSETS.md) can instead route independent, arbitrarily large patches of requests when their coordinate blocks share a compatible order.
+
 **Lean status:** none. Written proof and finite checks. No independent
 mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.
