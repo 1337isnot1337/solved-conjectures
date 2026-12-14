@@ -4,6 +4,8 @@
 
 [Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. Direct written self-audit only.
 
+[Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Check fractional slicing and rounding, Hausdorff stability, and the odd-dimensional fixed-angle obstruction. Direct written self-audit only.
+
 ## Gyárfás–Lehel tree packing conjecture: nested-label recognition
 
 [Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.

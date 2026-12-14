@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Exact mixed-product illumination
 
-[Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes.
+[Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes. [Fractional product rates and angle-scheme limits](results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Fractional tensorization gives exact rates and uniform product savings; cyclic covers characterize equality at the ordinary planar slicing bound.
 
 ## 14 December 2026 — Gyárfás–Lehel nested-label tree packings
 
