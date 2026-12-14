@@ -8,7 +8,7 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 [The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) proves both cycle limits for all fixed positive non-power words. [The proof](../lean/Conjectures/NonpowerWordConclusions.lean) combines the direct uniqueness comparison with the merger argument for every positive period. [The sum-norm extension](../lean/Conjectures/NonpowerWordNormLimit.lean) uses unit mass on both sides. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
 
-[The joint extension](../research/feray-nonpower-words/JOINT-LEAN.md) treats signed circuits in the same permutations. Lean proves that the ranked cycle lengths for each signed root converge in distribution in the sum norm to the ranked uniform stick partition. Identifying the joint law, transferring to powers and separating the short cycles remain open in Lean.
+[The joint extension](../research/feray-nonpower-words/JOINT-LEAN.md) treats signed circuits in the same permutations. Lean proves the individual sum-norm limits and shows that the expected product of bounded continuous tests of the ranked lengths converges to the product of the corresponding stick expectations for distinct roots. The marked law, powers and separation from short counts remain open in Lean.
 
 ## Féray’s conjugate-power word-measure conjectures
 
