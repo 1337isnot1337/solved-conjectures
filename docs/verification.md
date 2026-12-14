@@ -3729,6 +3729,12 @@ Run `python3 results/xu-zhou-laplacian-diameter/check.py` for exact rational ine
 
 The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md), its [remainder supplement](../results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md) and [Han’s simultaneous saturation proof](../results/han-spherical-harmonic-saturation/PROOF.md) are analytic arguments independently checked against their primary sources. No finite-range search or Lean proof is used.
 
+## Féray’s cycle limits for positive non-power words
+
+Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
+
+Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository root. The [script](../results/feray-nonpower-words/check.py) checks the ordered switch identity, the successor and gap reconstruction, finite entropy equality cases with periodic controls, and split–merge weights and drift through size 10. The asymptotic steps are written arguments without Lean verification.
+
 ## Permutation word mixing and small eigenfunction norms
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.

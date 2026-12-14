@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Féray’s cycle limits for positive non-power words
+
+The [general cycle limits](../results/feray-nonpower-words/) have a [written proof](../results/feray-nonpower-words/PROOF.md) and a [written-status entry](lean-status-written.md). The complete Lean proof for the [specific word στσ²τ²](../results/feray-conjugate-power-word/) remains separate.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.

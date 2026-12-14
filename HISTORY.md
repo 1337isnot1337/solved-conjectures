@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Féray’s cycle limits for non-power words
+
+The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
+
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
