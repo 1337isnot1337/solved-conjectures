@@ -2,6 +2,8 @@
 
 **Partial results on the prime-power conjecture.** The number of distinct orders through $X$ that admit a noncyclic group of numerical multipliers is [bounded](noncyclic.md) by $X^{3/5+o(1)}$. If the Sylow 3-subgroup is noncyclic, [the bound improves](counting.md) to $O(X^{1/3}\log X)$. Every numerical multiplier group [has at most nine elements with cube one](rank.md). The point group may be any finite abelian group. The case of cyclic numerical multiplier groups remains open.
 
+These are written proofs with no Lean formalization or independent review.
+
 [Proof and source audit](AUDIT.md) · [Arithmetic checks](AUDIT.md#author-checks) · [Research history](https://github.com/1337isnot1337/solved-conjectures/tree/598faa6ec1a759cda2b9e732f40e2c5ff917cb4c/research/abelian-planar-difference-sets)
 
 ## Three fixed subplanes for scalar multipliers of order three
