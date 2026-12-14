@@ -127,3 +127,53 @@ therefore equivalent for these two structural classes. This
 equivalence is not an implication for arbitrary tough graphs:
 the proof neither forces the complete interface nor proves
 that U has any finite threshold.
+
+## Laminar boundaries close the projected cycles at toughness one
+
+There is a stronger conclusion if the distinct B_i form a laminar
+family: any two are nested or disjoint. Every 1-tough split graph
+with laminar independent-vertex neighborhoods is Hamiltonian (order
+at least three). Thus at integer t≥1 an order-minimal counterexample
+cannot have a clique separator with complete component interfaces
+and laminar boundaries. This includes the universal case while
+allowing many different physical attachment sets.
+
+Here is a direct alternating-forest proof. Write S for the clique,
+and for a neighborhood B let P(B) count the independent vertices
+whose neighborhoods are contained in B. For proper B⊊S that is
+itself a neighborhood, deleting B isolates those P(B) vertices
+and leaves the nonempty clique remainder. Hence
+|B|≥P(B)+1. For B=S, deletion gives |S|≥P(S) whenever
+P(S)≥2; if P(S)=1 the necessary inequality is immediate, and
+1-toughness in order at least three forces its degree at least two.
+Every independent vertex has a nonempty neighborhood.
+
+Process the laminar sets from the smallest upward. At B the maximal
+proper descendant sets are pairwise disjoint, so take their already
+constructed alternating path forests and the unused B-vertices as
+singleton separator paths. All these paths start and end in the
+clique. If there are P_child independent vertices already covered
+in the descendants, the current path count is |B|−P_child, since
+each alternating path has one more clique vertex than independent
+vertices. For every independent vertex with exact neighborhood B,
+take two different current paths and insert that vertex between an
+end of one and an end of the other. Both edges really exist.
+Each insertion lowers the path count by one and preserves
+alternation. The inequality |B|≥P(B)+1 guarantees sufficient
+paths throughout and at least one at the end. The only exception
+is the top set B=S when |S|=P(S). Then perform all but the final
+insertion as stated, and use the final independent vertex to
+join the two ends of the unique remaining path. That path has
+distinct ends because the total graph order is at least three.
+This closes a spanning cycle. In all other cases take the
+forests from the maximal sets and include any unused clique
+vertices as singleton paths; join the path ends cyclically by
+actual clique edges. If there is only one nontrivial path, its
+two ends are distinct and closing gives a genuine cycle; if every
+path is a singleton the graph is complete.
+
+Finally, for a complete-interface separator at integer t in the
+minimal setting, the separated-shore charge gives δ_i≥p_i. The
+projected toughness calculation above, with 1 in place of 3/2,
+shows Q is 1-tough. The laminar conclusion then lifts. This is
+constructive and does not claim more for crossing boundary sets.

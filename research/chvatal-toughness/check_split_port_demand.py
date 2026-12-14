@@ -67,3 +67,20 @@ A|={(x,i+s) for i,B in enumerate(F) for x in B}
 assert slots(s,F) and not ham(s+len(F),A)
 print(f"Checked {cases} exact split projections ({observed} Hamiltonian), "
       f"{flowcases} localized two-slot demands and one literal additive-slack obstruction.")
+
+laminar=0
+for size in range(3,7):
+    leaves=[{i} for i in range(size)]
+    lam=list(leaves);Q=list(leaves)
+    while len(Q)>1:
+        X=Q.pop(0)|Q.pop(0)
+        Q.append(X);lam.append(X)
+    s=size
+    for _ in range(130):
+        F=[set(rng.choice(lam)) for i in range(rng.randint(1,s))]
+        S=set(range(s))
+        if any(len(B)<sum(D<=B for D in F)+1 for B in lam if B!=S and B in F):continue
+        A=set(combinations(range(s),2))|{(x,i+s) for i,B in enumerate(F) for x in B}
+        assert ham(s+len(F),A)
+        laminar+=1
+print(f"Checked {laminar} literal laminar split cycles.")
