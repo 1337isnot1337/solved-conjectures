@@ -2563,6 +2563,14 @@ The [Hadamard order-2396 replay](../results/hadamard-2396/) compares the C++ out
 
 The partial-result entries contain their replay commands for the [Frankl generator theorems](../results/frankl-generator-families/), [two-speed insertion](../results/lonely-runner-two-insertions/) and [abelian cover certificate and sharpness example](../results/erdos-gyarfas-abelian-covers/). Their current formalized scope and remaining dependencies are recorded in the [Lean status](lean-status.md).
 
+For the unranked [four-port residue theorem](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_port_residue_splices.py`. The [audit](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md) also links the separate repeated-port peeling proof, which requires no search.
+
+The [port-free Pfaffian audit](../results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md) records the prior theorem inputs and the supplemental `python3 results/erdos-gyarfas-abelian-covers/verify_port_free_pfaffian_barrier.py` replay.
+
+The [isolated-center tight-cut path](../results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](../results/erdos-gyarfas-abelian-covers/CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](../results/erdos-gyarfas-abelian-covers/CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution. Run `python3 results/erdos-gyarfas-abelian-covers/verify_clean_thin_runs.py` for the finite boundary-transition audit.
+
+The [four-defect allowed-component restriction](../results/erdos-gyarfas-abelian-covers/NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](../results/erdos-gyarfas-abelian-covers/SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](../results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review. Run `python3 results/erdos-gyarfas-abelian-covers/verify_mixed_overlap_end.py` for the finite end-interface replay.
+
 For the unranked mixed-seam Erdős–Gyárfás certificate, run `python3 results/erdos-gyarfas-abelian-covers/verify_ring_window.py`. It cross-checks finite integer interval conditions, not the graph proof or the general conjecture. [Scope and audit](../results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md).
 
 For the unranked [saturated-arm interval theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_arm_intervals.py`. [Scope and replay](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md).
@@ -2574,6 +2582,34 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking cuts, conformal cycles and rails
+
+For the separate [exterior matching criterion](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching.py` for a finite arithmetic replay. [Scope and audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md).
+
+For the unranked [four-edge conformal crossing criterion](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_edge_conformal.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md).
+
+For the [exact cap transfer](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_seam_conformal_transfer.py`. [Transfer scope and audit](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER-AUDIT.md).
+
+For the unranked [Pfaffian edge-avoidance theorem](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_pfaffian_edge_avoidance.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE-AUDIT.md).
+
+For the unranked [odd-subdivision exterior routes](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) result, run `python3 results/erdos-gyarfas-abelian-covers/verify_odd_subdivision_routes.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md). For the fourth-layer column capacity replay, run `python3 results/erdos-gyarfas-abelian-covers/verify_layer_four_column_capacity.py`.
+
+For the unranked [four-destination exterior exchange](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_destination_exchanges.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES-AUDIT.md).
+
+For the unranked [two-ear core surgery](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_ear_core_surgery.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY-AUDIT.md).
+
+For the Erdős–Gyárfás two-permutation strip theorem run `python3 results/erdos-gyarfas-abelian-covers/verify_repeated_strip_cycles.py`. The [author audit](../results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-AUDIT.md) separates physical replay from the written proof.
+
+For the [Erdős–Gyárfás matching-period obstruction](../results/erdos-gyarfas-abelian-covers/MATCHING-PERIOD-COLLAPSE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_matching_period_collapse.py`. It replays both period-collapse operations at fixed girth cutoffs; the stated all-cutoff result is written, not finite.
+
+For [full rail strips](../results/erdos-gyarfas-abelian-covers/FULL-RAIL-STRIP-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_full_rail_strip.py`. It checks exact switch lengths, disjointness, and actual rail/rung witnesses; the proof is not computational.
+
+For the [asynchronous rail criteria](../results/erdos-gyarfas-abelian-covers/ASYNCHRONOUS-RAIL-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_asynchronous_rails.py`. It checks edge-color extraction and exact physical cycles with nonaligned rungs.
+
+For the [least conformal cycle ear theorem](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_conformal_cycle_ears.py`. It checks both physical conformal closings, the short-ear interval, and the five-edge gate conditions.
+
+The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) lists the exact replay commands and their limited scope.
 
 ## Analytic proofs without computation
 

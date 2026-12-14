@@ -116,6 +116,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 
 [Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
 
+## 14 December 2026 — Erdős–Gyárfás cuts, conformal cycles and rails
+
+The [written supplements](results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) give criteria for local replacements, restrictions on conformal cores and power-of-two cycle bounds in several strip models. They also include examples of matching-period collapse. The [replay guide](docs/verification.md#checking-cuts-conformal-cycles-and-rails) records the checks. The general conjecture remains open and the Lean scope is unchanged.
+
 ## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.
@@ -131,6 +135,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Exact Bermond–Thomassen digon threshold
 
 [Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.
+
+## 14 December 2026 — Further Erdős–Gyárfás reductions
+
+The [four-port residue theorem](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), [Pfaffian barrier](results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER.md), [isolated-center bound](results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) and [overlap obstruction](results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) cover restricted matching configurations. The general conjecture remains open.
 
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
