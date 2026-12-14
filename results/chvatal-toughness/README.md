@@ -24,4 +24,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
 
+[Channel quotients](CHANNEL-QUOTIENTS.md) give exact private-clique equivalences and a 4-tough sufficient theorem for arbitrary-order channel-local clique partitions, without a separating vertex set.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

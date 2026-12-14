@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Channel-local clique partitions without a separator
+
+[Channel quotients](results/chvatal-toughness/CHANNEL-QUOTIENTS.md) give exact private-clique equivalences and 4-tough Hamiltonicity without private vertices or minimum clique orders in the channel-local model. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Rota prescribed flag blocks
 
 The [written criteria](results/rota-flag-block-tilings/) give exact missing-degree budgets for factors with prescribed blocks and a transfer for adapted matroid flags. General Rota remains open.
