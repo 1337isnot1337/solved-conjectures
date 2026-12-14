@@ -57,3 +57,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Six-reserve separator theorem](SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md): for integer t≥12, width q≤2t+1 and incidence excess D≤6t−1, a connected even assignment exists in the balanced complete-interface model without any terminal-size restriction. The model assumptions remain essential to this proof. [Audit](SIX-RESERVE-AUDIT.md): no independent review or Lean.
 
 [Mixed-shore Hamiltonicity and prescribed ends](MIXED-CLIQUE-SEPARATOR-SHORES.md) apply at a clique separator with complete interfaces, allowing chordal and induced-2K2-free shores to mix. [Fractional Hamilton paths with prescribed ends](FRACTIONAL-PRESCRIBED-PATHS.md) apply to arbitrary 2-tough graphs using the cited chordal theorem, but are not integral. [Audit and scope](ENDPOINT-TRANSFERS-AUDIT.md).
+
+[Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) extends the integral mixed-shore theorem to every finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
