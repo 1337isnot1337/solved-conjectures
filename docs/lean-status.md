@@ -4,7 +4,7 @@
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
-**Joint supplement, partial Lean verification on research.** Lean verifies [joint endpoint colors and the marginal stationarity estimates](../research/feray-nonpower-words/JOINT-LEAN.md) for fixed signed root circuits. The joint cycle limit remains unformalized.
+**Joint supplement, partial Lean verification on research.** Lean verifies [the ranked limit in the sum norm for each signed root separately](../research/feray-nonpower-words/JOINT-LEAN.md), including inverse letters and any fixed finite number of generators. The joint cycle limit remains unformalized.
 
 ## Féray’s conjugate-power word-measure conjectures
 
