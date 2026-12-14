@@ -3486,6 +3486,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: rank-sensitive length-two repair cuts
+
+[Rank-sensitive length-two repair cuts](../results/bermond-thomassen-digons/LENGTH-TWO-REPAIR-FLOW.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#rank-sensitive-length-two-repair-cuts). Exact flow and cut certificate under the specified length and witness constraints, including a characterization after witness losses; not unrestricted suppression or a general packing theorem.
+
 ### Bermond–Thomassen: choosing a shared-port repair
 
 [Shared-port certificate complexity](../results/bermond-thomassen-digons/SHARED-PORT-COMPLEXITY.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#choosing-a-shared-port-repair). Two listed choices reduce to 2-SAT, while exactly three actual choices are NP-complete in the stated oriented family. The written argument is self-audited; no independent review or conjecture resolution.
