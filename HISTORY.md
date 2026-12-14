@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Exact three-mark Hall obstructions for Erdős–Gyárfás
 
-[The three-mark Hall certificate](results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md) identifies every missing exact matching pattern using oriented cuts, and describes the exceptional sign stratum when the third interaction is odd. This is a partial result; direct audit, no independent review.
+[Three-mark Hall analysis](results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md) classifies all missing exact matching strata by oriented cuts, eliminates the bridge doubleton in the 3-edge-connected case, and gives an exceptional determinant-sign obstruction. Written partial; no independent review.
 
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
@@ -106,6 +106,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
+
+[Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
