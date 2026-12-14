@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Illumination conjecture: mixed smooth products
+
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). No Lean formalization or independent review. Restricted product result only.
+
 ## Gyárfás–Lehel tree packing conjecture: nested-label recognition
 
 [Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
