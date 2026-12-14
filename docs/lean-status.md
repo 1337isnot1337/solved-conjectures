@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Erdős Matching Conjecture: matroid basis families
+
+[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+
 ## Linear arboricity conjecture: anchored independent blow-ups
 
 [Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
