@@ -125,3 +125,5 @@ independent pinned-kernel replay.
 The [zero-deletion planar three-interleaver proof](SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-LONG.md) excludes all zero-deletion simple planar six-short frames with at most three interleavers. Higher planar profiles are separate.
 
 The [four-interleaver profile with exactly three long faces](SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-THREE.md) is also excluded at zero deletions.
+
+The [four-decagon profile](SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-DECAGONS.md) completes the four-interleaver exclusion, and [three long faces at higher interleaver counts](SIX-SINGLETONS-SIX-SHORT-PLANAR-HIGH-THREE.md) are excluded as well. At zero deletions any survivor needs five or six interleavers and at least four long faces.
