@@ -2,7 +2,7 @@
 
 ## Rota’s basis conjecture (flag-block transfer)
 
-[Written proof](../results/rota-flag-block-tilings/PROOF.md), no Lean formalization or independent review. This is a restricted transfer, not a resolution.
+[Written proof](../results/rota-flag-block-tilings/PROOF.md), no Lean formalization or independent review. This is a restricted transfer, not a resolution. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements.
 
 ## 1/3–2/3 conjecture (method theorem)
 
