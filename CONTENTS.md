@@ -8,7 +8,7 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 
 | Problem | Result | Lean status |
 | --- | --- | --- |
-| [Borg’s signed-set strictness conjecture](results/borg-signed-set-strictness/) | Exact binary exception for arbitrary base families; the weak bound is a prior consequence of Borg and Chang–Liu–Liu. Includes heterogeneous and biased product labels and all equality cases for heterogeneous alphabets. | ⬜ Not formalized |
+| [Borg’s signed-set strictness conjecture](results/borg-signed-set-strictness/) | Exact binary exception for arbitrary base families; the weak bound is a prior consequence of Borg and Chang–Liu–Liu. Includes heterogeneous and biased product labels and all equality cases for heterogeneous alphabets. [Support-dependent modal labels](results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. | ⬜ Not formalized |
 
 ## Major theorem consequences (not separately solved conjectures)
 
