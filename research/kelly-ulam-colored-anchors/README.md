@@ -13,5 +13,6 @@
 - [Spectral bouquet barrier](SPECTRAL-BOUQUET-BARRIER.md): independent cycle inversions leave degree-indexed polynomial decks identical for nonisomorphic graphs, while their true decks differ.
 - [Bounded motif barrier](BOUNDED-MOTIF-BARRIER.md): connected regular candidates satisfy every fixed-order motif test for two-deletion factor support but have different spectra and true decks.
 - [Degree-tagged two-deletion deck](DEGREE-TAGGED-TWO-DECK.md): alternating reflections force the exact unordered degrees for each two-card type; these tags give a nonlocal spectral diagnostic.
+- [Two-deletion spectral barrier](TWO-DELETION-SPECTRAL-BARRIER.md): conference-signing lifts preserve both degree-indexed single-deletion and degree-pair-indexed double-deletion polynomials without preserving the full deck.
 
 These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
