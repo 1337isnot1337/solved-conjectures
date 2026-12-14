@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the phase and cycle-count drift theorems for Féray's positive non-power words."""
+"""Check the phase, cycle drift and sample partition theorems for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -31,6 +31,12 @@ MODULES = [
     "Conjectures.NonpowerWordBlocks",
     "Conjectures.NonpowerWordPacking",
     "Conjectures.NonpowerWordColors",
+    "Conjectures.NonpowerWordStep",
+    "Conjectures.NonpowerWordIteration",
+    "Conjectures.NonpowerWordSquareMass",
+    "Conjectures.NonpowerWordProbes",
+    "Conjectures.NonpowerWordSamples",
+    "Conjectures.NonpowerWordPartition",
 ]
 ENDPOINTS = [
     "FerayConjugatePowerWord.Cycles.card_fixedSubsets",
@@ -194,6 +200,38 @@ ENDPOINTS = [
     "FerayNonpower.fixed_alphabet",
     "FerayNonpower.cycle_covers",
     "FerayNonpower.cycle_drift_tendsto_zero",
+    "FerayNonpower.coincident_images",
+    "FerayNonpower.same_cycle_probability",
+    "FerayNonpower.diagonal_probability",
+    "FerayNonpower.one_cut_drift",
+    "FerayNonpower.refresh_pair",
+    "FerayNonpower.earlier_switches",
+    "FerayNonpower.iterate_cut",
+    "FerayNonpower.reference_iterate",
+    "FerayNonpower.drift_iterate",
+    "FerayNonpower.cycle_iterate_tendsto_zero",
+    "FerayNonpower.oneCut_sub",
+    "FerayNonpower.oneCut_affine",
+    "FerayNonpower.step_after",
+    "FerayNonpower.cycle_telescope",
+    "FerayNonpower.word_telescope",
+    "FerayNonpower.wordSquares_limit",
+    "FerayNonpower.mean_square_limit",
+    "FerayNonpower.occurrences_positive",
+    "FerayNonpower.used_letter_square_limit",
+    "FerayNonpower.same_of_counts",
+    "FerayNonpower.test_swap_commutes",
+    "FerayNonpower.probe_preserved",
+    "FerayNonpower.probe_exception",
+    "FerayNonpower.sample_bound",
+    "FerayNonpower.sample_change_bound",
+    "FerayNonpower.sample_stable",
+    "FerayNonpower.sample_covers",
+    "FerayNonpower.sample_drift",
+    "FerayNonpower.sample_stationarity",
+    "FerayNonpower.atom_sample",
+    "FerayNonpower.atom_stationarity",
+    "FerayNonpower.partition_tv",
 ]
 
 
