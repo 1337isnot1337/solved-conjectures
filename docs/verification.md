@@ -3978,3 +3978,7 @@ The [orientation-pair audit](../results/chvatal-toughness/check_two_owner_bundle
 ### Chvátal: universal-label full width
 
 The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_width.js) checks quota assignments, cycle removal, gate reuse and exact flow splitting. The [companion replay](../results/chvatal-toughness/check_universal_hub.js) checks the fan criteria. Neither is independent review.
+
+### Chvátal: connected-core fans
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) and [Node replay](../results/chvatal-toughness/check_connected_core_fans.js) verify origin-specific return balance and connectivity. Partial theorem only.

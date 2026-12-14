@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: connected-core fans
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) routes from an already connected core and assigns returns to their actual origins. No change to target status or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
 
 [Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): full universal-label width at arbitrary quotas and exact prescribed-star fan cuts. No rank or status change.
