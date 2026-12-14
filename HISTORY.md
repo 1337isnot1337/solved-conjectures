@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Exact three-mark Hall obstructions for Erdős–Gyárfás
+
+[The three-mark Hall certificate](results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md) identifies every missing exact matching pattern using oriented cuts, and describes the exceptional sign stratum when the third interaction is odd. This is a partial result; direct audit, no independent review.
+
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.

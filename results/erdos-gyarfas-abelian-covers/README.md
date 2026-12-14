@@ -66,3 +66,7 @@ reproduction, strict sources, a 304-theorem standard-axiom audit, and
 independent pinned-kernel replay.
 [Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).
+
+### Three marked edges
+
+[The three-mark Hall certificate](THREE-MARK-HALL-CUTS.md) classifies which exact matching patterns fail and constrains the exceptional determinant-sign stratum. Written partial, directly audited; no independent review or Lean verification.

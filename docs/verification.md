@@ -3528,3 +3528,5 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Meyniel’s conjecture: capacitated staging
 
 [Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+
+For the unranked [three-mark Hall classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-HALL-CUTS.md), run `python3 results/erdos-gyarfas-abelian-covers/check_three_mark_hall_cuts.py`. The finite replay corroborates the cut formula but does not prove the graph theorem.
