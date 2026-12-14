@@ -6,7 +6,7 @@ Do not add new receipts here. Link the workflow run and record the hashes you ne
 
 Still here: [`ruzsa-uniform-20261213/`](ruzsa-uniform-20261213/) (step `v063` of `verify.yml` on `main` checks its source hashes against the current Lean files), the few files that kept data or scripts elsewhere in the branch name, and the Markdown pages in this folder.
 
-## Run receipts (195)
+## Run receipts (194)
 
 - [`critical-seven-exact-44547965580`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/critical-seven-exact-44547965580) (428 files, 2.7 MB): Lean critical seven-coordinate exact proof. Run [44547965580](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44547965580), 19 Nov 2026.
 - [`critical-seven-five-speed-exact-44592471446`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/critical-seven-five-speed-exact-44592471446) (887 files, 7.0 MB): Lean critical-seven five-speed discharge. Run [44592471446](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44592471446), 19 Nov 2026.
@@ -16,7 +16,6 @@ Still here: [`ruzsa-uniform-20261213/`](ruzsa-uniform-20261213/) (step `v063` of
 - [`five-runner-counter-diagnostic`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-runner-counter-diagnostic) (16 files, 57 kB): Five runner counter diagnostic.
 - [`five-speed-block-packed32-44531127099`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-speed-block-packed32-44531127099) (168 files, 1.2 MB): Lean block-packed scalar32 comparison. Run [44531127099](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44531127099), 19 Nov 2026.
 - [`five-speed-bounded-coverage-fe90b502e70eaf6e944576acc34f2632d60e5008`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-speed-bounded-coverage-fe90b502e70eaf6e944576acc34f2632d60e5008) (5 files, 16.6 MB): Five speed bounded coverage fe90b502e70eaf6e944576acc34f2632d60e5008; workflow “Lean five-speed bounded coverage”. Run [44583888826](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44583888826), 19 Nov 2026.
-- [`five-speed-bounded-history-44471625352`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-speed-bounded-history-44471625352) (9 files, 241 kB): Five-speed certificate candidates. Run [44471625352](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44471625352), 19 Nov 2026.
 - [`five-speed-cblock4096-failed-44535201546`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-speed-cblock4096-failed-44535201546) (98 files, 412 kB): Lean p199 contiguous C4096 root cover. Run [44535201546](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44535201546), 19 Nov 2026.
 - [`five-speed-root199-44531127081`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/five-speed-root199-44531127081) (216 files, 12.2 MB): Lean complete p199 root cover. Run [44531127081](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44531127081), 19 Nov 2026.
 - [`frankl-components-44506147903`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/frankl-components-44506147903) (3 files, 229 kB): Lean Frankl literal ten-point weight bridge. Run [44506147903](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44506147903), 19 Nov 2026.
@@ -204,10 +203,9 @@ Still here: [`ruzsa-uniform-20261213/`](ruzsa-uniform-20261213/) (step `v063` of
 - [`two-insertions-exact-44524198858`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858) (127 files, 750 kB): Lean exact two-insertion theorem. Run [44524198858](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44524198858), 19 Nov 2026.
 - [`two-parameter-radius-exact-44593469748`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/two-parameter-radius-exact-44593469748) (97 files, 689 kB): Lean two-parameter radius exact. Run [44593469748](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44593469748), 19 Nov 2026.
 
-## Loose data files in `docs/` (24)
+## Loose data files in `docs/` (23)
 
 - [`accepted-3349777-hosted-receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/accepted-3349777-hosted-receipt.json) (19 kB): Accepted 3349777 hosted receipt; workflow “Lean proofs and certificates”. Run [44459759725](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44459759725).
-- [`five-speed-bounded-coverage-candidate.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/five-speed-bounded-coverage-candidate.json) (693 kB): Five speed bounded coverage candidate; workflow “Five-speed certificate candidates”. Run [44471625352](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44471625352).
 - [`five-speed-superseded-candidate-tasks.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/five-speed-superseded-candidate-tasks.json) (2 kB): Five speed superseded candidate tasks.
 - [`four-speed-integration-receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/four-speed-integration-receipt.json) (103 kB): Four speed integration receipt (four-speed integration receipt); workflow “Lean line-size candidate proofs”. Run [44459164696](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44459164696).
 - [`frankl-foundations-hosted-receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-foundations-hosted-receipt.json) (2 kB): Frankl foundations hosted receipt.
@@ -231,13 +229,12 @@ Still here: [`ruzsa-uniform-20261213/`](ruzsa-uniform-20261213/) (step `v063` of
 - [`motzkin-relations-euler-tuples-integration-receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-relations-euler-tuples-integration-receipt.json) (63 kB): Motzkin relations euler tuples integration receipt, target `Conjectures.MotzkinRankTwoRelations`; workflow “Lean Motzkin candidate proofs”. Run [44461639698](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44461639698).
 - [`motzkin-relations-hosted-receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-relations-hosted-receipt.json) (10 kB): Motzkin relations hosted receipt, target `Conjectures.MotzkinRankTwoRelations`.
 
-## One-off scripts in `scripts/` (30)
+## One-off scripts in `scripts/` (24)
 
 These downloaded, preserved, validated or pruned the receipts above, or ran once to recover or stage CI artifacts. No workflow, test or current verifier runs them.
 
 - [`export_lean_public_runtime.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/export_lean_public_runtime.py)
 - [`preserve_five_speed_block_packed32.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/preserve_five_speed_block_packed32.py)
-- [`preserve_five_speed_bounded_receipts.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/preserve_five_speed_bounded_receipts.py)
 - [`preserve_five_speed_cblock4096_failure.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/preserve_five_speed_cblock4096_failure.py)
 - [`preserve_five_speed_root199.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/preserve_five_speed_root199.py)
 - [`preserve_frankl_arithmetic_receipts.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/preserve_frankl_arithmetic_receipts.py)
@@ -257,11 +254,6 @@ These downloaded, preserved, validated or pruned the receipts above, or ran once
 - [`prune_superseded_computational_runs.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/prune_superseded_computational_runs.py)
 - [`recover_frankl_weight_batches.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/recover_frankl_weight_batches.py)
 - [`stage_frankl_residual_tail_objects.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/stage_frankl_residual_tail_objects.py)
-- [`test_five_speed_bounded_coverage.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/test_five_speed_bounded_coverage.py)
 - [`test_preserve_lean_gate_receipts.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/test_preserve_lean_gate_receipts.py)
 - [`test_prune_legacy_accepted_runs.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/test_prune_legacy_accepted_runs.py)
 - [`validate_critical_seven_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/validate_critical_seven_archive.py)
-- [`validate_seven_spectrum_norm_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/validate_seven_spectrum_norm_archive.py)
-- [`validate_six_spectrum_norm_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/validate_six_spectrum_norm_archive.py)
-- [`validate_spectrum_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/validate_spectrum_archive.py)
-- [`verify_five_speed_bounded_coverage.py`](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/scripts/verify_five_speed_bounded_coverage.py)
