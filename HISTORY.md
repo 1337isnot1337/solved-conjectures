@@ -20,6 +20,10 @@ The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gi
 
 [The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
 
+## 14 December 2026 — Chvátal: six-reserve separator theorem
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) reaches D≤6t−1 at q≤2t+1 for t≥12 with no terminal-size condition. No change to the unrestricted conjecture or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: low-excess separator theorem
 
 [Consolidated written partial theorem](results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the full-width slot-model incidence-excess limit to 5t−1 for t≥4. No change to the unrestricted target or ranking.
