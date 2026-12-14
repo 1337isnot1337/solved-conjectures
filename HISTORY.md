@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal: six-reserve separator theorem
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) reaches D≤6t−1 at q≤2t+1 for t≥12 with no terminal-size condition. No change to the unrestricted conjecture or ranking.
+
 ## 14 December 2026 — Joint cycles of free-group words
 
 The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gives the joint macroscopic law for fixed words in the same random permutations, including inverse letters and powers. See the [audit](results/feray-nonpower-words/JOINT-AUDIT.md) and [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428). The original Lean status and catalogue rank remain unchanged.

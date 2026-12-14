@@ -4008,3 +4008,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: full-width low-excess separator theorem
 
 [Consolidated proof](../results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) and [six Node replays](../results/chvatal-toughness/check_five_reserve_excess.js) cover the balanced model only. The entry is unranked and has no independent mathematical review.
+
+### Chvátal: six-reserve terminal closure
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) and [audit](../results/chvatal-toughness/SIX-RESERVE-AUDIT.md). The existing separator workflow step also replays the six-reserve support, isolate and matching checks. No independent review or Lean.
