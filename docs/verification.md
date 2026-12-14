@@ -2,7 +2,7 @@
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
-[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review.
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches.
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 

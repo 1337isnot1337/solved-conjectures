@@ -7,3 +7,5 @@
 A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open.
 
 [Proof, sources and author audit](PROOF.md) · [Coordination issue #2007](https://github.com/1337isnot1337/solved-conjectures/issues/2007)
+
+The [voltage interface criterion](VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches.
