@@ -23,7 +23,7 @@ EXPECTED = {
 
 
 def paths(table, u, v):
-    return (0,) if u == v else table["".join(sorted((u, v)))]
+    return (0,) if u == v else (table.get(u + v) or table[v + u])
 
 
 def candidates(ports_l, tbl_l, ports_r, tbl_r, size):
