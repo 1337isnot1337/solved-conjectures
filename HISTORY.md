@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Physical receivers for independent cut lifting
+
+[Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Chvátal expander pruning and absorption
 
 [Pruned expander cores](results/chvatal-toughness/PRUNED-EXPANDER-CORE.md) give a conditional Hamiltonicity criterion and an obstruction to shortest-path routing with excluded terminals. [Clique-boundary compression](results/chvatal-toughness/CLIQUE-BOUNDARY-COMPRESSION.md) preserves toughness while reducing the size of a joined counterexample under a routing budget. No resolution or independent review.

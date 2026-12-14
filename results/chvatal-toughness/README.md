@@ -26,4 +26,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Pruned expander cores](PRUNED-EXPANDER-CORE.md) give a non-partition Hamiltonicity criterion and a unique-geodesic obstruction to preserving excluded terminals. [Clique-boundary compression](CLIQUE-BOUNDARY-COMPRESSION.md) reduces joined tough counterexamples under an explicit routing budget; a [sharp-order pair-budget obstruction](PAIR-BUDGET-BARRIER.md) limits arbitrary prescribed pairings.
 
+[Dense receivers](DENSE-RECEIVERS.md) preserve prescribed actual port pairs in nonclique components. [Universal-core capacity](UNIVERSAL-CORE.md) gives a rank-free sufficient theorem when universally seen cliques can pool enough capacity.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
