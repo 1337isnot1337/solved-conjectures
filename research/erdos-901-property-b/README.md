@@ -110,6 +110,18 @@ the same intersection with each chosen neighbor. This holds for all
 sufficiently large $n$. The [finite checks](check_cross_centers.py)
 cover weighted row selection, repeated labels and the deletion count.
 
+## How often can the same point supply a contact?
+
+The [balanced restriction and spreading theorem](SPREAD.md)
+retains the simultaneous choices, with a change in the polynomial
+factor in the number of centers. Across those centers, each point
+occurs in contacts at a fraction $`O((\log n)/n)`$ of the centers.
+Even if $`o(n^2/\log n)`$ points are excluded from the contacts
+after all choices are fixed, all but a vanishing fraction of the
+centers keep at least half their rows. The [finite checks](check_spread.py)
+test the balanced law and the cumulative count of uses. This controls
+the chosen intersections, leaving the unrestricted order open.
+
 ## What the condition measures
 
 The factor $`2^{-|e\cup f|}`$ is the probability that both edges
