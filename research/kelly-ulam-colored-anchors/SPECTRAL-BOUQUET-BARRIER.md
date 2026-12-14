@@ -50,6 +50,26 @@ For two distinct fiber classes i,j, each difference of their sheet coordinates i
 
 Assign to each pair orbit of the second graph the exact two-deletion type of its paired orbit in the first graph. This type is constant on the orbit by the simultaneous sheet automorphism. The degree preservation gives exact factor demands for every type, counting repeated types with their full multiplicities. The motif agreement verifies all bounded-order compatibility conditions, including counts in the assigned double-deletion card by root inclusion–exclusion. Yet the second graph is not a true reconstruction when the cycle exponent lists differ beyond an overall reversal. This is an example where both spectral-deck and bounded motif tests hold at the same time. It makes no claim of matching the degree-indexed **two-deletion characteristic polynomials** or nonlocal motif counts, which could supply stronger tests.
 
+## 5. Indexed two-deletion polynomials defeat this example
+
+The preceding counterexample does not survive all possible nonlocal refinements. For these same odd-length bouquets, the multiset of two-deleted characteristic polynomials **indexed by the unordered pair of omitted degrees** determines the relative cycle inversions, given the ordinary parent and single-deletion polynomial data. This is a positive diagnostic for which information is missing, not a claim that the richer polynomial data can in general be extracted from an ordinary deck with those indices.
+
+Let M be ordinary adjacency, and write R_uv(x) for the uv entry of its resolvent. The principal-minor identity for two deleted vertices gives
+
+> chi_(G-{u,v})/chi_G = R_uu R_vv - R_uv^2.
+
+In our examples R_uu depends only on the degree class of u, by transitivity of the simultaneous cyclic sheet action. Thus the given degree-pair-indexed polynomials recover the multisets of squared cross-resolvent entries between any two distinct fiber classes. Recover each ordinary entry from its square by taking its unique formal Laurent root with positive leading coefficient: its coefficients are ordinary walk counts and the parent graph is connected, so its first nonzero coefficient is positive.
+
+Remove the contribution of the singleton tags at the level of these entries. Let L be the base of the pure matching lift, and let Q be the full quotient with tags. The zero-sum restriction T is identical in the full graph and the pure lift. On the constant-class subspace the pure lift has quotient equal to the adjacency matrix of L. For original vertices u,v in fibers i,j, respectively, the ordinary entry in the pure lift is therefore the full entry minus
+
+> ((xI-Q)^(-1)_ij - (xI-A_L)^(-1)_ij) / r.
+
+This correction is known and depends only on the two named classes, so it can be applied to the recovered multiset without distinguishing sheets.
+
+In the odd cycles of length 2q+1 used above, mark one base vertex on each arm which is q steps from the common root in the direction using the identity portion of the link tree. Its short route from the root has length q and carries the identity. Its other simple route has length q+1 and carries pi to the corresponding exponent, choosing the reference orientations consistently. Take two such marked classes on different arms. Their base distance is 2q. There are exactly two walks of length 2q+1 between them: one uses the short route in the first arm and the long route in the second, and the other does the reverse. A repeated vertex would give a closed segment of length at least two whose removal leaves a walk shorter than the base distance, so these walks must be simple. No other simple route has that length.
+
+For sheets u,v in the two marked classes, the coefficient of x^(-(2q+2)) in the pure-lift resolvent counts these two possible lifted walks. Their sheet shifts are respectively the exponent of the second arm and the negative of the exponent of the first arm. Some pair of sheets thus has coefficient two precisely when the two arm exponents are opposite; when the shifts differ every coefficient is zero or one. The degree-pair-indexed polynomial multiset identifies the marked classes by their degrees and detects whether the coefficient two occurs. Comparing each arm to a reference arm gives all relative inversions. A simultaneous inversion remains the actual isomorphism already described. This locates a concrete nonlocal test that is stronger than the combined invariants in Section 4 on the examples at hand.
+
 ## Attribution and checks
 
 Graph coverings with permutation voltages, Schur complements, and spectral ambiguity of graph invariants are established subjects. The preceding [spectral reconstruction note](SPECTRAL-PAIRED-DEGREES.md) cites signed determinant and polynomial reconstruction literature. [Dufresne et al., arXiv:2604.16567](https://arxiv.org/abs/2604.16567) give general reconstruction context. The contribution here is the explicit independent-inversion invariance for a bouquet, its preservation at the class-indexed diagonal level, and the degree-tag construction that makes those traces determine each deleted polynomial while preserving nonisomorphism and distinguishable ordinary decks. No priority for this exact combination is claimed.
