@@ -148,6 +148,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
 
+## 14 December 2026 — Partial Lean verification of Féray’s word law
+
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). The three estimates, the sharp asymptotic and the two cycle limits remain open in Lean.
+
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 
 The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) gives an aggregate saving when many compatible neighbor pairs are available. Uniform gains over individual rows or cuts and general packing remain open.
