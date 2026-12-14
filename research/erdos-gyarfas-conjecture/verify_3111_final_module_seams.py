@@ -19,7 +19,7 @@ OPPOSITE = (
 
 
 def returns(table, a, b):
-    return (0,) if a == b else table["".join(sorted((a, b)))]
+    return (0,) if a == b else (table.get(a + b) or table[b + a])
 
 
 def main():
