@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
-[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest.
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
@@ -51,6 +51,10 @@ Published NHLOCAL’s partial result on van Doorn, Monticone and Nathanson’s s
 ## 14 December 2026 — The sharp i-Mark gap and a cyclic additive (511, 7, 1)-design
 
 Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT (GPT-6.2). In i-Mark with moves −1, ÷2 and ÷3, Grundy value 3 recurs within every 240 positions and 240 is optimal, answering Friman and Nivasch’s open question. An explicit cyclic EA(2⁹)-additive (511, 7, 1)-design answers the least open case of Buratti, Galici, Montinaro, Nakić and Wassermann. The repository wrote its own checkers; the review was by a repository agent, with no independent human review. [i-Mark result](results/imark-grundy-three-gap/) · [Design](results/cyclic-additive-steiner-511/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 14 December 2026 — Phase perturbation profiles for Ma’s shifted-runner covers
+
+[Supplement](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) contributed by [@orda-aska](https://github.com/orda-aska): determines the exact piecewise-linear minimum covering radius $`F_n(x)`$ over all phase perturbations up to $`1/1000`$ turn around Zehao Ma’s 64- and 66-runner covers ([doi:10.5281/zenodo.25010443](https://doi.org/10.5281/zenodo.25010443)), valid across covering-order changes. Direct written self-audit and exact rational checks ([check_ma_profile.py](results/shifted-lonely-runner-counterexamples/check_ma_profile.py)) only; no independent review or Lean verification. No new conjecture or runner size is counted.
 
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
