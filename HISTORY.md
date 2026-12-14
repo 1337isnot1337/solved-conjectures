@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Non-universal routing, parity blocks, and separator seams
+
+[Non-universal core routing](results/chvatal-toughness/ROUTED-CORE.md), [parity blocks](results/chvatal-toughness/PARITY-BLOCKS.md), [matching separators](results/chvatal-toughness/MATCHING-SEPARATOR.md), and [seam packets](results/chvatal-toughness/SEAM-SEPARATOR.md) prove exact structured Hamiltonicity results. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Holroyd–Talbot trace limits and signed lifts
 
 The [near-extremal obstruction](results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. The [signed-lift equality theorem](results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. The general graph conjecture remains open.

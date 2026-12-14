@@ -2201,3 +2201,10 @@ jobs:
         run: |
           python3 -B results/chvatal-toughness/check_bounded_quotient.py
           python3 -B results/chvatal-toughness/check_bounded_rank.py
+      - name: Replay routed cores, parity blocks, and separator seams
+        if: ${{ !contains(steps.scope.outputs.skip, ',v487,') }}
+        run: |
+          python3 -B results/chvatal-toughness/check_routed_core.py
+          python3 -B results/chvatal-toughness/check_parity_blocks.py
+          python3 -B results/chvatal-toughness/check_matching_separator.py
+          python3 -B results/chvatal-toughness/check_seam_separator.py
