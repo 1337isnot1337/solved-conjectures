@@ -1,5 +1,7 @@
 # Erdős–Turán additive basis conjecture
 
+The [mixed digit obstruction](MIXED-CARRIES.md) shows that bounded integer representation counts force exponentially many carry choices for a projected sum in a field-based construction. The codes may mix both coordinates. Decoding from the entire field sum remains outside this argument. [ProofAtlas rank 374](https://www.proofatlas.ai/open-problems/#problem-erdos-turan-conjecture-on-additive-bases)
+
 **Partial research.** In any fixed integer base, a set with a multiple context-free language of canonical numerals is either polylogarithmically sparse or has two-term representation counts with power-law spikes. In particular, the conjecture holds for every asymptotic additive basis of order two in this grammar class. The proof allows arbitrary finite fanout and arbitrary language ambiguity. General asymptotic additive bases remain open. [Issue #379](https://github.com/1337isnot1337/solved-conjectures/issues/379)
 
 ## Target and sources
