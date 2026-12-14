@@ -2,7 +2,7 @@
 
 ## Tutte 3-flow terminal pairing and residual cuts
 
-[Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, and the low-support and acyclic-incidence algorithms, and the girth obstruction. Direct self-audit only; no independent review or Lean verification.
+[Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, the low-support and acyclic-incidence algorithms, and the girth obstruction. Direct self-audit only; no independent review or Lean verification. The [hardness boundary](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) applies only to the fixed-routing problem, even when a general 3-flow is given.
 
 ## Berge–Fulkerson parity-switch forests
 
