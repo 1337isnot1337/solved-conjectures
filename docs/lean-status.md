@@ -2,7 +2,7 @@
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
-[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). No Lean formalization or independent review. A restricted theorem, not a resolution. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict.
+[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). No Lean formalization or independent review. A restricted theorem, not a resolution. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
