@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the phase lemma and independent cut transfer for Féray's positive non-power words."""
+"""Check the phase and cycle-count drift theorems for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -25,8 +25,15 @@ MODULES = [
     "Conjectures.NonpowerWordCollisions",
     "Conjectures.NonpowerWordComparison",
     "Conjectures.NonpowerWordDrift",
+    "Conjectures.FerayWordCycleFixedSubsets",
+    "Conjectures.NonpowerWordCycleSwap",
+    "Conjectures.NonpowerWordRegions",
+    "Conjectures.NonpowerWordBlocks",
+    "Conjectures.NonpowerWordPacking",
+    "Conjectures.NonpowerWordColors",
 ]
 ENDPOINTS = [
+    "FerayConjugatePowerWord.Cycles.card_fixedSubsets",
     "FerayNonpower.cylinder_empty",
     "FerayNonpower.cylinder_univ",
     "FerayNonpower.joint_shift",
@@ -143,6 +150,50 @@ ENDPOINTS = [
     "FerayNonpower.drift_pointwise",
     "FerayNonpower.drift_estimate",
     "FerayNonpower.drift_tendsto_zero",
+    "FerayNonpower.stable_iff_fixed",
+    "FerayNonpower.stable_swap",
+    "FerayNonpower.stable_after_merge",
+    "FerayNonpower.toggle_involution",
+    "FerayNonpower.toggle_stable",
+    "FerayNonpower.toggle_agree",
+    "FerayNonpower.merge_choices",
+    "FerayNonpower.stable_count",
+    "FerayNonpower.cycle_merge",
+    "FerayNonpower.split_separation",
+    "FerayNonpower.cycle_split",
+    "FerayNonpower.cycle_step",
+    "FerayNonpower.cycle_stack_bound",
+    "FerayNonpower.cycles_bounded",
+    "FerayNonpower.closed_color",
+    "FerayNonpower.sameCycle_of_regions",
+    "FerayNonpower.count_of_regions",
+    "FerayNonpower.switches_fixed",
+    "FerayNonpower.distinct_rows",
+    "FerayNonpower.outside_rows",
+    "FerayNonpower.move_last_switch",
+    "FerayNonpower.prefix_regions",
+    "FerayNonpower.cycle_color_stable",
+    "FerayNonpower.mem_arc",
+    "FerayNonpower.arc_card_le",
+    "FerayNonpower.arc_add",
+    "FerayNonpower.arc_exits",
+    "FerayNonpower.arc_connected",
+    "FerayNonpower.block_exits",
+    "FerayNonpower.single_block",
+    "FerayNonpower.join_blocks",
+    "FerayNonpower.partition_arc",
+    "FerayNonpower.closed_pow",
+    "FerayNonpower.closed_difference",
+    "FerayNonpower.orbit_block",
+    "FerayNonpower.extract_blocks",
+    "FerayNonpower.partition_closed",
+    "FerayNonpower.block_colors",
+    "FerayNonpower.regions_of_blocks",
+    "FerayNonpower.boundary_of_blocks",
+    "FerayNonpower.thin_of_blocks",
+    "FerayNonpower.fixed_alphabet",
+    "FerayNonpower.cycle_covers",
+    "FerayNonpower.cycle_drift_tendsto_zero",
 ]
 
 
@@ -157,7 +208,7 @@ def main():
         gate.run(*strict, module.replace(".", "/") + ".lean")
         gate.run("lake", "build", module)
 
-    prefixes = ["FerayNonpower."]
+    prefixes = ["FerayNonpower.", "FerayConjugatePowerWord.Cycles."]
     spec = {"modules": MODULES, "required": ENDPOINTS, "legacy_prefixes": prefixes}
     audit_file = gate.LEAN / ".lake" / f"AllOwnedAudit-{TASK}.lean"
     audit_file.write_text(owned.audit_source(MODULES, ENDPOINTS, prefixes))
