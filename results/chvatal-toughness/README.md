@@ -20,4 +20,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Independent cuts](INDEPENDENT-CUT-HYPERTREES.md) give deletion-resilient hypertree packings and an exact Euler lifting criterion for uniformly attached cliques. [Tight cuts](TIGHT-CUT-SUPPRESSION.md) characterize one-vertex toughness repair and exhibit an unbounded repair cost on Hamiltonian graphs.
 
+[Outerplanar support](OUTERPLANAR-SUPPORT.md) shows that 1-toughness suffices for Hamiltonicity in the uniformly attached clique model when the support is outerplanar, with no minimum clique-size requirement.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

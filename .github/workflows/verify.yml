@@ -2193,3 +2193,6 @@ jobs:
           eg_one_d_dir=$(mktemp -d)
           cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_low.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_high.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_exact.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_one_deletion_final.sh "$eg_one_d_dir/"
           (cd "$eg_one_d_dir" && sh replay_six_short_planar_one_deletion_final.sh)
+      - name: Replay tough outerplanar support
+        if: ${{ !contains(steps.scope.outputs.skip, ',v485,') }}
+        run: python3 -B results/chvatal-toughness/check_outerplanar_support.py
