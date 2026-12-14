@@ -30,6 +30,10 @@ The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitate
 
 The [finite replay](../results/chvatal-toughness/check_pruned_expander_core.py) checks deficit and switches; a [second replay](../results/chvatal-toughness/check_clique_boundary_compression.py) checks exact outside-boundary counts and torso cuts. Neither substitutes for the written arguments.
 
+### Chvátal physical receivers and universal cores
+
+[Dense receiver proof](../results/chvatal-toughness/DENSE-RECEIVERS.md) and [exact replay](../results/chvatal-toughness/check_dense_receivers.py) cover 900 prescribed covers, 585 noncomplete. [Universal core proof](../results/chvatal-toughness/UNIVERSAL-CORE.md) gives a separate rank-free sufficient condition. Direct written self-audit only.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.
