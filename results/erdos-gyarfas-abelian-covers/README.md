@@ -113,3 +113,5 @@ independent pinned-kernel replay.
 ### Six-singleton forest and twin-claw exclusion
 
 [Written exclusion](SIX-SINGLETONS-PORT-FOREST.md) for the twin-claw case and the port forest of six singleton defects. No independent review or full conjecture claim.
+
+[Two three-edge port trees](SIX-SINGLETONS-TWO-PORT-TREES.md) covers both paths and claws, with any terminal ordinary-double continuations.

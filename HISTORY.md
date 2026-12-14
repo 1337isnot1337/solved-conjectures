@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Erdős–Gyárfás six-singleton twin claws
+## 14 December 2026 — Erdős–Gyárfás six-singleton two trees
 
-[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) records the six-singleton port-forest reduction and twin-claw exclusion.
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) records the six-singleton port-forest reduction and two-tree exclusion.
 
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 

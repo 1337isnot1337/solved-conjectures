@@ -11,7 +11,7 @@ dependencies and proof scope are separate from the site checks.
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
 
-[Six-singleton port forest and twin claws](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) uses a written matching/Pfaffian reduction and the exact ordinary-module and root-seam replay. No independent review or Lean verification is claimed.
+[Six-singleton port forest and two trees](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) uses a written matching/Pfaffian reduction and the exact ordinary-module and root-seam replay. No independent review or Lean verification is claimed.
 
 ## Erdős’s primitive sets at prescribed scales
 
