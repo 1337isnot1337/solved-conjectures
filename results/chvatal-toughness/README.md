@@ -1,0 +1,15 @@
+# Chvátal’s toughness conjecture
+
+**Status:** Partial result on an open problem.
+
+**Lean status:** none.
+
+**Unranked partial result; the conjecture remains open.** For the stated composition of rooted graphs, weighted cuts in the assembly graph exactly characterize toughness. Independently, Euler degrees constrained by terminal path covers exactly characterize Hamiltonicity. The criteria yield a local sufficient condition for non-Hamiltonian examples, but the proof does not produce examples of unbounded toughness.
+
+[Proof, prior-art receipt and scope](PROOF.md) · [Replay](check_port_substitution.py) · [Tracking issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
+
+The [Hall padding theorem](HALL-PADDING.md) gives a separate exact extension test for a specified skeletal walk. It excludes an identical-block obstruction over a 2-tough skeleton whenever a terminal cover with at least three paths exists, or when both one and two paths are feasible.
+
+The [exact split-family walks](EXACT-SPLIT-WALKS.md) classify all exact visit counts in Chvátal’s split construction and give a lower obstruction approaching 5/4 for exact two-visit walks. The Hamiltonicity case recovers Chvátal’s prior obstruction.
+
+Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

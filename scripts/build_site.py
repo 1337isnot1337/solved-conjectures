@@ -282,6 +282,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",

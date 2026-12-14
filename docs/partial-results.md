@@ -32,7 +32,9 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
-- [1/3–2/3 conjecture](../results/one-third-two-thirds/). A bridge reset gives exponential locality at bounded incomparability degree. The exact boundary-state window test and conditional finite-state cutoff do not prove the general comparison bound.
+**Chvátal’s toughness conjecture.** The [port-restricted substitution theorem](../results/chvatal-toughness/) gives exact cut and Hamiltonicity tests for the specified construction. The unrestricted conjecture is open.
+
+- [1/3–2/3 conjecture](../results/one-third-two-thirds/). A bridge reset gives exponential locality at bounded incomparability degree. The exact boundary-state window test and conditional finite-state cutoff do not prove the general comparison bound. The [rank-one refinement](../results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) limits exterior mixtures, and the [one-sided reduction](../results/one-third-two-thirds/ONE-SIDED-LIMIT.md) locates any unbounded connected failures in a rooted limit. The [chain-star cut](../results/one-third-two-thirds/CHAIN-STAR-SEAM.md) supplies exact one-third balance under its within-side symmetry or half-balance condition. The [two-comparison upgrade](../results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam transfer](../results/one-third-two-thirds/SEAM-CHAINS.md) handle exact golden partitions in their cut classes. [Weighted grids](../results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md), [positive association](../results/one-third-two-thirds/INTERFACE-FKG.md) and a [crossing-only obstruction](../results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) describe the more general two-chain setting.
 
 - **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](../results/list-edge-coloring/PROOF.md).
 
