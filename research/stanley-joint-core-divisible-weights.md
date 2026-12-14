@@ -38,6 +38,12 @@ $$\sum_{\substack{w_u=a,w_v=b\\ d_Q(u)+d_Q(v)=D}}
 \big({\boldsymbol 1}_{uz\in E(Q)}+{\boldsymbol 1}_{vz\in E(Q)}\big).$$
 It is read at exponent $D+d_Q(z)-2$. In a tree the marked $u$–$v$ edge cannot coexist with both anchor edges, so this counts each remaining wedge exactly once. Along with the unweighted edge count at that pair and sum, it resolves a two-candidate collision whenever the two anchor multipliers differ; multiple anchors give an explicit linear system in general. If these equations resolve every signature ambiguity, the reconstruction conclusion goes through. This is a sufficient test, not a promise that the equations separate all cores.
 
+## Alternative arithmetic tags without derivatives
+
+The joint profile can also be recovered from the $p_1$-free part alone when the allowed component weight encodes its order. For example, if every vertex weight is congruent to the same $a$ modulo $d$, with $a$ invertible modulo $d$ and $d>c$, then $w(C)\equiv a\,s(C)\bmod d$. The order is the unique integer in $[1,c]$ with that residue after multiplying by $a^{-1}$. Thus all subsequent degree and wedge certificates also apply to that class. This is complementary to divisible weights, whose zero residue usually reveals no order and requires the inversion above.
+
+More generally, fix labels $0,\ldots,q-1$ for core vertices, choose base $c+1$, and choose a modulus $D>(c+1)^q$. If the weights of label $i$ are all congruent to $(c+1)^i$ modulo $D$, then each block weight residue records its complete label histogram without carries: every count is at most $c$ and the entire encoded integer is smaller than $D$. The $p_1$-free coefficients therefore give the colored forest profile in which every component records its histogram. This is an encoding lemma for such chosen leaf inflations, not an identification of arbitrary unmarked trees or a reconstruction theorem for all colored cores.
+
 ## Attribution and limitations
 
 - [Stanley, 1995](https://sites.math.washington.edu/~billey/classes/Hopf.algebra/bulletins/stanley.1995.pdf) supplies the power-sum forest expansion. [Orellana–Tomba](https://arxiv.org/abs/2611.18940) explain properness detection and recoverability for *uniform* leaf weights, giving a reduction of the general conjecture. The inversion here uses nonuniform but separated divisibility classes and recovers weight and order jointly.
