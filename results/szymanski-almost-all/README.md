@@ -29,6 +29,8 @@ can leave many requests unrouted. The exact conjecture remains open here.
 
 [Endpoint-switch limit](ENDPOINT-SWITCH.md): when routing is restricted to switching into and out of one half at the two endpoint ports, the certificate is exponentially rare. This does not obstruct unrestricted paths.
 
+[Residual rematching](RESIDUAL-REMATCHING.md): the unused arcs after a partial routing can realize a Boolean family of matchings for the remaining requests. The theorem counts alternatives; it does not force a prescribed matching.
+
 **Lean status:** none. Written proof and finite checks. No independent
 mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.
