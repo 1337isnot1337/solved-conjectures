@@ -67,3 +67,19 @@ For each slot s draw a unit-capacity gate from its M owner to a slot node, and a
 Close each route by its designated w_i from i to h. Each gate is used at most once, and the resulting circulation balances the number of owners changed at every label. Reassign each used slot to its selected destination and leave other owners alone. This gives the required matching. No assertion is made that the constructions for two disjoint target groups can be combined without losing some of their disagreement edges. For a universal root every leaf owns a compatible slot, so in particular a connected support with **either reference matching fixed** is obtained for at most t leaves, without equal quotas.
 
 The same cut test characterizes feasibility for this specified routing construction more generally: for every receiving family I not containing h, the number of currently outside-owned slots seeing I that are neither forbidden nor designated returns must be at least |T intersect I|. The uniform size bound is only an immediate sufficient case. The replay includes 1,057 reserve-feasible fan networks, with 159,544 directed cuts across all generated inputs and 1,562 designated return swaps verified.
+
+## Two-color fan certificate at the full width (conditional)
+
+Fix a reference quota matching and root h. For every other label i choose a distinct physical return slot w_i currently owned by i and eligible for h. Remove **all** these slots in the gate network. Write a(I) for the number of remaining physical slots owned outside a receiving family I that see some label in I. If
+```text
+2 a(I) ≥ |I|      for every nonempty I not containing h,
+```
+then there are two quota matchings whose assignments on each w_i are i and h in some order. The test is also necessary with these designated slots and the given reference ownership. It is not claimed that all models admit such a choice.
+
+Give each remaining gate capacity two and demand one unit at each non-root label. The displayed inequalities are the max-flow cut conditions, by the same gate argument as above. Take an integral flow f and close it back to h with an artificial sink-to-source arc to view it as a circulation. Impose integer lower and upper capacities floor(f_e/2), ceil(f_e/2) on every arc. The half flow is feasible and integrality of circulation gives an integral f_1; then f_2=f−f_1 is also an integral circulation. Each real gate is used at most once in each color, and each unit target demand is in exactly one color. In each color, replace the artificial wrap and target deliveries by the corresponding designated physical return slots from targets to h. This leaves balanced ownership changes. In the color targeting i, w_i changes from i to h; in the other color it stays with i because it was excluded from both gate networks. Thus the two quota matchings disagree on the required star edges.
+
+For necessity, express each of the two matchings as ownership changes from the reference, sending an arc along each changed slot from its reference owner to its new owner. Each change system balances at every label. Their sum uses every gate at most twice and sends exactly one unit i-to-h on each designated return slot. Delete those designated changes; the residual is a flow supplying one unit at each non-root label from h. Hence the displayed cuts are necessary as well.
+
+The open selection problem is to choose reference owners and simultaneous return slots so all the residual fan cuts meet this bound. Original reserve supplies at least t incoming slots at every cut; it does not by itself control their loss when *all* target returns are removed.
+
+The literal checker independently enumerates quota-matching pairs on 1,419 reference/return specifications, 486 feasible, and verifies the two-color cut equivalence with 4,945 cuts.

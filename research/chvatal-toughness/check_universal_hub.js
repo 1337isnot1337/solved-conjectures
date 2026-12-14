@@ -130,3 +130,33 @@ A(cases&&swaps);
 console.log(JSON.stringify({cases,cutChecks,swaps}));
 
 }
+
+{
+const assert=require('node:assert/strict');
+let seed=38391;const rnd=n=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)>>>10)%n;
+let cases=0,positive=0,matchings=0,cuts=0;
+for(let trial=0;trial<1700;trial++){
+ const n=2+rnd(3),m=n*(1+rnd(2)),h=rnd(n),E=[],quota=Array(n).fill(0);
+ for(let s=0;s<m;s++){const a=s%n,elig=new Set([a]); if(a!==h&&rnd(4)<3)elig.add(h);
+  for(let j=0;j<rnd(n+1);j++)elig.add(rnd(n)); E.push([a,[...elig]]);quota[a]++;}
+ const W=new Map();let possible=true;
+ for(let i=0;i<n;i++)if(i!==h){const cand=E.map(([a,V],s)=>a===i&&V.includes(h)?s:-1).filter(s=>s>=0);if(!cand.length){possible=false;break;}W.set(cand[rnd(cand.length)],i);}
+ if(!possible)continue;
+ let yes=true;
+ for(let I=1;I<1<<n;I++)if(!(I>>h&1)){
+  const a=E.filter(([v,V],s)=>!W.has(s)&&!(I>>v&1)&&V.some(u=>I>>u&1)).length;
+  let k=0;for(let v=0;v<n;v++)if(I>>v&1)k++;
+  if(2*a<k)yes=false;cuts++;
+ }
+ const q=quota.slice(),patterns=new Set();
+ function rec(s,bits){if(s===m){patterns.add(bits);matchings++;return;}
+  const V=W.has(s)?[W.get(s),h]:E[s][1];
+  for(const v of V)if(q[v]){q[v]--;rec(s+1,(W.has(s)&&v===h)?bits|(1<<W.get(s)):bits);q[v]++;}
+ }
+ rec(0,0);const all=((1<<n)-1)^(1<<h);
+ assert.equal([...patterns].some(b=>patterns.has(all^b)),yes);
+ if(yes)positive++;cases++;
+}
+assert(cases>positive&&positive>0);
+console.log(JSON.stringify({twoFanCases:cases,positive,matchings,cuts}));
+}
