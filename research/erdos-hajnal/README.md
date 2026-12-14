@@ -1,6 +1,15 @@
 # Erdős–Hajnal conjecture
 
-**Update (2026-12-14).** [ProofAtlas rank 93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture)
+**General reduction (2026-12-14).** Every sufficiently long sequence of
+[two-labeled lifts](iterated-lifts.md) contains any fixed induced graph,
+for every choice of optional edges. The [sparse-graph criterion](sparse-reduction.md)
+uses this to remove the separate wonderfulness hypothesis in the
+Huang–Ju–Zhou approach. For a graph with a leaf whose deletion has the
+Erdős–Hajnal property, Nguyen's purity condition is necessary and
+sufficient. This gives an equivalent problem for all forests. The
+unrestricted conjecture remains open.
+
+**Earlier steps (2026-12-14).** [ProofAtlas rank 93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture)
 matches [Erdős problem 61](https://www.erdosproblems.com/61).
 The [new mixed-block reduction](branching-trees.md) covers trees whose
 branching vertices lie in one closed neighborhood, conditional on the
