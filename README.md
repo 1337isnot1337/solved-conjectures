@@ -153,31 +153,31 @@ Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contr
 | **119.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | ⬜ | **307.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
 | **119.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | ⬜ | **307.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
 | **119.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | ⬜ | **311.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
-| **119.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | ⬜ | **311.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
-| **145.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | ⬜ | **311.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
-| **145.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **311.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
-| **145.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **311.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
-| **145.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **311.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
-| **145.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ⬜ | **311.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
-| **145.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **318.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
-| **145.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ⬜ | **318.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
-| **145.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | ⬜ | **318.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
-| **145.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | ⬜ | **318.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
-| **145.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ⬜ | **318.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
-| **145.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **318.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
-| **145.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ⬜ | **324.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
-| **157.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **324.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
-| **157.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **326.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
-| **157.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **326.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
-| **157.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **326.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
-| **161.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **326.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
-| **161.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **330.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
-| **161.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ⬜ | **331.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
-| **164.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ⬜ | **331.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
-| **164.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ⬜ | **331.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
-| **164.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **334.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
-| **164.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **335.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
-| **164.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ |  |  |
+| **119.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | ⬜ | **311.** [Larsson–Saha–Yokoo’s Figure 17 question](results/lsy-figure-17-arithmetic-additive/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | ⬜ | **311.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
+| **145.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **311.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **311.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **311.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
+| **145.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ⬜ | **311.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **311.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
+| **145.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ⬜ | **319.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | ⬜ | **319.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
+| **145.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | ⬜ | **319.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
+| **145.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ⬜ | **319.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
+| **145.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **319.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
+| **145.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ⬜ | **319.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
+| **157.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **325.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
+| **157.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **325.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
+| **157.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **327.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
+| **157.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **327.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
+| **161.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **327.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
+| **161.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **327.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
+| **161.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ⬜ | **331.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
+| **164.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ⬜ | **332.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
+| **164.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ⬜ | **332.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
+| **164.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **332.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
+| **164.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **335.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
+| **164.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **336.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
 
 The [December 11 index](docs/history-2026-12-11-12.md#proofs-and-counterexamples-from-december-11-2026) links to 19 written proofs and counterexamples in this table. They await independent mathematical review and Lean verification.
 
@@ -391,6 +391,8 @@ Open campaigns, intermediate proofs, and experimental checks are on the [researc
 
 GitHub's **Cite this repository** control reads [`CITATION.cff`](CITATION.cff).
 Please list OpenAI Codex (an AI coding agent) first and Cinna Davis second when citing the collection.
+Credit [NHLOCAL](https://github.com/NHLOCAL) for the [Figure 17 subtraction-game classification](results/lsy-figure-17-arithmetic-additive/) and its Lean formalization, developed with OpenAI ChatGPT (GPT-6.2). [Original contribution](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
 Credit [NHLOCAL](https://github.com/NHLOCAL) for the [planar subtraction-game construction and proof](results/planar-subtraction-games/), developed with OpenAI ChatGPT (GPT-6.2). [Original contribution](https://github.com/1337isnot1337/solved-conjectures/issues/997)
 
 Credit the [Graffiti.pc 318 result](results/graffiti-pc-318/) and its proof to [@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334), who contributed them.

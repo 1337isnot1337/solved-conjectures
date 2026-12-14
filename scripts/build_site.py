@@ -56,6 +56,11 @@ EXTERNAL_CREDIT = {
         "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
         "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
     ),
+    "lsy-figure-17-arithmetic-additive": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
@@ -432,6 +437,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow path-perfectness with a forbidden path and three isolates": "cameron-clow-path-perfect-cut",
