@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Clean marked Erdős–Gyárfás overlap exclusions
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TRISUM.md) records the clean one- and two-overlap exclusions in the specified disjoint 2+1+1+1+1 case.
+
 ## 14 December 2026 — Marked simple planar Erdős–Gyárfás brace exclusion
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) excludes the specified disjoint 2+1+1+1+1 subcase, not the whole conjecture.

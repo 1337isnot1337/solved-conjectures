@@ -105,3 +105,7 @@ independent pinned-kernel replay.
 ### Marked simple planar brace with four short stars
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) for the disjoint 2+1+1+1+1 branch when the retract is a simple planar brace before parallel deletion. This is a self-audited partial, not a conjecture resolution.
+
+### Clean marked overlapping-star retracts
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TRISUM.md) for the one- and two-overlap clean contractions with no ordinary incidence loss (and no thick short-root seam in the singly overlapping nonbrace case). No independent review or full conjecture claim.
