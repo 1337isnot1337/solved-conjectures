@@ -57,6 +57,9 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Arbitrary quotient amplification](ARBITRARY-QUOTIENT-AMPLIFICATION.md)
 - [Outgoing neighborhood types](OUTGOING-NEIGHBORHOOD-TYPES.md)
 - [Promise recognition hardness](CYCLE-PROMISE-RECOGNITION-HARDNESS.md)
+- [Arc rectangle amplification](ARC-RECTANGLE-AMPLIFICATION.md)
+- [Feedback rectangles](FEEDBACK-RECTANGLES.md)
+- [Minimal outgoing cores](MINIMAL-OUTGOING-CORES.md)
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
