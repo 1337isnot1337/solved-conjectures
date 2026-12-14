@@ -8,6 +8,6 @@ When each element is incomparable to at most a fixed number of elements, deletin
 
 [Rank-one boundaries](RANK-ONE-BOUNDARY.md) constrain the possible mixtures by ideal counts. [One-sided limits](ONE-SIDED-LIMIT.md) show that arbitrarily large connected bounded-range counterexamples would produce a half-line with no strictly balanced comparison.
 
-A [chain-star seam](CHAIN-STAR-SEAM.md) preserves exact one-third balance when one side contains a half-balanced pair, even when the seam breaks the symmetry on that side. [Golden chain-star seams](GOLDEN-CHAIN-STAR.md) obtain Peczarski’s stronger two-comparison property. [Seam chains](SEAM-CHAINS.md) give an exact block transfer, with a canonical chain determined by nonpendant incomparability bridges.
+A [chain-star seam](CHAIN-STAR-SEAM.md) preserves exact one-third balance when one side contains a half-balanced pair, even when the seam breaks the symmetry on that side. [Golden chain-star seams](GOLDEN-CHAIN-STAR.md) obtain Peczarski’s stronger two-comparison property. [Seam chains](SEAM-CHAINS.md) give an exact block transfer, with a canonical chain determined by nonpendant incomparability bridges. [Two-chain interfaces](TWO-CHAIN-INTERFACE.md) extend the crossing formulas and golden criteria to two exposed chains with arbitrary bulk sides.
 
 [Proof and written audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/2255)
