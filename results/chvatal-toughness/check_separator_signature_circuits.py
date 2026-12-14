@@ -291,3 +291,178 @@ for t in range(2,8):
     T=[(i,i+1,i*t) for i in range(q-1)]
     lift_tree(p,B,T)
 print('6 tight pair-signature trees at q=2t+1')
+
+
+def interval_load(B,R,low,high):
+    q=len(low);types=[i for i in range(q) for _ in range(high[i])]
+    slots=[s for s in range(len(B)) if s not in R for _ in range(2)]
+    M=match_caps(range(len(slots)),[{j for j,i in enumerate(types) if i in B[s]} for s in slots])
+    assert M is not None
+    F={h:types[k] for k,h in M.items()}
+    while True:
+        W=[sum(x==j for x in F.values()) for j in range(q)]
+        i=next((j for j in range(q) if W[j]<low[j]),None)
+        if i is None:return W
+        wait=deque([i]);prev={i:None};out=None
+        while wait and out is None:
+            x=wait.popleft()
+            for h,s in enumerate(slots):
+                if x not in B[s] or F[h] in prev:continue
+                y=F[h];prev[y]=(x,h)
+                if W[y]>low[y]:out=y;break
+                wait.append(y)
+        assert out is not None
+        while out!=i:
+            x,h=prev[out];F[h]=x;out=x
+
+def nearly_tree(p,B,R,t):
+    q=len(p);m=q-1
+    omit=[i for i in range(q) if all(i not in B[s] for s in R)]
+    assert len(omit)<=1
+    if omit:
+        (x,)=omit;R=set(R)
+        R.remove(min(R))
+        s=next(s for s,A in enumerate(B) if x in A and len(A)>1)
+        R.add(s)
+        critical=[i for i in range(q) if i!=x and m==2*t and
+                  all(i in B[v] for v in R) and sum(i in A for A in B)==p[i]+t]
+        assert len(critical)<=1
+        y=critical[0] if critical else min(B[s]-{x})
+        lo=[max(0,2*p[i]-(1 if i==x else m if i==y else m-1)) for i in range(q)]
+        hi=[2*p[i]-(2 if i==y else 1) for i in range(q)]
+        b=interval_load(B,R,lo,hi)
+        d=[2*p[i]-b[i]-int(i in (x,y)) for i in range(q)]
+        assert d[x]==0 and all(d[i]>0 for i in range(q) if i!=x)
+        leaves=[i for i,v in enumerate(d) if v==1];heapify(leaves)
+        T=[]
+        for i,v in enumerate(d[:]):
+            for _ in range(v-1):
+                a=heappop(leaves);T.append((i,a));d[i]-=1
+                if d[i]==1:heappush(leaves,i)
+        assert len(leaves)==2;T.append(tuple(leaves))
+        return [(x,y,s)]+[(a,b,z) for (a,b),z in zip(T,sorted(R-{s}))],bool(critical)
+    f=[sum(i not in B[s] for s in R) for i in range(q)]
+    lo=[max(0,2*p[i]-m+f[i]) for i in range(q)]
+    hi=[2*p[i]-1 for i in range(q)]
+    b=interval_load(B,R,lo,hi)
+    d=[2*p[i]-b[i] for i in range(q)]
+    owner={s:set() for s in R}
+    def aug(i,seen):
+        for s in sorted(R):
+            if s in seen or i not in B[s] or i in owner[s]:continue
+            seen.add(s)
+            if len(owner[s])<2:owner[s].add(i);return True
+            for j in sorted(owner[s]):
+                if aug(j,seen):
+                    owner[s].remove(j);owner[s].add(i);return True
+        return False
+    for i,k in enumerate(d):
+        for _ in range(k):assert aug(i,set())
+    def components(skip=None):
+        D=[[] for _ in p];C={}
+        for s,X in owner.items():
+            if s==skip:continue
+            a,b=sorted(X);D[a].append(b);D[b].append(a)
+        for i in range(q):
+            if i in C:continue
+            todo=[i];C[i]=i
+            for x in todo:
+                for j in D[x]:
+                    if j not in C:C[j]=i;todo.append(j)
+        return C
+    while len(set((C:=components()).values()))>1:
+        a=next(s for s in owner if len(set(components(s).values()))==len(set(C.values())))
+        b=next(s for s in owner if C[min(owner[s])]!=C[min(owner[a])])
+        x=min(owner[a]&B[b]);y=min(owner[b]&B[a])
+        owner[a].remove(x);owner[b].remove(y);owner[a].add(y);owner[b].add(x)
+        assert len(set(components().values()))<len(set(C.values()))
+    return [(a,b,s) for s in sorted(R) for a,b in [sorted(owner[s])]],False
+
+near=forced=0
+for t in range(2,7):
+    q=2*t+1;m=q-1
+    p=[t]*q;p[1]+=1
+    N=sum(p)
+    # All initially reserved ports miss x. Label y is tight with reserve
+    # t and sees every slot in the corrected reserve, forcing its choice.
+    B=[set(range(1,q)) for _ in range(m)]
+    B += [set(range(q))]
+    B += [set(range(q))-{1} for _ in range(2*t-1)]
+    B += [set(range(2,q)) for _ in range(N-len(B))]
+    T,hit=nearly_tree(p,B,set(range(m)),t);assert hit
+    lift_tree(p,B,T);forced+=1
+    for _ in range(35):
+        q=r.randrange(3,2*t+2);m=q-1;p=[r.randrange(t,t+3) for i in range(q)]
+        B=[set(range(q))-{r.randrange(q)} for _ in range(m)]
+        B += [set(range(q)) for _ in range(sum(p)-m)]
+        T,_=nearly_tree(p,B,set(range(m)),t)
+        lift_tree(p,B,T);near+=1
+print(f'{near} near-universal degree/swap lifts and {forced} mandatory pendant-anchor choices')
+
+
+def partial_hub(p,B,groups,assigned):
+    # groups are lists of equal-profile physical slots; slots outside them
+    # have singleton groups. assigned pairs are (label, group-index).
+    q=len(p);states=[set(B[X[0]]) for X in groups]
+    assert all(all(B[s]==B[X[0]] for s in X) for X in groups)
+    assert sorted(sum(groups,[]))==list(range(len(B)))
+    use=[0]*len(groups);d=[0]*q;E=[]
+    for i,j in assigned:
+        assert i in states[j];use[j]+=1;d[i]+=1;E.append((i,j))
+    assert all(x<=2*len(groups[j]) for j,x in enumerate(use))
+    assert all(x<=2*p[i] for i,x in enumerate(d))
+    req=[];opts=[]
+    for i in range(q):
+        for _ in range(2*p[i]-d[i]):
+            req.append(i);opts.append({(j,z) for j,A in enumerate(states) if i in A
+                                      for z in range(2*len(groups[j])-use[j])})
+    M=match_caps(range(len(req)),opts)
+    if M is None:return False
+    E.extend((req[k],j) for (j,z),k in M.items())
+    D=[[] for _ in range(q+len(groups))]
+    for h,(i,j) in enumerate(E):D[i].append((h,q+j));D[q+j].append((h,i))
+    seen=set();todo=[0];out=[]
+    while todo:
+        i=todo[-1]
+        while D[i] and D[i][-1][0] in seen:D[i].pop()
+        if D[i]:
+            h,j=D[i].pop();seen.add(h);todo.append(j)
+        else:out.append(todo.pop())
+    assert len(seen)==len(E)
+    A=out[-2::-1];copy=[list(X) for X in groups]
+    tour=[i if i<q else ('port',copy[i-q].pop()) for i in A]
+    assert sorted(x[1] for x in tour if isinstance(x,tuple))==list(range(len(B)))
+    assert all(tour.count(i)==p[i] for i in range(q))
+    assert all((x in B[y[1]] if isinstance(y,tuple) else y in B[x[1]])
+               for x,y in zip(tour,tour[1:]+tour[:1]))
+    return True
+
+hub=twos=0
+for t in range(2,8):
+    q=2*t+1;p=[t]*q
+    # Two groups, one potential critical singleton y sees both and only t
+    # non-reserved neighbors in addition to the full base demand adjustment.
+    x,y=0,1
+    B=[set(range(1,q)) for _ in range(t)]+[{x,y}]
+    B += [set(range(q)) for _ in range(t-1)]
+    B += [set(range(q))-{y} for _ in range(sum(p)-len(B))]
+    G=[list(range(t)),[t]]+[[s] for s in range(t+1,len(B))]
+    R=[(i,0) for i in range(1,q)]+[(x,1),(y,1)]
+    assert partial_hub(p,B,G,R);twos+=1
+    for trial in range(22):
+        q=r.randrange(4,2*t+2) if t>=2 else 4
+        z=r.randrange(2,q)
+        C=[[] for _ in range(z)]
+        for i in range(q):C[i if i<z else r.randrange(z)].append(i)
+        F=[(x,y) for P in C for x,y in zip(P,P[1:])]
+        A={i for P in C for i in r.sample(P,r.randrange(1,len(P)+1))}
+        cap=(z+1)//2
+        B=[{x,y} for x,y in F]+[A.copy() for _ in range(cap)]
+        B += [set(range(q)) for _ in range(q*t-len(B))]
+        G=[[s] for s in range(len(F))]+[list(range(len(F),len(F)+cap))]
+        G += [[s] for s in range(len(F)+cap,len(B))]
+        R=[(i,j) for j,(x,y) in enumerate(F) for i in (x,y)]
+        R += [(min(A&set(P)),len(F)) for P in C]
+        assert partial_hub([t]*q,B,G,R)
+        hub+=1
+print(f'{twos} two-signature critical-connector lifts and {hub} broad-hub forest lifts')
