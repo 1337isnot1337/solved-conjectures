@@ -30,7 +30,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **Tuza's conjecture (partial).** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](results/tuza-conjecture/).
+- **Tuza's conjecture (partial).** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](results/tuza-conjecture/). [Mixed interface gains](results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) and [Claw-free anti-Gallai graphs](results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) give two further criteria.
 
 - **Caccetta–Häggkvist conjecture (partial).** Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic. This is a structural partial result over all r; the full conjecture remains open. [Result and proof](results/caccetta-haggkvist/). [Cycle-core supplement](results/caccetta-haggkvist/CYCLE-CORES.md).
 
