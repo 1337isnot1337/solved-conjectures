@@ -4,6 +4,6 @@
 
 **Lean status:** none.
 
-An even cut of arbitrary size can be reduced when one shore has at most one repeated cut endpoint and the distinct-endpoint shore can route every pairing with at most one unmatched pair. A weighted splice also handles several omitted pairs. The unrestricted conjecture remains open.
+An even cut of arbitrary size can be reduced when one shore has at most one repeated cut endpoint and the distinct-endpoint shore can route every pairing with at most one unmatched pair. A weighted splice also handles several omitted pairs. The hub test rules out dispersed global and certain next-to-minimum cuts in a minimum counterexample. The unrestricted conjecture remains open.
 
 [Proof and direct audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/501)
