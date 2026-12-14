@@ -4,12 +4,12 @@
 
 Each entry links to the mathematical argument and its accompanying checks. The claims below retain the scope stated in the notes; formalization status is tracked separately.
 
-## Major theorem consequences (not separately solved conjectures)
 
 ## Signed sets and extremal intersection
 
 - **Borg’s signed-set strictness conjecture.** The [written proof](results/borg-signed-set-strictness/) gives the exact binary exception for arbitrary base families. The weak star inequality is a prior consequence of Borg and Chang–Liu–Liu, not claimed here. [Heterogeneous label alphabets](results/borg-signed-set-strictness/HETEROGENEOUS.md) satisfy the same binary-triple criterion. No Lean or independent review.
 
+## Major theorem consequences (not separately solved conjectures)
 
 | Consequence | Exact scope | Verification and sources |
 | --- | --- | --- |
