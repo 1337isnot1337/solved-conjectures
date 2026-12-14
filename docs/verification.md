@@ -1,5 +1,7 @@
 # Verification
 
+[External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -126,11 +128,11 @@
 
 The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. No computational verification or independent review. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
 
-## Borg signed-set strictness
+## Signed sets with heterogeneous and biased labels
 
 [Support-dependent modal labels](../results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](../results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. Both supplements are written only.
 
-[Proof](../results/borg-signed-set-strictness/PROOF.md) and [direct audit](../results/borg-signed-set-strictness/AUDIT.md). Check the ordered allocation equality for each support, the Boolean additivity criterion, and reverse-shift disjointness connectivity. The [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md) fixes within-block order when swapping the blocks. Both arguments depend on Chang–Liu–Liu Proposition 5.3; no independent review, Lean or computation is claimed.
+See the [priority correction](../results/borg-signed-set-strictness/AUDIT.md) for the common alphabet. In the [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md), check the order inside each block when exchanging the blocks. For [biased labels](../results/borg-signed-set-strictness/WEIGHTED-PRODUCT-LABELS.md), check the one-half cap and the equality conditions when reversing a compression.
 
 ### Chvátal outerplanar support
 

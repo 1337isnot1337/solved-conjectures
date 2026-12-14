@@ -1,12 +1,9 @@
-# Borg’s signed-set strictness conjecture
+# Signed sets with heterogeneous and biased labels
 
-**Status:** Complete written proof of the strictness equivalence; unrefereed and not independently reviewed.
+**Earlier resolution.** [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) already proves Borg’s strictness criterion for a common alphabet, including the binary exception. It also classifies the extremizers with positive domain weights. The 14 December derivation here came later and has been withdrawn from the ranked list. See the [source comparison](AUDIT.md).
 
-**Lean status:** none.
+**Supplements.** The results below vary the label alphabet by coordinate, change the probabilities of individual labels, or impose a higher-intersection template. These written extensions have had author checks only. No external review, Lean verification or priority claim is made for them.
 
-For an arbitrary finite nonempty system of nonempty base sets and at least two labels per element, a maximum intersecting family of signed sets can fail to be a full star exactly when there are only two labels and three base elements have identical maximum base stars. The weak star bound was already a consequence of Borg’s reduction and Chang–Liu–Liu’s recent theorem. The proof here addresses equality, not priority for that weak result.
-
-- [Strictness proof](PROOF.md)
 - [Extension to heterogeneous alphabets](HETEROGENEOUS.md)
 - [All extremizers for heterogeneous alphabets](ALL-EXTREMIZERS.md)
 - [Biased product labels and the sharp one-half cap](WEIGHTED-PRODUCT-LABELS.md)
@@ -15,3 +12,5 @@ For an arbitrary finite nonempty system of nonempty base sets and at least two l
 - [Higher-intersection templates: a restricted allocation theorem](HIGHER-INTERSECTION-TEMPLATES.md)
 - [Scope, attribution, and written audit](AUDIT.md)
 - [Coordination issue #2278](https://github.com/1337isnot1337/solved-conjectures/issues/2278)
+
+If you use the common-alphabet classification, please cite [thriller1982’s preprint](https://doi.org/10.5281/zenodo.25055371) and credit the original sources. For a supplement here, please cite [the project](https://itsdavis.com/) and the specific [result record](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/borg-signed-set-strictness) you used.

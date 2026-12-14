@@ -1,8 +1,10 @@
 # Erdős–Purdy conjecture
 
-**Lean status:** none.
+**Lean status:** none in the shared package. See the separately checked mission below.
 
 In a nontrivial pairwise balanced design on $`v`$ points with a point-transitive abelian automorphism group, at least $`v`$ blocks have one size. A power improvement over the square-root lower bound also holds for finite noncollinear point sets in a projective plane over any field. For $`O(v)`$ blocks cut from boundedly many quadratic layers in large characteristic, a size occurs $`\Omega(v^{3/4})`$ times on any positive-density point set, and $`\Omega(v)`$ times on full rows of positive density.
+
+**External Lean proof.** [@kaiyue’s Lean proof](https://prove2.me/submissions/9afefaa8-54c5-4913-a3ba-7487328c4911) covers the transitive abelian action theorem. Other design questions have different hypotheses. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 The abelian bound is attained by the Fano plane. For unrestricted finite linear spaces, it remains open whether every sufficiently large order admits a design with maximum block-size multiplicity of order the square root of the number of points. [Erdős and Purdy, §2](https://users.renyi.hu/~p_erdos/1978-42.pdf)
 

@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — External Lean proofs and prior work
+
+[The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: low-excess separator theorem
 
 [Consolidated written partial theorem](results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the full-width slot-model incidence-excess limit to 5t−1 for t≥4. No change to the unrestricted target or ranking.
@@ -226,7 +230,7 @@ The [near-extremal obstruction](results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTR
 
 ## 14 December 2026 — Borg signed-set strictness
 
-The [written proof](results/borg-signed-set-strictness/PROOF.md) resolves the strictness statement using equality in ordered weighted sums and reverse-shift connectivity. Borg’s reduction and Chang–Liu–Liu already imply the weak star bound. The [mixed-alphabet theorem](results/borg-signed-set-strictness/HETEROGENEOUS.md) gives the corresponding criterion with different alphabet sizes. No independent review or Lean verification.
+**Priority correction.** [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) predates the [14 December derivation](https://github.com/1337isnot1337/solved-conjectures/blob/0241d20af6277e6f5f089649d3f0d0a4b7267503/results/borg-signed-set-strictness/PROOF.md) of the same strictness criterion. The entry has been removed from the ranked list and the duplicate proof retired. The [remaining supplements](results/borg-signed-set-strictness/) treat heterogeneous alphabets, biased product labels and related extensions. [Comparison](results/borg-signed-set-strictness/AUDIT.md).
 
 ## 14 December 2026 — Uniform clique attachments on outerplanar support
 
