@@ -22,7 +22,15 @@ A cut with one nonzero coefficient either rules out all phase choices or none. W
 
 For a forest R it suffices to check its component vertex sets for zero total imbalance and one shore of each edge deletion for absolute imbalance at most one. This follows from the unique possible signed net flow on a tree edge. Thus when all these component and edge-cut coefficient vectors have support at most two, exact aligned feasibility follows by parity propagation without needing the promise on all other cuts.
 
-## Automatic completion for one common pairing and a load-two residual forest
+## Common pairs can be eliminated exactly
+
+No residual load or connectivity assumption is needed for pairs on which the first two systems agree. Let C be the set of those common pairs. Add one *virtual* edge to R for each pair of C, forming R-plus, even if its endpoints were in different residual components. Keep phase variables only for the even cycles of the two pairings of length at least four. Their demands are plus or minus one at their terminals; require zero divergence at the common-pair terminals in R-plus.
+
+This transformed exact test uses the same residual cut inequalities as before, but on R-plus and with no coefficients from the common pairs. Indeed, an aligned orientation of R extends by orienting each virtual edge in the opposite direction to its common pair paths, giving zero divergence at its endpoints. Conversely, choose the orientation of each common pair in the two original systems opposite its virtual edge. Removing the virtual edges from the R-plus orientation supplies exactly the necessary third divergence for these terminals; the long-cycle terminals are unchanged. That a demanded orientation of R-plus can be tested by integral flow and Euler completion follows as before: its odd vertex set is exactly the set of long-cycle terminals, because the added virtual edges toggle both endpoints of each common pair.
+
+In particular, if the two supplied path systems route the **same terminal pairing**, R-plus is Eulerian. Orient Euler circuits, remove the virtual edges, and point the two original paths of every pair opposite their virtual edge. This constructs a 3-flow with no premise whatsoever on R's components or path congestion. The following tree-path result is an independent routing refinement, but is not needed in this common-pair case.
+
+## An independent load-two tree routing lemma
 
 There is a useful unconditional case of the phase conditions. Suppose the first two path systems realize the same pairing, and R is a forest containing the unique path for every matched pair. Suppose each residual edge belongs to at most two of those paths. The paths in R need not be disjoint. Then G has a 3-flow.
 
