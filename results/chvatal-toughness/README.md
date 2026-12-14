@@ -24,4 +24,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
 
+[Non-universal core routing](ROUTED-CORE.md) and [parity-block compression](PARITY-BLOCKS.md) relax core incidence and raw rank constraints. [Matching separators](MATCHING-SEPARATOR.md) and [path/cycle separator packets](SEAM-SEPARATOR.md) permit physical edges within the separator.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
