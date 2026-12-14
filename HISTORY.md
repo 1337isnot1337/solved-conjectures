@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): width-sensitive quota bounds for universal labels and exact prescribed-star fan cuts. No rank or status change.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: exact slot decomposition
 
 [Written partial results](results/chvatal-toughness/SEPARATOR-SLOT-DECOMPOSITION.md): sharp two-hub bundles, exact common-boundary and shared-anchor splices, and laminar realizations at arbitrary width. No rank or status change.

@@ -3974,3 +3974,7 @@ The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abeli
 ### Chvátal: oriented slot trees and exact decompositions
 
 The [orientation-pair audit](../results/chvatal-toughness/check_two_owner_bundles.js), and [decomposition audit](../results/chvatal-toughness/check_slot_decomposition.js) supplement the written Hall and Euler-tour arguments. They are finite replays of general identities and constructions, not independent review.
+
+### Chvátal: universal-label fan tests
+
+The [literal Node replay](../results/chvatal-toughness/check_universal_hub.js) checks Tutte-style coverage, fixed-reference fans and the exact two-color star-cut equivalence. It supplements the written proof and is not independent review.
