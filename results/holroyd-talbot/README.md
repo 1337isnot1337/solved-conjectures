@@ -7,6 +7,9 @@ The conclusion also holds with arbitrary positive weights on a set of ranks up t
 | Argument | Scope |
 |---|---|
 | [Independent traces](independent-traces.md) | A weighted star bound when a single independent set meets every pairwise intersection. |
+| [Near-extremal trace obstruction](NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) | Even one edge can force incompatible witnesses with exponentially small relative deficits. |
+| [Trace recognition](TRACE-RECOGNITION.md) | Recognition is NP-complete on matching graphs and polynomial under the two-literal promise. |
+| [Signed lift rigidity](SIGNED-LIFT-RIGIDITY.md) | Equality classification for uniform clique lifts of EKR bases. |
 | [Double partitions](double-partitions.md) | Compression, all part sizes and the equality case, including the boundary. |
 | [Clique separators](clique-trees.md) | Both Holroyd–Talbot conclusions for a different class, including equal-facet chordal complements and small overlaps of maximal independent sets. |
 | [Audit and finite checks](trace-review.md) | Sources, precise assumptions, proof checks and commands for the [trace checks](check_double_partitions.py) and [separator checks](check_clique_trees.py). |
@@ -14,3 +17,5 @@ The conclusion also holds with arbitrary positive weights on a set of ranks up t
 [Conjecture 12 of Holroyd and Talbot](https://arxiv.org/pdf/math/0307073) concerns all finite graphs. The hypotheses here leave the [general case](https://github.com/1337isnot1337/solved-conjectures/issues/348) open. This entry is outside the ranked solutions table.
 
 Written proofs with an author audit and finite cross-checks. No Lean formalization. No independent review or external refereeing.
+
+For arbitrary base families in the separate signed-set strictness problem, see [Borg’s signed-set result](../borg-signed-set-strictness/). The unrestricted graph conjecture here remains open.

@@ -1026,3 +1026,7 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
 [Read checkpoint](lean-checkpoints-4.md#behzadvizing-logarithmic-two-sided-hall-supplement).
+
+## Holroyd–Talbot trace limits and signed lifts
+
+The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) are written only. The [signed-lift equality theorem](../results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. No Lean or independent mathematical review.
