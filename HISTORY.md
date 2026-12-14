@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Integral Hamilton stitching across a separator
+
+[Capacitated attachment and stitching](results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) combine flexible spanning paths and fixed local covers. [Rotation–matching closure](results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) gives an integral sufficient condition with low-chromatic clique complement. Chvátal’s conjecture remains open.
+
 ## 14 December 2026 — Exact skeletal visits from a subcubic tree
 
 The [written proof](results/chvatal-toughness/TUTTE-PADDING.md) uses Tutte matching on residual clone demands. In particular, 3-toughness suffices for an exact two-visit walk. The bound is sharp for preserving every supplied subcubic tree. This does not settle Chvátal’s conjecture.
