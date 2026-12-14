@@ -150,3 +150,33 @@ order and the reservoir's actual protected expansion, not
 a clique condition. This routing budget is the **surplus**
 s−p rather than the boundary order. It can remain small even
 when the boundary is large and has large independence number.
+
+## A physical flow refinement of the crossing-load test
+
+For the current proper boundary B, build a bipartite network from
+the earlier crossing demands W to the actual vertices of B.
+Each earlier demand v has supply capacity two; an edge to a
+vertex of B∩B_v has capacity one; each vertex in B has capacity
+two. Write f_B(W) for the maximum flow. The coarse bound in the
+first criterion may be replaced by
+```math
+f_B(W)\le 2\sigma(B)-1.
+```
+Indeed the actual incidences consumed in B by those earlier
+demands form a feasible flow: their two endpoints are distinct
+and no vertex has more than two used incidences. Contained
+earlier demands consume at most 2(P(B)−1). Thus at least three
+incidences remain free, still touching at least two different
+current path components. The rest of the proof is unchanged.
+This can beat counting two for every crossing: many demands
+may share the same touched vertices or intersect B in just one.
+
+The reverse-peeling algorithm remains exact for this sufficient
+test, using a local max-flow per candidate, since f_B(W) cannot
+increase when W is restricted. In a failing smallest integer
+tough example with complete interfaces, some retained set
+therefore has flow at least 2σ(B)≥2t for every member. This means
+at least t earlier-type demands and at least t actual touched
+ports per surviving boundary, not merely many intersecting sets.
+This negative certificate diagnoses failure of the greedy
+construction, not non-Hamiltonicity for general input.

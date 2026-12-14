@@ -61,3 +61,55 @@ assert notnecessary is not None
 print(f"Checked {positive} constructive closures of which {crossing} have genuine crossings, "
       f"{tests} independent exhaustive confirmations, and {exceptions} exceptional-order instances.")
 print("The criterion is not necessary:",notnecessary)
+
+from collections import deque
+
+def localflow(W,B,N):
+    A=['u'+str(i) for i in sorted(W)]; P=['v'+str(j) for j in sorted(B)]
+    cap={}
+    def put(a,b,c):
+        cap.setdefault(a,{})[b]=c;cap.setdefault(b,{})[a]=0
+    for a,i in zip(A,sorted(W)):
+        put('source',a,2)
+        for b,j in zip(P,sorted(B)):
+            if j in N[i]:put(a,b,1)
+    for b in P:put(b,'target',2)
+    f=0
+    while True:
+        prev={'source':None};Q=deque(['source'])
+        while Q and 'target' not in prev:
+            a=Q.popleft()
+            for b,c in cap.get(a,{}).items():
+                if c and b not in prev:prev[b]=a;Q.append(b)
+        if 'target' not in prev:return f
+        b='target'
+        while prev[b] is not None:
+            a=prev[b];cap[a][b]-=1;cap[b][a]+=1;b=a
+        f+=1
+
+def weighted(S,B):
+    W=set(range(len(B)));O=[]
+    while W:
+        choices=[]
+        for u in W:
+            if B[u]==S:choices.append(u);continue
+            C={v for v in W if B[v]&B[u] and not B[v]<=B[u]}
+            sigma=len(B[u])-sum(N<=B[u] for N in B)
+            if localflow(C,B[u],B)<=2*sigma-1:choices.append(u)
+        if not choices:return None
+        u=min(choices);W.remove(u);O.append(u)
+    return O[::-1]
+
+wf=improvements=0
+for _ in range(650):
+    s=rng.randint(4,8);S=set(range(s));p=rng.randint(2,s);n=s+p
+    B=[set(rng.sample(range(s),rng.randint(2,s))) for i in range(p)]
+    O=weighted(S,B)
+    if O is None:continue
+    C=build(S,B,O)
+    E=set(combinations(range(s),2))|{(v,s+u) for u,T in enumerate(B) for v in T}
+    assert sorted(C)==list(range(n)) and all(edge(a,b) in E for a,b in zip(C,C[1:]+C[:1]))
+    wf+=1
+    improvements+=directed_order(S,B) is None
+assert improvements>0
+print(f"Checked {wf} weighted-flow closures, including {improvements} beyond the unweighted test.")
