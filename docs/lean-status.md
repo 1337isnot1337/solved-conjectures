@@ -1,9 +1,5 @@
 # Lean verification status
 
-## Liang’s slice-period conjecture
-
-Complete for the written theorem on the slice of 0.3102 with one heap fixed at two. `LiangSlicePeriod.bulk_formula_and_failure` proves the outcome formula for `m ≥ 12` and the unbounded family contradicting period five, and `LiangSlicePeriod.exact_periods` the least periods 4 and 5. The one-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. The all-three-heap supplement is not formalized. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
-
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
@@ -546,7 +542,7 @@ proofs are documented separately in the catalogue and result package.
 | Misère Domination Game | Not formalized | The [written proof](../results/misere-domination-game/PROOF.md) gives exact congruences for paths and cycles and solves impartial misère octal 0.337. [Independent game checker](../results/misere-domination-game/verify.py). |
 | Plambeck–Siegel infinite quotient conjecture for 0.3312 | Not formalized | [Written transfer proof](../results/plambeck-siegel-03312/PROOF.md) and [exact recurrence certificate](../results/plambeck-siegel-03312/verify.py) prove infinitude. |
 | Liang’s 0.3123 slice problem | Not formalized | [Written transfer proof](../results/liang-03123-slice/PROOF.md) and [exact certificate](../results/liang-03123-slice/verify.py) solve Open Problem 6.2. |
-| Liang’s slice-period conjecture | Complete | Lean proves the slice formula for a fixed heap of two, the unbounded family contradicting period five, and the least periods 4 and 5. The all-three-heap supplement is not formalized. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification). |
+| Liang’s slice-period conjecture | Complete | Lean proves the fixed-heap-two slice formula, the period-five failure and the least periods 4 and 5. The all-three-heap supplement is not formalized. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification). |
 | Builder–Blocker general position complexity conjecture | Not formalized | The [written proof](../results/builder-blocker-general-position-complexity/PROOF.md) establishes PSPACE-completeness for both starters at diameter two. [Exact minimax checker](../results/builder-blocker-general-position-complexity/verify.py). |
 | Permutation digraph general position conjecture | Not formalized | The [written proof](../results/permutation-digraph-general-position/PROOF.md) refutes equality on the entire stated parameter range. [Directed-distance checker](../results/permutation-digraph-general-position/verify.py). |
 | General position number of oriented trees | Not formalized | The [written proof](../results/general-position-oriented-trees/PROOF.md) gives a chain-partition formula and a linear-time recurrence. [Independent checker](../results/general-position-oriented-trees/verify.py). |
@@ -690,6 +686,7 @@ proofs are documented separately in the catalogue and result package.
 | Hegyvári–Hennecart–Plagne bounded-gap threshold | Not formalized | Internally reviewed written estimate on the double-logarithmic scale with exact finite checks of the construction. [Review](../results/hhp-restricted-sumset-gaps/REVIEW.md) |
 | Erdős–Graham dyadic irrationality problem | Not formalized | Written partial theorems for Problem 263(i), including the smooth square-root example. The [arithmetic checks](../results/erdos-263-dyadic/review.md) test finite identities only. No independent review. |
 | Erdős and Graham’s factorial excess | Not formalized | Computer-assisted two-factor asymptotics and written general lower bounds. The finite inequalities use Arb. [Scope and checks](../results/erdos-400-factorial-excess/REVIEW.md). |
+| Erdős’s barrier heights | Not formalized | Written partial theorems on typical prime-factor and divisor heights with [finite checks and review record](../results/erdos-barrier-heights/REVIEW.md). Pointwise divergence and infinitely many barriers remain open. |
 | Erdős’s minimum overlap problem | Not formalized | The reviewed window-moment reconstruction and two-prefix exclusion have a written proof and rational checks. [Review and scope](../results/erdos-36-minimum-overlap/REVIEW.md). |
 | Cohen’s logarithmic question on monochromatic progressions | Not formalized | [Written proof](../results/erdos-187-cohen/PROOF.md) with [author checks](../results/erdos-187-cohen/CHECKS.md) of the rounding and label arguments. |
 | Erdős’s Sidon subset problem | Not formalized | Written bound of 95/174. |
