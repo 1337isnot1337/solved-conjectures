@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Szymanski repetition cosets
+
+[Written proof](results/szymanski-almost-all/REPETITION-COSETS.md) routes independent pattern-compatible cosets and prefix patches by partitioning the canonical antipodal arc pools. The theorem includes simultaneous arbitrary requests on cosets of a shared partition into at most four blocks. No full conjecture resolution, Lean formalization, or independent review.
+
 ## 14 December 2026 — Szymanski four-start perturbations
 
 [All-dimensional theorem](results/szymanski-almost-all/FOUR-START.md): every permutation agreeing with the antipodal map off at most four starts has an arc-disjoint routing, allowing at most seven additional baseline paths to change. Repeated-coordinate lifting reduces the four-cycle cases to 96 exact checked routing certificates. The full conjecture remains open.
