@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Gallai’s path decomposition conjecture: signed endpoint absorption
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
 ## Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
