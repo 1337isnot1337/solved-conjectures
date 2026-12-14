@@ -17,6 +17,10 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Cycle-factor resilience](CYCLE-FACTOR-ROBUSTNESS.md)
 - [Prescribed factor arcs](FACTOR-PINNING.md)
 - [Deletion budgets and connectivity](DELETION-BUDGET.md)
+- [Two-sided cuts](TWO-SIDED-CUT.md)
+- [Paid private gates](PAID-GATES.md)
+- [Arc-dominated boundaries](ARC-DOMINATED-BOUNDARY.md)
+- [Multiple common predecessors](FOLDED-BOUNDARY.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
