@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Féray’s positive non-power words
+
+**Partial Lean verification on research.** The general word proof now has checked ranked stationarity, conservation of mass in every weak limit and the implication from the ranked limit to the marked limit. Identifying the limiting distribution remains open in Lean. See the [checked statements and remaining hypothesis](../research/feray-nonpower-words/FORMALIZATION.md).
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Source and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md#unconditional-conclusions).

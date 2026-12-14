@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the ranked stationarity, marked reduction and unit-mass theorems for Féray's positive non-power words."""
+"""Check the ranked laws, finite transitions and marked reduction for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -85,6 +85,11 @@ MODULES = [
     "Conjectures.NonpowerWordTightness",
     "Conjectures.NonpowerWordRankLaw",
     "Conjectures.NonpowerWordUnitMass",
+    "Conjectures.NonpowerWordCompactness",
+    "Conjectures.NonpowerWordSubsequences",
+    "Conjectures.NonpowerWordDistances",
+    "Conjectures.NonpowerWordProfileStep",
+    "Conjectures.NonpowerWordFiniteKernel",
 ]
 ENDPOINTS = [
     "FerayConjugatePowerWord.Cycles.card_fixedSubsets",
@@ -396,6 +401,29 @@ ENDPOINTS = [
     "FerayNonpower.rankMass_integrable",
     "FerayNonpower.rankMass_expectation",
     "FerayNonpower.rankLaw_no_dust",
+    "FerayNonpower.finiteLaw_mean",
+    "FerayNonpower.rankMeasure_eval",
+    "FerayNonpower.rankLaw_subsequence",
+    "FerayNonpower.rankLaw_switched",
+    "FerayNonpower.unit_law_subsequence",
+    "FerayNonpower.ranked_of_identification",
+    "FerayNonpower.both_limits_of_identification",
+    "FerayNonpower.exact_cycle_arc",
+    "FerayNonpower.arc_injective",
+    "FerayNonpower.cycle_return",
+    "FerayNonpower.split_length_add",
+    "FerayNonpower.offset_ne",
+    "FerayNonpower.split_length_lower",
+    "FerayNonpower.split_lengths",
+    "FerayNonpower.profile_merge",
+    "FerayNonpower.profile_offset",
+    "FerayNonpower.sum_same_offsets",
+    "FerayNonpower.cutAt_eq",
+    "FerayNonpower.oneCut_profile",
+    "FerayNonpower.additive_by_first",
+    "FerayNonpower.profile_threshold",
+    "FerayNonpower.readRanks_exact",
+    "FerayNonpower.oneCut_ranked",
 ]
 
 
@@ -406,9 +434,11 @@ def main():
         raise RuntimeError(f"Unexpected project dependency list for {root}")
     before = gate.source_hashes(MODULES)
     strict = ["lake", "env", "lean", "-j1", "-M4500", "-DwarningAsError=true"]
+    # Build the complete checked import graph once. Recheck each source
+    # strictly even if its compiled artifact came from a previous build.
+    gate.run("lake", "build", root)
     for module in MODULES:
         gate.run(*strict, module.replace(".", "/") + ".lean")
-        gate.run("lake", "build", module)
 
     prefixes = ["FerayNonpower.", "FerayConjugatePowerWord."]
     spec = {"modules": MODULES, "required": ENDPOINTS, "legacy_prefixes": prefixes}

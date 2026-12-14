@@ -4,6 +4,10 @@
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
 
+## Féray’s positive non-power words
+
+[The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) treats arbitrary fixed positive non-power words. A finite bound on small cycles proves that every subsequential limit has mass one. The same subsequence works before and after the independent switches. [The finite transition](../lean/Conjectures/NonpowerWordFiniteKernel.lean) has been checked. Passing to the limiting split–merge operator and identifying the law, including removal of the phase average, remain open in [#2394](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Source and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md#unconditional-conclusions).
