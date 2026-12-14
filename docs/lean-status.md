@@ -192,6 +192,10 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 [Read checkpoint](lean-checkpoints-3.md#shapiros-separated-generators).
 
+## Erdős–Hajnal and iterated lifts (partial theorem)
+
+The [written proof](../results/erdos-hajnal-lifts/) gives a sparse-graph criterion and the forest equivalence. [Author checks and dependencies](../results/erdos-hajnal-lifts/AUDIT.md). No Lean verification or independent review.
+
 ## Erdős–Hajnal local triangles and global cliques (partial theorem)
 
 [Read checkpoint](lean-checkpoints-3.md#erdőshajnal-local-triangles-and-global-cliques-partial-theorem).

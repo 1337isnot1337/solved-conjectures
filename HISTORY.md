@@ -8,6 +8,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 14 December 2026 — Iterating two-labeled lifts
+
+The [universal lift theorem](results/erdos-hajnal-lifts/iterated-lifts.md) and [sparse criterion](results/erdos-hajnal-lifts/sparse-reduction.md) remove the separate wonderfulness hypothesis for a graph with a leaf whose deletion has the Erdős–Hajnal property. This reduces the forest conjecture to purity for all forests. [Written partial result on Erdős 61](results/erdos-hajnal-lifts/).
+
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).

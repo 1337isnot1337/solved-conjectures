@@ -1672,6 +1672,10 @@ python3 -I -O -B results/three-space-chromatic/check_ten.py
 
 The first two scripts check rational reflections, slice profiles, sign counts and transitions for the two sphere radii. The third checks the small persistent complexes and the octahedral signs. The fourth checks loss of sign information under projection, the remaining graphs and 435,474 assignments of their vertices to the two lists and the omitted set. It also verifies the rational estimates for the curved shell. The written proofs are independent of these programs. See the [three-space audit](../results/three-space-chromatic/ten-sources.md), [unit-sphere audit](../results/three-space-chromatic/sources.md) and [four-space audit](../results/three-space-chromatic/fourteen.md).
 
+## Erdős–Hajnal and iterated lifts
+
+In the [lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md), check that replaying a pair preserves all other edges and that repeating a request leaves the simulated game unchanged after its first erasure. In the [sparse reduction](../results/erdos-hajnal-lifts/sparse-reduction.md), check the order of parameter choices and the orientation of the complementary class. The [audit](../results/erdos-hajnal-lifts/AUDIT.md) lists the external inputs. This is a written partial result with no computational or Lean proof step.
+
 ## Erdős–Hajnal local triangles and global cliques
 
 Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-local-triangle/TWO-THRESHOLDS.md) with the [weighted degree proof](../results/erdos-813-local-triangle/WEIGHTED.md). Run `python3 results/erdos-813-local-triangle/check_two_thresholds.py` with assertions enabled. This checks the seven-vertex reduction, the counting estimates on finite examples and the exponent arithmetic. The [author checks](../results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) give the limits of this evidence. The asymptotic bound is a written partial theorem with no independent review or Lean formalization.
