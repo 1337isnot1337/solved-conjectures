@@ -30,6 +30,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **1/3–2/3 conjecture (method theorem).** [Local reset and exact boundary tests](results/one-third-two-thirds/) give exponential locality for bounded incomparability degree and a finite-state criterion for a cutoff, conditional on covering the avoiding language. The conjecture remains open.
+
 - **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](results/list-edge-coloring/).
 
 - **Hajós’ cycle decomposition conjecture (partial).** A weighted splice handles even cuts of unbounded size with routable boundary pairings, allowing omitted pairs. This rules out dispersed global and certain next-to-minimum cuts in a minimum counterexample. The unrestricted conjecture remains open. [Proof and audit](results/hajos-cycle-decomposition/).

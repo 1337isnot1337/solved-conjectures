@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Poset comparison locality
+
+[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open.
+
 ## 14 December 2026 — Szymanski repetition cosets
 
 [Written proof](results/szymanski-almost-all/REPETITION-COSETS.md) routes independent pattern-compatible cosets and prefix patches by partitioning the canonical antipodal arc pools. The theorem includes simultaneous arbitrary requests on cosets of a shared partition into at most four blocks. No full conjecture resolution, Lean formalization, or independent review.
