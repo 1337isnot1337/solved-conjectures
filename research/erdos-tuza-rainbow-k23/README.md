@@ -4,6 +4,8 @@
 
 This is a case of [Erdős–Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [6 December 2026 deposit by 6l5uar](https://doi.org/10.5281/zenodo.24894621) gives the [affine-plane exception on 25 vertices, the obstruction to lexicographic squaring and the positive monochromatic-triangle density requirement](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L384-L421). It [retains the six-color problem explicitly](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741). The [source and prior-work screen](https://github.com/1337isnot1337/solved-conjectures/issues/1827) distinguishes the other six-edge graphs.
 
+**[Four common neighborhoods](FOUR-TWINS.md), 14 December 2026.** For $d\ge300$ a counterexample must have a set of at least $1+n/15000$ vertices whose neighborhoods in four fixed colors agree outside each pair. The proof counts overlapping partitions of the colors into two triples and compares two counts of colored four-cycles. Two colors can still vary.
+
 ## A product bound for missing colors
 
 A *book* on spine $xy$ consists of the edge $xy$ and the four edges from $x,y$ to two further distinct vertices. Write $U_i(x)$ for the set of $y$ for which there is a rainbow book on $xy$ missing color $i$. Put $b_i(x)=\lvert U_i(x)\rvert$. We count possible spine partners, regardless of how many choices there are for the other two vertices.
