@@ -4,7 +4,7 @@ These results have written proofs but no Lean formalization. The third column gi
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
-| Bermond–Thomassen conjecture (partial) | Not formalized | [Joint-degree digons, fractional, layered, repair, remainder and safe-completion results](../results/bermond-thomassen-digons/). |
+| Bermond–Thomassen conjecture (partial) | Not formalized | [Joint-degree digons, repair, safe completion, weighted modules and pseudoforest rounding](../results/bermond-thomassen-digons/). |
 | Meyniel’s conjecture (partial) | Not formalized | [Staging, obstruction and mobile endgames](../results/meyniel-cop-number/). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |

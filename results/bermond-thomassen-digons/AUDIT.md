@@ -123,3 +123,15 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 [Substitution closure](SUBSTITUTION-CLOSURE.md). Audited the first-divergence cases in the quotient tree and the hereditary prime-quotient criterion with three base tests, and the deduction from Huang and Ye's weakly quasi-transitive decomposition. A direct check compared cycle presence on 67,792 subsets from 512 expression trees; in 69 trees the constructed completion created a triangle but still supplied the stipulated same-vertex digon replacement. No claim about the complexity of arbitrary cycle packing.
 
 [Packing-safe completion complexity](PACKING-SAFE-COMPLETION.md). Audited isolation of missing triangles at degree two, wire and clause constraints, occurrence synchronization, maximum degrees, and the unit-free obstruction. Enumerated 32,768 completions in the obstruction and compared constructed constraints on 129 small SAT instances. Missing independent review, Lean formalization and priority determination are explicit.
+
+## Packing profiles and weighted quotient transversals
+
+[Cycle-packing profiles](CYCLE-PACKING-PROFILES.md). Checked closed-walk compression, independent slots, fractional marginals, both degree calculations, the exact hybrid template, and the parity restriction. Tests agreed on 1,396 entries of 375 small substitutions, 3,954 parity capacity models, and 185 hybrid-template entries.
+
+[Weighted-transversal substitution](WEIGHTED-TRANSVERSAL-SUBSTITUTION.md). Checked the min–max handoff, nonempty pivot, exact degree loss on the residual pivot, hereditary induction, and total unimodularity for forest incidence. Exact enumeration checked the packing, cover, and pivot bound in 2,025 directed-cactus capacity models. No independent mathematical review, Lean formalization, priority assertion, or unrestricted resolution.
+
+## Quotient avoidance and pseudoforest rounding
+
+[Weighted quotient avoidance](WEIGHTED-QUOTIENT-AVOIDANCE.md). Audited the two types of feedback covers under an altered quota, exact minimum use and degree credit, multi-pivot quotas, the one-feedback-vertex node-splitting model, and acyclic module substitution. Exhaustive quota comparisons checked 9,900 pivot choices.
+
+[Pseudoforest rounding](PSEUDOFOREST-FRACTIONAL-ROUNDING.md). Audited full rank on fractional columns, the incidence count forcing unicyclic support, parity and half-integrality, the tight-conflict structure, sink-component inheritance, and the tree packing recurrence. Supplementary enumeration checked 2,231 feasible positive basic supports on 192 pseudoforest models. No independent review, Lean formalization, priority claim, or unrestricted resolution.
