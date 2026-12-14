@@ -1,6 +1,6 @@
-# Gyárfás–Lehel tree packing: largest double brooms and leaf switches
+# Gyárfás–Lehel tree packing: largest double brooms and spiders
 
-14 December 2026. All orders, with an arbitrary largest double broom and all smaller trees paths. This is a structural case of Gyárfás’s arbitrary-largest/remaining-paths question, and of the unrestricted tree packing conjecture. No independent review, formal verification, or priority claim; direct written self-audit only.
+14 December 2026. All orders, with an arbitrary largest double broom or spider and all smaller trees paths. A spider is a tree with at most one vertex of degree greater than two. This is a structural case of Gyárfás’s arbitrary-largest/remaining-paths question, and of the unrestricted tree packing conjecture. No independent review, formal verification, or priority claim; direct written self-audit only.
 
 ## The theorem and the switch
 
@@ -34,6 +34,16 @@ Let the requested r-vertex spine have left and right leaf counts l and t, both p
 
 These cases cover every double broom without a parity restriction on either endpoint.
 
+## Largest spiders from a star
+
+There is a second direct application of the same swap, this time starting from a star at host label 0. Write m=n−1. The edges on the other host labels 1,…,m have a useful explicit partition: place an edge xy in the path of pivot p=ceil((x+y)/2). For 2≤p≤m this path starts
+```
+p, p−1, p+1, p−2, p+2, …
+```
+and stops before the first entry outside 1,…,m. Consecutive edges alternate sums 2p−1 and 2p. Conversely the edges with either sum are exactly the steps of this sequence: the endpoint below p and the endpoint at or above p determine the alternating steps uniquely. Its number of edges is min(2(p−1),2(m−p)+1), by the lower and upper interval endpoints. These lengths, as p ranges from 2 to m, are precisely 1,…,m−1 once each: the increasing even and decreasing odd branches meet at the largest length without duplication (for an even length s take p=s/2+1; for an odd length s take p=m−(s−1)/2). Thus this star and path system is an exact decomposition.
+
+For the requested spider, put its branching vertex at 0 and split 1,…,m into consecutive intervals of its desired arm lengths. On each interval, attach its largest label to 0 and let the arm decrease through the interval by one at each step. For each intended edge u–(u−1) within an interval, replace endpoint u by 0 in the smaller path of pivot u. That path starts at u with next vertex u−1 and avoids 0. Exchange its edge u–(u−1) with the largest star edge 0–(u−1). The pivots are all distinct because each u is used at most once; the labels u−1 are all distinct as well. Hence the switches are compatible and give exactly the required spider, retaining all path orders. Arms of length one require no switch. Stars and paths are included, and orders below three are immediate.
+
 ## A further nonuniform corollary
 
 Start with the same r-vertex-spine broom of donor size q. Prescribe nonnegative even additions p_u at its original spine vertices other than c. Put B=sum p_u and let h be the number of nonzero additions. If q≥B+h, all additions can be realized simultaneously, leaving at least h leaves at the donor when h≥1. This extends the construction to arbitrarily many branching locations.
@@ -44,4 +54,4 @@ Each allocated edge u–v lies in a smaller path because it is not a largest-tre
 
 ## Prior work and scope
 
-[Gyárfás’s 2023 survey, Conjecture 3.1](https://doi.org/10.1016/j.ejc.2023.103695) asks for arbitrary largest tree and smaller paths. The [1976 Gyárfás–Lehel paper](https://www.renyi.hu/~gyarfas/Cikkek/10_GyarfasLehel_PackingTreesOfDifferentOrderIntoKn.pdf) gives the earlier star/path case, while [Janzer–Montgomery](https://arxiv.org/abs/2403.10515) study packing a linear number of the largest trees, not these full size sequences. Classical low-diameter results do not by themselves give the arbitrary-spine double broom with every smaller path prescribed. The companion’s literal nested-placement theorem only yields largest single brooms for this path sequence; the path switches here are deliberately not restricted to interval translations. Priority for these structural cases remains unestablished. Arbitrary largest trees and the unrestricted Gyárfás–Lehel conjecture remain open.
+[Gyárfás’s 2023 survey, Conjecture 3.1](https://doi.org/10.1016/j.ejc.2023.103695) asks for arbitrary largest tree and smaller paths. The [1976 Gyárfás–Lehel paper](https://www.renyi.hu/~gyarfas/Cikkek/10_GyarfasLehel_PackingTreesOfDifferentOrderIntoKn.pdf) gives the earlier star/path case, while [Janzer–Montgomery](https://arxiv.org/abs/2403.10515) study packing a linear number of the largest trees, not these full size sequences. Classical low-diameter results do not by themselves give the arbitrary-spine double broom or the arbitrary-arm spider with every smaller path prescribed. The zigzag sum partition used for the spider starts from the familiar star/path setting; the claim here is its endpoint-switch transfer. The companion’s literal nested-placement theorem only yields largest single brooms for this path sequence; the path switches here are deliberately not restricted to interval translations. Priority for these structural cases remains unestablished. Arbitrary largest trees and the unrestricted Gyárfás–Lehel conjecture remain open.
