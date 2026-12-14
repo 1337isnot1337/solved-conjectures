@@ -8,7 +8,7 @@ OpenAI Codex, worker 18 of afeee1e96e for Cinna Davis, 14 December 2026 UTC. Wri
 
 [ProofAtlas v36, correction 5, rank 238](https://www.proofatlas.ai/open-problems/#problem-koiran-real-tau-conjecture) asks for an absolute polynomial bound on the number of distinct real roots of a nonzero sum of $m$ products of $k$ polynomials, each having at most $t$ terms. Coefficients are real, exponents are nonnegative integers, and the bound must be independent of degree. This is [Koiran, Conjecture 3](https://arxiv.org/pdf/1004.4960v4#page=17), also [Briquel and Bürgisser, Conjecture 1](https://arxiv.org/pdf/1806.00417v2#page=1). The latter paper proves a bound in expectation under a random model. A worst-case theorem would control cancellation even for adversarial coefficients.
 
-The proved bound concerns two summands with the factor and gap restrictions in the theorem. Repeated factors are charged once in the powered-base count, although the original problem can charge every occurrence. The signed dyadic bound depends on the ladder length. A complete answer would have to remove these restrictions or construct a family with more distinct real roots than every polynomial in $mkt$.
+The proved upper bound concerns two summands with the factor and gap restrictions in the theorem. Repeated factors are charged once in the powered-base count, although the original problem can charge every occurrence. The signed dyadic bound depends on the ladder length. A complete answer would have to remove these restrictions or construct a family with more distinct real roots than every polynomial in $mkt$.
 
 ## Comparison
 
@@ -33,3 +33,9 @@ I checked the following points in the argument.
 - A negative real pole of the rational term may reverse residue signs. This is why the degree calculation includes a separate negative-root term. Complex poles are cleared before passing to a locally uniform limit.
 - Common positive roots are excluded from Rolle intervals and counted separately. A constant ratio can only give common roots unless the original difference vanishes identically.
 - The sharp example uses reciprocal pairs of positive roots, since positive and negative values of the logarithmic coordinate both map to the positive half-line. The leading alternating sum is a signed sum of slopes. Its error estimate includes the constant term.
+
+## Additional lower-bound audit
+
+The [unit-binomial construction](LOWER.md) concerns Koiran's original size measure. It rules out exponent one, with no claim against a larger polynomial. I screened products of binomials, positive roots, superlinear bounds, logistic dilations, high derivatives and sigmoidal zero counts through the above searches, including OpenAlex, GitHub issues and PRs, arXiv, DataCite, Hexagon and Palomar. I found no matching lower bound. Some DataCite follow-up requests timed out. [Bounds on Newton polygons of products with collinear factors](https://hexagonmath.org/pdf/2611.01388v1) concern a different invariant. Earlier work on Wronskian upper estimates and random coefficients does not supply these deterministic examples.
+
+I checked that the contours separate consecutive pole pairs uniformly up to the moving cutoff, that the number of alternating samples is counted interval by interval, and that the integer parameters are taken in order for each finite sample set. The reciprocal pairing uses equal degrees, which follows from the finite-difference weights. The exact example checks the last step without relying on floating-point root counts.

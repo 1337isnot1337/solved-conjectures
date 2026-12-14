@@ -1,10 +1,12 @@
 # Root counts for two products at successive exponent scales
 
-[Issue 2458](https://github.com/1337isnot1337/solved-conjectures/issues/2458) · [ProofAtlas 238](https://www.proofatlas.ai/open-problems/#problem-koiran-real-tau-conjecture) · [Source and scope audit](AUDIT.md) · [Exact tests](check.py)
+[Issue 2458](https://github.com/1337isnot1337/solved-conjectures/issues/2458) · [ProofAtlas 238](https://www.proofatlas.ai/open-problems/#problem-koiran-real-tau-conjecture) · [Source and scope audit](AUDIT.md) · [Exact tests](check.py) · [Superlinear lower bound](LOWER.md)
 
 **Research result, 14 December 2026.** Koiran's real τ-conjecture remains open. The theorem below permits arbitrarily many different binomials, arbitrary multiplicities and unbounded degree ratios. It restricts the scales of the binomials and has two summands.
 
 In particular, if all normalized binomials are $`x^d+a`$ with $a>0$ and each distinct gap $d$ divides the next, a nonzero difference of two products with $p\ge1$ such factors in total has at most $2p$ positive roots. Constants and monomials are free. For instance the gaps can be $2,4,8,\ldots,2^p$, where expansion can give exponentially many monomials. The bound $2p$ is sharp for every $p$ when powers are allowed, even for the gaps $2,32,512,\ldots$. An arbitrary polynomial in the largest power can also be included on each side at a cost measured by its distinct roots. This last feature lets us treat both signs on dyadic scales.
+
+With no restriction on gaps, [two products of unit binomials](LOWER.md) can already give order at least $k\log k$ positive roots with $k$ factors per product. This rules out a general linear bound even when both products have only zero and one as coefficients.
 
 ## Theorem
 
