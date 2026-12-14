@@ -5,7 +5,10 @@ matches [Erdős problem 61](https://www.erdosproblems.com/61).
 The [new mixed-block reduction](branching-trees.md) covers trees whose
 branching vertices lie in one closed neighborhood, conditional on the
 Erdős–Hajnal property after a specified leaf deletion. It leaves generalized
-niceness open. The full conjecture remains open in this investigation.
+niceness open. The [counting argument](limits-of-lifts.md) gives
+an asymptotically sharp limit on using one two-labeled lift for a general
+induction on the order of the forbidden graph. The full conjecture
+remains open in this investigation.
 
 **Earlier status (2026-11-24).** The general conjecture remains open in this
 investigation. The checkpoint gives a general sufficient condition for the
