@@ -2243,3 +2243,6 @@ jobs:
       - name: Replay connected-core separator fans
         if: ${{ !contains(steps.scope.outputs.skip, ',v496,') }}
         run: node results/chvatal-toughness/check_connected_core_fans.js
+      - name: Replay separator core return repair
+        if: ${{ !contains(steps.scope.outputs.skip, ',v497,') }}
+        run: node results/chvatal-toughness/check_core_repair.js
