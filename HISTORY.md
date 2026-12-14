@@ -1,12 +1,16 @@
 # History
 
+## 14 December 2026 — Exact skeletal visits from a subcubic tree
+
+The [written proof](results/chvatal-toughness/TUTTE-PADDING.md) uses Tutte matching on residual clone demands. In particular, 3-toughness suffices for an exact two-visit walk. The bound is sharp for preserving every supplied subcubic tree. This does not settle Chvátal’s conjecture.
+
 ## 14 December 2026 — Chvátal port substitution
 
 The [written criteria](results/chvatal-toughness/PROOF.md) reduce cut toughness to weighted vertex deletions in an arbitrary skeleton and Hamiltonicity to Euler visits constrained by terminal path covers. The conjecture remains open. No independent review.
 
 ## 14 December 2026 — Poset comparison locality
 
-[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. Follow-ups describe [rank-one boundary factors](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and a [one-sided limit obstruction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md). A [chain-star seam](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) transfers a half-balanced side comparison or supplies a balanced cross comparison. The [golden chain-star](results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam chain](results/one-third-two-thirds/SEAM-CHAINS.md) follow-ups obtain the stronger adaptive two-comparison property under their respective hypotheses. [Two-chain transfer](results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md) and [interface correlations](results/one-third-two-thirds/INTERFACE-FKG.md) extend the method, while an [infinite family](results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) shows that high crossing need not create a balanced cross pair. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open.
+[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. Follow-ups describe [rank-one boundary factors](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and a [one-sided limit obstruction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md). A [chain-star seam](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) transfers a half-balanced side comparison or supplies a balanced cross comparison. The [golden chain-star](results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam chain](results/one-third-two-thirds/SEAM-CHAINS.md) follow-ups obtain the stronger adaptive two-comparison property under their respective hypotheses. [Two-chain transfer](results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md) and [interface correlations](results/one-third-two-thirds/INTERFACE-FKG.md) extend the method, while an [infinite family](results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) shows that high crossing need not create a balanced cross pair. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open. The [interface threshold criteria](results/one-third-two-thirds/INTERFACE-THRESHOLD-GOLD.md) give fixed two-comparison certificates under conditional fairness or suitable exposed-chain conditions.
 
 ## 14 December 2026 — Szymanski repetition cosets
 
