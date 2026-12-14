@@ -398,3 +398,71 @@ for t in range(2,7):
         T,_=nearly_tree(p,B,set(range(m)),t)
         lift_tree(p,B,T);near+=1
 print(f'{near} near-universal degree/swap lifts and {forced} mandatory pendant-anchor choices')
+
+
+def partial_hub(p,B,groups,assigned):
+    # groups are lists of equal-profile physical slots; slots outside them
+    # have singleton groups. assigned pairs are (label, group-index).
+    q=len(p);states=[set(B[X[0]]) for X in groups]
+    assert all(all(B[s]==B[X[0]] for s in X) for X in groups)
+    assert sorted(sum(groups,[]))==list(range(len(B)))
+    use=[0]*len(groups);d=[0]*q;E=[]
+    for i,j in assigned:
+        assert i in states[j];use[j]+=1;d[i]+=1;E.append((i,j))
+    assert all(x<=2*len(groups[j]) for j,x in enumerate(use))
+    assert all(x<=2*p[i] for i,x in enumerate(d))
+    req=[];opts=[]
+    for i in range(q):
+        for _ in range(2*p[i]-d[i]):
+            req.append(i);opts.append({(j,z) for j,A in enumerate(states) if i in A
+                                      for z in range(2*len(groups[j])-use[j])})
+    M=match_caps(range(len(req)),opts)
+    if M is None:return False
+    E.extend((req[k],j) for (j,z),k in M.items())
+    D=[[] for _ in range(q+len(groups))]
+    for h,(i,j) in enumerate(E):D[i].append((h,q+j));D[q+j].append((h,i))
+    seen=set();todo=[0];out=[]
+    while todo:
+        i=todo[-1]
+        while D[i] and D[i][-1][0] in seen:D[i].pop()
+        if D[i]:
+            h,j=D[i].pop();seen.add(h);todo.append(j)
+        else:out.append(todo.pop())
+    assert len(seen)==len(E)
+    A=out[-2::-1];copy=[list(X) for X in groups]
+    tour=[i if i<q else ('port',copy[i-q].pop()) for i in A]
+    assert sorted(x[1] for x in tour if isinstance(x,tuple))==list(range(len(B)))
+    assert all(tour.count(i)==p[i] for i in range(q))
+    assert all((x in B[y[1]] if isinstance(y,tuple) else y in B[x[1]])
+               for x,y in zip(tour,tour[1:]+tour[:1]))
+    return True
+
+hub=twos=0
+for t in range(2,8):
+    q=2*t+1;p=[t]*q
+    # Two groups, one potential critical singleton y sees both and only t
+    # non-reserved neighbors in addition to the full base demand adjustment.
+    x,y=0,1
+    B=[set(range(1,q)) for _ in range(t)]+[{x,y}]
+    B += [set(range(q)) for _ in range(t-1)]
+    B += [set(range(q))-{y} for _ in range(sum(p)-len(B))]
+    G=[list(range(t)),[t]]+[[s] for s in range(t+1,len(B))]
+    R=[(i,0) for i in range(1,q)]+[(x,1),(y,1)]
+    assert partial_hub(p,B,G,R);twos+=1
+    for trial in range(22):
+        q=r.randrange(4,2*t+2) if t>=2 else 4
+        z=r.randrange(2,q)
+        C=[[] for _ in range(z)]
+        for i in range(q):C[i if i<z else r.randrange(z)].append(i)
+        F=[(x,y) for P in C for x,y in zip(P,P[1:])]
+        A={i for P in C for i in r.sample(P,r.randrange(1,len(P)+1))}
+        cap=(z+1)//2
+        B=[{x,y} for x,y in F]+[A.copy() for _ in range(cap)]
+        B += [set(range(q)) for _ in range(q*t-len(B))]
+        G=[[s] for s in range(len(F))]+[list(range(len(F),len(F)+cap))]
+        G += [[s] for s in range(len(F)+cap,len(B))]
+        R=[(i,j) for j,(x,y) in enumerate(F) for i in (x,y)]
+        R += [(min(A&set(P)),len(F)) for P in C]
+        assert partial_hub([t]*q,B,G,R)
+        hub+=1
+print(f'{twos} two-signature critical-connector lifts and {hub} broad-hub forest lifts')
