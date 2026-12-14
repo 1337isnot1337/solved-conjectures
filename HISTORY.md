@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Vizing representative-cross projections
+
+[Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. No solved count changes.
+
 ## 14 December 2026 — Reed chromatic substitution surplus
 
 [Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes. The [fractional recovery](results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.

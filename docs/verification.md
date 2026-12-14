@@ -1,5 +1,9 @@
 # Verification
 
+## Vizing’s domination conjecture: representative-cross projections
+
+[Written proof and audit](../results/vizing-representative-projections/PROOF.md). Check witness retention, macro-cell occupancies, binary sign conditions, and the explicit Aliabadi–Krop 2/3 premise. No independent review.
+
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
 [Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
@@ -3833,7 +3837,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Meyniel’s conjecture: capacitated staging
 
-[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open. The [one-sided saturation theorem](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number.
 
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 
