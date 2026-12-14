@@ -1,0 +1,31 @@
+# Poset balance: exact transfer along a chain of single-pair seams
+
+**Scope.** A finite structural criterion for exact one-third balance, with an exact transfer formula. The blocks may have arbitrary size and width. This does not settle the 1/3–2/3 conjecture. Direct written self-audit only; no independent review, formalization, or priority claim.
+
+## Model and extension correspondence
+
+Partition a finite poset into an ordered sequence of nonempty blocks. Across nonadjacent blocks every earlier element precedes every later element. Across adjacent blocks i and i+1 the only missing comparison is the pair x_i,y_(i+1), with x_i in block i and y_(i+1) in block i+1. All other cross pairs are forward. The marked x_i is necessarily maximal in its block and y_(i+1) minimal in the next: an internal comparison beyond either would make the missing pair comparable by transitivity.
+
+An extension is determined exactly by independent internal extensions and a subset of seams to invert, subject to two conditions. An inverted seam needs x_i last and y_(i+1) first in their internal extensions; no two selected seams may share a marked element. To see necessity, if y_(i+1) precedes x_i all other vertices of block i still precede y_(i+1), and x_i precedes all other vertices of block i+1. A second selected seam sharing the same element would reverse a pair of elements in nonadjacent blocks, which is impossible. Conversely from the concatenated internal orders swap the two adjacent vertices at every chosen seam. They are disjoint pairs of adjacent positions, so the swaps commute, and each reverses only its designated incomparable pair. This yields the required bijection.
+
+Every seam is inverted with probability at most one half: deleting it from a selected seam set is an injection into the configurations where it is not inverted, preserving the internal orders. In particular any seam inverted with probability at least one third itself gives a balanced pair.
+
+## Exact local transfer
+
+Fix an internal block and write L for the indicator that its left marked vertex is first in the internal order, R for the indicator that its right marked vertex is last. The distribution of its internal extension, relative to the uniform internal distribution, has weights proportional to
+
+```math
+1+\alpha L+\beta R+\alpha\beta LR
+```
+
+if the two marked vertices are distinct, and weights proportional to (1+\alpha L+\beta R) if they coincide. Here alpha and beta lie between zero and one; at an absent seam the corresponding coefficient is zero. For proof, hold this block's extension fixed and count configurations on each side. On the left let M_0 count configurations with the adjacent seam absent, and M_1 count those same configurations available for adding that seam at the left endpoint. Then its total contribution is M_0 times (1+\alpha L), where alpha equals M_1/M_0. The other side gives the analogous beta. The sides combine independently except that if the two marks coincide, one cannot select both. This omits exactly the product term. No independence of the two endpoint indicators inside the block has been assumed.
+
+## A sufficient exact balance condition
+
+Suppose an internal block has a comparison that is exactly half-balanced in its uniform internal extensions and is still half-balanced conditioned on its left mark being first (if the conditioning event has positive probability). Then the full poset has a one-third-balanced pair. The same statement holds with the right-last condition instead.
+
+If the right seam is inverted with probability at least one third, use the seam itself. Otherwise condition on the right seam not being inverted. The internal block is then weighted only by (1+\alpha L), in which both summands give the chosen direction probability one half by assumption. Including the complement of this conditioning can reduce either order probability only to one half times the probability of no right inversion, which is at least one third. For a block at the left end the left condition is vacuous. In particular an end block containing any half-balanced pair suffices, with no assumptions on the other blocks. When an automorphism of an interior block exchanges a pair and fixes its left mark, that supplies both half-balance conditions, even if the right seam breaks that symmetry globally.
+
+There is also a simple independent boundary case: if the first two blocks are singletons, the first seam inverts with conditional probability one half when the second seam is absent, and never inverts when the second is present. Hence its unconditional probability is one half times one minus the second seam's inversion probability. If the second seam is balanced use it; otherwise, since every seam probability is at most one half, the first lies between one third and one half. If the second seam does not exist, take its probability as zero. The mirror case at the right end follows by duality.
+
+The all-singleton instance is the classical Fibonacci-poset seam description; see [Aires–Chan–Pak–Panova, §§1.3 and 4](https://arxiv.org/abs/2609.30888v2), crediting Brightwell and Brightwell–Felsner–Trotter. The formula here allows arbitrary ordered blocks behind these single-pair seams, and isolates sufficient balance criteria rather than claiming that every such block chain is solved. Compare the [chain-star cut result](https://github.com/1337isnot1337/solved-conjectures/blob/fdb6d7ac01d2b939a6e278de3d5d9c66/research/one-third-two-thirds-chain-star-seam.md) for a more general single seam. No novelty is claimed for the Fibonacci special case.
