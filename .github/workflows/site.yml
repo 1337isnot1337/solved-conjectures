@@ -30,9 +30,16 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install the document renderer
+        # Ubuntu 24.04's own Pandoc version, from the release archive: apt-get
+        # update fails whenever a third-party runner repository is down.
+        env:
+          PANDOC_SHA256: 74bc434908e4d858b3edbfd6271d2e9e499477837e5df1d630df4e62f113803d
         run: |
-          sudo apt-get update
-          sudo apt-get install --no-install-recommends -y pandoc
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/pandoc.tar.gz" \
+            https://github.com/jgm/pandoc/releases/download/3.1.3/pandoc-3.1.3-linux-amd64.tar.gz
+          echo "$PANDOC_SHA256  $RUNNER_TEMP/pandoc.tar.gz" | sha256sum -c -
+          sudo tar -xzf "$RUNNER_TEMP/pandoc.tar.gz" -C /usr/local --strip-components=1
+          pandoc --version | head -n 1
       - name: Test mathematical scope and Lean-status validation
         run: python3 scripts/test_build_site.py
       - name: Build the complete research site
