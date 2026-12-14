@@ -42,6 +42,32 @@ As a consequence, suppose Y has at least three vertices, all Y boundary labels a
 
 More generally, for a cut of size b≥λ, a prescribed omission set of b−λ labels leaves a routable λ-unit demand at h exactly when every subset A of Y containing h has at most |δ_G(A)|−λ of the omitted labels at its vertices. This is an exact max-flow reformulation for the chosen hub only. It does not ensure that such labels lie in convenient pairs or that the associated X paths can be spliced without intersections.
 
+## Exact two-block obstruction at a next-to-minimum cut
+
+At a cut of size 2k=λ+2, take the inclusion-maximal subsets of Y that have full-graph cut size λ. They are pairwise disjoint. In fact the union of two intersecting such sets is again a minimum-cut shore whenever the intersection is nonempty: cut submodularity yields that both the intersection and union have the minimum value, since their union lies in the proper shore Y. Thus U_h in the prescribed-omission test is the unique maximal block containing h, or is empty.
+
+**Dichotomy.** If these blocks do not cover Y, any uncovered vertex is a hub for a full pairing. If they cover Y with at least three blocks, for any selected pair of boundary labels choose the hub in a block containing neither label. The test gives routes for all other pairs. The remaining case is a partition Y=A∪B into two maximal minimum-cut shores. Each block has exactly k boundary labels and there are exactly k−2 internal edges between A and B: writing m for that number, 2λ=(λ+2)+2m, and each block contributes λ−m labels. If the prescribed pairing sends all k pairs across the two blocks, routing all but one is impossible because each retained pair needs a different A–B edge. Otherwise a pair lies in one block, and omitting it while taking a hub in the other gives the other routes. Since Y itself is not a minimum-cut shore, there are no one-block covering cases. This is an exact one-omission characterization without an endpoint-distinctness assumption.
+
+**Implication for the cycle bound.** Suppose λ≥4 and the next-to-minimum cut has all Y endpoints distinct and at most one repeated X endpoint. The first two possibilities of the dichotomy are reducible by the one-omission splice. In the two-block case it is also reducible if, for either block A, the cut around A has at most one repeated endpoint on its complementary shore. Indeed A has k distinct endpoints from the edges to X and only k−2 internal edges to B, so at least two of those k vertices have odd cut incidence one. Both shores of this λ-cut have sufficient weight: A and B each contain at least k vertices. Apply the global minimum-cut reduction to the cut around A, with its complementary shore in the role of the apex shore. For example, if G is simple and there are at most two internal A–B edges, those edges have distinct endpoints on at least one side. The complementary endpoint repetition at the corresponding cut then comes only from the original X endpoints, so the condition holds. The arbitrary-size criterion, not a finite-order case, is the result here.
+
+The disjoint maximal-block deduction uses standard global-cut uncrossing; see [Dinitz, Karzanov and Lomonosov, translated primary source](https://www.alexander-karzanov.net/ScannedOld/76_cactus_transl.pdf). The linkage characterization and the cycle-splicing application are the claims being audited, with no priority assertion.
+
+## Two-apex repair of the two-block case
+
+In the two-block case above, suppose the original X shore has at most one repeated cut endpoint and Y endpoints are distinct. Let a' be the number of excess parallel edges among the X-to-apex attachments if the A and B endpoints are replaced by two distinct apices. Thus a' is either zero or one, and a' is zero when the only repeated X endpoint has its two cut edges in different blocks.
+
+There is an alternative sufficient condition
+```math
+f(x+2+a')+f(y)\le f(w(G)).
+```
+In particular, if a'=0 and at least one of x,y is even, the two-block obstruction can be repaired for cuts of arbitrary size. If a'=1 the condition still holds when x is odd and y is even.
+
+For the construction, retain all X vertices and edges and attach both apices by the original X cut labels, according to their A or B destination. Choose s=0 if k is even and s=1 if k is odd. For s=1 retain one real A–B edge as a virtual apex-to-apex edge; such an edge exists since k≥3 and A–B has k−2 edges. Both apex degrees are k+s, even, and the parity of every X vertex is restored by its attachments. The resulting auxiliary graph is even and has weight x+2+a', strictly below w(G) because the distinct Y boundary gives y≥2k≥4.
+
+A bounded cycle partition of this graph prescribes a pairing on the k+s selected cut labels of each block, by the two incident edges whenever a cycle visits its apex. Extend this pairing arbitrarily to all λ boundary labels of the block: the unselected count is even. Each block is a global-minimum-cut shore, so its full hub routing realizes that pairing. Use only the routes for the selected pairs. Reinsert the original selected edges and replace each visit to an apex by its route in that block. Each expanded cycle is simple since its apex was visited at most once, the corresponding route is simple, and the two blocks are disjoint.
+
+The remaining edges lie within Y and form an even graph: at X-cut endpoints the routed path incidences cancel their odd contribution to the induced Y graph, and at the selected A–B edge both the actual edge and its path incidences are used. All other incidences change by an even amount. Decompose this residual by smaller weight. The number of expanded cycles plus residual cycles is at most f(x+2+a')+f(y). The displayed inequality follows in the stated parity cases by the floor calculation. This alternative requires no endpoint-dispersal hypothesis on the internal A–B edges.
+
 ## Prior art and audit
 
 [Fan and Xu](https://doi.org/10.1016/S0012-365X(01)00290-4) and [Fuchs, Gellert and Heinrich](https://arxiv.org/abs/1705.07066) supply the weighted framework and structural reductions. The [earlier repository four-cut proof](https://github.com/1337isnot1337/solved-conjectures/tree/53855fb5/research/hajos-cycle-decomposition) supplies the apex and boundary-splicing motivation; it covers cases at width four not covered by the one-omission criterion. The terminal routing premise belongs to the framework of [Csaba, Faudree, Gyárfás, Lehel and Schelp](https://www.renyi.hu/~gyarfas/Cikkek/62_CsabaFaudreeGyarfasLehelSchelp_NetworksCommunicatingForEachPairingOfTerminals.pdf). [Kim’s arXiv:2610.07840v2](https://arxiv.org/abs/2610.07840v2) proves the order of growth up to a constant factor, not the sharp Hajós bound. The exact weighted criterion above did not appear in the targeted search; priority is uncertain.
@@ -52,4 +78,4 @@ Supplemental direct checks verified 843,107 instances of the weight inequality a
 
 A separate supplemental program built 80 connected even multigraphs, exhaustively computed their cuts, then tested 5,522 candidate hubs and 51,818 prescribed omissions by integral max-flow. All outcomes matched the global- and next-to-minimum-cut formulas. These are finite checks of the implementation and bookkeeping, not independent review.
 
-[Immutable research proof and audit](https://github.com/1337isnot1337/solved-conjectures/blob/ad6fa11ec2836649ba926921577bcae4bba0b01e/research/hajos-cycle-decomposition/routed-even-cut.md), blob `6094571fe2201f6b881a479f55a32994d8a7a291`.
+[Immutable research proof and audit](https://github.com/1337isnot1337/solved-conjectures/blob/27f8d88e86ba73c11804e3b62bf8d679b749808d/research/hajos-cycle-decomposition/routed-even-cut.md), blob `9ee6f4f1b08f46daff82f6d035ce82244d234629`.
