@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Féray’s cycle limits for non-power words
+## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
 
-The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
+[Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
@@ -67,6 +67,10 @@ The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives
 ## 14 December 2026 — Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
+## 14 December 2026 — Féray’s cycle limits for non-power words
+
+The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
 
 ## 14 December 2026 — Féray’s two cycle limits and sharp rate verified in Lean
 

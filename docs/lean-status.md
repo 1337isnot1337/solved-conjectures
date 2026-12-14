@@ -1,12 +1,16 @@
 # Lean verification status
 
-## Féray’s cycle limits for positive non-power words
+## Friedgut–Kalai conjecture: gated Fourier phase extensions
 
-The [general cycle limits](../results/feray-nonpower-words/) have a [written proof](../results/feray-nonpower-words/PROOF.md) and a [written-status entry](lean-status-written.md). The complete Lean proof for the [specific word στσ²τ²](../results/feray-conjugate-power-word/) remains separate.
+[Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## Féray’s cycle limits for positive non-power words
+
+The [general cycle limits](../results/feray-nonpower-words/) have a [written proof](../results/feray-nonpower-words/PROOF.md) and a [written-status entry](lean-status-written.md). The complete Lean proof for the [specific word στσ²τ²](../results/feray-conjugate-power-word/) remains separate.
 
 ## Tuza’s conjecture: single-spine triangles
 
