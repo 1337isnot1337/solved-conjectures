@@ -1,5 +1,9 @@
 # Verification
 
+## Linear arboricity conjecture: anchored independent blow-ups
+
+[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+
 ## Berge’s strong path-partition conjecture: directed cographs
 
 [Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
