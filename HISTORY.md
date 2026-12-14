@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Equality shore anchors
+
+[Equality shore anchors](results/chvatal-toughness/EQUALITY-SHORE-ANCHORS.md) constrain complete-interface separators and give a directed chain lifting criterion. No general resolution or independent review.
+
 ## 14 December 2026 — Caccetta–Häggkvist abelian cyclic layers
 
 [Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes.
