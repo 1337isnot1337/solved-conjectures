@@ -1,6 +1,6 @@
 # 1/3–2/3 conjecture: exact window coupling for bounded incomparability degree
 
-**Scope.** An exponential bound on the effect of deleting the ends of a reference linear extension on local comparison probabilities. It does not prove the 1/3–2/3 conjecture even for all posets of bounded incomparability degree. Direct written self-audit only; no independent review, formalization, or priority claim.
+**Scope.** An exponential bound on the effect of deleting the ends of a reference linear extension on local comparison probabilities. An exact convex-hull test also certifies a comparison for all compatible exterior extensions without losing margin. These statements do not prove the 1/3–2/3 conjecture even for all posets of bounded incomparability degree. Direct written self-audit only; no independent review, formalization, or priority claim.
 
 ## Definitions and statement
 
@@ -33,6 +33,16 @@ First compare the full random extension to the full random extension conditioned
 Next compare the law conditioned only on I_r=B_r to the law conditioned on both I_l=B_l and I_r=B_r. Couple forward from cut l with the same later endpoint B_r. Use the common atom at every D-step and the same future once the ideals meet. There are floor((s−l)/D) attempts before cut s, and s≤r−D leaves room for the second half of every bridge. The segment disagreement probability is bounded by the first term. The triangle inequality gives the claim. Under the two boundary conditions the extension of the window is exactly uniform: any choices of valid prefix, window, and suffix extensions concatenate because the two boundary sets are ideals.
 
 For a pair of elements in the central segment, the loss in its balance is at most the same bound. Consequently a truncated-window pair with both orders above one-third by more than this explicit error witnesses the exact conjecture in the original poset. This criterion needs a margin and does not assert that a suitable window or pair always exists. In particular, the theorem alone cannot lift a comparison whose balance is exactly one-third.
+
+## An exact local certificate with no margin loss
+
+There is also a finite boundary-state test that is exact at one-third. Take cuts with l≥D, r≤n−D and r−l≥2D, and keep the reference-labelled subposet W from position l−D+1 through r+D. Enumerate nested ideals A⊆B in W subject to the following cut conditions. Ideal A has size D and is contained in positions up through l+D. Ideal B has size r−l+D and contains all positions in W up through r−D. The possible full boundary ideals of sizes l and r are exactly B_(l−D) union A and B_(l−D) union B.
+
+For necessity, apply the rank displacement bounds at the two cuts. For sufficiency, adding the reference prefix B_(l−D) makes a candidate ideal of W a full ideal: every predecessor of an included element is earlier in the reference order, so lies in the included far prefix or in W, and the latter predecessors are already included by the ideal condition. These full ideals are nested, and a linear extension passing through both exists by concatenating separate extensions of the prefix, the difference, and the suffix. Thus the candidates depend only on W, not on any unobserved part of P. For any comparison of elements with both reference positions strictly above l+D and at most r−D, both are always in B minus A. Conditional on A and B, their comparison probabilities are the exact probabilities in a uniform linear extension of the induced difference poset B minus A. The unconditional vector of any list of such comparisons is therefore a convex combination of the boundary-state vectors.
+
+In particular, if one central comparison lies in the closed one-third-to-two-thirds interval for every candidate state, it is balanced in P, without any slack. More generally, one can certify a list of central comparisons by showing that the rational convex hull of its boundary-state vectors avoids every *open* unbalanced orthant (each coordinate is either strictly below one-third or strictly above two-thirds). This is a finite exact condition: for each choice of sides maximize a common nonnegative strictness parameter subject to the relevant one-third or two-thirds inequalities and the convex combination constraints. A positive optimum is exactly a bad mixture for that choice. If no choice admits a positive optimum, every mixture has a balanced comparison. A bad mixture found by this test is not an actual counterexample: it need not be realized by any exterior poset. In particular, independently finding a possibly different balanced comparison in every boundary state, without the convex hull or a common pair condition, is not sufficient.
+
+This forms a stable finite-window test in an unbounded-range-of-size bounded-degree class. It does not presume that any given long poset must have a window meeting the exact test.
 
 ## Prior art and audit
 
