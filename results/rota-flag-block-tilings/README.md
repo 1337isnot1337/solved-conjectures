@@ -11,3 +11,5 @@ An elementary Hall criterion tiles a bipartite grid by square blocks respecting 
 [Irregular block factors](IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. Neither resolves arbitrary one-copy instances.
 
 The [last-row cofactor transfer](UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. The unrestricted one-copy conjecture remains open.
+
+[Grade switches](GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. They do not establish the unrestricted one-copy conjecture or a new favorable-mask existence theorem.
