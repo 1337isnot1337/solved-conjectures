@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Tuza's edge-interface packing profiles
+
+[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.
+
 ## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality and cyclic cores
 
 [Written equality criterion](results/caccetta-haggkvist/PROOF.md) and [cyclic-core criterion](results/caccetta-haggkvist/CYCLE-CORES.md) prove the exact triangle bound under the stated structural hypotheses. No new conjecture is counted, and the proofs have no independent review or formal verification.

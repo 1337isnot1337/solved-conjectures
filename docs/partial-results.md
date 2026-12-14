@@ -32,6 +32,8 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Tuza's conjecture.** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](../results/tuza-conjecture/PROOF.md).
+
 - **Caccetta–Häggkvist conjecture.** Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic. This is a structural partial result over all r; the full conjecture remains open. [Proof and audit](../results/caccetta-haggkvist/PROOF.md) · [Cycle-core supplement](../results/caccetta-haggkvist/CYCLE-CORES.md).
 
 This section is ordered by the significance of the partial contributions.
