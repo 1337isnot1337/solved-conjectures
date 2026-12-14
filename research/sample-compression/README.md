@@ -2,6 +2,8 @@
 
 [Issue #2456](https://github.com/1337isnot1337/solved-conjectures/issues/2456) · [ProofAtlas rank 218](https://www.proofatlas.ai/open-problems/#problem-sample-compression-conjecture-linear-size-in-vc-dimension) · 14 December 2026
 
+**Update.** The [universal theorem](PROOF.md) now gives the sharp number of first representatives for all VC classes and the sharp fractional Helly order. The examples below use a smaller row bound to exhibit an exact probe threshold.
+
 **Partial result.** A class of VC dimension $d$ can require $2^d+1$ distinct voters for a strict majority built from first consistent representatives, even though $d+1$ probes suffice to specify that vote. The support obstruction survives a finite menu of more general learners, with different probes for each voter. The same class has a proper compression scheme using one point and at most $d-1$ bits. The general linear sample compression conjecture remains open in this investigation.
 
 ## Question and model
