@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Non-universal routing, parity blocks, and separator seams
+
+[Non-universal core routing](results/chvatal-toughness/ROUTED-CORE.md), [parity blocks](results/chvatal-toughness/PARITY-BLOCKS.md), [matching separators](results/chvatal-toughness/MATCHING-SEPARATOR.md), and [seam packets](results/chvatal-toughness/SEAM-SEPARATOR.md) prove exact structured Hamiltonicity results. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Rota prescribed flag blocks
 
 The [written criteria](results/rota-flag-block-tilings/) give exact missing-degree budgets for factors with prescribed blocks and a transfer for adapted matroid flags. General Rota remains open.
