@@ -1108,7 +1108,7 @@ Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python
 
 Read the [written proofs](../results/erdos-124-powers/) and [source and proof checks](../results/erdos-124-powers/density-audit.md). Run `python3 results/erdos-124-powers/check_paths.py` to check the index arithmetic on 481,738 far and 107,918 nearby crossing pairs. The general translation bound and the limiting assertions are analytic.
 
-For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). They use the same finite-prefix lemma and require no computation.
+For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). For the [window theorem](../results/erdos-124-powers/window.md), check the [deletion and averaging argument](../results/erdos-124-powers/window-audit.md). These proofs use the same finite-prefix lemma and require no computation.
 
 ## Overlap-one permutation packings
 
