@@ -5,13 +5,13 @@ function pick(n) {
   state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
   return (state >>> 8) % n;
 }
-function cut(q, tokens, d, n) {
+function cut(q, tokens, d, n, scale=1) {
   const full = (1 << n) - 1;
   for (let s = 0; s <= full; s++) {
     const forced = tokens.filter(e => !(e & (full ^ s))).length;
     const cap = q.filter(({o,e}) => ((s >> o) & 1) && (e & (full ^ s))).length;
     const depart = d.reduce((acc,x,i) => acc + (((s >> i)&1) ? x : 0), 0);
-    if (forced > cap + depart) return false;
+    if (forced > scale*cap + depart) return false;
   }
   return true;
 }
@@ -73,3 +73,23 @@ for (let t=1;t<=6;t++) {
   }
 }
 console.log('Core repair: 6000 cut-vs-enumeration checks ('+yes+' feasible); six full-width balanced examples.');
+
+let doubled = 0;
+for (let trial=0; trial<3000; trial++) {
+  const n = 2+pick(3), k = 1+pick(4), qm = pick(5), full = (1<<n)-1;
+  const tokens = Array.from({length:k},() => 1+pick(full));
+  const d = Array(n).fill(0);
+  for (let j=0;j<k;j++) d[pick(n)]++;
+  const q = Array.from({length:qm},() => {
+    const o = pick(n);
+    return {o,e: pick(full+1) | (1<<o)};
+  });
+  const c = cut(q,tokens,d,n,2);
+  assert.equal(c,brute(q.flatMap(s=>[s,s]),tokens,d,n));
+  doubled += Number(c);
+}
+const only = [{o:0,e:3}];
+assert(!cut(only,[1,1],[0,2],2));
+assert(cut(only,[1,1],[0,2],2,2));
+assert(cut(only,[1],[0,1],2));
+console.log('Aggregate repair: 3000 doubled-capacity comparisons ('+doubled+' feasible); fixed-color obstruction checked.');

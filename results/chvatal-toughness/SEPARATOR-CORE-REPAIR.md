@@ -34,3 +34,17 @@ For any t≥1 use C={a,b}, L=2t, and P made of 2t pair slots seeing a,b, t initi
 This extends the repository’s earlier connected-core fans theorem (PR #2413) and its research appendix (0d290b57ff1716719dc61b817320d5ab181d61d6), neither of which uses a repair reserve for nonuniform returns. Integral max-flow and circulation are classical (e.g., [Hoffman](https://doi.org/10.1090/psapm/010/0114759)); no novelty claim for the cut argument itself. [Draganić et al.](https://doi.org/10.1017/fmp.2026.10039) state the unrestricted problem as open; [Christoph–Hunter–Sudakov](https://arxiv.org/abs/2609.30165) obtain almost spanning cycles at polylogarithmic toughness, and [Shan](https://arxiv.org/abs/2611.12519) treats dense almost regular graphs. None of those conclusions gives a general connected-core witness or resolves the unrestricted conjecture.
 
 Replay: `node check_core_repair.js`. It compares the exact cut test to enumerating concrete repairs and checks explicit full-width instances; it does not prove existence of a usable core in arbitrary tough graphs.
+
+## Exact test before choosing a split
+
+The fixed-color inequality is useful when the two colors have already been prescribed, but it is unnecessarily strong when their split is free. Instead stop after adding the return tokens, before splitting the doubled routing. Let D(u) count **all** departures of actual core owner u, and let T be the multiset of return tokens. For each family S of core labels the exact condition is now
+
+```text
+#{j in T : E(j) ⊆ S} ≤ sum_{u in S} D(u) + 2 b(S).
+```
+
+To prove necessity, add the fixed-color inequalities for any successful pair of colors. For sufficiency use the same repair network with demand D and double only the owner-to-Q-gate capacities; every token still supplies one integral unit. Run max flow, restore the actual core owners of the source gates, redirect each selected return to its computed actual core destination, and add the Q movements from the repair. This is a single balanced circulation on all actual labels: flow balance in the repair network equates each core label’s net incoming repaired flow to its number of outside departures. All physical gates carry at most two moves in aggregate, including those shared by routing and returns. Now round half the circulation integrally **after** restoring the actual owners, retaining a complementary color. Each color respects every actual quota and moves each physical slot at most once. The same last-vertex argument depends only on which gates have total use one or two and on the underlying acyclic outside routing, not on the colors of those moves. Attach P as before.
+
+Thus aggregate feasibility is exact for this fixed doubled routing and fixed choice of return gates, with the split free. This does not characterize the existence of a routing or a choice of return gates that satisfies the aggregate inequalities. For instance, with two departure units from b, both returns confined to a, and one a-to-b repair gate, the aggregate test holds. A prescribed split sending both departures and both returns in one color fails; splitting after repair puts one unit through the repair gate in each color.
+
+The replay also compares the doubled-capacity test against exhaustive enumeration, duplicating each Q-gate as two independently usable copies in the brute-force check only.
