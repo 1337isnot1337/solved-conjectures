@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: core return repair
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) repairs heterogeneous return destinations using disjoint core slots. No change to target status or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: connected-core fans
 
 [Written partial theorem](results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) routes from an already connected core and assigns returns to their actual origins. No change to target status or ranking.

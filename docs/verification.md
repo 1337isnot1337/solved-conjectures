@@ -3982,3 +3982,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: connected-core fans
 
 [Proof](../results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) and [Node replay](../results/chvatal-toughness/check_connected_core_fans.js) verify origin-specific return balance and connectivity. Partial theorem only.
+
+### Chvátal: core return repair
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) and [Node replay](../results/chvatal-toughness/check_core_repair.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.

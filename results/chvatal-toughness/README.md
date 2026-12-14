@@ -43,3 +43,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Universal-label full width](SEPARATOR-UNIVERSAL-HUB-FULL-WIDTH.md) allows arbitrary quotas at q≤2t+1. The companion [fan criteria](SEPARATOR-UNIVERSAL-HUB.md) give exact prescribed-star cut tests in the same complete-interface model. These are written partial results, not independently reviewed.
 
 [Connected-core fans](SEPARATOR-CONNECTED-CORE-FANS.md) allow nonuniversal slots using a preconnected core and origin-compatible return slots. The bound counts only outside labels. This is a written partial theorem, not independently reviewed.
+
+[Core return repair](SEPARATOR-CORE-REPAIR.md) allows heterogeneous return eligibility by balancing each color through reserved core slots. This is a written partial theorem, not independently reviewed.
