@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Tuza's shared-edge interface criterion (partial theorem)
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
+
 ## Caccetta–Häggkvist deficient-vertex equality (partial theorem)
 
 [Written proof and audit](../results/caccetta-haggkvist/PROOF.md); no Lean formalization. The original conjecture remains open.
