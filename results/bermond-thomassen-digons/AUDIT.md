@@ -89,3 +89,7 @@ Five previously published proofs in this dossier contained duplicated prefixes a
 ## Witness selection and loss barriers
 
 [Private-repair robustness complexity](PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](INDEPENDENT-WITNESS-LABEL-HARDNESS.md). Rechecked the one-sided loss budget, initial matching and odd-floor orientation, unit surplus and fixed total-demand enumeration, shared label conflicts, and unit-deficient sentinels in the out-regular construction. Supplementary direct checks compared 106 small grouped loss instances, all four loss budgets on 512 unit-demand incidence graphs, 189 identical-neighborhood encodings and 189 out-regular sentinel encodings. These checks do not replace the general reductions. No independent review, formalization, priority claim, or full conjecture resolution.
+
+## Heterogeneous two-interface closure
+
+[Heterogeneous two-interface closure](HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md). Verified the zero-rectangle characterization, the orientation of both omission budgets, integral lower/upper flow bounds, balanced rectangle coloring, and the fixed matching composition needed to close the routed paths. Supplementary exhaustive matrix checks agreed for 625 four-budget profiles on small rectangular and square interfaces. The regular uniform consequence is attributed to Schubr's December edition. No independent review, formalization, priority claim, or unrestricted conjecture assertion.
