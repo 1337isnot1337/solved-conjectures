@@ -2,7 +2,7 @@
 
 [Issue 339](https://github.com/1337isnot1337/solved-conjectures/issues/339#issuecomment-7717287683) · [ProofAtlas importance rank 494](https://www.proofatlas.ai/open-problems/#problem-erdos-nesetril-strong-edge-coloring-conjecture) · [Earlier fractional argument](README.md)
 
-**Partial result, 14 December 2026.** The size bounds use a recent preprint as a theorem input. The extensions by one and two degrees are independent of that input. I checked the stated hypotheses and the deductions by hand. I have not verified the preprint's computer certificates. There is no independent review, formal verification or priority claim.
+**Partial result, 14 December 2026.** The size bounds use a recent preprint as a theorem input. The extensions by one, two and three degrees are independent of that input. I checked the stated hypotheses and the deductions by hand. I have not verified the preprint's computer certificates. There is no independent review, formal verification or priority claim.
 
 The target is [Cranston, Conjecture 28, p. 20](https://arxiv.org/pdf/2210.05915#page=20), including the odd-degree correction to the [Erdős #149](https://www.erdosproblems.com/149) bound. For a finite simple graph $G$ of maximum degree $\Delta$, put
 
@@ -133,11 +133,39 @@ For every member of this putative clique its entire closed neighborhood in $H[X]
 
 These reductions require suitable center sets. For instance, in a regular host with independent centers and exact double coverage, counting the crossing edges forces $(d+2)|U|=2|V(G)|$. No existence assertion for arbitrary hosts follows.
 
+### A third degree when the starting degree bound is even
+
+Suppose $d\ge4$ is even, $U$ is independent and every vertex of $W$ sees at most three centers. Then any strong $B(d-3)$-edge-coloring of $G[W]$ extends with at most $B(d)$ colors in total. In particular we can lower the degree bound by three if $\Delta(G[W])\le d-3$.
+
+**A clique estimate for the removed edges.** More generally, suppose every exterior vertex sees at most $a$ centers, with $a\le d$. For an exterior vertex $x$, put $C_x=N_G(x)\cap U$. For a nonempty clique $Q$ of $H[X]$, let $P_x$ be the set of centers joined to $x$ by a member of $Q$. Choose $x$ maximizing $r=|P_x|$, and write $s=|C_x|$. Then
+
+```math
+|Q|\le sd-(s-r)+r(d-s)+\min\{r,a-r\}(d-1).
+```
+
+Indeed, centers in $C_x$ contribute at most $sd-(s-r)$ edges of $Q$, since $s-r$ of their edges to $x$ are missing from $Q$. Exterior neighbors of $x$ contribute at most $r(d-s)$ more edges. Any still uncounted edge $zy$ has $z\in U\setminus C_x$ and $y\in W$ distinct from and nonadjacent to $x$. To conflict with every $ux$ for $u\in P_x$, it must satisfy $P_x\subseteq C_y$. The only possible connector to $ux$ is $uy$, since the centers are independent and $xz$ and $xy$ are absent. Fixing any one member of $P_x$ bounds the number of such $y$ by $d-1$. At each of them at most $a-r$ center neighbors lie outside $C_x$, and at most $r$ edges belong to $Q$. This proves the estimate.
+
+Take $a=3$. For $r=1,2,3$ the respective upper bounds are $5d-6$, $6d-8$, $6d-9$, using $s\le3$ and $d\ge4$. Hence $\omega(H[X])\le6d-8$.
+
+**Coloring.** The same three closed neighborhood counts as in the two-step proof now give
+
+```math
+sd+2(d-1)+3(d-s)\le 8d-11
+```
+
+at any site with exterior endpoint $x$ and $s=|C_x|$. Thus the maximum conflict degree $D_{X}$ on the removed edges is at most $8d-12$. The available number of new colors is $B(d)-B(d-3)=8d-13$. Greedy coloring works if $D_{X}\le8d-14$, and Brooks' theorem works for $D_{X}=8d-13$ by the clique estimate. In the last case $D_{X}=8d-12\ge13$ and
+
+```math
+\omega(H[X])\le6d-8\le D_{X}-4.
+```
+
+[Cranston and Rabern, *Graphs with χ = Δ have big cliques*](https://arxiv.org/abs/1305.3526) give a coloring with $D_{X}-1$ colors under exactly these two hypotheses. The palettes are disjoint as before. For odd $d$ this computation would give only $7d-11$ available new colors, so the same proof does not apply.
+
 ## Small checks
 
 I used all 1,253 graphs in the [Graph Atlas through order seven](https://networkx.org/documentation/stable/reference/generated/networkx.generators.atlas.graph_atlas_g.html). For each, I enumerated cliques and independent sets and computed the chromatic number by minimizing over independent sets containing the first remaining vertex. The clique lemma passed 7,518 exact rational tests at $h=2,5/2,3,4,13/2,17$. I also checked peeling at the largest parameter that could refute it with $k=\chi-1$, namely $2k+2-\max(0,m-2k)$, whenever its denominators were positive.
 
-For each host of maximum degree at least two, with $d$ equal to its maximum degree, I enumerated nonempty center sets meeting the local hypotheses without requiring the degree drop. Conflict neighborhoods computed directly from endpoint adjacencies respected the closed size bounds for 15,370 choices at $j=1$ and 24,261 at $j=2$. At the odd two-step threshold I checked that no maximum-size closed neighborhood was a clique. These checks are finite sanity checks only.
+For each host of maximum degree at least two, with $d$ equal to its maximum degree, I enumerated nonempty center sets meeting the local hypotheses without requiring the degree drop. Conflict neighborhoods computed directly from endpoint adjacencies respected the closed size bounds for 15,370 choices at $j=1$ and 24,261 at $j=2$. At the odd two-step threshold I checked that no maximum-size closed neighborhood was a clique. I also checked the three-step closed bound on 12,363 eligible choices with even maximum degree at least four. For independent centers and at least one crossing edge, a recursive scan in increasing edge order tested the general clique estimate on 694,273 cliques with no later common neighbor, using the actual maximum exterior center count. These checks are finite sanity checks only.
 
 ## Scope and source check
 
