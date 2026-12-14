@@ -1,0 +1,67 @@
+# Source comparison and proof audit
+
+Written self-review on 14 December 2026. No independent mathematical review,
+external refereeing, Lean verification or computer-assisted proof is claimed.
+
+## Source and scope
+
+Conforti and Cornuéjols posed the replication conjecture at the 1993
+Bellairs workshop. [Cornuéjols, Conjecture 1.6](https://www.sfu.ca/~mdevos/notes/pack-cover/Cornuejols.pdf)
+and [Abdi and Schwarcz, Conjecture 1](https://arxiv.org/pdf/2606.16543v2)
+give the minor and capacity formulations. The
+[ProofAtlas statement](https://www.proofatlas.ai/open-problems/#problem-conforti-cornuejols-packing-implies-mfmc)
+uses infinite capacities for contractions. A packing in a contraction
+lifts to original edges because the contracted coordinates have no upper
+bound. The published question puts no bound on edge size. The
+[theorem here](PROOF.md) imposes rank at most three and gives two
+sufficient conditions and a restriction on all counterexamples of that rank.
+
+The input on idealness is due to [Cornuéjols, Guenin and Margot](https://doi.org/10.1007/PL00011389).
+The minimum-cover and mate arguments build on
+[Abdi and Schwarcz, Lemma 8 and Theorem 14](https://arxiv.org/pdf/2606.16543v2)
+and [Fischetti, Lemma 2.2](https://www.dei.unipd.it/~fisch/papers/2026_conforti_cornuejols_rank3.pdf).
+The additional argument uses the two endpoint packings of a pair of
+vertices indistinguishable by minimum covers. The
+[first research proof](https://github.com/1337isnot1337/solved-conjectures/commit/93680de505f5a11c579ffd1312c9c5c128299230)
+required an ordinary three-vertex cover. The
+[stronger research proof](https://github.com/1337isnot1337/solved-conjectures/commit/479cdb592e1db57c346b39c6233cfc39424c383c)
+has Git blob `1ce2ddeefc97a7a665c5835aa2d5c98c4d8cad8e`.
+
+## What was checked
+
+1. Passing to a deletion-minimal failure keeps the packing property.
+   A contraction can increase covering number. The argument for contractions
+   instead uses the fact that each positive edge at a least gap is a triple.
+   A contracted edge that shortened therefore cannot be used.
+2. A minimum cover still has the same weight after transferring one
+   capacity between equally labelled vertices. Other covers lose at most
+   one. At positive donor capacity a putative integral packing saturates
+   the donor, but the mate of any edge using the donor would exclude it.
+   The tie break is needed to keep the labels unchanged at the next step.
+3. At an endpoint the mate is taken at the adjacent interior split.
+   Its cost at the opposite endpoint forces total pair capacity two.
+   The combined list then counts every load twice. The mate counts prove
+   linearity before the parity argument uses smaller weight sums.
+4. When splitting an even family into two even parts, one original minimum
+   cover certifies both fractional packing values. An ambient integral
+   packing is allowed to use other edges. Likewise the final two disjoint
+   packings come from vertex deletions, which really are minors.
+5. The unit bound in the link criterion alone cannot rule out ordinary
+   nonpacking examples. The packing property is used at the all-ones
+   vector and again at the two final restrictions.
+
+## Bounded prior-resolution screen
+
+The [claim and updates](https://github.com/1337isnot1337/solved-conjectures/issues/2448)
+record the initial screen. Before preparing this package I rechecked both
+catalogues, the campaign and issue history, the authors' pages, recent
+preprints and indexed repository hits. Queries included the author names,
+replication, packing property, MFMC, Mengerian, rank three, three-uniform,
+link matchings and covering number three. DataCite and OpenAlex returned
+[Fischetti's cover-two result](https://doi.org/10.5281/zenodo.24968573).
+The same preprint treats a common vertex for all triples and a two-part
+gluing operation. The [ten-element test](https://arxiv.org/abs/2606.16543)
+and the [uniform case of edge size two below ground-set size](https://arxiv.org/abs/2510.15864)
+also have different hypotheses. I found no earlier proof covering the
+stated reduction. Search coverage and API limits preclude an exhaustive
+priority claim.

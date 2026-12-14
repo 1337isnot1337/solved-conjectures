@@ -152,6 +152,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
@@ -285,6 +286,7 @@ LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
+    "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",

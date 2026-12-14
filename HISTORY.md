@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Replication in rank three
+
+A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size. The general question remains open.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
