@@ -1,6 +1,14 @@
 # Ryser’s Latin square conjecture
 
-**Status (2026-11-24).** The conjecture remains open in general.
+**14 December 2026.** The [local deletion theorem](resilience.md) gives a full
+transversal for every sufficiently large Latin square agreeing with an
+odd abelian group table outside a fixed small fraction of each row,
+column and symbol class. It also characterizes completion with a
+prescribed small set of changed cells. See the [sources and checks](resilience-audit.md).
+This is a written partial result for [ProofAtlas rank 485](https://www.proofatlas.ai/open-problems/#problem-ryser-conjecture-on-transversals-in-odd-order-latin-squares).
+The unrestricted conjecture remains open.
+
+**24 November 2026.** The conjecture remains open in general.
 This checkpoint proves that certain odd-order Latin squares
 admit a partition into transversals. It gives one construction
 uniformly for every sharply transitive set in any finite
