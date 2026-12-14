@@ -2189,5 +2189,4 @@ jobs:
         run: python3 -B results/chvatal-toughness/check_independent_cut.py
       - name: Replay tough outerplanar support
         if: ${{ !contains(steps.scope.outputs.skip, ',v484,') }}
-        run: |
         run: python3 -B results/chvatal-toughness/check_outerplanar_support.py
