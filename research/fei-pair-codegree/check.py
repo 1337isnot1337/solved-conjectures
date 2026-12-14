@@ -75,8 +75,40 @@ def test_projection():
         check(sum(x*y for x, y in zip(wa, wb)) == rhs)
 
 
+def test_overlap():
+    # The kernel sees the common input bits. The opposite sign sees ones.
+    # Compare the factored sum to the raw inner product for both possibilities.
+    inputs = range(128)
+    terms = [1, 5, 6, 11, 26, 39, 67, 73, 124]
+    g = [(-1)**sum((x & e) == e for e in terms) for x in inputs]
+
+    def subsets(a):
+        return [x for x in inputs if x & a == x]
+
+    def kernel(j, limit):
+        freqs = [s for s in subsets(j) if s.bit_count() < limit]
+        return [sum(chi(s, j ^ x) for s in freqs) for x in inputs]
+
+    for a, b, u, v in [(7, 14, 23, 46), (7, 28, 39, 30), (7, 25, 15, 57)]:
+        extras = (u ^ a) | (v ^ b)
+        for s, t in product(range(1, 5), repeat=2):
+            ka, kb = kernel(a, s), kernel(b, t)
+            actual = sum(ka[x] * g[x | a] * kb[x] * g[x | b] for x in inputs
+                         if x & extras == extras)
+            expected = 0
+            for z in subsets(127 ^ (u | v)):
+                for w in subsets((u & v) & ~extras):
+                    ma = sum(ka[x | w | extras] * g[x | v | extras | z]
+                             for x in subsets(a & ~v))
+                    mb = sum(kb[y | w | extras] * g[y | u | extras | z]
+                             for y in subsets(b & ~u))
+                    expected += ma * mb
+            check(actual == expected)
+
+
 if __name__ == "__main__":
     test_parseval()
     test_cliques()
     test_projection()
-    print("Passed 256 sign tables, 64 activation patterns, 9 projection pairs.")
+    test_overlap()
+    print("Passed 256 sign tables, 64 activation patterns, 9 disjoint and 48 overlapping projection pairs.")

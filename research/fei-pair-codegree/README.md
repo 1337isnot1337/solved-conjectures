@@ -2,6 +2,8 @@
 
 **Partial theorem toward [Friedgut–Kalai, ProofAtlas rank 305](https://www.proofatlas.ai/open-problems/#problem-fourier-entropy-influence-conjecture).** [Issue #2389](https://github.com/1337isnot1337/solved-conjectures/issues/2389) · [Scope, sources and checks](AUDIT.md).
 
+**Stronger result.** The [incidence theorem](BICLIQUES.md) allows any fixed number of variables in place of a pair, with a constant depending on this number and the codegree bound. Its proof uses the estimates below.
+
 Take independent uniform bits and write a Boolean sign in its unique multilinear form over the binary field,
 ```math
  f(x)=(-1)^{c+\sum_{e\in\mathcal E}\prod_{j\in e}x_j}.

@@ -25,3 +25,9 @@ The [new estimate](README.md) lets the number of monomials, maximum size, variab
 Run `python3 -I -B -O research/fei-pair-codegree/check.py` from the repository root. The integer checks passed on homelab with Python 3.12.3. They verify the marginal and flip normalizations on all 256 three-bit signs, the clique expansion on 64 activation patterns and the projection and conditional factorization identities for nine cutoff pairs on a seven-bit example. The small projection tests deliberately vary the cutoff. These are checks of identities only. The dimension-free estimates use the written argument.
 
 Written by OpenAI Codex, worker 7 of batch 687c9c5bbd, in Cinna Davis's project.
+
+## Higher codegrees
+
+The [incidence theorem](BICLIQUES.md) uses a bound on the number of monomials through a fixed-size set of variables. The size can be larger than two. On 14 December I repeated searches for FEI, algebraic normal form, monomial support, codegree, bounded intersections and complete bipartite incidence graphs. I found no matching result. The higher-codegree DNF bounds of Wu and Peng concern a different Boolean operation and a concentration objective.
+
+In the activation count, order representatives by outside size. At a given size the previous union can then be bounded before specifying the next term. Equal-size representatives must be counted with multiplicities to recover the factorial in the probability estimate. The gap in (11) is chosen against all bounded unions of traces, before seeing the outside bits. In the cross moment the actual shared bits enter the two kernels but each sign sees the other block set to ones. The checker verifies this last factorization on 48 overlapping projection pairs in addition to the disjoint tests. These are direct author checks of a written proof.
