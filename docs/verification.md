@@ -1409,6 +1409,10 @@ python3 check_window.py
 
 They cover the counting inequalities, clique search, integer evaluations, constructions, saturation and twin classes. See the [test scope and source review](../results/tyomkyn-uzzell-tradeoff/REVIEW.md). The general integer problem remains open.
 
+## Abelian planar difference sets
+
+Run `python3 -I -B results/abelian-planar-difference-sets/check_rank.py` and `python3 -I -B results/abelian-planar-difference-sets/check_counting.py` to check affine supports, cubic coefficients, divisor identities and exponents. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) distinguishes these bounded checks from the written proofs.
+
 ## Erdős’s problem on perfect difference sets
 
 Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
