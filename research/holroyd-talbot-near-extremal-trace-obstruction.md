@@ -11,7 +11,7 @@ Take the four A_i and all members of the z-star that meet every A_i. The resulti
 Let S denote that maximum star size. In either graph, the set of z-star members disjoint from any one A_i has size choose(r+d,r−1), because its available complement after fixing z has exactly r+d vertices and has no edge (A_i removes one edge endpoint). Among the six pairs, the only intersections of A_i and A_j with size greater than one are (1,3) and (2,4), each of size r−2. For the other pairs the complement of their union after fixing z has size 1+d, less than r−1. For the two large-overlap pairs this complement has size r−2+d and contains no edge. Thus there are no double exclusions when d=0, and exactly two double exclusions of one set each when d=1. No triple exclusion is possible: among any three indices at least one of their pairs had no common excluded member. Inclusion-exclusion, then restoring the four exceptions, gives precisely
 
 ```math
-S-4r+4quad(d=0),qquad S-2r(r+1)+6quad(d=1).
+S-4r+4\quad(d=0),qquad S-2r(r+1)+6\quad(d=1).
 ```
 
 The graph has at least 2r−1 isolated vertices, so S is at least choose(2r−2,r−1), exponential in r. The absolute deficit is linear at the endpoint and quadratic just inside the strict band, while the relative deficit decays exponentially up to polynomial factors. Any inclusion-maximal extension of this family still lacks a trace, since its original four sets remain. No claim is made that this is the largest family without an independent trace.
