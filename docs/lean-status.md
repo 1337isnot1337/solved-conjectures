@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Kelly–Ulam reconstruction conjecture: paired anchor neighborhoods
+
+[Proof and audit](../results/reconstruction-paired-anchor-shadows/PROOF.md). Reconstructs colored graphs with at most two vertices per named color and ordinary graphs with qualifying rigid or involutive anchors. No unrestricted reconstruction claim. Direct written self-audit only; no independent mathematical review or Lean verification.
+
 ## Friedgut–Kalai conjecture: gated Fourier phase extensions
 
 [Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.

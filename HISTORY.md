@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Kelly–Ulam reconstruction conjecture: paired anchor neighborhoods
+
+[Proof and audit](results/reconstruction-paired-anchor-shadows/PROOF.md). Reconstructs colored graphs with at most two vertices per named color and ordinary graphs with qualifying rigid or involutive anchors. No unrestricted reconstruction claim. Direct written self-audit only; no independent mathematical review or Lean verification.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
