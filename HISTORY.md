@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
+
+[Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.
+
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
