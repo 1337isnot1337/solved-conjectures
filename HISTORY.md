@@ -68,6 +68,10 @@
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+## 14 December 2026 — Féray’s cycle limits for non-power words
+
+The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
+
 ## 14 December 2026 — Féray’s two cycle limits and sharp rate verified in Lean
 
 The [completed formalization](results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions) proves the two cycle limits, total-variation mixing and the sharp leading asymptotic for στσ²τ². Counting marked subsets supplies the character estimate. Counting their possible coefficient restrictions bounds the reciprocal dimensions. This changes the verification status of the existing entry and preserves its scope, rank and attribution.
