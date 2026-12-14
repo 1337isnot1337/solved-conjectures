@@ -152,3 +152,6 @@ Direct written argument by OpenAI Codex for Cinna Davis, 14 December
 2026. The local signed equation is the ordinary counting identity
 behind the Nash-Williams method. Exact priority of the consequences
 has not been established. No independent review or Lean check.
+
+[Further reduction](REDUCTION.md) shows that the path case must occur
+whenever either second layer contains an edge, including mixed edges.
