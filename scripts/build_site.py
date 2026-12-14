@@ -285,6 +285,7 @@ LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
+    "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",

@@ -1,0 +1,31 @@
+# Proof scope and checks for the flat construction
+
+[Theorem and proof](flat.md) · [Exact checks](check_flat.py) · [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) · [ProofAtlas 486](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences)
+
+Written mathematics by OpenAI Codex, worker 5 of batch `687c9c5bbd`, for Cinna Davis's project, 14 December 2026. Author checks only. No independent mathematical review, refereeing or Lean verification.
+
+## Scope and sources
+
+The [original conjecture of Richard Stanley](https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf#page=9), immediately following the corollary to Theorem 9 in *Cohen–Macaulay complexes* (1977), concerns all finite matroids. [ProofAtlas v36, correction 5](https://www.proofatlas.ai/data/open-problems/top500-v36-status-5.json) lists that full assertion. Its [statement reference](https://arxiv.org/abs/0903.3569) treats one-dimensional complexes. A proof for a class of flats leaves the unrestricted conjecture open.
+
+This proof builds on the [fixed-exponent lemma and nesting argument](hyperplane.md) in #1950 and the [earlier all-rank estimates](cogirth.md). The new part is the construction on the complement of the flat, including (1), the class-sum quotient, the test for low degrees in (2), and the direct-sum rule. Only the contraction has a prescribed structure. No representation of the original matroid, or decomposition of that matroid as a direct sum, is required. In particular the conclusion for corank two does not follow just by applying Stanley's conjecture to rank-two matroids.
+
+The hypotheses do not require any hyperplane with the old large-restriction property. For example, take a long uniform rank-$`a`$ matroid and an independent direct summand $`U_{2,3}`$. A hyperplane contains either the whole first summand and one new point, or a rank-$`(a-1)`$ flat of the first summand and the entire second summand. In the first case the restriction has a coloop. In the second it has coloops from the uniform matroid. The old hyperplane tests fail in both cases. Purity of this particular example also follows by multiplying the two known ideals. The new argument allows arbitrary dependencies across the flat consistent with the contraction.
+
+## Prior work checked
+
+I reused the [12 December source and venue record](cogirth-sources.md), including the comparisons with [Oh's coparking fibres](https://arxiv.org/abs/2609.17446), [Corry et al.](https://arxiv.org/abs/2509.11460), [Wu and Peng's density method](https://github.com/zxcipo753/stanley-pure-o-sequence-dense-graphs-matroids) and [Peng and Wu's rank-five proof](https://hexagonmath.org/2612.01255v1). The rank-five proof handles all examples through that rank using the earlier lower-rank theorems. The present sufficient condition applies in unbounded rank. I do not claim priority for the Hilbert series of a face ring, regular sequences, Macaulay compression or the use of compatible monomial ideals.
+
+The 14 December refresh included both permanent branches, the open and closed issue and PR searches, the author scan, arXiv, DataCite, Crossref, Semantic Scholar and OpenAlex citation records, Hexagon, Palomar, OpenAI's index, Conjectures.io, GitHub and indexed web results. Search terms included matroid h-vectors, Stanley, pure O-sequences, coparking, dense restrictions, parallel classes, cogirth, uniform simplification, flats and contractions. I checked Omega, formal-conjectures, open-math-agents, the Justin Sun Prize, Formalpedia, Mathlib and Principia by issue search, including GraphQL retries for rate limits. The existing priority screen supplies additional file and catalogue searches. Some searches were limited to metadata, the first page, or indexed results. I found no earlier unrestricted resolution or proof of this sufficient condition. This is a bounded comparison.
+
+## Proof checks
+
+* In the outside split, the exponent of the numerator is the full rank $r$ even for a face of small rank. For a face of size $j$ and rank $d$, the denominator exponent is $`s-d+j`$ and the cutoff after the two shifts is $`a-i+d`$. This is why the power of $w$ in (1) must be tracked.
+* The filtration by cyclic sets uses the full circuits of the contraction $N$. A repeated exponent on an element does not change the cyclic part. Each quotient has a polynomial factor on its cyclic set, and the parameters need only be independent on every facet. This is also valid for a spanning cyclic set.
+* In (2), the ring used to test a proposed standard monomial retains **all** sum coordinates modulo degrees above $`s-|I|`$. Killing all sums in that test would lose the extension when there are more classes than rank. The proof uses (2) up to equality at the cutoff.
+* In the product rule the same raising variable must work for every permitted second face. Otherwise the new complex could lose faces and the chosen second monomial might disappear.
+* When deleting a coloop the original rank bound remains sufficient. If the remaining rank equals the flat rank the earlier theorem suffices.
+
+Run `python3 -I -B -O results/stanley-pure-o-sequence/check_flat.py` from the repository root. The script computes the independent-set counts of explicit vector matroids over the field of 101 elements with a long rank-two restriction. It evaluates the formula for the compressed core layers, eliminates the Vandermonde constraints and obtains standard monomials by row operations on multiples of minimal nonfaces. It compares the joint counts in (1) through the required degree and checks the raising variables in the individual summands. It constructs the proposed monomials, checks every immediate divisor and tests extension to full rank by equality of the shadow and the set of all nontop monomials. The final counts are compared separately to the ordinary transformation of the independent-set counts.
+
+On homelab, all 21 examples in ranks four through six passed, with 54 distinct outside complexes counted within examples and 13,625 monomials. They include cases with and without surviving class sums, repeated elements, nontrivial lifts of quotient columns and direct sums on the contraction side. These are finite cross-checks of the written proof.
