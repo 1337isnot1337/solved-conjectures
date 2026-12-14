@@ -2,7 +2,7 @@
 
 ## Féray’s positive non-power words
 
-**Partial Lean verification on research.** The general word proof now has checked ranked stationarity, conservation of mass in every weak limit and the implication from the ranked limit to the marked limit. Identifying the limiting distribution remains open in Lean. See the [checked statements and remaining hypothesis](../research/feray-nonpower-words/FORMALIZATION.md).
+**Partial Lean verification on research.** Every subsequential limit has unit mass and is invariant under the split–merge operator raised to the greatest common divisor of the letter counts. The phase average is stationary under one step. [Two remaining hypotheses](../research/feray-nonpower-words/FORMALIZATION.md#the-stationary-average-and-the-remaining-identification) concern uniqueness of the stationary law and equality of the phases.
 
 ## Féray’s conjugate-power word-measure conjectures
 

@@ -6,7 +6,7 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 ## Féray’s positive non-power words
 
-[The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) treats arbitrary fixed positive non-power words. A finite bound on small cycles proves that every subsequential limit has mass one. The same subsequence works before and after the independent switches. [The finite transition](../lean/Conjectures/NonpowerWordFiniteKernel.lean) has been checked. Passing to the limiting split–merge operator and identifying the law, including removal of the phase average, remain open in [#2394](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
+[The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) treats all fixed positive non-power words in two letters. The [finite-to-continuous limit](../lean/Conjectures/NonpowerWordKernelPowers.lean) gives invariance under both letter counts. The [phase argument](../lean/Conjectures/NonpowerWordMergerCriterion.lean) reduces both cycle limits to one-step uniqueness and a property of mergers under the ranked uniform stick law. For coprime counts only uniqueness is needed. These hypotheses remain open in [#2394](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
 
 ## Féray’s conjugate-power word-measure conjectures
 
