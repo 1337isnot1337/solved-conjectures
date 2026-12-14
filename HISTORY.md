@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
 ## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
