@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Frankl’s conjecture (partial).** [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Fixed rare adjacent vertices under all exterior traces of a degree-two path, a strict bound, and a uniform weighted limit. Unrestricted conjecture open.
 - **Gallai’s path decomposition conjecture (partial).** [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. A [signed endpoint supplement](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md) gives an exact allocation test and absorbs specified edges inside the fibers.
 - **Loebl–Komlós–Sós conjecture (partial).** [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). A high-induced average degree of at least k−4 together with the median-degree hypothesis forces every k-edge tree. The unrestricted conjecture remains open.
 - **Linial’s path-partition conjecture (partial).** [Proofs and audit](../results/linial-path-partition-join-closure/README.md). Complete bidirected joins, universal profiles for directed cographs, and exact transfer through acyclic or semicomplete quotients with concave modules. The unrestricted conjecture remains open.

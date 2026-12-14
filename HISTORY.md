@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds and uniform weighted limit. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
 ## 14 December 2026 — Alon–Tarsi conjecture: fixed autotopism strata
 
 [Proof and audit](results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
