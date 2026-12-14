@@ -85,3 +85,11 @@ for(let k=0;k<3300;k++){
 }
 A(accepted>0&&accepted<3300&&improved>0&&expanded>0);
 console.log('Compatible debit: '+accepted+' admitted random trees, '+improved+' strict matching improvements, '+expanded+' beyond raw depth two; all cuts audited.');
+
+for(let m=3;m<=7;m++){
+ const ar=Array.from({length:m},(_,i)=>[0,i+1]);
+ const br=Array.from({length:m},(_,i)=>({u:i+1,v:m+1+i,alts:[(i+1)%m+1]}));
+ const z=analyze(2*m+1,ar,br,build(2*m+1,ar,br));
+ A(z.valid&&z.depth===2&&z.K===0&&z.O===Math.floor(m/2)&&z.actual===2*m);
+}
+console.log('Cyclic interference: full-width debit verified on five cycle sizes.');
