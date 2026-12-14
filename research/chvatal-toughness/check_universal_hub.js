@@ -82,3 +82,51 @@ assert(tested&&odd);
 console.log(JSON.stringify({width,tested,odd,cuts,deletions,choices}));
 }
 run(false);run(true);
+
+{
+const A=require('node:assert/strict');
+let seed=18742;const rnd=n=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)>>>10)%n;
+let cases=0,cutChecks=0,swaps=0;
+for(let rep=0;rep<1300;rep++){
+ const n=2+rnd(8),m=n*(1+rnd(4)),h=rnd(n), E=[];
+ for(let i=0;i<m;i++){const a=i%n,choices=new Set([a]);for(let j=0;j<1+rnd(n);j++)choices.add(rnd(n));E.push([a,[...choices]]);}
+ let t=1000;
+ for(let I=1;I<(1<<n)-1;I++){
+  const c=E.filter(([a,V])=>!(I>>a&1)&&V.some(v=>I>>v&1)).length;
+  t=Math.min(t,c);cutChecks++;
+ }
+ if(t<1)continue;
+ const candidates=Array.from({length:n},(_,i)=>i).filter(i=>i!==h&&E.some(([a,V])=>a===i&&V.includes(h)));
+ if(!candidates.length)continue;
+ const nt=1+rnd(Math.min(t,candidates.length)),T=new Map();
+ for(let j=0;j<nt;j++){const i=candidates.splice(rnd(candidates.length),1)[0]; const C=E.map(([a,V],s)=>(a===i&&V.includes(h)?s:-1)).filter(x=>x>=0);T.set(i,C[rnd(C.length)]);}
+ const R=new Set(T.values()),F=new Set();
+ for(let j=rnd(t-nt+1);j;j--){const C=E.map((_,s)=>s).filter(s=>!F.has(s)&&!R.has(s));if(!C.length)break;F.add(C[rnd(C.length)]);}
+ const src=h,sink=n+m, G=Array.from({length:sink+1},()=>[]);
+ function add(a,b,cap){const e={b,cap,rev:G[b].length};G[a].push(e);G[b].push({b:a,cap:0,rev:G[a].length-1});return e;}
+ const gates=new Map();
+ E.forEach(([a,V],s)=>{if(!R.has(s)&&!F.has(s)){
+   const g=add(a,n+s,1),entries=V.filter(v=>v!==a).map(v=>[v,add(n+s,v,1)]);gates.set(s,[g,entries]);
+ }});
+ for(const i of T.keys())add(i,sink,1);
+ let value=0;
+ while(true){
+  const Q=[src],prev=Array(sink+1).fill(null);prev[src]=[-1,-1];
+  for(let j=0;j<Q.length;j++){
+   const a=Q[j];G[a].forEach((e,k)=>{if(e.cap&&!prev[e.b]){prev[e.b]=[a,k];Q.push(e.b);}});
+  }
+  if(!prev[sink])break;
+  for(let v=sink;v!==src;){const [a,k]=prev[v],e=G[a][k];e.cap--;G[v][e.rev].cap++;v=a;}
+  value++;
+ }
+ A.equal(value,nt); const next=E.map(x=>x[0]);
+ for(const [s,[g,es]] of gates)if(g.cap===0){const used=es.filter(([,e])=>e.cap===0);A.equal(used.length,1);next[s]=used[0][0];}
+ for(const [i,s] of T){A.equal(E[s][0],i);next[s]=h;swaps++;}
+ for(const s of F)A.equal(next[s],E[s][0]);
+ for(let a=0;a<n;a++)A.equal(next.filter(v=>v===a).length,E.filter(([v])=>v===a).length);
+ A(next.every((a,s)=>E[s][1].includes(a)));cases++;
+}
+A(cases&&swaps);
+console.log(JSON.stringify({cases,cutChecks,swaps}));
+
+}
