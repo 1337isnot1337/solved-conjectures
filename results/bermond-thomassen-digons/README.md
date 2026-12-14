@@ -15,6 +15,7 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Strict sink-boundary condition](SINK-BOUNDARY.md)
 - [Stable-return linkage criterion](STABLE-RETURN-LINKAGES.md)
 - [Cycle-factor resilience](CYCLE-FACTOR-ROBUSTNESS.md)
+- [Prescribed factor arcs](FACTOR-PINNING.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.

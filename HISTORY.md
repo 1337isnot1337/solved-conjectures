@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
+
 ## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
