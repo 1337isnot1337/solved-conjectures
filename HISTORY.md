@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Repository maintenance: copied CI receipts removed
+## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
 
-[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read, one-off receipt scripts and six unreferenced Lean modules left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
+[Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): full universal-label width at arbitrary quotas and exact prescribed-star fan cuts. No rank or status change.
 
 ## 14 December 2026 — Chvátal’s toughness conjecture: exact slot decomposition
 
@@ -552,6 +552,10 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
 [Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
+
+## 14 December 2026 — Repository maintenance: copied CI receipts removed
+
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read, one-off receipt scripts and six unreferenced Lean modules left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
