@@ -3486,6 +3486,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: component–block flow
+
+[Component–block flow](../results/bermond-thomassen-digons/COMPONENT-BLOCK-FLOW.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#componentblock-flow). The zero-deficiency criterion is exact for the specified tournament-remainder certificate with clique blocks. No independent review or full resolution.
+
 ### Bermond–Thomassen: matched hole covers
 
 [Matched hole covers](../results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#matched-hole-covers). A fixed missing-pair cover can be tested by bipartite matching; no algorithm for selecting such a cover or result for unrestricted inputs is claimed.
