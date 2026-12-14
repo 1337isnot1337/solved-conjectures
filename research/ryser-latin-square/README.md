@@ -1,5 +1,12 @@
 # Ryser’s Latin square conjecture
 
+**14 December 2026, inverse theorem.** A large Latin square with no transversal
+must have [nearly unbiased unit-circle labels](phases.md) on its three parts.
+Row times column predicts symbol with mean squared error of order at most
+the inverse fortieth root of the order. This follows by [bounding information
+in a sequence of binary measurements](information.md). See the [checks](phase-audit.md).
+Exact relations can occur at odd order, so further work is needed.
+
 **14 December 2026, arbitrary Latin squares.** A [three-column walk](mixing.md)
 gives a sufficient spectral condition for completing every small partial transversal.
 For any fixed positive exponent below one twelfth, gap at least the
