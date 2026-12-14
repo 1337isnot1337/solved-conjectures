@@ -48,7 +48,7 @@ for(let m=0;m<4;m++) {
  const taken=positive.map(({o,e},i)=>({o,e:(1<<o)|(e&((m>>i)&1?12:3))}));
  A(!enumerate(2,[1,1],taken));
 }
-const negative=[{o:0,e:7},{o:1,e:30},{o:1,e:30}];
+const negative=[{o:0,e:7},{o:1,e:26}];
 A(!testCuts(2,[1,1,1],negative));
 A(!enumerate(2,[1,1,1],negative));
 let seed=41687411;

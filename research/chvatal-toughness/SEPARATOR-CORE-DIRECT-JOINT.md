@@ -26,7 +26,7 @@ There is an equivalent matching interpretation. Let b(S) count the gates owned i
 
 With core {a,b} anchored by P, take a single unreserved slot owned by a, eligible for {a,b,x}, and a b-owned slot eligible for {b,y}. Both outside labels x,y have one owned slot eligible to return only to a. The a-owned gate **must** send one unit to x and one to b. This is feasible only by using the same physical gate as a source in one color and a repair in the other. The earlier disjoint-reserve construction cannot realize the stipulated moves with these unreserved slots.
 
-For a failure of uncoupled feasibility, use outside labels x,y,z, all returning only to a. The only a-owned unreserved slot sees {a,b,x}, and b has two unreserved slots seeing b and all outsiders. A direct assignment exists by using the two b gates. The a-owned slot independently supports two repair transfers to b. But the joint problem fails on S={a}, J=empty: three returns are forced into S, while its sole gate has combined capacity two. In particular the isolated direct assignment does not certify that its actual departure counts are repairable.
+For a failure of uncoupled feasibility, use outside labels x,y,z, all returning only to a. The only a-owned unreserved slot sees {a,b,x}, and b has one unreserved slot seeing b,y,z. A direct assignment exists: send x from a and y,z from b. If repairs have separate use of the a-owned gate, it can independently transfer two units from a to b, exactly the departures at b. But the joint problem fails on S={a}, J=empty: three returns are forced into S, while its sole gate has combined capacity two. In particular the isolated direct assignment does not certify that its actual departure counts are repairable.
 
 ## Attribution and replay
 
