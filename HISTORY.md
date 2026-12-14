@@ -80,6 +80,10 @@ Added the [colour-pool packing theorem](results/bec-matched-triangle-factors/COL
 
 The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
 
+## 14 December 2026 — Conway–99 two-cross-edge triangle-pair lower bound
+
+[Conway–99 crossing notes](docs/conway-99-crossings/README.md), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). Any strongly regular graph with parameters $`(99,14,1,2)`$ has at least 1,224 unordered pairs of disjoint triangles joined by exactly two edges (with equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, sharpening Cinna Davis’s 1,188 bound (and Tom Maciejewski’s 495 / 209,781-hexagon bound). Written proof with exact Python and $`2^{21}`$-mask C++20 local checks; existence remains open, with no Lean verification or independent review.
+
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
 [Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.
