@@ -50,7 +50,7 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs establish the two-endpoint formula in these classes. The unrestricted conjecture remains open. No Lean verification or independent review.
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 

@@ -44,7 +44,12 @@
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs establish the two-endpoint formula in these classes. The unrestricted conjecture remains open. No Lean verification or independent review. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples.
+
+```sh
+python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+```
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
