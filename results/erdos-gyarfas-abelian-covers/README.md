@@ -128,4 +128,4 @@ independent pinned-kernel replay.
 
 [Nonplanar tight-leaf caps](SIX-SINGLETONS-SIX-SHORT-NONPLANAR-CAPS.md) are excluded, and [two cubic cube shores with two direct cut edges](SIX-SINGLETONS-PAIRED-CONSTANT-CUBES.md) force a physical sixteen-cycle. Other planar cap configurations and planar braces are not covered.
 
-The [same-color all-interleaving planar cap profile](SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) is excluded by a short-cycle and disk argument. Other planar cap configurations and planar braces are not covered.
+The [same-color higher-degree planar cap profiles](SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) are excluded by short-cycle and disk arguments. Mixed-color caps and other planar braces are not covered.
