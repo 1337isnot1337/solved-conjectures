@@ -1969,7 +1969,7 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v415,') }}
         run: python3 results/babai-spectrum-paths/verify.py
       - name: Check caterpillars packed with all smaller paths
-        if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
+        if: ${{ !contains(steps.scope.outputs.skip, ',v000,') }}
         run: python3 -I -B results/gyarfas-lehel-nested-label-packing/check_caterpillars.py
       - name: Check the two-difference Motzkin formula
         if: ${{ !contains(steps.scope.outputs.skip, ',v416,') }}
