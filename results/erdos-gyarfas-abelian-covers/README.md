@@ -109,3 +109,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Deleted doubles at a single overlap
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) for two deleted doubles in the cubic brace and a constant one-double planar frame. No independent review or full conjecture claim.
