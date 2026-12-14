@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Disjoint marked Erdős–Gyárfás layout
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) records the complete disjoint marked-layout exclusion in the specified disjoint 2+1+1+1+1 case.
+
 ## 14 December 2026 — Marked simple planar Erdős–Gyárfás brace exclusion
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) excludes the specified disjoint 2+1+1+1+1 subcase, not the whole conjecture.

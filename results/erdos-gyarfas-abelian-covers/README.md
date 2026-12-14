@@ -105,3 +105,7 @@ independent pinned-kernel replay.
 ### Marked simple planar brace with four short stars
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) for the disjoint 2+1+1+1+1 branch when the retract is a simple planar brace before parallel deletion. This is a self-audited partial, not a conjecture resolution.
+
+### Disjoint marked six-defect layout
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) for the six-defect marked layout with pairwise disjoint short stars; the mark may terminate at leaves. No independent review or full conjecture claim.
