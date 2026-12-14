@@ -40,7 +40,7 @@ for(const sizes of [[2,2,5,2,4],[3,3,2,3,4],[8,8,9,8,8],[9,8,9,8,9]])for(const s
  function add(e,u,p){A(e&bit(u));const z=E.length;E.push(e);d[u]++;S.push(p||[e,e]);return z;}
  function shared(e,p){return add(e,pick(e&(mixed++<t?I:J)),p);}
  for(const P of parts)for(let k=1;k<P.length;k++){
-  const a=bit(P[k-1]),b=bit(P[k]);internal.push(shared(a|b,[a,b]));
+  const a=bit(P[k-1]),b=bit(P[k])|(k===1&&P.length>=4?bit(P[3]):0n);internal.push(shared(a|b,[a,b]));
  }
  for(let k=0;k<2;k++)for(let z=0;z<2;z++)cross[k].push(shared(sides[k]));
  A.equal(mixed,2*t);
@@ -139,4 +139,32 @@ console.log('Two overlapping ternary merges: '+tested+' large five-part models, 
  for(let j=0;j<E.length;j++)p[root(M[2*j])]=root(M[2*j+1]);
  A(p.every((_,v)=>root(v)===root(0)));
  console.log('Center-fragility replay: planted tight Z and Z-minus-leaf; the repaired choices pass every literal Hall cut.');
+}
+
+{
+ const links=[
+  [1n,10n],[2n,4n],[8n,16n], // a robust path with one broad side on labels 0..4
+  [32n,64n],[64n,128n]      // other part labels 5..7
+ ];
+ // The broad side of slot 0 lies in the other path-side component both
+ // before and after replacing 0-1 by 0-3.
+ const U=(1n<<8n)-1n;
+ const F=[];
+ const hit=(p,X)=>Number(!!(p[0]&X))+Number(!!(p[1]&X));
+ function pop(x){let n=0;for(;x;x&=x-1n)n++;return n;}
+ for(let X=1n;X<U;X++)if(links.filter(p=>hit(p,X)!==1).length<=1)F.push(X);
+ let pairs=0, moves=0;
+ for(const I of F)for(const J of F){
+  if(!(I&J)||(I|J)===U)continue;
+  if(links.some(([a,b])=>((a|b)&I)&&((a|b)&J)&&!((a|b)&I&J)))continue;
+  pairs++;A(pop(I^J)<=2);
+  const e=links.findIndex(p=>hit(p,I)!==1),f=links.findIndex(p=>hit(p,J)!==1);
+  if(e>=0&&f>=0&&e!==f&&pop(I&~J)===1&&pop(J&~I)===1){
+   moves++;
+   if(hit(links[e],I)===0)A(links.every(p=>hit(p,I|J)===1));
+   else A(Boolean(((I&~J)&(links[e][0]|links[e][1]))));
+  }
+ }
+ A(pairs>0&&moves>0);
+ console.log('Pair-adapted robust trees: '+pairs+' eligible overlap comparisons and '+moves+' two-flip transitions audited on mixed-depth profiles.');
 }
