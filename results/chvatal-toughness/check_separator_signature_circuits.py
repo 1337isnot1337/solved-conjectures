@@ -466,3 +466,63 @@ for t in range(2,8):
         assert partial_hub([t]*q,B,G,R)
         hub+=1
 print(f'{twos} two-signature critical-connector lifts and {hub} broad-hub forest lifts')
+
+# Three pair-component transversals: replay exact cuts and physical Euler lifts.
+def three_transversal_replay():
+    import random
+    rng = random.Random(2342)
+    lifts = {"same": 0, "opposite-center": 0, "tight-center": 0}
+    for t in range(2, 7):
+        q = 2*t+1
+        all_q = set(range(q))
+        demand = [t]*q
+        for trial in range(50):
+            cuts = sorted(rng.sample(range(1, q), 2))
+            C = [list(range(a, b)) for a, b in zip([0]+cuts, cuts+[q])]
+            F = [(i, j) for P in C for i, j in zip(P, P[1:])]
+            A = [{x,y} for x,y in F]
+            parts = [[P[::2], P[1::2]] for P in C]
+            color = [rng.randrange(2) if parts[i][1] else 0 for i in range(3)]
+            S = [set(parts[i][color[i]]) for i in range(3)]
+            u = [rng.choice(sorted(s)) for s in S]
+            v = [rng.choice(sorted(s)) for s in S]
+            opposite = None
+            if trial%3==0:
+                opposite = next(i for i in range(3) if len(C[i])>=2)
+                v[opposite] = rng.choice(parts[opposite][1-color[opposite]])
+            A += [set(u),set(v)]
+            if trial%3==1:
+                want = rng.randrange(3)
+                I = set().union(*[S[i] if i==want else set(C[i])-S[i] for i in range(3)])
+                h = t*(len(I)+1)-sum(bool(a&I) for a in A)
+                if not (0<=h<=q*t-len(A)):
+                    continue
+                A += [all_q]*h+[all_q-I]*(q*t-len(A)-h)
+            else:
+                A += [all_q]*(q*t-len(A))
+            fam = [{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+            slack = {frozenset(I):sum(bool(a&I) for a in A)-t*len(I) for I in fam}
+            if min(slack.values())<t:
+                continue
+            if opposite is None:
+                risks = [set().union(*[S[i] if i==j else set(C[i])-S[i] for i in range(3)]) for j in range(3)]
+                tight = [i for i,P in enumerate(risks) if slack[frozenset(P)]==t]
+                assert len(tight)<=1
+                center = tight[0] if tight else 0
+                lifts["tight-center" if tight else "same"]+=1
+            else:
+                center = opposite
+                lifts["opposite-center"]+=1
+            j,k = [i for i in range(3) if i!=center]
+            E = F+[(u[center],u[j]),(v[center],v[k])]
+            for I in fam:
+                a = sum((x in I)!=(y in I) for x,y in E)
+                b = sum(x not in I and y not in I and bool(A[s]&I) for s,(x,y) in enumerate(E))
+                assert a+2*b<=2*slack[frozenset(I)]
+            groups = [[i] for i in range(len(A))]
+            reserve = [(i,s) for s,e in enumerate(E) for i in e]
+            assert partial_hub(demand,A,groups,reserve)
+    assert all(lifts.values()), lifts
+    print("Three-pair-component transversal lifts:", lifts)
+
+three_transversal_replay()
