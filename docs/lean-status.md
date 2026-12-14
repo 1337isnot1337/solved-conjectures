@@ -1,5 +1,9 @@
 # Lean verification status
 
+## 1/3–2/3 conjecture (method theorem)
+
+[Written proof and audit](../results/one-third-two-thirds/PROOF.md); no Lean formalization or independent review. The conjecture remains open.
+
 ## Szymanski endpoint-switch certificate (method boundary)
 
 [Written proof and audit](../results/szymanski-almost-all/ENDPOINT-SWITCH.md); no Lean formalization. The [residual rematching theorem](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) is also written only, as is its [exchange-distance follow-up](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md). The [antipodal repair construction and obstruction](../results/szymanski-almost-all/ANTIPODAL-REPAIR.md) also have no Lean formalization. The [four-start result](../results/szymanski-almost-all/FOUR-START.md) uses a written lift and exact finite certificates; it is not formalized. The [repetition-coset extension](../results/szymanski-almost-all/REPETITION-COSETS.md) is a written result only. Unrestricted routing remains open.
