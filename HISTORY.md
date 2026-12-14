@@ -12,6 +12,10 @@
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+## 14 December 2026 — Féray’s marked cycle
+
+Lean [bounds the marked-cycle CDF error](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-cycle-containing-the-marked-point) by the word’s total-variation distance plus one grid step. This gives Féray’s first cycle limit conditional on mixing. The verification status remains partial.
+
 ## 14 December 2026 — Parity-coset energy for Féray’s word
 
 Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-finite-energy-bound) for every degree. The conditional mixing theorem now needs only the uniform character and reciprocal-dimension estimates. The verification status remains partial.

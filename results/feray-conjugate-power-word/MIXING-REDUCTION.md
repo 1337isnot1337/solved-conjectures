@@ -1,6 +1,6 @@
 # Féray’s total-variation mixing reduction in Lean
 
-For independent uniform permutations $`\sigma,\tau\in S_n`$, let $`W=\sigma\tau\sigma^2\tau^2`$. Lean identifies the finite word law in every degree. For sufficiently large degrees it derives the word’s total-variation rate and convergence from two representation-theoretic estimates. It also computes the ordinary character moment of the actual class-product law in every degree. [Written proof](PROOF.md#2-mixing-two-classes-with-few-cycles) · [Conditional rate and limit](../../lean/Conjectures/FerayWordMixingLimit.lean).
+For independent uniform permutations $`\sigma,\tau\in S_n`$, let $`W=\sigma\tau\sigma^2\tau^2`$. Lean identifies the finite word law in every degree. For sufficiently large degrees it derives the word’s total-variation rate and convergence from two representation-theoretic estimates. It also computes the exact class-product character moment and bounds the error in the distribution of the marked cycle at every positive degree. [Written proof](PROOF.md#2-mixing-two-classes-with-few-cycles) · [Conditional rate and limit](../../lean/Conjectures/FerayWordMixingLimit.lean).
 
 ## Probability laws
 
@@ -16,7 +16,7 @@ D_n\le\varepsilon+\frac{n+1}{n^4}.
 
 The exceptional representatives contribute at most their probability because the total variation of two probability laws is at most one. [Convexity for finite mixtures](../../lean/Conjectures/FerayWordMixtureVariation.lean) · [Finite reduction](../../lean/Conjectures/FerayWordMixingReduction.lean) · [Exceptional probability](FORMALIZATION.md#cycle-counts-and-the-exceptional-event).
 
-`TypicalClassMixing` requires a single constant $`M\ge0`$ such that, for all sufficiently large $`n`$, every representative satisfying both cutoffs has class-product error at most $`M(\log n)^2/n`$. Here $`\log`$ is natural. Under this hypothesis, `wordTV_isBigO_of_class_mixing` proves $`D_n=O((\log n)^2/n)`$ and `tendsto_wordTV_of_class_mixing` proves $`D_n\to0`$. The character calculation below proves this hypothesis from the two estimates below. The sharp leading term and the two limiting cycle laws remain in the written proof. [Limit module](../../lean/Conjectures/FerayWordMixingLimit.lean) · [Sharp asymptotic](SHARP-RATE.md) · [Tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
+`TypicalClassMixing` requires a single constant $`M\ge0`$ such that, for all sufficiently large $`n`$, every representative satisfying both cutoffs has class-product error at most $`M(\log n)^2/n`$. Here $`\log`$ is natural. Under this hypothesis, `wordTV_isBigO_of_class_mixing` proves $`D_n=O((\log n)^2/n)`$ and `tendsto_wordTV_of_class_mixing` proves $`D_n\to0`$. The character calculation below proves this hypothesis from the two estimates below. This convergence implies the first cycle limit in Lean. The sharp leading term and ranked-cycle limit remain in the written proof. [Limit module](../../lean/Conjectures/FerayWordMixingLimit.lean) · [Sharp asymptotic](SHARP-RATE.md) · [Tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
 
 ## From character estimates to the word law
 
@@ -82,6 +82,26 @@ For representatives satisfying the two cycle cutoffs, put $`K=8/\log 2`$ and $`q
 
 The square root gives a single constant for every representative satisfying the cutoffs. The finite mixture bound then yields $`D_n=O((\log n)^2/n)`$ and $`D_n\to0`$. Lean verifies these deductions conditional on the two remaining estimates. [Estimate for the character sum](../../lean/Conjectures/FerayWordSpectralEstimate.lean) · [Transfer for actual representations](../../lean/Conjectures/FerayWordCharacterTransfer.lean).
 
+## The cycle containing the marked point
+
+Féray’s [first conjecture](https://ems.press/content/serial-article-files/53596?nt=1#page=66) concerns the cycle containing 1. In the [posted definition](https://github.com/1337isnot1337/solved-conjectures/blob/a4c5d46d03db0f71d78aca8c6e64606e4f21783a/integrations/prove2me/Definitions/Def_Prove2MeConjugatePower.lean) the first letter is indexed by zero. Write $`N=n+1`$ for the degree, $`L`$ for the length of this cycle and $`F_N(x)`$ for the probability that $`L/N\le x`$ under the word law. With $`t=\min(1,\max(0,x))`$, Lean proves for every real $`x`$ and every $`N\ge 1`$ that
+
+```math
+\left\lvert F_N(x)-\frac{\lfloor Nt\rfloor}{N}\right\rvert\le D_N,
+\qquad
+\lvert F_N(x)-t\rvert\le D_N+\frac{1}{N}.
+```
+
+Here $`D_N`$ is the total-variation distance from the uniform permutation law. The finite bounds require no mixing estimate.
+
+[Counting the marked cycle](../../lean/Conjectures/FerayWordMarkedCycle.lean) uses a bijection. Start with a permutation of the other $`n`$ letters. Either fix the marked point or insert it immediately before one of those letters. In the second case the new marked length is one plus the old length at that letter. Conjugation shows that all choices of the old mark give the same sum. Induction gives exactly $`n!`$ permutations for each possible marked length from 1 through $`N`$. Hence the uniform CDF is the grid value in the first inequality.
+
+[Transferring the distribution](../../lean/Conjectures/FerayWordMarkedLimit.lean) uses the event that the length lies below or at the threshold. The difference of the two laws has total mass zero, so the discrepancy on the complement is its negative. Summing absolute differences preserves the factor of one half in total variation. Rounding the threshold to the grid costs at most $`1/N`$. This includes both endpoints and thresholds outside the unit interval.
+
+The theorem `marked_cycle_uniform_of_wordTV` gives the [posted CDF limit](https://github.com/1337isnot1337/solved-conjectures/blob/a4c5d46d03db0f71d78aca8c6e64606e4f21783a/integrations/prove2me/missions/feray-conjugate-power-mixing/marked-cycle-uniform.lean) conditional on total-variation convergence. The theorem `marked_cycle_uniform_of_character_growth_and_zeta` obtains that limit from the same two estimates used for mixing. Proving those estimates, the ranked-cycle limit and the sharp total-variation asymptotic remains open in Lean.
+
+Lean checked by reflexivity that the posted and local definitions of `cycleLength`, `wordMass`, `wordTV` and `markedCycleCDF` agree. A separate exact calculation evaluated the word on all 533,417 ordered input pairs in degrees one through six and checked the CDF at each jump and its left limit. In degree six the supremum error was $`1/6`$ and the bound was $`217/720`$. No separate independent review of this extension took place under the [temporary review policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
 ## Independent review
 
 Lean checked by reflexivity that the word masses and the entire `wordTV` function agree with the declarations in the posted Prove2Me definition. An independent exact-rational calculation tested all 533,418 ordered inputs through degree six, all 874 output atoms and all 8,904 pairs of an input conjugacy class and an output permutation. Direct word counts agreed with both the conditional and averaged formulas. In degree six the word’s total variation is $`97/720`$, below the mean conditional distance $`1297/6480`$. [Original mission definition](../../integrations/prove2me/Definitions/Def_Prove2MeConjugatePower.lean) · [Problem and mathematical audit](AUDIT.md).
@@ -100,7 +120,11 @@ From the repository root, with the pinned Lean toolchain and Lake available, fet
 python3 scripts/verify_feray_word_fibers_candidate.py
 ```
 
-The [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) passed on homelab with Lean 4.35.0. It compiled all 19 modules with warnings treated as errors and replayed their full local import closure with the stock kernel. The audit covered 361 owned declarations, including 259 theorems and 157 private declarations, and required 47 named theorem endpoints. Only `propext`, `Classical.choice` and `Quot.sound` occurred as transitive axioms. The verifier recorded 22 source and toolchain hashes and 152 compiled file hashes. The declaration inventory has SHA-256 `f89d1930bba8678f32f354064e19e3939d076453690543cc7a9d067e97014378`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/95ae2acd36d422efe83c7f7fc4c0c558ac20210c).
+On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 21 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 405 owned declarations, including 295 theorems and 176 private declarations. All 54 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 24 source and toolchain hashes and 168 compiled file hashes. The declaration inventory has SHA-256 `f4f433570cd546362b66751f586409e58c41fc9d11b2ffd57b1659e7ffc52f56`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/28ea2b1bae21906f025760d912cc85c15d959ad4).
+
+### Earlier nineteen-module verification
+
+The [nineteen-module verifier](https://github.com/1337isnot1337/solved-conjectures/blob/a4c5d46d03db0f71d78aca8c6e64606e4f21783a/scripts/verify_feray_word_fibers_candidate.py) passed on homelab with Lean 4.35.0. It compiled all 19 modules with warnings treated as errors and replayed their full local import closure with the stock kernel. The audit covered 361 owned declarations, including 259 theorems and 157 private declarations, and required 47 named theorem endpoints. Only `propext`, `Classical.choice` and `Quot.sound` occurred as transitive axioms. The verifier recorded 22 source and toolchain hashes and 152 compiled file hashes. The declaration inventory has SHA-256 `f89d1930bba8678f32f354064e19e3939d076453690543cc7a9d067e97014378`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/95ae2acd36d422efe83c7f7fc4c0c558ac20210c).
 
 ### Earlier seventeen-module verification
 
