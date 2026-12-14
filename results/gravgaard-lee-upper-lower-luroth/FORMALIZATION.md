@@ -45,13 +45,13 @@ For `k = 2`, the next digit is `floor(1/x) + 1`. The tail stays in `(0,1]`, incl
 
 ## Verification and review
 
-The [complete receipt](../../docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) records a fresh strict rebuild of the full 12-module closure, including the two reused modules. The all-owned/private audit checked 664 declarations, including 475 theorems and 173 private declarations, and all 29 required endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` occur transitively. Exact stock-kernel replay of all 12 modules passed.
+The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) records a fresh strict rebuild of the full 12-module closure, including the two reused modules. The all-owned/private audit checked 664 declarations, including 475 theorems and 173 private declarations, and all 29 required endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` occur transitively. Exact stock-kernel replay of all 12 modules passed.
 
 The source, compiler/checker, verifier controls, audit, inventory, logs, and replayed objects have recorded hashes. The receipt SHA-256 is `f06a75528115b2bbb590e515a2ad20296ec7c2cfc6cdc4584e1afb26d967c472`. This complete gate mounted shared dependencies and the compiler read-only and allowed writes only to its isolated evidence directory.
 
 The [independent Lean review](LEAN_REVIEW.md) checks the primary statement, actual-set correspondence, zero-tail exclusion, all-threshold quantifiers, and every verification artifact. It distinguishes the reviewer's authorship of the supporting threshold-two module from the independent review of the general proof. This is internal review, not external peer review.
 
-The [partial receipt](../../docs/verification/lean-gravgaard-lee-upper-lower-20261124-162051/receipt.json) remains a historical checkpoint. The completed scoped check does not claim an aggregate repository build or public website deployment. The protected aggregate attempt failed on dependency-cache prerequisites; its log is preserved. These separate obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The [partial receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-gravgaard-lee-upper-lower-20261124-162051/receipt.json) remains a historical checkpoint. The completed scoped check does not claim an aggregate repository build or public website deployment. The protected aggregate attempt failed on dependency-cache prerequisites; its log is preserved. These separate obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Reproduction
 

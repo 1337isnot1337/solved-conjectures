@@ -43,9 +43,9 @@ prerequisites. These candidate repairs are not passing proof receipts.
 At commit `65435fc2a7c4ba78244522ad3cfa692ca896efc4`, the repaired profile
 passed all strict sources, the complete 120-declaration axiom audit, and
 independent replay of all five project modules. Its
-[exact strict receipt](line-size-profile-strict-receipt.json) records the
+[exact strict receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-profile-strict-receipt.json) records the
 unchanged source and gate hashes. The earlier
-[tuple receipt](line-size-tuples-hosted-receipt.json) records its exact
+[tuple receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-tuples-hosted-receipt.json) records its exact
 nine-module closure. The new analytic-estimate and geometric-Fourier tasks
 remain unregistered candidates; source presence alone gives them no checked
 status.
@@ -61,7 +61,7 @@ not modify the separate loneliness and Graffiti candidate workflow.
 
 At `0bacde816cd4cfb8811d2d82488f07297c0f7174`, the corrected Euler product
 passed all eight strict sources, a 122-theorem audit, and all eight independent
-kernel replays. Its [exact receipt](line-size-euler-correction-hosted-receipt.json)
+kernel replays. Its [exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-euler-correction-hosted-receipt.json)
 is now part of the accepted registration. The Taylor, saddle, quadrature,
 coefficient, and lattice drafts still required reported source repairs. The
 new product and joint-integral candidates have no passing receipt yet.

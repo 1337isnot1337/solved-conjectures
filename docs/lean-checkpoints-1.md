@@ -30,7 +30,7 @@ Only `propext`, `Classical.choice`, and `Quot.sound` occur. The pinned stock
 checker replayed the exact frozen closure. The combined repository gate
 and hosted validation remain separate pending checks.
 
-See the [receipt](verification/lean-kvz-20261121/receipt.json) and [complete inventory](verification/lean-kvz-20261121/audit-validated.json).
+See the [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kvz-20261121/receipt.json) and [complete inventory](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kvz-20261121/audit-validated.json).
 
 ## Complete Chow interlacing theorem
 
@@ -48,8 +48,8 @@ The root predicates include complete factorizations and multiplicities.
 All 11 sources passed strict checks. The complete audit covers 329
 declarations, 286 theorem declarations, 149 private declarations, and all
 48 required endpoints. Stock-kernel replay passed on the exact closure.
-See the [receipt](verification/lean-chow-20261121/receipt.json) and
-[complete inventory](verification/lean-chow-20261121/audit-validated.json).
+See the [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-chow-20261121/receipt.json) and
+[complete inventory](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-chow-20261121/audit-validated.json).
 The combined repository gate remains a separate pending check.
 
 ## Complete root-radius theorems
@@ -69,8 +69,8 @@ All 17 sources passed strict checks. The complete audit covers 439 declarations,
 387 theorem declarations, 172 private declarations, and 66 required endpoints.
 Only the three standard Lean axioms occur. The pinned stock checker replayed
 the exact closure with unchanged sources and objects.
-See the [receipt](verification/lean-vishnyakova-20261121/complete-receipt.json)
-and [complete inventory](verification/lean-vishnyakova-20261121/complete-audit-validated.json).
+See the [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-vishnyakova-20261121/complete-receipt.json)
+and [complete inventory](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-vishnyakova-20261121/complete-audit-validated.json).
 The combined repository gate is a separate pending check.
 
 ## Formalizations of previously resolved results
@@ -1135,7 +1135,7 @@ full merged hosted build/audit/replay remains pending. The shared
 `HaralambisFaces` lint repair also passed source, its complete 62-theorem
 audit, and independent replay without changing any theorem statement.
 
-See the [source-bound integration receipt](line-size-integration-receipt.json).
+See the [source-bound integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-integration-receipt.json).
 The formal generating function and corrected Euler-product sources remain
 unregistered candidates. The Fourier local limit and the final asymptotic
 prefactor are still being formalized; Erdős 607 is not yet complete.
@@ -1173,7 +1173,7 @@ The proof-only `HaralambisFaces` lint repair is a shared four-speed dependency a
 has separate fresh source, 62-theorem audit, and kernel checks; the earlier
 84-module audit keeps its original source snapshot. These are component
 receipts; a whole 433-module combined hosted pass is not asserted here.
-See the [four-speed integration receipt](four-speed-integration-receipt.json)
+See the [four-speed integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/four-speed-integration-receipt.json)
 and the [statement and proof map](../results/five-speed-spectrum/FOUR_SPEED_GAP_LEAN.md).
 
 ## General compact Motzkin equality, 19 November 2026
@@ -1190,12 +1190,12 @@ checked all 34 project sources with warnings as errors, audited all 664 project
 theorem declarations against the standard axiom whitelist, and replayed all
 34 project modules through the pinned independent kernel checker. The source
 and gate hashes remained unchanged. The exact artifact receipt is preserved
-in [motzkin-compact-hosted-receipt.json](motzkin-compact-hosted-receipt.json).
+in [motzkin-compact-hosted-receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-compact-hosted-receipt.json).
 
 This adds 22 proof modules to the concurrent 433-module accepted package.
 The combined closure is 455 proof modules and two roots; its full merged
 hosted gate remains pending. The
-[integration receipt](motzkin-compact-integration-receipt.json) binds every
+[integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-compact-integration-receipt.json) binds every
 accepted source to this registration snapshot. The note's further rank,
 cyclic, evaluation, and exact complexity claims remain separate candidates.
 
@@ -1230,10 +1230,10 @@ yet establish the complete explicit generating function.
 The new registration adds 13 proof modules to the 455-module package, giving
 468 proof modules and two roots. All inherited proof source hashes match the
 preceding registration. The full merged hosted gate remains pending.
-See the [integration receipt](motzkin-relations-euler-tuples-integration-receipt.json),
-[Motzkin receipt](motzkin-relations-hosted-receipt.json),
-[Euler receipt](line-size-euler-correction-hosted-receipt.json), and
-[tuple receipt](line-size-tuples-hosted-receipt.json).
+See the [integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-relations-euler-tuples-integration-receipt.json),
+[Motzkin receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-relations-hosted-receipt.json),
+[Euler receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-euler-correction-hosted-receipt.json), and
+[tuple receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-tuples-hosted-receipt.json).
 
 
 ## Exact generating function and cyclic Motzkin formulas, 19 November 2026
@@ -1253,7 +1253,7 @@ Their recorded source hashes match the registered sources.
 canonical core encodings, including the exceptional small cores. The finite
 product denominators are proved coefficientwise. Convergence at complex
 arguments and the coefficient asymptotic remain separate candidate work.
-See the [generating-function receipt](line-size-generating-function-hosted-receipt.json)
+See the [generating-function receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/line-size-generating-function-hosted-receipt.json)
 and [hosted job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44462991011/job/135354045624).
 
 `Motzkin.Cyclic.finite_cyclic_theorem_all` covers every positive modulus;
@@ -1263,7 +1263,7 @@ stated modulus 24 with jumps 3 and 4, the independence number is 9, the odd
 girth is 7, the odd-cycle upper bound is 10, and no pair is sharp. Rational
 circle density and abstract Borel attainment are also proved. The explicit
 finite union of half-open intervals remains a candidate construction.
-See the [cyclic receipt](motzkin-cyclic-hosted-receipt.json) and
+See the [cyclic receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/motzkin-cyclic-hosted-receipt.json) and
 [hosted job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44462990839/job/135354043741).
 
 Registration adds six generating-function modules and eight cyclic modules,
@@ -1271,7 +1271,7 @@ giving 482 proof modules and two roots. The empty cyclic candidate wrapper
 is omitted; four real imports cover all 47 real modules in its checked
 closure. All 468 inherited proof source hashes remain unchanged. The
 combined hosted gate is pending. The
-[integration receipt](generating-cyclic-integration-receipt.json) records
+[integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/generating-cyclic-integration-receipt.json) records
 all accepted source hashes and the component evidence.
 
 ## Full hosted verification of the 397-module checkpoint
@@ -1282,7 +1282,7 @@ The complete accepted-package workflow at
 397 proof modules and both roots. The completion log is dated 19 November
 2026 at 05:02:59 UTC. See
 [run 44458108002](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44458108002)
-and the [exact-commit receipt](full-397-hosted-receipt.json).
+and the [exact-commit receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/full-397-hosted-receipt.json).
 This historical receipt does not verify later source revisions or additions.
 
 ## Hosted replay of the four-speed integration snapshot
@@ -1294,7 +1294,7 @@ axiom audit checked 11,867 project theorem declarations, and stock Lean
 4.35.0 replayed all 433 proof modules and both root modules. Only
 `propext`, `Classical.choice`, and `Quot.sound` occurred in the audit.
 
-The [machine-readable receipt](accepted-3349777-hosted-receipt.json) lists
+The [machine-readable receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/accepted-3349777-hosted-receipt.json) lists
 every replayed module. Later registrations require their own merged hosted
 receipts; this snapshot covers only the 433-module integration commit.
 
@@ -1339,7 +1339,7 @@ This verifies the general local-certificate implication, actual graph
 bijection, finite lopsided-conditioning theorem, and numerical inequalities.
 It does not yet verify either complete Frankl result. See
 [the scope and remaining obligations](frankl-formalization.md) and
-[the exact hosted receipt](frankl-foundations-hosted-receipt.json).
+[the exact hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-foundations-hosted-receipt.json).
 
 
 ## Frankl large-generator theorem — 19 November 2026
@@ -1354,7 +1354,7 @@ The probability estimates, lopsided dependence, query independence, and
 bijection with actual distinct unions are all proved internally. Thirteen
 additional modules are registered here. The full merged-package gate is
 separate from this exact component receipt.
-See [the source-hash receipt](frankl-large-hosted-receipt.json).
+See [the source-hash receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-large-hosted-receipt.json).
 
 ## Hadamard automorphism arithmetic
 
@@ -1363,7 +1363,7 @@ checks at `56cb125ec61bbac0d95d2dba9a2099b42a242d78`: strict compilation of
 five local modules, a transitive axiom audit of 38 project theorems, and an
 independent replay of all five modules with the unchanged pinned kernel.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44478301527/job/135404210981) ·
-[Exact receipt](verification/hadamard-automorphism-arithmetic-56cb125e.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json).
 
 The accepted source files are `HadamardAutomorphismArithmeticBasic`,
 `HadamardAutomorphismArithmetic`, `HadamardAutomorphismArithmeticRational`,
@@ -1385,7 +1385,7 @@ At `ee1be6e0e00c49beadf5f3a563473f86346bf618`, the six-module Fourier
 candidate closure passed strict compilation, a 32-theorem transitive axiom
 audit, and independent pinned-kernel replay with unchanged sources.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44479208216/job/135407227160) ·
-[Exact receipt](verification/hadamard-automorphism-fourier-ee1be6e0.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json).
 
 The five proof files `HadamardAutomorphismBinary`,
 `HadamardAutomorphismDeterminant`, `HadamardAutomorphismFourier`,
@@ -1404,7 +1404,7 @@ At `e9a9bb45e2935112239380212b5977dd5fca2a2b`, the seven-module
 permutation closure passed strict source checks, a transitive axiom audit of
 100 project theorems, and independent replay with the unchanged pinned kernel.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44480689737/job/135412036944) ·
-[Exact receipt](verification/hadamard-automorphism-permutation-e9a9bb45.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json).
 
 The six registered proof files are `HadamardAutomorphismPermutation`,
 `HadamardAutomorphismPermutationMatrix`, `HadamardAutomorphismFixedPoints`,
@@ -1425,7 +1425,7 @@ closure passed strict source checks, a transitive axiom audit of 111 project
 theorems, and independent pinned-kernel replay of all nine local modules.
 The source files and verification inputs remained unchanged during the checks.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44483833039/job/135422470403) ·
-[Exact receipt](verification/hadamard-automorphism-class-order-ae7871fc.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-order-ae7871fc.json).
 
 Six additional files are registered: `HadamardAutomorphismClassGroup`,
 `HadamardAutomorphismCyclotomic`, `HadamardAutomorphismCyclotomicGauss`,
@@ -1450,7 +1450,7 @@ cyclotomic closure passed strict source checks, a transitive axiom audit of
 128 project theorems, and independent replay with the unchanged pinned kernel.
 The source files and verification inputs were unchanged throughout the checks.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44485841643/job/135429136270) ·
-[Exact receipt](verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
 
 Five more proof files are registered: `HadamardAutomorphismCyclotomicCharacter`,
 `HadamardAutomorphismCyclotomicPrimes`, `HadamardAutomorphismDescentIdeals`,
@@ -1476,7 +1476,7 @@ passed strict source checks, a transitive axiom audit of 297 project theorems,
 and independent pinned-kernel replay of all 28 local modules. Source and gate
 hashes matched the published snapshot and remained unchanged during checking.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44486671857/job/135431911100) ·
-[Exact receipt](verification/hadamard-automorphism-assembly-fb6b6e06.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json).
 
 `HadamardAutomorphismAutocorrelation`, `HadamardAutomorphismMatrixObstruction`,
 `HadamardAutomorphismMain`, and `HadamardAutomorphismGroup` complete the chain.
@@ -1505,7 +1505,7 @@ At the same snapshot, the independent class-group closure passed strict
 sources, a 164-theorem transitive axiom audit, and independent pinned-kernel
 replay of all 15 local modules, with unchanged sources and gate inputs.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44486671857/job/135431911435) ·
-[Exact receipt](verification/hadamard-automorphism-class-alternative-fb6b6e06.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json).
 
 Five additional files are registered: `HadamardAutomorphismClassArithmetic`,
 `HadamardAutomorphismClassPair`, `HadamardAutomorphismNormFactorization`,
@@ -1530,7 +1530,7 @@ cyclotomic closure passed strict sources, a 157-theorem standard-axiom audit,
 and independent pinned-kernel replay of all 16 local modules. The checked
 sources and verification inputs remained unchanged.
 [Hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44487424755/job/135434449472) ·
-[Exact receipt](verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
 
 `HadamardAutomorphismQuadraticUnique` proves that every degree-two intermediate
 field of the actual cyclotomic extension is the constructed fixed field, and
@@ -1559,7 +1559,7 @@ union without changing the compatible-pattern count.
 The exact five-module closure at `ad07e385` passed strict source checks, an
 explicit import-all audit of 66 project theorems, all eight required endpoint
 checks, and the unchanged pinned kernel replay.
-[Hosted receipt](verification/frankl-maximal-cover-ad07e385.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-maximal-cover-ad07e385.json) ·
 [Scope and reproduction](frankl-fc-formalization.md#local-maximal-cover-checker).
 
 This registration asserts no finite window weight certificate. The cyclic
@@ -1591,7 +1591,7 @@ checks, an import-all audit of 2,057 project theorems, 56 required endpoint
 checks, visibility checks for all 534 private certificate nodes, and stock
 kernel replay of every module. The 50 newly registered sources match that
 snapshot byte for byte.
-[Hosted receipt](verification/frankl-fc-packet-6544adcc.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-fc-packet-6544adcc.json) ·
 [Detailed scope and reproduction](frankl-fc-formalization.md).
 
 The complete span-four theorem and the small-degree high-girth theorem remain
@@ -1610,7 +1610,7 @@ checked without assuming an injective unwrapping map.
 At `a632fc82`, all ten sources passed strict checking, an import-all audit of
 163 project theorems, all 38 required endpoints, and stock kernel replay of
 every module. The two newly registered sources match that snapshot exactly.
-[Hosted receipt](verification/frankl-mask-domains-a632fc82.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-mask-domains-a632fc82.json) ·
 [Scope and reproduction](frankl-fc-formalization.md#local-mask-checker-and-domains).
 
 This registers reusable checker semantics. The full finite weight collection
@@ -1624,11 +1624,11 @@ passed strict source compilation for all 12 modules, a transitive standard-axiom
 audit of 216 project theorems, and independent replay by the unchanged pinned
 kernel checker. The receipt records every source, toolchain, manifest, and
 gate hash. All registered proof sources match that snapshot.
-[Exact receipt](verification/hadamard-border-transfer-682d0917.json) ·
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-transfer-682d0917.json) ·
 [Hosted gate](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44492941039/job/135452942122).
 The product-domain assembly also has its own ten-module, 154-theorem receipt
 at `2006a76a`.
-[Product-domain receipt](verification/hadamard-border-main-2006a76a.json).
+[Product-domain receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-main-2006a76a.json).
 
 The hypotheses are the actual four sign rows on an arbitrary finite abelian
 group `G`, a subgroup `S` of cardinality 149 and index four, and combined
@@ -1692,11 +1692,11 @@ nine. The transport and caching theorems are generic. The 9,448-class orbit
 dataset remains candidate data; it does not prove the full arithmetic,
 transport or coverage tables.
 
-[Assembly receipt](verification/frankl-span-four-77fa9a75.json) ·
-[Pilot receipt](verification/frankl-cyclic-pilot-77fa9a75.json) ·
-[Word-coverage receipt](verification/frankl-word-coverage-77fa9a75.json) ·
-[Transport receipt](verification/frankl-mask-transport-5d86c291.json) ·
-[Cache receipt](verification/frankl-mask-cached-5d86c291.json) ·
+[Assembly receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-span-four-77fa9a75.json) ·
+[Pilot receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-cyclic-pilot-77fa9a75.json) ·
+[Word-coverage receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-word-coverage-77fa9a75.json) ·
+[Transport receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-mask-transport-5d86c291.json) ·
+[Cache receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-mask-cached-5d86c291.json) ·
 [Remaining finite work](frankl-cyclic-weight-orbits.md).
 
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
@@ -1728,8 +1728,8 @@ give exactly the sharp graph.
 
 | Exact checked snapshot | Project closure | Audited project theorems | Receipt |
 | --- | --- | --- | --- |
-| `c6735b93` | Seven sharp-example modules | 288 | [Sharp example](verification/erdos-gyarfas-sharp-main-c6735b93.json) |
-| `0cf8667d` | Four modules, including the actual base graph | 131 | [Voltage normalization](verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) |
+| `c6735b93` | Seven sharp-example modules | 288 | [Sharp example](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-sharp-main-c6735b93.json) |
+| `0cf8667d` | Four modules, including the actual base graph | 131 | [Voltage normalization](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) |
 
 Both exact component closures passed strict source checking, the standard
 transitive axiom whitelist, and independent replay with the unchanged pinned
@@ -1758,7 +1758,7 @@ of order-four groups, or oddness assumption is needed.
 The endpoint is `HadamardFixedBorder.exists_transported_matrices_of_card_four`.
 Its exact two-module closure at `23b2b187` passed strict source checks,
 a 66-theorem standard-axiom audit, and independent pinned-kernel replay.
-[Receipt](verification/hadamard-fixed-border-fin16-23b2b187.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-fixed-border-fin16-23b2b187.json).
 The literal finite certificate is discharged by the later registration below.
 Derivation of the compression shapes and the final bordered Hadamard
 construction remain separate obligations under issue 17.
@@ -1786,7 +1786,7 @@ The final endpoint is
 `HadamardBorderNormalizationTransport.exists_normalized_sign_rows`.
 Its exact two-module closure at `14ab84e7` passed strict source checks,
 a 14-theorem standard-axiom audit, and unchanged pinned-kernel replay.
-[Receipt](verification/hadamard-border-normalization-main-14ab84e7.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-normalization-main-14ab84e7.json).
 
 ## Exact fixed character-window witness
 
@@ -1814,7 +1814,7 @@ The exact five-module closure at
 `fea6cba2091c38a7cca5561b039eac262f4a3f61` passed strict source checks,
 a transitive audit of **53 project theorems**, and unchanged pinned-kernel
 replay. [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44504300869/job/135494637842)
-· [Exact receipt](verification/motzkin-character-window-fea6cba2.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/motzkin-character-window-fea6cba2.json).
 All sixteen source and gate-input paths were compared with their frozen Git
 blobs before registration and were unchanged. The receipt export independently
 verified original artifact `14520517281`, whose ZIP SHA-256 is
@@ -1833,7 +1833,7 @@ The exact evaluator closure at `df244bd98eb43f1efc32d92d8e002dc461be58bb`
 passed strict source compilation, an audit of 1,212 project theorems, and
 independent pinned-kernel replay of all 65 project modules.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44507598703/job/135505396596)
-· [Exact receipt](verification/motzkin-evaluator-df244bd9.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/motzkin-evaluator-df244bd9.json).
 The accepted root now imports `MotzkinEvaluatorCandidates`; 21 newly registered
 modules supply the floor-sum computation, both searches, the attaining
 character, Hermite-quotient independence number, and cyclic gcd conversion.
@@ -1851,7 +1851,7 @@ The rational-interval closure at
 `ad125705ce715d289be1a89a74e42d6ac095402b` passed strict sources,
 a 795-theorem audit, and independent replay of all 46 modules.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44509224343/job/135511574207)
-· [Exact receipt](verification/motzkin-rational-intervals-ad125705.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/motzkin-rational-intervals-ad125705.json).
 Three newly registered modules construct the literal half-open union of
 cells `[j/N,(j+1)/N)`, prove its measure and avoidance of the two rational
 jumps, and attain the actual extremal density. The finite independent set
@@ -1892,7 +1892,7 @@ The two-module `Hadamard598Fibers` closure at
 `e911b12c6ee8eb2ae02a0226e855f9314b24237e` passed strict sources,
 a 28-theorem audit, and independent pinned-kernel replay.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44508575882/job/135508656032)
-· [Exact receipt](verification/hadamard598-fibers-e911b12c.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard598-fibers-e911b12c.json).
 It proves the actual order-11 invariant fiber-sum decomposition from sign
 values. Its source and pinned package files are unchanged. The candidate gate
 and workflow have since been extended; the archived receipt records their
@@ -1927,7 +1927,7 @@ At `daa7d2c5eb297ee0ebe5519cc256e418208db658`, the 17-module closure passed
 exact data reproduction, strict source checks, an audit of 304 project
 theorems, and independent replay with the unchanged pinned kernel checker.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44512718926/job/135523858461)
-· [Exact receipt](verification/erdos-gyarfas-universal-daa7d2c5.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-universal-daa7d2c5.json).
 All 27 recorded source/gate/input paths match their passing hashes.
 Thirteen new modules and all 69 required endpoints are registered.
 
@@ -1946,7 +1946,7 @@ At `ee6a8b03c9ad5166e6cccea2652112f10ee79e36`, the three-module closure passed
 exact literal-source reproduction, strict source checks, an audit of 1,246
 project theorems, and independent pinned-kernel replay.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44511099486/job/135518971308)
-· [Exact receipt](verification/hadamard-fixed-border-literal-ee6a8b03.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-fixed-border-literal-ee6a8b03.json).
 All thirteen source/gate/data paths match their passing hashes. The new
 literal module and all ten required endpoints are registered.
 
@@ -1971,7 +1971,7 @@ At `daa7d2c5eb297ee0ebe5519cc256e418208db658`, the eight-module closure passed
 strict source checks, an audit of 141 project theorems, and independent
 pinned-kernel replay.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44512718948/job/135523696857)
-· [Exact receipt](verification/hadamard598-multiplier-daa7d2c5.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard598-multiplier-daa7d2c5.json).
 All sixteen source/gate paths match their passing hashes. Five length-598
 modules and the general compression dependency are newly registered, with
 all six required multiplier endpoints.
@@ -2007,7 +2007,7 @@ At `244cbd23366506b2c5ea268414a6b11dddb3d5fe`, all 41 modules passed strict
 source checks, the 743-project-theorem standard-axiom audit, and independent
 replay with the unchanged pinned kernel checker.
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44511430092/job/135519975225)
-· [Exact receipt](verification/motzkin-relations-244cbd23.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/motzkin-relations-244cbd23.json).
 
 Artifact `14524686541` has ZIP SHA-256
 `e4747a7a28da369e25cb28c0d0d26f8d50793c8fa9faf28e2548660324a14ac9`.
@@ -2073,10 +2073,10 @@ and module counts are not additive.
 
 | Component | Modules | Audited project theorems | Passing job | Exact receipt |
 | --- | ---: | ---: | --- | --- |
-| subgroup | 17 | 1441 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496778/job/135534046058) | [JSON](verification/hadamard-border-construction-subgroup-e25e0dcd.json) |
-| pattern-reduction | 9 | 164 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496778/job/135534046078) | [JSON](verification/hadamard-border-pattern-reduction-e25e0dcd.json) |
-| reduction | 22 | 282 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496780/job/135534059970) | [JSON](verification/hadamard-legendre-reduction-e25e0dcd.json) |
-| invariant-quotient | 2 | 11 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496780/job/135534060014) | [JSON](verification/hadamard-legendre-invariant-quotient-e25e0dcd.json) |
+| subgroup | 17 | 1441 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496778/job/135534046058) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-construction-subgroup-e25e0dcd.json) |
+| pattern-reduction | 9 | 164 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496778/job/135534046078) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-pattern-reduction-e25e0dcd.json) |
+| reduction | 22 | 282 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496780/job/135534059970) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-legendre-reduction-e25e0dcd.json) |
+| invariant-quotient | 2 | 11 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516496780/job/135534060014) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-legendre-invariant-quotient-e25e0dcd.json) |
 
 The four artifact ZIP SHA-256 values were independently checked:
 - `14524674769`: `b54c4b65e4de48a631b9ce1975585b746d2c24dea5ef3adda1e7731cccee2fef`.

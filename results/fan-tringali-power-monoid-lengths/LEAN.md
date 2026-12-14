@@ -56,7 +56,7 @@ The finite nine-point gadget uses ordinary kernel-checked `decide`, with a prove
 
 All 18 frozen modules passed fresh Lean 4.35.0 compilation with warnings as errors, the repository all-owned/private transitive axiom audit, and stock `leanchecker` replay. The combined source checkpoint audited 432 declarations, including 350 theorems and three private declarations, and required 28 named endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed. No `sorry`, `admit`, project-specific axiom, or native-computation axiom is accepted.
 
-The [complete receipt](../../docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json) records exact source and control hashes, compiler/checker hashes, logs, declaration inventory, and the exact replayed module set. The [original combined checkpoint](../../docs/verification/lean-fan-tringali-complete-20261124-162051/checkpoint-004/receipt.json) is retained. The [statement and argument review](LEAN_REVIEW.md) separates author audits from the independent review of the monoid transfer.
+The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json) records exact source and control hashes, compiler/checker hashes, logs, declaration inventory, and the exact replayed module set. The [original combined checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fan-tringali-complete-20261124-162051/checkpoint-004/receipt.json) is retained. The [statement and argument review](LEAN_REVIEW.md) separates author audits from the independent review of the monoid transfer.
 
 From a complete pinned dependency installation, run:
 

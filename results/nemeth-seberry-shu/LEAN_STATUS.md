@@ -19,7 +19,7 @@ For each allowed prime, row sum and amplitude, the same support has the prescrib
 cardinality and simultaneous unnormalized Fourier error at most
 $4\sqrt{p\log p}$. The three prescribed means are computed in
 [`inclusionProbability_fourier`](../../lean/Conjectures/NemethSeberryShuFourierTarget.lean).
-The [scoped receipt](../../docs/verification/lean-nss-fourier-spectral-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nss-fourier-spectral-20261124/receipt.json)
 records the strict source check, full declaration audit and stock kernel replay.
 
 The [spectral module](../../lean/Conjectures/NemethSeberryShuFourierSpectral.lean)
@@ -49,7 +49,7 @@ The exact argument formalized is §3 of the existing [written disproof](PROOF.md
 
 ## Verification
 
-[Machine-readable receipt](../../docs/verification/lean-nemeth-seberry-shu-20261124/receipt.json). An independent review checked both modules against §3, including Mathlib’s permanent convention, the fixed-point sign, and the uniform dense-row quantifiers; no gap was found within this partial scope.
+[Machine-readable receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nemeth-seberry-shu-20261124/receipt.json). An independent review checked both modules against §3, including Mathlib’s permanent convention, the fixed-point sign, and the uniform dense-row quantifiers; no gap was found within this partial scope.
 
 Target closure verification completed on **24 November 2026 at 16:30:34 UTC**, using Lean `v4.35.0` and the repository's pinned manifest. Both modules also passed with `-DautoImplicit=false -DwarningAsError=true`.
 

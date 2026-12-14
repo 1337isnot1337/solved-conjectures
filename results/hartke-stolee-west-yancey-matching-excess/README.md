@@ -14,6 +14,6 @@ A single deleted edge in a directed path-count gadget turns powers of two into m
 - [Lean import root](../../lean/Conjectures/HartkeMatchingExcess.lean)
 - [Independent mathematical review](LEAN_REVIEW.md)
 - [Independent source-statement review](STATEMENT_REVIEW.md)
-- [Exact verification receipt](../../docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json)
+- [Exact verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json)
 
 The full conjecture and recorded quantitative bounds are Lean verified for all matching counts. The 22-module closure passed strict source builds, the complete owned/private axiom audit and exact stock-kernel replay. The written proof does not rely on finite checking. Aggregate dependency-artifact, hosted and deployment obligations are tracked separately in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). No external refereeing or exclusive priority is claimed.
