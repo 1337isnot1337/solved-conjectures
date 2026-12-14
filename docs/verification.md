@@ -3986,3 +3986,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: core return repair
 
 [Proof](../results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) and [Node replay](../results/chvatal-toughness/check_core_repair.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: joint direct routing
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) and [Node replay](../results/chvatal-toughness/check_core_direct_joint.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.

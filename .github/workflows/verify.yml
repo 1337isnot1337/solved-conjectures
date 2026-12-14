@@ -2246,3 +2246,6 @@ jobs:
       - name: Replay separator core return repair
         if: ${{ !contains(steps.scope.outputs.skip, ',v497,') }}
         run: node results/chvatal-toughness/check_core_repair.js
+      - name: Replay separator joint direct routing
+        if: ${{ !contains(steps.scope.outputs.skip, ',v498,') }}
+        run: node results/chvatal-toughness/check_core_direct_joint.js
