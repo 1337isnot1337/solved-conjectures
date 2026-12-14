@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Shared clique port slack and independent torso limits
+
+[Shared clique port slack](results/chvatal-toughness/CLIQUE-PORT-SLACK.md) gives an exact reversible-port criterion; the [torso obstruction](results/chvatal-toughness/CLIQUE-SEPARATOR-OBSTRUCTION.md) uses Bauer–Broersma–Veldman gadgets to show why independent torso linkages need not glue. No general resolution or independent review.
+
 ## 14 December 2026 — Physical receivers for independent cut lifting
 
 [Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
