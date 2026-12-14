@@ -36,7 +36,7 @@
 
 ## Local stability of the Gaussian tetrahedron
 
-Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The result is local and has no independent review or Lean verification.
+Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The analytic proof and [voting transfer](../results/standard-simplex/FOUR_VOTE.md) are local results without independent review or Lean verification.
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 

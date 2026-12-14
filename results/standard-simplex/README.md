@@ -12,7 +12,14 @@ orbit. The constant and the neighborhood size work in **every dimension
 at least three**. Competitors may be fractional, and changes may extend
 arbitrarily far in space.
 
-[Theorem and proof](TETRAHEDRAL_STABILITY.md) ·
+For four candidates this yields the limiting plurality bound for balanced
+low-influence voting rules whose first-degree coefficient matrix has
+sufficiently large nuclear norm. That includes a fixed neighborhood of
+ordinary plurality. The deficit measures distance to a linear voting
+rule chosen from the coefficients.
+
+[Discrete voting theorem](FOUR_VOTE.md) ·
+[Gaussian theorem and proof](TETRAHEDRAL_STABILITY.md) ·
 [Interface spectrum](INTERFACE_SPECTRUM.md) ·
 [Source and proof audit](AUDIT.md) ·
 [Exact arithmetic checks](check_tetrahedron.py)

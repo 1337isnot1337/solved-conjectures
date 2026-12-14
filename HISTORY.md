@@ -14,7 +14,7 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
-The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. It is an unranked partial result on Plurality Is Stablest. The global problem remains open.
+The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
 
 ## 14 December 2026 — Joint cycles of free-group words
 

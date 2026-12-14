@@ -17,8 +17,10 @@ four labels. At each fixed positive correlation below one, any violation
 in four cells must stay a definite distance from the tetrahedral orbit
 even as the dimension grows. A compactness argument that merely produces
 a limit tetrahedron with no strict margin would not by itself imply this.
-No general discrete bound, negative-correlation result or many-sample
-statement is claimed.
+The [discrete theorem](FOUR_VOTE.md) requires a first-degree threshold.
+It covers a fixed neighborhood of four-way plurality. No general
+discrete bound, negative-correlation result or many-sample statement
+is claimed.
 
 ## Prior work and overlap, 14 December 2026 UTC
 
@@ -79,6 +81,15 @@ I found no prior statement covering the exact four-cell, all-correlation,
 dimension-independent local theorem. This is a bounded screen. It does
 not certify priority or the correctness of third-party claims.
 
+The [discrete extension](https://github.com/1337isnot1337/solved-conjectures/commit/1af1657f11f93ea209c56ba1d01298dfcea0f118)
+uses Isaksson–Mossel Theorem 3.6 directly. Their Theorem 7.1 alone
+controls stability and means, which do not specify the orientation
+of the approximating tetrahedron. A joint test with three linear scores
+and preservation of first moments give the additional distance estimate.
+I also searched for local and robust low-influence versions of Plurality
+Is Stablest. I found no earlier bound of this scope. The searches were
+bounded and the proof has not been independently reviewed.
+
 ## Self-audit
 
 1. The Jacobian of the projection of an adjacent facet is $`1/2`$.
@@ -97,7 +108,11 @@ not certify priority or the correctness of third-party claims.
    norm. The first-order loss appears with a factor of two, consistent
    with counting each unordered facet once. Auxiliary coordinates enter
    through Hermite levels and dimension-independent hypercontractivity.
-4. Run `python3 results/standard-simplex/check_tetrahedron.py`. It checks
+4. In the voting argument, the Lipschitz distance test and orthogonality
+   control the first-degree matrix after projection. Its polar factor is
+   unique once the smallest singular value is bounded below. The transfer
+   counts ties in the score estimate and allows fractional rules.
+5. Run `python3 results/standard-simplex/check_tetrahedron.py`. It checks
    the rational cutoff estimates, the edge-array projection identities
    for blocks up to four labels and the folded determinant coefficients.
    It does not check the analytic proof.
