@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Separated shore charge and split projection
+
+[Separated shore charge](results/chvatal-toughness/SEPARATED-SHORE-CHARGE.md) constrains smallest counterexamples; [split projections](results/chvatal-toughness/SPLIT-PORT-DEMAND.md) give an exact local transfer and a slot-versus-cycle obstruction. No general resolution or independent review.
+
 ## 14 December 2026 — Flexible expander excursions and port trees
 
 [Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
