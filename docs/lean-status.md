@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Rota’s basis conjecture: common-reference exchange distance
+
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n, in all ranks. Direct written audit only; no independent review or formal verification.
+
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
 [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
