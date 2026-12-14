@@ -74,6 +74,14 @@ modules=(
   Conjectures.FerayWordParityEnergy
   Conjectures.FerayWordMarkedCycle
   Conjectures.FerayWordMarkedLimit
+  Conjectures.FerayWordCycleProfile
+  Conjectures.FerayWordRankedTransfer
+  Conjectures.FerayWordRankedSticks
+  Conjectures.FerayWordGridLimit
+  Conjectures.FerayWordDiscreteCuts
+  Conjectures.FerayWordSampleLaw
+  Conjectures.FerayWordHistogram
+  Conjectures.FerayWordRankedCycles
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration

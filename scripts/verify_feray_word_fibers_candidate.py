@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the Féray word-law reduction and the marked-cycle CDF bound."""
+"""Verify the Féray word-law reduction and both cycle limits conditional on mixing."""
 import json
 import subprocess
 
@@ -30,8 +30,16 @@ MODULES = [
     "Conjectures.FerayWordParityEnergy",
     "Conjectures.FerayWordMarkedCycle",
     "Conjectures.FerayWordMarkedLimit",
+    "Conjectures.FerayWordCycleProfile",
+    "Conjectures.FerayWordRankedTransfer",
+    "Conjectures.FerayWordRankedSticks",
+    "Conjectures.FerayWordGridLimit",
+    "Conjectures.FerayWordDiscreteCuts",
+    "Conjectures.FerayWordSampleLaw",
+    "Conjectures.FerayWordHistogram",
+    "Conjectures.FerayWordRankedCycles",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordMarkedLimit"
+REPLAY_ROOT = "Conjectures.FerayWordRankedCycles"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -104,6 +112,39 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.marked_cycle_cdf_error",
     "FerayConjugatePowerWord.Mixture.marked_cycle_uniform_of_wordTV",
     "FerayConjugatePowerWord.Mixture.marked_cycle_uniform_of_character_growth_and_zeta",
+    "FerayConjugatePowerWord.Mixture.inserted_succ_sameCycle",
+    "FerayConjugatePowerWord.Mixture.inserted_sameCycle",
+    "FerayConjugatePowerWord.Mixture.inserted_length",
+    "FerayConjugatePowerWord.Mixture.fixed_length",
+    "FerayConjugatePowerWord.Mixture.cycleLength_conjugate",
+    "FerayConjugatePowerWord.Mixture.cycleProfile_split",
+    "FerayConjugatePowerWord.Mixture.sum_marked_with_remainder",
+    "FerayConjugatePowerWord.Mixture.profileMean_succ",
+    "FerayConjugatePowerWord.Mixture.word_test_le_tv",
+    "FerayConjugatePowerWord.Mixture.ranked_test_error_tendsto_zero",
+    "FerayConjugatePowerWord.Mixture.ranked_cycles_of_uniform_limit",
+    "FerayConjugatePowerWord.Mixture.remainingLetters_le",
+    "FerayConjugatePowerWord.Mixture.gridWeights_bounds",
+    "FerayConjugatePowerWord.Mixture.tendsto_grid_ranks",
+    "FerayConjugatePowerWord.Mixture.measurable_cutSize",
+    "FerayConjugatePowerWord.Mixture.measurable_cyclePart",
+    "FerayConjugatePowerWord.Mixture.cyclePart_zero",
+    "FerayConjugatePowerWord.Mixture.measurable_grid_test",
+    "FerayConjugatePowerWord.Mixture.unitUniform_support",
+    "FerayConjugatePowerWord.Mixture.tendsto_gridRankedTest",
+    "FerayConjugatePowerWord.Mixture.ranked_cycles_of_finite_coupling",
+    "FerayConjugatePowerWord.Mixture.cutProfile_succ",
+    "FerayConjugatePowerWord.Mixture.measurableSet_cutBin",
+    "FerayConjugatePowerWord.Mixture.exists_cutBin",
+    "FerayConjugatePowerWord.Mixture.cutBin_mass",
+    "FerayConjugatePowerWord.Mixture.cutProfile_law",
+    "FerayConjugatePowerWord.Mixture.cycleProfile_firstLetters",
+    "FerayConjugatePowerWord.Mixture.thresholdCount_eq",
+    "FerayConjugatePowerWord.Mixture.histogramRanks_grid",
+    "FerayConjugatePowerWord.Mixture.histogramRanks_perm",
+    "FerayConjugatePowerWord.Mixture.uniformRankedTest_eq_grid",
+    "FerayConjugatePowerWord.Mixture.ranked_cycles_of_wordTV",
+    "FerayConjugatePowerWord.Mixture.ranked_cycles_of_character_growth_and_zeta",
 ]
 
 

@@ -48,6 +48,14 @@ import Conjectures.FerayWordCharacterBasis
 import Conjectures.FerayWordParityEnergy
 import Conjectures.FerayWordMarkedCycle
 import Conjectures.FerayWordMarkedLimit
+import Conjectures.FerayWordCycleProfile
+import Conjectures.FerayWordRankedTransfer
+import Conjectures.FerayWordRankedSticks
+import Conjectures.FerayWordGridLimit
+import Conjectures.FerayWordDiscreteCuts
+import Conjectures.FerayWordSampleLaw
+import Conjectures.FerayWordHistogram
+import Conjectures.FerayWordRankedCycles
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet
