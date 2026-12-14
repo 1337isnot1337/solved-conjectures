@@ -2,6 +2,14 @@
 
 **Lean status:** none.
 
+## Stability at the degree-product threshold
+
+[The triangle density theorem](TRIANGLE-STABILITY.md) shows that any sequence of counterexamples of growing order must have one graph that can be turned into disjoint cliques of almost maximum size and isolated vertices by editing a vanishing fraction of its edge count. More precisely, in a graph of order n and maximum degree d, divide six times the number of triangles by n times d squared. If both ratios stay a fixed amount below one and both degrees are sufficiently large, packing holds even with a fixed multiplicative gain over the usual degree product. Either graph may contain many clique components.
+
+[Proof checks and scope](AUDIT.md#triangle-density-stability) · [Exact first-round check](check_triangle_stability.py). The near-clique regime and possible finite counterexamples remain open. Written self-review only.
+
+## Matched clusters
+
 **Unranked structural partial.** For sufficiently large even class size s and even class count L at least s + 2, arbitrary red graphs of maximum degree at most s pack against blue matched-cluster cycle factors. The cycle length profile, cluster interiors, and interface matchings may be arbitrary within this model. At L = s + 2, full interfaces and clique-minus-perfect-matching interiors reach the exact degree-product threshold with both degree caps s. A separate proof covers every prescribed quotient forest of fixed maximum degree, including branching trees, under the same conditions. Neither proof covers general branching quotients with cycles or settles the unrestricted conjecture.
 
 - [Arbitrary cycle factors: theorem and proof](CYCLE-FACTORS.md)
