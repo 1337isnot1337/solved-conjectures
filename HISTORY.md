@@ -4,7 +4,6 @@
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
 
-
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
 [Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.
@@ -139,6 +138,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 ## 13 December 2026 — Exact BEC below half-cap neighborhood defect
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Erdős–Gyárfás exterior matching normalization
+
+Adds the unranked [written exterior matching results](results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md): an exact short-cycle intersection rule, a matching descent algorithm and cut thresholds for uniquely matchable shores. No independent review; the general conjecture stays open.
 
 ## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
 

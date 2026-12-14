@@ -20,6 +20,8 @@ The [exterior-return interval](EXTERIOR-RETURN-CYCLE-INTERVALS.md) accounts for 
 
 The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack second-layer lemma](SECOND-LAYER-SHORT-EAR-SEPARATION.md), and [arbitrary-depth ladder theorem](SATURATED-STRIP-RETURN-EXCLUSION.md) restrict directed returns to a run of short ears. The hypotheses and lack of independent review are stated in the proofs.
 
+The separate [exterior matching normalization and cut certificates](EXTERIOR-NORMALIZATION-AUDIT.md) give a one-run rule for shortest exterior cycles, matching descent, and cut-size constraints for uniquely matchable induced shores. These written partials have no independent review and are outside the Lean-verified abelian-cover theorem.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
