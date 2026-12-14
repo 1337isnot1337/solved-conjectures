@@ -14,3 +14,7 @@ Research source: faaaee17c8ff5c724d121b8a304bd1dfd65876fb, with fractional proof
 ## Recursive transfer
 
 [Recursive clique-separator stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md), research 074ec1a2cd9f1cdc21b76769733e8ed726a52def, propagates the integer local cover bound and one-/two-mark variants through arbitrary depth. The two-mark step reserves two consecutive dummy ports so deletion does not add an extra covering piece. The checker replays 300,580 finite allocation budget comparisons. No additional priority claim or independent review.
+
+## Incomplete root interfaces
+
+[Written Hall argument](INCOMPLETE-MIXED-SHORE-INTERFACES.md), research source 2bb3c505710d4e88e41b759e7ec1c8b808d4a3a3. An interior slot can lose twice the per-vertex allowance, but every local witness with only one component forces a single path and no interior slots. For a test family, one slot per represented shore bounds the union loss; overlapping interfaces are allowed. The recursive variant supplies the identical local score below the root. Neither the proof nor the exhibited claw / 5-cycle example implies a uniform bound for arbitrary incomplete interfaces. Same-author audit only; no independent review or priority claim.
