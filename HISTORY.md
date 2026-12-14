@@ -4,6 +4,10 @@
 
 The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the fixed-heap-two slice formula, the period-five failure and the least periods 4 and 5, contributed by [@Jaaaayden](https://github.com/Jaaaayden). The all-three-heap supplement keeps written-proof status. [Lean scope](results/liang-slice-period/README.md#lean-verification).
 
+## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
+
 ## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
@@ -11,6 +15,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Compatible pairs at the BEC threshold
+
+The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) gives an aggregate saving when many compatible neighbor pairs are available. Uniform gains over individual rows or cuts and general packing remain open.
 
 ## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
 
@@ -98,6 +106,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
+
+[Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
