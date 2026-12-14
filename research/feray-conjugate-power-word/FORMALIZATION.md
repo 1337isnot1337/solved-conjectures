@@ -78,11 +78,33 @@ For a real class function fixed by inversion, multiplying this expansion by the 
 
 [Parity cancellation](../../lean/Conjectures/FerayWordParityEnergy.lean) eliminates each one-dimensional character. Its values square to one, so it is trivial on three-cycles and therefore on the alternating group. It is constant on the common sign fiber of the two laws. For higher dimensions the [parity moment vanishes](../../lean/Conjectures/FerayWordParityCharacter.lean). Thus `parity_coset_energy` holds in every degree, including zero and one, with one index per distinct irreducible character of dimension greater than one.
 
-The theorem `typicalClassMixing_of_character_growth_and_zeta` now takes just the uniform character estimate and the reciprocal-dimension sum. The sharp asymptotic and both cycle limits remain open in Lean.
+The theorem `typicalClassMixing_of_character_growth_and_zeta` now takes just the uniform character estimate and the reciprocal-dimension sum. At that step the sharp asymptotic and both cycle limits still required formalization.
 
 The [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) passed on homelab with Lean 4.35.0. It compiled all 19 modules with warnings treated as errors and replayed their full local import closure with the stock kernel. The audit covered 361 owned declarations, including 259 theorems and 157 private declarations, and required 47 named theorem endpoints. Only `propext`, `Classical.choice` and `Quot.sound` occurred as transitive axioms. The verifier recorded 22 source and toolchain hashes and 152 compiled file hashes. The declaration inventory has SHA-256 `f89d1930bba8678f32f354064e19e3939d076453690543cc7a9d067e97014378`.
 
 The earlier independent finite calculations support the energy formula. This Lean extension has had no separate independent review. The [temporary review policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this checkpoint.
+
+## The cycle containing the marked point
+
+Féray’s [first conjecture](https://ems.press/content/serial-article-files/53596?nt=1#page=66) concerns the cycle containing 1. In the [posted definition](https://github.com/1337isnot1337/solved-conjectures/blob/a4c5d46d03db0f71d78aca8c6e64606e4f21783a/integrations/prove2me/Definitions/Def_Prove2MeConjugatePower.lean) the first letter is indexed by zero. Write $`N=n+1`$ for the degree, $`L`$ for the length of this cycle and $`F_N(x)`$ for the probability that $`L/N\le x`$ under the word law. With $`t=\min(1,\max(0,x))`$, Lean proves for every real $`x`$ and every $`N\ge 1`$ that
+
+```math
+\left\lvert F_N(x)-\frac{\lfloor Nt\rfloor}{N}\right\rvert\le D_N,
+\qquad
+\lvert F_N(x)-t\rvert\le D_N+\frac{1}{N}.
+```
+
+Here $`D_N`$ is the total-variation distance from the uniform permutation law. The finite bounds require no mixing estimate.
+
+[Counting the marked cycle](../../lean/Conjectures/FerayWordMarkedCycle.lean) uses a bijection. Start with a permutation of the other $`n`$ letters. Either fix the marked point or insert it immediately before one of those letters. In the second case the new marked length is one plus the old length at that letter. Conjugation shows that all choices of the old mark give the same sum. Induction gives exactly $`n!`$ permutations for each possible marked length from 1 through $`N`$. Hence the uniform CDF is the grid value in the first inequality.
+
+[Transferring the distribution](../../lean/Conjectures/FerayWordMarkedLimit.lean) uses the event that the length lies below or at the threshold. The difference of the two laws has total mass zero, so the discrepancy on the complement is its negative. Summing absolute differences preserves the factor of one half in total variation. Rounding the threshold to the grid costs at most $`1/N`$. This includes both endpoints and thresholds outside the unit interval.
+
+The theorem `marked_cycle_uniform_of_wordTV` gives the [posted CDF limit](https://github.com/1337isnot1337/solved-conjectures/blob/a4c5d46d03db0f71d78aca8c6e64606e4f21783a/integrations/prove2me/missions/feray-conjugate-power-mixing/marked-cycle-uniform.lean) conditional on total-variation convergence. The theorem `marked_cycle_uniform_of_character_growth_and_zeta` obtains that limit from the same two estimates used for mixing. Proving those estimates, the ranked-cycle limit and the sharp total-variation asymptotic remains open in Lean.
+
+Lean checked by reflexivity that the posted and local definitions of `cycleLength`, `wordMass`, `wordTV` and `markedCycleCDF` agree. A separate exact calculation evaluated the word on all 533,417 ordered input pairs in degrees one through six and checked the CDF at each jump and its left limit. In degree six the supremum error was $`1/6`$ and the bound was $`217/720`$. No separate independent review of this extension took place under the [temporary review policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
+On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 21 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 405 owned declarations, including 295 theorems and 176 private declarations. All 54 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 24 source and toolchain hashes and 168 compiled file hashes. The declaration inventory has SHA-256 `f4f433570cd546362b66751f586409e58c41fc9d11b2ffd57b1659e7ffc52f56`.
 
 ## Verification
 

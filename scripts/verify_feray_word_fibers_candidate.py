@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the Féray word-law reduction and its parity-coset energy bound."""
+"""Verify the Féray word-law reduction and the marked-cycle CDF bound."""
 import json
 import subprocess
 
@@ -28,8 +28,10 @@ MODULES = [
     "Conjectures.FerayWordCharacterTransfer",
     "Conjectures.FerayWordCharacterBasis",
     "Conjectures.FerayWordParityEnergy",
+    "Conjectures.FerayWordMarkedCycle",
+    "Conjectures.FerayWordMarkedLimit",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordParityEnergy"
+REPLAY_ROOT = "Conjectures.FerayWordMarkedLimit"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -95,6 +97,13 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.central_energy_le",
     "FerayConjugatePowerWord.Mixture.parity_coset_energy",
     "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_character_growth_and_zeta",
+    "FerayConjugatePowerWord.Mixture.sum_marked_cycleLength",
+    "FerayConjugatePowerWord.Mixture.sum_wordMass",
+    "FerayConjugatePowerWord.Mixture.word_event_le_tv",
+    "FerayConjugatePowerWord.Mixture.uniform_marked_cdf",
+    "FerayConjugatePowerWord.Mixture.marked_cycle_cdf_error",
+    "FerayConjugatePowerWord.Mixture.marked_cycle_uniform_of_wordTV",
+    "FerayConjugatePowerWord.Mixture.marked_cycle_uniform_of_character_growth_and_zeta",
 ]
 
 

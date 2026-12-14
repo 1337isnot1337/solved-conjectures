@@ -75,6 +75,8 @@ modules=(
   Conjectures.FerayWordCharacterTransfer
   Conjectures.FerayWordCharacterBasis
   Conjectures.FerayWordParityEnergy
+  Conjectures.FerayWordMarkedCycle
+  Conjectures.FerayWordMarkedLimit
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
