@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal separator routing and physical ports
+
+[Proofs and checks](results/chvatal-toughness/README.md#routing-through-separators). The proofs give conditional Hamiltonian lifts through separators, from channel quotients and shared ports to template matchings and circular receiver boundaries. The full toughness conjecture remains open. Written partial results with finite checks. No independent review or Lean verification of these additions.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.

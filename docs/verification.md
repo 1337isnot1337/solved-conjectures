@@ -169,6 +169,56 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) compares a min-cut with the real vertex cut and uses matching-preserving closure. Run `python3 -B results/chvatal-toughness/check_separator_attachments.py` for 1,600 direct assignment comparisons. The [written rotation audit](../results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) checks immutable initial path edges and slot accounting separately. Run `python3 -B results/chvatal-toughness/check_rotation_matching.py` for the 500-graph, 737-state replay. No independent review or Lean verification.
 
+## Checking separator routing and physical ports
+
+### Chvátal core routing, parity blocks and seams
+
+[Routing replay](../results/chvatal-toughness/check_routed_core.py), [parity-block replay](../results/chvatal-toughness/check_parity_blocks.py), [matching separator replay](../results/chvatal-toughness/check_matching_separator.py), and [seam packet replay](../results/chvatal-toughness/check_seam_separator.py) accompany the new written conditional results. None resolves the full conjecture.
+
+### Chvátal channel quotients
+
+[Written proof](../results/chvatal-toughness/CHANNEL-QUOTIENTS.md), [physical cut replay](../results/chvatal-toughness/check_channel_quotients.py), and [equivalence replay](../results/chvatal-toughness/check_channel_equivalence.py) verify the exact private-clique model and the sharp boundary example. Conditional results only.
+
+### Chvátal topological port extraction
+
+Run the [homological replay](../results/chvatal-toughness/check_topological_quotient.py), [split receiver replay](../results/chvatal-toughness/check_split_channel.py), [gadget width replay](../results/chvatal-toughness/check_port_gadgets.py), and [port overlap replay](../results/chvatal-toughness/check_port_overlap.py). These are finite checks for written, structured theorems, not a resolution.
+
+### Chvátal shared clique ports
+
+Run the [port replay](../results/chvatal-toughness/check_clique_port_slack.py) and [torso replay](../results/chvatal-toughness/check_clique_separator_obstruction.py). These check finite port layouts and universal-clique linkages, not the general conjecture.
+
+### Chvátal separated shores and split projections
+
+The [shore replay](../results/chvatal-toughness/check_separated_shore_charge.py) checks small join decisions, arithmetic and pocket obstructions. The [split replay](../results/chvatal-toughness/check_split_port_demand.py) checks exact projections and two-slot loads. Neither replaces a written proof.
+
+### Chvátal asymmetric physical interfaces
+
+The [interface replay](../results/chvatal-toughness/check_defect_tolerant_interfaces.py) checks port weaves, sparse separator closure and actual tough cuts. The [rotation replay](../results/chvatal-toughness/check_rotating_entrances.py) checks reachable labelled forests and endpoint neighborhoods. Neither substitutes for the written arguments.
+
+### Chvátal equality shore anchors
+
+The [finite replay](../results/chvatal-toughness/check_equality_shore_anchors.py) checks anchor flow, directed assemblies and two-equality routing. The [circulation replay](../results/chvatal-toughness/check_equality_shore_circulation.py) checks physical Hamilton cycles for admissible slot arrays. Finite testing does not replace the written cut proof.
+
+### Chvátal block-supported routing
+
+The [literal replay](../results/chvatal-toughness/check_block_supported_routing.py) exercises actual block walks and folded return slots. It supplements the written proof.
+
+### Chvátal actual endpoint template matching
+
+The [literal replay](../results/chvatal-toughness/check_endpoint_template_matching.py) checks actual lifts, Hall rectangles, and two-sided defects. It supplements the written proof.
+
+### Chvátal joint template port repair
+
+The [literal replay](../results/chvatal-toughness/check_template_port_permutations.py) checks permutation moments, joint-only defects, and whole-path rotation choices. It supplements the written proof.
+
+### Chvátal actual boundary compression and routing
+
+The [literal replay](../results/chvatal-toughness/check_actual_boundary_compression.py) checks actual retained-port cuts, bounded-degree obstructions and exact laminar layouts. It supplements the written proof.
+
+### Chvátal circular boundary routing
+
+The [literal replay](../results/chvatal-toughness/check_circular_boundary_routing.py) checks receiver-list trimming, actual mixed Hamilton cycles, and pure zigzag layouts. It supplements the written proof.
+
 ## Chvátal port substitution
 
 [Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. The [Hall padding supplement](../results/chvatal-toughness/HALL-PADDING.md) checks prescribed visit counts; run `python3 -B results/chvatal-toughness/check_hall_padding.py`. The [split-graph exact-walk proof](../results/chvatal-toughness/EXACT-SPLIT-WALKS.md) has a separate replay `python3 -B results/chvatal-toughness/check_exact_spider.py`. [Tree completion](../results/chvatal-toughness/TUTTE-PADDING.md) uses a projected Tutte criterion; run `python3 -B results/chvatal-toughness/check_tutte_padding.py` for 5,721 direct clone-matching comparisons. No independent review or Lean verification.
