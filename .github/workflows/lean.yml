@@ -23,7 +23,6 @@ on:
       - '.github/actions/**'
       - '.github/workflows/**'
       - '!.github/workflows/verify.yml'
-      - '!.github/workflows/readme-verification.yml'
       - '!.github/workflows/site.yml'
       - '!.github/workflows/lean-docs.yml'
   pull_request:
