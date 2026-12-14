@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Five-cycle double cover conjecture (partial).** [Proof and audit](../results/five-cycle-double-cover-universal-boundary/PROOF.md). A six-vertex four-port network gives a universal extension at every degree, preserving the exterior five-cover exactly. The unrestricted conjecture remains open.
 - **Rota’s basis conjecture (partial).** [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Arbitrary-matroid basis arrangements within total exchange distance n of one reference basis, or under sparse fundamental dependencies, with an online last-row refinement. Unrestricted conjecture open.
 - **Tutte’s 5-flow conjecture (partial).** [Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Prescribed pentagon/hexagon boundary states, even-cycle smoothing, a Hall slot test, and the integral half-pair obstruction, and simultaneous odd-cycle routing. Unrestricted conjecture open.
 - **Erdős–Gyárfás conjecture (partial).** [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). Claw-free graphs on surfaces, fractional cycle-cover obstruction, and short-cycle turn-cores. No unrestricted resolution.

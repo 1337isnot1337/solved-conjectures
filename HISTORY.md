@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Five-cycle double cover conjecture: universal cubic replacements
+
+[Proof and audit](results/five-cycle-double-cover-universal-boundary/PROOF.md). A six-vertex four-port network gives a universal extension at every degree, preserving the exterior five-cover exactly. The unrestricted conjecture remains open. Direct written audit and exhaustive local checks only; no independent review or formal verification.
+
 ## 14 December 2026 — Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
