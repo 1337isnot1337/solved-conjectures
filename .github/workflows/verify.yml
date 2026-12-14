@@ -1840,6 +1840,13 @@ jobs:
           python3 verify_seven_ear_middle_block.py
           python3 verify_shared_eleven_ears.py
           python3 verify_shared_nine_ears.py
+      - name: Check four-root Erdős–Gyárfás singleton frames
+        if: ${{ !contains(steps.scope.outputs.skip, ',v468,') }}
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_cubic_planar.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_two_plus_one_merges.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_heawood.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_planar_shared_doubles.py
       - name: Check the cover-graph word representation bound
         if: ${{ !contains(steps.scope.outputs.skip, ',v385,') }}
         run: python results/kitaev-word-representation/check_covers.py

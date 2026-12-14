@@ -11,7 +11,7 @@ dependencies and proof scope are separate from the site checks.
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
 
-[Four-root structural partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md) has exact physical fan and Heawood signing replays and the linked direct cubic cap proof. No independent review or Lean verification.
+[Four-root structural partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md) has exact physical fan and Heawood signing replays, and direct cubic and nonplanar cap proofs. No independent review or Lean verification.
 
 ## Erdős’s primitive sets at prescribed scales
 
@@ -2601,6 +2601,24 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking marked edges and six-defect blocks
+
+The [written proofs](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) give the hypotheses and reductions. Run these commands from the repository root with assertions enabled. They test the Heawood cases, matching patterns and local seam configurations used in the proofs. They do not verify the general conjecture.
+
+```sh
+python3 results/erdos-gyarfas-abelian-covers/verify_disjoint_star_retract.py
+python3 results/erdos-gyarfas-abelian-covers/verify_overlapping_star_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/check_three_mark_hall_cuts.py
+python3 results/erdos-gyarfas-abelian-covers/verify_double_short_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_final_module_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_overlap_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_theta.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_triple.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_separated_decagons.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_split_seam_trisum.py
+```
 
 ## Checking cuts, conformal cycles and rails
 
