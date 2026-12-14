@@ -1,6 +1,35 @@
 # Erdős–Hajnal conjecture
 
-**General reduction (2026-12-14).** Every sufficiently long sequence of
+## Worker 3 handoff, 2026-12-14
+
+**Partial progress only. Claim released on [#332](https://github.com/1337isnot1337/solved-conjectures/issues/332).**
+The exact target is [ProofAtlas #93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture).
+For every finite graph $H$, find a constant $c(H)>0$ such that every
+nonempty induced-$`H`$-free graph on $n$ vertices contains a clique or
+independent set of size at least $n^{c(H)}$.
+
+**Proposed purity equivalence, unreviewed.** For each fixed finite graph, the
+[Erdős–Hajnal property is equivalent to Nguyen’s purity condition](sparse-reduction.md).
+Even average cross densities suffice. The [relaxed lift argument](free-lifts.md)
+allows the second labels to gain as well as lose edges. Establishing
+purity for every graph is still open.
+
+**Gap and next step.** The argument supplies no general construction of
+the required blocks. First audit the flexible-pair argument and the
+complement and error estimates in the sparse descent. Then try to prove
+the average-density block condition for arbitrary forbidden graphs.
+Even if the reduction checks out, that last step is essential.
+
+**Checks and publication status.** The earlier
+[research version](https://github.com/1337isnot1337/solved-conjectures/commit/f9b468ff9560646c683a966ff4c05320d95155b0)
+passed the changed-document and GitHub math checks. Its narrower
+[publication PR #2494](https://github.com/1337isnot1337/solved-conjectures/pull/2494)
+records the source audit and a failed site build due to the missing
+explicit Lean status in the landing page. That PR predates the general
+argument here. No independent review, Lean verification or full site
+build of this extension was performed. See #332 for the handoff checks.
+
+**Earlier reduction (2026-12-14).** Every sufficiently long sequence of
 [two-labeled lifts](iterated-lifts.md) contains any fixed induced graph,
 for every choice of optional edges. The [sparse-graph criterion](sparse-reduction.md)
 uses this to remove the separate wonderfulness hypothesis in the
