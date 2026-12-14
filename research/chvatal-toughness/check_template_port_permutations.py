@@ -131,6 +131,53 @@ def joint_rare(r,rng):
     return rounds
 
 
+
+def options_replay(rng):
+    # Each visit has a distinct labeled token. All tokens have an anchored
+    # bad/good rotation, realized inside its own four-vertex clique.
+    labels=[0,1,2]*10
+    n=len(labels)
+    V={i:[j for j in range(n) if labels[j]==i] for i in range(3)}
+    T=Template(labels,{i:[] for i in V})
+    A={};P={};Y={j:0 for j in range(n)} # all bad initially
+    for G in T.pools:
+        U=G[:];rng.shuffle(U);A.update(zip(G,U))
+    for G in V.values():
+        U=G[:];rng.shuffle(U);P.update(zip(G,U))
+    # Each of four indices carries at most 1/64: only the left incidence
+    # can be bad, and every (token, visit) sees the same option weight.
+    prob=Fraction(1,64)
+    for G in V.values():
+        for v in G:
+            q=len(T.pools[T.pool[v]])
+            assert sum((prob/(len(G)*q) for h in G for s in T.pools[T.pool[v]]),Fraction())==prob
+    assert 4*prob<Fraction(1,4)
+    times=0
+    while True:
+        v=next((j for j in range(n) if Y[P[j]]==0),None)
+        if v is None:break
+        h=P[v];w=rng.choice(V[labels[v]])
+        u=rng.choice(T.pools[T.pool[v]])
+        P[v],P[w]=P[w],P[v];A[v],A[u]=A[u],A[v]
+        Y[h]=int(rng.randrange(64)!=0)
+        times+=1;assert times<1000
+    seq=[]
+    for v in range(n):
+        h=P[v]
+        # Starting from exit 3, (3,2,1,0) rotates at 2 to (3,2,0,1).
+        actual=[(h,j) for j in (1,0,2,3)]
+        assert Y[h]==1
+        seq += [A[v],*actual]
+    assert len(seq)==len(set(seq))==5*n
+    def legal(a,b):
+        if isinstance(a,int) and isinstance(b,int):return a!=b
+        if isinstance(a,int):return b[1]!=0
+        if isinstance(b,int):return a[1]!=0
+        return a[0]==b[0] and a[1]!=b[1]
+    assert all(legal(a,b) for a,b in zip(seq,seq[1:]+seq[:1]))
+    return times
+
+
 def main():
     rng=Random(390)
     choices=literal=formulas=repairs=0
@@ -169,6 +216,8 @@ def main():
                     for a,b in permutations(typ,2))
             assert bad==q*(q-1)-(q-d)*(q-d-1)+x*(x-1)+y*(y-1)
             formulas+=1
+    nr=sum(options_replay(rng) for _ in range(30))
+    print(f'30 whole-path rotation-family literal lifts; {nr} sampled option resamplings')
     swaps=sum(joint_rare(r,rng) for r in range(4,27) for _ in range(8))
     assert swaps>0
     print(f'184 joint-only placements certified and lifted; {swaps} sampled canonical resamplings')
