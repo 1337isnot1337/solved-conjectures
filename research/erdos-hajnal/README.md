@@ -1,6 +1,13 @@
 # Erdős–Hajnal conjecture
 
-**Status (2026-11-24).** The general conjecture remains open in this
+**Update (2026-12-14).** [ProofAtlas rank 93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture)
+matches [Erdős problem 61](https://www.erdosproblems.com/61).
+The [new mixed-block reduction](branching-trees.md) covers trees whose
+branching vertices lie in one closed neighborhood, conditional on the
+Erdős–Hajnal property after a specified leaf deletion. It leaves generalized
+niceness open. The full conjecture remains open in this investigation.
+
+**Earlier status (2026-11-24).** The general conjecture remains open in this
 investigation. The checkpoint gives a general sufficient condition for the
 mixed-block hypothesis in the Huang–Ju–Zhou reduction. It applies to all
 radius-two trees. It also identifies and proves an obstruction to using
@@ -16,7 +23,20 @@ or independent set of size at least $n^{c(H)}$. This would improve
 the general subpolynomial lower bound to a polynomial lower bound
 for every fixed forbidden induced graph.
 [Erdős–Hajnal, 1977](https://www.renyi.hu/~p_erdos/1977-19.pdf),
-[Erdős–Hajnal, 1989](https://users.renyi.hu/~p_erdos/1989-24.pdf).
+[Erdős–Hajnal, Ramsey-type theorems, 1989](https://doi.org/10.1016/0166-218X(89)90045-0).
+The second paper is entry 1989-30 of [the Erdős bibliography](https://users.renyi.hu/~p_erdos/Erdos.html).
+The former link to 1989-24 concerned the number of distinct induced
+subgraphs.
+
+The 14 December follow-up checked the [problem forum](https://www.erdosproblems.com/forum/thread/61),
+[aiXiv](https://aixiv.online/problems/erdos-hajnal-conjecture),
+[the problem report](https://www.erdosproblemaday.com/report/61),
+the papers below and recent citations, and indexed results for the
+induced-subgraph and hereditary formulations. [Hajebi, December 2026](https://arxiv.org/abs/2612.06264)
+gives counterexamples in directed and multicolor variants. These do
+not settle the ordinary two-color question. The search was bounded.
+See [the tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/332#issuecomment-7717320485)
+for scope and limitations.
 
 The 2026-11-24 search used the conjecture's standard name, its hereditary
 class formulation, and the exact induced-subgraph quantifier. It located
