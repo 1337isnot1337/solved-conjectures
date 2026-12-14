@@ -511,3 +511,193 @@ for t in range(2, 13):
     assert sorted(X) == sorted(Y) == sorted(home)
     assert all({i, j} <= P for i, j, P in zip(X, Y, ports))
 print('11 two-layer obstruction and compression witness replays')
+# Tight complementary packing and reserve-minimal trimming replays.
+def verify_packed_routing_and_minimality():
+    import random
+    rng=random.Random(1550)
+    count={"packed":0,"max-deviation":0,"trim":0,"minimal":0}
+    def every(q,p,B):
+        return [sum(bool(S&J) for S in B)-sum(p[i] for i in J)
+                for J in ({i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1))]
+    for a in range(2,8):
+        for t in range(1,5):
+            for trial in range(4):
+                trees=[];ports=[]
+                for i in range(t):
+                    T=rng.sample(list(range(a)),a)
+                    trees.append(list(zip(T,T[1:])))
+                    ports.extend([T[0],T[-1]])
+                H=[e for T in trees for e in T]
+                E0=H+[(v,a) for v in ports]
+                B=[set(e) for e in E0]
+                assert min(every(a+1,[t]*(a+1),B))>=t
+                h=t-1 if trial%2 else rng.randrange(t)
+                order=rng.sample(range(2*t),2*t)
+                take=set(order[:h]);give=set(order[h:2*h])
+                delta=[0]*a
+                for s,v in enumerate(ports):delta[v]+=int(s in take)-int(s in give)
+                N=a+2;S,T=a,a+1
+                C=[[0]*N for _ in range(N)]
+                for u,v in H[a-1:]:C[u][v]+=1;C[v][u]+=1
+                for i,z in enumerate(delta):C[S][i]=max(0,z);C[i][T]=max(0,-z)
+                base=[r.copy() for r in C]
+                flow=0
+                while True:
+                    pred=[-1]*N;pred[S]=S;Q=[S]
+                    for i in Q:
+                        for j in range(N):
+                            if C[i][j]>0 and pred[j]<0:pred[j]=i;Q.append(j)
+                    if pred[T]<0:break
+                    i=T
+                    while i!=S:
+                        j=pred[i];C[j][i]-=1;C[i][j]+=1;i=j
+                    flow+=1
+                assert flow==sum(max(0,z) for z in delta)
+                E=H[:a-1]
+                for u,v in H[a-1:]:
+                    if base[u][v]>C[u][v]:
+                        E.append((v,v));C[u][v]+=1;C[v][u]-=1
+                    elif base[v][u]>C[v][u]:
+                        E.append((u,u));C[v][u]+=1;C[u][v]-=1
+                    else:E.append((u,v))
+                E += [(v,v) if s in take else (a,a) if s in give else (v,a) for s,v in enumerate(ports)]
+                ds=[0]*(a+1)
+                for (u,v),P in zip(E,B):assert {u,v}<=P;ds[u]+=1;ds[v]+=1
+                assert ds==[2*t]*(a+1)
+                assert len(give)==len(take) and 2*t-2*len(give)>=2
+                assert E[:a-1]==trees[0]
+                count["packed"]+=1
+                count["max-deviation"]+=int(h==t-1 and h>0)
+            x=a
+            p=[t]*(a+1)
+            broad=[P|{x} if x not in P else P.copy() for P in B]
+            for i in range(a):
+                for _ in range(i%3):broad.append({i,x});p[i]+=1
+            tr=[P-{x} if len(P-{x})>=2 else P.copy() for P in broad]
+            assert min(every(a+1,p,broad))>=t and min(every(a+1,p,tr))>=t
+            assert all(len(P)==2 for P in tr)
+            for i in range(a):
+                while p[i]>t:tr.remove({i,x});p[i]-=1
+            assert min(every(a+1,p,tr))>=t
+            count["trim"]+=1
+    for t in range(1,4):
+        q=6;P=[t+1]*q;B=[set(range(q)) for _ in range(sum(P))]
+        masks=[{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+        while True:
+            Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+            eligible=[(i,s) for s,A in enumerate(B) for i in A if P[i]>t and not any(i not in I and A&I for I in Z)]
+            if not eligible:break
+            i,s=rng.choice(eligible);B.pop(s);P[i]-=1
+        assert P==[t]*q
+        while True:
+            Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+            eligible=[(i,s) for s,A in enumerate(B) if len(A)>2 for i in A
+                      if not any(A&I=={i} for I in Z)]
+            if not eligible:break
+            i,s=rng.choice(eligible);B[s].remove(i)
+        assert min(every(q,P,B))>=t
+        Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+        for U in B:
+            if len(U)>2:
+                W=[next(I for I in Z if U&I=={i}) for i in U]
+                assert all(not I&J for i,I in enumerate(W) for J in W[:i])
+        count["minimal"]+=1
+    assert all(count.values()),count
+    print("Packed refinements and reserve-preserving reductions:",count)
+verify_packed_routing_and_minimality()
+
+# Pair-drift quota family and exact series-parallel fixed-lift DP.
+def verify_pair_drift_and_series():
+    import itertools,random
+    rng=random.Random(1602)
+    thresholds=blocked=0
+    for t in range(2,9):
+        for m in range(2,2*t-1):
+            leaves=list(range(2,m+2)); r=m+2
+            p=[t,m*t]+[t]*(m+1)
+            for X,Z,k in itertools.product((0,1),(0,1),range(m+2)):
+                if not(0<X+Z+k<m+3):continue
+                visible=(2*k if X+Z==0 else m+1+k if X+Z==1 else 2*(m+1))*t
+                assert visible-(X+m*Z+k)*t>=t
+            for cx in range(1,2*t):
+                splx=1 if cx%2 else 2
+                splz=2-splx
+                dx,dz=(cx-splx)//2,(2*t-cx-splz)//2
+                assert min(dx,dz)>=0 and max(dx+splx,dz+splz)<=t
+                supply=(m-2)*t+cx
+                allowed=supply<=m*(t-1)
+                assert allowed==(cx<=2*t-m)
+                if not allowed:
+                    blocked+=1
+                    continue
+                E=[]
+                rem=supply
+                for v in leaves:
+                    g=min(rem,t-1);rem-=g
+                    E += [(v,v)]*g+[(0,v)]*(t-g)+[(1,1)]*g+[(v,1)]*(t-g)
+                assert rem==0
+                E += [(0,0)]*dx+[(0,r)]*splx+[(r,r)]*(t-dx-splx)
+                E += [(1,1)]*dz+[(1,r)]*splz+[(r,r)]*(t-dz-splz)
+                degrees=[0]*(m+3)
+                for x,y in E:degrees[x]+=1;degrees[y]+=1
+                assert degrees==[2*v for v in p]
+                assert all((0,v) in E and (v,1) in E for v in leaves)
+                assert any(r in (x,y) and x!=y for x,y in E)
+                thresholds+=1
+
+    def develop(k,x,y):
+        if k==1:return ('E',x,y)
+        n=rng.randrange(1,k)
+        if rng.randrange(2):
+            z=next(fresh)
+            return ('S',develop(n,x,z),develop(k-n,z,y),z)
+        return ('P',develop(n,x,y),develop(k-n,x,y))
+
+    def edges(T):
+        if T[0]=='E':return [T[1:]]
+        return edges(T[1])+edges(T[2])
+
+    def table(T,b):
+        if T[0]=='E':return {(0,True),(1,False),(-1,False)},0
+        A,B1=table(T[1],b);B,B2=table(T[2],b)
+        R=set()
+        if T[0]=='P':
+            for f,x in A:
+                for g,y in B:R.add((f+g,x or y))
+            return R,B1+B2
+        v=T[3]
+        for f,x in A:
+            g=f+B1+b[v]
+            for y in (False,True):
+                if (x or y) and (g,y) in B:R.add((f,x and y))
+        return R,B1+B2+b[v]
+
+    instances=states=0
+    for trial in range(65):
+        fresh=itertools.count(2)
+        T=develop(rng.randrange(2,9),0,1)
+        E=edges(T);n=1+max(i for e in E for i in e)
+        given=[rng.randrange(-1,2) for e in E]
+        b=[0]*n
+        for (u,v),f in zip(E,given):b[u]+=f;b[v]-=f
+        expected=set()
+        for F in itertools.product((-1,0,1),repeat=len(E)):
+            d=[0]*n
+            G=[set() for _ in d]
+            for (u,v),f in zip(E,F):
+                d[u]+=f;d[v]-=f
+                if not f:G[u].add(v);G[v].add(u)
+            if d[2:]!=b[2:]:continue
+            def reach(i):
+                seen={i};todo=[i]
+                for u in todo:
+                    for v in G[u]-seen:seen.add(v);todo.append(v)
+                return seen
+            left=reach(0);right=reach(1)
+            if len(left|right)==n:expected.add((d[0],1 in left))
+        actual,s=table(T,b)
+        assert actual==expected and s==sum(b[2:])
+        states+=len(actual);instances+=1
+    assert thresholds and blocked and states
+    print("Drift-quota lifts/failures and series-parallel exact comparisons:",thresholds,blocked,instances,states)
+verify_pair_drift_and_series()
