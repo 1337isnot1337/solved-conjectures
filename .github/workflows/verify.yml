@@ -1851,6 +1851,9 @@ jobs:
         run: |
           python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
+          eg_one_d_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_low.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_high.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_exact.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_final_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_one_deletion_final.sh "$eg_one_d_dir/"
+          (cd "$eg_one_d_dir" && sh replay_six_short_planar_one_deletion_final.sh)
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py
