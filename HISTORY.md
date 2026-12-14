@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
+
+[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes.
+
 ## 14 December 2026 — Exact mixed-product illumination
 
 [Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes. [Fractional product rates and angle-scheme limits](results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Fractional tensorization gives exact rates and uniform product savings; cyclic covers characterize equality at the ordinary planar slicing bound.
