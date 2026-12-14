@@ -49,7 +49,7 @@ use **one** extra part if J is proper). Consequently
 ```math
 \sum_{i\in J}p_i\le \sum_{i\in J}\delta_t(G[A_i])
  \le \left|\bigcup_{i\in J}B_i\right|
-      -t\,{\bf 1}_{J\ne[q]}.
+      -t\,\mathbf{1}_{J\ne[q]}.
 ```
 For J=[q] there are at least q remaining parts and no additional
 one is needed. A second, global form comes from deleting all of S
