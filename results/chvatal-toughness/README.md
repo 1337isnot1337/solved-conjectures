@@ -20,4 +20,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Independent cuts](INDEPENDENT-CUT-HYPERTREES.md) give deletion-resilient hypertree packings and an exact Euler lifting criterion for uniformly attached cliques. [Tight cuts](TIGHT-CUT-SUPPRESSION.md) characterize one-vertex toughness repair and exhibit an unbounded repair cost on Hamiltonian graphs.
 
+[Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Degree-bounded separator quotient lifting
+
+[Rank-two and bounded-rank proofs](results/chvatal-toughness/BOUNDED-RANK.md) give uniform clique receiver criteria with no support restriction. Rank two allows arbitrary clique sizes at toughness four. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Toughness across independent and tight cuts
 
 [Independent-cut packing and Euler lifting](results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) give the exact separator tests and a sufficient integral theorem for uniform clique components. The [tight-cut obstruction](results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) gives an unbounded vertex-suppression repair cost, not a non-Hamiltonian example. The conjecture remains open; no independent review.
