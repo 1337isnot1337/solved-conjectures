@@ -7,6 +7,8 @@ The conclusion also holds with arbitrary positive weights on a set of ranks up t
 | Argument | Scope |
 |---|---|
 | [Independent traces](independent-traces.md) | A weighted star bound when a single independent set meets every pairwise intersection. |
+| [Near-extremal trace obstruction](NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) | Even one edge can force incompatible witnesses with exponentially small relative deficits. |
+| [Trace recognition](TRACE-RECOGNITION.md) | Recognition is NP-complete on matchings with isolates and polynomial under the two-literal promise. |
 | [Double partitions](double-partitions.md) | Compression, all part sizes and the equality case, including the boundary. |
 | [Clique separators](clique-trees.md) | Both Holroyd–Talbot conclusions for a different class, including equal-facet chordal complements and small overlaps of maximal independent sets. |
 | [Audit and finite checks](trace-review.md) | Sources, precise assumptions, proof checks and commands for the [trace checks](check_double_partitions.py) and [separator checks](check_clique_trees.py). |

@@ -1026,3 +1026,7 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
 [Read checkpoint](lean-checkpoints-4.md#behzadvizing-logarithmic-two-sided-hall-supplement).
+
+## Holroyd–Talbot trace limits
+
+The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. Both are written results only, without Lean or independent mathematical review.

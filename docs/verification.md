@@ -87,6 +87,8 @@ The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separat
 
 ## Holroyd–Talbot and unanchored double partitions
 
+The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. Check the four singleton witnesses and exact exclusions, and the matching literal choices and designated clause intersections. No computation is a premise.
+
 The [audit](../results/holroyd-talbot/trace-review.md) describes the finite tests of the cyclic inequalities, exact available sets, balanced profiles and separator merges. Run both scripts with Python 3.12 from the repository root.
 
 ```sh
