@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Lovász alternating endpoint lifts
+
+[Written proof](results/lovasz-alternating-endpoint-lifts/PROOF.md). A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open. No solved count changes.
+
 ## 14 December 2026 — Physical receivers for independent cut lifting
 
 [Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
