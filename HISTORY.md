@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Linear red colour pools for arbitrary BEC cluster quotients
+
+Added the [colour-pool packing theorem](results/bec-matched-triangle-factors/COLOUR-POOLS.md) and [finite boundary checker](results/bec-matched-triangle-factors/check_pools.py), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). For $`s\ge32`$, $`L\ge s+2`$, $`D\ge1`$, and $`A\ge16(D+1)`$, deterministic Dirac-path remainder transfers and simultaneous Hall matchings pack any red graph of maximum degree at most $s$ with at most $`L/(4(A+1)(D+1))`$ colours against any clustered blue graph of quotient maximum degree at most $D$ and external degree at most $`\lfloor(A-10)/2\rfloor`$, without requiring matching interfaces. Direct written self-audit and finite checks only; no independent review or Lean formalization. Unrestricted BEC remains open.
+
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
