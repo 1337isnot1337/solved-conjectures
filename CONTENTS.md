@@ -36,6 +36,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős–Gyárfás conjecture (partial).** [Proof and audit](results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). Fractional cycle-cover obstruction and a pentagon–hexagon turn-core theorem for mixed triangle blow-ups. No unrestricted resolution.
 - **Stanley’s tree-isomorphism conjecture (partial).** [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint weighted core cut profiles from the ordinary chromatic symmetric function under arithmetic separation, and reconstruction tests with repeated internal weights. The unrestricted conjecture remains open.
 - **Erdős Matching Conjecture (partial).** [Proof and audit](results/erdos-matching-matroid-bases/PROOF.md). Exact matroid-basis optimization by threshold families, and a two-size reduction for comparing them with the two Erdős endpoints. The unrestricted conjecture remains open.
 - **Gallai’s path decomposition conjecture (partial).** [Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. A [signed endpoint supplement](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md) gives an exact allocation test and absorbs specified edges inside the fibers.

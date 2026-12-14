@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
+
+[Proof and audit](results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. Independent of the cover, a pentagon–hexagon turn-core supplies a dyadic cycle. Direct audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
