@@ -1,5 +1,9 @@
 # Verification
 
+## Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
 ## Linial’s path-partition conjecture: joins and substitutions
 
 [Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
