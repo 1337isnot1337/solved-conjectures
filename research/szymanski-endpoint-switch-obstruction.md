@@ -1,0 +1,35 @@
+# Szymanski's conjecture: endpoint-switch certificates and a counting obstruction
+
+**Scope:** a conditional split construction and an obstruction to the split method, not a counterexample to Szymanski’s conjecture. The unrestricted conjecture permits arbitrary directed paths and arbitrary intermediate crossings. Direct written self-audit only; no independent review, formal verification, or priority claim.
+
+## Exact port test for one coordinate
+
+Write the bidirected d-cube as two half-cubes indexed by bit b and let p denote the remaining d−1 bits. A request is (p,b) to (q,c). Choose a bit h for its middle half. It crosses the chosen coordinate at p before the middle segment if b differs from h, routes p to q in half h, and crosses at q after that segment if h differs from c. A request with p=q needs no middle edges. We require the nontrivial middle demands in each half to have distinct sources and distinct targets, i.e. to be a partial permutation.
+
+The choice of all middle bits satisfying the two requirements below is decidable by 2-SAT. First, if two nontrivial projected requests share their source p or their target q, require their middle bits to differ. There are at most two such requests per projected port since the original demands form a permutation. Second, for each position p and direction b to 1−b, forbid simultaneous use by the pre-cross of the unique request originating at (p,b) and by the post-cross of the unique request terminating at (p,1−b). The respective uses occur if their middle bits are 1−b and b. Thus the constraint is a single forbidden pair of literal values. If both names designate one request, the forbidden conjunction is impossible already. Pre-crosses alone and post-crosses alone cannot repeat a directed arc. A permutation fixed point can be assigned its own half and uses no edge.
+
+This test is exact for the port and projected-multiplicity constraints; it does not certify the existence of an interior routing of arbitrary partial permutations in either half. If both resulting partial permutations have arc-disjoint routings in their half-cubes, concatenating with the allocated crossing arcs proves the original request feasible. In particular, under rearrangeability in dimension d−1 the test supplies a sufficient split in dimension d: extend each partial permutation to a complete one temporarily and discard the added requests’ paths afterward.
+
+## Even this relaxed split is exponentially rare
+
+Let M=2 to the power d−1, so the original permutation has size 2M. For a coordinate, call a projected position exceptional if at least one original request from that position has its target in the same position. This is equivalent to some request terminating there having its source in that same position. At every nonexceptional position both originating and both terminating requests have nontrivial middle segments. The uniqueness constraints then force the pre-cross switch at that position to be identity or swap, and independently the post-cross switch to be identity or swap. They cannot both be swaps, since each swap uses both directed arcs at the position. Thus there are at most three possible joint settings at each nonexceptional position.
+
+At an exceptional position, record the middle bits on its two source ports and its two target ports in at most 16 ways. Record also its internal partial bijection of the two local source to two local target ports in at most seven ways (one empty partial bijection, four with one pair, and two with two). This may overcount but suffices. Once these data and the good switch settings are fixed, the remaining demands within each half match distinct projected source positions to distinct projected target positions. Each half has at most M! such bijections (none when the two counts disagree). This description reconstructs the original permutation since nontrivial source and target ports are individually specified by their position and middle half.
+
+Consequently the number of permutations that admit this certificate on the chosen coordinate with at most L exceptional positions is bounded by
+
+```math
+(M!)^2 \sum_{j=0}^{L}\binom{M}{j}3^{M-j}112^j.
+```
+
+Take L=floor(M/log M) for large M, using natural logarithms. The sum is at most 3^M exp(o(M)), from the standard binomial entropy estimate. Dividing by (2M)! and using the central binomial coefficient gives probability at most exp(−(log(4/3)−o(1))M).
+
+For the complementary tail, if there are more than L exceptional positions then at least L original requests have their target equal to their source or its neighbor in the fixed coordinate. For a set of L distinct source ports the probability of those events together is at most 2^L/(2M)_L, because there are at most two admissible targets per port. Taking the union over source subsets bounds the tail by 2^L/L!, which is exp(−(1−o(1))M). Multiplying the combined bound by d for the possible coordinates is exp(o(M)) and preserves exponential decay. Thus for a uniform random cube permutation, with probability tending exponentially to one, **no** coordinate admits this endpoint-only partial-permutation split. This is an obstruction to a construction and gives no lower bound on how many arbitrary permutations can be routed by general paths.
+
+For the stricter split requiring the middle demands to be permutations even after including trivial requests as demand ports, the same count simplifies to at most 3^M(M!)^2 per coordinate, without the tail. The relaxed obstruction is not a finite-dimension phenomenon.
+
+## Attribution and audit
+
+[Szymanski’s original formulation and references](https://dwest.web.illinois.edu/regs/szymanski.html), [Baudon, Fertin and Havel](https://doi.org/10.1016/S0166-218X(00)00386-3), and [Gu and Tamaki](https://doi.org/10.1006/jpdc.1997.1358) distinguish unrestricted single-round routing, shortest-path routing, and two-set routability. The middle-half construction is the classical Beneš matching setup, and the one-sided cross-first construction in Baudon–Fertin–Havel instead admits repeated demand sources in a half. The exact relaxed 2-SAT condition and counting claim here apply only to the partial-permutation endpoint model. The targeted search did not establish priority for them.
+
+The self-audit checked the direction of each crossing clause, trivial and stationary requests, reconstruction from port records, the seven partial bijections, and the factorial tail uniformly over coordinates.
