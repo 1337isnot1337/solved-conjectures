@@ -30,14 +30,7 @@ Take a bidirected-star quotient or, for an oriented example with long cycles, a 
 
 ## Multiple pivots at once
 
-Choose a planned number $`\ell`$ of crossing cycles and internal targets $`q_i\ge0`$ with $`\ell+\sum_i q_i\ge k`$. Suppose child $`i`$ with $`q_i>0`$ packs $`q_i`$ cycles whenever the residual minimum out-degree is at least $`d_i`$, in the sense of a known universal bound or a hereditary input class. Write $`\delta_i=\delta^+(H_i)`$. Assign the crossing quota
-```math
-c_i=
-\begin{cases}
-n_i,&q_i=0,\\
-\min(n_i,\delta_i-d_i),&q_i>0.
-\end{cases}
-```
+Choose a planned number $`\ell`$ of crossing cycles and internal targets $`q_i\ge0`$ with $`\ell+\sum_i q_i\ge k`$. Suppose child $`i`$ with $`q_i>0`$ packs $`q_i`$ cycles whenever the residual minimum out-degree is at least $`d_i`$, in the sense of a known universal bound or a hereditary input class. Write $`\delta_i=\delta^+(H_i)`$. For $`q_i=0`$, assign crossing quota $`c_i=n_i`$. For $`q_i>0`$, set $`c_i=\min(n_i,\delta_i-d_i)`$.
 For this certificate require $`c_i\ge0`$, and $`d_i\ge1`$ whenever $`q_i>0`$. If every quotient feedback vertex set has cost at least $`\ell`$ under $`c`$, the weighted equality gives $`\ell`$ quotient cycles satisfying those quotas. Lift them disjointly in the original modules. Every active module loses at most $`c_i`$ vertices and retains minimum out-degree at least $`d_i`$; it cannot be empty since $`c_i\le\delta_i-d_i<n_i`$. Obtain the internal cycles and combine them with the lifted cycles. This test controls all selected modules simultaneously through one weighted feedback inequality, and does not stack separately optimal pivot packs.
 
 In particular, an input of smallest $`k`$ and then smallest order failing Bermond–Thomassen cannot decompose across a nontrivial quotient with weighted equality at its actual sizes: apply the basic one-pivot argument; the residual nonempty proper module has smaller order and a packing target at most $`k`$. A quota-wide property is needed for the sharper credits above, not for this minimal-counterexample exclusion.
