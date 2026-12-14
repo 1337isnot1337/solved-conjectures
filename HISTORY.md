@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
 ## 14 December 2026 — Parity-coset energy for Féray’s word
 
 Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-finite-energy-bound) for every degree. The conditional mixing theorem now needs only the uniform character and reciprocal-dimension estimates. The verification status remains partial.

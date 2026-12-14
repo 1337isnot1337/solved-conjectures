@@ -1,5 +1,9 @@
 # Verification
 
+## Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
