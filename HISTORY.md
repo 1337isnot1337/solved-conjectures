@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Campaign steps stay on the research branch
+
+At the owner's direction, steps toward an open target that do not resolve it now stay on `research`: case exclusions, reductions and restricted or conditional lemmas, even when each is proved and checked. A campaign reaches `main` once, as a consolidated, independently reviewed package, when it resolves its target or proves a partial theorem that merits its own entry. Each campaign keeps at most one open pull request and updates its branch instead of replacing the pull request. Packages already on `main` are unchanged. See [`AGENTS.md`](AGENTS.md).
+
 ## 14 December 2026 — Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
