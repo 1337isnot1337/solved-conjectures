@@ -1,5 +1,9 @@
 # Verification
 
+## Gyárfás–Lehel tree packing conjecture: nested-label recognition
+
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
+
 ## Woodall’s conjecture: balanced single-sink interfaces
 
 [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Check cuts after capping, equality of incoming and outgoing cap color sets, and removal of the port sink from a missing-color shore. Direct written self-audit only.

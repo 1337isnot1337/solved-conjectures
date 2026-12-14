@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Gyárfás–Lehel tree packing conjecture: nested-label recognition
+
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
+
 ## Woodall’s conjecture: balanced single-sink interfaces
 
 [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.

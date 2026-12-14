@@ -32,6 +32,8 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Gyárfás–Lehel tree packing conjecture (partial).** [Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open.
+
 - **Woodall’s conjecture (partial).** [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open.
 
 - **Cereceda’s conjecture (partial).** [Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Nested chordal substitutions have quadratic diameter at one spare color for bounded chromatic number.

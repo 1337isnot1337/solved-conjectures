@@ -1,0 +1,9 @@
+# Gyárfás–Lehel tree packing conjecture: nested labels
+
+**Status:** Partial result on an open problem.
+
+**Lean status:** none. Direct written self-audit only; no independent review or priority claim.
+
+Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open.
+
+[Proof and audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/2327)
