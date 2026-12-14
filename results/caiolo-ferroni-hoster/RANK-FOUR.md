@@ -175,7 +175,7 @@ The issue thread makes further claims that this review did not check and that ar
 - common line size, which was proved earlier by others (below);
 - every simple rank-four matroid on at most 16, 25, 31, 33, 34, 45, 52, 63, 65, 66, 67, 68 and 69 points, and the low-ratio branch through 100 points.
 
-The point-count claims rest on the three- and four-point complement theorems and on long chains of computer-assisted case reductions. All 22 JavaScript certificates in the thread were run on homelab, but that checks only their arithmetic. The 31-point section refers to a 29-point proof that does not appear in the thread. The thread also reports Lean checks for several cases, but no Lean source was submitted, so none is included here.
+The point-count claims rest on the three- and four-point complement theorems and on long chains of computer-assisted case reductions. Twenty of the thread's 22 JavaScript certificates were run on homelab and completed without error, including the 67- and 68-point high-ratio checks. The main 68- and 69-point certificates were not run because of load limits there. A completed run checks only the arithmetic. The 31-point section refers to a 29-point proof that does not appear in the thread. The thread also reports Lean checks for several cases, but no Lean source was submitted, so none is included here.
 
 ## Prior and related work
 
