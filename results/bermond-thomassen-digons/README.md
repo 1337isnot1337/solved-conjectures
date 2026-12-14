@@ -52,6 +52,7 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Planar sparse incidence](PLANAR-SPARSE-INCIDENCE.md)
 - [Closed-set contraction](CLOSED-SET-CONTRACTION.md)
 - [Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md)
+- [Paired conflict colors](PAIRED-CONFLICT-COLORS.md)
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
