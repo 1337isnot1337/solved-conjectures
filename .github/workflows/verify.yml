@@ -910,6 +910,8 @@ jobs:
           python3 results/conway-99-transport/binary-incidence/check.py
           python3 results/conway-99-transport/binary-incidence/check_four.py
           python3 results/conway-99-transport/binary-incidence/check_sixty.py
+      - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
+        run: python3 docs/conway-99-crossings/check_all.py
       - name: Check finite states for Sylver Coinage after 4
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
       - name: Check large replies with finite memory after opening 16

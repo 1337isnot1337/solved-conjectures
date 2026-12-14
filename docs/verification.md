@@ -1852,6 +1852,10 @@ For the [binary bounds](../results/conway-99-transport/binary-incidence/README.m
 
 For the [even-set size bound](../results/conway-99-transport/binary-incidence/WEIGHT-60.md), run `python3 results/conway-99-transport/binary-incidence/check_sixty.py`. The integer checker covers connected triangle-free cubic graphs on sixteen vertices with repetitions. It tests binary rank, the second eigenvalue and coverage of edge pairs by matchings. The [audit](../results/conway-99-transport/binary-incidence/SCREEN-60.md) includes a second calculation with a different graph generator.
 
+## Conway’s 99-graph two-cross-edge triangle-pair lower bound
+
+Run `python3 docs/conway-99-crossings/check_all.py` (requires Python 3.12+ and a C++20 compiler). It verifies the finite degree-profile, fiber-derangement, red-row, and endpoint checks across [verify_base.py](conway-99-crossings/verify_base.py), [refinement.py](conway-99-crossings/refinement.py), and [crossings.py](conway-99-crossings/crossings.py), and compiles and runs [check_labeled.cpp](conway-99-crossings/check_labeled.cpp) over all $`2^{21}=2{,}097{,}152`$ labeled seven-vertex graphs (`1,142,968` without degree five). These check the finite local inequalities and arithmetic; the geometric and double-counting steps are written arguments with no independent review or Lean verification. [Research notes](conway-99-crossings/README.md) · [Stronger crossing bound](conway-99-crossings/CROSSINGS.md).
+
 ## Fishburn’s regular-polygon threshold
 
 Run `python3 -I -O -B results/fishburn-polygon-rigidity/verify.py` to check the interwoven regular polygons and single deletions. The [eventual lower bound](../results/fishburn-polygon-rigidity/proof.md) is a written argument.

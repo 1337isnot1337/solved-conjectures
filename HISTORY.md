@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Conway–99 two-cross-edge triangle-pair lower bound
+
+[Conway–99 crossing notes](docs/conway-99-crossings/README.md), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). Any strongly regular graph with parameters $`(99,14,1,2)`$ has at least 1,224 unordered pairs of disjoint triangles joined by exactly two edges (with equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, sharpening Cinna Davis’s 1,188 bound (and Tom Maciejewski’s 495 / 209,781-hexagon bound). Written proof with exact Python and $`2^{21}`$-mask C++20 local checks; existence remains open, with no Lean verification or independent review.
+
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
