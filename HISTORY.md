@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Gallai uniform independent blow-ups
+
+[Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. No solved count changes.
+
 ## 14 December 2026 — Separator signature circuits
 
 [Separator signature circuits](results/chvatal-toughness/SEPARATOR-SIGNATURE-CIRCUITS.md) gives exact endpoint-signature circuits and connected reserve closures under stated conditions.
