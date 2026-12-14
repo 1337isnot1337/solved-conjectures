@@ -49,3 +49,19 @@ An internal vertex on a long page trades that page's now-usable middle slot for 
 The local arrival test is the edge-deletion version of non-disconnecting paths; see [Kobayashi–Nagano–Otachi](https://arxiv.org/abs/2202.09718) for related path questions, not this marked-block criterion. The block lemma uses the usual block-cut tree. It does not identify the separate extremal book-number conjecture with the present toughness question.
 
 The direct replay covers 177 pair routes and 576 marked departures in eight block trees, plus 869 pair routes and 2,723 departures in 22 short-page families. Six full-reserve fixture supports have two or three protected terminal SCCs and check all 86,004 proper reserve cuts and the relevant external-entry returns. These tests supplement the written audit; independent mathematical review is not claimed.
+
+## Trees of bags joined by physical cut links
+
+The block test can equally use a **tree of disjoint bags connected by cut links**, rather than a tree of blocks meeting at vertices. Suppose each bag is connected and pair-path-safe, with an upper bound a_i on the number of its internal bad departures at any local entry. For each edge of a tree on the bags, put k_e≥2 distinct physical links between its two bags, and no other interbag edges. Repeated endpoints at a bag are allowed. Let ν_i=|V_i|−1 and g_i=|E_i|−ν_i for each induced bag subgraph of this chosen protection (edge-less singleton bags are allowed). The entire protection has
+```text
+L = Σ ν_i + number of tree edges,
+g = Σ g_i + Σ (k_e−1),
+A ≤ Σ a_i.
+```
+These values can be used in the same two budget inequalities.
+
+For a given entry, any target bag is reachable by following the unique bag-tree path, choosing one physical link per traversed tree edge and a pair-path-safe local route in each bag. The remaining at least one link per tree edge and every surviving local connected piece keep the protection connected. For a departure that is itself an interbag link, enter from the appropriate side of that tree edge and choose its endpoint on the entry's side; the prior route need not cross that tree edge at all. Thus **all interbag departures are usable**. For a fixed target bag choose a fixed incoming route (or the original entry if it is the entry bag), and at most its own a_i internal slots remain bad. The constructed global path is simple because the route visits no bag twice. The proof of the width-budget test only needed this global count of unusable edges; it never required the block-cut decomposition itself.
+
+In particular if all tree edges have exactly two or three links, and each bag individually meets the same two budget inequalities, so does the assembled protection: each tree edge adds one unit to L, at most two to g and none to A. Furthermore, for a bag other than the entry bag, if two incoming links have distinct endpoints there, its local contribution can be reduced to the size of the **intersection** of the sets of bad edges at those two entries. Both arrival links are available separately even though earlier bags and their routes may differ, because the prior path is chosen afresh for testing each departure. For triangles the bad sets are distinct singletons, so every nonentry triangle bag contributes zero when both attachment endpoints are distinct. A tree of triangle bags with pairs of links at distinct endpoints then has at most one bad protected slot globally at any entry. This is a quantitatively stronger structural certificate than summing one defect per triangle, and does not require the chosen protection to be even.
+
+The bag construction was independently implemented for six triangle-bag trees with shared and distinct endpoints, checking 54 entries and 762 marked departures. These finite checks are not independent mathematical review.

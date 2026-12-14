@@ -99,3 +99,25 @@ for(let m=3;m<=6;m++)for(let l=0;l<=m;l++){
  longShapes++;
 }
 console.log(JSON.stringify({longShapes,longPairs,longDepartures}));
+
+let bagEntries=0,bagDepartures=0,bagWorst=0;
+for(let k=2;k<=4;k++)for(let same=0;same<=1;same++){
+ const n=3*k,E=[],cross=[];
+ for(let i=0;i<k;i++){const z=3*i;E.push([z,z+1],[z+1,z+2],[z+2,z]);}
+ for(let i=0;i<k-1;i++){
+  const x=3*i,y=x+3;
+  cross.push(E.length,E.length+1);
+  E.push([x,y],[x+(same?0:1),y+1]);
+ }
+ for(let u=0;u<n;u++){
+  let bad=0;
+  for(let e=0;e<E.length;e++){
+   const [a,b]=E[e],ok=pathSafe(n,E,u,a,e)||pathSafe(n,E,u,b,e);
+   if(cross.includes(e))assert(ok,{k,same,E,u,e});
+   if(!ok)bad++;
+   bagDepartures++;
+  }
+  assert(bad<=(same?k:1),{k,same,E,u,bad});bagWorst=Math.max(bagWorst,bad);bagEntries++;
+ }
+}
+console.log(JSON.stringify({bagEntries,bagDepartures,bagWorst}));
