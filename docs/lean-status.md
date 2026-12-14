@@ -1063,6 +1063,8 @@ The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/U
 
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
 
+The [four-defect allowed-component restriction](../results/erdos-gyarfas-abelian-covers/NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](../results/erdos-gyarfas-abelian-covers/SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](../results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).

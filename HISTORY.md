@@ -91,6 +91,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
+The [four-defect allowed-component restriction](results/erdos-gyarfas-abelian-covers/NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](results/erdos-gyarfas-abelian-covers/SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review.
+
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
 [Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
