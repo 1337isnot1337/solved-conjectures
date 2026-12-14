@@ -48,6 +48,10 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
 
+## Ryser’s Latin square conjecture
+
+The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). No independent review or Lean verification.
+
 ## Erdős Matching Conjecture: matroid basis families
 
 [Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.

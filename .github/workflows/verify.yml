@@ -1180,6 +1180,13 @@ jobs:
           python3 check_middle.py
           python3 check_last.py
           python3 check_window.py
+      - name: Check approximate characters and switches for Latin transversals
+        if: ${{ !contains(steps.scope.outputs.skip, ',v549,') }}
+        run: |
+          python3 -I -B -O results/ryser-latin-square/check_many.py
+          python3 -I -B -O results/ryser-latin-square/check_phases.py
+          python3 -I -B -O results/ryser-latin-square/check_mixing.py
+          python3 -I -B -O results/ryser-latin-square/check_resilience.py
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py

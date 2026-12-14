@@ -42,6 +42,19 @@
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
 
+## Ryser’s Latin square conjecture
+
+For the [many-character obstruction](../results/ryser-latin-square/) run the following component checks from the repository root.
+
+```sh
+python3 -I -B -O results/ryser-latin-square/check_many.py
+python3 -I -B -O results/ryser-latin-square/check_phases.py
+python3 -I -B -O results/ryser-latin-square/check_mixing.py
+python3 -I -B -O results/ryser-latin-square/check_resilience.py
+```
+
+These check integer reserves, group block counts, phase averages, walk identities and switches. The [audit](../results/ryser-latin-square/many-audit.md) gives the limits of these tests. The proof is written and the conjecture remains open.
+
 ## Erdős Matching Conjecture: matroid basis families
 
 [Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
