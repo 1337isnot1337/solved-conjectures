@@ -1970,6 +1970,9 @@ jobs:
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
+      - name: Check independent triples and multiple colourings for integer distance graphs
+        if: ${{ !contains(steps.scope.outputs.skip, ',v476,') }}
+        run: python3 results/oravcova-sotak/check_packing.py
       - name: Check the Johnson–Kaya–Matzke path spectra
         if: ${{ !contains(steps.scope.outputs.skip, ',v415,') }}
         run: python3 results/babai-spectrum-paths/verify.py

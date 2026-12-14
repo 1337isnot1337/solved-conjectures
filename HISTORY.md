@@ -59,6 +59,10 @@ Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
 
+## 14 December 2026 — Multiple colourings and local reduction for Oravcová–Soták
+
+[Supplement](results/oravcova-sotak/PACKING.md) contributed by [@orda-aska](https://github.com/orda-aska): classifies $`b`$-fold chromatic excess and shortest non-$`kb`$-colourable intervals unconditionally under the local independent-triple hypothesis on $`[0,2k-1]`$ for all $`k\ge 5`$, shows equivalence of Conjecture 2.7 to that local exclusion, and extends the $`b`$-fold classification globally for $`5\le k\le 8`$ conditional on R5–R8. Direct written self-audit and finite Python checks ([check_packing.py](results/oravcova-sotak/check_packing.py)) only; no independent review or Lean verification. No new conjecture is counted.
+
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
