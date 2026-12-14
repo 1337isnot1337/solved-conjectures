@@ -71,6 +71,11 @@ EXTERNAL_CREDIT = {
         f"{REPOSITORY}/issues/997",
         "NHLOCAL developed the construction with OpenAI ChatGPT (GPT-6.2).",
     ),
+    "signed-three-stamp-exceptional-class": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
         f"{REPOSITORY}/issues/201",
@@ -707,6 +712,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
+    "van Doorn–Monticone–Nathanson’s signed three-stamp problem": "signed-three-stamp-exceptional-class",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
