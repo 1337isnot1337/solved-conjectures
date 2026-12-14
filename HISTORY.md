@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Composite parameters and estimate corrections for Filipin–Fujita–Jurasić
+
+[Supplement](results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md) contributed by [@orda-aska](https://github.com/orda-aska): extends non-extendibility of the triangular $`D(n)`$-pair $`\{n,2n\}`$ to products of inert primes $`p`$ ($`3, 5 \pmod 8`$), including even $`n`$. Direct written self-audit and exact integer/rational checks only; no independent review or Lean verification. This change also corrects two lines in the published [prime proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md): identifying the sole Zone 2 survivor $`(l,j)=(6,21)`$ of the coarse gcd inequalities and stating that the rational Taylor prefactors equal $`2`$ in (1)–(2). No new conjecture is counted.
+
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
