@@ -161,3 +161,7 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Paired conflict colors
 
 [Paired conflict colors](PAIRED-CONFLICT-COLORS.md). Checked signed bipartite incidence integrality, zero-extension of block packings, independent costing of the union, sharp complete-conflict controls, and the adaptive promise algorithm. Planarity is on cycle conflicts, not on vertex-cycle incidence. No unrestricted resolution or independent mathematical review.
+
+## Balanced cycle blocks
+
+[Balanced cycle blocks](BALANCED-CYCLE-BLOCKS.md). Checked how covering TDI supplies an integral packing for a fixed integer capacity objective, the union of the per-block transversals, the three-trace VC obstruction, the inherited labelling algorithm, and the strong high-clique example. No claim of finding an arbitrary two-balanced decomposition in polynomial time.
