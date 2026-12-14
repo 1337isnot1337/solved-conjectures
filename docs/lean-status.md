@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
 ## Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
