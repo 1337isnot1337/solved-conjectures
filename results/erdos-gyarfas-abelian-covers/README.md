@@ -109,3 +109,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Four-root singleton exclusions
+
+[Planar cubic thin frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md), [cubic leaf caps](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-CAPS.md), and [merged, thick, and nonplanar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-NONPLANAR-AND-MERGES.md). Noncubic planar and tight-terminal cases are not covered.

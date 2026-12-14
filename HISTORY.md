@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Four-root Erdős–Gyárfás singleton exclusions
+
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md) records the planar-cubic resolved subcase and links the companion scoped proofs.
+
 ## 14 December 2026 — README shows the top-ranked results first
 
 The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
