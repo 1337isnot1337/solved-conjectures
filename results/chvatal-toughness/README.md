@@ -32,4 +32,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Flexible excursions](FLEXIBLE-EXCURSION-ROUTING.md) replace the logarithmic visit budget by a linear one when the exterior order may change. [Matched expander blocks](MATCHED-EXPANDER-BLOCKS.md) separate quotient port packing from receiver routing.
 
+[Shared clique port slack](CLIQUE-PORT-SLACK.md) gives a sharp joint entrance/exit lift and an exact reversible threshold. [Robust torso obstruction](CLIQUE-SEPARATOR-OBSTRUCTION.md) shows why independent tests on two sides cannot replace the shared budget; [nearly complete separators](DENSE-SEPARATOR-SLACK.md) also admit a slack criterion.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

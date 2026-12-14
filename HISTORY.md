@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Shared clique port slack and independent torso limits
+
+[Shared clique port slack](results/chvatal-toughness/CLIQUE-PORT-SLACK.md) gives an exact reversible-port criterion; the [torso obstruction](results/chvatal-toughness/CLIQUE-SEPARATOR-OBSTRUCTION.md) uses Bauer–Broersma–Veldman gadgets to show why independent torso linkages need not glue. No general resolution or independent review.
+
 ## 14 December 2026 — Flexible expander excursions and port trees
 
 [Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
