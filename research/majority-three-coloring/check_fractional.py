@@ -131,9 +131,43 @@ def strict_tails(limit):
     print(visit(0, [1], 1), "block profiles through", limit, "positions")
 
 
+def uniform_example():
+    # Each digit is one vertex, in the order in EIGHT-THIRDS.md.
+    vertices = set("01234567")
+    out = dict(zip(sorted(vertices), map(set, "137 367 4 257 3 1 0 5".split())))
+    cover = list(map(set, "023 025 012 456 147 356 147 367".split()))
+    assert all(v not in out[v] and out[v] <= vertices for v in vertices)
+    for start in vertices:
+        reached = {start}
+        for _ in vertices:
+            reached = reached.union(*(out[v] for v in reached))
+        assert reached == vertices
+    for a, b0, c in ("016", "243"):
+        assert b0 in out[a] and c in out[b0] and a in out[c]
+    rest = vertices - {"1", "3"}
+    while rest:
+        sinks = {v for v in rest if not (out[v] & rest)}
+        assert sinks
+        rest -= sinks
+
+    def safe(s):
+        return all(2 * len(out[v] & s) <= len(out[v]) for v in s)
+
+    assert len(cover) == 8 and all(safe(s) for s in cover)
+    assert all(sum(v in s for s in cover) == 3 for v in vertices)
+    stable = []
+    for mask in range(256):
+        s = {v for v in vertices if mask >> int(v) & 1}
+        if safe(s):
+            stable.append(s)
+    assert len(stable) == 52 and max(map(len, stable)) == 3
+    print("8 vertices, 52 safe sets, uniform dual and eight-slot cover verified")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     arithmetic()
     small_cycles()
     strict_tails(24)
+    uniform_example()

@@ -90,3 +90,34 @@ For $n\ge253$, conditional on the class, any $s$ specified out-neighbors all mat
 ## Check and credit
 
 Run `python3 check.py` beside this file with assertions enabled. The script checks both finite maximizations and the rational tail estimates. The distributional argument and the ordering inequalities are in the proof above. Cinna Davis directed the research. OpenAI Codex developed this argument and checker.
+
+## Follow-up on issue 1762
+
+These are separate partial results from the [external contribution](https://github.com/1337isnot1337/solved-conjectures/issues/1762#issuecomment-7717414728) of 14 December 2026. The unrestricted majority three-coloring problem and its tournament case remain open here.
+
+| Result | What the argument gives |
+| --- | --- |
+| [Fractional majority coloring](FRACTIONAL.md) | Cost below $3.514$ on all digraphs and below $3.296$ with a directed cycle factor, by sampling triples and using the acyclic remainder. |
+| [Eight sets covering each vertex three times](EIGHT-THIRDS.md) | The sharp $8/3$ bound when two vertices suffice to meet all odd directed cycles, excluding a terminal strong component isomorphic to a directed triangle. Includes an eight-vertex example with uniform dual weights. |
+| [Equitable tournament coloring](ROUNDING.md) | Rounding up is needed in the guarantee only for odd outdegrees below $59$. A terminal triple suffices for an exact majority coloring. |
+| [Limits of local repair](REPAIR.md) | In regular tournaments with a single violation of excess one, a specified equal-size coloring can require logarithmically many changes. An explicit example has exact distance four. |
+
+### Reproduction and scope
+
+Run these commands beside this file with Python 3.8 or newer and assertions enabled. They use the standard library.
+
+```sh
+python3 check_fractional.py
+python3 check_rounding.py
+python3 check_repair.py
+```
+
+The fractional checker verifies the constants, 218 cases on triangles and five-cycles, 22,491 block profiles through 24 positions, and all subsets of the eight-vertex example. The proofs of the general sampling and eight-slot statements are written arguments. The rounding result uses a computer-assisted inequality. Its [integer weights](rounding-weights.txt) and checker suffice to verify the bound without the optimizer that found them. The repair checker counts the successful moves on the earlier example, constructs the 219-vertex tournament and checks the witnesses excluding all smaller repairs together with one four-vertex repair. Its asymptotic proof is independent of the finite examples.
+
+### Sources and review
+
+The two tournament notes build on the argument above and the [earlier forced cycle](../wrap-codex2-2-1212/repair.md). The fractional notes build on [Anastos et al.](https://arxiv.org/abs/1911.01954) and [Ben-Ameur and Maddaloni v1](https://arxiv.org/abs/2610.11997v1). Their §7 suggests adapting the sampling to odd cycles and asks about the bounds of $3$ and $8/3$. The fractional upper bounds here give no conversion to an integral three-coloring.
+
+A targeted search on 14 December checked the source papers and citations, both permanent branches, issues and pull requests, arXiv and author pages, Crossref, DataCite, OpenAlex, Semantic Scholar and the [listed venues](../../docs/prior-art-venues.md). Among the close matches, [Graph Theory AI](https://graph-theory-ai.github.io/graph-conjectures/arxiv/AX_majority_coloring_tournaments_3_colors/) tracks the tournament question, [other finite experiments](https://github.com/aleksanderkatan/majority-coloring-brute-attempts) address individual greedy moves, and the existing note here controls the number of violations. We found no matching resolution. Some indices were incomplete or rate-limited, and direct MathDB and Erdős pages were inaccessible. This search cannot establish priority.
+
+Clear1nsight directed this follow-up using OpenAI Codex and two GPT-6.3-Astra research roles. The researchers exchanged drafts for cross-checks. Fresh sessions reviewed the proofs, and separate exact calculations reproduced the tournament certificate. These are contributor checks on an external host. No maintainer replay, independent human review or Lean verification is claimed.

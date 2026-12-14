@@ -27,7 +27,7 @@ This property of the components passes to induced subgraphs. We can also give an
 
 ### Choosing the exceptional vertices
 
-Choose a smallest set $F$ whose deletion leaves components of the stated types, and among these choices maximize the number of its members of outdegree at least two. We have $|F|\le2$. Each $f\in F$ belongs to a directed cycle avoiding $F\setminus\{f\}$, since otherwise adding $f$ back creates only a singleton component.
+Choose a smallest set $F$ whose deletion leaves components of the stated types, and among these choices maximize the number of its members of outdegree at least two. We have $|F|\le2$. Each $f\in F$ belongs to a directed cycle avoiding $`F\setminus\{f\}`$, since otherwise adding $f$ back creates only a singleton component.
 
 Suppose $d(f)=1$. Follow such a cycle until reaching a vertex of outdegree at least two, if one exists. Replacing $f$ in $F$ by that vertex would leave $f$ on a forced path ending at the deleted vertex, so it lies on no remaining cycle. All other components lie inside the old ones. This contradicts our maximizing choice. Thus $f$ lies on a terminal cycle all of whose vertices have outdegree one. The cycle must be odd by minimality of $F$, and has length at least five by hypothesis. Different representatives of this kind lie on disjoint cycles. We handle these cycles at the end.
 
@@ -35,7 +35,7 @@ If $F$ is empty, repeat each safe binary class three times and leave two slots e
 
 ### Two exceptional vertices of outdegree at least two
 
-Let $F=\{u,v\}$ and write $k=k(u)$, $\ell=k(v)$. Let $\delta,\varepsilon$ indicate the arcs $u\to v,v\to u$ respectively. Put $M=d(u)-\delta$ and $N=d(v)-\varepsilon$.
+Let $`F=\{u,v\}`$ and write $k=k(u)$, $\ell=k(v)$. Let $\delta,\varepsilon$ indicate the arcs $u\to v,v\to u$ respectively. Put $M=d(u)-\delta$ and $N=d(v)-\varepsilon$.
 
 First color $u,v$ **oppositely** and extend. We may assume both violate, by the preceding paragraph. Let $X,Y$ be the respective sets of same-color successors of $u,v$ in this coloring. They are disjoint and outside $F$, with $x=|X|\ge k+1$ and $y=|Y|\ge\ell+1$. The common successors outside $F$ number at most
 
@@ -82,7 +82,7 @@ n+\max(0,h-2)\le(2\ell+1-\varepsilon)+(\ell-1-\varepsilon)=3\ell-2\varepsilon.
 
 The private targets therefore fit.
 
-Finally, $h=\ell+1$ forces $\varepsilon=0$, $x=3$, $y=\ell+1$ and $N=2\ell+1$ by equality in the common-neighbor bound. Both opposing violations again have excess one. We have $X\subseteq A$, and $Y$ meets $A$ since $n\ge\ell+1$ leaves at most $\ell$ successors of $v$ outside $A$. Choose $w\in Y\cap A$ and a different $w'\in Y$. In three copies of each opposing class remove each member of $X$ once on the $u$ side and remove $w$ twice and $w'$ once on the $v$ side, one removal per copy. Restore these memberships in the two slots $X\cup\{w\}$ and $\{w,w'\}$. The first is a subset of $A$ and the second is a subset of the safe set $Y$.
+Finally, $h=\ell+1$ forces $\varepsilon=0$, $x=3$, $y=\ell+1$ and $N=2\ell+1$ by equality in the common-neighbor bound. Both opposing violations again have excess one. We have $X\subseteq A$, and $Y$ meets $A$ since $n\ge\ell+1$ leaves at most $\ell$ successors of $v$ outside $A$. Choose $w\in Y\cap A$ and a different $w'\in Y$. In three copies of each opposing class remove each member of $X$ once on the $u$ side and remove $w$ twice and $w'$ once on the $v$ side, one removal per copy. Restore these memberships in the two slots $`X\cup\{w\}`$ and $`\{w,w'\}`$. The first is a subset of $A$ and the second is a subset of the safe set $Y$.
 
 ### Terminal cycles
 
@@ -102,3 +102,25 @@ If $p$ anchors are successors of $v$, then $v$ points to the entirety of each of
 ### Sharpness
 
 In the [five-vertex example of Ben-Ameur and Maddaloni](https://arxiv.org/pdf/2610.11997v1#page=19), the arcs are $a\to b$, $b\to c_i$ and $c_i\to a$ for $1\le i\le3$. Give weights $1$ to $a$, $2/3$ to $b$ and $1/3$ to each $c_i$. A safe set containing $a$ contains no other vertex. One containing $b$ has at most one $c_i$. Every safe set therefore weighs at most one while the total weight is $8/3$. Deleting $a$ destroys all cycles. This proves equality by summing the vertex coverage inequalities against those weights.
+
+Here is a second equality example, with **uniform** vertex weights and two disjoint odd directed cycles. The out-neighborhoods in vertex order from 0 to 7 are
+
+```text
+137   367   4   257   3   1   0   5
+```
+
+The digraph is strongly connected. The directed triangles on `016` and `243` are disjoint, and deleting 1 and 3 leaves an acyclic digraph. The following eight safe sets cover each vertex three times, including the repeated set.
+
+```text
+023   025   012   456   147   356   147   367
+```
+
+No four vertices form a safe set. After excluding pairs consisting of an outdegree-one vertex and its successor, the remaining four-sets are listed below with a violating vertex in each.
+
+| Violating vertex | Four-sets |
+| --- | --- |
+| 0 | `0123`, `0127`, `0137`, `0147`, `0237` |
+| 1 | `1236`, `1237`, `1267`, `1367`, `1467` |
+| 3 | `0235`, `2356`, `2367` |
+
+Weight $1/3$ at every vertex now gives the matching lower bound. [The fractional checker](check_fractional.py) verifies the example directly over all subsets.
