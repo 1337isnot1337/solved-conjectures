@@ -1,6 +1,6 @@
 # Féray’s total-variation mixing reduction in Lean
 
-For independent uniform permutations $`\sigma,\tau\in S_n`$, let $`W=\sigma\tau\sigma^2\tau^2`$. Lean identifies the finite word law in every degree. Lean derives the sharp total-variation estimate, mixing and both cycle limits under [two explicit representation-theoretic hypotheses](#four-conclusions-from-two-estimates). It also computes the exact class-product character moment and bounds the error in the distribution of the marked cycle at every positive degree. [Written proof](PROOF.md#2-mixing-two-classes-with-few-cycles) · [Conditional rate and limit](../../lean/Conjectures/FerayWordMixingLimit.lean).
+For independent uniform permutations $`\sigma,\tau\in S_n`$, let $`W=\sigma\tau\sigma^2\tau^2`$. Lean identifies the finite word law in every degree. Lean derives the sharp total-variation estimate, mixing and both cycle limits under [two estimates in intermediate dimensions](#estimates-only-in-intermediate-dimensions). It also computes the exact class-product character moment and bounds the error in the distribution of the marked cycle at every positive degree. [Written proof](PROOF.md#2-mixing-two-classes-with-few-cycles) · [Conditional rate and limit](../../lean/Conjectures/FerayWordMixingLimit.lean).
 
 ## Probability laws
 
@@ -168,7 +168,7 @@ Lean accepted the posted conclusion with the displayed remainder hypothesis. A s
 
 The [final module](../../lean/Conjectures/FerayWordSharpEstimates.lean) proves the four [posted conclusions](https://github.com/1337isnot1337/solved-conjectures/tree/0bcd53e4486508e68ff5e97752ed413389d85ea4/integrations/prove2me/missions/feray-conjugate-power-mixing) under the same two hypotheses. In particular it derives the bound on $`L_n`$ used above. The proof treats the low characters before using a fixed exponent on all remaining characters.
 
-**What Lean still assumes.** Write $`d_\chi=\chi(1)`$ for an irreducible character’s degree. Let $`\mathcal H_n`$ consist of the distinct ordinary irreducible characters of degree greater than one after excluding the standard character, its sign twist and the four quadratic functions below. The hypotheses `HigherCharacterGrowth` and `HigherDimensionEstimate` assert that some constants $`A,B`$ work for every sufficiently large $`n`$.
+**Inputs to this argument.** Write $`d_\chi=\chi(1)`$ for an irreducible character’s degree. Let $`\mathcal H_n`$ consist of the distinct ordinary irreducible characters of degree greater than one after excluding the standard character, its sign twist and the four quadratic functions below. The hypotheses `HigherCharacterGrowth` and `HigherDimensionEstimate` assert that some constants $`A,B`$ work for every sufficiently large $`n`$.
 
 ```math
 \lvert\chi(g)\rvert\le d_\chi^{(\log C(g)+A)/\log n}
@@ -209,6 +209,45 @@ The restricted dimension estimate therefore yields the quadratic error in `sharp
 
 Lean matched all eight definitions by reflexivity and accepted each of the four posted conclusions with these two hypotheses. A separate exact calculation weighted all 9,277 cycle types in degrees six through 25 by their conjugacy class sizes. The 720 lower-triangular entries of the Gram matrices for the eight low functions agreed with the identity, and the fourth-moment and two-factor bounds held. These checks do not establish the asymptotic hypotheses. The Lean extension had no separate independent review under the [temporary policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
+## Estimates only in intermediate dimensions
+
+The [new reduction](../../lean/Conjectures/FerayWordMiddleDegrees.lean) proves a finite bound with no asymptotic input. It also narrows each of the two hypotheses above. Write $`d_\chi=\chi(1)`$ and set
+
+```math
+D_n=n^{6\log_2 n}\,n^2 .
+```
+
+For $`n\ge6`$, keep only irreducibles of degree strictly below $`D_n`$ for which neither the representation nor its sign twist has a nonzero vector fixed by the pointwise stabilizer of two distinct letters. Write $`\mathcal M_n`$ for this set. All choices of the pair give the same test.
+
+**Which characters the stabilizer removes.** Let $`F`$ count fixed points, $`T`$ count letters in transpositions and $`\Gamma=F(F-1)`$. Then $`\Gamma`$ counts fixed ordered pairs of distinct letters. The number of invariant unordered pairs is $`U=(\Gamma+T)/2`$. [Double counting](../../lean/Conjectures/FerayWordPairStabilizers.lean) against any character and dividing by the group order gives the dimension of the invariants under the pointwise and setwise stabilizers respectively. Indeed distinct ordered pairs are conjugate under relabeling. On each stabilizer the average character equals the invariant dimension. The uniform means of $`\Gamma`$ and $`U`$ are both one.
+
+The two quadratic functions above equal $`\theta=U-F`$ and $`\eta=\Gamma-U-F+1`$. This gives integral pairings, including after [twisting by sign](../../lean/Conjectures/FerayWordSignedCharacters.lean). The [profile recurrence](../../lean/Conjectures/FerayWordPairMoments.lean) gives the first four moments of $`F`$ as 1, 2, 5, 15. The means of $`T,T^2,FT,F^2T`$ are 1, 3, 1, 2. Thus each polynomial has squared norm one. By [character inversion](../../lean/Conjectures/FerayWordStandardCharacter.lean), the integral coefficients have sum of squares one. The positive value at the identity selects the positive sign. This proves [irreducibility](../../lean/Conjectures/FerayWordQuadraticCharacters.lean) directly. With $`\xi=F-1`$ we get
+
+```math
+\Gamma=1+2\xi+\theta+\eta .
+```
+
+The [exact multiplicity formula](../../lean/Conjectures/FerayWordPairMultiplicity.lean) therefore detects precisely the excluded characters in both orientations. This proves that $`\mathcal M_n`$ is exactly the portion of the earlier $`\mathcal H_n`$ below the cutoff. It requires no identification of partition labels.
+
+**Bounding the full contribution above the cutoff.** First, [reality of the characters](../../lean/Conjectures/FerayWordCharacterReality.lean) follows by averaging $`\sum_h\chi(ah)\overline{\chi(h)}`$ over the conjugacy class of $`a`$. Each sum is real by the change of variable $`h\mapsto(ah)^{-1}`$, conjugacy invariance and invariance under inversion. Its class average is $`\chi(a)/d_\chi`$ times a positive sum of absolute squares. Apply inversion to the function counting permutations conjugating $`g`$ to a given output. Evaluating at $`g`$ gives the [column identity](../../lean/Conjectures/FerayWordColumnEnergy.lean)
+
+```math
+\sum_\chi \lvert\chi(g)\rvert^2
+=\#\{t:tg=gt\}\le n^{C(g)} .
+```
+
+A commuting permutation is determined by its image on one representative per cycle. For a retained $`c`$, the cycle counts of $`c`$ and $`c^2`$ are at most $`4\log_2 n`$ and $`8\log_2 n`$. Cauchy–Schwarz on these two columns bounds the sum of absolute products by $`n^{6\log_2 n}`$. Division by $`D_n`$ shows that the [entire large-degree contribution](../../lean/Conjectures/FerayWordLargeDegrees.lean) is at most $`1/n^2`$, even before averaging over retained representatives. Together with the low-mode and exceptional bounds above, this proves
+
+```math
+L_n\le\frac{13+16\cdot20^4}{n^2}
++\sum_{\chi\in\mathcal M_n}
+\left\lvert\sum_g q(g)\chi(g)\right\rvert .
+```
+
+**Remaining hypotheses in Lean.** For all sufficiently large $`n`$, `middleSixth` bounds $`\lvert\chi(c)\rvert`$ and $`\lvert\chi(c^2)\rvert`$ by $`d_\chi^{1/6}`$ only for $`\chi\in\mathcal M_n`$ and retained $`c`$. The last sum is then at most the sum of $`d_\chi^{-2/3}`$ over $`\mathcal M_n`$. The hypothesis `MiddleDimensionEstimate B` bounds this smaller sum by $`B/n^2`$ eventually. These follow on paper by restricting the preceding estimates. Both remain hypotheses in the formalization. With just these inputs `sharp_rate_of_middle_estimates`, `wordTV_of_middle_estimates`, `marked_cycle_of_middle_estimates` and `ranked_cycles_of_middle_estimates` match the posted conclusions. Lean checked the eight definitions by reflexivity.
+
+The [exact small-degree check](../../scripts/check_feray_word_degrees.py) computes the character tables by removing rim hooks for degrees six through fourteen. It checks 489 column sums and 978 pair multiplicities by averaging over the subgroup fixing two letters. The asymptotic cutoff is above all the degrees in these examples, so the script tests the squared product bound on 40,985 nonempty prefixes sorted by decreasing dimension, including ties. These finite comparisons do not prove the two asymptotic hypotheses. This extension had no separate independent review under the [temporary policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
 ## Independent review
 
 Lean checked by reflexivity that the word masses and the entire `wordTV` function agree with the declarations in the posted Prove2Me definition. An independent exact-rational calculation tested all 533,418 ordered inputs through degree six, all 874 output atoms and all 8,904 pairs of an input conjugacy class and an output permutation. Direct word counts agreed with both the conditional and averaged formulas. In degree six the word’s total variation is $`97/720`$, below the mean conditional distance $`1297/6480`$. [Original mission definition](../../integrations/prove2me/Definitions/Def_Prove2MeConjugatePower.lean) · [Problem and mathematical audit](AUDIT.md).
@@ -225,9 +264,14 @@ From the repository root, with the pinned Lean toolchain and Lake available, fet
 (cd lean && awk '$1 == "import" && $2 ~ /^Mathlib\./ {print $2}' Conjectures/Feray*.lean |
   sort -u | xargs lake exe cache get)
 python3 scripts/verify_feray_word_fibers_candidate.py
+python3 scripts/check_feray_word_degrees.py
 ```
 
-On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 42 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 797 owned declarations, including 579 theorems and 305 private declarations. All 165 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 45 source and toolchain hashes and 336 compiled file hashes. The declaration inventory has SHA-256 `bde38e465acb380f2d4337b7d240d395ea6313a21e683cb4e64360b686064a1c`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/48a2cc96feb3a8e8eb3e2a59afcd1d52fa7826a0).
+On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 51 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 990 owned declarations, including 727 theorems and 389 private declarations. All 204 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 54 source and toolchain hashes and 408 compiled file hashes. The declaration inventory has SHA-256 `db07f86a11cde9c1eac8e74d0b32020dba985ca1a017729ce51f0adc6a6d7d07`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/79c12ff71aebd65c6a0053a17ec2561fbeff8267).
+
+### Earlier forty-two-module verification
+
+On 14 December 2026 the [forty-two-module verifier](https://github.com/1337isnot1337/solved-conjectures/blob/078d32142c911fff6eee0f56f453e3efbdea9790/scripts/verify_feray_word_fibers_candidate.py) compiled all 42 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 797 owned declarations, including 579 theorems and 305 private declarations. All 165 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 45 source and toolchain hashes and 336 compiled file hashes. The declaration inventory has SHA-256 `bde38e465acb380f2d4337b7d240d395ea6313a21e683cb4e64360b686064a1c`. [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/48a2cc96feb3a8e8eb3e2a59afcd1d52fa7826a0).
 
 ### Earlier thirty-four-module verification
 
