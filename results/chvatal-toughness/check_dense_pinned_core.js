@@ -72,3 +72,37 @@ for(const {p,v,w} of walk){
 }
 assert(new Set(A).size===n&&A.length===n&&A.every((a,i)=>{const b=A[(i+1)%n];return Boolean(G[a]>>b&1)||(a===x&&b===y)||(a===y&&b===x);}),{A,walk});
 console.log(JSON.stringify({forestLists,closures,cuts,pinnedPorts:arcs.length,hamiltonPathOrder:A.length}));
+
+let parityCases=0, parityFeasible=0;
+for(let seed=0;seed<384;seed++){
+ const q=3, p=Array.from({length:q},(_,i)=>(seed>>(i*2))%4),
+       A=Array.from({length:3},(_,i)=>((seed*(i*8+1)+i*19)>>i)%7+1);
+ let best=Infinity;
+ function select(j,D,k){
+  if(k>=best)return;
+  if(j===A.length){if(D.every((d,i)=>(d&1)===(p[i]&1)))best=k;return;}
+  select(j+1,D,k);
+  for(let i=0;i<q;i++)for(let l=i+1;l<q;l++)if((A[j]>>i&1)&&(A[j]>>l&1)&&D[i]<p[i]&&D[l]<p[l]){
+   D[i]++;D[l]++;select(j+1,D,k+1);D[i]--;D[l]--;
+  }
+ }
+ select(0,Array(q).fill(0),0);
+ const V=ar(0,2*A.length).map(v=>({type:0,i:v>>1}));
+ for(let i=0;i<q;i++)for(let k=0;k<p[i];k++)V.push({type:1,i});
+ const cache=new Map();
+ function match(S){
+  if(!S)return 0;
+  if(cache.has(S))return cache.get(S);
+  const bit=S&-S, i=31-Math.clz32(bit), a=V[i];let opt=Infinity;
+  for(let j=i+1;j<V.length;j++)if(S>>j&1){
+   const b=V[j];
+   if(a.type===b.type?a.i===b.i:(A[a.i]>>b.i&1)){
+    const cost=match(S^bit^(1<<j))+(a.type===b.type?0:0.5);if(cost<opt)opt=cost;
+   }
+  }
+  cache.set(S,opt);return opt;
+ }
+ const mm=match((1<<V.length)-1);
+ assert(mm===best,{seed,p,A,best,mm});parityCases++;if(best<Infinity)parityFeasible++;
+}
+console.log(JSON.stringify({parityCases,parityFeasible}));
