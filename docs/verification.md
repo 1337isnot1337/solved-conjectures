@@ -4,6 +4,10 @@
 
 [Written proof](../results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) and [replay](../results/chvatal-toughness/check_outerplanar_support.py) (244 literal tests) distinguish outerplanar support from outerplanarity of the original graph. No resolution or independent review.
 
+### Chvátal bounded-rank separators
+
+[Rank-two proof](../results/chvatal-toughness/BOUNDED-QUOTIENT-TREES.md) and [replay](../results/chvatal-toughness/check_bounded_quotient.py) (432 cut comparisons, 78 positive lifts) verify the quotient cut model. [Bounded-rank proof](../results/chvatal-toughness/BOUNDED-RANK.md) and [replay](../results/chvatal-toughness/check_bounded_rank.py) cover 280 label checks and 180 split-cut inequalities. These are written restricted results, with no independent review.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.

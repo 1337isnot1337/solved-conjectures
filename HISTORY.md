@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Degree-bounded separator quotient lifting
+
+[Rank-two and bounded-rank proofs](results/chvatal-toughness/BOUNDED-RANK.md) give uniform clique receiver criteria with no support restriction. Rank two allows arbitrary clique sizes at toughness four. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Uniform clique attachments on outerplanar support
 
 [Written proof](results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) gives Hamiltonicity from 1-toughness when an independent cut has uniformly attached clique components and the support is outerplanar. No clique-size restriction, independent review, or resolution of Chvátal’s conjecture.
