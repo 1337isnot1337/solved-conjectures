@@ -166,6 +166,41 @@ class RankedReadme(unittest.TestCase):
         self.assertEqual(b.catalogue_order(["a", "b", "c", "d", "e", "f"]),
                          ["a", "b", "c", "e", "d", "f"])
 
+    @staticmethod
+    def two_tables(ranks, cut):
+        def table(entries):
+            left = (len(entries) + 1) // 2
+            rows = []
+            for i in range(left):
+                a = entries[i]
+                b = entries[left + i] if left + i < len(entries) else None
+                rows.append(f"| **{a[0]}.** [{a[1]}](results/{a[1]}/) | ✅ | "
+                            + (f"**{b[0]}.** [{b[1]}](results/{b[1]}/) | ⬜ |" if b else " | |"))
+            return ("| Problem | Lean verification status | Problem | Lean verification status |\n"
+                    "| --- | --- | --- | --- |\n" + "\n".join(rows) + "\n")
+        entries = [(rank, f"r{i}") for i, rank in enumerate(ranks)]
+        return ("## Results\n\n" + table(entries[:cut]) + "\n<details>\n<summary>More</summary>\n\n"
+                + table(entries[cut:]) + "\n</details>\n")
+
+    def test_visible_table_then_dropdown_in_reading_order(self):
+        ranks = [1] * 45 + list(range(46, 61))
+        markdown = self.two_tables(ranks, 50)
+        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+        b.documents = {"README.md": doc("README.md", markdown)}
+        self.assertEqual([slug for _, slug, _ in b.readme_result_entries()], [f"r{i}" for i in range(60)])
+        self.assertEqual([slug for _, slug, _ in parse_results("\n" + markdown)], [f"r{i}" for i in range(60)])
+        with self.assertRaisesRegex(ValueError, "tie boundary nearest"):
+            parse_results("\n" + self.two_tables(ranks, 52))
+
+    def test_tie_split_between_tables_fails(self):
+        markdown = self.two_tables([1] * 45 + [46] * 10 + [56, 57], 50)
+        b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
+        b.documents = {"README.md": doc("README.md", markdown)}
+        with self.assertRaisesRegex(ValueError, "split between"):
+            b.readme_result_entries()
+        with self.assertRaisesRegex(ValueError, "split between"):
+            parse_results("\n" + markdown)
+
     def test_invalid_rank_duplicate_and_missing_pair(self):
         for markdown in [
             self.markdown.replace("**3.**", "**2.**"),
