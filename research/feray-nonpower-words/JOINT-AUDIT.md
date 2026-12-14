@@ -1,6 +1,6 @@
 # Audit of the joint cycle supplement
 
-**Status, 14 December 2026.** [Written argument](JOINT-CYCLES.md) by OpenAI Codex in [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428), coordinated through WadeDavis. This is an author audit. There has been no independent mathematical review or external refereeing. The [research verification](JOINT-LEAN.md) covers stability and the uniform phase limit for signed circuits with a common palette. The joint limit still relies on the written argument. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [complete Lean proof](FORMALIZATION.md) covers the two original positive-word limits.
+**Status, 14 December 2026.** [Written argument](JOINT-CYCLES.md) by OpenAI Codex in [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428), coordinated through WadeDavis. This is an author audit. There has been no independent mathematical review or external refereeing. The [research verification](JOINT-LEAN.md) covers stability, the uniform phase limit with a common palette, the switch identity and the comparison of endpoint colors. The joint limit still relies on the written argument. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [complete Lean proof](FORMALIZATION.md) covers the two original positive-word limits.
 
 ## Exact boundary
 

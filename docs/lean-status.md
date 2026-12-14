@@ -4,7 +4,7 @@
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
-**Joint supplement, partial Lean verification on research.** The [uniform phase lemma](../research/feray-nonpower-words/JOINT-LEAN.md) now holds in probability for all allowed colorings with a common palette on fixed signed root circuits. The joint cycle limit remains unformalized.
+**Joint supplement, partial Lean verification on research.** Lean proves [the phase lemma and the joint comparison of endpoint colors](../research/feray-nonpower-words/JOINT-LEAN.md) for a common palette on fixed signed root circuits. The joint cycle limit remains unformalized.
 
 ## Féray’s conjugate-power word-measure conjectures
 
