@@ -13706,10 +13706,19 @@ run_cmd do
     `FernandesTwoToken.counterexample,
     `FernandesTwoToken.not_conjectureA1,
     `FernandesTwoToken.not_conjectureA1Iff,
+    `LiangSlicePeriod.bulk_formula_and_failure,
+    `LiangSlicePeriod.exact_periods,
+    `LiangSlicePeriod.not_diagonalPeriod_five,
     `BevanTwoCoin.cost_mono,
     `BevanTwoCoin.upper_grid,
     `BevanTwoCoin.lower_grid,
-    `BevanTwoCoin.bevan_two_coin_asymptotic]
+    `BevanTwoCoin.bevan_two_coin_asymptotic,
+    `LSYFigure17.colored_iff_generated,
+    `LSYFigure17.classification,
+    `LSYFigure17.figure_17,
+    `LSYFigure17Grundy.mex_recurrence,
+    `LSYFigure17Grundy.mex3_spec,
+    `LSYFigure17Grundy.complete_value]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
