@@ -1,6 +1,6 @@
 # Where a second transition would have to appear in the square-lattice hard-core gas
 
-[Issue 2459](https://github.com/1337isnot1337/solved-conjectures/issues/2459) · [ProofAtlas rank 392](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-critical-activity-for-the-hard-core-model-on-z-2) · [Sign obstruction](strips.md) · [Exact checks](check.py)
+[Issue 2459](https://github.com/1337isnot1337/solved-conjectures/issues/2459) · [ProofAtlas rank 392](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-critical-activity-for-the-hard-core-model-on-z-2) · [Local pattern tests](patterns.md) · [Sign obstruction](strips.md) · [Exact checks](check.py)
 
 **Partial result, 14 December 2026.** I give a finite-volume criterion for losing checkerboard order as the activity increases. It removes all sufficiently thin disagreement components, even ones of unbounded size, and all components with sufficiently small size times sublattice imbalance. A family of strictly negative sums shows why one cannot simply prove positivity separately for each size and closed neighborhood.
 
@@ -50,7 +50,7 @@ Let $\mathcal R$ consist of the components that are not thin and satisfy $k|\del
 
 In particular, if coexistence holds at $e^a$, uniqueness at $e^b$ is equivalent to the integral tending to negative infinity. A uniform lower bound on the integrals for all such pairs would prove persistence of coexistence. Even an estimate on just the negative contributions with $C\in\mathcal R$ and $-\delta>h'k$ would suffice if their integrals after normalization were bounded below, since the second sum pays for all other negative contributions.
 
-The width bound grows with the component itself. There is no fixed diameter cutoff on what the estimate discards. The [strip examples](strips.md) explain the usefulness of removing these terms collectively.
+The width bound grows with the component itself. There is no fixed diameter cutoff on what the estimate discards. The [pattern theorem](patterns.md) further restricts the signed sum to large components with linearly many disjoint cycles and specified frequencies of every connected interior pattern on filled square frames up to a growing side length, while retaining the bounded sizes. The [strip examples](strips.md) explain the usefulness of removing these terms collectively.
 
 ### Component identities
 
