@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Equality shore anchors
+
+[Equality shore anchors](results/chvatal-toughness/EQUALITY-SHORE-ANCHORS.md) constrain complete-interface separators and give a directed chain lifting criterion. No general resolution or independent review.
+
 ## 14 December 2026 — Woodall balanced single-sink interfaces
 
 [Proof and audit](results/woodall-balanced-sink-interfaces/PROOF.md). Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open. No solved count changes.
