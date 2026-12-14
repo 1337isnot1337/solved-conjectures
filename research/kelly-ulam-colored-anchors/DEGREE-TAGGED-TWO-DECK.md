@@ -1,0 +1,25 @@
+# Kelly–Ulam reconstruction: original-degree tags on the two-deletion deck
+
+**Status:** A deck invariant and structural application, not unrestricted reconstruction. Working research, direct written self-audit only; no independent review, formal verification, or priority claim.
+
+## The degree-tagged two-deletion deck is reconstructible
+
+**Theorem.** For each exact isomorphism type F on n-2 vertices, the ordinary vertex deck of a simple n-vertex graph, n at least three, determines the multiset of unordered original degree pairs of the vertices whose deletion produces F. It also determines whether the two vertices in each such degree-pair occurrence are adjacent. Here the matching to individual original vertices is not asserted.
+
+**Proof.** The ordinary deck gives the parent edge count e and gives the degree of the deleted vertex for each card, by subtracting the card's edge count from e. For fixed F, let b_d be the sum over cards deleting a vertex of original degree d of the number of further vertex deletions that produce F. This is known by inspecting those cards. Each actual pair of distinct degrees d,d' yielding F contributes one to b_d and one to b_d'; a pair of equal degree d contributes two to b_d. Write x_(d,d') for the number of occurrences of the corresponding unordered pair of degrees for F.
+
+Put K=e-|E(F)|. A pair may occur only if its degree sum is K or K+1, since its original adjacency bit is d+d'-K. Thus construct the finite graph of allowed degree pairs on the original occurring degree levels. Include a loop for an equal-degree allowed pair and use the loop twice in the degree equation. The unknown nonnegative weights x must give the prescribed weighted degree vector b.
+
+At any degree d there is at most one ordinary edge of type K and one of type K+1, with partners K-d and K+1-d respectively. There is no ordinary simple cycle: it would have to alternate the two edge types, and each consecutive pair of steps of that alternating walk translates the degree by the same +1 or by the same -1, so it cannot return. Each connected component of ordinary edges is therefore a finite path, possibly an isolated point. There is at most one allowable loop in the entire graph, because exactly one of K and K+1 is even. If present it is at an endpoint of its ordinary path: it uses one of the two partner choices at its degree. In each path, start at an endpoint without a loop and peel the sole edge, whose weight is forced by the prescribed degree. Update the next vertex's required sum and repeat. In the looped component the final loop weight is half the last required degree. An isolated vertex without any edge has demand zero in a genuine deck. Thus all weights x are uniquely determined; existence follows from the original graph. The adjacency value is the known degree-sum excess. This proves recovery of the tagged multiset for each exact type F, including repeat card and equal degree occurrences.
+
+In particular the ordinary deck determines the degree-pair-indexed multisets of characteristic polynomials of two-vertex-deleted graphs, by applying the characteristic polynomial to each recovered exact type. The proof has used only the **degree sums** of the two removed vertices, not an assertion that a deck isomorphism picks compatible vertex identifications.
+
+## Spectral application to the bouquet method barrier
+
+The [spectral bouquet note, §5](SPECTRAL-BOUQUET-BARRIER.md) proves that the degree-pair-indexed two-deletion polynomial data separate its relative cyclic permutations, even though the degree-indexed single-card polynomial data and all bounded motif tests described there can fail jointly. The theorem above supplies that two-deletion polynomial data directly from the ordinary deck. Consequently, **within the stated tagged bouquet family**, inversion choices up to simultaneous reversal can be recovered by a spectral computation on the ordinary deck, not merely distinguished by inspecting the specially chosen singleton-deleted card.
+
+More generally this theorem supplies an exact degree-aggregated constraint for the [two-deletion factor method](TWO-DELETION-INCIDENCE.md): each incidence factor for type F must use exactly its recovered number x_(d,d') of edges between any degree pair, and this includes same-degree edges. This does not by itself determine the individual index pairs, their consistent matching across different F, or a reconstruction of a general graph.
+
+## Attribution and audit
+
+[Bartha and Shuva, 2014, Theorem 4.3 and §5](https://www.cs.ubbcluj.ro/journal/studia-mathematica/archive/2014-4/04-bartha-shuva-final.pdf) are direct prior art for the degree-sum adjacency identity at a specified deleted pair and for two-deletion incidence constraints. The result here solves the aggregate type-by-degree-pair counts without first identifying the pairs of indices. Exact priority is uncertain. The proof was checked for repeated first cards, equal-degree loops, parity of K, cycle exclusion by alternating reflections, and the need to preserve multiplicities when taking characteristic polynomials.
