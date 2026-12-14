@@ -26,6 +26,12 @@ Counting arcs from S to its complement yields |Y|+2|X|=4(r−1), and the complem
 
 Write c_i for the size of X_i. Since s_i reaches exactly its one successor in S, the b_i vertices of Y_i, and the c_i+c_(i+1) vertices of the indicated X classes, the degree equations are c_i+c_(i+1)=r−1−b_i. Their alternating sum gives b0+b2=b1+b3. Since opposite b-values agree, all four b-values equal (r−2)/2. Now each x in X_i has at most (r−2)/2 out-neighbors in Y_i and none outside X and Y_i, so its outdegree within X is at least (r+2)/2. An oriented graph on r vertices has average outdegree at most (r−1)/2. This is a contradiction.
 
+## A criterion that does not require cycle components
+
+Alternatively, it suffices that in the source-pruned deficient digraph, every induced directed cycle C of length L at least four satisfies this attachment test: for every vertex outside C, twice the number of its arcs to C plus the number of arcs it receives from C is at most L−1. No condition that C be a full strongly connected component is then needed.
+
+Indeed, take a shortest directed cycle in the witness support, which is induced because a chord would shorten it. In the sum of the local equalities on C, the cycle contributes 4M and the remaining terms are at most (L−1)(1−M). For L at least five this sum is at most L−1, a contradiction. For L equal to four, the inequality again forces M=1, and the preceding four-cycle obstruction applies. Thus in a hypothetical counterexample every induced directed cycle in the positive witness support has some outside support vertex whose weighted attachment count is at least its length.
+
 ## Audit and sources
 
 The sole imported mathematical input is the weighted consequence of the [Seymour second-neighborhood theorem](https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026), as used in the earlier equality proof. [Grzesik–Jaworska–Kuc](https://arxiv.org/abs/2611.22909) treats the general conjecture as open. The proof is over arbitrary r; the four-cycle is the derived structure of a weight-support certificate, not a restriction on the order of D. The direct check covered repeated source deletion, the source-component weight sum, the two forbidden return arcs from each Y class, the index shifts for X predecessor pairs, and the two alternating linear identities. No independent review or priority claim.
