@@ -4,6 +4,10 @@
 
 Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open after Definition 48 of their paper on subtraction games in more than one dimension. The colouring rules of their Figure 17 give the losing positions of the two-heap game with moves (1,2), (3,4), (4,6), and an explicit formula gives every Sprague–Grundy value of every positive scaling. NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2), and the repository ported the Lean to its toolchain. Jiaheng Jin’s later proof of the same answer cites NHLOCAL’s post. The review was by a repository agent, with no independent human review. [Result](results/lsy-figure-17-arithmetic-additive/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
 
+## 14 December 2026 — Fishburn priority correction
+
+We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
+
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
 [Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.
@@ -11,6 +15,10 @@ Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open a
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Cut and boundary criteria for Bermond–Thomassen
+
+[Two-sided cuts](results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid private gates](results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md). Indegree strengthens the connectivity bound; the boundary results delimit the available augmentation arguments.
 
 ## 14 December 2026 — Deletion budgets for Bermond–Thomassen
 
@@ -55,6 +63,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+## 14 December 2026 — Sharp threshold for the Brown–Mol family
+
+[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
 
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
@@ -110,6 +122,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 14 December 2026 — Conformal cycles at residual contacts
 
 [Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Cut condensation for Erdős–Gyárfás
+
+[Four-cut analysis](results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-cut analysis](results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) eliminate the stated matching-signature obstructions. Direct audit only; neither exact powers of two nor the unrestricted conjecture is claimed.
 
 ## 14 December 2026 — Unmarked Erdős–Gyárfás components
 

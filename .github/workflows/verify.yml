@@ -1246,6 +1246,10 @@ jobs:
         run: python results/johnson-pfaffian/verify.py
       - name: Check Brown-Mol analytic counterfamily identities and finite certificate
         run: python results/brown-mol/check.py
+      - name: Check the sharp branch threshold and its rational bounds
+        run: |
+          python3 -I -B results/brown-mol/threshold.py
+          python3 -I -B results/brown-mol/test_threshold.py
       - name: Check Kovalev counterfamily constants
         run: |
           python results/kovalev-hardy-duality/verify.py
@@ -1549,7 +1553,9 @@ jobs:
         run: python3 results/tight-six-speeds/verify.py
       - name: Verify the six-speed loneliness spectrum
         if: *replay
-        run: python3 results/six-speed-spectrum/verify.py
+        run: |
+          python3 results/six-speed-spectrum/test_fields.py
+          python3 results/six-speed-spectrum/verify.py
       - name: Verify all equality cases for eight lonely runners
         if: *replay
         run: python3 results/tight-seven-speeds/verify.py
