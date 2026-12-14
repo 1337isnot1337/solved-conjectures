@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás terminal ordinary-double exclusions
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-ORDINARY-MODULE-TIGHT-LEAVES.md) records the terminal module exclusions in the specified disjoint 2+1+1+1+1 case.
+
 ## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
 
 [The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.

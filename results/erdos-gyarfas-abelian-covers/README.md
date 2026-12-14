@@ -101,3 +101,7 @@ independent pinned-kernel replay.
 ### Fully supported three-mark residual
 
 [Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
+
+### Ordinary-double terminal stems
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-ORDINARY-MODULE-TIGHT-LEAVES.md) of terminal ordinary stems and the clean first nonordinary stem. No independent review or full conjecture claim.
