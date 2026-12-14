@@ -40,6 +40,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 
 [Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.
 
+## 14 December 2026 — Further Erdős–Gyárfás reductions
+
+The [four-port residue theorem](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), [Pfaffian barrier](results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER.md), [isolated-center bound](results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) and [overlap obstruction](results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) cover restricted matching configurations. The general conjecture remains open.
+
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.

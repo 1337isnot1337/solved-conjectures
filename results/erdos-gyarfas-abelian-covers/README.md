@@ -10,6 +10,14 @@ Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The 
 
 The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.
 
+The unranked [four-port residue theorem](FOUR-PORT-RESIDUES.md) and [matched-shore peeling](MATCHED-FOUR-EDGE-SHORE-PEELING.md) are written partials for small shores, not a general result. [Scope and verification](FOUR-PORT-RESIDUES-AUDIT.md).
+
+[Port-free Pfaffian barrier](PORT-FREE-PFAFFIAN-BARRIER.md) and [theta crossing gate](UNMARKED-THETA-CROSS-EARS.md) are separate written reductions. [Scope, attribution and replay](PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md). They do not resolve the conjecture.
+
+The [isolated-center tight-cut path](ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution.
+
+The [four-defect allowed-component restriction](NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review.
+
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
 The [saturated-arm interval theorem](SATURATED-ARM-CYCLE-INTERVALS.md) is a separate unranked result for minimum conformal odd subdivisions in cubic bipartite graphs. [Audit and replay](SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md). No independent review, Lean verification, or resolution of the conjecture.
