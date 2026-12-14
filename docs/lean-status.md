@@ -2,7 +2,7 @@
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
-[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). No Lean formalization or independent mathematical review. This is a restricted theorem on an open conjecture. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows one unrestricted missing edge per offered alternating pattern and shows why two holes break the local packing capacity. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under a bounded per-color pivot loss. The [feedback-edge certificate](../results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) permits general support topology and has a sharp qualitative dense-family limitation.
+[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). No Lean formalization or independent mathematical review. This is a restricted theorem on an open conjecture. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows one unrestricted missing edge per offered alternating pattern and shows why two holes break the local packing capacity. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under a bounded per-color pivot loss. The [feedback-edge certificate](../results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) permits general support topology and has an explicit dense-family limitation. [Certificate recognition](../results/aharoni-berger-cycle-blocks/PIVOT-RECOGNITION.md) is NP-complete on disjoint 6-cycles and reduces to 2-SAT on disjoint 4-cycles.
 
 ## Rota’s basis conjecture (flag-block transfer)
 
