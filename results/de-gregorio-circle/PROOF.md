@@ -111,7 +111,7 @@ Since $`(Hu)_x=m-\omega`$, $F$ differs from this real difference by a smooth per
 We claim
 
 ```math
-\delta Q({\cal N}(w))\le
+\delta Q(\mathcal{N}(w))\le
  C\delta^2 P+C\big((\delta Q(w))_+^2+A^2\big).
 ```
 
@@ -126,7 +126,7 @@ Here are the bounds on the remaining forms, with numerical prefactors absorbed i
 Thus
 
 ```math
-Q({\cal N}(v))\le C\delta(E^2+M^2)+CA(E+M).
+Q(\mathcal{N}(v))\le C\delta(E^2+M^2)+CA(E+M).
 ```
 
 Replacing $v$ with $w$ adds at most $C(1+E+M)$. For clarity, the mixed term with velocity $U_\psi$ equals $`\int F(2gH\psi+g'U_\psi)'`$ as in [the moment calculation](ARCS.md#error-in-the-signed-moment). The differentiated weight is bounded by $`C d^{-\beta-1}`$ near zero and by $`C(1+(\pi-d)^{-1/4})`$ elsewhere. The former costs $CM$ and the latter $CE$ by Cauchy–Schwarz. For the other mixed term the kernel $L$ there has bound $`C(1+d^{-1})`$ since the support of $\psi$ is fixed away from zero and the antipode. This costs $CE$ by the weighted Parseval bound. The pure correction costs $C$. Multiplication by $\delta$, Young's inequality, and the bound for $\delta M$ prove the claim.

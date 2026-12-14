@@ -66,7 +66,7 @@ The integral $D$ is conserved by skew-adjointness of $H$. Along the flow the sig
 
 ```math
 U_f(x)=\int_0^x Hf(s)\,ds,\qquad
-{\cal N}(f)=f Hf-U_f f',\qquad w_t={\cal N}(w).
+\mathcal{N}(f)=f Hf-U_f f',\qquad w_t=\mathcal{N}(w).
 ```
 
 Let $K=1/r$ and $`B=D-\int_0^b w`$, the positive mass. Choose a nonnegative smooth bump $\psi$ of integral $D$ supported in one of
@@ -96,7 +96,7 @@ Use the tail interpolation lemma, the moment formula and Proposition 5.5 of [Sun
 ```math
 4\pi q=\int F(x)\csc^2(x/2)\,dx,\qquad
 (2\pi q)^\beta\le (2B)^{\beta-1}Q,\qquad
-Q({\cal N}(v))\le C\delta(B^2+Q^2).
+Q(\mathcal{N}(v))\le C\delta(B^2+Q^2).
 ```
 
 Here $Q\ge0$. Indeed $`Q=\int g' F`$ by parts, since $F=O(x^2)$ at zero. For $`d(x)=\mathop{\mathrm{dist}}(x,0)`$ this implies
