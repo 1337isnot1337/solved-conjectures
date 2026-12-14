@@ -401,6 +401,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
+    "Initial capacity slope of primitive relay channels": "relay-initial-slope",
     "Erdős–Tuza’s rainbow disjoint-triangles problem": "erdos-tuza-rainbow-triangles",
     "Proper h-conflict-free coloring conjectures": "proper-conflict-free-coloring",
     "Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations": "poisson-correlations-bounded-gaps",
