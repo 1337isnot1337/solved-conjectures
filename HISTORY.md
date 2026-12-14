@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás five-root terminal cases
+
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) records the thin tight, two/three-deletion planar, and Heawood exclusions.
+
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
 [Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.

@@ -1840,6 +1840,11 @@ jobs:
           python3 verify_seven_ear_middle_block.py
           python3 verify_shared_eleven_ears.py
           python3 verify_shared_nine_ears.py
+      - name: Check selected five-root Erdős–Gyárfás singleton frames
+        if: ${{ !contains(steps.scope.outputs.skip, ',v475,') }}
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_planar_deletions.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_heawood.py
       - name: Check the cover-graph word representation bound
         if: ${{ !contains(steps.scope.outputs.skip, ',v385,') }}
         run: python results/kitaev-word-representation/check_covers.py

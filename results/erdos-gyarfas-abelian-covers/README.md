@@ -121,3 +121,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Selected five-root singleton exclusions
+
+[Written partial](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) excludes the thin tight cases, thin planar cases with two or three deletions, and Heawood in the two-plus-one against three-short-stars forest.

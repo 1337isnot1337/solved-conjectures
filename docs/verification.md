@@ -1,5 +1,8 @@
 # Verification
 
+
+[Five-root singleton partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) has exact switch-profile and Heawood replays (52 and 16 local signatures respectively). No independent review or Lean verification.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. Self-audited; no independent review or Lean verification.
