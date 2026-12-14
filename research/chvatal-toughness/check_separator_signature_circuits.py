@@ -270,3 +270,12 @@ for t in range(2,8):
             T,sw=repair(p,B,T,t);lift_tree(p,B,T);n_tree+=1
 assert n_tree and n_univ
 print(f'{n_tree} arbitrary rainbow reserves, {n_swap} forced leaf exchanges, {n_univ} universal-port degree realizations')
+
+for t in range(2,8):
+    q=2*t+1;p=[t]*q
+    B=[{i,(i+1)%q} for i in range(q) for _ in range(t)]
+    assert all(sum(any(mask>>i&1 for i in A) for A in B)>=sum(p[i] for i in range(q) if mask>>i&1)+t
+               for mask in range(1,(1<<q)-1))
+    T=[(i,i+1,i*t) for i in range(q-1)]
+    lift_tree(p,B,T)
+print('6 tight pair-signature trees at q=2t+1')
