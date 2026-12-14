@@ -14,6 +14,16 @@ dependencies and proof scope are separate from the site checks.
 
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -2602,6 +2612,24 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking marked edges and six-defect blocks
+
+The [written proofs](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) give the hypotheses and reductions. Run these commands from the repository root with assertions enabled. They test the Heawood cases, matching patterns and local seam configurations used in the proofs. They do not verify the general conjecture.
+
+```sh
+python3 results/erdos-gyarfas-abelian-covers/verify_disjoint_star_retract.py
+python3 results/erdos-gyarfas-abelian-covers/verify_overlapping_star_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/check_three_mark_hall_cuts.py
+python3 results/erdos-gyarfas-abelian-covers/verify_double_short_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_final_module_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_overlap_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_theta.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_triple.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_separated_decagons.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_split_seam_trisum.py
+```
 
 ## Checking cuts, conformal cycles and rails
 
