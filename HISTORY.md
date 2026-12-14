@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Equality shore anchors
+
+[Equality shore anchors](results/chvatal-toughness/EQUALITY-SHORE-ANCHORS.md) constrain complete-interface separators and give a directed chain lifting criterion. No general resolution or independent review.
+
 ## 14 December 2026 — Exact mixed-product illumination
 
 [Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes.
