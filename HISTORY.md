@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Toughness across independent and tight cuts
+
+[Independent-cut packing and Euler lifting](results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) give the exact separator tests and a sufficient integral theorem for uniform clique components. The [tight-cut obstruction](results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) gives an unbounded vertex-suppression repair cost, not a non-Hamiltonian example. The conjecture remains open; no independent review.
+
 ## 14 December 2026 — Integral Hamilton stitching across a separator
 
 [Capacitated attachment and stitching](results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) combine flexible spanning paths and fixed local covers. [Rotation–matching closure](results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) gives an integral sufficient condition with low-chromatic clique complement. Chvátal’s conjecture remains open.
