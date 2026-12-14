@@ -1851,6 +1851,9 @@ jobs:
         run: |
           python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
+          eg_two_d_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_basic.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_early.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_paired.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_exact.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_two_deletions_final.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_required_upper.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_required_upper_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_required_upper.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_low_faces_layout.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_low_faces_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_low_faces.sh "$eg_two_d_dir/"
+          (cd "$eg_two_d_dir" && sh replay_six_short_planar_low_faces.sh && sh replay_six_short_planar_required_upper.sh && sh replay_six_short_planar_two_deletions_final.sh)
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py
