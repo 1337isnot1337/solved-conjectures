@@ -1,5 +1,9 @@
 # Verification
 
+## Linear arboricity conjecture: anchored independent blow-ups
+
+[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+
 ## Linial’s path-partition conjecture: joins and substitutions
 
 [Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
