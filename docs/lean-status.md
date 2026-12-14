@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Stanley’s tree-isomorphism conjecture: joint core reconstruction
+
+[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
 ## Erdős Matching Conjecture: matroid basis families
 
 [Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
