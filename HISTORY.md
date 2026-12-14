@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal expander pruning and absorption
+
+[Pruned expander cores](results/chvatal-toughness/PRUNED-EXPANDER-CORE.md) give a conditional Hamiltonicity criterion and an obstruction to shortest-path routing with excluded terminals. [Clique-boundary compression](results/chvatal-toughness/CLIQUE-BOUNDARY-COMPRESSION.md) preserves toughness while reducing the size of a joined counterexample under a routing budget. No resolution or independent review.
+
 ## 14 December 2026 — Aharoni–Berger two-pattern cycle blocks
 
 [Written proof](results/aharoni-berger-cycle-blocks/PROOF.md). The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open. No solved count changes.
