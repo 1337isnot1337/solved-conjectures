@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Six-defect layout exclusion for Erdős–Gyárfás
+## 14 December 2026 — Six-defect layouts for Erdős–Gyárfás
 
-[Exclude the 2+2+1+1 layout](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) in the stated matching-covered conformal-cycle setting. Unranked written partial, no full resolution.
+[Two-two-one-one](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) and [three-two-one](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-THREE-PLUS-TWO-PLUS-ONE.md) exclude two port layouts for a matching-covered conformal-cycle block. Unranked written partials.
 
 ## 14 December 2026 — Larsson–Saha–Yokoo’s Figure 17 question
 
@@ -35,6 +35,10 @@ The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Shared-path and guarded repairs for Bermond–Thomassen
+
+[Shared-port suppression](results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](results/bermond-thomassen-digons/GUARDED-REPAIRS.md) permit fixed lifts to overlap when the packed cycles do not conflict, and permit budgeted discards paid for by protected cycles. This is a structural certificate for supplied repairs, not an unrestricted proof.
 
 ## 14 December 2026 — Fractional refinements for Bermond–Thomassen
 

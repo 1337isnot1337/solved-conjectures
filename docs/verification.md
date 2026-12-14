@@ -5,7 +5,7 @@ Run the result-specific commands below from the repository root; their additiona
 dependencies and proof scope are separate from the site checks.
 
 
-[Six-defect port partitions](../results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) are self-audited written results. The Heawood script checks one fixed factor only.
+[Six-defect port partitions](../results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) are directly audited written partials; the Heawood script is a supplemental factor check.
 
 ## Erdős’s primitive sets at prescribed scales
 
@@ -3488,6 +3488,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: shared-path and guarded repairs
+
+[Shared-port suppression](../results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](../results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](../results/bermond-thomassen-digons/GUARDED-REPAIRS.md). The matching test detects co-occurrence in some packing, while the weighted path criterion is exact only for fractional separate-cycle linkage. The guard test assumes fixed routes and protected cycles. [Audit](../results/bermond-thomassen-digons/AUDIT.md#shared-path-and-guarded-repairs). Written self-audit only.
 
 ### Bermond–Thomassen: fractional bounds and rounding
 

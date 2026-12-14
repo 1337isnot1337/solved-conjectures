@@ -79,4 +79,4 @@ independent pinned-kernel replay.
 
 ### Six-defect port partitions
 
-[Two-two-one-one exclusion](SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) and the accompanying sublemmas rule out a port layout for a matching-covered bipartite six-defect block whose conformal cycles have length two modulo four. Directly audited written partials; no independent review, Lean or full conjecture resolution. [Heawood-factor audit](verify_double_short_heawood.py).
+[Two-two-one-one exclusion](SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) · [Three-two-one exclusion](SIX-DEFECT-THREE-PLUS-TWO-PLUS-ONE.md). Written partials concerning one matching-covered bipartite block with no 4- or 8-cycle and conformal cycles of length two modulo four. No independent review or full conjecture resolution. [Heawood-factor audit](verify_double_short_heawood.py).
