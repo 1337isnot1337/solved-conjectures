@@ -35,3 +35,5 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 [Separator signature circuits](SEPARATOR-SIGNATURE-CIRCUITS.md) gives an exact Euler realization and conditional connected-reserve theorems for complete interfaces.
 
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
+
+[Arbitrary two-pole protections](SEPARATOR-THETA-HOST.md) cannot span a failed terminal quotient under the width bound in the balanced complete-interface model. No length bound on the channels, no independent review, and no resolution of the general conjecture.

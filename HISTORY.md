@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
+
+[Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
+
 ## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
