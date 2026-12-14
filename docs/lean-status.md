@@ -142,6 +142,8 @@
 
 [Written proof and audit](../results/berge-fulkerson/PROOF.md); no Lean formalization. The original conjecture remains open. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
 
+[Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
+
 ## Tuza's shared-edge interface criterion (partial theorem)
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
