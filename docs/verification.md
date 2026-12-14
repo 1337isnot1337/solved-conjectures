@@ -3741,7 +3741,9 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
 
-Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository root. The [script](../results/feray-nonpower-words/check.py) checks the ordered switch identity, the successor and gap reconstruction, finite entropy equality cases with periodic controls, and split–merge weights and drift through size 10. The asymptotic steps are written arguments without Lean verification.
+Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository root. The [script](../results/feray-nonpower-words/check.py) checks the ordered switch identity, the successor and gap reconstruction, finite entropy equality cases with periodic controls, and split–merge weights and drift through size 10. These finite checks supplement the proof.
+
+Run `python3 scripts/verify_feray_nonpower_candidate.py` with the pinned toolchain. The [scoped checker](../scripts/verify_feray_nonpower_candidate.py) builds the 140-module import closure, requires 658 theorems, audits every declaration and replays the kernel. The [Lean guide](../results/feray-nonpower-words/FORMALIZATION.md) explains the direct uniqueness argument, the [two cycle limits](../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean). The full-library workflow includes these modules through `scripts/verify_lean.sh`.
 
 ## Permutation word mixing and small eigenfunction norms
 

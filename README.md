@@ -47,7 +47,7 @@ Ranks reflect mathematical significance, breadth and consequences. Tied entries 
 | **9.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **9.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ⬜ |
 | **9.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ⬜ | **9.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ⬜ |
 | **9.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **9.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ |
-| **9.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ⬜ | **9.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ⬜ |
+| **9.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ⬜ | **9.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
 | **9.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **9.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |
 | **9.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **9.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ⬜ |
 | **9.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ⬜ | **9.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ |
