@@ -139,3 +139,21 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Incidence treewidth two
 
 [Incidence treewidth two](INCIDENCE-TREEWIDTH-TWO.md). Checked twin and private incidence reductions, degree-two suppression as a minor, packing and transversal preservation, and deferred weighted covers. The capacity witness and final charge bound were checked on 2,433 weighted instances; 2,420 additional unweighted instances checked the greedy construction. Proofs are direct self-audits. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Adaptive incidence packing and local conflicts
+
+[Adaptive incidence packing](ADAPTIVE-INCIDENCE-PACKING.md). Checked the sharp incidence counting step, minimal-cycle extraction, blocking by the current cover, and the obstruction when minor suppression stalls. The quotient version uses weighted out-degree at an internal sink.
+
+[Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md). Audited the residual degree loss and the set-shrinking argument that permits reservation of cycles even if the transversal meets them. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Planar sparse incidence
+
+[Planar sparse incidence](PLANAR-SPARSE-INCIDENCE.md). Checked the degree-two suppression lift, face-walk Euler inequalities with bridges and leaves, the shared-row saturation invariant, and the discovery count. The subdivided-grid digon construction shows that incidence treewidth is not bounded. The earlier adaptive width-two algorithm also passed 252 direct supplemental examples, with 304 cycle-discovery calls. These checks do not replace independent mathematical review.
+
+## Closed-set contraction and bootstrap closure
+
+[Closed-set contraction](CLOSED-SET-CONTRACTION.md). Checked fixed-degree loop conversion, exterior losses, segment lifting, canonical closure, the first-counterexample quantifier, and the component packing argument for predecessor cuts. Independent mathematical review is absent. The 2,926 computational cases only stress-test degree and lifting claims.
+
+## Fractional return-path repair
+
+[Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md). Checked the least-order quantification across degrees, the cost-preserving pair contraction, path segment disjointness, and the repair LP and its dual. The stronger fractional target and the integral conjecture both remain unresolved.
