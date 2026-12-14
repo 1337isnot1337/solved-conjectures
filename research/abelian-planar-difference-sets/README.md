@@ -4,7 +4,7 @@
 
 **Partial theorem.** If a smallest counterexample to the prime-power conjecture has $n\not\equiv1\pmod3$, its group of numerical multipliers has cyclic Sylow 3-subgroup. More generally, among all abelian planar difference sets of order $n\not\equiv1\pmod3$ having noncyclic scalar Sylow 3-subgroup, any one of least order has a proper subgroup carrying a planar difference set of non-prime-power order.
 
-For all orders, the [rank bound](rank.md) excludes elementary abelian subgroups of order 27 in the numerical multiplier group. Thus only ranks one and two remain.
+For all orders, the [rank bound](rank.md) excludes elementary abelian subgroups of order 27 in the numerical multiplier group. Thus only ranks one and two remain. The [counting theorem](counting.md) bounds the number of orders up to $X$ admitting the rank-two case by $O(X^{1/3}\log X)$ and proves that in this case the scalar group has odd order.
 
 The least-order statement gives a descent even if the original order is itself a prime power. We also obtain explicit restrictions on the other residue class. We use **scalar** multipliers throughout. We do not assume that the point group is cyclic.
 
