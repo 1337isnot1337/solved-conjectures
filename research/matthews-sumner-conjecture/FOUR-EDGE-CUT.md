@@ -266,6 +266,173 @@ all edges, including $xy$. Consequently there is an admissible failure
 of order at most $n-2$, whose smallest example closes to a graph of order
 at most $n$.
 
+## Further restrictions at a required endpoint
+
+Take a smallest admissible failure $H$ as above. Fix one impossible request
+in the following list, choosing the terminal $a$ as indicated.
+
+* For condition 1, forbid one pairing and ask for any other. Take any
+  terminal as $a$.
+* For condition 2, fix the endpoints and the required third terminal.
+  Take either endpoint as $a$.
+* For condition 3, fix two incident deficient pairs. Ask for a path
+  through all terminals with either pair as endpoints. Let $a$ be the
+  common endpoint.
+
+In each request domination is required. In the first one, failure means
+that at most the forbidden pairing can be realized. Denote the two
+neighbors of $a$ by $p,w$, the other neighbors of $p$ by $r,s$, and
+those of $w$ by $x,y$. All seven vertices are distinct by the girth
+bound and neither $p$ nor $w$ is a terminal.
+
+### A witness missing exactly one edge
+
+Remove $a,w$ and insert $xy$, making $p$ the terminal in place of $a$.
+The edge is new. A set $S$ of size at least two can violate the boundary
+bound only if it contains $x,y$ and originally had $b(S)\le 5$. But
+adjoining $w$ to such a set gives a proper set of at least three vertices
+of boundary at most four. This is impossible by the descent.
+
+The smaller admissible fragment supplies a witness, with $p$ in the role
+of $a$. Extend its endpoint by $pa$. If the path system used $xy$, expand
+that edge through $w$ to obtain the impossible request. If both $x,y$
+were visited without using $xy$, the extension already works. Therefore
+every witness omits exactly one of $x,y$ and the extended system misses
+exactly the edge joining that vertex to $w$. This works in both directions
+at $a$, interchanging $p,w$.
+
+### No two five-cycles through the endpoint
+
+Five-cycles through $a$ correspond to edges between the pairs $r,s$
+and $x,y$. Those edges form a matching by girth. Suppose there are two,
+say $rx,sy$. Let $B$ be the seven displayed vertices. The induced
+subgraph consists of the two five-cycles, since any other edge creates
+a shorter cycle. Its boundary consists of the free end at $a$ and one
+incidence at each of $r,s,x,y$.
+
+Replace $B$ by a three-vertex path. Put the free end for $a$ at the middle,
+the incidences of $r,x$ at one end and those of $s,y$ at the other.
+The vertices in each group were adjacent, so they cannot have a common
+outside neighbor or adjacent outside neighbors by girth. Nor can both
+be terminals.
+
+Here is the admissibility check. A tested set meeting the replacement
+has an outside part $T$ and a nonempty part $U$ of the three-vertex path.
+Write $m$ for the number of joining edges between them. Its boundary is
+$b(T)+b(U)-2m$, with $b(U)$ computed in the new tree. The whole tree
+lifts back to $B$, and sets lying entirely in the tree satisfy the bound.
+For nonempty $T$ and proper $U$ the cases are as follows.
+
+* A single tree vertex or two adjacent tree vertices have boundary three
+  or four. For $m\le 1$ this suffices. For $m=2$, the two outside neighbors
+  in $T$ are distinct and nonadjacent. Thus $b(T)\ge 5$ by the descent
+  or the two-vertex formula.
+* The two nonadjacent tree vertices have boundary six. For $m\le 2$
+  this suffices. If $m=3$ then $T$ has at least two vertices. If $m=4$,
+  adjoining $B$ to $T$ in the original graph gives boundary $b(T)-3$,
+  so $b(T)\ge 7$.
+
+Obtain the requested system on the smaller fragment. As in the descent,
+extend requested endpoints to temporary leaves. The incidence at $a$ is
+used. If just one more incidence is used, say at $r$ by symmetry, the
+path $a,p,s,y,w,x,r$ visits every vertex of $B$. If four are used, say
+all except $x$, the following two pairings visit all five boundary
+vertices and dominate the piece.
+
+```math
+(a,p,s),\ (r,x,w,y)
+\qquad\text{and}\qquad
+(a,w,x,r),\ (s,y).
+```
+
+The symmetries interchanging the two arms at $a$ and interchanging the
+two edges $rx,sy$ act transitively on the four outer incidences. With
+one outside path joining cut ends, avoid closing that path. With four
+external strands, avoid the forbidden pairing. In either case the request
+lifts, a contradiction.
+
+### At least one alternative edge is admissible
+
+In place of $xy$ after removing $a,w$, we can try $px$ or $py$.
+Symmetrically after removing $a,p$ try $wr$ or $ws$. At least one of
+these four choices works. Here “works” means that all sets of size at
+least two have boundary at least four. The total boundary is four, so
+this guarantees four distinct terminals as before. All four edges are
+new by girth.
+
+Suppose all fail. In the graph minus $a,w$ there are sets $S_x,S_y$ of
+at least two vertices containing respectively $p,x$ and $p,y$, each of
+original boundary at most five. A two-vertex set cannot work since the
+corresponding edge is absent, so both boundaries are five. Neither set
+can contain both $x,y$, by the check for $xy$. Their union contains both,
+so has boundary at least six. Submodularity of $b$ (the sum on the two
+sets exceeds the sum on their intersection and union by twice the number
+of edges between their differences) gives
+
+```math
+b(S_x\cap S_y)\le 4.
+```
+
+The intersection contains $p$ and has at most two vertices. If it is
+just $p$, each set contains exactly one neighbor of $p$, since each needs
+at least one to have boundary five. Removing $p$ from each leaves an
+adjacent pair. This gives two five-cycles through $a$, already excluded.
+Otherwise the intersection is an adjacent pair, say $p,r$. The two
+differences between the sets each have at least one edge to this pair
+and there are only three available edges to them (the edge to $a$ is
+unavailable). One difference has just one joining edge, hence boundary
+$5-4+2=3$. It is a singleton, say $x$, which must be adjacent to $r$.
+Thus we may assume that $rx$ is the unique edge between the two arms.
+
+Now $S_y$ must contain both $r,s$. With just one, deleting $p$ would
+leave an adjacent pair containing $y$, giving a second five-cycle.
+Let $Z$ be $S_y$ without $p,r$. It contains $s,y$, not adjacent. It
+joins $p,r$ by at most two edges since $a,x$ are absent. Its boundary
+is at least four and equals one plus twice this number of edges. Hence
+both edges occur, $b(Z)=5$, and $Z$ includes the third neighbor of $r$
+besides $p,x$.
+
+The obstruction to $ws$ gives the symmetric set $Z'$ by deleting $w,x$
+from its boundary-five witness. It too contains $s,y$, has boundary five
+and includes the third neighbor of $x$ besides $w,r$. Both sets avoid
+the five-cycle $a,p,r,x,w$. Their intersection contains the nonadjacent
+vertices $s,y$ and therefore has boundary at least five. Submodularity
+gives $b(Z\cup Z')\le 5$. But all four edges from that five-cycle to the
+rest of the graph enter this union. Adjoining the cycle would give boundary
+at most $5+5-8=2$, a contradiction.
+
+### The remaining connectivity obstruction
+
+By symmetry take $px$ admissible after removing $a,w$. Now $y$ is
+the terminal replacing $a$. In particular $y$ could not have been an
+original terminal, since that would leave degree one. Take a witness in
+this smaller fragment and follow its path starting at $y$.
+
+* If the system avoids $px$, prepend $a,w$ to this path.
+* If the path runs from $y$ to $p$ and then across $px$, start at $a$,
+  go to $p$, reverse the portion to $y$, and continue via $w,x$ along
+  the old suffix.
+* If the path runs from $y$ to $x$ and then across $xp$, close its
+  portion from $y$ to $x$ via $w$ and begin the remaining path at
+  $a,p$.
+
+All of these visit $a,w$ and preserve the old visited vertices. The
+first two would solve the request and are impossible. The third gives
+the requested paths **plus one disjoint cycle**, dominating together.
+For either single-path request this third case is forced.
+
+For a two-path request there is one further possibility. If $px$ lies
+on the other path, delete it, extend from $p$ to $a$ and join the strands
+at $x,y$ through $w$. This gives a dominating pair of paths, necessarily
+in the forbidden pairing. In particular if the fragment has no dominating
+pair at all, the detached-cycle case is again forced.
+
+This yields two different witnesses in a smallest failure. One keeps
+the prescribed connections and leaves just one edge uncovered. For
+single-path requests the other covers every edge but has an extra cycle.
+There is no assertion that the two witnesses agree off the modified
+vertices or that the extra cycle can always be absorbed.
+
 ## Scope and sources
 
 This argument proves the reduction and the two order bounds. It also
@@ -286,3 +453,15 @@ are prior work. The contribution proposed here is the descent with a
 matching of possible deficiencies and the three-cut count giving a
 cyclically 5-edge-connected completion. Priority is provisional. This is a
 written research argument without independent review or formal verification.
+
+### Finite check
+
+From the repository root run
+`python3 research/matthews-sumner-conjecture/check_fragments.py`.
+The [checker](check_fragments.py) uses the [existing simple path enumeration](verify.py)
+to test all three conditions directly on each deletion of adjacent vertices
+or two independent edges from five cubic graphs. The counts are 27 for
+the complete bipartite graph with parts of size three, 54 for the cube,
+90 each for the Petersen graph and pentagonal prism, and 189 for the
+Heawood graph. All 450 labeled examples passed. Isomorphic repeats are
+included. This check is separate from the proof of the reduction.
