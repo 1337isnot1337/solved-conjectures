@@ -1,5 +1,9 @@
 # Verification
 
+## Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
 ## Gallai’s path decomposition conjecture: signed endpoint absorption
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
