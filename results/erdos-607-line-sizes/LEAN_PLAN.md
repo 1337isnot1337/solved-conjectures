@@ -25,7 +25,7 @@ the count's generating function, and actual Fourier coefficient extraction.
 Its final endpoint is `LineSize.CoefficientIntegral.lineSizeCount_eq_integral`.
 The 39-module closure at `daa7d2c5` passed strict sources, the 867-theorem
 standard-axiom audit, and independent pinned-kernel replay.
-[Exact receipt](../../docs/verification/line-size-generating-evaluation-daa7d2c5.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/line-size-generating-evaluation-daa7d2c5.json).
 
 ## Sharp asymptotic
 
@@ -41,7 +41,7 @@ The final theorems are
 `LineSize.CoefficientAsymptotic.lineSizeCount_sharp_asymptotic`.
 Their 78-module closure at `36b13722` passed strict sources, the
 1,582-theorem standard-axiom audit, and independent pinned-kernel replay.
-[Exact receipt](../../docs/verification/line-size-sharp-asymptotic-36b13722.json).
+[Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/line-size-sharp-asymptotic-36b13722.json).
 
 ## Registration
 

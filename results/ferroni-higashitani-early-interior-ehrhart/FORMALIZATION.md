@@ -34,4 +34,4 @@ supplements. [Written proof](PROOF.md) · [Independent audit of the written proo
 The scoped receipt records strict compilation of the full import closure,
 the transitive axiom audit of every owned declaration, and stock-kernel
 replay. The repository-wide workflow and deployment are separate checks.
-[Receipt](../../docs/verification/lean-ferroni-higashitani-complete-20261124/receipt.json)
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-ferroni-higashitani-complete-20261124/receipt.json)

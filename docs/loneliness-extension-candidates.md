@@ -57,7 +57,7 @@ seven-theorem audit. The fixed/random-shift laws passed all 24 project
 modules and their 421-theorem audit. Both completed independent stock-kernel
 replay with unchanged sources in
 [run 44468683880](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44468683880).
-See [the exact component receipt](loneliness-3f6-component-receipts.json).
+See [the exact component receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/loneliness-3f6-component-receipts.json).
 
 The completed basis and prime-arithmetic components are separate from these
 new extensions. At source commit `9a7cb8a`, the basis closure passed all 16

@@ -4,7 +4,7 @@ These modules prove dependencies of the cyclic span-four result.
 They do not establish the complete span-four theorem.
 The candidate workflow records source checks, the axiom audit, and independent kernel replay for each exact import closure.
 The FC and small cyclic packet is registered in the accepted package.
-Its [hosted receipt](verification/frankl-fc-packet-6544adcc.json) records the exact 53-module check at `6544adcc`.
+Its [hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-fc-packet-6544adcc.json) records the exact 53-module check at `6544adcc`.
 The full merged-package gate remains separate.
 
 ## Mathematical scope
@@ -97,9 +97,9 @@ Its final theorem transfers a successful check to abundance in the actual family
 No finite window certificate is asserted by this helper alone.
 
 The integer checker and maximal-cover helper are registered in the accepted package.
-The [hosted receipt](verification/frankl-maximal-cover-ad07e385.json)
+The [hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-maximal-cover-ad07e385.json)
 records five strict source checks, the 66-theorem axiom audit, and independent kernel replay.
-A separate [local receipt](verification/frankl-maximal-cover-local.json) records the earlier isolated check.
+A separate [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-maximal-cover-local.json) records the earlier isolated check.
 The full merged-package check remains separate.
 
 Run its separate candidate gate with:
@@ -120,7 +120,7 @@ The proof assumes no injective map from an unwrapped interval.
 constructs the inside and boundary domains from all submasks.
 It proves code bounds, exact decoded powerset coverage, and distinct inside codes.
 The two modules are registered after their
-[ten-module hosted gate](verification/frankl-mask-domains-a632fc82.json).
+[ten-module hosted gate](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-domains-a632fc82.json).
 That gate checked 163 project theorems, 38 required endpoints, and every module with the stock kernel.
 
 ```sh

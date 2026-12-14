@@ -35,6 +35,23 @@ jobs:
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
         run: python scripts/check_lean_docs.py --changed-since "$BASE_REF"
+      - name: Reject committed CI receipts, logs and evidence tarballs
+        if: github.event_name == 'pull_request'
+        # Link the workflow run and record hashes in Markdown instead (AGENTS.md).
+        # ALLOW lists current inputs that a check reads.
+        run: |
+          git diff --name-only --no-renames --diff-filter=A HEAD^1 HEAD > "$RUNNER_TEMP/added.txt"
+          python3 - "$RUNNER_TEMP/added.txt" <<'PY'
+          import sys
+          ALLOW = ("docs/verification/ruzsa-uniform-20261213/",)  # verify.yml step v063
+          added = [p for p in open(sys.argv[1]).read().splitlines() if p and not p.startswith(ALLOW)]
+          bad = [p for p in added if (p.startswith("docs/verification/") and not p.endswith(".md"))
+                 or p.endswith((".log", ".tar.gz"))]
+          for p in bad:
+              print(f"::error file={p}::Do not commit CI receipts, logs or evidence tarballs. "
+                    "Link the workflow run and record hashes instead (AGENTS.md).")
+          sys.exit(1 if bad else 0)
+          PY
 
   github-math:
     # Pull requests check what they change; GitHub's renderer is not called for

@@ -91,13 +91,13 @@ seconds in total; the audit took 11.774 seconds; kernel replay took 570.603
 seconds. The receipt binds the exact source and object bytes, compiler and
 checker binaries, helpers, commands, logs and raw declaration inventory.
 
-- [Unchanged raw receipt](verification/loneliness-large-norm-exact-44530735399/receipt.json),
+- [Unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/receipt.json),
   SHA-256 `fba4b952a87271f9691e983dd69dafc0be5c07617e412884eb82f2894ec2fef5`.
-- [Preservation record](verification/loneliness-large-norm-exact-44530735399/preservation.json),
+- [Preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/preservation.json),
   which authenticates the actual original archive and preserves its scope flags.
 - Original artifact `14535137698`, ZIP SHA-256
   `b6678fb2e27c872d01a2bbd6bea9982abc42411e79999b6c4113961195ab3366`.
-- [Historical receipt](verification/loneliness-large-norm-original-44468683880/receipt.json),
+- [Historical receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-original-44468683880/receipt.json),
   retained unchanged with its earlier theorem-only audit and warning policy.
 
 The current proof gate freshly checked the six proof-script warning repairs
