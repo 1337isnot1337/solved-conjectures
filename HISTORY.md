@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Szymanski four-start perturbations
+
+[All-dimensional theorem](results/szymanski-almost-all/FOUR-START.md): every permutation agreeing with the antipodal map off at most four starts has an arc-disjoint routing, allowing at most seven additional baseline paths to change. Repeated-coordinate lifting reduces the four-cycle cases to 96 exact checked routing certificates. The full conjecture remains open.
+
 ## 14 December 2026 — Szymanski antipodal repair
 
 [Written proof](results/szymanski-almost-all/ANTIPODAL-REPAIR.md) routes every perturbation of the antipodal permutation on at most three starting vertices, and every product of two disjoint transpositions. It gives longer cycles that defeat the frozen common-coordinate-order method. Unrestricted routing remains open; no independent review or formal verification.
