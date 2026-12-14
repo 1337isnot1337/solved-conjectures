@@ -9,3 +9,5 @@ A quotient spanning path and alternating controls in the two terminal orbits yie
 [Proof, sources and author audit](PROOF.md) · [Coordination issue #2007](https://github.com/1337isnot1337/solved-conjectures/issues/2007)
 
 The [voltage interface criterion](VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions.
+
+The [odd-controller obstruction](ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails.
