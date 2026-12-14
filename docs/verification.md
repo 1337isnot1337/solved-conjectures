@@ -3536,6 +3536,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: adaptive incidence packing and local conflicts
+
+[Adaptive incidence packing](../results/bermond-thomassen-digons/ADAPTIVE-INCIDENCE-PACKING.md), [Local cycle-conflict transversals](../results/bermond-thomassen-digons/LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#adaptive-incidence-packing-and-local-conflicts). The graph-input algorithm is proved only for the stated incidence-width class or its certificate alternative; the obstruction is necessary, not sufficient, in the general conjecture. [Planar sparse incidence](../results/bermond-thomassen-digons/PLANAR-SPARSE-INCIDENCE.md) gives the exact threshold for planar incidence of girth at least twelve, including cases of unbounded treewidth.
+
 ### Bermond–Thomassen: weighted modules and sparse cycle incidence
 
 [Virtual module profiles](../results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md), [Weighted feedback pivots](../results/bermond-thomassen-digons/WEIGHTED-TRANSVERSAL-SUBSTITUTION.md), [Quotient avoidance](../results/bermond-thomassen-digons/WEIGHTED-QUOTIENT-AVOIDANCE.md), [Pseudoforest rounding](../results/bermond-thomassen-digons/PSEUDOFOREST-FRACTIONAL-ROUNDING.md), and [Incidence treewidth two](../results/bermond-thomassen-digons/INCIDENCE-TREEWIDTH-TWO.md) with [audit](../results/bermond-thomassen-digons/AUDIT.md#packing-profiles-and-weighted-quotient-transversals). The exact minimum-degree applications have separate structural hypotheses. No independent review.
