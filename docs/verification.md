@@ -4,6 +4,9 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -3550,6 +3553,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: weighted modules and sparse cycle incidence
+
+[Virtual module profiles](../results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md), [Weighted feedback pivots](../results/bermond-thomassen-digons/WEIGHTED-TRANSVERSAL-SUBSTITUTION.md), [Quotient avoidance](../results/bermond-thomassen-digons/WEIGHTED-QUOTIENT-AVOIDANCE.md), [Pseudoforest rounding](../results/bermond-thomassen-digons/PSEUDOFOREST-FRACTIONAL-ROUNDING.md), and [Incidence treewidth two](../results/bermond-thomassen-digons/INCIDENCE-TREEWIDTH-TWO.md) with [audit](../results/bermond-thomassen-digons/AUDIT.md#packing-profiles-and-weighted-quotient-transversals). The exact minimum-degree applications have separate structural hypotheses. No independent review.
 
 ### Bermond–Thomassen: safe substitution and completion complexity
 
