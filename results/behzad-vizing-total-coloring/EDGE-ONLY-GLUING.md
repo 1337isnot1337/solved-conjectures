@@ -1,0 +1,27 @@
+# Transfer of an edge-only total colour across a bipartite backbone
+
+**Status.** Completed written structural partial result for the ordinary Behzad–Vizing Total Colouring Conjecture. Direct self-audit only; no independent review, Lean verification, priority claim, or unrestricted resolution.
+
+Let G have maximum degree Δ and a partition X⊔Y with Y independent. Let F be the X–Y crossing graph, H=G[X], and Z the isolated vertices of H. Fix 1≤t≤Δ. Suppose there is a bipartite reserve subgraph S⊆F[Z∪Y] such that Δ(S)≤t and Δ(F−S)≤Δ−t. Suppose also that H−Z has a total (t+2)-colouring in which one distinguished colour is not used on vertices (it may be used on edges or be unused). Then G is totally (Δ+2)-colourable.
+
+In particular this gives a structural class of monopolar graphs and a broader mixed-core class: the components of H−Z may be arbitrary cliques of order at most t+1 or arbitrary bipartite graphs of maximum degree at most t, in any mixture. If every vertex in (X−Z)∪Y has crossing degree at most Δ−t, then the reserve subgraph is automatic. No degree bound on G[Z,Y] apart from the original Δ cap, no fixed clique order, and no fixed bound on t are needed. This extends the [reserved-edge-palette criterion](https://github.com/1337isnot1337/solved-conjectures/blob/d6036025afd0dae48d91dac976a3ceb7befad9f7/research/behzad-vizing-reserved-edge-palettes.md) to nonbipartite induced cores that admit an edge-only colour.
+
+## Gluing lemma
+
+Take a crossing palette L of Δ−t colours and a disjoint internal palette K∪{α,β}, where |K|=t. By Kőnig's line-colouring theorem, colour F−S with L and colour S with K. These edge colourings are proper together. Moreover every crossing edge touching X−Z uses L, since S is supported on Z–Y.
+
+Relabel the postulated total (t+2)-colouring of H−Z to use K∪{α,β}, with α the distinguished colour omitted on vertices. Every internal vertex or edge now has its colour outside L, so it cannot collide with any incident crossing edge or vice versa. Put colour α on all vertices of Y; they form an independent set, every crossing edge avoids α, and all neighboring vertices of H−Z avoid α. Put β on all vertices of Z. There are no H-edges at Z, their Y-neighbors use α, and crossing edges avoid β. This is a proper total colouring of G with the displayed Δ+2 palette.
+
+Only the omission of α on internal **vertices** is required. This is distinct from reserving a colour that is unused on the internal graph altogether; α may be essential to colour internal edges.
+
+## Automatic reserve and internal colourings
+
+If F-degree is at most Δ−t on (X−Z)∪Y, the reserve is witnessed by bipartite flow. At z∈Z demand a_z=max(0,d_F(z)−(Δ−t)) units and set upper capacity t at each y. Give each edge from z the fractional weight a_z/d_F(z) when d_F(z)>0. This is at most t/Δ, since d_F(z)≤Δ. Each y consequently receives load at most t, and every z sends its desired amount. Bipartite integrality gives a reserve with degree exactly a_z at all z and maximum degree at most t; the residual crossing degrees are at most Δ−t. For nonautomatic situations one can use the two-sided lower-quota test from the reserved-edge-palette note.
+
+For a clique of odd order s≤t+1, identify its vertex labels and colours with integers modulo s. Colour vertex x with 2x and edge xy with x+y modulo s. Adjacent vertices differ because s is odd; at a vertex the incident edge colours are distinct, and none equals its vertex colour. There are at most t+1 colours, so one may take α unused. For a clique of even order s≤t+1, use this construction on the odd clique of order s+1 and then delete one vertex. The deleted vertex's colour is now unused on vertices, and may be taken as α. The palette size is at most t+2. For a bipartite component of degree at most t, use Kőnig edge colouring with t colours that include α, and use two other colours on its two vertex parts. Disconnected internal components can independently align their edge-only colour to the same α. This proves the mixed-core assertion, including the monopolar subclass where every nontrivial internal component is a clique.
+
+## Scope and attribution
+
+Colouring of the backbone is class-based, not an assumption of independent edge lists. The one edge-only colour is used to fit both sides into Δ+2; if a local (t+2)-total colouring uses every colour on vertices this proof does not apply to that colouring. The two crossing degree limits are sufficient, not necessary; if high-degree vertices lie in Y, a reserve with appropriate two-sided lower quotas may still exist. No assertion is made for full monopolar graphs without a reserve or for unrestricted graphs.
+
+The ordinary conjecture is due independently to Behzad and Vizing; see the [history and source references](https://combinatorialpress.com/jcmcc-articles/volume-086/the-history-of-the-total-chromatic-number-conjecture/). Kőnig edge colouring and the standard modular clique total colouring are reviewed in the [dynamic survey on graph colouring](https://www.combinatorics.org/ojs/index.php/eljc/article/download/ds25/pdf/). [Monopolar graph terminology](https://homes.di.unimi.it/barbato/pdf/papers/monop.pdf) is used only for the indicated subclass. [Zhu–Zhou–Xu, arXiv:2609.19503](https://arxiv.org/abs/2609.19503) still treat ordinary TCC as open; [Noel, arXiv:2609.38417](https://arxiv.org/abs/2609.38417) refutes the distinct list version. No priority claim is made.

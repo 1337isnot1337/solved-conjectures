@@ -24,6 +24,42 @@ Path(sys.argv[1]).write_text(source)
 PY
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.RuzsaUniformColoringDigits
+  Conjectures.RuzsaBlocksHamming
+  Conjectures.RuzsaBlocksNorm
+  Conjectures.RuzsaBlocksColor
+  Conjectures.RuzsaBlocksDigits
+  Conjectures.RuzsaUniformColoringStatement
+  Conjectures.RuzsaBlocksFinite
+  Conjectures.RuzsaBlocksCost
+  Conjectures.RuzsaBlocksAssembly
+  Conjectures.RuzsaUniformColoringSelection
+  Conjectures.RuzsaUniformDensityRare
+  Conjectures.RuzsaUniformDensityCube
+  Conjectures.RuzsaUniformDensityFourier
+  Conjectures.RuzsaUniformDensityWeyl
+  Conjectures.RuzsaUniformDensityMoments
+  Conjectures.RuzsaHeights
+  Conjectures.RuzsaUniformDensityWeights
+  Conjectures.RuzsaUniformDensityCharts
+  Conjectures.RuzsaUniformDensityLabels
+  Conjectures.RuzsaUniformDensityPatterns
+  Conjectures.RuzsaUniformDensityCount
+  Conjectures.RuzsaUniformDensitySample
+  Conjectures.RuzsaUniformDensityAdjust
+  Conjectures.RuzsaUniformDensityTransfer
+  Conjectures.RuzsaUniformDensityBudget
+  Conjectures.RuzsaUniformDensityColor
+  Conjectures.RuzsaUniformDensity
+  Conjectures.RuzsaUniformDensityFourTerm
+  Conjectures.RuzsaUniform
+  Conjectures.FerayConjugatePowerWordFibers
+  Conjectures.FerayConjugatePowerWordCounting
+  Conjectures.FerayWordCycleFixedSubsets
+  Conjectures.FerayWordSubsetOrbits
+  Conjectures.FerayWordCycleTail
+  Conjectures.FerayWordFactorCycles
+  Conjectures.FerayWordInputTail
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
@@ -3883,19 +3919,6 @@ modules=(
   Conjectures.CiobaSavvasShutout
   Conjectures.BressoudGoulden.Statement
   Conjectures.BressoudGoulden.Lemmas
-  Conjectures.BressoudGoulden.Counterexample
-  Conjectures.BressoudGoulden.Family
-  Conjectures.BressoudGoulden
-  Conjectures.FuTangHanZengGamma.Statement
-  Conjectures.FuTangHanZengGamma.Cone
-  Conjectures.FuTangHanZengGamma.Ballot
-  Conjectures.FuTangHanZengGamma.Weights
-  Conjectures.FuTangHanZengGamma.Words
-  Conjectures.FuTangHanZengGamma.Encoding
-  Conjectures.FuTangHanZengGamma.Groups
-  Conjectures.FuTangHanZengGamma.GroupSum
-  Conjectures.FuTangHanZengGamma.Main
-  Conjectures.FuTangHanZengGamma
   Conjectures.JinNebel.Statement
   Conjectures.JinNebel.Gauss
   Conjectures.JinNebel.Centered
@@ -3960,6 +3983,20 @@ modules=(
   Conjectures.JinNebel.Mid.Regime
   Conjectures.JinNebel.Final
   Conjectures.JinNebel
+  Conjectures.BressoudGoulden.Counterexample
+  Conjectures.BressoudGoulden.Family
+  Conjectures.BressoudGoulden
+  Conjectures.FuTangHanZengGamma.Statement
+  Conjectures.FuTangHanZengGamma.Cone
+  Conjectures.FuTangHanZengGamma.Ballot
+  Conjectures.FuTangHanZengGamma.Weights
+  Conjectures.FuTangHanZengGamma.Words
+  Conjectures.FuTangHanZengGamma.Encoding
+  Conjectures.FuTangHanZengGamma.Groups
+  Conjectures.FuTangHanZengGamma.GroupSum
+  Conjectures.FuTangHanZengGamma.Main
+  Conjectures.FuTangHanZengGamma
+  Conjectures.FernandesTwoTokenChromatic
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

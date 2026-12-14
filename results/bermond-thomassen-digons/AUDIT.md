@@ -1,0 +1,47 @@
+# Audit and scope
+
+[Exact research proof](https://github.com/1337isnot1337/solved-conjectures/blob/a7a4b8a300d3e636936f286e5ce7c47c7aed4020/research/bermond-thomassen-near-minimum-order.md), blob `49234a696767444650a4b955e5132d73b4595b6f`. The theorem ranges over arbitrary positive cycle counts under the stated order relation, not a numerical check. It does not settle the conjecture for unrestricted order.
+
+1. Apply Tutte–Berge to the undirected graph of opposite arc pairs. Odd-component deficiency is computed against a matching of size one less than the target. Arc counts across different components use at most one directed arc per unordered pair.
+2. In the larger range, concavity rules out a nonempty deletion set. When all components are capped one below the maximum, convexity on their sizes gives a strict contradiction, leaving one large component and singleton vertices.
+3. Cross digons are absent. Each chosen out-neighbor is therefore counted among those missing the return arc. The minimum out-degree bounds those missing returns by the internal out-degree, which is used in the Cauchy–Schwarz step to force a triangle made of actual arcs.
+4. After taking the triangle, the remaining bidirected clique candidate has even order. Averaging a uniform perfect matching avoids all missing edges because their expected count is strictly below one.
+5. The threshold construction rules out only a packing consisting entirely of digons. The 2026 asymptotic result and the near-directed relaxation solve different statements; the registry's empty-graph refutation is a mistranslation, not prior disproof. See the [proof note](PROOF.md#prior-art-and-remaining-scope) for primary links and uncertainty about priority.
+
+Direct written self-audit only. No independent review or Lean formalization.
+
+## Exact degree–order threshold
+
+[Proof](DIGON-DEGREE-ORDER.md); [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/96493290e794e84de747599e4b97efa3168ef6ff/research/bermond-thomassen-digon-degree-order.md) blob `c9f4c91714d50df6b6969eb609443b0363e76030`. The deficiency inequality applies for every deletion-set size from zero to one fewer than the desired matching size. A convex quadratic is maximal at an endpoint; the two constructions realize those endpoints. In the balanced tournament construction, the capacity and cyclic block argument ensures that no ordered pair is used twice and every out-degree requirement is met. The theorem deliberately does not claim to exclude longer cycles. Direct written self-audit only; no independent review.
+
+## Tournament completion
+
+[Proof](TOURNAMENT-COMPLETION.md); [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/cac122576095b2a9e6b0d8084f91c1fe643c7d5e/research/bermond-thomassen-tournament-completion.md) blob `1cb8832adb6ce3f90be5a0cec226481828db3dd5`. A full group of copies of a vertex demand is at least as hard to match as any subcollection of its copies. The matching witness for lost triangles uses distinct endpoints because packed triangles are vertex-disjoint. For the asymptotic input, the positive gap between the chosen tournament coefficient times the allowed packing size and twice the target absorbs the subtractive constant one for large targets. The residual statement after digon peeling uses its own order, degree and missing-pair graph. Direct written self-audit only.
+
+## Bridge reservoir
+
+[Proof](BRIDGE-RESERVOIR.md), [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/f5a0a7102e04b2c212645f8bc585b8f1a0b48bce/research/bermond-thomassen-bridge-reservoir.md), blob `32e50c0a97f33c3a60eb43f2ed09e142beca02e9`. A one-way orientation of all missing pairs precludes two artificial arcs incident to the same vertex on a directed triangle. The greedy assignment uses the full reservoir as its candidate domain and stays disjoint from the core. In the sampling proof there are at most the order squared plus the order constraints; a fixed exponential order rate smaller than the Hoeffding rate permits the union bound. The degree threshold is exact only with the additional bipartition and bridge hypotheses. Direct written self-audit only.
+
+## Ordered bridge repair
+
+[Proof](ORDERED-BRIDGE-REPAIR.md) and [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/8cfdbbd8b425b70e9f9bb6326964f3c2a77573d4/research/bermond-thomassen-ordered-bridge-repair.md), blob `a3f8f357ad135b038d1f0788409d112fb66181b7`. Covering every request vertex is feasible using the internal triangle edges. Under that coverage constraint an altered triangle either uses its skip edge or matches both requests to witnesses; the private dummy for a one-request triangle represents no digraph vertex. For the loss bound, each selected triangle costs one witness plus at most one extra, and such extra requests are charged only to disjoint two-edge missing-pair patterns. No independent review or formalization.
+
+## Private-gate suppression
+
+[Proof](PRIVATE-GATE-SUPPRESSION.md) and [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/761ec3cbd447048666ea8057820d289c24d5b0f5/research/bermond-thomassen-private-gate-suppression.md), blob `fb7543a56f09300cd93249f5e5d52658ca44b59b`. Each deficient retained vertex is used by at most one cycle and contributes at most one new outgoing arc; hence its private gate segment cannot be used twice. In the loop conversion an order equal to the degree bound already contains enough loops, so all remaining cases leave enough distinct nonloop successors. Inclusion-minimality of the independent set rules out a Hall defect by passing to the complement of the defective neighbor set. Necessary conditions only, with a direct written self-audit and no independent review.
+
+## Sink-boundary condition
+
+[Proof](SINK-BOUNDARY.md) and [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/6b1c5300ef03dd12ed1739e31f16ecc11545e822/research/bermond-thomassen-sink-boundary.md), blob `c48fac0e0be932469bc4aab2a5749372e715f5fe`. The auxiliary flow admits separator vertices at both ends. Original sinks in the separator are discounted from both the available sinks and the potential new exterior boundary because they cannot send an arc into the retained subregion. At least one original sink survives, and a surviving boundary start or removed internal separator vertex proves strict shrinkage. No independent review or formalization.
+
+## Stable-return linkage criterion
+
+[Proof](STABLE-RETURN-LINKAGES.md), with [immutable research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/bd51604438d70bd04e9e656498511c9b84c4f9ca/research/bermond-thomassen-stable-return-linkages.md), blob `1526591db154981514c1a381f41d0d8c15f67735`. A zero-length outside path is included when both terminal sets contain its vertex. The forward cut uses the first entrance into the sink-bearing set, or the endpoint if the path never enters. The reverse cut takes the set that can reach the independent vertices without crossing the separator, and strong connectivity makes that set proper even if the separator is empty. The excursion endpoints may coincide across paths, so this equality does not by itself give a vertex-disjoint cycle packing. Direct written self-audit only.
+
+## Cycle-factor resilience
+
+[Proof](CYCLE-FACTOR-ROBUSTNESS.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/212a4c83bee3eb23a50d85a476b9c13c30214aa8/research/bermond-thomassen-cycle-factor-robustness.md), blob `0c9801c39aa06517d46ed3ba85e3e40fd490fcee`. The upper witness deletes only exterior predecessors and leaves all inducing sinks. In any directed factor the number of arcs entering and leaving a set is equal. For the lower witness, a Hall-deficient set gives induced sinks in the complement of its outgoing-neighbor set; returning deleted vertices can add at most one predecessor per deleted vertex. The proof distinguishes no factor initially from resilience after positive deletions. Direct written self-audit only, no independent review.
+
+## Prescribed factor arcs
+
+[Proof](FACTOR-PINNING.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/920c211b3aee98c8a8e101a44ce9df179e401715/research/bermond-thomassen-factor-pinning.md), blob `3699738a0fc033d955651038f3b0cb93ad214848`. The lower bound on the Hall margin separates tail sets contained in their out-neighborhood from those contributing an induced sink. The reverse bounds use an explicit test set for every sink cut and every minimum strong cut. The closing-arc argument pairs each prescribed head in a candidate tail set with a different unused neighbor copy. The two families separate the two obstructions by an unbounded gap. See the proof for the primary matching literature and exact scope. Direct written self-audit only; no independent review or formal proof.
