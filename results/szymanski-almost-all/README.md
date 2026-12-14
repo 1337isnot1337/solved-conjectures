@@ -33,6 +33,8 @@ can leave many requests unrouted. The exact conjecture remains open here.
 
 [Antipodal repair](ANTIPODAL-REPAIR.md) handles every change on at most three starting vertices and every two disjoint transpositions. The same frozen-route method fails on some longer cycles in every support size from four upward.
 
+[Four-start routing](FOUR-START.md) uses repeated-coordinate lifting and exact routing certificates to handle every perturbation on at most four starts in any dimension, releasing at most seven additional baseline paths.
+
 **Lean status:** none. Written proof and finite checks. No independent
 mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.
