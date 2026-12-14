@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
 ## Kelly–Ulam reconstruction conjecture: non-main spectral width
 
 [Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
