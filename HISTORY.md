@@ -1,9 +1,12 @@
 # History
 
+## 14 December 2026 — README shows the top-ranked results first
+
+The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
+
 ## 14 December 2026 — Erdős–Gyárfás singleton six-rim exclusion
 
 [Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) excludes the stated forest partition including planar, tight and nonplanar frames.
-
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) records the clean tight-cut and thick root-triple exclusions in the specified disjoint 2+1+1+1+1 case.
@@ -39,6 +42,10 @@ Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, dev
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
+
+## 14 December 2026 — Continuous integration scoped to changed packages
+
+[Verification guide](docs/verification.md). Pull requests run the computational checks and Markdown lint their change can affect. A nightly run checks all of `main`, and a newer push cancels a superseded run. The README emoji check joined the documentation workflow. 161 finished or covered one-off workflows were retired. Their run history remains in GitHub Actions, and their verifier scripts and receipts are unchanged.
 
 ## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
 
