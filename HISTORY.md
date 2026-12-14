@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: joint direct routing
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) chooses direct sources and heterogeneous returns jointly without disjoint repair slots. No change to target status or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: core return repair
 
 [Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) repairs heterogeneous return destinations using disjoint core slots. No change to target status or ranking.

@@ -45,3 +45,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Connected-core fans](SEPARATOR-CONNECTED-CORE-FANS.md) allow nonuniversal slots using a preconnected core and origin-compatible return slots. The bound counts only outside labels. This is a written partial theorem, not independently reviewed.
 
 [Core return repair](SEPARATOR-CORE-REPAIR.md) allows heterogeneous return eligibility by balancing each color through reserved core slots. This is a written partial theorem, not independently reviewed.
+
+[Joint direct routing](SEPARATOR-CORE-DIRECT-JOINT.md) characterizes when direct sources and heterogeneous returns can be chosen together while sharing core slot capacity. This is a written partial theorem, not independently reviewed.
