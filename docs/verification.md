@@ -70,6 +70,8 @@
 
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
 
+[Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
+
 ## Illumination conjecture: mixed smooth products
 
 [Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. Direct written self-audit only.
