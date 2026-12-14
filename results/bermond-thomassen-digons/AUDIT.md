@@ -73,3 +73,7 @@ Five previously published proofs in this dossier contained duplicated prefixes a
 ## Greedy deletion obstruction
 
 [Proof](GREEDY-DELETION-OBSTRUCTION.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/c7e3f6d5eec9cfedec04b94daae286d0ebe0d759/research/bermond-thomassen-greedy-deletion-obstruction.md), blob `e64f5b9c82d4924a9345688a768dab78974b3ea7`. In the random-circulant calculation, discard midpoint conflicts and use independent sign-variable families. The regular cut count and the small-deletion predecessor argument cover complementary deletion-size ranges. This refutes a greedy degree-loss rule, not Bermond–Thomassen. Direct written self-audit; no independent review.
+
+## Shared-path and guarded repairs
+
+[Shared-port suppression](SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](GUARDED-REPAIRS.md). Audited split-tail/head conflicts, real versus idle loops, same-cycle overlap and cycle extraction, the fractional linkage separation, and charging discarded cycles to distinct retained guard vertices. Matching is not an exact integral separate-cycle linkage test. No independent review, priority claim, formalization or unrestricted resolution.
