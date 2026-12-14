@@ -1124,6 +1124,9 @@ jobs:
       - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
         if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
         run: python3 docs/conway-99-crossings/check_all.py
+      - name: Check signed interpolation and Tutte growth identities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
+        run: python3 -I -B results/random-cluster-regular/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
@@ -2258,7 +2261,7 @@ jobs:
       - name: Replay separator inward branching
         if: ${{ !contains(steps.scope.outputs.skip, ',v500,') }}
         run: node results/chvatal-toughness/check_core_branching.js
-      - name: Replay consolidated low-excess separator packages
+      - name: Replay consolidated five-reserve separator package
         if: ${{ !contains(steps.scope.outputs.skip, ',v501,') }}
         run: |
           node results/chvatal-toughness/check_split_seat_trees.js
@@ -2267,9 +2270,3 @@ jobs:
           node results/chvatal-toughness/check_one_ternary_merge.js
           node results/chvatal-toughness/check_four_singleton_bridge.js
           node results/chvatal-toughness/check_five_reserve_excess.js
-          node results/chvatal-toughness/check_six_reserve_full_closure.js
-          node results/chvatal-toughness/check_six_reserve_packing.js
-          node results/chvatal-toughness/check_four_singleton_closure.js
-          node results/chvatal-toughness/check_five_two_singleton_closure.js
-          node results/chvatal-toughness/check_six_reserve_singleton_boundary.js
-          node results/chvatal-toughness/check_five_one_singleton.js

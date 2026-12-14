@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Chvátal: six-reserve separator theorem
+## 14 December 2026 — Tutte limits of regular graphs
 
-[Written partial theorem](results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) reaches D≤6t−1 at q≤2t+1 for t≥12 with no terminal-size condition. No change to the unrestricted conjecture or ranking.
+The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
 
 ## 14 December 2026 — Joint cycles of free-group words
 
@@ -11,6 +11,10 @@ The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gi
 ## 14 December 2026 — External Lean proofs and prior work
 
 [The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
+
+## 14 December 2026 — Chvátal: six-reserve separator theorem
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) reaches D≤6t−1 at q≤2t+1 for t≥12 with no terminal-size condition. No change to the unrestricted conjecture or ranking.
 
 ## 14 December 2026 — Chvátal’s toughness conjecture: low-excess separator theorem
 
