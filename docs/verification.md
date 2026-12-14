@@ -3966,3 +3966,7 @@ The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abeli
 ### Chvátal’s toughness conjecture: two-pole protections
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-THETA-HOST.md) and [Node replay](../results/chvatal-toughness/check_theta_host.js) check the two-channel deletion property and the counting bounds. This is a scoped structural exclusion, not a general resolution or independent review.
+
+### Chvátal’s toughness conjecture: protected host diagnostics
+
+The [joint reserve proof and literal checks](../results/chvatal-toughness/SEPARATOR-JOINT-SERIES-RESERVE.md) strengthen the two-slot search using disjoint cut-pair class buckets. The [checker](../results/chvatal-toughness/check_joint_series_reserve.js) compares capped and full reachability and exhaustive class-set bounds.

@@ -2230,3 +2230,10 @@ jobs:
       - name: Replay arbitrary two-pole terminal protections
         if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
         run: node results/chvatal-toughness/check_theta_host.js
+      - name: Replay protected terminal-host diagnostics
+        if: ${{ !contains(steps.scope.outputs.skip, ',v494,') }}
+        run: |
+          node results/chvatal-toughness/check_bridgeless_host.js
+          node results/chvatal-toughness/check_block_terminal.js
+          node results/chvatal-toughness/check_subdivided_core.js
+          node results/chvatal-toughness/check_joint_series_reserve.js

@@ -37,3 +37,5 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
 
 [Arbitrary two-pole protections](SEPARATOR-THETA-HOST.md) cannot span a failed terminal quotient under the width bound in the balanced complete-interface model. No length bound on the channels, no independent review, and no resolution of the general conjecture.
+
+Further [protected-host bounds](SEPARATOR-BRIDGELESS-HOST.md), [block and seam exclusions](SEPARATOR-BLOCK-TERMINAL-CERTIFICATE.md), [subdivided-core obstructions](SEPARATOR-SUBDIVIDED-CORE.md) and the [joint reverse-reserve test](SEPARATOR-JOINT-SERIES-RESERVE.md) hold in the stated complete-interface model. No full resolution or independent review.
