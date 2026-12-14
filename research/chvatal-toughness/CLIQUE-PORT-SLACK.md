@@ -20,7 +20,7 @@ For q=0 the complete-interface bound s≥r holds when the graph has at
 least three vertices and the prescribed system can be placed cyclically
 (the sole exceptional tiny instance is s=r=1 with a singleton path).
 
-## Proof
+## Proof of the fixed-orientation bound
 
 Assign each entrance its distinct matched vertex σ_i in S. Create one
 object for each oriented sequence (σ_i,a_i,...,b_i) and one dummy object
@@ -75,3 +75,69 @@ underlying ingredients are Hall’s theorem and elementary directed
 cycle-cover switches, not novelty claims about those methods. Compare
 the broader but different semicomplete-digraph results in [Bang-Jensen
 and Gutin, Digraphs, §6](https://www.math.ucdavis.edu/~saito/data/digraphs/bang-jensen-gutin_digraph-book.pdf).
+
+## Exact criterion when endpoints may be reversed
+
+There is a stronger result at the degree threshold r. Assume s>r and
+every endpoint sees at least r vertices of S. Allow the prescribed paths
+to be oriented in either direction. Then the graph obtained by retaining
+only the path edges outside S, the actual cross edges and the clique
+has a Hamilton cycle using all prescribed paths **if and only if**
+not all path endpoints have exactly the same r-element neighborhood in S.
+In particular, a single endpoint with more than r neighbors suffices.
+For the original graph this is always sufficient; necessity applies to
+a lift routing each gap through S, not to unrelated cross-path edges.
+
+To prove it, make an abstract directed graph with s separator symbols and
+r path symbols. Orient each path symbol; incoming arcs from S use its
+entrance and outgoing arcs to S use its exit. Arcs between all ordered
+pairs of separator symbols, including intermediate loops, are allowed.
+Two independent Hall matchings give an initial cycle cover: choose
+distinct incoming separator symbols for all paths and independently
+choose distinct outgoing separator symbols. Each nonempty collection of
+at most r path ends has at least r neighbors, so the matchings exist.
+Match the remaining q=s−r separator sources bijectively to the remaining
+q separator targets. Exactly q arcs of each cycle cover go directly
+between separator symbols.
+
+Minimize the number of cycles over all orientations and all these
+directed cycle covers. The q direct arcs must lie on one cycle C:
+if two lie on different cycles, swapping their successors joins those
+cycles and both replacement direct arcs are legal. Let U be the q
+distinct tails and T the q distinct heads of these direct arcs.
+Any other cycle alternates between path and separator symbols. For a
+path symbol on it, its exit misses all of T: otherwise swap its successor
+with the successor of a direct-arc tail on C, merging the cycles.
+Likewise its entrance misses all of U, by swapping the successors of
+its separator predecessor and a direct-arc tail on C. Reverse the entire
+other cycle and all its path orientations; this still has the same
+minimum cycle count and leaves C untouched. Its former entrance now
+also misses all of T. Since every endpoint misses at most q symbols,
+this forces U=T.
+
+If U=T, each separator symbol in U has both its cycle incidences among
+the direct arcs on C. Thus C consists wholly of U and contains no path
+symbol. Consequently, if the minimum cover has more than one cycle,
+every path was outside C, and both of its ends see precisely S−U
+(each misses at least q and at most q). This is exactly the exceptional
+case. Conversely that case saturates the 2r available cycle incidences
+on S−U, leaving U separated, as in the uniform example above. If there
+is just one abstract cycle it contains s+r≥3 symbols, so it uses no
+separator loop and expands to a simple Hamilton cycle in the original
+path-and-clique graph. This proof does not require toughness.
+
+**1-tough component corollary.** Suppose G has at least three vertices,
+S is a clique, G−S has r≥1 components each Hamilton-connected (allowing
+the trivial singleton and two-vertex cases), and every vertex outside S
+has at least r neighbors in S. Then G is Hamiltonian if it is 1-tough.
+Necessarily s≥r. If s=r, use the complete-interface construction.
+If s>r and all vertices outside S have the same r-neighborhood R,
+deleting R leaves the r exterior components and the nonempty clique
+S−R, contradicting 1-toughness. Otherwise choose a spanning path in
+each component so that the exception fails: make an exterior vertex
+with more than r neighbors an endpoint, or make two vertices with
+distinct r-neighborhoods endpoints. The latter may be from the same
+component (use them both) or different components. Hamilton-connectedness
+allows all these choices, using singleton vertices if necessary.
+Thus the exact criterion supplies the lift. This is not the general
+toughness conjecture; it requires both the clique and component linkage.

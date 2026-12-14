@@ -69,3 +69,35 @@ for r in range(1,4):
         assert not ham(r+s,E)
         bad+=1
 print(f"Checked {count} cycle-cover lifts with colliding ports and {bad} sharpness witnesses.")
+
+
+# Exact degree-r theorem: independently enumerate all layouts of the paths,
+# allowing both orientations, all separator orders and every gap composition.
+def layouts(r,s):
+    for mid in permutations(range(1,r)):
+        O=(0,)+mid
+        for layout in product((0,1),repeat=r):
+            ports=[(2*i+layout[i],2*i+1-layout[i]) for i in O]
+            for seq in permutations(range(s)):
+                for breaks in combinations(range(1,s),r-1):
+                    stops=(0,)+breaks+(s,)
+                    yield tuple((ports[i][1],seq[stops[i]]) for i in range(r))+tuple(
+                        (ports[(i+1)%r][0],seq[stops[i+1]-1]) for i in range(r))
+
+exact=sharp=0
+for r,s in ((1,2),(1,3),(2,3),(2,4),(3,4),(3,5)):
+    Q=[set(c) for k in range(r,s+1) for c in combinations(range(s),k)]
+    L=tuple(layouts(r,s))
+    # All incoming/outgoing sets for r<=2; sample broad patterns for r=3.
+    tests=product(Q,repeat=2*r) if r<=2 else (
+        tuple(rg.choice(Q) for _ in range(2*r)) for _ in range(1000))
+    for A in tests:
+        expected=not (len(A[0])==r and all(a==A[0] for a in A))
+        assert any(all(v in A[i] for i,v in W) for W in L)==expected,(r,s,A)
+        exact+=1
+        sharp+=not expected
+    for a in combinations(range(s),r):
+        A=[set(a)]*(2*r)
+        assert not any(all(v in A[i] for i,v in W) for W in L)
+        sharp+=1
+print(f"Checked {exact} exact reversible-port layouts and {sharp} rigid-neighborhood exclusions.")
