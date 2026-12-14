@@ -43,7 +43,7 @@ u(n)\le F(n)/n\le v(n).
 
 For the lower bound use a minimizer for $H$. In the first row every part has size at most $H(n)$. In the second row use $`\chi\ge n/\alpha`$.
 
-For the upper bound, at order $m$ remove a largest homogeneous set in row one, or a largest independent set in row two. Charge one unit in row one. In row two charge $`1/\omega(G)`$ using the **original** graph throughout. If $a$ vertices are removed, the charge is at most $`a u(m)`$. In row two this follows from $`a\omega(G)\ge a\omega(G_{\rm remaining})\ge H(m)^2`$, where the remaining graph is taken just before removal. As $u$ is nonincreasing, the sum of $u$ from $m-a+1$ to $m$ pays for the charge. The resulting partition or colouring suffices.
+For the upper bound, at order $m$ remove a largest homogeneous set in row one, or a largest independent set in row two. Charge one unit in row one. In row two charge $`1/\omega(G)`$ using the **original** graph throughout. If $a$ vertices are removed, the charge is at most $`a u(m)`$. In row two this follows from $`a\omega(G)\ge a\omega(G_m)\ge H(m)^2`$, where $G_m$ is the graph just before removal. As $u$ is nonincreasing, the sum of $u$ from $m-a+1$ to $m$ pays for the charge. The resulting partition or colouring suffices.
 
 Splitting the average at $`\lfloor\sqrt n\rfloor`$ gives $`v(n)=O((\log n)^{-d})`$. The following tail estimate is the useful extra information. For every $`N\ge2`$,
 

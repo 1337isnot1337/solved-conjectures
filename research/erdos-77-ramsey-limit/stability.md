@@ -139,3 +139,43 @@ Choose $`\gamma>0`$ with $`(1+2\gamma)L\lt M e^{-\beta}`$. Along a sequence with
 a contradiction. For the second claim take a graph minimizing $`\alpha\omega`$ at order $n$ and its complement. Both have $`w_0\to M`$ by the inverse formula and $m=M$, so $`w_0\le b_0\le B(n)`$ implies $`x\sim\alpha`$ in each. Their signed logarithmic ratios therefore sum to $o(1)$, and the first claim keeps both away from zero.
 
 The extra hypothesis $m=M$ in this last section is essential to the argument. Global upper-limit extraction by itself gives no information at orders where even the best normalized chromatic ratio stays well below $M$.
+
+## A characterization at the diagonal upper exponent
+
+Write $`\zeta(G)`$ for the cochromatic number of an individual graph, and $`h(G)=\max(\alpha(G),\omega(G))`$. The following assertions about **any** sequence of graphs of growing order $n$ are equivalent.
+
+1. $`\zeta(G)\log n/n\to D`$.
+2. There are induced subgraphs $H$ of order $`n-o(n)`$ with $`h(H)\le (1+o(1))(\log n)/D`$.
+3. There are such subgraphs $H$ of order $`n-o(n)`$ in which every induced $J$ with $`\log|J|\sim\log n`$ satisfies
+
+```math
+h(J)\sim\frac{\log n}{D},\qquad
+\zeta(J)\sim\frac{D |J|}{\log n}.
+```
+
+Here the sequence in the first condition need only approach the upper exponent. No convergence of the full Ramsey sequence is assumed.
+
+To prove the first implication, fix $`\epsilon>0`$ and peel homogeneous sets of size greater than $`(1+\epsilon)n/\zeta(G)`$. If the fraction removed is $u$, the remainder $H$ has
+
+```math
+\zeta(H)\ge \zeta(G)(1-u/(1+\epsilon)).
+```
+
+Thus $`|H|\gg_\epsilon n/\log n`$. By the upper endpoint for $A$ we have $`\zeta(H)\le (D+o(1))|H|/\log |H|\le (1+o(1))(1-u)\zeta(G)`$. It follows that $u=o(1)$ for each fixed tolerance. Sending the tolerance slowly to zero as in the chromatic proof gives condition 2.
+
+Under condition 2, the upper endpoint of the diagonal Ramsey exponents forces $`h(J)\ge(1-o(1))(\log |J|)/D`$, since $`|J|\le r(h(J))`$. The matching upper bound follows by inclusion in $H$. Now use $`|J|/h(J)\le\zeta(J)\le Z(|J|)`$. This proves condition 3, which implies condition 1 by taking $J=H$ and using monotonicity under restriction.
+
+**Consequences for simultaneous extremizers.** The equality $D=M$ holds if and only if some sequence of graphs has $`b_0(G)\to M`$ and $`y/x\to1`$. More precisely:
+
+* If $D=M$, take **any** sequence satisfying condition 1 and the subgraphs in condition 3. For all the indicated $J$ we have
+  $`\alpha(J)\sim\omega(J)\sim(\log n)/D`$.
+  Indeed their product is at least $`(\log |J|)^2/(M+o(1))^2`$ and both are bounded by $h(J)$. Consequently $`w_0(J)\to M`$ and $`b_0(J)\to M`$, and likewise for complements. Also $`|J|/\chi(J)\sim\alpha(J)`$ by the ratio of these two quantities $w_0(J)$ and $b_0(J)$. Sequences satisfying condition 1 exist by the upper endpoint for $A$.
+* If $D\lt M$, every sequence with $`b_0(G)\to M`$ satisfies
+
+```math
+\liminf\left|\tfrac12\ln(y/x)\right|\ge\ln(M/D).
+```
+
+Indeed the earlier chromatic deletion gives $`\max(x,y)\ge(1-o(1))(\log n)/D`$ by applying the diagonal bound to the retained graph. Divide by $`\sqrt{xy}\sim(\log n)/M`$. This proves separation without assuming $m=M$ and completes the equivalence.
+
+The deletion is significant. For example, start with witnesses of order $r(k)$ along a sequence attaining $D$ and add a disjoint clique of order $`\lfloor\sqrt{r(k)}\rfloor`$. The cochromatic exponent stays extremal by restriction and the upper bound on $Z$, whereas the untrimmed clique number is far above the logarithmic scale.
