@@ -27,6 +27,8 @@ can build up on routes using the same pair of resources.
 The exponent was chosen for the proof. The estimate is asymptotic and
 can leave many requests unrouted. The exact conjecture remains open here.
 
+[Endpoint-switch limit](ENDPOINT-SWITCH.md): when routing is restricted to switching into and out of one half at the two endpoint ports, the certificate is exponentially rare. This does not obstruct unrestricted paths.
+
 **Lean status:** none. Written proof and finite checks. No independent
 mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.

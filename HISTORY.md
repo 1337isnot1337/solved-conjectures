@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Szymanski endpoint-switch obstruction
+
+[Written partial](results/szymanski-almost-all/ENDPOINT-SWITCH.md) proves that a natural one-coordinate induction certificate is exponentially rare and gives the sharp exponent. This does not rule out unrestricted paths. No independent review or formal verification.
+
 ## 14 December 2026 — List Edge-Coloring kernel barrier
 
 [Written partial](results/list-edge-coloring/PROOF.md) characterizes exact regular and half-degree kernel certificates and bounds slack outside the exact budget. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) prove list colouring under a positive two-sided separation criterion. [Prefix slack](results/list-edge-coloring/PREFIX-SLACK.md) forces quadratic total excess on complete graphs. No conjecture is newly counted as solved and no independent review is claimed.

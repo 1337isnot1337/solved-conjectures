@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Szymanski endpoint-switch certificate (method boundary)
+
+[Written proof and audit](../results/szymanski-almost-all/ENDPOINT-SWITCH.md); no Lean formalization. Unrestricted routing remains open.
+
 ## List Edge-Coloring (method barrier)
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) are written only as well. The full conjecture remains open.
