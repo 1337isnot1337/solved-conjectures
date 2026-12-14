@@ -45,7 +45,7 @@ The full conjecture has no remaining project-specific hypothesis. The entry does
 
 ## Verification
 
-The [complete target receipt](../../docs/verification/johnson-20261124/receipt.json) finished on 24 November 2026 at 17:06:28 UTC. It records fresh compilation of the exact thirty-module project import closure with warnings as errors, an audit of all 1,195 owned declarations (1,006 theorems, including 28 private declarations), and unchanged stock Lean kernel replay of the whole closure. All eight required endpoints are present. These counts describe the entire closure, including reused lemmas, not newly proved conjectures.
+The [complete target receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json) finished on 24 November 2026 at 17:06:28 UTC. It records fresh compilation of the exact thirty-module project import closure with warnings as errors, an audit of all 1,195 owned declarations (1,006 theorems, including 28 private declarations), and unchanged stock Lean kernel replay of the whole closure. All eight required endpoints are present. These counts describe the entire closure, including reused lemmas, not newly proved conjectures.
 
 Lean is pinned to `4.35.0`; mathlib is pinned to `56a005855ea17e0b0958f73ec801ae140b0a1679`. The only permitted transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. No `sorry`, `admit`, unproved project-specific axiom, or native decision oracle is used. The receipt verifies that project source, toolchain, manifest, build configuration and verification-script hashes did not change during the check.
 

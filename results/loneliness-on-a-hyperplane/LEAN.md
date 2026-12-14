@@ -113,10 +113,10 @@ verification helpers, commands, logs and declaration inventory. The
 preservation process authenticated the actual original archive bytes and
 every recorded evidence file; it ran no new Lean proof check.
 
-- [Unchanged raw receipt](../../docs/verification/hyperplane-main-exact-44531509741/receipt.json), SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
-- [Preservation record](../../docs/verification/hyperplane-main-exact-44531509741/preservation.json).
+- [Unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/receipt.json), SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
+- [Preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/preservation.json).
 - Original artifact `14535236819`, ZIP SHA-256 `27d65f3b5d667260dfad8d639f6d1182a3b5e54c032a2e2954d7764e060fe638`.
-- [Earlier strict/theorem-audit receipt](../../docs/verification/hyperplane-main-original-44525844153/receipt.json), retained with its original scope.
+- [Earlier strict/theorem-audit receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-original-44525844153/receipt.json), retained with its original scope.
 
 The checked closure is registered in the accepted root, required endpoint
 audit and replay list. The repository-wide accepted-package check is a
