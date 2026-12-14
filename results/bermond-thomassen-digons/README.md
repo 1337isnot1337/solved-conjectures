@@ -41,6 +41,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md)
 - [Digon-deletion domination](DIGON-DOMINATION.md)
 - [Triangle-preserving completion](TRIANGLE-PRESERVING-CLOSURE.md)
+- [Substitution closure](SUBSTITUTION-CLOSURE.md)
+- [Packing-safe completion complexity](PACKING-SAFE-COMPLETION.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
