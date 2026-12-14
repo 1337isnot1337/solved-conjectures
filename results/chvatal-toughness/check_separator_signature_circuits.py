@@ -511,3 +511,142 @@ for t in range(2, 13):
     assert sorted(X) == sorted(Y) == sorted(home)
     assert all({i, j} <= P for i, j, P in zip(X, Y, ports))
 print('11 two-layer obstruction and compression witness replays')
+
+# Two rank-three ports, no third connector needed.
+def verify_rank_three_paths():
+    import itertools,random
+    rng=random.Random(1526)
+    counts={"even-even":0,"mixed":0,"odd-odd":0,"tight":0}
+    t=4
+    q=2*t+1
+    whole=set(range(q))
+    C=[list(range(i,i+3)) for i in (0,3,6)]
+    F=[(a,b) for P in C for a,b in zip(P,P[1:])]
+    types=("even-even","mixed","odd-odd")
+    for oa,ob,pa,pb,trial in itertools.product(range(2),range(2),range(2),range(2),range(12)):
+        Q=[]
+        path=[]
+        for (x,y),ori,par in zip(((0,1),(1,2)),(oa,ob),(pa,pb)):
+            if ori:x,y=y,x
+            a=C[x][0]
+            z=C[x][1 if par else 2]
+            b=rng.choice(C[y])
+            Q.append({a,z,b})
+            path.append([(a,b),(z,b)])
+        B=[set(e) for e in F]+Q
+        I=set().union(*(set(P[rng.randrange(2)::2]) for P in C))
+        if trial%2:
+            k=t*(len(I)+1)-sum(bool(S&I) for S in B)
+            if not 0<=k<=q*t-len(B):continue
+            B += [whole]*k+[whole-I]*(q*t-len(B)-k)
+        else:
+            B += [whole]*(q*t-len(B))
+        if any(len(S)==2 for S in B[len(F)+2:]):
+            continue
+        fam=[{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+        slack=[sum(bool(S&J) for S in B)-t*len(J) for J in fam]
+        if min(slack)<t:continue
+        E=None
+        for x,y in itertools.product(*path):
+            e=F+[x,y]
+            if all(sum(int((a in J)!=(b in J))+2*int(a not in J and b not in J and bool(S&J)) for (a,b),S in zip(e,B))<=2*s for J,s in zip(fam,slack)):
+                E=e;break
+        assert E is not None,(oa,ob,pa,pb)
+        assert partial_hub([t]*q,B,[[i] for i in range(len(B))],[(i,s) for s,e in enumerate(E) for i in e])
+        counts[types[pa+pb]]+=1
+        counts["tight"]+=int(t in slack)
+    assert all(counts.values()),counts
+    print("Rank-three paths without a third connector:",counts)
+verify_rank_three_paths()
+
+# Tight contraction with exterior endpoint identities preserved.
+def verify_tight_contraction():
+    import itertools,random
+    rng=random.Random(2351)
+    counts={"lift":0,"multiple-roots":0,"rewire":0}
+    def replay(p,B,fixed,forced=None):
+        a=len(p);A=set(range(a))
+        roots={i for i in fixed if i is not None}
+        n=a+len(roots)
+        assert roots==set(range(a,n))
+        cap=[2 if r is None else 1 for r in fixed]
+        opts=[list(itertools.combinations(S,2)) if root is None else [(x,root) for x in S] for S,root in zip(B,fixed)]
+        w=lambda I:sum(c for c,S in zip(cap,B) if I&S)
+        g=max(1,a-2)
+        assert sum(cap)==2*sum(p)
+        assert all(w({i for i in A if mask>>i&1})>=2*sum(p[i]+0 for i in A if mask>>i&1)+2*g for mask in range(1,(1<<a)-1))
+        def grow(V,used,T):
+            if len(V)==n:return T
+            for s,O in enumerate(opts):
+                if s in used:continue
+                for x,y in O:
+                    if (x in V)!=(y in V):
+                        ans=grow(V|{x,y},used|{s},T+[(x,y,s)])
+                        if ans is not None:return ans
+            return None
+        T=forced if forced is not None else grow({0},set(),[])
+        assert T is not None
+        R={r for r in roots if sum(r in e[:2] for e in T)==1}
+        T=[e for e in T if not (set(e[:2])&R)]
+        total=sum(cap[s] for _,_,s in T)
+        assert total<=2*(a-1)
+        risk=[i for i in A if w({i})==2*p[i]+2*g and all(i in B[s] for _,_,s in T) and sum(i in e[:2] for e in T)==1 and total>2*g+1]
+        assert len(risk)<=1
+        if risk:
+            i=risk[0]
+            for j,(x,y,s) in enumerate(T):
+                if i in (x,y):continue
+                V={i};todo=[i]
+                for z in todo:
+                    for h,(v,u,_) in enumerate(T):
+                        if h==j:continue
+                        if v==z and u not in V:V.add(u);todo.append(u)
+                        if u==z and v not in V:V.add(v);todo.append(v)
+                v,u=(x,y) if x in V else (y,x)
+                if v not in A:continue
+                assert i in B[s] and u not in V
+                T[j]=(i,u,s)
+                counts["rewire"]+=1
+                break
+            else:raise AssertionError("no fixed-root repair")
+        used=set()
+        d=[0]*a
+        E=[[] for _ in B]
+        for x,y,s in T:
+            for i in (x,y):
+                if i in A:
+                    z=len(E[s]);E[s].append(i);used.add((s,z));d[i]+=1
+        req=[i for i in A for _ in range(2*p[i]-d[i])]
+        assert all(x>=0 for x in [2*p[i]-d[i] for i in A])
+        near=[{(s,z) for s,S in enumerate(B) if i in S for z in range(cap[s]) if (s,z) not in used} for i in req]
+        M=match_caps(range(len(req)),near)
+        assert M is not None and len(M)==len(req)
+        for (s,_),k in M.items():E[s].append(req[k])
+        G=[set() for _ in range(n)]
+        for s,J in enumerate(E):
+            assert len(J)==cap[s] and set(J)<=B[s]
+            if fixed[s] is not None:J.append(fixed[s])
+            x,y=J;G[x].add(y);G[y].add(x)
+        seen={0};todo=[0]
+        for i in todo:
+            for j in G[i]-seen:seen.add(j);todo.append(j)
+        assert len(seen)==n
+        counts["lift"]+=1
+        counts["multiple-roots"]+=int(len(roots)>1)
+    for a in range(2,6):
+        for trial in range(12):
+            t=max(a,3)
+            N=a*t+t
+            roots=1+trial%3
+            fixed=[None]*(N-2*t)+[a+j for j in range(roots) for _ in range(2*(t-roots+1 if j==0 else 1))]
+            B=[set(range(a)) for _ in range(N)]
+            for s in range(N):
+                if trial%2 and rng.random()<.45:B[s].remove(rng.randrange(a))
+            g=max(1,a-2)
+            if any(sum((2 if r is None else 1) for S,r in zip(B,fixed) if S&I)<2*t*len(I)+2*g for I in map(set,itertools.chain.from_iterable(itertools.combinations(range(a),k) for k in range(1,a)))):
+                continue
+            replay([t]*a,B,fixed)
+    replay([2,2,2],[{0,1,2}]+[{1,2}]*3+[{0,1,2}]*4,[None]*4+[3,3,4,4],[(1,2,0),(0,3,4),(1,3,5),(2,4,6)])
+    assert counts["rewire"] and counts["multiple-roots"]
+    print("Tight contraction lifts:",counts)
+verify_tight_contraction()
