@@ -2,6 +2,8 @@
 
 **Partial theorem, 14 December 2026.** For unweighted online bipartite matching on a fixed graph with one side arriving in uniformly random order, the supremum competitive ratio is at most $0.8169$. In fact the bound below is strictly smaller. It holds even for balanced graphs. We also give an [exact optimal policy for nested hidden sets](policy.md). The [bounded-degree and information extension](information.md) keeps the 0.8169 bound when every arrival has at most 256 neighbors and the algorithm receives sublinear advice.
 
+The [perfect-matching theorem](perfect.md) gives a separate high-probability bound for every sufficiently large size. Even with linear advice at an explicit small rate, some fixed graph with a perfect matching, degrees bounded on both sides and logarithmic girth makes reaching $0.81689$ exponentially unlikely.
+
 [ProofAtlas importance rank 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals) · [Issue 2442](https://github.com/1337isnot1337/solved-conjectures/issues/2442) · [Integer certificate and proof](bounds.md) · [Sources and checks](audit.md)
 
 ## Model and prior results

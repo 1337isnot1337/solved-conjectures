@@ -57,7 +57,7 @@ def offline(N=160):
     return 1 - err
 
 
-def online(N=12000):
+def online(N=12000, F=F):
     # y and w are fractions within the middle and outer strata, z is total.
     # All use the same fixed-point scale R. Exponentials are lower bounds.
     d = Q(100 * sum(i*v for i, v in F.items()), W*A)
