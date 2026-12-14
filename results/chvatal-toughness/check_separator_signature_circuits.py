@@ -466,3 +466,48 @@ for t in range(2,8):
         assert partial_hub([t]*q,B,G,R)
         hub+=1
 print(f'{twos} two-signature critical-connector lifts and {hub} broad-hub forest lifts')
+
+# Two-layer obstruction and representative compression witness.
+for t in range(2, 13):
+    q = 2*t + 1
+    ports = [set(range(q))] * t
+    home = [0] * t
+    for i in range(1, q):
+        ports.extend([{0, i}] * (3*q))
+        home.extend([i] * (3*q))
+    X, Y = home.copy(), home.copy()
+    for h in range(t):
+        a, b = 2*h+1, 2*h+2
+        sa, sb = t+(a-1)*3*q, t+(b-1)*3*q
+        X[h], Y[h] = a, b
+        X[sa], Y[sa] = 0, a
+        X[sb], Y[sb] = b, 0
+    assert sum(a != h for a, h in zip(X, home)) == 2*t
+    assert sum(b != h for b, h in zip(Y, home)) == 2*t
+    for H in range(q):
+        A = [s for s, h in enumerate(home) if h == H]
+        req = [s for s in A if (X[s], Y[s]) != (H, H)]
+        kept = {A[0]}
+        K = 2*(q-1)
+        for i in range(q):
+            for j in range(q):
+                if (i, j) != (H, H):
+                    kept.update([s for s in A if {i, j} <= ports[s]][:K])
+        used = set()
+        order = sorted(req, key=lambda s: sum({X[s], Y[s]} <= ports[k] for k in A) >= K)
+        x = dict.fromkeys(kept, H)
+        y = x.copy()
+        for s in order:
+            candidates = [k for k in A if {X[s], Y[s]} <= ports[k]]
+            k = s if len(candidates) < K else min((set(candidates) & kept)-used)
+            assert k in kept and k not in used
+            used.add(k)
+            x[k], y[k] = X[s], Y[s]
+        assert sorted(x.values()) == sorted([X[s] for s in req] + [H]*(len(kept)-len(req)))
+        assert sorted(y.values()) == sorted([Y[s] for s in req] + [H]*(len(kept)-len(req)))
+        assert sorted((x[k], y[k]) for k in used) == sorted((X[s], Y[s]) for s in req)
+        if H:
+            assert len(A) > len(kept)
+    assert sorted(X) == sorted(Y) == sorted(home)
+    assert all({i, j} <= P for i, j, P in zip(X, Y, ports))
+print('11 two-layer obstruction and compression witness replays')
