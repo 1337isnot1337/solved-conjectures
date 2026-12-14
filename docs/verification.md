@@ -8,8 +8,10 @@ dependencies and proof scope are separate from the site checks.
 [Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
 
 
-[Disjoint marked-layout theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) uses direct local proofs and exact module path and thick-seam replays. No independent review or Lean verification is claimed.
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
+
+[Disjoint marked-layout theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) uses direct local proofs and exact module path and thick-seam replays. No independent review or Lean verification is claimed.
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -439,6 +441,19 @@ C++ bindings. Keep assertions enabled in both languages.
 ## Sokal’s Boros–Moll conjecture
 
 The [two coefficient estimates](../results/sokal-boros-moll/) have written proofs. Run `python3 -B results/sokal-boros-moll/check.py` with assertions enabled for the normalization, differential recurrence, determinant row expansion and numerical majorant. The [audit](../results/sokal-boros-moll/AUDIT.md) records the scope of these checks.
+
+## Jin–Nebel’s unimodality conjecture
+
+The scoped Lean gate rebuilds the sixty-four modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. The kernel-evaluated finite certificates are sharded across independent modules under `CertRun/` and `KernelCert/` so every module stays within `-M8192` (peaking at about 7.3 GB). [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.JinNebel \
+  --require JinNebel.Conjecture \
+  --require JinNebel.main \
+  --per-module-replay \
+  --out "$(mktemp -d)"
+```
 
 ## Bressoud–Goulden’s unimodality conjecture
 
@@ -3538,6 +3553,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: adaptive incidence packing and local conflicts
+
+[Adaptive incidence packing](../results/bermond-thomassen-digons/ADAPTIVE-INCIDENCE-PACKING.md), [Local cycle-conflict transversals](../results/bermond-thomassen-digons/LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#adaptive-incidence-packing-and-local-conflicts). The graph-input algorithm is proved only for the stated incidence-width class or its certificate alternative; the obstruction is necessary, not sufficient, in the general conjecture. [Planar sparse incidence](../results/bermond-thomassen-digons/PLANAR-SPARSE-INCIDENCE.md) gives the exact threshold for planar incidence of girth at least twelve, including cases of unbounded treewidth. [Closed-set contraction](../results/bermond-thomassen-digons/CLOSED-SET-CONTRACTION.md) constrains first exact counterexamples. [Fractional return-path repair](../results/bermond-thomassen-digons/FRACTIONAL-RETURN-PATH-REPAIR.md) gives a quadratic minimum-order bound and the exact repair cost for the stronger fractional problem. [Paired conflict colors](../results/bermond-thomassen-digons/PAIRED-CONFLICT-COLORS.md) proves the exact threshold whenever the minimal-cycle conflict graph is four-colorable, with arbitrary module capacities and no incidence-degree restriction. [Balanced cycle blocks](../results/bermond-thomassen-digons/BALANCED-CYCLE-BLOCKS.md) can replace four-colorability with a two-block balanced incidence partition and provides a labelled graph-input algorithm.
 
 ### Bermond–Thomassen: weighted modules and sparse cycle incidence
 

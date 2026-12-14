@@ -13688,6 +13688,7 @@ run_cmd do
     `ChenKhareSahi.Jack.Source.completion_family,
     `ChenKhareSahi.Jack.Source.exclude_target,
     `ChenKhareSahi.Jack.Source.conjecture4_unit_parameter_counterexample,
+    `JinNebel.main,
     `BressoudGoulden.main,
     `BressoudGoulden.family_not_unimodal,
     `BressoudGoulden.family_coeff_diff,
