@@ -34,6 +34,10 @@ The [finite replay](../results/chvatal-toughness/check_pruned_expander_core.py) 
 
 [Dense receiver proof](../results/chvatal-toughness/DENSE-RECEIVERS.md) and [exact replay](../results/chvatal-toughness/check_dense_receivers.py) cover 900 prescribed covers, 585 noncomplete. [Universal core proof](../results/chvatal-toughness/UNIVERSAL-CORE.md) gives a separate rank-free sufficient condition. Direct written self-audit only.
 
+### Chvátal simultaneous sparse cores
+
+The [finite replay](../results/chvatal-toughness/check_simultaneous_sparse_cores.py) checks torso cuts, repeated ports and the independent-start accounting. It does not replace the linkage or expander arguments.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.

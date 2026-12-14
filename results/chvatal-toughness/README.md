@@ -28,4 +28,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Dense receivers](DENSE-RECEIVERS.md) preserve prescribed actual port pairs in nonclique components. [Universal-core capacity](UNIVERSAL-CORE.md) gives a rank-free sufficient theorem when universally seen cliques can pool enough capacity.
 
+[Simultaneous sparse cores](SIMULTANEOUS-SPARSE-CORES.md) preserve toughness under local torso contraction; the lift charges virtual visits to independence of the real boundary.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
