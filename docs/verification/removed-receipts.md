@@ -1,6 +1,6 @@
 # Removed verification receipts
 
-On 14 December 2026 the copied CI receipts below (logs, declaration inventories, coverage receipts, evidence tarballs and Lean or Python source snapshots), the loose data files no check read and the one-off receipt scripts were removed from `main`. No current check read them: the remaining `verify.yml` steps, `lean.yml` with `ProofAudit`, and the other workflows check the current sources directly. Git history keeps every file, so each link below opens the item at the last `main` commit that held it. Where a receipt names its GitHub Actions run, the run is linked too; GitHub may since have expired that run's logs and artifacts.
+On 14 December 2026 the copied CI receipts below (logs, declaration inventories, coverage receipts, evidence tarballs and Lean or Python source snapshots), the loose data files no check read, the one-off receipt scripts and ten unreferenced Lean modules were removed from `main`. No current check read them: the remaining `verify.yml` steps, `lean.yml` with `ProofAudit`, and the other workflows check the current sources directly. Git history keeps every file, so each link below opens the item at the last `main` commit that held it. Where a receipt names its GitHub Actions run, the run is linked too; GitHub may since have expired that run's logs and artifacts.
 
 Do not add new receipts here. Link the workflow run and record the hashes you need in the result's Markdown instead (see [`AGENTS.md`](../../AGENTS.md)). The `markdown` check rejects new non-Markdown files under `docs/verification/` and new `.log` or `.tar.gz` files elsewhere.
 
@@ -224,3 +224,18 @@ These downloaded, preserved, validated or pruned the receipts above, or ran once
 - [`validate_six_spectrum_norm_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/scripts/validate_six_spectrum_norm_archive.py)
 - [`validate_spectrum_archive.py`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/scripts/validate_spectrum_archive.py)
 - [`verify_five_speed_bounded_coverage.py`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/scripts/verify_five_speed_bounded_coverage.py)
+
+## Unreferenced Lean modules (10)
+
+No lakefile root, `scripts/verify_lean.sh` target or `ProofAudit` imports these modules, no other module imports them, and no file in the repository names them.
+
+- [`Conjectures.LonelinessEightSpeedFiniteSound`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedFiniteSound.lean)
+- [`Conjectures.LonelinessEightSpeedPrimeBounds`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedPrimeBounds.lean)
+- [`Conjectures.LonelinessFiveSpeedPlaneFiber1P1789`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedPlaneFiber1P1789.lean)
+- [`Conjectures.LonelinessFiveSpeedScalarMask1789`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedScalarMask1789.lean)
+- [`Conjectures.LonelinessFiveSpeedRootStarBlockScaleProbe`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedRootStarBlockScaleProbe.lean)
+- [`Conjectures.LonelinessFiveSpeedRootStarLargeFirstProbe`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedRootStarLargeFirstProbe.lean)
+- [`Conjectures.LonelinessFiveSpeedRootStarLargeMiddleProbe`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedRootStarLargeMiddleProbe.lean)
+- [`Conjectures.LonelinessFiveSpeedRootStarP0179`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessFiveSpeedRootStarP0179.lean)
+- [`Conjectures.LonelinessSevenSpeedFiniteSound`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessSevenSpeedFiniteSound.lean)
+- [`Conjectures.LonelinessSevenSpeedPrimeBounds`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessSevenSpeedPrimeBounds.lean)

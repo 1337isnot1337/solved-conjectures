@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Repository maintenance: copied CI receipts removed
 
-[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read and one-off receipt scripts left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read, one-off receipt scripts and ten unreferenced Lean modules left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
 
 ## 14 December 2026 — Campaign steps stay on the research branch
 
