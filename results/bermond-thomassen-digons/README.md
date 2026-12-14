@@ -53,6 +53,7 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Closed-set contraction](CLOSED-SET-CONTRACTION.md)
 - [Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md)
 - [Paired conflict colors](PAIRED-CONFLICT-COLORS.md)
+- [Balanced cycle blocks](BALANCED-CYCLE-BLOCKS.md)
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
