@@ -19,4 +19,12 @@ Here the sum runs over ordered pairs in a length-$`n`$ code, and $d$ counts diff
 
 **Consequence for optimal codes.** At every positive rate up to the critical rate and every $`0\lt p\lt 1/2`$, minimizing the pair sum per word gives exactly the optimal decoding exponent. This holds separately for the upper and lower limits. Strictly below critical, the two optimized error estimates above agree within constant factors at the same blocklength and message count. Equivalently, the two exponents can be read from pure error detection at a different crossover probability, with an explicit additive correction.
 
-**What remains open.** The minimum pair sum still has no general evaluation at low rates. [Section 6](PROOF.md#6-conditional-consequence-for-the-known-linear-interval) gives a conditional interval of exact values using a separate unverified result. The full reliability function remains open. This entry is unranked, with no Lean verification or independent mathematical review.
+**Size of the error.** Put $`z=2\sqrt{p(1-p)}`$. [Theorem 3](PROOF.md#6-sharp-order-on-a-subcritical-interval) shows that from rate $`h(1/2-\sqrt z/(1+z))`$ up to but excluding critical, the optimal probability of decoding error has order
+
+```math
+\frac{2^{-n(1-\log_2(1+z)-R)}}{\sqrt n}.
+```
+
+The power of $n$ comes from combining the comparison with a separate bound on the pair sum. A random walk on the cube, stopped twice, gives that bound. The rate interval depends on the crossover probability and can be empty.
+
+**What remains open.** The minimum pair sum still has no general evaluation at low rates. [Section 7](PROOF.md#7-conditional-consequence-for-the-known-linear-interval) gives a conditional interval of exact values using a separate unverified result. The full reliability function remains open. This entry is unranked, with no Lean verification or independent mathematical review.

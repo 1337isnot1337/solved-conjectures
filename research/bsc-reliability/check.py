@@ -60,6 +60,41 @@ def check_shells(code, n, p):
     assert error <= energy/2+1e-12
 
 
+def walk(n, k, t):
+    # Poissonize a direct enumeration of the first two stops. The key is
+    # (first hitting site or 0, displacement since the latest reset).
+    from collections import defaultdict
+    from math import exp
+
+    endpoint = [0.] * (1 << n)
+    current = {(0, 0): 1.}
+    no_hit_return = 0.
+    poisson = exp(-n*t)
+    for step in range(100):
+        no_hit_return += poisson*current.get((0, 0), 0.)
+        after = defaultdict(float)
+        for (first, delta), prob in current.items():
+            endpoint[first ^ delta] += prob*poisson
+            for bit in range(n):
+                new = delta ^ (1 << bit)
+                if new.bit_count() < k:
+                    after[first, new] += prob/n
+                elif not first:
+                    after[new, 0] += prob/n
+        current = after
+        poisson *= n*t/(step+1)
+    assert poisson < 1e-20
+    assert abs(endpoint[0]-no_hit_return) < 1e-13
+    z = exp(-2*t)
+    volume = sum(comb(n, j) for j in range(k))
+    assert fsum(endpoint) <= (1+n*t)*volume*((1+z)/2)**n+1e-12
+    for u in range(1 << n):
+        f = fsum(prob*(-1)**((v & u).bit_count())
+                 for v, prob in enumerate(endpoint))
+        assert f <= z**u.bit_count()+1e-12
+
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run without -O so assertions are enabled")
@@ -71,7 +106,13 @@ def main():
             for p in (0.01, 0.1, 0.4):
                 check_shells(code, 4, p)
                 count += 1
-    print(f"Passed 2015 scalar checks and {count} code/channel checks.")
+    runs = 0
+    for n in range(2, 7):
+        for k in range(1, 1+n//2):
+            for t in (0.1, 0.5, 1.5):
+                walk(n, k, t)
+                runs += 1
+    print(f"Passed 2015 scalar, {count} code/channel and {runs} walk checks.")
 
 
 if __name__ == "__main__":
