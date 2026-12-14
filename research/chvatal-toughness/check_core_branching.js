@@ -62,3 +62,6 @@ for(let t=1;t<=5;t++){
  }
 }
 console.log('Inward branching: 6000 cuts vs concrete move enumeration ('+pass+' feasible, '+dedicated+' dedicated-gate inputs); path and sharp-width examples checked.');
+const outward=[{u:0,p:1,h:3},{u:0,p:2,h:5},{u:1,h:7},{u:2,h:7}];
+assert(cut(3,outward)&&brute(3,outward));
+for(let s=1;s<7;s++)assert(outward.some(({u,h})=>(s&(1<<u))&&(h&(7^s))));
