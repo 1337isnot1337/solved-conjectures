@@ -23,7 +23,7 @@ Switching commutes with restriction to a vertex-deleted card, since each survivi
  P_s=\det(zI-S+ss^{\mathsf T})
      =\det((z+1)I+2A_s).
 ```
-The second equality follows by conjugating with $D_s$. For the corresponding particular deleted card $v$, the two cofactor ratios are $R_{vv}=P_{-v}/P$ and $(zI-S+ss^{\mathsf T})^{-1}_{vv}=(P_s)_{-v}/P_s$. The rank-one update identity now gives
+The second equality follows by conjugating with $D_s$. For the corresponding particular deleted card $v$, the two cofactor ratios are $R_{vv}=P_{-v}/P$ and $`(zI-S+ss^{\mathsf T})^{-1}_{vv}=(P_s)_{-v}/P_s`$. The rank-one update identity now gives
 ```math
  (Rs)_v^2=\frac{P_s}{P}
       \left(\frac{P_{-v}}P-\frac{(P_s)_{-v}}{P_s}\right).
