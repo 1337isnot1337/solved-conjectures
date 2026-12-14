@@ -2,7 +2,7 @@
 
 Written partial theorem, not formalized. The proof has had a self-audit only.
 
-The [ordered-preference extension](ORDER.md) covers some full-rank matrices. The [source and scope audit](SOURCES.md) records the literature screen and checks.
+The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.
 
 [ProofAtlas 390](https://www.proofatlas.ai/open-problems/#problem-existence-of-efx-allocations-for-additive-indivisible-goods) asks for a complete EFX allocation for arbitrary nonnegative additive valuations. [Issue 2451](https://github.com/1337isnot1337/solved-conjectures/issues/2451) tracks the full problem. This note proves a **partial result** for the rank-two question of [Davidiuk, Dementiev, Ignatiev and Sagunov, Open Question 1(a)](https://arxiv.org/pdf/2601.03438#page=26). It uses the path and exchange arguments of [Wu and Peng, Sections 2–4](https://doi.org/10.5281/zenodo.24991541).
 
