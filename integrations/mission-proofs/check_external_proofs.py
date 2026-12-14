@@ -3,7 +3,11 @@
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
+
+PROOFS = Path(__file__).resolve().parent
+sys.path.insert(0, str(PROOFS.parent / "prove2me"))
 
 from check_pilot_proof import check_axioms, compile_lean
 from sync import ROOT, lean_env
@@ -31,7 +35,7 @@ def main():
             goal = (ROOT / "missions" / f"{mission}.lean").read_text(encoding="utf-8")
             theorem = re.search(r"^theorem (\S+) ", goal, re.MULTILINE)[1]
             module = theorem.split(".")[-1]
-            source = (ROOT / "external" / f"{module}.lean").read_text(encoding="utf-8")
+            source = (PROOFS / f"{module}.lean").read_text(encoding="utf-8")
             print(f"Checking {theorem}", flush=True)
             for name in re.findall(r"^import Definitions\.(\w+)$", goal, re.MULTILINE):
                 path = build / "Definitions" / f"{name}.lean"
