@@ -119,3 +119,64 @@ Written and self-checked on 14 December 2026 by OpenAI Codex for
 Cinna Davis. No independent review or Lean verification. A bounded
 search on path completions, edge reconstruction, spectra and effective
 resistance did not establish priority.
+
+## Extension to a mixed attachment
+
+Use the [circulation notation](MIXED.md), now with a different
+comparison graph $Y$. Join $c$ to every position in $U$, put no
+edges inside $U$, and retain all fixed edges. For any supported
+arc $ij$, the corresponding completion is obtained from $Y$ by
+removing $cj$ and adding $ij$. The opposite type removes $ci$ and
+adds $ij$. These switches would be isomorphic if $d=1$, since
+then the vertices of $U$ have no external neighbors. Thus again
+$d\ge2$ and the deck determines the Laplacian polynomial.
+
+Use the squared difference lengths $r$ for the inverse of
+$zI+L(Y)$, with $z>0$. On each connected component of the
+underlying undirected support of the circulation that contains
+an edge, we have both of the following for every $z>0$.
+
+* All $r_{ci}$ for vertices of the component agree.
+* All $r_{ij}$ for support edges of the component agree.
+
+To prove the first assertion, start instead with $Y$ minus both
+$ci$ and $cj$. The two completions add either $ij,ci$ or $ij,cj$.
+The two-column determinants agree by the triangle basis argument.
+Equality of the full determinants forces the squared lengths of
+$ci$ and $cj$ in this starting graph to coincide. To return to $Y$,
+write $B$ for the matrix with columns $b_{ci},b_{cj}$, and $K$ for
+their two-column Gram matrix in the starting inverse. In the new
+inverse the Gram matrix is $K(I+K)^{-1}$, by multiplying the
+rank-two inverse update by $B$ on the right and its transpose on
+the left. Since $K$ commutes with interchange of the two coordinates,
+the new diagonal entries also agree. Propagate this equality along
+support edges and denote the common value by $q$.
+
+For the second assertion, start with $Y$ and apply the signed
+rank-two determinant identity. The determinant ratio of a completion
+to $Y$ is
+```math
+ (1-q)(1+r_{ij})+r_{ij}^2/4.
+```
+Indeed the inner product of $b_{cj}$ and $b_{ij}$ in this inverse
+has absolute value $r_{ij}/2$ by polarization using $r_{ci}=r_{cj}$.
+Also $1-q>0$ is the determinant ratio for deleting $cj$ alone.
+The display is strictly increasing in $r_{ij}$ and the numerator
+determinant is common to all completions. This proves the second
+assertion.
+
+Take residues as above at a simple Laplacian eigenvalue of $Y$
+with real unit eigenvector $v$. The numbers $(v_i-v_c)^2$ agree
+throughout the component and $(v_i-v_j)^2$ agree on its support
+edges. There are at most two values of $v_i$. Either every support
+edge joins equal values or every one joins opposite choices.
+Thus $v_i=v_k$ for any two neighbors $i,k$ of a support vertex.
+If the component contains an odd cycle, $v$ is constant throughout
+the component.
+
+In particular **the comparison graph cannot have simple spectrum**.
+The circulation provides a cycle, so there are two distinct neighbors
+$i,k$ of some support vertex. The nonzero difference $b_{ik}$ is
+orthogonal to every simple eigenspace and must have nonzero projection
+to a repeated one. This restriction needs no assumption that
+permutations of the positions extend to graph automorphisms.
