@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Berge–Fulkerson parity-switch forests
+
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion.
+
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
 [Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. The [mixed construction](results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) allows pair synergies, and the [anti-Gallai criterion](results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) gives a separate graph class and certificates. No new conjecture is counted; no independent review or formal verification is claimed.
