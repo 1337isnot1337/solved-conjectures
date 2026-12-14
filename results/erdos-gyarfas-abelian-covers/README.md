@@ -50,6 +50,18 @@ These partial results have written proofs and finite checks by the authors. They
 
 The [verification guide](../../docs/verification.md#checking-cuts-conformal-cycles-and-rails) links the audits and replay commands.
 
+## Marked edges and six-defect blocks
+
+These written results restrict possible counterexamples under the hypotheses of each proof. They have no independent review or Lean verification. The general conjecture remains open.
+
+- [Isolated centers](ISOLATED-CENTER-BRACE-RETRACT.md). The [brace argument](DISJOINT-STAR-BRACE-RETRACT.md) restricts nonplanar retracts. The [planar bound](PLANAR-FOUR-STAR-BRACE-BOUND.md) uses a 16-cycle patch.
+- [Three marked edges](THREE-MARK-HALL-CUTS.md). Hall cuts classify missing matching patterns. The doubleton bridge case is excluded under the stated connectivity hypothesis.
+- [Planar blocks](NO-PLANAR-BLOCK-ODD-RESIDUAL.md). The proof for the fully supported residual uses [a confined witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md), [planar paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) and [the exceptional signature](PLANAR-BLOCK-FULL-EXCEPTION.md).
+- The six-defect arguments exclude the [2+2+1+1](SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md), [3+2+1](SIX-DEFECT-THREE-PLUS-TWO-PLUS-ONE.md) and [3+1+1+1](SIX-DEFECT-THREE-PLUS-ONE-PLUS-ONE-PLUS-ONE.md) layouts under their respective hypotheses.
+- For the disjoint 2+1+1+1+1 branch, the proofs treat [simple planar braces](TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md), [parallel seams](TWO-ONE-ONE-ONE-ONE-ONE-DOUBLE-COMPLETE.md), [base braces](TWO-ONE-ONE-ONE-ONE-SMALL-BRACES.md), [ordinary](TWO-ONE-ONE-ONE-ONE-ORDINARY-SEAM-TRISUM.md) and [split](TWO-ONE-ONE-ONE-ONE-SPLIT-SEAM-TRISUM.md) trisums, [clean tight leaves](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md), [collisions](TWO-ONE-ONE-ONE-ONE-PARALLEL-COLLISIONS.md) and [thick triples](TWO-ONE-ONE-ONE-ONE-THICK-TRIPLE-SUPPRESSION.md).
+
+The [verification guide](../../docs/verification.md#checking-marked-edges-and-six-defect-blocks) lists the finite checks.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
