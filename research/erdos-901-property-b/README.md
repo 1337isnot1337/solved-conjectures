@@ -71,7 +71,31 @@ Run `python3 check_contacts.py` for the exact checks of the
 expectations, the packing and the conditional probability bound.
 The [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 records the distinction between the linear-sized family and the
-smaller pairwise guarantee. Both results here are partial.
+smaller pairwise guarantee. These results are partial.
+
+## Repeated collections of distinct contacts
+
+The [dense contact theorem](DENSE-CONTACTS.md) uses the same outside
+exposure idea with a different choice of marks. For fixed
+$`1/2\le\alpha\le1`$, suppose $`|H|\le n^\alpha2^n`$ and $H$ has no
+proper two-coloring. For each fixed $`0\lt\eta\lt1`$ and large enough
+$n$, there are at least $`2^n/n^{\alpha+\eta}`$ centers. At each of
+them, one can take at least $`2^n/n^{2\alpha+\eta}`$ collections of
+neighbors, without repeating a neighbor between collections there.
+For one size $`1\le a\le\lfloor3\alpha\rfloor`$ fixed at this center,
+each collection realizes
+
+```math
+              \Omega\left(n^a/(\log n)^{a-1}\right)
+```
+
+different contacts of size $a$, with at most
+$`\lceil(n/\log n)^{a-r}\rceil`$ through each $r$-set for $`1\le r\le a`$.
+The theorem also bounds how long one can keep choosing neighbors with
+little overlap outside the center. [Exact finite checks](check_dense_contacts.py)
+cover the subset caps, sparse matching estimate and conditional draws.
+This continues [ProofAtlas 433](https://www.proofatlas.ai/open-problems/#problem-erdos-lovasz-property-b-hypergraph-size-problem).
+The unrestricted order remains open.
 
 ## What the condition measures
 
