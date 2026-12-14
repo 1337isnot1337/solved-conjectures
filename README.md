@@ -107,7 +107,7 @@ Curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). External contr
 | **62.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ⬜ | **260.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
 | **62.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ⬜ | **260.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
 | **62.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ⬜ | **266.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
-| **62.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **267.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ⬜ |
+| **62.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **267.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
 | **62.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ⬜ | **268.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
 | **62.** [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | ⬜ | **269.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
 | **101.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **270.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |

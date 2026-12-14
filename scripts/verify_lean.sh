@@ -3933,6 +3933,7 @@ modules=(
   Conjectures.FuTangHanZengGamma.Main
   Conjectures.FuTangHanZengGamma
   Conjectures.FernandesTwoTokenChromatic
+  Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
 )
