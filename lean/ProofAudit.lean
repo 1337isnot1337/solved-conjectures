@@ -13708,7 +13708,11 @@ run_cmd do
     `FernandesTwoToken.not_conjectureA1Iff,
     `LiangSlicePeriod.bulk_formula_and_failure,
     `LiangSlicePeriod.exact_periods,
-    `LiangSlicePeriod.not_diagonalPeriod_five]
+    `LiangSlicePeriod.not_diagonalPeriod_five,
+    `BevanTwoCoin.cost_mono,
+    `BevanTwoCoin.upper_grid,
+    `BevanTwoCoin.lower_grid,
+    `BevanTwoCoin.bevan_two_coin_asymptotic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

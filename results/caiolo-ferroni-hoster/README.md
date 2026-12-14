@@ -7,6 +7,7 @@ Complete proposed disproof of [Conjecture 7.3](https://arxiv.org/html/2605.28474
 - [Lean review and replay](LEAN_REVIEW.md)
 - [Exact verifier](verify_counterexample.py)
 - [Exact rank threshold (supplement)](RANKS.md), with [Lean theorem](../../lean/Conjectures/CaioloFerroniHosterRanks.lean) and [exact checks](verify_ranks.py)
+- [Strict rank-four interlacing for special classes (supplement)](RANK-FOUR.md), with [exact checks](verify_rank_four.py). By Sri Nesan ([@snesan821](https://github.com/snesan821)), developed with OpenAI ChatGPT (Atlas), from [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). It covers matroids with a fixed line whose off-pencil planes have small line excess, planes of at most 11 points (including all binary matroids), ternary matroids and hyperplanes missing exactly two points. Reviewed by a repository agent; no independent human review and no Lean verification.
 - [First-index counterexample for the ordinary inverse Kazhdan–Lusztig polynomial](FIRST-INDEX.md). This family answers Badalov’s remaining boundary question, with first Turán ratio asymptotic to 18/q. The supplement has [independent written review and exact checks](FIRST-INDEX-REVIEW.md), with no Lean verification.
 - [Internal mathematical and source audit](AUDIT.md)
 - [Discovery and attribution: issue #111](https://github.com/1337isnot1337/solved-conjectures/issues/111)
