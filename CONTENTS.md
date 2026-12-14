@@ -6,6 +6,11 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 
 ## Major theorem consequences (not separately solved conjectures)
 
+## Signed sets and extremal intersection
+
+- **Borg’s signed-set strictness conjecture.** The [written proof](results/borg-signed-set-strictness/) gives the exact binary exception for arbitrary base families. The weak star inequality is a prior consequence of Borg and Chang–Liu–Liu, not claimed here. [Heterogeneous label alphabets](results/borg-signed-set-strictness/HETEROGENEOUS.md) satisfy the same binary-triple criterion. No Lean or independent review.
+
+
 | Consequence | Exact scope | Verification and sources |
 | --- | --- | --- |
 | [Quantitative permanent-graph decision lower bound](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/bss-permanent-graph/) | Every sufficiently large $`m`$ requires $`2^{\Omega((\log m)^{4/3})}`$ worst-case operations for exact complex $`+,-,\times,\div`$ equality computation trees deciding $`y=\mathop{\mathrm{per}}_m(X)`$, with arbitrary constants. The explicit border-circuit loss is $`K m^2\log(m+1)(T+1)`$; a specified nonscalar convention and uniform BSS simulation are also proved. | Written corollary of the pinned Anthropic Theorem 1.4 and corrected Bürgisser Remark 1.4(1), with three internal adversarial reviews. No Lean formalization of this deduction or $`\mathsf{NP}_{\mathbb C}`$ membership claim. [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/bss-permanent-graph/PROOF.md) · [Source audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/bss-permanent-graph/SOURCES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/bss-permanent-graph/REVIEW.md) · [Issue #247](https://github.com/1337isnot1337/solved-conjectures/issues/247) · [BSS campaign #248](https://github.com/1337isnot1337/solved-conjectures/issues/248) |

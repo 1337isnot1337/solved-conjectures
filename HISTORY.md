@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Borg signed-set strictness
+
+The [written proof](results/borg-signed-set-strictness/PROOF.md) resolves the strictness statement using equality in ordered weighted sums and reverse-shift connectivity. Borg’s reduction and Chang–Liu–Liu already imply the weak star bound. The [mixed-alphabet theorem](results/borg-signed-set-strictness/HETEROGENEOUS.md) gives the corresponding criterion with different alphabet sizes. No independent review or Lean verification.
+
 ## 14 December 2026 — Uniform clique attachments on outerplanar support
 
 [Written proof](results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) gives Hamiltonicity from 1-toughness when an independent cut has uniformly attached clique components and the support is outerplanar. No clique-size restriction, independent review, or resolution of Chvátal’s conjecture.
