@@ -1,5 +1,7 @@
 # Verification
 
+[Mixed two-higher-root cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-MIXED-TWO-HIGHER.md) checks 1,640 interfaces and separately narrows another 755.
+
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. Direct self-audit only; no independent review or Lean formalization.
