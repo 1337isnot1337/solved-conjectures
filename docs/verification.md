@@ -3539,3 +3539,5 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 [Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
+
+[The two-block signed witness](../results/erdos-gyarfas-abelian-covers/TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) and [planar exceptional stratum](../results/erdos-gyarfas-abelian-covers/PLANAR-BLOCK-FULL-EXCEPTION.md) are written arguments; no Lean or independent review.

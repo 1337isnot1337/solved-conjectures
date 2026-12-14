@@ -72,3 +72,7 @@ independent pinned-kernel replay.
 ### Cut condensation
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
+
+### Two-block witnesses
+
+[Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Full exceptional signature and antipodal mixed minor](PLANAR-BLOCK-FULL-EXCEPTION.md). Directly audited written partials only.
