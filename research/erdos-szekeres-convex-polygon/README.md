@@ -4,6 +4,8 @@
 
 [Convex quotients with arbitrary cluster slopes](arbitrary-slopes.md) extends the sharp size bound to mixed orientations at a convex quotient for sufficiently large polygon bounds, assuming the local joint estimate. [Finite checks](check_slopes.py) cover an example and the paired mass estimate.
 
+[Minimal weighted obstructions](weighted-obstructions.md) reduces the unrestricted problem at each fixed polygon size to configurations satisfying deletion, half-plane and cluster constraints.
+
 ## Target and sources
 
 For $k\ge3$, the conjecture states that $2^{k-2}+1$ is the least number of planar points in general position that always forces $k$ points in convex position. The original paper proves existence of a forcing number and introduces the cup–cap argument. The later construction attains the conjectured lower bound. The November 24, 2026 source check found no complete resolution. Suk proves the asymptotic exponential rate and Baek and Balko prove the exact joint profile on their deep-below decomposable sets, including interleaved splits. Baek and Balko also record Valtr’s equivalence between the full joint profile conjecture and the planar conjecture. The proof here addresses all four homogeneous orientations at consecutive splits. Priority for this cut formulation and the proof is provisional. [Erdős–Szekeres, 1935](https://www.numdam.org/item/CM_1935__2__463_0/) · [1960 construction](https://combinatorica.hu/~p_erdos/1960-09.pdf) · [Suk](https://arxiv.org/abs/1604.08657) · [Baek–Balko, Theorem 8 and equation (2)](https://doi.org/10.4230/LIPIcs.SoCG.2025.13)
