@@ -17,3 +17,5 @@ Four packed matchings in the doubled graph can be completed using a copy-disjoin
 [Symplectic flow relabeling](SYMPLECTIC-FLOW.md) decides when a supplied binary flow gives six matchings and proves a sufficient condition using the span of its local planes.
 
 [Prescribed-cycle completion](CYCLE-COMPLETION.md). Prescribed cycles can be completed exactly by a common radical and prefix tests; every perfect matching of a non-3-edge-colorable graph has label span at least three.
+
+[Universal boundary replacement](UNIVERSAL-BOUNDARY.md). Exact parity-preserving extensions at arbitrary arity.
