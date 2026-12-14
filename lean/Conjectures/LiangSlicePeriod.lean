@@ -1,4 +1,6 @@
-import Mathlib
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-!
 # Liang's slice-period conjecture: 0.3102 with one heap fixed at two

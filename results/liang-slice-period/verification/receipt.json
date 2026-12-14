@@ -1,7 +1,7 @@
 {
   "schema": "target-complete-closure-verification-v1",
-  "started_at": "2026-12-10T07:21:32.816697+00:00",
-  "finished_at": "2026-12-10T07:24:33.211722+00:00",
+  "started_at": "2026-12-14T01:39:20.833629+00:00",
+  "finished_at": "2026-12-14T01:40:28.142590+00:00",
   "root": "Conjectures.LiangSlicePeriod",
   "project_modules": [
     "Conjectures.LiangSlicePeriod"
@@ -12,10 +12,10 @@
     "LiangSlicePeriod.not_diagonalPeriod_five"
   ],
   "source_sha256": {
-    "lean/Conjectures/LiangSlicePeriod.lean": "7f0fe20181996f0b69cbb1e291bdaba90fc57af0a78de39916ef72d4dd3077ab"
+    "lean/Conjectures/LiangSlicePeriod.lean": "94d41171656cc67f570f6d9864c5d3c5921d23ef66e87da5f54c90d7f4dc5e74"
   },
   "input_sha256": {
-    "lean/Conjectures/LiangSlicePeriod.lean": "7f0fe20181996f0b69cbb1e291bdaba90fc57af0a78de39916ef72d4dd3077ab",
+    "lean/Conjectures/LiangSlicePeriod.lean": "94d41171656cc67f570f6d9864c5d3c5921d23ef66e87da5f54c90d7f4dc5e74",
     "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
     "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
@@ -47,7 +47,7 @@
         "lean",
         "-j1",
         "-DwarningAsError=true",
-        "/tmp/liang-slice-period-check/TargetAudit.lean"
+        "<out>/TargetAudit.lean"
       ],
       "exit_code": 0,
       "log": "audit.log"
@@ -59,7 +59,8 @@
         "python3",
         "<repo>/scripts/replay_lean.py",
         "--root",
-        "Conjectures.LiangSlicePeriod"
+        "Conjectures.LiangSlicePeriod",
+        "--per-module"
       ],
       "exit_code": 0,
       "log": "replay.log"
