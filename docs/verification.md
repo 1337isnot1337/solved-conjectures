@@ -1686,6 +1686,16 @@ Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two inde
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
 
+## Markov uniqueness conjecture
+
+Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12 and SymPy 1.12, run
+
+```sh
+python3 results/markov-uniqueness/check_power.py
+```
+
+The script checks polynomial identities, both signs in the division argument and numerical constants. The inequalities have a written proof. The full conjecture remains open.
+
 ## Primitivity of generalized doubly nonnegative matrices
 
 The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.

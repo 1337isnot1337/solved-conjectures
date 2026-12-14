@@ -487,6 +487,11 @@ jobs:
       - name: Check Shiu's overlapping harmonic cancellation intervals
         if: ${{ !contains(steps.scope.outputs.skip, ',v105,') }}
         run: python3 results/shiu-harmonic-denominators/check_example.py
+      - name: Check the Markoff collision identities and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
+        run: |
+          python3 -m pip install sympy==1.12
+          python3 -B results/markov-uniqueness/check_power.py
       - name: Verify the index bounds for generalized doubly nonnegative matrices
         if: ${{ !contains(steps.scope.outputs.skip, ',v106,') }}
         run: |
