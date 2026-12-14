@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
+
 ## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.

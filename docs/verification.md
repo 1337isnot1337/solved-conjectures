@@ -3479,6 +3479,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: sink-boundary reduction
+
+[Proof](../results/bermond-thomassen-digons/SINK-BOUNDARY.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#sink-boundary-condition). This is a necessary property of a minimum-order counterexample, not an unrestricted resolution. No independent review.
+
 ### Bermond–Thomassen: private-gate suppression
 
 [Proof](../results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#private-gate-suppression). This imposes a necessary property of a minimum counterexample; no unrestricted resolution or independent review.
