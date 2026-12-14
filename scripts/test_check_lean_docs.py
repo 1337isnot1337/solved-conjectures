@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_lean_docs import check_document, repair_document
+from check_lean_docs import changed_markdown, check_document, repair_document
 
 
 class LeanDocsTests(unittest.TestCase):
@@ -184,6 +184,15 @@ class LeanDocsTests(unittest.TestCase):
             self.assertFalse(self.check("[source](../../lean/Exists.lean#L1)\n", root=root))
             self.assertIn("broken relative Lean source link", self.check(
                 "[source](../../lean/Missing.lean)\n", root=root)[0][1])
+
+    def test_changed_files_mode(self):
+        def status(*pairs):
+            return "\0".join(part for pair in pairs for part in pair)
+        self.assertEqual(changed_markdown(status(("M", "AGENTS.md"), ("A", "lean/Conjectures.lean"),
+                                                 ("D", "results/old/README.md"))), ["AGENTS.md"])
+        for full in (("D", "lean/Conjectures.lean"), ("M", "scripts/check_lean_docs.py"),
+                     ("M", "scripts/test_check_lean_docs.py"), ("M", ".github/workflows/lean-docs.yml")):
+            self.assertIsNone(changed_markdown(status(("M", "AGENTS.md"), full)), full)
 
 
 if __name__ == "__main__":
