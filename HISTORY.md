@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Reed chromatic substitution surplus
 
-[Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes.
+[Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes. The [fractional recovery](results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict.
 
 ## 14 December 2026 — Flexible expander excursions and port trees
 
