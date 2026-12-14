@@ -76,3 +76,7 @@ independent pinned-kernel replay.
 ### Fully supported three-mark residual
 
 [Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
+
+### Six-defect port partitions
+
+[Two-two-one-one exclusion](SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) and the accompanying sublemmas rule out a port layout for a matching-covered bipartite six-defect block whose conformal cycles have length two modulo four. Directly audited written partials; no independent review, Lean or full conjecture resolution. [Heawood-factor audit](verify_double_short_heawood.py).

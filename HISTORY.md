@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Six-defect layout exclusion for Erdős–Gyárfás
+
+[Exclude the 2+2+1+1 layout](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-TWO-PLUS-TWO-PLUS-ONE-PLUS-ONE.md) in the stated matching-covered conformal-cycle setting. Unranked written partial, no full resolution.
+
 ## 14 December 2026 — Larsson–Saha–Yokoo’s Figure 17 question
 
 Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open after Definition 48 of their paper on subtraction games in more than one dimension. The colouring rules of their Figure 17 give the losing positions of the two-heap game with moves (1,2), (3,4), (4,6), and an explicit formula gives every Sprague–Grundy value of every positive scaling. NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2), and the repository ported the Lean to its toolchain. Jiaheng Jin’s later proof of the same answer cites NHLOCAL’s post. The review was by a repository agent, with no independent human review. [Result](results/lsy-figure-17-arithmetic-additive/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
