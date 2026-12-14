@@ -5,5 +5,6 @@
 - [Paired shadow classes](PAIRED-SHADOWS.md): named colors of multiplicity at most two; transfer through a rigid anchor or an involutive anchor with a multiplicity gap.
 - [Frames and markers](FRAMES-AND-MARKERS.md): unrestricted class sizes with structural frame transport; free persistent markers, finite-group count moments, and recursive refinement.
 - [Triple shadow classes](TRIPLE-SHADOWS.md): named colors of multiplicity at most three with a deletion reservoir; local block classification, full matching-link transport, and paired switch invariants.
+- [Deck-safe neighborhood refinement](DECK-SAFE-REFINEMENT.md): an anchor-free reduction using exact ambiguity counts, twin-bucket exchanges, and a degree-run criterion.
 
 These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
