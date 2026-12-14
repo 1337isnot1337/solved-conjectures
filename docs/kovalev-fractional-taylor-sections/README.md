@@ -14,4 +14,4 @@ Complete for the original square-root conjecture, every positive geometric-polyn
 - [Exact Lean scope and proof structure](FORMALIZATION.md)
 - [Final statement review](LEAN_REVIEW.md)
 - [Lean theorem](../../lean/Conjectures/KovalevZeroFree.lean)
-- [Verification receipt](../../docs/verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json)
+- [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json)

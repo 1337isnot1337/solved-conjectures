@@ -47,20 +47,20 @@ ZIP SHA-256 is
 `7792b92cf2af2c2f5a27079c36f3d2d6c82cc55177907c6848cec56ac8d5e75c`;
 its raw receipt SHA-256 is
 `39b7628525eaf912cc18162efc13f63ca2a3e6fc0d722f73152464209d67b92b`.
-See the unchanged [receipt](modular-support-cut-fragments-44577155795/receipt.json),
-[preservation record](modular-support-cut-fragments-44577155795/preservation.json),
-[declaration inventory](modular-support-cut-fragments-44577155795/declaration-inventory.json.gz)
-and [evidence archive](modular-support-cut-fragments-44577155795/evidence.tar.gz).
+See the unchanged [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-support-cut-fragments-44577155795/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-support-cut-fragments-44577155795/preservation.json),
+[declaration inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-support-cut-fragments-44577155795/declaration-inventory.json.gz)
+and [evidence archive](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-support-cut-fragments-44577155795/evidence.tar.gz).
 
 The closed-lift artifact contained 173 authenticated evidence files. Its
 original ZIP SHA-256 is
 `e7eb7f02902f06082c21a70dcaf7f78b0aef76ba65f00416d3a3d9db9c2814da`;
 its raw receipt SHA-256 is
 `06ba4323290ebfa69b3ffa1f3582eb840dfa6d5a1ab9e2a3dc1c39ab7f627bf3`.
-See the unchanged [receipt](modular-closed-lifts-44577160577/receipt.json),
-[preservation record](modular-closed-lifts-44577160577/preservation.json),
-[declaration inventory](modular-closed-lifts-44577160577/declaration-inventory.json.gz)
-and [evidence archive](modular-closed-lifts-44577160577/evidence.tar.gz).
+See the unchanged [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-closed-lifts-44577160577/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-closed-lifts-44577160577/preservation.json),
+[declaration inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-closed-lifts-44577160577/declaration-inventory.json.gz)
+and [evidence archive](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-closed-lifts-44577160577/evidence.tar.gz).
 
 ## Registration boundary
 
@@ -71,7 +71,7 @@ names and 33 explicit prebuild/replay modules. It preserves all earlier
 registry entries, including the independently registered seven-speed norm
 component.
 
-The [registration manifest](modular-cut-and-closed-lift-registration-20261119.json)
+The [registration manifest](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/modular-cut-and-closed-lift-registration-20261119.json)
 records the exact additions, source guards, new source blobs and preserved
 evidence blobs. The merged package has a separate complete source, audit
 and kernel-replay obligation. No result-directory completion status changes.

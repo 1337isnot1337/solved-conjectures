@@ -82,7 +82,7 @@ The symmetry theorem in the preceding section is fully formalized, including
 arbitrary finite abelian domains and every common multiplier subgroup. The
 12-module closure passed strict source checks, a 216-theorem standard-axiom
 audit, and independent replay by the unchanged pinned Lean kernel checker.
-[Receipt](../../docs/verification/hadamard-border-transfer-682d0917.json) ·
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-transfer-682d0917.json) ·
 [Exact checked scope](../../docs/lean-status.md#complete-fixed-border-multiplier-and-orbit-bounds).
 The earlier normalization and matrix border construction remain separate
 formalization obligations.
@@ -131,7 +131,7 @@ four, the theorem constructs the actual relabeled `E` and reflected `F`,
 preserves sign-valuedness, and proves all five transported identities.
 The two-module closure passed strict source checks, a 66-theorem axiom
 audit, and unchanged independent kernel replay.
-[Receipt](../../docs/verification/hadamard-fixed-border-fin16-23b2b187.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-fixed-border-fin16-23b2b187.json).
 
 The step from compression shapes to actual normalized rows is also
 formalized. Given one constant compressed row and three compressed rows
@@ -142,7 +142,7 @@ preservation of every combined periodic autocorrelation. No split extension
 or positive constant baseline is assumed. The two-module closure passed
 strict source checks, a 14-theorem axiom audit, and independent pinned-kernel
 replay.
-[Receipt](../../docs/verification/hadamard-border-normalization-main-14ab84e7.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-normalization-main-14ab84e7.json).
 
 The variance argument producing the compression shapes, the literal finite
 certificate, and final bordered matrix assembly remain separate obligations

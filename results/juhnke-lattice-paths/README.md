@@ -11,4 +11,4 @@
 
 - [Complete Lean theorem](../../lean/Conjectures/JuhnkePathsTheorem.lean)
 - [Statement audit, attribution, and verification scope](LEAN-AUDIT.md)
-- [Strict build, all-owned audit, and stock-kernel replay receipt](../../docs/verification/juhnke-20261124/receipt.json)
+- [Strict build, all-owned audit, and stock-kernel replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/receipt.json)

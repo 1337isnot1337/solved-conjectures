@@ -320,7 +320,7 @@ Lean proves the sharp global bicyclic facet maximum with attainment at each orde
 
 ## Braun–Bruegge’s minimum facet conjecture
 
-Lean proves both global minimum clauses of Conjecture 2 for the actual facets of the symmetric edge polytope. It establishes the exact even and odd formulas and the equality criterion up to graph isomorphism. The scoped gate passed for 19 modules, all 433 owned declarations and 30 required endpoints, followed by pinned kernel replay. The matching-number refinement remains a written supplement. [Lean scope](../results/braun-bruegge-minimum-facets/FORMALIZATION.md) · [Verification receipt](verification/lean-braun-bruegge-complete-20261124/receipt.json)
+Lean proves both global minimum clauses of Conjecture 2 for the actual facets of the symmetric edge polytope. It establishes the exact even and odd formulas and the equality criterion up to graph isomorphism. The scoped gate passed for 19 modules, all 433 owned declarations and 30 required endpoints, followed by pinned kernel replay. The matching-number refinement remains a written supplement. [Lean scope](../results/braun-bruegge-minimum-facets/FORMALIZATION.md) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-braun-bruegge-complete-20261124/receipt.json)
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
@@ -347,7 +347,7 @@ Complete for Conjecture 4.3. Lean derives the analytic series from unordered par
 
 The [complete proof](../docs/kovalev-fractional-taylor-sections/FORMALIZATION.md) establishes zero-freeness of every actual Taylor section of the principal analytic square root of the geometric polynomial on the closed unit disk, for every positive length. Its coefficient/iterated-derivative bridge, beta-law transport, finite-section integral identity, and boundary arguments discharge the analytic inputs. The original Conjecture 1.2 is a named endpoint; the broader fractional-exponent and segment supplements and trigonometric Conjecture 1.3 remain unformalized.
 
-The [full receipt](verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) records 21 strict source builds, the complete audit of 291 declarations (265 theorems, six private declarations, 31 required endpoints), and exact 21-module stock-kernel replay. The [independent reviews](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) check the statement, analytic bridges and evidence. Only the three standard logical axioms occur transitively. Publication refreshes preserve these exact source and proof-control hashes; metadata checks do not claim a second proof rebuild. Aggregate and deployment follow-up is tracked separately in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The [full receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) records 21 strict source builds, the complete audit of 291 declarations (265 theorems, six private declarations, 31 required endpoints), and exact 21-module stock-kernel replay. The [independent reviews](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) check the statement, analytic bridges and evidence. Only the three standard logical axioms occur transitively. Publication refreshes preserve these exact source and proof-control hashes; metadata checks do not claim a second proof rebuild. Aggregate and deployment follow-up is tracked separately in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Gawron–Miska–Ulas’s Thue–Morse valuation conjecture
 
@@ -361,7 +361,7 @@ integer packing and ordinary kernel reduction.
 All three modules passed strict source compilation and pinned stock-kernel
 replay. The all-owned audit checked 123 declarations, including 96 private
 declarations, and eight required endpoints. See the
-[local receipt](verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
+[local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
 
 
 ## Ferroni–Higashitani’s first-three interior Ehrhart question
@@ -370,7 +370,7 @@ The [Lean proof](../results/ferroni-higashitani-early-interior-ehrhart/FORMALIZA
 
 ## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
-Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
+Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
 
 ## Steinerberger’s greedy-energy Fourier conjecture
 
@@ -422,7 +422,7 @@ The eleven-module closure passed strict compilation, the all-owned/private trans
 
 `JohnsonPfaffian.johnson_conjecture_fin` proves the full Conjecture 7.1 for an arbitrary ordered `Fin (2*u)` tuple and every literal perfect matching. The new circular-factor normalization, adjacent-edge induction, terminating uncrossing and exact distance-kernel bridge discharge the former general-order gap. `CircularData.matching_bound` also proves the stronger circular interval-product theorem without an uncrossing assumption. The [entry audit](../results/johnson-pfaffian/LEAN-AUDIT.md) maps the proof to the recorded argument and preserves all original attribution and priority limits.
 
-The complete thirty-module closure passed strict compilation, all-owned transitive axiom audit and stock-kernel replay. See the [source-hashed receipt](verification/johnson-20261124/receipt.json). Earlier partial checkpoints below remain historical records.
+The complete thirty-module closure passed strict compilation, all-owned transitive axiom audit and stock-kernel replay. See the [source-hashed receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json). Earlier partial checkpoints below remain historical records.
 
 ## Caiolo–Ferroni–Hoster conjecture
 
@@ -439,7 +439,7 @@ r exactly when r ≤ 4. [Scope and correspondence](../results/caiolo-ferroni-hos
 
 `Juhnke.juhnke_conjecture` proves both original conclusions for the actual path counts in every dimension `d ≥ 2`. The representation is explicitly equivalent to ordered lists of positive east/north steps, with original start `(2,1)` and both original endpoints. The run decomposition, exact positive-composition counts, optional-cut polynomial, coefficient inequalities, translation, and unimodality are all proved. The 18-module closure contains no assumed enumeration or analytic theorem.
 
-The [entry audit](../results/juhnke-lattice-paths/LEAN-AUDIT.md) records the precise source, original proposer Martina Juhnke, proof credit to OpenAI Codex and Cinna Davis, the Brenti translation criterion, and unchanged priority uncertainty. This is Conjecture 6; the separate coherent-path Conjecture 5 is not asserted. The complete [verification receipt](verification/juhnke-20261124/receipt.json) records 577 owned declarations, 502 theorems, 11 required endpoints, and stock-kernel replay.
+The [entry audit](../results/juhnke-lattice-paths/LEAN-AUDIT.md) records the precise source, original proposer Martina Juhnke, proof credit to OpenAI Codex and Cinna Davis, the Brenti translation criterion, and unchanged priority uncertainty. This is Conjecture 6; the separate coherent-path Conjecture 5 is not asserted. The complete [verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/receipt.json) records 577 owned declarations, 502 theorems, 11 required endpoints, and stock-kernel replay.
 
 ## Steinerberger’s quantitative Feldheim-tail conjecture
 
@@ -498,8 +498,8 @@ The higher-speed team's recent candidate receipts include the complete
 further closures at `75df6294`: the six-speed classification-to-bound
 adapter, hyperplane residue calculations, and endpoint components. Their
 source, axiom, and independent-kernel checks are recorded in
-[`loneliness-3f6-component-receipts.json`](loneliness-3f6-component-receipts.json)
-and [`loneliness-75df-component-receipts.json`](loneliness-75df-component-receipts.json).
+[`loneliness-3f6-component-receipts.json`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/loneliness-3f6-component-receipts.json)
+and [`loneliness-75df-component-receipts.json`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/loneliness-75df-component-receipts.json).
 Those receipts did not by themselves discharge the geometric assembly or the
 lower-speed classification inputs. The later checkpoints below record the
 accepted scope, including the conditional critical-seven assembly.
@@ -540,7 +540,7 @@ fresh stock replay remains pending. This nineteen-module replay shares
 only seven modules with that closure and does not certify its other nine
 modules.
 
-See the [stable-Hall receipt](verification/lean-cks-hall-20261121/receipt.json).
+See the [stable-Hall receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-hall-20261121/receipt.json).
 
 ## KVZ gamma-quotient theorem, 21 November 2026
 
@@ -570,7 +570,7 @@ Only `propext`, `Classical.choice`, and `Quot.sound` occur. The pinned stock
 checker replayed the exact frozen closure. The combined repository gate
 and hosted validation remain separate pending checks.
 
-See the [receipt](verification/lean-kvz-20261121/receipt.json).
+See the [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kvz-20261121/receipt.json).
 
 ## Chen–Khare–Sahi compatibility checkpoint
 
@@ -591,7 +591,7 @@ argument are all proved internally.
 All 11 sources passed strict checks. The complete audit covers 329
 declarations, including 286 theorem declarations, 149 private declarations,
 and all 48 required endpoints. The pinned stock checker replayed the
-exact closure. The [receipt](verification/lean-chow-20261121/receipt.json)
+exact closure. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-chow-20261121/receipt.json)
 records the source and object hashes. The combined repository gate remains
 pending. Existing mathematical attribution is preserved.
 
@@ -599,7 +599,7 @@ pending. Existing mathematical attribution is preserved.
 
 The formalization uses the actual distance graph on the integers. Its unconditional results include the greedy upper bound, periodic-word transport, loop concatenation, integer base change, the four unbounded one-parameter coloring families, the full two-parameter family, and the exceptional chromatic numbers. Theorem A, the Oravcová–Soták clique conclusion, and the primitive triangle-free corollary retain the explicitly named propositions `R5`, `R6`, `R7`, and `R8` as hypotheses. Those four real-loneliness classifications are not proved by this closure.
 
-All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](verification/lean-named-20261121/oravcova-receipt.json) and [source records](verification/lean-named-20261121/oravcova-source-evidence.json). The first five modules reproduced the audited objects exactly on their recorded recheck. All required endpoints are theorem declarations. The result remains partial, and no combined repository or hosted gate is claimed.
+All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json) and [source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-source-evidence.json). The first five modules reproduced the audited objects exactly on their recorded recheck. All required endpoints are theorem declarations. The result remains partial, and no combined repository or hosted gate is claimed.
 
 ## Vishnyakova root-radius theorems, 21 November 2026
 
@@ -618,7 +618,7 @@ All 17 sources passed strict checks. The complete audit checked 439
 declarations, including 387 theorem declarations, 172 private declarations,
 and all 66 required endpoints. The unchanged pinned checker replayed the
 exact closure. See the
-[receipt](verification/lean-vishnyakova-20261121/complete-receipt.json).
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-vishnyakova-20261121/complete-receipt.json).
 The result is fully verified at this scope. The combined repository gate
 remains a separate pending check.
 
@@ -626,7 +626,7 @@ remains a separate pending check.
 
 `BernardiMorales.bernardi_morales_delta` proves the full literal delta-map count for every fixed color map, including nonsurjections. `bernardi_morales_event` proves the stronger source marked-event identity for every fixed surjection and marked set. The source probability determinant is also identified with the exact normalized membership count. The tuple definitions include the source's empty cyclic self-interval, full-subset diagonal event, singleton-complement fixed point and root-reaching tree semantics. No finite cutoff or unproved determinant identity is an input.
 
-The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. All 13 strict source checks have preserved logs and source/object bindings; the six initial successes were rerun once to supply complete contemporaneous records. [Receipt](verification/lean-named-20261121/bernardi-receipt.json), [source records](verification/lean-named-20261121/bernardi-source-evidence.json), and [all-owned inventory](verification/lean-named-20261121/bernardi-all-owned-inventory.json).
+The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. All 13 strict source checks have preserved logs and source/object bindings; the six initial successes were rerun once to supply complete contemporaneous records. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-receipt.json), [source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-source-evidence.json), and [all-owned inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-all-owned-inventory.json).
 
 The result is registered in the common imports, required endpoints, legacy-prefix audit and prebuild list. These local checks are separate from the combined accepted-root gate and hosted validation.
 
@@ -636,21 +636,21 @@ The result is registered in the common imports, required endpoints, legacy-prefi
 
 The lower bound concerns arbitrary real circular edge-colourings, through a proved rounding argument and an Archimedean limit. The connectivity proof establishes atom intersection, subgroup reduction, and the link to actual induced-graph connectedness. No published connectivity theorem is left as an assumption. The existing written construction and contributor attribution are preserved.
 
-All 19 sources passed strict compilation. A fresh all-owned audit covered 601 declarations, including 500 theorem declarations and all 171 required endpoints; every transitive axiom was one of `propext`, `Classical.choice`, and `Quot.sound`. The unchanged pinned checker replayed the exact union of the three local root closures. [Receipt](verification/lean-named-20261121/circular-receipt.json) and [complete declaration inventory](verification/lean-named-20261121/circular-all-owned-inventory.json).
+All 19 sources passed strict compilation. A fresh all-owned audit covered 601 declarations, including 500 theorem declarations and all 171 required endpoints; every transitive axiom was one of `propext`, `Classical.choice`, and `Quot.sound`. The unchanged pinned checker replayed the exact union of the three local root closures. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json) and [complete declaration inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-all-owned-inventory.json).
 
 Lean also verifies all 17 nonregular positive examples in Section 7.3. The additional general structural and insertion lemmas and the complete set of Section 7.4 search exclusions remain outside these receipts. [Nonregular certificates](../results/circular-index-upper-half-circulants/FORMALIZATION.md).
 
 ## Gilmore full matching identity rechecked, 21 November 2026
 
-The complete `Conjectures.GilmoreCrossingNesting` source passed a fresh strict check, an all-owned audit of 449 declarations (346 theorem declarations, including 25 private declarations in the complete inventory) and all 20 required endpoints, and exact-closure stock-kernel replay. The audit includes the literal perfect-matching characterization, decoder surjectivity, statistic-preservation bridge, stabilized matrix product, and both final identities. [Receipt](verification/lean-named-20261121/gilmore-receipt.json).
+The complete `Conjectures.GilmoreCrossingNesting` source passed a fresh strict check, an all-owned audit of 449 declarations (346 theorem declarations, including 25 private declarations in the complete inventory) and all 20 required endpoints, and exact-closure stock-kernel replay. The audit includes the literal perfect-matching characterization, decoder surjectivity, statistic-preservation bridge, stabilized matrix product, and both final identities. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/gilmore-receipt.json).
 
 The landing page previously described surjectivity and statistic preservation as unfinished despite those proofs already being present. The page and result-level verification status are now synchronized with the checked source. The combined package gate and hosted validation are not claimed by this receipt.
 
 ## Babai path spectra and Baricz–Pogány source recurrence, 21 November 2026
 
-`BabaiPathSpectrum.spectrum_eq_interval` proves the full path-spectrum theorem for every `n ≥ 2`, `1 ≤ k < n`. It uses the actual finite distance graph and proves both inclusions, including the greedy upper bound and every modular-coloring/clique realization. Strict source compilation, the all-owned audit of 43 declarations and 12 required endpoints, and stock-kernel replay passed. [Receipt](verification/lean-named-20261121/babai-receipt.json).
+`BabaiPathSpectrum.spectrum_eq_interval` proves the full path-spectrum theorem for every `n ≥ 2`, `1 ≤ k < n`. It uses the actual finite distance graph and proves both inclusions, including the greedy upper bound and every modular-coloring/clique realization. Strict source compilation, the all-owned audit of 43 declarations and 12 required endpoints, and stock-kernel replay passed. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json).
 
-`BariczPogany.source_recurrence_unique` and `source_recurrence_conjecture` make the source recurrence and its all-degree inequality explicit. The complete module passed strict sources, an all-owned audit of 65 declarations and seven required endpoints, and stock-kernel replay. [Receipt](verification/lean-named-20261121/baricz-receipt.json). The prior 2.5 GB strict attempt exhausted its memory cap; the unchanged source passed at the package's existing 4.5 GB cap.
+`BariczPogany.source_recurrence_unique` and `source_recurrence_conjecture` make the source recurrence and its all-degree inequality explicit. The complete module passed strict sources, an all-owned audit of 65 declarations and seven required endpoints, and stock-kernel replay. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json). The prior 2.5 GB strict attempt exhausted its memory cap; the unchanged source passed at the package's existing 4.5 GB cap.
 
 Both modules are registered in the shared imports, required endpoints, and kernel list. Their complete result-level verification is distinct from the combined repository gate and hosted CI, which are not claimed by these local receipts.
 
@@ -974,7 +974,7 @@ The only permitted transitive axioms are `propext`, `Classical.choice` and
 The full hosted gate at `3349777d40eacc26df93df09dad3d95c0333e59b`
 passed on 18 November 2026: 433 proof modules, both roots, and an audit of
 11,867 project theorem declarations. The
-[receipt](accepted-3349777-hosted-receipt.json) records every replayed module
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/accepted-3349777-hosted-receipt.json) records every replayed module
 and links the exact workflow run. Later source registrations require their
 own merged receipts.
 
@@ -1052,7 +1052,7 @@ This verifies the general local-certificate implication, actual graph
 bijection, finite lopsided-conditioning theorem, and numerical inequalities.
 It does not yet verify either complete Frankl result. See
 [the scope and remaining obligations](frankl-formalization.md) and
-[the exact hosted receipt](frankl-foundations-hosted-receipt.json).
+[the exact hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/frankl-foundations-hosted-receipt.json).
 
 
 ## Frankl large-generator theorem — 19 November 2026
@@ -1067,7 +1067,7 @@ The probability estimates, lopsided dependence, query independence, and
 bijection with actual distinct unions are all proved internally. Thirteen
 additional modules are registered here. The full merged-package gate is
 separate from this exact component receipt.
-See [the source-hash receipt](frankl-large-hosted-receipt.json).
+See [the source-hash receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/frankl-large-hosted-receipt.json).
 
 ## Hadamard automorphism lane, 19 November 2026
 
@@ -1082,14 +1082,14 @@ The registered source, standard-axiom, and unchanged pinned-kernel receipts are:
 
 | Component | Snapshot | Modules replayed | Project theorems audited | Receipt |
 | --- | --- | ---: | ---: | --- |
-| Arithmetic and integral-basis coefficients | `56cb125e` | 5 | 38 | [Receipt](verification/hadamard-automorphism-arithmetic-56cb125e.json) |
-| Literal Fourier matrix and determinant quotient | `ee1be6e0` | 6 | 32 | [Receipt](verification/hadamard-automorphism-fourier-ee1be6e0.json) |
-| Signed normalization and cycle coordinates | `e9a9bb45` | 7 | 100 | [Receipt](verification/hadamard-automorphism-permutation-e9a9bb45.json) |
-| Quadratic field and constructed-prime class order | `ae7871fc` | 9 | 111 | [Receipt](verification/hadamard-automorphism-class-order-ae7871fc.json) |
-| Cyclotomic unit descent and norm exclusion | `7098a0e8` | 12 | 128 | [Receipt](verification/hadamard-automorphism-cyclotomic-7098a0e8.json) |
-| Complete matrix and signed-group assembly | `fb6b6e06` | 28 | 297 | [Receipt](verification/hadamard-automorphism-assembly-fb6b6e06.json) |
-| Independent relative-ideal-norm proof | `fb6b6e06` | 15 | 164 | [Receipt](verification/hadamard-automorphism-class-alternative-fb6b6e06.json) |
-| Quadratic-field uniqueness and integer-coordinate iff | `0a1deef7` | 16 | 157 | [Receipt](verification/hadamard-automorphism-quadratic-model-0a1deef7.json) |
+| Arithmetic and integral-basis coefficients | `56cb125e` | 5 | 38 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json) |
+| Literal Fourier matrix and determinant quotient | `ee1be6e0` | 6 | 32 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json) |
+| Signed normalization and cycle coordinates | `e9a9bb45` | 7 | 100 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json) |
+| Quadratic field and constructed-prime class order | `ae7871fc` | 9 | 111 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-order-ae7871fc.json) |
+| Cyclotomic unit descent and norm exclusion | `7098a0e8` | 12 | 128 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json) |
+| Complete matrix and signed-group assembly | `fb6b6e06` | 28 | 297 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) |
+| Independent relative-ideal-norm proof | `fb6b6e06` | 15 | 164 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) |
+| Quadratic-field uniqueness and integer-coordinate iff | `0a1deef7` | 16 | 157 | [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json) |
 
 The closures overlap; these counts are not additive. Their union has 37 proof
 source modules, excluding import-only candidate wrappers. All are registered
@@ -1120,7 +1120,7 @@ union without changing the compatible-pattern count.
 The exact five-module closure at `ad07e385` passed strict source checks, an
 explicit import-all audit of 66 project theorems, all eight required endpoint
 checks, and the unchanged pinned kernel replay.
-[Hosted receipt](verification/frankl-maximal-cover-ad07e385.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-maximal-cover-ad07e385.json) ·
 [Scope and reproduction](frankl-fc-formalization.md#local-maximal-cover-checker).
 
 This registration asserts no finite window weight certificate. The cyclic
@@ -1152,7 +1152,7 @@ checks, an import-all audit of 2,057 project theorems, 56 required endpoint
 checks, visibility checks for all 534 private certificate nodes, and stock
 kernel replay of every module. The 50 newly registered sources match that
 snapshot byte for byte.
-[Hosted receipt](verification/frankl-fc-packet-6544adcc.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-fc-packet-6544adcc.json) ·
 [Detailed scope and reproduction](frankl-fc-formalization.md).
 
 The complete span-four theorem and the small-degree high-girth theorem remain
@@ -1171,7 +1171,7 @@ checked without assuming an injective unwrapping map.
 At `a632fc82`, all ten sources passed strict checking, an import-all audit of
 163 project theorems, all 38 required endpoints, and stock kernel replay of
 every module. The two newly registered sources match that snapshot exactly.
-[Hosted receipt](verification/frankl-mask-domains-a632fc82.json) ·
+[Hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-domains-a632fc82.json) ·
 [Scope and reproduction](frankl-fc-formalization.md#local-mask-checker-and-domains).
 
 This registers reusable checker semantics. The full finite weight collection
@@ -1197,8 +1197,8 @@ the standard-axiom audit of 216 project theorems, all required endpoints, and
 independent replay by the unchanged pinned kernel checker. Source and gate
 hashes match the archived receipt. The earlier product-domain assembly passed
 its ten-module, 154-theorem gate at `2006a76a`.
-[Full receipt](verification/hadamard-border-transfer-682d0917.json) ·
-[Product-domain receipt](verification/hadamard-border-main-2006a76a.json) ·
+[Full receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-transfer-682d0917.json) ·
+[Product-domain receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-main-2006a76a.json) ·
 [Statement and proof](../results/hadamard-2396/BORDER.md#lean-verification).
 
 The complete closure can be reproduced from the repository root with:
@@ -1242,11 +1242,11 @@ nine. The transport and caching theorems are generic. The 9,448-class orbit
 dataset remains candidate data; it does not prove the full arithmetic,
 transport or coverage tables.
 
-[Assembly receipt](verification/frankl-span-four-77fa9a75.json) ·
-[Pilot receipt](verification/frankl-cyclic-pilot-77fa9a75.json) ·
-[Word-coverage receipt](verification/frankl-word-coverage-77fa9a75.json) ·
-[Transport receipt](verification/frankl-mask-transport-5d86c291.json) ·
-[Cache receipt](verification/frankl-mask-cached-5d86c291.json) ·
+[Assembly receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-span-four-77fa9a75.json) ·
+[Pilot receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-cyclic-pilot-77fa9a75.json) ·
+[Word-coverage receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-word-coverage-77fa9a75.json) ·
+[Transport receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-transport-5d86c291.json) ·
+[Cache receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/frankl-mask-cached-5d86c291.json) ·
 [Remaining finite work](frankl-cyclic-weight-orbits.md).
 
 ## Sharp cyclic cover, voltage normalization, and border transport
@@ -1287,10 +1287,10 @@ python3 scripts/verify_hadamard_border_normalization_candidate.py main
 The accepted-package root, required-theorem audit, and replay list contain
 all thirteen modules. [Exact statements and receipts](lean-status.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
 
-[Sharp example receipt](verification/erdos-gyarfas-sharp-main-c6735b93.json) ·
-[Voltage receipt](verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
-[Finite-border receipt](verification/hadamard-fixed-border-fin16-23b2b187.json) ·
-[Row-operation receipt](verification/hadamard-border-normalization-main-14ab84e7.json).
+[Sharp example receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-sharp-main-c6735b93.json) ·
+[Voltage receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
+[Finite-border receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-fixed-border-fin16-23b2b187.json) ·
+[Row-operation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard-border-normalization-main-14ab84e7.json).
 
 
 ## Universal cover, literal border, and length-598 registrations
@@ -1410,7 +1410,7 @@ without disabling linters, an audit of all 563 owned declarations
 (424 theorems, 11 private declarations, 49 required theorem endpoints),
 and exact stock-kernel replay of every module in a separate process.
 The checked source snapshot is `9f51470529423e8135c08de881cd56f5b1fd9a95`;
-its [raw receipt and original evidence](verification/two-insertions-exact-44524198858/)
+its [raw receipt and original evidence](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858)
 were authenticated before registration. Eighteen new proof modules and
 49 required endpoints are registered, with all 27 source hashes guarded.
 The accepted prebuild list now contains 904 proof modules plus two roots.
@@ -1456,9 +1456,9 @@ endpoints. Only `propext`, `Classical.choice` and `Quot.sound`
 were allowed. All 72 modules passed exact singleton stock-kernel replay in
 fresh one-worker processes.
 
-The [unchanged raw receipt](verification/hyperplane-main-exact-44531509741/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/receipt.json)
 has SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
-The [preservation record](verification/hyperplane-main-exact-44531509741/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/preservation.json)
 authenticates the actual original source, object, audit, log and progress
 bytes. Artifact `14535236819` has ZIP SHA-256 `27d65f3b5d667260dfad8d639f6d1182a3b5e54c032a2e2954d7764e060fe638`.
 
@@ -1486,9 +1486,9 @@ all 25 required theorem endpoints, and all 81 exact singleton stock-kernel
 replays. Sources and audit used warnings as errors without a linter override;
 the only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`.
 
-The [unchanged receipt](verification/loneliness-large-norm-exact-44530735399/receipt.json)
+The [unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/receipt.json)
 has SHA-256 `fba4b952a87271f9691e983dd69dafc0be5c07617e412884eb82f2894ec2fef5`.
-The [preservation record](verification/loneliness-large-norm-exact-44530735399/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/preservation.json)
 authenticates the actual original sources, objects, audit and process records.
 Artifact `14535137698` has ZIP SHA-256
 `b6678fb2e27c872d01a2bbd6bea9982abc42411e79999b6c4113961195ab3366`.
@@ -1538,7 +1538,7 @@ stock-kernel gate passes. [Proof components and current scope](five-runner-exact
 
 `LonelinessHigherTriangleConsequences` proves actual integer-distance-graph triangles for the stated six/seven/eight candidate families and all 53 sporadic rows, including the signed six-speed third family and gcd rescaling. Its Zhu implications for six, seven, and eight distances keep the exact primitive near-tight classification hypotheses explicit. They establish coloring and triangle consequences from those hypotheses; they do not establish the missing exhaustive classifications.
 
-Exact [run 44545339492, job 135634276616](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44545339492/job/135634276616) at `788e2572b877750158bd471191ef9701c50b93bd` passed 34 fresh strict source checks, the complete 1,024-declaration audit (805 theorems, 36 private declarations), all 23 required endpoints, and 34 independent exact stock-kernel targets. The original ZIP, receipt, source/control snapshot, object facets, audit, and logs were authenticated before preserving the unchanged evidence in [verification/higher-triangle-exact-44545339492](verification/higher-triangle-exact-44545339492/). Registration adds one module and 23 endpoints. Failed six-plane sibling jobs are excluded; the merged-package gate and unconditional result completion remain separate.
+Exact [run 44545339492, job 135634276616](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44545339492/job/135634276616) at `788e2572b877750158bd471191ef9701c50b93bd` passed 34 fresh strict source checks, the complete 1,024-declaration audit (805 theorems, 36 private declarations), all 23 required endpoints, and 34 independent exact stock-kernel targets. The original ZIP, receipt, source/control snapshot, object facets, audit, and logs were authenticated before preserving the unchanged evidence in [verification/higher-triangle-exact-44545339492](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/higher-triangle-exact-44545339492). Registration adds one module and 23 endpoints. Failed six-plane sibling jobs are excluded; the merged-package gate and unconditional result completion remain separate.
 
 
 
@@ -1548,7 +1548,7 @@ The Renault foundation checkpoint passed its fresh source, complete owned/privat
 
 The prime-307 pilot at `7bfbeef3715b82f33bae00493f05c72d7a6978e4` passed the same verification stages for minimum-pair roots 2 and 153. It preserves the original checker propositions and uses a proved equality to the faster counted-bit implementation. Full coverage for primes 271, 307, and 313 remains active. No whole-prime certificate or unconditional six-speed classification follows from this pilot.
 
-Both unchanged receipts and their authenticated source, audit, control, and log evidence are preserved under [verification/renault-foundations-44549206241](verification/renault-foundations-44549206241/) and [verification/p307-pilot-44540677853](verification/p307-pilot-44540677853/). Exact counts, run links, and scope are recorded in [the Lean status](lean-status.md#renault-foundations-and-six-speed-prime-pilot-19-november-2026). Accepted registries and result-completion markers are unchanged.
+Both unchanged receipts and their authenticated source, audit, control, and log evidence are preserved under [verification/renault-foundations-44549206241](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/renault-foundations-44549206241) and [verification/p307-pilot-44540677853](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/p307-pilot-44540677853). Exact counts, run links, and scope are recorded in [the Lean status](lean-status.md#renault-foundations-and-six-speed-prime-pilot-19-november-2026). Accepted registries and result-completion markers are unchanged.
 
 ## Conditional critical-seven classification checkpoint
 
@@ -1578,7 +1578,7 @@ source checks, the 2,105-declaration all-owned/private audit (1,864 theorems,
 630 private declarations), all 23 required endpoints, and 105 independent
 exact stock-kernel replays. Its original 635-file archive was authenticated;
 425 unchanged evidence files are preserved in
-[verification/critical-seven-exact-44547965580](verification/critical-seven-exact-44547965580/).
+[verification/critical-seven-exact-44547965580](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/critical-seven-exact-44547965580).
 The archive and receipt hashes, process logs, and validation report are
 recorded there.
 
@@ -1593,14 +1593,14 @@ remain separate.
 
 The accepted `LonelinessSevenLowGapInput` module proves the exact three seven-speed bases below `3/23` within the stated candidate classification, their value `1/8`, and the positive gcd-scaled conclusion for arbitrary positive distinct lists under the explicit primitive seven-speed classification premise. This supplies the literal low-gap input used by the eight-coordinate plane argument. It does not remove the classification premise or mark an original result complete.
 
-Acceptance uses the original passing job `135655971010` in [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045) at `aac4fff06ba8f6678d60a1665ab4790562cbbc5a`: 17 fresh strict project modules, all 663 owned/raw declarations (494 theorems, 16 private declarations), eight required endpoints, and 17 exact stock-kernel target replays. Artifact `14542014520` has ZIP SHA256 `256cfdb7f4e00cee8253f0f8c2e59037d9e3bcb4db428d3484054a7c7ed33077`; the raw receipt hash is `4d5996deff454e567510b3445317d11bea3ba1b65e8e6047d3637c8e41c30211`. The authenticated raw evidence is preserved in [`verification/seven-low-gap-exact-44551449045/`](verification/seven-low-gap-exact-44551449045/).
+Acceptance uses the original passing job `135655971010` in [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045) at `aac4fff06ba8f6678d60a1665ab4790562cbbc5a`: 17 fresh strict project modules, all 663 owned/raw declarations (494 theorems, 16 private declarations), eight required endpoints, and 17 exact stock-kernel target replays. Artifact `14542014520` has ZIP SHA256 `256cfdb7f4e00cee8253f0f8c2e59037d9e3bcb4db428d3484054a7c7ed33077`; the raw receipt hash is `4d5996deff454e567510b3445317d11bea3ba1b65e8e6047d3637c8e41c30211`. The authenticated raw evidence is preserved in [`verification/seven-low-gap-exact-44551449045/`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/seven-low-gap-exact-44551449045).
 
 
 ### Six-plane permutation coverage and chunk-join component
 
 The 20-module finite-data component is accepted for its exact scope: all 43,200 coordinate-permutation lookup cells, three nested certificate pilots of 32/256/1,280 cases for the first pattern pair, and the generic quotient/remainder joins needed to combine a complete collection of certificate chunks. The largest pilot covers 1,280 cases; the pilots are not disjoint. The generic full-coverage conclusion retains the numerical chunk checks as hypotheses. This does not assert that all 1,152,000 candidate-pair cases are checked and does not establish the six-plane classification.
 
-Original job `135655971048` in [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045) at `aac4fff06ba8f6678d60a1665ab4790562cbbc5a` passed 20 fresh strict sources, all 414 owned/raw declarations (317 theorems, zero private declarations), nine required endpoints, and 20 exact independent stock-kernel targets. Artifact `14543834207` has ZIP SHA256 `1a8fa5d2400e25a00ca381c16a98be42f765cf7b199a07e171dfbb648dce5067`; the raw receipt hash is `e648e84040f83963f18d44152638d02c3c800e1e3ee1624a2de96d50285c67ee`. The authenticated original evidence is preserved in [`verification/six-plane-coverage-exact-44551449045/`](verification/six-plane-coverage-exact-44551449045/). The complete pair table has a separate verification and acceptance path.
+Original job `135655971048` in [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045) at `aac4fff06ba8f6678d60a1665ab4790562cbbc5a` passed 20 fresh strict sources, all 414 owned/raw declarations (317 theorems, zero private declarations), nine required endpoints, and 20 exact independent stock-kernel targets. Artifact `14543834207` has ZIP SHA256 `1a8fa5d2400e25a00ca381c16a98be42f765cf7b199a07e171dfbb648dce5067`; the raw receipt hash is `e648e84040f83963f18d44152638d02c3c800e1e3ee1624a2de96d50285c67ee`. The authenticated original evidence is preserved in [`verification/six-plane-coverage-exact-44551449045/`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-plane-coverage-exact-44551449045). The complete pair table has a separate verification and acceptance path.
 
 
 ### Six-speed norm geometry from an explicit plane gap
@@ -1611,12 +1611,12 @@ The norm bound is stronger than the original ambient bound `163350`. This compon
 
 Original [run 44555513834](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44555513834), job `135670390120`, passed at `f66de17709f2dd9f46c96cd1fc9b0ed3b60fda2a`: 52 fresh strict source modules, all 1,269 owned/raw declarations (1,051 theorems, 60 private declarations), five required endpoints, and 52 exact independent stock-kernel targets. The axiom whitelist was exactly `propext`, `Classical.choice`, and `Quot.sound`. Verification budgets and warning settings were unchanged.
 
-Artifact `14544624570` has ZIP SHA256 `541410f007a756a1a10fee1c5abebb53d6cd6c40ecf163c576d0df9a18f15a11`; the unchanged receipt hash is `1ac075b71fe894ee81f37c8bab28dc9679b4528371c9afaef61ee14f4fc81a5c`. All 65 original source/control/helper/configuration files matched the passing tree. All 317 archive members were authenticated. The 213 unchanged raw evidence files are preserved under [`verification/six-spectrum-norm-exact-44555513834/`](verification/six-spectrum-norm-exact-44555513834/), with a separate preservation record and archive inventory. `scripts/validate_six_spectrum_norm_archive.py` reproduces the offline provenance checks; it does not claim a new Lean execution. `LonelinessKZSmallData` and `LonelinessSixSpectrumNormGeometry` are now registered with the accepted root and verifier.
+Artifact `14544624570` has ZIP SHA256 `541410f007a756a1a10fee1c5abebb53d6cd6c40ecf163c576d0df9a18f15a11`; the unchanged receipt hash is `1ac075b71fe894ee81f37c8bab28dc9679b4528371c9afaef61ee14f4fc81a5c`. All 65 original source/control/helper/configuration files matched the passing tree. All 317 archive members were authenticated. The 213 unchanged raw evidence files are preserved under [`verification/six-spectrum-norm-exact-44555513834/`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-spectrum-norm-exact-44555513834), with a separate preservation record and archive inventory. `scripts/validate_six_spectrum_norm_archive.py` reproduces the offline provenance checks; it does not claim a new Lean execution. `LonelinessKZSmallData` and `LonelinessSixSpectrumNormGeometry` are now registered with the accepted root and verifier.
 
 
 ## Product-plane speed bridge checkpoint (2026-11-19)
 
-The accepted registry now includes `Conjectures.LonelinessProductPlaneSpeeds` and its four actual integer-speed endpoints. [Run 44553736720](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44553736720), job `135664057075`, freshly checked its exact 40-module closure, audited 860 owned/raw declarations (730 theorems and 10 private declarations), and separately replayed every project module in the pinned stock kernel. Original source and artifact bytes were authenticated and preserved under [`docs/verification/product-plane-speeds-exact-44553736720`](verification/product-plane-speeds-exact-44553736720/).
+The accepted registry now includes `Conjectures.LonelinessProductPlaneSpeeds` and its four actual integer-speed endpoints. [Run 44553736720](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44553736720), job `135664057075`, freshly checked its exact 40-module closure, audited 860 owned/raw declarations (730 theorems and 10 private declarations), and separately replayed every project module in the pinned stock kernel. Original source and artifact bytes were authenticated and preserved under [`docs/verification/product-plane-speeds-exact-44553736720`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/product-plane-speeds-exact-44553736720).
 
 The bridge extracts the full integer speed list from membership in an explicitly signed/permuted product plane, with integrality supplied by a base coordinate equal to one. Its final theorem invokes the already proved product-family arithmetic to obtain `W ++ [q*s]` under the stated primitive, positivity, residue, and value hypotheses. Geometric exhaustiveness and every finite spectrum classification premise remain separate. This checkpoint does not change the completion status of any spectrum result.
 
@@ -1643,7 +1643,7 @@ For a coordinate-free rational two-dimensional plane in six coordinates with act
 
 This acceptance supplies the semantic bridge and exact coverage interface. It does not discharge `SporadicExhaustion`, supply the complete numerical pair certificate, or establish unconditional six-plane or six-speed spectrum classification. The later wrapper that discharges the four-speed hypothesis and the separate complete finite-data gate are outside this receipt. Result-level completion boxes are unchanged.
 
-Artifact `14550615276` contains 10,650,461 bytes and has ZIP SHA-256 `236667c95848500328181d1b15b1414ec6544a68daa31b27884e6974f19a4eeb`. The unchanged original receipt has SHA-256 `431d8358951a12ba901f94a124724a07a26802dcc7f43a65110ab5ba530f625a`. All 76 historical proof-source, helper, configuration, and controller Git blobs were authenticated; all 383 archive members, object hashes, process records, and audit data were checked. The 257 unchanged raw evidence files, archive inventory, and separate preservation record are under [`verification/six-plane-semantics-exact-44557816556/`](verification/six-plane-semantics-exact-44557816556/).
+Artifact `14550615276` contains 10,650,461 bytes and has ZIP SHA-256 `236667c95848500328181d1b15b1414ec6544a68daa31b27884e6974f19a4eeb`. The unchanged original receipt has SHA-256 `431d8358951a12ba901f94a124724a07a26802dcc7f43a65110ab5ba530f625a`. All 76 historical proof-source, helper, configuration, and controller Git blobs were authenticated; all 383 archive members, object hashes, process records, and audit data were checked. The 257 unchanged raw evidence files, archive inventory, and separate preservation record are under [`verification/six-plane-semantics-exact-44557816556/`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-plane-semantics-exact-44557816556).
 
 The original command was `python3 scripts/verify_higher_spectrum_realization_exact.py six-plane-semantics` at the stated source commit. `scripts/validate_spectrum_archive.py` reproduces the offline archive checks; preservation is not a new Lean execution. The eight new semantic modules, their seven previously unlisted five-speed dependencies, and the 31 required endpoints are appended to the accepted root, prebuild, and audit registries. `LonelinessSixPlaneDefs` and `LonelinessSixPlaneEnumeration` were already registered from the earlier coverage component.
 
@@ -1657,7 +1657,7 @@ All three downloaded artifacts and their source/object/control/log/profile/audit
 
 ## Six-speed prime-product reduction checkpoint (2026-11-19)
 
-The accepted registry includes `LonelinessSixSpectrumFieldsDefs` and `LonelinessSixSpectrumFieldsProduct`, with 16 named endpoints. Original [run 44559208975](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44559208975), job `135691218139`, freshly checked all nine project modules, audited 266 owned/raw declarations (202 theorems and 13 private declarations), and separately replayed all nine modules in the pinned stock kernel. Original evidence is authenticated and preserved under [`docs/verification/six-fields-product-exact-44559208975`](verification/six-fields-product-exact-44559208975/).
+The accepted registry includes `LonelinessSixSpectrumFieldsDefs` and `LonelinessSixSpectrumFieldsProduct`, with 16 named endpoints. Original [run 44559208975](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44559208975), job `135691218139`, freshly checked all nine project modules, audited 266 owned/raw declarations (202 theorems and 13 private declarations), and separately replayed all nine modules in the pinned stock kernel. Original evidence is authenticated and preserved under [`docs/verification/six-fields-product-exact-44559208975`](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-fields-product-exact-44559208975).
 
 These proofs identify the exact 80 signed triple factors and show that sufficient finite prime covers, together with the actual squared norm and the explicit prime-product inequality, force an actual additive triangle for a positive sextuple below `1/6`. Prime coverage remains an input over every nonzero raw residue tuple, including repeated residues. No numerical prime certificate, orbit completeness, sporadic exhaustion, or universal spectrum classification is claimed by this checkpoint.
 
@@ -1682,13 +1682,13 @@ is accepted by this checkpoint.
 
 ### Six-speed first-cover support reduction checkpoint
 
-The support-to-prime-cover bridge is accepted from [run 44563135178, job 135701825289](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825289), exact source commit `3273ac1a24ea061b0cbd73244e2ac57c08d491ec`. Its [preserved original evidence](verification/six-fields-support-exact-44563135178/preservation.json) covers 22 fresh strict source checks, all 837 owned and raw declarations, 545 theorems, 72 private declarations, 22 required endpoints, and 22 exact stock-kernel targets. Five newly registered modules include the existing public multiplicity and arbitrary-arity support-list helpers, plus the three six-field support/transport modules.
+The support-to-prime-cover bridge is accepted from [run 44563135178, job 135701825289](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825289), exact source commit `3273ac1a24ea061b0cbd73244e2ac57c08d491ec`. Its [preserved original evidence](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/six-fields-support-exact-44563135178/preservation.json) covers 22 fresh strict source checks, all 837 owned and raw declarations, 545 theorems, 72 private declarations, 22 required endpoints, and 22 exact stock-kernel targets. Five newly registered modules include the existing public multiplicity and arbitrary-arity support-list helpers, plus the three six-field support/transport modules.
 
 The resulting theorem applies to all nonzero raw residue sextuples. It proves the required transport under signs, permutations, congruences, and modular units, retains multiplicity, and reduces the cover to explicit checked support trees and retained-row relation checks. Inverse validity, all root checks, and all retained-row checks remain premises. This checkpoint proves the reduction; the numerical prime covers and full six-speed classification remain incomplete.
 
 ### Accepted six-plane family membership bridge
 
-The exact six-plane membership bridge is registered from [run 44563135178, job 135701825634](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825634), candidate `3273ac1a24ea061b0cbd73244e2ac57c08d491ec`. The fresh 66-module gate checked 1,795 owned and raw declarations, 1,449 theorems, 49 private declarations, all five endpoints, and 66 separate stock-kernel targets. Authenticated original evidence is preserved unchanged in [verification/six-plane-families-exact-44563135178](verification/six-plane-families-exact-44563135178/).
+The exact six-plane membership bridge is registered from [run 44563135178, job 135701825634](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825634), candidate `3273ac1a24ea061b0cbd73244e2ac57c08d491ec`. The fresh 66-module gate checked 1,795 owned and raw declarations, 1,449 theorems, 49 private declarations, all five endpoints, and 66 separate stock-kernel targets. Authenticated original evidence is preserved unchanged in [verification/six-plane-families-exact-44563135178](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-plane-families-exact-44563135178).
 
 `Loneliness.SixPlane.literal_parameters_of_mem_critical_plane` turns actual positive integer membership in a classified plane into the two literal product families with both positive integer parameters or the full signed real third family. `primitive_family_of_mem_critical_plane` derives the two `6s` product families under primitivity and actual value below `1/6`. `not_mem_critical_plane_of_not_literal_families` gives the exact off-critical condition required by the norm proof. The acceptance adds only `LonelinessSixPlaneFamilies` and its five named endpoints. The classification of low-value planes, complete finite pair coverage, five-speed exhaustion, and third-family evaluation retain their own proof obligations. No result-level completion status changes.
 
@@ -1810,7 +1810,7 @@ spectrum result remains partially formalized.
 
 The complete 60-module hosted gate passed at `e815f14555472b873683f491bc878eb16d4eb0a4` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44590263136/job/135794055426)). It checked all fresh strict sources, all owned and private declarations, all 50 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged receipt has SHA-256 `4a3f6a5df8723dc21f2b5eb2899a10ea55b47b9eb0538cd48927016c0195e4ee`. The merged accepted-package check remains a separate obligation.
 
-[Preserved receipt](verification/rectangular-lattice-exact-44590263136/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rectangular-lattice-exact-44590263136/receipt.json).
 
 ## Prime filtering and proved runner classes, 19 November 2026
 
@@ -1854,7 +1854,7 @@ The plane gap remains an assumption. This theorem does not classify the 78 maps 
 
 The complete 13-module hosted gate passed at `6932e0ba9c532f86fbf9e5fb23aff9e55b8e99f9` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44593469748/job/135805428239)). It checked all fresh strict sources, all 295 owned declarations including 13 private declarations, all 6 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `b4722be2222c18d959a57252b8bc797e71a489c41d6c3c0b92647fadaf663de7`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/two-parameter-radius-exact-44593469748/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/two-parameter-radius-exact-44593469748/receipt.json).
 
 ## Six-speed norm bounds with the four-speed input discharged
 
@@ -1864,7 +1864,7 @@ The new endpoints end in `_of_plane_gap`. They remove the explicit `hfour` input
 
 The complete 113-module hosted gate passed at `14f3403c7afe204c85b376df0f02c68c86c7fea0` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44591091795/job/135796982020)). It checked all fresh strict sources, all 3108 owned declarations including 90 private declarations, all 3 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `af61227a92a04443c42d8c928139f13a9bb201b3bfd5b359f464138f2d3ae5ac`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/lattice-norm-four-speed-exact-44591091795/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lattice-norm-four-speed-exact-44591091795/receipt.json).
 
 ## Seven-coordinate implications with the five-speed input discharged
 
@@ -1874,7 +1874,7 @@ The quantitative results concern positive primitive natural speed vectors with E
 
 The complete 171-module hosted gate passed at `9c5b1203a4405508254332b1d13dd19f9bdefe38` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44592471446/job/135801829445)). It checked all fresh strict sources, all 4246 owned declarations including 850 private declarations, all 6 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `25d85fa1a9a5fa514e1a1505d370790f273656bafa3a9c4b991316ba9f043b5e`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/critical-seven-five-speed-exact-44592471446/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/critical-seven-five-speed-exact-44592471446/receipt.json).
 
 ## Four-input prime filtering, 19 November 2026
 
@@ -1999,7 +1999,7 @@ This identifies the integer determinant factor in the earlier Gram/covolume comp
 
 The complete 20-module hosted gate passed at `a8577e5da31b851ce64333aa921b39c6623e0389` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44606981694/job/135853171450)). It checked all fresh strict sources, selected declaration values and types for 446 owned names including 12 private names, all 5 required theorem endpoints, and one exact stock-kernel target per module. The audit includes raw/private-name visibility; it is not a separate audit of every duplicate theorem body occurrence. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `62b4ab2b3b0dcdaa55b210e5de3e8322e7e6b57201b05e085983d8ff0882afa2`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/rational-lattice-quotient-exact-44606981694/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rational-lattice-quotient-exact-44606981694/receipt.json).
 
 ## Fang–Zhang–Zhao universal conjecture
 
@@ -2067,7 +2067,7 @@ owned-extension audit of every declaration including private declarations,
 and stock-kernel replay of the complete local import closure passed. This
 module has no other project-module dependencies, so its owned inventory is
 also its entire project closure. The
-[validation receipt](verification/lean-wright-20261121/wright-receipt.json)
+[validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-wright-20261121/wright-receipt.json)
 records 25 declarations, 22 theorems, eight private declarations, and the
 standard three-axiom whitelist. The root result is a full disproof of the
 universal source conjecture; the additional positive-beta and all-slope
@@ -2077,11 +2077,11 @@ families remain unformalized. The combined repository gate remains pending.
 
 Complete Lean verification of the original 2018 conjecture: every finite nonempty set of integers at least two is realized as the entire atom-length set in both the ordinary and restricted finitary power monoids of every Dedekind-finite monoid with infinitely many distinct positive powers. No ambient commutativity or cancellation is assumed. [`finite_spectrum_power_monoids`](../lean/Conjectures/FanTringaliMonoid.lean) proves the full transfer, and [`natural_length_system`](../lean/Conjectures/FanTringaliNaturalSystem.lean) proves the exact reduced-natural-number system.
 
-All 18 frozen modules passed strict source builds, the all-owned/private axiom audit (432 declarations, 350 theorems, three private declarations, 28 required endpoints), and stock kernel replay. [Scope and reproduction](../results/fan-tringali-power-monoid-lengths/LEAN.md), [statement review](../results/fan-tringali-power-monoid-lengths/LEAN_REVIEW.md), and [complete receipt](verification/lean-fan-tringali-complete-20261124-162051/receipt.json). The separate survey irreducible formulation, prescribed multiplicities and relative cancellativity remain unformalized. The scoped pass does not claim an aggregate repository pass or a current public deployment; those gates are reported separately, including the dependency-cache blocker in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). This is one completed existing entry.
+All 18 frozen modules passed strict source builds, the all-owned/private axiom audit (432 declarations, 350 theorems, three private declarations, 28 required endpoints), and stock kernel replay. [Scope and reproduction](../results/fan-tringali-power-monoid-lengths/LEAN.md), [statement review](../results/fan-tringali-power-monoid-lengths/LEAN_REVIEW.md), and [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json). The separate survey irreducible formulation, prescribed multiplicities and relative cancellativity remain unformalized. The scoped pass does not claim an aggregate repository pass or a current public deployment; those gates are reported separately, including the dependency-cache blocker in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). This is one completed existing entry.
 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Complete Lean verification of the original tail-minimum divergence conjecture and the recorded quantitative bounds for every matching count at least two. The 22-module closure proves actual graph matching/edge counts, both general constructions, a bounded and attained maximum over all finite even graph orders, exact eventual stabilization, and the uniform all-tail limit. All fresh strict builds, the complete audit of 505 declarations (435 theorems, 32 private declarations, 42 required endpoints), and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md), and [receipt](verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). One existing result; stronger growth and exact upper-bound questions remain outside scope. Aggregate/hosted/deployment status remains separate under [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+Complete Lean verification of the original tail-minimum divergence conjecture and the recorded quantitative bounds for every matching count at least two. The 22-module closure proves actual graph matching/edge counts, both general constructions, a bounded and attained maximum over all finite even graph orders, exact eventual stabilization, and the uniform all-tail limit. All fresh strict builds, the complete audit of 505 declarations (435 theorems, 32 private declarations, 42 required endpoints), and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md), and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). One existing result; stronger growth and exact upper-bound questions remain outside scope. Aggregate/hosted/deployment status remains separate under [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Benfield–Lippard’s stable Waring-gap symmetry conjecture
 
