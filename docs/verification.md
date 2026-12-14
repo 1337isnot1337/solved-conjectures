@@ -4,6 +4,12 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -433,6 +439,19 @@ C++ bindings. Keep assertions enabled in both languages.
 ## Sokal’s Boros–Moll conjecture
 
 The [two coefficient estimates](../results/sokal-boros-moll/) have written proofs. Run `python3 -B results/sokal-boros-moll/check.py` with assertions enabled for the normalization, differential recurrence, determinant row expansion and numerical majorant. The [audit](../results/sokal-boros-moll/AUDIT.md) records the scope of these checks.
+
+## Jin–Nebel’s unimodality conjecture
+
+The scoped Lean gate rebuilds the sixty-four modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. The kernel-evaluated finite certificates are sharded across independent modules under `CertRun/` and `KernelCert/` so every module stays within `-M8192` (peaking at about 7.3 GB). [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.JinNebel \
+  --require JinNebel.Conjecture \
+  --require JinNebel.main \
+  --per-module-replay \
+  --out "$(mktemp -d)"
+```
 
 ## Bressoud–Goulden’s unimodality conjecture
 
@@ -1786,6 +1805,17 @@ The [sharp-maximum checker](../results/barrett-evans-hall-kempton-dandelion/chec
 
 Run `python3 results/liang-slice-period/check.py` for the exact recurrence on 684 transfer representatives. The [audit](../results/liang-slice-period/AUDIT.md) gives instructions for the independent labeled C++ evaluator. The [all-three-heap supplement](../results/liang-slice-period/THREE-HEAPS.md) has its own [exact checker](../results/liang-slice-period/all_three.py).
 
+The scoped Lean gate rebuilds `Conjectures.LiangSlicePeriod` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.LiangSlicePeriod \
+  --require LiangSlicePeriod.bulk_formula_and_failure \
+  --require LiangSlicePeriod.exact_periods \
+  --require LiangSlicePeriod.not_diagonalPeriod_five \
+  --out /tmp/liang-slice-period-check
+```
+
 ## Liang’s 0.3123 slice problem
 
 Run `python3 results/liang-03123-slice/verify.py` for the exact recurrence closure and 169 bulk cases. The [audit](../results/liang-03123-slice/AUDIT.md) gives instructions for the independent C++ verifier.
@@ -2281,7 +2311,7 @@ The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check 
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_feldheim_weighted_tail.py`. The [dedicated workflow](../.github/workflows/lean-feldheim-weighted-tail.yml) runs the same fresh strict source builds, complete all-owned/private transitive axiom audit and exact stock-kernel replay for the registered twenty-module closure. The [proof-lane receipt](../results/feldheim-weighted-tail/verification/lane/receipt.json) and [independent final validation](../results/feldheim-weighted-tail/verification/FINAL_INDEPENDENT_VALIDATION.json) cover 179 declarations, 161 theorems and all thirty required endpoints. The [publication receipt](../results/feldheim-weighted-tail/verification/receipt.json) checks the portable runner and current registrations separately. [Scope and reviews](../results/feldheim-weighted-tail/LEAN_REVIEW.md) retain all laws and all positive weights; higher-dimensional norm and finite-threshold supplements are unformalized. Aggregate verification and current-mode public deployment remain separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+From `lean/`, run `lake env python3 ../scripts/verify_feldheim_weighted_tail.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-feldheim-weighted-tail.yml), now retired, ran the same fresh strict source builds, complete all-owned/private transitive axiom audit and exact stock-kernel replay for the registered twenty-module closure. The [proof-lane receipt](../results/feldheim-weighted-tail/verification/lane/receipt.json) and [independent final validation](../results/feldheim-weighted-tail/verification/FINAL_INDEPENDENT_VALIDATION.json) cover 179 declarations, 161 theorems and all thirty required endpoints. The [publication receipt](../results/feldheim-weighted-tail/verification/receipt.json) checks the portable runner and current registrations separately. [Scope and reviews](../results/feldheim-weighted-tail/LEAN_REVIEW.md) retain all laws and all positive weights; higher-dimensional norm and finite-threshold supplements are unformalized. Aggregate verification and current-mode public deployment remain separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Alon–Pham’s all-density question for random sumsets
 
@@ -2289,7 +2319,7 @@ Run `python3 -I -B results/random-sumset-progressions/check_witnesses.py` with a
 
 ## Hajdu–Sárközy’s shifted-product total primitivity conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy_products.py`. The [dedicated workflow](../.github/workflows/lean-hajdu-sarkozy-shifted-products.yml) runs the same full strict source builds, all-owned/private transitive axiom audit, and exact stock-kernel replay. The [frozen proof receipt](../results/hajdu-sarkozy-shifted-products/verification/receipt.json) covers all twenty-four modules and fifty-three required endpoints. The [publication binding](../results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) separately validates unchanged proof sources, the exact local closure, registrations, and the pinned checker; it does not claim an additional rebuild. [Scope and independent review](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md) distinguish the complete original/summable-family/two-variable results from the optional more-than-two-variable supplement. Aggregate verification and current-mode public deployment are separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy_products.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-products.yml), now retired, ran the same full strict source builds, all-owned/private transitive axiom audit, and exact stock-kernel replay. The [frozen proof receipt](../results/hajdu-sarkozy-shifted-products/verification/receipt.json) covers all twenty-four modules and fifty-three required endpoints. The [publication binding](../results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) separately validates unchanged proof sources, the exact local closure, registrations, and the pinned checker; it does not claim an additional rebuild. [Scope and independent review](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md) distinguish the complete original/summable-family/two-variable results from the optional more-than-two-variable supplement. Aggregate verification and current-mode public deployment are separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture
 
@@ -2315,7 +2345,7 @@ With the pinned Lean and Mathlib dependencies installed, reproduce the scoped ch
 lake env python3 ../scripts/verify_steinerberger_greedy.py
 ```
 
-The [dedicated workflow](../.github/workflows/lean-steinerberger-greedy.yml) uses that same runner on proof, registration, toolchain and verifier changes. The [original lane receipt](../results/steinerberger-greedy-fourier/verification/lane/receipt.json) preserves its three unsuccessful replay attempts and the subsequent passing single-thread replay. The publication receipt is a fresh check of the registered candidate. It does not claim the aggregate repository gate or a public-site deployment has passed; those obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-steinerberger-greedy.yml), now retired, used that same runner on proof, registration, toolchain and verifier changes. The [original lane receipt](../results/steinerberger-greedy-fourier/verification/lane/receipt.json) preserves its three unsuccessful replay attempts and the subsequent passing single-thread replay. The publication receipt is a fresh check of the registered candidate. It does not claim the aggregate repository gate or a public-site deployment has passed; those obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 
 
@@ -2343,11 +2373,11 @@ source series, the witness expansions and Conjecture 2.12.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy.py`. The [dedicated workflow](../.github/workflows/lean-hajdu-sarkozy-shifted-power.yml) performs the same strict source builds, complete all-owned/private axiom audit, and exact stock-kernel replay. The [publication receipt](../results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) binds all eleven sources and their controls, objects, logs, and declaration inventory. The complete original and general-shift scope, optional unformalized supplement, [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md), original lane receipt, and interrupted-run evidence are retained in the existing entry. The aggregate package gate and hosted deployment remain separate checks.
+From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-power.yml), now retired, performed the same strict source builds, complete all-owned/private axiom audit, and exact stock-kernel replay. The [publication receipt](../results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) binds all eleven sources and their controls, objects, logs, and declaration inventory. The complete original and general-shift scope, optional unformalized supplement, [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md), original lane receipt, and interrupted-run evidence are retained in the existing entry. The aggregate package gate and hosted deployment remain separate checks.
 
 ## An exact power-rank formula for a rank-six recurrence
 
-The [complete closure receipt](verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow reproduces the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
+The [complete closure receipt](verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow, now retired, reproduced the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
 
 ## Eriksson’s quantum Schrijver and Bethe conjectures
 
@@ -2357,7 +2387,7 @@ Run `python3 -I -B results/quantum-schrijver/check_bounds.py` from the repositor
 
 The [complete closure receipt](verification/johnson-20261124/receipt.json), finished 24 November 2026 at 17:06:28 UTC, records thirty fresh strict module compilations, the unchanged audit of all 1,195 owned declarations (1,006 theorems and 28 private declarations), eight required endpoints, and unchanged stock-kernel replay. It checks the full finite-tuple source statement and the general circular-product theorem. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted.
 
-The `lean-johnson.yml` workflow reproduces this target check. The target receipt does not assert the repository-wide gate for unrelated entries; hosted and aggregate results remain separate. The existing Python checker is a supplementary diagnostic, not a proof premise.
+The `lean-johnson.yml` workflow, now retired, reproduced this target check. The target receipt does not assert the repository-wide gate for unrelated entries; hosted and aggregate results remain separate. The existing Python checker is a supplementary diagnostic, not a proof premise.
 
 ## Caiolo–Ferroni–Hoster counterexample family
 
@@ -2385,7 +2415,7 @@ python3 results/caiolo-ferroni-hoster/check_first_index_incidence.py
 
 The [complete target receipt](verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
 
-The dedicated `lean-juhnke.yml` workflow reproduces the target check with `scripts/verify_lean_target.py`. Its target receipt does not claim repository-wide verification of unrelated entries. The existing exact diagnostic checker also passed dimensions 3 through 62; the Lean theorem has unbounded dimension and step-count parameters.
+The dedicated `lean-juhnke.yml` workflow, now retired, reproduced the target check with `scripts/verify_lean_target.py`. Its target receipt does not claim repository-wide verification of unrelated entries. The existing exact diagnostic checker also passed dimensions 3 through 62; the Lean theorem has unbounded dimension and step-count parameters.
 
 ## Steinerberger’s quantitative Feldheim-tail conjecture
 
@@ -2415,9 +2445,9 @@ remain unformalized. This is one completed existing conjecture entry.
 
 The [Borel selection supplement](../results/steinke-zakynthinou-agnostic-vc/BOREL-AUDIT.md) is a written proof. Run `python3 results/steinke-zakynthinou-agnostic-vc/verify_borel.py` for finite tests of vote support, loss of shattering after restriction, deletion stability and the sharp prefix examples. The script uses only the standard library. It cannot establish the infinite selection argument.
 
-The same workflow checks the [measurable local reconstruction theorem](../lean/Conjectures/AgnosticVC/LocalReconstructionMeasurable.lean), including the [iid rates for the circle-orbit class](../lean/Conjectures/AgnosticVC/OrbitIidRates.lean).
+The dedicated workflow described below also checked the [measurable local reconstruction theorem](../lean/Conjectures/AgnosticVC/LocalReconstructionMeasurable.lean), including the [iid rates for the circle-orbit class](../lean/Conjectures/AgnosticVC/OrbitIidRates.lean).
 
-The [dedicated GitHub Actions workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml) runs on proof and verifier changes pushed to or proposed against `main`. To reproduce it locally, run `python3 scripts/verify_agnostic_vc.py --fetch-cache` from the repository root with the pinned toolchain on PATH. The command builds the [combined theorem](../lean/Conjectures/AgnosticVC/Theorem.lean) and the [fixed-pairing theorem](../lean/Conjectures/AgnosticVC/FixedPairing.lean), elaborates the full project import closure with warnings as errors, checks the transitive axioms of its declarations and replays the compiled objects with the pinned Lean checker. The [receipt](../results/steinke-zakynthinou-agnostic-vc/verification.json) records the checks. The [proof supplement](../results/steinke-zakynthinou-agnostic-vc/PROOF.md#4-information-in-the-returned-hypothesis) gives the fixed-pairing argument. The [manuscript](../results/steinke-zakynthinou-agnostic-vc/paper.pdf) gives the original proof and its Lean correspondence. Section 6 proves two obstructions to Borel measurability. Their Lean counterparts are included in the same verification workflow.
+The [dedicated GitHub Actions workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml), now retired, ran on proof and verifier changes pushed to or proposed against `main`. To reproduce it locally, run `python3 scripts/verify_agnostic_vc.py --fetch-cache` from the repository root with the pinned toolchain on PATH. The command builds the [combined theorem](../lean/Conjectures/AgnosticVC/Theorem.lean) and the [fixed-pairing theorem](../lean/Conjectures/AgnosticVC/FixedPairing.lean), elaborates the full project import closure with warnings as errors, checks the transitive axioms of its declarations and replays the compiled objects with the pinned Lean checker. The [receipt](../results/steinke-zakynthinou-agnostic-vc/verification.json) records the checks. The [proof supplement](../results/steinke-zakynthinou-agnostic-vc/PROOF.md#4-information-in-the-returned-hypothesis) gives the fixed-pairing argument. The [manuscript](../results/steinke-zakynthinou-agnostic-vc/paper.pdf) gives the original proof and its Lean correspondence. Section 6 proves two obstructions to Borel measurability. Their Lean counterparts were included in the same verification workflow.
 
 ## Steinke–Zakynthinou threshold proof
 
@@ -2549,6 +2579,14 @@ The [Hadamard order-2396 replay](../results/hadamard-2396/) compares the C++ out
 
 The partial-result entries contain their replay commands for the [Frankl generator theorems](../results/frankl-generator-families/), [two-speed insertion](../results/lonely-runner-two-insertions/) and [abelian cover certificate and sharpness example](../results/erdos-gyarfas-abelian-covers/). Their current formalized scope and remaining dependencies are recorded in the [Lean status](lean-status.md).
 
+For the unranked [four-port residue theorem](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_port_residue_splices.py`. The [audit](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md) also links the separate repeated-port peeling proof, which requires no search.
+
+The [port-free Pfaffian audit](../results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md) records the prior theorem inputs and the supplemental `python3 results/erdos-gyarfas-abelian-covers/verify_port_free_pfaffian_barrier.py` replay.
+
+The [isolated-center tight-cut path](../results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](../results/erdos-gyarfas-abelian-covers/CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](../results/erdos-gyarfas-abelian-covers/CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution. Run `python3 results/erdos-gyarfas-abelian-covers/verify_clean_thin_runs.py` for the finite boundary-transition audit.
+
+The [four-defect allowed-component restriction](../results/erdos-gyarfas-abelian-covers/NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](../results/erdos-gyarfas-abelian-covers/SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](../results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review. Run `python3 results/erdos-gyarfas-abelian-covers/verify_mixed_overlap_end.py` for the finite end-interface replay.
+
 For the unranked mixed-seam Erdős–Gyárfás certificate, run `python3 results/erdos-gyarfas-abelian-covers/verify_ring_window.py`. It cross-checks finite integer interval conditions, not the graph proof or the general conjecture. [Scope and audit](../results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md).
 
 For the unranked [saturated-arm interval theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_arm_intervals.py`. [Scope and replay](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md).
@@ -2560,6 +2598,52 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking marked edges and six-defect blocks
+
+The [written proofs](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) give the hypotheses and reductions. Run these commands from the repository root with assertions enabled. They test the Heawood cases, matching patterns and local seam configurations used in the proofs. They do not verify the general conjecture.
+
+```sh
+python3 results/erdos-gyarfas-abelian-covers/verify_disjoint_star_retract.py
+python3 results/erdos-gyarfas-abelian-covers/verify_overlapping_star_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/check_three_mark_hall_cuts.py
+python3 results/erdos-gyarfas-abelian-covers/verify_double_short_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_final_module_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_overlap_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_theta.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_triple.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_separated_decagons.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_split_seam_trisum.py
+```
+
+## Checking cuts, conformal cycles and rails
+
+For the separate [exterior matching criterion](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching.py` for a finite arithmetic replay. [Scope and audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md).
+
+For the unranked [four-edge conformal crossing criterion](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_edge_conformal.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md).
+
+For the [exact cap transfer](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_seam_conformal_transfer.py`. [Transfer scope and audit](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER-AUDIT.md).
+
+For the unranked [Pfaffian edge-avoidance theorem](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_pfaffian_edge_avoidance.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE-AUDIT.md).
+
+For the unranked [odd-subdivision exterior routes](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) result, run `python3 results/erdos-gyarfas-abelian-covers/verify_odd_subdivision_routes.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md). For the fourth-layer column capacity replay, run `python3 results/erdos-gyarfas-abelian-covers/verify_layer_four_column_capacity.py`.
+
+For the unranked [four-destination exterior exchange](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_destination_exchanges.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES-AUDIT.md).
+
+For the unranked [two-ear core surgery](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_ear_core_surgery.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY-AUDIT.md).
+
+For the Erdős–Gyárfás two-permutation strip theorem run `python3 results/erdos-gyarfas-abelian-covers/verify_repeated_strip_cycles.py`. The [author audit](../results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-AUDIT.md) separates physical replay from the written proof.
+
+For the [Erdős–Gyárfás matching-period obstruction](../results/erdos-gyarfas-abelian-covers/MATCHING-PERIOD-COLLAPSE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_matching_period_collapse.py`. It replays both period-collapse operations at fixed girth cutoffs; the stated all-cutoff result is written, not finite.
+
+For [full rail strips](../results/erdos-gyarfas-abelian-covers/FULL-RAIL-STRIP-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_full_rail_strip.py`. It checks exact switch lengths, disjointness, and actual rail/rung witnesses; the proof is not computational.
+
+For the [asynchronous rail criteria](../results/erdos-gyarfas-abelian-covers/ASYNCHRONOUS-RAIL-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_asynchronous_rails.py`. It checks edge-color extraction and exact physical cycles with nonaligned rungs.
+
+For the [least conformal cycle ear theorem](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_conformal_cycle_ears.py`. It checks both physical conformal closings, the short-ear interval, and the five-edge gate conditions.
+
+The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) lists the exact replay commands and their limited scope.
 
 ## Analytic proofs without computation
 
@@ -2816,6 +2900,8 @@ The Fang–Zhang–Zhao infinite-log-convexity and Sun–Zhao iterated-ratio dis
 
 These are the commands in [the verification workflow](../.github/workflows/verify.yml). They include finite tests, exact certificates, and exhaustive searches; their mathematical roles are explained in the corresponding proof notes. A passing computation is not a claim that a full theorem has been formalized.
 
+Every push to `main` or `research` that touches these inputs, a nightly run on `main` and every manual run execute all the steps. A newer push cancels a superseded run on the same branch. A pull request runs only the steps its change can affect, as chosen by [`scripts/select_verify_steps.py`](../scripts/select_verify_steps.py). A step's inputs are the result packages and files its commands name, with the files those packages name. A pull request also runs the earlier steps that install or pin a module the selected code imports, and every step it inserts. A change to an existing step, the workflow's job settings, the selector or a script that a step reads runs every step. Run `python3 scripts/select_verify_steps.py --list` to see each step's inputs.
+
 The older Karp–Vishnyakova–Zhang Bessel-ratio unimodality package was withdrawn after [a complete earlier analytic proof](https://github.com/the-omega-institute/trureturing/issues/25199) was found. Its duplicate verifier and workflow step are removed. The [priority correction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/kvz-bessel-unimodality/PRIOR_RESOLUTION_CORRECTION.md) preserves the exact domain comparison and historical proof links.
 
 The [Wright verifier](../results/ferreira-simon-wright/verify.py) checks
@@ -2910,6 +2996,9 @@ python3 results/wild-number-complete-graphs/verify.py
 ```
 
 The latest workflow is the executable reference when new checks are added.
+Give each new step the scope condition `if: ${{ !contains(steps.scope.outputs.skip, ',vNNN,') }}`
+under its name, with an unused key; `python3 scripts/select_verify_steps.py --list`
+names the next free one. A step without a key runs on every pull request.
 
 ## Circulants in the upper half of the circular chromatic index
 
@@ -3162,13 +3251,17 @@ The full Lean workflow derives the transitive source closure of both
 accepted roots and `ProofAudit`. Any change to that closure, the pinned
 configuration, or the verification scripts runs the complete build, axiom
 audit, and unchanged independent kernel checker. Missing roots, missing
-imports, unknown change information, and manual runs also select the full
-gate. Only candidate-only or documentation-only changes can skip it.
+imports, unknown change information, manual runs and the nightly run of
+`main` also select the full gate. Only candidate-only or documentation-only
+changes can skip it. A newer push or pull-request commit cancels a superseded
+run on the same branch, so the nightly run is the complete check of `main`
+that always finishes.
 
-A skipped job is not a new proof receipt. Each unregistered candidate has
-its own complete closure checks. Negative controls check transitive public
-imports, missing-source handling, newly registered candidates, and stale
-dependent-object rejection after a candidate source error.
+A skipped job is not a new proof receipt. Modules outside the accepted
+closure have no hosted check; their focused verifiers in `scripts/` run
+locally. Negative controls check transitive public imports, missing-source
+handling, newly registered candidates, and stale dependent-object rejection
+after a candidate source error.
 
 ## Frankl high-girth theorem
 
@@ -3485,6 +3578,34 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: adaptive incidence packing and local conflicts
+
+[Adaptive incidence packing](../results/bermond-thomassen-digons/ADAPTIVE-INCIDENCE-PACKING.md), [Local cycle-conflict transversals](../results/bermond-thomassen-digons/LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#adaptive-incidence-packing-and-local-conflicts). The graph-input algorithm is proved only for the stated incidence-width class or its certificate alternative; the obstruction is necessary, not sufficient, in the general conjecture. [Planar sparse incidence](../results/bermond-thomassen-digons/PLANAR-SPARSE-INCIDENCE.md) gives the exact threshold for planar incidence of girth at least twelve, including cases of unbounded treewidth. [Closed-set contraction](../results/bermond-thomassen-digons/CLOSED-SET-CONTRACTION.md) constrains first exact counterexamples. [Fractional return-path repair](../results/bermond-thomassen-digons/FRACTIONAL-RETURN-PATH-REPAIR.md) gives a quadratic minimum-order bound and the exact repair cost for the stronger fractional problem. [Paired conflict colors](../results/bermond-thomassen-digons/PAIRED-CONFLICT-COLORS.md) proves the exact threshold whenever the minimal-cycle conflict graph is four-colorable, with arbitrary module capacities and no incidence-degree restriction. [Balanced cycle blocks](../results/bermond-thomassen-digons/BALANCED-CYCLE-BLOCKS.md) can replace four-colorability with a two-block balanced incidence partition and provides a labelled graph-input algorithm. [Arbitrary quotient amplification](../results/bermond-thomassen-digons/ARBITRARY-QUOTIENT-AMPLIFICATION.md) gives the exact threshold at sufficiently large degree for all acyclic quotient templates, even with one-sided missing cross-arcs. [Outgoing neighborhood types](../results/bermond-thomassen-digons/OUTGOING-NEIGHBORHOOD-TYPES.md) uses transition demands and bounded adjacency rank without requiring identical incoming neighborhoods. [Promise recognition hardness](../results/bermond-thomassen-digons/CYCLE-PROMISE-RECOGNITION-HARDNESS.md) separates the promised algorithms from recognizing their hypotheses, even for oriented triangle gadgets. [Arc rectangles](../results/bermond-thomassen-digons/ARC-RECTANGLE-AMPLIFICATION.md) compresses arbitrary overlapping covers using circulation and integer allocation. [Feedback rectangles](../results/bermond-thomassen-digons/FEEDBACK-RECTANGLES.md) gives an exact all-degree theorem for two complete feedback rectangles or one rectangle with a single missing target per row. [Minimal outgoing cores](../results/bermond-thomassen-digons/MINIMAL-OUTGOING-CORES.md) preserves every weighted minimum out-degree while reducing the relevant neighborhood types and rank.
+
+### Bermond–Thomassen: weighted modules and sparse cycle incidence
+
+[Virtual module profiles](../results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md), [Weighted feedback pivots](../results/bermond-thomassen-digons/WEIGHTED-TRANSVERSAL-SUBSTITUTION.md), [Quotient avoidance](../results/bermond-thomassen-digons/WEIGHTED-QUOTIENT-AVOIDANCE.md), [Pseudoforest rounding](../results/bermond-thomassen-digons/PSEUDOFOREST-FRACTIONAL-ROUNDING.md), and [Incidence treewidth two](../results/bermond-thomassen-digons/INCIDENCE-TREEWIDTH-TWO.md) with [audit](../results/bermond-thomassen-digons/AUDIT.md#packing-profiles-and-weighted-quotient-transversals). The exact minimum-degree applications have separate structural hypotheses. No independent review.
+
+### Bermond–Thomassen: safe substitution and completion complexity
+
+[Substitution closure](../results/bermond-thomassen-digons/SUBSTITUTION-CLOSURE.md), [Packing-safe completion complexity](../results/bermond-thomassen-digons/PACKING-SAFE-COMPLETION.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#safe-substitution-and-completion-complexity). Cycle counts are preserved on induced subsets in the recognized substitution class; hardness applies to detecting a completion certificate only.
+
+### Bermond–Thomassen: conservative closure and domination
+
+[Digon-deletion domination](../results/bermond-thomassen-digons/DIGON-DOMINATION.md) and [Triangle-preserving completion](../results/bermond-thomassen-digons/TRIANGLE-PRESERVING-CLOSURE.md), with [written audit](../results/bermond-thomassen-digons/AUDIT.md#conservative-closure-and-domination). These are sufficient certificates for the cycle packing result at the exact degree threshold. No independent review.
+
+### Bermond–Thomassen: tournament remainders
+
+[Component–block flow](../results/bermond-thomassen-digons/COMPONENT-BLOCK-FLOW.md), [Tournament-remainder complexity](../results/bermond-thomassen-digons/TOURNAMENT-REMAINDER-HARDNESS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#componentblock-flow). The exact Hall criterion for clique blocks and the degree-two hardness boundary concern the tournament-remainder certificate only; no independent review.
+
+### Bermond–Thomassen: matched hole covers
+
+[Matched hole covers](../results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#matched-hole-covers). A fixed missing-pair cover can be tested by bipartite matching; no algorithm for selecting such a cover or result for unrestricted inputs is claimed.
+
+### Bermond–Thomassen: joint degree and digon structure
+
+[Two-degree digon shell](../results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](../results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#joint-degree-digon-obstructions). The exact obstruction concerns digons only; the ordinary cycle-packing consequence through order three times the target plus two requires the extra degree hypothesis.
 
 ### Bermond–Thomassen: heterogeneous two-interface closure
 

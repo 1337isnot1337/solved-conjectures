@@ -50,6 +50,12 @@ EXTERNAL_CREDIT = {
         f"{REPOSITORY}/pull/1268",
         "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
     ),
+    "jin-nebel-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the proof was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with the Lean formalization, review, numerical recomputation and drafting.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -356,6 +362,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s dissociated-subset problem": "erdos-963-dissociated-subsets",
     "Frankl–Füredi's zero-or-two problem": "frankl-furedi-zero-two",
     "Erdős’s square-mean basis problem": "erdos-1192-quadratic-energy",
+    "Jin–Nebel’s unimodality conjecture": "jin-nebel-unimodality",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Hart–Rowley’s involution length profile conjectures": "hart-rowley-involution-lengths",
     "Hofstadter’s consecutive-sum sequence": "erdos-423-hofstadter",
@@ -953,16 +960,19 @@ class Builder:
             raise ValueError("Two source documents produce the same public route")
 
     @staticmethod
-    def result_slug(value) -> str | None:
+    def result_slug(value, source: str = "") -> str | None:
         for node in nodes(value):
             if node.get("t") == "Link":
-                match = re.match(r"results/([^/]+)(?:/|$)", node["c"][2][0])
+                href = node["c"][2][0]
+                if source:
+                    href = posixpath.normpath(posixpath.join(posixpath.dirname(source), href))
+                match = re.match(r"results/([^/]+)(?:/|$)", href)
                 if match:
                     return match.group(1)
         return None
 
     def readme_result_entries(self) -> list[tuple[int, str, str]]:
-        """Read the compact index down the left half, then down the right."""
+        """Read the visible table, then the dropdown table; each down its left half, then its right."""
         expected = ["Problem", "Lean verification status"] * 2
         tables = []
         for block in self.documents["README.md"].ast["blocks"]:
@@ -971,32 +981,47 @@ class Builder:
             head = block["c"][3][1]
             if head and [clean_text(plain(cell[-1])) for cell in head[0][1]] == expected:
                 tables.append(block)
-        if len(tables) != 1:
-            raise ValueError("README needs exactly one ranked four-column result table")
-        rows = [row[1] for body in tables[0]["c"][4] for row in body[3]]
-        if not rows or any(len(row) != 4 for row in rows):
-            raise ValueError("README result rows need four columns")
+        if not 1 <= len(tables) <= 2:
+            raise ValueError("README needs a ranked four-column result table, optionally followed by one dropdown table")
         entries = []
         seen = set()
-        for offset in (0, 2):
-            for index, row in enumerate(rows):
-                problem, verification = row[offset][-1], row[offset + 1][-1]
-                text = clean_text(plain(verification))
-                if not clean_text(plain(problem)) and not text and offset == 2 and index == len(rows) - 1:
-                    continue
-                slug = self.result_slug(problem)
-                rank_text = clean_text(plain(problem, skip_links=True))
-                match = re.fullmatch(r"([1-9][0-9]*)\.", rank_text)
-                if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
-                    raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
-                rank = int(match[1])
-                if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                    raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
-                if slug in seen:
-                    raise ValueError(f"Duplicate README result row: {slug}")
-                seen.add(slug)
-                entries.append((rank, slug, text))
+        for table in tables:
+            rows = [row[1] for body in table["c"][4] for row in body[3]]
+            if not rows or any(len(row) != 4 for row in rows):
+                raise ValueError("README result rows need four columns")
+            before = len(entries)
+            for offset in (0, 2):
+                for index, row in enumerate(rows):
+                    problem, verification = row[offset][-1], row[offset + 1][-1]
+                    text = clean_text(plain(verification))
+                    if not clean_text(plain(problem)) and not text and offset == 2 and index == len(rows) - 1:
+                        continue
+                    slug = self.result_slug(problem)
+                    rank_text = clean_text(plain(problem, skip_links=True))
+                    match = re.fullmatch(r"([1-9][0-9]*)\.", rank_text)
+                    if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
+                        raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
+                    rank = int(match[1])
+                    if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
+                        raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
+                    if before and len(entries) == before and rank == entries[-1][0]:
+                        raise ValueError(f"README tied rank {rank} is split between tables")
+                    if slug in seen:
+                        raise ValueError(f"Duplicate README result row: {slug}")
+                    seen.add(slug)
+                    entries.append((rank, slug, text))
         return entries
+
+    def catalogue_order(self, results):
+        """Ranked pairs first, then unranked results in the order listed in the guide."""
+        order = [slug for _, slug, _ in self.readme_result_entries()]
+        for source in ("docs/partial-results.md", "README.md"):
+            for link in nodes(self.documents[source].ast["blocks"]):
+                if link.get("t") == "Link":
+                    slug = self.result_slug(link, source)
+                    if slug in results and slug not in order:
+                        order.append(slug)
+        return order + [slug for slug in results if slug not in order]
 
     def read_results(self):
         category = "Mathematics"
@@ -1067,16 +1092,7 @@ class Builder:
         unknown_aliases = set(aliases) - set(found)
         if unknown_aliases:
             raise ValueError(f"Search aliases reference unknown results: {sorted(unknown_aliases)}")
-        order = [slug for _, slug, _ in self.readme_result_entries()]
-        for node in self.documents["README.md"].ast["blocks"]:
-            for link in nodes(node):
-                if link.get("t") == "Link":
-                    slug = self.result_slug(link)
-                    if slug in found and slug not in order:
-                        order.append(slug)
-        for slug in found:
-            if slug not in order:
-                order.append(slug)
+        order = self.catalogue_order(found)
         for slug in order:
             result = found[slug]
             search_parts = [result.title, result.category, result.summary, slug.replace("-", " ")]
@@ -1313,7 +1329,7 @@ class Builder:
   <div id="result-list" class="result-list">{''.join(rows)}</div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
-<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a></p></aside>'''
+<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a> <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
         self.save_page("", self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page"), title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
         (self.output / "search.json").write_text(json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n")

@@ -4,9 +4,17 @@
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../results/ruzsa-uniform-progressions/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
 
+## Liang’s slice-period conjecture
+
+Complete for the fixed-heap-two slice, on the definitions of the Prove2Me mission. `Rb_box` checks a packed outcome table on a 3 × 32 × 32 box with `decide +kernel`; shift lemmas and induction on the number of counters extend it to all heap sizes. Contributed by [@Jaaaayden](https://github.com/Jaaaayden); the proof was found by Claude Opus 5.5. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification)
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean counts Féray’s ordered factors conditional on the class of στ and bounds their cycle counts. Lean identifies the unconditional word law and computes the ordinary character moment of its conditional class-product distribution. Three representation-theoretic inputs suffice for the word’s total-variation rate and limit. The symmetric-group energy, uniform character and Witten-zeta estimates, the sharp asymptotic and the two cycle limits still require formalization. [Conditional theorem and review](../results/feray-conjugate-power-word/MIXING-REDUCTION.md) · [Conditional counts and cycle bounds](../results/feray-conjugate-power-word/FORMALIZATION.md).
+
+## Jin–Nebel’s unimodality conjecture
+
+Complete for the conjecture. The statement defines the Gaussian binomial coefficient in `ℕ[X]` by the $`q`$-Pascal rule, $`[j]_q`$ and unimodality, and asks for both parts for every $`m\ge n\ge1`$ and every even $`j\ge2`$. `JinNebel.main` proves `JinNebel.Conjecture` through a reduction to rectangles and four regimes: explicit formulas for small heights, a quasi-polynomial kernel with B-spline concavity for heights five to ten, Fourier estimates for larger heights, and a finite certificate over 14 888 rectangles evaluated by the kernel. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24805380](https://doi.org/10.5281/zenodo.24805380). [Lean scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification).
 
 ## Bressoud–Goulden’s unimodality conjecture
 

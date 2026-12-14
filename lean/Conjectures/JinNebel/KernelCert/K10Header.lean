@@ -1,0 +1,14 @@
+import Conjectures.JinNebel.KernelBound
+
+/-!
+# §4, (B3) run: header and negative-index check for `b = 10` (`ℓ = 2520`)
+-/
+
+namespace JinNebel.KB
+
+/-- Bounds `L·e_j` of (3) for `b = 10` (`ℓ = 2520`). -/
+def Ebd10 : List ℤ := [260418850407389584454620859596800000000000, 5240208829446036658575743385600000000000, 200718276013662309779987496960000000000, 761721840034598877123103948800000000, 82621941259219257702481920000000000, 1116197654401445350971801600000000, 0]
+
+theorem ebCheckHeader10 : ebCheckHeader 10 2520 123 Ebd10 = true := by decide +kernel
+
+end JinNebel.KB

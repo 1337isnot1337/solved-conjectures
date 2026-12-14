@@ -4,7 +4,7 @@ These results have written proofs but no Lean formalization. The third column gi
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
-| Bermond–Thomassen conjecture (partial) | Not formalized | [Digon, cut, fractional, repair-certificate and layered results](../results/bermond-thomassen-digons/). |
+| Bermond–Thomassen conjecture (partial) | Not formalized | [Joint-degree digons, repair, safe completion, weighted modules and sparse incidence](../results/bermond-thomassen-digons/). |
 | Meyniel’s conjecture (partial) | Not formalized | [Staging, obstruction and mobile endgames](../results/meyniel-cop-number/). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |
@@ -216,7 +216,6 @@ These results have written proofs but no Lean formalization. The third column gi
 | Misère Domination Game | Not formalized | The [written proof](../results/misere-domination-game/PROOF.md) gives exact congruences for paths and cycles and solves impartial misère octal 0.337. [Independent game checker](../results/misere-domination-game/verify.py). |
 | Plambeck–Siegel infinite quotient conjecture for 0.3312 | Not formalized | [Written transfer proof](../results/plambeck-siegel-03312/PROOF.md) and [exact recurrence certificate](../results/plambeck-siegel-03312/verify.py) prove infinitude. |
 | Liang’s 0.3123 slice problem | Not formalized | [Written transfer proof](../results/liang-03123-slice/PROOF.md) and [exact certificate](../results/liang-03123-slice/verify.py) solve Open Problem 6.2. |
-| Liang’s slice-period conjecture | Not formalized | [Exact transfer proof](../results/liang-slice-period/PROOF.md) and [certificate](../results/liang-slice-period/check.py) refute Conjecture 4.3 with an unbounded family. |
 | Builder–Blocker general position complexity conjecture | Not formalized | The [written proof](../results/builder-blocker-general-position-complexity/PROOF.md) establishes PSPACE-completeness for both starters at diameter two. [Exact minimax checker](../results/builder-blocker-general-position-complexity/verify.py). |
 | Permutation digraph general position conjecture | Not formalized | The [written proof](../results/permutation-digraph-general-position/PROOF.md) refutes equality on the entire stated parameter range. [Directed-distance checker](../results/permutation-digraph-general-position/verify.py). |
 | General position number of oriented trees | Not formalized | The [written proof](../results/general-position-oriented-trees/PROOF.md) gives a chain-partition formula and a linear-time recurrence. [Independent checker](../results/general-position-oriented-trees/verify.py). |
