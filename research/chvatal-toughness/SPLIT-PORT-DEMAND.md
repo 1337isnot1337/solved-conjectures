@@ -104,3 +104,26 @@ This is an obstruction in the projected split graph, not a
 high-toughness counterexample. A valid proof still needs actual
 cycle connectivity, not just additive separator reserves and
 feasible endpoint capacity.
+
+## Threshold reduction to universal clique separators
+
+Let U be the class of graphs with a separating clique universal to all
+outside vertices, and C the complete-component-interface class above.
+If all s-tough graphs in U are Hamiltonian for some integer s≥1, then
+every nonempty graph H satisfies π(H)≤δ_s(H). Otherwise take two disjoint
+copies of H and join them both to a clique of size 2δ_s(H). Any separating
+cut deletes the clique, and the two independently maximized δ_s
+charges certify toughness s. Deleting the clique from a Hamilton
+cycle would need 2π(H)>2δ_s(H) outside paths. This is an s-tough
+non-Hamiltonian graph in U, a contradiction. The copies need not
+be connected; deleting the nonempty clique separates them.
+
+For any t≥3s/2, δ_t(H)≥(t/s)δ_s(H): use an s-maximizing deletion
+and note that the removed-vertex cost is subtracted once rather
+than multiplied by t/s. Hence δ_t(H)≥3π(H)/2 for every H.
+The split projection above proves all t-tough graphs in C Hamiltonian.
+Since U⊆C, the existence of a bounded toughness threshold is
+therefore equivalent for these two structural classes. This
+equivalence is not an implication for arbitrary tough graphs:
+the proof neither forces the complete interface nor proves
+that U has any finite threshold.
