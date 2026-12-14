@@ -16,6 +16,6 @@ The [subcubic tree completion theorem](TUTTE-PADDING.md) gives an exact two-visi
 
 The [prescribed single-visit extension](PRESCRIBED-SINGLE-VISITS.md) allows any chosen set of at most t vertices to be visited once in a t-tough graph, for t at least three, with exactly two visits elsewhere.
 
-The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct ports and stitches Hamilton paths under its local hypotheses. The [rotation–matching theorem](ROTATION-MATCHING-CLOSURE.md) gives Hamiltonicity under an explicit toughness bound when a clique has a low-chromatic complement. These are not the unrestricted conjecture.
+The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct ports and stitches Hamilton paths under its local hypotheses. The [rotation–matching theorem](ROTATION-MATCHING-CLOSURE.md) gives Hamiltonicity under an explicit toughness bound when a clique has a low-chromatic complement. The [nonclique core extension](NONCLIQUE-CORES.md) allows a matching-preserving degree-sum or connectivity certificate and gives Hamilton paths with prescribed core ends. These are not the unrestricted conjecture.
 
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

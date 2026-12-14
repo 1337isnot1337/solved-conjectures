@@ -2181,3 +2181,6 @@ jobs:
       - name: Check real separator attachment allocation
         if: ${{ !contains(steps.scope.outputs.skip, ',v481,') }}
         run: python3 -B results/chvatal-toughness/check_separator_attachments.py
+      - name: Replay marked rotation and separator matching states
+        if: ${{ !contains(steps.scope.outputs.skip, ',v482,') }}
+        run: python3 -B results/chvatal-toughness/check_rotation_matching.py
