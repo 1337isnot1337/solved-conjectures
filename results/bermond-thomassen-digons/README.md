@@ -37,6 +37,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Two-degree digon shell](TWO-DEGREE-DIGON-SHELL.md)
 - [Exact joint-degree digon profile](JOINT-DEGREE-DIGON-PROFILE.md)
 - [Matched hole covers](MATCHED-HOLE-COVER.md)
+- [Component–block flow](COMPONENT-BLOCK-FLOW.md)
+- [Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.

@@ -103,3 +103,11 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Matched hole covers
 
 [Matched hole covers](MATCHED-HOLE-COVER.md). Audited the maximum-barrier restoration count, alternating-path argument for jointly saturating the barrier and cover, and inherited semicomplete degree floor. Supplementary enumeration checked 5,168 simultaneous-saturation cases, 3,835 maximum-barrier instances, and 10,725 local mutual-degree cover instances. These are checks, not a substitute for the written proof. No independent review, formalization, priority claim, or unrestricted resolution.
+
+## Component–block flow
+
+[Component–block flow](COMPONENT-BLOCK-FLOW.md). Checked both directions of the Gallai–Edmonds assignment, the alternating-path exchange that keeps maximum cardinality while saturating the barrier, the deficit identity, and the exact scope of the clique-block case. Exhaustive assignment comparison agreed on 6,170 small deterministic incidence patterns, including 2,816 with positive deficiency. Only the written proof supports the general statement. No independent review, Lean formalization, priority claim, or unrestricted resolution.
+
+## Tournament-remainder complexity
+
+[Tournament-remainder complexity](TOURNAMENT-REMAINDER-HARDNESS.md). Audited the Tovey sign-occurrence bound, disjoint short missing paths, forced sentinels, exact two-sided degree floors, and both reductions. Checked 193 small SAT instances against survivor selection and 37,777 vertices for the degree construction. Every hardness instance already has the required cycles: this is a complexity result for the certificate only. No independent review, Lean formalization, or priority claim.
