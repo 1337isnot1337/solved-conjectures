@@ -76,3 +76,21 @@ Since the original quotient is (2,3)-sparse and even, $s\le 2d-v-k0-3-m0$ and $o
 For h=0, j=0 so there are no active good-degree-two vertices, nor any odd correction in the active-order estimate. The elementary edge bound becomes $2t\le4d−m0−11$. Because the protected budget theorem gives s≥2, we have m0≤2d−7. Thus $25t\le50d-25m0/2-275/2\le92d−276−24m0$ for d≥5. Finally H0=0 forces r=1,a=u=0,β=s−1 and j=0. The elementary active-order inequality with no cyclic edges gives $2t\le2d−2k0−|B|−3$, hence $t\le d−3$. Again m0≤2d−7 suffices. These exceptional cases do not rely on assuming R is even or ignoring its odd vertices.
 
 The quantitative inequalities were separately replayed on 3,368,619 half-integer/odd-budget parameter shapes and 7,680 independent odd-degree rank patterns.
+
+## A cycle-and-patch packing obstruction
+
+Let $Q_C$ be the terminal host of the theorem. Suppose it contains vertex-disjoint, nontrivial bridgeless connected subgraphs $H_1,\ldots,H_j$, not necessarily induced. Give each patch the weight $2|V(H_i)|-|E(H_i)|-2$. In a failed support their total weight is at most
+```text
+2(b−t) − v − k0 − 4,
+```
+where v is the number of bricks and k0 the number of old components outside C. For vertex-disjoint cycles this is a bound on the sum of their lengths minus two each. A single cycle therefore has length at most $2(b-t)-v-k0-2$, a substantially stronger obstruction than “not Hamiltonian” when the intrinsic width is moderately above t.
+
+To justify the construction, in any bridgeless connected graph begin with a connected bridgeless subgraph U. Contract U and remove resulting loops. If vertices remain outside, an edge at the contracted vertex lies on a cycle, because contraction of a connected subgraph preserves the lack of bridges (a remaining edge still has a walk avoiding it). A simple cycle in the contraction lifts to an ear with both ends in U and all internal vertices outside, possibly with both ends the same real vertex. It has at least two edges, and costs at most twice its number of newly included vertices. Adding the ear preserves bridgeless connectivity. Starting from one vertex this builds a bridgeless spanning subgraph on N vertices with at most 2(N−1) edges; a parallel 2-cycle is allowed in the contraction.
+
+Contract the disjoint patches in $Q_C$, use this ear construction on the resulting bridgeless graph, then expand each patch and keep its own edges. The new spanning subgraph is bridgeless: every patch edge already has an internal bypass, and an outside edge has a bypass in the contracted graph that lifts to a walk using connected patches. Its edge count is at most
+```text
+2(b_C−1) − Σ_i (2|V(H_i)|−|E(H_i)|−2).
+```
+Adding the exterior-tree budget v−k0 and applying the theorem gives the claimed bound. This construction works for odd-degree protected subgraphs as well; it does not assume an even spanning patch. The quantitative removable-edge bound can be used as a second certificate by taking the saving between this constructed protection and the full quotient.
+
+The constructive ear bound was replayed in 1,539 selected patch states across 762 even graphs, with 3,534 ears; every selected edge was checked against deletion and all patch edges were retained.

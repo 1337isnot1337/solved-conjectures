@@ -156,3 +156,57 @@ for(let n=3;n<=7;n++)for(let z=0;z<1536;z++){
  assert(3*(n2+gr1)<=3*gr0+4*J.length+o,{n,K,H,J,edGood,n2,o,gr0,gr1});oddRank++;
 }
 console.log(JSON.stringify({qShapes,oddRank}));
+
+let patchGraphs=0, patchRuns=0, checkedEars=0, earEdges=0;
+function build(n,E,M,D=-1){
+ const G=Array.from({length:n},()=>[]);
+ E.forEach(([a,b],i)=>{if((M>>i&1)&&i!==D){G[a].push({x:a,y:b,i});G[b].push({x:b,y:a,i});}});
+ return G;
+}
+function complete(n,E,patches){
+ const nodes=Array.from({length:n},(_,v)=>v);
+ const fixed=new Set;
+ for(const P of patches){for(const edge of P.ids)fixed.add(edge);for(const v of P.nodes)nodes[v]=P.nodes[0];}
+ const C=[...new Set(nodes)], c=C.length, rank=new Map(C.map((v,i)=>[v,i]));
+ const graph=E.map(([a,b])=>[rank.get(nodes[a]),rank.get(nodes[b])]);
+ const live=new Set([0]),used=new Set;
+ while(live.size<c){
+  const e=graph.findIndex(([a,b])=>live.has(a)!==live.has(b));
+  assert(e>=0,{n,E,patches,live:[...live]});
+  const [a,b]=graph[e], outside=live.has(a)?b:a;
+  const map=v=>live.has(v)?c:v;
+  const G=Array.from({length:c+1},()=>[]);
+  for(let i=0;i<graph.length;i++)if(i!==e){
+   const [a,b]=graph[i].map(map);if(a!==b){G[a].push({x:a,y:b,i});G[b].push({x:b,y:a,i});}
+  }
+  const p=find(G,outside);assert(p[c]!==undefined,{graph,live:[...live],e});
+  used.add(e);live.add(outside);
+  let cnt=1,added=1;
+  for(let y=c;y!==outside;){const arc=p[y];used.add(arc.i);if(arc.x!==outside){assert(!live.has(arc.x),{arc,live:[...live]});live.add(arc.x);added++;}y=arc.x;cnt++;}
+  assert(cnt<=2*added,{cnt,added});checkedEars++;earEdges+=cnt;
+ }
+ const ids=new Set([...fixed,...used]), mask=bits([...ids]), bound=2*(c-1)+fixed.size;
+ assert(ids.size<=bound,{n,E,patches,ids:[...ids],bound});
+ const connect=(skip)=>find(build(n,E,mask,skip),0).filter(x=>x!==undefined).length===n;
+ assert(connect(-1)&&Array.from(ids).every(connect),{n,E,patches,ids:[...ids]});
+ patchRuns++;
+}
+for(let n=3;n<=6;n++){
+ const all=ar(0,n).flatMap(a=>ar(a+1,n).map(b=>[a,b]));
+ for(let S=0;S<1<<all.length;S++){
+  const E=all.filter((_,i)=>S>>i&1),D=du(build(n,E,(1<<E.length)-1));
+  if(D.some(d=>d<2||d%2)||find(build(n,E,(1<<E.length)-1),0).filter(x=>x!==undefined).length!==n)continue;
+  patchGraphs++;
+  const candidates=[];
+  for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)for(let c=b+1;c<n;c++){
+   const nodes=[a,b,c], ids=[[a,b],[b,c],[a,c]].map(([a,b])=>E.findIndex(([u,v])=>u===a&&v===b));
+   if(ids.every(i=>i>=0))candidates.push({nodes,ids});
+  }
+  complete(n,E,[]);
+  if(candidates.length)complete(n,E,[candidates[0]]);
+  let pair=null;
+  for(const A of candidates)for(const B of candidates)if(A.nodes.every(v=>!B.nodes.includes(v))){pair=[A,B];break;}
+  if(pair)complete(n,E,pair);
+ }
+}
+console.log(JSON.stringify({patchGraphs,patchRuns,checkedEars,earEdges}));
