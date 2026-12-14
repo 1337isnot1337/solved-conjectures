@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
-[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved.
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
@@ -151,6 +151,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Partial Lean verification of Féray’s word law
+
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). The three estimates, the sharp asymptotic and the two cycle limits remain open in Lean.
 
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 

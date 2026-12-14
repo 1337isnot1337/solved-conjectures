@@ -7,3 +7,5 @@
 Four packed matchings in the doubled graph can be completed using a copy-disjoint, parity-balanced forest of alternating switches. A minimum-cost certificate for compatible rectangles and a parity test for synchronizing provisional switch colors are included. The full conjecture remains open.
 
 [Proof and direct audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/297)
+
+[Matching alternatives for competing ports](PORT-MATCHING.md) finds a minimum-cost repair within a supplied rectangle system and gives a barrier for larger all-or-none matching gadgets.
