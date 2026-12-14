@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Sample compression and fractional Helly order
+
+The [unranked partial result](results/sample-compression-votes/) determines the worst-case number of first representatives needed for strict majority and the sharp fractional Helly order in terms of primal VC dimension. [Linear sample compression](https://github.com/1337isnot1337/solved-conjectures/issues/2456) remains open. Written proof with author checks only.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
