@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Holroyd–Talbot trace limits and signed lifts
+
+The [near-extremal obstruction](results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. The [signed-lift equality theorem](results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. The general graph conjecture remains open.
+
 ## 14 December 2026 — Borg signed-set strictness
 
 The [written proof](results/borg-signed-set-strictness/PROOF.md) resolves the strictness statement using equality in ordered weighted sums and reverse-shift connectivity. Borg’s reduction and Chang–Liu–Liu already imply the weak star bound. The [mixed-alphabet theorem](results/borg-signed-set-strictness/HETEROGENEOUS.md) gives the corresponding criterion with different alphabet sizes. No independent review or Lean verification.
