@@ -117,3 +117,73 @@ in an assigned set outside I. Strong connectivity alone does
 not imply a directed Hamilton cycle. Thus this formulation
 isolates the remaining global cyclic-order difficulty even
 after the local capacities have been paid.
+
+## At most two equality shores can always be absorbed
+
+Under the complete-interface hypotheses of the certificate, an
+order-minimal counterexample with integer t≥2 must have at least
+three equality shores. Use any disjoint allocation supplied above.
+For an equality i, its actual B_i has at least p_i+t vertices:
+use the charge on the proper subfamily consisting of this shore.
+Thus it sees at least t ports beyond its own assigned p_i.
+
+If there is one equality shore, all those other ports belong to
+strict objects or remain unused, so it has an anchor. With two
+equality shores, if only one has an anchor, the other must reach
+it, giving one directed chain. If each has an anchor and there
+is an arc between them, again use one chain. If each has an
+anchor and there is no such arc, each sees at least t≥2 different
+actual anchor vertices; choose distinct vertices. Even if both
+belong to the same strict object, its two distinct designated
+endpoints suffice.
+
+It remains that neither of the two equality shores sees any
+anchor. The union of their boundaries then lies inside their
+own two assigned port sets, of total size p_1+p_2. A proper
+family of shores would have at least p_1+p_2+t actual ports,
+a contradiction. Hence there are only these two shores.
+If a separator vertex remained unallocated, it would be
+outside their union and survive after deleting that union and
+the two maximizing shore cuts. Toughness would again require
+at least p_1+p_2+t boundary vertices. Thus S is precisely the
+two assigned sets. Each shore sees some port of the other, so
+the directed two-cycle opens and joins the two equality
+cycles to a single Hamilton cycle. This proves the claim
+and in particular excludes a complete-interface two-shore
+clique separator even when its two attachment sets cross.
+
+## Near-tight separators and actual degree closure
+
+A further necessary witness follows without building chains.
+If every shore can be allocated p_i+1 distinct actual separator
+vertices, it can be woven and closed directly. Therefore an
+order-minimal non-Hamiltonian complete-interface example has a
+Hall-deficient shore family I. If this family is proper, its
+boundary reserve t forces at least t+1 equality shores in I:
+write each strict δ_i−p_i as at least one and compare
+|union B_i|≥sum δ_i+t against |union B_i|<sum(p_i+1).
+If the bad family is the full index set, then
+|S|−sum δ_i<e, where e is the number of equality shores.
+Here the defect-maximizing cuts witness a genuinely near-tight
+global physical cut; a big unused separator budget would
+satisfy Hall instead.
+
+One can also use the primary [Hoàng–Robin closure lemma](https://arxiv.org/abs/2303.03479)
+on an edge-maximal minimum-order example of integer toughness t≥3.
+Write r=floor((2t+1)/3), so r≥2 and t≥(3r−1)/2.
+Its missing edges must have degree sum at most n−r−1
+(the closure is n−r, **not** n−t). In particular every nonuniversal
+vertex misses at least 2t+r vertices, using the minimum
+degree bound 2t. At a complete-interface clique separator,
+if s∈S is not in B_i and J(s) lists the shores whose boundaries
+contain s, the same degree-sum test gives
+```math
+\Delta(H_i)+|B_i|+\sum_{j\in J(s)}|H_j|
+\le \sum_j|H_j|-r .
+```
+Use a maximum-degree vertex of H_i, whose total degree is
+Δ(H_i)+|B_i|, and the exact degree of s, which is
+|S|−1+sum_{j∈J(s)}|H_j|. Thus the separator cannot have a
+nearly universal column of actual incidence unless it is fully
+universal. This is an additional necessary constraint, not a
+claim that degree closure enforces the interface.

@@ -70,3 +70,26 @@ for _ in range(600):
     assert all(edge(a,b) in E for a,b in zip(W,W[1:]+W[:1]))
     cycles+=1
 print(f"Checked {anchor} literal anchor-flow equivalences and {cycles} directed chain assemblies.")
+
+
+# Two equality cycles: verify the direct-anchor / one-chain / spanning
+# two-cycle dichotomy from the real neighbourhood constraints.
+count=0
+for _ in range(1000):
+    t=rng.randint(2,4);p=[rng.randint(t,t+3),rng.randint(t,t+3)]
+    strict=rng.randint(0,3);free=rng.randint(0,4)
+    P=[set(range(p[0])),set(range(p[0],sum(p)))]
+    S=sum(p)+3*strict+free
+    owner=[-2]*sum(p)+[j for j in range(strict) for _ in range(3)]+[None]*free
+    B=[P[i]|{v for v in range(S) if rng.random()<.35} for i in range(2)]
+    if any(len(B[i])<p[i]+t for i in range(2)):continue
+    U=B[0]|B[1]
+    if (strict>0 or len(U)<S) and len(U)<sum(p)+t:continue
+    R=[{v for v in B[i] if owner[v]!=-2} for i in range(2)]
+    D=[bool(B[i]&P[1-i]) for i in range(2)]
+    finite=(any(a!=b or owner[a] is None for a in R[0] for b in R[1])
+        or any(R[i] and D[1-i] for i in range(2))
+        or ((not R[0] and not R[1]) and strict==0 and free==0 and all(D)))
+    assert finite,(p,B,strict,free)
+    count+=1
+print(f"Checked {count} valid boundary pairs for the two-equality closure dichotomy.")
