@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Erdős–Gyárfás single-overlap low excess
 
-[Marked planar single-overlap low-excess theorem](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes eight and ten switches in the specified marked simple planar brace.
+[Marked planar single-overlap theorem](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes all switch totals in the specified marked simple planar brace.
 
 ## 14 December 2026 — Marked simple planar Erdős–Gyárfás brace exclusion
 

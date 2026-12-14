@@ -71,4 +71,4 @@ AJBJ: C I0 I2 I1 a L x U YA Yv YB P d D0 c N C
 JABJ: C I0 I2 I1 a L x U YJ Yh YM Yw YB Yv YA N C
 JAJB: C I0 I2 I1 a L x U YJ P Bprime R0 u D0 c N C
 ```
-All used frame edges are unmarked (inside the displayed hexagons, the unmarked F, or the short switch faces); the mark cannot touch either interleaver. These cycles exclude ten switches when both shorts interleave. **Twelve switches remain open in this note.**
+All used frame edges are unmarked (inside the displayed hexagons, the unmarked F, or the short switch faces); the mark cannot touch either interleaver. These cycles exclude ten switches when both shorts interleave. **The [twelve-switch continuation](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWELVE-SWITCHES.md) closes the remaining simple planar case.**

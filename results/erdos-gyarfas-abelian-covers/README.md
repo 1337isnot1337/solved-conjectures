@@ -108,4 +108,6 @@ independent pinned-kernel replay.
 
 ### Marked planar single-overlap low excess
 
-[Marked planar single-overlap low-excess theorem](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes the specified singly overlapping brace with a visible mark and eight or ten switches. The final corridor has explicit physical 16-cycles. Twelve switches remain open. No independent review or full conjecture claim.
+[Marked planar single-overlap theorem](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes the specified singly overlapping brace with a visible mark for all switch totals. The ten-switch corridor gives explicit 16-cycles and the twelve-switch proof excludes both contact layouts. No independent review or full conjecture claim.
+
+The [twelve-switch continuation](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWELVE-SWITCHES.md) completes the stated simple planar exclusion.

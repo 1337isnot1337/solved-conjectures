@@ -8,7 +8,7 @@ dependencies and proof scope are separate from the site checks.
 [Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
 
 
-[Marked planar single-overlap low-excess theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) is a written structural partial with an exact replay checking sixteen-cycles in the eight final corridor port orders. No independent review or Lean verification is claimed.
+[Marked planar single-overlap theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) is a written structural partial with an exact replay checking sixteen-cycles in the eight final corridor port orders. No independent review or Lean verification is claimed.
 
 ## Erdős’s primitive sets at prescribed scales
 
