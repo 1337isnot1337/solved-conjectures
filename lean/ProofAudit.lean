@@ -13706,7 +13706,11 @@ run_cmd do
     `FernandesTwoToken.G_connected,
     `FernandesTwoToken.counterexample,
     `FernandesTwoToken.not_conjectureA1,
-    `FernandesTwoToken.not_conjectureA1Iff]
+    `FernandesTwoToken.not_conjectureA1Iff,
+    `BevanTwoCoin.cost_mono,
+    `BevanTwoCoin.upper_grid,
+    `BevanTwoCoin.lower_grid,
+    `BevanTwoCoin.bevan_two_coin_asymptotic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
