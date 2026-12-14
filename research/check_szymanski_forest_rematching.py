@@ -4,6 +4,7 @@ rng = Random(7192)
 count = 0
 pairs = 0
 repeated = 0
+geodesics = 0
 for n in range(2, 8):
     for trial in range(70):
         traces = [[('s',i), 0, *[rng.randrange(5) for _ in range(3)], ('t',i)] for i in range(n)]
@@ -55,10 +56,24 @@ for n in range(2, 8):
             solutions.append(tuple(perm))
         assert len(set(solutions))==len(solutions)
         count+=len(solutions)
+        for im,jm in combinations(range(len(solutions)),2):
+            a,b=solutions[im],solutions[jm]
+            inv={v:i for i,v in enumerate(a)}
+            p=[inv[v] for v in b]
+            seen=set()
+            cycles=0
+            for v in range(n):
+                if v in seen: continue
+                cycles+=1
+                while v not in seen:
+                    seen.add(v)
+                    v=p[v]
+            assert n-cycles==(im^jm).bit_count()
+            geodesics+=1
         for mask,a in enumerate(solutions):
             for bit in range(n-1):
                 if mask>>bit&1==0:
                     b=solutions[mask | (1<<bit)]
                     assert sum(x!=y for x,y in zip(a,b))==2
                     pairs+=1
-print(f'PASS {count} switch settings, {pairs} adjacent pairs, {repeated} systems with shared input transitions')
+print(f'PASS {count} switch settings, {pairs} adjacent pairs, {repeated} systems with shared input transitions, {geodesics} transposition distances')
