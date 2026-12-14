@@ -74,6 +74,28 @@ argument bounds demand even with intersecting boundary cliques and an
 arbitrarily sparse skeleton. It is the *real* boundary adjacency, not
 the added clique edges, that drives the switch.
 
+## Pooling virtual visits in boundary groups
+
+There is also an automatic pooled budget. For every distinct
+inclusion-maximal actual boundary B, group all pockets with that exact
+boundary. Suppose
+\[
+\sum_{i:B_i=B}(k_i-1)\ \ge\ lpha(G[B])-1
+\]
+in every such group. Smaller-boundary pockets require just their one
+mandatory visit. Then every Hamiltonian torso lifts.
+Indeed, choose the same minimizing Hamilton cycle as above and send each
+nonreal skeleton edge to any inclusion-maximal group whose B contains
+its two ends. Such a group exists by eligibility and finiteness.
+Temporarily assign all edges sent to a given group to one representative
+pocket. The independent-start argument proves that the number sent to the
+group is at most α(G[B])−1; it is not necessary that the representative
+can already route these paths. Now distribute the virtual edges among
+the group members using their pooled spare capacities; every assignment
+within the group has the same eligibility. Together with one mandatory
+visit per pocket, all local budgets hold. Thus overlapping or identical
+boundaries need not each bear the worst individual budget.
+
 ## Toughness of the simultaneous torso
 
 Take W⊆V(J) with at least two components of J−W, and delete only its
