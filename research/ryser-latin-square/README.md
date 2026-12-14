@@ -1,6 +1,14 @@
 # Ryser’s Latin square conjecture
 
-**14 December 2026.** The [local deletion theorem](resilience.md) gives a full
+**14 December 2026, arbitrary Latin squares.** A [three-column walk](mixing.md)
+gives a sufficient spectral condition for completing every small partial transversal.
+For any fixed positive exponent below one twelfth, gap at least the
+reciprocal of that power of the order suffices at large orders. A large
+counterexample must have a [bottleneck of linear size](mixing.md#a-necessary-bottleneck-of-linear-size)
+in each choice of roles. [Examples and checks](mixing-audit.md) include
+the direct powers of the Fano square. Slow mixing remains possible.
+
+**14 December 2026, group tables.** The [local deletion theorem](resilience.md) gives a full
 transversal for every sufficiently large Latin square agreeing with an
 odd abelian group table outside a fixed small fraction of each row,
 column and symbol class. It also characterizes completion with a
