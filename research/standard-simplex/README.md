@@ -23,6 +23,12 @@ Gaussian mass, at every fixed positive correlation below one. Global
 optimality remains open here. Written research without independent
 review.
 
+[Discrete four-candidate theorem](FOUR_VOTE.md) transfers the local
+estimate to balanced low-influence rules with sufficiently large
+first-degree nuclear norm. This includes a fixed neighborhood of
+ordinary plurality. The quantitative deficit measures distance to a
+linear score rule chosen from the first-degree coefficients.
+
 The November audit below predates the December deposits of
 [Lu](https://doi.org/10.5281/zenodo.25177958) on three cells and
 [Henry](https://doi.org/10.5281/zenodo.25164967) on four cells up to
