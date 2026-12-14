@@ -79,3 +79,35 @@ for(let t=2;t<=7;t++){
  planted++;
 }
 console.log('Many odd ports: '+planted+' planted exact-tight full-width instances with k=t, checking all families and forced port orientation.');
+
+for(const k of [6,8,10,12]){
+ const h=0,q=2*k+1, full=(1<<q)-1;
+ let X=0,Y=0,O=1;
+ const P=Array.from({length:k},(_,i)=>[2*i+1,2*i+2]),d=[0,0,0], S=[];
+ for(let i=0;i<k;i++){
+  const [u,v]=P[i];
+  X|=i<=k-2?bit(u):0;
+  Y|=i<k-2?bit(v):i===k-1?bit(u):0;
+  O|=i>=k-2?bit(v):0;
+  S.push(bit(u)|bit(v),1|bit(u)|bit(v));d[2]++;
+  d[i===k-2?0:i===k-1?1:i%2]++;
+ }
+ for(let i=0;i<k/2;i++){S.push(1|bit(1),1|bit(2));d[0]++;d[1]++;}
+ A.deepEqual(d,[k,k,k]); A.equal(X|Y|O,full);
+ const all=[X,Y,O], sigma=I=>S.filter(x=>x&I).length-k*all.filter(g=>(I&g)===g).length-k;
+ A.deepEqual([sigma(X),sigma(Y),sigma(O),sigma(X|Y),sigma(X|O),sigma(Y|O)],[k/2-2,k/2-2,2,0,0,0]);
+ function metrics(I,wrong){
+  let m=0,r=0,b=0;
+  P.forEach(([u,v],i)=>{
+   const p=Boolean(I&bit(u)),z=Boolean(I&bit(v));
+   m+=Number(p===z);r+=Number(!p&&!z);
+   const chosen=(i===k-1&&wrong)?z:p;
+   b+=Number(!chosen&&(p||z));
+  });
+  return {g:m+r+sigma(I), b, bound:m+r+2*sigma(I)};
+ }
+ A.equal(metrics(X,true).g,k/2); A.equal(metrics(Y,true).g,k/2); A.equal(metrics(X|Y,true).g,k-2);
+ A.equal(metrics(Y,true).b,k-1);A.equal(metrics(Y,true).bound,k-2);
+ for(const I of [X,Y,X|Y]){const a=metrics(I,false);A(a.b<=a.bound);}
+}
+console.log('Disjoint-vulnerable obstruction: four even-k symbolic group counts and corrected choices replayed.');
