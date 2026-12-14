@@ -2144,6 +2144,9 @@ jobs:
       - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v465,') }}
         run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py
+      - name: Check the composite inert triangular-pair obstruction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v474,') }}
+        run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/check_inert.py
       - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v466,') }}
         run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py

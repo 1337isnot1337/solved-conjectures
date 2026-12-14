@@ -29,7 +29,7 @@ We completely bypass fundamental solutions, elliptic curves, and linear forms in
 200000\, n^2 (c')^4 < d' < 1200\, n^3 (c')^3.
 ```
 
-3. **Strong divisibility of Pell numbers:** In Zone 2, the odd integer $`n`$ divides both $`P_{2l} P_{2l+2}`$ and $`P_{2j} P_{2j+2}`$, forcing $`n < \beta^{g_1+g_2+g_3+g_4}/1024`$ where $`g_1 = \gcd(l,j)`$, $`g_2 = \gcd(l,j+1)`$, $`g_3 = \gcd(l+1,j)`$, $`g_4 = \gcd(l+1,j+1)`$ and $`\beta = 3 + 2\sqrt{2}`$. Comparing this upper bound with the two Zone 2 lower bounds on $`n`$ forces $`3l + 3 \le j \le 4l - 1`$ and $`g_1 + g_2 + g_3 + g_4 \ge \max(8l - 2j + 7,\, 2j - 6l + 3)`$, which is impossible for all $`l \ge 5`$.
+3. **Strong divisibility of Pell numbers:** In Zone 2, the odd integer $`n`$ divides both $`P_{2l} P_{2l+2}`$ and $`P_{2j} P_{2j+2}`$, forcing $`n < \beta^{g_1+g_2+g_3+g_4}/1024`$ where $`g_1 = \gcd(l,j)`$, $`g_2 = \gcd(l,j+1)`$, $`g_3 = \gcd(l+1,j)`$, $`g_4 = \gcd(l+1,j+1)`$ and $`\beta = 3 + 2\sqrt{2}`$. Comparing this upper bound with the two Zone 2 lower bounds on $`n`$ forces $`3l + 3 \le j \le 4l - 1`$ and $`g_1 + g_2 + g_3 + g_4 \ge \max(8l - 2j + 7,\, 2j - 6l + 3)`$, which leaves only $`(l,j)=(6,21)`$ for $`l\ge5`$. There the exact common divisor is $`4{,}241{,}055`$, below the lower bound $`5{,}921{,}781`$ from (6).
 
 Notice that this proof handles **all** odd $`k \ge 1`$ uniformly, including $`k = 1`$ ($`p \in \{3, 5\}`$, $`n \in \{1, 3\}`$), with zero reliance on external Diophantine bounds.
 
@@ -422,7 +422,7 @@ f_3(x) &:= (-512x - 80x^3) + (-120 + 196x - 92x^2 + 11x^3)\sqrt{1 - x} + (120 + 
 
   which vanishes at $`r = 5, 7, 9`$ and is strictly positive for all odd $`r \ge 11`$; direct check confirms cancellation at $`r = 1, 3`$.
 
-For the numerical upper bounds, note that for all $`r`$ in the summation range, the rational prefactor is strictly less than $`2`$ in (1)–(3) and strictly less than $`10`$ in (4)–(5) (since $`2r - 3 > 2(r-4)`$, $`2r - 5 > 2(r-6)`$, and similarly for $`f_3`$), while $`|\binom{1/2}{r}|`$ decreases with $`r`$. Bounding the tail by a geometric series with ratio $`x^2 \le 65918161^{-2} < 3 \times 10^{-16}`$ yields all five bounds immediately from the leading coefficients $`\frac{1}{4}`$, $`\frac{1}{8}`$, $`\frac{1}{32}`$, $`\frac{15}{512} = 0.029296875`$, and $`\frac{13}{2048} = 0.00634765625`$. $`\square`$
+For the numerical upper bounds, note that for all $`r`$ in the summation range, the rational prefactor equals $`2`$ in (1)–(2), is strictly below $`2`$ in (3), and is strictly below $`10`$ in (4)–(5) (since $`2r - 3 > 2(r-4)`$, $`2r - 5 > 2(r-6)`$, and similarly for $`f_3`$), while $`|\binom{1/2}{r}|`$ decreases with $`r`$. Bounding the tail by a geometric series with ratio $`x^2 \le 65918161^{-2} < 3 \times 10^{-16}`$ yields all five bounds immediately from the leading coefficients $`\frac{1}{4}`$, $`\frac{1}{8}`$, $`\frac{1}{32}`$, $`\frac{15}{512} = 0.029296875`$, and $`\frac{13}{2048} = 0.00634765625`$. $`\square`$
 
 ### 7.2. Elimination of Five Overlapping Intervals
 
