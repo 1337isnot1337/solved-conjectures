@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Loebl–Komlós–Sós conjecture: high-degree cores
+
+[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
