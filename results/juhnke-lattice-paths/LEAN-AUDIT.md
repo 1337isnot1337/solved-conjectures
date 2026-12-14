@@ -98,7 +98,7 @@ All files are under `lean/Conjectures/` and use the `Juhnke` namespace.
 
 ## Verification
 
-The [complete verification receipt](../../docs/verification/juhnke-20261124/receipt.json)
+The [complete verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/receipt.json)
 records a fresh strict compilation of all 18 project modules imported by
 `Conjectures.JuhnkePathsTheorem`, with warnings treated as errors. The
 unchanged repository all-owned audit checked 577 declarations, including
@@ -110,7 +110,7 @@ The required endpoints include both natural-count conclusions and the
 literal-list, cut, maximal-run, alternating-composition, polynomial, and
 original-endpoint bridges. This checks the semantic connection to the
 source, in addition to the final coefficient inequalities. The repository’s
-unchanged [stock kernel replay](../../docs/verification/juhnke-20261124/replay.log)
+unchanged [stock kernel replay](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/replay.log)
 passed for all 18 modules. The receipt records all source hashes, the
 verification-script hashes, and the pinned Lean 4.35.0 toolchain.
 

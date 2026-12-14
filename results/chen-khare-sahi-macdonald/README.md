@@ -55,7 +55,7 @@ this exact frozen nineteen-module closure, including all 41 object parts.
 The combined repository gate and hosted validation remain separate pending
 checks.
 
-See the [stable-Hall receipt](../../docs/verification/lean-cks-hall-20261121/receipt.json) and [literal witness](../../lean/Conjectures/ChenKhareSahiOrthogonality.lean).
+See the [stable-Hall receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-hall-20261121/receipt.json) and [literal witness](../../lean/Conjectures/ChenKhareSahiOrthogonality.lean).
 
 ### Separate compatibility checkpoint
 
@@ -67,7 +67,7 @@ modules.
 
 All 16 existing modules passed fresh strict Lean 4.35 compilation with warnings treated as errors. The complete owned/private audit checked 1,454 declarations, including 1,254 theorem declarations, 816 private declarations and all 49 required endpoints. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. Independent stock-kernel replay of the revised closure and the combined repository gate remain pending. The README badge remains partial.
 
-[Compatibility receipt](../../docs/verification/lean-cks-compatibility-20261121/receipt.json).
+[Compatibility receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-compatibility-20261121/receipt.json).
 
 ## Files
 

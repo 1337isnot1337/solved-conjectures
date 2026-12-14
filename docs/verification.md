@@ -2589,11 +2589,11 @@ The three-module source closure of `Conjectures.ThueMorseSignDensity` passed str
 
 ## Ferroni–Higashitani’s first-three interior Ehrhart question
 
-The [scoped receipt](verification/lean-ferroni-higashitani-complete-20261124/receipt.json) covers the full `Conjectures.FerroniHigashitaniEhrhart` closure, including the closed and interior counts, the polynomial reflection identity, and the original inequality. Run `python3 scripts/verify_lean_target.py --root Conjectures.FerroniHigashitaniEhrhart --require FerroniHigashitani.question_5_12a --out /tmp/ferroni-lean` from the repository root with pinned Lean and Mathlib installed. The [aggregate workflow](../.github/workflows/lean.yml) uses the updated imports, audit endpoints, and replay registry. The exact Python checker remains a supplementary independent computation.
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-ferroni-higashitani-complete-20261124/receipt.json) covers the full `Conjectures.FerroniHigashitaniEhrhart` closure, including the closed and interior counts, the polynomial reflection identity, and the original inequality. Run `python3 scripts/verify_lean_target.py --root Conjectures.FerroniHigashitaniEhrhart --require FerroniHigashitani.question_5_12a --out /tmp/ferroni-lean` from the repository root with pinned Lean and Mathlib installed. The [aggregate workflow](../.github/workflows/lean.yml) uses the updated imports, audit endpoints, and replay registry. The exact Python checker remains a supplementary independent computation.
 
 ## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
-Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
+Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
 
 Reproduce the isolated closure with `cd lean && lake env python3 ../scripts/verify_gravgaard_lee_upper_lower.py`. The protected aggregate attempt is preserved with its failed dependency-cache result; it does not assert an aggregate pass.
 
@@ -2613,7 +2613,7 @@ The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blo
 
 ## Coulangeon–Lazzarini’s two-shell counterexample
 
-The [scoped receipt](verification/lean-coulangeon-lazzarini-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-coulangeon-lazzarini-20261124/receipt.json)
 records strict compilation, the all-owned axiom audit and pinned replay
 for the integer shell theorem and its full-rank real lattice realization.
 The registered endpoints include first-shell order, moment equivalence and
@@ -2621,14 +2621,14 @@ the dimension-ten refutation.
 
 ## Gravgaard–Lee’s mixed Lüroth sumset
 
-The [scoped receipt](verification/lean-gravgaard-lee-mixed-luroth-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-mixed-luroth-20261124/receipt.json)
 records strict compilation, an all-owned axiom audit and pinned kernel replay
 for both modules in the local closure. The source intervals and every real
 residue are covered by the registered endpoints.
 
 ## Gravgaard–Lee’s large-digit Lüroth sumset
 
-The [scoped receipt](verification/lean-gravgaard-lee-large-luroth-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-large-luroth-20261124/receipt.json)
 records strict compilation, the all-owned axiom audit and stock-kernel replay
 for `Conjectures.GravgaardLeeLargeLuroth`. The registered endpoints cover the
 source series, the witness expansions and Conjecture 2.12.
@@ -2639,7 +2639,7 @@ From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy.py`. The [de
 
 ## An exact power-rank formula for a rank-six recurrence
 
-The [complete closure receipt](verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow, now retired, reproduced the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
+The [complete closure receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow, now retired, reproduced the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
 
 ## Eriksson’s quantum Schrijver and Bethe conjectures
 
@@ -2647,7 +2647,7 @@ Run `python3 -I -B results/quantum-schrijver/check_bounds.py` from the repositor
 
 ## Johnson's conjecture
 
-The [complete closure receipt](verification/johnson-20261124/receipt.json), finished 24 November 2026 at 17:06:28 UTC, records thirty fresh strict module compilations, the unchanged audit of all 1,195 owned declarations (1,006 theorems and 28 private declarations), eight required endpoints, and unchanged stock-kernel replay. It checks the full finite-tuple source statement and the general circular-product theorem. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted.
+The [complete closure receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json), finished 24 November 2026 at 17:06:28 UTC, records thirty fresh strict module compilations, the unchanged audit of all 1,195 owned declarations (1,006 theorems and 28 private declarations), eight required endpoints, and unchanged stock-kernel replay. It checks the full finite-tuple source statement and the general circular-product theorem. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted.
 
 The `lean-johnson.yml` workflow, now retired, reproduced this target check. The target receipt does not assert the repository-wide gate for unrelated entries; hosted and aggregate results remain separate. The existing Python checker is a supplementary diagnostic, not a proof premise.
 
@@ -2677,7 +2677,7 @@ For the [rank-four interlacing supplement](../results/caiolo-ferroni-hoster/RANK
 
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 
-The [complete target receipt](verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
+The [complete target receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
 
 The dedicated `lean-juhnke.yml` workflow, now retired, reproduced the target check with `scripts/verify_lean_target.py`. Its target receipt does not claim repository-wide verification of unrelated entries. The existing exact diagnostic checker also passed dimensions 3 through 62; the Lean theorem has unbounded dimension and step-count parameters.
 
@@ -2752,11 +2752,11 @@ fresh stock replay remains pending. This nineteen-module replay shares
 only seven modules with that closure and does not certify its other nine
 modules.
 
-See the [stable-Hall receipt](verification/lean-cks-hall-20261121/receipt.json).
+See the [stable-Hall receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-hall-20261121/receipt.json).
 
 ## KVZ complete local verification
 
-The full gamma-quotient theorem has an exact 15-module closure. The [receipt](verification/lean-kvz-20261121/receipt.json)
+The full gamma-quotient theorem has an exact 15-module closure. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kvz-20261121/receipt.json)
 records all strict source commands, frozen source and object hashes, the
 complete owned/private audit, and stock-kernel replay. All 62 required
 endpoints passed. The mathematical scope includes arbitrary real translated
@@ -2777,12 +2777,12 @@ remain separate pending checks.
 
 All 16 existing modules passed fresh strict Lean 4.35 compilation with warnings treated as errors. The complete owned/private audit checked 1,454 declarations, including 1,254 theorem declarations, 816 private declarations and all 49 required endpoints. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. Independent stock-kernel replay of the revised closure and the combined repository gate remain pending. The README badge remains partial.
 
-[Receipt](verification/lean-cks-compatibility-20261121/receipt.json) and [complete owned audit](verification/lean-cks-compatibility-20261121/audit.log). The current endpoints use the standard monic triangular Macdonald eigenfunctions. Stable Hall orthogonality followed by specialization is being formalized separately. The manuscript's literal truncated finite-variable Hall pairing conflicts with that convention; the [degree-three diagnostic](https://github.com/1337isnot1337/solved-conjectures/issues/201#issuecomment-7065320695) must be reconciled before claiming a full literal-source formalization.
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-compatibility-20261121/receipt.json) and [complete owned audit](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-compatibility-20261121/audit.log). The current endpoints use the standard monic triangular Macdonald eigenfunctions. Stable Hall orthogonality followed by specialization is being formalized separately. The manuscript's literal truncated finite-variable Hall pairing conflicts with that convention; the [degree-three diagnostic](https://github.com/1337isnot1337/solved-conjectures/issues/201#issuecomment-7065320695) must be reconciled before claiming a full literal-source formalization.
 
 ## Chow complete local verification
 
 The unweighted strict strengthening and its weak initial case have a checked 11-module closure. The positive-parameter extension remains written only.
-The [receipt](verification/lean-chow-20261121/receipt.json) records every strict
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-chow-20261121/receipt.json) records every strict
 source command, all source and object hashes, the complete owned/private
 axiom audit, and exact stock-kernel replay. All 48 required endpoints passed.
 The source bridge uses actual signed permutations and their descent statistic.
@@ -2790,13 +2790,13 @@ The combined repository gate and hosted verification remain separate.
 
 ## Oravcová–Soták local verification checkpoint
 
-All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](verification/lean-named-20261121/oravcova-receipt.json) binds the exact project sources and objects, the full declaration audit and the kernel replay. [Source records](verification/lean-named-20261121/oravcova-source-evidence.json) cover every new file. The [literal data comparison](verification/lean-named-20261121/oravcova-literal-data-comparison.json) independently matches the source certificate tables. `R5`–`R8` remain explicit inputs. The combined package gate and hosted validation are separate.
+All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json) binds the exact project sources and objects, the full declaration audit and the kernel replay. [Source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-source-evidence.json) cover every new file. The [literal data comparison](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-literal-data-comparison.json) independently matches the source certificate tables. `R5`–`R8` remain explicit inputs. The combined package gate and hosted validation are separate.
 
 ## Vishnyakova complete local verification
 
 The original sampled-sequence and weighted root-radius theorems have a
 checked 17-module closure. The
-[receipt](verification/lean-vishnyakova-20261121/complete-receipt.json)
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-vishnyakova-20261121/complete-receipt.json)
 records source and object hashes, strict source commands, the complete axiom
 audit, and stock-kernel replay. The audit covers all 439 declarations,
 including 172 private declarations and all 66 required endpoints.
@@ -2807,7 +2807,7 @@ repository gate and hosted verification of this checkpoint remain separate.
 
 ## Bernardi–Morales local verification checkpoint
 
-The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](verification/lean-named-20261121/bernardi-receipt.json) records exact source/object hashes and toolchain pins; [source records](verification/lean-named-20261121/bernardi-source-evidence.json) preserve all 13 strict successes; the [kernel log](verification/lean-named-20261121/bernardi-kernel.log) covers the exact local module union. The scope is the full fixed-map tree and fixed-surjection event identities, including their source semantics. The combined repository gate is not claimed by this checkpoint.
+The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-receipt.json) records exact source/object hashes and toolchain pins; [source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-source-evidence.json) preserve all 13 strict successes; the [kernel log](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-kernel.log) covers the exact local module union. The scope is the full fixed-map tree and fixed-surjection event identities, including their source semantics. The combined repository gate is not claimed by this checkpoint.
 
 ## Ekhad–Zeilberger’s most unfair bet conjecture
 
@@ -2829,7 +2829,7 @@ With SymPy 1.14 installed, run `python results/kauers-koutschan-recurrence/verif
 
 ## Circular-index local verification checkpoint
 
-The main circulant theorems and C31/C33 regular examples have a checked 19-module closure. The [receipt](verification/lean-named-20261121/circular-receipt.json), [all-owned inventory](verification/lean-named-20261121/circular-all-owned-inventory.json), and [raw kernel log](verification/lean-named-20261121/circular-kernel.log) record the exact source/object hashes, compiler/checker pins, 171 required theorem endpoints, and replay of only that closure. The receipt distinguishes the individual strict source checks from the subsequent combined audit and replay. It does not attest to the complete shared-package gate or to the nonregular Section 7 certificates.
+The main circulant theorems and C31/C33 regular examples have a checked 19-module closure. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json), [all-owned inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-all-owned-inventory.json), and [raw kernel log](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-kernel.log) record the exact source/object hashes, compiler/checker pins, 171 required theorem endpoints, and replay of only that closure. The receipt distinguishes the individual strict source checks from the subsequent combined audit and replay. It does not attest to the complete shared-package gate or to the nonregular Section 7 certificates.
 
 ## Requirements
 
@@ -3178,7 +3178,7 @@ The [Wright Lean module](../lean/Conjectures/FerreiraSimonWright.lean) now prove
 the original universal conjecture false through its continuous beta-zero
 family, directly from the infinite series. Strict compilation, the full
 owned-declaration axiom audit, and stock-kernel replay passed; the
-[receipt](verification/lean-wright-20261121/wright-receipt.json) records the
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-wright-20261121/wright-receipt.json) records the
 exact source, objects, compiler, audit, and replay. The written positive-beta
 refinements are not formalized, and the combined repository gate is pending.
 
@@ -3407,17 +3407,17 @@ Run `python3 results/shifted-lonely-runner-counterexamples/check_ma_profile.py` 
 
 ## Baricz–Pogány coefficient positivity
 
-The existing result package's standard-library diagnostic is `python3 results/baricz-pogany-coefficients/verify.py`. It checks the formal-series identities and finite source fixtures described in its [landing page](../results/baricz-pogany-coefficients/). The full coefficient theorem and source-recurrence endpoint are Lean-verified; the [local receipt](verification/lean-named-20261121/baricz-receipt.json) records strict source compilation, the all-owned axiom audit, and stock-kernel replay.
+The existing result package's standard-library diagnostic is `python3 results/baricz-pogany-coefficients/verify.py`. It checks the formal-series identities and finite source fixtures described in its [landing page](../results/baricz-pogany-coefficients/). The full coefficient theorem and source-recurrence endpoint are Lean-verified; the [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json) records strict source compilation, the all-owned axiom audit, and stock-kernel replay.
 
 ## Oravcová–Soták distance-graph classification
 
-Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
 
 Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It checks all sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
 
 ## Johnson–Kaya–Matzke path spectra
 
-Run `python3 results/babai-spectrum-paths/verify.py` with assertions enabled. The standard-library script computes the chromatic number of every distance graph of `P_n` with `2 <= n <= 14`, 16,369 distance sets in all, and checks that each `Spec(P_n,k)` is the interval from `ceil(n/(n-k))` to `k+1`. It also checks the independence bound by exhaustive search for `n <= 10` and the integer `m` of Johnson–Kaya–Matzke's Theorem 2.3. The [Lean formalization](../lean/Conjectures/BabaiPathSpectrum.lean) proves both bounds and every realization for all admissible `n,k`; [local validation](verification/lean-named-20261121/babai-receipt.json) passed strict sources, all-owned axioms, and stock-kernel replay. The finite Python check is supplementary.
+Run `python3 results/babai-spectrum-paths/verify.py` with assertions enabled. The standard-library script computes the chromatic number of every distance graph of `P_n` with `2 <= n <= 14`, 16,369 distance sets in all, and checks that each `Spec(P_n,k)` is the interval from `ceil(n/(n-k))` to `k+1`. It also checks the independence bound by exhaustive search for `n <= 10` and the integer `m` of Johnson–Kaya–Matzke's Theorem 2.3. The [Lean formalization](../lean/Conjectures/BabaiPathSpectrum.lean) proves both bounds and every realization for all admissible `n,k`; [local validation](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json) passed strict sources, all-owned axioms, and stock-kernel replay. The finite Python check is supplementary.
 
 ## Lean proofs
 
@@ -3458,7 +3458,7 @@ The [status report](lean-status.md) records the exact statements checked and dep
 
 The two `results/bernardi-morales-delta/` verifiers use only the Python standard library. `verify.py` directly constructs the delta process and checks all membership coefficients for 71 fixed maps and 111,721 process pairs, including nonsurjective maps. It also checks 25 arbitrary-matrix determinant identities in sizes two through six. `verify_events.py` builds the source's cyclic I/J event matrices literally and compares every membership coefficient for 342 marked-surjection profiles and 438,952 exact determinants. These are independent finite checks of the [tree proof](../results/bernardi-morales-delta/PROOF.md) and [event proof](../results/bernardi-morales-delta/EVENT_PROOF.md), which cover every admissible parameter.
 
-`results/gilmore-crossing-nesting/verify.py` compares the literal matrix product and the independently implemented recurrence through row seven, and compares the first column with all perfect matchings on at most twelve vertices. All four variables remain formal. The [written proof](../results/gilmore-crossing-nesting/PROOF.md) proves the identity in every row. The complete Lean proof and its [local validation receipt](verification/lean-named-20261121/gilmore-receipt.json) cover every row; the finite Python checks are supplementary.
+`results/gilmore-crossing-nesting/verify.py` compares the literal matrix product and the independently implemented recurrence through row seven, and compares the first column with all perfect matchings on at most twelve vertices. All four variables remain formal. The [written proof](../results/gilmore-crossing-nesting/PROOF.md) proves the identity in every row. The complete Lean proof and its [local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/gilmore-receipt.json) cover every row; the finite Python checks are supplementary.
 
 `results/chow-conjecture/verify.py` compares signed-permutation enumeration with the refined recurrence through rank six, checks the separate Stembridge identity through rank 32, and checks exact degree, squarefreeness, consecutive gcd, and cutoff identities. These are finite consistency checks. The [written proof](../results/chow-conjecture/PROOF.md) uses Savage–Visontai's published theorem and a separate strictness argument for every rank.
 
@@ -3569,8 +3569,8 @@ evidence before writing a passing receipt.
 [Run 44524198858/job 135562276051](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44524198858/job/135562276051)
 passed for source snapshot `9f51470529423e8135c08de881cd56f5b1fd9a95`.
 It checked 563 owned declarations, including 424 theorems and 11 private
-declarations. The [original receipt](verification/two-insertions-exact-44524198858/receipt.json)
-and [authenticated original evidence](verification/two-insertions-exact-44524198858/)
+declarations. The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858/receipt.json)
+and [authenticated original evidence](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858)
 are public. Receipt preservation performs byte and policy validation;
 it is not an additional Lean proof run. This component pass is separate
 from the full merged-package gate.
@@ -3589,8 +3589,8 @@ all 11 modules as exact singleton stock-kernel targets. Source, configuration,
 transitive helper, compiler, checker, object and process-evidence hashes are
 fixed and rechecked.
 
-The [passed original receipt](verification/six-spectrum-realization-44527134869/receipt.json)
-and [authenticated evidence](verification/six-spectrum-realization-44527134869/)
+The [passed original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/six-spectrum-realization-44527134869/receipt.json)
+and [authenticated evidence](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-spectrum-realization-44527134869)
 cover 392 owned declarations, 306 theorems and 30 private declarations.
 The gate establishes realization of the proposed six-speed values; universal
 classification and the full accepted-package verification are separate.
@@ -3620,9 +3620,9 @@ endpoints. Only `propext`, `Classical.choice` and `Quot.sound`
 were allowed. All 72 modules passed exact singleton stock-kernel replay in
 fresh one-worker processes.
 
-The [unchanged raw receipt](verification/hyperplane-main-exact-44531509741/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/receipt.json)
 has SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
-The [preservation record](verification/hyperplane-main-exact-44531509741/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/preservation.json)
 authenticates the actual original source, object, audit, log and progress
 bytes. Artifact `14535236819` has ZIP SHA-256 `27d65f3b5d667260dfad8d639f6d1182a3b5e54c032a2e2954d7764e060fe638`.
 
@@ -3650,9 +3650,9 @@ all 25 required theorem endpoints, and all 81 exact singleton stock-kernel
 replays. Sources and audit used warnings as errors without a linter override;
 the only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`.
 
-The [unchanged receipt](verification/loneliness-large-norm-exact-44530735399/receipt.json)
+The [unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/receipt.json)
 has SHA-256 `fba4b952a87271f9691e983dd69dafc0be5c07617e412884eb82f2894ec2fef5`.
-The [preservation record](verification/loneliness-large-norm-exact-44530735399/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/preservation.json)
 authenticates the actual original sources, objects, audit and process records.
 Artifact `14535137698` has ZIP SHA-256
 `b6678fb2e27c872d01a2bbd6bea9982abc42411e79999b6c4113961195ab3366`.
@@ -3751,10 +3751,10 @@ For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py`
 
 ## Fractional powers of geometric sums and sharp coefficient-segment bounds
 
-Run `cd lean && lake env python3 ../scripts/verify_kovalev_zero_free.py` for the full registered 21-module closure. It freshly builds the sources with warnings as errors, audits all owned declarations including private ones, and replays the exact project closure with the pinned stock kernel. The [receipt](verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) and [scope review](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) cover the full original square-root conjecture. The general-exponent and segment supplements are not claimed. The scoped gate does not replace the aggregate repository command or certify public deployment.
+Run `cd lean && lake env python3 ../scripts/verify_kovalev_zero_free.py` for the full registered 21-module closure. It freshly builds the sources with warnings as errors, audits all owned declarations including private ones, and replays the exact project closure with the pinned stock kernel. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) and [scope review](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) cover the full original square-root conjecture. The general-exponent and segment supplements are not claimed. The scoped gate does not replace the aggregate repository command or certify public deployment.
 ## Thue–Morse valuation conjecture
 
-The [Lean proof](../lean/Conjectures/ThueMorseValuation.lean) checks the original general clause’s disproof, the exponent-17 witness and the uniform family for k ≥ 11. The integer packing certificate is checked by ordinary kernel reduction. The [local receipt](../docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json) records source hashes, the complete owned/private axiom audit and stock-kernel replay.
+The [Lean proof](../lean/Conjectures/ThueMorseValuation.lean) checks the original general clause’s disproof, the exponent-17 witness and the uniform family for k ≥ 11. The integer packing certificate is checked by ordinary kernel reduction. The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json) records source hashes, the complete owned/private axiom audit and stock-kernel replay.
 
 From the repository root, build and replay the exact local closure with the pinned toolchain.
 
@@ -3766,7 +3766,7 @@ lake env python3 ../scripts/replay_lean.py --root Conjectures.ThueMorseValuation
 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
-The complete 22-module closure passed fresh strict source builds, the all-owned/private audit (505 declarations, 435 theorems, 32 private declarations, 42 required endpoints), and exact stock-kernel replay. The [receipt](verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json), [statement correspondence](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), and [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) bind the checks to the original all-count tail-minimum conjecture. Only the three allowed standard axioms occur. The portable command is `cd lean && lake env python3 ../scripts/verify_hartke_matching_excess.py`; the dedicated workflow preserves its result separately. The aggregate dependency-artifact and public-site obligations remain tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The complete 22-module closure passed fresh strict source builds, the all-owned/private audit (505 declarations, 435 theorems, 32 private declarations, 42 required endpoints), and exact stock-kernel replay. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json), [statement correspondence](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), and [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) bind the checks to the original all-count tail-minimum conjecture. Only the three allowed standard axioms occur. The portable command is `cd lean && lake env python3 ../scripts/verify_hartke_matching_excess.py`; the dedicated workflow preserves its result separately. The aggregate dependency-artifact and public-site obligations remain tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## First short-proof Lean batch
 

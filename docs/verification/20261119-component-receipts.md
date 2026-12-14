@@ -10,10 +10,10 @@ included.
 
 | Component | Exact snapshot | Modules | Required endpoints | Artifact | Receipt |
 | --- | --- | --- | --- | --- | --- |
-| evaluator | `df244bd98eb43f1efc32d92d8e002dc461be58bb` | 65 | 15 | `14522030744` | [JSON](motzkin-evaluator-df244bd9.json) |
-| rational-intervals | `ad125705ce715d289be1a89a74e42d6ac095402b` | 46 | 8 | `14524491171` | [JSON](motzkin-rational-intervals-ad125705.json) |
+| evaluator | `df244bd98eb43f1efc32d92d8e002dc461be58bb` | 65 | 15 | `14522030744` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-evaluator-df244bd9.json) |
+| rational-intervals | `ad125705ce715d289be1a89a74e42d6ac095402b` | 46 | 8 | `14524491171` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-rational-intervals-ad125705.json) |
 | prime-257 minimum-pair-20 | `10ebb0e4cc69c25871fd339f8207ced070a018d7` | 33 | 14 | `14524375870` | [JSON](loneliness-support257-10ebb0e4.json) |
-| fibers | `e911b12c6ee8eb2ae02a0226e855f9314b24237e` | 2 | 5 | `14521441889` | [JSON](hadamard598-fibers-e911b12c.json) |
+| fibers | `e911b12c6ee8eb2ae02a0226e855f9314b24237e` | 2 | 5 | `14521441889` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard598-fibers-e911b12c.json) |
 
 ## Archive SHA-256 values
 
@@ -37,7 +37,7 @@ snapshot. Its candidate gate and workflow have changed since that snapshot;
 this record preserves the historical receipt and does not relabel it as a
 check of the current gate. At that checkpoint the fiber module remained outside the accepted root. The
 later full length-598 registration includes it and the actual multiplier
-contradiction; see [the full receipt](hadamard598-multiplier-daa7d2c5.json).
+contradiction; see [the full receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard598-multiplier-daa7d2c5.json).
 
 Precise mathematical scopes and remaining hypotheses are in
 [the status report](../lean-status.md).
@@ -53,7 +53,7 @@ All 15 required endpoints passed; seven are new to the accepted audit.
 The two missing modules are now registered.
 
 [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44511430092/job/135519975225)
-· [Unmodified receipt](motzkin-relations-244cbd23.json).
+· [Unmodified receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-relations-244cbd23.json).
 
 - Artifact `14524686541` ZIP SHA-256: `e4747a7a28da369e25cb28c0d0d26f8d50793c8fa9faf28e2548660324a14ac9`.
 - Receipt SHA-256: `f04006021604da3cd93e6ec885452cc2f9d8765b0592770c103f325926ae1529`.

@@ -47,7 +47,7 @@ independent stock-kernel verification with unchanged sources:
 
 The exact jobs are in
 [run 44468683790](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44468683790)
-and [the machine-readable receipt](loneliness-3f6-component-receipts.json).
+and [the machine-readable receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/loneliness-3f6-component-receipts.json).
 The minor bound and six-speed runner adapter subsequently passed repaired
 local source checks; those repairs still need their complete hosted gates.
 

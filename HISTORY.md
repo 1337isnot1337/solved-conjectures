@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Repository maintenance: copied CI receipts removed
+
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read and one-off receipt scripts left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
+
 ## 14 December 2026 — Campaign steps stay on the research branch
 
 At the owner's direction, steps toward an open target that do not resolve it now stay on `research`: case exclusions, reductions and restricted or conditional lemmas, even when each is proved and checked. A campaign reaches `main` once, as a consolidated, independently reviewed package, when it resolves its target or proves a partial theorem that merits its own entry. Each campaign keeps at most one open pull request and updates its branch instead of replacing the pull request. Packages already on `main` are unchanged. See [`AGENTS.md`](AGENTS.md).
@@ -2578,7 +2582,7 @@ Lean proves the exact global lower bound and the unique class of minimizers for 
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
+Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
@@ -2598,7 +2602,7 @@ On 24 November 2026 the [complete Lean formalization](docs/kovalev-fractional-ta
 
 ## 2026-11-24: Formalize the Thue–Morse valuation disproof
 
-The [Lean proof](lean/Conjectures/ThueMorseValuation.lean) verifies the exponent-17 witness and the full uniform counterexample family for every k ≥ 11. See the [local build, axiom audit and kernel replay receipt](docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
+The [Lean proof](lean/Conjectures/ThueMorseValuation.lean) verifies the exponent-17 witness and the full uniform counterexample family for every k ≥ 11. See the [local build, axiom audit and kernel replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
 
 ## 2026-11-24 — Verify Ferroni–Higashitani Question 5.12(a) in Lean
 
