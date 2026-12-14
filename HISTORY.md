@@ -1,5 +1,10 @@
 # History
 
+## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
+
+[Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
 [Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.

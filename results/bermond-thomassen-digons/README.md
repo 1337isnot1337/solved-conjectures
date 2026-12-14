@@ -1,0 +1,12 @@
+# Bermond–Thomassen conjecture
+
+**Status:** Partial result on an open problem.
+
+**Lean status:** none.
+
+The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle. The unrestricted conjecture remains open.
+
+- [Proof](PROOF.md)
+- [Audit and prior art](AUDIT.md)
+
+Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
