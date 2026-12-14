@@ -37,7 +37,7 @@ theorem exceptional_count_le (n : ℕ) :
     _ ≤ ∑ g : Equiv.Perm (Fin n), 2 ^ cycleCount g := Finset.sum_le_sum_of_subset (Finset.subset_univ _)
     _ = _ := cycleMoment n
 
-private theorem logCutoff_iff {n : ℕ} (hn : 0 < n) (c : ℕ) :
+theorem logCutoff_iff {n : ℕ} (hn : 0 < n) (c : ℕ) :
     4 * Real.logb 2 n < (c : ℝ) ↔ n ^ 4 < 2 ^ c := by
   have h := Real.logb_lt_logb_iff (b := 2) (x := (n : ℝ) ^ 4) (y := (2 : ℝ) ^ c)
     (by norm_num) (by positivity) (by positivity)

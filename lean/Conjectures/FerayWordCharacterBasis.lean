@@ -28,7 +28,7 @@ theorem IrredChar.character (i : IrredChar G) : i.rep.character = i.val :=
 
 variable [Fintype G]
 
-private theorem char_pairing (i j : IrredChar G) :
+theorem char_pairing (i j : IrredChar G) :
     (Nat.card G : ℂ)⁻¹ * ∑ g : G, i.val g * j.val g⁻¹ = if i = j then 1 else 0 := by
   let := invertibleOfNonzero (show (Nat.card G : ℂ) ≠ 0 by exact_mod_cast Nat.card_pos.ne')
   rw [← i.character, ← j.character]

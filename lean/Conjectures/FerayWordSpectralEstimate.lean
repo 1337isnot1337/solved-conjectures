@@ -37,12 +37,12 @@ private theorem spectral_sum_bound {ι : Type*} [Fintype ι] (d a b : ι → ℝ
       congr 1
       ring
 
-private theorem eventually_quarter (a : ℝ) :
-    ∀ᶠ n : ℕ in atTop, (Real.log (Real.log n) + a) / Real.log n ≤ 1 / 4 := by
+theorem eventually_loglog_ratio_le (a : ℝ) {b : ℝ} (hb : 0 < b) :
+    ∀ᶠ n : ℕ in atTop, (Real.log (Real.log n) + a) / Real.log n ≤ b := by
   have hlog := Real.tendsto_log_atTop.comp (tendsto_natCast_atTop_atTop (R := ℝ))
   have h₁ := Real.isLittleO_log_id_atTop.tendsto_div_nhds_zero.comp hlog
   have h₂ := (tendsto_const_nhds (x := a)).mul (tendsto_inv_atTop_zero.comp hlog)
-  have h := (h₁.add h₂).eventually_le_const (show 0 + a * 0 < (1 : ℝ) / 4 by norm_num)
+  have h := (h₁.add h₂).eventually_le_const (show 0 + a * 0 < b by simpa)
   simpa only [Function.comp_apply, id_eq, zero_add, mul_zero, add_div, div_eq_mul_inv, add_mul] using h
 
 private theorem scale_bound {x a B : ℝ} (hx : 1 < x) (hB : 1 ≤ B)
@@ -88,7 +88,7 @@ theorem typicalClassMixing_of_character_estimates
   refine ⟨b * Real.exp (2 * a), mul_nonneg (by linarith) (Real.exp_pos _).le, ?_⟩
   have hlog := Real.tendsto_log_atTop.comp (tendsto_natCast_atTop_atTop (R := ℝ))
   have hloglog := Real.tendsto_log_atTop.comp hlog
-  filter_upwards [hFourier, hchar, hzeta, eventually_quarter a,
+  filter_upwards [hFourier, hchar, hzeta, eventually_loglog_ratio_le a (b := 1/4) (by norm_num),
     hloglog.eventually_ge_atTop (-a), eventually_ge_atTop 2] with n fourier chars zeta hquarter hlarge hn
   intro c hs hc
   have hn' : (1 : ℝ) < n := by exact_mod_cast (show 1 < n by omega)
