@@ -1,4 +1,4 @@
-# Two doubled pairs cannot survive a retained-mark trisum with ordinary seam
+# Retained-mark trisums cannot have an ordinary seam
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Self-audited structural partial. No independent review, priority claim or resolution of the conjecture.
 
@@ -21,3 +21,25 @@ The marked cube supplies two returns between the ends of every seam side without
 Two consecutive values 4 are impossible. Their two face arcs concatenate via the shared off-seam spoke to a physical diagonal path of length four, and the cube closes it to eight. Indeed the compressed faces share exactly the radial spoke, and a four-lift uses no leaf switch at its endpoint, so there is no shared physical extension. Enumerating the allowed values with sum at most 22 and congruent to 22 modulo 4 leaves just marked-side value 6 and the three unmarked values 4,8,4 in order: with marked-side 8 the sum has the wrong residue; with marked-side 10 the three fours are consecutive; with marked-side 6 the alternative all fours again fails. This applies to both unmarked factors with the same designated marked side.
 
 Now choose a diagonal that cuts across one pair of adjacent faces with values 4 and 8. The two exterior arcs concatenate (removing the doubled common spoke) to a simple length-eight diagonal path. The face with value 4 again guarantees no extra overlap at the far root of the common spoke. The same diagonal admits such a path in the other unmarked factor, since the side pattern is identical. The two paths have disjoint interiors and close into a physical 16-cycle. Thus the trisum with two doubled literal pairs and an ordinary seam is excluded. Split seam vertices and the other deletion counts are not covered.
+
+## Extension to zero or one doubled pair when the seam is ordinary
+
+The above ordinary-seam exclusion in fact holds for each deletion count d=0,1,2. There is exactly one clean factor (the marked cube) and two spoiled factors. With d=0, each other factor has degree excess two and holds two degree-four roots. With d=1, one other factor is cubic and holds the adjacent doubled pair, and the other has excess two and holds both remaining roots. Indeed those are the upper bounds from the clean-factor count, and failing to attain them would leave a second clean factor. Because the seam is ordinary and the noncubic capacities exhaust the full excess, each seam vertex has one spoke into each factor and no seam edges remain.
+
+The same nested-trisum argument shows the degree-excess-two factors are planar. At most one child can be noncubic, every interior split root of degree four would be in that child, and an outer cap square cannot meet two child interiors: then the two length-two returns would have to occur in two distinct children, at least one cubic. This leaves a clean cubic child with a square avoiding the outer cap and the split roots, impossible. The outer seam has ordinary degree three throughout each factor, so it is facial as before. The same signing argument applies to every internal face.
+
+In an excess-two factor, let i count interleavers among its two degree-four roots. The Euler excess before any physical expansion is minus sixteen, and the four plus twice i switching corners add 8+4i. Removing the seam face contribution of minus two, and using internal lengths 2 modulo 4 and at least six, gives
+
+```math
+L_0+L_1+L_2+L_3=18+4i-4J,qquad J ge 0.
+```
+
+Label side 0 to match the cube's internal mark. Each value is at most fourteen, since the sum is at most 26 and each is at least four. Cube returns of lengths 3 and 7 on sides 1,2,3 prohibit L_i=6,10,14 there, leaving 4,8,12. Returns of length 5 on side 0 prohibit 4,12 there; the sum congruence then forces L_0 to be 6,10,14.
+
+For consecutive sides i and i+1, their two exterior face arcs give a diagonal return of length L_i+L_(i+1)-4, or that length minus four if the far end of their common spoke is an interleaver. At an ordinary or noninterleaving far end the two physical arcs share just the spoke; at an interleaver they share its two-edge root return as well. The resulting route uses no other seam vertices. If either L_i is four, that face has no switch and the four-unit correction is impossible.
+
+With one doubled pair, the cubic factor's previous boundary conclusion supplies length-six and length-eight returns on each diagonal. Combining with these and with the cube prohibits diagonal lengths 4,8,10,12 in the noncubic factor. A value four on an unmarked side is therefore impossible: one of its neighboring sides is another unmarked side, with value 4,8 or12, and their diagonal return without correction would be 4,8 or12. All three unmarked side values would then be at least eight, giving sum at least 30. Contradiction.
+
+With no doubled pairs, both noncubic factors have the same restrictions from the marked cube. Consecutive unmarked 4,4 and 4,12 (in either order) are forbidden because their return is 4 or12, closing with a cube diagonal to 8 or16. With unmarked cost at most twenty, their three values in order can therefore only be 4,8,4; 8,4,8; 4,8,8; or 8,8,4. Each factor supplies an eight-edge return on both diagonals: use the two consecutive unmarked pairs. A 4,8 pair gives eight, and an 8,8 pair must make the four-unit correction (otherwise its twelve closes with the cube to sixteen), so also gives eight. Combining the corresponding eight-edge paths in the two factors gives sixteen.
+
+This eliminates the retained-mark trisum on an **ordinary seam for every possible deletion count**. Seams with one or more split roots remain open because paths into different factors may use different leaves and the boundary degree and Euler accounting then change.
