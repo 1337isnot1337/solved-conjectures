@@ -77,8 +77,32 @@ the arc exchanges the two types and negates the weight.
 
 This treats the mixed edge for which $a$ misses $c$. When $a$ sees
 $c$, promoting $a$ can itself compensate for the lost degree of $c$.
-The forced replacement used above then needs another argument.
+The next step handles this by changing the deleted edge.
 A circulation alone gives no contradiction.
 
 Written partial result, 14 December 2026. Direct checks only.
 No independent review, priority claim or Lean verification.
+
+## Passing a shared attachment to the other graph
+
+In fact the shared case reduces to the unshared one if we may
+switch members of the hypothetical equal-deck pair. Suppose $a$
+is adjacent to $c$ as well as $b$. Then $c$ has at least two low
+neighbors by the [common-neighbor exclusion](README.md#an-edge-in-the-second-layer).
+Write $s$ for their number.
+
+Delete $ac$. In the opposite completion the deficient $a$
+must receive the edge, but it cannot be joined back to $c$.
+The other endpoint has current degree $d+s-1>d$. Consequently
+the low set in the opposite completion is exactly the original
+one. The vertex $b$ remains single with low neighbor $a$, and
+$c$ has lost one low neighbor and one unit of degree. Its degree
+outside the low set remains $d$. Thus $bc$ is still an edge
+in the second layer, but $a$ now misses $c$.
+
+For $s=2$ this gives the four-path case. For $s>2$ it gives the
+circulation above with $s-1$ low neighbors at $c$. Hence if either
+second layer has an edge, **at least one member of the pair**
+has an unshared configuration subject to the
+[spectral restrictions](RESOLVENT.md). This transfer need not
+preserve the comparison graph or the isomorphism type.
