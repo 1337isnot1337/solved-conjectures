@@ -150,8 +150,9 @@ from collections import deque
 
 def match_caps(L,allow):
     owner={}
+    near=[sorted(A) for A in allow]
     def aug(i,seen):
-        for j in sorted(allow[i]):
+        for j in near[i]:
             if j in seen:continue
             seen.add(j)
             if j not in owner or aug(owner[j],seen):
@@ -263,7 +264,18 @@ for t in range(2,8):
         q=r.randrange(2,2*t+2);p=[r.randrange(t,t+3) for _ in range(q)]
         B=[set(range(q)) if s<q-1 else {i for i in range(q) if r.random()<.82} for s in range(sum(p))]
         if any(not X for X in B):continue
-        if not all(sum(any(m>>i&1 for i in A) for A in B)>=sum(p[i] for i in range(q) if m>>i&1)+t for m in range(1,(1<<q)-1)):continue
+        U=(1<<q)-1
+        hist=[0]*(U+1)
+        for A in B:hist[sum(1<<i for i in A)]+=1
+        for bit in range(q):
+            b=1<<bit
+            for block in range(b,U+1,2*b):
+                for m in range(block,block+b):
+                    hist[m]+=hist[m-b]
+        dem=[0]*(U+1)
+        for m in range(1,U+1):
+            b=m&-m;dem[m]=dem[m^b]+p[b.bit_length()-1]
+        if not all(len(B)-hist[U^m]>=dem[m]+t for m in range(1,U)):continue
         lift_tree(p,B,universal_tree(p,B));n_univ+=1
         if q<=t+2:
             T=generic_tree(q,B);assert T is not None
