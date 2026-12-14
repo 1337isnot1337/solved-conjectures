@@ -25,9 +25,9 @@ Write $`f_S`$ for the number of chains of flats whose ranks are exactly $`S\subs
 
 ```math
 \begin{aligned}
-A&=\beta(123)=f_{123}-f_{12}-f_{13}-f_{23}+f_1+f_2+f_3-1,\\
-B&=\beta(13)+\beta(23)=f_{13}+f_{23}-f_1-f_2-2f_3+2,\\
-E&=\beta(12)=f_{12}-f_1-f_2+1,\qquad D=\beta(2)=f_2-1.
+A&=\beta(123)=f_{123}-f_{12}-f_{13}-f_{23}+f_1+f_2+f_3-1,
+\\ B&=\beta(13)+\beta(23)=f_{13}+f_{23}-f_1-f_2-2f_3+2,
+\\ E&=\beta(12)=f_{12}-f_1-f_2+1,\qquad D=\beta(2)=f_2-1.
 \end{aligned}
 ```
 
@@ -139,8 +139,8 @@ If $`r=1`$, the shared lines are exactly the lines of $`H`$ through $`z`$, so $`
 
 ```math
 \begin{aligned}
-f_2&=l+2n+1-2r, & f_3&=1+2l-t+j, & f_{12}&=u+4n+2-3r,\\
-f_{13}&=n+2u+2l-k+3j, & f_{23}&=3l+2u-2rt+3j, & f_{123}&=7u+(2-3r)t-k+6j,
+f_2&=l+2n+1-2r, & f_3&=1+2l-t+j, & f_{12}&=u+4n+2-3r,
+\\ f_{13}&=n+2u+2l-k+3j, & f_{23}&=3l+2u-2rt+3j, & f_{123}&=7u+(2-3r)t-k+6j,
 \end{aligned}
 ```
 
@@ -148,8 +148,8 @@ and therefore
 
 ```math
 \begin{aligned}
-A&=2e-1+r+(1-r)t+j, & B&=4u-2n-3+2r-k+(2-2r)t+4j,\\
-E&=e+2n-r-1, & D&=l+2n-2r.
+A&=2e-1+r+(1-r)t+j, & B&=4u-2n-3+2r-k+(2-2r)t+4j,
+\\ E&=e+2n-r-1, & D&=l+2n-2r.
 \end{aligned}
 ```
 
