@@ -12,6 +12,10 @@ We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rig
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Fractional refinements for Bermond–Thomassen
+
+[Strict fractional bound](results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local probability certificate](results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md). The strict gap gives exact rounding for the stated cycle supports, not in general. The [greedy obstruction](results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) shows why loss-bounded cycle deletion cannot replace general rounding.
+
 ## 14 December 2026 — Cut and boundary criteria for Bermond–Thomassen
 
 [Two-sided cuts](results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid private gates](results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md). Indegree strengthens the connectivity bound; the boundary results delimit the available augmentation arguments.
