@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Erdős–Gyárfás singleton six-rim exclusion
 
-[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) excludes the stated simple planar and tight terminal frames for one tree against three short stars.
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) excludes the stated forest partition including planar, tight and nonplanar frames.
 
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 

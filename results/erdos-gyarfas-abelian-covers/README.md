@@ -113,3 +113,5 @@ independent pinned-kernel replay.
 ### Six singleton defects: 3 against 1+1+1
 
 [Written exclusion](SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) of the specified planar and tight frames for one three-edge tree and three short stars. No independent review or full conjecture claim.
+
+[Completion of the one-tree against three stars case](SIX-SINGLETONS-ONE-TREE-THREE-STARS-COMPLETE.md) includes thick classes, deleted seams and nonplanar factors.

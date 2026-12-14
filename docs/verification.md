@@ -11,7 +11,7 @@ dependencies and proof scope are separate from the site checks.
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
 
-[Six-singleton tree against three stars](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) uses the exact six-rim replay and tight-leaf transfer. No independent review or Lean verification is claimed.
+[Six-singleton tree against three stars](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) uses exact six-rim, deleted-seam and nonplanar factor replays, and tight-leaf transfer. No independent review or Lean verification is claimed.
 
 ## Erdős’s primitive sets at prescribed scales
 
