@@ -1,0 +1,45 @@
+# Kelly–Ulam: character-circuit tests for twin-block interfaces
+
+**2026-12-14 | Status:** Partial reconstruction theorem and exact limitation of a specified moment family. Self-audited, no independent review or priority claim. Not a solution to the unrestricted conjecture.
+
+## Result
+
+Keep the named-color two-side and twin-block hypotheses in [TWIN-BLOCK-ORBIT-MOMENTS.md](TWIN-BLOCK-ORBIT-MOMENTS.md). In particular the H blocks are labeled by their color and degree within H, each block consists of twins, h=|H|, q_c is the number of H-degrees in color c, q=max q_c, and the attachment is determined up to the action of Gamma=Aut_col(R) on its count vector b.
+
+If Gamma is elementary abelian of order 2^r, the colored deck reconstructs the parent under the bound **q(r+1)<h**, replacing q|Gamma|<h. Below is a finer certificate using only active characters and their actual interpolation costs; it can work when the rank bound does not. All these statements transfer to the ordinary deck through the uniquely aligned asymmetric anchor of the preceding note.
+
+## Known weighted moments
+
+In the preceding proof the rooted stars for a factor b_(B,S) use at most q_c H vertices, where c is the color of B, including its root. Assign weight w_B=q_c to every linear coordinate within block B. The proof recovers a product averaged over Gamma whenever the sum of the factor weights is strictly less than h, since the full R motif and all its H auxiliaries then occupy fewer than n vertices. This also applies to linear combinations per factor within its same block. The weight bound counts positions before collision, so repeated roots or auxiliaries never increase the support.
+
+## Character coordinates
+
+The action preserves each block B of b-coordinates. Choose a rational basis of simultaneous eigenfunctionals in each such block. This is possible because the acting linear maps commute and square to the identity; explicitly the commuting projections onto characters are averages of the signed group actions. Write x_a for the resulting scalar coordinates, w_a for their block weights, and chi_a in the dual space Gamma* over F_2 for the sign character on x_a. Thus gamma acts by x_a -> (-1)^chi_a(gamma) x_a. A monomial in the x_a is invariant if and only if its characters sum to zero counting repetitions. Every such monomial of total weight less than h is recovered by the weighted orbit-moment calculation: its Gamma average equals itself.
+
+For the general rank bound, first take r>=1. All trivial-character coordinates are read off in degree one. For the others, invariant squares give their magnitudes and reveal which coordinates are zero. All products between coordinates of the same character are invariant, so comparison of two vectors with the same degree-two data leaves at most one common relative sign per active nonzero character; call the set of these characters S. Choose a basis of span(S) from S. For an active nonbasis character chi, write chi as the sum of a subset of the basis, and take one nonzero coordinate for each character in that relation including chi. The product is invariant and has degree at most r+1. Its nonzero value forces the signs to satisfy that relation. Thus the signs are values of one linear functional on span(S), which extends to Gamma*, and is evaluation at an element of Gamma. The two vectors are in the same orbit. Each used monomial has weight at most q(r+1), so the deck gives it. When r=0 there are only trivial coordinates and degree one suffices.
+
+## Weighted circuit certificate and residual dimension
+
+For a finer, deck-computable version assume that the squares of all nontrivial-character coordinates are available (for example 2q<h), and that all trivial-character coordinates are available. In each active character chi choose a nonzero representative of minimum weight m_chi. Every nonzero coordinate of that character is aligned in sign to the representative by their pair product: the sum of their weights is below h because twice the larger weight is below h. Thus the only free signs are signs for the active distinct characters.
+
+Let K be the kernel of the linear map F_2^S -> Gamma* sending a coordinate vector of chi to chi. A circuit is a nonempty minimal subset of S summing to zero. Let L be the span, in F_2^S, of the incidence vectors of circuits C with sum_(chi in C) m_chi < h. Every such circuit has a recoverable invariant product using the cheapest nonzero representatives. Thus if **L=K**, the attachment is determined up to Gamma.
+
+In fact the sign ambiguity left by these weighted monomial tests, before enforcing integrality or nonnegative count constraints, has exactly 2^(dim K-dim L) orbits. To prove this, fix one admissible real coordinate vector. Compare by a binary relative-sign vector indexed by S. For any nonzero invariant monomial of allowed weight, form the subset of active characters occurring an odd number of times. Its sum is zero. It decomposes into disjoint circuits by successively removing a minimal nonempty zero-sum subset, and every constituent circuit has cheapest weight at most the weight of the monomial, since all weights are positive. Consequently all its sign constraints are consequences of the inexpensive circuit equations. Conversely the inexpensive circuit monomials impose every generator of L, so the permitted relative signs are precisely L-perp. Group sign changes form K-perp: the image of the transpose of the defining linear map has exactly the annihilator of its kernel. These subspaces give the stated quotient size. The count concerns this relaxation only. It includes neither the nonnegative integer fiber constraints nor other deck probes, and therefore supplies no same-deck counterexamples.
+
+## Realizable comparison and sharpness for the moment method
+
+For a family where the older bound is insufficient, take R to be r disjoint colored pairs, with a distinct color for each pair and no edges inside R. Then Gamma consists of the r independent pair swaps. Let H be an independent set of size r+2 of one new color; q=1 and H is one twin block. For every r>=3 the new criterion reconstructs every colored attachment, whereas the condition h>2^r does not hold.
+
+The degree r+1 cannot in general be decreased for unweighted invariant monomials on the actual interface coordinate representation, even on nonnegative integer count vectors. For r>=2 use the same R and an independent H with one color. The subsets of R selecting one member per pair form a free transitive Gamma-set, indexed by t in F_2^r; set the interface counts to zero on the other subsets. Write e_j for the dual coordinate characters and e_* = sum_j e_j. On that free orbit put
+
+    b_plus(t)  = r+1 + sum_j (-1)^e_j(t) + (-1)^e_*(t),
+    b_minus(t) = r+1 + sum_j (-1)^e_j(t) - (-1)^e_*(t).
+
+The entries are integers at least zero, and each vector sums to h=(r+1)2^r by cancellation of nontrivial characters. Both are realized by connecting each H vertex to one of the specified subsets with the given multiplicities. The Fourier coordinates differ only by changing the sign of e_*. The active nonzero characters form the one circuit {e_1,...,e_r,e_*}, of length r+1; signs respecting each e_j cannot reverse e_*. Thus the two interfaces are not isomorphic. All invariant monomials through degree r are equal: a nonzero term cannot have a nonempty odd-character subset in those degrees, since only the whole circuit sums to zero; terms involving vanishing coordinates agree at zero. Fourier change of basis shows that the same is true of orbit sums in the original interface coordinates. The degree-(r+1) circuit product distinguishes them. This lower bound applies only to the moment method, not to vertex-deleted decks or to the number of vertices needed for reconstruction.
+
+## Attribution and full-argument checks
+
+- The standard unweighted bound r+1 is not new: [Domokos, Degree bound for separating invariants of abelian groups](https://real.mtak.hu/70000/) and [On the separating Noether number of finite abelian groups](https://doi.org/10.1016/j.ejc.2025.104302) supply the invariant-theory context. The graph content is the support-weight translation and its application to the reconstructible interface moments. The circuit proof and realizable obstruction are provided directly; exact priority for their graph formulation is unverified.
+- The characteristic-two arithmetic is only on character indices and relative signs. All coordinates and evaluations are in characteristic zero. Pairs and squares use repetitions, already covered by the previous proper-motif enumeration.
+- A scarce-weight coordinate is selected only if its square confirms it is nonzero. Zero-coordinate monomials add no sign constraints. Neither choices of rational basis nor choices of representative alter the sufficiency proof.
+- Both comparison vectors have the same number of H vertices; the difference in the last Fourier sign is not an independent pair swap. Showing sameness of low-degree orbit statistics does not establish sameness of decks.
