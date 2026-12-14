@@ -35,6 +35,8 @@ In particular take the free abelian group on the row, column and symbol names, m
 
 Here is a sufficient test before running the walk. Take relations on all cells of the rectangle with symbols in $S$. If there exist abelian labels separating the symbols in $S$, or losing at most two distinct column labels in the whole rectangle, the walk must augment. The period would inherit these relations and cannot have more label losses on a subset. Without row uniqueness at most one column loss still suffices by the weaker bound of $h$ components.
 
+The [equality case](THREE.md) requires at least eleven active symbols and a graph of rows with three cycles. There is a sharp 30-step example.
+
 ## A test without additive labels
 
 Construct a graph on pairs $`(s,c)\in S\times C`$, with $C$ the columns of the rectangle. For distinct columns $a,b$ in a row $r$, join
