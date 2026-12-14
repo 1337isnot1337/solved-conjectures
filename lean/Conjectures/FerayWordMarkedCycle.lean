@@ -29,45 +29,63 @@ private theorem sameCycle_map {α β : Type} [Finite α] (p : Perm α) (q : Perm
 
 variable {n : ℕ}
 
+/-- Adding a new letter never changes whether two old letters share a cycle. -/
+theorem inserted_succ_sameCycle (π : S n) (p : Fin (n+1)) (a b : Fin n) :
+    (decomposeFin.symm (p, π)).SameCycle a.succ b.succ ↔ π.SameCycle a b := by
+  let q := decomposeFin.symm (p, π)
+  have h0 : q 0 = p := decomposeFin_symm_apply_zero _ _
+  constructor
+  · refine Fin.cases ?_ (fun j => ?_) p
+    · let r := decomposeFin.symm (0, π)
+      intro h
+      obtain ⟨k, hk⟩ := h.exists_nat_pow_eq
+      have he (m : ℕ) : (r ^ m) a.succ = ((π ^ m) a).succ := by
+        induction m with
+        | zero => rfl
+        | succ m ih =>
+          rw [pow_succ', pow_succ', Perm.mul_apply, Perm.mul_apply, ih]
+          simp [r]
+      have hh : (π ^ k) a = b := Fin.succ_injective _ ((he k).symm.trans hk)
+      rw [← hh]
+      exact sameCycle_pow_right.mpr .rfl
+    · let r := decomposeFin.symm (j.succ, π)
+      let u : Fin (n+1) → Fin n := Fin.cases j id
+      have hs (c : Fin (n+1)) : π.SameCycle (u c) (u (r c)) := by
+        refine Fin.cases ?_ (fun x => ?_) c
+        · have hz : r 0 = j.succ := decomposeFin_symm_apply_zero _ _
+          rw [hz]
+          exact SameCycle.rfl
+        · have he : u (r x.succ) = π x := by
+            by_cases hx : π x = j <;> simp [r, swap_apply_def, hx, u]
+          rw [he]
+          exact sameCycle_apply_right.mpr .rfl
+      exact fun h => sameCycle_map r π u hs h
+  · have h (x : Fin n) : q.SameCycle x.succ (π x).succ := by
+      have he : q x.succ = swap 0 p (π x).succ := decomposeFin_symm_apply_succ _ _ _
+      rw [← sameCycle_apply_left, he]
+      by_cases hx : (π x).succ = p
+      · rw [hx, swap_apply_right, ← h0]
+        exact sameCycle_apply_right.mpr .rfl
+      · simp [swap_apply_def, hx, SameCycle.refl]
+    exact fun h' => sameCycle_map π q Fin.succ h h'
+
 /-- Inserting zero before letter `j` adds it to exactly the cycle of `j`.
 Collapsing zero to its successor proves the reverse inclusion. -/
-private theorem inserted_sameCycle (π : S n) (j i : Fin n) :
+theorem inserted_sameCycle (π : S n) (j i : Fin n) :
     (decomposeFin.symm (j.succ, π)).SameCycle 0 i.succ ↔ π.SameCycle j i := by
   let q := decomposeFin.symm (j.succ, π)
   have h0 : q 0 = j.succ := decomposeFin_symm_apply_zero _ _
-  have h0j : q.SameCycle 0 j.succ := by
-    conv_rhs => rw [← h0]
-    exact sameCycle_apply_right.mpr .rfl
-  constructor
-  · let u : Fin (n + 1) → Fin n := Fin.cases j id
-    have h (a : Fin (n + 1)) : π.SameCycle (u a) (u (q a)) := by
-      refine Fin.cases ?_ (fun x => ?_) a
-      · rw [h0]
-        exact SameCycle.rfl
-      · have hstep : u (q x.succ) = π x := by
-          change u (decomposeFin.symm (j.succ, π) x.succ) = π x
-          rw [decomposeFin_symm_apply_succ]
-          by_cases hx : π x = j <;> simp [swap_apply_def, hx, u]
-        rw [hstep]
-        exact sameCycle_apply_right.mpr .rfl
-    exact fun hh => sameCycle_map q π u h hh
-  · have h (a : Fin n) : q.SameCycle a.succ (π a).succ := by
-      have hstep : q a.succ = swap 0 j.succ (π a).succ :=
-        decomposeFin_symm_apply_succ _ _ _
-      rw [← sameCycle_apply_left, hstep]
-      by_cases he : π a = j
-      · rw [he, swap_apply_right]
-        exact h0j
-      · simp [swap_apply_def, he, SameCycle.refl]
-    exact fun hh => h0j.trans (sameCycle_map π q Fin.succ h hh)
+  have h : q.SameCycle (q 0) i.succ ↔ q.SameCycle 0 i.succ := sameCycle_apply_left
+  rw [h0] at h
+  exact h.symm.trans (inserted_succ_sameCycle π j.succ j i)
 
-private theorem inserted_length (π : S n) (j : Fin n) :
+theorem inserted_length (π : S n) (j : Fin n) :
     cycleLength (decomposeFin.symm (j.succ, π)) 0 = cycleLength π j + 1 := by
   simp only [cycleLength, Finset.card_filter]
   rw [Fin.sum_univ_succ]
   simp [inserted_sameCycle, SameCycle.refl, add_comm]
 
-private theorem fixed_length (π : S n) :
+theorem fixed_length (π : S n) :
     cycleLength (decomposeFin.symm (0, π)) 0 = 1 := by
   let q := decomposeFin.symm (0, π)
   have hh : q 0 = 0 := decomposeFin_symm_apply_zero _ _
@@ -77,6 +95,14 @@ private theorem fixed_length (π : S n) :
     exact ⟨fun h => (h.eq_of_left hh).symm, fun h => h ▸ SameCycle.rfl⟩
   exact (congrArg Finset.card he).trans (Finset.card_singleton _)
 
+theorem cycleLength_conjugate (π g : S n) (i : Fin n) :
+    cycleLength (g * π * g⁻¹) (g i) = cycleLength π i := by
+  simp only [cycleLength, Finset.card_filter]
+  symm
+  apply Fintype.sum_equiv g
+  intro j
+  simp [sameCycle_conj]
+
 private theorem sum_cycleLength_mark (f : ℕ → ℝ) (i : Fin (n + 1)) :
     (∑ π : S (n+1), f (cycleLength π i)) =
       ∑ π : S (n+1), f (cycleLength π 0) := by
@@ -84,12 +110,8 @@ private theorem sum_cycleLength_mark (f : ℕ → ℝ) (i : Fin (n + 1)) :
   apply Fintype.sum_equiv (MulAut.conj g).toEquiv
   intro π
   have h : g i = 0 := swap_apply_left _ _
-  apply congrArg f
-  simp only [cycleLength, Finset.card_filter]
-  apply Fintype.sum_equiv g
-  intro j
-  change _ = if (g * π * g⁻¹).SameCycle 0 (g j) then 1 else 0
-  simp [sameCycle_conj, ← h]
+  change _ = f (cycleLength (g * π * g⁻¹) 0)
+  rw [← h, cycleLength_conjugate]
 
 /-- For a uniform permutation of `n + 1` points each possible length has
 exactly `n!` preimages. The test function form also handles thresholds. -/

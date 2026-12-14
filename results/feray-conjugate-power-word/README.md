@@ -6,6 +6,7 @@
 - [Exact leading total variation asymptotic](SHARP-RATE.md)
 - [Independent audit and scope](AUDIT.md)
 - [Partial Lean verification of the conditional factor counts and cycle bounds](FORMALIZATION.md)
-- [Lean proof of parity-coset energy and the two remaining mixing estimates](MIXING-REDUCTION.md)
+- [Lean proof of parity-coset energy and statement of the two remaining mixing estimates](MIXING-REDUCTION.md)
 - [Marked-cycle CDF bound and conditional uniform limit](MIXING-REDUCTION.md#the-cycle-containing-the-marked-point)
+- [Ranked cycles and the conditional Poisson–Dirichlet limit](MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)
