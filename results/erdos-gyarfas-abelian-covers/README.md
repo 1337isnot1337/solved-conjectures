@@ -30,6 +30,18 @@ The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md), [t
 
 [Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
 
+## Cuts, conformal cycles and rails
+
+These partial results have written proofs and finite checks by the authors. They have no independent review or Lean formalization. The general conjecture remains open.
+
+**Cuts and replacements.** The [exterior matching criterion](EXTERIOR-MATCHING.md) characterizes when a replacement preserves power-of-two-cycle avoidance for every bipartite exterior with fixed attachment colors. The [four-edge crossing criterion](FOUR-EDGE-CONFORMAL.md) and [cap transfer](CONFORMAL-CAP-TRANSFER.md) treat conformal crossings of a cut. The [Pfaffian edge-avoidance theorem](PFAFFIAN-EDGE-AVOIDANCE.md) finds a 4- or 8-cycle avoiding both endpoints of a chosen edge.
+
+**Conformal cores.** The proofs give constraints on [exterior routes](ODD-SUBDIVISION-ROUTES.md), [four-destination exchanges](FOUR-DESTINATION-EXCHANGES.md) and [two-ear replacements](TWO-EAR-CORE-SURGERY.md) for odd subdivisions. The [least conformal cycle theorem](LEAST-CONFORMAL-CYCLE-EARS.md) and [supplementary audit](LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) treat short ears and exit routes.
+
+**Rails and strips.** For fixed width, sufficiently tall [two-permutation strips](TWO-PERMUTATION-STRIP-CYCLES.md) and [full rail strips](FULL-RAIL-STRIP-CYCLES.md) contain a power-of-two cycle. The [asynchronous rail criteria](ASYNCHRONOUS-RAIL-CYCLES.md) handle routes without common levels. At arbitrarily large girth, switching perfect matchings can [reduce a long matching period to one](MATCHING-PERIOD-COLLAPSE.md).
+
+The [verification guide](../../docs/verification.md#checking-cuts-conformal-cycles-and-rails) links the audits and replay commands.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its

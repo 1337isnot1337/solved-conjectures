@@ -112,6 +112,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 
 [Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
 
+## 14 December 2026 — Erdős–Gyárfás cuts, conformal cycles and rails
+
+The [written supplements](results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) give criteria for local replacements, restrictions on conformal cores and power-of-two cycle bounds in several strip models. They also include examples of matching-period collapse. The [replay guide](docs/verification.md#checking-cuts-conformal-cycles-and-rails) records the checks. The general conjecture remains open and the Lean scope is unchanged.
+
 ## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.

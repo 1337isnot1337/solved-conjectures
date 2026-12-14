@@ -746,6 +746,8 @@ The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).
 
+The [cuts, conformal cycles and rail results](../results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) are written partial results with finite checks only.
+
 ## Complete literal finite-border certificate
 
 [Read checkpoint](lean-checkpoints-1.md#complete-literal-finite-border-certificate).
