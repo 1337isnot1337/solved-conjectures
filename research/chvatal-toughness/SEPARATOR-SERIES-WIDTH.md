@@ -84,3 +84,32 @@ There is also a reverse-reserve version. Let B_* be the O-bricks not incident wi
 ## Replay
 
 The [standalone checker](check_series_width.js) verifies the inequality algebra on 5,799,496 integer shape tuples. It enumerates 762 small connected simple even quotients and checks 8,682 bridge-pair occurrences, 20,958 deterministic return patterns, 139,101 cyclic-edge/return pairs, and the active-order bound on 4,258 patterns with no direct cut return. It also verifies the precise three-release test as a finite diagnostic. These are not premises or independent review of the theorem.
+
+## Sharper rank accounting for the hidden outer edges
+
+The same local restrictions give the stronger failure bound
+```text
+25t ≤ 92d − 276   (d≥5).
+```
+In particular the guaranteed excess can be taken to be floor((25t+275)/92), subject to q≤2t+1. This improves the first bound above: the asymptotic excess is about 0.272t.
+
+Let J_inc be the graph of only the quotient edges incident to K, before adding the j invisible O-edges of J; it retains the same vertex universe for rank. Let n2 count active J vertices of good degree exactly two. None of them has a K-cut edge, and each has at least two invisible O incidences. Thus they are isolated in J_inc, and n2≤j. In the graph of the invisible O-edges, consider the connected components that contain n2-vertices. If such a component also contains a vertex not counted in n2, adding it increases graphic rank by at least its number of n2-vertices: these are separate isolated vertices of J_inc, and they all join at least one other vertex. If it consists entirely of n2-vertices, it increases rank by its order minus one. These increases can be added across components for the stated lower bounds, since the n2-vertices involved are disjoint and isolated before addition; distinct remaining anchor vertices may already lie in one component but this does not reduce the rank contribution of joining new isolated vertices. Each entirely-n2 component has at least three vertices, since all its vertices have invisible degree at least two and the quotient is simple. Hence
+```text
+g_J − g_inc ≤ j − n2 + n2/3,
+n2 + g_J ≤ g_inc + 4j/3.
+```
+Every cyclic edge of J_inc is incident with K and lies on a cycle avoiding all good O-edges. Consequently it is among the H0 slots invisible to predecessors of A. For H0≥1, this gives $g_{inc}+g_K\le H0-1$ by the same bridge-removal sparsity bound. Keep n2 explicit rather than charging all j when counting active vertices; for h≥1 the prior degree calculation gives
+```text
+n_J ≤ 2d − 2k0 − |K| − |B| + 2j + n2 − 1.
+```
+Combine this with |E(J)|=t+a+r+j≤n_J−1+g_J and |K|≥t+a−r+1−g_K:
+```text
+2t ≤ 2d−2k0−2a−|B|+(7/3)j−3+g_inc+g_K
+   ≤ 4d−4k0−2a−|B|−β+(7/3)j−8
+   ≤ 4d + (7/3)h − 12.
+```
+The independent sparsity bound still gives t≤8d−24−3h. Multiply the new bound (t≤2d+7h/6−6) by 18 and the independent bound by 7 to cancel h and get 25t≤92d−276. If h=0 or H0=0, the previous elementary bound t≤2d−11/2 or t≤2d−6 implies the result for d≥5 directly.
+
+The original graph lift from [the linear width theorem](SEPARATOR-TERMINAL-WIDTH.md) can use this stronger W(r) in every occurrence: its cut-charge, reserve adjustment, and expansion do not require a particular width formula. The [dense-core and prescribed-path scopes](DENSE-PINNED-CORE-ROUTING.md) are unchanged except for the improved available width.
+
+The strengthened algebra was replayed on the same 5,799,496 parameter shapes; 8,192 independent hidden-edge incidence patterns tested the graphic-rank increase used for the isolated degree-two vertices.

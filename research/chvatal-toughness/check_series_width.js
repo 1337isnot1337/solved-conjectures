@@ -83,3 +83,40 @@ for(let n=3;n<=6;n++){
  }
 }
 console.log(JSON.stringify({shapes,graphs,bridgePairs,patterns,active,cyclePairs,safeCutReturns,tripleChecks}));
+
+let sharperShapes=0;
+for(let d=5;d<=16;d++)for(let v=1;v<=2*d-6;v++)for(let k0=1;k0<=v;k0++)
+for(let s=2;s<=2*d-v-k0-3;s++)for(let r=1;r<=s;r++)for(let a=0;a<=s-r;a++){
+ const h=s-a-r,u=v-k0;
+ for(let beta=0;beta<=h;beta++)for(let j=0;j<=h-beta;j++){
+  const H=s+u-beta-1;
+  const g=Math.max(0,Math.floor((H-1)/2));
+  const kMinWithoutT=a-r+1-g;
+  const oMax=d-v-kMinWithoutT;
+  const tO=2*oMax-3-(s-a-r-u);
+  const tH=Math.floor((2*d-2*k0-kMinWithoutT+2*j-Number(h>=1)-1+g+4*j/3-a-r-j)/2+1e-9);
+  let t=Math.min(tH,tO);
+  if(H===0)t=Math.min(t,2*d-6);
+  assert(25*t<=92*d-276,{d,v,k0,s,r,a,h,beta,j,H,g,tH,tO,t});
+  sharperShapes++;
+ }
+}
+let rankPatterns=0;
+function rankGraph(n,E){
+ const p=ar(0,n);function root(x){while(p[x]!==x)x=p[x];return x;}
+ for(const [x,y] of E)p[root(x)]=root(y);
+ return n-new Set(p.map((_,i)=>root(i))).size;
+}
+for(let n=3;n<=6;n++)for(let w=0;w<2048;w++){
+ const all=ar(0,n).flatMap(a=>ar(a+1,n).map(b=>[a,b]));
+ const M=next(),K=1+next()%((1<<n)-2),inc=[],bad=[],deg=Array(n).fill(0),B2=new Set;
+ for(let i=0;i<all.length;i++)if(M>>i&1){const [a,b]=all[i];
+  if((K>>a&1)||(K>>b&1))inc.push([a,b]);else{bad.push([a,b]);deg[a]++;deg[b]++;}
+ }
+ const touches=new Set(inc.flat());
+ for(let a=0;a<n;a++)if(deg[a]>=2&&!touches.has(a))B2.add(a);
+ const rank0=rankGraph(n,inc),rank1=rankGraph(n,[...inc,...bad]);
+ assert(rank1-rank0>=2*B2.size/3,{n,inc,bad,B2:[...B2],rank0,rank1});
+ rankPatterns++;
+}
+console.log(JSON.stringify({sharperShapes,rankPatterns}));
