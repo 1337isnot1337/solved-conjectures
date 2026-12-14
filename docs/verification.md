@@ -3486,6 +3486,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: fractional bounds and rounding
+
+[Strict bound](../results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](../results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local certificate](../results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](../results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#fractional-bounds-and-rounding). Direct self-audit only. No general integer rounding or half-unit fractional gap claimed. The [greedy deletion obstruction](../results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) refutes an intermediate strategy, not the conjecture.
+
 ### Bermond–Thomassen: cut and boundary criteria
 
 [Two-sided cuts](../results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid gates](../results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](../results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#two-sided-cuts-and-paid-gates). Scoped packing restrictions and a characterization of local predecessor positivity. Direct self-audit, no independent review.

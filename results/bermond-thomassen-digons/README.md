@@ -21,6 +21,11 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Paid private gates](PAID-GATES.md)
 - [Arc-dominated boundaries](ARC-DOMINATED-BOUNDARY.md)
 - [Multiple common predecessors](FOLDED-BOUNDARY.md)
+- [Strict fractional packing bound](STRICT-FRACTIONAL.md)
+- [Fractional repair costs](FRACTIONAL-REPAIR-COST.md)
+- [Local fractional probability certificate](FRACTIONAL-LOCAL-CERTIFICATE.md)
+- [Thin-support rounding](THIN-FRACTIONAL-ROUNDING.md)
+- [Greedy deletion obstruction](GREEDY-DELETION-OBSTRUCTION.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
