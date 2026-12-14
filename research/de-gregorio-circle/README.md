@@ -2,6 +2,8 @@
 
 [Campaign #2464](https://github.com/1337isnot1337/solved-conjectures/issues/2464) · [ProofAtlas importance rank 475](https://www.proofatlas.ai/open-problems/#problem-global-regularity-of-the-de-gregorio-model-on-the-circle), v36 correction 5 · 14 December 2026
 
+See also the [single-zero concentration test](pressure.md), which applies to arbitrary smooth data.
+
 This is a partial result for smooth data of **nonzero mean**. It gives a geometric obstruction to blowup even when no a priori bound on the total absolute vorticity is available. The general problem, and unconditional regularity even for the two arcs considered here, remain open in this note.
 
 ## Statement
