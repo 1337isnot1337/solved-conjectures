@@ -9,4 +9,5 @@
 - [Lean proof of parity-coset energy and statement of the two remaining mixing estimates](MIXING-REDUCTION.md)
 - [Marked-cycle CDF bound and conditional uniform limit](MIXING-REDUCTION.md#the-cycle-containing-the-marked-point)
 - [Ranked cycles and the conditional Poisson–Dirichlet limit](MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking)
+- [Exact fixed-point contribution and conditional sharp estimate](MIXING-REDUCTION.md#the-leading-term-in-total-variation)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)

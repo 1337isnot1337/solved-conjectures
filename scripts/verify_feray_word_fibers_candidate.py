@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the Féray word-law reduction and both cycle limits conditional on mixing."""
+"""Verify the Féray word law, conditional cycle limits and sharp leading term reduction."""
 import json
 import subprocess
 
@@ -38,8 +38,13 @@ MODULES = [
     "Conjectures.FerayWordSampleLaw",
     "Conjectures.FerayWordHistogram",
     "Conjectures.FerayWordRankedCycles",
+    "Conjectures.FerayWordProfileMoments",
+    "Conjectures.FerayWordStandardCharacter",
+    "Conjectures.FerayWordDerangementTerm",
+    "Conjectures.FerayWordSignedMoments",
+    "Conjectures.FerayWordSharpLeading",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordRankedCycles"
+REPLAY_ROOT = "Conjectures.FerayWordSharpLeading"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -145,6 +150,41 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.uniformRankedTest_eq_grid",
     "FerayConjugatePowerWord.Mixture.ranked_cycles_of_wordTV",
     "FerayConjugatePowerWord.Mixture.ranked_cycles_of_character_growth_and_zeta",
+    "FerayConjugatePowerWord.Mixture.profileMean_const",
+    "FerayConjugatePowerWord.Mixture.profileMean_weighted",
+    "FerayConjugatePowerWord.Mixture.profileMean_bin",
+    "FerayConjugatePowerWord.Mixture.cycleLength_one_iff",
+    "FerayConjugatePowerWord.Mixture.cycleLength_two_iff",
+    "FerayConjugatePowerWord.Mixture.fixedExcess_conj",
+    "FerayConjugatePowerWord.Mixture.fixedExcess_inv",
+    "FerayConjugatePowerWord.Mixture.fixedExcess_one",
+    "FerayConjugatePowerWord.Mixture.fixedExcess_square",
+    "FerayConjugatePowerWord.Mixture.sum_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.sum_fixedExcess_sq",
+    "FerayConjugatePowerWord.Mixture.sum_fixedExcess_power",
+    "FerayConjugatePowerWord.Mixture.fixedExcess_integral",
+    "FerayConjugatePowerWord.Mixture.repr_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.wordMass_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.sum_abs_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.derangement_probability_error",
+    "FerayConjugatePowerWord.Mixture.standardAtom_variation",
+    "FerayConjugatePowerWord.Mixture.standardAtom_variation_error",
+    "FerayConjugatePowerWord.Mixture.sum_signReal_local",
+    "FerayConjugatePowerWord.Mixture.sum_signReal",
+    "FerayConjugatePowerWord.Mixture.sum_signReal_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.sum_signReal_fixedExcess_sq",
+    "FerayConjugatePowerWord.Mixture.sum_signReal_power",
+    "FerayConjugatePowerWord.Mixture.signed_word_test",
+    "FerayConjugatePowerWord.Mixture.wordMass_signReal",
+    "FerayConjugatePowerWord.Mixture.classProduct_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.wordMass_signed_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.sum_residualAtom",
+    "FerayConjugatePowerWord.Mixture.residualAtom_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.residualAtom_signReal",
+    "FerayConjugatePowerWord.Mixture.residualAtom_signed_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.wordTV_derangement_error",
+    "FerayConjugatePowerWord.Mixture.wordTV_leading_error",
+    "FerayConjugatePowerWord.Mixture.sharp_rate_of_residual",
 ]
 
 

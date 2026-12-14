@@ -56,6 +56,11 @@ import Conjectures.FerayWordDiscreteCuts
 import Conjectures.FerayWordSampleLaw
 import Conjectures.FerayWordHistogram
 import Conjectures.FerayWordRankedCycles
+import Conjectures.FerayWordProfileMoments
+import Conjectures.FerayWordStandardCharacter
+import Conjectures.FerayWordDerangementTerm
+import Conjectures.FerayWordSignedMoments
+import Conjectures.FerayWordSharpLeading
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet

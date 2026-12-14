@@ -24,6 +24,10 @@
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+## 14 December 2026 — Leading term for Féray’s word
+
+Lean [identifies the standard character and computes its exact coefficient](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-leading-term-in-total-variation). It verifies sign cancellation and the derangement error. The sharp total-variation estimate follows in Lean conditional on a quadratic bound for the remaining mass. Verification stays partial.
+
 ## 14 December 2026 — Féray’s ranked cycles
 
 Lean [couples the ranked lengths of a uniform permutation to stick breaking](results/feray-conjugate-power-word/MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking) and proves the Poisson–Dirichlet limit for Féray’s word conditional on mixing. Both cycle limits now follow from the same two character and dimension estimates. Verification remains partial.
