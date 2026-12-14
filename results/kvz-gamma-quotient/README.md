@@ -69,7 +69,7 @@ Only `propext`, `Classical.choice`, and `Quot.sound` occur. The pinned stock
 checker replayed the exact frozen closure. The combined repository gate
 and hosted validation remain separate pending checks.
 
-See the [verification receipt](../../docs/verification/lean-kvz-20261121/receipt.json) and [formal theorem](../../lean/Conjectures/KVZGamma.lean).
+See the [verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-kvz-20261121/receipt.json) and [formal theorem](../../lean/Conjectures/KVZGamma.lean).
 
 ## Files and verification
 

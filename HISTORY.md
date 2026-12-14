@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Repository maintenance: copied CI receipts removed
+
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read and one-off receipt scripts left `research`; links now point to permalinks at the last commit that held them. No verification step changed.
+
 ## 13 December 2026 — Collection credit
 
 The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
@@ -50,11 +54,11 @@ Lean proves Zhang’s strict bound for 18 through 57 runners using aadrianvv’s
 
 ## 2026-11-24 — Mazák–Zrubák conjecture on complete graphs minus an edge
 
-The actual real circular coloring reduction and Hall construction of a spanning order of every actual edge are checked in sixteen modules (ten new, six reused). Strict builds, the complete audit of 526 declarations (417 theorems, zero private declarations, twelve required endpoints), and exact stock-kernel replay passed. Only `propext`, `Classical.choice`, and `Quot.sound` occur. Steps 4–8 and the final index equality remain outside this checkpoint; the result is incomplete and its complete-result count is zero. The Hall argument is a proved reformulation of the recorded endpoint-expansion argument, with its source/sink deficits explicit. The original written proof, proposer/proof-author attribution and bounded priority statement are preserved. This research checkpoint changes only the existing entry’s Lean status; no new conjecture or completion is counted. [Scope](results/circular-index-complete-minus-edge/FORMALIZATION.md) and [receipt](docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json).
+The actual real circular coloring reduction and Hall construction of a spanning order of every actual edge are checked in sixteen modules (ten new, six reused). Strict builds, the complete audit of 526 declarations (417 theorems, zero private declarations, twelve required endpoints), and exact stock-kernel replay passed. Only `propext`, `Classical.choice`, and `Quot.sound` occur. Steps 4–8 and the final index equality remain outside this checkpoint; the result is incomplete and its complete-result count is zero. The Hall argument is a proved reformulation of the recorded endpoint-expansion argument, with its source/sink deficits explicit. The original written proof, proposer/proof-author attribution and bounded priority statement are preserved. This research checkpoint changes only the existing entry’s Lean status; no new conjecture or completion is counted. [Scope](results/circular-index-complete-minus-edge/FORMALIZATION.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json).
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
+Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
 
 ## 2026-11-24 — Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture
 
@@ -62,7 +66,7 @@ Saved a reviewed four-module Lean checkpoint for the existing conjecture. The ac
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Saved the first checked Lean checkpoint for the existing entry: eight general modules covering binary arithmetic and actual graph-count foundations. Fresh strict builds, the complete owned/private axiom audit and exact stock replay passed. The extremal-constant and tail-minimum conclusions remain unformalized, so the completion count stays zero. The source argument and original authors are preserved. The existing main entry is mirrored into research between Malek and Fan–Tringali, following their established relative order on main; all unaffected research rows, statuses and relative positions are preserved, and the ranked four-column table is rebalanced. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) and [receipt](docs/verification/lean-hartke-matching-excess-partial-20261124-162051/receipt.json) record the exact remaining obligations and separate the scoped proof pass from aggregate dependency, hosted and deployment status.
+Saved the first checked Lean checkpoint for the existing entry: eight general modules covering binary arithmetic and actual graph-count foundations. Fresh strict builds, the complete owned/private axiom audit and exact stock replay passed. The extremal-constant and tail-minimum conclusions remain unformalized, so the completion count stays zero. The source argument and original authors are preserved. The existing main entry is mirrored into research between Malek and Fan–Tringali, following their established relative order on main; all unaffected research rows, statuses and relative positions are preserved, and the ranked four-column table is rebalanced. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-partial-20261124-162051/receipt.json) record the exact remaining obligations and separate the scoped proof pass from aggregate dependency, hosted and deployment status.
 
 ## 2026-11-24 — Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
@@ -1117,7 +1121,7 @@ strict sources, the audit of all 392 owned declarations including 30 private
 declarations, and every exact stock-kernel target. All 15 required endpoints
 are theorems. Universal classification remains incomplete.
 [Scope](docs/lean-status.md#six-speed-spectrum-complete-realization) ·
-[Receipt](docs/verification/six-spectrum-realization-44527134869/receipt.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-realization-44527134869/receipt.json).
 
 
 ## 2026-11-19 — Complete unrestricted two-speed insertion theorem
@@ -1131,7 +1135,7 @@ strict source checks, an audit of all 563 owned declarations including
 All 49 required endpoints are theorems. The registration adds 18 proof
 modules and preserves the checked source hashes.
 [Scope](docs/lean-status.md#complete-unrestricted-two-speed-insertion-theorem) ·
-[Raw receipt](docs/verification/two-insertions-exact-44524198858/receipt.json).
+[Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/receipt.json).
 The merged-package gate remains separate.
 
 
@@ -1239,7 +1243,7 @@ preserving subgroup leaves at least 151 actual sign orbits. Product coordinates
 and all transports are proved; no split-domain or normalized-pattern premise
 is added. The proof uses raw compressed correlations and does not require
 the fourteen-pattern enumeration.
-[Receipt](docs/verification/hadamard-border-transfer-682d0917.json) ·
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-transfer-682d0917.json) ·
 [Checked statement](docs/lean-status.md#complete-fixed-border-multiplier-and-orbit-bounds).
 
 Issue 22 is complete. The separate sequence restrictions and fixed-border
@@ -1253,7 +1257,7 @@ gate passed at `a632fc82`. The gate checked 163 project theorems, 38 required
 endpoints, and every module with the stock kernel checker. The checker counts
 actual compatible sets and proves its finite domains. Full window data and
 the complete span-four theorem remain separate obligations.
-[Receipt](docs/verification/frankl-mask-domains-a632fc82.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-mask-domains-a632fc82.json).
 
 ## 2026-11-19 — Checked Vaughan theorem and small cyclic components
 
@@ -1263,7 +1267,7 @@ results retain an explicit residual-graph hypothesis. The exact 53-module
 closure passed strict sources, a 2,057-theorem axiom audit, checks of all 534
 private certificate nodes, and stock kernel replay at `6544adcc`. Its 50 new
 proof sources are unchanged. The full span-four theorem remains incomplete.
-[Receipt](docs/verification/frankl-fc-packet-6544adcc.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-fc-packet-6544adcc.json).
 
 ## 2026-11-19 — Checked Frankl local certificate semantics
 
@@ -1272,7 +1276,7 @@ Their exact five-module closure passed strict source checks, a 66-theorem axiom
 audit, and independent kernel replay at `ad07e385`. Both checkers count actual
 distinct inside patterns. No finite window weight table is asserted by this
 registration. The full merged-package check remains separate.
-[Receipt](docs/verification/frankl-maximal-cover-ad07e385.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-maximal-cover-ad07e385.json).
 
 ## 2026-11-19 — Complete Hadamard automorphism obstruction
 
@@ -1283,13 +1287,13 @@ have cardinalities not divisible by 479. The independent relative-ideal-norm
 proof also passed its 15-module, 164-theorem gate. Sixteen additional proof
 source files are registered, bringing this lane to 37; their closures include
 the earlier 12-module, 128-theorem cyclotomic descent check at `7098a0e8`.
-[Assembly receipt](docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) ·
-[Independent proof receipt](docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) ·
-[Descent receipt](docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
+[Assembly receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) ·
+[Independent proof receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) ·
+[Descent receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
 The expanded quadratic-model closure also passed all three gates at `0a1deef7`,
 with 16 modules and 157 audited theorems, proving uniqueness of the quadratic
 subfield and the exact equal-parity integer-coordinate equivalence.
-[Quadratic-model receipt](docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
+[Quadratic-model receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
 
 The separate sequence and border results remain pending. Issue 22 claims the
 later fixed-border common multiplier and 151-orbit tail. The status inventory
@@ -1303,7 +1307,7 @@ quadratic fixed field and a prime above 599 of norm 599 and exact ideal-class
 order five. The nine-module closure passed strict sources, a 111-theorem axiom
 audit, and independent pinned-kernel replay at `ae7871fc`. The universal
 prime-pair alternative and full automorphism assembly remain candidates.
-[Receipt](docs/verification/hadamard-automorphism-class-order-ae7871fc.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-order-ae7871fc.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism permutation component
 
@@ -1312,7 +1316,7 @@ cycle counts, cyclic reindexing, integer transport, and the signed automorphism
 subgroup. Their seven-module closure passed strict source checks, a 100-theorem
 axiom audit, and independent pinned-kernel replay at `e9a9bb45`. The full
 obstruction still awaits cyclotomic descent and final assembly.
-[Receipt](docs/verification/hadamard-automorphism-permutation-e9a9bb45.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism Fourier component
 
@@ -1320,7 +1324,7 @@ Registered the explicit Fourier, binary overlap, indicator, and determinant
 components after strict source checks, a 32-theorem transitive axiom audit,
 and independent pinned-kernel replay of their six-module closure at `ee1be6e0`.
 The full automorphism and ideal-class statements remain candidates.
-[Receipt](docs/verification/hadamard-automorphism-fourier-ee1be6e0.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism arithmetic
 
@@ -1329,7 +1333,7 @@ order-479 automorphism obstruction. The five-module candidate closure passed
 strict source checks, a 38-theorem transitive axiom audit, and independent
 pinned-kernel replay at `56cb125e`, with unchanged sources. The full matrix
 and cyclotomic assembly, and the separate ideal-class argument, remain
-candidates. [Receipt](docs/verification/hadamard-automorphism-arithmetic-56cb125e.json).
+candidates. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json).
 
 ## 2026-11-19 — Complete Frankl large-generator frequency bound
 
@@ -1338,7 +1342,7 @@ actual distinct-union counting and the original size, regularity, and linear
 intersection hypotheses. Its 16-module closure passed strict sources, a
 231-theorem transitive axiom audit, and pinned-kernel replay at `663f7275`.
 The high-girth cases `3 ≤ k ≤ 14` and cyclic span-four theorem remain in
-progress. [Receipt](docs/frankl-large-hosted-receipt.json).
+progress. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-large-hosted-receipt.json).
 
 ## 2026-11-19 — Checked Frankl counting foundations
 
@@ -1346,7 +1350,7 @@ Registered six proof modules after their exact hosted source, transitive axiom,
 and pinned-kernel gates passed at `57d699c7`. The packet proves the general
 weighted local-certificate implication, the incidence-graph bijection, finite
 lopsided conditioning, and the all-parameter numerical criterion. Both full
-Frankl results remain incomplete. [Receipt](docs/frankl-foundations-hosted-receipt.json).
+Frankl results remain incomplete. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-foundations-hosted-receipt.json).
 
 ## 2026-11-19 — Searchable collection website
 

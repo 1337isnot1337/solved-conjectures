@@ -98,14 +98,14 @@ The C++ program lists all 32 ordered pairs that pass the 133-point quotient. The
 The literal finite-border certificate is now checked. All sign, Gram,
 balanced-column, and cross identities of the displayed matrices are proved,
 and actual matrices are transported to every quotient of cardinality four.
-[Literal-border receipt](../../docs/verification/hadamard-fixed-border-literal-ee6a8b03.json).
+[Literal-border receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-fixed-border-literal-ee6a8b03.json).
 
 The length-598 obstruction is also checked from the original four sign rows
 and their nonzero-shift correlation equation. An actual multiplier of order
 eleven cannot fix all four rows, including after independent choices of
 origins. Its eight-module closure passed strict source checks, a 141-theorem
 axiom audit, and independent pinned-kernel replay.
-[Length-598 receipt](../../docs/verification/hadamard598-multiplier-daa7d2c5.json).
+[Length-598 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard598-multiplier-daa7d2c5.json).
 The complete conditional border construction is now checked from the original
 sign rows and raw correlations on an arbitrary finite abelian group with an
 actual index-four subgroup. The proof derives the compression shapes and all

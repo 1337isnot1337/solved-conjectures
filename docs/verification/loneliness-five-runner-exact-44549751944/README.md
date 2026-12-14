@@ -32,9 +32,9 @@ permutation of one of the same two literal directions. This supplies the
 complete tight-five classification; it does not classify other values in the
 interval `(1/6, 1/5)` or complete the five-speed spectrum theorem.
 
-The generated [audit source](src/FiveRunnerExactAudit.lean) contains four
+The generated [audit source](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/src/FiveRunnerExactAudit.lean) contains four
 explicit quantified assertions with these literal lists. The complete named
-obligation inventory is preserved in [receipt.json](receipt.json).
+obligation inventory is preserved in [receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/receipt.json).
 
 ## Finite proof and certificate coverage
 
@@ -88,16 +88,16 @@ and compared every source/audit/replay process record and materialized object
 facet with its recorded hash. It revalidated the complete raw/private axiom
 inventory and exact replayed-module set. The generation inventory matches
 byte-for-byte; the generation log matches after excluding only elapsed-time
-measurements. See [artifact-authentication.json](artifact-authentication.json)
-and [published-inputs.json](published-inputs.json).
+measurements. See [artifact-authentication.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/artifact-authentication.json)
+and [published-inputs.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/published-inputs.json).
 
 ## Preserved bytes and reproduction
 
 All 509 original receipt, generated-audit, generation, log, and process-record
 files are preserved. Only the two largest files are compressed:
-[declaration-inventory.json.gz](declaration-inventory.json.gz) and
-[logs/all-owned.audit.log.gz](logs/all-owned.audit.log.gz). Decompression restores
-the exact original bytes. [preservation.json](preservation.json) records every
+[declaration-inventory.json.gz](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/declaration-inventory.json.gz) and
+[logs/all-owned.audit.log.gz](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/logs/all-owned.audit.log.gz). Decompression restores
+the exact original bytes. [preservation.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-exact-44549751944/preservation.json) records every
 original and stored path, encoding, byte length, and SHA-256. Project proof
 sources remain available at the recorded Git commit; object facet hashes
 remain in the original receipt and the downloadable artifact.

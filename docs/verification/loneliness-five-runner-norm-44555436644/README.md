@@ -20,7 +20,7 @@ all `m < 5`. The gate checks all 15 declared component obligations, including
 the exact dual certificate, prime facts, forced divisor 60, and product margin.
 Its audit also checks the actual quantified endpoints with the literal norm
 ceiling and selected prime list. The complete obligation inventory appears in
-[receipt.json](receipt.json).
+[receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-norm-44555436644/receipt.json).
 
 ## Verification evidence
 
@@ -36,8 +36,8 @@ omitted, duplicate, or extra project module. Replay took 348.189 seconds.
 The audit checked 2,824 owned declarations, including 2,243 theorems and
 34 private declarations. The only permitted transitive axioms were
 `propext`, `Classical.choice`, and `Quot.sound`. The raw and parsed inventories
-are preserved in [all-owned.audit.log](all-owned.audit.log) and
-[declaration-inventory.json](declaration-inventory.json).
+are preserved in [all-owned.audit.log](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-norm-44555436644/all-owned.audit.log) and
+[declaration-inventory.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-norm-44555436644/declaration-inventory.json).
 
 Artifact [14544704963](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44555436644/artifacts/14544704963)
 contains the original source, materialized proof objects, stdout logs,
@@ -51,8 +51,8 @@ Artifact authentication compared every source and controller hash with the
 published Git blobs, every materialized object facet with the receipt,
 every source/audit/replay log with its recorded hash and process record,
 and the complete private axiom inventory and replayed-module set.
-[artifact-authentication.json](artifact-authentication.json) records these checks.
-[published-inputs.json](published-inputs.json) contains the exact source,
+[artifact-authentication.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-norm-44555436644/artifact-authentication.json) records these checks.
+[published-inputs.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-five-runner-norm-44555436644/published-inputs.json) contains the exact source,
 controller, compiler, checker, and dependency revision expectations.
 
 ## Reproduction and scope

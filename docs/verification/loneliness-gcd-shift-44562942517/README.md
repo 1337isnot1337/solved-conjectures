@@ -23,13 +23,13 @@ The gate also checks the literal positive floor-cost version, the positive
 ceiling-cost version, residue transport modulo a multiple of `d`, and the
 general gcd-weighted count of grid points in an open distance interval.
 The exact quantified Lean statements are part of the generated audit source,
-whose hash is recorded in [receipt.json](receipt.json).
+whose hash is recorded in [receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-gcd-shift-44562942517/receipt.json).
 
 The floor weight uses natural-number division:
 `gᵢ * ((2 * (d / gᵢ) + 9) / 10)`. The exceptional set or positive-cost condition
 is essential and remains present in each corresponding statement. All 20
 named component obligations are required to be theorems; the complete list
-appears in [receipt.json](receipt.json).
+appears in [receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-gcd-shift-44562942517/receipt.json).
 
 ## Verification evidence
 
@@ -60,8 +60,8 @@ upload log. It compared every source and all 22 control files with the
 published Git blobs, all object facets with their recorded hashes, and every
 successful source, audit, and replay record with its exact command and raw
 log. It independently revalidated the raw/private axiom inventory and the
-exact replayed-module set. [artifact-authentication.json](artifact-authentication.json)
-and [published-inputs.json](published-inputs.json) preserve those checks.
+exact replayed-module set. [artifact-authentication.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-gcd-shift-44562942517/artifact-authentication.json)
+and [published-inputs.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-gcd-shift-44562942517/published-inputs.json) preserve those checks.
 
 ## Reproduction and scope
 
