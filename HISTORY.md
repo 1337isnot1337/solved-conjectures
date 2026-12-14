@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Equality shore anchors
+
+[Equality shore anchors](results/chvatal-toughness/EQUALITY-SHORE-ANCHORS.md) constrain complete-interface separators and give a directed chain lifting criterion. No general resolution or independent review.
+
 ## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
 
 [Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes.
