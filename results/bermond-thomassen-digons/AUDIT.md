@@ -61,3 +61,7 @@ Direct written self-audit only. No independent review or Lean formalization.
 ## Multiple common predecessors
 
 [Proof](FOLDED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/d2cc6c11e203b9d873ee7e2337decfdc97c23f4c/research/bermond-thomassen-folded-boundary.md), blob `cc4bd04da4107296bae2782dccba3d40bae2b2aa`. Checked core monotonicity, the bound on exterior witness count, and the strengthened counterextension. The lower bound is asserted sharp only for the question of zero versus positive in-degree. No independent review.
+
+## Publication-text correction
+
+Five previously published proofs in this dossier contained duplicated prefixes after a string replacement interpreted an inline-math delimiter as a replacement token. The recovery uses intact text at the original research revisions where possible. For the deletion-budget and arc-dominated-boundary extensions, the updated arguments are written out and directly rechecked, rather than treating expanded blobs as proof receipts. The original attribution and open-conjecture status are unchanged; these remain written self-audits without independent review.
