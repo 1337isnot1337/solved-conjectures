@@ -30,6 +30,14 @@ For $d=2$ every color graph is a union of cycles, allowing a double edge as a cy
 
 One explicit valid skeleton for every even $m$ uses $K_{ij0}=i+j$, $K_{ij1}=i+j+1$ modulo $m$. In each color the two perfect matchings differ by a cyclic shift of one, forming one cycle with exactly $m$ edges of label one. Thus this skeleton gives exactly $2^m$ fixed even squares. The same construction makes the component exponent $C=m$ possible, so the per-skeleton divisibility cannot be strengthened universally, regardless of additional divisibility after summing over skeletons.
 
+## 4. An exact positive subclass count for every even quotient size
+
+Let $m$ be even, let $P$ be any labeled Latin square of order $m$, and let $\tau$ permute its rows. Take $K_{ij0}=P_{ij}$ and $K_{ij1}=P_{\tau(i),j}$. For a fixed color, its label-zero edges define a bijection $f$ from row orbits to column orbits. The label-one edges use $f\circ\tau$, so alternating a one-edge and a zero-edge traverses $\tau$ (or $\tau^{-1}$ in the other direction). The colored components therefore have exactly the cycle lengths of $\tau$, counted in label-one edges. The skeleton is viable exactly when all cycles of $\tau$ are even, and contributes $2^{m c(\tau)}$ squares, with $c(\tau)$ its cycle count. Distinct $(P,\tau)$ give distinct skeletons: recover $P$ from the zero layer and match the distinct ordered rows of $P$ to the one layer to recover $\tau$.
+
+Writing $\mathcal L_m$ for all labeled Latin squares of order $m$, the exact positive contribution of this particular subclass is
+$|\mathcal L_m|\, m!\,{2^{m-1}+m/2-1\choose m/2}.$
+The permutation cycle enumerator is $\sum_{\tau\,:\,\text{all cycles even}}x^{c(\tau)}=m![z^m](1-z^2)^{-x/2}$ by the ordinary cycle-index exponential formula for labeled permutations. Take $x=2^m$. This counts only the explicitly aligned pairs of layers, not every viable quotient skeleton or every Latin square of order $2m$, and supplies no upper bound on cancellation outside the stratum.
+
 ## Prior work and remaining obstruction
 
 - [Janssen, On even and odd Latin squares](https://doi.org/10.1016/0097-3165(95)90115-9) studies parity under isotopy and coordinate permutations. Equations in Section 1 apply the elementary sign transformations within each fixed orbit.
