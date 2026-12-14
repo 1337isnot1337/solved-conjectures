@@ -80,3 +80,36 @@ for t in [2,3,5]:
             assert k<=1 or len(W)>=t*k
             assert all(len(H[N+i])==2*t-1 for i in range(m))
 print('2160 bounded-degree wing charge/cut checks')
+
+from itertools import permutations
+for case in range(240):
+    s=r.randrange(4,8); slots=list(range(s))
+    order=slots[:];r.shuffle(order)
+    edges={frozenset(order[2*i:2*i+2]) for i in range(r.randrange(1,s//2+1))}
+    B=set(r.sample(slots,r.randrange(1,s+1)))
+    a=sum(E<=B for E in edges)
+    cross=sum(len(E&B)==1 for E in edges)
+    rho=0 if len(B)==s else max(1,(cross+1)//2)
+    best=-1;witness=None
+    for L in permutations(slots[1:]):
+        A=(0,)+L
+        cycle={frozenset((x,y)) for x,y in zip(A,A[1:]+A[:1])}
+        if edges<=cycle:
+            v=sum(E<=B for E in cycle-edges)
+            if v>best:best=v;witness=A
+    assert witness and best==len(B)-a-rho
+    cycle=[]
+    room=best
+    edge_set=set()
+    for x,y in zip(witness,witness[1:]+witness[:1]):
+        cycle.append(x)
+        edge_set.add(frozenset((x,y)))
+        if frozenset((x,y)) in edges:
+            w=('anchored',x);cycle.append(w)
+            edge_set.update([frozenset((x,w)),frozenset((w,y))])
+        elif x in B and y in B:
+            w=('inserted',x);cycle.append(w)
+            edge_set.update([frozenset((x,w)),frozenset((w,y))]);room-=1
+    assert room==0 and len(cycle)==len(set(cycle))==s+len(edges)+best
+    assert all(frozenset((x,y)) in edge_set for x,y in zip(cycle,cycle[1:]+cycle[:1]))
+print('240 exhaustive maximum common-port-gap instances with literal insertions')
