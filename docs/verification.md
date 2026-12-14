@@ -1,5 +1,13 @@
 # Verification
 
+## Borg signed-set strictness
+
+[Proof](../results/borg-signed-set-strictness/PROOF.md) and [direct audit](../results/borg-signed-set-strictness/AUDIT.md). Check the ordered allocation equality for each support, the Boolean additivity criterion, and reverse-shift disjointness connectivity. The [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md) fixes within-block order when swapping the blocks. Both arguments depend on Chang–Liu–Liu Proposition 5.3; no independent review, Lean or computation is claimed.
+
+### Chvátal outerplanar support
+
+[Written proof](../results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) and [replay](../results/chvatal-toughness/check_outerplanar_support.py) (244 literal tests) distinguish outerplanar support from outerplanarity of the original graph. No resolution or independent review.
+
 ### Chvátal outerplanar support
 
 [Written proof](../results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) and [replay](../results/chvatal-toughness/check_outerplanar_support.py) (244 literal tests) distinguish outerplanar support from outerplanarity of the original graph. No resolution or independent review.
