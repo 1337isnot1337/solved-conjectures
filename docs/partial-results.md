@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Erdős–Gyárfás conjecture (partial).** [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). Fractional cycle-cover obstruction and a pentagon–hexagon turn-core theorem for mixed triangle blow-ups. No unrestricted resolution.
 - **Frankl’s conjecture (partial).** [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Fixed rare adjacent vertices under all exterior traces of a degree-two path, a strict bound, a uniform weighted limit, and arbitrary-host repeated bipartite strips with effective margins. Unrestricted conjecture open.
 - **Stanley’s tree-isomorphism conjecture (partial).** [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint weighted core cut profiles from the ordinary chromatic symmetric function under arithmetic separation, and reconstruction tests with repeated internal weights. The unrestricted conjecture remains open.
 - **Erdős Matching Conjecture (partial).** [Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Exact matroid-basis optimization by threshold families, and a two-size reduction for comparing them with the two Erdős endpoints. The unrestricted conjecture remains open.
