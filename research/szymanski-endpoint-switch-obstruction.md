@@ -43,6 +43,21 @@ Under uniform independent middle permutations, this projected multigraph is the 
 
 Together with the relaxed upper bound, the strict and relaxed certificate probabilities have the same exponential rate log(4/3) on the M scale. The rate is unchanged when any coordinate is allowed, since one coordinate supplies the lower bound and the factor d in the union bound is exp(o(M)). This sharp statement is about the endpoint-switch certificate, not unrestricted route existence.
 
+## Robustness when requests may be dropped
+
+The same method is exponentially rare even if it may drop any o(M) requests, with the same sharp rate log(4/3). In fact for a uniform random permutation, with exponentially high probability no coordinate can serve all but M/1000 requests by such a split, even when the dropped requests are chosen after seeing the permutation. This is a fixed small fraction of all 2M requests, and contrasts with the unrestricted near-one routing guarantee in the repository.
+
+Fix the number q of dropped requests and one coordinate, with q≤M. Record the q missing source ports and q missing target ports, in binom(2M,q) squared ways. After removing the dropped requests, mark a projected position exceptional if a source or target port is missing there or a retained request is trivial upon projection. With at most L original trivial positions there are at most 2q+L exceptional positions. At the other positions the same three joint switch settings suffice, and at exceptional positions the previous 112 options are still an upper bound. Knowing the missing ports tells the decoder which entries of an exceptional record are unused.
+
+The two half-cubes have at most M retained nontrivial requests each. If their counts are u,v, then u+v≤2M−q, so the number of projected inner bijections is at most u!v!≤M!(M−q)!. To see the last inequality, increase the counts up to total 2M−q if necessary, then use the fact that transferring a unit from the smaller count to the larger count without exceeding M can only increase the factorial product. The omitted bijection contributes at most q! possibilities, and q!M!(M−q)!≤(M!)². Thus the sum over q and the cost of the missing sets and exceptional positions are the only extra factors beyond the earlier bound:
+
+```math
+(M!)^2\sum_{q=0}^{Q}\binom{2M}{q}^{2}
+\sum_{j=0}^{2q+L}\binom{M}{j}3^{M-j}112^j.
+```
+
+With Q=o(M) and L=floor(M/log M), both added combinatorial factors are exp(o(M)) by the same binomial entropy estimate. The lower bound for a strict certificate remains valid and establishes the same sharp rate. For Q=floor(M/1000) take M large enough that L≤M/1000. After factoring out 3^M, use H(t)≤t log(e/t) for the binomial terms. The missing-port factor has exponent at most 4M times (1/2000) log(2000e), and the exceptional-position factor at most M times [(3/1000) log(1000e/3)+(3/1000) log(112/3)], up to o(M). Their sum is below 0.052M plus o(M), strictly smaller than M log(4/3). The earlier tail estimate for L and union bound over coordinates apply without change. This conclusion rules out nearly full service by the specified endpoint-switch method on typical inputs, not unrestricted routing.
+
 ## Attribution and audit
 
 [Szymanski’s original formulation and references](https://dwest.web.illinois.edu/regs/szymanski.html), [Baudon, Fertin and Havel](https://doi.org/10.1016/S0166-218X(00)00386-3), and [Gu and Tamaki](https://doi.org/10.1006/jpdc.1997.1358) distinguish unrestricted single-round routing, shortest-path routing, and two-set routability. The middle-half construction is the classical Beneš matching setup, and the one-sided cross-first construction in Baudon–Fertin–Havel instead admits repeated demand sources in a half. The exact relaxed 2-SAT condition and counting claim here apply only to the partial-permutation endpoint model. The repository’s [earlier checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/1479#issuecomment-7635554425) constructs explicit exceptional permutations blocking all small outer blocks, including one coordinate. The result here does not claim priority for the existence of obstructions: it proves instead that one-coordinate certificates are exponentially rare for a uniform permutation and supplies the explicit relaxed port constraints. The targeted search did not establish priority for these claims.
