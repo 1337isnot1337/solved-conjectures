@@ -33,3 +33,32 @@ for(let n of [4,6,8,10]) {
  }
 }
 console.log(JSON.stringify({qcount,tested,special}));
+let rotations=0;
+for(let n=3;n<=8;n++)for(let m=3;m<=8;m++)for(let mode=0;mode<12;mode++){
+ const k=n+m, E=[], owner=Array.from({length:2*k},(_,v)=>v>>1);
+ const incoming=Array.from({length:k},(_,a)=>2*a+((a+mode)%2));
+ const local=[];
+ for(let a=0;a<k;a++){local[a]=E.length;E.push([2*a,2*a+1],[2*a,2*a+1],[2*a,2*a]);}
+ const nextOld=a=>a===n-1?0:a===k-1?n:a+1;
+ const cross=[];
+ for(let a=0;a<k;a++){cross[a]=E.length;E.push([2*a,2*nextOld(a)]);}
+ const addMark=new Set([n-1,k-1]);
+ const edited=new Map;
+ for(let a=0;a<k;a++){
+  const incomingVertex=incoming[a], tail=2*a;
+  if(incomingVertex!==tail) edited.set(local[a],[tail,tail]);
+  const departure=addMark.has(a)?cross[a]:local[a]+2;
+  edited.set(departure,[incoming[(a+1)%k],E[departure][1]]);
+ }
+ const result=E.map((e,i)=>edited.get(i)||e);
+ const degrees=H=>{const v=Array(2*k).fill(0);for(const [x,y] of H){v[x]++;v[y]++;}return v};
+ ensure(degrees(E).every((d,i)=>d===degrees(result)[i]&&!(d%2)),{n,m,mode,type:'degree'});
+ const de=new Set(edited.keys());
+ ensure(connected(2*k,result,new Set),{n,m,mode,type:'global connect'});
+ for(let [lo,hi] of [[0,n],[n,k]]) {
+  const stable=E.filter(([a,b],i)=>!de.has(i)&&owner[a]>=lo&&owner[a]<hi&&owner[b]>=lo&&owner[b]<hi).map(([a,b])=>[a-2*lo,b-2*lo]);
+  ensure(connected(2*(hi-lo),stable,new Set),{n,m,mode,type:'old connect'});
+ }
+ rotations++;
+}
+console.log(JSON.stringify({rotations}));
