@@ -29,6 +29,14 @@ Conversely, fix a successful r, take any x_0 outside H, and extend b to V by dec
 
 Suppose each uncolored cycle is even and all its attached edges carry one constant nonzero value l, which may differ from cycle to cycle. If the exterior planes have a common nonzero r, every cycle passes a test. If l=r, choose any z in H other than zero and r and alternate z,z+r inside H. If l differs from r, choose a functional with lambda(r)=1 and lambda(l)=0 and alternate outside H. The prefixes are zero and l, and b(l,l)=0. The input includes neither four already-packed matchings nor a switch forest.
 
+## Small obstruction certificates
+
+The test also gives a compact explanation of failure. If the exterior local planes have no common nonzero vector, at most three such planes already certify this: retain a new plane only when it strictly lowers the dimension of their intersection in H. Otherwise, for each surviving candidate r select one failing cycle.
+
+If its prefix sum does not close, that sum already certifies failure. If it closes but the outside equations are inconsistent, at most four equations, counting the equation at r, suffice: choose a basis of the coefficient rows in the three-dimensional space and one row inconsistent with it. For the inside equations, the coefficient space has dimension at most two, since b has a radical, so at most three inconsistent rows suffice. If the inside equations are consistent, at most two equations define their entire affine solution set, and at most eight prefix occurrences can witness that every element of that set is forbidden. The prefix values are computed from the given labels, not guessed. This gives small linear certificates without claiming a similarly small obstruction to unrestricted Berge–Fulkerson.
+
+A supplemental exact comparison on 1,024 generated prescribed-label cycle systems agreed with exhaustive testing of all nondegenerate binary forms and all starting labels on each cycle (166 of the instances admitted a completion). This checks the local test implementation and is not independent proof review.
+
 ## Related sources and audit
 
 The underlying cubic conjecture is [Fulkerson's](https://doi.org/10.1007/BF01584085). [Luo et al.](https://doi.org/10.1002/jgt.70097) construct partial matching covers with odd dividers, and [the two-matching characterization of Zhang](https://www.sciencedirect.com/science/article/pii/S0012365X08007176) uses 3-edge-colorability after suppression. Neither is taken as the extension test above. A bounded search did not locate this common-radical formulation; no literature priority is claimed.
