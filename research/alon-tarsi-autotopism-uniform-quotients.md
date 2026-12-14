@@ -5,19 +5,25 @@
 ## 1. Sign on a fixed autotopism stratum
 
 Write $\rho_i$ for the column-to-symbol permutation of row $i$, and $\kappa_j$ for the row-to-symbol permutation of column $j$. If $(\alpha,\beta,\gamma)$ fixes the Latin square, then
-$$\rho_{\alpha i}=\gamma\circ\rho_i\circ\beta^{-1},\qquad
-\kappa_{\beta j}=\gamma\circ\kappa_j\circ\alpha^{-1}.$$
+```math
+\rho_{\alpha i}=\gamma\circ\rho_i\circ\beta^{-1},\qquad
+\kappa_{\beta j}=\gamma\circ\kappa_j\circ\alpha^{-1}.
+```
 Put $f=\mathop{\rm sgn}(\beta)\mathop{\rm sgn}(\gamma)$ and $g=\mathop{\rm sgn}(\alpha)\mathop{\rm sgn}(\gamma)$. On an $\alpha$-cycle of length $q$, multiplying all row signs gives
 $(\mathop{\rm sgn}\rho_i)^q f^{q(q-1)/2}$ for a cycle representative $i$. The analogous column factor uses $g$. Thus only odd-length row and column cycles require a representative sign; all other factors are explicit from the cycle lengths. If an odd $\alpha$-cycle exists then $f=1$ by following its sign recurrence around the orbit, and similarly an odd $\beta$-cycle forces $g=1$.
 
 In particular, if every row cycle of $\alpha$ and every column cycle of $\beta$ is even, the Alon–Tarsi sign is constant on the entire nonempty fixed stratum:
-$$\epsilon(L)=(\mathop{\rm sgn}\alpha\,\mathop{\rm sgn}\beta)^{n/2}.$$
+```math
+\epsilon(L)=(\mathop{\rm sgn}\alpha\,\mathop{\rm sgn}\beta)^{n/2}.
+```
 Indeed $q(q-1)/2\equiv q/2\bmod2$ for every even $q$, and the two sums of $q/2$ are each $n/2$. No restrictions on the cycle lengths of $\gamma$ are required for this sign calculation. In particular if the two outer permutations have the same cycle type, the stratum is even. Thus the signed contribution of one such fixed stratum has no internal cancellation, but strata generally overlap and this does not give a sign for the total.
 
 ## 2. A uniform cyclic quotient skeleton
 
 Fix all three permutations by choosing labels $(i,x)$ with $i\in[m]$, $x\in\mathbb Z/d\mathbb Z$ in each of the three roles and taking the common shift $x\mapsto x+1$. Here $n=md$. Equivariance is equivalent to specifying entries on representatives with row phase zero:
-$$L((i,x),(j,x+a))=(K_{ij a},x+z_{ij a}).$$
+```math
+L((i,x),(j,x+a))=(K_{ij a},x+z_{ij a}).
+```
 The quotient skeleton records only the symbol orbit $K_{ij a}$ for every $(i,j,a)$. Regard slot $(i,j,a)$ as an edge between row orbit $i$ and column orbit $j$, labeled $a$, and colored by $K_{ij a}$. A legal lift assigns an edge phase $z$. Within every color, the graph is $d$-regular on the two orbit sets, and the phases meeting each row orbit are precisely all residues $z$ while those meeting each column orbit are precisely all residues $z-a$. Conversely, those conditions are sufficient: in a specified row the symbol phases differ by a fixed row phase from the stated row condition, and in a specified column they differ by its phase from the stated column condition. Hence the edges of each color can be lifted independently.
 
 For each color, summing all row phases and subtracting summed column phases shows $\sum_{\rm color} a=0\bmod d$. Summing colors gives $m^2d(d-1)/2=0\bmod d$. For even $d$ this forces $m$ even. This last existence obstruction is known from Stones–Vojtěchovský–Wanless, Theorem 5.2; the skeleton argument also gives it color by color.
@@ -35,8 +41,8 @@ One explicit valid skeleton for every even $m$ uses $K_{ij0}=i+j$, $K_{ij1}=i+j+
 Let $m$ be even, let $P$ be any labeled Latin square of order $m$, and let $\tau$ permute its rows. Take $K_{ij0}=P_{ij}$ and $K_{ij1}=P_{\tau(i),j}$. For a fixed color, its label-zero edges define a bijection $f$ from row orbits to column orbits. The label-one edges use $f\circ\tau$, so alternating a one-edge and a zero-edge traverses $\tau$ (or $\tau^{-1}$ in the other direction). The colored components therefore have exactly the cycle lengths of $\tau$, counted in label-one edges. The skeleton is viable exactly when all cycles of $\tau$ are even, and contributes $2^{m c(\tau)}$ squares, with $c(\tau)$ its cycle count. Distinct $(P,\tau)$ give distinct skeletons: recover $P$ from the zero layer and match the distinct ordered rows of $P$ to the one layer to recover $\tau$.
 
 Writing $\mathcal L_m$ for all labeled Latin squares of order $m$, the exact positive contribution of this particular subclass is
-$|\mathcal L_m|\, m!\,{2^{m-1}+m/2-1\choose m/2}.$
-The permutation cycle enumerator is $\sum_{\tau\,:\,\text{all cycles even}}x^{c(\tau)}=m![z^m](1-z^2)^{-x/2}$ by the ordinary cycle-index exponential formula for labeled permutations. Take $x=2^m$. This counts only the explicitly aligned pairs of layers, not every viable quotient skeleton or every Latin square of order $2m$, and supplies no upper bound on cancellation outside the stratum.
+$`|\mathcal L_m|\, m!\,{2^{m-1}+m/2-1\choose m/2}.`$
+The permutation cycle enumerator is $`\sum_{\tau\,:\,\text{all cycles even}}x^{c(\tau)}=m![z^m](1-z^2)^{-x/2}`$ by the ordinary cycle-index exponential formula for labeled permutations. Take $x=2^m$. This counts only the explicitly aligned pairs of layers, not every viable quotient skeleton or every Latin square of order $2m$, and supplies no upper bound on cancellation outside the stratum.
 
 ## Prior work and remaining obstruction
 

@@ -10,7 +10,7 @@ Let $`G`$ be a finite simple bipartite graph containing an induced path $`v_1,\l
 2. If $`n=16`$, each of $`v_9,v_{10}`$ has conditional probability at most $`16/37`$ in every nonempty outside trace. In particular either threshold applies to graphs containing any longer such path by taking a consecutive subpath.
 3. More generally, assign each maximal independent set a weight equal to $`z^{|S\cap V(P)|}`$ times an arbitrary nonnegative weight on its outside trace, where $`z>0`$, and normalize if the weight sum is positive. In any such graph (bipartiteness is unnecessary for this statement), the occupancy of an internal vertex converges to
    ```math
-\frac{\lambda+1}{2\lambda+3},\qquad \lambda^3=z(\lambda+1),\quad \lambda>0,
+   \frac{\lambda+1}{2\lambda+3},\qquad \lambda^3=z(\lambda+1),\quad \lambda>0,
    ```
    as its two distances to the ends tend to infinity. The convergence is uniform in the rest of the graph and in every nonnegative reweighting of outside traces. In fact one can multiply by an arbitrary further nonnegative weight on the two endpoint pairs of bits.
 

@@ -14,15 +14,15 @@ In particular, with $t=2$, if the nonmarked types are all singleton, the ordinar
 
 ## Proof
 
-The one-deletion deck gives every exact smaller-card multiset: deleting a further $k-1$ vertices from each card counts each size-$k$ deletion $k$ times. Mark avoidance is detected directly in each card. Tutte's characteristic-polynomial theorem gives the parent characteristic polynomial $P$, and the [rooted Krylov reconstruction note](ROOTED-KRYLOV-RECONSTRUCTION.md) gives the parent response $X^{\mathsf T}RX$ because the marks have named deletion cards. Here the mark-identification hypothesis already ensures those cards are recognizable down to size $n-t$.
+The one-deletion deck gives every exact smaller-card multiset: deleting a further $k-1$ vertices from each card counts each size-$`k`$ deletion $k$ times. Mark avoidance is detected directly in each card. Tutte's characteristic-polynomial theorem gives the parent characteristic polynomial $P$, and the [rooted Krylov reconstruction note](ROOTED-KRYLOV-RECONSTRUCTION.md) gives the parent response $X^{\mathsf T}RX$ because the marks have named deletion cards. Here the mark-identification hypothesis already ensures those cards are recognizable down to size $n-t$.
 
 Let $S$ be the omitted vertices of one mark-avoiding card and $T$ its surviving set. This card supplies the response of its own adjacency matrix with $X$ restricted to $T$, since the marks in it can be read and the all-ones column restricts to the all-ones column. Subtract it from the parent response:
-$$
+```math
  Z_S=X^{\mathsf T} R X -
  X_T^{\mathsf T}(zI-A[T,T])^{-1}X_T
  = B_S R[S,S]^{-1} B_S^{\mathsf T},
  \qquad B_S=(b_v:v\in S).
-$$
+```
 For the equality, apply the block inverse identity
 $(zI-A[T,T])^{-1}=R[T,T]-R[T,S]R[S,S]^{-1}R[S,T]$ and expand both quadratic forms. This argument includes the all-ones column with its nonzero entries at omitted vertices; dropping those terms would not give the asserted identity.
 
@@ -31,13 +31,13 @@ For $S=\lbrace v\rbrace$, Jacobi gives $R_{vv}=P_{-v}/P$. Multiplying $Z_S$ by t
 For arbitrary $S$, the image of $Z_S$ equals the span of the distinct profiles in $S$, taken over the rational-function field. The inclusion into that span follows from the formula. For equality, specialize to sufficiently large real $z$, where $zI-A$ is positive definite and $R[S,S]^{-1}$ is positive definite. Hence $Z_S$ has the rank of $B_S$ at each such $z$. Rational-function ranks agree with the specialized ranks away from finitely many poles or zeros of nonzero minors. This proves equality of algebraic ranks and images. The recovered span contains precisely the distinct profiles in $S$: any other type in it would give a dependence among at most $t+1$ distinct profiles. In particular the span identifies which types are present without separating repeated occurrences yet.
 
 Choose any fixed order on these types and let $U$ have the distinct profile columns in that order. They are independent. Choose a rational left inverse $L$ of $U$; for the proof let $J$ be the incidence matrix with one unit column per omitted vertex in the row of its type. Then $B_S=U J$, and the observable matrix
-$$
+```math
  L Z_S L^{\mathsf T}= J\,R[S,S]^{-1}\,J^{\mathsf T}
-$$
+```
 does not depend on the choice of left inverse. Expansion at infinity gives
-$$
+```math
  R[S,S]^{-1}=zI-A[S,S]+O(z^{-1}).
-$$
+```
 Consequently the coefficient of $z$ is $JJ^{\mathsf T}$, the diagonal of type multiplicities. The negative constant coefficient is $J A[S,S]J^{\mathsf T}$, counting cross-type edges once in each corresponding ordered entry and same-type edges twice on the diagonal. This proves tagging, including coinciding profiles. The set $S$ need not induce a forest or satisfy any prescribed degree-sum sparsity.
 
 ## Reconstruction and concrete hypothesis tests

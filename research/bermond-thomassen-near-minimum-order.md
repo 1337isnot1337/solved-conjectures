@@ -36,7 +36,7 @@ For $`a\in A`$, let $`C_a`$ be the vertices $`b\in B`$ missing the arc $`b\to a`
 If there is no triangle $`a\to b(a)\to b'\to a`$, each out-neighbor of $`b(a)`$ in $`B`$ lies in $`C_a`$. As $`b(a)`$ itself belongs to $`C_a`$ and there are no loops, $`\ell_{b(a)}\le L_{b(a)}\le d_B^+(b(a))\le |C_a|-1`$. Summing gives
 ```math
 \frac{d^2}{r}\le \sum_b\ell_b^2\le\sum_a(|C_a|-1)
-\le\binom r2-d=E/2<d-3.
+\le\binom r2-d=E/2\lt d-3.
 ```
 But $`r<d`$ under the assumed range and $`d\ge9`$, a contradiction. After taking this triangle, the $`d-1`$ remaining vertices of $`A`$ have a simple digon graph missing at most $`T`$ edges from a complete graph. A uniformly random perfect matching of the complete graph uses any given edge with probability $`1/(d-2)`$, so the expected number of missing edges it uses is at most $`T/(d-2)<1`$. A matching avoiding every missing edge exists and gives the other $`k-1`$ cycles.
 

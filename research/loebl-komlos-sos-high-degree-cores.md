@@ -2,12 +2,14 @@
 
 **Status.** Restricted results for all tree sizes. The unrestricted median-degree conjecture is not resolved here. The proofs were checked directly in writing; no independent mathematical review or formal verification. No priority claim.
 
-Let $G$ be a nonempty finite simple graph and $T$ a tree with $k\ge 1$ edges. Set $H=\{x:d_G(x)\ge k\}$, $L=V(G)\setminus H$, and write $h=|H|$, $l=|L|$. Non-induced embeddings are meant throughout.
+Let $G$ be a nonempty finite simple graph and $T$ a tree with $k\ge 1$ edges. Set $`H=\{x:d_G(x)\ge k\}`$, $L=V(G)\setminus H$, and write $h=|H|$, $l=|L|$. Non-induced embeddings are meant throughout.
 
 ## 1. Multiple rounds of leaf absorption
 
 For a chosen leaf-pruning sequence, let $T_0=T$ and let $T_{i+1}$ result from deleting some leaves of $T_i$, leaving a nonempty connected tree. Let $t_i=|V(T_i)|$. If $T_i$ has two vertices, delete at most one. Define
-$$U_0=V(G),\qquad U_{i+1}=\{v\in U_i:d_{G[U_i]}(v)\ge t_i-1\}.$$
+```math
+U_0=V(G),\qquad U_{i+1}=\{v\in U_i:d_{G[U_i]}(v)\ge t_i-1\}.
+```
 In particular $U_1=H$. If $T_r$ embeds in $G[U_r]$ at any stage $r$, then $T$ embeds in $G$. Thus, for $t_r\ge 2$, it is enough that a nonempty induced subgraph of $G[U_r]$ has average degree greater than $t_r-2$. If $t_r=1$, only $U_r\ne\varnothing$ is required.
 
 **Proof.** Suppose $T_{i+1}$ is embedded in $U_{i+1}$. Each deleted leaf has a retained parent, except that when deleting one end from a single edge its parent is simply the retained vertex. Before placing the next leaf, at most $t_i-2$ vertices other than its parent are used in $U_i$: at most $t_i-1$ vertices total are used and the parent itself is not its neighbor. The parent has at least $t_i-1$ neighbors there, so an unused neighbor exists. Place all the leaves and continue backward. The density version is the Erdős–Sós theorem for the surviving tree, not for $T$.
@@ -23,19 +25,25 @@ The first pruning leaves the $r$-edge star. Every nonempty induced subgraph of $
 ## 2. Exact host class and counterexample constraints
 
 If $T$ has $\lambda$ leaves and $k\ge 2$, then
-$$\overline d(G[H])> k-\lambda-1$$
+```math
+\overline d(G[H])> k-\lambda-1
+```
 suffices. Indeed maximal first pruning leaves a tree of order $k+1-\lambda$. A singleton is automatic for $h>0$; otherwise use the density test from Section 1. The same argument works with any nonempty induced subgraph of $G[H]$ in place of all of $G[H]$.
 
 Under the median condition, if $\overline d(G[H])>k-4$, the host contains **every** $k$-edge tree: nonpaths have at least three leaves, and paths follow from Bazgan, Li and Woźniak. In particular, if $e(H,L)\le 3h$, then $\overline d(G[H])\ge k-3$ and the host contains every such tree. This includes every median-degree host in which the low vertices have at most three high neighbors, with no size cutoff. This class also has witnesses outside the whole-host Erdős–Sós degree guarantee: for $k\ge 6$ take two equal sets, put a $(k-3)$-regular graph on the high side, use a 3-regular cross graph, and keep the low side independent. With the two sides sufficiently large and even these graphs can be built from cyclic offsets and (if needed) an antipodal perfect matching on the high side. Then the whole-host average is $(k+3)/2<k-1$.
 
 For any median-degree counterexample with target $T$, put $s=\sum_{v\in H}(d_G(v)-k)\ge0$ and $c=e(H,L)$. Write $e(L)=e(G[L])$. The two exact necessary bounds
-$$c\ge(\lambda+1)h+s,\qquad (\lambda+2)h+2s+2e(L)\le(k-1)l$$
+```math
+c\ge(\lambda+1)h+s,\qquad (\lambda+2)h+2s+2e(L)\le(k-1)l
+```
 follow as follows. The first-pruning threshold implies $2e(G[H])\le(k-\lambda-1)h$; the identity $kh+s=2e(G[H])+c$ yields the first inequality. Erdős–Sós on the whole host implies $kh+s+c+2e(L)\le(k-1)(h+l)$. Substitute the lower bound for $c$. Further, every nonempty subgraph of $G[H]$ has average degree at most $k-\lambda-1$: a subgraph above the threshold has an induced supergraph on its own vertices above the threshold. These are necessary, not sufficient conditions. In particular the two inequalities do not force a contradiction for all target shapes.
 
 ## 3. Surplus-sensitive pruning in a minimal counterexample
 
 For fixed $k,T$, take a counterexample of minimum order, and then minimum number of edges. The low set is independent since deleting a low-low edge preserves all high degrees. For any nonempty $X\subseteq L$, write $b(X)$ for the number of high vertices with more than $d_G(v)-k$ neighbors in $X$. Then
-$$2b(X)>h-l+|X|.$$
+```math
+2b(X)>h-l+|X|.
+```
 Exactly $h-b(X)$ vertices remain high in $G-X$: deletion cannot raise degrees and a high vertex drops exactly when its lost neighbors exceed its surplus. If the displayed strict inequality failed, $G-X$ would be a smaller nonempty median-degree counterexample. In particular, every low vertex has at least $1+\lfloor (h-l+1)/2\rfloor$ neighbors of degree exactly $k$. This is a refinement of the coarse neighbor-set deletion test in the path paper below; it is not a resolution.
 
 ## Attribution and audit

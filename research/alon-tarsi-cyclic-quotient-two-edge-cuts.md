@@ -9,7 +9,9 @@ Let $G$ be a finite abelian group of order $d$. One quotient color graph is a $d
 ## Exact balanced two-edge-cut reduction
 
 Suppose a vertex cut separates two nonempty shores $S,T$ with exactly two crossing edges, one $e$ from left in $S$ to right in $T$, the other $f$ from left in $T$ to right in $S$. In each shore replace the two dangling incidences by one edge from its left endpoint to its right endpoint. Set the new shift on shore $U$ equal to minus the sum of all shifts on edges with both endpoints in $U$. Denote the resulting two lifted-color problems by subscripts $S,T$. If the original shift sum is nonzero there is no lift. If the original shift sum is zero, then exactly
-$$N={N_S N_T\over d}.$$
+```math
+N={N_S N_T\over d}.
+```
 
 To prove this, note that each shore has equal numbers of left and right vertices, since regularity and one crossing incidence on each side cancel in the degree sum. Given a lift of the original graph, let $x,y$ be the colors at the left and right dangling endpoints of $S$, and $x',y'$ those of $T$. Summing over internal edges in $S$ gives $y-x$, as the full group sums cancel except for the two dangling incidences. Thus the virtual shift of $S$ is exactly $x-y$; the other is $x'-y'$. The operation is reversible once the dangling endpoint colors satisfy the original constraints. For any lift on $S$ and any lift on $T$, uniformly translate all colors on $T$ to achieve $x-y'=a_e$. There is a unique translation in $G$. The other equation $x'-y=a_f$ then follows from zero total and the fact that the virtual shifts sum to $a_e+a_f$. Translation preserves all vertex conditions and has no stabilizer because there are labeled edges on $T$ after completing the cut. Thus for each fixed lift on $S$ exactly $N_T/d$ distinct lifts on $T$ match it. This proves the counting identity even when some factors have no lift.
 

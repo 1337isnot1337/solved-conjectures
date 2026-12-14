@@ -45,10 +45,10 @@ Suppose $`Q`$ is bipartite. At each virtual block form two slots, the first cont
 For a proof, give the selected strands magnitude 3, directed from the first quotient part to the second, and give the other strands magnitude 2 in the opposite direction. Assign each omitted closed strand a consistently oriented magnitude-two flow. Exactly one of ports $`1,2`$ and exactly one of ports $`4,5`$ then have magnitude 3. The four possible positive-3 positions, with increments $`+3`$ on them and $`-2`$ elsewhere, yield the prefix sequences
 ```math
 \begin{array}{c|rrrrrr}
-(1,4)&0&3&1&-1&2&0\\
-(1,5)&0&3&1&-1&-3&0\\
-(2,4)&0&-2&1&-1&2&0\\
-(2,5)&0&-2&1&-1&-3&0
+(1,4)&0&3&1&-1&2&0
+\\ (1,5)&0&3&1&-1&-3&0
+\\ (2,4)&0&-2&1&-1&2&0
+\\ (2,5)&0&-2&1&-1&-3&0
 \end{array}
 ```
 At opposite-type blocks the signs reverse, so all prefixes are still in $`[-3,3]`$. At a paired 2-segment they also remain in $`[-3,3]`$ and reset to zero. Hence all factor-cycle prefixes, concatenating every segment from a boundary, stay in the same fixed range. The preceding extension supplies the 4-flow.

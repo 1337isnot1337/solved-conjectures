@@ -15,11 +15,15 @@ For disjoint union, allocate a total of at most $t$ paths among the factors. Sor
 ## Weak Linial inequalities
 
 For every digraph on $n$ vertices,
-$$\pi_k(D)=\min_{t\ge0}(kt+n-\lambda_t(D)).$$
+```math
+\pi_k(D)=\min_{t\ge0}(kt+n-\lambda_t(D)).
+```
 For a fixed partition the same formula holds with $\lambda_t$ replaced by the sum of its first $t$ lengths; minimize at the number of paths of length greater than $k$. Exchange the two minima. Maximizing the first $t$ lengths over partitions gives $\lambda_t$, since any pack extends by singletons. Thus a universal profile realizes every $\pi_k$ as well.
 
 If $A,B$ have universal profiles with sorted lengths $a_i,b_i$, the ordered join satisfies
-$$\pi_k(A\to B)=\max_{0\le j\le k}(\pi_j(A)+\pi_{k-j}(B)).$$
+```math
+\pi_k(A\to B)=\max_{0\le j\le k}(\pi_j(A)+\pi_{k-j}(B)).
+```
 In fact its universal profile has lengths $a_i+b_i$. For each $i$, $\min(j,a_i)+\min(k-j,b_i)$ equals $\min(k,a_i+b_i)$ precisely when $j$ lies between $x_i=\min(k,a_i)$ and $y_i=\max(0,k-b_i)$, in either order, and is no larger elsewhere. All these intervals meet: $x_i$ decreases and $y_i$ increases, so intervals are nested within each group $x_i\ge y_i$ and $x_i\le y_i$. Across the groups, for an earlier $i$ and later $h$ we have $x_h\le x_i$ and $y_h\ge y_i$, so there is overlap. Pairwise overlap implies a common point, and the endpoints are integers. This proves the equality.
 
 Stable color classes in the ordered join cannot cross the cut, so $\alpha_k$ is the maximum convolution of the factor $\alpha_j$. The ordered join therefore preserves the weak inequality for factors with universal profiles. The bidirected join preserves it by the [large-side closure theorem](linial-path-partition-join-closure.md), and the weak inequality adds under disjoint union. This completes the induction on directed cographs at every parameter.
