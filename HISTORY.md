@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Caccetta–Häggkvist abelian cyclic layers
 
-[Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes.
+[Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes. [Nonabelian layers and equality cases](results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Two nonabelian product certificates preserve the lap bound; the abelian supplement classifies equality and quantifies the gap.
 
 ## 14 December 2026 — Vizing representative-cross projections
 
