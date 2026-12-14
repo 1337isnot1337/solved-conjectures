@@ -123,3 +123,5 @@ independent pinned-kernel replay.
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
 
 The [mixed-color two-higher-root minimal cap](SIX-SINGLETONS-SIX-SHORT-MIXED-TWO-HIGHER.md) is excluded in the six-short tight-leaf layout. The one- and three-higher-root mixed caps are not covered.
+
+The [all-three-higher mixed planar cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER-EXCLUSION.md) is also excluded. The one-higher-root mixed case remains open.

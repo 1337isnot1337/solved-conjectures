@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — List Edge-Coloring kernel barrier
 
-[Written partial](results/list-edge-coloring/PROOF.md) characterizes exact regular and half-degree kernel certificates and bounds slack outside the exact budget. No conjecture is newly counted as solved and no independent review is claimed.
+[Written partial](results/list-edge-coloring/PROOF.md) characterizes exact regular and half-degree kernel certificates and bounds slack outside the exact budget. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) prove list colouring under a positive two-sided separation criterion. [Prefix slack](results/list-edge-coloring/PREFIX-SLACK.md) forces quadratic total excess on complete graphs. No conjecture is newly counted as solved and no independent review is claimed.
 
 ## 14 December 2026 — Hajós cycle decomposition: routed even cuts
 

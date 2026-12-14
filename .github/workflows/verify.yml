@@ -1855,6 +1855,7 @@ jobs:
           mkdir -p "$mixed_cap_dir"
           g++ -std=c++17 -O3 results/erdos-gyarfas-abelian-covers/three_short_mixed_shared_fan.cpp -o "$mixed_cap_dir/fan"
           for slots in 010 011; do (cd "$mixed_cap_dir" && python3 "$GITHUB_WORKSPACE/results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_shared.py" "$slots"); done
+          (cd "$mixed_cap_dir" && python3 "$GITHUB_WORKSPACE/results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_all_higher.py" 111)
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py
