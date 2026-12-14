@@ -24,6 +24,10 @@ Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, dev
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
 
+## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
+
+The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
+
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
 [Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.

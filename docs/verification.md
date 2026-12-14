@@ -4,6 +4,9 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+
+[The Erdős–Gyárfás planar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-PLANAR-BLOCK-ODD-RESIDUAL.md) is a written structural partial. No Lean or independent review.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -3545,5 +3548,3 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 
 The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) and [Pfaffian witness](../results/erdos-gyarfas-abelian-covers/ODD-THREE-MARK-PFAFFIAN-WITNESSES.md) are written structural arguments. No Lean verification or independent review is claimed.
-
-[The two-block witness and planar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-PLANAR-BLOCK-ODD-RESIDUAL.md) are written structural partials. No Lean or independent review.
