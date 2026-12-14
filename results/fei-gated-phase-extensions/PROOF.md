@@ -46,6 +46,33 @@ In particular, if d≤D at all steps and α I(v)≤(1−ε)β I(u) for a fixed �
 ~~~
 Indeed, the identical edge-isoperimetric calculation below bounds each entropy increase by the bracket times β I(u), and the loss condition makes the influence increase at least εβ I(u). Add over the construction starting with a constant sign. For example v can be the parity sign on s old coordinates, which has Fourier rank one and β=1/2, but I(v)=s. A conjunction of k≥2s private variables meets the influence budget with ε=1/2. The conclusion is uniform even if these parity selectors reuse an unbounded number of old coordinates.
 
+## Several shared private gates under one selector
+
+A single attachment can also reuse the same private pool across several gates. Let a selector s(y) be constant on cosets of the annihilator of a frequency subspace L of dimension d. Let its nonempty cells have masses β_j, and on one fresh block x take private sign gates u_j=1−2A_j with event masses α_j≤1/2 (constant +1 is allowed). Put
+~~~math
+f(x,y)=g(y)u_{s(y)}(x),\qquad J=\sum_j\beta_j I(u_j).
+~~~
+Assume H(u_j)≤C₀ I(u_j) for every j. Write v_x(y)=u_(s(y))(x). Then the following influence budget suffices for closure:
+~~~math
+\mathbb E_x I(v_x)\le(1-\varepsilon)J .
+~~~
+For a concrete sufficient condition, let v_j be the sign of the indicator of cell j (minus on the cell). It suffices that α_j I(v_j)≤(1−ε)β_j I(u_j) for each j, since the indicator of a flip of v_x is at most the sum of the activated cells' flip indicators. Neither independence nor disjoint supports of the private gates within x is needed.
+
+To prove the entropy bound, put δ equal to the probability that some A_j activates. Conditioned on x, the old Fourier law is that of gv_x. The Walsh support of v_x is in L, so its coset totals coincide with those of g, by the block-unitary argument. When nothing activates the old law is exactly that of g. Thus the old-marginal entropy increase is at most h(δ)+δd: first split by activation, and conditional on activation the averaged old law still has the same coset totals as g. Since h(δ)≤sum_j h(α_j) (the union bit is determined by all the gate activation bits) and δ≤sum_j α_j, edge-isoperimetry and β_j≥2^(-d) give
+~~~math
+h(\delta)+\delta d\le 2^{d-1}(1+d+\log_2 e)J .
+~~~
+
+The private marginal is the mixture of the squared Walsh laws of u_j with weights β_j, by Parseval in the old variables. Put w_j=4α_j(1−α_j) for the nonempty Walsh mass of u_j and w=sum_j β_j w_j. Reveal the mixture label only on nonempty frequency; there are at most 2^d labels because there are at most 2^d selector cosets. The entropy of the private marginal is therefore at most
+~~~math
+\sum_j\beta_j H(u_j)+h(w)-\sum_j\beta_j h(w_j)+wd .
+~~~
+When w=0 this gives zero. Otherwise h(w)≤w log₂(e/w) and h(w_j)≥w_j log₂(1/w_j) show that the binary entropy difference is at most the sum of β_j w_j log₂(e w_j/w) over w_j>0. Each logarithm is at most d+log₂ e because w≥β_jw_j. Also w≤4 sum_j β_j α_j≤2J. Hence the full entropy increment is at most
+~~~math
+J\left(C_0+2(2d+\log_2 e)+2^{d-1}(1+d+\log_2 e)\right).
+~~~
+For private coordinates the total influence is exactly J. For old coordinates the total possible influence loss is at most the expectation of the flip influence of v_x, because a flip status can differ from that of g only when the multiplier changes sign. Thus the stated budget gives total influence gain at least εJ. The two inequalities telescope at a fixed maximum d and fixed ε. This bank version allows arbitrary sharing of the private variables within an attachment, but they must all be fresh relative to earlier attachments.
+
 ## Iterative closure for gates with enough private influence
 
 Suppose the private gates u in a sequence of such extensions all satisfy H(u)≤C₀ I(u). Suppose r≤R at every step for some fixed nonnegative integer R, and each gate satisfies I(u)≥2(r+1)α. Then starting with a constant sign, the resulting Boolean function satisfies H(f)≤C_R I(f), with for example
@@ -74,4 +101,4 @@ There is a second conclusion for **linear** monomial hypergraphs, meaning differ
 
 The source conjecture is [Friedgut and Kalai, 1996](https://doi.org/10.1090/S0002-9939-96-03732-X). [O’Donnell–Tan](https://arxiv.org/abs/1304.1347) prove a strengthened biased-measure composition theorem on disjoint blocks. [O’Donnell–Wright–Zhou](https://www.cs.cmu.edu/~odonnell/papers/fei.pdf) cover symmetric and read-once decision-tree classes. [Chakraborty et al.](https://doi.org/10.1016/j.tcs.2016.05.006) treat read-once formulas with AND, OR, XOR and NOT and give sensitivity bounds. [Gangopadhyay–Stănică](https://eprint.iacr.org/2014/054) treat a single unrestricted monomial and other specific classes. [Shmalo, arXiv:2610.16069](https://arxiv.org/abs/2610.16069), studies bounded overlaps and shared-data selectors; §8.4 also credits earlier rare-activation reductions. The present theorem is a local increment relative to a nonconstant old function, paired with an influence budget that can be spent over arbitrarily many attachments. The coset formulation bounds spectral overlap by Fourier rank even when the physical overlap is large. [González–MacManus–Pereyra](https://arxiv.org/abs/2606.00246) give different coordinate criteria, and [Mergen’s cubic preprint](https://www.gokhanmergen.com/agentic-information-theory/papers/cubic-fei-sharp.html) treats bounded algebraic degree, unlike the unbounded degree allowed here. Searches for monomial XOR, private padding, linear and acyclic interaction hypergraphs, shared selectors, bounded overlap, and phase attachment did not establish priority for these exact hypotheses. None of these results resolves the unrestricted conjecture.
 
-The gate addition is a multiplication of signs, hence an XOR of the corresponding predicates; it is not an OR rule. The marginal identities come from separate Parseval applications and are not a factorization. The permitted reuse bound and the influence condition (or the independence at a linear shared star) are used at every step, not imposed only at the final gate. An exact integer Walsh check corroborated both marginal identities on 10,240 five-bit gated examples (all old Boolean signs on three bits, all nonempty private events of probability at most one half on two bits, and four interface sizes). The proof does not rely on the computation.
+The gate addition is a multiplication of signs, hence an XOR of the corresponding predicates; it is not an OR rule. The marginal identities come from separate Parseval applications and are not a factorization. The permitted rank or reuse bound and the influence condition (or the independence at a linear shared star) are used at every step, not imposed only at the final gate. An exact integer Walsh check corroborated both marginal identities on 10,240 five-bit gated examples (all old Boolean signs on three bits, all nonempty private events of probability at most one half on two bits, and four interface sizes). The proof does not rely on the computation.
