@@ -6,7 +6,7 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Lean verifies the conditional word counts, cycle tail and exact ordinary-character moments of the class products. Lean constructs the full family of higher-dimensional irreducible characters and proves the parity-coset energy bound. Lean bounds the marked-cycle CDF error by total variation plus one grid step and proves the first cycle limit conditional on mixing. Lean proves the uniform permutation coupling and the ranked Poisson–Dirichlet limit for the word conditional on mixing. Lean identifies the eight low characters by the action on pairs and bounds the contribution above an explicit dimension cutoff. The sharp asymptotic and all three limits still use a one-sixth power bound for two typical character values and a reciprocal-dimension sum at exponent two thirds, both restricted to intermediate dimensions. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Source and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md#unconditional-conclusions).
 
 ## Erdős’s one-third pinned-distance conjecture
 

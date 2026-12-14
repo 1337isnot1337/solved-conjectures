@@ -1,6 +1,6 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Partial Lean formalization.** Lean counts the conditioned word-factor fibers, bounds the exceptional cycle event, and derives the total-variation rate and convergence from explicit character and dimension estimates. All four conclusions follow under [two estimates in intermediate dimensions](#estimates-only-in-intermediate-dimensions).
+**Complete Lean formalization.** Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Theorems and proof](#unconditional-conclusions).
 
 Existing entry: [proof, §1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/PROOF.md); discovery #493; formalization #585. Session start 2026-11-24 18:59 UTC.
 
@@ -131,7 +131,7 @@ W_i-\frac{i}{N}\le \frac{J_i}{N}\le W_i+\frac{1}{N}.
 
 The upper bound holds uniformly in the piece index. For the lower bound at zero-based rank $`k`$, any positive threshold strictly below the limiting rank has a finite witness of $`k+1`$ indices. Their rounding errors vanish together. Nonnegativity covers a limiting rank of zero. This proves coordinatewise convergence, hence convergence in the product topology. The [grid integral](../../lean/Conjectures/FerayWordGridLimit.lean) uses only the first $`N`$ integer pieces, so its integrand is measurable. The independent product measure gives full mass to the unit cube. Dominated convergence proves the uniform permutation limit.
 
-Finally, the [expectation bound](../../lean/Conjectures/FerayWordRankedTransfer.lean) for the word and uniform laws is $`2D_N\lVert f\rVert_\infty`$. Thus mixing suffices. The theorem `ranked_cycles_of_character_growth_and_zeta` substitutes the same two estimates as for the marked cycle. The uniform permutation limit is proved in Lean. The two mixing estimates still require formalization. The leading-term calculation below treats the stronger distance asymptotic separately.
+Finally, the [expectation bound](../../lean/Conjectures/FerayWordRankedTransfer.lean) for the word and uniform laws is $`2D_N\lVert f\rVert_\infty`$. Thus mixing suffices. The theorem `ranked_cycles_of_character_growth_and_zeta` substitutes the same two estimates as for the marked cycle. The uniform permutation limit is proved in Lean. The [unconditional proof](#unconditional-conclusions) below uses the smaller family of intermediate characters. The leading-term calculation below treats the stronger distance asymptotic separately.
 
 Lean checked the eight [posted definitions](https://github.com/1337isnot1337/solved-conjectures/blob/5a5d4f03840670c204510a875acc5224ff44aac5/integrations/prove2me/Definitions/Def_Prove2MeConjugatePower.lean) by reflexivity and accepted both posted cycle conclusions with the mixing hypothesis. A separate exact check compared the ranked profiles of all 409,113 permutations in degrees one through nine against the recursion that chooses each positive cut with probability one divided by the remainder. All 96 profile probabilities agreed. This extension has had no separate independent review under the [temporary review policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
@@ -174,7 +174,7 @@ On 14 December 2026 the [thirty-four-module verifier](https://github.com/1337isn
 
 ## Four conclusions from two estimates
 
-The [final module](../../lean/Conjectures/FerayWordSharpEstimates.lean) proves the four [posted conclusions](https://github.com/1337isnot1337/solved-conjectures/tree/0bcd53e4486508e68ff5e97752ed413389d85ea4/integrations/prove2me/missions/feray-conjugate-power-mixing) under the same two hypotheses. In particular it derives the bound on $`L_n`$ used above. The proof treats the low characters before using a fixed exponent on all remaining characters.
+The [higher-mode reduction](../../lean/Conjectures/FerayWordSharpEstimates.lean) proves the four [posted conclusions](https://github.com/1337isnot1337/solved-conjectures/tree/0bcd53e4486508e68ff5e97752ed413389d85ea4/integrations/prove2me/missions/feray-conjugate-power-mixing) under the same two hypotheses. In particular it derives the bound on $`L_n`$ used above. The proof treats the low characters before using a fixed exponent on all remaining characters.
 
 **Inputs to this argument.** Write $`d_\chi=\chi(1)`$ for an irreducible character’s degree. Let $`\mathcal H_n`$ consist of the distinct ordinary irreducible characters of degree greater than one after excluding the standard character, its sign twist and the four quadratic functions below. The hypotheses `HigherCharacterGrowth` and `HigherDimensionEstimate` assert that some constants $`A,B`$ work for every sufficiently large $`n`$.
 
@@ -254,11 +254,91 @@ L_n\le\frac{13+16\cdot20^4}{n^2}
 \left\lvert\sum_g q(g)\chi(g)\right\rvert .
 ```
 
-**Remaining hypotheses in Lean.** For all sufficiently large $`n`$, `middleSixth` bounds $`\lvert\chi(c)\rvert`$ and $`\lvert\chi(c^2)\rvert`$ by $`d_\chi^{1/6}`$ only for $`\chi\in\mathcal M_n`$ and retained $`c`$. The last sum is then at most the sum of $`d_\chi^{-2/3}`$ over $`\mathcal M_n`$. The hypothesis `MiddleDimensionEstimate B` bounds this smaller sum by $`B/n^2`$ eventually. These follow on paper by restricting the preceding estimates. Both remain hypotheses in the formalization. With just these inputs `sharp_rate_of_middle_estimates`, `wordTV_of_middle_estimates`, `marked_cycle_of_middle_estimates` and `ranked_cycles_of_middle_estimates` match the posted conclusions. Lean checked the eight definitions by reflexivity.
+**Inputs for the last reduction.** For all sufficiently large $`n`$, `middleSixth` bounds $`\lvert\chi(c)\rvert`$ and $`\lvert\chi(c^2)\rvert`$ by $`d_\chi^{1/6}`$ only for $`\chi\in\mathcal M_n`$ and retained $`c`$. The last sum is then at most the sum of $`d_\chi^{-2/3}`$ over $`\mathcal M_n`$. The hypothesis `MiddleDimensionEstimate B` bounds this smaller sum by $`B/n^2`$ eventually. The [support argument](#unconditional-conclusions) below proves both in Lean. With just these inputs `sharp_rate_of_middle_estimates`, `wordTV_of_middle_estimates`, `marked_cycle_of_middle_estimates` and `ranked_cycles_of_middle_estimates` match the posted conclusions. Lean checked the eight definitions by reflexivity.
 
 The [exact small-degree check](../../scripts/check_feray_word_degrees.py) computes the character tables by removing rim hooks for degrees six through fourteen. It checks 489 column sums and 978 pair multiplicities by averaging over the subgroup fixing two letters. The asymptotic cutoff is above all the degrees in these examples, so the script tests the squared product bound on 40,985 nonempty prefixes sorted by decreasing dimension, including ties. These finite comparisons do not prove the two asymptotic hypotheses. This extension had no separate independent review under the [temporary policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
-On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 51 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 990 owned declarations, including 727 theorems and 389 private declarations. All 204 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 54 source and toolchain hashes and 408 compiled file hashes. The declaration inventory has SHA-256 `db07f86a11cde9c1eac8e74d0b32020dba985ca1a017729ce51f0adc6a6d7d07`.
+## Unconditional conclusions
+
+The [conclusion module](../../lean/Conjectures/FerayWordConclusions.lean) proves all four statements for $`W=\sigma\tau\sigma^2\tau^2`$ with independent uniform inputs. Its namespace is `FerayConjugatePowerWord.Mixture`.
+
+- `sharp_rate` gives constants $`C>0`$ and $`N\ge2`$ with
+
+```math
+\left\lvert d_{\mathrm{TV}}(\mathcal L(W),U_n)-\frac{e^{-1}}{n-1}\right\rvert
+\le \frac{C}{n^2}\qquad(n\ge N).
+```
+
+- `total_variation_mixing` gives convergence in total variation to the uniform law $`U_n`$ on the symmetric group.
+- `marked_cycle_uniform` gives the limiting CDF $`\min(1,\max(0,x))`$ at every real $`x`$ for the normalized length of the cycle containing the marked letter.
+- `ranked_cycles_poisson_dirichlet` gives convergence of expectations against every bounded continuous test on the sequence space with its product topology. The limiting law is the decreasing rearrangement of uniform stick-breaking weights, the Poisson–Dirichlet law of parameter one.
+
+The two cycle claims are [Féray’s numbered conjectures](https://ems.press/content/serial-article-files/53596?nt=1#page=66). The report also asks about mixing for this word. The rate is the [repository’s strengthening](https://github.com/1337isnot1337/solved-conjectures/blob/299d00201e75942205cbf4e1b60a7d1c760a2d33/results/feray-conjugate-power-word/SHARP-RATE.md). The proof is specific to this word. It makes no assertion about the proposed extension to arbitrary primitive words.
+
+### How many letters must be marked?
+
+For a character $`\chi`$ of degree $`d`$, let $`r`$ be the [least number of marks](../../lean/Conjectures/FerayWordMarkedSupport.lean) for which the pointwise stabilizer of a marked set $`A`$ fixes a nonzero vector in the representation or its sign twist. The middle characters have $`r\ge3`$. Two bounds will let us sum over them.
+
+```math
+2^{\lceil r/2\rceil}\le d\le n^r,\qquad
+\binom nr\le(r+1)d\quad(2r\le n).
+```
+
+For the first lower bound, consider a nonzero subspace stable under the stabilizer of fewer than $`r`$ letters. A transposition outside those letters has both eigenspaces on this subspace. Otherwise all such transpositions act by the same scalar by conjugacy, giving an invariant vector in one orientation. Marking its two letters preserves both eigenspaces under the smaller group. [Iterate the split](../../lean/Conjectures/FerayWordSwapSplitting.lean) until at least $`r`$ letters are marked. For the [upper bound](../../lean/Conjectures/FerayWordSupportUpper.lean), translates of the fixed vector span the representation, and each translate is determined by the images of the marked letters.
+
+Choose the orientation with the fixed vector $`v`$. [Normalize a linear functional](../../lean/Conjectures/FerayWordStabilizerCoefficient.lean) at a point of maximum absolute value on the orbit, then average over the stabilizer. This gives a bi-invariant coefficient $`\phi(g)=f(\rho(g)v)`$ with $`\phi(1)=1`$ and $`\lvert\phi\rvert\le1`$. Set $`m=\lvert gA\setminus A\rvert`$. Freeing a mark $`x`$ with $`gx
+otin A`$ kills the invariant average by minimality. The resulting [exchange sum](../../lean/Conjectures/FerayWordMarkedExchange.lean) over swaps of $`x`$ with a letter outside the other marks has $`n-r+1-m`$ terms equal to $`\phi(g)`$. Each of the other $`m`$ terms has one fewer exit. [Induction](../../lean/Conjectures/FerayWordOverlapBound.lean) gives
+
+```math
+\lvert\phi(g)\rvert\le w(A,g),\qquad
+w(A,g)=\binom{n-r}{m}^{-1}.
+```
+
+[Schur averaging](../../lean/Conjectures/FerayWordMarkedTrace.lean) gives mean $`1/d`$ for $`\phi(g)\phi(g^{-1})`$. The number of images with $`m`$ exits is $`\binom rm\binom{n-r}m`$. For $`2r\le n`$ their weighted contribution to the sum of squared bounds over images is at most one per exit count. [Averaging over images](../../lean/Conjectures/FerayWordSupportOrbit.lean) gives the binomial lower bound on the degree.
+
+### Summing the reciprocal dimensions
+
+Transport the marked set to one fixed set of size $`r`$. For each orientation the exchange recurrence [recovers every coefficient](../../lean/Conjectures/FerayWordSupportRestriction.lean) from restrictions to permutations preserving that set. There are at most $`r^r`$ possible maps of that set to itself. The tests for distinct characters are linearly independent since conjugate averaging gives nonzero multiples of the corresponding characters with the same twist. Thus [at most](../../lean/Conjectures/FerayWordSupportCount.lean) $`2r^r`$ characters have this support size.
+
+Write $`L=\log_2 n`$. For a middle character the exponential lower bound and the degree cutoff give $`r\le16L^2`$. Hence [every fixed polynomial](../../lean/Conjectures/FerayWordMiddleSupport.lean) in $`r+8L+1`$ is eventually bounded by $`n`$, uniformly over these characters. In particular $`2r\le n`$ and $`(128r^5)^2\le n`$ eventually. The binomial bound gives $`n^r\le(4r)^r d`$. Cubing and using this last inequality gives the [weight estimate](../../lean/Conjectures/FerayWordSupportWeight.lean)
+
+```math
+2^r r^r n^2 d^{-2/3}\le31104 .
+```
+
+Indeed it suffices that $`(128r^5)^r n^6\le31104^3 n^{2r}`$. At $`r=3`$ this is equality. For $`r\ge4`$ the left side is at most $`n^{r/2+6}\le n^{2r}`$. The count at fixed $`r`$ gives a geometric bound. [Summing it](../../lean/Conjectures/FerayWordMiddleSum.lean) proves `middle_dimension_estimate` with
+
+```math
+\sum_{\chi\in\mathcal M_n}d_\chi^{-2/3}\le\frac{124416}{n^2}
+```
+
+for all sufficiently large $`n`$.
+
+### Counting exits along cycles
+
+The same [conjugate average](../../lean/Conjectures/FerayWordConjugateOverlap.lean) over translates of $`A`$ gives
+
+```math
+\binom nr\lvert\chi(g)\rvert\le d\sum_{\lvert B\rvert=r} w(B,g).
+```
+
+For an $`r`$-set $`B`$, record the $`m`$ letters of $`B`$ whose images leave $`B`$. Also choose one representative of every cycle of $`g`$. From any letter of $`B`$, the [first visit](../../lean/Conjectures/FerayWordMarkedRuns.lean) to an exit or a cycle representative occurs in fewer than $`r`$ steps. The visited letters up to that point are distinct and in $`B`$. Thus, given the exits, all marks are among at most $`r(m+C(g))`$ predecessors, including the recorded letters themselves. This [bounds the number of sets](../../lean/Conjectures/FerayWordRunCount.lean) by $`n^m[r(m+C(g))]^r`$.
+
+Put $`P=r+C(g)+1`$. For $`4r\le n`$, the inequality $`n^m\le(2r)^r\binom{n-r}m`$ cancels the cost of choosing exit labels against the weight. [Summing over exits](../../lean/Conjectures/FerayWordExitWeights.lean) and using $`r+1\le2^r`$ bounds the sum of weights by $`(4P^3)^r`$. Since $`d\le n^r\le(2r)^r\binom nr`$, this gives the [character bound](../../lean/Conjectures/FerayWordSupportCharacter.lean)
+
+```math
+\lvert\chi(g)\rvert\le(8P^4)^r .
+```
+
+For a retained permutation and its square, $`C(g)\le8L`$. Eventually $`4\cdot8^6 P^{25}\le n`$, so $`(8P^4)^6(4r)\le n`$. Raising to the power $`r`$ and using $`n^r\le(4r)^r d`$ proves the [sixth-root estimate](../../lean/Conjectures/FerayWordSupportSixth.lean) for both permutations. This proves `middle_sixth_eventually`. The proof uses neither a classification of the irreducible characters nor a general character or zeta estimate as an assumption.
+
+**Checks and scope.** The [finite check](../../scripts/check_feray_word_degrees.py) computes the first nonzero stabilizer average in either orientation in degrees six through fourteen. It checks the support bounds, enumerates 3,535,936 subsets over class representatives and verifies 40,985 character inequalities using exact arithmetic. The asymptotic conclusions come from the Lean proofs. This formalization of the existing result had no separate independent review under the [temporary review policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
+On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 74 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 1240 owned declarations, including 889 theorems and 496 private declarations. All 277 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 77 source and toolchain hashes and 592 compiled file hashes. The declaration inventory has SHA-256 `011e150c29ded2dd3a5cd4296da59fed7ffe55dda773e7b510823e22260e1054`.
+
+### Earlier fifty-one-module verification
+
+On 14 December 2026 the [fifty-one-module verifier](https://github.com/1337isnot1337/solved-conjectures/blob/299d00201e75942205cbf4e1b60a7d1c760a2d33/scripts/verify_feray_word_fibers_candidate.py) compiled all 51 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 990 owned declarations, including 727 theorems and 389 private declarations. All 204 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 54 source and toolchain hashes and 408 compiled file hashes. The declaration inventory has SHA-256 `db07f86a11cde9c1eac8e74d0b32020dba985ca1a017729ce51f0adc6a6d7d07`.
 
 ## Verification
 
