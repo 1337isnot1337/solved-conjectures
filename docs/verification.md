@@ -2559,7 +2559,7 @@ For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-E
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
 
-## Erdős–Gyárfás cuts, conformal cycles and rails
+## Checking cuts, conformal cycles and rails
 
 For the separate [exterior matching criterion](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching.py` for a finite arithmetic replay. [Scope and audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md).
 

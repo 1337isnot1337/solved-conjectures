@@ -14,7 +14,7 @@
 
 ## 14 December 2026 — Erdős–Gyárfás cuts, conformal cycles and rails
 
-The [written supplements](results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) give criteria for local replacements, restrictions on conformal cores and power-of-two cycle bounds in several strip models. They also include examples of matching-period collapse. The [replay guide](docs/verification.md#erdős–gyárfás-cuts-conformal-cycles-and-rails) records the checks. The general conjecture remains open and the Lean scope is unchanged.
+The [written supplements](results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) give criteria for local replacements, restrictions on conformal cores and power-of-two cycle bounds in several strip models. They also include examples of matching-period collapse. The [replay guide](docs/verification.md#checking-cuts-conformal-cycles-and-rails) records the checks. The general conjecture remains open and the Lean scope is unchanged.
 
 ## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
 

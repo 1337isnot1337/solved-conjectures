@@ -38,7 +38,7 @@ These partial results have written proofs and finite checks by the authors. They
 
 **Rails and strips.** For fixed width, sufficiently tall [two-permutation strips](TWO-PERMUTATION-STRIP-CYCLES.md) and [full rail strips](FULL-RAIL-STRIP-CYCLES.md) contain a power-of-two cycle. The [asynchronous rail criteria](ASYNCHRONOUS-RAIL-CYCLES.md) handle routes without common levels. At arbitrarily large girth, switching perfect matchings can [reduce a long matching period to one](MATCHING-PERIOD-COLLAPSE.md).
 
-The [verification guide](../../docs/verification.md#erdős–gyárfás-cuts-conformal-cycles-and-rails) links the audits and replay commands.
+The [verification guide](../../docs/verification.md#checking-cuts-conformal-cycles-and-rails) links the audits and replay commands.
 
 ## Checked Lean components
 
