@@ -54,6 +54,8 @@
 
 [Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). No Lean formalization or independent mathematical review.
 
+[Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). No Lean formalization or independent review.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).

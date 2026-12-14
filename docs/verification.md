@@ -108,6 +108,8 @@ dependencies and proof scope are separate from the site checks.
 
 [Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). Check the orbit lift, Kneser quotient and period saturation, integer lap bound, and projection. No independent mathematical review.
 
+[Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Check product periods, exact nonnormal coset return lifting, and the equality defect identity. Direct written self-audit only.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
