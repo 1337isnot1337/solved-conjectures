@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás marked overlaps and singleton forests
+
+[Proofs and checks](results/erdos-gyarfas-abelian-covers/README.md#marked-overlaps-and-singleton-forests). The marked-edge arguments exclude specified disjoint and overlapping terminal layouts. The singleton proofs treat several forest partitions, nonplanar braces, tight leaves and the simple planar deletion profiles. The general conjecture remains open. Written partial results with finite checks. No independent review or Lean verification of these additions.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.

@@ -122,4 +122,110 @@ independent pinned-kernel replay.
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
 
+## Marked overlaps and singleton forests
+
+These arguments concern the stated conformal blocks. The finite checks supplement the written proofs. The unrestricted conjecture remains open.
+
+### Ordinary-double terminal stems
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-ORDINARY-MODULE-TIGHT-LEAVES.md) of terminal ordinary stems and the clean first nonordinary stem. No independent review or full conjecture claim.
+
+### Disjoint marked six-defect layout
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) for the six-defect marked layout with pairwise disjoint short stars; the mark may terminate at leaves. No independent review or full conjecture claim.
+
+### Clean marked overlapping-star retracts
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TRISUM.md) for the one- and two-overlap clean contractions with no ordinary incidence loss (and no thick short-root seam in the singly overlapping nonbrace case). No independent review or full conjecture claim.
+
+### Absorbed-mark overlap modules and thick seam
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-OVERLAP-ABSORBED-ORDINARY.md) for the sealed-mark ordinary stems, the separated clean modules, and a clean thick overlap seam. No independent review or full conjecture claim.
+
+### Marked planar double-overlap contact
+
+[Marked planar double-overlap contact theorem](TWO-ONE-ONE-ONE-ONE-PLANAR-CONTACT.md) excludes the simple planar brace with the two specified five-port modules and a visible mark, under the virtual facial residue condition. The final two hub contact patterns give explicit physical 16-cycles. No independent review or full conjecture claim.
+
+### Marked planar single-overlap low excess
+
+[Marked planar single-overlap theorem](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes the specified singly overlapping brace with a visible mark for all switch totals. The ten-switch corridor gives explicit 16-cycles and the twelve-switch proof excludes both contact layouts. No independent review or full conjecture claim.
+
+The [twelve-switch continuation](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWELVE-SWITCHES.md) completes the stated simple planar exclusion.
+
+### Deleted doubles at a single overlap
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) for two deleted doubles in the cubic brace and a constant one-double planar frame. No independent review or full conjecture claim.
+
+[The rest of the one-double planar proof](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-OTHER-ONE-DOUBLE.md) completes that case for all three ordinary terminal modules.
+
+### Singly overlapping marked six-defect layout
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-COMPLETE.md) for the specified singly overlapping six-defect marked 2+1+1+1+1 layout. No independent review or full conjecture claim.
+
+[Two-vertex double-overlap audit](TWO-ONE-ONE-ONE-ONE-DOUBLE-OVERLAP-TWO-VERTEX.md) checks the all-parallel endpoint not covered by the nontrivial-frame degree-one argument.
+
+### Six-singleton forest and twin-claw exclusion
+
+[Written exclusion](SIX-SINGLETONS-PORT-FOREST.md) for the twin-claw case and the port forest of six singleton defects. No independent review or full conjecture claim.
+
+[Two three-edge port trees](SIX-SINGLETONS-TWO-PORT-TREES.md) covers both paths and claws, with any terminal ordinary-double continuations.
+
+### Six singleton defects: 3 against 2+1
+
+[Written exclusion](SIX-SINGLETONS-THREE-AGAINST-TWO-ONE.md) for the three-edge tree against a two-edge tree and a short star. No independent review or full conjecture claim.
+
+### Six singleton defects: 3 against 1+1+1
+
+[Written exclusion](SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) of the specified planar and tight frames for one three-edge tree and three short stars. No independent review or full conjecture claim.
+
+[Completion of the one-tree against three stars case](SIX-SINGLETONS-ONE-TREE-THREE-STARS-COMPLETE.md) includes thick classes, deleted seams and nonplanar factors.
+
+### Four-root singleton exclusions
+
+[Planar cubic thin frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md), [cubic leaf caps](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-CAPS.md), and [merged, thick, and nonplanar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-NONPLANAR-AND-MERGES.md). [Shared-double planar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-SHARED-DOUBLES.md), [crossed-double planar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-CROSSED-DOUBLES.md), [separate-double planar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-SEPARATE-DOUBLES.md), and [nonplanar minimal-leaf caps](SIX-SINGLETONS-DOUBLE-TWO-ONE-NONPLANAR-CAPS.md) are also excluded. The [zero/one-deletion proof](SIX-SINGLETONS-DOUBLE-TWO-ONE-ZERO-ONE-PLANAR.md) completes the planar thin brace cases in this layout. The [coupled tight-leaf proof](SIX-SINGLETONS-DOUBLE-TWO-ONE-COMPLETE.md) handles the remaining planar caps and completes this conformal forest partition.
+
+### Selected five-root singleton exclusions
+
+[Written partial](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) excludes the thin tight cases, thin planar cases with two or three deletions, and Heawood in the two-plus-one against three-short-stars forest.
+
+[Thick continuations](SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) and [cubic trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) are also excluded. [Two-deletion shared](SIX-SINGLETONS-TWO-ONE-THREE-STARS-SHARED-TRISUM.md), [two-deletion disjoint](SIX-SINGLETONS-TWO-ONE-THREE-STARS-DISJOINT-TRISUM.md) and [lower-deletion trisums](SIX-SINGLETONS-TWO-ONE-THREE-STARS-LOW-TRISUMS.md) now complete the thin nonplanar branch. Thin planar frames with zero or one deletion remain open here.
+
+### Nonplanar six-short singleton exclusion
+
+[Written partial](SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) excludes nonplanar simple braces in the mark-free six-short singleton forest, including ordinary-seam trisums and Heawood.
+
+[Nonplanar tight-leaf caps](SIX-SINGLETONS-SIX-SHORT-NONPLANAR-CAPS.md) are excluded, and [two cubic cube shores with two direct cut edges](SIX-SINGLETONS-PAIRED-CONSTANT-CUBES.md) force a physical sixteen-cycle. Other planar cap configurations and planar braces are not covered.
+
+The [same-color higher-degree planar cap profiles](SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) are excluded by short-cycle and disk arguments. Mixed-color caps and other planar braces are not covered.
+
+### Mixed caps and terminal braces
+
+The [mixed-color cubic minimal cap](SIX-SINGLETONS-SIX-SHORT-MIXED-CUBIC-CAP.md) is excluded in the six-short tight-leaf layout. Mixed caps of higher real degree are not covered.
+
+The [mixed-color two-higher-root minimal cap](SIX-SINGLETONS-SIX-SHORT-MIXED-TWO-HIGHER.md) is excluded in the six-short tight-leaf layout. The one- and three-higher-root mixed caps are not covered.
+
+The [all-three-higher mixed planar cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER-EXCLUSION.md) is also excluded. The [one-higher-root mixed cap](SIX-SINGLETONS-SIX-SHORT-MIXED-ONE-HIGHER-EXCLUSION.md) is also excluded. This does not close the conjecture.
+
+The [two-cube endpoint brace proof](SIX-SINGLETONS-TWO-CUBES-ENDPOINT-BRACE.md) excludes the remaining connection between two cube leaves in the marked-free six-short tight-cut branch. The corresponding simple planar frame is separate.
+
+### Simple planar six-short profiles
+
+The [zero-deletion planar three-interleaver proof](SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-LONG.md) excludes all zero-deletion simple planar six-short frames with at most three interleavers. Higher planar profiles are separate.
+
+The [four-interleaver profile with exactly three long faces](SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-THREE.md) is also excluded at zero deletions.
+
+The [four-decagon profile](SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-DECAGONS.md) completes the four-interleaver exclusion, and [three long faces at higher interleaver counts](SIX-SINGLETONS-SIX-SHORT-PLANAR-HIGH-THREE.md) are excluded as well. At zero deletions any survivor needs five or six interleavers and at least four long faces.
+
+The [five-interleaver four-long-face profile](SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-FOUR.md) is excluded as well. Five interleavers now require five decagons.
+
+The [five-interleaver five-decagon exclusion](SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-DECAGONS.md) rules out the remaining five-interleaver case. At zero deletions every true root must interleave.
+
+The [six-hexagon audit](SIX-SINGLETONS-SIX-SHORT-PLANAR-HEX-FINAL.md) closes the simple planar zero-deletion branch with the other scoped reductions. Positive-deletion profiles remain.
+
+The [stable-excess audit](SIX-SINGLETONS-SIX-SHORT-PLANAR-STABLE-EXCESS.md) rules out two deletions with no interleaver. At one deletion, [zero or one](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-ONE-INTERLEAVER.md) and [exactly two](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-TWO-INTERLEAVERS.md) interleavers are excluded. Other positive-deletion cases remain.
+
+The [three-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-DELETIONS-FINAL.md) excludes the cubic planar profile with all three doubled incidences deleted, under the six-short branch hypotheses.
+
+The [two-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-TWO-DELETIONS-FINAL.md) completes that planar profile in the six-short branch. The linked [one-deletion three-interleaver exclusion](SIX-SINGLETONS-SIX-SHORT-PLANAR-REQUIRED-UPPER.md) leaves only the four-interleaver case at one deletion.
+
 The [one-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) settles the final simple planar profile of the marked-free six-genuine-short conformal layout, not the full conjecture.

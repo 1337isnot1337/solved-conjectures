@@ -2230,3 +2230,102 @@ jobs:
       - name: Replay arbitrary two-pole terminal protections
         if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
         run: node results/chvatal-toughness/check_theta_host.js
+      - name: Replay marked overlaps and singleton port forests
+        if: ${{ !contains(steps.scope.outputs.skip, ',v494,') }}
+        run: |
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_ordinary_module_heawood.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_delayed_paths.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_delayed_triples.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_nonordinary_paths.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_nonordinary_triples.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_single_overlap_trisum.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_absorbed_overlap_module.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_overlap_triples.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_planar_contact.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_single_overlap_low_excess.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_one_overlap_double.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_two_overlap_doubles.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_double_overlap_two_vertex.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_final_overlap_seams.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_21111_terminal_overlap_trisums.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singleton_claws.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singletons_two_trees.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singletons_three_against_two_one.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singletons_one_tree_deleted_planar.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singletons_one_tree_three_stars.py
+          python3 -B results/erdos-gyarfas-abelian-covers/verify_six_singletons_one_tree_trisums.py
+      - name: Check four-root and five-root singleton frames
+        if: ${{ !contains(steps.scope.outputs.skip, ',v495,') }}
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_cubic_planar.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_two_plus_one_merges.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_heawood.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_planar_shared_doubles.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_planar_crossed_doubles.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_planar_separate_doubles.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_zero_one.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_four_root_coupled_caps.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_planar_deletions.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_heawood.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_thick.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_cubic_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_shared_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_disjoint_trisum.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_five_root_low_deletion_trisums.py
+      - name: Check nonplanar singleton frames and mixed caps
+        if: ${{ !contains(steps.scope.outputs.skip, ',v496,') }}
+        run: |
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_trisums.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_heawood.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_ordinary_residual.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_three_long_cap.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_three_short_nonplanar_caps.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_paired_constant_cubes.py
+          mixed_cap_dir="$RUNNER_TEMP/eg-mixed-cubic-cap"
+          mkdir -p "$mixed_cap_dir"
+          g++ -std=c++17 -O3 results/erdos-gyarfas-abelian-covers/three_short_mixed_cubic_fan.cpp -o "$mixed_cap_dir/fan"
+          for slots in 0 1; do (cd "$mixed_cap_dir" && python3 "$GITHUB_WORKSPACE/results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_cubic.py" "$slots"); done
+          mixed_cap_dir="$RUNNER_TEMP/eg-mixed-two-higher-cap"
+          mkdir -p "$mixed_cap_dir"
+          g++ -std=c++17 -O3 results/erdos-gyarfas-abelian-covers/three_short_mixed_shared_fan.cpp -o "$mixed_cap_dir/fan"
+          for slots in 010 011; do (cd "$mixed_cap_dir" && python3 "$GITHUB_WORKSPACE/results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_shared.py" "$slots"); done
+          (cd "$mixed_cap_dir" && python3 "$GITHUB_WORKSPACE/results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_all_higher.py" 111)
+          node results/erdos-gyarfas-abelian-covers/verify_three_short_mixed_outside.js
+          python3 results/erdos-gyarfas-abelian-covers/verify_cube_middle.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_cube_middle_heawood.py
+      - name: Replay simple planar six-short profiles
+        if: ${{ !contains(steps.scope.outputs.skip, ',v497,') }}
+        run: |
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_three_long.js
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_four_three.js
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_four_three_extension.js
+          for count in 1 2; do for profile in 3331 3322 3332 3333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_four_decagons.js "$count" "$profile"; done; done
+          eg_planar_layouts="$RUNNER_TEMP/eg-four-decagon-layouts.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_four_decagons.js 2 3322 --stream > "$eg_planar_layouts"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_four_decagons_extension.js "$eg_planar_layouts"
+          for profile in 2333 3332 3333 4331 4322 4332 4333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_four.js 2 "$profile"; done
+          eg_five_planar_layouts="$RUNNER_TEMP/eg-five-long-layouts.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_four.js 2 4332 --stream > "$eg_five_planar_layouts"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_four_extension.js "$eg_five_planar_layouts"
+          for profile in 32222 33221 33222 33311 3332 33321 33322 3333 33331 33332 33333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons.js 2 "$profile"; done
+          eg_final_five_planar_layouts="$RUNNER_TEMP/eg-five-long-layouts.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons.js 2 32222 --stream > "$eg_final_five_planar_layouts"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_five_decagons_extension.js "$eg_final_five_planar_layouts"
+          eg_six_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_six_layouts.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_six_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_six_layouts.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final_extension.js "$eg_six_dir/"
+          (cd "$eg_six_dir" && sh replay_six_short_planar_six_layouts.sh)
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final.js 2 222222 10,10,10,10,10,10 --stream > "$eg_six_dir/hex.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_hex_final_extension.js "$eg_six_dir/hex.jsonl"
+          eg_positive_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver_extension.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_layout.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_extension.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_sync.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_positive.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_two_extension.js "$eg_positive_dir/"
+          (cd "$eg_positive_dir" && sh replay_six_short_planar_positive.sh)
+          for profile in 32 33; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver.js 2 "$profile" --stream; done > "$eg_positive_dir/one.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_one_interleaver_extension.js "$eg_positive_dir/one.jsonl"
+          for roots in 01 03; do for profile in 222 321 322 33 331 332 333; do node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_positive_layout.js 1 "$profile" 10,10,10 "$roots" --stream; done; done > "$eg_positive_dir/two.jsonl"
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_one_deletion_two_extension.js "$eg_positive_dir/two.jsonl"
+          eg_three_d_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_paired_coverage.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_paired_coverage_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_three_deletions_low.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_three_deletions_222.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_three_deletions_final_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_three_deletions_final.sh "$eg_three_d_dir/"
+          (cd "$eg_three_d_dir" && sh replay_six_short_planar_three_deletions_low.sh && sh replay_six_short_planar_three_deletions_final.sh)
+          eg_two_d_dir=$(mktemp -d)
+          cp results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_basic.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_early.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_paired.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_exact.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_two_final_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_two_deletions_final.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_required_upper.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_required_upper_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_required_upper.sh results/erdos-gyarfas-abelian-covers/verify_six_short_planar_low_faces_layout.js results/erdos-gyarfas-abelian-covers/verify_six_short_planar_low_faces_extension.js results/erdos-gyarfas-abelian-covers/replay_six_short_planar_low_faces.sh "$eg_two_d_dir/"
+          (cd "$eg_two_d_dir" && sh replay_six_short_planar_low_faces.sh && sh replay_six_short_planar_required_upper.sh && sh replay_six_short_planar_two_deletions_final.sh)

@@ -909,7 +909,7 @@ The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED
 
 Port and center proofs are written only.
 
-The [marked-edge and six-defect restrictions](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) have written proofs and finite checks only.
+The [marked-edge and six-defect restrictions](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) have written proofs and finite checks only. The [overlap and singleton proofs](../results/erdos-gyarfas-abelian-covers/README.md#marked-overlaps-and-singleton-forests) have the same scope of verification.
 
 ## Complete universal abelian-cover cycle theorem
 

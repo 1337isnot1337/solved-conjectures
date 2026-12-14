@@ -177,7 +177,6 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 [Written proof and audit](../results/one-third-two-thirds/PROOF.md). Check the ideal-order reset injection, the forward and backward coupling margins, the local description of feasible boundary ideals, and the finite-state characterization. For the [rank-one refinement](../results/one-third-two-thirds/RANK-ONE-BOUNDARY.md), check the product count over nested ideals. For the [one-sided limit](../results/one-third-two-thirds/ONE-SIDED-LIMIT.md), check the uniform backward comparison and connected-prefix extraction. For the [chain-star criterion](../results/one-third-two-thirds/CHAIN-STAR-SEAM.md), check the exact prefix insertion count and the discrete crossing-probability sweep. In the [golden upgrade](../results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md), check the adaptive branch masses. In the [seam-chain theorem](../results/one-third-two-thirds/SEAM-CHAINS.md), check the bridge orientation, transfer weights, and disjoint swap bijection. Check the [two-chain transfer](../results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md) by its exposed prefix and suffix count, the [association theorem](../results/one-third-two-thirds/INTERFACE-FKG.md) by the lattice weight identity, and the [crossing obstruction](../results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) by its five exact weighted orders. Supplemental finite replay is linked, not a premise. No computation is a premise and no independent review or Lean formalization is claimed. Check the [threshold tests](../results/one-third-two-thirds/INTERFACE-THRESHOLD-GOLD.md) by the branch masses, weighted swap, and exposed-chain sweep. The [survival-weighted sweep](../results/one-third-two-thirds/SURVIVAL-WEIGHTED-SWEEP.md) bounds late jumps, the [exact reinsertion count](../results/one-third-two-thirds/INTERFACE-EXACT-JUMP.md) gives a two-sided test, and [survival log-concavity](../results/one-third-two-thirds/SURVIVAL-LOG-CONCAVITY.md) constrains realizable weights. A [rank sweep](../results/one-third-two-thirds/INTERFACE-RANK-SWEEP.md) bounds the pooled no-crossing tail.
 
-[One-deletion final planar audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) checks all four-interleaver virtual face words and the forced short extensions.
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
@@ -2858,6 +2857,80 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking marked overlaps and singleton forests
+
+[Ordinary-double module exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-ORDINARY-MODULE-TIGHT-LEAVES.md) uses direct local proofs and an exact Heawood signing replay. No independent review or Lean verification is claimed.
+
+[Disjoint marked-layout theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-DELAYED-STEM-COMPLETE.md) uses direct local proofs and exact module path and thick-seam replays. No independent review or Lean verification is claimed.
+
+[Clean marked overlap exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TRISUM.md) uses direct local proofs and exact single-overlap trisum signatures. No independent review or Lean verification is claimed.
+
+[Absorbed overlap and thick seam proofs](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-OVERLAP-ABSORBED-ORDINARY.md) uses direct local proofs and exact ordinary module and thick-seam replays. No independent review or Lean verification is claimed.
+
+[Marked planar double-overlap contact theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-PLANAR-CONTACT.md) is a written structural partial with an exact replay checking the two normalized 16-cycle witnesses in all eight physical labelings. No independent review or Lean verification is claimed.
+
+[Marked planar single-overlap theorem](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) is a written structural partial with an exact replay checking sixteen-cycles in the eight final corridor port orders. No independent review or Lean verification is claimed.
+
+[Single-overlap deleted-double exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) uses direct proofs and an exact simultaneous and single double-seam replays. No independent review or Lean verification is claimed.
+
+[Singly overlapping marked layout](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-COMPLETE.md) uses Pfaffian brace and tight-cut arguments, exact virtual-cube returns, and exact local thick-seam and module replays. No independent review or Lean verification is claimed.
+
+### Singleton forests and caps
+
+[Six-singleton port forest and two trees](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) uses a written matching/Pfaffian reduction and the exact ordinary-module and root-seam replay. No independent review or Lean verification is claimed.
+
+[Six-singleton 3 against 2+1 forest](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-THREE-AGAINST-TWO-ONE.md) uses direct brace and cap proofs with exact rim and seam replays. No independent review or Lean verification is claimed.
+
+[Six-singleton tree against three stars](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-ONE-TREE-THREE-STARS.md) uses exact six-rim, deleted-seam and nonplanar factor replays, and tight-leaf transfer. No independent review or Lean verification is claimed.
+
+[Coupled tight-leaf proof](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-COMPLETE.md) replays all 135 capped switch profiles and 7,228 boundary-position trials with no surviving interface. Witness cycles avoid the artificial cap. No independent review or Lean verification.
+
+[Four-root structural partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md) has exact physical fan and Heawood signing replays, and direct cubic and nonplanar cap proofs. No independent review or Lean verification.
+
+[Five-root singleton partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-THIN-PARTIAL.md) has exact switch-profile and Heawood replays (52 and 16 local signatures respectively). No independent review or Lean verification.
+
+[Thick-state test](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-THICK.md) replays 90 planar and 24 Heawood signatures; the [cubic trisum test](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-CUBIC-TRISUM.md) checks shared-corner paths.
+
+[Lower-deletion trisum tests](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-ONE-THREE-STARS-LOW-TRISUMS.md) check 3,458 ordered slot records and 38,128 three-parent combinations after the pair screens; the linked two-deletion tests use actual corner returns and no artificial seam edges.
+
+[Six-short cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-NONPLANAR-CAPS.md) includes 36 mixed Heawood placements and exact cap-free return pairing; the linked cubic cube shores are checked across 225 boundary-pair choices and 720 cut bijections.
+
+[Higher-degree planar cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) replays all 64 oriented gluings; the remaining physical cycle arguments are in the note.
+
+[Five-root singleton partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) has exact parent-interface replays and a 512-placement physical Heawood check. No independent review or Lean verification.
+
+[Mixed cubic six-short cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-MIXED-CUBIC-CAP.md) checks 176 aligned interfaces and 110 auxiliary slot inputs.
+
+[Mixed two-higher-root cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-MIXED-TWO-HIGHER.md) checks 1,640 interfaces and separately narrows another 755.
+
+[Mixed all-three-higher cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER-EXCLUSION.md) checks 1,775 interface assignments.
+
+[Mixed one-higher cap exterior audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-MIXED-ONE-HIGHER-EXCLUSION.md) checks all 20 surviving physical placements.
+
+[Cube-shore endpoint audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-TWO-CUBES-ENDPOINT-BRACE.md) checks leaf matchings, return types, and all 21 Heawood incidence flags.
+
+### Simple planar six-short profiles
+
+[Three-long-face audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-LONG.md) checks the saturated three-face layouts before their physical-cycle exclusions.
+
+[Four-interleaver three-face audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-THREE.md) normalizes all 16 survivors of the long-face test and checks both physical extensions.
+
+[Four-decagon audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-DECAGONS.md) checks the eight sign profiles and all 212 residual short-square extensions.
+
+[Five-interleaver audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-FOUR.md) checks seven sign profiles and all 48 residual short-square extensions.
+
+[Five-decagon audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FIVE-DECAGONS.md) checks eleven switch profiles and all 72 residual signed extensions.
+
+[Six-short zero-deletion closure](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-HEX-FINAL.md) replays 46 four/five-face and 382 final six-hexagon extensions.
+
+[Stable face excess](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-STABLE-EXCESS.md) and the companion exact replays check one deletion through two interleavers and two deletions with none.
+
+[Three-deletion planar frame audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-DELETIONS-FINAL.md) verifies all short-square extensions in the cubic positive-deletion profile.
+
+[Two-deletion and upper-face positive audits](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-TWO-DELETIONS-FINAL.md) check compulsory sectors and the shared-square extensions.
+
+[One-deletion final planar audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) checks all four-interleaver virtual face words and the forced short extensions.
 
 ## Checking marked edges and six-defect blocks
 
