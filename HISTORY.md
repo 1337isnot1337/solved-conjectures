@@ -68,6 +68,10 @@ At the owner's direction, steps toward an open target that do not resolve it now
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
 
+## 14 December 2026 — Fourier entropy and monomial incidence
+
+The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.md) bounds Fourier entropy by a constant times influence for every fixed forbidden complete bipartite incidence graph. This removes the ordering and fresh-variable conditions from the linear hypergraph case. The [Friedgut–Kalai conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2389) remains open. Written proof with [identity checks](results/fei-gated-phase-extensions/incidence/AUDIT.md) and no independent review or Lean verification.
+
 ## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
