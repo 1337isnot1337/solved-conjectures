@@ -1033,3 +1033,314 @@ def verify_pair_drift_and_series():
     assert thresholds and blocked and states
     print("Drift-quota lifts/failures and series-parallel exact comparisons:",thresholds,blocked,instances,states)
 verify_pair_drift_and_series()
+# Two rank-three ports, no third connector needed.
+def verify_rank_three_paths():
+    import itertools,random
+    rng=random.Random(1526)
+    counts={"even-even":0,"mixed":0,"odd-odd":0,"tight":0}
+    t=4
+    q=2*t+1
+    whole=set(range(q))
+    C=[list(range(i,i+3)) for i in (0,3,6)]
+    F=[(a,b) for P in C for a,b in zip(P,P[1:])]
+    types=("even-even","mixed","odd-odd")
+    for oa,ob,pa,pb,trial in itertools.product(range(2),range(2),range(2),range(2),range(12)):
+        Q=[]
+        path=[]
+        for (x,y),ori,par in zip(((0,1),(1,2)),(oa,ob),(pa,pb)):
+            if ori:x,y=y,x
+            a=C[x][0]
+            z=C[x][1 if par else 2]
+            b=rng.choice(C[y])
+            Q.append({a,z,b})
+            path.append([(a,b),(z,b)])
+        B=[set(e) for e in F]+Q
+        I=set().union(*(set(P[rng.randrange(2)::2]) for P in C))
+        if trial%2:
+            k=t*(len(I)+1)-sum(bool(S&I) for S in B)
+            if not 0<=k<=q*t-len(B):continue
+            B += [whole]*k+[whole-I]*(q*t-len(B)-k)
+        else:
+            B += [whole]*(q*t-len(B))
+        if any(len(S)==2 for S in B[len(F)+2:]):
+            continue
+        fam=[{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+        slack=[sum(bool(S&J) for S in B)-t*len(J) for J in fam]
+        if min(slack)<t:continue
+        E=None
+        for x,y in itertools.product(*path):
+            e=F+[x,y]
+            if all(sum(int((a in J)!=(b in J))+2*int(a not in J and b not in J and bool(S&J)) for (a,b),S in zip(e,B))<=2*s for J,s in zip(fam,slack)):
+                E=e;break
+        assert E is not None,(oa,ob,pa,pb)
+        assert partial_hub([t]*q,B,[[i] for i in range(len(B))],[(i,s) for s,e in enumerate(E) for i in e])
+        counts[types[pa+pb]]+=1
+        counts["tight"]+=int(t in slack)
+    assert all(counts.values()),counts
+    print("Rank-three paths without a third connector:",counts)
+verify_rank_three_paths()
+
+# Tight contraction with exterior endpoint identities preserved.
+def verify_tight_contraction():
+    import itertools,random
+    rng=random.Random(2351)
+    counts={"lift":0,"multiple-roots":0,"rewire":0}
+    def replay(p,B,fixed,forced=None):
+        a=len(p);A=set(range(a))
+        roots={i for i in fixed if i is not None}
+        n=a+len(roots)
+        assert roots==set(range(a,n))
+        cap=[2 if r is None else 1 for r in fixed]
+        opts=[list(itertools.combinations(S,2)) if root is None else [(x,root) for x in S] for S,root in zip(B,fixed)]
+        w=lambda I:sum(c for c,S in zip(cap,B) if I&S)
+        g=max(1,a-2)
+        assert sum(cap)==2*sum(p)
+        assert all(w({i for i in A if mask>>i&1})>=2*sum(p[i]+0 for i in A if mask>>i&1)+2*g for mask in range(1,(1<<a)-1))
+        def grow(V,used,T):
+            if len(V)==n:return T
+            for s,O in enumerate(opts):
+                if s in used:continue
+                for x,y in O:
+                    if (x in V)!=(y in V):
+                        ans=grow(V|{x,y},used|{s},T+[(x,y,s)])
+                        if ans is not None:return ans
+            return None
+        T=forced if forced is not None else grow({0},set(),[])
+        assert T is not None
+        R={r for r in roots if sum(r in e[:2] for e in T)==1}
+        T=[e for e in T if not (set(e[:2])&R)]
+        total=sum(cap[s] for _,_,s in T)
+        assert total<=2*(a-1)
+        risk=[i for i in A if w({i})==2*p[i]+2*g and all(i in B[s] for _,_,s in T) and sum(i in e[:2] for e in T)==1 and total>2*g+1]
+        assert len(risk)<=1
+        if risk:
+            i=risk[0]
+            for j,(x,y,s) in enumerate(T):
+                if i in (x,y):continue
+                V={i};todo=[i]
+                for z in todo:
+                    for h,(v,u,_) in enumerate(T):
+                        if h==j:continue
+                        if v==z and u not in V:V.add(u);todo.append(u)
+                        if u==z and v not in V:V.add(v);todo.append(v)
+                v,u=(x,y) if x in V else (y,x)
+                if v not in A:continue
+                assert i in B[s] and u not in V
+                T[j]=(i,u,s)
+                counts["rewire"]+=1
+                break
+            else:raise AssertionError("no fixed-root repair")
+        used=set()
+        d=[0]*a
+        E=[[] for _ in B]
+        for x,y,s in T:
+            for i in (x,y):
+                if i in A:
+                    z=len(E[s]);E[s].append(i);used.add((s,z));d[i]+=1
+        req=[i for i in A for _ in range(2*p[i]-d[i])]
+        assert all(x>=0 for x in [2*p[i]-d[i] for i in A])
+        near=[{(s,z) for s,S in enumerate(B) if i in S for z in range(cap[s]) if (s,z) not in used} for i in req]
+        M=match_caps(range(len(req)),near)
+        assert M is not None and len(M)==len(req)
+        for (s,_),k in M.items():E[s].append(req[k])
+        G=[set() for _ in range(n)]
+        for s,J in enumerate(E):
+            assert len(J)==cap[s] and set(J)<=B[s]
+            if fixed[s] is not None:J.append(fixed[s])
+            x,y=J;G[x].add(y);G[y].add(x)
+        seen={0};todo=[0]
+        for i in todo:
+            for j in G[i]-seen:seen.add(j);todo.append(j)
+        assert len(seen)==n
+        counts["lift"]+=1
+        counts["multiple-roots"]+=int(len(roots)>1)
+    for a in range(2,6):
+        for trial in range(12):
+            t=max(a,3)
+            N=a*t+t
+            roots=1+trial%3
+            fixed=[None]*(N-2*t)+[a+j for j in range(roots) for _ in range(2*(t-roots+1 if j==0 else 1))]
+            B=[set(range(a)) for _ in range(N)]
+            for s in range(N):
+                if trial%2 and rng.random()<.45:B[s].remove(rng.randrange(a))
+            g=max(1,a-2)
+            if any(sum((2 if r is None else 1) for S,r in zip(B,fixed) if S&I)<2*t*len(I)+2*g for I in map(set,itertools.chain.from_iterable(itertools.combinations(range(a),k) for k in range(1,a)))):
+                continue
+            replay([t]*a,B,fixed)
+    replay([2,2,2],[{0,1,2}]+[{1,2}]*3+[{0,1,2}]*4,[None]*4+[3,3,4,4],[(1,2,0),(0,3,4),(1,3,5),(2,4,6)])
+    assert counts["rewire"] and counts["multiple-roots"]
+    print("Tight contraction lifts:",counts)
+verify_tight_contraction()
+
+# Linear lower bound, paired root cuts, and tight-pair marks.
+def verify_fixed_quotient_refinements():
+    import random,itertools
+    rng=random.Random(1538)
+    def connected(E,q,d):
+        G=[set() for _ in range(q)]
+        deg=[0]*q
+        for x,y in E:
+            G[x].add(y);G[y].add(x)
+            deg[x]+=1;deg[y]+=1
+        reach={0};todo=[0]
+        for i in todo:
+            for j in G[i]-reach:reach.add(j);todo.append(j)
+        return len(reach)==q and deg==d
+    bad=paired=odd_loss=marks=repaired=0
+    for g in range(1,6):
+        a=2*g+2;r=a;q=a+1
+        allq=set(range(q))
+        for t in (g+1,g+2):
+            rights=[];E=[]
+            for i in range(1,a):
+                for j in range(g):
+                    rights.append({0,i,r})
+                    E.append((0,i) if j==0 and i<a-1 else (i,r) if j==0 else (i,i))
+            for i in range(a):
+                for j in range(t-g):
+                    rights.append({i,r});E.append((i,r) if i==0 and j==0 else (i,i))
+            U=[(i,i+1) for i in range(1,a-1,2)]+[(a-1,r),(0,r)]+[(r,r)]*(t-2)
+            rights += [allq]*len(U);E+=U
+            assert len(rights)==q*t
+            assert all({x,y}<=S for (x,y),S in zip(E,rights))
+            assert connected(E,q,[2*t]*q)
+            assert 2*(a-1)>4*g
+            for mask in range(1,(1<<a)-1):
+                I={i for i in range(a) if mask>>i&1}
+                assert sum(bool(I&S) for S in rights)>=t*len(I)+t+g
+            bad+=1
+    for trial in range(80):
+        a=4
+        allq=set(range(a))
+        P=[];Q=[]
+        output=[]
+        for i in range(a):
+            j=(i+1)%a
+            S={i,j}|{k for k in allq if rng.randrange(2)}
+            T=S.copy() if trial%2 else {i,j}|{k for k in allq if rng.randrange(2)}
+            P.append(S);Q.append(T)
+            root=a+(i//2)
+            output += [(i,root),(j,root)]
+        for mask in range(1,(1<<a)-1):
+            I={i for i in range(a) if mask>>i&1}
+            available=sum(int(bool(S&I))+int(bool(T&I)) for S,T in zip(P,Q))
+            virt=sum(bool(S&T&I) for S,T in zip(P,Q))
+            loss=sum(int(bool(S&I))+int(bool(T&I))-2*int(bool(S&T&I)) for S,T in zip(P,Q))
+            assert available==2*virt+loss
+            if trial%2:assert loss==0
+            odd_loss+=int(loss>0)
+        assert connected(output,a+2,[2]*a+[4,4])
+        paired+=1
+    for t in range(1,4):
+        for trial in range(46):
+            B=[{0,1,2} for _ in range(3*t)]
+            indexes=list(range(3*t));rng.shuffle(indexes)
+            a0,a1=rng.randrange(t+1),rng.randrange(t+1)
+            for s in indexes[:a0]:B[s].remove(0)
+            for s in indexes[a0:a0+a1]:B[s].remove(1)
+            crossing=set(rng.sample(indexes,2*rng.randrange(1,t+1)))
+            # Build quotient with exactly t r visits: use chosen crossing slots plus arbitrary r loops.
+            rloops=set(rng.sample(sorted(set(indexes)-crossing),t-len(crossing)//2))
+            avail=[(s,B[s]-{2}) for s in range(3*t) for _ in range(1 if s in crossing else 0 if s in rloops else 2)]
+            assert len(avail)==4*t
+            gaps=[sum(i in S for _,S in avail)-2*t for i in (0,1)]
+            def feasible(av, exterior=None):
+                choices=[tuple(S) for _,S in av]
+                outs=exterior if exterior is not None else [(s,2) for s in crossing]+[(s,2) for s in rloops for _ in range(2)]
+                for L in itertools.product(*choices):
+                    if L.count(0)!=2*t:continue
+                    slots=[[] for _ in B]
+                    for (s,_),j in zip(av,L):slots[s].append(j)
+                    for s,j in outs:slots[s].append(j)
+                    if all(len(e)==2 for e in slots) and connected([tuple(e) for e in slots],3,[2*t]*3):return True
+                return False
+            assert feasible(avail)==all(g>0 for g in gaps)
+            if not all(g>0 for g in gaps):
+                sources={s:(1 if s in crossing else 2 if s in rloops else 0) for s in range(3*t)}
+                needed=[i for i in (0,1) if sum(i in S for S in B)==2*t]
+                for i in needed:
+                    Y=[s for s,S in enumerate(B) if i not in S]
+                    if any(sources[s] for s in Y):continue
+                    protected={s for j in needed if j!=i for s,S in enumerate(B) if j not in S and sources[s]==1 and sum(sources[k] for k,T in enumerate(B) if j not in T)==1}
+                    src=next(s for s,v in sources.items() if v and s not in protected)
+                    sources[src]-=1;sources[Y[0]]+=1
+                assert all(any(sources[s] for s,S in enumerate(B) if i not in S) for i in needed)
+                new_av=[(s,S-{2}) for s,S in enumerate(B) for _ in range(2-sources[s])]
+                new_out=[(s,2) for s in sources for _ in range(sources[s])]
+                assert feasible(new_av,new_out)
+                repaired+=1
+            marks+=1
+    assert repaired and odd_loss
+    print("Linear lift obstructions, rooted pairings, tight-pair mark lifts/repairs:",bad,paired,odd_loss,marks,repaired)
+verify_fixed_quotient_refinements()
+
+# Polynomial anchored-cut finder and overlap consequence.
+def verify_contraction_finder():
+    import random
+    rng=random.Random(1626)
+    cuts=recovered=overlap=0
+    def cut(q,slots,p,i,j,k=None):
+        n=q+len(slots)+2;S,T=n-2,n-1
+        C=[[0]*n for _ in range(n)]
+        X=sum(p)+len(slots)+1
+        for x,d in enumerate(p):C[S][x]=d
+        for s,A in enumerate(slots):
+            C[q+s][T]=1
+            for x in A:C[x][q+s]=X
+        C[S][i]+=X;C[j][T]+=X
+        if k is not None:C[k][T]+=X
+        while 1:
+            pred=[-1]*n;pred[S]=S;Q=[S]
+            for x in Q:
+                for y,cap in enumerate(C[x]):
+                    if cap and pred[y]<0:pred[y]=x;Q.append(y)
+            if pred[T]<0:return {x for x in Q if x<q}
+            z=T;cap=X
+            while z!=S:cap=min(cap,C[pred[z]][z]);z=pred[z]
+            z=T
+            while z!=S:
+                x=pred[z];C[x][z]-=cap;C[z][x]+=cap;z=x
+    for t in range(1,4):
+        for k in range(2,5):
+            q=2*k
+            L=set(range(q));p=[t]*q
+            for trial in range(6):
+                A=[{2*i,2*i+1} for i in range(k)]
+                B=[S for i in range(k) for S in (A[i],A[i]|A[(i+1)%k]) for _ in range(t)]
+                if trial==5:B=[L]*len(B)
+                elif trial:
+                    B=[S|({rng.randrange(q)} if rng.random()<.35 else set()) for S in B]
+                fam=[{i for i in L if m>>i&1} for m in range(1,(1<<q)-1)]
+                s=lambda I:sum(bool(P&I) for P in B)-sum(p[i] for i in I)
+                slack={frozenset(I):s(I) for I in fam}
+                def good(I):
+                    return len(I)>=2 and slack[frozenset(I)]==t and all(v>=t+max(1,len(I)-2) for J,v in slack.items() if J<I)
+                found=set()
+                for i in L:
+                    for j in L-{i}:
+                        I=cut(q,B,p,i,j)
+                        valid=[J for J in slack if i in J and j not in J]
+                        m=min(slack[J] for J in valid)
+                        expected=set.intersection(*(set(J) for J in valid if slack[J]==m))
+                        assert I==expected
+                        if good(I):found.add(frozenset(I))
+                        cuts+=1
+                assert found=={I for I in slack if good(I)}
+                for I in found:
+                    for J in found-{I}:
+                        if I&J:
+                            assert I|J==L and q-len(I)+1<=t+2
+                            overlap+=1
+                recovered+=len(found)
+    for a in range(2,7):
+        t=max(3,a-1);q=a+2;L=set(range(q));p=[t]*q;A=set(range(a))
+        for u in range(1,t):
+            B=[L]*((a+1)*t+u)+[L-A]*(t-u)
+            s=lambda I:sum(bool(P&I) for P in B)-sum(p[i] for i in I)
+            m=s(cut(q,B,p,0,a));assert s(A)<m+t
+            out={0}|{j for j in L-{0,a} if s(cut(q,B,p,0,a,j))>s(A)}
+            assert out==A
+            recovered+=1
+    assert recovered and overlap
+    print("Anchored mincuts, recovered contractions, and overlapping certificates:",cuts,recovered,overlap)
+verify_contraction_finder()
