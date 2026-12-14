@@ -4,13 +4,15 @@
 
 **Partial theorem.** If a smallest counterexample to the prime-power conjecture has $n\not\equiv1\pmod3$, its group of numerical multipliers has cyclic Sylow 3-subgroup. More generally, among all abelian planar difference sets of order $n\not\equiv1\pmod3$ having noncyclic scalar Sylow 3-subgroup, any one of least order has a proper subgroup carrying a planar difference set of non-prime-power order.
 
-The second statement gives a descent even if the original order is itself a prime power. We also obtain explicit restrictions on the other residue class. We use **scalar** multipliers throughout. We do not assume that the point group is cyclic.
+For all orders, the [rank bound](rank.md) excludes elementary abelian subgroups of order 27 in the numerical multiplier group. Thus only ranks one and two remain.
+
+The least-order statement gives a descent even if the original order is itself a prime power. We also obtain explicit restrictions on the other residue class. We use **scalar** multipliers throughout. We do not assume that the point group is cyclic.
 
 ## Input and context
 
 Write $v(x)=x^2+x+1$. Let $G$ be abelian of order $v(n)$ with $D\subset G$ of size $n+1$ such that each nonzero element has exactly one ordered representation as $d-e$ from $D$. In particular unordered pair sums are unique including doubles. The numerical multipliers are the units modulo the exponent of $G$ taking $D$ to a translate. By [the multiplier and common translate theorems, Gordon, Theorems 2 and 3](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v1i1r6/pdf/#page=2), they include each prime dividing $n$, and we may translate $D$ once so that they all preserve it. In particular multiplication by $n$ preserves it.
 
-[Ho, Proposition 7 and Theorem 8](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/0840-06.pdf#page=3) relates cyclic Sylow 3-subgroups to bounds on the planar orders of group subplanes and gives cyclicity for cyclic Singer groups of square order in the plane-order parameter. See also [Jungnickel and Schmidt, Theorem 4.10](https://www3.ntu.edu.sg/home/Bernhard/Publications/pub/update1.pdf#page=17). The approach here couples three subplanes at once. It uses the signs of the cube roots on the three factors, then counts differences with precisely two nonzero coordinates outside the common subgroup.
+[Ho, Proposition 7 and Theorem 8](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/0840-06.pdf#page=3) relates cyclic Sylow 3-subgroups to bounds on the planar orders of group subplanes and gives cyclicity for cyclic Singer groups when the plane order is a square. See also [Jungnickel and Schmidt, Theorem 4.10](https://www3.ntu.edu.sg/home/Bernhard/Publications/pub/update1.pdf#page=17). The approach here couples three subplanes at once. It uses the signs of the cube roots on the three factors, then counts differences with precisely two nonzero coordinates outside the common subgroup.
 
 The [finite exclusions of Gordon](https://arxiv.org/abs/2007.07292) and [asymptotic count of Peluse](https://arxiv.org/abs/2003.04929) do not give the unrestricted assertion. The formulae below impose necessary conditions only.
 
