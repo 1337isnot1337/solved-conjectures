@@ -25,4 +25,14 @@ For $p=1$ the deficiency is zero, handled automatically. By Theorem 4.5 and the 
 
 The physical cut and topological base argument itself only needs the partition pieces to be nonempty and, for the clique-size version, large enough. It still yields a matching whose quotient has two spanning trees when those pieces are arbitrary connected graphs; lifting through them additionally requires the actual prescribed spanning path covers. This is the main remaining obstruction to a general consequence for highly tough graphs without clique partitions.
 
-[Exact mod-two replay](check_topological_quotient.py) independently computed reduced homology and vertex covers for 460 literal line-conflict subgraphs, including 298 with finite connectivity.
+## Bipartite physical cross edges and a sharper matching-complex bound
+
+The argument admits a second estimate, useful when the cross-receiver graph on the actual ports is bipartite (its bipartition need not be the receiver partition). For any subgraph $J$ of the physical conflict graph on candidate edges $F$,
+```math
+\eta(\mathop{\mathrm{Ind}}J)\ge \nu(F)/2,
+```
+where $\nu(F)$ is the ordinary physical matching number. Fix a physical matching of maximum size. If one of its candidate vertices has no conflict in $J$, its independence complex is a cone and the bound holds. Otherwise choose a conflict edge incident with one of the fixed matching edges. In the explosion branch, at most two members of the fixed matching can be lost: the two endpoints of that chosen matching edge account for only one member, and the other conflicting physical edge adds at most one more physical endpoint. The deletion branch changes none of the candidate edges. The same Meshulam induction as above proves the claim, including the case of zero matching size. Thus one may use the larger of the physical-cover bound divided by three and the physical-matching bound divided by two, not interchange cover and matching in a nonbipartite graph.
+
+Under physical bipartiteness, a partition cut bound of $4(p-1)$ in place of $6(p-1)$ now suffices. For the rank-deficiency complement $F$ and its minimizing partition, a physical cover of $F$ plus the $x$ endpoints of other crossing edges again pays the cut. König's theorem gives $\nu(F)=\tau_{\rm vc}(F)$. Therefore $\eta\ge(4(p-1)-x)/2\ge2(p-1)-x$, exactly the required deficit. In particular, **when cross-receiver edges form a bipartite graph**, the clique-receiver theorem holds if $1/t+1/L\le1/4$ (for example $t=L=8$), or if $t\ge4$ when every receiver has a private vertex. There are still no assumptions on channel adjacency or on how many cross edges share a physical port.
+
+[Exact replay](check_topological_quotient.py) independently computed reduced homology and both vertex-cover and matching numbers for 460 literal line-conflict subgraphs (298 finite connectivity). These finite checks cross-check the homological estimates, not replace the proofs.

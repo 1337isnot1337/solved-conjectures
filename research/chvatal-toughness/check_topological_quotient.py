@@ -8,6 +8,17 @@ def cover(n,E):
             if all(u in C or v in C for u,v in E):return k
     raise AssertionError()
 
+def matching(E):
+    best=0
+    for mask in range(1<<len(E)):
+        V=set()
+        for j,(u,v) in enumerate(E):
+            if not (mask>>j&1):continue
+            if u in V or v in V:break
+            V.update((u,v))
+        else: best=max(best,len(V)//2)
+    return best
+
 def rank(cols):
     piv={}
     for a in cols:
@@ -44,7 +55,8 @@ def main():
         q=eta(len(E),C)
         finite+=q!=float("inf")
         assert 3*q>=cover(n,E),(E,C,q)
-    print(f"Checked 460 literal mod-two homology/physical-cover comparisons ({finite} finite connectivity).")
+        assert 2*q>=matching(E),(E,C,q)
+    print(f"Checked 460 literal mod-two homology/cover/matching comparisons ({finite} finite connectivity).")
 
 if __name__=="__main__":
     main()
