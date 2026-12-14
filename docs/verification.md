@@ -1,5 +1,9 @@
 # Verification
 
+## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
+
+[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 19n/45 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. Direct audit only; no independent review or formal verification.
+
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
