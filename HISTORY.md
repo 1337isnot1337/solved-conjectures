@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Deletion budgets for Bermond–Thomassen
 
-[Structural reduction](results/bermond-thomassen-digons/DELETION-BUDGET.md). Cycles inside the deleted patch must be fewer than the degree-repair vertices. A minimum counterexample at the first failing integer is strongly 3-connected.
+[Structural reduction](results/bermond-thomassen-digons/DELETION-BUDGET.md). Cycles inside the deleted patch must be fewer than the degree-repair vertices. A minimum counterexample at the first failing integer is strongly 3-connected. The first-failure argument also halves the separator packing bound.
 
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
