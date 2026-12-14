@@ -116,6 +116,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 [Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
 
+## 14 December 2026 — Jin–Nebel’s unimodality conjecture
+
+[@Krabs-dev](https://github.com/Krabs-dev) proves the 2015 conjecture of Jin and Nebel in full: for $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal for odd $`n`$, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for even $`n`$ and every even $`j\ge2`$. The Lean development proves the conjecture and passed the scoped strict build, axiom audit and kernel replay; its finite computations are checked by the kernel. The odd-case reformulation in the research note on the research branch, which proves none of the inequalities it reduces to, is credited. Closes issue #82. [Proof](results/jin-nebel-unimodality/PROOF.md) · [Lean scope](results/jin-nebel-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24805344).
+
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
