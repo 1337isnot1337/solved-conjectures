@@ -1,17 +1,39 @@
-# Replication for rank at most three and a cover of size at most three
+# Replication in rank three via linear families of triples
 
 [Discovery issue #2448](https://github.com/1337isnot1337/solved-conjectures/issues/2448) · [ProofAtlas rank 282](https://www.proofatlas.ai/open-problems/#problem-conforti-cornuejols-packing-implies-mfmc) · 14 December 2026
 
-**Partial theorem.** Let $H$ be a finite clutter of rank at most three with the
-packing property. If some cover has at most three vertices, then $H$ has the
-max-flow min-cut property (MFMC). There is no bound on the ground set size
-or on the integer capacities.
+Let $H$ be a finite clutter of rank at most three with the packing property.
+The **link** of a vertex $x$ here is the graph of pairs that form a triple
+with $x$. Write $m_x$ for its matching number.
 
-The argument also gives restrictions on an arbitrary deletion-minimal
-counterexample of rank at most three. The main step varies the capacities of
-two vertices that occur in exactly the same minimum covers. Every interior
-integer split fails, while the two endpoint packings impose disjointness
-conditions on each other.
+**Partial theorem.** Either of the following conditions implies the max-flow
+min-cut property (MFMC) for $H$, with no bound on its size or capacities.
+
+1. Some set of at most three vertices meets every triple. It need not meet
+   any of the shorter edges.
+2. Every link has matching number at most three. Here even the number of
+   pairwise disjoint triples can be arbitrarily large.
+
+**General reduction in rank three.** It suffices to test the weights
+obtained by halving the vertex degrees in certain families of triples of
+$H$. The family must be linear (two triples share at most one vertex),
+have all degrees even, have no nonempty proper subfamily with all degrees
+even, and have covering number at least four. In particular, on $n$
+vertices it suffices to test integer weights satisfying
+
+```math
+0\le w_x\le\min\left\{\left\lfloor m_x/2\right\rfloor,
+\left\lfloor (n-3)/4\right\rfloor\right\}
+```
+
+for every vertex when $n\ge 3$. A failed test can always be witnessed by
+a half-integral optimum fractional packing. This last assertion concerns
+the existence of a witness if MFMC fails. It does not assert
+half-integrality at every weight.
+
+The main step varies the capacities of two vertices that occur in exactly
+the same minimum covers. Every interior integer split fails, while the
+two endpoint packings impose disjointness conditions on each other.
 
 ## Conventions and sources
 
@@ -42,9 +64,8 @@ and the low-intersection observation of [Fischetti, Lemma 2.2](https://www.dei.u
 
 ## A least gap
 
-Suppose the theorem fails. Pass to a deletion-minimal non-MFMC restriction
-$G$ of $H$. A cover restricts to a cover under deletion. We make no such
-assumption for contraction.
+Suppose $H$ is not MFMC. Pass to a deletion-minimal non-MFMC restriction
+$G$ of $H$. We will construct the witness family in $G$.
 
 First consider **any** non-MFMC clutter of rank at most three with the
 packing property. Choose a gap $p(w)<t(w)=t$ minimizing the sum of the
@@ -136,73 +157,81 @@ u\notin B_E,\qquad w^{(1)}(B_E)=t+1.
 Every other edge of $P_v$ meets $B_E$ once. The symmetric statement holds
 for $P_u$ at $w^{(q-1)}$.
 
-In particular, the $q$ edges through $v$ in $P_v$ use **$`2q`$ distinct
-other vertices, all of weight one**. Indeed if a vertex $a$ of one such
-edge belonged to any other edge $F$, the mate of $F$ would contain both
-$a$ and $v$, contradicting the single intersection with that first edge.
-The same holds at $u$ in $P_u$. Thus $B_E$ must hit the $q$ edges through
-$u$ in $P_u$ at $q$ distinct unit vertices outside the pair. Counting
-these and $v$ gives
+## A linear family of triples
 
-```math
-t+1\ge (q-1)+q,\qquad q\le (t+2)/2\lt t.
-```
+**Both vertices of every equal-label pair have weight one.** In fact
+the same mate $B_E$ has cost $t+1-(q-1)$ at the other endpoint
+$w^{(q)}$ since it contains $v$ and excludes $u$. The cover value
+there is $t$, so $q\le2$. Both original weights were positive.
 
-In particular no minimum cover has size two. Such a cover contains the
-entire class of an inclusion-minimal label (descend from either vertex),
-so its two vertices would be an equal-label pair with $q=t$.
+Fix one equal-label pair $u,v$. Let $S$ be the combined list of the
+$2t$ triples in $P_v$ and $P_u$. Each vertex $x$ has degree $2w_x$
+in $S$, so assigning one half to each occurrence gives an optimum
+fractional packing. Moreover every triple $E$ has a mate containing
+$E$ and meeting **every other occurrence** once. Indeed the mate at
+the original weights has total incidence $2(t+1)$ on $S$ and the
+one triple already contributes three. This proves that $S$ is a
+linear family without repetitions.
 
-## Forcing a small cover to be minimum
+No nonempty proper subfamily of $S$ has all degrees even. If it did,
+its complement would have the same property. Halving the degrees in
+each part gives smaller integer weight sums than $3t$. In each part
+the half-packing attains half the number of triples, certified by
+any original minimum cover, which hits each triple once. Minimality
+therefore gives integral packings in both parts. Together they realize
+$t$, a contradiction. Equivalently, the incidence rows form a circuit
+over the two-element field.
 
-Let $K$ be a cover of size at most three. Call a vertex heavy if its
-weight is at least two. If $K$ has no heavy vertex, it is minimum since
-$t\ge3$. For a heavy $h$ in $K$, choose an inclusion-minimal label
-contained in $L(h)$ and let $T_h$ be its whole vertex class. Every
-minimum cover through a member of $T_h$ contains $T_h$ and $h$.
+Each of the two triples through $v$ in $P_v$ has both outside vertices
+of weight one. If one such vertex appeared in another edge $F$ of
+$P_v$, the mate of $F$ would contain both that vertex and $v$ and
+would meet the first triple twice. Use saturation in $P_v$ to conclude.
+The symmetric assertion holds through $u$ in $P_u$.
 
-Suppose first that some $v\in T_h$ lies outside $K$. Pair it with
-another $u\in T_h$. The $q$ edges through $v$ in $P_v$ require $q$
-distinct unit vertices of $K$ outside the pair. Hence $q=2$ and $K$
-consists of $h$ and two unit vertices. In particular $h$ is outside
-the pair. No edge of $P_v$ contains both $v$ and $h$, since an old
-minimum cover contains them both. Take a packed edge through $h$.
-Its mate contains the triple and $v$, so $t+1\ge w_h+3$. Thus
-$w(K)=w_h+2\le t$, as required.
+Call a vertex heavy if its weight is at least two. Some heavy vertex
+exists by the packing property. For any such $h$, the $2w_h$ triples
+through $h$ use $4w_h$ distinct other vertices by linearity. They
+avoid $u,v$ by the unit-weight observation. This proves both bounds
+in the displayed test and the assertion about links, since these
+triples give a matching of size $2w_h$ in the link of $h$. The bounds
+for unit vertices follow from linearity and the existence of $h$.
+Upon returning from $G$ to $H$, extend the weights by zero. This
+preserves the two optima and can only increase the available link
+matching numbers.
 
-It remains that $T_h$ is contained in $K$ for every heavy $h$ there.
-These classes all coincide, since distinct classes are disjoint and
-each has at least two vertices. A minimum cover through this common
-class contains the class and every heavy vertex of $K$. If that includes
-all of $K$, then $K$ is minimum. Otherwise the class is a pair and the
-only remaining vertex of $K$ has weight one. Now $w(K)=q+1\le t$ by
-the strict bound above. Again $K$ is minimum.
+## Why three vertices cannot meet all the witness triples
 
-## Comparing the endpoints on three vertices
+For a heavy vertex $h$, choose a triple of $P_v$ through $h$. Its
+mate contains the triple and $v$, so $w_h+3\le t+1$ and $t\ge4$.
 
-We must now have $`K=\{u,v,h\}`$ minimum, with an equal-label pair
-$u,v$ obtained by descending to a minimal label. Put $k=w_h=t-q$.
-The packing $P_v$ has $q$ edges through $v$ and $k$ through $h$,
-each meeting $K$ just once. For an edge $`E=\{h,a,b\}`$ of $P_v$, its
-mate contains $h,a,b,v$. At the adjacent split these vertices already
-cost at least $k+2+q-1=t+1$. Hence $a,b$ have weight one and
+Suppose $K$ of size at most three meets every triple in $S$. By the
+half-packing, $w(K)\ge t$, so $K$ has a heavy vertex. It has at least
+two unit vertices. Indeed, if both $u,v$ are present this is immediate.
+Otherwise one of them is absent, and its two triples require distinct
+unit vertices in $K$. Hence $K$ consists of a heavy $h$ and two unit
+vertices. The preceding bound forces $w_h=t-2$.
+
+Put $k=w_h$. The packing $P_v$ has two triples through $v$ and $k$
+through $h$. These groups are disjoint and exhaust $P_v$, and likewise
+with $u$ in $P_u$. For an edge $`E=\{h,a,b\}`$ of $P_v$, its
+mate contains $h,a,b,v$. These vertices already cost at least
+$k+3=t+1$. Hence $a,b$ have weight one and
 
 ```math
 B_E=\{h,a,b,v\}.
 ```
 
-The $q$ edges through $u$ in $P_u$ avoid $h,v$, so must meet this cover
-at $a,b$. Their outside vertices are distinct. Thus $q=2$, and both
-$a,b$ occur on those two edges. As $E$ ranges over the $k$ edges through
-$h$, the resulting $2k$ vertices are distinct by unit capacity. They
-lie among the four outside vertices of the two edges through $u$ in
-$P_u$. Hence $k\le2$.
+The two edges through $u$ in $P_u$ avoid $h,v$, so they must meet this
+cover at $a,b$. Their outside vertices are distinct. As $E$ ranges
+over the $k$ edges through $h$, the resulting $2k$ vertices are distinct
+by unit capacity. They lie among the four outside vertices of the two
+edges through $u$ in $P_u$. Hence $k=2$, since $h$ is heavy.
 
-All vertices outside $K$ have weight one by saturation in $P_v$ and the
-two unit-vertex conclusions. If $k=1$, all capacities are one, an
-impossibility. If $k=2$, write $X$ for the four outside vertices on the
-$h$ edges of $P_v$ and $Y$ for those on the $v$ edges. These are disjoint
-and exhaust the outside vertices. We just proved that the $u$ edges of
-$P_u$ use precisely $X$, so its $h$ edges use precisely $Y$.
+Write $X$ for the four outside vertices on the $h$ edges of $P_v$
+and $Y$ for those on the $v$ edges. These are disjoint and exhaust
+the vertices outside $`\{h,u,v\}`$ by saturation and unit weights.
+We just proved that the $u$ edges of $P_u$ use precisely $X$, so its
+$h$ edges use precisely $Y$.
 
 On $`X\cup\{h,u\}`$, take the two $h$ edges from $P_v$ and the two
 $u$ edges from $P_u$, each with coefficient one half. This gives a
@@ -230,7 +259,9 @@ and three-uniform variants. The cover-two theorem above, the
 [uniform case with edge size two below the ground set size](https://arxiv.org/abs/2510.15864)
 do not cover the statement here. No claim of exhaustive priority is made.
 
-For a larger minimum cover the mate of an edge through $h$ may have
-additional vertices, so the argument trapping both outside vertices
-in the opposite packing no longer follows. The unrestricted replication
-conjecture remains open in this work.
+This proves the reduction and both sufficient conditions. It leaves open
+whether a linear family as above with a vertex of degree at least four
+can ever witness failure inside a rank-three clutter with the packing
+property. A packing may use edges outside the family. In particular the
+packing property of the ambient clutter cannot be applied directly to
+the family itself. The unrestricted conjecture also remains open here.
