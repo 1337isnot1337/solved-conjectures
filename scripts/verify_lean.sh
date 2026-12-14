@@ -85,6 +85,11 @@ modules=(
   Conjectures.FerayWordSampleLaw
   Conjectures.FerayWordHistogram
   Conjectures.FerayWordRankedCycles
+  Conjectures.FerayWordProfileMoments
+  Conjectures.FerayWordStandardCharacter
+  Conjectures.FerayWordDerangementTerm
+  Conjectures.FerayWordSignedMoments
+  Conjectures.FerayWordSharpLeading
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
