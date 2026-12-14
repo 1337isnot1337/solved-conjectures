@@ -1438,6 +1438,31 @@ jobs:
           python3 results/erdos-gyarfas-abelian-covers/verify_tight_ear_cycle_flip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching_normalization.py
           python3 results/erdos-gyarfas-abelian-covers/verify_acyclic_exterior_prefix.py
+      - name: Check Erdős–Gyárfás cuts, conformal cycles and rails
+        run: |
+          cd results/erdos-gyarfas-abelian-covers
+          python3 verify_exterior_matching.py
+          python3 verify_four_edge_conformal.py
+          python3 verify_two_seam_conformal_transfer.py
+          python3 verify_pfaffian_edge_avoidance.py
+          python3 verify_layer_four_column_capacity.py
+          python3 verify_odd_subdivision_routes.py
+          python3 verify_four_destination_exchanges.py
+          python3 verify_two_ear_core_surgery.py
+          python3 verify_repeated_strip_cycles.py
+          python3 verify_matching_period_collapse.py
+          python3 verify_full_rail_strip.py
+          python3 verify_asynchronous_rails.py
+          python3 verify_adjacent_five_ear_budget.py
+          python3 verify_conformal_cycle_ears.py
+          python3 verify_disjoint_eleven_ears.py
+          python3 verify_exceptional_ear_exit_routing.py
+          python3 verify_exceptional_ear_pair_gluings.py
+          python3 verify_five_ear_seam_bridges.py
+          python3 verify_nine_ear_scaffold.py
+          python3 verify_seven_ear_middle_block.py
+          python3 verify_shared_eleven_ears.py
+          python3 verify_shared_nine_ears.py
       - name: Check the cover-graph word representation bound
         run: python results/kitaev-word-representation/check_covers.py
       - name: Replay exact cycles in stretched rail corridors
