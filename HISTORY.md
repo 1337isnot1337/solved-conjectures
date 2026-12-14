@@ -1,9 +1,12 @@
 # History
 
+## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
+
+[Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) records the clean tight-cut and thick root-triple exclusions in the specified disjoint 2+1+1+1+1 case.
+
 ## 14 December 2026 — Erdős–Gyárfás single-overlap low excess
 
 [Marked planar single-overlap theorem](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-PLANAR-LOW-EXCESS.md) excludes all switch totals in the specified marked simple planar brace.
-
 ## 14 December 2026 — Marked simple planar Erdős–Gyárfás brace exclusion
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) excludes the specified disjoint 2+1+1+1+1 subcase, not the whole conjecture.
@@ -54,7 +57,7 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 ## 14 December 2026 — Adaptive incidence packing and local obstructions for Bermond–Thomassen
 
-[Adaptive incidence packing](results/bermond-thomassen-digons/ADAPTIVE-INCIDENCE-PACKING.md) turns the width-two threshold into a polynomial graph-input algorithm, including for capacitated acyclic substitutions. [Local cycle-conflict transversals](results/bermond-thomassen-digons/LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md) gives necessary conflict-cover conditions in any first counterexample. No new conjecture is counted. [Planar sparse incidence](results/bermond-thomassen-digons/PLANAR-SPARSE-INCIDENCE.md) gives the exact threshold for planar incidence of girth at least twelve, including cases of unbounded treewidth. [Closed-set contraction](results/bermond-thomassen-digons/CLOSED-SET-CONTRACTION.md) constrains first exact counterexamples. [Fractional return-path repair](results/bermond-thomassen-digons/FRACTIONAL-RETURN-PATH-REPAIR.md) gives a quadratic minimum-order bound and the exact repair cost for the stronger fractional problem. [Paired conflict colors](results/bermond-thomassen-digons/PAIRED-CONFLICT-COLORS.md) proves the exact threshold whenever the minimal-cycle conflict graph is four-colorable, with arbitrary module capacities and no incidence-degree restriction.
+[Adaptive incidence packing](results/bermond-thomassen-digons/ADAPTIVE-INCIDENCE-PACKING.md) turns the width-two threshold into a polynomial graph-input algorithm, including for capacitated acyclic substitutions. [Local cycle-conflict transversals](results/bermond-thomassen-digons/LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md) gives necessary conflict-cover conditions in any first counterexample. No new conjecture is counted. [Planar sparse incidence](results/bermond-thomassen-digons/PLANAR-SPARSE-INCIDENCE.md) gives the exact threshold for planar incidence of girth at least twelve, including cases of unbounded treewidth. [Closed-set contraction](results/bermond-thomassen-digons/CLOSED-SET-CONTRACTION.md) constrains first exact counterexamples. [Fractional return-path repair](results/bermond-thomassen-digons/FRACTIONAL-RETURN-PATH-REPAIR.md) gives a quadratic minimum-order bound and the exact repair cost for the stronger fractional problem. [Paired conflict colors](results/bermond-thomassen-digons/PAIRED-CONFLICT-COLORS.md) proves the exact threshold whenever the minimal-cycle conflict graph is four-colorable, with arbitrary module capacities and no incidence-degree restriction. [Balanced cycle blocks](results/bermond-thomassen-digons/BALANCED-CYCLE-BLOCKS.md) can replace four-colorability with a two-block balanced incidence partition and provides a labelled graph-input algorithm. [Arbitrary quotient amplification](results/bermond-thomassen-digons/ARBITRARY-QUOTIENT-AMPLIFICATION.md) gives the exact threshold at sufficiently large degree for all acyclic quotient templates, even with one-sided missing cross-arcs. [Outgoing neighborhood types](results/bermond-thomassen-digons/OUTGOING-NEIGHBORHOOD-TYPES.md) uses transition demands and bounded adjacency rank without requiring identical incoming neighborhoods. [Promise recognition hardness](results/bermond-thomassen-digons/CYCLE-PROMISE-RECOGNITION-HARDNESS.md) separates the promised algorithms from recognizing their hypotheses, even for oriented triangle gadgets. [Arc rectangles](results/bermond-thomassen-digons/ARC-RECTANGLE-AMPLIFICATION.md) compresses arbitrary overlapping covers using circulation and integer allocation. [Feedback rectangles](results/bermond-thomassen-digons/FEEDBACK-RECTANGLES.md) gives an exact all-degree theorem for two complete feedback rectangles or one rectangle with a single missing target per row. [Minimal outgoing cores](results/bermond-thomassen-digons/MINIMAL-OUTGOING-CORES.md) preserves every weighted minimum out-degree while reducing the relevant neighborhood types and rank.
 
 ## 14 December 2026 — Weighted quotients and incidence classes for Bermond–Thomassen
 
@@ -119,6 +122,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
+
+## 14 December 2026 — Jin–Nebel’s unimodality conjecture
+
+[@Krabs-dev](https://github.com/Krabs-dev) proves the 2015 conjecture of Jin and Nebel in full: for $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal for odd $`n`$, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for even $`n`$ and every even $`j\ge2`$. The Lean development proves the conjecture and passed the scoped strict build, axiom audit and kernel replay; its finite computations are checked by the kernel. The odd-case reformulation in the research note on the research branch, which proves none of the inequalities it reduces to, is credited. Closes issue #82. [Proof](results/jin-nebel-unimodality/PROOF.md) · [Lean scope](results/jin-nebel-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24805344).
 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 

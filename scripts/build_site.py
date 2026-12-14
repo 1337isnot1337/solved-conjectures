@@ -50,6 +50,12 @@ EXTERNAL_CREDIT = {
         f"{REPOSITORY}/pull/1268",
         "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
     ),
+    "jin-nebel-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the proof was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with the Lean formalization, review, numerical recomputation and drafting.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -356,6 +362,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s dissociated-subset problem": "erdos-963-dissociated-subsets",
     "Frankl–Füredi's zero-or-two problem": "frankl-furedi-zero-two",
     "Erdős’s square-mean basis problem": "erdos-1192-quadratic-energy",
+    "Jin–Nebel’s unimodality conjecture": "jin-nebel-unimodality",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Hart–Rowley’s involution length profile conjectures": "hart-rowley-involution-lengths",
     "Hofstadter’s consecutive-sum sequence": "erdos-423-hofstadter",
