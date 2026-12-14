@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Woodall’s conjecture: balanced single-sink interfaces
+
+[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.
+
 ## Cereceda’s conjecture: weighted recoloring fibers
 
 [Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.

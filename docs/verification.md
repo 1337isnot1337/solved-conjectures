@@ -1,5 +1,9 @@
 # Verification
 
+## Woodall’s conjecture: balanced single-sink interfaces
+
+[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Check cuts after capping, equality of incoming and outgoing cap color sets, and removal of the port sink from a missing-color shore. Direct written self-audit only.
+
 ## Cereceda’s conjecture: weighted recoloring fibers
 
 [Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.

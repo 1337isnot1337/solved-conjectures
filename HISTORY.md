@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Woodall balanced single-sink interfaces
+
+[Proof and audit](results/woodall-balanced-sink-interfaces/PROOF.md). Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open. No solved count changes.
+
 ## 14 December 2026 — Cereceda weighted recoloring through independent fibers
 
 [Proof and audit](results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. No solved count changes. [Chordal substitution theorem](results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Nested chordal substitutions have quadratic diameter at one spare color for bounded chromatic number.
