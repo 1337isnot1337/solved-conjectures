@@ -4,6 +4,12 @@
 
 Each entry links to the mathematical argument and its accompanying checks. The claims below retain the scope stated in the notes; formalization status is tracked separately.
 
+## Signed sets and extremal intersection
+
+| Problem | Result | Lean status |
+| --- | --- | --- |
+| [Borg’s signed-set strictness conjecture](results/borg-signed-set-strictness/) | Exact binary exception for arbitrary base families; the weak bound is a prior consequence of Borg and Chang–Liu–Liu. Includes heterogeneous and biased product labels and all equality cases for heterogeneous alphabets. | ⬜ Not formalized |
+
 ## Major theorem consequences (not separately solved conjectures)
 
 | Consequence | Exact scope | Verification and sources |

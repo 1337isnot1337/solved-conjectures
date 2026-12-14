@@ -282,6 +282,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Borg’s signed-set strictness conjecture": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
