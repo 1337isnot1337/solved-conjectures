@@ -61,6 +61,6 @@ cd lean
 lake env python3 ../scripts/verify_hajdu_sarkozy.py
 ```
 
-The [dedicated workflow](../../.github/workflows/lean-hajdu-sarkozy-shifted-power.yml) runs the same gate. All eleven modules and twenty required endpoints are also registered in the repository's aggregate gate. The [independent Lean review](LEAN_REVIEW.md) checks the complete statement and proof chain and separately validates the frozen lane evidence. The optional retained-limsup supplement remains unformalized.
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-power.yml), now retired, ran the same gate. All eleven modules and twenty required endpoints are also registered in the repository's aggregate gate. The [independent Lean review](LEAN_REVIEW.md) checks the complete statement and proof chain and separately validates the frozen lane evidence. The optional retained-limsup supplement remains unformalized.
 
 Scoped verification does not assert an aggregate repository pass. The shared dependency-cache limitation and hosted/public-site obligations are tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563) and the publication PR. Their results are reported separately from the completed mathematical and scoped Lean verification.
