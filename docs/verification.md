@@ -5,7 +5,7 @@ Run the result-specific commands below from the repository root; their additiona
 dependencies and proof scope are separate from the site checks.
 
 
-[Disjoint six-defect paths](../results/erdos-gyarfas-abelian-covers/THREE-ONE-ONE-ONE-DISJOINT-COMPLETE.md) are a written structural partial, no Lean or independent review.
+[Three-one-one-one layout exclusion](../results/erdos-gyarfas-abelian-covers/SIX-DEFECT-THREE-PLUS-ONE-PLUS-ONE-PLUS-ONE.md) is directly audited written work. The seam scripts are local return checks.
 
 ## Erdős’s primitive sets at prescribed scales
 
@@ -3488,6 +3488,14 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: matched hole covers
+
+[Matched hole covers](../results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#matched-hole-covers). A fixed missing-pair cover can be tested by bipartite matching; no algorithm for selecting such a cover or result for unrestricted inputs is claimed.
+
+### Bermond–Thomassen: joint degree and digon structure
+
+[Two-degree digon shell](../results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](../results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#joint-degree-digon-obstructions). The exact obstruction concerns digons only; the ordinary cycle-packing consequence through order three times the target plus two requires the extra degree hypothesis.
 
 ### Bermond–Thomassen: heterogeneous two-interface closure
 

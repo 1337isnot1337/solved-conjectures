@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Disjoint three-one-one-one paths in Erdős–Gyárfás
+## 14 December 2026 — Three-one-one-one port layout in Erdős–Gyárfás
 
-[The disjoint-path exclusion](results/erdos-gyarfas-abelian-covers/THREE-ONE-ONE-ONE-DISJOINT-COMPLETE.md) gives a written partial for a six-defect matching-covered bipartite block. Not a full resolution.
+[Excluded layout](results/erdos-gyarfas-abelian-covers/SIX-DEFECT-THREE-PLUS-ONE-PLUS-ONE-PLUS-ONE.md) under the stated six-defect block assumptions. Written partial, not a full solution.
 
 ## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
 
@@ -39,6 +39,14 @@ The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Matched covers of missing pairs for Bermond–Thomassen
+
+[Matched hole covers](results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) let one delete every remaining missing pair while removing a maximum digon barrier without additional vertex cost. This gives the exact packing conclusion under the stated matchable-cover hypothesis.
+
+## 14 December 2026 — Joint degree thresholds for digon packings
+
+[Two-degree digon shell](results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) give the exact obstruction for simultaneous out-degree and total-degree floors, and a two-degree structural transfer for ordinary directed cycles near order three times the packing target.
 
 ## 14 December 2026 — Sharp heterogeneous closure in layered digraphs
 

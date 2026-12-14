@@ -2,7 +2,7 @@
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Two written structural partials, directly self-audited only. No independent review, priority claim or solution of the conjecture.
 
-In the planar brace case of [four disjoint short stars](https://github.com/1337isnot1337/solved-conjectures/blob/b0667ddc67e1e39f6e118f6481e00f09fcf66f61/research/erdos-gyarfas-conjecture/DISJOINT-STAR-BRACE-RETRACT.md), there is a physical 4-, 8- or 16-cycle, including when parallel copies are simplified. The same conclusion holds in the final two-double case of [the ordinary-stem long-root module](THREE-ONE-ONE-ONE-ORDINARY-DOUBLE-BRACE.md). In the latter claim we use the no-16 assumption (unlike some earlier steps). Together with the corresponding brace arguments, the ordinary-stem module is now excluded whenever its simplified retract is a brace.
+In the planar brace case of [four disjoint short stars](https://github.com/1337isnot1337/solved-conjectures/blob/1066b212a2db4e6ae5439417b0a38f330698d8fb/research/erdos-gyarfas-conjecture/DISJOINT-STAR-BRACE-RETRACT.md), there is a physical 4-, 8- or 16-cycle, including when parallel copies are simplified. The same conclusion holds in the final two-double case of [the ordinary-stem long-root module](THREE-ONE-ONE-ONE-ORDINARY-DOUBLE-BRACE.md). In the latter claim we use the no-16 assumption (unlike some earlier steps). Together with the corresponding brace arguments, the ordinary-stem module is now excluded whenever its simplified retract is a brace.
 
 ## One deleted copy, four short stars
 

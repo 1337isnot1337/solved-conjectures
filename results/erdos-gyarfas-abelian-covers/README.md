@@ -82,6 +82,6 @@ independent pinned-kernel replay.
 
 [Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
 
-### Disjoint paths in the 3+1+1+1 layout
+### Three-one-one-one in six-defect blocks
 
-[Disjoint 3+1+1+1 exclusion](THREE-ONE-ONE-ONE-DISJOINT-COMPLETE.md) · [Parallel planar braces](FOUR-PLANAR-ROOTS-PARALLEL-SEAMS.md). Written scope only; includes no independent review or conjecture resolution.
+[Complete layout exclusion](SIX-DEFECT-THREE-PLUS-ONE-PLUS-ONE-PLUS-ONE.md) under the stated matching-covered conformal-cycle setting and no 4-, 8- or 16-cycle. This includes disjoint and overlapping stars. Written partial; no independent review or full conjecture resolution.
