@@ -2,9 +2,11 @@
 
 [Six-short cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-NONPLANAR-CAPS.md) includes 36 mixed Heawood placements and exact cap-free return pairing; the linked cubic cube shores are checked across 225 boundary-pair choices and 720 cut bijections.
 
+[Three-long-face cap audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) replays all 64 oriented gluings; the remaining physical cycle arguments are in the note.
+
 ## Berge–Fulkerson parity-switch forests
 
-[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion.
+[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
 
 
 [Five-root singleton partial](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) has exact parent-interface replays and a 512-placement physical Heawood check. No independent review or Lean verification.

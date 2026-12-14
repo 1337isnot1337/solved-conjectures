@@ -127,3 +127,5 @@ independent pinned-kernel replay.
 [Written partial](SIX-SINGLETONS-SIX-SHORT-ORDINARY-TRISUM.md) excludes nonplanar simple braces in the mark-free six-short singleton forest, including ordinary-seam trisums and Heawood.
 
 [Nonplanar tight-leaf caps](SIX-SINGLETONS-SIX-SHORT-NONPLANAR-CAPS.md) are excluded, and [two cubic cube shores with two direct cut edges](SIX-SINGLETONS-PAIRED-CONSTANT-CUBES.md) force a physical sixteen-cycle. Other planar cap configurations and planar braces are not covered.
+
+The [same-color all-interleaving planar cap profile](SIX-SINGLETONS-SIX-SHORT-THREE-LONG-CAP.md) is excluded by a short-cycle and disk argument. Other planar cap configurations and planar braces are not covered.

@@ -1849,6 +1849,7 @@ jobs:
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_trisums.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_heawood.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_six_short_ordinary_residual.py
+          python3 results/erdos-gyarfas-abelian-covers/verify_three_long_cap.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_three_short_nonplanar_caps.py
           python3 results/erdos-gyarfas-abelian-covers/verify_six_singletons_paired_constant_cubes.py
       - name: Check the cover-graph word representation bound
