@@ -21,7 +21,7 @@ It does not require a hypothesis about affine dimension.
 Identify the letters with the three nonzero members of $`\mathbb F_2^2`$, as in GDLL.
 Use the sum of the coordinate determinants for the bilinear pairing $[x,v]$ on
 $`G=(\mathbb F_2^2)^n`$. Write $|v|$ for the number of nonzero blocks.
-For real coefficients $`|a_x|\le 1`$, put
+For arbitrary complex coefficients $a_x$, put
 
 ```math
 S(v)=\sum_{x\in C} a_x (-1)^{[x,v]}.
@@ -30,8 +30,8 @@ S(v)=\sum_{x\in C} a_x (-1)^{[x,v]}.
 **Theorem.** For every trifferent code and $`1/3\le t\le 1`$,
 
 ```math
-\sum_{v\in G}t^{|v|} S(v)^4
-\le 6(2+2t)^n M^2+8\cdot 4^n M. \qquad (1)
+\sum_{v\in G}t^{|v|} |S(v)|^4
+\le 9(2+2t)^n \left(\sum_x |a_x|^2\right)^2. \qquad (1)
 ```
 
 The issue in proving (1) is that the Sidon property of the full code can disappear
@@ -41,8 +41,7 @@ charge high degrees to projection collisions.
 
 ### A graph for each projected sum
 
-Keep coordinates $I$ and let $K$ be the remaining $k$ coordinates. Write $x_I$ for a
-projection and $m_u$ for the number of words projecting to $u$.
+Keep coordinates $I$ and let $K$ be the remaining $k$ coordinates. Write $x_I$ for a projection.
 For each possible sum $v$ on $I$, join distinct $x,y$ in $C$ when $x_I+y_I=v$.
 Write $V_v$ for its nonisolated vertices. Then
 
@@ -72,56 +71,92 @@ has at least $`|V_v|/2`$ edges. This proves (2), also for zero sum and for empty
 
 ### Counting with multiplicities
 
-Let $R_v$ count ordered distinct pairs in the graph and set
-$`X=R_0=\sum_u m_u^2-M`$. Cauchy–Schwarz and (2) give
+Write $`A=\sum_x |a_x|^2`$. For each possible projected sum $v$, put
 
 ```math
-\begin{aligned}
-\sum_v R_v^2
-&\le 2^{k+1}\sum_{x\in C}\sum_v \deg_v(x)^2\\ &\le 2^{k+1}\sum_{x\in C}\sum_v m_{v+x_I}^2
-=2^{k+1}M(M+X).
-\end{aligned}
+R_v=\sum_{x_I+y_I=v,\ x\ne y}a_x a_y,\qquad
+X=\sum_{x_I=y_I,\ x\ne y}|a_x a_y|.
 ```
 
-Adding the diagonal pairs at zero, the number $E_I$ of ordered quadruples whose
-sum vanishes on $I$ satisfies
+All pair counts are ordered. For an endpoint $x$, group its neighbors by their
+projections. Each group contributes the sum of their coefficients. For every $x$,
 
 ```math
-E_I\le 2M^2+2^{k+2}M(M+X). \qquad (3)
+\sum_v\left|\sum_{y\ne x,\ y_I=v+x_I} a_y\right|^2
+\le \sum_u\left(\sum_{y_I=u}|a_y|\right)^2=A+X.
 ```
 
-Keep each coordinate independently with probability $t$. Summing over
-frequencies supported in $I$ and using character orthogonality gives
+At a fixed $v$, Cauchy–Schwarz on the at most $2^{k+1}$ incident words
+from (2), followed by the preceding estimate, gives
 
 ```math
-\sum_v t^{|v|} S(v)^4
-=\mathbb E_I \sum_{\mathrm{supp}(v)\subseteq I} S(v)^4
-\le \mathbb E_I 4^{|I|} E_I .
+\sum_v |R_v|^2
+\le 2^{k+1}\sum_{x\in C}|a_x|^2
+\sum_v\left|\sum_{y\ne x,\ y_I=v+x_I}a_y\right|^2
+\le 2^{k+1}A(A+X). \qquad (3)
 ```
 
-The inequality bounds the product of the four coefficients by one.
-The first two contributions of (3) are $`2(1+3t)^n M^2`$ and $`4(2+2t)^n M^2`$.
-For the remaining expectation, a pair at Hamming distance $d$ agrees on $I$
-only if all its disagreements lie in $K$. Thus
+Keep each coordinate independently with probability $t$.
+For each fixed word $x$, forbid one of the other two letters at random
+independently in each coordinate. At most one more word survives, so
+$`\sum_{y\ne x}2^{-d(x,y)}\le 1`$ where $d$ is Hamming distance.
+This pointwise form of the box argument controls the weighted collisions.
+A pair at distance $d$ agrees on $I$ only if all its disagreements lie
+in $K$. Thus
 
 ```math
 \mathbb E_I[4^{|I|}2^k X]
-=(2+2t)^n\sum_{x\ne y} \left(\frac{1-t}{1+t}\right)^{d(x,y)}.
+=(2+2t)^n\sum_{x\ne y}|a_x a_y|
+\left(\frac{1-t}{1+t}\right)^{d(x,y)}
+\le (2+2t)^n A.
 ```
 
-We recall the coincident-projection estimate from GDLL, Section 2.1.
-For $`0\le u\le 1/2`$, independently leave a coordinate free with probability
-$`(1-2u)/(1+u)`$ and otherwise forbid a uniform letter.
-A pair surviving and coinciding on all free coordinates precludes a third survivor
-by trifference. Each ordered distinct pair has probability $`u^{d(x,y)}/(1+u)^n`$
-of this event. Hence the sum of $`u^{d(x,y)}`$ over such pairs is at most
-$`2(1+u)^n`$. Applying this with $`u=(1-t)/(1+t)`$ gives at most
-$`2\cdot 4^n`$ for the expectation. Since $`1+3t\le 2+2t`$, (1) follows.
+Indeed $`(1-t)/(1+t)\le 1/2`$, so the inequality follows by replacing
+$`|a_x a_y|`$ by $`(|a_x|^2+|a_y|^2)/2`$ and using the row bound.
+Since $`\mathbb E_I[4^{|I|}2^k]=(2+2t)^n`$, equation (3) gives
+$`\mathbb E_I[4^{|I|}\sum_v|R_v|^2]\le 4(2+2t)^n A^2`$.
+
+To finish, expand the square of the Fourier sum and use Parseval,
+first for a fixed projection. The diagonal pairs add $`B=\sum_x a_x^2`$ at zero.
+
+```math
+\sum_w t^{|w|}|S(w)|^4
+=\mathbb E_I\sum_{\mathrm{supp}(w)\subseteq I}|S(w)^2|^2
+=\mathbb E_I 4^{|I|}\sum_v |R_v+{\bf1}_{v=0}B|^2 .
+```
+
+The square root of the right side is an $`\ell^2`$ norm over the projection
+and projected sum. The triangle inequality bounds it by
+$`2(2+2t)^{n/2}A+(1+3t)^{n/2}|B|`$. Since $`|B|\le A`$ and
+$`1+3t\le 2+2t`$, this proves (1).
+
+### A limitation of the graph estimate
+
+Even with **injective** retained projections and a fixed nonzero projected
+sum of weight one, the exponential base two in (2) cannot decrease.
+Adapt [Mergen's Theorem 1(4)](https://doi.org/10.5281/zenodo.25173676).
+On $k$ deleted coordinates take all binary strings $a$ of weight
+$`\lfloor(k-1)/2\rfloor`$. Make two words per string with deleted
+parts $a$ and $a+1$, using cyclic shifts of the three symbols.
+Give the two words the same retained label identifying $a$, followed by one
+retained symbol that distinguishes the shifts. Choose the labels to form
+a trifferent code, for instance by allocating one coordinate for each triple
+of labels and giving those three distinct values there.
+
+Triples with three different labels are separated on the labels. In a triple
+with a repeated label $a$, let $b$ be the other label. If the third word has
+shift zero use a coordinate with $`(a_i,b_i)=(1,0)`$. If its shift is one use
+$`(a_i,b_i)=(0,1)`$. Both exist by equal weight. The two words per label
+give an edge with the same nonzero projected sum, supported at the last
+retained symbol. Hence this graph is a matching on
+$`2\binom{k}{\lfloor(k-1)/2\rfloor}`$ vertices. This example concerns a
+single projection. It leaves open a saving averaged over projections.
+
 
 ## Signed triples
 
 Write $r(x,y,z)$ for the number of rainbow coordinates and $q=3/2$.
-For real pair coefficients $`|c_{yz}|\le 1`$, we have
+For complex coefficients $`|a_x|\le 1`$ and $`|c_{yz}|\le 1`$, we have
 
 ```math
 \left|\sum_{x,y,z\ {\rm distinct}}
@@ -147,7 +182,7 @@ with $k=0$, and its block weight is $d(y,z)$. Therefore
 ```math
 \begin{aligned}
 \sum_{y\ne z} 2^{-d(y,z)} |S(y+z)|
-&\le M^{3/4}\left(2\sum_v 2^{-|v|} S(v)^4\right)^{1/4}\\ &\le M^{3/4}\left(12\cdot 3^n M^2+16\cdot 4^n M\right)^{1/4}\\ &\le 40^{1/4} M (9/2)^{n/4}.
+&\le M^{3/4}\left(2\sum_v 2^{-|v|} |S(v)|^4\right)^{1/4}\\ &\le M^{3/4}\left(18\cdot 3^n M^2\right)^{1/4}\\ &\le 36^{1/4} M (9/2)^{n/4}.
 \end{aligned}
 ```
 
@@ -194,6 +229,51 @@ exactly the four values of
 Conditionally on $I$ the expected number of survivors is $`M q^{|I|-n}`$.
 This cancels the prefactor in (4), leaving the binomial average in (5).
 
+## Distance tilt
+
+The estimate also applies with the distance tilt used in GDLL, equation (36).
+Replace each weight $`2^{-d(x,y)}`$ inside the square defining $P$ by
+
+```math
+2^{-d(x,y)}\exp\big(h(d(x,y)-n/2)\big),\qquad h\ge0.
+```
+
+Denote the resulting polynomials by $P_h,D_h$. Put $E=e^h$ and
+$`L=(9/2)^{1/4}`$. Then
+
+```math
+|P_h(1+2p)-D_h(1+2p)|
+\le 5\left((1-p)E+pL\,\frac{4E-E^{-1}}3\right)^n. \qquad (6)
+```
+
+To prove this, apply the same restriction as for (5). The extra weight on a
+surviving triple in one coordinate is
+$`W(a,b,c)=E^{{\bf1}_{a\ne b}+{\bf1}_{a\ne c}-1}`$.
+Expand this as a sum of products of a function of $a$ with a function of
+$(b,c)$. We bound the sum of the products of their respective supremum norms.
+
+* In a restricted coordinate the three letters belong to a two-element set.
+  As a function of $a$, the two values are either both one, or $E$ and its
+  reciprocal in some order. In the constant and sign basis the suprema of
+  the two coefficients are at most $`(E+E^{-1})/2`$ and $`(E-E^{-1})/2`$.
+  Their sum is $E$.
+* In a free coordinate use the three characters of the cyclic group of order
+  three as the basis in $a$. For $b=c$ the three values are a permutation of
+  $`(E^{-1},E,E)`$, and the normalized Fourier coefficients have magnitudes
+  $`(2E+E^{-1})/3`$ at zero and $`(E-E^{-1})/3`$ elsewhere.
+  For $`b\ne c`$ the values are a permutation of $(1,1,E)$, giving
+  $`(2+E)/3`$ and $`(E-1)/3`$. Each of the former bounds dominates the
+  corresponding latter one, giving a total at most $`(4E-E^{-1})/3`$.
+
+Multiply these expansions over coordinates. Even the restricted letters
+are functions of the projected words whenever there are three or more
+survivors, by injectivity. Every term now factors between the first word
+and the other two. Apply (4) by homogeneity to each term and repeat the
+conditional first-moment cancellation from (5). The binomial average gives (6).
+This replaces the global $`e^{5hn}`$ tilt cost in GDLL equation (49) by
+separate costs for free and restricted coordinates.
+
+
 **Remaining obstacle.** The bound controls signed cancellation to the right
 of one. It does not bound the constant coefficient from below at the optimal
 rate or identify an attaining construction. GDLL use a distance tilt and a
@@ -217,6 +297,7 @@ Run `python3 -I -B check.py` in this directory. The script enumerates all
 109 nonempty trifferent codes of lengths one and two and tests the nine-word
 tetracode and its constant extension. It checks (2) and the ordered-pair
 estimate for every projection, then compares the fourth moment at $t=1/2$
-computed by direct character sums with the projected energies and checks (1).
+computed by direct character sums with the projected energies and checks (1),
+with both constant and nonuniform complex weights.
 These finite checks complement the written argument. No independent review
 or Lean verification has been performed.
