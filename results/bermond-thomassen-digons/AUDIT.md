@@ -85,3 +85,7 @@ Five previously published proofs in this dossier contained duplicated prefixes a
 ## Rank-sensitive length-two repair cuts
 
 [Rank-sensitive length-two repair cuts](LENGTH-TWO-REPAIR-FLOW.md). The network distinguishes head uniqueness at each tail from capacity at each witness. The cut projection and robustness criterion agreed with direct enumeration on 2,304 small two-tail menus and demands. This is supplementary to the written integral flow proof. No independent review, formalization, priority claim, or general integer-packing assertion.
+
+## Witness selection and loss barriers
+
+[Private-repair robustness complexity](PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](INDEPENDENT-WITNESS-LABEL-HARDNESS.md). Rechecked the one-sided loss budget, initial matching and odd-floor orientation, unit surplus and fixed total-demand enumeration, shared label conflicts, and unit-deficient sentinels in the out-regular construction. Supplementary direct checks compared 106 small grouped loss instances, all four loss budgets on 512 unit-demand incidence graphs, 189 identical-neighborhood encodings and 189 out-regular sentinel encodings. These checks do not replace the general reductions. No independent review, formalization, priority claim, or full conjecture resolution.

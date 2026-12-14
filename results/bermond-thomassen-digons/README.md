@@ -31,6 +31,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Guarded repairs](GUARDED-REPAIRS.md)
 - [Shared-port certificate complexity](SHARED-PORT-COMPLEXITY.md)
 - [Rank-sensitive length-two repair cuts](LENGTH-TWO-REPAIR-FLOW.md)
+- [Private-repair robustness complexity](PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md)
+- [Independent-witness label hardness](INDEPENDENT-WITNESS-LABEL-HARDNESS.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
