@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Cereceda weighted recoloring through independent fibers
+
+[Proof and audit](results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. No solved count changes.
+
 ## 14 December 2026 — Caccetta–Häggkvist abelian cyclic layers
 
 [Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes. [Nonabelian layers and equality cases](results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Two nonabelian product certificates preserve the lap bound; the abelian supplement classifies equality and quantifies the gap.

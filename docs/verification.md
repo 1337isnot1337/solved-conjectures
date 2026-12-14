@@ -1,5 +1,9 @@
 # Verification
 
+## Cereceda’s conjecture: weighted recoloring fibers
+
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.
+
 ## Vizing’s domination conjecture: representative-cross projections
 
 [Written proof and audit](../results/vizing-representative-projections/PROOF.md). Check witness retention, macro-cell occupancies, binary sign conditions, and the explicit Aliabadi–Krop 2/3 premise. No independent review.
