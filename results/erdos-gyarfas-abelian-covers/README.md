@@ -113,3 +113,5 @@ independent pinned-kernel replay.
 ### Deleted doubles at a single overlap
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) for two deleted doubles in the cubic brace and a constant one-double planar frame. No independent review or full conjecture claim.
+
+[The rest of the one-double planar proof](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-OTHER-ONE-DOUBLE.md) completes that case for all three ordinary terminal modules.

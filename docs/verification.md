@@ -11,7 +11,7 @@ dependencies and proof scope are separate from the site checks.
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
 
-[Single-overlap deleted-double exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) uses direct proofs and an exact simultaneous double-seam replay. No independent review or Lean verification is claimed.
+[Single-overlap deleted-double exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-TWO-DOUBLES.md) uses direct proofs and an exact simultaneous and single double-seam replays. No independent review or Lean verification is claimed.
 
 ## Erdős’s primitive sets at prescribed scales
 
