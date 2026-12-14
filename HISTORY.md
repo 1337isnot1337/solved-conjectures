@@ -12,6 +12,10 @@
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
 
+## 14 December 2026 — Compatible pairs at the BEC threshold
+
+The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) gives an aggregate saving when many compatible neighbor pairs are available. Uniform gains over individual rows or cuts and general packing remain open.
+
 ## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
