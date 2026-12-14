@@ -2240,3 +2240,6 @@ jobs:
         run: |
           node results/chvatal-toughness/check_universal_hub.js
           node results/chvatal-toughness/check_universal_hub_full_width.js
+      - name: Replay connected-core separator fans
+        if: ${{ !contains(steps.scope.outputs.skip, ',v496,') }}
+        run: node results/chvatal-toughness/check_connected_core_fans.js
