@@ -32,4 +32,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Flexible excursions](FLEXIBLE-EXCURSION-ROUTING.md) replace the logarithmic visit budget by a linear one when the exterior order may change. [Matched expander blocks](MATCHED-EXPANDER-BLOCKS.md) separate quotient port packing from receiver routing.
 
+[Equality shores and anchors](EQUALITY-SHORE-ANCHORS.md) impose size and count constraints and close the two-shore case under complete interfaces. [Balanced circulation](EQUALITY-SHORE-CIRCULATION.md) closes fully allocated all-equality separators under a bound on their number of shores.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

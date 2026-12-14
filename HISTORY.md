@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Equality shore anchors
+
+[Equality shore anchors](results/chvatal-toughness/EQUALITY-SHORE-ANCHORS.md) constrain complete-interface separators and give a directed chain lifting criterion. No general resolution or independent review.
+
 ## 14 December 2026 — Vizing representative-cross projections
 
 [Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate. No solved count changes.
