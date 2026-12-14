@@ -36,6 +36,7 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Heterogeneous two-interface closure](HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md)
 - [Two-degree digon shell](TWO-DEGREE-DIGON-SHELL.md)
 - [Exact joint-degree digon profile](JOINT-DEGREE-DIGON-PROFILE.md)
+- [Matched hole covers](MATCHED-HOLE-COVER.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
