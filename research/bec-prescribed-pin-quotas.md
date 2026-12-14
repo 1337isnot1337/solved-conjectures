@@ -2,23 +2,7 @@
 
 **Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
 
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. There is a sufficiently small # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. \lambda>0`$ such that for any fixed bounds # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. b,b'\ge0`$ there is an # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. \varepsilon>0`$ with the following property for all sufficiently large caps # Exact BEC with individually prescribed pair loads
-
-**Status.** Structured theorem, directly self-audited. No independent mathematical review, Lean verification, priority claim, or general BEC resolution.
-
-Fix $`0<c\le1`$ and an integer $`u\ge1`$. A,B`$. Let $`H,F`$ have order $`n\ge AB-1`$ and maximum degrees at most $`A-1,B-1`$, respectively. Suppose:
+Fix $`0<c\le1`$ and an integer $`u\ge1`$. There is a sufficiently small $`\lambda>0`$ such that for any fixed bounds $`b,b'\ge0`$ there is an $`\varepsilon>0`$ with the following property for all sufficiently large caps $`A,B`$. Let $`H,F`$ have order $`n\ge AB-1`$ and maximum degrees at most $`A-1,B-1`$, respectively. Suppose:
 - The source $`H`$ has $`P=B+p`$ parts of orders $`m_i\in[cA,A]`$. Each vertex has at most $`\varepsilon A`$ neighbors outside its part. There is no balance condition and no upper bound on $`P/B`$.
 - The target $`F`$ has an ordered partition into $`Q`$ parts of orders $`B+t_j`$ with $`0\le t_j\le u`$. Each vertex has at most $`\lambda B+b'`$ neighbors in earlier parts and at most $`b`$ neighbors in later parts.
 - Either $`p=0`$ or $`p\ge\lceil4u/c\rceil`$.
@@ -30,9 +14,9 @@ Then $`H,F`$ pack. In contrast to the [balanced-source theorem](https://github.c
 In a part of order $`B+t_j`$, the complement has minimum degree at least $`t_j`$, and hence contains a matching of size $`t_j`$ for large $`B`$. Indeed, if a maximum matching has size less than $`t_j`$, take two unmatched vertices. They are nonadjacent and all their neighbors are matched. Each matched edge accounts for at most two incidences to the two unmatched vertices, or the matching can be augmented. This contradicts their minimum degrees.
 
 Take these matchings as pair objects, with total $`U=\sum_j t_j=n-BQ`$. Write $`d=(A-Q)_+`$ and $`G=\max(d,\lceil U/P\rceil)`$. We prescribe a number $`g_i`$ of pair objects per row with
-~~~math
+```math
 (m_i-Q)_+\le g_i\le G,\qquad \sum_i g_i=U.
-~~~
+```
 The lower bounds sum to at most $`U`$. When $`Q\ge A`$ they vanish. Otherwise $`(m_i-Q)_+\le d\,m_i/A`$, and $`U-dn/A=Q(n/A-B)\ge-Q/A`$; this is greater than minus one at the only potentially negative order, $`n=AB-1`$. The integral sum of lower bounds therefore fits. The upper bounds have sum at least $`U`$ and dominate each lower bound. Finally $`G=O(1+A/B)`$: $`d\le uQ/B+1/B`$ when $`d>0`$, hence $`d\le uA/B+1`$, and $`U/P\le uQ/P\le uA/B`$ because $`BQ\le n\le PA`$.
 
 If $`U=0`$ there are no pins. If $`0<U<B-1`$, then $`d=0`$ by $`n\ge AB-1`$, and $`G=1`$. Assign objects arbitrarily to the designated distinct rows. Their incoming weighted load at any target part is small by the vertex interface bounds. In all other cases $`U\ge B-1`$ and $`G\le3U/B`$: use $`Bd\le U+1`$ when $`d>0`$ and $`P\ge B`$.
@@ -55,9 +39,9 @@ These charges may be made at most $`1/8`$ per coordinate by choosing the constan
 Begin with a single position in each row-column cell and add one where a pair is pinned. Delete $`r_i=Q+g_i-m_i`$ ordinary singles in row $`i`$ and $`p`$ in every column. The row demands sum to $`pQ`$, are nonnegative by the quotas, and are at most $`Q`$ since $`G=o(A)`$ and $`m_i\ge cA`$. Booked cells are unavailable for deletion. A row has at most $`G`$ booked cells, and a column at most $`u`$.
 
 If $`p=0`$, no deletions are needed. Otherwise for a cut of $`k`$ rows, when $`k\le p`$ the capacity is at least $`kQ-kG`$; demand is at most $`k(Q+G-cA)`$, which fits. For $`k\ge p+u`$, every column still offers its full demand $`p`$, so the cut holds. In the middle range the capacity is at least $`pQ-kG`$. Subtracting the demand bound leaves at least
-~~~math
+```math
 kcA-2kG-(k-p)Q.
-~~~
+```
 In this range $`Q/k\le PA/(Bk)\le A(1/B+1/p)`$ using $`k>p`$ and $`n\le PA`$. Therefore $`(k-p)Q\le kcA/2`$ once $`B\ge4u/c`$ and $`p\ge\lceil4u/c\rceil`$. The remaining margin covers $`2kG`$. Integral flow now restores all margins.
 
 Fill the remaining target positions independently within each target part, and all source positions independently within each row. The weighted conflict calculation in the linked directional proof applies: there are no source pins, source free-pool sizes are at least $`cA`$, target free-pool sizes are at least $`B-u`$, and weighted free exterior degrees are at most $`\varepsilon/c`$ on the source and $`\lambda+o(1)`$ on the target. Target caps on per-label pin-neighbor multiplicity and per-row incidence are those just proved. In the small-$`U`$ case each row has at most one pair, so one pin object contributes at most $`2(\lambda B+b'+b)`$ incidences to a part, and the multiplicity is at most two. Same-row pins are independent, and a double contains a target nonedge. Thus the canonical conflict charges are small uniformly after reducing $`\varepsilon`$, as in that filling argument. This gives the desired packing.
@@ -78,11 +62,11 @@ In the deletion flow, only $`p<k\lt p+u`$ needs a new check. The cases $`k\le p`
 
 1. If some low row has $`r_i<G`$, its order is greater than $`Q-G`$, since $`r_i=(Q-m_i)_+`$ for each low row. Therefore every row outside $`L`$ has order greater than $`Q-G`$ and demand at most $`2G`$. Each low row has demand at most $`Q-c_* A`$, with $`c_*=\min(c,1/3)`$ and $`Q\ge n/(B+u)\ge A/2`$ for large caps. The cut demand is at most $`j(Q-c_*A)+2kG\le pQ-pc_*A+2kG`$. Its capacity is at least $`pQ-kG`$. Since $`k\le(1+u)p`$ and $`G=o(A)`$, the demand fits.
 2. If every low row has $`r_i\ge G>0`$, then all low rows have quota zero. In column $`j'`$ write $`x_{j'}`$ for the number of excluded doubles in the cut. There are at most $`v=k-j`$ eligible rows in which those doubles can lie, so $`0\le x_{j'}\le v`$ and $`\sum_{j'}x_{j'}\le vG`$. Relative to full demand $`p`$, the column capacity loss is $`(x_{j'}-q)_+`$. Since $`v-q=p-j\ge0`$ and $`v>0`$,
-~~~math
+```math
 \sum_{j'}(x_{j'}-q)_+
 \le \frac{v-q}{v}\sum_{j'}x_{j'}
 \le (p-j)G .
-~~~
+```
 The $`p-j`$ omitted low rows each have demand at least $`G`$, so the selected demand is at most $`pQ-(p-j)G`$ and fits. This argument does not require probabilistic spreading between a cut and its complement once the quotas have been fixed.
 
 All deletion cuts therefore hold, for every positive $`p`$. The result still excludes underfilled target parts and still requires the two supplied partitions and their interface bounds. In particular, this does not resolve unrestricted BEC.

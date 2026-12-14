@@ -14,23 +14,7 @@ This class can have arbitrarily large chromatic number. See [Hefty, Horn, Muir a
 
 Use a semi-transitive orientation with as many sources as possible. Write $`A`$ for its sources, $`B`$ for the rest, $`q=|A|`$ and $`b=|B|`$. Use $`\preceq`$ for reachability including equality. We may suppose $`G`$ is not three-colorable, by the [three-color theorem](slots.md). In particular $`G[B]`$ is not bipartite. By the [source maximization lemma](pairs.md#choosing-an-orientation), $`q`$ is the minimum assignment cost on the whole graph in the usual [tour costs](tour.md), with diagonal one. We may suppose $`q\lt b`$ by the [one-copy improvement](half.md).
 
-Use the following new costs on distinct members of # The half-order bound for cover graphs
-
-**Theorem.** Every triangle-free word-representable graph $`G`$ on $`n\ge4`$ vertices satisfies
-
-```math
- R(G)\le \lfloor n/2\rfloor .
-```
-
-Equivalently this proves [Kitaev's bound](README.md#primary-statements) for the cover graphs of all finite posets of these orders. In a triangle-free semi-transitive orientation an edge cannot have a directed detour of two or more steps, since a shortcut forces a clique. So the edges are exactly the covers of the reachability order. Conversely the upward orientation of a Hasse diagram has no shortcut and its graph contains no triangle. Use the [orientation equivalence](https://arxiv.org/abs/1501.07108) in both directions.
-
-This class can have arbitrarily large chromatic number. See [Hefty, Horn, Muir and Owens](https://doi.org/10.37236/12806), Propositions 8 and 9 and Theorem 10. Their Theorem 17 gives the bound twice the width plus the dimension. We use a second assignment problem that charges **two even for a backward step along a cover**. Its cost controls a word in which we can handle all predecessors at once at no extra charge.
-
-## A route on the nonsources
-
-Use a semi-transitive orientation with as many sources as possible. Write $`A`$ for its sources, $`B`$ for the rest, $`q=|A|`$ and $`b=|B|`$. Use $`\preceq`$ for reachability including equality. We may suppose $`G`$ is not three-colorable, by the [three-color theorem](slots.md). In particular $`G[B]`$ is not bipartite. By the [source maximization lemma](pairs.md#choosing-an-orientation), $`q`$ is the minimum assignment cost on the whole graph in the usual [tour costs](tour.md), with diagonal one. We may suppose $`q\lt b`$ by the [one-copy improvement](half.md).
-
-Use the following new costs on B`$.
+Use the following new costs on distinct members of $`B`$.
 
 ```math
  C(x,y)=

@@ -65,74 +65,7 @@ a_y=p_y+q_y+d\,\mathbf1_{\{y\in U_i(v)\}}.
 
 In the sum of the $q_y$, each edge counted from $y$ to a vertex in $A_k$ is counted from its other end in $p$. Thus $\sum_y a_y\le 2P_i(v)+db_i(v)$, with all sums here over the five classes.
 
-We assign each $y\in A_j$ a preference # Balanced rainbow copies of the complete bipartite graph with parts of sizes two and three
-
-**Partial results for [issue 1827](https://github.com/1337isnot1337/solved-conjectures/issues/1827).** Let $n=6d+1$ and give every vertex of $K_n$ exactly $d$ incident edges of each of the colors $0,\dots,5$, for a positive integer $d$. Must a rainbow $`K_{2,3}`$ occur for all sufficiently large admissible orders? We prove restrictions on any counterexample, including a reduction to samples in which the two central vertices may also be used as common neighbors. The full question remains open.
-
-This is a case of [Erdős–Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [6 December 2026 deposit by 6l5uar](https://doi.org/10.5281/zenodo.24894621) gives the [affine-plane exception on 25 vertices, the obstruction to lexicographic squaring and the positive monochromatic-triangle density requirement](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L384-L421). It [retains the six-color problem explicitly](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741). The [source and prior-work screen](https://github.com/1337isnot1337/solved-conjectures/issues/1827) distinguishes the other six-edge graphs.
-
-## A product bound for missing colors
-
-A *book* on spine $xy$ consists of the edge $xy$ and the four edges from $x,y$ to two further distinct vertices. Write $U_i(x)$ for the set of $y$ for which there is a rainbow book on $xy$ missing color $i$. Put $b_i(x)=\lvert U_i(x)\rvert$. We count possible spine partners, regardless of how many choices there are for the other two vertices.
-
-**Proposition 1.** Every coloring without a rainbow $`K_{2,3}`$, even without a balance assumption, satisfies
-
-```math
-\sum_x\prod_{i=0}^5 b_i(x)\le (5n)^6.
-```
-
-For each $x$ and $i$ form the set of pairs $(y,c(xy))$ for $y\in U_i(x)$, where $c$ denotes the coloring. This has size $b_i(x)$ and is contained in a universe of size $5n$ since $c(xy)\ne i$.
-
-If $xx'$ has color $i$, the sets for $x$ and $x'$ at coordinate $i$ are disjoint. In fact, a common pair gives a book on $xy$ missing $i$ and $c(x'y)=c(xy)$. Neither wing vertex can be $x'$ since $c(xx')=i$. Replace the spine edge by the path through $x'$. This yields the forbidden copy with all six colors. Therefore the sixfold Cartesian products for different $x$ are pairwise disjoint, proving the bound.
-
-Choose a minimizing color $\ell(x)$ at each vertex. By the sixth-power mean inequality,
-
-```math
-\sum_x b_{\ell(x)}(x)^6\le(5n)^6,\qquad
-\sum_x b_{\ell(x)}(x)\le 5n^{11/6}.
-```
-
-### A necessary condition at every fixed sample size
-
-Give $x$ a loop of color $\ell(x)$. For a pair $x,y$ consider the graph on the six colors whose edges are the unordered pairs of **distinct** colors seen from $x,y$ to a common vertex $z$. Now permit $z=x$ or $z=y$ using a loop.
-
-All but at most $5n^{11/6}$ unordered vertex pairs have a color graph **without a perfect matching** even with these loops. Indeed three disjoint color pairs have distinct witnesses. They cannot use both endpoints as witnesses, since those two pairs both contain $c(xy)$. If neither endpoint occurs, there is already a rainbow copy. If $x$ occurs, the other two witnesses give a rainbow book on $xy$ missing $\ell(x)$. The other endpoint is symmetric. The displayed bound counts all such exceptions.
-
-Consequently, if counterexamples have unbounded order, then for every fixed integer $k\ge 2$ there is a probability distribution on loop-colored copies of $K_k$ with the following properties.
-
-1. The distribution is invariant under permuting vertices. At every pair, even the color graph allowing the two endpoints as witnesses has no perfect matching.
-2. Omit any vertex. Conditional on the remaining coloring including its loops, the color from any specified remaining vertex to the omitted vertex is uniform on all six colors.
-
-To see this, sample $k$ distinct vertices uniformly in order. The probability of including a bad pair is at most $`5\binom{k}{2}n^{11/6}/\binom{n}{2}`$, tending to zero. Given the identities of the retained vertices, an edge to the omitted vertex has probability $(d-a)/(n-k+1)$ of a specified color, where $a$ counts retained ordinary edges of that color at the specified vertex. This converges uniformly to $1/6$. Along a subsequence all the finitely many pattern probabilities converge. The limiting joint probabilities of each retained pattern and edge color are one sixth of the retained pattern probabilities. This proves both assertions. No independence of the edges from the omitted vertex is asserted.
-
-## An estimate from the five other neighborhood classes
-
-Fix $v$ and a color $i$. Let $A_j$ be the $d$ neighbors in color $j$ and $J$ the five colors other than $i$. Write $e_c(y,S)$ for the number of neighbors of $y$ in $S$ in color $c$. Put
-
-```math
-P_i(v)=\sum_{j\in J}\sum_{y\in A_j}
-       \bigl(d-1-e_j(y,A_i)\bigr).
-```
-
-Each term is nonnegative since $yv$ is already in color $j$. This counts how many of the remaining color-$`j`$ edges from each $y$ go outside $A_i$.
-
-**Proposition 2.** In any completely balanced coloring,
-
-```math
-2P_i(v)+d b_i(v)\ge\frac{\sqrt3-1}{2}d^2.
-```
-
-For $y\in A_j$, $j\in J$, define
-
-```math
-p_y=d-1-e_j(y,A_i),\qquad
-q_y=\sum_{k\in J\setminus\{j\}}e_k(y,A_k),\qquad
-a_y=p_y+q_y+d\,\mathbf1_{\{y\in U_i(v)\}}.
-```
-
-In the sum of the $q_y$, each edge counted from $y$ to a vertex in $A_k$ is counted from its other end in $p$. Thus $\sum_y a_y\le 2P_i(v)+db_i(v)$, with all sums here over the five classes.
-
-We assign each $y\in A_j$ a preference f(y)\in J\setminus\{j\}`$ satisfying
+We assign each $y\in A_j$ a preference $`f(y)\in J\setminus\{j\}`$ satisfying
 
 ```math
 e_i(y,A_{f(y)})\ge d-a_y,\qquad
