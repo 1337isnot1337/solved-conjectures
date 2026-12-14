@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Szymanski antipodal repair
+
+[Written proof](results/szymanski-almost-all/ANTIPODAL-REPAIR.md) routes every perturbation of the antipodal permutation on at most three starting vertices, and every product of two disjoint transpositions. It gives longer cycles that defeat the frozen common-coordinate-order method. Unrestricted routing remains open; no independent review or formal verification.
+
 ## 14 December 2026 — Szymanski residual rematching
 
 The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHING.md) constructs a Boolean family of realizable terminal matchings in the unused arcs. It counts alternative matchings and does not prove that a prescribed one is feasible. A [separate construction](results/szymanski-almost-all/EXCHANGE-DISTORTION.md) proves that distances in the feasible exchange graph can be twice the ambient transposition distance. Written self-audit; no independent review or formal verification.
