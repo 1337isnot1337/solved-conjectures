@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Check the research lemmas for Féray's joint cycle supplement."""
+
+import json
+import subprocess
+
+import audit_lean_all_owned as owned
+import replay_lean as replay
+import verify_lean_candidate as gate
+
+TASK = "feray-joint-words"
+MODULES = [
+    "Conjectures.NonpowerWordPhases",
+    "Conjectures.NonpowerWordEntropy",
+    "Conjectures.JointWordEntropy",
+    "Conjectures.JointWordCover",
+    "Conjectures.JointWordTransport",
+    "Conjectures.JointWordCircuits",
+    "Conjectures.JointWordSeparation",
+    "Conjectures.NonpowerWordStability",
+    "Conjectures.JointWordStability",
+    "Conjectures.JointWordRoots",
+]
+ENDPOINTS = [
+    "FerayNonpower.Joint.projected_submodular",
+    "FerayNonpower.Joint.projected_nonnegative",
+    "FerayNonpower.Joint.cover_deficit",
+    "FerayNonpower.Joint.factors_of_cover",
+    "FerayNonpower.Joint.Paired.entropy",
+    "FerayNonpower.Joint.Paired.pull",
+    "FerayNonpower.Joint.Together.mem",
+    "FerayNonpower.Joint.Together.step",
+    "FerayNonpower.Joint.product_of_separation",
+    "FerayNonpower.Joint.Circuits.back_next",
+    "FerayNonpower.Joint.Circuits.name_prev",
+    "FerayNonpower.Joint.Circuits.mem_port",
+    "FerayNonpower.Joint.Circuits.twofold",
+    "FerayNonpower.Joint.Circuits.go_name",
+    "FerayNonpower.Joint.Circuits.go_back",
+    "FerayNonpower.Joint.Circuits.go_mem",
+    "FerayNonpower.Joint.Circuits.go_reverse",
+    "FerayNonpower.Joint.Circuits.move_mem",
+    "FerayNonpower.Joint.Circuits.move_port",
+    "FerayNonpower.Joint.Circuits.separates",
+    "FerayNonpower.Joint.Circuits.phase_product",
+    "FerayNonpower.Joint.Circuits.entropy_sum",
+    "FerayNonpower.Joint.Circuits.continuous_excess",
+    "FerayNonpower.Joint.Circuits.stability",
+    "FerayNonpower.Joint.Circuits.Roots.period",
+    "FerayNonpower.Joint.Circuits.Roots.period_inv",
+    "FerayNonpower.Joint.Circuits.Roots.shortest",
+    "FerayNonpower.Joint.Circuits.Roots.shortest_inv",
+    "FerayNonpower.Joint.Circuits.Roots.no_reflection",
+    "FerayNonpower.Joint.Circuits.Roots.traces",
+    "FerayNonpower.Joint.Circuits.Roots.stability",
+    "FerayNonpower.Joint.continuous_distance",
+]
+
+
+def main():
+    root = MODULES[-1]
+    closure = replay.local_closure(gate.LEAN, [root])
+    if gate.dependency_order([root]) != MODULES or closure != set(MODULES):
+        raise RuntimeError(f"Unexpected project dependency list for {root}")
+    before = gate.source_hashes(MODULES)
+    strict = ["lake", "env", "lean", "-j1", "-M4500", "-DwarningAsError=true"]
+    # Build the complete checked import graph once. Recheck each source
+    # strictly even if its compiled artifact came from a previous build.
+    gate.run("lake", "build", root)
+    for module in MODULES:
+        gate.run(*strict, module.replace(".", "/") + ".lean")
+
+    prefixes = ["FerayNonpower."]
+    spec = {"modules": MODULES, "required": ENDPOINTS, "legacy_prefixes": prefixes}
+    audit_file = gate.LEAN / ".lake" / f"AllOwnedAudit-{TASK}.lean"
+    audit_file.write_text(owned.audit_source(MODULES, ENDPOINTS, prefixes))
+    log = subprocess.check_output([*strict, str(audit_file)], cwd=gate.LEAN, text=True)
+    inventory = owned.validate_log(log, spec, {module: False for module in MODULES})
+    for name in ENDPOINTS:
+        if inventory["declarations"].get(name, {}).get("kind") != "theorem":
+            raise RuntimeError(f"Missing required theorem: {name}")
+    print(json.dumps(inventory["summary"], sort_keys=True), flush=True)
+
+    gate.run("lake", "env", "python3", "../scripts/replay_lean.py", "--root", root)
+    if gate.source_hashes(MODULES) != before:
+        raise RuntimeError("Proof sources or toolchain inputs changed during verification")
+    print(f"PASS {len(MODULES)} modules and {len(ENDPOINTS)} required theorems, "
+          "strict build, all-owned axiom audit and kernel replay")
+
+
+if __name__ == "__main__":
+    main()

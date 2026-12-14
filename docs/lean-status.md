@@ -4,6 +4,8 @@
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
+**Joint supplement, partial Lean verification on research.** [Uniform stability for signed phase rows](../research/feray-nonpower-words/JOINT-LEAN.md) follows from finite root tests, a bound on projection errors and an entropy bound. The joint cycle limit remains unformalized.
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Source and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md#unconditional-conclusions).

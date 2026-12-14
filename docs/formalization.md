@@ -8,6 +8,8 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 [The general campaign](../research/feray-nonpower-words/FORMALIZATION.md) proves both cycle limits for all fixed positive non-power words. [The proof](../lean/Conjectures/NonpowerWordConclusions.lean) combines the direct uniqueness comparison with the merger argument for every positive period. [The sum-norm extension](../lean/Conjectures/NonpowerWordNormLimit.lean) uses unit mass on both sides. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
 
+[The joint extension](../research/feray-nonpower-words/JOINT-LEAN.md) treats signed circuits in the same permutations. Lean proves the deterministic step from near matching and small entropy excess to approximate independence. The general probability estimate and the subsequent limit arguments remain open in Lean.
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Source and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md#unconditional-conclusions).
