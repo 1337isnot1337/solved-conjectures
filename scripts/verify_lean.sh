@@ -90,6 +90,14 @@ modules=(
   Conjectures.FerayWordDerangementTerm
   Conjectures.FerayWordSignedMoments
   Conjectures.FerayWordSharpLeading
+  Conjectures.FerayWordShortMoments
+  Conjectures.FerayWordQuadraticModes
+  Conjectures.FerayWordTruncatedLaw
+  Conjectures.FerayWordTruncatedSpectrum
+  Conjectures.FerayWordLowModes
+  Conjectures.FerayWordHigherModes
+  Conjectures.FerayWordResidualBound
+  Conjectures.FerayWordSharpEstimates
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration

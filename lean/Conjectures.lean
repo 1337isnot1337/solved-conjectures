@@ -61,6 +61,14 @@ import Conjectures.FerayWordStandardCharacter
 import Conjectures.FerayWordDerangementTerm
 import Conjectures.FerayWordSignedMoments
 import Conjectures.FerayWordSharpLeading
+import Conjectures.FerayWordShortMoments
+import Conjectures.FerayWordQuadraticModes
+import Conjectures.FerayWordTruncatedLaw
+import Conjectures.FerayWordTruncatedSpectrum
+import Conjectures.FerayWordLowModes
+import Conjectures.FerayWordHigherModes
+import Conjectures.FerayWordResidualBound
+import Conjectures.FerayWordSharpEstimates
 import Conjectures.PomeranceSarkozyDensityOneSet
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode

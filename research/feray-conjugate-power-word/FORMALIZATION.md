@@ -1,6 +1,6 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Partial Lean formalization.** Lean counts the conditioned word-factor fibers, bounds the exceptional cycle event, and derives the total-variation rate and convergence from explicit character and dimension estimates. It derives both cycle limits from mixing and reduces the sharp asymptotic to a bound on the remaining mass.
+**Partial Lean formalization.** Lean counts the conditioned word-factor fibers, bounds the exceptional cycle event, and derives the total-variation rate and convergence from explicit character and dimension estimates. It proves the sharp asymptotic, mixing and both cycle limits conditional on two estimates for the remaining characters.
 
 Existing entry: [proof, §1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/PROOF.md); discovery #493; formalization #585. Session start 2026-11-24 18:59 UTC.
 
@@ -154,7 +154,7 @@ The [finite comparison](../../lean/Conjectures/FerayWordSharpLeading.lean) holds
 \left\lvert D_n-\frac{e^{-1}}{n-1}\right\rvert\le\frac{L_n}{2}+\frac1{n^2}.
 ```
 
-Thus `sharp_rate_of_residual` proves the [posted sharp conclusion](https://github.com/1337isnot1337/solved-conjectures/blob/16e5397a18c223b8481947fa9752e9e603e82291/integrations/prove2me/missions/feray-conjugate-power-mixing/mixing-rate.lean) if $`L_n\le K/n^2`$ eventually, with constant $`K/2+1`$. The remaining analytic task is the bound on $`L_n`$. The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/16e5397a18c223b8481947fa9752e9e603e82291/results/feray-conjugate-power-word/SHARP-RATE.md) handles rank two separately and controls the higher ranks on typical and exceptional classes.
+Thus `sharp_rate_of_residual` proves the [posted sharp conclusion](https://github.com/1337isnot1337/solved-conjectures/blob/16e5397a18c223b8481947fa9752e9e603e82291/integrations/prove2me/missions/feray-conjugate-power-mixing/mixing-rate.lean) if $`L_n\le K/n^2`$ eventually, with constant $`K/2+1`$. The next section derives this bound from two representation estimates. The [written supplement](https://github.com/1337isnot1337/solved-conjectures/blob/16e5397a18c223b8481947fa9752e9e603e82291/results/feray-conjugate-power-word/SHARP-RATE.md) handles rank two separately and controls the higher ranks on typical and exceptional classes.
 
 **Why the fixed-point term appears.** For uniform $`X`$, the [profile calculation](../../lean/Conjectures/FerayWordProfileMoments.lean) weights a test by the number of letters in cycles of length $`t`$. Summing the marked-cycle identity over the mark gives the law of one forced cycle of length $`t`$ plus a uniform remainder, for $`1\le t\le n`$. In particular $`\xi`$ has mean zero and, for $`n\ge2`$, second moment one. The fixed points of $`X^2`$ are exactly the letters in cycles of length one or two. For $`n\ge3`$, removing a forced two-cycle leaves at least one letter and hence one expected fixed point. This gives $`\mathbb E[\xi(X^2)\xi(X)]=1`$.
 
@@ -170,7 +170,54 @@ The [character argument](../../lean/Conjectures/FerayWordStandardCharacter.lean)
 
 Lean accepted the posted conclusion with the displayed remainder hypothesis. A separate integer check composed the original word on all 25,935,016 ordered pairs in degrees two through seven. It checked the moments, the four cancellations in their stated ranges and the first distance inequality. In degree seven it found $`D_7=103/1260`$ and $`L_7=103/840`$. These finite checks establish no uniform tail estimate. There was no separate independent review of this Lean extension under the [temporary policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
-On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 34 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 671 owned declarations, including 492 theorems and 273 private declarations. All 122 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 37 source and toolchain hashes and 272 compiled file hashes. The declaration inventory has SHA-256 `394648faf073236d7e1bff778246921b711d1fc6b7c3e379070e59313e711fcd`.
+On 14 December 2026 the [thirty-four-module verifier](https://github.com/1337isnot1337/solved-conjectures/blob/0bcd53e4486508e68ff5e97752ed413389d85ea4/scripts/verify_feray_word_fibers_candidate.py) compiled all 34 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 671 owned declarations, including 492 theorems and 273 private declarations. All 122 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 37 source and toolchain hashes and 272 compiled file hashes. The declaration inventory has SHA-256 `394648faf073236d7e1bff778246921b711d1fc6b7c3e379070e59313e711fcd`.
+
+## Four conclusions from two estimates
+
+The [final module](../../lean/Conjectures/FerayWordSharpEstimates.lean) proves the four [posted conclusions](https://github.com/1337isnot1337/solved-conjectures/tree/0bcd53e4486508e68ff5e97752ed413389d85ea4/integrations/prove2me/missions/feray-conjugate-power-mixing) under the same two hypotheses. In particular it derives the bound on $`L_n`$ used above. The proof treats the low characters before using a fixed exponent on all remaining characters.
+
+**What Lean still assumes.** Write $`d_\chi=\chi(1)`$ for an irreducible character’s degree. Let $`\mathcal H_n`$ consist of the distinct ordinary irreducible characters of degree greater than one after excluding the standard character, its sign twist and the four quadratic functions below. The hypotheses `HigherCharacterGrowth` and `HigherDimensionEstimate` assert that some constants $`A,B`$ work for every sufficiently large $`n`$.
+
+```math
+\lvert\chi(g)\rvert\le d_\chi^{(\log C(g)+A)/\log n}
+\quad(\chi\in\mathcal H_n,\ g\in S_n),
+\qquad
+Z_n=\sum_{\chi\in\mathcal H_n}d_\chi^{-2/3}\le\frac{B}{n^2}.
+```
+
+Here $`C(g)`$ counts all cycles. The first bound is the restriction of [Teyssier–Thévenin v4, Theorem 1.7](https://arxiv.org/html/2411.04347v4#S1.SS3). The second uses [Liebeck–Shalev, Proposition 2.5](https://doi.org/10.1112/S0024611504014935) as stated in [Teyssier–Thévenin v4, equations (6.2)–(6.3)](https://arxiv.org/html/2411.04347v4#S6.SS2) with $`k=3`$ and $`s=2/3`$. In the partition indexing, the shapes within two boxes of a row or column give the excluded characters. The cited set takes one side of transposition, so doubling its bound covers both orientations. Lean tests equality of character functions directly. The partition classification and its use to obtain this restricted dimension sum are part of the external input. This sum differs from the exponent-one sum used for the earlier mixing bound.
+
+**Discarding exceptional representatives.** The [truncated law](../../lean/Conjectures/FerayWordTruncatedLaw.lean) retains the conditional product minus its parity target for $`C(c)\le4\log_2 n`$, with the original divisor $`n!`$. The sum of absolute values of the discarded mass is at most $`2(n+1)/n^4\le4/n^3`$ by the cycle moment. Subtract the standard contribution from the retained signed mass and call the result $`q`$. [Character inversion and Cauchy–Schwarz](../../lean/Conjectures/FerayWordTruncatedSpectrum.lean) give
+
+```math
+\sum_g\lvert q(g)\rvert\le
+\sum_\chi\left\lvert\sum_g q(g)\chi(g)\right\rvert .
+```
+
+Linear characters cancel on each centered product. For the standard character and its sign twist, the corresponding moments of the untruncated remainder are zero. Their absolute values are bounded pointwise by $`n`$, so truncation costs at most $`4/n^2`$ per character.
+
+**The quadratic terms.** Put $`F=F(g)`$ and $`P=F(g^2)`$. The [four functions](../../lean/Conjectures/FerayWordQuadraticModes.lean) are
+
+```math
+\frac{F^2-4F+P}{2},\qquad
+\frac{F^2-2F+2-P}{2}
+```
+
+and their sign twists. Each matching character has degree at least $`n^2/4`$ when $`n\ge6`$. For a uniform representative $`c`$, let $`S`$ count letters in cycles of lengths one through four. For every integer $`p\ge0`$ and real $`a\ge0`$, [weighting each short bin](../../lean/Conjectures/FerayWordShortMoments.lean) gives $`\mathbb E(a+S)^p\le(a+4p)^p`$. In the induction step, each forced cycle adds at most four letters to the offset and leaves a uniform remainder. A bin longer than the permutation contributes zero.
+
+Every fixed point of $`c`$, $`c^2`$ or $`c^4`$ lies in a cycle of length at most four. Thus $`\lvert\chi(c^2)\chi(c)\rvert\le(4+S)^4`$ for the four functions. Taking $`a=p=4`$ and dividing by the degree bounds each [truncated moment](../../lean/Conjectures/FerayWordLowModes.lean) by $`4\cdot20^4/n^2`$.
+
+**The higher terms.** On the retained classes, both factors have at most $`8\log_2 n`$ cycles. The [growth calculation](../../lean/Conjectures/FerayWordHigherModes.lean) eventually bounds each character value by $`d_\chi^{1/6}`$. Dividing their product by the degree gives $`d_\chi^{-2/3}`$. Summing these bounds and restoring the discarded mass gives the [finite inequality](../../lean/Conjectures/FerayWordResidualBound.lean) whenever $`n\ge6`$ and the one-sixth bound holds,
+
+```math
+L_n\le \frac{12+16\cdot20^4}{n^2}+ Z_n .
+```
+
+The restricted dimension estimate therefore yields the quadratic error in `sharp_rate_of_higher_estimates`. That error and the leading term tend to zero, giving `wordTV_of_higher_estimates`. The two cycle transfers then give `marked_cycle_of_higher_estimates` and `ranked_cycles_of_higher_estimates`.
+
+Lean matched all eight definitions by reflexivity and accepted each of the four posted conclusions with these two hypotheses. A separate exact calculation weighted all 9,277 cycle types in degrees six through 25 by their conjugacy class sizes. The 720 lower-triangular entries of the Gram matrices for the eight low functions agreed with the identity, and the fourth-moment and two-factor bounds held. These checks do not establish the asymptotic hypotheses. The Lean extension had no separate independent review under the [temporary policy](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
+On 14 December 2026 the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled all 42 modules with warnings treated as errors on homelab and replayed their full local import closure with the stock Lean 4.35.0 kernel. The audit covered 797 owned declarations, including 579 theorems and 305 private declarations. All 165 required theorem endpoints passed. The only transitive axioms were `propext`, `Classical.choice` and `Quot.sound`. The verifier recorded 45 source and toolchain hashes and 336 compiled file hashes. The declaration inventory has SHA-256 `bde38e465acb380f2d4337b7d240d395ea6313a21e683cb4e64360b686064a1c`.
 
 ## Verification
 
