@@ -72,3 +72,7 @@ independent pinned-kernel replay.
 ### Cut condensation
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
+
+### Fully supported three-mark residual
+
+[Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.

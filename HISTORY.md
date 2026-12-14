@@ -107,6 +107,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
 
+## 14 December 2026 — Matching-block reduction for Erdős–Gyárfás
+
+[Matching-block reduction](results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) leaves at most two components in the fully supported residual. An odd single-component sign table gives a constrained conformal subdivision witness. Written partial; no independent review.
+
 ## 14 December 2026 — Cut condensation for Erdős–Gyárfás
 
 [Four-cut analysis](results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-cut analysis](results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) eliminate the stated matching-signature obstructions. Direct audit only; neither exact powers of two nor the unrestricted conjecture is claimed.
