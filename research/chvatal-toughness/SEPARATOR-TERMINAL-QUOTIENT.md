@@ -1,0 +1,54 @@
+# Full protection of the terminal quotient
+
+Scope: balanced complete-interface slot assignments with positive integer reserve t and q≤2t+1 labels. This is a proved obstruction on a minimum-component support, not a proof of Chvátal's toughness conjecture. Written self-audit, no independent review or priority claim. It uses the distinct-slot protected-forest switching lemma in [Protected forests](SEPARATOR-PROTECTED-FOREST-SWITCH.md) and the classical two-tree bricks of [Jackson and Jordán](https://doi.org/10.1016/j.disc.2008.09.034).
+
+## Result
+
+For every choice of one protected spanning tree per old support quotient, the protected digraph of a disconnected minimum-component support has a unique terminal strongly connected component. Let C be its old support component, b the number of bricks in all old components, k the number of old components, and g_C the cycle rank of the connected quotient of C (number of edges minus number of bricks plus one). Then
+```text
+b - k + g_C  ≥  2t + 2.
+```
+In particular the terminal host has cycle rank at least three, even at the maximum allowed q. This excludes every unicyclic or bicyclic quotient as a host, regardless of its length or order. The theorem does not assert that every old component is a possible host. The key step rules out equality at the preliminary bound 2t+1 by allowing two nonseparating departures.
+
+## Two opposite reserve counts
+
+Use the protected digraph with physical slots P excluded as departure witnesses. For a set U of bricks, write d_P(U) for the sum of protected endpoint incidences at them and inc_P(U) for the number of protected slots incident with at least one of them. Support cut edges and eligibility count distinct physical slots.
+
+- If U is a proper nonempty successor-closed set (all its arcs stay in U), every support slot crossing its cut belongs to P. All unprotected slots internally assigned to U are confined to it. With L its label set, their count is p(L) minus half the support cut minus protected slots wholly in U, i.e. p(L)−d_P(U)/2. Complement reserve gives d_P(U)≥2t.
+- If W is a proper nonempty predecessor-closed set (any brick with an arc into W is already in W), an unprotected slot eligible for a label in W must have both chosen endpoints in W. The number of unprotected, wholly assigned slots is p(W)−d_P(W)/2−r/2, where p(W) is the demand of its label set and r counts unprotected slots crossing its support cut. In particular at most p(W)−d_P(W)/2 visible slots are unprotected. Reserve for W shows that at least t+d_P(W)/2 protected slots have eligible labels in W. This bound need not be integral as written; the actual count is integral.
+
+Initially let F be one quotient spanning tree per old component, so |F|=b−k≤2t−1. Every terminal SCC in a disconnected minimum-component support is contained within one old component, since a mixed SCC gives a protected switch. It is therefore proper. Each such terminal uses at least 2t protected incidences by the first count, and their sets are disjoint, giving uniqueness. Denote its host by C. Its tree has at least t edges, so C has at least t+1 bricks. The equality-shore bound q≤2t+1 and k≥2 imply that the total number of protected slots outside C is at most t−1.
+
+Now enlarge protection to P by keeping **every** cross slot in the quotient of C, leaving the other components' protected trees unchanged. Every new terminal lies in C: mixed SCCs again give a repair, and a terminal wholly in any other old component would already be terminal before, since its outgoing arcs are unchanged. Choose any exterior brick z, and choose one terminal K reachable from z in this more protected digraph. Write W for all bricks that can reach z. The terminal property and z exterior give K disjoint from W. If a protected slot incident with K is visible to W, it is in C and can be released alone: the connected even quotient has no bridge. Its arc leads from K into W, thence to z, which can still reach K via the original protected digraph. This yields a mixed SCC with protected spanning trees intact, a contradiction.
+
+Consequently all protected slots visible to W are **not** incident with K. The second reserve count gives
+```text
+|P| - inc_P(K) ≥ t + d_P(W)/2.
+```
+If K is all of C the left side is at most t−1 (only other protected trees), impossible. Thus K is proper in C, and its quotient cut size c is positive even, since C is connected and even. All its quotient edges are protected and
+```text
+inc_P(K) = (d_P(K) + c)/2 ≥ t + 1.
+```
+This already gives |P|≥2t+1.
+
+## Excluding equality by two independent releases
+
+Assume |P|=2t+1. The inequalities give d_P(W)=0, d_P(K)=2t, c=2 and inc_P(K)=t+1. This applies for every exterior z, so every exterior brick has protected degree zero and every exterior quotient is a singleton. Thus P is precisely the edge set of the quotient of C. Let O be the complement of K within C. Since the cut has two edges and each connected side fragment needs at least two cut edges by evenness, the subgraphs on K and on O are connected. They have t−1 and t edges, respectively. The predecessor count for W requires t visible protected slots; there are exactly t slots not incident with K. Hence **every** quotient edge with both endpoints in O is eligible for a label in W. All W bricks are exterior, as d_P(W)=0 and the quotient of C is nontrivial connected.
+
+We will release two protected slots e and f, not a whole cut. In an even connected multigraph, the deletion of two distinct edges can disconnect it only if they form a two-edge cut. A cycle containing exactly one of them rules out that cut, since each cycle meets any cut in an even number of edges.
+
+**If the subgraph on K has a cycle**, choose f on a cycle inside K. Let W_O be all bricks that can reach some brick of O in the fully protected digraph. K is terminal, so W_O is proper and does not meet K. It contains O and has d_P(W_O) at least d_P(O)=2t+2. The predecessor reserve implies that **every** protected slot is visible to W_O. Releasing f therefore lets a brick of K reach a brick of O. Upon reaching an O brick, choose any incident edge e wholly inside O (such an edge exists at every O vertex by connectivity and its positive edge count). On release that edge can reach W, then z, then K again. The chosen cycle through f lies wholly in K and avoids e. Thus P minus the two slots retains a spanning tree of C and creates a mixed SCC, contradicting minimality.
+
+**If the subgraph on O has a cycle**, let J be its vertex set and W_J all bricks that can reach J in the fully protected digraph. It is proper and disjoint from K. The positive degree of at least one brick in J gives d_P(W_J)>0. More than t protected slots are visible to W_J, and only t slots are not incident with K. Choose a visible slot f incident with K, release it and follow a path into J. There release an incident edge e of the selected cycle in O; this reaches W, then z, then K. The cycle through e avoids f. As above the residual protection allows a mixed switch.
+
+There must be a cycle on at least one side. Otherwise the two connected sides are trees; with the two cut edges the whole quotient has as many edges as bricks, hence C alone has 2t+1 bricks. That is impossible with at least one exterior label and q≤2t+1. Thus equality is excluded, and |P|≥2t+2 as asserted. Since |P|=b−k+g_C, the claimed cycle-rank obstruction follows.
+
+The remaining gap is the genuinely higher-cycle-rank terminal host. This result does not show that the arbitrary tough graph has a complete clique separator, nor that this restricted model is always routable.
+
+## Restriction on a maximal terminal host
+
+Suppose b−k≤2t−2. For any initial F and any single additionally forbidden f, there is still a unique terminal SCC S_f since the total protected degree is strictly less than 4t. It lies inside S. For a non-tree slot f in C, and an edge e in the old protected tree such that the basis exchange e→f is valid, a directed forbidden-slot move using e from S_f to a brick in a different old component is impossible at minimality: after the swap the entire more-restricted digraph is allowed, every brick reaches S_f, and the new move would give a mixed strongly connected component. In particular, choose F maximizing the size of its unique terminal S. For e in the quotient cut of S, no non-tree f with both endpoints outside S can cross the fundamental tree cut of e. Otherwise forbidding f leaves S intact as S_f (no removed arcs originate inside S); unblocking e adds a path to a new brick outside S, which can still return, strictly increasing the unique terminal SCC unless an actual repair already occurs. This implies the original protected tree on the complement of S spans each component of the quotient induced by that complement: otherwise a path there connecting different forest pieces has an f crossing the fundamental cut of some e in the cut of S. If S is proper in its old component, the protected subgraph on S must be disconnected: if it were connected, no f wholly inside S could cross the fundamental cut of any e in the cut of S, no non-tree f crossing S is allowed by closedness, and none wholly outside S can cross by maximality, contradicting that Q has no bridge. These are restrictions on forest selection, not a proof that the remaining cases are impossible.
+
+## Finite replay
+
+The [standalone replay](check_terminal_quotient.js) tests 15 whole-reserve figure-eight constructions (10 with the retained-side cycle, five with the exterior-side cycle), 203,874 proper reserve inequalities, and both safe two-edge release routes. Each of the 15 mixed cycles is checked for physical-slot uniqueness, endpoint eligibility, exact quotas and actual connection. This supplements the written proof and is not independent review.
