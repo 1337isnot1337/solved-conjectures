@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Uniform clique attachments on outerplanar support
+
+[Written proof](results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) gives Hamiltonicity from 1-toughness when an independent cut has uniformly attached clique components and the support is outerplanar. No clique-size restriction, independent review, or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Toughness across independent and tight cuts
 
 [Independent-cut packing and Euler lifting](results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) give the exact separator tests and a sufficient integral theorem for uniform clique components. The [tight-cut obstruction](results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) gives an unbounded vertex-suppression repair cost, not a non-Hamiltonian example. The conjecture remains open; no independent review.
