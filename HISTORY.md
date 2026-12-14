@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Rota prescribed flag blocks
+
+The [written criteria](results/rota-flag-block-tilings/) give exact missing-degree budgets for factors with prescribed blocks and a transfer for adapted matroid flags. General Rota remains open.
+
 ## 14 December 2026 — Holroyd–Talbot trace limits and signed lifts
 
 The [near-extremal obstruction](results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. The [signed-lift equality theorem](results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. The general graph conjecture remains open.

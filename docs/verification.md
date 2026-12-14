@@ -1,5 +1,9 @@
 # Verification
 
+## Rota’s basis conjecture: prescribed blocks
+
+The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. No computational verification or independent review.
+
 ## Borg signed-set strictness
 
 [Proof](../results/borg-signed-set-strictness/PROOF.md) and [direct audit](../results/borg-signed-set-strictness/AUDIT.md). Check the ordered allocation equality for each support, the Boolean additivity criterion, and reverse-shift disjointness connectivity. The [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md) fixes within-block order when swapping the blocks. Both arguments depend on Chang–Liu–Liu Proposition 5.3; no independent review, Lean or computation is claimed.
