@@ -76,3 +76,5 @@ independent pinned-kernel replay.
 ### Two-block witnesses
 
 [Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Full exceptional signature and antipodal mixed minor](PLANAR-BLOCK-FULL-EXCEPTION.md). Directly audited written partials only.
+
+[Planar-block elimination](NO-PLANAR-BLOCK-ODD-RESIDUAL.md) closes the fully supported odd planar-block branch by comparing unsigned overlays with signed Laplace expansion. The other cases and exact dyadic lengths remain open.
