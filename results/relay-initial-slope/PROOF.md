@@ -230,4 +230,4 @@ The last step drops the positive part and uses normal regression. Integration by
 * A disconnected simulation alone does not suffice. Let the input be a uniform binary sign at capacity, and let the destination see two conditionally independent binary symmetric observations of crossovers $`1/5`$ and $`1/4`$. Project onto the first to simulate the relay marginal. Uniform input achieves capacity by symmetry and concavity. For a biased input the likelihood ratio varies with the second symbol even with the first fixed, since the posterior odds under the reference multiply by different factors. Hence (1) fails. If the second observation is replaced by an independent fair coin, (1) holds.
 * The bound (2) need not be sharp. The theorem determines when the derivative equals one. It leaves the value in the strict regime and the general capacity function open. For example, at $`p_1=1/8`$, $`p_2=1/4`$ it gives $`\rho=2/3`$ and $`s=4/9`$.
 
-[Scope and source audit](AUDIT.md)
+[Exponential converse above the linear bounds](EXPONENT.md) · [Scope and source audit](AUDIT.md)

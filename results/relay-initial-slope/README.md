@@ -1,4 +1,4 @@
-# Initial capacity slope of primitive relay channels
+# Relay channels, initial slope and exponential converse
 
 **Status** Partial result on [ProofAtlas 129](https://www.proofatlas.ai/open-problems/#problem-capacity-of-the-general-discrete-memoryless-relay-channel). The full general relay capacity problem remains open.
 
@@ -8,4 +8,6 @@ How much does a small noiseless link from the relay to the receiver help? With i
 
 More generally, suppose the relay marginal is a stochastic degradation of the direct channel. For independent observations given the input, the [theorem](PROOF.md) characterizes unit initial slope by a test on active input mixtures and relay row supports. When the test fails, one strict linear upper bound works for every block length. When it succeeds, a report about a rare change of input law suffices to approach unit slope.
 
-[Proof](PROOF.md) · [Scope and source audit](AUDIT.md) · [Campaign and progress](https://github.com/1337isnot1337/solved-conjectures/issues/2463)
+For **every finite strictly causal relay channel**, we also give an [exponential converse](EXPONENT.md) at the auxiliary upper bound of El Gamal, Gohari and Nair. Above that bound, the probability of correct decoding decays exponentially in block length. The proof gives a finite-dimensional formula for a lower bound on the exponent. For the binary example this applies at every communication rate exceeding direct capacity plus 4/9 times the relay rate.
+
+[Slope proof](PROOF.md) · [Exponential converse](EXPONENT.md) · [Scope and source audit](AUDIT.md) · [Campaign and progress](https://github.com/1337isnot1337/solved-conjectures/issues/2463)

@@ -18,9 +18,9 @@
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
-## Initial capacity slope of primitive relay channels
+## Relay channels, initial slope and exponential converse
 
-The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [proof](../results/relay-initial-slope/PROOF.md) is analytic. It has no computational dependency or independent review.
+The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and [exponential converse](../results/relay-initial-slope/EXPONENT.md) are analytic. The latter uses entropy expansions conditional on correct decoding. Neither has a computational dependency or independent review.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 

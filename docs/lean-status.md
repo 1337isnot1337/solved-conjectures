@@ -24,9 +24,9 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
-## Initial capacity slope of primitive relay channels
+## Relay channels, initial slope and exponential converse
 
-The [written classification](../results/relay-initial-slope/) has no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
+The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/EXPONENT.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
