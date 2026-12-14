@@ -28,4 +28,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Dense receivers](DENSE-RECEIVERS.md) preserve prescribed actual port pairs in nonclique components. [Universal-core capacity](UNIVERSAL-CORE.md) gives a rank-free sufficient theorem when universally seen cliques can pool enough capacity.
 
+[Shared clique port slack](CLIQUE-PORT-SLACK.md) gives a sharp joint entrance/exit lift and an exact reversible threshold. [Robust torso obstruction](CLIQUE-SEPARATOR-OBSTRUCTION.md) shows why independent tests on two sides cannot replace the shared budget; [nearly complete separators](DENSE-SEPARATOR-SLACK.md) also admit a slack criterion.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
