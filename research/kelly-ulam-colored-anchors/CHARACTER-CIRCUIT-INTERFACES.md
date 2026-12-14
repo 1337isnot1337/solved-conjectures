@@ -20,7 +20,7 @@ For the general rank bound, first take r>=1. All trivial-character coordinates a
 
 ## Weighted circuit certificate and residual dimension
 
-For a finer, deck-computable version assume that the squares of all nontrivial-character coordinates are available (for example 2q<h), and that all trivial-character coordinates are available. In each active character chi choose a nonzero representative of minimum weight m_chi. Every nonzero coordinate of that character is aligned in sign to the representative by their pair product: the sum of their weights is below h because twice the larger weight is below h. Thus the only free signs are signs for the active distinct characters.
+For a finer, deck-computable version assume 2w_a<h for every nontrivial-character coordinate and w_a<h for every trivial-character coordinate (for example 2q<h). In each active character chi choose a nonzero representative of minimum weight m_chi. Every nonzero coordinate of that character is aligned in sign to the representative by their pair product: the sum of their weights is below h because twice the larger weight is below h. Thus the only free signs are signs for the active distinct characters.
 
 Let K be the kernel of the linear map F_2^S -> Gamma* sending a coordinate vector of chi to chi. A circuit is a nonempty minimal subset of S summing to zero. Let L be the span, in F_2^S, of the incidence vectors of circuits C with sum_(chi in C) m_chi < h. Every such circuit has a recoverable invariant product using the cheapest nonzero representatives. Thus if **L=K**, the attachment is determined up to Gamma.
 
