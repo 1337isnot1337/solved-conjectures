@@ -119,3 +119,39 @@ for(const sizes of [[3,1,1],[2,2,1],[2,2,3],[2,3,4],[4,4,3],[5,3,1],[1,5,1]])one
 one([3,2,2],false,true,4);
 A(criticalCount>0&&hierarchyCount>0);
 console.log('Three terminal parts: '+tests+' seat-matching replays; '+criticalCount+' critical cuts, '+twoSig+' two-signature instances, '+hierarchyCount+' nested non-dedicated merges, '+reserves+' tight cuts.');
+
+function twoSignatures(n,part){
+ const t=(n-1)/2,U=(1<<n)-1,pm=part.map(P=>P.reduce((m,v)=>m|bit(v),0));
+ const I=part.reduce((m,P)=>m|P.filter((_,j)=>j%2===0&&P.length>1).reduce((z,v)=>z|bit(v),0),0);
+ const C=part.find(P=>P.length===1)?.[0], J=(U^I)&~(C===undefined?0:bit(C));
+ const G=[],P=[],d=Array(n).fill(0),intern=[],cross=[];
+ function add(E,u,S){A(E&bit(u));const j=G.length;G.push(E);P.push(S||[E,E]);d[u]++;return j;}
+ let i=0;
+ for(const L of part)for(let k=1;k<L.length;k++){
+  const u=L[k-1],v=L[k],want=i++%2===0?I:J;
+  intern.push(add(bit(u)|bit(v),(bit(u)&want)?u:v,[bit(u),bit(v)]));
+ }
+ if(C===undefined){
+  cross.push(add(U,part[0][0]),add(U,part[0][1]));
+  for(let v=0;v<n;v++)for(let k=0;k<t;k++)cross.push(add(bit(v)&I?I:J,v));
+ }else{
+  for(let v=0;v<n;v++)if(v!==C)for(let k=0;k<t;k++)cross.push(add((bit(v)&I?I:J)|bit(C),v));
+  cross.push(add(I|bit(C),C),add(J|bit(C),C));
+ }
+ const crit=[];
+ for(let z=1;z<U;z++){
+  const s=G.filter(E=>E&z).length-d.reduce((sum,x,v)=>sum+((bit(v)&z)?x:0),0);
+  A(s>=t);
+  if(s===t&&intern.every(j=>Number(!!(P[j][0]&z))+Number(!!(P[j][1]&z))===1))crit.push(z);
+ }
+ A(crit.includes(I)&&crit.includes(J));
+ const Is=cross.find(j=>pm.filter(m=>m&G[j]&I).length>=2);
+ const Js=cross.find(j=>j!==Is&&pm.filter(m=>m&G[j]&J).length>=2);
+ const ai=pm.findIndex(m=>m&G[Is]&I), aj=pm.findIndex((m,z)=>z!==ai&&(m&G[Js]&J));
+ const Z=cross.find(j=>j!==Is&&j!==Js), zz=3-ai-aj;
+ for(const [j,i] of [[Is,ai],[Js,aj],[Z,zz]])P[j]=[G[j]&pm[i],G[j]&(U^pm[i])];
+ A(matching(n,P.flat(),d));
+}
+twoSignatures(7,[[0,1],[2,3],[4,5,6]]);
+twoSignatures(5,[[0,1],[2,3],[4]]);
+console.log('Two-signature critical-cut cases replayed for complementary and proper-union alternating families.');
