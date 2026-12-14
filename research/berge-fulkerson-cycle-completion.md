@@ -1,0 +1,36 @@
+# Berge–Fulkerson: a common-radical test for completing prescribed cycles
+
+**Scope:** a constructive and exact test for a supplied partial flow and vertex-disjoint uncolored cycles. This does not claim a partial flow with those properties always exists. Direct written self-audit only; no independent review, formal verification, or priority claim.
+
+Use the [symplectic formulation](berge-fulkerson-symplectic-flow.md) in a four-dimensional binary vector space V. Fix a three-dimensional subspace H. In a loopless cubic graph, leave only the edges of a collection of vertex-disjoint cycles uncolored. Every other edge is labeled in H, nonzero, and the incident values sum to zero at each vertex outside the uncolored cycles. At a vertex of an uncolored cycle, its one remaining colored edge supplies a fixed nonzero value l_i in H. Chords, if any, are treated as colored edges.
+
+A completion consists of zero-sum nonzero labels on all edges with all local planes isotropic for one nondegenerate alternating form on V. Such a completion gives a six-matching cover preserving the prescribed partial labels up to a single symplectic identification with the palette. The following test is necessary and sufficient for this **prescribed-flow completion**, not for existence of an arbitrary cover.
+
+## Common radical and cycle tests
+
+Choose a nonzero vector r in H that belongs to every local plane of every vertex outside the uncolored cycles. If there are no such vertices, any nonzero r is allowed. Write b for the unique nonzero alternating form on H with radical span(r): it is the pullback of the unique nonzero alternating form on the two-dimensional quotient H/span(r).
+
+On each cycle in cyclic order write s_0=0 and s_i equal to the sum of the previous attached values. Require the sum of all l_i to be zero, so the prefixes close. Then this cycle must pass at least one of two tests.
+
+* **Inside H:** there is z in H such that z+s_i is never zero and b(z,l_i)=b(s_i,l_i) for every i.
+* **Outside H:** there is a linear functional lambda on H satisfying lambda(r)=1 and lambda(l_i)=b(s_i,l_i) for every i.
+
+The whole completion exists exactly when a single choice of r works on every cycle, allowing different cycles to use different tests. There are seven choices of nonzero r, eight possible z, and at most eight functionals on H, so the procedure is polynomial in the supplied graph size.
+
+## Proof of necessity and sufficiency
+
+The restriction of any nondegenerate alternating form B on V to H has rank two and a one-dimensional radical. Indeed a three-dimensional subspace cannot be totally isotropic for a nondegenerate form on four dimensions, while an alternating form has even rank. Its radical therefore selects a nonzero r. An isotropic two-dimensional subspace of H must contain r, so the prescribed exterior planes force the common-radical condition.
+
+The flow recursion around a cycle requires its consecutive edge values to be x+s_i, with one starting vector x. It closes precisely when the attached values sum to zero. The isotropy equation at the corresponding vertex is B(x+s_i,l_i)=0, giving the equations in either test. If x is outside H, every x+s_i is outside H and hence nonzero. Its pairing functional on H must satisfy B(x,r)=1: it cannot vanish because r already pairs trivially with all H and B is nondegenerate. This proves necessity, including the condition that an inside choice avoid every prefix.
+
+Conversely, fix a successful r, take any x_0 outside H, and extend b to V by declaring B(x_0,h) to be a linear functional on H taking value one at r and B(x_0,x_0)=0. This form is nondegenerate: pairing a radical element with r first forces it into H, then pairing with H forces it into span(r), and pairing with x_0 forces it to be zero. For an inside test put x=z. For an outside test any required lambda is B(x,-) on H for some x outside H. In fact it differs from B(x_0,-) by a functional vanishing on r, and the image of b(h,-) for h in H is exactly that two-dimensional annihilator. Choose this h and take x=x_0+h. Thus all cycle choices can be realized using the *same* extension B. The recursion then gives nonzero labels, zero sum, and isotropic local planes everywhere. Vertex-disjointness of the uncolored cycles leaves their choices independent after the common r is fixed.
+
+## A simple structural corollary
+
+Suppose each uncolored cycle is even and all its attached edges carry one constant nonzero value l, which may differ from cycle to cycle. If the exterior planes have a common nonzero r, every cycle passes a test. If l=r, choose any z in H other than zero and r and alternate z,z+r inside H. If l differs from r, choose a functional with lambda(r)=1 and lambda(l)=0 and alternate outside H. The prefixes are zero and l, and b(l,l)=0. The input includes neither four already-packed matchings nor a switch forest.
+
+## Related sources and audit
+
+The underlying cubic conjecture is [Fulkerson's](https://doi.org/10.1007/BF01584085). [Luo et al.](https://doi.org/10.1002/jgt.70097) construct partial matching covers with odd dividers, and [the two-matching characterization of Zhang](https://www.sciencedirect.com/science/article/pii/S0012365X08007176) uses 3-edge-colorability after suppression. Neither is taken as the extension test above. A bounded search did not locate this common-radical formulation; no literature priority is claimed.
+
+The audit checked the wraparound equation, the possible last prefix, nondegeneracy of the shared extension, and independence of local inside/outside choices. No existence premise for the prescribed outside labels has been removed in the unrestricted conjecture.
