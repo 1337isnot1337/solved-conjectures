@@ -25,7 +25,7 @@ Searches used Koiran, real tau and τ, sparse products, SPS, Wronskians, binomia
 
 ## Checks
 
-Run `python3 check.py` in this directory with Python 3.12 and SymPy 1.12. The [script](check.py) uses exact rational polynomial root counts, exercises an exceptional common root and complex poles, and checks clearing identities. It verifies the sharp examples with one and two bases. The all-size claims rest on the proof.
+Run `python3 -I -B check.py` in this directory with Python 3.12. The [script](check.py) uses a Sturm chain over the integers. Each pseudo-division step scales by the absolute leading coefficient, and each content removal divides by a positive integer, preserving the required signs. I compared all 83 polynomial coefficient lists and positive-root counts against the [research replay](https://github.com/1337isnot1337/solved-conjectures/blob/46495e00317a1acd53997527b46836d7001c28a3/research/koiran-real-tau/check.py) using SymPy 1.12. All agreed. The script counts positive roots, exercises an exceptional common root and complex poles, and checks clearing identities. It verifies the sharp examples with one and two bases. The all-size claims rest on the proof.
 
 I checked the following points in the argument.
 

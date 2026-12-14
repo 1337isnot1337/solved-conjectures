@@ -1660,7 +1660,7 @@ jobs:
           python results/chow-conjecture/verify.py
       - name: Check sharp examples and clearing identities for Koiran’s real tau problem
         if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
-        run: python3 results/koiran-real-tau/check.py
+        run: python3 -I -B results/koiran-real-tau/check.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
