@@ -1,0 +1,90 @@
+# Sources and scope of the Markoff power bounds
+
+[Proof](power-bounds.md) · [Research overview](README.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/400)
+
+## Question and scope
+
+[ProofAtlas importance rank 470](https://www.proofatlas.ai/open-problems/#problem-uniqueness-conjecture-for-markov-numbers),
+v36 status correction 5, asks whether each maximum determines the sorted
+positive integral triple. This is the unicity problem of G. Frobenius,
+[*Über die Markoffschen Zahlen*](https://www.biodiversitylibrary.org/item/126263)
+(1913), pp. 458–487. The statement was compared with the current ranking,
+[Zhang's version 2](https://arxiv.org/abs/math/0612620v2) and the
+introduction of [Doan's version 4](https://hexagonmath.org/2612.00839v4).
+The ranking's BIRS source link returned an access challenge.
+
+The result gives necessary arithmetic conditions on **every** repeated
+maximum. It does not exclude collisions satisfying the three tests.
+In particular, the conjecture remains open here. The earlier
+[covering argument](README.md#a-small-cover-of-the-normalized-roots)
+controls which denominators can occur. The new bound controls their
+sizes relative to the maximum.
+
+## Prior work checked on 14 December 2026
+
+- [Button, Corollary 6](https://doi.org/10.1006/jnth.2000.2578) and
+  [Srinivasan, Lemma 2.1 and Theorem 5.1](https://doi.org/10.5802/jtnb.701)
+  precede the factor split. [Webster Heffern, version 1](https://hexagonmath.org/2611.00437v1)
+  supplies the complementary norm equations and even normalization.
+  Its explicit collision inequalities have fourth-root scale in the
+  maximum. The two extra divisions in our proof give exponent
+  $`12/41`$ for both factors with no finite computation. The comparison
+  concerns growth as the maximum increases.
+- Zhang treats certain prime-power shapes of the two companions.
+  [Chen and Chen](https://doi.org/10.1016/j.jnt.2012.12.018) give a
+  fixed cofactor range through $`10^{10}`$, also described in
+  Webster Heffern's introduction. The second test in our proof lets
+  the cofactor grow as a power of the maximum. We do not claim to
+  improve every numerical threshold. The full Chen and Chen proof
+  was unavailable in this screen. Priority for the estimates is
+  provisional.
+- [William Chen](https://hexagonmath.org/2610.00281v2) and
+  [the generalized almost-all result](https://hexagonmath.org/2611.00216v3)
+  concern density. [Tan and Zhang](https://arxiv.org/abs/2611.01007)
+  and [Webster Heffern](https://hexagonmath.org/2612.01100v1) concern
+  finite ranges. Doan's very large finite bound and conditional proof
+  do not supply the unrestricted conclusion. No conditional or
+  finite verification result is needed for our argument.
+
+Search terms included Markov, Markoff, uniqueness, unicity, Frobenius,
+unitary, prime-power cofactor, companion, quartic and the exponents.
+The screen included both branches, issues and PRs, the
+[prior-art venue list](../../docs/prior-art-venues.md), DataCite,
+arXiv, Semantic Scholar citations, GitHub, formal-conjecture and
+proof registries, Hexagon, Palomar, aiXiv, the OpenAI collection and
+[Math Discoveries](https://mathdiscoveries.org/results/markov-unicity).
+Several archives were searchable only through public indexes. This
+bounded screen found no unrestricted proof or matching power bounds.
+
+## Checks and limitations
+
+The argument is a written proof by OpenAI Codex working on Cinna Davis's
+project. It has had author checks only, with no independent review, Lean
+verification or external refereeing.
+
+- Both prime allocations were checked against the signs of the two
+  roots. The factor two must be removed before assigning the odd
+  blocks. In the norm calculation the smaller of the two coordinates
+  may correspond to either member of the original pair.
+- The first quotient may be negative. Zero requires a separate
+  valuation argument. The second divisibility cancels a square only
+  after the coprimality check.
+- In the companion calculation the substitution gives a congruence
+  modulo the selected prime power $`P`$. The factor $`q=D/P`$ is
+  retained when passing back to $`D`$. The nearest-integer estimate
+  also covers $`J=0`$.
+
+Run these from the repository root with Python 3.12 and SymPy 1.12.
+
+```sh
+python3 research/markov-uniqueness/check_power.py
+python3 research/markov-uniqueness/verify.py
+```
+
+[The new script](check_power.py) passed symbolic expansions for the
+norm and companion identities, both signs of the first quotient and
+the final constants. The numerical examples test single norm
+equations only. The example with factor 145 comes from Webster
+Heffern's even local test. [The earlier script](verify.py) reproduced
+the five cofactor certificates with 19 intervals. Neither script
+checks the universal inequalities or proves uniqueness.
