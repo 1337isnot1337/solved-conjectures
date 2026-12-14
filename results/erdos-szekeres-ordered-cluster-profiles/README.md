@@ -9,3 +9,5 @@ Exact cap, cup, and convex-position profiles transfer through ordered clusters w
 [Proof and audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/394)
 
 [Recursive sharp joint profile](RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration.
+
+[Quota bounds and equality](QUOTA-RIGIDITY.md). Sharp size and maximizing block profiles under lower quotas on outward chains.
