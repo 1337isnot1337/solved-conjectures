@@ -8,6 +8,7 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 
 - [Proof](PROOF.md)
 - [Exact degree–order digon threshold](DIGON-DEGREE-ORDER.md)
+- [Tournament completion with a missing-pair matching charge](TOURNAMENT-COMPLETION.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
