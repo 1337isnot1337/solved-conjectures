@@ -1690,7 +1690,7 @@ Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) f
 
 ## Markov uniqueness conjecture
 
-Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12 and SymPy 1.12, run
+Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
 
 ```sh
 python3 results/markov-uniqueness/check_power.py

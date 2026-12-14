@@ -23,5 +23,5 @@ The other two tests allow the cofactor of the prime power to grow
 with the maximum. The full conjecture remains open.
 
 The proof uses elementary integer arithmetic. The
-[symbolic checks](check_power.py) test identities and constants.
+[interpolation checks](check_power.py) test identities and constants.
 There is no Lean formalization or independent mathematical review.

@@ -76,14 +76,17 @@ verification or external refereeing.
   retained when passing back to $`D`$. The nearest-integer estimate
   also covers $`J=0`$.
 
-Run the check from the repository root with Python 3.12 and SymPy 1.12.
+Run the check from the repository root with Python 3.12.
 
 ```sh
 python3 results/markov-uniqueness/check_power.py
 ```
 
-[The new script](check_power.py) passed symbolic expansions for the
-norm and companion identities, both signs of the first quotient and
-the final constants. The numerical examples test single norm
+[The script](check_power.py) checks the polynomial identities on
+four values of each variable. The degree is at most three in each
+variable separately, so repeated univariate interpolation suffices.
+These checks, both signs of the first quotient and the final constants
+passed. The research version also passed symbolic expansion with
+SymPy 1.12. The numerical examples test single norm
 equations only. The example with factor 145 comes from Webster
 Heffern's even local test. The script does not check the universal inequalities or prove uniqueness.
