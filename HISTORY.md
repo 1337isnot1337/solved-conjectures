@@ -83,6 +83,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
+The [isolated-center tight-cut path](results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](results/erdos-gyarfas-abelian-covers/CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](results/erdos-gyarfas-abelian-covers/CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution.
+
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
 [Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
