@@ -72,3 +72,7 @@ independent pinned-kernel replay.
 ### Cut condensation
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
+
+### One-block reduction
+
+[Small-cut localization and two-nonplanar exclusion](NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) · [Even interaction with occupied slots](EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md). The fully supported sign route now reduces to a single odd-interaction block, not an exact power-of-two cycle or a full resolution.
