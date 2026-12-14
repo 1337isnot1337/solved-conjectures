@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — List Edge-Coloring kernel barrier
+
+[Written partial](results/list-edge-coloring/PROOF.md) characterizes exact regular and half-degree kernel certificates and bounds slack outside the exact budget. No conjecture is newly counted as solved and no independent review is claimed.
+
 ## 14 December 2026 — Hajós cycle decomposition: routed even cuts
 
 [Written partial](results/hajos-cycle-decomposition/PROOF.md) gives a weighted splice across cuts of arbitrary size, including one missing route and a hub test for global or near-minimum cuts. No conjecture is newly counted as solved and no independent review is claimed.
