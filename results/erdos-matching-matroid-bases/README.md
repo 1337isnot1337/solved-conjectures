@@ -1,5 +1,7 @@
 # Erdős Matching Conjecture for matroid bases and covers
 
+**Lean status:** none. Written proofs with finite checks and no independent review.
+
 **Partial result.** The Erdős formula holds for every rank and matching size on matroid basis families. It also gives the sharp upper bound on the smallest number of bases among matroids of the same rank on the same ground set with no disjoint choice of one basis from each.
 
 More generally, cover a family of uniform sets by conditions of the form “take at least t elements of U”. Each condition costs the size of U divided by t, rounded down. The Erdős bound holds when these costs sum to less than the forbidden matching size. The cores may overlap. This includes unions of matroid basis families when their matching numbers add up to less than the forbidden size.
@@ -8,4 +10,4 @@ More generally, cover a family of uniform sets by conditions of the form “take
 2. [The endpoint comparison](ENDPOINTS.md) proves the maximum is always attained by the star or the clique. It completes the comparison left open in [the first result](https://github.com/1337isnot1337/solved-conjectures/pull/2358).
 3. [The cover theorem](COVERS.md) bounds the sum of all the non-star terms and then restores the stars. The last section exhibits an intersecting family for which the cost hypothesis fails.
 
-The [general conjecture](https://www.erdosproblems.com/1020) remains open. [Issue 2357](https://github.com/1337isnot1337/solved-conjectures/issues/2357) tracks the campaign. The [endpoint](check_endpoints.py) and [cover](check_covers.py) scripts check finite instances of the written proofs. No independent review or Lean verification.
+The [general conjecture](https://www.erdosproblems.com/1020) remains open. [Issue 2357](https://github.com/1337isnot1337/solved-conjectures/issues/2357) tracks the campaign. The [endpoint](check_endpoints.py) and [cover](check_covers.py) scripts check finite instances of the written proofs.
