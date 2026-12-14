@@ -20,6 +20,21 @@ f(x+1+a)-k+f(y+e)+(k-d)
 
 For instance, it is enough that the graph of boundary pairs on Y without a common neighbor off the boundary has matching number at most one. Any pairing contains at most one such pair; join each other pair through an off-boundary common neighbor. The routes are edge-disjoint because the boundary endpoints are distinct, even if they reuse an intermediate vertex. In particular this criterion can apply with an independent boundary. Another sufficient situation is a vertex off the boundary adjacent to all but at most one boundary vertex.
 
+## A max-flow certificate and a minimum-counterexample restriction
+
+Let T be the 2k distinct cut endpoints on Y. For a candidate hub h in Y, test whether at least 2k−1 vertices of T can send one unit each to h along edge-disjoint paths within Y. Give every undirected edge unit capacity in each direction, connect a new source by a unit arc to each vertex of T (including h if it belongs to T), and take h as the sink. Integrality and cancellation of opposing arcs give the paths, with a zero-length path for h if it uses its source arc. The cut criterion is exactly
+
+```math
+|\delta_Y(S)|\ge |T\cap S|-1
+\quad\hbox{for all } S\subseteq V(Y)\setminus\{h\}.
+```
+
+Indeed, the source-side cut determined by S has capacity 2k−|T∩S|+|δ_Y(S)|. A flow of value at least 2k−1 reaches all but at most one terminal. For any boundary pairing, omit the pair of an unreached terminal if one exists. Join the two hub paths of each other pair and erase any closed portions to make it a simple path. This cannot introduce edge reuse. The one-omission reduction therefore applies. Trying all hubs is polynomial. This is an exact test of the hub certificate, not a characterization of all one-omission-pairable boundaries.
+
+It follows that for k≥2 an internally (2k−2)-edge-connected Y is sufficient: use a hub in T, so every shore S avoiding it contains at most 2k−1 terminals. In particular an internally 4-edge-connected shore suffices for a six-edge cut with the stated endpoint multiplicities.
+
+Conversely, suppose a minimum-weight counterexample has such an endpoint cut but fails to be reducible by this method. For every hub h there must be a subset S not containing h with r=|T∩S| and |δ_Y(S)|≤r−2. Hence |δ_G(S)|=|δ_Y(S)|+r≤2r−2. If G is 6-edge-connected, necessarily r≥4. For a six-edge cut this places the obstruction in subsets containing four, five or six of its boundary terminals, with full-graph cut sizes at most six, eight or ten respectively. For a hub chosen from T the last case is impossible. Thus each of the six choices of terminal hub in a 6-edge-connected minimum counterexample is obstructed by a smaller side containing at least four of the other five terminals and a cut of size at most eight; if the original shore has no proper nontrivial internal subset defining a six-edge cut in G, all these obstructions contain exactly five terminals and have full cut size eight. Here the subset with r≥4 is nontrivial and its complement contains both h and the opposite shore.
+
 ## Prior art and audit
 
 [Fan and Xu](https://doi.org/10.1016/S0012-365X(01)00290-4) and [Fuchs, Gellert and Heinrich](https://arxiv.org/abs/1705.07066) supply the weighted framework and structural reductions. The [earlier repository four-cut proof](https://github.com/1337isnot1337/solved-conjectures/tree/53855fb5/research/hajos-cycle-decomposition) supplies the apex and boundary-splicing motivation; it covers cases at width four not covered by the one-omission criterion. The terminal routing premise belongs to the framework of [Csaba, Faudree, Gyárfás, Lehel and Schelp](https://www.renyi.hu/~gyarfas/Cikkek/62_CsabaFaudreeGyarfasLehelSchelp_NetworksCommunicatingForEachPairingOfTerminals.pdf). [Kim’s arXiv:2610.07840v2](https://arxiv.org/abs/2610.07840v2) proves the order of growth up to a constant factor, not the sharp Hajós bound. The exact weighted criterion above did not appear in the targeted search; priority is uncertain.
