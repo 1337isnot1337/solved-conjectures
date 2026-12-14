@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal port substitution
+
+The [written criteria](results/chvatal-toughness/PROOF.md) reduce cut toughness to weighted vertex deletions in an arbitrary skeleton and Hamiltonicity to Euler visits constrained by terminal path covers. The conjecture remains open. No independent review.
+
 ## 14 December 2026 — Poset comparison locality
 
 [Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open.

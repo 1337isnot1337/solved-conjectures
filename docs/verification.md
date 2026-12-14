@@ -1,5 +1,9 @@
 # Verification
 
+## Chvátal port substitution
+
+[Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. No independent review or Lean verification.
+
 ## 1/3–2/3 conjecture: comparison windows
 
 [Written proof and audit](../results/one-third-two-thirds/PROOF.md). Check the ideal-order reset injection, the forward and backward coupling margins, the local description of feasible boundary ideals, and the finite-state characterization. No computation is a premise and no independent review or Lean formalization is claimed.

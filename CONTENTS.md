@@ -30,6 +30,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Chvátal’s toughness conjecture (partial).** [Port-restricted substitution](results/chvatal-toughness/) gives an exact weighted toughness test and an independent Hamilton cycle lifting criterion. No universal threshold is proved.
+
 - **1/3–2/3 conjecture (method theorem).** [Local reset and exact boundary tests](results/one-third-two-thirds/) give exponential locality for bounded incomparability degree and a finite-state criterion for a cutoff, conditional on covering the avoiding language. The conjecture remains open.
 
 - **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](results/list-edge-coloring/).

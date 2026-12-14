@@ -32,6 +32,8 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+**Chvátal’s toughness conjecture.** The [port-restricted substitution theorem](../results/chvatal-toughness/) gives exact cut and Hamiltonicity tests for the specified construction. The unrestricted conjecture is open.
+
 - [1/3–2/3 conjecture](../results/one-third-two-thirds/). A bridge reset gives exponential locality at bounded incomparability degree. The exact boundary-state window test and conditional finite-state cutoff do not prove the general comparison bound.
 
 - **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md) supply a positive list-colouring certificate. The unrestricted conjecture remains open. [Proof and audit](../results/list-edge-coloring/PROOF.md).
