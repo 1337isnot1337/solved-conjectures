@@ -4,12 +4,13 @@
 
 ## The theorem
 
-Let $M$ have rank $`r\ge2`$. A cocircuit is the complement of a hyperplane, and cogirth is the smallest size of a cocircuit. Put $`K(b)=\lfloor(b+2)^2/4\rfloor`$.
+Let $M$ have rank $`r\ge2`$. A cocircuit is the complement of a hyperplane, and cogirth is the smallest size of a cocircuit. Put $`T_b=\max_{2\le u\le b}(b+2-u)^u`$.
 
-* If $M$ has cogirth at least $`4r^4K(r)^r`$, then Stanley's conjecture holds for $M$. It also holds if some nonempty set of elements meets every hyperplane in less than a $`1/(2r)`$ fraction of that set.
-* Let $F$ be a flat of rank $`2\le a\lt r`$ and put $`b=r-1`$. Suppose $`M/F`$ is laminar, meaning that its independent sets are described by cardinality bounds on a family of disjoint or nested sets. Then it suffices that the restriction to $F$ have cogirth at least $`4b^4 K(b)^b`$. Alternatively it suffices that this restriction contain a set of more than $`K(b)`$ elements meeting each of its hyperplanes in less than a $`1/K(b)`$ fraction of the set.
+* Suppose $M$ has no coloops. Discard loops. If there is a probability distribution assigning each element and each proper cyclic flat strictly less than half the total weight, Stanley's conjecture holds for $M$. A cyclic flat is a flat whose restriction has no coloops. In particular, any spanning finite projective geometry suffices, as does any uniform spanning restriction of more than $`2(r-1)`$ elements.
+* Cogirth at least $`4r^4T_r`$ also suffices.
+* Let $F$ be a flat of rank $`2\le a\lt r`$ and put $`b=r-1`$. Suppose $`M/F`$ is laminar, meaning that its independent sets are described by cardinality bounds on a family of disjoint or nested sets. Then it suffices that the restriction to $F$ have cogirth at least $`4b^4 T_b`$. Alternatively it suffices to assign probability weights on $F$ giving each hyperplane of the restriction less than $`1/r`$ of the total.
 
-There is no representability hypothesis on $M$. In particular, any uniform restriction of rank $`r-2\ge2`$ with more than $`K(r-1)(r-3)`$ elements suffices. Take its closure. The rank-two contraction is always laminar. Neither the size of the complement nor the depth of a laminar presentation is bounded in the general theorem.
+There is no representability hypothesis on $M$. In particular, any uniform restriction of rank $`r-2\ge2`$ with more than $`r(r-3)`$ elements suffices. Take its closure. The rank-two contraction is always laminar. Neither the size of the complement nor the depth of a laminar presentation is bounded in the general theorem.
 
 ## Reading the proof
 
@@ -17,6 +18,7 @@ There is no representability hypothesis on $M$. In particular, any uniform restr
 2. The [fixed-exponent lemma](hyperplane.md#a-fixed-exponent) allows contractions of different ranks to use a common exponent. This gives nested families of monomials on the flat.
 3. The [flat argument](flat.md) assigns a second integer to each outside monomial. This integer determines how far its degree can increase. The argument treats direct sums of parallel extensions of uniform matroids.
 4. The [laminar proof](laminar.md) handles arbitrary forests of truncations. It uses a term order in which a substitution moving a factor to an ancestor makes the term smaller. The test on disjoint subtrees supplies the simultaneous extensions needed in the flat argument.
+5. The [half-weight theorem](half.md) groups exterior terms by their closures and proves the stronger constants stated above. The earlier steps give the construction with the original bounds.
 
 ## Evidence and credit
 
@@ -24,4 +26,4 @@ There is no representability hypothesis on $M$. In particular, any uniform restr
 
 The question is due to Richard Stanley. OpenAI Codex developed these arguments for Cinna Davis's project. The work builds on Stanley's result on matroid complexes, Mason's inequality, the layer comparisons of Wu and Peng and the rank-five work of Peng and Wu, as detailed in the source records. Please credit the original authors, [Cinna Davis](https://itsdavis.com/) and the specific proof used.
 
-[Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) tracks the open problem and the research history, including [large cogirth](https://github.com/1337isnot1337/solved-conjectures/commit/9432fc7a2), [hyperplanes](https://github.com/1337isnot1337/solved-conjectures/pull/1950), [flats](https://github.com/1337isnot1337/solved-conjectures/commit/be20d553b5f243ee358820e222eb7910742a7e90) and [laminar contractions](https://github.com/1337isnot1337/solved-conjectures/commit/6bee6eb20243d82fc96fea0d3f9665e4f14a348b).
+[Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) tracks the open problem and the research history, including [large cogirth](https://github.com/1337isnot1337/solved-conjectures/commit/9432fc7a2), [hyperplanes](https://github.com/1337isnot1337/solved-conjectures/pull/1950), [flats](https://github.com/1337isnot1337/solved-conjectures/commit/be20d553b5f243ee358820e222eb7910742a7e90) [laminar contractions](https://github.com/1337isnot1337/solved-conjectures/commit/6bee6eb20243d82fc96fea0d3f9665e4f14a348b) and [the half-weight estimate](https://github.com/1337isnot1337/solved-conjectures/commit/4e138c5828c186aa26de570868a3d8dbf06bfd23).

@@ -31,9 +31,10 @@ python3 -B results/stanley-pure-o-sequence/check_cogirth.py
 python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
 python3 -B results/stanley-pure-o-sequence/check_flat.py
 python3 -B results/stanley-pure-o-sequence/check_laminar.py
+python3 -B results/stanley-pure-o-sequence/check_half.py
 ```
 
-The first two check the algebraic dimensions, degree bounds and hyperplane construction. The last two check the graded identities, divisor closure, extension and comparison under truncation. These are finite checks of written partial theorems.
+The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples. These are finite checks of written partial theorems.
 
 ## Rota’s basis conjecture: common-reference exchange distance
 

@@ -14,7 +14,7 @@
 
 ## Stanley’s pure O-sequence conjecture
 
-The [large-cogirth and flat theorems](../results/stanley-pure-o-sequence/) are written partial results with [finite checks](verification.md#stanleys-pure-o-sequence-conjecture). Their status is recorded in the [written results table](lean-status-written.md).
+The [half-weight, large-cogirth and flat theorems](../results/stanley-pure-o-sequence/) are written partial results with [finite checks](verification.md#stanleys-pure-o-sequence-conjecture). Their status is recorded in the [written results table](lean-status-written.md).
 
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 

@@ -718,13 +718,14 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
-      - name: Check Stanley purity for large cogirth and laminar contractions
+      - name: Check Stanley purity for cyclic flat weights, large cogirth and laminar contractions
         if: ${{ !contains(steps.scope.outputs.skip, ',v521,') }}
         run: |
           python3 -B results/stanley-pure-o-sequence/check_cogirth.py
           python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
           python3 -B results/stanley-pure-o-sequence/check_flat.py
           python3 -B results/stanley-pure-o-sequence/check_laminar.py
+          python3 -B results/stanley-pure-o-sequence/check_half.py
       - name: Check tree chromatic Ramsey estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v143,') }}
         run: |
