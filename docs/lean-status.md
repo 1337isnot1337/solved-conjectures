@@ -1,9 +1,5 @@
 # Lean verification status
 
-## Local stability of the Gaussian tetrahedron
-
-[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or independent review. The [written-results table](lean-status-written.md) records its local scope.
-
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -43,6 +39,10 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Local stability of the Gaussian tetrahedron
+
+[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or independent review. The [written-results table](lean-status-written.md) records its local scope.
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
@@ -1127,6 +1127,8 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 [Read checkpoint](lean-checkpoints-4.md#turán-numbers-of-generalized-stars-partial-result).
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+The [triangle density stability theorem](../results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) has a written proof and a finite check of the first round. No independent review or Lean verification. The general packing conjecture remains open.
 
 Not formalized. The [written packing results](../results/bec-matched-triangle-factors/), [audit](../results/bec-matched-triangle-factors/AUDIT.md), and [chronology](../results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) cover the structured subcases. No independent review or Lean. Unrestricted BEC remains open. The [cap-ratio-free moderate-population supplement](../results/bec-matched-triangle-factors/HALF-CAP-UNBALANCED-MODERATE.md) is written only. The [balanced source-row theorem](../results/bec-matched-triangle-factors/BALANCED-SOURCE-ROWS.md) is also written only. The [blue-buffer extension](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) has the same written-only status. The [mixed-interior buffer criterion](../results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) is also written only. The [asymmetric quota, mean-deficit and carrier extensions](../results/bec-matched-triangle-factors/#exact-asymmetric-mean-deficit-and-carrier-extensions) are written only; no independent review. The [fractional-interface all-counts theorem](../results/bec-matched-triangle-factors/FRACTIONAL-INTERFACE-ALL-COUNTS.md) is written, with no independent review. [Balanced red block palettes](../results/bec-matched-triangle-factors/BALANCED-BLOCK-PALETTES.md) is a written partial theorem only. [Residue-free red block palettes](../results/bec-matched-triangle-factors/RESIDUE-FREE-BLOCK-PALETTES.md) is a written partial theorem only. [Perturbed blue parts and balanced donors](../results/bec-matched-triangle-factors/PERTURBED-BLUE-BALANCED-DONORS.md) is a written partial theorem only. [Paired blue perturbations against arbitrary red](../results/bec-matched-triangle-factors/PAIRED-BLUE-PERTURBATIONS.md) is a written partial theorem only. The [filler pruning proofs](../results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) extend the booked-clique model, with no change to verification status.
 

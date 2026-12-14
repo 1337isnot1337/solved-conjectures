@@ -2,10 +2,6 @@
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
-## Local stability of the Gaussian tetrahedron
-
-Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The result is local and has no independent review or Lean verification.
-
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -37,6 +33,10 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Local stability of the Gaussian tetrahedron
+
+Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The result is local and has no independent review or Lean verification.
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
@@ -1241,6 +1241,8 @@ The scripts check rational partition, Gaussian, count and determinant identities
 Run `python3 results/gyires-rank-two/centered/check.py` for the [spectral theorem](../results/gyires-rank-two/centered/). This checks the constants using rational logarithm bounds and tests a differential inequality coefficient by coefficient for 279 pairs of integer powers. The [trace proof](../results/gyires-rank-two/centered/TRACE.md) treats real powers analytically. See the [spectral audit](../results/gyires-rank-two/centered/AUDIT.md).
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+For [triangle density stability](../results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md), run `python3 results/bec-matched-triangle-factors/check_triangle_stability.py`. This checks exact conditional probabilities, fixing marginals and prohibition counts on two small graphs. The [audit](../results/bec-matched-triangle-factors/AUDIT.md#triangle-density-stability) describes the written argument for arbitrary degree growth and its limits.
 
 For the [linear colour-pool theorem](../results/bec-matched-triangle-factors/COLOUR-POOLS.md), run `python3 results/bec-matched-triangle-factors/check_pools.py`. This checks finite boundary cases of the remainder transfer and the simultaneous Hall step. The general proof is written, with direct self-audit only and no independent review or Lean formalization.
 

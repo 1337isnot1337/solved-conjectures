@@ -283,7 +283,6 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
-    "Local stability of the Gaussian tetrahedron": "standard-simplex",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
@@ -291,6 +290,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
+    "Local stability of the Gaussian tetrahedron": "standard-simplex",
     "Klotz’s logarithmic densities": "klotz-logarithmic-density",
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
     "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",
