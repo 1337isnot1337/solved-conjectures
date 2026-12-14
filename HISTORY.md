@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Simultaneous sparse expander cores
+
+[Simultaneous sparse cores](results/chvatal-toughness/SIMULTANEOUS-SPARSE-CORES.md) give a conditional contraction and lifting theorem without global joinedness or a clique skeleton. No general resolution or independent review.
+
 ## 14 December 2026 — Physical receivers for independent cut lifting
 
 [Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
