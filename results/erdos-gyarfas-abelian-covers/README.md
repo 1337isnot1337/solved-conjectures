@@ -109,3 +109,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Six singleton defects: 3 against 2+1
+
+[Written exclusion](SIX-SINGLETONS-THREE-AGAINST-TWO-ONE.md) for the three-edge tree against a two-edge tree and a short star. No independent review or full conjecture claim.
