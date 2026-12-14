@@ -30,3 +30,16 @@ The proof uses ordinary integral circulation (see [Hoffman](https://doi.org/10.1
 ## Replay
 
 Run `node check_connected_core_fans.js`. The checker audits the actual owners after color splitting and origin-matched returns. In 1,094 valid inputs no label is universal, and 773 exceed the total q≤2t+1 universal-label width; it checked 28,416 outside-family cuts and 3,777 origin-specific returns. The finite checks supplement the symbolic proof.
+
+## Trade more direct deliveries for fewer universal return slots
+
+The two-direct-path version is a convenient special case. More generally fix any r distinct direct targets Y on unreserved core-origin gates, using each physical gate at most twice. Assume
+```text
+2 a(I) ≥ |I| + |Y minus I|       for each nonempty outside family I,
+2 c_v > L − r + indicator(v in Y)  for each outside v.
+```
+The same construction works. The first bound pays for preassigning the r direct routes, since a cut loses at most r capacity and its remaining demand is |I|−|I intersect Y|. The acyclic decomposition now satisfies A_v≤L−r−1+indicator(v in Y): none of the direct paths transits v, and its own path does not transit it. The second inequality gives a return-capable slot below use two and rules out the same last-vertex contradiction, since a disconnected last v would require A_v≥2c_v−1. When the outside families inherit reserve t and L≤2t, the first bound is automatic because |I|+|Y minus I|=|I union Y|≤L.
+
+For a fixed r in that reserve regime, one may test the direct-choice part by a usual bipartite matching with capacity two on physical core-origin gates and capacity one per outside label. The degree condition requires 2c_v>L−r for every label; a label with 2c_v=L−r+1 must be left out of Y, and all others can be eligible direct targets. A matching of size r gives the witnesses. This is a recognizer given the reference assignment and core witness, not an assertion that such a core and reference can always be found. It can require substantially fewer return-capable slots than ceil(L/2) when many direct targets exist.
+
+The additional replay checks 1,095 valid instances with variable direct-delivery counts, including 367 whose allowed return capacity drops below ceil(L/2). It audits 3,863 returns to the actual root label and 29,403 receiving cuts.
