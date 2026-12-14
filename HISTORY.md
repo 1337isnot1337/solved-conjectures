@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Hajós cycle decomposition: routed even cuts
+
+[Written partial](results/hajos-cycle-decomposition/PROOF.md) gives a weighted splice across cuts of arbitrary size, including one missing route and a hub test for global or near-minimum cuts. No conjecture is newly counted as solved and no independent review is claimed.
+
 ## 14 December 2026 — Tutte 3-flow terminal pairing and residual cuts
 
 [Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion, a residual phase-cut test, an acyclic component-phase transfer, and a girth barrier. [Fixed-routing hardness](results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) shows the limit of this method even on graphs with a known 3-flow. No new conjecture is counted; no independent review or formal verification is claimed.
