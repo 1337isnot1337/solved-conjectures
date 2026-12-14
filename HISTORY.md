@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
 ## 14 December 2026 — Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
