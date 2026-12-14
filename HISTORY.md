@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Block-supported separator routing
+
+[Block-supported routing](results/chvatal-toughness/BLOCK-SUPPORTED-ROUTING.md) gives conditional cactus and block-interface exclusions, not an unrestricted resolution.
+
 ## 14 December 2026 — Cereceda weighted recoloring through independent fibers
 
 [Proof and audit](results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. No solved count changes.

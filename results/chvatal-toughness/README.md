@@ -32,4 +32,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Flexible excursions](FLEXIBLE-EXCURSION-ROUTING.md) replace the logarithmic visit budget by a linear one when the exterior order may change. [Matched expander blocks](MATCHED-EXPANDER-BLOCKS.md) separate quotient port packing from receiver routing.
 
+[Block-supported routing](BLOCK-SUPPORTED-ROUTING.md) uses physical articulation slots and folded cycle blocks to close cactus reach supports, under full stated interface assumptions.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
