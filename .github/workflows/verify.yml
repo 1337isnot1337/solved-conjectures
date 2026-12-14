@@ -488,7 +488,7 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v105,') }}
         run: python3 results/shiu-harmonic-denominators/check_example.py
       - name: Check the Markoff collision identities and bounds
-        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
+        if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: |
           python3 -m pip install sympy==1.12
           python3 -B results/markov-uniqueness/check_power.py
