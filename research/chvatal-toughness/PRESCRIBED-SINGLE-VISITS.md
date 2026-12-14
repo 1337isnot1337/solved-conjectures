@@ -6,7 +6,7 @@
 
 **Proof for noncomplete J.** Let a=|A| and H=J-A. This graph is connected: otherwise deleting A would cost at least 2t. Any nonuniversal vertex of J has degree at least 2t by deleting its neighbors, and universal vertices have at least as large a degree. Hence each vertex of A has at least 2t-a+1 neighbors in H, more than a-1. Choose distinct attachment vertices in H greedily, one neighbor for each member of A. Let E be the set of chosen attachments, of size a.
 
-We require a spanning tree of H with degree at most two on E and at most three outside E. Use the degree-bounded spanning-tree theorem of [Ellingham–Nam–Voss, 2002](https://doi.org/10.1016/S0166-218X(01)00216-6), quoted as Theorem 1.2 in [Hasanvand’s author preprint](https://arxiv.org/abs/1702.06203) and its [published version](https://doi.org/10.1016/j.disc.2022.112998). Taking the initial forest to have no edges, the theorem suffices if every S contained in V(H) satisfies
+We require a spanning tree of H with degree at most two on E and at most three outside E. Use the degree-bounded spanning-tree theorem of [Ellingham–Nam–Voss, 2002](https://doi.org/10.1002/jgt.10019), quoted as Theorem 1.2 in [Hasanvand’s author preprint](https://arxiv.org/abs/1702.06203) and its [published version](https://doi.org/10.1016/j.disc.2022.112998). Taking the initial forest to have no edges, the theorem suffices if every S contained in V(H) satisfies
 ```math
 c(H-S)\le \lvert S\setminus E\rvert+2.
 ```
