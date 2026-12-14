@@ -1,15 +1,16 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Proved.** Proves both cycle limits and total-variation mixing for the stated permutation word, with sharp distance asymptotic e⁻¹/(n−1).
+**Proved and verified in Lean.** For two independent uniform permutations, the word στσ²τ² approaches uniformity in total variation with distance e⁻¹/(n−1) + O(n⁻²). Its marked cycle has a uniform limit and its ranked normalized cycle lengths converge to Poisson–Dirichlet with parameter one.
 
 - [Complete proof](PROOF.md)
 - [Exact leading total variation asymptotic](SHARP-RATE.md)
 - [Independent audit and scope](AUDIT.md)
-- [Partial Lean verification of the conditional factor counts and cycle bounds](FORMALIZATION.md)
-- [Lean proof of parity-coset energy and statement of the two remaining mixing estimates](MIXING-REDUCTION.md)
-- [Marked-cycle CDF bound and conditional uniform limit](MIXING-REDUCTION.md#the-cycle-containing-the-marked-point)
-- [Ranked cycles and the conditional Poisson–Dirichlet limit](MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking)
-- [Exact fixed-point contribution and conditional sharp estimate](MIXING-REDUCTION.md#the-leading-term-in-total-variation)
-- [All four conclusions from two character estimates](MIXING-REDUCTION.md#four-conclusions-from-two-estimates)
-- [Pair stabilizers, large dimensions and the two remaining estimates](MIXING-REDUCTION.md#estimates-only-in-intermediate-dimensions)
+- [Four unconditional Lean theorems](../../lean/Conjectures/FerayWordConclusions.lean)
+- [Proof of the character and dimension estimates](MIXING-REDUCTION.md#unconditional-conclusions)
+- [Verification commands and receipts](MIXING-REDUCTION.md#verification)
+- [Factor counts and cycle bounds](FORMALIZATION.md)
+- [Marked-cycle CDF](MIXING-REDUCTION.md#the-cycle-containing-the-marked-point)
+- [Ranked cycles and stick breaking](MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking)
+- [Fixed-point contribution to the sharp rate](MIXING-REDUCTION.md#the-leading-term-in-total-variation)
+- [Lean verification issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)

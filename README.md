@@ -66,7 +66,7 @@ Ranks reflect mathematical significance, breadth and consequences. Tied entries 
 | **62.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **200.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
 | **62.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | ⬜ | **200.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
 | **62.** [Johansen–Helleseth–Kholosha exponential-sum conjectures](results/johansen-helleseth-kholosha/) | ⬜ | **200.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
-| **62.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | 🟡 | **200.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | ⬜ |
+| **62.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **200.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | ⬜ |
 | **62.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **200.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ⬜ |
 | **62.** [Mihaila–Thornburgh’s APN power exclude-multiplicity problem](results/dobbertin-exclude-multiplicities/) | ⬜ | **212.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
 | **62.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **212.** [Malek's conjecture](results/malek-subpermanent/) | ⬜ |

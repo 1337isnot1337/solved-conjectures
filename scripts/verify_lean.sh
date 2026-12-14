@@ -104,6 +104,29 @@ modules=(
   Conjectures.FerayWordColumnEnergy
   Conjectures.FerayWordLargeDegrees
   Conjectures.FerayWordMiddleDegrees
+  Conjectures.FerayWordMarkedSupport
+  Conjectures.FerayWordStabilizerCoefficient
+  Conjectures.FerayWordMarkedTrace
+  Conjectures.FerayWordMarkedExchange
+  Conjectures.FerayWordMarkedOverlap
+  Conjectures.FerayWordOverlapBound
+  Conjectures.FerayWordSupportBounds
+  Conjectures.FerayWordSupportOrbit
+  Conjectures.FerayWordSupportSwaps
+  Conjectures.FerayWordSwapSplitting
+  Conjectures.FerayWordSupportRestriction
+  Conjectures.FerayWordSupportCount
+  Conjectures.FerayWordMiddleSupport
+  Conjectures.FerayWordSupportWeight
+  Conjectures.FerayWordMiddleSum
+  Conjectures.FerayWordSupportUpper
+  Conjectures.FerayWordConjugateOverlap
+  Conjectures.FerayWordMarkedRuns
+  Conjectures.FerayWordRunCount
+  Conjectures.FerayWordExitWeights
+  Conjectures.FerayWordSupportCharacter
+  Conjectures.FerayWordSupportSixth
+  Conjectures.FerayWordConclusions
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
