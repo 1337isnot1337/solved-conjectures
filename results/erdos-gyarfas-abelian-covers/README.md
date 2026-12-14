@@ -123,3 +123,5 @@ independent pinned-kernel replay.
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
 
 The [zero-deletion planar three-interleaver proof](SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-LONG.md) excludes all zero-deletion simple planar six-short frames with at most three interleavers. Higher planar profiles are separate.
+
+The [four-interleaver profile with exactly three long faces](SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-THREE.md) is also excluded at zero deletions.

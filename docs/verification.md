@@ -2,6 +2,8 @@
 
 [Three-long-face audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-LONG.md) checks the saturated three-face layouts before their physical-cycle exclusions.
 
+[Four-interleaver three-face audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-FOUR-THREE.md) normalizes all 16 survivors of the long-face test and checks both physical extensions.
+
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
