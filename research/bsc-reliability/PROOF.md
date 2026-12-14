@@ -24,7 +24,13 @@ c_1 S(C)/\sqrt n\le P\le c_2 S(C)/\sqrt n,
 
 where $c_1,c_2>0$ depend only on $p,\eta$. There is no linearity or rate hypothesis.
 
-**Theorem 2.** For $`0\lt R\le R_c`$, put $`M_n=\lceil 2^{nR}\rceil`$. Minimize $P$ and $S$ separately over codes of size $M_n$ to obtain $`P_n^*`$ and $`S_n^*`$. Then
+**Theorem 2.** For $`0\lt R\le R_c`$, put $`M_n=\lceil 2^{nR}\rceil`$. Minimize $P$ and $S$ separately over codes of size $M_n$ to obtain $`P_n^*`$ and $`S_n^*`$. For each fixed $R\lt R_c$, there are constants $c_3,c_4>0$ depending only on $p,R$ such that for all sufficiently large $n$,
+
+```math
+c_3 S_n^*/\sqrt n\le P_n^*\le c_4 S_n^*/\sqrt n.
+```
+
+Throughout $0\lt R\le R_c$,
 
 ```math
 \limsup_{n\to\infty}\frac{-\log P_n^*}{n}
@@ -181,15 +187,31 @@ S_n^*\le (M_n-1)\frac{(1+z)^n-1}{2^n-1}
 \le 2^{-n(a-R)+O(1)}.
 ```
 
-Suppose first $R\lt R_c$, so $a-R>E_c$. In an optimal ML code at length $n$ retain at least half the words with conditional error at most $`2P_n^*`$. Resolve ML ties consistently with the old decisions whenever they survive. The new maximum error is at most $`2P_n^*`$. Apply Theorem 1 with $`\eta=(R_c-R)/2`$ for all large $n$. The retained code has energy at most $`O(\sqrt n)P_n^*`$.
-
-Fix an integer $k$ with $`2^{-kR}\lt 1/4`$. Delete the first $k$ coordinates. Before removing duplicates the ordered energy, still counting distinct indices, increases by at most a factor $`z^{-k}`$. It is exponentially small. A group of $l$ identical punctured words contributes $l(l-1)$ to the unnormalized sum, so discarding all but one from each group removes an exponentially small fraction. Renormalization costs a factor $1+o(1)$. For large $n$ there are at least $M_{n-k}$ survivors. Uniform subsampling to that size cannot increase the expected energy per word. Therefore
+Suppose first $R\lt R_c$. Write $`\eta=(R_c-R)/2`$, so $`a-R=E_c+2\eta`$. For any set of at most $M_n-1$ existing words, a uniformly chosen unused word adds in expectation at most
 
 ```math
-S_{n-k}^*\le O(\sqrt n) P_n^*.
+B_n:=\frac{M_n(1+z)^n}{2^n-M_n}=O(2^{-n(a-R)})
 ```
 
-The fixed shift preserves each limit convention, and both exponent sequences are bounded (even one distinct pair gives a lower bound exponential in $-n$). Together with the opposite inequality at length $n$ this proves the asserted identities for $R\lt R_c$.
+to the **unordered, unnormalized** pair sum. Indeed, the sum of the kernel over the entire cube against one fixed word is $`(1+z)^n`$. We will use this estimate twice.
+
+First take an energy minimizer. Each word's sum of weights to its competitors is at most $B_n$. Otherwise replacing that word by a uniform choice outside the remaining code would improve the objective in expectation. Its conditional ML error is at most its weight sum, by the pairwise geometric-mean bound. Theorem 1 therefore applies with margin $\eta$, giving $`P_n^*\le c_2 S_n^*/\sqrt n`$.
+
+Conversely, in an optimal ML code discard the words with conditional error greater than $`2^{-n(E_c+\eta)}`$. Their fraction $\beta$ is at most $`2^{n(E_c+\eta)}P_n^*=O(2^{-n\eta})`$ by the random subset bound. Resolve ML ties consistently with old decisions whenever they survive. For large $n$ the remaining code $C'$ has at least two words, maximum error at most the threshold and average error at most $`P_n^*/(1-\beta)`$. Hence
+
+```math
+(1-\beta) S(C')\le \sqrt n\,P_n^*/c_1.
+```
+
+Replace the discarded words successively by uniformly sampled unused words. The conditional expected increment at each insertion is bounded by $B_n$. After restoring the ordered normalization, some completion satisfies
+
+```math
+S_n^*\le (1-\beta)S(C')+2\beta B_n
+\le \left(\sqrt n/c_1+O(2^{-n\eta})\right)P_n^*.
+```
+
+This gives both constant factors at the **same** length and message count. Taking normalized logarithms proves both limit identities below critical.
+
 
 At $R=R_c$, take any fixed $t\lt s\lt 1/2$ and condition the noise on weight $`\lfloor ns\rfloor`$. At most $2^n$ of the $`M_n\binom n{\lfloor ns\rfloor}`$ equally likely input and noise pairs can decode correctly. Their fraction tends to zero. The shell has probability $`2^{-n(D(s\Vert p)+o(1))}`$ by the binomial formula and Stirling's estimate. Let $s$ decrease to $t$. This caps the error exponent at $E_c$, and the random subset and pair bounds squeeze both exponents to $E_c$.
 

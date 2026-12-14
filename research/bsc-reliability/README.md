@@ -1,5 +1,7 @@
 # Decoding and error detection below the critical rate
 
+**Lean status:** none.
+
 **Written partial theorem · [ProofAtlas 189](https://www.proofatlas.ai/open-problems/#problem-binary-symmetric-channel-low-rate-reliability) · [Issue 2461](https://github.com/1337isnot1337/solved-conjectures/issues/2461)**
 
 [Proof](PROOF.md) · [Sources and audit](AUDIT.md) · [Finite checks](check.py)
@@ -15,6 +17,6 @@ A union bound adds the chances of losing to individual competitors. Many competi
 
 Here the sum runs over ordered pairs in a length-$`n`$ code, and $d$ counts differing bits. The proof conditions on a tie between two words and measures what happens when a third word is drawn from the same distance shell.
 
-**Consequence for optimal codes.** At every positive rate up to the critical rate and every $`0\lt p\lt 1/2`$, minimizing the pair sum per word gives exactly the optimal decoding exponent. This holds separately for the upper and lower limits. Equivalently, the two exponents can be read from pure error detection at a different crossover probability, with an explicit additive correction.
+**Consequence for optimal codes.** At every positive rate up to the critical rate and every $`0\lt p\lt 1/2`$, minimizing the pair sum per word gives exactly the optimal decoding exponent. This holds separately for the upper and lower limits. Strictly below critical, the two optimized error estimates above agree within constant factors at the same blocklength and message count. Equivalently, the two exponents can be read from pure error detection at a different crossover probability, with an explicit additive correction.
 
 **What remains open.** The minimum pair sum still has no general evaluation at low rates. [Section 6](PROOF.md#6-conditional-consequence-for-the-known-linear-interval) gives a conditional interval of exact values using a separate unverified result. The full reliability function remains open. This entry is unranked, with no Lean verification or independent mathematical review.
