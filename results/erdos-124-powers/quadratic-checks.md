@@ -6,8 +6,8 @@ for Erdős 124. The source of the present question is
 [Ruzsa, p. 169](https://doi.org/10.4064/aa-58-2-169-172), who attributes
 condition (2) to P. Erdős at DIMACS in 1989. The statement in
 [Hegyvári, Hennecart and Pach, Section 3(ii)](https://ajc.maths.uq.edu.au/pdf/74/ajc_v74_p001.pdf#page=5)
-also uses a strictly increasing sequence. Repeated labelled values
-in our theorem give an extension of that convention.
+uses a strictly increasing sequence. Ruzsa allows repeated values,
+as does our labelled version.
 
 The [bounded literature search](https://github.com/1337isnot1337/solved-conjectures/issues/1813)
 was supplemented on 12 December 2026 by queries combining Ruzsa, Zannier,
