@@ -10,6 +10,10 @@
 
 [Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## Koiran’s real τ-conjecture for two products
+
+Run `python3 results/koiran-real-tau/check.py` with SymPy. The [script](../results/koiran-real-tau/check.py) counts positive roots in the first two sharp examples and checks additional products and clearing identities. The [proof](../results/koiran-real-tau/PROOF.md) establishes the bounds for the stated class. See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
