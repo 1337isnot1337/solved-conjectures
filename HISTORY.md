@@ -1,5 +1,13 @@
 # History
 
+## 14 December 2026 — Five-cycle double cover conjecture: exact cubic boundary replacements
+
+[Ordinary boundary proof](results/five-cycle-double-cover-universal-boundary/PROOF.md). The six-vertex four-port core yields planar linear-size cubic replacements. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Orientable Five-cycle double cover conjecture: exact signed boundary replacements
+
+[Orientable boundary proof](results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). The sixteen-vertex signed core and fixed switch network preserve every labelled orientable five-cover. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
