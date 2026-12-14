@@ -106,6 +106,11 @@ independent pinned-kernel replay.
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) for the disjoint 2+1+1+1+1 branch when the retract is a simple planar brace before parallel deletion. This is a self-audited partial, not a conjecture resolution.
 
+### Clean tight leaves and a thick triple
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+
 ### Absorbed-mark overlap modules and thick seam
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-OVERLAP-ABSORBED-ORDINARY.md) for the sealed-mark ordinary stems, the separated clean modules, and a clean thick overlap seam. No independent review or full conjecture claim.
