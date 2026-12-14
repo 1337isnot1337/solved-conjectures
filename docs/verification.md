@@ -1,5 +1,9 @@
 # Verification
 
+## Erdős Matching Conjecture: matroid basis families
+
+[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
 [Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
