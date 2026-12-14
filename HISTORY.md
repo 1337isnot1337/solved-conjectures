@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
 ## 14 December 2026 — Gallai signed endpoint absorption
 
 [Proof and audit](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
