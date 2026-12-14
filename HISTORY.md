@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős–Gyárfás six-singleton twin claws
+
+[Written partial](results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) records the six-singleton port-forest reduction and twin-claw exclusion.
+
 ## 14 December 2026 — Marked Erdős–Gyárfás tight-leaf and triple exclusions
 
 [Written partial](results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) records the clean tight-cut and thick root-triple exclusions in the specified disjoint 2+1+1+1+1 case.

@@ -10,6 +10,9 @@ dependencies and proof scope are separate from the site checks.
 
 [Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
 
+
+[Six-singleton port forest and twin claws](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-PORT-FOREST.md) uses a written matching/Pfaffian reduction and the exact ordinary-module and root-seam replay. No independent review or Lean verification is claimed.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.

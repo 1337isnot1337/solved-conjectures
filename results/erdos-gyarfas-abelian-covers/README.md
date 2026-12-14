@@ -109,3 +109,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Six-singleton forest and twin-claw exclusion
+
+[Written exclusion](SIX-SINGLETONS-PORT-FOREST.md) for the twin-claw case and the port forest of six singleton defects. No independent review or full conjecture claim.
