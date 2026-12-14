@@ -1,9 +1,5 @@
 # Lean verification status
 
-## Jin–Nebel’s unimodality conjecture
-
-Both parts are proved by `JinNebel.main` using kernel-checked finite computations. [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json).
-
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
@@ -583,7 +579,7 @@ proofs are documented separately in the catalogue and result package.
 | Hart–Rowley’s involution length profile conjectures | Not formalized | [Proposed proof](../results/hart-rowley-involution-lengths/PROOF.md) for signed involution classes with [essential computations and type A dependency](../results/hart-rowley-involution-lengths/VERIFICATION.md). [Disproof of (ii)](../results/hart-rowley-involution-lengths/ODD.md) by hand, with [additional checks](../results/hart-rowley-involution-lengths/ODD-AUDIT.md). No independent review. |
 | Babson–Steingrímsson’s higher-degree integrality question | Not formalized | [Written counterexamples](../results/babson-steingrimsson-integrality/PROOF.md) for every mean degree at least four at the original length limit. The [finite verifier](../results/babson-steingrimsson-integrality/verify.py) checks the base case. The contributor’s separate quartic development uses `native_decide` and receives no Lean credit here. |
 | Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements | Complete | Lean proves Conjecture 5.11 for the literal excedance polynomial of 123-avoiding derangements at every $`n`$: natural-number $`\gamma`$-coefficients and a positive central coefficient for even $`n\ge2`$, which is equivalent to the stated sign assertion. The Catalan lower bound remains a written result. [Lean scope and receipt](../results/fu-tang-han-zeng-gamma/README.md#lean-verification). |
-| Jin–Nebel’s unimodality conjecture | Complete | Lean proves the literal conjecture for the Gaussian binomial coefficient in `ℕ[X]`: unimodality of $`(1+q^n){m \brack n-1}_q`$ for odd $`n`$ and of $`(1+q^n)[j]_q{m \brack n-1}_q`$ for even $`n`$ and every even $`j\ge2`$, for all $`m\ge n\ge1`$. The finite certificate (14 888 rectangles) and the kernel bounds are evaluated by the kernel, with no `native_decide`. [Lean scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification). |
+| Jin–Nebel’s unimodality conjecture | Complete | `JinNebel.main` proves both parity cases with kernel-checked finite computations. [Scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification). |
 | Kovalev's conjecture | Partial | Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md). |
 | Pereira–Plosker's trumping conjecture at a boundary zero | Not formalized | Written [counterexamples](../results/pereira-plosker-trumping/counterexample.md) for continuous boundary derivatives and [positive proof](../results/pereira-plosker-trumping/dini.md) at holomorphic simple zeros. [Exact catalyst criteria and checks](../results/pereira-plosker-trumping/). No independent review of the new work. |
 | Rivero's tail-equivalence conjecture | Not formalized | [Disproof and checks](../results/rivero-tail-equivalence/) |
