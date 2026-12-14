@@ -165,3 +165,15 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Balanced cycle blocks
 
 [Balanced cycle blocks](BALANCED-CYCLE-BLOCKS.md). Checked how covering TDI supplies an integral packing for a fixed integer capacity objective, the union of the per-block transversals, the three-trace VC obstruction, the inherited labelling algorithm, and the strong high-clique example. No claim of finding an arbitrary two-balanced decomposition in polynomial time.
+
+## Arbitrary quotient amplification
+
+[Arbitrary quotient amplification](ARBITRARY-QUOTIENT-AMPLIFICATION.md). Checked strictness, zero-capacity quotient corners, both common denominator bounds, quotient projection and lifting, the finite module-size reduction, and the one-sided missing-arc lift. Supplemental exact rational checks sampled 507 corners and direct lifting checks used 500 templates. No independent review or unrestricted resolution.
+
+## Outgoing neighborhood types
+
+[Outgoing neighborhood types](OUTGOING-NEIGHBORHOOD-TYPES.md). Checked the rank bound on normalized profiles, compression of repeated-type walks, exact fractional realization, circulation-column rank, and integral destination assignments after flooring. Numerical LP checks used 296 models. No independent review or unrestricted resolution.
+
+## Cycle-promise recognition hardness
+
+[Promise recognition hardness](CYCLE-PROMISE-RECOGNITION-HARDNESS.md). Audited the line-graph and two-color-bit equivalences, weighted packing versus recognition scope, the private-return oriented construction, and its exact minimal triangles. The hardness assertion is not about solving the packing problem on promised inputs.
