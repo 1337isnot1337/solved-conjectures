@@ -350,6 +350,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Kauers–Koutschan recurrence conjecture | Complete | Lean proves Conjecture 10 for the actual A189281 permutation count and the published order-eight operator at every natural index. Lean also proves the order-thirteen supplement for that same count at every index. [Scope and receipts](../results/kauers-koutschan-recurrence/FORMALIZATION.md). |
 | Bressoud–Goulden’s unimodality conjecture | Complete | Lean proves the negation of the formal conjecture: for every tournament on `Fin n` and every multiplicity vector, the generating polynomials of `INV_T` and `MAJ_T` over the words are unimodal, which fails for the explicit tournament on five vertices and $`a=(1,1,1,1,4)`$, and, symbolically, for $`a=(1,1,1,1,m)`$ with every $`m\ge4`$. The major-index polynomial alone is not settled. [Lean scope and receipt](../results/bressoud-goulden-unimodality/README.md#lean-verification). |
 | Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements | Complete | Lean proves Conjecture 5.11 for the literal excedance polynomial of 123-avoiding derangements at every $`n`$: natural-number $`\gamma`$-coefficients and a positive central coefficient for even $`n\ge2`$, which is equivalent to the stated sign assertion. The Catalan lower bound remains a written result. [Lean scope and receipt](../results/fu-tang-han-zeng-gamma/README.md#lean-verification). |
+| Jin–Nebel’s unimodality conjecture | Complete | `JinNebel.main` proves both parity cases with kernel-checked finite computations. [Scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification). |
 | Kovalev's conjecture | Partial | Lean proves the pointwise transfer inequality, the dimension threshold, the fourth-moment calculation and the exact rational separation. The Gaussian expectations and spherical Hardy-norm identities remain to be formalized. [Lean scope and receipt](../results/kovalev-hardy-duality/FORMALIZATION.md). |
 | Dospolova–Germanskov–Zaporozhets's conjecture | Partial | Lean checks the positive factorial family, exact ultra-log-concavity and scaled ratios, countable-limit step, and strict expected sample range for an actual Gaussian process under almost-sure boundedness and deterministic local-range-limit assumptions. Intrinsic volumes, determinism of those local limits, and Vitale's limiting theorem remain unformalized. Strict source compilation, isolated kernel replay and endpoint axiom checks passed; full repository gate pending. |
 | Chen–Khare–Sahi's conjecture | Partial: literal source convention unresolved | At q=1/10, t=9/10, Lean proves the complete stable Hall family over all eleven degree-six partitions, literal power-sum coordinates and polynomial injectivity, unique monic dominance-triangular orthogonality, three-variable specialization, positive normalization, and full Muirhead-semiring nonmembership. The degree-three finite-Hall source conflict is formal. All 19 modules passed strict sources, complete owned/private audits and exact stock replay. Broader families remain eigenfunction-characterized; the separate earlier 16-module compatibility replay and the combined repository gate remain pending. |
@@ -742,9 +743,13 @@ The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/U
 
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
 
+Port and center proofs are written only.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).
+
+The [cuts, conformal cycles and rail results](../results/erdos-gyarfas-abelian-covers/README.md#cuts-conformal-cycles-and-rails) are written partial results with finite checks only.
 
 ## Complete literal finite-border certificate
 
