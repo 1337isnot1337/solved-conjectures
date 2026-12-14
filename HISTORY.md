@@ -1,5 +1,25 @@
 # History
 
+## 14 December 2026 — Chvátal’s toughness conjecture: inward branching
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) gives exact branching cuts and a sufficient reserve bound with dedicated gates. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: ordered core passages
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) gives fixed-order cut tests and a high-reserve obstruction to imposing acyclicity. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: joint direct routing
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) chooses direct sources and heterogeneous returns jointly without disjoint repair slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: core return repair
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) repairs heterogeneous return destinations using disjoint core slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: connected-core fans
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) routes from an already connected core and assigns returns to their actual origins. No change to target status or ranking.
+
 ## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
 
 [Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): full universal-label width at arbitrary quotas and exact prescribed-star fan cuts. No rank or status change.

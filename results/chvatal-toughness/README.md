@@ -41,3 +41,13 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Two-owner bundles](SEPARATOR-TWO-OWNER-BUNDLES.md) distinguish fixing one quota matching from moving both. [Slot decomposition](SEPARATOR-SLOT-DECOMPOSITION.md) gives exact common-boundary and common-label splices and no width bound for laminar eligibility. These are written partial results, not independently reviewed.
 
 [Universal-label full width](SEPARATOR-UNIVERSAL-HUB-FULL-WIDTH.md) allows arbitrary quotas at q≤2t+1. The companion [fan criteria](SEPARATOR-UNIVERSAL-HUB.md) give exact prescribed-star cut tests in the same complete-interface model. These are written partial results, not independently reviewed.
+
+[Connected-core fans](SEPARATOR-CONNECTED-CORE-FANS.md) allow nonuniversal slots using a preconnected core and origin-compatible return slots. The bound counts only outside labels. This is a written partial theorem, not independently reviewed.
+
+[Core return repair](SEPARATOR-CORE-REPAIR.md) allows heterogeneous return eligibility by balancing each color through reserved core slots. This is a written partial theorem, not independently reviewed.
+
+[Joint direct routing](SEPARATOR-CORE-DIRECT-JOINT.md) characterizes when direct sources and heterogeneous returns can be chosen together while sharing core slot capacity. This is a written partial theorem, not independently reviewed.
+
+[Ordered core passages](SEPARATOR-CORE-ORDERED-PASSAGE.md) give exact flow tests for fixed-order passage and identify an NP-completeness barrier to choosing the order. This is a written partial theorem, not independently reviewed.
+
+[Inward branching](SEPARATOR-CORE-BRANCHING.md) gives exact branch-preserving cuts that allow cyclic outside repairs. This is a written partial theorem, not independently reviewed.
