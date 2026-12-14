@@ -3495,6 +3495,10 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: cut and boundary criteria
+
+[Two-sided cuts](../results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid gates](../results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](../results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#two-sided-cuts-and-paid-gates). Scoped packing restrictions and a characterization of local predecessor positivity. Direct self-audit, no independent review.
+
 ### Bermond–Thomassen: deletion budgets and connectivity
 
 [Proof](../results/bermond-thomassen-digons/DELETION-BUDGET.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#deletion-budgets-and-connectivity). Replacing discarded artificial cycles gives a general degree-repair budget and a 3-strong reduction at the first failing integer. No independent review or unrestricted resolution.
