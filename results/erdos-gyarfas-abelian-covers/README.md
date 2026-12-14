@@ -24,6 +24,8 @@ The separate [exterior matching normalization and cut certificates](EXTERIOR-NOR
 
 [Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
 
+[Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its

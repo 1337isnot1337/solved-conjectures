@@ -67,6 +67,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
+## 14 December 2026 — Conformal cycles at residual contacts
+
+[Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
