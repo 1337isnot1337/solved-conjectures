@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Separated shore charge and split projection
+
+[Separated shore charge](results/chvatal-toughness/SEPARATED-SHORE-CHARGE.md) constrains smallest counterexamples; [split projections](results/chvatal-toughness/SPLIT-PORT-DEMAND.md) give an exact local transfer and a slot-versus-cycle obstruction. No general resolution or independent review.
+
 ## 14 December 2026 — Reed chromatic substitution surplus
 
 [Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes.
