@@ -3994,3 +3994,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: ordered core passages
 
 [Proof](../results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) and [Node replay](../results/chvatal-toughness/check_core_ordered_passage.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: inward branching
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) and [Node replay](../results/chvatal-toughness/check_core_branching.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
