@@ -32,7 +32,7 @@ One may take $`|\mathcal U|\le|\mathcal X||\mathcal A||\mathcal Y||\mathcal Z|+3
 r>\max_{Q:\,D_K=L=0}\min\{F,B+R\}. \tag{2}
 ```
 
-For the general channel the threshold on the right is the auxiliary bound of [El Gamal, Gohari and Nair, Remark 4, equation (9)](https://arxiv.org/pdf/2101.11139). Indeed the constraints impose the specified channel and $`U\to(X,A,Z)\to Y`$, under which $`F=I(X;Y,U\mid A)-I(U;X\mid A,Z)`$. Their auxiliary is called $`V`$. In the primitive case the threshold is the two-inequality version of their Proposition 1. The result here bounds success at every block length, even when the rate is below the cut-set upper bound but above (2). Whether the threshold is achievable in general remains open.
+For the general channel the threshold on the right is the auxiliary bound of [El Gamal, Gohari and Nair, Remark 4, using (5) and (6)](https://arxiv.org/pdf/2101.11139). Indeed the constraints impose the specified channel and $`U\to(X,A,Z)\to Y`$, under which $`F=I(X;Y,U\mid A)-I(U;X\mid A,Z)`$. Their auxiliary is called $`V`$. In the primitive case the threshold is the two-inequality version of their Proposition 1. The result here bounds success at every block length, even when the rate is below the cut-set upper bound but above (2). Whether the threshold is achievable in general remains open.
 
 ## Proof
 
@@ -108,4 +108,4 @@ For multiple components, the component term cancels in the difference on the lef
 
 Therefore $`F\le C+(L_0-1)I(U;Z\mid X)`$, whereas $`B+R\le C+R-I(U;Z\mid X)`$. Their convex combination with weights $`1/L_0`$ and $`1-1/L_0`$ is at most $`C+(1-1/L_0)R`$. This bounds the threshold in (2). In the binary weak-relay case every fixed communication rate above $`1-h_2(p_1)+\rho^2 R`$ thus forces exponentially vanishing success.
 
-[Sources and author audit](AUDIT.md)
+[Exponential converse with both auxiliaries](TWO-AUXILIARIES.md) · [Sources and author audit](AUDIT.md)
