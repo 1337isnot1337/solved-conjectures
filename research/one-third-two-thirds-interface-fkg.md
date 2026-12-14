@@ -22,6 +22,18 @@ w(f\wedge g)w(f\vee g)=w(f)w(g).
 
 By the [finite FKG inequality](https://doi.org/10.1007/BF01651330), increasing events are positively associated. In particular, any two forward interface comparison events are positively correlated, as are any two backward events. A forward and a backward event are negatively correlated. The same valid conclusions hold after fixing an arbitrary list of compatible interface comparisons: each conditions a coordinate by an upper or lower bound, and the intersection remains a distributive sublattice with the same weight identity.
 
+## Total positivity of the crossing envelope
+
+The joint distribution of t and h has nonnegative two-by-two minors. More explicitly, let N(u,v) be its unnormalized mass, allowing empty fibers. For u_1≤u_2 and v_1≤v_2,
+
+```math
+N(u_1,v_2)N(u_2,v_1)\le N(u_1,v_1)N(u_2,v_2).
+```
+
+Apply the [Ahlswede–Daykin four-functions inequality](https://doi.org/10.1137/0136030) on the legal shuffle lattice, taking the weight restricted to the two off-diagonal fibers as the input functions and to the two diagonal fibers as the output functions. For any two paths in the off-diagonal fibers the join has parameters (u_1,v_1) and the meet (u_2,v_2), since both parameter maps reverse meet and join. The pointwise product hypothesis is therefore exactly the preceding weight identity; if either input vanishes it is trivial. The resulting sum inequality gives the claim. It remains true after imposing extra compatible interface comparisons, since their path set is a sublattice and the parameter formulas for meet and join are unchanged.
+
+In particular, conditional on a larger positive-mass demand on the L tail, the demanded R head increases in the monotone likelihood-ratio sense expressed by these cross-product inequalities. The corresponding stochastic dominance follows by summing the inequalities for v_1 below and v_2 above any chosen threshold and dividing by the two positive row masses. This is a statement about the exposed crossing envelope, not the general cross-product conjecture for three element ranks.
+
 ## Stochastic bounds and exterior comparisons
 
 Both t and h are nonincreasing in the coordinatewise order on f. Thus the positive product weight w is increasing. Applying FKG to uniform legal shuffles shows that the actual shuffle stochastically dominates the uniform shuffle of the bare two-chain poset in the forward direction. Inverted comparison probabilities, including the probability that the first B precedes the last A, cannot be larger than in the bare interface. In particular if that bare crossing probability is at most one half and either full side admits a half-balanced pair, the [low-crossing golden certificate](https://github.com/1337isnot1337/solved-conjectures/blob/9f979a2a660cc56eb6f3c3554974e81003e8f178/research/one-third-two-thirds-two-chain-interface.md) applies uniformly over those bulk sides.
