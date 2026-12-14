@@ -4,6 +4,9 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -1788,6 +1791,17 @@ The [sharp-maximum checker](../results/barrett-evans-hall-kempton-dandelion/chec
 
 Run `python3 results/liang-slice-period/check.py` for the exact recurrence on 684 transfer representatives. The [audit](../results/liang-slice-period/AUDIT.md) gives instructions for the independent labeled C++ evaluator. The [all-three-heap supplement](../results/liang-slice-period/THREE-HEAPS.md) has its own [exact checker](../results/liang-slice-period/all_three.py).
 
+The scoped Lean gate rebuilds `Conjectures.LiangSlicePeriod` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.LiangSlicePeriod \
+  --require LiangSlicePeriod.bulk_formula_and_failure \
+  --require LiangSlicePeriod.exact_periods \
+  --require LiangSlicePeriod.not_diagonalPeriod_five \
+  --out /tmp/liang-slice-period-check
+```
+
 ## Liang’s 0.3123 slice problem
 
 Run `python3 results/liang-03123-slice/verify.py` for the exact recurrence closure and 169 bulk cases. The [audit](../results/liang-03123-slice/AUDIT.md) gives instructions for the independent C++ verifier.
@@ -2551,6 +2565,14 @@ The [Hadamard order-2396 replay](../results/hadamard-2396/) compares the C++ out
 
 The partial-result entries contain their replay commands for the [Frankl generator theorems](../results/frankl-generator-families/), [two-speed insertion](../results/lonely-runner-two-insertions/) and [abelian cover certificate and sharpness example](../results/erdos-gyarfas-abelian-covers/). Their current formalized scope and remaining dependencies are recorded in the [Lean status](lean-status.md).
 
+For the unranked [four-port residue theorem](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_port_residue_splices.py`. The [audit](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md) also links the separate repeated-port peeling proof, which requires no search.
+
+The [port-free Pfaffian audit](../results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md) records the prior theorem inputs and the supplemental `python3 results/erdos-gyarfas-abelian-covers/verify_port_free_pfaffian_barrier.py` replay.
+
+The [isolated-center tight-cut path](../results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](../results/erdos-gyarfas-abelian-covers/CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](../results/erdos-gyarfas-abelian-covers/CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution. Run `python3 results/erdos-gyarfas-abelian-covers/verify_clean_thin_runs.py` for the finite boundary-transition audit.
+
+The [four-defect allowed-component restriction](../results/erdos-gyarfas-abelian-covers/NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](../results/erdos-gyarfas-abelian-covers/SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](../results/erdos-gyarfas-abelian-covers/MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review. Run `python3 results/erdos-gyarfas-abelian-covers/verify_mixed_overlap_end.py` for the finite end-interface replay.
+
 For the unranked mixed-seam Erdős–Gyárfás certificate, run `python3 results/erdos-gyarfas-abelian-covers/verify_ring_window.py`. It cross-checks finite integer interval conditions, not the graph proof or the general conjecture. [Scope and audit](../results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md).
 
 For the unranked [saturated-arm interval theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_arm_intervals.py`. [Scope and replay](../results/erdos-gyarfas-abelian-covers/SATURATED-ARM-CYCLE-INTERVALS-AUDIT.md).
@@ -2562,6 +2584,34 @@ For the [exterior-return interval](../results/erdos-gyarfas-abelian-covers/EXTER
 For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-EAR-BLOCK-SEPARATION.md) and [ladder excursion theorem](../results/erdos-gyarfas-abelian-covers/SATURATED-STRIP-RETURN-EXCLUSION.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_short_ear_block_separation.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_saturated_strip_excursions.py`.
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
+
+## Checking cuts, conformal cycles and rails
+
+For the separate [exterior matching criterion](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching.py` for a finite arithmetic replay. [Scope and audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md).
+
+For the unranked [four-edge conformal crossing criterion](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_edge_conformal.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-EDGE-CONFORMAL-AUDIT.md).
+
+For the [exact cap transfer](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_seam_conformal_transfer.py`. [Transfer scope and audit](../results/erdos-gyarfas-abelian-covers/CONFORMAL-CAP-TRANSFER-AUDIT.md).
+
+For the unranked [Pfaffian edge-avoidance theorem](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_pfaffian_edge_avoidance.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/PFAFFIAN-EDGE-AVOIDANCE-AUDIT.md).
+
+For the unranked [odd-subdivision exterior routes](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES.md) result, run `python3 results/erdos-gyarfas-abelian-covers/verify_odd_subdivision_routes.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/ODD-SUBDIVISION-ROUTES-AUDIT.md). For the fourth-layer column capacity replay, run `python3 results/erdos-gyarfas-abelian-covers/verify_layer_four_column_capacity.py`.
+
+For the unranked [four-destination exterior exchange](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_destination_exchanges.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/FOUR-DESTINATION-EXCHANGES-AUDIT.md).
+
+For the unranked [two-ear core surgery](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_two_ear_core_surgery.py`. [Scope and audit](../results/erdos-gyarfas-abelian-covers/TWO-EAR-CORE-SURGERY-AUDIT.md).
+
+For the Erdős–Gyárfás two-permutation strip theorem run `python3 results/erdos-gyarfas-abelian-covers/verify_repeated_strip_cycles.py`. The [author audit](../results/erdos-gyarfas-abelian-covers/TWO-PERMUTATION-STRIP-AUDIT.md) separates physical replay from the written proof.
+
+For the [Erdős–Gyárfás matching-period obstruction](../results/erdos-gyarfas-abelian-covers/MATCHING-PERIOD-COLLAPSE.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_matching_period_collapse.py`. It replays both period-collapse operations at fixed girth cutoffs; the stated all-cutoff result is written, not finite.
+
+For [full rail strips](../results/erdos-gyarfas-abelian-covers/FULL-RAIL-STRIP-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_full_rail_strip.py`. It checks exact switch lengths, disjointness, and actual rail/rung witnesses; the proof is not computational.
+
+For the [asynchronous rail criteria](../results/erdos-gyarfas-abelian-covers/ASYNCHRONOUS-RAIL-CYCLES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_asynchronous_rails.py`. It checks edge-color extraction and exact physical cycles with nonaligned rungs.
+
+For the [least conformal cycle ear theorem](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-CYCLE-EARS.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_conformal_cycle_ears.py`. It checks both physical conformal closings, the short-ear interval, and the five-edge gate conditions.
+
+The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFORMAL-EAR-SUPPLEMENTS-AUDIT.md) lists the exact replay commands and their limited scope.
 
 ## Analytic proofs without computation
 
@@ -3488,6 +3538,54 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
 
+### Bermond–Thomassen: weighted modules and sparse cycle incidence
+
+[Virtual module profiles](../results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md), [Weighted feedback pivots](../results/bermond-thomassen-digons/WEIGHTED-TRANSVERSAL-SUBSTITUTION.md), [Quotient avoidance](../results/bermond-thomassen-digons/WEIGHTED-QUOTIENT-AVOIDANCE.md), [Pseudoforest rounding](../results/bermond-thomassen-digons/PSEUDOFOREST-FRACTIONAL-ROUNDING.md), and [Incidence treewidth two](../results/bermond-thomassen-digons/INCIDENCE-TREEWIDTH-TWO.md) with [audit](../results/bermond-thomassen-digons/AUDIT.md#packing-profiles-and-weighted-quotient-transversals). The exact minimum-degree applications have separate structural hypotheses. No independent review.
+
+### Bermond–Thomassen: safe substitution and completion complexity
+
+[Substitution closure](../results/bermond-thomassen-digons/SUBSTITUTION-CLOSURE.md), [Packing-safe completion complexity](../results/bermond-thomassen-digons/PACKING-SAFE-COMPLETION.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#safe-substitution-and-completion-complexity). Cycle counts are preserved on induced subsets in the recognized substitution class; hardness applies to detecting a completion certificate only.
+
+### Bermond–Thomassen: conservative closure and domination
+
+[Digon-deletion domination](../results/bermond-thomassen-digons/DIGON-DOMINATION.md) and [Triangle-preserving completion](../results/bermond-thomassen-digons/TRIANGLE-PRESERVING-CLOSURE.md), with [written audit](../results/bermond-thomassen-digons/AUDIT.md#conservative-closure-and-domination). These are sufficient certificates for the cycle packing result at the exact degree threshold. No independent review.
+
+### Bermond–Thomassen: tournament remainders
+
+[Component–block flow](../results/bermond-thomassen-digons/COMPONENT-BLOCK-FLOW.md), [Tournament-remainder complexity](../results/bermond-thomassen-digons/TOURNAMENT-REMAINDER-HARDNESS.md), and [audit](../results/bermond-thomassen-digons/AUDIT.md#componentblock-flow). The exact Hall criterion for clique blocks and the degree-two hardness boundary concern the tournament-remainder certificate only; no independent review.
+
+### Bermond–Thomassen: matched hole covers
+
+[Matched hole covers](../results/bermond-thomassen-digons/MATCHED-HOLE-COVER.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#matched-hole-covers). A fixed missing-pair cover can be tested by bipartite matching; no algorithm for selecting such a cover or result for unrestricted inputs is claimed.
+
+### Bermond–Thomassen: joint degree and digon structure
+
+[Two-degree digon shell](../results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](../results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#joint-degree-digon-obstructions). The exact obstruction concerns digons only; the ordinary cycle-packing consequence through order three times the target plus two requires the extra degree hypothesis.
+
+### Bermond–Thomassen: heterogeneous two-interface closure
+
+[Heterogeneous two-interface closure](../results/bermond-thomassen-digons/HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#heterogeneous-two-interface-closure). Exact worst-case matching for prescribed endpoints and arbitrary four omission profiles, with an explicit sharp uniform-cap formula and a transfer using fixed matchings elsewhere. Written self-audit only.
+
+### Bermond–Thomassen: witness selection and loss barriers
+
+[Private-repair robustness complexity](../results/bermond-thomassen-digons/PRIVATE-REPAIR-ROBUSTNESS-HARDNESS.md) and [Independent-witness label hardness](../results/bermond-thomassen-digons/INDEPENDENT-WITNESS-LABEL-HARDNESS.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#witness-selection-and-loss-barriers). Includes a polynomial surplus criterion for all-unit deficits, a polynomial test for fixed total private-repair demand, and hardness with one variable deficit or with two identical-neighborhood witness choices. These are decision problems about the supplied suppression cut, not the unrestricted conjecture.
+
+### Bermond–Thomassen: rank-sensitive length-two repair cuts
+
+[Rank-sensitive length-two repair cuts](../results/bermond-thomassen-digons/LENGTH-TWO-REPAIR-FLOW.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#rank-sensitive-length-two-repair-cuts). Exact flow and cut certificate under the specified length and witness constraints, including a characterization after witness losses; not unrestricted suppression or a general packing theorem.
+
+### Bermond–Thomassen: choosing a shared-port repair
+
+[Shared-port certificate complexity](../results/bermond-thomassen-digons/SHARED-PORT-COMPLEXITY.md) and [audit](../results/bermond-thomassen-digons/AUDIT.md#choosing-a-shared-port-repair). Two listed choices reduce to 2-SAT, while exactly three actual choices are NP-complete in the stated oriented family. The written argument is self-audited; no independent review or conjecture resolution.
+
+### Bermond–Thomassen: shared-path and guarded repairs
+
+[Shared-port suppression](../results/bermond-thomassen-digons/SHARED-PORT-SUPPRESSION.md), [Compatible repair pairs](../results/bermond-thomassen-digons/COMPATIBLE-REPAIR-PAIRS.md), [Guarded repairs](../results/bermond-thomassen-digons/GUARDED-REPAIRS.md). The matching test detects co-occurrence in some packing, while the weighted path criterion is exact only for fractional separate-cycle linkage. The guard test assumes fixed routes and protected cycles. [Audit](../results/bermond-thomassen-digons/AUDIT.md#shared-path-and-guarded-repairs). Written self-audit only.
+
+### Bermond–Thomassen: fractional bounds and rounding
+
+[Strict bound](../results/bermond-thomassen-digons/STRICT-FRACTIONAL.md), [repair costs](../results/bermond-thomassen-digons/FRACTIONAL-REPAIR-COST.md), [local certificate](../results/bermond-thomassen-digons/FRACTIONAL-LOCAL-CERTIFICATE.md), and [thin-support rounding](../results/bermond-thomassen-digons/THIN-FRACTIONAL-ROUNDING.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#fractional-bounds-and-rounding). Direct self-audit only. No general integer rounding or half-unit fractional gap claimed. The [greedy deletion obstruction](../results/bermond-thomassen-digons/GREEDY-DELETION-OBSTRUCTION.md) refutes an intermediate strategy, not the conjecture.
+
 ### Bermond–Thomassen: cut and boundary criteria
 
 [Two-sided cuts](../results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid gates](../results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](../results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md); see [audit](../results/bermond-thomassen-digons/AUDIT.md#two-sided-cuts-and-paid-gates). Scoped packing restrictions and a characterization of local predecessor positivity. Direct self-audit, no independent review.
@@ -3545,3 +3643,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 [Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
+
+The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) and [Pfaffian witness](../results/erdos-gyarfas-abelian-covers/ODD-THREE-MARK-PFAFFIAN-WITNESSES.md) are written structural arguments. No Lean verification or independent review is claimed.
+
+[The two-nonplanar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and [occupied-slot switching](../results/erdos-gyarfas-abelian-covers/EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md) are written structural partials. No Lean or independent review.
