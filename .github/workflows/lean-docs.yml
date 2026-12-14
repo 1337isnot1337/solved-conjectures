@@ -2,6 +2,11 @@ name: Lean documentation
 on:
   pull_request:
     branches: [main, research]
+  # Pushes to main and the nightly run check every Markdown file.
+  push:
+    branches: [main]
+  schedule:
+    - cron: '53 5 * * *'
   workflow_dispatch:
 
 permissions:
@@ -10,7 +15,7 @@ permissions:
 # Keep both required contexts on every PR, including non-Markdown changes.
 concurrency:
   group: documentation-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   markdown:
@@ -32,6 +37,9 @@ jobs:
         run: python scripts/check_lean_docs.py --changed-since "$BASE_REF"
 
   github-math:
+    # Pull requests check what they change; GitHub's renderer is not called for
+    # the whole tree on every push.
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:

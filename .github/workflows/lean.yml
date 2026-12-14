@@ -27,11 +27,16 @@ on:
       - '!.github/workflows/lean-docs.yml'
   pull_request:
     paths: *lean_inputs
+  # A complete nightly run of main, which the planner never narrows.
+  schedule:
+    - cron: '41 3 * * *'
   workflow_dispatch:
-# Serialize the complete artifact chain, not just its final audit.
+# Serialize the complete artifact chain, not just its final audit. A newer push
+# or pull request commit cancels the superseded run; scheduled and manual runs
+# queue instead, so each one finishes.
 concurrency:
   group: accepted-lean-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 jobs:
   plan:
     name: Select accepted-source verification

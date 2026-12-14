@@ -1,8 +1,9 @@
 name: verify conjecture results
 on:
-  # Check proposed changes once, and direct research edits.
+  # Pull requests run the steps their change can affect. Pushes to main and
+  # research, the nightly schedule and manual runs run every step.
   push:
-    branches: [research]
+    branches: [main, research]
     paths: &computations
       - 'results/**'
       - 'docs/research-results/**'
@@ -29,6 +30,8 @@ on:
       - '.github/workflows/verify.yml'
   pull_request:
     paths: *computations
+  schedule:
+    - cron: '23 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -36,7 +39,8 @@ permissions:
 
 concurrency:
   group: computational-results-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # A newer push or pull request commit supersedes the running check.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   verify:
