@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md). A weighted matching optimizes two-request repairs of a fixed packing without assuming a bipartite missing-pair graph.
+
 ## 14 December 2026 — Tournament completion for Bermond–Thomassen
 
 [Structural partial](results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md). Near-tournament oriented graphs with bounded missing-pair matching number meet the exact threshold for large packings. The unrestricted conjecture remains open.
