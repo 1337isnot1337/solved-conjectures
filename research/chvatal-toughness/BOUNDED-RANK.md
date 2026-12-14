@@ -25,7 +25,7 @@ This is the [matroid union rank formula](https://dwest.web.illinois.edu/pubs/mat
 ```math
 (2k+\lceil k m_i/t\rceil+2)/2\le k+3/2+(k/2t)m_i
 ```
-visits. At $k=12$, $t\ge12$, $m_i\ge36$, this is at most $m_i-m_i/t$; the limiting calculation is $23(1-4/6)>15/2$. Hence every clique has at least $m_i/t$ spare loop slots. For any nonempty set of unused labels, deleting all the cliques they touch isolates those labels and leaves at least two components (the independent cut has at least two labels). Toughness pays at least $t$ times the number of those labels in total deleted clique order. Hall's theorem assigns each unused label a loop using the spare slots, and the exact Euler lift gives a Hamilton cycle of the original graph.
+visits. At $k=6$, $t\ge6$, $m_i\ge23$, this is at most $m_i-m_i/t$; the limiting calculation is $23(1-4/6)>15/2$. Hence every clique has at least $m_i/t$ spare loop slots. For any nonempty set of unused labels, deleting all the cliques they touch isolates those labels and leaves at least two components (the independent cut has at least two labels). Toughness pays at least $t$ times the number of those labels in total deleted clique order. Hall's theorem assigns each unused label a loop using the spare slots, and the exact Euler lift gives a Hamilton cycle of the original graph.
 
 The argument deliberately separates three costs: the factor $\binom r2$ for retaining possible crossings after deletion, the bounded label multiplicity incurred by rounding, and the physical loop reserve. Removing dependence on rank, or replacing the uniformly attached cliques by arbitrary components with actual restricted ports, is not justified by this proof.
 
