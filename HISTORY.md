@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Physical receivers for independent cut lifting
+
+[Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Borg signed-set strictness
 
 The [written proof](results/borg-signed-set-strictness/PROOF.md) resolves the strictness statement using equality in ordered weighted sums and reverse-shift connectivity. Borg’s reduction and Chang–Liu–Liu already imply the weak star bound. The [mixed-alphabet theorem](results/borg-signed-set-strictness/HETEROGENEOUS.md) gives the corresponding criterion with different alphabet sizes. No independent review or Lean verification.
