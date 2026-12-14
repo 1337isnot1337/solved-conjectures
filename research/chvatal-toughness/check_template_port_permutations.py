@@ -83,6 +83,54 @@ class Template:
         return True
 
 
+
+def joint_rare(r,rng):
+    labels=[0,1,2]*r+[1,0,2]
+    n=len(labels)
+    visits={i:[v for v in range(n) if labels[v]==i] for i in range(3)}
+    T=Template(labels,{i:[] for i in visits})
+    v0=next(v for v in visits[0] if labels[v-1]==1)
+    v1=next(v for v in visits[1] if labels[v-1]==2)
+    pool0=T.pools[T.pool[v0]];pool1=T.pools[T.pool[v1]]
+    assert len(pool0)==len(pool1)==r+1
+    # Force identity to be a bad arrangement for both frozen one-sided problems.
+    special_slot=v0;special_token=v1
+    bad=[(v0,h,v0,special_slot) for h in visits[0]]
+    bad += [(v1,special_token,v1,s) for s in pool1]
+    probs=[Fraction(1,len(visits[labels[v]])*len(T.pools[T.pool[j]]))
+           for v,h,j,s in bad]
+    for e,(v,h,j,s) in enumerate(bad):
+        load=sum(p for k,((v2,h2,j2,s2),p) in enumerate(zip(bad,probs)) if k!=e
+                 and ((labels[v2]==labels[v] and (v2==v or h2==h))
+                      or (T.pool[j2]==T.pool[j] and (j2==j or s2==s))))
+        assert load<=Fraction(1,4) and probs[e]<Fraction(1,2)
+    assert all(any(v==v0 and h==t and s==special_slot for v,h,j,s in bad)
+               for t in visits[0])
+    assert all(any(v==v1 and h==special_token and s==t for v,h,j,s in bad)
+               for t in pool1)
+    A={};P={}
+    for group in T.pools:
+        C=group[:];rng.shuffle(C);A.update(zip(group,C))
+    for group in visits.values():
+        C=group[:];rng.shuffle(C);P.update(zip(group,C))
+    rounds=0
+    while True:
+        flaws=[(v,h,j,s) for v,h,j,s in bad if P[v]==h and A[j]==s]
+        if not flaws:break
+        v,h,j,s=flaws[0]
+        w=rng.choice(visits[labels[v]])
+        z=rng.choice(T.pools[T.pool[j]])
+        P[v],P[w]=P[w],P[v];A[j],A[z]=A[z],A[j]
+        rounds+=1;assert rounds<1000
+    sequence=[]
+    for v in range(n):sequence += [A[v],(P[v],0),(P[v],1)]
+    assert len(sequence)==len(set(sequence))==3*n
+    triples={(v,h,j,s) for v,h,j,s in bad}
+    assert all((v,P[v],v,A[v]) not in triples and
+               (v,P[v],(v+1)%n,A[(v+1)%n]) not in triples for v in range(n))
+    return rounds
+
+
 def main():
     rng=Random(390)
     choices=literal=formulas=repairs=0
@@ -121,6 +169,9 @@ def main():
                     for a,b in permutations(typ,2))
             assert bad==q*(q-1)-(q-d)*(q-d-1)+x*(x-1)+y*(y-1)
             formulas+=1
+    swaps=sum(joint_rare(r,rng) for r in range(4,27) for _ in range(8))
+    assert swaps>0
+    print(f'184 joint-only placements certified and lifted; {swaps} sampled canonical resamplings')
     print(f'{choices} exact pool-mean comparisons, {literal} literal derandomized lifts, {repairs} repaired failed placements, {formulas} reversible-pair formulas')
 
 if __name__=='__main__':
