@@ -153,3 +153,30 @@ for(let t=5;t<=7;t++)for(const type of ['four','two-triangle']){
 }
 const near={nearCases,nearCuts,nearK,nearO,nearLinks};
 console.log(JSON.stringify(near));
+
+let checked=0, pairs=0;
+for(const [k,o,c,kin] of [[2,5,6,1],[2,4,6,0],[2,4,4,1]]){
+ const total=k+o, O=ar(k,total);
+ const lists=O.flatMap(a=>O.filter(b=>b>a).map(b=>[a,b]));
+ const crosses=ar(0,k).flatMap(a=>O.map(b=>[a,b]));
+ function ok(E,ignore=null){
+  const G=Array.from({length:total},()=>[]);
+  E.forEach(([a,b],i)=>{if(ignore&&ignore.has(i))return;G[a].push({x:a,y:b});G[b].push({x:b,y:a})});
+  return paths(G,k).filter(x=>x!==undefined).length;
+ }
+ const pc=x=>{let y=0;for(;x;x&=x-1)y++;return y};
+ for(let x=0;x<1<<lists.length;x++){
+  if(pc(x)!==o-1)continue;
+  const E0=lists.filter((_,i)=>x>>i&1);
+  if(ok(E0)!==o)continue;
+  for(let z=0;z<1<<crosses.length;z++){
+   if(pc(z)!==c)continue;
+   const E=E0.concat(crosses.filter((_,i)=>z>>i&1),kin?[[0,1]]:[]);
+   let D=Array(total).fill(0);for(const [a,b] of E){D[a]++;D[b]++}
+   if(D.some(d=>d<2||d%2)||ok(E)!==total)continue;
+   const f=ar(E0.length,E.length).find(f=>ar(0,E0.length).every(e=>ok(E,new Set([f,e]))===total));
+   assert(f!==undefined,{E,D,k,o,c});checked++;pairs+=E0.length;
+  }
+ }
+}
+console.log(JSON.stringify({checked,pairs}));
