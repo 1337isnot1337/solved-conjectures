@@ -121,3 +121,5 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+The [three-deletion closure](SIX-SINGLETONS-SIX-SHORT-PLANAR-THREE-DELETIONS-FINAL.md) excludes the cubic planar profile with all three doubled incidences deleted, under the six-short branch hypotheses.
