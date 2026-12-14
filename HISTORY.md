@@ -4,6 +4,18 @@
 
 Published NHLOCAL’s answer to the question Larsson, Saha and Yokoo left open after Definition 48 of their paper on subtraction games in more than one dimension. The colouring rules of their Figure 17 give the losing positions of the two-heap game with moves (1,2), (3,4), (4,6), and an explicit formula gives every Sprague–Grundy value of every positive scaling. NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2), and the repository ported the Lean to its toolchain. Jiaheng Jin’s later proof of the same answer cites NHLOCAL’s post. The review was by a repository agent, with no independent human review. [Result](results/lsy-figure-17-arithmetic-additive/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
 
+## 14 December 2026 — The signed three-stamp range for h ≡ 59 (mod 60)
+
+Published NHLOCAL’s partial result on van Doorn, Monticone and Nathanson’s signed postage-stamp problem, developed with OpenAI ChatGPT (GPT-6.2). Earlier results left only the odd class $`h\equiv 59 \pmod{60}`$ for three-element sets. For $`h=60k-1`$ the largest initial interval is Stöhr’s optimum minus 4, or minus 6 when $`7\mid k`$, and all extremal sets are classified. The review was by a repository agent, with no independent human review. [Result](results/signed-three-stamp-exceptional-class/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 14 December 2026 — The sharp i-Mark gap and a cyclic additive (511, 7, 1)-design
+
+Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT (GPT-6.2). In i-Mark with moves −1, ÷2 and ÷3, Grundy value 3 recurs within every 240 positions and 240 is optimal, answering Friman and Nivasch’s open question. An explicit cyclic EA(2⁹)-additive (511, 7, 1)-design answers the least open case of Buratti, Galici, Montinaro, Nakić and Wassermann. The repository wrote its own checkers; the review was by a repository agent, with no independent human review. [i-Mark result](results/imark-grundy-three-gap/) · [Design](results/cyclic-additive-steiner-511/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 14 December 2026 — Bevan’s two-coin asymptotic
+
+Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
+
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.

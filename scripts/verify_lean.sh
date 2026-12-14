@@ -3933,6 +3933,7 @@ modules=(
   Conjectures.FuTangHanZengGamma.Main
   Conjectures.FuTangHanZengGamma
   Conjectures.FernandesTwoTokenChromatic
+  Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
 )
 # Build proof modules one at a time so independent certificate reductions do
