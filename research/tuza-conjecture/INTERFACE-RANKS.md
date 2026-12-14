@@ -44,7 +44,7 @@ For an arbitrary three-edge interface the same construction always gives tau(G)â
 
 * The global packing gain is one. Every separator edge is individually active in one unique piece i. No other piece gains on a proper subset, and at least one other piece gains on the full interface.
 * In piece i, the minimum cover size on T is 2b_i+min(2,|T|), and every minimum cover of the full piece avoids the interface.
-* In every other piece, all proper interface restrictions have cover size exactly 2b_j. A piece which gains on the full interface exhibits three disjoint one-port triangles. In its baseline graph, deleting the two private edges of any one of those triangles drops the packing count by one; the four private edges of any two drop it by two; all six private edges together drop it by only two.
+* In every other piece, all proper interface restrictions have cover size exactly 2b_j. If all edge subgraphs of the pieces also obey Tuza, a piece which gains on the full interface exhibits three disjoint one-port triangles. In its baseline graph, deleting the two private edges of any one of those triangles drops the packing count by one; the four private edges of any two drop it by two; all six private edges together drop it by only two.
 
 Here is the argument. Zero global gain is covered by uniting full local covers. Gain at least two is covered by buying all three edges. For global gain one the same inactive-singleton argument as for the triangle interface proves the first assertions about activity and proper subsets. The general bound follows by buying all three edges and using baseline covers. Some non-active piece must gain on the full interface, since otherwise the full local covers sum to at most 2B+2.
 
