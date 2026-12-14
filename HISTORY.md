@@ -60,6 +60,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
 
+## 14 December 2026 — Sharp threshold for the Brown–Mol family
+
+[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
+
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
 [Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.
