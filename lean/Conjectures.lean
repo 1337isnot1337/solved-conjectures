@@ -2208,3 +2208,4 @@ import Conjectures.FuTangHanZengGamma.Main
 import Conjectures.FuTangHanZengGamma
 import Conjectures.FernandesTwoTokenChromatic
 import Conjectures.BevanTwoCoin
+import Conjectures.LSYFigure17

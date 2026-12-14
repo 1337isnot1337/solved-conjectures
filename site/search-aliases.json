@@ -941,5 +941,6 @@
   "imark-grundy-three-gap": ["i-Mark", "Friman", "Nivasch", "Sprague-Grundy", "Grundy value 3", "subtraction and division game", "arXiv:2007.00721"],
   "cyclic-additive-steiner-511": ["additive design", "additive Steiner 2-design", "EA(512)", "2-(511,7,1)", "Buratti", "Nakić", "Wassermann", "Singer cycle", "arXiv:2511.01073"],
   "signed-three-stamp-exceptional-class": ["postage stamp problem", "signed postage stamp", "h-basis with a negative element", "Stöhr", "van Doorn", "Monticone", "Nathanson", "arXiv:2610.19470"],
-  "bevan-two-coin-asymptotic": ["A165885", "OEIS A165885", "David Bevan", "two coins", "coin denominations", "postage stamp", "minimum-sum basis of order two"]
+  "bevan-two-coin-asymptotic": ["A165885", "OEIS A165885", "David Bevan", "two coins", "coin denominations", "postage stamp", "minimum-sum basis of order two"],
+  "lsy-figure-17-arithmetic-additive": ["arithmetic additive", "two-dimensional subtraction game", "vector subtraction game", "Larsson", "Saha", "Yokoo", "Figure 17", "P-positions", "arXiv:2307.12458"]
 }
