@@ -511,3 +511,163 @@ for t in range(2, 13):
     assert sorted(X) == sorted(Y) == sorted(home)
     assert all({i, j} <= P for i, j, P in zip(X, Y, ports))
 print('11 two-layer obstruction and compression witness replays')
+# Three pair-component transversals: replay exact cuts and physical Euler lifts.
+def three_transversal_replay():
+    import random
+    rng = random.Random(2342)
+    lifts = {"same": 0, "opposite-center": 0, "tight-center": 0}
+    for t in range(2, 7):
+        q = 2*t+1
+        all_q = set(range(q))
+        demand = [t]*q
+        for trial in range(50):
+            cuts = sorted(rng.sample(range(1, q), 2))
+            C = [list(range(a, b)) for a, b in zip([0]+cuts, cuts+[q])]
+            F = [(i, j) for P in C for i, j in zip(P, P[1:])]
+            A = [{x,y} for x,y in F]
+            parts = [[P[::2], P[1::2]] for P in C]
+            color = [rng.randrange(2) if parts[i][1] else 0 for i in range(3)]
+            S = [set(parts[i][color[i]]) for i in range(3)]
+            u = [rng.choice(sorted(s)) for s in S]
+            v = [rng.choice(sorted(s)) for s in S]
+            opposite = None
+            if trial%3==0:
+                opposite = next(i for i in range(3) if len(C[i])>=2)
+                v[opposite] = rng.choice(parts[opposite][1-color[opposite]])
+            A += [set(u),set(v)]
+            if trial%3==1:
+                want = rng.randrange(3)
+                I = set().union(*[S[i] if i==want else set(C[i])-S[i] for i in range(3)])
+                h = t*(len(I)+1)-sum(bool(a&I) for a in A)
+                if not (0<=h<=q*t-len(A)):
+                    continue
+                A += [all_q]*h+[all_q-I]*(q*t-len(A)-h)
+            else:
+                A += [all_q]*(q*t-len(A))
+            fam = [{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+            slack = {frozenset(I):sum(bool(a&I) for a in A)-t*len(I) for I in fam}
+            if min(slack.values())<t:
+                continue
+            if opposite is None:
+                risks = [set().union(*[S[i] if i==j else set(C[i])-S[i] for i in range(3)]) for j in range(3)]
+                tight = [i for i,P in enumerate(risks) if slack[frozenset(P)]==t]
+                assert len(tight)<=1
+                center = tight[0] if tight else 0
+                lifts["tight-center" if tight else "same"]+=1
+            else:
+                center = opposite
+                lifts["opposite-center"]+=1
+            j,k = [i for i in range(3) if i!=center]
+            E = F+[(u[center],u[j]),(v[center],v[k])]
+            for I in fam:
+                a = sum((x in I)!=(y in I) for x,y in E)
+                b = sum(x not in I and y not in I and bool(A[s]&I) for s,(x,y) in enumerate(E))
+                assert a+2*b<=2*slack[frozenset(I)]
+            groups = [[i] for i in range(len(A))]
+            reserve = [(i,s) for s,e in enumerate(E) for i in e]
+            assert partial_hub(demand,A,groups,reserve)
+    assert all(lifts.values()), lifts
+    print("Three-pair-component transversal lifts:", lifts)
+
+three_transversal_replay()
+
+# Even-path witness supports, including one shared witness-path overlap.
+def monochromatic_bridge_replay():
+    counter = [0, 0]
+    for overlap in (0,1):
+        for c in range(3,7):
+            q = 3*c
+            if (q%2) == overlap:
+                q += 1
+            t = q//2
+            assert q-1+overlap==2*t
+            C = [list(range(3*i,3*i+3)) for i in range(c)]
+            if q>3*c:
+                C[-1].append(q-1)
+            F = [(i,j) for P in C for i,j in zip(P,P[1:])]
+            E = F+[(C[0][0],P[0]) for P in C[1:]]
+            A = [set(e) for e in F]
+            support = []
+            for i,P in enumerate(C[1:]):
+                s = {C[0][0],P[0]}
+                path = set()
+                Q = C[0] if overlap and i<2 else P
+                s.add(Q[2])
+                path.update(zip(Q[:2],Q[1:3]))
+                A.append(s)
+                support.append(path)
+            collisions = [(i,j) for i,P in enumerate(support) for j,Q in enumerate(support[:i]) if P&Q]
+            assert len(collisions)==overlap
+            A += [set(range(q))]*(t*q-len(A))
+            assert len(A)==q*t
+            B=A[:len(E)]
+            for mask in range(1,(1<<q)-1):
+                has = lambda i: bool(mask>>i&1)
+                cross = sum(has(x)!=has(y) for x,y in E)
+                foreign = [s for s,(x,y) in enumerate(E) if not has(x) and not has(y) and any(map(has,B[s]))]
+                assert all(s>=len(F) for s in foreign)
+                assert cross+2*len(foreign)<=q-1+overlap
+            assert partial_hub([t]*q,A,[[i] for i in range(len(A))],[(i,s) for s,e in enumerate(E) for i in e])
+            counter[overlap]+=1
+    print("Disjoint and overlapping monochromatic bridge witness lifts:",counter)
+
+monochromatic_bridge_replay()
+
+# The two remaining parity distances for actual physical transversals.
+def unrestricted_transversal_replay():
+    import random
+    rng = random.Random(2347)
+    counts = {"distance2":0,"distance3":0,"complement-tight":0}
+    for t in range(3,6):
+        q=2*t+1
+        allq=set(range(q))
+        for trial in range(60):
+            size=[2,2,2]
+            for i in range(q-6):
+                size[rng.randrange(3)]+=1
+            bounds=[0,size[0],size[0]+size[1],q]
+            C=[list(range(bounds[i],bounds[i+1])) for i in range(3)]
+            F=[(i,j) for arr in C for i,j in zip(arr,arr[1:])]
+            u=[rng.choice(arr[::2]) for arr in C]
+            dist=2+trial%2
+            same=rng.randrange(3) if dist==2 else -1
+            v=[rng.choice(arr[::2] if i==same else arr[1::2]) for i,arr in enumerate(C)]
+            P=[set(e) for e in F]+[set(u),set(v)]
+            cut=None
+            if dist==3 and trial%3==1:
+                i=rng.randrange(3)
+                cut=set().union(*(set(arr[1::2] if j==i else arr[::2]) for j,arr in enumerate(C)))
+                assert 0<len(cut)<q
+                P += [cut]*(t*(len(cut)-1))+[allq-cut]*(t*(q-len(cut)-1))
+            else:
+                P += [allq]*(q*t-len(P))
+            assert len(P)==q*t
+            fam=[{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+            slack={frozenset(I):sum(bool(a&I) for a in P)-t*len(I) for I in fam}
+            if min(slack.values())<t:
+                continue
+            safe=None
+            for center in range(3):
+                j,k=[i for i in range(3) if i!=center]
+                for a,b in ((u,v),(v,u)):
+                    E=F+[(a[center],a[j]),(b[center],b[k])]
+                    S=P[:len(F)]+[set(a),set(b)]+P[len(F)+2:]
+                    def good(I):
+                        cross=sum((x in I)!=(y in I) for x,y in E)
+                        foreign=sum(x not in I and y not in I and bool(s&I) for (x,y),s in zip(E,S))
+                        return cross+2*foreign<=2*slack[frozenset(I)]
+                    if all(map(good,fam)):
+                        safe=E,S
+                        break
+                if safe:
+                    break
+            assert safe is not None
+            E,S=safe
+            assert partial_hub([t]*q,S,[[i] for i in range(len(S))],[(i,s) for s,e in enumerate(E) for i in e])
+            counts["distance"+str(dist)]+=1
+            if cut is not None:
+                assert slack[frozenset(cut)]==slack[frozenset(allq-cut)]==t
+                counts["complement-tight"]+=1
+    assert all(counts.values()),counts
+    print("Unrestricted two-port parity lifts:",counts)
+unrestricted_transversal_replay()
