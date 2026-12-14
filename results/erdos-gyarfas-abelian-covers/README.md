@@ -24,7 +24,9 @@ The separate [exterior matching normalization and cut certificates](EXTERIOR-NOR
 
 [Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
 
-The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization.
+The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
+
+[Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
 
 ## Checked Lean components
 

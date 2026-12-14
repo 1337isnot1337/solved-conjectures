@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Unmarked Erdős–Gyárfás components
 
-The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization.
+The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
 
 ## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
 
@@ -70,6 +70,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
+
+## 14 December 2026 — Conformal cycles at residual contacts
+
+[Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
 
 ## 14 December 2026 — Port-free cycles in residual matched cores
 

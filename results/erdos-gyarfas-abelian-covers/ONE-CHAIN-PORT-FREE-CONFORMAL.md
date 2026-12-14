@@ -1,0 +1,13 @@
+# Port-free conformality when the contacts form one chain
+
+**Erdős–Gyárfás, [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296).** A follow-up to [signed suppression](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md), for a nonempty reduced core with all two or three contacts on a single chain. Direct self-audit only. No independent review, priority or dyadic claim.
+
+**Claim.** In this case a simple four-divisible cycle can avoid the entire contact chain's internal vertices **and** be conformal in $G$. It need not alternate under the original matching.
+
+Suppress the one chain to a single marked edge $m$ of the cubic bipartite graph $H$. As before, a cut of size at most two would lift on a shore with no contacts, so $H$ is 3-edge-connected. It is simple (a double edge would give a two-edge cut at its ends, and there cannot be two old parallel edges on a two-vertex suppression), hence 3-connected.
+
+Suppose there is no port-free conformal four-divisible cycle in $K$. Partition the perfect matchings of $H$ according to whether they contain $m$. Within either class all permutations have the same sign: if two had different signs, their symmetric difference would contain a four-divisible alternating cycle not using $m$. It remains unchanged after expansion, and its complementary matching extends through the chain (match the internal vertices in pairs when $m$ is unused, and extend the matched edge by an alternating perfect matching of the chain when $m$ is used). This would give the excluded port-free conformal cycle in $K$ and in $G$.
+
+Now leave every edge positive except possibly $m$. Give $m$ the unique sign making the terms from its matching class agree with those from the other class. Both classes exist by the cubic bipartite edge-coloring, and the resulting signing is Pfaffian. [Funk et al., Lemma 4.9](https://webspace.maths.qmul.ac.uk/b.jackson/detext.pdf) forbids a single reversal in a simple 3-connected cubic bipartite Pfaffian graph, so $H$ must be determinant-extremal in the ordinary unsigned sense. [McCuaig's classification](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r79) gives a Heawood vertex-sum, and the [adjacent-contact argument](ADJACENT-RESIDUAL-CONTACTS-CONFORMAL.md) finds an 8-cycle avoiding any specified edge in such a graph. Avoid $m$; the unchanged 8-cycle in $K$ is forbidden. This proves the claim by contradiction.
+
+For multiple marked edges the same reasoning makes each membership class of matchings have uniform sign, but a single edge-signing need not realize an arbitrary sign function on the classes. The missing step is to control that compatibility or derive an independent conformal cycle from its failure.
