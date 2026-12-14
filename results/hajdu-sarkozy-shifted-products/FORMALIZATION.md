@@ -130,7 +130,7 @@ cd lean
 lake env python3 ../scripts/verify_hajdu_sarkozy_products.py
 ```
 
-The [dedicated workflow](../../.github/workflows/lean-hajdu-sarkozy-shifted-products.yml) runs that full command. All twenty-four modules and fifty-three required endpoints are registered in the aggregate package gate.
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-products.yml), now retired, ran that full command. All twenty-four modules and fifty-three required endpoints are registered in the aggregate package gate.
 
 The [publication binding](verification/publication-binding.json) checks that the publication has exactly the same proof source hashes and local import closure as the successful frozen proof receipt. It separately checks the portable verifier's registrations, pinned checker, and control hashes. This registration preflight is not described as a second source rebuild, axiom audit, or kernel replay. The complete proof evidence is reused without changing any proof source.
  A scoped pass does not imply that the repository-wide aggregate gate or the hosted public deployment has passed. Those obligations remain separately tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).

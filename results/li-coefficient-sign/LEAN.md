@@ -243,16 +243,16 @@ occurrence scan and, when needed, raw-body checks must therefore cover any
 differing serialized proof bodies before acceptance. This supplementary
 evidence must bind the same unchanged object files.
 
-The hosted equivalent is
-[`.github/workflows/lean-li-exact.yml`](../../.github/workflows/lean-li-exact.yml).
+The hosted equivalent, now retired, was
+[`.github/workflows/lean-li-exact.yml`](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-li-exact.yml).
 The source inventory is
 [`docs/li-exact-sources.json`](../../docs/li-exact-sources.json). A successful
 run writes a machine-readable `receipt.json` and detailed logs into the
 artifact directory. Importing a previously built object or running
 `#print axioms` only on a few public endpoints is not the complete check.
 
-The supplementary workflow is
-[`.github/workflows/lean-li-hosted44-raw.yml`](../../.github/workflows/lean-li-hosted44-raw.yml).
+The supplementary workflow, now retired, was
+[`.github/workflows/lean-li-hosted44-raw.yml`](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-li-hosted44-raw.yml).
 It downloads the exact original baseline archive, authenticates every member,
 rechecks the 25 contracts, and audits every reachable serialized occurrence
 against the same compiled objects. It preserves that original archive in a
