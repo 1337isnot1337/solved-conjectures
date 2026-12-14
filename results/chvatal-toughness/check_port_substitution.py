@@ -100,6 +100,24 @@ def main():
                 pred=weighted(J,items,t)
                 assert pred==tough(expand(J,items),t),(J,items,t)
                 accepted+=int(pred);rejected+=int(not pred)
+    # Complete root graphs remain t-tough even when their size is below t+1.
+    K3=graph(3,list(combinations(range(3),2)))
+    K4=graph(4,list(combinations(range(4),2)))
+    for J in js:
+        items=tuple(rooted(K3 if i%2 else K4,0) for i in range(len(J)))
+        for t in (F(3),F(7,2),F(9)):
+            assert weighted(J,items,t)==tough(expand(J,items),t)
+    from math import gcd
+    for mask in range(1,64):
+        R={i+1 for i in range(6) if mask>>i&1}
+        m=min(R); d=0
+        for r in R: d=gcd(d,r-m)
+        sums=[{0}]
+        for k in range(20): sums.append({p+r for p in sums[-1] for r in R})
+        for h in (1,2,3):
+            forbidden=(not d) or ((h*m)%d!=0)
+            if forbidden: assert all(not sums[a]&sums[a+h] for a in range(1,17))
+    print('Additional checks: small complete blocks at high t and modularly forbidden shore balances')
     assert accepted and rejected
     print(f'Physical cut comparisons: {accepted+rejected}; accepted {accepted}, rejected {rejected}')
     P=graph(10,[(i,(i+1)%5) for i in range(5)] + [(i,i+5) for i in range(5)] +
