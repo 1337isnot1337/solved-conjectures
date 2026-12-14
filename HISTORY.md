@@ -2,7 +2,7 @@
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
-[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.
+[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. The [mixed construction](results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) allows pair synergies, and the [anti-Gallai criterion](results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) gives a separate graph class and certificates. No new conjecture is counted; no independent review or formal verification is claimed.
 
 ## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality and cyclic cores
 
