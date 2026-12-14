@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Berge–Fulkerson parity-switch forests (partial theorem)
+
+[Written proof and audit](../results/berge-fulkerson/PROOF.md); no Lean formalization. The original conjecture remains open.
+
 ## Tuza's shared-edge interface criterion (partial theorem)
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.

@@ -30,6 +30,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Berge–Fulkerson conjecture (partial).** Four packed matchings in the doubled graph can be completed using a copy-disjoint, parity-balanced forest of alternating switches. A minimum-cost certificate for compatible rectangles and a parity test for synchronizing provisional switch colors are included. The full conjecture remains open. [Proof and audit](results/berge-fulkerson/).
+
 - **Tuza's conjecture (partial).** The factor-two inequality transfers across shared edge interfaces with submodular packing gains and, without that assumption, across two-edge or triangle interfaces. The full conjecture remains open. [Proof and audit](results/tuza-conjecture/).
 
 - **Caccetta–Häggkvist conjecture (partial).** Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic. This is a structural partial result over all r; the full conjecture remains open. [Result and proof](results/caccetta-haggkvist/). [Cycle-core supplement](results/caccetta-haggkvist/CYCLE-CORES.md).

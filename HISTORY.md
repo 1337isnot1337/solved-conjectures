@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Berge–Fulkerson parity-switch forests
+
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved.
+
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 
 [Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. No new conjecture is counted; no independent review or formal verification is claimed.
