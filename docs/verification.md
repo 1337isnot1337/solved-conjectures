@@ -1,5 +1,9 @@
 # Verification
 
+## Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
 ## Linear arboricity conjecture: anchored independent blow-ups
 
 [Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
