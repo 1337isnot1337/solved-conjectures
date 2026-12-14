@@ -65,6 +65,9 @@ jobs:
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
+      - name: Check BSC pair and shell identities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
+        run: python3 results/bsc-reliability/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py
@@ -1965,6 +1968,9 @@ jobs:
       - name: Check colour-pool packing bounds and matching witnesses
         if: ${{ !contains(steps.scope.outputs.skip, ',v477,') }}
         run: python3 results/bec-matched-triangle-factors/check_pools.py
+      - name: Check graph packing probabilities with centered triangle weights
+        if: ${{ !contains(steps.scope.outputs.skip, ',v507,') }}
+        run: python3 results/bec-matched-triangle-factors/check_triangle_stability.py
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
@@ -2273,6 +2279,3 @@ jobs:
           node results/chvatal-toughness/check_one_ternary_merge.js
           node results/chvatal-toughness/check_four_singleton_bridge.js
           node results/chvatal-toughness/check_five_reserve_excess.js
-      - name: Check BSC pair and shell identities
-        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
-        run: python3 results/bsc-reliability/check.py
