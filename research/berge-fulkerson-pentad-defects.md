@@ -32,6 +32,22 @@ If two pentads cover all used types, assign every used type to one of those cont
 
 Two distinct types belonging to one pentad have no common duad, hence graph edges never join vertices of those two types. Within any one type its three duads already give a proper three-edge-coloring of the edges internal to its vertices. More precisely, an edge joining equal types belongs to exactly two of the six induced defect subgraphs, and an edge joining distinct types belongs to none: distinct endpoint types must share its duad and therefore cannot occur in the same pentad. These counts also give weighted averaging bounds.
 
+## Two alternating path pairings on every complementary factor
+
+Fix a pentad P and any one palette index, denoted infinity. There is an ordering of the other five indices by the cyclic group of order five in which the five synthemes of P have the form
+(infinity,i), (i−1,i+1), (i−2,i+2),
+one for each i. Indeed these five synthemes form a pentad. A permutation fixing infinity can take a chosen syntheme of any other pentad to a chosen syntheme of this one. If it sends the pentad to the other factorization through that syntheme, swap the two labels in one of its matched pairs not containing infinity. The bit-table construction above shows that such a swap exchanges the two factorizations, while still fixing infinity.
+
+Split the ten duads not involving infinity into the five cycle edges of cyclic distance one and the five diagonals of cyclic distance two. In a syntheme of P the two non-infinity pairs lie one in each class. In either of the other two synthemes that pair infinity with i, both non-infinity pairs lie in the same class: on the four labels besides i and infinity there are just the complementary cyclic combinations. This can also be seen for i=0 by pairing the labels 1,2,3,4; translation covers the other four cases.
+
+Delete from G the perfect matching indexed by infinity. Its complementary 2-factor now has its edges colored by the two classes of duads. At a defective vertex of P the two factor edges have different colors. At any nondefective vertex they have the same color. Consequently:
+
+* Every cycle of this complementary factor contains an even number of P-defects.
+* In each of the two colors, the components incident with defects are vertex-disjoint paths pairing them. The two path systems use disjoint edges, and are vertex-disjoint from each other except at their defect endpoints. Other components are cycles or isolated vertices.
+* In particular if a projection has exactly two defects, those two vertices lie on the same cycle of the complement of each of the six perfect matchings.
+
+The same construction on a vertex subset U shows that its number of P-defects modulo two equals the number of cut edges of just one of these two colors modulo two, by the ordinary degree sum in the corresponding color layer. These are statements about each supplied cover, not a construction repairing arbitrary Petersen defects.
+
 ## Sharpness for a fixed cover
 
 The one-third bound for choosing among the six projections of a given cover is sharp even on connected simple bipartite cubic graphs. Make a piece for each of the fifteen synthemes. For any integer m at least three, a piece is the connected cubic bipartite graph on two copies of the cyclic group of order m with edges from index i on the first side to i, i+1 and i+2 on the second side. The three perfect matchings of these offsets are labeled by the three duads of the syntheme. All 2m piece vertices now have that type.
