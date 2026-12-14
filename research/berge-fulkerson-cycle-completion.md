@@ -37,6 +37,18 @@ If its prefix sum does not close, that sum already certifies failure. If it clos
 
 A supplemental exact comparison on 1,024 generated prescribed-label cycle systems agreed with exhaustive testing of all nondegenerate binary forms and all starting labels on each cycle (166 of the instances admitted a completion). This checks the local test implementation and is not independent proof review.
 
+## Rigidity of the labels on a perfect matching
+
+In a non-3-edge-colorable cubic graph with a six-matching cover, the palette labels on **every** perfect matching span dimension at least three in the four-dimensional binary quotient. Here the perfect matching can be different from all six matchings of the cover.
+
+Indeed, suppose all labels on a perfect matching M lie in a two-dimensional subspace U; enlarge a one-dimensional span to any two-space if necessary. Use the nondegenerate alternating form supplied by the cover. Each cycle of the complementary 2-factor has its labels in one affine coset x+U because the step differences are the labels on M.
+
+If U is isotropic, it equals its orthogonal complement. On a cycle whose coset is outside U, the functional B(x,-) on U is nonzero, and all attached nonzero labels must lie in its one-dimensional kernel by isotropy. They are therefore constant, and the cycle is even: the consecutive labels alternate between two values. Repaint that cycle by the two remaining nonzero values in U, alternating, while leaving its attached labels unchanged. Cycles already in U need no change. This produces a nowhere-zero flow entirely in U, which is an ordinary cubic three-edge-coloring.
+
+If U is nondegenerate, decompose V into U and its orthogonal complement. On a complementary cycle, write y_i for the U-projection of an edge label and l_i for the attached M label at the next vertex. Isotropy gives B(y_i,l_i)=0 in the nondegenerate plane U, so y_i is either zero or l_i. The next projection y_i+l_i is the other one. Therefore zero and nonzero projections alternate and every complementary cycle is even. Again the graph is three-edge-colorable by M and two alternating colors.
+
+Furthermore, if the labels on a perfect matching lie in a three-space H, let r be the radical of the restriction of the cover form to H. A graph that is not three-edge-colorable must have some complementary cycle receiving no matching edge labeled r. To see this, each cycle's labels are in H or outside H as a whole. An outside cycle cannot receive r by isotropy, as pairing any outside label with r gives one. If no cycle lay outside H, the entire cover flow would be supported in H and the earlier symplectic rigidity argument would already three-edge-color the graph.
+
 ## Related sources and audit
 
 The underlying cubic conjecture is [Fulkerson's](https://doi.org/10.1007/BF01584085). [Luo et al.](https://doi.org/10.1002/jgt.70097) construct partial matching covers with odd dividers, and [the two-matching characterization of Zhang](https://www.sciencedirect.com/science/article/pii/S0012365X08007176) uses 3-edge-colorability after suppression. Neither is taken as the extension test above. A bounded search did not locate this common-radical formulation; no literature priority is claimed.
