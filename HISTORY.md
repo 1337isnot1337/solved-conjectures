@@ -61,7 +61,11 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 ## 14 December 2026 — Conformal cycles at residual contacts
 
-[Signed suppression proof](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md). Two- and three-contact components force a conformal four-divisible cycle except for the bare hexagon. No dyadic or general conclusion.
+[Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Port-free cycles in residual matched cores
+
+[Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 

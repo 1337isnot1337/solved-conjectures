@@ -1,6 +1,6 @@
 # Signed suppression at two and three residual contacts
 
-**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** This strengthens the [adjacent-contact calculation](ADJACENT-RESIDUAL-CONTACTS-CONFORMAL.md) and complements the [port-free ordinary cycle theorem](https://github.com/1337isnot1337/solved-conjectures/pull/2111). It is a structural partial result, with no independent review or priority claim. It does not give a power-of-two cycle.
+**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** This strengthens the [adjacent-contact calculation](ADJACENT-RESIDUAL-CONTACTS-CONFORMAL.md) and complements the [port-free ordinary cycle theorem](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md). It is a structural partial result, with no independent review or priority claim. It does not give a power-of-two cycle.
 
 Let $G$ be an unrestricted vertex-minimum counterexample that happens to be simple cubic bipartite. It is 3-edge-connected, as recalled in the adjacent-contact note. Use the physical residual component $K$ and its specified matching from [the residual construction](https://github.com/1337isnot1337/solved-conjectures/blob/441ee29cbe980f351fc4039c4541d44d5f1cee39/research/erdos-gyarfas-conjecture/EXCEPTIONAL-EAR-RESIDUAL-CONTACTS.md). Its contact blocks are adjacent pairs of vertices of degree two in $K$; every other vertex has all three incident edges of $G$ in $K$.
 

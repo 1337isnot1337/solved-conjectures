@@ -22,7 +22,9 @@ The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack secon
 
 The separate [exterior matching normalization and cut certificates](EXTERIOR-NORMALIZATION-AUDIT.md) give a one-run rule for shortest exterior cycles, matching descent, and cut-size constraints for uniquely matchable induced shores. These written partials have no independent review and are outside the Lean-verified abelian-cover theorem.
 
-[Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) gives separate written structural results, with [scope and attribution](SIGNED-SUPPRESSION-AUDIT.md). A conformal cycle divisible by four need not have dyadic length.
+[Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
+
+[Conformal cycles at residual contacts](SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](ONE-CHAIN-PORT-FREE-CONFORMAL.md) are written structural partials. [Scope and audit](SIGNED-SUPPRESSION-AUDIT.md). No dyadic length is claimed.
 
 ## Checked Lean components
 
