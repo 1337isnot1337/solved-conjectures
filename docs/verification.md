@@ -1258,6 +1258,10 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 
 Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
 
+## Ryser–Brualdi–Stein near-transversals
+
+The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
+
 ## Rainbow four-cycles in typical Latin squares
 
 From the repository root run the following checks with Python assertions enabled.
