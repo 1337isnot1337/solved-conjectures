@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Joint cycles of free-group words
+
+The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gives the joint macroscopic law for fixed words in the same random permutations, including inverse letters and powers. See the [audit](results/feray-nonpower-words/JOINT-AUDIT.md) and [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428). The original Lean status and catalogue rank remain unchanged.
+
 ## 14 December 2026 — External Lean proofs and prior work
 
 [The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
