@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Five-cycle double cover conjecture: universal cubic replacements
+
+[Proof and audit](../results/five-cycle-double-cover-universal-boundary/PROOF.md). A six-vertex four-port network gives a universal extension at every degree, preserving the exterior five-cover exactly. The unrestricted conjecture remains open. Direct written audit and exhaustive local checks only; no independent review or formal verification.
+
 ## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
 [Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.

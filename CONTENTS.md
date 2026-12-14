@@ -36,6 +36,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Five-cycle double cover conjecture (partial).** [Proof and audit](results/five-cycle-double-cover-universal-boundary/PROOF.md). A six-vertex four-port network gives a universal extension at every degree, preserving the exterior five-cover exactly. The unrestricted conjecture remains open.
 - **Tutte’s 5-flow conjecture (partial).** [Proof and audit](results/tutte-five-flow-short-cycle-factors/PROOF.md). Prescribed pentagon/hexagon boundary states, even-cycle smoothing, a Hall slot test, and the integral half-pair obstruction, and simultaneous odd-cycle routing. Unrestricted conjecture open.
 - **Erdős–Gyárfás conjecture (partial).** [Proof and audit](results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). Claw-free graphs on surfaces, fractional cycle-cover obstruction, and short-cycle turn-cores. No unrestricted resolution.
 - **Frankl’s conjecture (partial).** [Proof and audit](results/frankl-conditional-path-occupancy/PROOF.md). Fixed rare adjacent vertices under all exterior traces of a degree-two path, a strict bound, a uniform weighted limit, and arbitrary-host repeated bipartite strips with effective margins. Unrestricted conjecture open.
