@@ -37,3 +37,23 @@ Run `node check_universal_hub.js`. Across generated profiles, the replay checked
 ## Why a small fixed hub cannot always use a t-slot cover
 
 Let t≥2. Take two universal labels h,x, with p_h=t and p_x=2t(t−1), and 2t−1 other labels y_i of quota t. For each i use 2t slots seeing {h,x,y_i} and no other slots. The quota total is the slot count. A family containing h or x sees everything and omits at least one quota t when proper. A family containing only y labels has disjoint slot neighborhoods, each contributing surplus t. Thus the full reserve holds and there are 2t+1 labels, but at least 2t−1 slots are needed even to hit all y labels: each slot sees just one of them. So the t-slot construction for the particular hub h fails when the equal-quota hypothesis is dropped. This is not a counterexample to connected realization: differently arranged endpoints, or a different choice of hub, are not ruled out.
+
+## Width-sensitive excess bound
+
+The same auxiliary graph yields a stronger sufficient condition below the extreme width. Write ell for the number of non-hub labels and suppose t<ell≤2t. Set d=2t−ell+1 and K=max(0,ell−t−1). Then a universal hub suffices if
+```text
+(p_h−t) + sum of the K largest leaf quota excesses (p_i−t) < t d.
+```
+For ell≤t there is no quota-excess restriction: each leaf sees at least 2t slots, so choose distinct eligible slots greedily and force them to h as in the proof above. At ell=2t the displayed test reduces to the preceding largest-excess version. At smaller width it allows larger excesses without requiring divisibility.
+
+To prove it, use the same deletion variables k,f,b,c, and D=2t−ell=d−1. Suppose c≥k+2f+d+1. Since c≤ell−k, we get k≤ell−t−f−1, so k≤K and f<t. Substitute the lower bound on c into c(t−f)≤t(1+k)+Delta_X−f, with Delta_X the hub plus deleted-leaf excess. Then
+```text
+Delta_X ≥ (k+2f+d+1)(t−f)−t(1+k)+f
+        = t(d+2f)−kf−2f²−df
+        ≥ t d + f(t−f),
+```
+where the last inequality uses k≤ell−t−f−1 and d=2t−ell+1. This contradicts the displayed test. Thus c≤k+2f+d. Counting the leaf-free odd components as before gives odd(H−X)≤|X|+d; parity improves this to |X|+D since ell and D have the same parity. Add D mutually adjacent universal dummy vertices to H. If all dummies are deleted the improved bound is Tutte's condition on that cut; otherwise the surviving graph is connected (and has even order for the empty cut), so Tutte applies there too. Deleting the dummies from a perfect matching leaves at most D original vertices unmatched.
+
+Let g be the number of slots whose twin copies serve two leaves, j the number whose copies serve exactly one leaf, and z the number of unmatched leaves. Each singleton-serving slot has an unmatched copy, and consequently j+z≤D and 2g+j+z=ell. Keep the used slots, then give every unmatched leaf a distinct additional eligible slot. The final count is g+j+z=(ell+j+z)/2≤t. There are always fresh eligible slots for these additions because each leaf sees at least 2t. Complete and swap the two matchings exactly as above. This is still not a fixed-threshold result for arbitrary quotas or for graphs without a universal label in the slot model.
+
+The extended replay additionally checks 608 reserve-feasible profiles admitted by the width-sensitive test, including 332 with odd leaf count, and 9,120 auxiliary graph deletions. The two modes share the same literal quota completion and star-switch audit.

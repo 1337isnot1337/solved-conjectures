@@ -17,10 +17,15 @@ function cover(L,U,can){
  }
  return owner;
 }
+function run(width){
 let tested=0,odd=0,cuts=0,deletions=0,choices=0;
-for(let trial=0;trial<2600;trial++){
- const t=1+r(4),L=1+r(2*t),p=Array(L+1).fill(t);
- for(let j=r(t);j;j--)p[r(p.length)]++;
+for(let trial=0;trial<(width?1100:2600);trial++){
+ const t=width?2+r(3):1+r(4),L=width?t+1+r(t):1+r(2*t),p=Array(L+1).fill(t);
+ const D=width?2*t-L:L%2,d=width?D+1:1,K=Math.max(0,L-t-1);
+ const budget=t*d;
+ for(let j=r(width?2*budget+1:t);j;j--)p[r(p.length)]++;
+ const top=p.slice(0,L).map(x=>x-t).sort((a,b)=>b-a).slice(0,K).reduce((a,b)=>a+b,0);
+ if(width&&p[L]-t+top>=budget)continue;
  const n=p.reduce((a,x)=>a+x),prob=30+r(65), E=Array.from({length:n},()=>Array.from({length:L},()=>r(100)<prob));
  let ok=true;
  for(let I=1;I<1<<L;I++){
@@ -70,8 +75,10 @@ for(let trial=0;trial<2600;trial++){
   }
   const killed=del.slice(0,L).filter(Boolean).length;
   let f=0;for(let i=0;i<n;i++)if(del[L+2*i]&&del[L+2*i+1])f++;
-  assert(c<=killed+2*f+1);assert(oddC<=del.filter(Boolean).length+(L%2));deletions++;
+  assert(c<=killed+2*f+d);assert(oddC<=del.filter(Boolean).length+D);deletions++;
  }
 }
 assert(tested&&odd);
-console.log(JSON.stringify({tested,odd,cuts,deletions,choices}));
+console.log(JSON.stringify({width,tested,odd,cuts,deletions,choices}));
+}
+run(false);run(true);
