@@ -44,3 +44,7 @@ The [initial screen](https://github.com/1337isnot1337/solved-conjectures/issues/
 **Author checks.** The scale integrals in the extraction have disjoint ranges. Skipping alternate branching levels controls the ratio of extreme cross differences, even for children close to a boundary. The cut at a height includes that height on both sides because an arrow strictly increases height. Reflection can exchange the two subtrees before choosing heights. The small observation radius is chosen after the digit depth is fixed. This order permits arbitrarily small positive spacings at later depths. The margin for copying a piece is exactly the difference of the two lower endpoints of the nested core intervals.
 
 The [finite checker](check-universal.py) found a minimum of three digit paths on both test intervals and checked 15,345 grid examples. It uses closed word intervals, including all ties. Compactness gives a bounded choice of approximation scales, with a bound depending on the error. Forcing approximation at a prescribed depth remains open. No independent mathematical review or Lean verification was performed.
+
+## Expanding algebraic bases, 14 December 2026
+
+The [supplement](expanding-bases.md) proves a uniform counting estimate and a gap dichotomy for alphabets whose size equals the absolute norm. The [checks](expanding-checks.md) give the draft attribution, primary sources, scope of the search, proof audit and finite comparisons. The binary Garsia case covers one class of the unresolved bases. No independent review or Lean verification.
