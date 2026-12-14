@@ -9,7 +9,7 @@ Write S as y_1<...<y_s. The cut hypotheses force x maximal in L: a strict succes
 A full extension in which no element of R comes before x is precisely a concatenation of extensions of L and R. Otherwise every element of L other than x must come before the first element of R. Only an initial chain prefix y_1 through y_h of the R-extension can come before x; all remaining elements follow x. For each h≥1 this is a bijection with an extension of L ending at x and an extension of R starting with the specified prefix. Conversely those inputs yield a legal extension by inserting x after the prefix. Thus division by the product of the two side extension counts gives normalized total Z and
 
 ```math
-p_j:=\Pr(y_j<x)=\frac{a\sum_{h=j}^{s}q_h}{Z}.
+p_j:=\Pr(y_j\lt x)=\frac{a\sum_{h=j}^{s}q_h}{Z}.
 ```
 
 Set p_(s+1)=0 and let rho=p_1=1−1/Z be the probability that the ordinary ordinal cut is violated. The successive decrements p_j−p_(j+1)=a q_j/Z are at most 1/Z=1−rho. If rho is between one-third and two-thirds, the comparison with y_1 works. If rho exceeds two-thirds, the sequence from rho down to zero has every decrement smaller than one-third. It must therefore contain a term between one-third and two-thirds. In either case the full poset has a balanced **cross** pair.
