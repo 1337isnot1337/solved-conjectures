@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
+
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
