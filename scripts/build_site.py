@@ -953,10 +953,13 @@ class Builder:
             raise ValueError("Two source documents produce the same public route")
 
     @staticmethod
-    def result_slug(value) -> str | None:
+    def result_slug(value, source: str = "") -> str | None:
         for node in nodes(value):
             if node.get("t") == "Link":
-                match = re.match(r"results/([^/]+)(?:/|$)", node["c"][2][0])
+                href = node["c"][2][0]
+                if source:
+                    href = posixpath.normpath(posixpath.join(posixpath.dirname(source), href))
+                match = re.match(r"results/([^/]+)(?:/|$)", href)
                 if match:
                     return match.group(1)
         return None
@@ -997,6 +1000,17 @@ class Builder:
                 seen.add(slug)
                 entries.append((rank, slug, text))
         return entries
+
+    def catalogue_order(self, results):
+        """Ranked pairs first, then unranked results in the order listed in the guide."""
+        order = [slug for _, slug, _ in self.readme_result_entries()]
+        for source in ("docs/partial-results.md", "README.md"):
+            for link in nodes(self.documents[source].ast["blocks"]):
+                if link.get("t") == "Link":
+                    slug = self.result_slug(link, source)
+                    if slug in results and slug not in order:
+                        order.append(slug)
+        return order + [slug for slug in results if slug not in order]
 
     def read_results(self):
         category = "Mathematics"
@@ -1067,16 +1081,7 @@ class Builder:
         unknown_aliases = set(aliases) - set(found)
         if unknown_aliases:
             raise ValueError(f"Search aliases reference unknown results: {sorted(unknown_aliases)}")
-        order = [slug for _, slug, _ in self.readme_result_entries()]
-        for node in self.documents["README.md"].ast["blocks"]:
-            for link in nodes(node):
-                if link.get("t") == "Link":
-                    slug = self.result_slug(link)
-                    if slug in found and slug not in order:
-                        order.append(slug)
-        for slug in found:
-            if slug not in order:
-                order.append(slug)
+        order = self.catalogue_order(found)
         for slug in order:
             result = found[slug]
             search_parts = [result.title, result.category, result.summary, slug.replace("-", " ")]
@@ -1313,7 +1318,7 @@ class Builder:
   <div id="result-list" class="result-list">{''.join(rows)}</div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
-<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a></p></aside>'''
+<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a> <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
         self.save_page("", self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page"), title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
         (self.output / "search.json").write_text(json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n")
