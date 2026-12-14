@@ -16,5 +16,6 @@
 - [Two-deletion spectral barrier](TWO-DELETION-SPECTRAL-BARRIER.md): conference-signing lifts preserve both degree-indexed single-deletion and degree-pair-indexed double-deletion polynomials without preserving the full deck.
 - [Singleton-degree lattice reconstruction](SINGLETON-LATTICE-RECONSTRUCTION.md): recover the hidden adjacency block from an indexed exterior resolvent and its integer row lattice, under an explicit parent-polynomial gate.
 - [Lattice reduction to switching](LATTICE-TO-SWITCHING.md): a recognizable exterior-root condition leaves at most a single Godsil–McKay switch as deck ambiguity.
+- [Deck lattice saturation](DECK-LATTICE-SATURATION.md): recover hidden full-type projections as operators and enlarge the exterior lattice; a visible-color variant uses separate Gram lattices.
 
 These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
