@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Kelly–Ulam reconstruction conjecture: non-main spectral width
+
+[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+
 ## Linear arboricity conjecture: anchored independent blow-ups
 
 [Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
