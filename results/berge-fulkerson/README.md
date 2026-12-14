@@ -13,3 +13,5 @@ Four packed matchings in the doubled graph can be completed using a copy-disjoin
 [Optional multiway optimization](SWITCH-FOREST-OPTIMIZATION.md) finds or rules out a minimum-cost compatible repair on a supplied incidence forest.
 
 [Pentad projections and even defects](PENTAD-DEFECTS.md) applies to a supplied cover and characterizes the defect paths in every complementary factor.
+
+[Symplectic flow relabeling](SYMPLECTIC-FLOW.md) decides when a supplied binary flow gives six matchings and proves a sufficient condition using the span of its local planes.
