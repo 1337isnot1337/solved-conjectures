@@ -41,8 +41,8 @@ lake build Conjectures.CaioloFerroniHoster
 lake env python3 ../scripts/replay_lean.py --root Conjectures.CaioloFerroniHoster
 ```
 
-The [dedicated GitHub Actions workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-cfh.yml)
-runs the strict target verifier from source. It publishes the axiom audit,
+The [dedicated GitHub Actions workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-cfh.yml),
+now retired, ran the strict target verifier from source. It published the axiom audit,
 the pinned source and dependency hashes, and the replay transcript.
 
 The local replay passed for all nine modules. The transitive axiom audit passed
