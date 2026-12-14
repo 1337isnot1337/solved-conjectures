@@ -2,6 +2,8 @@
 
 **Status** · Open. This note gives a sufficient covering condition for eliminating exceptional dilations and a counterexample to deducing that condition from near-linear Hausdorff gauges and Fourier nullity. [Issue #532](https://github.com/1337isnot1337/solved-conjectures/issues/532)
 
+**14 December 2026.** The [two-summand theorem](OVERVIEW.md) allows one summand to be any infinite set if the other has arbitrarily large finite blocks with log diameter-to-gap ratio $`o(m^2/\log m)`$ at block size $m$. This includes the reciprocal factorials plus any infinite set. [Proof](SUMSETS.md) · [Source comparison](AUDIT.md) · [Checks](check_sumsets.py)
+
 ## Target and source audit
 
 For every infinite $A\subseteq\mathbb R$, there should be a measurable set of positive Lebesgue measure containing no set $x+tA$ with $t\ne0$. Erdős’s 1974 problem 4.33.7 gives this statement and points to sequences with only one limit point. For bounded infinite $A$, one can take a strictly monotone subsequence approaching a limit from one side, translate the limit to zero, and reflect if needed. Avoiding that subset suffices to avoid $A$. [Erdős, p. 204](https://users.renyi.hu/~p_erdos/1974-27.pdf)
