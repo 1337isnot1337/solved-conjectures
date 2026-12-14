@@ -2169,3 +2169,9 @@ jobs:
       - name: Check the Larsson–Saha–Yokoo Figure 17 Grundy formula and colouring
         if: ${{ !contains(steps.scope.outputs.skip, ',v473,') }}
         run: python3 -I -B results/lsy-figure-17-arithmetic-additive/check_figure_17.py
+      - name: Replay Chvatal port-substitution cut classifications
+        if: ${{ !contains(steps.scope.outputs.skip, ',v479,') }}
+        run: |
+          python3 -B results/chvatal-toughness/check_port_substitution.py
+          python3 -B results/chvatal-toughness/check_hall_padding.py
+          python3 -B results/chvatal-toughness/check_exact_spider.py
