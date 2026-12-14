@@ -30,14 +30,7 @@ Take a bidirected-star quotient or, for an oriented example with long cycles, a 
 
 ## Multiple pivots at once
 
-Choose a planned number $`\ell`$ of crossing cycles and internal targets $`q_i\ge0`$ with $`\ell+\sum_i q_i\ge k`$. Suppose child $`i`$ with $`q_i>0`$ packs $`q_i`$ cycles whenever the residual minimum out-degree is at least $`d_i`$, in the sense of a known universal bound or a hereditary input class. Write $`\delta_i=\delta^+(H_i)`$. Assign the crossing quota
-```math
-c_i=
-\begin{cases}
-n_i,&q_i=0,\\
-\min(n_i,\delta_i-d_i),&q_i>0.
-\end{cases}
-```
+Choose a planned number $`\ell`$ of crossing cycles and internal targets $`q_i\ge0`$ with $`\ell+\sum_i q_i\ge k`$. Suppose child $`i`$ with $`q_i>0`$ packs $`q_i`$ cycles whenever the residual minimum out-degree is at least $`d_i`$, in the sense of a known universal bound or a hereditary input class. Write $`\delta_i=\delta^+(H_i)`$. For $`q_i=0`$, assign crossing quota $`c_i=n_i`$. For $`q_i>0`$, set $`c_i=\min(n_i,\delta_i-d_i)`$.
 For this certificate require $`c_i\ge0`$, and $`d_i\ge1`$ whenever $`q_i>0`$. If every quotient feedback vertex set has cost at least $`\ell`$ under $`c`$, the weighted equality gives $`\ell`$ quotient cycles satisfying those quotas. Lift them disjointly in the original modules. Every active module loses at most $`c_i`$ vertices and retains minimum out-degree at least $`d_i`$; it cannot be empty since $`c_i\le\delta_i-d_i<n_i`$. Obtain the internal cycles and combine them with the lifted cycles. This test controls all selected modules simultaneously through one weighted feedback inequality, and does not stack separately optimal pivot packs.
 
 In particular, an input of smallest $`k`$ and then smallest order failing Bermond–Thomassen cannot decompose across a nontrivial quotient with weighted equality at its actual sizes: apply the basic one-pivot argument; the residual nonempty proper module has smaller order and a packing target at most $`k`$. A quota-wide property is needed for the sharper credits above, not for this minimal-counterexample exclusion.
@@ -54,4 +47,4 @@ The weighted property is also preserved by substituting any acyclic digraphs int
 
 Consequently substitutions using these quotients may be used in the exact packing transfer and recursive hereditary construction even with nonplanar quotients. For example, start with a transitive tournament on arbitrarily many vertices and add a single new vertex with both an incoming and an outgoing arc to each old vertex. The underlying graph is complete, possibly nonplanar, but deleting the new vertex leaves it acyclic. The weighted conclusion here is not an assertion that weighted exactness survives substitution of arbitrary cyclic children.
 
-Research provenance: [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8f5fb63f6531490af0c8c37b78db99ee7ffe68d7/research/bermond-thomassen-weighted-quotient-avoidance.md), blob `48f9c40fa71d9af4f55f35ab6f1155f0ce150b69`.
+Research provenance: [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/180d599f0ce367150b0a781c76c84a78972ce937/research/bermond-thomassen-weighted-quotient-avoidance.md), blob `4c7b96f9ca4ac16a3ed46eb4dae6583258af7f0f`.
