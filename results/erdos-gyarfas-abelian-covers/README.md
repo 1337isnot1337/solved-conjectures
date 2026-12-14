@@ -113,3 +113,5 @@ independent pinned-kernel replay.
 ### Singly overlapping marked six-defect layout
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-COMPLETE.md) for the specified singly overlapping six-defect marked 2+1+1+1+1 layout. No independent review or full conjecture claim.
+
+[Two-vertex double-overlap audit](TWO-ONE-ONE-ONE-ONE-DOUBLE-OVERLAP-TWO-VERTEX.md) checks the all-parallel endpoint not covered by the nontrivial-frame degree-one argument.
