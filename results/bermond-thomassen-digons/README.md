@@ -50,6 +50,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Incidence treewidth two](INCIDENCE-TREEWIDTH-TWO.md)
 - [Adaptive incidence packing](ADAPTIVE-INCIDENCE-PACKING.md)
 - [Planar sparse incidence](PLANAR-SPARSE-INCIDENCE.md)
+- [Closed-set contraction](CLOSED-SET-CONTRACTION.md)
+- [Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md)
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
