@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Non-universal routing, parity blocks, and separator seams
+
+[Non-universal core routing](results/chvatal-toughness/ROUTED-CORE.md), [parity blocks](results/chvatal-toughness/PARITY-BLOCKS.md), [matching separators](results/chvatal-toughness/MATCHING-SEPARATOR.md), and [seam packets](results/chvatal-toughness/SEAM-SEPARATOR.md) prove exact structured Hamiltonicity results. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Reed chromatic substitution surplus
 
 [Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes.

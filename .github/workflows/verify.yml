@@ -2220,3 +2220,10 @@ jobs:
         run: |
           python3 -B results/chvatal-toughness/check_flexible_excursion_routing.py
           python3 -B results/chvatal-toughness/check_matched_expander_blocks.py
+      - name: Replay routed cores, parity blocks, and separator seams
+        if: ${{ !contains(steps.scope.outputs.skip, ',v491,') }}
+        run: |
+          python3 -B results/chvatal-toughness/check_routed_core.py
+          python3 -B results/chvatal-toughness/check_parity_blocks.py
+          python3 -B results/chvatal-toughness/check_matching_separator.py
+          python3 -B results/chvatal-toughness/check_seam_separator.py
