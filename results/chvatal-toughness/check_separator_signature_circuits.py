@@ -511,3 +511,98 @@ for t in range(2, 13):
     assert sorted(X) == sorted(Y) == sorted(home)
     assert all({i, j} <= P for i, j, P in zip(X, Y, ports))
 print('11 two-layer obstruction and compression witness replays')
+
+# Tight complementary packing and reserve-minimal trimming replays.
+def verify_packed_routing_and_minimality():
+    import random
+    rng=random.Random(1550)
+    count={"packed":0,"max-deviation":0,"trim":0,"minimal":0}
+    def every(q,p,B):
+        return [sum(bool(S&J) for S in B)-sum(p[i] for i in J)
+                for J in ({i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1))]
+    for a in range(2,8):
+        for t in range(1,5):
+            for trial in range(4):
+                trees=[];ports=[]
+                for i in range(t):
+                    T=rng.sample(list(range(a)),a)
+                    trees.append(list(zip(T,T[1:])))
+                    ports.extend([T[0],T[-1]])
+                H=[e for T in trees for e in T]
+                E0=H+[(v,a) for v in ports]
+                B=[set(e) for e in E0]
+                assert min(every(a+1,[t]*(a+1),B))>=t
+                h=t-1 if trial%2 else rng.randrange(t)
+                order=rng.sample(range(2*t),2*t)
+                take=set(order[:h]);give=set(order[h:2*h])
+                delta=[0]*a
+                for s,v in enumerate(ports):delta[v]+=int(s in take)-int(s in give)
+                N=a+2;S,T=a,a+1
+                C=[[0]*N for _ in range(N)]
+                for u,v in H[a-1:]:C[u][v]+=1;C[v][u]+=1
+                for i,z in enumerate(delta):C[S][i]=max(0,z);C[i][T]=max(0,-z)
+                base=[r.copy() for r in C]
+                flow=0
+                while True:
+                    pred=[-1]*N;pred[S]=S;Q=[S]
+                    for i in Q:
+                        for j in range(N):
+                            if C[i][j]>0 and pred[j]<0:pred[j]=i;Q.append(j)
+                    if pred[T]<0:break
+                    i=T
+                    while i!=S:
+                        j=pred[i];C[j][i]-=1;C[i][j]+=1;i=j
+                    flow+=1
+                assert flow==sum(max(0,z) for z in delta)
+                E=H[:a-1]
+                for u,v in H[a-1:]:
+                    if base[u][v]>C[u][v]:
+                        E.append((v,v));C[u][v]+=1;C[v][u]-=1
+                    elif base[v][u]>C[v][u]:
+                        E.append((u,u));C[v][u]+=1;C[u][v]-=1
+                    else:E.append((u,v))
+                E += [(v,v) if s in take else (a,a) if s in give else (v,a) for s,v in enumerate(ports)]
+                ds=[0]*(a+1)
+                for (u,v),P in zip(E,B):assert {u,v}<=P;ds[u]+=1;ds[v]+=1
+                assert ds==[2*t]*(a+1)
+                assert len(give)==len(take) and 2*t-2*len(give)>=2
+                assert E[:a-1]==trees[0]
+                count["packed"]+=1
+                count["max-deviation"]+=int(h==t-1 and h>0)
+            x=a
+            p=[t]*(a+1)
+            broad=[P|{x} if x not in P else P.copy() for P in B]
+            for i in range(a):
+                for _ in range(i%3):broad.append({i,x});p[i]+=1
+            tr=[P-{x} if len(P-{x})>=2 else P.copy() for P in broad]
+            assert min(every(a+1,p,broad))>=t and min(every(a+1,p,tr))>=t
+            assert all(len(P)==2 for P in tr)
+            for i in range(a):
+                while p[i]>t:tr.remove({i,x});p[i]-=1
+            assert min(every(a+1,p,tr))>=t
+            count["trim"]+=1
+    for t in range(1,4):
+        q=6;P=[t+1]*q;B=[set(range(q)) for _ in range(sum(P))]
+        masks=[{i for i in range(q) if m>>i&1} for m in range(1,(1<<q)-1)]
+        while True:
+            Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+            eligible=[(i,s) for s,A in enumerate(B) for i in A if P[i]>t and not any(i not in I and A&I for I in Z)]
+            if not eligible:break
+            i,s=rng.choice(eligible);B.pop(s);P[i]-=1
+        assert P==[t]*q
+        while True:
+            Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+            eligible=[(i,s) for s,A in enumerate(B) if len(A)>2 for i in A
+                      if not any(A&I=={i} for I in Z)]
+            if not eligible:break
+            i,s=rng.choice(eligible);B[s].remove(i)
+        assert min(every(q,P,B))>=t
+        Z=[I for I,v in zip(masks,every(q,P,B)) if v==t]
+        for U in B:
+            if len(U)>2:
+                W=[next(I for I in Z if U&I=={i}) for i in U]
+                assert all(not I&J for i,I in enumerate(W) for J in W[:i])
+        count["minimal"]+=1
+    assert all(count.values()),count
+    print("Packed refinements and reserve-preserving reductions:",count)
+verify_packed_routing_and_minimality()
