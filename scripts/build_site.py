@@ -76,6 +76,11 @@ EXTERNAL_CREDIT = {
         f"{REPOSITORY}/issues/997",
         "NHLOCAL developed the theorem and proof with OpenAI ChatGPT (GPT-6.2).",
     ),
+    "bevan-two-coin-asymptotic": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/992",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
         f"{REPOSITORY}/issues/201",
@@ -451,6 +456,7 @@ STATUS_LABEL_SLUGS = {
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
     "Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question": "cyclic-additive-steiner-511",
+    "Bevan’s two-coin asymptotic (OEIS A165885)": "bevan-two-coin-asymptotic",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow path-perfectness with a forbidden path and three isolates": "cameron-clow-path-perfect-cut",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",
