@@ -27,6 +27,8 @@ The proof writes a word as a permutation of the letters $`1,2,3,4`$ with the fou
 
 ## Scope and prior work
 
+The [major-index supplement](../../docs/research-results/bressoud-goulden-major-index/README.md) gives a test on multiplicities sufficient for every orientation and a theorem for singleton tournaments that become transitive on deleting one vertex. These later partial results have no Lean verification. The proof and verification of the inversion counterexample below are unchanged.
+
 - The conjecture asserts unimodality for both statistics and for every tournament and every $`a`$. The inversion part fails, so the conjecture as stated is false. The same tournament and multiplicities give a unimodal major-index polynomial, so **whether the polynomial of $`\mathrm{MAJ}_T`$ alone is always unimodal remains open**. A computer search over all tournaments and $`a`$ in the ranges of Remark 7 of the proof found no failure for $`\mathrm{MAJ}_T`$, and, among the inversion polynomials, no other counterexample than this family.
 - Bressoud and Goulden also assert, just before the conjecture, that both polynomials are reciprocal. This holds for $`\mathrm{INV}_T`$ by reversal. The repository's [research note on the research branch](https://github.com/1337isnot1337/solved-conjectures/tree/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/bressoud-goulden) (tracked in issue [#350](https://github.com/1337isnot1337/solved-conjectures/issues/350)) shows that reciprocity of $`\mathrm{MAJ}_T`$ fails, for the four-letter tournament with arcs $`1\to4`$, $`2\to1`$, $`3\to1`$, $`3\to2`$, $`4\to2`$, $`4\to3`$ and $`a=(1,1,1,m)`$ with $`m\ge2`$, and leaves the unimodality conjecture open. The paper credits it in Remark 6. That note is a correction to a premise and not a disproof of the conjecture, and the counterexample here is independent of it.
 - We know of no earlier counterexample, partial result or claimed proof for the unimodality conjecture. The search covered the citations of the 1985 paper and of Bressoud's problem list, arXiv, zbMATH Open and this repository. MathSciNet was not accessible, so its citation list for the 1985 paper was not consulted.
@@ -47,7 +49,7 @@ The proof writes a word as a permutation of the letters $`1,2,3,4`$ with the fou
 
 The formal statement `BressoudGoulden.Conjecture` in [Statement.lean](../../lean/Conjectures/BressoudGoulden/Statement.lean) defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$ as the distinct permutations of the sorted word, $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over the two-letter subwords, the generating polynomials in $`\mathbb N[X]`$ and unimodality. It asserts that for every $`n`$, every tournament and every $`a`$ both polynomials are unimodal. The theorem `BressoudGoulden.main : ¬ BressoudGoulden.Conjecture` refutes it. The cardinality $`1680`$ and the coefficients $`234`$, $`232`$, $`234`$ are evaluated by the Lean kernel (`decide +kernel`) on an explicit enumeration that is proved to be duplicate-free and to equal $`\mathcal M(a)`$. The theorems `BressoudGoulden.family_coeff_symm`, `BressoudGoulden.family_coeff_diff` and `BressoudGoulden.family_not_unimodal` prove Proposition 4 symbolically in $`m`$. The remarks of the paper, including the computer search, are not formalized.
 
-The repository copy differs from the archived development only in the module paths of the imports. The four Lean files compile under `-DwarningAsError=true` without any other change, and the theorem statements are unchanged.
+The repository adapts the import paths of Smara’s archived development. For the three coefficient checks, it uses his lemma `BressoudGoulden.Family.inv_eq_invPair`, which proves for every word that summing inversions over two-letter subwords gives the same count as counting the inverted pairs directly. This lemma and its supporting lemma `pair_count` now appear before the three checks in [Counterexample.lean](../../lean/Conjectures/BressoudGoulden/Counterexample.lean). Lean rewrites the original coefficient goals with that equality and evaluates the direct counts in the kernel.
 
 From the repository root, with the pinned Mathlib installed, run:
 
@@ -62,7 +64,15 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/bressoud-goulden-unimodality-check
 ```
 
-The [receipt](verification/receipt.json) records a local run on 3 December 2026 under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules (four proof modules and the root) compiled with `-j1 -DwarningAsError=true`. The all-owned audit covered 401 declarations, 341 theorems and 8 private declarations, with the five required endpoints present. Only `propext`, `Classical.choice` and `Quot.sound` occur, and `native_decide` is not used. The stock `leanchecker` replay of the entire local import closure passed. The receipt does not certify the repository-wide `scripts/verify_lean.sh` gate, which was not run.
+The [receipt](verification/receipt.json) records the 9 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 401 declarations, including 341 theorems, eight private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
+
+After running the target verifier, the following commands reproduce the two changed modules’ strict checks at the repository-wide build limit. The coefficient module completed in 52 seconds with 4.77 GiB peak resident memory on macOS arm64.
+
+```sh
+cd lean
+lake env lean -j1 -M8192 -DwarningAsError=true Conjectures/BressoudGoulden/Counterexample.lean
+lake env lean -j1 -M8192 -DwarningAsError=true Conjectures/BressoudGoulden/Family.lean
+```
 
 ## Credit
 

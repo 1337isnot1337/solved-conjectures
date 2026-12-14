@@ -355,12 +355,19 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
     else:
         proposal = client.request("/mission-proposals", "POST", {**meta, "env": revision})
         path = f"/mission-proposals/{proposal['id']}"
-    if proposal["status"] == "Reviewed" and collection_path:
-        live = public_missions(client, name)
-        if len(live) != 1:
-            raise ValueError(f"Could not identify the public mission for {name}")
-        mission_id = live[0]["id"]
+    if (collection_path and proposal["status"] == "Reviewed" and proposal["visibility"] == "public"
+            and mission["mission_type"] == "ResearchPaper"):
+        mission_id = proposal["mission_id"]
         if mission_id not in members:
+            live = public_missions(client, name)
+            if (not mission_id or len(live) != 1 or live[0]["id"] != mission_id
+                    or live[0]["mission_type"] != mission["mission_type"]):
+                raise ValueError(f"Could not identify the approved public mission for {name}")
+            goals = live[0]["goals"]
+            expected = mission["items"][mission["goal"]]
+            if (len(goals) != 1 or goals[0]["theorem_name"] != mission["goal"] or goals[0]["deprecated_at"]
+                    or goals[0]["formal_statement"].strip() != expected["formal_statement"].strip()):
+                raise ValueError(f"The public mission goal differs from the reviewed statement for {name}")
             client.request(collection_path, "POST", {"mission_id": mission_id})
             members.add(mission_id)
             print(f"Collected {name} ({mission_id})", flush=True)
@@ -382,7 +389,7 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
         if any(stored.get(key) != value for key, value in payload.items()):
             row = client.request(f"{path}/items", "POST", payload)
         ids[item_name] = row["id"]
-    updates = {"main_item_id": ids[mission["goal"]], "item_order": list(ids.values())}
+    updates = {"goal_item_ids": [ids[mission["goal"]]], "item_order": list(ids.values())}
     for key in ("description", "mission_type"):
         if proposal.get(key) != meta[key]:
             updates[key] = meta[key]

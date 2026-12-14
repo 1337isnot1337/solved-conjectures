@@ -1,0 +1,43 @@
+{
+  "name": "Fu–Tang–Han–Zeng gamma-positivity for 123-avoiding derangements",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFtzGamma.gamma_positivity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFtzGamma",
+      "title": "Derangements, excedances and the gamma expansion",
+      "file": "Definitions/Def_Prove2MeFtzGamma.lean",
+      "natural_language_statement": "Count fixed-point-free permutations without an increasing subsequence of length three by their number of excedances. Express the resulting integer polynomial in the degree-indexed gamma basis. [Original question](https://arxiv.org/abs/1805.08945) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/verification/receipt.json) · [Lean development](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/FuTangHanZengGamma.lean)",
+      "source": "Fu, Tang, Han and Zeng, Conjecture 5.11, https://arxiv.org/abs/1805.08945",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "gamma-positivity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4fc368441bd1483a1b98bcb3c0fb7835105870c1ce522b342139297f9e49554d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFtzGamma.gamma_positivity",
+      "title": "Nonnegative gamma coefficients and the even central coefficient",
+      "file": "missions/fu-tang-han-zeng-gamma/goal.lean",
+      "natural_language_statement": "For each size the coefficients in the gamma expansion can be chosen as natural numbers. For every even size of at least two, the central coefficient is strictly positive. This implies the parity evaluations at minus one in Conjecture 5.11. [Original question](https://arxiv.org/abs/1805.08945) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/verification/receipt.json) · [Lean development](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/FuTangHanZengGamma.lean)",
+      "source": "Fu, Tang, Han and Zeng, Conjecture 5.11, https://arxiv.org/abs/1805.08945",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "gamma-positivity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d74fcc67206be376c98e74b4d3560dca0e15c080e80f23644d3d77e9289ca240"
+    }
+  ]
+}

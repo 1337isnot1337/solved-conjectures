@@ -38,36 +38,6 @@ theorem invPair_R_append (k : ℕ) (L : List (Fin 5)) :
     have : T5.beats 4 4 = false := by decide
     simp [this]; ring
 
-theorem pair_count : ∀ y z : Fin 5,
-    (∑ p ∈ (univ : Finset (Fin 5 × Fin 5)).filter (fun p => p.1 < p.2),
-      if (y = p.1 ∨ y = p.2) ∧ (z = p.1 ∨ z = p.2) ∧ T5.beats z y = true then 1 else 0)
-      = if T5.beats z y = true then 1 else 0 := by
-  decide
-
-/-- For the tournament `T5`, `INV_T(W)` counts the pairs of positions `k < l` with `W_l` beating `W_k`. -/
-theorem inv_eq_invPair (L : List (Fin 5)) : inv T5 L = invPair T5 L := by
-  induction L with
-  | nil => simp [inv, invPair]
-  | cons y L ih =>
-    have key : ∀ M : List (Fin 5),
-        (∑ p ∈ (univ : Finset (Fin 5 × Fin 5)).filter (fun p => p.1 < p.2),
-          if (y = p.1 ∨ y = p.2) then
-            (M.filter (fun x => x = p.1 ∨ x = p.2)).countP (fun z => T5.beats z y) else 0)
-        = M.countP (fun z => T5.beats z y) := by
-      intro M
-      induction M with
-      | nil => simp
-      | cons z M ihM =>
-        have hz := pair_count y z
-        rw [List.countP_cons, ← ihM, ← hz, ← sum_add_distrib]
-        refine sum_congr rfl fun p _ => ?_
-        by_cases h1 : y = p.1 ∨ y = p.2 <;> by_cases h2 : z = p.1 ∨ z = p.2 <;>
-          by_cases h3 : T5.beats z y = true <;> simp [h1, h2, h3]
-    rw [invPair, ← ih, ← key L, inv, inv, ← sum_add_distrib]
-    refine sum_congr rfl fun p _ => ?_
-    by_cases h1 : y = p.1 ∨ y = p.2 <;> simp [h1, invPair]
-
-
 /-! ### The words `W(w, x)` -/
 
 /-- The word `5^{x₀} w₀ 5^{x₁} w₁ 5^{x₂} w₂ 5^{x₃} w₃ 5^{x₄}`. The vector `x` is stored in the order
