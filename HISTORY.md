@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Chvátal expander pruning and absorption
+
+[Pruned expander cores](results/chvatal-toughness/PRUNED-EXPANDER-CORE.md) give a conditional Hamiltonicity criterion and an obstruction to shortest-path routing with excluded terminals. No resolution or independent review.
+
 ## 14 December 2026 — Borg common-mode and higher-intersection supplements
 
 [Support-dependent modal labels](results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. The general higher-intersection conjecture remains open.
