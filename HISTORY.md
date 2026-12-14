@@ -8,6 +8,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [partial theorem for Koiran’s real τ-conjecture](results/koiran-real-tau/) gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. A separate argument allows both signs on dyadic scales at a cost depending on the ladder length. The unrestricted real-root question remains open.
 
+## 14 December 2026 — Two summands in the Erdős similarity conjecture
+
+The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
+
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
