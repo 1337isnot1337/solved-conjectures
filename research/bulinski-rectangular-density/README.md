@@ -8,6 +8,8 @@ The [fixed-box estimate](AREA.md) and [path cuts](LAYERS.md) prove Bulinski’s 
 
 The [row and strip estimates](ROWS.md) give Bulinski’s geometric mean with rectangular starting density under conditions on the summands. In particular, whenever $`kB`$ covers a two-row box, every starting set $`A`$ satisfies the proposed finite inequality for every $`0\lt r\lt k`$. The proof sends a probability distribution to the last row and uses a maximum-entropy coupling to track its intermediate sums. [Exact row tests](check_rows.py)
 
+The [two-row theorem](IMBALANCE.md) also gives the geometric mean whenever the two rows of the final sumset attain their minimum prefix densities at a common width, even if one row is empty. More generally it uses the smaller of the bottom minimum and the average of the two minima. A parity example explains why the simultaneous endpoint weights alone leave a gap for different minimizing widths. [Exact tests](check_imbalance.py)
+
 The full geometric-mean bound remains open here. Our interpolation gives that bound when the two input densities of $`A`$ agree, and gives a strict improvement on the previous tableau-based estimate when they differ and $`d_R(A)\lt d_R(kB)`$. The examples proving optimality of the density conversion give no counterexample to the sumset conjecture.
 
 [Scope, sources and self-audit](REVIEW.md) · [Exact checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1411)
