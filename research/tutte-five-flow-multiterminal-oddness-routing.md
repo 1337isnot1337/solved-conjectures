@@ -30,6 +30,20 @@ If one side contains no whole odd factor cycle, each selected vertex on that sid
 
 For the particular augmented orientation, the necessary and sufficient condition for this correction scheme is $`f+m_+\ge2d`$ at every cut with $`d>0`$. This is an exact max-flow test, not a necessary condition for all half-flow pairs. A sufficient certificate using fewer details of $`\gamma`$ is: at each cut with $`d>0`$, either $`f\ge2d`$ or $`c\ge5d-1`$. One can vary the chosen marked vertices, the arbitrary pairing, and the Eulerian orientation of the $`\gamma`$-support. Finding choices that always pass such a test is not established.
 
+## Full residual capacities, including other rational pair parameters
+
+The unit correction uses only a conservative residual network. More generally for $`t=p/q`$, start with $`q\gamma`$. On a factor dart of sign $`\gamma(d)\in\{-1,0,1\}`$ give outward capacity $`p+q-q\gamma(d)`$. These are the exact capacities under the interval $`[-(p+q),p+q]`$, and simultaneous use of both darts merely subtracts their uses when forming the final edge value. On each original matching edge keep its initial sign and permit an increase of at most $`p`$ in that direction. Deleting a virtual edge now demands $`q`$ units of correction instead of two. We are not allowing matching-edge sign reversals in this residual test.
+
+With the previous cut notation, the exact outgoing capacity is
+```math
+p(f+m_+)+q(f-s)=\frac p2(c-d)+\left(\frac p2+q\right)(f-s).
+```
+By integral max flow, this fixed-orientation correction exists exactly when
+```math
+p\,c+(p+2q)(f-s)\ \ge\ (p+2q)d
+```
+for every cut with positive $`d`$. In particular for a half-flow pair this is $`c+5(f-s)\ge 5d`$. The $`f-s`$ term is nonnegative, and tracks the factor darts that were partially unused or ran against the demand. It can be used in place of a uniform connectivity bound; applying only the coarser unit capacities gives the simple theorem above. This is an exact certificate for the chosen baseline and no-matching-sign-reversal restriction, not a characterization of all pairs.
+
 ## Research context
 
 - [Gáborik, New approaches to nowhere-zero flow problems, Chapter 5, Theorem 5.1](https://www.dcs.fmph.uniba.sk/diplomovky/registracia/getfile.php/New_approaches_to_nowhere_zero_flow_problems.pdf?fid=996&id=546&type=application%2Fpdf#page=39). There the one-virtual-edge, two-dart correction proves existence for oddness two. The new step here is simultaneous multi-terminal routing for arbitrarily many odd cycles, with an exact supply-cut criterion and a uniform connectivity consequence for the stronger half-flow pair.
