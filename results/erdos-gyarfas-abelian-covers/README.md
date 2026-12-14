@@ -109,3 +109,7 @@ independent pinned-kernel replay.
 ### Clean tight leaves and a thick triple
 
 [Written exclusion](TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) of the clean tight decompositions and root-triple configurations in the marked disjoint layout. No independent review or full conjecture claim.
+
+### Singly overlapping marked six-defect layout
+
+[Written exclusion](TWO-ONE-ONE-ONE-ONE-SINGLE-OVERLAP-COMPLETE.md) for the specified singly overlapping six-defect marked 2+1+1+1+1 layout. No independent review or full conjecture claim.
