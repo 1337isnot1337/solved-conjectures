@@ -1,6 +1,6 @@
 # Linear arboricity conjecture: lifting cycle transversals and repairing alternating cycles
 
-**Structural partial theorem.** Let $Q$ be a finite simple graph of maximum degree $2k$, with an edge partition into $k$ subgraphs of maximum degree at most two. Give each subgraph a different color. Select one **anchor edge** from each cyclic component of each color, and form the anchor graph from the selected edges. Suppose it has maximum degree two. Call an anchor cycle repairable if one of its edges has the preceding and following anchor edges in the same color. Then:
+**Structural partial theorem.** Let $Q$ be a finite simple graph of positive maximum degree $2k$, with an edge partition into $k$ subgraphs of maximum degree at most two. Give each subgraph a different color. Select one **anchor edge** from each cyclic component of each color, and form the anchor graph from the selected edges. Suppose it has maximum degree two. Call an anchor cycle repairable if one of its edges has the preceding and following anchor edges in the same color. Then:
 
 - If every anchor cycle is repairable, the independent uniform blow-up $Q[m]$ satisfies $\mathop{\rm la}(Q[m])\le km+1$ for every odd $m$.
 - If in addition every anchor cycle has even length, the same conclusion holds for every even $m\ge4$.
