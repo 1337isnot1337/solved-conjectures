@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the phase, cycle drift and sample partition theorems for Féray's positive non-power words."""
+"""Check the phase, cycle drift and ranked stationarity theorems for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -37,9 +37,43 @@ MODULES = [
     "Conjectures.NonpowerWordProbes",
     "Conjectures.NonpowerWordSamples",
     "Conjectures.NonpowerWordPartition",
+    "Conjectures.NonpowerWordVariance",
+    "Conjectures.NonpowerWordRanks",
+    "Conjectures.NonpowerWordContinuity",
+    "Conjectures.NonpowerWordRankedStationarity",
+    "Conjectures.FerayConjugatePowerWordFibers",
+    "Conjectures.FerayConjugatePowerWordCounting",
+    "Conjectures.FerayWordClassMixture",
+    "Conjectures.FerayWordParityMixture",
+    "Conjectures.FerayWordMixtureVariation",
+    "Conjectures.FerayWordSubsetOrbits",
+    "Conjectures.FerayWordCycleTail",
+    "Conjectures.FerayWordFactorCycles",
+    "Conjectures.FerayWordInputTail",
+    "Conjectures.FerayWordMixingReduction",
+    "Conjectures.FerayWordMixingLimit",
+    "Conjectures.FerayWordMarkedCycle",
+    "Conjectures.FerayWordCycleProfile",
+    "Conjectures.FerayWordParityCharacter",
+    "Conjectures.FerayWordCharacterClass",
+    "Conjectures.FerayWordCharacterMoment",
+    "Conjectures.FerayWordSpectralEstimate",
+    "Conjectures.FerayWordCharacterTransfer",
+    "Conjectures.FerayWordCharacterBasis",
+    "Conjectures.FerayWordParityEnergy",
+    "Conjectures.FerayWordMarkedLimit",
+    "Conjectures.FerayWordRankedTransfer",
+    "Conjectures.FerayWordRankedSticks",
+    "Conjectures.FerayWordGridLimit",
+    "Conjectures.FerayWordDiscreteCuts",
+    "Conjectures.FerayWordSampleLaw",
+    "Conjectures.FerayWordHistogram",
+    "Conjectures.FerayWordRankedCycles",
+    "Conjectures.NonpowerWordRankedCycles",
 ]
 ENDPOINTS = [
     "FerayConjugatePowerWord.Cycles.card_fixedSubsets",
+    "FerayConjugatePowerWord.Mixture.histogramRanks_perm",
     "FerayNonpower.cylinder_empty",
     "FerayNonpower.cylinder_univ",
     "FerayNonpower.joint_shift",
@@ -232,6 +266,35 @@ ENDPOINTS = [
     "FerayNonpower.atom_sample",
     "FerayNonpower.atom_stationarity",
     "FerayNonpower.partition_tv",
+    "FerayNonpower.mean_sum",
+    "FerayNonpower.centered_pair",
+    "FerayNonpower.centered_square",
+    "FerayNonpower.frequency_mean",
+    "FerayNonpower.sum_frequency",
+    "FerayNonpower.frequency_variance",
+    "FerayNonpower.squareError_mean",
+    "FerayNonpower.squareError_le",
+    "FerayNonpower.blockLevels_bdd",
+    "FerayNonpower.blockRanks_bounds",
+    "FerayNonpower.label_size",
+    "FerayNonpower.frequency_witness",
+    "FerayNonpower.blockRanks_upper",
+    "FerayNonpower.sampled_ranks",
+    "FerayNonpower.compact_rankCube",
+    "FerayNonpower.rank_modulus",
+    "FerayNonpower.rank_bound",
+    "FerayNonpower.rank_approx_point",
+    "FerayNonpower.rank_uniform_approx",
+    "FerayNonpower.sample_rank_drift",
+    "FerayNonpower.iterated_diff",
+    "FerayNonpower.drift_diff",
+    "FerayNonpower.ranked_drift",
+    "FerayNonpower.ranked_stationarity",
+    "FerayNonpower.cycle_fraction",
+    "FerayNonpower.long_cycle_representative",
+    "FerayNonpower.cycle_threshold",
+    "FerayNonpower.blockRanks_eq_rankedCycles",
+    "FerayNonpower.original_ranked_stationarity",
 ]
 
 
@@ -246,7 +309,7 @@ def main():
         gate.run(*strict, module.replace(".", "/") + ".lean")
         gate.run("lake", "build", module)
 
-    prefixes = ["FerayNonpower.", "FerayConjugatePowerWord.Cycles."]
+    prefixes = ["FerayNonpower.", "FerayConjugatePowerWord."]
     spec = {"modules": MODULES, "required": ENDPOINTS, "legacy_prefixes": prefixes}
     audit_file = gate.LEAN / ".lake" / f"AllOwnedAudit-{TASK}.lean"
     audit_file.write_text(owned.audit_source(MODULES, ENDPOINTS, prefixes))
