@@ -135,6 +135,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Erdős–Gyárfás exterior matching normalization
+
+Adds the unranked [written exterior matching results](results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md): an exact short-cycle intersection rule, a matching descent algorithm and cut thresholds for uniquely matchable shores. No independent review; the general conjecture stays open.
+
 ## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
