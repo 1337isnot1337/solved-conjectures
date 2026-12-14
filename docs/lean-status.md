@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Caccetta–Häggkvist deficient-vertex equality (partial theorem)
+
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md); no Lean formalization. The original conjecture remains open.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
@@ -744,6 +748,8 @@ The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/U
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
 
 Port and center proofs are written only.
+
+The [marked-edge and six-defect restrictions](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) have written proofs and finite checks only.
 
 ## Complete universal abelian-cover cycle theorem
 

@@ -57,7 +57,8 @@ checker. The only permitted transitive axioms are `propext`,
 
 The manifest records the original contribution, exact source hashes, 71
 required theorem names, pinned configuration, and verification-helper hashes.
-The workflow is `.github/workflows/lean-li-exact.yml`. A successful source
+The workflow, now retired, was
+[`.github/workflows/lean-li-exact.yml`](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-li-exact.yml). A successful source
 preflight or publication of this checkpoint is not a completed proof check.
 
 Coordination and subsequent receipts are tracked in
