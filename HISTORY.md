@@ -2,11 +2,11 @@
 
 ## 14 December 2026 — Tutte 3-flow terminal pairing and residual cuts
 
-[Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion and a residual phase-cut test. No new conjecture is counted; no independent review or formal verification is claimed.
+[Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion a residual phase-cut test, an acyclic component-phase transfer, and a girth barrier. No new conjecture is counted; no independent review or formal verification is claimed.
 
 ## 14 December 2026 — Berge–Fulkerson parity-switch forests
 
-[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion.
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and full-span criterion. [Cycle completion](results/berge-fulkerson/CYCLE-COMPLETION.md) handles partially labeled cycles and gives matching-span rigidity.
 
 ## 14 December 2026 — Tuza's edge-interface packing profiles
 

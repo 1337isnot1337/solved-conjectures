@@ -2,7 +2,7 @@
 
 ## Tutte 3-flow terminal pairing (partial theorem)
 
-[Written proof and audit](../results/tutte-three-flow/PROOF.md); no Lean formalization. The unrestricted conjecture remains open.
+[Written proof and audit](../results/tutte-three-flow/PROOF.md); no Lean formalization. This includes the forest-incidence transfer and girth barrier. The unrestricted conjecture remains open.
 
 ## Berge–Fulkerson parity-switch forests (partial theorem)
 
