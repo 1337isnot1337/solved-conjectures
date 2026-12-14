@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Physical receivers for independent cut lifting
+
+[Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Rota prescribed flag blocks
 
 The [written criteria](results/rota-flag-block-tilings/) give exact missing-degree budgets for factors with prescribed blocks and a transfer for adapted matroid flags. General Rota remains open. [Irregular block factors](results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data.

@@ -2201,3 +2201,8 @@ jobs:
         run: |
           python3 -B results/chvatal-toughness/check_bounded_quotient.py
           python3 -B results/chvatal-toughness/check_bounded_rank.py
+      - name: Replay prescribed physical ports in dense receivers
+        if: ${{ !contains(steps.scope.outputs.skip, ',v487,') }}
+        run: |
+          python3 -B results/chvatal-toughness/check_dense_receivers.py
+          python3 -B results/chvatal-toughness/check_universal_core.py
