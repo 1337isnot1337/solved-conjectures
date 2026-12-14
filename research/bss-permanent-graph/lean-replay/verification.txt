@@ -1,0 +1,16 @@
+Verification run: 2026-12-14 UTC
+Lean 4.35.0 (arm64-apple-darwin24.6.0), eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+mathlib: 56a005855ea17e0b0958f73ec801ae140b0a1679
+lake build: success (1,557 jobs). Lean emitted module-style recommendations only.
+Stock leanchecker --verbose Lemma2 FieldCompiler GateBudget Graph Permanent: exit 0
+  replaying Permanent; Graph; GateBudget; FieldCompiler; Lemma2
+Final theorem: Nous.BSS.Graph.permanent_lemma2
+Transitive axioms: propext, Classical.choice, Quot.sound (no sorryAx).
+Independent replay: con-ron --verified --jobs=2, default standard-library pins, exit 0.
+  Scoped export of permanent_lemma2 and its transitive dependencies:
+  65,207,805 bytes, 1,234,835 lines, SHA-256 cb09ff46344a412a50318061913d1508ed6268886839fc265f769204855a52f0
+  Accepted 13,397 declarations in verified mode.
+  Diagnostic: explicitly disabling pins declined the legacy Nat.mod spelling.
+  A separate direct .olean attempt with the available lean4lean executable
+  did not run because of an incompatible header; not counted as a pass.
+3125 exact inputs agreed; removing the guard gives 520 false accepts.
