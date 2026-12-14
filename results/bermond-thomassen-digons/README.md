@@ -1,0 +1,18 @@
+# Bermond–Thomassen conjecture
+
+**Status:** Partial result on an open problem.
+
+**Lean status:** none.
+
+The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle. The unrestricted conjecture remains open.
+
+- [Proof](PROOF.md)
+- [Exact degree–order digon threshold](DIGON-DEGREE-ORDER.md)
+- [Tournament completion with a missing-pair matching charge](TOURNAMENT-COMPLETION.md)
+- [Repairing completion arcs through a reservoir](BRIDGE-RESERVOIR.md)
+- [Ordered completion and exact two-request repair](ORDERED-BRIDGE-REPAIR.md)
+- [Private-gate suppression and independent-set expansion](PRIVATE-GATE-SUPPRESSION.md)
+- [Strict sink-boundary condition](SINK-BOUNDARY.md)
+- [Audit and prior art](AUDIT.md)
+
+Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.

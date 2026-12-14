@@ -266,6 +266,7 @@ proofs are documented separately in the catalogue and result package.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Bermond–Thomassen conjecture (partial) | Not formalized | [Digon bounds and sink-boundary reduction](../results/bermond-thomassen-digons/). |
 | Meyniel’s conjecture (partial) | Not formalized | [Staging, obstruction and mobile endgames](../results/meyniel-cop-number/). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |
@@ -712,7 +713,7 @@ proofs are documented separately in the catalogue and result package.
 | Shifted lonely runner minimizers and strict covers | Partial | [Lean](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) verifies exact maxima and attainment at 18–57. The [minimizer theorems and covers at 81 and 84](../results/shifted-lonely-runner-counterexamples/) have no Lean verification. |
 | Ruzsa’s finite attainment problem | Not formalized | [Written proofs](../results/ruzsa-periodic-attainment/) of a general analytic criterion and the exact answer for $`x+y=kz`$. [General](../results/ruzsa-periodic-attainment/criterion-checks.md) and [family](../results/ruzsa-periodic-attainment/checks.md) author checks. No independent review. |
 | Induced cycles with short factors | Not formalized | [Written partial theorem](../results/induced-cycles-short-factors/) for cubic graphs with a factor of triangles and squares, including the equality classification. [Finite checks](../results/induced-cycles-short-factors/AUDIT.md). |
-| Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean checks the bound 32 over every abelian group for covers of the singly subdivided tetrahedron, seven-label normalization, the 64-node certificate, and the sharp connected 95-vertex example. [Scope and separate written results](../results/erdos-gyarfas-abelian-covers/). The mixed-seam and short-ear results are not Lean-formalized. The general conjecture remains open. Exterior matching is also a written partial. Separate [four-edge shore results](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md) are written partials. |
+| Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean checks the bound 32 over every abelian group for covers of the singly subdivided tetrahedron, seven-label normalization, the 64-node certificate, and the sharp connected 95-vertex example. [Scope and separate written results](../results/erdos-gyarfas-abelian-covers/). The mixed-seam and short-ear results are not Lean-formalized. The general conjecture remains open. Exterior matching is also a written partial. Separate [residual-core result](../results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md) is written only. Separate [conformal contacts](../results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md) is written only. |
 | Erdős’s subset-sum cardinality problem | Not formalized | A partial result on simultaneous congruences with [author checks](../results/erdos-789-simultaneous-congruences/REVIEW.md). The square-root lower bound remains open. |
 | Li coefficient sign | Complete for the explicit counterexample | Full coefficients +29 and −6304, all 6,842 partition types, exact count eight, and `2^30` genuine connected partitions. All 44 source checks, 25 literal contracts, owned and raw-occurrence audits, and 44 exact stock replays passed. Alternative Python proof implementations remain outside this Lean scope. |
 | Frankl generating families | Partial: both frequency bounds complete; cyclic span-four pending | The all-point high-girth bound is checked for every `k ≥ 3`: incidence girth at least 16 and exactly three generators through each point imply frequency at least `518208/1000000` among distinct unions. The `k ≥ 15` linear-family bound is also checked with frequency `657/1000`. Both include the empty union. The complete Vaughan shortcut, small-cycle cases, local checker semantics, and conditional all-period assembly are checked. The remaining cyclic span-four graph/transport certificates and unconditional assembly are still being verified. |
@@ -1028,6 +1029,8 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md) and bounded-matching-count corollary are separate written partials, not Lean-formalized or independently reviewed.
 
+The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](../results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](../results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
@@ -1059,6 +1062,8 @@ The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-co
 ## Written stretched-rail corridor theorem
 
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
+
+The [four-port residue result](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md) and [peeling supplement](../results/erdos-gyarfas-abelian-covers/MATCHED-FOUR-EDGE-SHORE-PEELING.md) are separate written partials, not part of the Lean verification.
 
 ## Complete universal abelian-cover cycle theorem
 

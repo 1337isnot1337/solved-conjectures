@@ -1,5 +1,29 @@
 # History
 
+## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
+
+## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.
+
+## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md). A weighted matching optimizes two-request repairs of a fixed packing without assuming a bipartite missing-pair graph.
+
+## 14 December 2026 — Tournament completion for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md). Near-tournament oriented graphs with bounded missing-pair matching number meet the exact threshold for large packings. The unrestricted conjecture remains open.
+
+## 14 December 2026 — Exact Bermond–Thomassen digon threshold
+
+[Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.
+
+## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
+
+[Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
 [Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.
@@ -51,9 +75,21 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
+## 14 December 2026 — Conformal cycles at residual contacts
+
+[Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Unmarked Erdős–Gyárfás components
+
+The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
+
 ## 14 December 2026 — Erdős–Gyárfás four-port residue diversity
 
 [Residue diversity](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md) and [repeated-port peeling](results/erdos-gyarfas-abelian-covers/MATCHED-FOUR-EDGE-SHORE-PEELING.md) constrain small bipartite four-edge shores of hypothetical minimum counterexamples. [Scope and verification](results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md). Neither forces a dyadic cycle.
+
+## 14 December 2026 — Port-free cycles in residual matched cores
+
+[Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 

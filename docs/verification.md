@@ -2568,7 +2568,13 @@ The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-N
 - [Merlini–Sala–Sala conjecture](../results/merlini-sala-sala/PROOF.md): Complete proposed unconditional refutation of the logarithmic and all-ε subpower growth conjecture for the tiny Li term: limsup |λtiny(n)|/n^(1/4)=∞. The authors’ weaker linear stability conjecture is not resolved. [Audit](../results/merlini-sala-sala/AUDIT.md).
 - [Wang–Yang's conjecture](../results/wang-yang/PROOF.md): Complete proposed disproof of the author-manuscript Conjecture 1.10: for every fixed coefficient index, the signed forward differences of the Xi coefficients have infinitely many values of each strict sign. Final journal wording has not been checked; the adjacent logarithmic conjecture is separate. [Audit](../results/wang-yang/AUDIT.md).
 
+The [residual matched-core audit](../results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md) records the written cactus classification and explicit three-chain witnesses. No computer search is required by that proof.
+
 For the unranked [four-port residue theorem](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_four_port_residue_splices.py`. The [audit](../results/erdos-gyarfas-abelian-covers/FOUR-PORT-RESIDUES-AUDIT.md) also links the separate repeated-port peeling proof, which requires no search.
+
+The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](../results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](../results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution. The proofs are structural, with no computer certification premise.
+
+The [conformal-contact audit](../results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md) records the signed suppression, planar seam argument, one-chain proof, and attribution. No computer search is required by the proofs.
 
 The [Csordas–Vishnyakova](../results/csordas-vishnyakova/PROOF.md) counterexample uses exact entire-function identities and local-uniform-limit arguments. No computation or Lean proof is required for their written mathematics; the source and review limits are recorded in the respective publication audits.
 
@@ -3474,6 +3480,30 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 ### Behzad–Vizing logarithmic two-sided Hall
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall). Two-sided finite palette routing gives Type 1 under the stated logarithmic bounds, and examples delimit the leading threshold of the fixed common palette method. This is not an unrestricted resolution.
+
+### Bermond–Thomassen: sink-boundary reduction
+
+[Proof](../results/bermond-thomassen-digons/SINK-BOUNDARY.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#sink-boundary-condition). This is a necessary property of a minimum-order counterexample, not an unrestricted resolution. No independent review.
+
+### Bermond–Thomassen: private-gate suppression
+
+[Proof](../results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#private-gate-suppression). This imposes a necessary property of a minimum counterexample; no unrestricted resolution or independent review.
+
+### Bermond–Thomassen: ordered bridge repair
+
+[Proof](../results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#ordered-bridge-repair). The exact optimization applies to a supplied triangle packing and two-edge detours, not unrestricted cycle packing.
+
+### Bermond–Thomassen: tournament-completion transfer
+
+[Completion proof](../results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md), [bridge repair](../results/bermond-thomassen-digons/BRIDGE-RESERVOIR.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#tournament-completion). No independent review or formalization. The exact threshold here assumes matching control on missing pairs.
+
+### Bermond–Thomassen: exact digon threshold
+
+[Proof](../results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md) and [written audit](../results/bermond-thomassen-digons/AUDIT.md#exact-degreeorder-threshold). This classifies the all-digon guarantee only. No independent review or formalization.
+
+### Bermond–Thomassen: near-minimum-order bounds
+
+[Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review or formalization.
 
 ### Meyniel’s conjecture: stage-mass density and its obstruction
 

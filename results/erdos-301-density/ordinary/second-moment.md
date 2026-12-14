@@ -33,42 +33,7 @@ In these applications we count a proportion bounded above and below by positive 
 up to an additive $`O(T^{-20})`$, whenever the side lengths are at least $`T^{R-4}`$ and $R$ is sufficiently large. It suffices that $`1-g_p\le 5/p`$ for $p>10$. For an upper bound one may drop the unit tests at any primes. A local impossibility gives zero directly.
 
 For completeness, impose the tests at primes up to 10 exactly. Group the other primes in
-$`(T^{2^{-b-1}},T^{2^{-b}}]`$ for $`b=0,1,\ldots`$, omitting empty blocks. Each block has $`\sum (1-g_p)\le C_0`$ for an absolute constant by Mertens' estimate, and its product of $g_p$ is bounded below. Truncate inclusion-exclusion of failures at the even order $`k_b=2(B+b)`$ to give an upper polynomial # Counting the identities and controlling repeated denominators
-
-We prove (4) and (7) of the [three-summand argument](proof.md). Use its parameters $`T=2^H`$, $`Q=2^K`$, its root convention from Section 4 and primes $`P\lt p\le T`$ for the six pair variables. The $m_i$ must be rough at **all** primes $p\le T$. Constants can depend on $P,\delta$ and on the fixed large integer $R$ in the range of $K$.
-
-To count a denominator twice we keep $D,m_1,m_2,m_3$ fixed, allowing two assignments $a,a'$ of the pair variables and two exponents $K,K'$. Put
-
-```math
- r_j=E_j/D_j,\qquad U_j=D r_j,\qquad
- E m_{\text{root}}=\sum_{j=1}^3 \sigma_j U_j m_j ,
- \tag{8}
-```
-
-where $`\sigma_j\in\{1,-1\}`$ are fixed by the root and (3). Use primes on the symbols for the second assignment. The $m_j$ in (8) are the three nonroot variables. Put
-
-```math
- F_C(n)=\prod_{p\mid n}(1+C/p)
- \qquad(n\ne0).
-```
-
-The constant $C$ in such an upper bound can be increased a fixed number of times. For integers $`0\lt |n|\le T^{O(1)}`$, $`F_C(n)\le(\log H)^{O_C(1)}`$ by splitting at $H^2$ and using Mertens' prime sum.
-
-## 1. Elementary sieving
-
-Here are details of the uniform sieve estimates we need. In a box of three integer variables, impose integrality of one or both right sides of (8) divided by their corresponding $E$. The combined modulus divides $`EE'\le T^{24/5}`$, or $E$ for one equation. Use the exact local densities of these integrality conditions. Conditional on them, require the three variables and the one or two resulting quotients to be units at each prime at most $T$. For each prime let $g_p$ be the conditional probability of this event in uniform residues. The event is determined modulo $p$ except that we may use $p^2$ at a prime in the integrality modulus.
-
-In these applications we count a proportion bounded above and below by positive absolute constant multiples of
-
-```math
- (\text{density of integrality})\prod_{p\le T}g_p,
- \tag{9}
-```
-
-up to an additive $`O(T^{-20})`$, whenever the side lengths are at least $`T^{R-4}`$ and $R$ is sufficiently large. It suffices that $`1-g_p\le 5/p`$ for $p>10$. For an upper bound one may drop the unit tests at any primes. A local impossibility gives zero directly.
-
-For completeness, impose the tests at primes up to 10 exactly. Group the other primes in
-$`(T^{2^{-b-1}},T^{2^{-b}}]`$ for $`b=0,1,\ldots`$, omitting empty blocks. Each block has $`\sum (1-g_p)\le C_0`$ for an absolute constant by Mertens' estimate, and its product of $g_p$ is bounded below. Truncate inclusion-exclusion of failures at the even order $`k_b=2(B+b)`$ to give an upper polynomial U_b^*`$ in the indicators of failures. The preceding odd order gives a lower bound, with difference $X_b$ equal to the term of order $k_b$. Thus an upper bound for passing all blocks is $`\prod_b U_b^*`$. A lower bound is
+$`(T^{2^{-b-1}},T^{2^{-b}}]`$ for $`b=0,1,\ldots`$, omitting empty blocks. Each block has $`\sum (1-g_p)\le C_0`$ for an absolute constant by Mertens' estimate, and its product of $g_p$ is bounded below. Truncate inclusion-exclusion of failures at the even order $`k_b=2(B+b)`$ to give an upper polynomial $`U_b^*`$ in the indicators of failures. The preceding odd order gives a lower bound, with difference $X_b$ equal to the term of order $k_b$. Thus an upper bound for passing all blocks is $`\prod_b U_b^*`$. A lower bound is
 
 ```math
  \prod_b U_b^*-\sum_b X_b\prod_{a\ne b}U_a^* ,
