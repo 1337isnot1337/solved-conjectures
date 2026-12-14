@@ -4,6 +4,10 @@
 
 [Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read, one-off receipt scripts and six unreferenced Lean modules left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
 
+## 14 December 2026 — Chvátal’s toughness conjecture: exact slot decomposition
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-SLOT-DECOMPOSITION.md): sharp two-hub bundles, exact common-boundary and shared-anchor splices, and laminar realizations at arbitrary width. No rank or status change.
+
 ## 14 December 2026 — Campaign steps stay on the research branch
 
 At the owner's direction, steps toward an open target that do not resolve it now stay on `research`: case exclusions, reductions and restricted or conditional lemmas, even when each is proved and checked. A campaign reaches `main` once, as a consolidated, independently reviewed package, when it resolves its target or proves a partial theorem that merits its own entry. Each campaign keeps at most one open pull request and updates its branch instead of replacing the pull request. Packages already on `main` are unchanged. See [`AGENTS.md`](AGENTS.md).

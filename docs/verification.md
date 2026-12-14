@@ -3970,3 +3970,7 @@ The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abeli
 ### Chvátal’s toughness conjecture: two-pole protections
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-THETA-HOST.md) and [Node replay](../results/chvatal-toughness/check_theta_host.js) check the two-channel deletion property and the counting bounds. This is a scoped structural exclusion, not a general resolution or independent review.
+
+### Chvátal: oriented slot trees and exact decompositions
+
+The [orientation-pair audit](../results/chvatal-toughness/check_two_owner_bundles.js), and [decomposition audit](../results/chvatal-toughness/check_slot_decomposition.js) supplement the written Hall and Euler-tour arguments. They are finite replays of general identities and constructions, not independent review.
