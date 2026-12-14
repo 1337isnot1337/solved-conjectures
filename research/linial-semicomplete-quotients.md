@@ -7,7 +7,9 @@ For a loopless quotient $R$, write $Q=R[D_i]$ for complete directed interfaces, 
 ## 1. Weak Linial transfer
 
 For every $t\ge1$,
-$$\lambda_t(R[D_i])\ge \sum_i\lambda_t(D_i).$$
+```math
+\lambda_t(R[D_i])\ge \sum_i\lambda_t(D_i).
+```
 In each module choose an optimum $t$-pack and label its paths distinctly from $1$ to $t$. At a fixed label, the quotient induced by occupied modules is semicomplete, so it has a directed Hamilton path by the classical Rédei insertion argument (which applies to semicomplete digraphs). Concatenate the module paths along it. Different labels give disjoint paths. For $t=0$ both sides are zero. For an ordered join $O$ of the same modules, the right side is exactly $\lambda_t(O)$, so $\pi_k(Q)\le\pi_k(O)$ by the packing transform. The same stable palettes are possible in $O$ and $Q$, since a stable set in either graph cannot meet two distinct modules and the interiors are unchanged. Thus $\alpha_k(Q)=\alpha_k(O)$. Apply the [acyclic quotient theorem](linial-packing-profile-substitution.md) to $O$ to conclude $\pi_k(Q)\le\alpha_k(Q)$.
 
 ## 2. Concavity survives this operation

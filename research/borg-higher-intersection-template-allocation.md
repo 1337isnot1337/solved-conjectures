@@ -11,7 +11,7 @@ The right-hand side is the uniform average of the probabilities of containing ea
 
 **Proof on restrictions.** The case r=0 is equality. Set n=t+2r, s=t+r and m=|S∩C|; write F_m=Pr(Bin(m,p)≥s). If m<s there is nothing to show. For s≤m≤n, deleting one uniformly chosen trial gives
 ```math
-F_{m-1}=F_m-\frac{s}{m}\Pr(\operatorname{Bin}(m,p)=s).
+F_{m-1}=F_m-\frac{s}{m}\Pr(\mathop{\mathrm{Bin}}(m,p)=s).
 ```
 The ratio of successive probabilities at and above s is at most r/[t(s+1)]: the numerator m−s is at most r, the denominator s+1 is a lower bound, and p/(1−p)≤1/t. For r>0 this bound is strictly less than r/s. Summing the geometric majorant gives F_m/Pr(Bin(m,p)=s)<s/t. It follows that F_(m−1)≤(1−t/m)F_m, strictly when F_m>0. Consequently F_m divided by choose(m,t) is increasing over the relevant restrictions, and is bounded by its value at m=n. Ranges where choose(m,t)=0 were already handled by the zero left-hand side.
 

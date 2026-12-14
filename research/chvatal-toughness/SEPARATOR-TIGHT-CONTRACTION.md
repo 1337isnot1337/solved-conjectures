@@ -3,9 +3,9 @@
 Scope: balanced complete clique-boundary assignment, not a resolution of Chvátal's toughness conjecture. Written self-audit; no independent review or priority claim. The partition criterion used below is the graphic/partition matroid intersection corollary already used in #2337.
 
 Write $d(I)$ for the sum of demands of the labels in $I$, and $N(I)$ for the physical slots with at least one eligible label in $I$. Assume $|N(I)|\ge d(I)+t$ on nonempty proper families, and equality of total slots and total demand. Let $A$ be a proper tight family of $a\ge2$ labels, so $|N(A)|=d(A)+t$. Assume each nonempty proper subset $U$ of $A$ satisfies
-$$
+```math
 |N(U)|\ge d(U)+t+a-1.
-$$
+```
 Contract $A$ to a label of demand $d(A)$ whose slot list is $N(A)$, preserving all physical slots and all other eligibilities. Then the original boundary admits a connected Euler assignment if and only if the contracted one does. Moreover any successful contracted assignment can be lifted while preserving every exterior endpoint. In particular every tight pair of labels with both singletons non-tight is exactly contractible.
 
 Projection from the original connected assignment is immediate, allowing a loop after identifying the two endpoints of a slot. Contraction preserves all proper-family reserve inequalities by replacing the contracted label with the whole family.
@@ -25,13 +25,13 @@ For repeated applications the reduction is exact at each step; it does not assum
 For $a\ge3$ the internal gap $a-1$ can be weakened to $a-2$. Keep the same virtual roots and use the same partition tree argument, now with $g=a-2$ in place of $a-1$; it works because $g\ge1$. Prune the root leaves as before. Let $R$ be the number of reserved A-seats, at most $2(a-1)$. Every label of $A$ has tree degree at least one after pruning. Hence for $|I|\ge2$ the debit is at most $R-|I|\le2a-4=2g$. If $R<2(a-1)$ the singleton inequality is automatic as well.
 
 In the only remaining case $R=2(a-1)$, a bad singleton must have degree one, see every reserved slot, and have exact available-seat surplus $w(i)-2d(i)=2g$. There is at most one label seeing every reserved slot with that exact surplus, even before testing its degree. If two labels $i,j$ did, the shared available seats would be at least $R$, but proper-family surplus on the pair gives
-$$
+```math
 w(i)+w(j)-w(\{i,j\})\le 2g < R.
-$$
+```
 The pair is proper because $a\ge3$.
 
 At this maximum reservation every remaining root has degree exactly two. Suppress those roots to obtain a tree on $A$, retaining the root and pair of slots of each suppressed edge. If the unique possible bad label $i$ is a leaf, pick an edge of this tree not incident to $i$ (there is one since $a\ge3$). Keep the edge's endpoint in the component not containing $i$ after deletion and replace the other endpoint by $i$. For a two-slot edge through a root, replace the A endpoint on the $i$ side at its own slot, retaining the root and both slots. Eligibility holds because $i$ sees every reserved slot. This replaces the spanning tree by another one on the same vertices and slots, raising the degree of $i$ to two. All other labels cannot become bad since the exact surplus and slot visibility did not change. Hall now completes the remainder. Thus the exact rule holds with gap $\max(1,a-2)$ for every $a\ge2$, so in particular a tight pair or triple whose proper nonempty subfamilies are all non-tight can be contracted. The proof preserves every exterior endpoint.
 
 ## Why fixed-endpoint lifting needs an internal-gap hypothesis
 
-Even a tight doubleton with just one tight singleton does not admit a lift of every contracted assignment. Let labels be $a,b,r$ with demands $t$ each. There are $2t$ universal slots $X$ and $t$ slots $Y$ of signature $\{b,r\}$. Then $A=\{a,b\}$ is tight, $a$ is tight, $b$ is not, and all proper families meet reserve. In the contracted system use every slot of $X$ between $A$ and $r$, and every $Y$ slot as an $A$ loop. This is connected. In any refinement preserving exterior endpoints, $a$ can use only the $2t$ single available seats at $X$, so it must use all of them. The $Y$ loops then belong to $b$ and are disconnected. The original system is nevertheless feasible: use $t$ slots of $X$ for pair $ab$, the remaining $t$ for pair $ar$, and the $t$ slots of $Y$ for pair $br$. Thus this is a counterexample to lifting an arbitrary fixed quotient assignment without the gap; it is not a counterexample to existence equivalence or to the toughness conjecture.
+Even a tight doubleton with just one tight singleton does not admit a lift of every contracted assignment. Let labels be $a,b,r$ with demands $t$ each. There are $2t$ universal slots $X$ and $t$ slots $Y$ of signature $`\{b,r\}`$. Then $`A=\{a,b\}`$ is tight, $a$ is tight, $b$ is not, and all proper families meet reserve. In the contracted system use every slot of $X$ between $A$ and $r$, and every $Y$ slot as an $A$ loop. This is connected. In any refinement preserving exterior endpoints, $a$ can use only the $2t$ single available seats at $X$, so it must use all of them. The $Y$ loops then belong to $b$ and are disconnected. The original system is nevertheless feasible: use $t$ slots of $X$ for pair $ab$, the remaining $t$ for pair $ar$, and the $t$ slots of $Y$ for pair $br$. Thus this is a counterexample to lifting an arbitrary fixed quotient assignment without the gap; it is not a counterexample to existence equivalence or to the toughness conjecture.

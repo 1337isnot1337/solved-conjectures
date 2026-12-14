@@ -2,7 +2,7 @@
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Research checkpoint. Direct audit only; no independent review, priority claim, or resolution.
 
-Let $J$ be connected and obtained by deleting three disjoint marked edges $a_i b_i$ from a simple cubic bipartite graph $H$. In the minor indexed by $i,j$ consider the perfect matchings of $J-\{a_i,b_j\}$, with cofactor sign (multiply the determinant term by $(-1)^{i+j}$ for fixed initial row and column order). Use an edge $ij$ in the auxiliary bipartite graph on three row ports and three column ports if this matching set is nonempty.
+Let $J$ be connected and obtained by deleting three disjoint marked edges $a_i b_i$ from a simple cubic bipartite graph $H$. In the minor indexed by $i,j$ consider the perfect matchings of $`J-\{a_i,b_j\}`$, with cofactor sign (multiply the determinant term by $(-1)^{i+j}$ for fixed initial row and column order). Use an edge $ij$ in the auxiliary bipartite graph on three row ports and three column ports if this matching set is nonempty.
 
 If $J$ has no ordinary 8-cycle and $H$ has no conformal four-divisible cycle avoiding the three marks, then either:
 1. some **off-diagonal** minor has matching terms of both signs; or

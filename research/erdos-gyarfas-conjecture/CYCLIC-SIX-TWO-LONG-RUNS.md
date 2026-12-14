@@ -24,7 +24,7 @@ The additional cyclic-cut premise is not known for all surviving completions. Th
 
 In fact the cyclic-six branch just described cannot survive the routing mismatch theorem. In one block denote the opposite-color middle ports by $a_0,b_0$, the two first-color leaves adjacent to $b_0$ by $a_1,a_2$, and the two second-color leaves adjacent to $a_0$ by $b_1,b_2$. Fix a perfect matching $G$ after deleting all six ports.
 
-For any $u,v\in\{1,2\}$ the retained pair $a_u,b_v$ admits a matching after deletion of the other four ports, since the unique missing choice is $a_0,b_0$. Let $N$ be that retained-pair matching. Write $u',v'$ for the other leaf indices on their respective sides. Add the two literal edges $a_0b_{v'}$ and $a_{u'}b_0$ to $N$, giving a perfect matching $F$ of the whole block. Their endpoints are absent from $G$, so in $F\cup G$ these two single edges are entire alternating paths. The one remaining open path must connect $a_u$ to $b_v$. The resulting routing therefore consists exactly of
+For any $`u,v\in\{1,2\}`$ the retained pair $a_u,b_v$ admits a matching after deletion of the other four ports, since the unique missing choice is $a_0,b_0$. Let $N$ be that retained-pair matching. Write $u',v'$ for the other leaf indices on their respective sides. Add the two literal edges $a_0b_{v'}$ and $a_{u'}b_0$ to $N$, giving a perfect matching $F$ of the whole block. Their endpoints are absent from $G$, so in $F\cup G$ these two single edges are entire alternating paths. The one remaining open path must connect $a_u$ to $b_v$. The resulting routing therefore consists exactly of
 ```math
 (a_0,b_{v'}),\quad (a_{u'},b_0),\quad (a_u,b_v).
 ```
