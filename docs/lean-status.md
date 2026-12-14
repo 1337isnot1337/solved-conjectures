@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
 ## Linial’s path-partition conjecture: joins and substitutions
 
 [Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
