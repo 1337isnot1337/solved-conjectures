@@ -4,9 +4,9 @@
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
 
-## 14 December 2026 — Decoding and detection on binary symmetric channels
+## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
-The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
+The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
@@ -15,6 +15,10 @@ The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves
 ## 14 December 2026 — Tutte limits of regular graphs
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — Decoding and detection on binary symmetric channels
+
+The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
 
 ## 14 December 2026 — Joint cycles of free-group words
 
