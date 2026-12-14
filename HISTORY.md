@@ -40,6 +40,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Weighted quotients and incidence classes for Bermond–Thomassen
+
+[Cycle-packing profiles](results/bermond-thomassen-digons/CYCLE-PACKING-PROFILES.md) give integer and fractional vertex budgets and exact virtual templates. [Weighted-transversal substitution](results/bermond-thomassen-digons/WEIGHTED-TRANSVERSAL-SUBSTITUTION.md) and [Weighted quotient avoidance](results/bermond-thomassen-digons/WEIGHTED-QUOTIENT-AVOIDANCE.md) prove restricted substitution theorems. [Pseudoforest rounding](results/bermond-thomassen-digons/PSEUDOFOREST-FRACTIONAL-ROUNDING.md) gives a half-unit bound, and [Incidence treewidth two](results/bermond-thomassen-digons/INCIDENCE-TREEWIDTH-TWO.md) gives the full out-degree threshold for that incidence class and its acyclic substitutions. The unrestricted conjecture remains open.
+
 ## 14 December 2026 — Safe substitution and completion complexity for Bermond–Thomassen
 
 [Substitution closure](results/bermond-thomassen-digons/SUBSTITUTION-CLOSURE.md) and [Packing-safe completion complexity](results/bermond-thomassen-digons/PACKING-SAFE-COMPLETION.md) preserve the packing count on each induced subset in one recognized class and locate the polynomial versus NP-complete boundary for the broader certificate at missing degree two versus three. The exact out-degree condition follows for all weakly quasi-transitive digraphs by Huang and Ye's structural theorem. No new conjecture is counted.
