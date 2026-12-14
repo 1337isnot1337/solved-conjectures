@@ -74,6 +74,8 @@
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). No Lean formalization or independent review.
 
+[Caterpillars with all smaller paths](../results/gyarfas-lehel-nested-label-packing/CATERPILLARS.md). Written proof and finite checks. No Lean formalization or independent review.
+
 ## Woodall’s conjecture: balanced single-sink interfaces
 
 [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.

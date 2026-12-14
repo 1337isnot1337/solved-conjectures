@@ -74,6 +74,8 @@
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
 
+[Caterpillars with all smaller paths](../results/gyarfas-lehel-nested-label-packing/CATERPILLARS.md). Check the label budget, the neighbourhood of each switch, disjoint pivot ranges and the descending degree chain in the comparison. Run `python3 -I -B results/gyarfas-lehel-nested-label-packing/check_caterpillars.py` for the finite checks. No independent review.
+
 ## Woodall’s conjecture: balanced single-sink interfaces
 
 [Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Check cuts after capping, equality of incoming and outgoing cap color sets, and removal of the port sink from a missing-color shore. Direct written self-audit only.

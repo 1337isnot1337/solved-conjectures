@@ -96,6 +96,8 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 
 [Proof and audit](results/gyarfas-lehel-nested-label-packing/PROOF.md). Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open. No solved count changes. [Double brooms, spiders, and rooted switches](results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Zigzag path switches pack any largest double broom or spider with all smaller paths, and handle further branching families.
 
+[Caterpillars with all smaller paths](results/gyarfas-lehel-nested-label-packing/CATERPILLARS.md). A choice of the next spine label packs every largest caterpillar with at least one leaf at each spine vertex, together with all smaller paths.
+
 ## 14 December 2026 — Woodall balanced single-sink interfaces
 
 [Proof and audit](results/woodall-balanced-sink-interfaces/PROOF.md). Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open. No solved count changes.
