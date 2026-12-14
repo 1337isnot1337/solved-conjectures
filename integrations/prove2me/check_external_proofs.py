@@ -1,0 +1,69 @@
+"""Check each credited proof against the mission declaration on the pinned toolchain."""
+
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+
+from check_pilot_proof import check_axioms, compile_lean
+from sync import ROOT, lean_env
+
+
+MISSIONS = [
+    "soukup-complementary-graph-product/leaf-obstruction",
+    "soukup-complementary-graph-product/goal",
+    "erdos-arbitrary-cardinal-bipartization/goal",
+    "erdos-block-size-multiplicity/goal",
+    "ferroni-pagaria-vecchi-type-b/goal",
+    "erdos-bounded-blocking-set/goal",
+    "multicolor-steiner-sail/linear-threshold",
+    "de-berg-sadhukhan-spieksma-stable-domination-threshold/goal",
+]
+
+
+def main():
+    with tempfile.TemporaryDirectory(prefix="mission-proofs-") as tmp:
+        build = Path(tmp)
+        (build / "Definitions").mkdir()
+        env = lean_env(build)
+        modules = []
+        for mission in MISSIONS:
+            goal = (ROOT / "missions" / f"{mission}.lean").read_text(encoding="utf-8")
+            theorem = re.search(r"^theorem (\S+) ", goal, re.MULTILINE)[1]
+            module = theorem.split(".")[-1]
+            source = (ROOT / "external" / f"{module}.lean").read_text(encoding="utf-8")
+            print(f"Checking {theorem}", flush=True)
+            for name in re.findall(r"^import Definitions\.(\w+)$", goal, re.MULTILINE):
+                path = build / "Definitions" / f"{name}.lean"
+                if not path.exists():
+                    modules.append(f"Definitions.{name}")
+                    path.write_bytes((ROOT / "Definitions" / path.name).read_bytes())
+                    compile_lean(build, env, path, "-o", str(path.with_suffix(".olean")))
+            modules.append(module)
+            path = build / f"{module}.lean"
+            path.write_text(source, encoding="utf-8")
+            compile_lean(build, env, path, "-o", str(path.with_suffix(".olean")))
+            # Re-elaborate the original goal outside the proof file. Check the
+            # exported constant directly, including every implicit parameter.
+            header, statement = goal.split(f"theorem {theorem} ", 1)
+            binders, conclusion = statement.split(":\n", 1)
+            body = conclusion.rstrip().removesuffix(":= by sorry")
+            target = f"∀ {binders.strip()},\n{body}" if binders.strip() else body
+            # A dotted declaration elaborates inside its namespace (e.g. Vector).
+            namespace = theorem.rsplit(".", 1)[0]
+            audit = build / "Audit.lean"
+            audit.write_text(
+                f"import {module}\n{header}namespace {namespace}\n"
+                f"example : {target} := @_root_.{theorem}\nend {namespace}\n"
+                f"#print axioms {theorem}\n", encoding="utf-8")
+            try:
+                result = compile_lean(build, env, audit, capture_output=True)
+            except subprocess.CalledProcessError as error:
+                print(error.stdout)
+                raise
+            check_axioms(result.stdout, theorem)
+        subprocess.run(["leanchecker", *modules], cwd=ROOT, env=env, check=True)
+
+
+if __name__ == "__main__":
+    main()

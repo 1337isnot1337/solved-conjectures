@@ -1,8 +1,10 @@
 # Soukup’s complementary graph product problem
 
-**Lean status:** none.
+**Lean status:** none in the shared package. See the separately checked mission below.
 
 Lajos Soukup asks whether ZFC proves the existence of a graph on the first uncountable cardinal whose graph and complement are both uncountably chromatic while their categorical product is countably chromatic. In this product, two ordered pairs are adjacent when their first coordinates are adjacent in the graph and their second coordinates are adjacent in its complement. The general ZFC question remains open. [Soukup, Problem 1.4](https://arxiv.org/html/2610.08027v1#S1) · [Earlier handout, Problem 8.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=3)
+
+**External Lean proofs.** @ichxorya formalized the [leaf obstruction](https://prove2.me/submissions/e8f956d8-ef96-47ee-af69-390ebe4fafba) and [matching-component equivalence](https://prove2.me/submissions/583184db-cf30-479d-8686-7894fac8fa52) in the [component argument](COMPONENTS.md). These lemmas do not settle the general ZFC question. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 Cinna Davis’s construction works after adjoining a single Cohen real. The witness comes from two linear orders on the same set. Its edges are the pairs on which those orders agree, so it is the comparability graph of their intersection. Under the bounded proper forcing axiom, neither a witness nor its complement has an uncountable induced subgraph that is the comparability graph of a partial order of finite dimension. In particular, for any partial order of finite dimension on at most the first uncountable cardinal, that axiom makes the chromatic number of the product equal to the smaller of the two factor chromatic numbers. The Cohen example violates this equality in dimension two. [One-Cohen construction](ONE-COHEN.md) · [Finite-dimensional obstruction](ORDER-DIMENSION.md)
 

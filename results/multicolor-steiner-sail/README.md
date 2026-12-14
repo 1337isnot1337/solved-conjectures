@@ -1,8 +1,10 @@
 # Multicolor Steiner triple system sail problem
 
-**Lean status:** none.
+**Lean status:** none in the shared package. See the separately checked mission below.
 
 For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings.
+
+**External Lean proof.** [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeMulticolorSteinerSails/linear_threshold.lean#L418) covers the deterministic upper bound. The random-system statement and the 45-color construction remain separate. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 A deterministic bound also gives nearly spanning disjoint sail packings in systems with a sufficiently small independence number. The arbitrary-host multicolor question remains open. The previously settled two-color question has a [separate proof](../steiner-triple-system-sail/PROOF.md). [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf)
 

@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../results/ruzsa-uniform-progressions/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).

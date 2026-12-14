@@ -1,5 +1,7 @@
 # Solved Conjectures on Prove2Me
 
+[Credited external proofs](external/README.md) replay against the existing definitions and exact mission statements. These checks do not submit anything to Prove2Me.
+
 The [mission inventory](inventory.json) maps stable result IDs to mission slugs, source links, written proofs, and existing Lean work. It prioritizes reviewed written results awaiting formalization. [Statement reviews](SOURCE-REVIEW.md) record the source comparison with independently written Lean read-backs. Open mathematical questions use `OpenProblem`. Completed Lean examples link to their actual proofs.
 
 This isolated Lake package pins Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` for Prove2Me. From this directory, with Elan and Python 3.11 or later installed, run:
@@ -8,6 +10,7 @@ This isolated Lake package pins Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dc
 lake exe cache get
 python3 sync.py
 python3 check_pilot_proof.py
+python3 check_external_proofs.py
 python3 check_showcase_proofs.py
 python3 -m unittest test_sync.py
 ```

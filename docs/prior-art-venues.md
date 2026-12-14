@@ -69,6 +69,8 @@ The audits behind this list are the [26 November audit](https://github.com/1337i
 
 **AI-proof registries with Lean checks.** `lefttosolve2/open-math-agents` merges sorry-free Lean proofs of `formal-conjectures` statements. A full answer to Komjáth's property B problem appeared there two days after our partial result. Search its pull requests with `gh search prs --repo lefttosolve2/open-math-agents "<terms>"`.
 
+**Prove2Me and Formalpedia.** Compare mission names and expanded definitions with the [solution archive](https://github.com/prove2me/formalpedia). Check the dated submission and its imports. The exported theorem stub alone does not supply a proof.
+
 **Recent arXiv preprints on the same problem.** A full proof of Bourin's crossed-Heinz conjecture appeared on arXiv a day before our partial theorems. Search recent arXiv submissions by the conjecture's name and by the authors who published earlier partial results, not only forward citations.
 
 **Later papers that imply the result without stating it.**

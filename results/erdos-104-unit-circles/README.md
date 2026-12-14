@@ -1,6 +1,8 @@
 # Unit circles through three points
 
-**Partial results on [Erdős problem 104](https://www.erdosproblems.com/104).** Let $`U(P)`$ count the distinct unit circles through at least three points of a planar set $`P`$ of size $`n`$. Erdős asked whether $`U(P)=o(n^2)`$ for arbitrary $`P`$. That question remains open here.
+**Partial results on [Erdős problem 104](https://www.erdosproblems.com/104).** Let $`U(P)`$ count the distinct unit circles through at least three points of a planar set $`P`$ of size $`n`$. Erdős asked whether $`U(P)=o(n^2)`$ for arbitrary $`P`$. Later work gives an affirmative answer.
+
+**Later work on the general question.** [ThVerg’s Lean proof](https://github.com/ThVerg/erdos-101-102-104-588-655-lean/blob/124784027553f41569eba2469c57f79dae1ee258/Proofs/Erdos104.lean#L6272) and a [separate accepted verification record](https://isitsolved.com/lean/receipts/e7d95638fb12) give the unrestricted subquadratic conclusion. That conclusion alone does not imply the stronger exponents below. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 The following two bounds apply when the configuration has some algebraic structure. The curves may depend on the configuration, have singularities or consist of several components.
 
