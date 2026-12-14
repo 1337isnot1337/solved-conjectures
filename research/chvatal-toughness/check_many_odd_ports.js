@@ -54,3 +54,28 @@ for(let trial=0;trial<1250;trial++){
 }
 A(intersect>0&&disjoint>0&&tight>0&&vulnerable>0);
 console.log('Many odd ports: 1250 literal slot systems; '+intersect+' intersecting and '+disjoint+' disjoint comparisons; '+tight+' tight cuts, '+vulnerable+' vulnerable cuts, '+lowIntersect+' pairwise-intersecting vulnerable systems, '+selectedArbitrary+' arbitrary-choice passes.');
+
+let planted=0;
+for(let t=2;t<=7;t++){
+ const q=2*t+1, full=(1<<q)-1, I0=Array.from({length:t},(_,i)=>bit(2*i+1)).reduce((a,b)=>a|b,0);
+ const O=full^I0, slots=[], d=Array(q).fill(0);
+ function push(mask,v){slots.push(mask);d[v]++;}
+ for(let x=1;x<q;x+=2){push(bit(x)|bit(x+1),x);push(1|bit(x)|bit(x+1),x);}
+ for(let v=0;v<q;v++)for(let j=0;j<t;j++)push((I0&bit(v))?full:O,v);
+ for(let j=0;j<t;j++)push(full,0);
+ for(let I=1;I<full;I++){
+  const pi=d.reduce((a,p,v)=>a+((I&bit(v))?p:0),0);
+  const sigma=slots.filter(mask=>mask&I).length-pi-t;A(sigma>=0);
+  if(I===I0)A.equal(sigma,0);
+  if(I&1)continue;
+  let m=0,r=0,b=0;
+  for(let x=1;x<q;x+=2){
+    const left=Boolean(I&bit(x)),right=Boolean(I&bit(x+1));
+    m+=Number(left===right);r+=Number(!left&&!right);b+=Number(!left&&right);
+  }
+  A(b<=m+r+2*sigma);
+  if(I===I0){A(m===0&&r===0&&b===0);A(1>m+r+2*sigma);}
+ }
+ planted++;
+}
+console.log('Many odd ports: '+planted+' planted exact-tight full-width instances with k=t, checking all families and forced port orientation.');
