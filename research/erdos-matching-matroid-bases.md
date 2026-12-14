@@ -1,6 +1,6 @@
 # Erdős Matching Conjecture: a sharp matroid-basis subproblem
 
-**Structural partial result.** For basis families of matroids, the extremal matching problem reduces exactly to the full list of one-capacity Frankl families. For ordinary uniformity, comparing those candidates to the two Erdős endpoints reduces further to two adjacent ground-set sizes for each pair of parameters. This is not a proof that the intermediate candidates always lie below the endpoints, or a resolution for arbitrary uniform families. Direct written audit; no independent review, formal verification, or priority claim.
+**Structural partial result.** For basis families of matroids, the extremal matching problem reduces exactly to the full list of one-capacity Frankl families. For ordinary uniformity, comparing those candidates to the two Erdős endpoints reduces further to two adjacent ground-set sizes for each pair of parameters. The intermediate candidates are proved to lie below the star in the uniform range $n\ge pr+p-2$; their general endpoint comparison is not settled, and neither is the original conjecture. Direct written audit; no independent review, formal verification, or priority claim.
 
 ## Exact rainbow optimization on basis families
 
@@ -38,6 +38,20 @@ Consequently $(F_1(n)-F_t(n))/\binom Nd$ is nondecreasing in integer $n$. For $a
 Let $n_0$ be the first integer at least $pr-1$ where $F_1(n_0)\ge F_r(n_0)$; it exists since the star grows unboundedly with $n$ for $r\ge2$. To show a given $F_t(n)$ never exceeds both endpoints anywhere on $n\ge pr-1$, it suffices (and is necessary) to check
 $$F_t(n_0-1)\le F_r(n_0-1),\qquad F_t(n_0)\le F_1(n_0),$$
 omitting the first check if $n_0=pr-1$. For smaller $n$, $F_t$ is nondecreasing in $n$ by inclusion and the clique size is constant. For larger $n$, use the normalized single-crossing inequality. The reduction is uniform in the rank and matching parameter and does not assert the checks succeed.
+
+## Exact star range for the matroid case
+
+For every $p,r\ge2$ and $n\ge pr+p-2$, the threshold counts satisfy $F_1(n)\ge F_2(n)\ge\cdots\ge F_r(n)$. Thus the Erdős star bound is exact in this range for the ordinary and rainbow matroid-basis models. No large-rank or large-matching asymptotic is used.
+
+Compare thresholds $t$ and $t+1$ for $1\le t<r$ on nested cores, using old core size $m=pt-1$, a new block of $p$ vertices, and the remaining $N=n-p(t+1)+1$ vertices. Put $s=r-t\ge1$. The old family loses exactly the $r$-sets with $t$ old-core vertices and none from the new block; their number is $\binom mt\binom Ns>0$. An entering set has $t-b$ from the old core for some $b\ge1$ and $j\ge b+1$ from the new block. Its remaining size is $s-(j-b)$. Write $v=j-b\ge1$. The ratio of this type’s count to the loss is
+$\binom pj\,
+\frac{\binom m{t-b}}{\binom mt}\,
+\frac{\binom N{s-v}}{\binom Ns}
+\le\binom pj\,(p-1)^{-j}.$
+For the first ratio, each of its $b$ descending-over-ascending factors is at most $t/(m-t+1)=1/(p-1)$. For the second, each of its $v$ factors is at most $s/(N-s+1)\le1/(p-1)$ since $n\ge pr+p-2$. Invalid counts contribute zero. For each $j$ there are at most $j-1$ choices of $b$. Therefore the total gain divided by the loss is at most
+$\sum_{j=2}^{p}(j-1)\binom pj x^j
+=1+(1+x)^{p-1}\big((p-1)x-1\big)=1,\qquad x=\frac1{p-1}.$
+This proves the monotone list. In particular the unresolved endpoint comparison on this class is confined to the interval between $pr-1$ and $pr+p-3$, and the previous two-size reduction still applies there. For ground sets with $n=pr+p-2$, complementation of the core also gives $F_t(n)+F_{r-t+1}(n)=\binom nr$; the monotonicity proof does not rely on that symmetry.
 
 ## Attribution and limits
 
