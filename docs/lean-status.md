@@ -1311,3 +1311,5 @@ Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
 Not formalized. The [audit and immutable research receipt](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall) retain the full checkpoint.
+
+The Erdős–Gyárfás [four-edge](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) cut results are written only.

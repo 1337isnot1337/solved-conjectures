@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Cut condensation for Erdős–Gyárfás
+
+[Matchable four-cut proof](results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [Four-to-six cut theorems](results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) eliminate the stated missing-signature obstructions. Direct audit only; neither exact powers of two nor the unrestricted conjecture is claimed.
+
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
