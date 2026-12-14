@@ -1,5 +1,9 @@
 # Verification
 
+## Kelly–Ulam reconstruction conjecture: non-main spectral width
+
+[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+
 ## Berge’s strong path-partition conjecture: directed cographs
 
 [Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
