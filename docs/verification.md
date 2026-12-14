@@ -2,7 +2,7 @@
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
-[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review.
+[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict.
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
