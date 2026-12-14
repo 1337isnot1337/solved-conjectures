@@ -177,3 +177,11 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 ## Cycle-promise recognition hardness
 
 [Promise recognition hardness](CYCLE-PROMISE-RECOGNITION-HARDNESS.md). Audited the line-graph and two-color-bit equivalences, weighted packing versus recognition scope, the private-return oriented construction, and its exact minimal triangles. The hardness assertion is not about solving the packing problem on promised inputs.
+
+## Arc rectangle amplification and feedback rectangles
+
+[Arc rectangle amplification](ARC-RECTANGLE-AMPLIFICATION.md) uses a compact anchored-circulation LP, integer pooling, and a weighted missing-arc reserve. Checked closed-walk shortening for repeated physical vertices and batching with capacities in binary. [Feedback rectangles](FEEDBACK-RECTANGLES.md) uses vertex-split flows, residual source exchange and a complete sink row to resolve the odd parity case of one missing incidence per tail. Both are restricted all-target theorems and neither has independent mathematical review.
+
+## Minimal outgoing cores
+
+[Minimal outgoing cores](MINIMAL-OUTGOING-CORES.md). Checked nonnegative capacities, the zero test for the unique minimal family, keeping each original minimal row, and applying the outgoing-type theorem after trimming. No new claim of priority for neighborhood trimming.
