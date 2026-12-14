@@ -1,4 +1,5 @@
 {
+  "random-cluster-regular": ["Bencs Csikvari", "Márton Borbényi", "Tutte polynomial", "large girth", "locally tree-like", "random-cluster model", "free energy", "2105.06798", "2205.06565"],
   "borg-signed-set-strictness": ["Borg signed sets", "signed Erdős–Ko–Rado", "signed-set conjecture", "binary exception", "strict star property", "heterogeneous label alphabets"],
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "arithmetic-kakeya": ["Katz–Tao", "Katz Tao", "sum-difference exponent", "finite rational slopes", "Green Ruzsa", "Bourgain", "arXiv:math/0102135", "arXiv:1712.02108", "self-powers"],
@@ -65,6 +66,7 @@
   "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
   "erdos-866-pairwise-sums": ["Erdős problem 866", "Erdos 866", "Choi Erdős Szemerédi", "pairwise sums", "pairwise averages", "Koch", "van Doorn"],
   "turan-growing-facets": ["Turán density", "Turan densities", "H_k^r", "r+1 vertices", "daisy", "Pikhurko Yang Zhu", "Denniston maximal arcs", "Erdős problem 538", "Erdos 538", "bounded prime multiplicity"],
+  "erdos-120-similarity": ["Erdős 120", "Erdos similarity conjecture", "measure universal", "affine copies", "two-fold sumsets", "reciprocal factorials", "2607.03584"],
   "erdos-1194-perfect-differences": ["Erdős problem 1194", "Erdos 1194", "perfect difference sets", "unique difference basis", "Sidon sequences", "representation endpoints"],
   "hhp-restricted-sumset-gaps": ["Hegyvári Hennecart Plagne", "restricted sumsets", "bounded gaps", "distinct summands", "additive basis", "mixed radix", "double logarithm"],
   "erdos-263-dyadic": ["Erdős problem 263(i)", "Erdos 263", "Erdős and Graham", "irrationality sequences", "doubly exponential reciprocal sums", "Jongsma square root", "dyadic perturbations"],

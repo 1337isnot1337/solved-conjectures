@@ -1124,6 +1124,9 @@ jobs:
       - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
         if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
         run: python3 docs/conway-99-crossings/check_all.py
+      - name: Check signed interpolation and Tutte growth identities
+        if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
+        run: python3 -I -B results/random-cluster-regular/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
@@ -1177,6 +1180,9 @@ jobs:
           python3 check_middle.py
           python3 check_last.py
           python3 check_window.py
+      - name: Check phases and intervals for two summands in Erdos similarity
+        if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
+        run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
       - name: Check finite fields and exponent bounds for perfect differences
         if: ${{ !contains(steps.scope.outputs.skip, ',v233,') }}
         run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
@@ -1232,6 +1238,9 @@ jobs:
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
           python3 -I -B results/komornik-upper-gaps/check-universal.py
+      - name: Check digit counts and gaps for expanding algebraic bases
+        if: ${{ !contains(steps.scope.outputs.skip, ',v504,') }}
+        run: python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
       - name: Check residual independent sets and planted pair counts
         if: ${{ !contains(steps.scope.outputs.skip, ',v246,') }}
         run: python3 -I -B results/triangle-free-independence-ratio/check.py
@@ -1959,6 +1968,9 @@ jobs:
       - name: Check colour-pool packing bounds and matching witnesses
         if: ${{ !contains(steps.scope.outputs.skip, ',v477,') }}
         run: python3 results/bec-matched-triangle-factors/check_pools.py
+      - name: Check graph packing probabilities with centered triangle weights
+        if: ${{ !contains(steps.scope.outputs.skip, ',v507,') }}
+        run: python3 results/bec-matched-triangle-factors/check_triangle_stability.py
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
@@ -2227,6 +2239,9 @@ jobs:
       - name: Check Féray phase colors and simultaneous cycle cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v492,') }}
         run: python3 -I -B results/feray-nonpower-words/check.py
+      - name: Check signed word switches and length residues
+        if: ${{ !contains(steps.scope.outputs.skip, ',v502,') }}
+        run: python3 -I -B results/feray-nonpower-words/check_joint.py
       - name: Replay arbitrary two-pole terminal protections
         if: ${{ !contains(steps.scope.outputs.skip, ',v493,') }}
         run: node results/chvatal-toughness/check_theta_host.js

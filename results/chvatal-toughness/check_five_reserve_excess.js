@@ -77,3 +77,15 @@ for(let t=4;t<=6;t++)for(let rep=0;rep<50;rep++){
  A(parents.every((_,v)=>root(v)===root(0)));audits++;
 }
 console.log('Five-reserve full-width cases: '+audits+' exact four-part low-excess slot models; '+critical+' active singleton-family observations; literal Hall and connected matchings passed.');
+
+// The published low-excess package now has both the five-reserve theorem for
+// small reserves and its six-reserve strengthening. Keep the package entry
+// point used by the repository's scoped verifier; run each extension in full.
+for (const file of [
+ 'check_six_reserve_full_closure.js',
+ 'check_six_reserve_packing.js',
+ 'check_four_singleton_closure.js',
+ 'check_five_two_singleton_closure.js',
+ 'check_six_reserve_singleton_boundary.js',
+ 'check_five_one_singleton.js',
+]) require('./' + file);
