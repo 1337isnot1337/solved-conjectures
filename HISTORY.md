@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
+
+[Proof and audit](results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+
 ## 14 December 2026 — Kelly–Ulam reconstruction conjecture: non-main spectral width
 
 [Proof and audit](results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
