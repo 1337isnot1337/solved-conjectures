@@ -28,53 +28,8 @@ Indeed, replacing the modules by the templates and completing the quotient gives
 
 Let $`d=\delta^+(H)`$. A sufficient hypothesis is that $`H`$ has a matching of at least $`\lfloor(d+1)/2\rfloor`$ digons. Use a terminal bidirected clique of size $`d+1`$; make the remaining $`n-d-1`$ vertices a transitive tournament pointing into the clique. This semicomplete template has minimum out-degree $`d`$, and its profile is exactly $`2j`$ for $`0\le j\le\lfloor(d+1)/2\rfloor`$ and infinite thereafter. All directed cycles are confined to the terminal clique.
 
-More generally choose an integer $`r`$ with $`0\le r\le d`$ and $`s=2d-r+1\le n`$. Use a terminal block on $`s`$ vertices with $`r`$ mutually universal vertices, bidirected to the other $`m=2(d-r)+1`$ vertices, and put a cyclic regular tournament on those $`m`$ vertices. Precede the block by a transitive tournament pointing into it. This has minimum out-degree $`d`$. Its **exact** profile is
-```math
-b_F(j)=
-\begin{cases}
-3j-\min(r,j),&3j-\min(r,j)\le s,\\
-\infty,&\text{otherwise}.
-\end{cases}
-```
-Every digon uses a universal vertex, so the displayed finite value is a lower bound. A directed cyclic regular tournament of order $`m=2h+1`$ has $`\lfloor m/3\rfloor`$ disjoint triangles: for $`q=\lfloor m/3\rfloor>0`$, use triples $`(i,i+q,i+2q)`$, $`0\le i<q`$, when $`m-2q\le h`$; the steps $`q,q,m-2q`$ are forward in the cyclic tournament. This inequality holds for $`h=1`$ and $`h\ge3`$. For $`h=2`$ the triple $`(0,1,3)`$ works; # Cycle-packing profiles and virtual semicomplete modules
-
-**Status:** completed scoped structural transfer for Bermond–Thomassen; the full conjecture is not done. Direct written self-audit, no independent review, Lean formalization, or priority claim.
-
-Write $`b_H(j)`$ for the least number of vertices used by any packing of $`j`$ directed cycles in $`H`$, with $`b_H(0)=0`$ and $`b_H(j)=\infty`$ if impossible. Write $`D=T[H_1,\ldots,H_t]`$ for a digraph substitution, where every arc of $`T`$ stands for all corresponding arcs between its two modules, and write $`n_i=|H_i|`$.
-
-**Exact profile rule.** For every integer $`k\ge0`$, the $`k`$-cycle packs in $`D`$ exist precisely when there are nonnegative integers $`j_i`$ and multiplicities $`x_C`$ indexed by the directed simple quotient cycles $`C`$ such that
-```math
-\sum_i j_i+\sum_C x_C=k,\qquad
-b_{H_i}(j_i)+\sum_{C\ni i}x_C\le n_i\quad(1\le i\le t).
-```
-The minimum total size among those packs is the minimum of $`\sum_i b_{H_i}(j_i)+\sum_C |C|x_C`$ over these feasible choices. The rule is about unprescribed vertices, not packings that must meet specific vertices.
-
-A cycle contained in a module needs no change. A crossing cycle projects to a cyclic word of visited modules. Collapse consecutive equal labels, including across the chosen end of the word. This gives a nonempty closed directed walk in $`T`$ using at least two distinct labels. A shortest nonempty closed subwalk is a directed simple quotient cycle. Choose one representative vertex from the original crossing cycle for each label in that quotient cycle (one may use the runs along that subwalk). All needed cross arcs exist by substitution, including the arc back to the first representative; the resulting cycle is supported on a subset of the original vertices. Apply this separately to all crossing cycles, preserving disjointness. A minimum-size pack cannot be improved by such a shortening, so these normalized packs suffice for the profile minimum. Conversely take minimum internal witnesses and reserve the indicated number of distinct remaining vertices in each module. For every quotient-cycle copy, take one of the reserved vertices in each visited module. The inequalities suffice because cross-arcs depend only on the modules. This proves both statements.
-
-## A virtual module transfer at the exact degree
-
-Call a semicomplete completion of $`T`$ **packing-safe** when it introduces no digon and every new directed triangle contains an original quotient digon. The [substitution-closure work](https://github.com/1337isnot1337/solved-conjectures/blob/e22b6a23f3ffde8c16983ecbd19ccf98fef437aa/research/bermond-thomassen-substitution-closure.md) gives a substantial recognized class of such quotients. For every $`i`$, suppose there is a semicomplete *template* $`F_i`$ on $`n_i`$ vertices with
-```math
-\delta^+(F_i)\ge\delta^+(H_i),\qquad
-b_{H_i}(j)\le b_{F_i}(j)\quad\text{for every }j\text{ with }b_{F_i}(j)<\infty.
-```
-The template need not contain any specific arc of $`H_i`$. Then $`D`$ satisfies the exact Bermond–Thomassen implication: if its minimum out-degree is at least $`2k-1`$, it has $`k`$ disjoint cycles.
-
-Indeed, replacing the modules by the templates and completing the quotient gives a semicomplete graph with minimum out-degree at least that of $`D`$. The external out-degree in a module is the sum of the sizes of its outgoing quotient neighbors, independent of the vertex; completion only adds quotient arcs. Use the [tournament bound](https://doi.org/10.1002/jgt.21740) plus digon deletion to obtain $`k`$ short cycles in this semicomplete graph. A crossing digon projects to an original quotient digon. A triangle that visits three modules either projects to an original quotient triangle or shrinks along an original quotient digon. A triangle on two modules also shrinks to an original quotient digon, since its two directions between those modules are necessary and the completion introduced no quotient digon. Thus crossing cycles may be assigned to original quotient cycles on subsets of their former module slots. Replace internal cycles using the profile domination inequalities. This is valid despite different internal vertex identities: internal packings can be fixed first, and remaining slots may use any vertices of the same module. The exact profile rule now assembles $`k`$ cycles in $`D`$.
-
-### Some compact template choices
-
-Let $`d=\delta^+(H)`$. A sufficient hypothesis is that $`H`$ has a matching of at least $`\lfloor(d+1)/2\rfloor`$ digons. Use a terminal bidirected clique of size $`d+1`$; make the remaining $`n-d-1`$ vertices a transitive tournament pointing into the clique. This semicomplete template has minimum out-degree $`d`$, and its profile is exactly $`2j`$ for $`0\le j\le\lfloor(d+1)/2\rfloor`$ and infinite thereafter. All directed cycles are confined to the terminal clique.
-
-More generally choose an integer $`r`$ with $`0\le r\le d`$ and $`s=2d-r+1\le n`$. Use a terminal block on $`s`$ vertices with $`r`$ mutually universal vertices, bidirected to the other $`m=2(d-r)+1`$ vertices, and put a cyclic regular tournament on those $`m`$ vertices. Precede the block by a transitive tournament pointing into it. This has minimum out-degree $`d`$. Its **exact** profile is
-```math
-b_F(j)=
-\begin{cases}
-3j-\min(r,j),&3j-\min(r,j)\le s,\\
-\infty,&\text{otherwise}.
-\end{cases}
-```
-Every digon uses a universal vertex, so the displayed finite value is a lower bound. A directed cyclic regular tournament of order $`m=2h+1`$ has $`\lfloor m/3\rfloor`$ disjoint triangles: for $`q=\lfloor m/3\rfloor>0`$, use triples $`(i,i+q,i+2q)`$, $`0\le i<q`$, when $`m-2q\le h`$; the steps $`q,q,m-2q`$ are forward in the cyclic tournament. This inequality holds for $`h=1`$ and $`h\ge3`$. For $`h=2`$ the triple $`(0,1,3)`$ works; h=0`$ the packing is empty. Hence choose $`b=\min(r,j)`$ digons and $`c=j-b`$ triangles. If $`j\le r`$, the budget is $`2j\le s`$; one can pair $`2j`$ vertices using at least one universal vertex per pair, since $`j\le r`$. If $`j>r`$, the budget $`3j-r\le s`$ reads $`3c+r\le m`$. Take $`c`$ triangles in the regular tournament, and pair the $`r`$ universal vertices to $`r`$ distinct leftover vertices. These packs attain the bound.
+More generally choose an integer $`r`$ with $`0\le r\le d`$ and $`s=2d-r+1\le n`$. Use a terminal block on $`s`$ vertices with $`r`$ mutually universal vertices, bidirected to the other $`m=2(d-r)+1`$ vertices, and put a cyclic regular tournament on those $`m`$ vertices. Precede the block by a transitive tournament pointing into it. This has minimum out-degree $`d`$. Its **exact** cost is $`b_F(j)=3j-\min(r,j)`$ when $`3j-\min(r,j)\le s`$, and $`b_F(j)=\infty`$ otherwise.
+Every digon uses a universal vertex, so the displayed finite value is a lower bound. A directed cyclic regular tournament of order $`m=2h+1`$ has $`\lfloor m/3\rfloor`$ disjoint triangles: for $`q=\lfloor m/3\rfloor>0`$, use triples $`(i,i+q,i+2q)`$, $`0\le i<q`$, when $`m-2q\le h`$; the steps $`q,q,m-2q`$ are forward in the cyclic tournament. This inequality holds for $`h=1`$ and $`h\ge3`$. For $`h=2`$ the triple $`(0,1,3)`$ works; $`h=0`$ the packing is empty. Hence choose $`b=\min(r,j)`$ digons and $`c=j-b`$ triangles. If $`j\le r`$, the budget is $`2j\le s`$; one can pair $`2j`$ vertices using at least one universal vertex per pair, since $`j\le r`$. If $`j>r`$, the budget $`3j-r\le s`$ reads $`3c+r\le m`$. Take $`c`$ triangles in the regular tournament, and pair the $`r`$ universal vertices to $`r`$ distinct leftover vertices. These packs attain the bound.
 
 As a result, a single explicit certificate on $`H`$ suffices when using this template. Let $`J=\max\{j:3j-\min(r,j)\le s\}`$. Exhibit $`J`$ disjoint cycles of length at most three, of which at least $`\min(r,J)`$ are digons. For every $`j\le J`$, choose $`\min(r,j)`$ of the digons and enough other cycles from that same pack; their total size is at most the template's exact cost. Extra digons can always stand in for triangles. This is a sufficient one-packing certificate, not claimed necessary for profile domination. The extreme $`r=d`$ gives the earlier pure-digon rule, while $`r=0`$ uses only the cyclic regular core. Exhaustive short-cycle checks agreed with the exact formula on 185 profile entries across 39 small templates.
 
