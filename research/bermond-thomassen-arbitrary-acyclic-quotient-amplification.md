@@ -35,9 +35,15 @@ The use of zero coordinates at the corners is essential: Step 2 handled them by 
 
 The packing LP has q capacity inequalities. An extreme optimum has at most q positive cycle variables, since any greater number of positive columns would admit a nonzero perturbation in the kernel of the q capacity rows. Round all cycle coefficients down. Feasibility is maintained and the total loss is strictly less than q, so there is an integral quotient packing of size greater than
 `d(w)/2 + d(w)/(2q^q) − q`.
-When d(w)≥2q^{q+1}, this gives at least ceil(d(w)/2) cycles. Choose distinct actual vertices of each module for the occurrences of that module in the resulting multiset. The complete inter-module arcs give vertex-disjoint directed cycles in D.
+When d(w)≥2q^{q+1}, this gives at least ceil(d(w)/2) cycles. Choose distinct actual vertices of each module for the occurrences of that module in the resulting multiset. The complete inter-module arcs give vertex-disjoint directed cycles in D. Conversely, a physical directed cycle in an acyclic substitution cannot stay entirely within one module. Compress its internal module segments, project the remaining arcs to a closed quotient walk, and select a simple quotient cycle in it. Doing this for a disjoint physical family gives an integral quotient packing respecting each module size. Thus the packing numbers in fact coincide, irrespective of the internal acyclic arcs.
 
 An explicit algorithm can enumerate all simple cycles of Q, solve the finite rational LP, and round. The enumeration has at most q^{q+1} candidate ordered tuples, a polynomial bound in the size of the *expanded* digraph whenever the stated degree condition holds, as d is at most the expanded order minus one. This is not a claim about the complexity of recognizing a quotient presentation from an arbitrary unlabeled graph.
+
+## Finite template tests and a best template constant
+
+For any fixed sink-free quotient Q, take η(Q) as the minimum of F(w*)−1/2 over the vertices w* of all nonempty normalization regions above. The argument proves η(Q)>0 and that it is the best possible uniform relative gap on this template: any normalized w has gap at least η(Q), and some vertex achieves equality. If only strictly positive profiles are considered, adding small positive rational weights to a minimizing profile and renormalizing approximates the same gap by continuity of the finite LP dual minimum. Thus the crude threshold 2q^{q+1} can be replaced by any integer degree d with dη(Q)≥q. The constant is effectively computable by finite rational vertex enumeration and cycle LPs; no efficient bound on that enumeration in q is claimed.
+
+In particular a possible failure on a fixed q-vertex template can be sought in a finite set of module-size vectors. If a threshold k fails, its degree d is below 2q^{q+1}. Cap each module size at 2k−1. Every quotient out-neighbor sum still reaches 2k−1: sums without a capped coordinate are unchanged, and a sum with a capped coordinate has at least that much from that coordinate alone. Any k-cycle quotient packing of the capped instance would lift in the original. The capped template therefore also fails, with each module size at most 2k−1≤d<2q^{q+1}. This finite reduction is an implication of the structural theorem, not evidence from a search at bounded q.
 
 ## Attribution and limits
 
