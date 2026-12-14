@@ -30,4 +30,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Simultaneous sparse cores](SIMULTANEOUS-SPARSE-CORES.md) preserve toughness under local torso contraction; the lift charges virtual visits to independence of the real boundary.
 
+[Shared clique port slack](CLIQUE-PORT-SLACK.md) gives a sharp joint entrance/exit lift and an exact reversible threshold. [Robust torso obstruction](CLIQUE-SEPARATOR-OBSTRUCTION.md) shows why independent tests on two sides cannot replace the shared budget; [nearly complete separators](DENSE-SEPARATOR-SLACK.md) also admit a slack criterion.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

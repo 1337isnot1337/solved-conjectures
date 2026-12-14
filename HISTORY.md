@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Shared clique port slack and independent torso limits
+
+[Shared clique port slack](results/chvatal-toughness/CLIQUE-PORT-SLACK.md) gives an exact reversible-port criterion; the [torso obstruction](results/chvatal-toughness/CLIQUE-SEPARATOR-OBSTRUCTION.md) uses Bauer–Broersma–Veldman gadgets to show why independent torso linkages need not glue. No general resolution or independent review.
+
 ## 14 December 2026 — Simultaneous sparse expander cores
 
 [Simultaneous sparse cores](results/chvatal-toughness/SIMULTANEOUS-SPARSE-CORES.md) give a conditional contraction and lifting theorem without global joinedness or a clique skeleton. No general resolution or independent review.
