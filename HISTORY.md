@@ -59,6 +59,10 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
 
+## 14 December 2026 — Port-free conformality: Pfaffian barrier and theta crossing
+
+[Written reduction](results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER.md) and [theta ear gate](results/erdos-gyarfas-abelian-covers/UNMARKED-THETA-CROSS-EARS.md) constrain a hypothetical cubic bipartite counterexample; the required unmarked crossing is not established. [Scope and audit](results/erdos-gyarfas-abelian-covers/PORT-FREE-PFAFFIAN-BARRIER-AUDIT.md).
+
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
