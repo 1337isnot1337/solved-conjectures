@@ -30,6 +30,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **List Edge-Coloring Conjecture (partial).** On regular simple graphs, the exact-budget kernel certificate exists only in bipartite graphs. This is not a counterexample to the conjecture. [Proof and audit](results/list-edge-coloring/).
+
 - **Hajós’ cycle decomposition conjecture (partial).** A weighted splice handles even cuts of unbounded size with routable boundary pairings, allowing omitted pairs. This rules out dispersed global and certain next-to-minimum cuts in a minimum counterexample. The unrestricted conjecture remains open. [Proof and audit](results/hajos-cycle-decomposition/).
 
 - **Tutte’s 3-flow conjecture (partial).** Two edge-disjoint routings of the same odd-terminal pairing suffice for a 3-flow. In the general two-pairing construction, common pairs can be eliminated and low-support residual cuts can be solved by parity propagation. Two-pairing phases also glue over forest incidence, with an exact test parameterized by exceptional phases. [Completing two fixed routings is NP-complete](results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md). The unrestricted conjecture remains open. [Proof and audit](results/tutte-three-flow/).

@@ -1,5 +1,9 @@
 # Lean verification status
 
+## List Edge-Coloring (method barrier)
+
+[Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The full conjecture remains open.
+
 ## Hajós cycle decomposition (partial theorem)
 
 [Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.

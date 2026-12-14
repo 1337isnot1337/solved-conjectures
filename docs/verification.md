@@ -1,5 +1,9 @@
 # Verification
 
+## List Edge-Coloring: balanced kernel-orientation barrier
+
+[Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. Direct self-audit only; no independent review or Lean formalization.
+
 ## Hajós cycle decomposition: routed even cuts
 
 [Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, the hub cut capacity, and disjointness of all insertions in one cycle. No independent review or Lean formalization.
