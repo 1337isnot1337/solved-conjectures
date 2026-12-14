@@ -1,0 +1,13 @@
+# Four lifted decagons in the remaining marked simple planar case
+
+**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Directly self-audited structural restriction. No independent review, priority claim, or solution of the conjecture.
+
+In the [marked simple planar brace](TWO-ONE-ONE-ONE-ONE-PLANAR-INCIDENCES.md) with four disjoint short stars and no physical 4- or 8-cycle, there are exactly four long faces, each lifting to length ten. [The previous argument](TWO-ONE-ONE-ONE-ONE-THREE-INTERLEAVERS-EXCLUDED.md) forces all four roots to interleave. The face excess is sixteen, giving at most four long faces. Here we exclude having at most three.
+
+Two long faces cannot accommodate all four roots, since an interleaver needs two long sectors and the two faces could contain at most two common vertices. Thus suppose there are three long faces F, G, H. If a root lies on all three faces, label the three sectors in consecutive order F, G, H at that root. F and H meet only in the root and the other two pairs meet in its two incident seam edges. At most one other interleaver can use each of those two edges, so the three other interleavers cannot all lie on two long faces. Consequently every interleaver has exactly two long sectors and the outside-edge argument from the preceding checkpoint applies. Its only requirements are the incidences, not the exact long-face lengths.
+
+If all pairs meet, there is no triple intersection: at least one pair accounts for two roots on its common edge, neither of which can lie in the third face. By the three-seam observation there are two complementary disks, and each contains at most one outside edge without crossing. This is impossible with four roots.
+
+Otherwise the only possible distribution across face pairs is 2+2+0, with F sharing BC with G and DE with H, and G disjoint from H. (One pair accounts for at most two roots.) The three closed faces glue to a disk. Around its boundary, relabel the ends of the second seam if needed so the order is B, the open G arc, C, then D, the open H arc, and E. The outside edge from C must end on the open H arc and the edge from D must end on the open G arc. These endpoints alternate along the disk boundary, which is impossible. This excludes three long faces.
+
+With four long faces all sixteen units of excess are used by their four length-ten lifts. Each long face therefore has compressed length four, six, eight or ten, with respectively three, two, one or zero total additions of two from root-switches and the mark. The four-long-face topology remains open, as do the branches outside the simple planar disjoint-star setting.
