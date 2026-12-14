@@ -4017,3 +4017,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: six-reserve terminal closure
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) and [audit](../results/chvatal-toughness/SIX-RESERVE-AUDIT.md). The existing separator workflow step also replays the six-reserve support, isolate and matching checks. No independent review or Lean.
+
+### Chvátal: integral mixed shores and fractional endpoints
+
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.

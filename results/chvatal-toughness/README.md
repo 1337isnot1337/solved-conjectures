@@ -55,3 +55,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Full-width low-excess separator theorem](SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the incidence-excess limit from 4t−1 to 5t−1 for t≥4 in the balanced complete-interface model. Flexible split-seat matching and the terminal-part analysis are consolidated here. No independent review or unrestricted resolution.
 
 [Six-reserve separator theorem](SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md): for integer t≥12, width q≤2t+1 and incidence excess D≤6t−1, a connected even assignment exists in the balanced complete-interface model without any terminal-size restriction. The model assumptions remain essential to this proof. [Audit](SIX-RESERVE-AUDIT.md): no independent review or Lean.
+
+[Mixed-shore Hamiltonicity and prescribed ends](MIXED-CLIQUE-SEPARATOR-SHORES.md) apply at a clique separator with complete interfaces, allowing chordal and induced-2K2-free shores to mix. [Fractional Hamilton paths with prescribed ends](FRACTIONAL-PRESCRIBED-PATHS.md) apply to arbitrary 2-tough graphs using the cited chordal theorem, but are not integral. [Audit and scope](ENDPOINT-TRANSFERS-AUDIT.md).

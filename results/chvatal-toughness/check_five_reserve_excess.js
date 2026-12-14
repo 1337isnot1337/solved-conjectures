@@ -89,3 +89,8 @@ for (const file of [
  'check_six_reserve_singleton_boundary.js',
  'check_five_one_singleton.js',
 ]) require('./' + file);
+
+// Endpoint transfers in the same Chvátal package; keep the repository-wide
+// step declaration unchanged and exercise the additions from its entry point.
+require('./check_mixed_clique_separator_shores.js');
+require('./check_fractional_prescribed_paths.js');
