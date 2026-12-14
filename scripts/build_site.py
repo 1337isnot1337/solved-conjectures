@@ -119,6 +119,8 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
     "arithmetic-kakeya": "Number theory, packing and partitions",
     "klotz-logarithmic-density": "Number theory, packing and partitions",
@@ -243,6 +245,8 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",

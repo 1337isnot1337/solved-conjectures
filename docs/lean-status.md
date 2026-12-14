@@ -34,7 +34,7 @@
 
 ## Tree chromatic Ramsey numbers (partial)
 
-[Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. A [second proof](../results/gyarfas-tree-ramsey/HEIGHT.md) gives linear dependence on both parameters at bounded edge depth and bounded numbers of shared vertices per edge. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-1).
 
 ## Erdős–Szekeres on the least binomial gcd
 
@@ -266,6 +266,8 @@ proofs are documented separately in the catalogue and result package.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Bermond–Thomassen conjecture (partial) | Not formalized | [Digon bounds and cycle-factor reductions](../results/bermond-thomassen-digons/); [prescribed arcs](../results/bermond-thomassen-digons/FACTOR-PINNING.md). |
+| Meyniel’s conjecture (partial) | Not formalized | [Staging, obstruction and mobile endgames](../results/meyniel-cop-number/). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |
 | Erdős–Tuza’s rainbow disjoint-triangles problem | Not formalized | [Computer-assisted proof](../results/erdos-tuza-rainbow-triangles/proof.md) for degree at least 104 per color. The [integer certificates](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) have standalone checks. |
@@ -711,7 +713,7 @@ proofs are documented separately in the catalogue and result package.
 | Shifted lonely runner minimizers and strict covers | Partial | [Lean](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) verifies exact maxima and attainment at 18–57. The [minimizer theorems and covers at 81 and 84](../results/shifted-lonely-runner-counterexamples/) have no Lean verification. |
 | Ruzsa’s finite attainment problem | Not formalized | [Written proofs](../results/ruzsa-periodic-attainment/) of a general analytic criterion and the exact answer for $`x+y=kz`$. [General](../results/ruzsa-periodic-attainment/criterion-checks.md) and [family](../results/ruzsa-periodic-attainment/checks.md) author checks. No independent review. |
 | Induced cycles with short factors | Not formalized | [Written partial theorem](../results/induced-cycles-short-factors/) for cubic graphs with a factor of triangles and squares, including the equality classification. [Finite checks](../results/induced-cycles-short-factors/AUDIT.md). |
-| Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean checks the bound 32 over every abelian group for covers of the singly subdivided tetrahedron, seven-label normalization, the 64-node certificate, and the sharp connected 95-vertex example. [Scope and separate written results](../results/erdos-gyarfas-abelian-covers/). The mixed-seam and short-ear results are not Lean-formalized. The general conjecture remains open. |
+| Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean checks the bound 32 over every abelian group for covers of the singly subdivided tetrahedron, seven-label normalization, the 64-node certificate, and the sharp connected 95-vertex example. [Scope and separate written results](../results/erdos-gyarfas-abelian-covers/). The mixed-seam and short-ear results are not Lean-formalized. The general conjecture remains open. Exterior matching is also a written partial. Separate [residual-core result](../results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md) is written only. Separate [conformal contacts](../results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md) is written only. |
 | Erdős’s subset-sum cardinality problem | Not formalized | A partial result on simultaneous congruences with [author checks](../results/erdos-789-simultaneous-congruences/REVIEW.md). The square-root lower bound remains open. |
 | Li coefficient sign | Complete for the explicit counterexample | Full coefficients +29 and −6304, all 6,842 partition types, exact count eight, and `2^30` genuine connected partitions. All 44 source checks, 25 literal contracts, owned and raw-occurrence audits, and 44 exact stock replays passed. Alternative Python proof implementations remain outside this Lean scope. |
 | Frankl generating families | Partial: both frequency bounds complete; cyclic span-four pending | The all-point high-girth bound is checked for every `k ≥ 3`: incidence girth at least 16 and exactly three generators through each point imply frequency at least `518208/1000000` among distinct unions. The `k ≥ 15` linear-family bound is also checked with frequency `657/1000`. Both include the empty union. The complete Vaughan shortcut, small-cycle cases, local checker semantics, and conditional all-period assembly are checked. The remaining cyclic span-four graph/transport certificates and unconditional assembly are still being verified. |
@@ -1023,6 +1025,12 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 [Read checkpoint](lean-checkpoints-1.md#frankl-cyclic-assembly-and-weight-helpers--19-november-2026).
 
+## Written bounded-defect shore theorem
+
+The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md) and bounded-matching-count corollary are separate written partials, not Lean-formalized or independently reviewed.
+
+The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](../results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](../results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
@@ -1050,6 +1058,10 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 ## Checked order-11 fiber component
 
 [Read checkpoint](lean-checkpoints-1.md#checked-order-11-fiber-component).
+
+## Written stretched-rail corridor theorem
+
+The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
 
 ## Complete universal abelian-cover cycle theorem
 
@@ -1255,6 +1267,8 @@ Not formalized. The [proofs](../results/generalized-stars/) include [ordering ch
 
 Not formalized. The [written packing results](../results/bec-matched-triangle-factors/), [audit](../results/bec-matched-triangle-factors/AUDIT.md), and [chronology](../results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) cover the structured subcases. No independent review or Lean. Unrestricted BEC remains open. The [cap-ratio-free moderate-population supplement](../results/bec-matched-triangle-factors/HALF-CAP-UNBALANCED-MODERATE.md) is written only. The [balanced source-row theorem](../results/bec-matched-triangle-factors/BALANCED-SOURCE-ROWS.md) is also written only. The [blue-buffer extension](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) has the same written-only status. The [mixed-interior buffer criterion](../results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) is also written only. The [asymmetric quota, mean-deficit and carrier extensions](../results/bec-matched-triangle-factors/#exact-asymmetric-mean-deficit-and-carrier-extensions) are written only; no independent review. The [fractional-interface all-counts theorem](../results/bec-matched-triangle-factors/FRACTIONAL-INTERFACE-ALL-COUNTS.md) is written, with no independent review. [Balanced red block palettes](../results/bec-matched-triangle-factors/BALANCED-BLOCK-PALETTES.md) is a written partial theorem only. [Residue-free red block palettes](../results/bec-matched-triangle-factors/RESIDUE-FREE-BLOCK-PALETTES.md) is a written partial theorem only. [Perturbed blue parts and balanced donors](../results/bec-matched-triangle-factors/PERTURBED-BLUE-BALANCED-DONORS.md) is a written partial theorem only. [Paired blue perturbations against arbitrary red](../results/bec-matched-triangle-factors/PAIRED-BLUE-PERTURBATIONS.md) is a written partial theorem only. The [filler pruning proofs](../results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) extend the booked-clique model, with no change to verification status.
 
+The [compatible-pair estimate](../results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) has a written proof only.
+
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) is directly audited in writing, without Lean or independent review. The [sharp local repair theorem](../results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) has the same verification status. So does the [higher-degree extension](../results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md).
 
 [The red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) likewise have no Lean formalization or independent review. [The exceptional-red, weighted-layout, zero-slack, linked-piece, heavy-tree, quotient-gain, flexible-transition, quotient-completion, affine-path, palette-feasibility, cactus-completion, forest, coset-block and forest-resampling supplements](../results/bec-matched-triangle-factors/AUDIT.md) are written self-audits only, without independent review or Lean.
@@ -1265,32 +1279,32 @@ Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-
 
 ## Behzad–Vizing reserved edge palette supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d6036025afd0dae48d91dac976a3ceb7befad9f7/research/behzad-vizing-reserved-edge-palettes.md), blob 6bafa4ad6b14a3cf89c6a3752819ffbc44169a84. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-2).
 
 ## Behzad–Vizing reserved edge palette supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/d379f03a3c3d66067a577954ac2739390d0344b1/research/behzad-vizing-edge-only-gluing.md), blob f6d582a25a487ce37d2225e2994cb8cf71ccfd9e. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-3).
 
 ## Behzad–Vizing permuted palette supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/PERMUTED-PALETTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/76a4058bf11a5670d9354b7cb6c10f1091418dcf/research/behzad-vizing-permuted-palettes.md), blob 62d081ee965bfde2eb1c1b996cf35da234a2ebe6. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-4).
 
 ## Behzad–Vizing typed clique crossing supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/TYPED-CLIQUE-CROSSINGS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/ae2ed861991c782a3c9e85670a14e2417639cc22/research/behzad-vizing-typed-clique-crossings.md), blob 432fcaa315582838e4879dd6fee4cd36f4f2ae60. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-5).
 
 ## Behzad–Vizing root-edge clique attachment supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/b85bafdcab9050762090ef7edc1e3dcb466f7622/research/behzad-vizing-root-edge-clique-attachments.md), blob a0ac84b074388f359b3bcb5f746e96db068f6fa5. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-6).
 
 ## Behzad–Vizing saturated core port and omission supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/SATURATED-CORE-PORTS.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/248031ebf3e14b5a31b1fc41f9ddcbdfd047ad29/research/behzad-vizing-saturated-core-ports.md), blob c5bb086ed1c52f46983753a1f7367d56547ed967. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-7).
 
 ## Behzad–Vizing clique-hole crossing supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/CLIQUE-HOLE-CROSSING-ROUTES.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/8d65f68da771520e71834d7b63aa9ba8f413b984/research/behzad-vizing-clique-hole-crossing-routes.md), blob d1b37338187393fbf9e3dde20cadda7fc66999ef. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Read the full verification receipt](lean-status-companion-receipts.md#receipt-8).
 
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
-Not formalized. [Proof](../results/behzad-vizing-total-coloring/LOGARITHMIC-TWO-SIDED-HALL.md). [Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/0bd3b191f17682eb0081717c8a729934f848c67a/research/behzad-vizing-logarithmic-two-sided-hall.md), blob 28d29ff2a80ef1f88e4ad85568429ee0760d6156. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+Not formalized. The [audit and immutable research receipt](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall) retain the full checkpoint.

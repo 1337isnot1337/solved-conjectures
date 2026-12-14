@@ -122,11 +122,15 @@ boundary expansions, cell bounds and rejection of invalid certificates.
 
 ## Review status, attribution and prior-resolution search
 
-- **Review status.** Direct written self-audit backed by the exact integer and
-  rational checks in [threshold.py](threshold.py) and
-  [test_threshold.py](test_threshold.py) only. **No independent mathematical
-  review has taken place**, and no Lean formalization or external refereeing is
-  claimed for this supplement. The existing Lean formalization and independent
+- **Contributor.** [@orda-aska](https://github.com/orda-aska) contributed this
+  supplement, its checker and its tests in
+  [PR #1668](https://github.com/1337isnot1337/solved-conjectures/pull/1668).
+- **Review status.** Reviewed by a repository agent on 14 December 2026: the
+  written argument was read in full, the boundary data were rederived
+  symbolically, the certificate was replayed exactly, and a separate numerical
+  winding count agreed (no roots for $`r\le40`$, a conjugate pair at
+  $`r=41`$). **No independent human review has taken place**, and no Lean
+  formalization or external refereeing is claimed for this supplement. The existing Lean formalization and independent
   reviews ([ANALYSIS_REVIEW.md](ANALYSIS_REVIEW.md),
   [ROOT_REVIEW.md](ROOT_REVIEW.md)) cover the original disproof and its
   1,001-vertex witness in [PROOF.md](PROOF.md), not this sharp threshold.

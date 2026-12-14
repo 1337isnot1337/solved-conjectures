@@ -1,8 +1,60 @@
 # History
 
-## 13 December 2026 — Sharp threshold for the Brown–Mol family
+## 14 December 2026 — Sharp threshold for the Brown–Mol family
 
-The [written supplement](results/brown-mol/THRESHOLD.md) proves that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in trureturing; direct written self-audit only, with no independent review or Lean formalization. The catalogue count and Lean scope are unchanged.
+[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
+
+## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
+
+## 14 December 2026 — Cycle-factor resilience for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/CYCLE-FACTOR-ROBUSTNESS.md). Induced sink surplus exactly determines how many vertex deletions a spanning directed cycle factor survives.
+
+## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Compatible pairs at the BEC threshold
+
+The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) gives an aggregate saving when many compatible neighbor pairs are available. Uniform gains over individual rows or cuts and general packing remain open.
+
+## 14 December 2026 — Strict sink-boundary condition for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/SINK-BOUNDARY.md). A failed gate linkage yields a smaller region with higher sink surplus, forcing strict exterior in-expansion relative to all induced sink sets in a minimum counterexample.
+
+## 14 December 2026 — Private-gate suppression for Bermond–Thomassen
+
+[Counterexample reduction](results/bermond-thomassen-digons/PRIVATE-GATE-SUPPRESSION.md). Disjoint gate paths preserve minimum out-degree and lift disjoint cycles; hypothetical minimum counterexamples must have strict in-expansion on independent sets.
+
+## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md). A weighted matching optimizes two-request repairs of a fixed packing without assuming a bipartite missing-pair graph.
+
+## 14 December 2026 — Tournament completion for Bermond–Thomassen
+
+[Structural partial](results/bermond-thomassen-digons/TOURNAMENT-COMPLETION.md). Near-tournament oriented graphs with bounded missing-pair matching number meet the exact threshold for large packings. The unrestricted conjecture remains open.
+
+## 14 December 2026 — Exact Bermond–Thomassen digon threshold
+
+[Degree–order theorem](results/bermond-thomassen-digons/DIGON-DEGREE-ORDER.md). Two endpoint obstructions give the exact all-digon guarantee. Longer-cycle packing remains open in general.
+
+## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
+
+[Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
+
+[Density certificate](results/meyniel-cop-number/STAGE-MASS-DENSITY.md) and [sharp obstruction](results/meyniel-cop-number/SHARP-STAGE-MASS-OBSTRUCTION.md). The certificate needs at least the graph order divided by maximum degree, attained on arbitrarily large regular high-girth graphs. This is a certificate limitation, not a cop-number lower bound.
+
+## 13 December 2026 — Mobile endgames for Meyniel’s conjecture
+
+[Structural partial](results/meyniel-cop-number/). Matched formations can capture on the quotient, then either freeze a subformation or shadow the robber to seal an interface. Direct written self-audit only.
+
+## 13 December 2026 — Capacitated staging for Meyniel’s conjecture
+
+[Written structural theorem](results/meyniel-cop-number/). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
 ## 13 December 2026 — Exact BEC packing for expanding and irregular target blocks
 
@@ -42,6 +94,22 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/EDGE-ONLY-GLUING.md). An edge-only internal total colour lifts across the stated bipartite reserve, including monopolar graphs with the specified crossing degrees. Unrestricted TCC remains open.
+
+## 14 December 2026 — Conformal cycles at residual contacts
+
+[Signed suppression](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-RESIDUAL-CONTACTS.md) and [one-chain port-free conformality](results/erdos-gyarfas-abelian-covers/ONE-CHAIN-PORT-FREE-CONFORMAL.md) give exact matching conclusions without a dyadic resolution. [Scope](results/erdos-gyarfas-abelian-covers/SIGNED-SUPPRESSION-AUDIT.md).
+
+## 14 December 2026 — Unmarked Erdős–Gyárfás components
+
+The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
+
+## 14 December 2026 — Port-free cycles in residual matched cores
+
+[Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
+
+## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
+
+[Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
 
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
@@ -123,6 +191,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
 
+## 13 December 2026 — Erdős–Gyárfás exterior matching normalization
+
+Adds the unranked [written exterior matching results](results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md): an exact short-cycle intersection rule, a matching descent algorithm and cut thresholds for uniquely matchable shores. No independent review; the general conjecture stays open.
+
 ## 13 December 2026 — Exact BEC for locally clique-like graphs with moderate degrees
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
@@ -154,6 +226,10 @@ Details in the [BEC research chronology](results/bec-matched-triangle-factors/RE
 ## 13 December 2026 — Exact BEC with forced nonedges and load-bounded carriers
 
 Details in the [BEC research chronology](results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md).
+
+## 13 December 2026 — Exact cycle lengths in stretched rails
+
+[Written partial](results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) accounts for unequal paths, sparse rungs, and signed parity. It does not resolve Erdős–Gyárfás.
 
 ## 13 December 2026 — Exact BEC from locally sparse neighborhoods in one graph
 
