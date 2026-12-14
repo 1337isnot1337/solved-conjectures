@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the deterministic phase argument for Féray's positive non-power words."""
+"""Check the uniform phase lemma for Féray's positive non-power words."""
 
 import json
 import subprocess
@@ -14,6 +14,12 @@ MODULES = [
     "Conjectures.NonpowerWordEntropy",
     "Conjectures.NonpowerWordStability",
     "Conjectures.NonpowerWordArrays",
+    "Conjectures.NonpowerWordCounting",
+    "Conjectures.NonpowerWordErrors",
+    "Conjectures.NonpowerWordTypes",
+    "Conjectures.NonpowerWordTests",
+    "Conjectures.NonpowerWordUnion",
+    "Conjectures.NonpowerWordPhaseLimit",
 ]
 ENDPOINTS = [
     "FerayNonpower.cylinder_empty",
@@ -55,6 +61,44 @@ ENDPOINTS = [
     "FerayNonpower.phaseArray_admissible",
     "FerayNonpower.phaseArray_distance",
     "FerayNonpower.phaseArray_stability",
+    "FerayNonpower.log_factorial_bounds",
+    "FerayNonpower.log_fiber_factorial",
+    "FerayNonpower.sum_multiplicity",
+    "FerayNonpower.exact_orders_le",
+    "FerayNonpower.fiberOrders_log",
+    "FerayNonpower.fiberOrders_pos",
+    "FerayNonpower.fiberOrders_ratio",
+    "FerayNonpower.closeRows_code",
+    "FerayNonpower.Records.unique",
+    "FerayNonpower.closeRows_card",
+    "FerayNonpower.close_orders_le",
+    "FerayNonpower.multiplicity_pos",
+    "FerayNonpower.entropy_average",
+    "FerayNonpower.empirical_average",
+    "FerayNonpower.project_eq",
+    "FerayNonpower.cylinder_frequency",
+    "FerayNonpower.entropy_project",
+    "FerayNonpower.entropy_full",
+    "FerayNonpower.mass_at_sample",
+    "FerayNonpower.array_weight",
+    "FerayNonpower.all_weights",
+    "FerayNonpower.type_class_card",
+    "FerayNonpower.multiplicity_le",
+    "FerayNonpower.histogram_frequency",
+    "FerayNonpower.empirical_of_histogram",
+    "FerayNonpower.close_orders_ratio",
+    "FerayNonpower.passes_ratio",
+    "FerayNonpower.admissible_ratio",
+    "FerayNonpower.fraction_nonneg",
+    "FerayNonpower.fraction_cover",
+    "FerayNonpower.one_type",
+    "FerayNonpower.fraction_mono",
+    "FerayNonpower.fraction_zero",
+    "FerayNonpower.badArray_bound",
+    "FerayNonpower.typeBound_tendsto_zero",
+    "FerayNonpower.phase_estimate",
+    "FerayNonpower.exceptionFraction_nonneg",
+    "FerayNonpower.phase_lemma",
 ]
 
 
