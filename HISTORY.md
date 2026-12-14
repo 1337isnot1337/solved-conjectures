@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Topological physical ports and the receiver-decomposition barrier
+
+[Topological port extraction](results/chvatal-toughness/TOPOLOGICAL-QUOTIENT.md) removes cross-edge restrictions for sufficiently tough graphs with clique partitions. [Port slots](results/chvatal-toughness/PORT-SLOTS.md) permit other local linkage conditions. [High-girth barriers](results/chvatal-toughness/HIGH-GIRTH-BARRIER.md) show why these local tests do not follow from toughness alone. No independent review or resolution of Chvátal’s conjecture.
+
 ## 14 December 2026 — Borg common-mode and higher-intersection supplements
 
 [Support-dependent modal labels](results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. The general higher-intersection conjecture remains open.

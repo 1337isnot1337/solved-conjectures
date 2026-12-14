@@ -22,6 +22,10 @@ The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitate
 
 [Rank-two proof](../results/chvatal-toughness/BOUNDED-QUOTIENT-TREES.md) and [replay](../results/chvatal-toughness/check_bounded_quotient.py) (432 cut comparisons, 78 positive lifts) verify the quotient cut model. [Bounded-rank proof](../results/chvatal-toughness/BOUNDED-RANK.md) and [replay](../results/chvatal-toughness/check_bounded_rank.py) cover 280 label checks and 180 split-cut inequalities. These are written restricted results, with no independent review.
 
+### Chvátal topological port extraction
+
+Run the [homological replay](../results/chvatal-toughness/check_topological_quotient.py), [split receiver replay](../results/chvatal-toughness/check_split_channel.py), [gadget width replay](../results/chvatal-toughness/check_port_gadgets.py), and [port overlap replay](../results/chvatal-toughness/check_port_overlap.py). These are finite checks for written, structured theorems, not a resolution.
+
 ### Chvátal independent and tight cuts
 
 Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.

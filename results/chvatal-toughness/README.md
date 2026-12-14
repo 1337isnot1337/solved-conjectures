@@ -24,4 +24,6 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 
 [Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
 
+[Topological quotient lifting](TOPOLOGICAL-QUOTIENT.md) allows arbitrary cross edges and port overlap under receiver partition hypotheses. [Slot and connectivity receivers](PORT-SLOTS.md), [bounded port overlap](PORT-OVERLAP.md), [high-girth barriers](HIGH-GIRTH-BARRIER.md) and [local expansion](LOCAL-INDEPENDENCE-EXPANSION.md) map the reach and limitations of the methods.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
