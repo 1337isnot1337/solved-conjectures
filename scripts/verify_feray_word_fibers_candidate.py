@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify all four Féray word conclusions conditional on the two representation estimates."""
+"""Verify the Féray word, its low and high modes, and all four conditional limits."""
 import json
 import subprocess
 
@@ -51,8 +51,17 @@ MODULES = [
     "Conjectures.FerayWordHigherModes",
     "Conjectures.FerayWordResidualBound",
     "Conjectures.FerayWordSharpEstimates",
+    "Conjectures.FerayWordPairMoments",
+    "Conjectures.FerayWordPairStabilizers",
+    "Conjectures.FerayWordSignedCharacters",
+    "Conjectures.FerayWordQuadraticCharacters",
+    "Conjectures.FerayWordPairMultiplicity",
+    "Conjectures.FerayWordCharacterReality",
+    "Conjectures.FerayWordColumnEnergy",
+    "Conjectures.FerayWordLargeDegrees",
+    "Conjectures.FerayWordMiddleDegrees",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordSharpEstimates"
+REPLAY_ROOT = "Conjectures.FerayWordMiddleDegrees"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -236,6 +245,45 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.wordTV_of_higher_estimates",
     "FerayConjugatePowerWord.Mixture.marked_cycle_of_higher_estimates",
     "FerayConjugatePowerWord.Mixture.ranked_cycles_of_higher_estimates",
+    "FerayConjugatePowerWord.Mixture.linearCharacter_formula",
+    "FerayConjugatePowerWord.Mixture.integral_trace",
+    "FerayConjugatePowerWord.Mixture.repr_of_unit_moments",
+    "FerayConjugatePowerWord.Mixture.higher_moment_le_of_sixth",
+    "FerayConjugatePowerWord.Mixture.typical_norm_by_higher_sum",
+    "FerayConjugatePowerWord.Mixture.wordTV_of_sharp_estimate",
+    "FerayConjugatePowerWord.Mixture.quadraticValue_pair",
+    "FerayConjugatePowerWord.Mixture.quadraticValue_norm_sq",
+    "FerayConjugatePowerWord.Mixture.sum_pairWeight",
+    "FerayConjugatePowerWord.Mixture.mem_pairStab",
+    "FerayConjugatePowerWord.Mixture.pairWeight_sum",
+    "FerayConjugatePowerWord.Mixture.pairWeight_trace",
+    "FerayConjugatePowerWord.Mixture.signFactor_mul",
+    "FerayConjugatePowerWord.Mixture.signFactor_one",
+    "FerayConjugatePowerWord.Mixture.signFactor_sq",
+    "FerayConjugatePowerWord.Mixture.signFactor_conj",
+    "FerayConjugatePowerWord.Mixture.twist_char",
+    "FerayConjugatePowerWord.Mixture.repr_twisted_unit",
+    "FerayConjugatePowerWord.Mixture.repr_signFactor",
+    "FerayConjugatePowerWord.Mixture.repr_signed_fixedExcess",
+    "FerayConjugatePowerWord.Mixture.quadraticValue_weights",
+    "FerayConjugatePowerWord.Mixture.quadraticValue_integral",
+    "FerayConjugatePowerWord.Mixture.repr_quadraticValue",
+    "FerayConjugatePowerWord.Mixture.formulaHit_eq_zero",
+    "FerayConjugatePowerWord.Mixture.pairMultiplicity_formula",
+    "FerayConjugatePowerWord.Mixture.higherMode_iff_pairMultiplicity",
+    "FerayConjugatePowerWord.Mixture.higherMode_iff_pair_invariants",
+    "FerayConjugatePowerWord.Mixture.irredChar_real",
+    "FerayConjugatePowerWord.Mixture.column_energy",
+    "FerayConjugatePowerWord.Mixture.column_energy_le",
+    "FerayConjugatePowerWord.Mixture.typical_column_product",
+    "FerayConjugatePowerWord.Mixture.large_moment_sum",
+    "FerayConjugatePowerWord.Mixture.noPairVectors_iff",
+    "FerayConjugatePowerWord.Mixture.residualNorm_by_middle_moments",
+    "FerayConjugatePowerWord.Mixture.residualNorm_by_middle_weight",
+    "FerayConjugatePowerWord.Mixture.sharp_rate_of_middle_estimates",
+    "FerayConjugatePowerWord.Mixture.wordTV_of_middle_estimates",
+    "FerayConjugatePowerWord.Mixture.marked_cycle_of_middle_estimates",
+    "FerayConjugatePowerWord.Mixture.ranked_cycles_of_middle_estimates",
 ]
 
 

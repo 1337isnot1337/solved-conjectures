@@ -98,6 +98,15 @@ modules=(
   Conjectures.FerayWordHigherModes
   Conjectures.FerayWordResidualBound
   Conjectures.FerayWordSharpEstimates
+  Conjectures.FerayWordPairMoments
+  Conjectures.FerayWordPairStabilizers
+  Conjectures.FerayWordSignedCharacters
+  Conjectures.FerayWordQuadraticCharacters
+  Conjectures.FerayWordPairMultiplicity
+  Conjectures.FerayWordCharacterReality
+  Conjectures.FerayWordColumnEnergy
+  Conjectures.FerayWordLargeDegrees
+  Conjectures.FerayWordMiddleDegrees
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
