@@ -43,6 +43,8 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Triangle-preserving completion](TRIANGLE-PRESERVING-CLOSURE.md)
 - [Substitution closure](SUBSTITUTION-CLOSURE.md)
 - [Packing-safe completion complexity](PACKING-SAFE-COMPLETION.md)
+- [Cycle-packing profiles](CYCLE-PACKING-PROFILES.md)
+- [Weighted-transversal substitution](WEIGHTED-TRANSVERSAL-SUBSTITUTION.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
