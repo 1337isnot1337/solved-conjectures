@@ -22,6 +22,8 @@ The [first-layer block bounds](SHORT-EAR-BLOCK-SEPARATION.md), [small-pack secon
 
 The separate [exterior matching normalization and cut certificates](EXTERIOR-NORMALIZATION-AUDIT.md) give a one-run rule for shortest exterior cycles, matching descent, and cut-size constraints for uniquely matchable induced shores. These written partials have no independent review and are outside the Lean-verified abelian-cover theorem.
 
+[Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its
