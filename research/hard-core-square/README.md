@@ -8,6 +8,8 @@ The problem asks for the exact critical activity of the nearest-neighbor hard-co
 
 **How many negative groups would be needed?** The [neighborhood bound](neighborhoods.md) shows that any loss of order forces exponentially many distinct negative groups at a common growing size, even after ruling out long solid rows and requiring all the pattern tests. It gives a possible target for a counting argument.
 
+**A different test at fixed particle count.** The [folding theorem](canonical.md) shows that a return to uniqueness forces a negative covariance between the conditional insertion count and a component weight at many sizes, simultaneously for all parity-exchanging involutions. The [exact checks](check_canonical.py) include a counterexample to a stronger insertion comparison.
+
 ## Model and order
 
 Work on the even-sided torus of side $n\ge 4$ and volume $V=n^2$. Give each independent set $I$ probability proportional to
