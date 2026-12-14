@@ -116,3 +116,43 @@ for(let n=2;n<=5;n++){
  }
 }
 console.log(JSON.stringify({blocks,pathTests,removedEdgeTests,traps}));
+
+let qShapes=0,oddRank=0;
+for(let d=5;d<=14;d++)for(let v=1;v<=2*d-6;v++)for(let k0=1;k0<=v;k0++)
+for(let s=2;s<=2*d-v-k0-3;s++)for(let dr=2;dr<=2*s;dr++)
+for(let da=0;da<=2*s-dr;da++){
+ if((dr+da)%2)continue;
+ const r=dr/2,a=da/2,h=s-a-r,u=v-k0,m0=2*d-v-k0-3-s;
+ for(let beta=0;beta<=h;beta++)for(let j=0;j<=h-beta;j++){
+  const H=s+u-beta-1;
+  const g=Math.max(0,Math.floor((H-1)/2));
+  const incG=g,K0=a-r+1-g;
+  const J0=2*d-2*k0-K0+2*j-Number(h>0);
+  const odd=(j===0?0:2*m0);
+  const th=Math.floor((J0-1+incG+4*j/3+odd/3-a-r-j)/2+1e-8);
+  const to=2*(d-v-K0)-3-s+a+r+u,t=Math.min(th,to);
+  assert(25*t<=92*d-276-24*m0,{d,v,k0,s,r,a,h,beta,j,H,g,m0,th,to,t});
+  qShapes++;
+ }
+}
+let state=142857;
+function rnd(){state=(1664525*state+1013904223)>>>0;return state>>>11;}
+function rankGraph(n,E){
+ const p=ar(0,n);
+ function root(a){while(a!==p[a])a=p[a];return a;}
+ for(const [a,b] of E)p[root(a)]=root(b);
+ return n-new Set(p.map((_,v)=>root(v))).size;
+}
+for(let n=3;n<=7;n++)for(let z=0;z<1536;z++){
+ const K=1+rnd()%((1<<n)-2), H=[],J=[],edGood=[], dg=Array(n).fill(0),db=Array(n).fill(0),d=Array(n).fill(0),c=Array(n).fill(0);
+ for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)if(rnd()%4!==0){
+  d[a]++;d[b]++;
+  if((K>>a&1)||(K>>b&1)){H.push([a,b]);c[a]++;c[b]++;}
+  else if(rnd()%2){J.push([a,b]);db[a]++;db[b]++;}
+  else{edGood.push([a,b]);dg[a]++;dg[b]++;}
+ }
+ const n2=ar(0,n).filter(a=>!c[a]&&dg[a]===2&&db[a]>0).length,o=d.filter(x=>x&1).length;
+ const gr0=H.length-rankGraph(n,H),gr1=H.length+J.length-rankGraph(n,[...H,...J]);
+ assert(3*(n2+gr1)<=3*gr0+4*J.length+o,{n,K,H,J,edGood,n2,o,gr0,gr1});oddRank++;
+}
+console.log(JSON.stringify({qShapes,oddRank}));

@@ -46,3 +46,33 @@ Plain collapsibility alone cannot certify every internal nonloop departure: a tr
 The direct checker covers eight actual whole-reserve even quotient fixtures whose designated spanning protection has **two odd-degree vertices** (extra unprotected edges restore evenness of the full support). It checks 348,144 proper reserve cuts, the two protected releases, and the mixed cycle with exact physical doses and support connectivity. A second audit enumerates small collapsible pieces and their parity coverage and verifies the local path statement and deletion variant. The finite tests are not premises of the theorem or independent mathematical review.
 
 The distinction between spanning Eulerian and merely bridgeless subgraphs is classical; see [Catlin's reduction work](https://math.wvu.edu/~hlai2/Pdf/Catlin_Pdf/Catlin51.pdf#page=1) and [the minimally two-edge-connected graph literature](https://doi.org/10.1002/jgt.3190030103). The new lower bound applies to a host selected by the slot-label minimization and specified Hall reserve; it is not a general bound on all bridgeless spanning subgraphs of a sparse graph.
+
+## Quantitative saving when extra quotient edges need not be protected
+
+The [cut-class width proof](SEPARATOR-SERIES-WIDTH.md) can be transferred to the smaller protection R, including when R is not even. Write $d=b-t\ge5$ and let m0 be the **number of actual host quotient edges omitted from R**. A disconnected minimum support would then force
+```text
+25t ≤ 92d − 276 − 24m0.
+```
+Equivalently every removable host edge improves the intrinsic width obstruction by a 24-unit credit on the right side. This is a property of one protected spanning choice, not a graph-wide Hamiltonicity theorem.
+
+Use precisely the definitions of a,r,h,s,β,j in the cut-class proof but replace the full selected host quotient by R wherever a **protected** degree or edge is counted. Thus s=|P|−2t, r=|δ_R(K)|/2 may be half-integer, and h=s−a−r is an integer since a+r=inc_P(K)−t. Each cut of nonempty proper subsets in R has size at least two. Furthermore any bridge of R−f separates the endpoints of f, because adding f back restores a bridgeless graph. The two incident-bridge bounds therefore still hold without evenness of R. In particular good vertices touching K have exactly one protected cut link and one good return edge, A3 has protected degree charge at most 2h, and the predecessor and cyclic-invisibility estimates are unchanged. Three-slot release tests do require absence of 3-edge cuts and are not transferred here.
+
+The necessary parity adjustment is only in the active-degree-two count. Let o be the number of odd-degree vertices of R. After removing the good O-edges, a vertex with good degree two that is active has no cut edge to K; if it has just one invisible O incidence its R-degree is odd. Call the number of these active good-degree-two vertices n2. Then n2≤j+o/2, where j counts invisible O edges. In the invisible O-edge graph an all-n2 component has at least two vertices. A two-vertex such component consists of two odd vertices of R (each has the two good links and the one invisible edge), so there are at most o/2 two-vertex components. The number of entirely-n2 components is at most $n2/3+o/6$. The same rank-increase argument therefore gives
+```text
+n2 + g_J ≤ g_inc + 4j/3 + o/3.
+```
+Here J consists of the protected R-edges after deleting the good returns, and inc retains its edges touching K. For h≥1 and H0=s+u−β−1≥1, substitute this into the same active-order estimate and retain the actual protected edge count:
+```text
+2t ≤ 2d−2k0+s+u−2a−β−|B|+(7/3)j−5+o/3
+   ≤ 2d−2k0+s+u+(7/3)h−5+o/3,
+t  ≤ 2d−2k0+3s−3h−7.
+```
+The second displayed bound on t uses sparsity in O, as before. Combining them with weights 18 on the first bound divided by two and 7 on the last gives
+```text
+25t ≤ 32d−32k0+30s+9u−94+3o.
+```
+Since the original quotient is (2,3)-sparse and even, $s\le 2d-v-k0-3-m0$ and $o\le2m0$. With u=v−k0 and v,k0≥1, this implies the claimed $25t\le92d−276−24m0$.
+
+For h=0, j=0 so there are no active good-degree-two vertices, nor any odd correction in the active-order estimate. The elementary edge bound becomes $2t\le4d−m0−11$. Because the protected budget theorem gives s≥2, we have m0≤2d−7. Thus $25t\le50d-25m0/2-275/2\le92d−276−24m0$ for d≥5. Finally H0=0 forces r=1,a=u=0,β=s−1 and j=0. The elementary active-order inequality with no cyclic edges gives $2t\le2d−2k0−|B|−3$, hence $t\le d−3$. Again m0≤2d−7 suffices. These exceptional cases do not rely on assuming R is even or ignoring its odd vertices.
+
+The quantitative inequalities were separately replayed on 3,368,619 half-integer/odd-budget parameter shapes and 7,680 independent odd-degree rank patterns.
