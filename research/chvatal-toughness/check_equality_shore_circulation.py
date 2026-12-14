@@ -124,6 +124,39 @@ def star_literal(p0, c, d):
                     if not m>>j&1: states[m|1<<j].add(j)
         assert bool(states[-1] & set(adj[0]))==(d<=2*c)
 
+
+def tree_literal(t,T,root):
+    n=len(T); P=parts(n,t+1)
+    B=[P[i].copy() for i in range(n)]
+    for i in range(n):
+        for j in T[i]: B[i].update(sorted(P[j])[:t])
+    paths=[[[('h',i,a,z) for z in range(1+(a%3))] for a in range(len(P[i]))]
+           for i in range(n)]
+    def weave(i,parent):
+        cut=None if parent is None else min(P[i]&B[parent])
+        children=[j for j in sorted(T[i]) if j!=parent]
+        S=sorted(P[i]-{cut}); bins={s:[] for s in S}
+        for j in children:
+            a=next(s for s in S if s in B[j] and len(bins[s])<2)
+            bins[a].append(weave(j,i))
+        route=[]
+        for path,s in zip(paths[i],S):
+            route+=path
+            group=bins[s]
+            if not group: route.append(s)
+            elif len(group)==1:
+                (r,a),=group; route += [r,*a,s]
+            else:
+                (r,a),(w,b)=group; route += [r,*a,s,*b,w]
+        if cut is not None: route+=paths[i][-1]
+        return cut,route
+    _,cyc=weave(root,None)
+    all_v=set.union(*P)|{v for W in paths for A in W for v in A}
+    edges={frozenset((s,v)) for i in range(n) for s in B[i] for A in paths[i] for v in A}
+    edges.update(frozenset((u,v)) for W in paths for A in W for u,v in zip(A,A[1:]))
+    assert len(cyc)==len(set(cyc))==len(all_v) and set(cyc)==all_v
+    assert all(frozenset((u,v)) in edges for u,v in zip(cyc,cyc[1:]+cyc[:1]))
+
 def main():
     P=parts(3,2); links=[(i,j) for i in range(3) for j in range(3) if i!=j]
     n=trees=0
@@ -173,6 +206,18 @@ def main():
                     v=next(v for v in D[i][j] if v not in used)
                     used.add(v); arcs.append((i,j,v))
         physical(B,P,arcs)
+    ntree=0
+    for t in range(2,9):
+        for trial in range(60):
+            size=3+2*t+trial%9
+            T=[[] for _ in range(size)]
+            for j in range(1,size):
+                i=rng.choice([i for i in range(j) if len(T[i])<(2*t if i==0 else 2*t-1)])
+                T[i].append(j); T[j].append(i)
+            tree_literal(t,T,0);ntree+=1
+        T=[list(range(1,2*t+1))]+[[0] for _ in range(2*t)]
+        tree_literal(t,T,0);ntree+=1
+    print(f'{ntree} recursively assembled literal tree-support cycles')
     stars=0
     for p0 in range(1,9):
         for c in range(p0+1):
