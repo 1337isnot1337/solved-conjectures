@@ -487,11 +487,6 @@ jobs:
       - name: Check Shiu's overlapping harmonic cancellation intervals
         if: ${{ !contains(steps.scope.outputs.skip, ',v105,') }}
         run: python3 results/shiu-harmonic-denominators/check_example.py
-      - name: Check the Markoff collision identities and bounds
-        if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
-        run: |
-          python3 -m pip install sympy==1.12
-          python3 -B results/markov-uniqueness/check_power.py
       - name: Verify the index bounds for generalized doubly nonnegative matrices
         if: ${{ !contains(steps.scope.outputs.skip, ',v106,') }}
         run: |
@@ -1660,6 +1655,9 @@ jobs:
           python3 results/chern-fu-lin-joint-eulerian/joint-certificate.py
           python results/gilmore-crossing-nesting/verify.py
           python results/chow-conjecture/verify.py
+      - name: Check the Markoff collision identities and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
+        run: python3 -B results/markov-uniqueness/check_power.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
