@@ -208,6 +208,8 @@ Follow the [setup guide](docs/setup.md) to run the [checks for each result](docs
 
 [Scope notes](CONTENTS.md#precise-scope) · [Primary sources](CONTENTS.md#primary-sources) · [Supplements](docs/partial-results.md#supplements-and-corrections) · [Research in progress](https://github.com/1337isnot1337/solved-conjectures/tree/research/research)
 
+The [joint cycle law for free-group words](results/feray-nonpower-words/JOINT-CYCLES.md) extends the Féray entry to inverse letters and powers. Its proof is written. The check mark covers the two original positive-word limits.
+
 <details>
 <summary><strong>How to cite and credit contributors</strong></summary>
 
