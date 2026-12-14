@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Phase perturbation profiles for Ma’s shifted-runner covers
+
+[Supplement](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) contributed by [@orda-aska](https://github.com/orda-aska): determines the exact piecewise-linear minimum covering radius $`F_n(x)`$ over all phase perturbations up to $`1/1000`$ turn around Zehao Ma’s 64- and 66-runner covers ([doi:10.5281/zenodo.25010443](https://doi.org/10.5281/zenodo.25010443)), valid across covering-order changes. Direct written self-audit and exact rational checks ([check_ma_profile.py](results/shifted-lonely-runner-counterexamples/check_ma_profile.py)) only; no independent review or Lean verification. No new conjecture or runner size is counted.
+
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
