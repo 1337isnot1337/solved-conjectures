@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Deletion budgets for Bermond–Thomassen
+
+[Structural reduction](results/bermond-thomassen-digons/DELETION-BUDGET.md). Cycles inside the deleted patch must be fewer than the degree-repair vertices. A minimum counterexample at the first failing integer is strongly 3-connected.
+
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
