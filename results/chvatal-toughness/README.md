@@ -37,3 +37,5 @@ The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct po
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
 
 [Arbitrary two-pole protections](SEPARATOR-THETA-HOST.md) cannot span a failed terminal quotient under the width bound in the balanced complete-interface model. No length bound on the channels, no independent review, and no resolution of the general conjecture.
+
+[Oriented slot trees](SEPARATOR-ORIENTED-SLOT-TREE.md) give the full complete-interface width when exact-two-owner slots span the labels. [Two-owner bundles](SEPARATOR-TWO-OWNER-BUNDLES.md) distinguish fixing one quota matching from moving both. [Slot decomposition](SEPARATOR-SLOT-DECOMPOSITION.md) gives exact common-boundary and common-label splices and no width bound for laminar eligibility. These are written partial results, not independently reviewed.
