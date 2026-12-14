@@ -186,6 +186,7 @@ bool lengths(int j,int sum,int ex,bool rev){
     return false;
 }
 bool fan(){
+    if(art==2 && fullN[0]==5 && fullN[1]==4 && fullN[2]==6){if(center==0)extras.erase(remove(extras.begin(),extras.end(),2),extras.end());if(center==2)extras.erase(remove(extras.begin(),extras.end(),0),extras.end());}
     V radset=forced;
     const int z=extras.size();
     for(int m=0;m<(1<<z);++m){

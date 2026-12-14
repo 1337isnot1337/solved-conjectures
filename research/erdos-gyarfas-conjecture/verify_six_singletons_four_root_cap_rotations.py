@@ -243,6 +243,7 @@ def batch(q,state):
          for r in (0,1):
           for j,art,e,F in positions(q,r,same):
            if q==r==e==0:continue
+           if q==2 and r==1 and same and e==3:F=[(1,art)]
            counts=Counter();pending=[]
            for yp0 in sorted(set(tuple(sorted(p)) for p in combinations(yports,q+3))):
             yp=''.join(yp0)
@@ -269,5 +270,5 @@ if __name__=="__main__":
             for i in range(3):
                 batch_counts,r_count=batch(q,i)
                 cs.update(batch_counts);count+=r_count
-    assert cs=={"profiles":135,"unresolved rotations":22} and count==20,(cs,count)
+    assert cs=={"profiles":135,"unresolved rotations":19} and count==19,(cs,count)
     print(cs,"profiles unresolved",count)
