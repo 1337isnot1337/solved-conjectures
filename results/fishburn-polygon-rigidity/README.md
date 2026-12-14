@@ -1,5 +1,7 @@
 # Fishburn's regular-polygon threshold
 
+**Prior work.** [jeanfelixM](https://github.com/jeanfelixM) proved the same eventual threshold and extremizers in a [manuscript](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) made public on 2 December 2026. Cite that manuscript for the result. This page records a later proof dated 11 December 2026. It is unranked and is not counted as a new resolution. [Details](sources.md#earlier-proof)
+
 [Tracking issue 1502](https://github.com/1337isnot1337/solved-conjectures/issues/1502) · [Statement and proof](proof.md) · [Sources](sources.md) · [Review](review.md) · [Finite checker](verify.py)
 
 How many distinct distances can a convex polygon have before its vertices cease to be forced into a regular polygon? For $`n\ge7`$ let $`f(n)`$ be the largest slack above $`\lfloor n/2\rfloor`$ for which containment is guaranteed. [Fishburn](https://doi.org/10.1016/0925-7721(94)00020-V) conjectured that this slack is unbounded.
