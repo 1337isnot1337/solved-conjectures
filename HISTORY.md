@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality and cyclic cores
+
+[Written equality criterion](results/caccetta-haggkvist/PROOF.md) and [cyclic-core criterion](results/caccetta-haggkvist/CYCLE-CORES.md) prove the exact triangle bound under the stated structural hypotheses. No new conjecture is counted, and the proofs have no independent review or formal verification.
+
 ## 14 December 2026 — README shows the top-ranked results first
 
 The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
