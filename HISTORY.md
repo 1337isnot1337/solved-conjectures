@@ -4,6 +4,10 @@
 
 [Supplement](results/caiolo-ferroni-hoster/RANK-FOUR.md) to the existing entry, contributed by Sri Nesan ([@snesan821](https://github.com/snesan821)) in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675). Strict dual Chow interlacing holds in rank four for planes of at most 11 points, ternary matroids, hyperplanes missing exactly two points and a fixed-line class. The thread's claims up to 69 points were not reviewed and are not published. No new conjecture is counted.
 
+## 14 December 2026 — Erdős’s barrier heights
+
+[Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
 [Structural reduction](results/bermond-thomassen-digons/FACTOR-PINNING.md). The matching margin is the smaller of the induced-sink surplus and the directed vertex connectivity. Paths with closing arcs admit a sink-only obstruction test.
@@ -106,6 +110,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
+
+[Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
