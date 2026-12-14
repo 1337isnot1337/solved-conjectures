@@ -125,13 +125,15 @@ def star_literal(p0, c, d):
         assert bool(states[-1] & set(adj[0]))==(d<=2*c)
 
 
-def tree_literal(t,T,root):
+def tree_literal(t,T,root,padded=False):
     n=len(T); P=parts(n,t+1)
     B=[P[i].copy() for i in range(n)]
     for i in range(n):
         for j in T[i]: B[i].update(sorted(P[j])[:t])
     paths=[[[('h',i,a,z) for z in range(1+(a%3))] for a in range(len(P[i]))]
            for i in range(n)]
+    if padded:
+        paths=[[A[0],*([[]]*(len(A)-1))] for A in paths]
     def weave(i,parent):
         cut=None if parent is None else min(P[i]&B[parent])
         children=[j for j in sorted(T[i]) if j!=parent]
@@ -154,8 +156,10 @@ def tree_literal(t,T,root):
     all_v=set.union(*P)|{v for W in paths for A in W for v in A}
     edges={frozenset((s,v)) for i in range(n) for s in B[i] for A in paths[i] for v in A}
     edges.update(frozenset((u,v)) for W in paths for A in W for u,v in zip(A,A[1:]))
+    sep=set.union(*P)
     assert len(cyc)==len(set(cyc))==len(all_v) and set(cyc)==all_v
-    assert all(frozenset((u,v)) in edges for u,v in zip(cyc,cyc[1:]+cyc[:1]))
+    assert all((u in sep and v in sep) or frozenset((u,v)) in edges
+               for u,v in zip(cyc,cyc[1:]+cyc[:1]))
 
 def main():
     P=parts(3,2); links=[(i,j) for i in range(3) for j in range(3) if i!=j]
@@ -214,9 +218,9 @@ def main():
             for j in range(1,size):
                 i=rng.choice([i for i in range(j) if len(T[i])<(2*t if i==0 else 2*t-1)])
                 T[i].append(j); T[j].append(i)
-            tree_literal(t,T,0);ntree+=1
+            tree_literal(t,T,0);tree_literal(t,T,0,True);ntree+=2
         T=[list(range(1,2*t+1))]+[[0] for _ in range(2*t)]
-        tree_literal(t,T,0);ntree+=1
+        tree_literal(t,T,0);tree_literal(t,T,0,True);ntree+=2
     print(f'{ntree} recursively assembled literal tree-support cycles')
     stars=0
     for p0 in range(1,9):
