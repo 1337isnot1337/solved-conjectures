@@ -1,8 +1,8 @@
 # History
 
-## 14 December 2026 — Sharp threshold for the Brown–Mol family
+## 14 December 2026 — Erdős’s barrier heights
 
-[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
+[Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
 ## 14 December 2026 — Prescribed cycle-factor arcs for Bermond–Thomassen
 
@@ -43,6 +43,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+## 14 December 2026 — Sharp threshold for the Brown–Mol family
+
+[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
 
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
@@ -106,6 +110,8 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 ## 14 December 2026 — Port-free cycles in residual matched cores
 
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
+
+[Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 

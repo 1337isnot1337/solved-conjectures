@@ -686,6 +686,7 @@ proofs are documented separately in the catalogue and result package.
 | Hegyvári–Hennecart–Plagne bounded-gap threshold | Not formalized | Internally reviewed written estimate on the double-logarithmic scale with exact finite checks of the construction. [Review](../results/hhp-restricted-sumset-gaps/REVIEW.md) |
 | Erdős–Graham dyadic irrationality problem | Not formalized | Written partial theorems for Problem 263(i), including the smooth square-root example. The [arithmetic checks](../results/erdos-263-dyadic/review.md) test finite identities only. No independent review. |
 | Erdős and Graham’s factorial excess | Not formalized | Computer-assisted two-factor asymptotics and written general lower bounds. The finite inequalities use Arb. [Scope and checks](../results/erdos-400-factorial-excess/REVIEW.md). |
+| Erdős’s barrier heights | Not formalized | Written partial theorems on typical prime-factor and divisor heights with [finite checks and review record](../results/erdos-barrier-heights/REVIEW.md). Pointwise divergence and infinitely many barriers remain open. |
 | Erdős’s minimum overlap problem | Not formalized | The reviewed window-moment reconstruction and two-prefix exclusion have a written proof and rational checks. [Review and scope](../results/erdos-36-minimum-overlap/REVIEW.md). |
 | Cohen’s logarithmic question on monochromatic progressions | Not formalized | [Written proof](../results/erdos-187-cohen/PROOF.md) with [author checks](../results/erdos-187-cohen/CHECKS.md) of the rounding and label arguments. |
 | Erdős’s Sidon subset problem | Not formalized | Written bound of 95/174. |
@@ -1028,6 +1029,8 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 ## Written bounded-defect shore theorem
 
 The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md) and bounded-matching-count corollary are separate written partials, not Lean-formalized or independently reviewed.
+
+[Two-mark determinant condensation](../results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](../results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](../results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
 
 The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md), [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md), [minimal tight shores](../results/erdos-gyarfas-abelian-covers/MINIMAL-UNMARKED-TIGHT-SHORES.md), and [odd runs](../results/erdos-gyarfas-abelian-covers/ODD-RUNS-IN-UNMARKED-COMPONENTS.md) are written, unranked structural partials. In particular the planar classification forces a 4-, 8-, or 16-cycle except for the two stated allowed components, and nontrivial nonplanar survivors need odd degree-two runs. No independent review, Lean formalization, priority claim, or general resolution.
 
