@@ -4,11 +4,13 @@
 
 [Superlinear construction](LOWER.md) · [Exact example checks](check.py)
 
+**Comparable gaps.** For $p$ powered binomial bases of the form $1\pm x^d$ and any fixed bound on the ratio of the largest to smallest $d$, the [upper bound](COMPARABLE.md) is quadratic in $p$. No minimum spacing is needed. Thus for each fixed ratio cap strictly greater than one, the maximum lies between order $p\log p$ and order $p^2$.
+
 **Divisibility chains.** The exact maximum is $2p$ distinct positive roots for the following class. Take the nonzero difference of two products with $p\ge1$ powered binomial bases in total. Allow real nonzero constant and monomial factors on either side. After removing monomials and constants, each base must be $x^d+a$ with $a>0$, and each distinct exponent gap $d$ must divide the next in increasing order. Count a powered base once, regardless of its positive integer multiplicity.
 
 [Upper bound and matching examples](PROOF.md) · [Source comparison and audit](AUDIT.md) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/2458)
 
-The upper-bound proof tracks sign changes of a measure as the exponent scale increases. A logarithmic derivative turns multiplication into addition, so a new binomial introduces a single atom. The same argument covers some nonintegral ratios between consecutive gaps and allows an additional polynomial in the largest power on each side.
+The divisibility-chain proof tracks sign changes of a measure as the exponent scale increases. A logarithmic derivative turns multiplication into addition, so a new binomial introduces a single atom. The same argument covers some nonintegral ratios between consecutive gaps and allows an additional polynomial in the largest power on each side.
 
 When the gaps belong to a dyadic ladder $d,2d,4d,\ldots,2^L d$, either sign is allowed in every binomial. The real-root bound in this case depends on $L$ as well as the number of bases.
 

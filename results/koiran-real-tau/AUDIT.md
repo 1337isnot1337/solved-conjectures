@@ -41,3 +41,9 @@ The [unit-binomial construction](LOWER.md) concerns Koiran's original size measu
 I checked that the contours separate consecutive pole pairs uniformly up to the moving cutoff, that the number of alternating samples is counted interval by interval, and that the integer parameters are taken in order for each finite sample set. The reciprocal pairing uses equal degrees, which follows from the finite-difference weights. The exact example checks the last step without relying on floating-point root counts.
 
 [Research version of the lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/ac002fa2bbbff565852f10a657ddcda4395db02c/research/koiran-real-tau/LOWER.md). I rechecked the target and the branch catalogues through main 68de898c8 and research ac002fa2b.
+
+## Comparable gaps
+
+The [comparable-gap bound](COMPARABLE.md) uses the classical initial-Wronskian criterion on the two tails, with a proof included. See also [Novikov and Yakovenko, Section 4.1.1](https://pi.math.cornell.edu/~novikov/Papers/jdcs-96b.pdf#page=24). Searches for comparable exponents, coth combinations, Wronskians and sparse binomial products did not turn up the stated ratio bound. The central argument avoids a dependence on inverse node spacing by applying the maximum modulus principle in the parameter variables. On the tails I checked the row and column scalings separately and used the monic Newton polynomials to control the inverse after taking divided differences. The growth with the exponent ratio prevents this bound alone from answering the full question.
+
+[Research version of the comparable-gap theorem](https://github.com/1337isnot1337/solved-conjectures/blob/46495e00317a1acd53997527b46836d7001c28a3/research/koiran-real-tau/COMPARABLE.md).
