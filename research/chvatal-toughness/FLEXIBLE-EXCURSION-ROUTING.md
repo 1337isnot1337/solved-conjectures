@@ -136,6 +136,31 @@ never destroy a yet-pending mark. Replace the logarithmic local
 budget by k_i≤|A_i|/16. The resulting criterion covers shared and
 repeated boundary ports as before.
 
+## Application to matched or selected-disjoint expander bags
+
+The tree-packing and parity method in [matched expander blocks](MATCHED-EXPANDER-BLOCKS.md)
+gives an abstract Euler tour with physically distinct selected ports
+in each bag. Suppose bag H_i of order n_i has all the protected-port
+hypotheses there, n_i≥200(d+1)m_i, and the chosen tour asks for
+r_i≤n_i/20 pairs in that bag. These linear bounds now suffice for
+Hamiltonicity; the original order of the Euler tour need not survive.
+
+To see this, expand the Euler ordering to an abstract cycle on all
+selected port vertices, with each virtual within-bag transition
+represented as one labelled link between the actual physical ports.
+Process each bag once: delete its labelled links, keeping the actual
+interbag edges and all other labelled links. Apply the flexible lemma
+with B equal to the 2r_i selected ports and A the entire rest of the
+bag (including unused ports). This has a≥9n_i/10≥100(d+1)m_i and
+r_i≤a/16. Joinedness is inherited directly and expansion into A
+follows from expansion that already avoids *all* ports. The reordered
+cycle through the exterior paths preserves the future bags' labelled
+links. At the end all bag links are actual paths and the cycle spans G.
+Only the selected quotient edges must form a physical matching; the
+proof does not require all unselected cross edges to be disjoint.
+This is a sufficient replacement for the prescribed-pair algorithm,
+not a proof that toughness always supplies an eligible bag partition.
+
 Sources: [Montgomery, Spanning trees in random graphs](https://arxiv.org/abs/1810.03299),
 Lemmas 3.9 and 3.10 (the latter credits Glebov–Johannsen–Krivelevich);
 [Draganić et al., Hamiltonicity of expanders](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/hamiltonicity-of-expanders-optimal-bounds-and-applications/EEC052A6F6EA9C20F583B6C249B1C7CE),
