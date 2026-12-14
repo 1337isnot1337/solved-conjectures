@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Parity-coset energy for Féray’s word
+
+Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-finite-energy-bound) for every degree. The conditional mixing theorem now needs only the uniform character and reciprocal-dimension estimates. The verification status remains partial.
+
 ## 14 December 2026 — Gallai uniform independent blow-ups
 
 [Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. No solved count changes.
@@ -318,7 +322,7 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 
 ## 14 December 2026 — Partial Lean verification of Féray’s word law
 
-Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). The three estimates, the sharp asymptotic and the two cycle limits remain open in Lean.
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). At this checkpoint the three estimates, the sharp asymptotic and the two cycle limits remained open in Lean.
 
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 
