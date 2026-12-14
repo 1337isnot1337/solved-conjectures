@@ -36,6 +36,10 @@ The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
 
+## 14 December 2026 — Joint degree thresholds for digon packings
+
+[Two-degree digon shell](results/bermond-thomassen-digons/TWO-DEGREE-DIGON-SHELL.md) and [Exact joint-degree digon profile](results/bermond-thomassen-digons/JOINT-DEGREE-DIGON-PROFILE.md) give the exact obstruction for simultaneous out-degree and total-degree floors, and a two-degree structural transfer for ordinary directed cycles near order three times the packing target.
+
 ## 14 December 2026 — Sharp heterogeneous closure in layered digraphs
 
 [Heterogeneous two-interface closure](results/bermond-thomassen-digons/HETEROGENEOUS-TWO-INTERFACE-CLOSURE.md) computes the guaranteed number of prescribed pairs that can be routed across two consecutive interfaces using separate incoming/outgoing omission budgets. The formula is exact for the prescribed closure problem; it does not claim optimal unrestricted packing.
