@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Exact skeletal visits from a subcubic tree
+
+The [written proof](results/chvatal-toughness/TUTTE-PADDING.md) uses Tutte matching on residual clone demands. In particular, 3-toughness suffices for an exact two-visit walk. The bound is sharp for preserving every supplied subcubic tree. This does not settle Chvátal’s conjecture.
+
 ## 14 December 2026 — Chvátal port substitution
 
 The [written criteria](results/chvatal-toughness/PROOF.md) reduce cut toughness to weighted vertex deletions in an arbitrary skeleton and Hamiltonicity to Euler visits constrained by terminal path covers. The conjecture remains open. No independent review.

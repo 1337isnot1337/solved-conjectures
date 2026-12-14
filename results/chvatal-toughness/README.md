@@ -12,4 +12,6 @@ The [Hall padding theorem](HALL-PADDING.md) gives a separate exact extension tes
 
 The [exact split-family walks](EXACT-SPLIT-WALKS.md) classify all exact visit counts in Chvátal’s split construction and give a lower obstruction approaching 5/4 for exact two-visit walks. The Hamiltonicity case recovers Chvátal’s prior obstruction.
 
+The [subcubic tree completion theorem](TUTTE-PADDING.md) gives an exact two-visit walk in every 3-tough graph, as well as all higher visit counts under the stated toughness ratio. It resolves the singleton-two port spectrum over 3-tough skeletons, not Hamiltonicity of those skeletons.
+
 Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.

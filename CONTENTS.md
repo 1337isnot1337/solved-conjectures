@@ -30,7 +30,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **Chvátal’s toughness conjecture (partial).** [Port-restricted substitution](results/chvatal-toughness/) gives an exact weighted toughness test and an independent Hamilton cycle lifting criterion. The [Hall padding lemma](results/chvatal-toughness/HALL-PADDING.md) treats prescribed skeletal walks. No universal threshold is proved.
+- **Chvátal’s toughness conjecture (partial).** [Port-restricted substitution](results/chvatal-toughness/) gives an exact weighted toughness test and an independent Hamilton cycle lifting criterion. The [Hall padding lemma](results/chvatal-toughness/HALL-PADDING.md) treats prescribed skeletal walks. [Subcubic completion](results/chvatal-toughness/TUTTE-PADDING.md) gives exact visits, not a Hamiltonicity threshold. No universal threshold is proved.
 
 - **1/3–2/3 conjecture (method theorem).** [Local reset and exact boundary tests](results/one-third-two-thirds/) give exponential locality for bounded incomparability degree and a finite-state criterion for a cutoff, conditional on covering the avoiding language. [Rank-one boundary weights](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and the [one-sided compactness reduction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md) sharpen the method. The [chain-star seam theorem](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) proves exact balance across the indicated cuts. The [golden partition](results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) upgrade and the [canonical seam chain](results/one-third-two-thirds/SEAM-CHAINS.md) supply stronger structural sufficient conditions. The conjecture remains open.
 

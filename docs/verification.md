@@ -2,7 +2,7 @@
 
 ## Chvátal port substitution
 
-[Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. The [Hall padding supplement](../results/chvatal-toughness/HALL-PADDING.md) checks prescribed visit counts; run `python3 -B results/chvatal-toughness/check_hall_padding.py`. The [split-graph exact-walk proof](../results/chvatal-toughness/EXACT-SPLIT-WALKS.md) has a separate replay `python3 -B results/chvatal-toughness/check_exact_spider.py`. No independent review or Lean verification.
+[Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. The [Hall padding supplement](../results/chvatal-toughness/HALL-PADDING.md) checks prescribed visit counts; run `python3 -B results/chvatal-toughness/check_hall_padding.py`. The [split-graph exact-walk proof](../results/chvatal-toughness/EXACT-SPLIT-WALKS.md) has a separate replay `python3 -B results/chvatal-toughness/check_exact_spider.py`. [Tree completion](../results/chvatal-toughness/TUTTE-PADDING.md) uses a projected Tutte criterion; run `python3 -B results/chvatal-toughness/check_tutte_padding.py` for 5,721 direct clone-matching comparisons. No independent review or Lean verification.
 
 ## 1/3–2/3 conjecture: comparison windows
 
