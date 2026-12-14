@@ -1029,6 +1029,8 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md) and bounded-matching-count corollary are separate written partials, not Lean-formalized or independently reviewed.
 
+The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization.
+
 ## Complete sharp 95-vertex example and arbitrary-voltage normalization
 
 [Read checkpoint](lean-checkpoints-1.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).

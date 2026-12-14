@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Unmarked Erdős–Gyárfás components
+
+The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization.
+
 ## 14 December 2026 — Ordered bridge repair for Bermond–Thomassen
 
 [Structural partial](results/bermond-thomassen-digons/ORDERED-BRIDGE-REPAIR.md). A weighted matching optimizes two-request repairs of a fixed packing without assuming a bipartite missing-pair graph.

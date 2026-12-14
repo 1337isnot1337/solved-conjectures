@@ -24,6 +24,8 @@ The separate [exterior matching normalization and cut certificates](EXTERIOR-NOR
 
 [Residual matched cores](RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) is a separate unranked port-free cycle theorem. [Scope and audit](RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md). It does not prove a power-of-two cycle.
 
+The [two-mark allowed-component chain](UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization.
+
 ## Checked Lean components
 
 **Lean status:** full for the stated abelian voltage-cover theorem and its

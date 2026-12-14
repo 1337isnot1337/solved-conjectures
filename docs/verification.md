@@ -2570,6 +2570,8 @@ The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-N
 
 The [residual matched-core audit](../results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md) records the written cactus classification and explicit three-chain witnesses. No computer search is required by that proof.
 
+The [two-mark allowed-component chain](../results/erdos-gyarfas-abelian-covers/UNMARKED-MATCHING-COMPONENT-CHAIN.md) and [three-mark planar classification](../results/erdos-gyarfas-abelian-covers/THREE-MARK-PLANAR-COMPONENTS.md) are written, unranked structural partials. The planar classification forces a 4-, 8-, or 16-cycle except for the two stated small allowed components; the ambient nonplanar and multiple-component cases remain open. No independent review or Lean formalization. The proofs are structural, with no computer certification premise.
+
 The [Csordas–Vishnyakova](../results/csordas-vishnyakova/PROOF.md) counterexample uses exact entire-function identities and local-uniform-limit arguments. No computation or Lean proof is required for their written mathematics; the source and review limits are recorded in the respective publication audits.
 
 For the [bounded-defect shore theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_bounded_defect_unique_shores.py`. It checks the six-block residual and expanded exact-length return examples. Compactness and component reduction are written arguments.
