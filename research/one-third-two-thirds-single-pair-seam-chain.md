@@ -18,7 +18,67 @@ Fix an internal block and write L for the indicator that its left marked vertex 
 1+\alpha L+\beta R+\alpha\beta LR
 ```
 
-if the two marked vertices are distinct, and weights proportional to (1+\alpha L+\beta R) if they coincide. Here alpha and beta lie between zero and one; at an absent seam the corresponding coefficient is zero. For proof, hold this block's extension fixed and count configurations on each side. On the left let M_0 count configurations with the adjacent seam absent, and M_1 count those same configurations available for adding that seam at the left endpoint. Then its total contribution is M_0 times (1+\alpha L), where alpha equals M_1/M_0. The other side gives the analogous beta. The sides combine independently except that if the two marks coincide, one cannot select both. This omits exactly the product term. No independence of the two endpoint indicators inside the block has been assumed.
+if the two marked vertices are distinct, and weights proportional to # Poset balance: exact transfer along a chain of single-pair seams
+
+**Scope.** A finite structural criterion for exact one-third balance, with an exact transfer formula. The blocks may have arbitrary size and width. This does not settle the 1/3–2/3 conjecture. Direct written self-audit only; no independent review, formalization, or priority claim.
+
+## Model and extension correspondence
+
+Partition a finite poset into an ordered sequence of nonempty blocks. Across nonadjacent blocks every earlier element precedes every later element. Across adjacent blocks i and i+1 the only missing comparison is the pair x_i,y_(i+1), with x_i in block i and y_(i+1) in block i+1. All other cross pairs are forward. The marked x_i is necessarily maximal in its block and y_(i+1) minimal in the next: an internal comparison beyond either would make the missing pair comparable by transitivity.
+
+An extension is determined exactly by independent internal extensions and a subset of seams to invert, subject to two conditions. An inverted seam needs x_i last and y_(i+1) first in their internal extensions; no two selected seams may share a marked element. To see necessity, if y_(i+1) precedes x_i all other vertices of block i still precede y_(i+1), and x_i precedes all other vertices of block i+1. A second selected seam sharing the same element would reverse a pair of elements in nonadjacent blocks, which is impossible. Conversely from the concatenated internal orders swap the two adjacent vertices at every chosen seam. They are disjoint pairs of adjacent positions, so the swaps commute, and each reverses only its designated incomparable pair. This yields the required bijection.
+
+Every seam is inverted with probability at most one half: deleting it from a selected seam set is an injection into the configurations where it is not inverted, preserving the internal orders. In particular any seam inverted with probability at least one third itself gives a balanced pair.
+
+## Exact local transfer
+
+Fix an internal block and write L for the indicator that its left marked vertex is first in the internal order, R for the indicator that its right marked vertex is last. The distribution of its internal extension, relative to the uniform internal distribution, has weights proportional to
+
+```math
+1+\alpha L+\beta R+\alpha\beta LR
+```
+
+if the two marked vertices are distinct, and weights proportional to 1+\alpha L+\beta R`$ if they coincide. Here alpha and beta lie between zero and one; at an absent seam the corresponding coefficient is zero. For proof, hold this block's extension fixed and count configurations on each side. On the left let M_0 count configurations with the adjacent seam absent, and M_1 count those same configurations available for adding that seam at the left endpoint. Then its total contribution is M_0 times # Poset balance: exact transfer along a chain of single-pair seams
+
+**Scope.** A finite structural criterion for exact one-third balance, with an exact transfer formula. The blocks may have arbitrary size and width. This does not settle the 1/3–2/3 conjecture. Direct written self-audit only; no independent review, formalization, or priority claim.
+
+## Model and extension correspondence
+
+Partition a finite poset into an ordered sequence of nonempty blocks. Across nonadjacent blocks every earlier element precedes every later element. Across adjacent blocks i and i+1 the only missing comparison is the pair x_i,y_(i+1), with x_i in block i and y_(i+1) in block i+1. All other cross pairs are forward. The marked x_i is necessarily maximal in its block and y_(i+1) minimal in the next: an internal comparison beyond either would make the missing pair comparable by transitivity.
+
+An extension is determined exactly by independent internal extensions and a subset of seams to invert, subject to two conditions. An inverted seam needs x_i last and y_(i+1) first in their internal extensions; no two selected seams may share a marked element. To see necessity, if y_(i+1) precedes x_i all other vertices of block i still precede y_(i+1), and x_i precedes all other vertices of block i+1. A second selected seam sharing the same element would reverse a pair of elements in nonadjacent blocks, which is impossible. Conversely from the concatenated internal orders swap the two adjacent vertices at every chosen seam. They are disjoint pairs of adjacent positions, so the swaps commute, and each reverses only its designated incomparable pair. This yields the required bijection.
+
+Every seam is inverted with probability at most one half: deleting it from a selected seam set is an injection into the configurations where it is not inverted, preserving the internal orders. In particular any seam inverted with probability at least one third itself gives a balanced pair.
+
+## Exact local transfer
+
+Fix an internal block and write L for the indicator that its left marked vertex is first in the internal order, R for the indicator that its right marked vertex is last. The distribution of its internal extension, relative to the uniform internal distribution, has weights proportional to
+
+```math
+1+\alpha L+\beta R+\alpha\beta LR
+```
+
+if the two marked vertices are distinct, and weights proportional to # Poset balance: exact transfer along a chain of single-pair seams
+
+**Scope.** A finite structural criterion for exact one-third balance, with an exact transfer formula. The blocks may have arbitrary size and width. This does not settle the 1/3–2/3 conjecture. Direct written self-audit only; no independent review, formalization, or priority claim.
+
+## Model and extension correspondence
+
+Partition a finite poset into an ordered sequence of nonempty blocks. Across nonadjacent blocks every earlier element precedes every later element. Across adjacent blocks i and i+1 the only missing comparison is the pair x_i,y_(i+1), with x_i in block i and y_(i+1) in block i+1. All other cross pairs are forward. The marked x_i is necessarily maximal in its block and y_(i+1) minimal in the next: an internal comparison beyond either would make the missing pair comparable by transitivity.
+
+An extension is determined exactly by independent internal extensions and a subset of seams to invert, subject to two conditions. An inverted seam needs x_i last and y_(i+1) first in their internal extensions; no two selected seams may share a marked element. To see necessity, if y_(i+1) precedes x_i all other vertices of block i still precede y_(i+1), and x_i precedes all other vertices of block i+1. A second selected seam sharing the same element would reverse a pair of elements in nonadjacent blocks, which is impossible. Conversely from the concatenated internal orders swap the two adjacent vertices at every chosen seam. They are disjoint pairs of adjacent positions, so the swaps commute, and each reverses only its designated incomparable pair. This yields the required bijection.
+
+Every seam is inverted with probability at most one half: deleting it from a selected seam set is an injection into the configurations where it is not inverted, preserving the internal orders. In particular any seam inverted with probability at least one third itself gives a balanced pair.
+
+## Exact local transfer
+
+Fix an internal block and write L for the indicator that its left marked vertex is first in the internal order, R for the indicator that its right marked vertex is last. The distribution of its internal extension, relative to the uniform internal distribution, has weights proportional to
+
+```math
+1+\alpha L+\beta R+\alpha\beta LR
+```
+
+if the two marked vertices are distinct, and weights proportional to 1+\alpha L+\beta R`$ if they coincide. Here alpha and beta lie between zero and one; at an absent seam the corresponding coefficient is zero. For proof, hold this block's extension fixed and count configurations on each side. On the left let M_0 count configurations with the adjacent seam absent, and M_1 count those same configurations available for adding that seam at the left endpoint. Then its total contribution is M_0 times 1+\alpha L`$, where alpha equals M_1/M_0. The other side gives the analogous beta. The sides combine independently except that if the two marks coincide, one cannot select both. This omits exactly the product term. No independence of the two endpoint indicators inside the block has been assumed.
 
 ## A sufficient exact balance condition
 
