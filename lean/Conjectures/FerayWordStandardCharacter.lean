@@ -21,7 +21,7 @@ private def fixZero (n : ℕ) : S n →* S (n+1) where
     ext i
     cases i using Fin.cases <;> simp [Perm.mul_apply]
 
-private theorem integral_trace {G : Type} [Group G] [Fintype G] (V : FDRep ℂ G) :
+theorem integral_trace {G : Type} [Group G] [Fintype G] (V : FDRep ℂ G) :
     ∃ k : ℤ, (∑ g, V.character g) = (Fintype.card G : ℂ) * k := by
   let := invertibleOfNonzero (show (Nat.card G : ℂ) ≠ 0 by exact_mod_cast Nat.card_pos.ne')
   refine ⟨(Module.finrank ℂ (Representation.invariants V.ρ) : ℤ), ?_⟩
@@ -92,17 +92,23 @@ private theorem unique_unit_coefficient {ι : Type} [Fintype ι] (a : ι → ℤ
     (Finset.mem_erase.mpr ⟨hj, Finset.mem_univ _⟩)
   exact eq_zero_of_pow_eq_zero hz
 
-theorem repr_fixedExcess (hn : 2 ≤ n) :
-    ∃ i : IrredChar (S n), ∀ π : S n, (fixedExcess π : ℂ) = i.val π := by
+/-- A real class function with integral character pairings, unit norm
+and positive value at the identity is an irreducible character. -/
+theorem repr_of_unit_moments (F : S n → ℝ)
+    (hc : ∀ t π, F (t * π * t⁻¹) = F π) (hinv : ∀ π, F π⁻¹ = F π)
+    (hnorm : (∑ π, F π ^ 2) = (n.factorial : ℝ)) (hdegree : 0 < F 1)
+    (hint : ∀ V : FDRep ℂ (S n), ∃ k : ℤ, (∑ π, (F π : ℂ) * V.character π) =
+      (Fintype.card (S n) : ℂ) * k) :
+    ∃ i : IrredChar (S n), ∀ π, (F π : ℂ) = i.val π := by
   classical
   let M := (Fintype.card (S n) : ℂ)
   have hm : M ≠ 0 := by unfold M; exact_mod_cast Fintype.card_ne_zero
-  let f := fun (π : S n) => (fixedExcess π : ℂ)
-  have hf (t π : S n) : f (t * π * t⁻¹) = f π := by simp [f, fixedExcess_conj]
+  let f := fun (π : S n) => (F π : ℂ)
+  have hf (t π : S n) : f (t * π * t⁻¹) = f π := by simp [f, hc]
   have hcoeff (i : IrredChar (S n)) :
       ∃ k : ℤ, (∑ π, f π * i.val π) = M * k := by
     rw [← i.character]
-    exact fixedExcess_integral (by omega) i.rep
+    exact hint i.rep
   choose a ha using hcoeff
   have expand (g : S n) : f g = ∑ i, (a i : ℂ) * i.val g⁻¹ := by
     apply mul_left_cancel₀ hm
@@ -111,7 +117,7 @@ theorem repr_fixedExcess (hn : 2 ≤ n) :
     simp_rw [ha, mul_assoc, ← Finset.mul_sum] at e
     exact e
   have hp : (∑ g : S n, f g * f g) = M := by
-    have h := congrArg Complex.ofReal (sum_fixedExcess_sq hn)
+    have h := congrArg Complex.ofReal hnorm
     simp only [Complex.ofReal_sum, Complex.ofReal_mul, Complex.ofReal_natCast, sq] at h
     simpa only [M, f, Fintype.card_perm, Fintype.card_fin] using h
   have hx : M = M * ((∑ i, a i ^ 2 : ℤ) : ℂ) := by
@@ -121,7 +127,7 @@ theorem repr_fixedExcess (hn : 2 ≤ n) :
         apply Finset.sum_congr rfl
         intro g _
         have h := expand g⁻¹
-        rw [inv_inv, show f g⁻¹ = f g from by simp [f, fixedExcess_inv]] at h
+        rw [inv_inv, show f g⁻¹ = f g from by simp [f, hinv]] at h
         conv_lhs => rhs; rw [h]
         rw [Finset.mul_sum]
         exact Finset.sum_congr rfl (fun _ _ => mul_left_comm _ _ _)
@@ -140,7 +146,7 @@ theorem repr_fixedExcess (hn : 2 ≤ n) :
   obtain ⟨i, hi, hi'⟩ := unique_unit_coefficient a hsq
   have hpoint (g : S n) : f g = (a i : ℂ) * i.val g := by
     have h := expand g⁻¹
-    rw [inv_inv, show f g⁻¹ = f g from by simp [f, fixedExcess_inv],
+    rw [inv_inv, show f g⁻¹ = f g from by simp [f, hinv],
       Finset.sum_eq_single_of_mem i (Finset.mem_univ _) (by
         intro j _ hj
         simp [hi' j hj])] at h
@@ -150,11 +156,18 @@ theorem repr_fixedExcess (hn : 2 ≤ n) :
     · exact h
     · have hz := hpoint 1
       rw [h, ← i.character, FDRep.char_one] at hz
-      simp only [f, fixedExcess_one, Complex.ofReal_sub, Complex.ofReal_natCast,
-        Complex.ofReal_one, Int.cast_neg, Int.cast_one, neg_one_mul] at hz
-      have e : (n : ℤ) - 1 = -(Module.finrank ℂ i.rep : ℤ) := by exact_mod_cast hz
-      omega
+      simp only [f, Int.cast_neg, Int.cast_one, neg_one_mul] at hz
+      have e : F 1 = -(Module.finrank ℂ i.rep : ℝ) := by exact_mod_cast hz
+      linarith [Nat.cast_nonneg (α := ℝ) (Module.finrank ℂ i.rep)]
   exact ⟨i, fun g => by simpa only [hpos, Int.cast_one, one_mul] using hpoint g⟩
+
+theorem repr_fixedExcess (hn : 2 ≤ n) :
+    ∃ i : IrredChar (S n), ∀ π : S n, (fixedExcess π : ℂ) = i.val π := by
+  refine repr_of_unit_moments fixedExcess (fun _ _ => fixedExcess_conj _ _)
+    (fun _ => fixedExcess_inv _) (sum_fixedExcess_sq hn) ?_ (fixedExcess_integral (by omega))
+  rw [fixedExcess_one]
+  have he : (2 : ℝ) ≤ n := by exact_mod_cast hn
+  linarith
 
 /-- On the original ordered-input law, the standard-character coefficient
 is exactly the reciprocal of its dimension. -/

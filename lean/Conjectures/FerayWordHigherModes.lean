@@ -38,8 +38,10 @@ private theorem product_sixth_bound {a b d : ℝ} (hd : 0 < d)
   congr 1
   norm_num
 
-theorem higher_moment_le (hn : 2 ≤ n) (h : sixthBound n) {i : IrredChar (S n)}
-    (hi : higherMode i) :
+theorem higher_moment_le_of_sixth (hn : 2 ≤ n) {i : IrredChar (S n)}
+    (hi : higherMode i) (h : ∀ c ∈ typical n,
+      ‖i.val (c^2)‖ ≤ (Module.finrank ℂ i.rep : ℝ) ^ (1/6 : ℝ) ∧
+      ‖i.val c‖ ≤ (Module.finrank ℂ i.rep : ℝ) ^ (1/6 : ℝ)) :
     ‖characterMoment typicalResidual i‖ ≤
       (Module.finrank ℂ i.rep : ℝ) ^ (-(2/3) : ℝ) := by
   apply (moment_norm_le_average hn hi.2.1 hi.1).trans
@@ -55,10 +57,16 @@ theorem higher_moment_le (hn : 2 ≤ n) (h : sixthBound n) {i : IrredChar (S n)}
     _ ≤ ∑ _ ∈ typical n, d ^ (-(2/3) : ℝ) := by
       apply Finset.sum_le_sum
       intro c hc
-      obtain ⟨ha, hb⟩ := h i hi c hc
+      obtain ⟨ha, hb⟩ := h c hc
       exact product_sixth_bound hd (norm_nonneg _) ha hb
     _ = d ^ (-(2/3) : ℝ) * (typical n).card := by simp [mul_comm]
     _ ≤ _ := mul_le_mul_of_nonneg_left hcard (Real.rpow_nonneg hd.le _)
+
+theorem higher_moment_le (hn : 2 ≤ n) (h : sixthBound n) {i : IrredChar (S n)}
+    (hi : higherMode i) :
+    ‖characterMoment typicalResidual i‖ ≤
+      (Module.finrank ℂ i.rep : ℝ) ^ (-(2/3) : ℝ) :=
+  higher_moment_le_of_sixth hn hi (h i hi)
 
 /-- On higher modes alone, the same published growth hypothesis as in the
 mixing reduction eventually supplies the fixed one-sixth exponent. -/
