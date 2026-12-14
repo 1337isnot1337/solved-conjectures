@@ -38,6 +38,12 @@ $$\sum_{\substack{w_u=a,w_v=b\\ d_Q(u)+d_Q(v)=D}}
 \big({\boldsymbol 1}_{uz\in E(Q)}+{\boldsymbol 1}_{vz\in E(Q)}\big).$$
 It is read at exponent $D+d_Q(z)-2$. In a tree the marked $u$–$v$ edge cannot coexist with both anchor edges, so this counts each remaining wedge exactly once. Along with the unweighted edge count at that pair and sum, it resolves a two-candidate collision whenever the two anchor multipliers differ; multiple anchors give an explicit linear system in general. If these equations resolve every signature ambiguity, the reconstruction conclusion goes through. This is a sufficient test, not a promise that the equations separate all cores.
 
+## Singleton-safe weights need no derivatives
+
+The degree, pair and wedge arguments use only **singleton** core blocks, not the orders of other blocks. Thus they apply with a different input condition: no individual core weight may be the sum of weights of two or more distinct core vertices. The $p_1$-free coefficients already give all weighted cut partitions, and the multiset of vertex weights is known from the term of largest factor count. Under this condition a block is a singleton exactly when its weight is an individual core weight. The singleton degree, pair and wedge counts are therefore available without any higher $p_1$ coefficients or common modulus.
+
+For example every set of weights in an integer interval $[B,2B)$ with $B\ge2$ is singleton-safe, with arbitrary repetitions. This provides a second route to the repeated-signature reconstruction test in an entire interval of weights; it need not be an arithmetic-progression class. It also shows why singleton-based reconstruction can extend further than recovery of all component orders: large weight sums may still collide between blocks of different orders, and those collisions are not claimed to be recoverable by this shortcut.
+
 ## Alternative arithmetic tags without derivatives
 
 The joint profile can also be recovered from the $p_1$-free part alone when the allowed component weight encodes its order. For example, if every vertex weight is congruent to the same $a$ modulo $d$, with $a$ invertible modulo $d$ and $d>c$, then $w(C)\equiv a\,s(C)\bmod d$. The order is the unique integer in $[1,c]$ with that residue after multiplying by $a^{-1}$. Thus all subsequent degree and wedge certificates also apply to that class. This is complementary to divisible weights, whose zero residue usually reveals no order and requires the inversion above.
