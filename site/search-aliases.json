@@ -936,5 +936,6 @@
     "consecutive interlacing",
     "Coxeter group",
     "logistic derivatives"
-  ]
+  ],
+  "bevan-two-coin-asymptotic": ["A165885", "OEIS A165885", "David Bevan", "two coins", "coin denominations", "postage stamp", "minimum-sum basis of order two"]
 }

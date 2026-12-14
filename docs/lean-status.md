@@ -38,7 +38,7 @@
 
 ## Erdős–Szekeres on the least binomial gcd
 
-The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-gcd/) are written partial results with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
+[Read checkpoint](lean-checkpoints-4.md#erdősszekeres-on-the-least-binomial-gcd).
 
 ## Mubayi’s non-jump interval question
 
@@ -82,7 +82,7 @@ The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-
 
 ## Transversals of maximum independent sets
 
-The [partial results](../results/bollobas-erdos-tuza-maximum-sets/) have written proofs and finite checks for the [construction](../results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree threshold](../results/bollobas-erdos-tuza-maximum-sets/regular-review.md). There is no Lean formalization or independent review.
+[Read checkpoint](lean-checkpoints-4.md#transversals-of-maximum-independent-sets).
 
 ## Book domination roots and monophonic circulants
 
@@ -94,9 +94,7 @@ The [partial results](../results/bollobas-erdos-tuza-maximum-sets/) have written
 
 ## Written results from the November 26 group
 
-The original group includes written results on finite designs, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces. See the [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) for the remaining cases and the [verification record](verification.md#written-results-from-the-november-26-group) for finite checks. The [independence-ratio problem](../results/erdos-hajnal-szemeredi-independence/) now has a written relative independence proof. The [45-color construction](../results/multicolor-steiner-sail/mixed-fields.md) and the [five-vertex theorem](../results/gyarfas-nearly-bipartite/) also have written proofs without Lean verification. The [45-color sail constructions and matching bounds](../results/multicolor-steiner-sail/) have written proofs and four finite cross-checks with no Lean formalization. The [Erdős–Hammer lower bound](../results/erdos-hammer-838/LOWER.md) and the [cluster theorem](../results/erdos-hammer-838/CLUSTERS.md) also have written proofs and finite checks only.
-
-The [Erdős–Purdy supplement](../results/erdos-block-size-multiplicity/polynomial-layers.md) on polynomial families, including the [dense-set extension](../results/erdos-block-size-multiplicity/quadratic-subsets.md), also has a written proof and no formalization.
+[Read checkpoint](lean-checkpoints-4.md#written-results-from-the-november-26-group).
 
 ## Wang–Yang's Fuss–Narayana conjecture
 
@@ -266,7 +264,7 @@ proofs are documented separately in the catalogue and result package.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
-| Bermond–Thomassen conjecture (partial) | Not formalized | [Digon bounds and cycle-factor reductions](../results/bermond-thomassen-digons/); [prescribed arcs](../results/bermond-thomassen-digons/FACTOR-PINNING.md); [minimum-counterexample connectivity](../results/bermond-thomassen-digons/DELETION-BUDGET.md). |
+| Bermond–Thomassen conjecture (partial) | Not formalized | [Digon, factor, cut and boundary results](../results/bermond-thomassen-digons/). |
 | Meyniel’s conjecture (partial) | Not formalized | [Staging, obstruction and mobile endgames](../results/meyniel-cop-number/). |
 | Zamir’s modular linear hashing problem | Not formalized | Two written partial bounds with an [author audit](../results/modular-linear-hashing/audit.md) and finite checks. No independent review. |
 | Primitivity of generalized doubly nonnegative matrices | Not formalized | Written bounds in every order and a computer-assisted proof of the exact maxima in orders 10 through 15. [Scope and checks](../results/gdn-primitivity/REVIEW.md). |
@@ -455,6 +453,7 @@ proofs are documented separately in the catalogue and result package.
 | de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture | Not formalized | [Counting proof and sharp order of growth](../results/de-berg-sadhukhan-spieksma-one-stable-domination/PROOF.md); [exhaustive small-prefix checks](../results/de-berg-sadhukhan-spieksma-one-stable-domination/verify.py). |
 | de Berg–Sadhukhan–Spieksma’s stable domination threshold | Not formalized | [Recourse lower bound and degree-two block algorithm](../results/de-berg-sadhukhan-spieksma-stable-domination-threshold/PROOF.md); [path-gadget and block checks](../results/de-berg-sadhukhan-spieksma-stable-domination-threshold/verify.py). |
 | Fernandes et al.’s two-token chromatic conjecture | Complete for Conjecture A.1 | [Lean](../lean/Conjectures/FernandesTwoTokenChromatic.lean) builds the eleven-vertex graph from the five cycle factors and proves it is connected and not complete, with `χ(G) = 6` and `χ(F₂(G)) = 5`. It refutes both the only-if direction and the two-sided classification over all finite graphs. The supplementary [join family](../results/fernandes-two-token-chromatic/JOINS.md) is not formalized. |
+| Bevan’s two-coin asymptotic (OEIS A165885) | Complete | [Lean](../lean/Conjectures/BevanTwoCoin.lean) defines $`a(n)`$ as the least sum of a finite set of positive integers paying every amount up to $`n`$ with at most two coins, and proves $`a(n)/n^{4/3}\to\frac34\sqrt[3]{2}`$. NHLOCAL’s Lean 4.19 original was ported with the renamings recorded in the [audit](../results/bevan-two-coin-asymptotic/AUDIT.md). |
 | Chen’s diameter bound for neighbor counts | Not formalized | [Written proof](../results/chen-diameter-conjecture/PROOF.md) and [author audit](../results/chen-diameter-conjecture/REVIEW.md). Finite tests of transport and variance identities. No independent mathematical review. |
 | Xu–Zhou’s diameter–Laplacian conjecture | Complete for Conjecture 1.1 | Lean proves the original all-parameter bound for the actual connected simple graph and the closed interval, with eigenvalue multiplicity. It also proves attainment for unbounded `c` using `4*t+1` layers and `t` doubled layers. [Lean scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md). |
 | Han’s simultaneous spherical-harmonic saturation question | Not formalized | Constructs one real orthonormal basis per degree attaining both sharp Lᵖ growth regimes for every basis vector simultaneously. |
@@ -567,7 +566,7 @@ proofs are documented separately in the catalogue and result package.
 | Steinke–Zakynthinou agnostic threshold problem | Complete | Lean proves the proper real-threshold prize statement, including measurability, original CMI for arbitrary iid labeled distributions, and empirical accuracy on every fixed sample. The exact source bounds follow with the common constant 1024. The [scope review](../results/steinke-zakynthinou-thresholds/LEAN_REVIEW.md) checks the constant-zero comparator, the Borel Markov kernel, and the KL of the selector and the actual cutoff. |
 | Eriksson’s quantum Schrijver and Bethe conjectures | Not formalized | Written proof and counterexample for complex Hermitian inputs, with [order-three](../results/quantum-schrijver/sharp-three.md) and [asymptotic](../results/quantum-schrijver/principal-minors.md) sharpness proofs. Author checks only. [Proof](../results/quantum-schrijver/bounds.md) · [Audit](../results/quantum-schrijver/AUDIT.md) |
 | Johnson's conjecture | Complete | The original finite-tuple statement holds for every even order, every positive nonincreasing log-convex kernel, and every perfect matching. The general circular interval-product theorem is also unconditional. All thirty project modules passed strict compilation, the all-owned audit (1,195 declarations, 1,006 theorems), and stock-kernel replay. [Statement audit and receipt](../results/johnson-pfaffian/LEAN-AUDIT.md). |
-| Brown–Mol's conjecture | Complete | Lean proves the explicit 1001-vertex counterexample and that all sufficiently large members of the literal tree family have diameter four and a nonzero subtree root in the forbidden disk. It counts actual connected induced vertex sets and establishes the infinite family through local analytic inverses and logarithmic derivatives. Strict standalone compilation, all-owned axiom audit and stock-kernel replay passed; the combined repository gate is pending. |
+| Brown–Mol's conjecture | Complete | Lean proves the explicit 1001-vertex counterexample and that all sufficiently large members of the literal tree family have diameter four and a nonzero subtree root in the forbidden disk. It counts actual connected induced vertex sets and establishes the infinite family through local analytic inverses and logarithmic derivatives. The [exact threshold of 41 branches](../results/brown-mol/THRESHOLD.md) is a separate written supplement. Strict standalone compilation, all-owned axiom audit and stock-kernel replay passed; the combined repository gate is pending. |
 | Ekhad–Zeilberger’s most unfair bet conjecture | Partial | Lean verifies the exact finite covariance identity and the unrestricted normalized overlap-score maximum with all equality cases. The winning-probability asymptotics and the full-alphabet restriction have a reviewed written proof. [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md) · [Written review](../results/ekhad-zeilberger-unfair-bet/REVIEW.md). |
 | Kauers–Koutschan recurrence conjecture | Complete | Lean proves Conjecture 10 for the actual A189281 permutation count and the published order-eight operator at every natural index. Lean also proves the order-thirteen supplement for that same count at every index. [Scope and receipts](../results/kauers-koutschan-recurrence/FORMALIZATION.md). |
 | Dukes’s step-two inversion conjecture | Not formalized | [Proposed computer-assisted proof](../results/dukes-involution-inversions/INVERSION.md) of Dukes 4.1(ii). [The verification record](../results/dukes-involution-inversions/AUDIT.md) covers the finite enclosure through size 4,095 and the rational Fourier estimates. No independent review. |
@@ -1264,7 +1263,7 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 
 ## Turán numbers of generalized stars (partial result)
 
-Not formalized. The [proofs](../results/generalized-stars/) include [ordering checks](../results/generalized-stars/sources.md) in four and five.
+[Read checkpoint](lean-checkpoints-4.md#turán-numbers-of-generalized-stars-partial-result).
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
@@ -1278,7 +1277,7 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 
 ## Behzad–Vizing Total Colouring Conjecture (partial)
 
-Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-coloring/PROOF.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
+[Read checkpoint](lean-checkpoints-4.md#behzadvizing-total-colouring-conjecture-partial).
 
 ## Behzad–Vizing reserved edge palette supplement
 
@@ -1310,4 +1309,4 @@ Not formalized. [Odd-cycle matching certificate](../results/behzad-vizing-total-
 
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
-Not formalized. The [audit and immutable research receipt](../results/behzad-vizing-total-coloring/AUDIT.md#logarithmic-two-sided-hall) retain the full checkpoint.
+[Read checkpoint](lean-checkpoints-4.md#behzadvizing-logarithmic-two-sided-hall-supplement).

@@ -35,3 +35,5 @@ The [cumulative loss theorem](loss.md) gives a separate constraint on a possible
 5. The [block check](check_loss.py) compares 5,266 choices of multiplier against exact binomial valuations in 140 systems of digit bounds.
 
 The [research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1450) tracks the remaining pointwise problem.
+
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project.

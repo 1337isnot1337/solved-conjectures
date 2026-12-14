@@ -4,6 +4,10 @@
 
 The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
 
+## 14 December 2026 — Bevan’s two-coin asymptotic
+
+Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
+
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
@@ -15,6 +19,10 @@ We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rig
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
+
+## 14 December 2026 — Cut and boundary criteria for Bermond–Thomassen
+
+[Two-sided cuts](results/bermond-thomassen-digons/TWO-SIDED-CUT.md), [paid private gates](results/bermond-thomassen-digons/PAID-GATES.md), and [arc-dominated boundaries](results/bermond-thomassen-digons/ARC-DOMINATED-BOUNDARY.md). Indegree strengthens the connectivity bound; the boundary results delimit the available augmentation arguments.
 
 ## 14 December 2026 — Deletion budgets for Bermond–Thomassen
 
@@ -59,6 +67,10 @@ The [first-round overlap estimate](results/bec-matched-triangle-factors/COMPATIB
 ## 14 December 2026 — Near-minimum-order Bermond–Thomassen bounds
 
 [Structural partial](results/bermond-thomassen-digons/). A sharp digon-only threshold is followed by a larger range with one directed triangle. No unrestricted resolution.
+
+## 14 December 2026 — Sharp threshold for the Brown–Mol family
+
+[@orda-aska](https://github.com/orda-aska) proves in a [written supplement](results/brown-mol/THRESHOLD.md) that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates and builds on the 206-vertex witness at 41 branches in [trureturing](https://github.com/the-omega-institute/trureturing/pull/34386). Reviewed by a repository agent, with an exact replay of the certificate; no independent human review or Lean formalization. The catalogue count and Lean scope are unchanged. [Contribution](https://github.com/1337isnot1337/solved-conjectures/pull/1668)
 
 ## 13 December 2026 — Sharp fixed-stage obstruction for Meyniel’s conjecture
 
