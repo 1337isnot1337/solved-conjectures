@@ -6,6 +6,8 @@
 
 The problem asks for the exact critical activity of the nearest-neighbor hard-core gas on the square lattice, with uniqueness below it and multiple Gibbs states above it. I have neither ruled out a return to uniqueness nor determined the critical value. The examples concern terms of a derivative and do not disprove the conjecture.
 
+**How many negative groups would be needed?** The [neighborhood bound](neighborhoods.md) shows that any loss of order forces exponentially many distinct negative groups at a common growing size, even after ruling out long solid rows and requiring all the pattern tests. It gives a possible target for a counting argument.
+
 ## Model and order
 
 Work on the even-sided torus of side $n\ge 4$ and volume $V=n^2$. Give each independent set $I$ probability proportional to
