@@ -8,5 +8,6 @@
 - [Deck-safe neighborhood refinement](DECK-SAFE-REFINEMENT.md): an anchor-free reduction using exact ambiguity counts, twin-bucket exchanges, and a degree-run criterion.
 - [Vertex-substitution source audit](VERTEX-SUBSTITUTION-AUDIT.md): a classical pseudosimilarity obstruction to the stronger original printed implication; the corrected text was not verified.
 - [Two-deletion incidence](TWO-DELETION-INCIDENCE.md): factor support for repeated cards and a sparse adjacency-ambiguity criterion through triangle participation.
+- [Matched deletion-lattice profiles](MATCHED-DELETION-LATTICE.md): exact colored neighborhood-overlap histograms, with factor tests and classwise degree constraints.
 
 These notes are consolidated from [#2400](https://github.com/1337isnot1337/solved-conjectures/pull/2400) and [#2401](https://github.com/1337isnot1337/solved-conjectures/pull/2401). The three proof blobs retain their exact source versions. No site, ranked catalogue, Lean registry, or count changes are proposed. [Issue #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643) tracks the unresolved target. A future publication requires a consolidated result that meets the current publication gates, not a sequence of main PRs for individual steps.
