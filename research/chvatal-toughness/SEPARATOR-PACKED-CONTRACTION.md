@@ -25,3 +25,21 @@ $$
 \sum_{i\in A}|N(i)|-|N(A)|\le t(|A|-1).
 $$
 Since $d(A)\ge t|A|$, equality is forced throughout, including $s(A)=t$. Thus this family can be removed by an exact contraction. A port system with only one exceptional singleton, irreducible under this rule, has no tight family containing the exceptional label except complements of singletons. This is a structural restriction of the port model, not one shown for all graph counterexamples.
+
+## Complement-tight pair blocks with visibility drift
+
+The same local model yields an extra certificate when the wholly internal slots form exact pairs and every crossing slot sees exactly one A label, but the eligible-port degree of a label need not equal twice its demand. Keep both complementary tightness equalities. Define
+$$
+\epsilon_i=|N(i)|-2d_i,\qquad
+\delta_i=c_i-e_i,\qquad b_i=\epsilon_i+\delta_i.
+$$
+Both $\epsilon(A)$ and $\delta(A)$ are zero: the combined incidence count inside $A$ is exactly twice the internal-slot count plus the crossing-slot count, namely $2d(A)$. The desired outward internal-seat transfer is $b_i$ at each label.
+
+Write $\partial_H(I)$ for the internal pair cut. Reserve on $I$ and on $A\setminus I$, together with $e(A)=2t$, gives
+$$
+\partial_H(I)\ge 2t-e(I)-\epsilon(I),\qquad
+\partial_H(I)\ge e(I)+\epsilon(I).
+$$
+Indeed $2|N(I)|=2d(I)+\epsilon(I)+\partial_H(I)+e(I)$. Since $0\le c(I)\le2e(I)$ and its complementary version also holds, the displayed bounds show that $\partial_H(I)\ge |b(I)|$. Thus internal integer degree repair is **always feasible** after any connected quotient assignment. This fact alone does not keep the internal support connected: some cuts might need all available edges transferred into loops.
+
+For a connectivity certificate let $k$ be any certified number of physically edge-disjoint spanning trees in $H$ (at least $t$ by the earlier partition count). Put $u$ for the number of quotient-crossing slots doubled inside $A$, and $\epsilon^+=\sum_i\max(0,\epsilon_i)$. If $u+\epsilon^+\le k-1$, preserve one of those trees and route on the others by the exact cut criterion, since $|b(I)|\le u+\epsilon^+$. In particular $k\ge t+\epsilon^+$ suffices for every connected quotient assignment; a single assignment may permit fewer trees if it splits more of the crossing slots. An exact certificate with a specified retained tree $T$ is the max-flow test $|b(I)|\le \partial_{H-T}(I)$ for each proper nonempty $I$. None of these tests assumes the stronger assertion that unconstrained feasible transfers always leave connected support.
