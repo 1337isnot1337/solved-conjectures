@@ -2816,6 +2816,8 @@ The Fang–Zhang–Zhao infinite-log-convexity and Sun–Zhao iterated-ratio dis
 
 These are the commands in [the verification workflow](../.github/workflows/verify.yml). They include finite tests, exact certificates, and exhaustive searches; their mathematical roles are explained in the corresponding proof notes. A passing computation is not a claim that a full theorem has been formalized.
 
+Every push to `main` or `research` that touches these inputs, a nightly run on `main` and every manual run execute all the steps. A newer push cancels a superseded run on the same branch. A pull request runs only the steps its change can affect, as chosen by [`scripts/select_verify_steps.py`](../scripts/select_verify_steps.py). A step's inputs are the result packages and files its commands name, with the files those packages name. A pull request also runs the earlier steps that install or pin a module the selected code imports, and every step it inserts. A change to an existing step, the workflow's job settings, the selector or a script that a step reads runs every step. Run `python3 scripts/select_verify_steps.py --list` to see each step's inputs.
+
 The older Karp–Vishnyakova–Zhang Bessel-ratio unimodality package was withdrawn after [a complete earlier analytic proof](https://github.com/the-omega-institute/trureturing/issues/25199) was found. Its duplicate verifier and workflow step are removed. The [priority correction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/kvz-bessel-unimodality/PRIOR_RESOLUTION_CORRECTION.md) preserves the exact domain comparison and historical proof links.
 
 The [Wright verifier](../results/ferreira-simon-wright/verify.py) checks
@@ -2910,6 +2912,9 @@ python3 results/wild-number-complete-graphs/verify.py
 ```
 
 The latest workflow is the executable reference when new checks are added.
+Give each new step the scope condition `if: ${{ !contains(steps.scope.outputs.skip, ',vNNN,') }}`
+under its name, with an unused key; `python3 scripts/select_verify_steps.py --list`
+names the next free one. A step without a key runs on every pull request.
 
 ## Circulants in the upper half of the circular chromatic index
 
@@ -3162,13 +3167,17 @@ The full Lean workflow derives the transitive source closure of both
 accepted roots and `ProofAudit`. Any change to that closure, the pinned
 configuration, or the verification scripts runs the complete build, axiom
 audit, and unchanged independent kernel checker. Missing roots, missing
-imports, unknown change information, and manual runs also select the full
-gate. Only candidate-only or documentation-only changes can skip it.
+imports, unknown change information, manual runs and the nightly run of
+`main` also select the full gate. Only candidate-only or documentation-only
+changes can skip it. A newer push or pull-request commit cancels a superseded
+run on the same branch, so the nightly run is the complete check of `main`
+that always finishes.
 
-A skipped job is not a new proof receipt. Each unregistered candidate has
-its own complete closure checks. Negative controls check transitive public
-imports, missing-source handling, newly registered candidates, and stale
-dependent-object rejection after a candidate source error.
+A skipped job is not a new proof receipt. Modules outside the accepted
+closure have no hosted check; their focused verifiers in `scripts/` run
+locally. Negative controls check transitive public imports, missing-source
+handling, newly registered candidates, and stale dependent-object rejection
+after a candidate source error.
 
 ## Frankl high-girth theorem
 
