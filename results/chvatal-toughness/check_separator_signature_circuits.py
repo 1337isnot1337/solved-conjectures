@@ -526,3 +526,45 @@ def three_transversal_replay():
     print("Three-pair-component transversal lifts:", lifts)
 
 three_transversal_replay()
+
+# Even-path witness supports, including one shared witness-path overlap.
+def monochromatic_bridge_replay():
+    counter = [0, 0]
+    for overlap in (0,1):
+        for c in range(3,7):
+            q = 3*c
+            if (q%2) == overlap:
+                q += 1
+            t = q//2
+            assert q-1+overlap==2*t
+            C = [list(range(3*i,3*i+3)) for i in range(c)]
+            if q>3*c:
+                C[-1].append(q-1)
+            F = [(i,j) for P in C for i,j in zip(P,P[1:])]
+            E = F+[(C[0][0],P[0]) for P in C[1:]]
+            A = [set(e) for e in F]
+            support = []
+            for i,P in enumerate(C[1:]):
+                s = {C[0][0],P[0]}
+                path = set()
+                Q = C[0] if overlap and i<2 else P
+                s.add(Q[2])
+                path.update(zip(Q[:2],Q[1:3]))
+                A.append(s)
+                support.append(path)
+            collisions = [(i,j) for i,P in enumerate(support) for j,Q in enumerate(support[:i]) if P&Q]
+            assert len(collisions)==overlap
+            A += [set(range(q))]*(t*q-len(A))
+            assert len(A)==q*t
+            B=A[:len(E)]
+            for mask in range(1,(1<<q)-1):
+                has = lambda i: bool(mask>>i&1)
+                cross = sum(has(x)!=has(y) for x,y in E)
+                foreign = [s for s,(x,y) in enumerate(E) if not has(x) and not has(y) and any(map(has,B[s]))]
+                assert all(s>=len(F) for s in foreign)
+                assert cross+2*len(foreign)<=q-1+overlap
+            assert partial_hub([t]*q,A,[[i] for i in range(len(A))],[(i,s) for s,e in enumerate(E) for i in e])
+            counter[overlap]+=1
+    print("Disjoint and overlapping monochromatic bridge witness lifts:",counter)
+
+monochromatic_bridge_replay()
