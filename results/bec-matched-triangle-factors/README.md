@@ -149,6 +149,7 @@ These are exact-threshold structural partials with supplied red pieces, type lis
 
 ## Exact packing under robust common-neighborhood cuts
 
+- [Compatible-pair overlap reserve](COMPATIBLE-PAIR-OVERLAP-RESERVE.md) for repeated prohibitions in the first fixing round.
 - [Initial candidacy and local edit stability](INITIAL-CANDIDACY-DENSITY.md).
 - [Uniform candidacy after one legal fixing](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md).
 - [Exact robust-cut packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md), including infinite families with growing degree maxima on both sides.
