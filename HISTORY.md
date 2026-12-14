@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Shared clique port slack and independent torso limits
+
+[Shared clique port slack](results/chvatal-toughness/CLIQUE-PORT-SLACK.md) gives an exact reversible-port criterion; the [torso obstruction](results/chvatal-toughness/CLIQUE-SEPARATOR-OBSTRUCTION.md) uses Bauer–Broersma–Veldman gadgets to show why independent torso linkages need not glue. No general resolution or independent review.
+
 ## 14 December 2026 — Chvátal expander pruning and absorption
 
 [Pruned expander cores](results/chvatal-toughness/PRUNED-EXPANDER-CORE.md) give a conditional Hamiltonicity criterion and an obstruction to shortest-path routing with excluded terminals. [Clique-boundary compression](results/chvatal-toughness/CLIQUE-BOUNDARY-COMPRESSION.md) preserves toughness while reducing the size of a joined counterexample under a routing budget. No resolution or independent review.
