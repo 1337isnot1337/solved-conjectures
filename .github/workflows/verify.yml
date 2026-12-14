@@ -1851,6 +1851,7 @@ jobs:
         run: |
           python3 results/erdos-gyarfas-abelian-covers/verify_stretched_rail_strip.py
           python3 results/erdos-gyarfas-abelian-covers/verify_rail_terminal_clocks.py
+          node results/erdos-gyarfas-abelian-covers/verify_six_short_planar_three_long.js
       - name: Check conditional lonely-runner examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v387,') }}
         run: python3 results/loneliness-on-a-hyperplane/verify.py
