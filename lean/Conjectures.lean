@@ -2145,3 +2145,4 @@ import Conjectures.FuTangHanZengGamma
 import Conjectures.FernandesTwoTokenChromatic
 import Conjectures.LiangSlicePeriod
 import Conjectures.BevanTwoCoin
+import Conjectures.LSYFigure17
