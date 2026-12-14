@@ -88,6 +88,46 @@ def lift(t,a,r,d,rng):
     assert all(legal(x,y) for x,y in zip(cyc,cyc[1:]+cyc[:1]))
 
 
+
+def pure(rng):
+    valid=tight=zig=0
+    for j in range(1250):
+        n=rng.randrange(5,14)
+        q=rng.randrange(2,min(n,6))
+        S=set(range(n))
+        p=[1]*q
+        for _ in range(n-q if j%2 else rng.randrange(n-q+1)):p[rng.randrange(q)]+=1
+        wraps=(j%4)>1
+        B=[]
+        for i in range(q):
+            size=rng.randrange(min(n,p[i]+2),n+1)
+            a=rng.randrange(n) if wraps else rng.randrange(n-size+1)
+            B.append({(a+k)%n for k in range(size)})
+        if min(map(len,B))<4:continue
+        ok=True
+        for m in range(1,1<<q):
+            I=[i for i in range(q) if m>>i&1]
+            L=set().union(*(B[i] for i in I))
+            needed=sum(p[i] for i in I)+(0 if len(I)==q and L==S else 2)
+            if len(L)<needed:ok=False;break
+        if not ok:continue
+        valid+=1;tight+=sum(p)==n
+        seam=next((i for i in sorted(S) if not any({i,(i+1)%n}<=A for A in B)),None)
+        if seam is None:O=list(range(n))
+        else:
+            zig+=1
+            L=[(seam+1+j)%n for j in range(n)]
+            assert all(max(L.index(x) for x in A)-min(L.index(x) for x in A)+1==len(A) for A in B)
+            O=L[::2]+L[1::2][::-1]
+        E=[{a,b} for a,b in zip(O,O[1:]+O[:1])]
+        jobs=[(i,j) for i in range(q) for j in range(p[i])]
+        lists=[{k for k,W in enumerate(E) if W<=B[i]} for i,_ in jobs]
+        M=match(lists,rng)
+        assert len(set(M.values()))==len(jobs)
+    assert valid and tight and zig
+    print(f'{valid} pure-receiver assignments, including {tight} tight and {zig} zigzag cases')
+
+
 def main():
     rng=Random(390)
     checks=0
@@ -106,6 +146,7 @@ def main():
         d=rng.randint(1,2)
         t=rng.randint(max(3,2*d+1),8)
         lift(t,rng.randrange(1,10),rng.randrange(1,24),d,rng)
+    pure(rng)
     print(f'{checks} full and partial circular-arc trimming families; 400 real mixed-interface Hamilton lifts')
 
 if __name__=='__main__':
