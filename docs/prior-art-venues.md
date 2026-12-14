@@ -4,6 +4,8 @@ Before claiming a target, and again before publishing, check every venue on this
 
 The audits behind this list are the [26 November audit](https://github.com/1337isnot1337/solved-conjectures/pull/891) and the [29 November audit](verification/prior-art-audit-20261129/README.md). The withdrawals are recorded in [HISTORY.md](../HISTORY.md).
 
+The [14 December review](verification/prior-art-audit-20261214/README.md) includes a [per-record ledger of queries, matches and scope decisions](prior-art-screen-20261214.tsv).
+
 ## Venues where earlier resolutions were found
 
 **Zenodo, figshare and ResearchGate, through DataCite.** This is where most misses were found.
@@ -68,6 +70,8 @@ The audits behind this list are the [26 November audit](https://github.com/1337i
 **Conjectures.io.** Check the [results catalogue](https://conjectures.io/results) by problem number, then read the certification date, review decision and downloadable proof. Compare the exact conclusion and conventions with the primary source. [Erdős 624](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) was certified on 19 November 2026. The 29 November audit missed it. A withdrawn submission to a different registry can still have a certified counterpart here.
 
 **AI-proof registries with Lean checks.** `lefttosolve2/open-math-agents` merges sorry-free Lean proofs of `formal-conjectures` statements. A full answer to Komjáth's property B problem appeared there two days after our partial result. Search its pull requests with `gh search prs --repo lefttosolve2/open-math-agents "<terms>"`.
+
+**Prove2Me and Formalpedia.** Compare mission names and expanded definitions with the [solution archive](https://github.com/prove2me/formalpedia). Check the dated submission and its imports. The exported theorem stub alone does not supply a proof.
 
 **Recent arXiv preprints on the same problem.** A full proof of Bourin's crossed-Heinz conjecture appeared on arXiv a day before our partial theorems. Search recent arXiv submissions by the conjecture's name and by the authors who published earlier partial results, not only forward citations.
 

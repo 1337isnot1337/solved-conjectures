@@ -1,6 +1,6 @@
 # Classification of all extremizers in the signed-set theorem
 
-14 December 2026. Follow-up to [Borg’s strictness proof](PROOF.md) and [the heterogeneous alphabet theorem](HETEROGENEOUS.md). Direct written self-audit, no independent review, computation, or priority claim.
+14 December 2026. Follow-up to the [common-alphabet classification](AUDIT.md) and [the heterogeneous alphabet theorem](HETEROGENEOUS.md). Direct written self-audit, no independent review, computation, or priority claim.
 
 The setup and star weights are those of the heterogeneous theorem, with finite alphabets of size q_i≥2 and each base support nonempty. All maximum signed families are of one of two forms:
 

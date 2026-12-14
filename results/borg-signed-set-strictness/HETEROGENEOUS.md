@@ -1,6 +1,6 @@
 # Heterogeneous alphabets in Borg's signed-set theorem
 
-14 December 2026. Supplement to [Borg strictness](PROOF.md). Written self-audit only; no independent review or priority claim. Uses [Chang–Liu–Liu v1, Proposition 5.3](https://arxiv.org/html/2609.19123v1). The homogeneous case addresses Borg's statement; no assertion is made for t-intersection with t greater than one.
+14 December 2026. Supplement to the [common-alphabet classification](AUDIT.md). Written self-audit only; no independent review or priority claim. Uses [Chang–Liu–Liu v1, Proposition 5.3](https://arxiv.org/html/2609.19123v1). The homogeneous case addresses Borg's statement; no assertion is made for t-intersection with t greater than one.
 
 Give each base element i its own finite label alphabet of size q_i≥2. For a finite nonempty family of nonempty base sets, let P_S be the product of the alphabet sizes on S. The largest signed star size is the maximum M of the quantities M_i=sum over S containing i of P_S/q_i. Then some largest intersecting family is a star. A largest non-star exists **exactly** when three binary elements have identical base-star families and attain M.
 

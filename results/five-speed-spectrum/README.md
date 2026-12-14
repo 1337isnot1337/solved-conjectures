@@ -6,6 +6,8 @@
 
 The values below 1/5 are exactly s/(5s+1) for positive integers s. Cordella’s twelve sporadic primitive quintuples exhaust the exceptions to the two known families.
 
+**External Lean proof.** [Vico Bonfioli’s Lean theorem](https://github.com/ElVec1o/lonely-runner-five-speed/blob/b76ff7d307bf8adfa987ec153e7026871fe56845/lean/LRSpectrumFull/L5S5/FiveSpeedFinal4.lean#L14) proves the attainable values below one fifth. The classification of all realizing tuples is additional here. [Yi, Gill, Kim and Bu, version 3](https://arxiv.org/abs/2610.40694v3), also recover the five-speed spectrum. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
