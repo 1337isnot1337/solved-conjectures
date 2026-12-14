@@ -4,6 +4,8 @@
 
 This is a case of [Erdős–Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7) and [Erdős 811](https://www.erdosproblems.com/811). The [6 December 2026 deposit by 6l5uar](https://doi.org/10.5281/zenodo.24894621) gives the [affine-plane exception on 25 vertices, the obstruction to lexicographic squaring and the positive monochromatic-triangle density requirement](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L384-L421). It [retains the six-color problem explicitly](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L734-L741). The [source and prior-work screen](https://github.com/1337isnot1337/solved-conjectures/issues/1827) distinguishes the other six-edge graphs.
 
+**[Symmetry and the affine plane](SYMMETRY.md), 14 December 2026.** For a transitive color-preserving group, a counterexample must be an affine plane of order five colored by direction. This holds even if the ten mergers into two triples are separately vertex-transitive. With transitivity allowing color permutations, every counterexample has at most 325 vertices. Without symmetry assumptions, some merger has a class of more than $n/66$ vertices with identical binary neighborhoods outside the compared pair.
+
 **[Four common neighborhoods](FOUR-TWINS.md), 14 December 2026.** For $d\ge300$ a counterexample must have a set of at least $1+n/15000$ vertices whose neighborhoods in four fixed colors agree outside each pair. The proof counts overlapping partitions of the colors into two triples and compares two counts of colored four-cycles. Two colors can still vary.
 
 ## A product bound for missing colors
