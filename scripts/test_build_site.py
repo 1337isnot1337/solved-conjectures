@@ -16,7 +16,7 @@ def doc(name, markdown):
 
 
 class StatusChecks(unittest.TestCase):
-    def builder(self, partial_status='partial', rows=None):
+    def builder(self, partial_status='partial', rows=None, written_rows=''):
         b = Builder(Path('/tmp/site-status-test'), 'https://example.test/', 1)
         if rows is None:
             rows = '| Frankl generating families | Partial | Checked components; remaining bridges open. |'
@@ -25,6 +25,9 @@ class StatusChecks(unittest.TestCase):
 | --- | --- | --- |
 | L-solitaire | Complete | Stated result. |
 ''' + rows),
+            'docs/lean-status-written.md': doc('docs/lean-status-written.md', '''| Note | Status | Scope |
+| --- | --- | --- |
+''' + written_rows),
             'README.md': doc('README.md', '''| Problem | Lean verification status | Problem | Lean verification status |
 | --- | --- | --- | --- |
 | **1.** [Solitaire](results/l-solitaire-limit-shapes/) | ✅ | | |
@@ -98,6 +101,32 @@ class StatusChecks(unittest.TestCase):
                 b, results = self.builder(rows=rows)
                 with self.assertRaisesRegex(ValueError, error):
                     b.check_authoritative_statuses(results)
+
+    def test_not_formalized_rows_live_on_the_written_page(self):
+        b, results = self.builder('none', '', '| Frankl generating families | Not formalized | Written proof only. |')
+        b.check_authoritative_statuses(results)
+        self.assertEqual(results['frankl-generator-families'].checked_scope, 'Written proof only.')
+        for rows, written_rows, error in [
+            ('| Frankl generating families | Not formalized | A |', '', 'Move the .* to docs/lean-status-written.md'),
+            ('', '| Frankl generating families | Partial | A |', 'Move the .* to docs/lean-status.md'),
+        ]:
+            with self.subTest(rows=rows, written_rows=written_rows):
+                b, results = self.builder('none', rows, written_rows)
+                with self.assertRaisesRegex(ValueError, error):
+                    b.check_authoritative_statuses(results)
+
+    def test_a_slug_on_both_pages_or_neither_fails(self):
+        b, results = self.builder('partial', written_rows='| Frankl generating families | Not formalized | B |')
+        with self.assertRaisesRegex(ValueError, 'Duplicate authoritative'):
+            b.check_authoritative_statuses(results)
+        b, results = self.builder('none', '', '')
+        results['frankl-generator-families'].scope = 'result'
+        with self.assertRaisesRegex(ValueError, 'summary mismatch'):
+            b.check_authoritative_statuses(results)
+        b, results = self.builder()
+        del b.documents['docs/lean-status-written.md']
+        with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
+            b.check_authoritative_statuses(results)
 
     def test_landing_status_is_explicit(self):
         self.assertEqual(landing_lean_status('**Lean status:** partial. See checked scope.'), 'partial')

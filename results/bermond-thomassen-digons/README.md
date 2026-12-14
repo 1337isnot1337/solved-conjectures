@@ -12,6 +12,15 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Repairing completion arcs through a reservoir](BRIDGE-RESERVOIR.md)
 - [Ordered completion and exact two-request repair](ORDERED-BRIDGE-REPAIR.md)
 - [Private-gate suppression and independent-set expansion](PRIVATE-GATE-SUPPRESSION.md)
+- [Strict sink-boundary condition](SINK-BOUNDARY.md)
+- [Stable-return linkage criterion](STABLE-RETURN-LINKAGES.md)
+- [Cycle-factor resilience](CYCLE-FACTOR-ROBUSTNESS.md)
+- [Prescribed factor arcs](FACTOR-PINNING.md)
+- [Deletion budgets and connectivity](DELETION-BUDGET.md)
+- [Two-sided cuts](TWO-SIDED-CUT.md)
+- [Paid private gates](PAID-GATES.md)
+- [Arc-dominated boundaries](ARC-DOMINATED-BOUNDARY.md)
+- [Multiple common predecessors](FOLDED-BOUNDARY.md)
 - [Audit and prior art](AUDIT.md)
 
 Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.

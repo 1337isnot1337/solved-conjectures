@@ -29,3 +29,35 @@ Direct written self-audit only. No independent review or Lean formalization.
 ## Private-gate suppression
 
 [Proof](PRIVATE-GATE-SUPPRESSION.md) and [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/761ec3cbd447048666ea8057820d289c24d5b0f5/research/bermond-thomassen-private-gate-suppression.md), blob `fb7543a56f09300cd93249f5e5d52658ca44b59b`. Each deficient retained vertex is used by at most one cycle and contributes at most one new outgoing arc; hence its private gate segment cannot be used twice. In the loop conversion an order equal to the degree bound already contains enough loops, so all remaining cases leave enough distinct nonloop successors. Inclusion-minimality of the independent set rules out a Hall defect by passing to the complement of the defective neighbor set. Necessary conditions only, with a direct written self-audit and no independent review.
+
+## Sink-boundary condition
+
+[Proof](SINK-BOUNDARY.md) and [exact research archive](https://github.com/1337isnot1337/solved-conjectures/blob/6b1c5300ef03dd12ed1739e31f16ecc11545e822/research/bermond-thomassen-sink-boundary.md), blob `c48fac0e0be932469bc4aab2a5749372e715f5fe`. The auxiliary flow admits separator vertices at both ends. Original sinks in the separator are discounted from both the available sinks and the potential new exterior boundary because they cannot send an arc into the retained subregion. At least one original sink survives, and a surviving boundary start or removed internal separator vertex proves strict shrinkage. No independent review or formalization.
+
+## Stable-return linkage criterion
+
+[Proof](STABLE-RETURN-LINKAGES.md), with [immutable research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/bd51604438d70bd04e9e656498511c9b84c4f9ca/research/bermond-thomassen-stable-return-linkages.md), blob `1526591db154981514c1a381f41d0d8c15f67735`. A zero-length outside path is included when both terminal sets contain its vertex. The forward cut uses the first entrance into the sink-bearing set, or the endpoint if the path never enters. The reverse cut takes the set that can reach the independent vertices without crossing the separator, and strong connectivity makes that set proper even if the separator is empty. The excursion endpoints may coincide across paths, so this equality does not by itself give a vertex-disjoint cycle packing. Direct written self-audit only.
+
+## Cycle-factor resilience
+
+[Proof](CYCLE-FACTOR-ROBUSTNESS.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/212a4c83bee3eb23a50d85a476b9c13c30214aa8/research/bermond-thomassen-cycle-factor-robustness.md), blob `0c9801c39aa06517d46ed3ba85e3e40fd490fcee`. The upper witness deletes only exterior predecessors and leaves all inducing sinks. In any directed factor the number of arcs entering and leaving a set is equal. For the lower witness, a Hall-deficient set gives induced sinks in the complement of its outgoing-neighbor set; returning deleted vertices can add at most one predecessor per deleted vertex. The proof distinguishes no factor initially from resilience after positive deletions. Direct written self-audit only, no independent review.
+
+## Prescribed factor arcs
+
+[Proof](FACTOR-PINNING.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/920c211b3aee98c8a8e101a44ce9df179e401715/research/bermond-thomassen-factor-pinning.md), blob `3699738a0fc033d955651038f3b0cb93ad214848`. The lower bound on the Hall margin separates tail sets contained in their out-neighborhood from those contributing an induced sink. The reverse bounds use an explicit test set for every sink cut and every minimum strong cut. The closing-arc argument pairs each prescribed head in a candidate tail set with a different unused neighbor copy. The two families separate the two obstructions by an unbounded gap. See the proof for the primary matching literature and exact scope. Direct written self-audit only; no independent review or formal proof.
+
+## Deletion budgets and connectivity
+
+[Proof](DELETION-BUDGET.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/9fa30142b7976e275fc45eeb1461fdf1157e5c8b/research/bermond-thomassen-deletion-budget.md), blob `94209618f91c704c75f2f21750b3a18d1bc4e9c4`. Checked that arbitrary row repairs remain loopless and affect at most one cycle per repair vertex, and that the retained and replacement cycles lie on disjoint sides of the cut. The 2-strong reduction uses spanning-factor resilience; the 3-strong reduction additionally uses the first failing integer and the classical in-neighborhood contraction. The half-cut bound counts cycles on both disjoint sides, using the first-failure assumption only at a smaller integer. No independent review, formal proof, or unrestricted resolution.
+
+## Two-sided cuts and paid gates
+
+[Two-sided cuts](TWO-SIDED-CUT.md) and [paid gates](PAID-GATES.md); [TWO-SIDED-CUT.md research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/21a67867fa16bb401db076dadbc5e0fa819d451a/research/bermond-thomassen-two-sided-cut.md), blob `e9ea50030bf6ef10960018f5a8b4c44627510de1`; [PAID-GATES.md research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/3e8ec642e2f43ef9d06eac0560cb763cd2e6c8bb/research/bermond-thomassen-paid-gates.md), blob `369c642eb72b42ab09a6da7d07041782f3ab0ae4`. For the first proof, the sink and reversed source are different components and each invokes an already settled smaller integer. For the second, each arbitrary repair spoils at most one cycle, the linked paths avoid every protected cycle, and the tight-cut argument discounts removed sinks from its predecessor count. Direct written self-audit; no independent review, priority claim, formal proof, or unrestricted result.
+
+## Arc-dominated boundaries
+
+[Proof](ARC-DOMINATED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/fb6f45a3f7bb1a5a19d0941e07db062685f8287f/research/bermond-thomassen-arc-dominated-boundaries.md), blob `83e51373f3ea9f3233af89c460b0204c5877bc0e`. Checked all arc types in the seven-class orientation and the added regular tournament and passage to an induced cycle in the internal predecessor set. The counterextension falsifies positive minimum in-degree, not the existence of every boundary cycle. Direct written self-audit only; no independent review.
+
+## Multiple common predecessors
+
+[Proof](FOLDED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/d2cc6c11e203b9d873ee7e2337decfdc97c23f4c/research/bermond-thomassen-folded-boundary.md), blob `cc4bd04da4107296bae2782dccba3d40bae2b2aa`. Checked core monotonicity, the bound on exterior witness count, and the strengthened counterextension. The lower bound is asserted sharp only for the question of zero versus positive in-degree. No independent review.

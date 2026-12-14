@@ -118,6 +118,12 @@ The pinned [DP-degree proof](https://github.com/1337isnot1337/solved-conjectures
 
 The pinned [affine proof](https://github.com/1337isnot1337/solved-conjectures/blob/ecc756b7748b23f6ce0d44f6ed79106b28660c36/research/bec-subdivision-affine-gains.md) and [kernel proof](https://github.com/1337isnot1337/solved-conjectures/blob/81feb33dd0dd4153cd5482834e656b95340919b0/research/bec-affine-kernel-completion.md) use the earlier half-set product and DP-degree results. The direct audit checked oriented path products, the elementary abelian quotient, the order of lifts in the kernel, and feasibility and degree counts on the exact-threshold examples. The kernel test is for a chosen coarse solution. No independent review, Lean, or priority claim.
 
+## Compatible-pair overlap reserve
+
+The [proof](COMPATIBLE-PAIR-OVERLAP-RESERVE.md) matches the [corrected research text](https://github.com/1337isnot1337/solved-conjectures/blob/869fac471905486af044535fd31b0207cd5aba57/research/bec-compatible-pair-overlap-reserve.md). With two placements prescribed, the compatibility condition removes conflicts between the two selected vertices. The two mark thresholds keep both tested endpoints unfixed. Requiring exactly two hits makes the events for distinct assignments disjoint.
+
+For [Kim–Liu, Definition 9.4 and Lemma 9.5](https://arxiv.org/html/2612.10346v1#S9), the initial board has size $`h=n`$, the product bound allows $`\rho=1`$, and the two degree caps sum to at most $`n/3`$. Apply (S2) to the multiplicity matrix and (S3) to the constant function one. The aggregate estimate leaves the distribution across rows and cuts open. It gives no general packing theorem. Author checks only, with no independent review or Lean verification.
+
 ## Exact robust-cut packing audit
 
 The [initial-board note](INITIAL-CANDIDACY-DENSITY.md) records the hypergeometric bound and sample-exposure audit. The [pointwise note](ONE-ROUND-UNIFORM-RESIDUAL-CANDIDACY.md) checks both degree bounds for every residual bijection. The [packing theorem](ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) checks the large-cut inequality, source augmentation, the rotation lemma's hypotheses, and existence at exact equality. The results credit the published methods of Kim–Liu and make no independent review, Lean, or priority claim. The original papers remain pinned on [research](https://github.com/1337isnot1337/solved-conjectures/blob/ec06a2b79b13b48ea6ca13ec75cef7d7a87bb814/research/bec-exact-packing-robust-common-neighborhood-cuts.md).
