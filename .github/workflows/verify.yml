@@ -1125,7 +1125,7 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
         run: python3 docs/conway-99-crossings/check_all.py
       - name: Check Erdős matching thresholds and covers
-        if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
+        if: ${{ !contains(steps.scope.outputs.skip, ',v509,') }}
         run: |
           python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
           python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
