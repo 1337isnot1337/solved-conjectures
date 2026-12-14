@@ -4,6 +4,8 @@
 
 [Bounded-defect uniquely matched shores](BOUNDED-DEFECT-UNIQUE-SHORES.md) is a separate written Erdős–Gyárfás partial, not part of the formalized abelian-cover theorem.
 
+The [isolated-center brace restriction](ISOLATED-CENTER-BRACE-RETRACT.md) is a separate unranked result. It excludes nonplanar brace retracts in its scope, and bounds planar survivors via a 16-cycle patch. No independent review or Lean formalization.
+
 The subdivided edge creates a degree-two vertex in the base. A graph obtained by adding edges to one of these covers to bring its minimum degree up to three already contains the cycle from the cover. The result places no restriction on general graphs outside this construction. For the broader problem see [Ducoffe and Dumitru](https://arxiv.org/abs/2609.28594). A [working paper claiming a general solution](https://zenodo.org/records/22019344) also exists. We have not verified that claim.
 
 Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The proof is unrefereed and carries no priority claim.

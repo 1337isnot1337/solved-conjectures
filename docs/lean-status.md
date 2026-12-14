@@ -1061,6 +1061,8 @@ The [bounded-defect unique-matching theorem](../results/erdos-gyarfas-abelian-co
 
 The [bounded-skew rail result](../results/erdos-gyarfas-abelian-covers/STRETCHED-RAIL-STRIP-CYCLES.md) is a written unranked structural partial with a physical-witness replay; it is separate from the Lean-verified abelian-cover theorem.
 
+The [isolated-center brace restriction](../results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-BRACE-RETRACT.md) is a separate unranked result. It excludes nonplanar brace retracts in its scope, and bounds planar survivors via a 16-cycle patch. No independent review or Lean formalization.
+
 ## Complete universal abelian-cover cycle theorem
 
 [Read checkpoint](lean-checkpoints-1.md#complete-universal-abelian-cover-cycle-theorem).

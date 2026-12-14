@@ -2576,6 +2576,8 @@ The [Csordas–Vishnyakova](../results/csordas-vishnyakova/PROOF.md) counterexam
 
 For the [bounded-defect shore theorem](../results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_bounded_defect_unique_shores.py`. It checks the six-block residual and expanded exact-length return examples. Compactness and component reduction are written arguments.
 
+The [isolated-center brace restriction](../results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-BRACE-RETRACT.md) is a separate unranked result. It excludes nonplanar brace retracts in its scope, and bounds planar survivors via a 16-cycle patch. No independent review or Lean formalization. Run both `python3 results/erdos-gyarfas-abelian-covers/verify_disjoint_star_retract.py` and `python3 results/erdos-gyarfas-abelian-covers/verify_overlapping_star_heawood.py` for the Heawood checks.
+
 The [Dospolova–Germanskov–Zaporozhets disproof](../results/dospolova-germanskov-zaporozhets/PROOF.md) is analytic throughout. The strict Gaussian-range argument applies to every nontrivial Gaussian-bounded compact, including bounded discontinuous processes; Vitale's published normalized intrinsic-volume limit excludes every sequence c^k/k! with positive c. Three [independent reviews](../results/dospolova-germanskov-zaporozhets/ROOT_REVIEW.md) check the separability argument, strictness and normalization. The source audit credits Vitale and Long, and actual image inspection resolved an OCR ambiguity in an earlier inequality. There is no numerical verifier or new workflow step for this proof.
 
 

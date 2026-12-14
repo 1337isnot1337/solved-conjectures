@@ -83,6 +83,8 @@ Written structural partials in the existing BEC entry: [frugal palettes for link
 
 [Written structural partial](results/erdos-gyarfas-abelian-covers/BOUNDED-DEFECT-UNIQUE-SHORES.md). Fixed defect and bounded alternating-cycle packing force a power-of-two cycle in sufficiently large shores. The unrestricted conjecture remains open.
 
+The [isolated-center brace restriction](results/erdos-gyarfas-abelian-covers/ISOLATED-CENTER-BRACE-RETRACT.md) is a separate unranked result. It excludes nonplanar brace retracts in its scope, and bounds planar survivors via a 16-cycle patch. No independent review or Lean formalization.
+
 ## 13 December 2026 — Reserved palettes for ordinary total colouring
 
 [Written structural theorem](results/behzad-vizing-total-coloring/RESERVED-EDGE-PALETTES.md). An independent side and a bipartite induced remainder admit ordinary total colouring with Delta+2 colours under the stated reserved-edge flow and matching conditions. Includes the automatic regular-remainder family of arbitrary internal degree. Unrestricted TCC remains open.
