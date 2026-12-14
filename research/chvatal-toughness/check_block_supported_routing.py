@@ -134,6 +134,69 @@ def negative(k):
     assert legal_return == {min(P[0])}
 
 
+
+def theta(k,rng,direct,fa,ba):
+    arms=[]
+    q=2
+    for direction,m in ((0,fa),(1,ba)):
+        size=max(fa,ba)
+        L=[[direction,1-direction]] if direction==direct else []
+        while len(L)<m:
+            n=rng.randint(1,5)
+            L.append([direction,*range(q,q+n),1-direction]);q+=n
+        weights=[1]*m
+        ix=0 if len(L[0])>2 or m==1 else 1
+        weights[ix]+=size-m
+        arms += list(zip(L,weights))
+    P=[set(range(i*(k+1),(i+1)*(k+1))) for i in range(q)]
+    A=[[] for _ in P]
+    B=[p.copy() for p in P]
+    E=[]
+    for L,w in arms:
+        for x,y in zip(L,L[1:]):
+            poor=(len(L)==2 and (fa if x==0 else ba)>1)
+            B[x].update(rng.sample(sorted(P[y]),1 if poor else k))
+            E.extend([(poor,x,y)]*w)
+    used=set()
+    for _,x,y in sorted(E,key=lambda e:not e[0]):
+        s=min((B[x]&P[y])-used);used.add(s);A[x].append((x,y,s))
+    arrivals=[[] for _ in P]
+    for row in A:
+        for x,y,s in row: arrivals[y].append(s)
+    walks={}
+    true=set()
+    for i,row in enumerate(arrivals):
+        a=rng.randint(1,len(P[i]))
+        tokens=[[('th',i,j)] for j in range(a)]+[[] for _ in range(len(P[i])-a)]
+        rng.shuffle(tokens)
+        true.update(z for tok in tokens for z in tok)
+        free=sorted(P[i]-set(row))
+        for j,s in enumerate(row):
+            walks[s] = tokens[j] if j<len(row)-1 else tokens[j]+[
+                z for u,T in zip(free,tokens[j+1:]) for z in [u,*T]]
+    vertices=[0]; edges=[]; tour=[]
+    while vertices:
+        x=vertices[-1]
+        if A[x]:
+            e=A[x].pop();edges.append(e);vertices.append(e[1])
+        else:
+            vertices.pop()
+            if edges: tour.append(edges.pop())
+    tour.reverse()
+    assert len(tour)==len(E)
+    seq=[]
+    for prior,current in zip(tour[-1:]+tour[:-1],tour):
+        assert prior[1]==current[0]
+        seq += [prior[2],*walks[prior[2]]]
+    S=set().union(*P)
+    def edge(x,y):
+        if x in S and y in S: return True
+        if y in S: x,y=y,x
+        return x in S and x in B[y[1]]
+    assert len(seq)==len(set(seq))==len(S|true) and set(seq)==S|true
+    assert all(edge(x,y) for x,y in zip(seq,seq[1:]+seq[:1]))
+
+
 def main():
     rng=Random(2317)
     balanced=unicycle=non=folded=0
@@ -154,6 +217,13 @@ def main():
                 x=rng.choice([i for i in range(q) if cnt[i]<2*k-2])
                 blocks.append((x,(q,),'bridge'));cnt[x]+=1;q+=1;cnt.append(0)
             assemble(blocks,k,rng,core);unicycle+=1
+    th=0
+    for k in range(2,8):
+        for _ in range(65):
+            x,y=rng.randint(1,k),rng.randint(1,k)
+            if x+y<3:x=2
+            theta(k,rng,rng.choice([-1,0,1]),x,y);th+=1
+    print(f'{th} balanced directed multi-theta literal Hamilton cycles')
     assert folded>0
     print(f'{balanced} block-cut literal Hamilton cycles using {folded} folded blocks; {unicycle} asymmetric ring-core assemblies; {non} strict legal-return obstructions')
 
