@@ -257,6 +257,6 @@ The number of subdivisions may depend on the proposed multipliers.
 
 This settles four covers, including all fifteen membership types.
 The [five-cover argument](FIVE.md) uses a different allocation.
-Written work by Cinna Davis and GPT-6.3 Astra on
+Written work by OpenAI Codex and Cinna Davis on
 [issue #990](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 No independent review or Lean verification is claimed.

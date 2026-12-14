@@ -63,3 +63,5 @@ This refines the earlier separation of two-choice collisions (2-SAT) from the NP
 ## Exact bounded-cycle boundary
 
 The [compact hardness proof](CYCLE-LIST-FOUR-SIX.md) sharpens the cap to six vertices for two matchings and to four vertices when blue may contain two-edge paths. The [disjoint-transposition theorem](CYCLE-LIST-DICHOTOMY.md) proves polynomial-time decidability for two matchings when blue allowed cycles have at most four vertices, even if the red allowed cycles are unbounded. The [anchored elimination proof](CYCLE-LIST-ANCHORED.md) gives a complementary sufficient condition for blue factors that survive degree-bounded deletions. These are results only for hard placement lists.
+
+The [mixed-factor algorithm](MIXED-LIST-REPAIR.md) retains this polynomial case while allowing larger sufficiently dense blue factors; its [local degree threshold](DENSE-FACTOR-SHARP-REPAIR.md) is sharp. It does not cover the six-cycle hardness construction.

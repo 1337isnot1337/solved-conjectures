@@ -130,4 +130,4 @@ For $m$ matchings use $C=\max(1,m/n)$ and the full vertex set and palette. Our h
 
 This gives a restricted positive answer to [Sárközy, Problem 1.3](https://real.mtak.hu/162638/1/98.pdf#page=2), following [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf#page=3). The [sparse-sail constructions](large-modulus.md) make it important to allow the second alternative. We do not rule out an unrestricted sail-free coloring.
 
-Written research argument, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). Cinna Davis and GPT-6.3 Astra. No independent review or Lean verification claimed.
+Written research argument, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). OpenAI Codex and Cinna Davis. No independent review or Lean verification claimed.

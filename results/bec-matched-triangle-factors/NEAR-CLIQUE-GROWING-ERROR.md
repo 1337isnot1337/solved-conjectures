@@ -1,0 +1,37 @@
+# Bollobás–Eldridge–Catlin: growing-error near-clique packing
+
+**Status:** Proved exact-product packing for a growing-error near-clique class, with no ratio assumption, supplied-partition condition in the recognition corollary, or piece-count restriction. Direct written self-audit only; no independent mathematical review, Lean, priority claim, or unrestricted resolution.
+
+Let A and B be degree caps plus one, let $`L=\min(A,B)\to\infty`$, and let both graphs have order AB−1. Assume partitions into sizes $`A+s_i`$ and $`B+t_j`$, where $`|s_i|,|t_j|\le W`$ and all exterior degrees are at most W. Here $`W\ge2`$ may grow, subject to
+
+~~~math
+W^{12}=o(L).
+~~~
+
+Then the graphs pack for sufficiently large L. In the local recognition formulation, it suffices that both graphs have additive minimum-degree loss O(W), and every open neighborhood is missing O(W) times the respective cap-plus-one in unordered pairs. No input partition is then needed. The exponent 12 is a sufficient uniform bound in the estimates below, not a sharp threshold.
+
+## Moderate ratio: quantify the earlier count cases
+
+Assume A≤B and first consider $`B/A\le 16W^2`$. The two part counts P,Q are comparable within O(W²). Their offsets from B,A are O(W³), by dividing AB−1 by the respective part size bounds. Thus deviations from grid heights and widths are O(W³), and every carrier load in the older greedy layouts is O(W⁵), since the total surplus is at most the number of parts times the maximum deviation.
+
+For both counts at least nominal, the [oversized-grid proof](OVERSIZED-BASE-GRID.md) applies. The nontrivial common deletion total is at least L+1, much greater than the product O(W⁶) of maximal deficits. Equal counts need only one common deletion. The required exterior fraction times carrier load is $`O(W^6/L)=o(1)`$.
+
+For both counts at most nominal and not both equal, use [the undersized proof](BOUNDED-ERROR-UNDERSIZED.md). Each palette of nondeficient parts has at least a fraction of order 1/W of its side's parts, by the nominal signed sum and bounded piece errors. The above-grid color quotas, and the deletion degrees after cyclically spreading the two deficit totals, are O(W⁵): the individual below-grid deficits are at most W, so the spread bound costs at most O(W²) for palette dilution and O(W²) for the part-count ratio, and a generous O(W⁵) bound covers both. The orientation conflict degrees and forbidden-bin counts are O(W⁵); the maximum forbidden-object count is O(W¹⁰), by multiplying a bounded-scale row count of excluded cells by an O(W⁵) quota. Hence all swap margins are O(W¹⁰). The F orientation has total at least L−1. When both offsets are strict, the H orientation total is at least the number of positive target parts, of order $`L/W`$. If an orientation has the finitely-small-total exception of the undersized proof, compare its total to a fixed sufficiently large multiple of W¹⁰ rather than to an absolute constant. The distinct-column provision still works, since the nondeficient palette of size at least a constant multiple of $`L/W`$ is larger than that margin. Exterior packing again needs only $`O(W^6/L)=o(1)`$.
+
+For strict mixed offsets, use [the count-free bounded-error proof](BOUNDED-ERROR-ALL-COUNTS.md). Its two linear slack terms are at least order $`L/W-O(W^6)`$, since a linear signed count requires at least order $`L/W`$ nonzero pieces and the product of the offsets is O(W⁶). Choose the deletion and small-orientation reserves to be sufficiently large fixed multiples of W¹⁰. Indeed the required total deletions before adding the reserve is at most O(W³) times the larger part count. With both counts at least order L and their ratio O(W²), distributing the extra reserve changes the maximum deletion degree only by $`O(W^{10}/L+1)`$. Thus the row and column deletion, conflict and orientation degree bounds remain O(W⁵), both swap margins are O(W¹⁰), and the simple deletion flow needs total exceeding only O(W¹⁰). The reserved quantities are smaller than the two orientation slack bounds, since $`W^{11}=o(L)`$. This checks exactly the cap-scale dependencies used by the count-free proof, not just the fixed-W conclusion of that theorem.
+
+## Extreme ratio: balance weighted exterior exposure
+
+Now suppose $`B>16W^2 A`$. By the size bounds, Q=A, and $`|P-B|\le 2(W+1)B/A`$. Use the [cap-ratio-free proof](BOUNDED-ERROR-NO-CAP-RATIO.md) with the following scale estimates.
+
+For $`P\ge B`$, the joint greedy construction retains a constant fractional palette margin: the relative deviations from grid widths are O(W/A) on both sides, conflict contributions are O(W), and the count of other-orientation reservations per carrier is $`O(WP/A+1)=o(P)`$. The common deletion test follows from $`A\gg W^2`$. In the extra exposure constraints each pair affects O(W) original parts and the aggregate exterior incidence at any one part is O(W) times its cap. A load cap that is a sufficiently large constant times W² therefore costs only a small constant fraction of either palette in the greedy argument.
+
+For $`P<B`$, put $`d=B-P\ge1`$ and transpose as in that proof. The below-grid source deficit total is at most WA. There are at least $`(P-1)/(W+1)>WA`$ nondeficient target columns, so the source deletion and subsequent H-oriented cells can use distinct carriers as before. The F total is $`M_F=Ad-1+D_F\ge A-1`$ and the maximum quota k obeys $`Ak=O(W M_F)`$: the target-deficit deletion loads are spread among at least $`(A-1)/(W+1)`$ nondeficient source rows. The ordinary swaps exclude at most $`O(Wk+W^2)=o(M_F)`$ objects (the forbidden colors per F object are at most two and the forbidden-object count per color is O(W²)). The two weighted exposure exclusions in the swap lemma are at most a constant times $`W^2(A+W)k/(\Lambda-2W)`$ for load cap Λ. Choose Λ a sufficiently large constant times W³. This leaves the required slack and bounds every exterior pin incidence into an original part by O(W³).
+
+In both extreme cases the revised pin audit gives unary charge $`O(W^3/L)`$ from the load bounds and simultaneous exterior charge $`O(W^2/L)`$ from summing over the pinned endpoint first. Both go to zero. Free pools remain a fixed fraction of their nominal cap and the independence and no-double-pin conditions are those of the original layout. Thus the local lemma gives packing.
+
+Finally the [strong-component recognition proof](BOUNDED-ERROR-RECOGNITION.md) also scales: using the fixed 9/10 overlap threshold, additive error O(W) and missing pairs O(WA) give O(W) weak edges, diameter two, and the integer witness count bounds the piece error by O(W). The preceding result absorbs the constant in O(W).
+
+**Attribution.** BEC is due to [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8) and Catlin. The near-clique viewpoint is related to [Harris–Schneider–Su](https://groups.csail.mit.edu/tds/papers/Su/coloralg50.pdf); the permutation audit uses [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63). [Kim–Liu](https://arxiv.org/abs/2612.10346) prove the general asymptotic threshold. These quantitative structural hypotheses are not automatic for arbitrary inputs. No priority claim is made.
+
+[Research provenance](https://github.com/1337isnot1337/solved-conjectures/blob/9553cf7c85f36ca6cce837e38078c73671e2a576/research/bec-near-clique-growing-error.md). [Audit](AUDIT.md#cap-ratio-free-recognition-and-growing-error).

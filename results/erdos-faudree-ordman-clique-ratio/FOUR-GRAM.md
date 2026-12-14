@@ -99,5 +99,5 @@ Run `python3 results/erdos-faudree-ordman-clique-ratio/four_gram.py`
 from the repository root. This proves the stated alternative.
 The [stationary star test](FOUR-STAR.md) and [square test](FOUR-SQUARE.md)
 exclude these alternatives at any violating maximum.
-Written work by Cinna Davis and GPT-6.3 Astra. No independent review
+Written work by OpenAI Codex and Cinna Davis. No independent review
 or Lean verification is claimed.
