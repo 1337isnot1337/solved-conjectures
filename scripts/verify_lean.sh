@@ -73,6 +73,8 @@ modules=(
   Conjectures.FerayWordSpectralEstimate
   Conjectures.FerayWordParityCharacter
   Conjectures.FerayWordCharacterTransfer
+  Conjectures.FerayWordCharacterBasis
+  Conjectures.FerayWordParityEnergy
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration

@@ -44,6 +44,8 @@ import Conjectures.FerayWordCharacterMoment
 import Conjectures.FerayWordSpectralEstimate
 import Conjectures.FerayWordParityCharacter
 import Conjectures.FerayWordCharacterTransfer
+import Conjectures.FerayWordCharacterBasis
+import Conjectures.FerayWordParityEnergy
 import Conjectures.PomeranceSarkozyDensityOneSet
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode

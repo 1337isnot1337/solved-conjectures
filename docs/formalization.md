@@ -6,7 +6,7 @@ Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectur
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Lean verifies the conditional word counts, cycle tail and exact ordinary-character moments of the class products. It derives the word’s mixing rate and convergence from the parity spectral bound, uniform character estimate and reciprocal-dimension sum. The symmetric-group spectrum and these three inputs remain to be verified. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+Lean verifies the conditional word counts, cycle tail and exact ordinary-character moments of the class products. Lean constructs the full family of higher-dimensional irreducible characters and proves the parity-coset energy bound. The mixing rate and convergence still require the uniform character estimate and reciprocal-dimension sum. The sharp asymptotic and both cycle limits remain open in Lean. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 

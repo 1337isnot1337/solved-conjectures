@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the Féray word-law reduction and its quantitative character estimates."""
+"""Verify the Féray word-law reduction and its parity-coset energy bound."""
 import json
 import subprocess
 
@@ -26,8 +26,10 @@ MODULES = [
     "Conjectures.FerayWordSpectralEstimate",
     "Conjectures.FerayWordParityCharacter",
     "Conjectures.FerayWordCharacterTransfer",
+    "Conjectures.FerayWordCharacterBasis",
+    "Conjectures.FerayWordParityEnergy",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordCharacterTransfer"
+REPLAY_ROOT = "Conjectures.FerayWordParityEnergy"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -87,6 +89,12 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.centeredClassProduct_character",
     "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_character_estimates",
     "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_class_spectrum",
+    "FerayConjugatePowerWord.Mixture.IrredChar.character",
+    "FerayConjugatePowerWord.Mixture.central_zero_of_moments",
+    "FerayConjugatePowerWord.Mixture.central_character_inversion",
+    "FerayConjugatePowerWord.Mixture.central_energy_le",
+    "FerayConjugatePowerWord.Mixture.parity_coset_energy",
+    "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_character_growth_and_zeta",
 ]
 
 
