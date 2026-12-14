@@ -1,29 +1,5 @@
-# Chvátal’s toughness conjecture
+# Step from #2293: Chvátal’s toughness conjecture: topological physical ports
 
-**Status:** Partial result on an open problem.
+[Pull request #2293](https://github.com/1337isnot1337/solved-conjectures/pull/2293) proposed these additions to the [package page](https://github.com/1337isnot1337/solved-conjectures/blob/7259453b2a75bbff77a035fe8e9a5f114cba8c26/results/chvatal-toughness/README.md). This file keeps only the text that the pull request added or changed. The step stays on `research`; [the index](../README.md) records its scope and verifier commands.
 
-**Lean status:** none.
-
-**Unranked partial result; the conjecture remains open.** For the stated composition of rooted graphs, weighted cuts in the assembly graph exactly characterize toughness. Independently, Euler degrees constrained by terminal path covers exactly characterize Hamiltonicity. The criteria yield a local sufficient condition for non-Hamiltonian examples, but the proof does not produce examples of unbounded toughness.
-
-[Proof, prior-art receipt and scope](PROOF.md) · [Replay](check_port_substitution.py) · [Tracking issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
-
-The [Hall padding theorem](HALL-PADDING.md) gives a separate exact extension test for a specified skeletal walk. It excludes an identical-block obstruction over a 2-tough skeleton whenever a terminal cover with at least three paths exists, or when both one and two paths are feasible.
-
-The [exact split-family walks](EXACT-SPLIT-WALKS.md) classify all exact visit counts in Chvátal’s split construction and give a lower obstruction approaching 5/4 for exact two-visit walks. The Hamiltonicity case recovers Chvátal’s prior obstruction.
-
-The [subcubic tree completion theorem](TUTTE-PADDING.md) gives an exact two-visit walk in every 3-tough graph, as well as all higher visit counts under the stated toughness ratio. It resolves the singleton-two port spectrum over 3-tough skeletons, not Hamiltonicity of those skeletons.
-
-The [prescribed single-visit extension](PRESCRIBED-SINGLE-VISITS.md) allows any chosen set of at most t vertices to be visited once in a t-tough graph, for t at least three, with exactly two visits elsewhere.
-
-The [integral separator theorem](SEPARATOR-ATTACHMENTS.md) allocates distinct ports and stitches Hamilton paths under its local hypotheses. The [rotation–matching theorem](ROTATION-MATCHING-CLOSURE.md) gives Hamiltonicity under an explicit toughness bound when a clique has a low-chromatic complement. The [nonclique core extension](NONCLIQUE-CORES.md) allows a matching-preserving degree-sum or connectivity certificate and gives Hamilton paths with prescribed core ends. These are not the unrestricted conjecture.
-
-[Independent cuts](INDEPENDENT-CUT-HYPERTREES.md) give deletion-resilient hypertree packings and an exact Euler lifting criterion for uniformly attached cliques. [Tight cuts](TIGHT-CUT-SUPPRESSION.md) characterize one-vertex toughness repair and exhibit an unbounded repair cost on Hamiltonian graphs.
-
-[Outerplanar support](OUTERPLANAR-SUPPORT.md) shows that 1-toughness suffices for Hamiltonicity in the uniformly attached clique model when the support is outerplanar, with no minimum clique-size requirement.
-
-[Bounded quotient trees](BOUNDED-QUOTIENT-TREES.md) handle arbitrary support when labels see at most two components. [Bounded-rank lifting](BOUNDED-RANK.md) allows any fixed rank at an explicit toughness threshold and constant minimum clique order.
-
-[Topological quotient lifting](TOPOLOGICAL-QUOTIENT.md) allows arbitrary cross edges and port overlap under receiver partition hypotheses. [Slot and connectivity receivers](PORT-SLOTS.md), [bounded port overlap](PORT-OVERLAP.md), [high-girth barriers](HIGH-GIRTH-BARRIER.md) and [local expansion](LOCAL-INDEPENDENCE-EXPANSION.md) map the reach and limitations of the methods.
-
-Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparisons; no independent mathematical review, Lean verification, or priority claim.
+[Topological quotient lifting](../../TOPOLOGICAL-QUOTIENT.md) allows arbitrary cross edges and port overlap under receiver partition hypotheses. [Slot and connectivity receivers](PORT-SLOTS.md), [bounded port overlap](../../PORT-OVERLAP.md), [high-girth barriers](../../HIGH-GIRTH-BARRIER.md) and [local expansion](../../LOCAL-INDEPENDENCE-EXPANSION.md) map the reach and limitations of the methods.

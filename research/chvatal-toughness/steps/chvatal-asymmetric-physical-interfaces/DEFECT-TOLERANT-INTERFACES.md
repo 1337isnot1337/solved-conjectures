@@ -164,7 +164,7 @@ fixed-orientation near-clique upgrade with
 b_i=p_i+max(4h+1,d_i+h+1), and impose enough final directed objects
 as in the preceding construction. This is an endpoint-specific
 charge; it is related to the earlier
-[separator attachment flow](SEPARATOR-ATTACHMENTS.md) but the
+[separator attachment flow](../../SEPARATOR-ATTACHMENTS.md) but the
 generic slots here are paid by the scaled shore defect and the
 local closing criterion needs only exit density. It does not
 prove the existence of an appropriate minimum cover in arbitrary
