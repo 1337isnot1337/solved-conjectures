@@ -2580,6 +2580,24 @@ For the [short-ear block bounds](../results/erdos-gyarfas-abelian-covers/SHORT-E
 
 The [exterior matching audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-NORMALIZATION-AUDIT.md) lists the three Python replays for the cycle flip, matching descent, and small-cut prefix certificates. This does not verify the full conjecture.
 
+## Checking marked edges and six-defect blocks
+
+The [written proofs](../results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) give the hypotheses and reductions. Run these commands from the repository root with assertions enabled. They test the Heawood cases, matching patterns and local seam configurations used in the proofs. They do not verify the general conjecture.
+
+```sh
+python3 results/erdos-gyarfas-abelian-covers/verify_disjoint_star_retract.py
+python3 results/erdos-gyarfas-abelian-covers/verify_overlapping_star_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/check_three_mark_hall_cuts.py
+python3 results/erdos-gyarfas-abelian-covers/verify_double_short_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_final_module_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_3111_overlap_seams.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_heawood.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_theta.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_one_double_triple.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_separated_decagons.py
+python3 results/erdos-gyarfas-abelian-covers/verify_21111_split_seam_trisum.py
+```
+
 ## Checking cuts, conformal cycles and rails
 
 For the separate [exterior matching criterion](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md), run `python3 results/erdos-gyarfas-abelian-covers/verify_exterior_matching.py` for a finite arithmetic replay. [Scope and audit](../results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md).

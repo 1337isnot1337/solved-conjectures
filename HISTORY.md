@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Marked edges and six-defect blocks
+
+The [Erdős–Gyárfás supplements](results/erdos-gyarfas-abelian-covers/README.md#marked-edges-and-six-defect-blocks) cover isolated centers, Hall cuts and several six-defect port layouts. They include [eleven finite checks](docs/verification.md#checking-marked-edges-and-six-defect-blocks). These written partial results have no independent review or Lean verification.
+
 ## 14 December 2026 — Nonplanar block exclusion and switching for Erdős–Gyárfás
 
 [The two-nonplanar-block exclusion](results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and occupied-slot switching give written structural reductions, without independent review or full resolution.
