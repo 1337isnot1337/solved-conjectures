@@ -51,3 +51,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Ordered core passages](SEPARATOR-CORE-ORDERED-PASSAGE.md) give exact flow tests for fixed-order passage and identify an NP-completeness barrier to choosing the order. This is a written partial theorem, not independently reviewed.
 
 [Inward branching](SEPARATOR-CORE-BRANCHING.md) gives exact branch-preserving cuts that allow cyclic outside repairs. This is a written partial theorem, not independently reviewed.
+
+[Full-width low-excess separator theorem](SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the incidence-excess limit from 4t−1 to 5t−1 for t≥4 in the balanced complete-interface model. Flexible split-seat matching and the terminal-part analysis are consolidated here. No independent review or unrestricted resolution.
