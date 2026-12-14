@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — The sharp i-Mark gap and a cyclic additive (511, 7, 1)-design
+
+Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT (GPT-6.2). In i-Mark with moves −1, ÷2 and ÷3, Grundy value 3 recurs within every 240 positions and 240 is optimal, answering Friman and Nivasch’s open question. An explicit cyclic EA(2⁹)-additive (511, 7, 1)-design answers the least open case of Buratti, Galici, Montinaro, Nakić and Wassermann. The repository wrote its own checkers; the review was by a repository agent, with no independent human review. [i-Mark result](results/imark-grundy-three-gap/) · [Design](results/cyclic-additive-steiner-511/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
 ## 14 December 2026 — Erdős’s barrier heights
 
 [Typical barrier heights](results/erdos-barrier-heights/) correct the normal order Erdős predicted on p. 72 of his 1979 Acta paper for the prime-factor height, with a joint Gumbel and exponential limit, and give the order of the divisor height in probability. Goudout’s Theorem 1 already gives the divisor lower bound. Second project-worker review, no independent human review or Lean formalization. Pointwise divergence, infinitely many barriers and conjecture (3) remain open ([#1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503)).
