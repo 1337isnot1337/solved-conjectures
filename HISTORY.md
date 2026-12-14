@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
 ## 14 December 2026 — Gallai signed endpoint absorption
 
 [Proof and audit](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.

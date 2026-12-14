@@ -1,0 +1,31 @@
+# Linial’s path-partition conjecture: replacement by modules with the same packing profile
+
+**Partial theorem.** Substitution into any acyclic quotient preserves the weak Linial inequality if each factor satisfies that inequality and has a concave packing profile. The generated class may contain directed cycles; only the quotient in that step must be acyclic. The general conjecture remains open. Direct written audit only; no independent review, formal verification, or priority claim.
+
+For a quotient digraph $`R`$, the substitution $`R[D_i]`$ replaces vertex $`i`$ by $`D_i`$ and places all arcs from $`D_i`$ to $`D_j`$ if and only if $`i\to j`$ is a quotient arc. All modules are finite nonempty. Use $`\lambda_t,\pi_k,\alpha_k`$ as in the [profile note](PACKING-PROFILES.md) and [join note](PROOF.md).
+
+## 1. Exact invariance for arbitrary quotients
+
+Suppose two module families satisfy $`|V(D_i)|=|V(E_i)|`$ and $`\lambda_s(D_i)\ge\lambda_s(E_i)`$ for every $`i,s`$. Then
+```math
+\lambda_t(R[D_i])\ge\lambda_t(R[E_i]),\qquad \pi_k(R[D_i])\le\pi_k(R[E_i]).
+```
+In particular exact equality of module packing profiles gives exact equality of both composite profiles, even if $`R`$ has directed cycles.
+
+Take any pack on $`R[E_i]`$ and mark each maximal consecutive run inside a single module. A composite path may contribute several runs to the same module; do not assume the projected walk is simple. If there are $`r_i`$ runs in module $`i`$, they form an $`r_i`$-pack there. Choose an optimum pack of at most $`r_i`$ paths in $`D_i`$. It covers at least as many vertices as the old runs, hence at least $`r_i`$ vertices. If necessary split its paths to get **exactly** $`r_i`$ nonempty runs. For $`r_i=0`$ use no vertices. Insert these runs into the original run positions in arbitrary bijection. Complete interfaces supply the directed arcs regardless of endpoints, and the disjoint runs ensure no repeated vertex even if a path revisits the same module. This proves the first inequality; the truncated-cost transform from the companion note and equality of total order prove the second.
+
+Independently, if $`\alpha_j(D_i)\ge\alpha_j(E_i)`$ for all $`i,j`$, then $`\alpha_k(R[D_i])\ge\alpha_k(R[E_i])`$. Take a partial coloring of the latter and record its color palette in each module. Two modules joined by at least one quotient arc have disjoint palettes. In each old palette use an optimal partial coloring of the corresponding new module, with at least as many covered vertices. Unused colors in a palette are harmless. Thus a weak Linial proof transfers from $`R[E_i]`$ whenever both profile inequalities on the modules are satisfied.
+
+## 2. An acyclic representative with the same packing profile
+
+If the integer differences $`d_s=\lambda_s(D)-\lambda_{s-1}(D)`$ are nonincreasing, take $`E`$ to be the disjoint union of transitive tournaments of orders the positive $`d_s`$. Their total order is $`|V(D)|`$, and $`\lambda_t(E)=\sum_{s\le t}d_s=\lambda_t(D)`$. Its stable-color profile is $`\alpha_k(E)=\sum_s\min(k,d_s)`$ because each tournament contributes at most $`k`$ vertices, and colors are reusable across components. This equals $`\pi_k(E)=\pi_k(D)`$ by the common packing profile and transform, so $`\alpha_k(E)\le\alpha_k(D)`$ whenever $`D`$ satisfies Linial.
+
+Choose these representatives for every factor. If $`R`$ is acyclic, their composite is acyclic (order the modules topologically and use their internal acyclic orders), so [Linial's 1981 acyclic theorem](https://doi.org/10.1016/0097-3165(81)90029-7) applies. Transfer back to $`R[D_i]`$ by Section 1. If $`R`$ is a directed cograph, the same argument instead uses the [directed-cograph result](PACKING-PROFILES.md); substituting directed cographs into leaves of a directed-cograph expression preserves that class.
+
+The acyclic-quotient operation also preserves concavity of the profile. For any finite acyclic digraph, split each vertex into input and output with a capacity-one arc of reward one. Give each original arc a zero-reward connection from output to input. Add a common source with arcs to inputs, a common sink reached from outputs, and a direct zero-reward source–sink arc. Give all arcs besides the capacity-one arcs capacity at least the number of vertices plus one. The maximum reward for integral flow of value $`t`$ is $`\lambda_t`$ for $`0\le t\le n`$, since integral paths in the acyclic network give disjoint original paths and direct flow pads an “at most” budget. By standard network-flow integrality, the optimum for real flow at integral $`t`$ equals the integral optimum. Averaging optimal flows of adjacent values $`t-1,t+1`$ gives a feasible flow at $`t`$, proving concavity. Beyond $`n`$ the packing profile is constant. The representative composite has this property, and exact invariance gives it to the original cyclic-module composite. In the cograph-quotient case the universal profile of the representative composite also implies concavity. Therefore these operations may be iterated without requiring an actual universal path partition in every module.
+
+## Prior art and audit
+
+[Sun's composition survey](https://doi.org/10.1016/j.dam.2025.04.053) records earlier path-pack and Hamiltonian results for semicomplete and other compositions. [Ai, Gerke, Gutin and Zhou](https://arxiv.org/abs/2111.09633) use acyclic and semicomplete quotients for a **different** Path Partition Conjecture about splitting the longest path bound, not the truncated path-partition versus stable-color inequality studied here. See [de Paula Silva et al.](https://arxiv.org/html/2603.17115v2) for the current weak Linial formulation. Checked quotient composition literature and pack/profile statements; no identical transfer or unrestricted proof was verified. Absence of a hit is not a priority claim.
+
+The run argument handles revisits using distinct nonempty runs, not by identifying repeated module labels. Profile substitution compares equal total orders because $`\pi_k`$ uses that order explicitly. Concavity is an assumption on input modules, not on all digraphs: the [profile note](PACKING-PROFILES.md) gives an explicit nonconcave example. The transfer proves a weak inequality with no strong orthogonality claim.
