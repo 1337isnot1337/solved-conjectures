@@ -48,6 +48,18 @@ In particular, if one central comparison lies in the closed one-third-to-two-thi
 
 This forms a stable finite-window test in an unbounded-range-of-size bounded-degree class. It does not presume that any given long poset must have a window meeting the exact test.
 
+## Every admissible boundary state has positive weight bounded from below
+
+The convex hull test can be tightened without assuming anything about the exterior. For cuts l≤r write w=r−l. Every specified compatible pair of full ideals of sizes l and r occurs with probability at least
+
+```math
+c=\frac{(2D)!\,w!\,(2D)!}{(w+4D)!}.
+```
+
+Indeed expose only the prefix ideals at cuts max(0,l−2D) and min(n,r+2D), denoted L and U. For any exposed values, the specified size-l ideal contains L: when l≥2D this follows from L being contained in B_(l−D) and every size-l ideal containing B_(l−D); at a clipped end L is empty. Similarly every possible size-r ideal is contained in U. Thus if A⊆B are the specified middle ideals, L⊆A⊆B⊆U. Each bridge has three subsequences on A minus L, B minus A, and U minus B. Concatenate these three subsequences in that order to obtain a valid bridge visiting A and B, because they are nested ideals. With the subsequences fixed, the number of original bridges is at most the multinomial coefficient for their three sizes. The outer sizes are at most 2D and the middle size is w. Enlarging the outer sizes to 2D only increases the multinomial coefficient, giving the displayed bound. Average over the exposed endpoints. No independence of the middle states is required.
+
+Consequently, if there are N admissible boundary vectors v_1 through v_N, their true mixture belongs to c times their sum plus (1−Nc) times their convex hull. The weights are each at least c, and Nc is at most one since the compatible boundary states partition the outcomes. This contracted hull can replace the full hull in the exact certificate. In particular if all states put a common comparison in the closed balanced interval and one state has a strict lower margin, the full poset has at least c times that margin above one-third. The upper endpoint has the analogous guarantee. Each conclusion quantifies only over the local range bound and the cut spacing, not over the full size of the poset.
+
 ## Finite-state search for unbounded-size range classes
 
 For fixed D, and a fixed finite list of exact local certificates of the type above, it is decidable whether there are arbitrarily large connected-incomparability posets that avoid all the certificates. If there are not, the same construction provides an explicit finite size bound on any remaining counterexample of range at most D.
