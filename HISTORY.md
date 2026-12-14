@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Rota’s basis conjecture: common-reference exchange distance
+
+[Proof and audit](results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
 ## 14 December 2026 — Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.

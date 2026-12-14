@@ -32,6 +32,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 ## Partial results on open problems
 
+- **Rota’s basis conjecture (partial).** [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Arbitrary-matroid basis arrangements within total exchange distance n of one reference basis, or under sparse fundamental dependencies, with an online last-row refinement. Unrestricted conjecture open.
 - **Erdős–Gyárfás conjecture (partial).** [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). Claw-free graphs on surfaces, fractional cycle-cover obstruction, and short-cycle turn-cores. No unrestricted resolution.
 - **Frankl’s conjecture (partial).** [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Fixed rare adjacent vertices under all exterior traces of a degree-two path, a strict bound, a uniform weighted limit, and arbitrary-host repeated bipartite strips with effective margins. Unrestricted conjecture open.
 - **Stanley’s tree-isomorphism conjecture (partial).** [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint weighted core cut profiles from the ordinary chromatic symmetric function under arithmetic separation, and reconstruction tests with repeated internal weights. The unrestricted conjecture remains open.
