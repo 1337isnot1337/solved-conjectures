@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Féray’s marked cycle
+
+Lean [bounds the marked-cycle CDF error](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-cycle-containing-the-marked-point) by the word’s total-variation distance plus one grid step. This gives Féray’s first cycle limit conditional on mixing. The verification status remains partial.
+
 ## 14 December 2026 — Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.

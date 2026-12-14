@@ -7,4 +7,5 @@
 - [Independent audit and scope](AUDIT.md)
 - [Partial Lean verification of the conditional factor counts and cycle bounds](FORMALIZATION.md)
 - [Lean proof of parity-coset energy and the two remaining mixing estimates](MIXING-REDUCTION.md)
+- [Marked-cycle CDF bound and conditional uniform limit](MIXING-REDUCTION.md#the-cycle-containing-the-marked-point)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)
