@@ -6,6 +6,8 @@ The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitate
 
 ## Borg signed-set strictness
 
+[Support-dependent modal labels](../results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](../results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. Both supplements are written only.
+
 [Proof](../results/borg-signed-set-strictness/PROOF.md) and [direct audit](../results/borg-signed-set-strictness/AUDIT.md). Check the ordered allocation equality for each support, the Boolean additivity criterion, and reverse-shift disjointness connectivity. The [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md) fixes within-block order when swapping the blocks. Both arguments depend on Chang–Liu–Liu Proposition 5.3; no independent review, Lean or computation is claimed.
 
 ### Chvátal outerplanar support

@@ -11,5 +11,7 @@ For an arbitrary finite nonempty system of nonempty base sets and at least two l
 - [All extremizers for heterogeneous alphabets](ALL-EXTREMIZERS.md)
 - [Biased product labels and the sharp one-half cap](WEIGHTED-PRODUCT-LABELS.md)
 - [All weighted product-label extremizers](WEIGHTED-ALL-EXTREMIZERS.md)
+- [Support-dependent laws with a common modal label](SUPPORT-DEPENDENT-MODES.md)
+- [Higher-intersection templates: a restricted allocation theorem](HIGHER-INTERSECTION-TEMPLATES.md)
 - [Scope, attribution, and written audit](AUDIT.md)
 - [Coordination issue #2278](https://github.com/1337isnot1337/solved-conjectures/issues/2278)
