@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Actual boundary compression and direct routing
+
+[Actual-boundary compression](results/chvatal-toughness/ACTUAL-BOUNDARY-COMPRESSION.md) gives exact retained-port cut tests, size obstructions, and alternative laminar routing.
+
 ## 14 December 2026 — Exact mixed-product illumination
 
 [Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes.
