@@ -18,6 +18,8 @@ on:
       - '!scripts/test_check_lean_docs.py'
       - '!scripts/check_github_math.py'
       - '!scripts/test_check_github_math.py'
+      - '!scripts/select_verify_steps.py'
+      - '!scripts/test_select_verify_steps.py'
       - '.github/actions/**'
       - '.github/workflows/**'
       - '!.github/workflows/verify.yml'
