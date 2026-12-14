@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Kelly–Ulam reconstruction conjecture: paired anchor neighborhoods
+
+[Proof and audit](../results/reconstruction-paired-anchor-shadows/PROOF.md). Reconstructs colored graphs with at most two vertices per named color and ordinary graphs with qualifying rigid or involutive anchors. No unrestricted reconstruction claim. Direct written self-audit only; no independent mathematical review or Lean verification.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
