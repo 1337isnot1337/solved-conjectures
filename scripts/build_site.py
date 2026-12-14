@@ -56,10 +56,35 @@ EXTERNAL_CREDIT = {
         "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
         "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
     ),
+    "lsy-figure-17-arithmetic-additive": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
         "NHLOCAL developed the construction and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "imark-grundy-three-gap": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and its certificates with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "cyclic-additive-steiner-511": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the construction with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "signed-three-stamp-exceptional-class": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "bevan-two-coin-asymptotic": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/992",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
     ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
@@ -433,7 +458,11 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
+    "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
+    "Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question": "cyclic-additive-steiner-511",
+    "Bevan’s two-coin asymptotic (OEIS A165885)": "bevan-two-coin-asymptotic",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow path-perfectness with a forbidden path and three isolates": "cameron-clow-path-perfect-cut",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",
@@ -696,6 +725,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
+    "van Doorn–Monticone–Nathanson’s signed three-stamp problem": "signed-three-stamp-exceptional-class",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",

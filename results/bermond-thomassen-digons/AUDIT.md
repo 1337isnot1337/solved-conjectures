@@ -49,3 +49,15 @@ Direct written self-audit only. No independent review or Lean formalization.
 ## Deletion budgets and connectivity
 
 [Proof](DELETION-BUDGET.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/9fa30142b7976e275fc45eeb1461fdf1157e5c8b/research/bermond-thomassen-deletion-budget.md), blob `94209618f91c704c75f2f21750b3a18d1bc4e9c4`. Checked that arbitrary row repairs remain loopless and affect at most one cycle per repair vertex, and that the retained and replacement cycles lie on disjoint sides of the cut. The 2-strong reduction uses spanning-factor resilience; the 3-strong reduction additionally uses the first failing integer and the classical in-neighborhood contraction. The half-cut bound counts cycles on both disjoint sides, using the first-failure assumption only at a smaller integer. No independent review, formal proof, or unrestricted resolution.
+
+## Two-sided cuts and paid gates
+
+[Two-sided cuts](TWO-SIDED-CUT.md) and [paid gates](PAID-GATES.md); [TWO-SIDED-CUT.md research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/21a67867fa16bb401db076dadbc5e0fa819d451a/research/bermond-thomassen-two-sided-cut.md), blob `e9ea50030bf6ef10960018f5a8b4c44627510de1`; [PAID-GATES.md research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/3e8ec642e2f43ef9d06eac0560cb763cd2e6c8bb/research/bermond-thomassen-paid-gates.md), blob `369c642eb72b42ab09a6da7d07041782f3ab0ae4`. For the first proof, the sink and reversed source are different components and each invokes an already settled smaller integer. For the second, each arbitrary repair spoils at most one cycle, the linked paths avoid every protected cycle, and the tight-cut argument discounts removed sinks from its predecessor count. Direct written self-audit; no independent review, priority claim, formal proof, or unrestricted result.
+
+## Arc-dominated boundaries
+
+[Proof](ARC-DOMINATED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/fb6f45a3f7bb1a5a19d0941e07db062685f8287f/research/bermond-thomassen-arc-dominated-boundaries.md), blob `83e51373f3ea9f3233af89c460b0204c5877bc0e`. Checked all arc types in the seven-class orientation and the added regular tournament and passage to an induced cycle in the internal predecessor set. The counterextension falsifies positive minimum in-degree, not the existence of every boundary cycle. Direct written self-audit only; no independent review.
+
+## Multiple common predecessors
+
+[Proof](FOLDED-BOUNDARY.md); [exact research receipt](https://github.com/1337isnot1337/solved-conjectures/blob/d2cc6c11e203b9d873ee7e2337decfdc97c23f4c/research/bermond-thomassen-folded-boundary.md), blob `cc4bd04da4107296bae2782dccba3d40bae2b2aa`. Checked core monotonicity, the bound on exterior witness count, and the strengthened counterextension. The lower bound is asserted sharp only for the question of zero versus positive in-degree. No independent review.

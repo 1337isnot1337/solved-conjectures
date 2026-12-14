@@ -73,8 +73,10 @@ independent pinned-kernel replay.
 
 [Four-cut proof](MATCHABLE-FOUR-CUT-CONFORMAL.md) removes the missing-singleton bridge case. [Five-/six-cut proof](FIVE-SIX-CUT-CONFORMAL.md) removes the other indicated missing patterns when endpoints are distinct, using a [signed-cofactor cap](FIVE-CUT-NESTED-SUPPORTS.md). Written partials, no independent review or exact dyadic conclusion.
 
-### Two-block witnesses
+### Fully supported three-mark residual
 
-[Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Full exceptional signature and antipodal mixed minor](PLANAR-BLOCK-FULL-EXCEPTION.md). Directly audited written partials only.
+[Localized four-cut and chain](THREE-TRACK-FULL-SUPPORT-CHAIN.md) · [At most two matching blocks](AT-MOST-TWO-MATCHING-COMPONENTS.md) · [Routing parity](THREE-TRACK-ROUTING-PARITY.md) · [Conformal K3,3 witness](ODD-THREE-MARK-PFAFFIAN-WITNESSES.md). Written partials, directly audited; no independent review or exact dyadic guarantee.
 
-[Planar-block elimination](NO-PLANAR-BLOCK-ODD-RESIDUAL.md) closes the fully supported odd planar-block branch by comparing unsigned overlays with signed Laplace expansion. The other cases and exact dyadic lengths remain open.
+### Two-block witnesses and planar-block elimination
+
+[Non-Pfaffian witness](TWO-BLOCK-CONFINED-PFAFFIAN-WITNESS.md) · [Planar port paths](TWO-BLOCK-PLANAR-PATH-FILTERS.md) · [Full exceptional signature](PLANAR-BLOCK-FULL-EXCEPTION.md) · [Planar-block elimination](NO-PLANAR-BLOCK-ODD-RESIDUAL.md). Directly audited written partials only; exact dyadic lengths and other branches remain open.
