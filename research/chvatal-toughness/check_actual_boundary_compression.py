@@ -48,3 +48,35 @@ for t in [2,3,4]:
         assert 2*A.bit_count()>=t*(k+1)-(nb&~A).bit_count()
     assert best==t
 print('3 completely enumerated cycle-power charge and retained-port thresholds')
+
+for t in [2,3,5]:
+    g=2*t-1
+    for rep in range(40):
+        m=r.randrange(max(2*t,9),max(2*t,9)+8);N=m*g;rad=6*t
+        H=[{j for j in range(N) if 0<min((i-j)%N,(j-i)%N)<=rad}
+           |{N+i//g} for i in range(N)]
+        H += [set(range(g*i,g*(i+1))) for i in range(m)]
+        G=[X.copy() for X in H]+[set(range(N+m,N+2*m))-{N+m+i}|{N+i} for i in range(m)]
+        for i in range(m):G[N+i].add(N+m+i)
+        for trial in range(18):
+            mode=r.randrange(5)
+            if mode==0:
+                U=set(range(N))
+            elif mode==1:
+                U=set().union(*(set(range(g*j,g*(j+1))) for j in range(m) if r.random()<.7))
+            elif mode==2:
+                U={(r.randrange(N)+j)%N for j in range(r.randrange(N))}
+            elif mode==3:
+                offset=r.randrange(N);step=max(1,N//3)
+                U={(offset+j*step+w)%N for j in range(3) for w in range(min(rad,step-1))}
+            else:
+                prob=r.random();U={j for j in range(N) if r.random()<prob}
+            U|={N+i for i in range(m) if r.random()<.5}
+            Z=set(range(N+m))-U
+            assert t*c(H,Z)-len(U)<=t
+            W=U|{N+m+i for i in range(m) if r.random()<.5}
+            Z=set(range(N+2*m))-W
+            k=c(G,Z)
+            assert k<=1 or len(W)>=t*k
+            assert all(len(H[N+i])==2*t-1 for i in range(m))
+print('2160 bounded-degree wing charge/cut checks')
