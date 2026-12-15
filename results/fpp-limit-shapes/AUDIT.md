@@ -20,4 +20,8 @@ Other checks included Hexagon, Palomar, the OpenAI manuscript index, Conjectures
 4. **Rounding and limits.** The lower event includes equality. Its probability is upper semicontinuous and rounding down weights only makes it more likely. For the upper test the cap handles the entire unbounded last grid cell. Cumulative rounding moves at most $`1/N^2`$ in total variation per edge, by summing absolute cumulative errors over cuts. An atom at $`1/j`$ stays outside the constrained interval. The law classes contain their weak limits. The witnesses for the limit law have strict slack before rounding errors are added.
 5. **Exactness.** A successful stage tests every rounded law. Each polygon has its own law in the same class. Taking a limit within that fixed class gives one law for all directions. Changing the class with precision could lose tightness or subcriticality. The argument does not make that exchange.
 
-These checks are by the author. No second reviewer or formal proof checker was used. The finite searches in the theorem are mathematical algorithms. No enumeration of a whole precision level is claimed.
+The author performed these checks. The finite searches in the theorem are mathematical algorithms. No enumeration of a whole precision level is claimed.
+
+## Mathematical review, 15 December 2026 UTC
+
+[A second Codex worker reviewed the proof and its scope](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) at commit `4c8242050`. The review checked the disjoint boxes and retained path segments, the four-path tail bound, both continuity arguments, cumulative rounding at the threshold and the use of one fixed compact class. The reviewer also compared the characterization with the survey and nearby results and found no blocking gap. This was an internal mathematical review. There has been no external refereeing or Lean verification.
