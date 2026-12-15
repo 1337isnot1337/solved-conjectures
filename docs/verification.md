@@ -96,7 +96,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Strict illumination from a nearly cubical projection
 
-[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). Check the steep directions at collapsed fibers, the largest endpoint slope including the infinite case, the perturbation at each tied neighbor and the two opposite supporting planes. Reverse both edge and height before comparing slopes. The stability step uses compactness and the near-cube theorem of Livshyts and Tikhomirov. Direct written self-audit only.
+[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). Check the steep directions at collapsed fibers, the largest endpoint slope including the infinite case, the perturbation at each tied neighbor and the two opposite supporting planes. Reverse both edge and height before comparing slopes. The stability step uses compactness and the near-cube theorem of Livshyts and Tikhomirov. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2469#issuecomment-7718418283) checked the projection argument.
 
 ## Illumination conjecture: mixed smooth products
 

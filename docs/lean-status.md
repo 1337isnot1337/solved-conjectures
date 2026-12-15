@@ -106,7 +106,7 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 ## Strict illumination from a nearly cubical projection
 
-[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No independent review or Lean formalization. The unrestricted conjecture remains open.
+[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No external review or Lean formalization. The unrestricted conjecture remains open.
 
 ## Illumination conjecture: mixed smooth products
 
