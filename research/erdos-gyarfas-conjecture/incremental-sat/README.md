@@ -158,11 +158,11 @@ check that **every** possibility is discarded by a path, discarded
 by an inherited exclusion or an applicable cycle overlap, or covered by
 a verified child.
 At a leaf every possibility must be discarded. At the roots there
-are no inherited exclusions. The [diameter-four trees](diameter4.txt.xz),
-[diameter-five trees for girth at least seven](diameter5-girth7.txt.xz),
-[tree for girth six](diameter5-girth6.txt.xz),
-[trees for girth five](diameter5-girth5.txt.xz) and
-[trees for girth three](diameter5-girth3.txt.xz) exclude
+are no inherited exclusions. The [diameter-four trees](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/diameter4.txt.xz),
+[diameter-five trees for girth at least seven](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/diameter5-girth7.txt.xz),
+[tree for girth six](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/diameter5-girth6.txt.xz),
+[trees for girth five](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/diameter5-girth5.txt.xz) and
+[trees for girth three](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/diameter5-girth3.txt.xz) exclude
 all possible starting cycles under their respective hypotheses. This
 contradicts the existence of G.
 

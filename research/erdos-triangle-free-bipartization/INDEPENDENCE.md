@@ -6,7 +6,7 @@ Consequently any counterexample to [Erdős Problem 23](https://www.erdosproblems
 
 The elementary cap from stationarity is $1/2$. To go below it, mark a largest independent set and record an optimal cut only on the complement. The marks give a three-label sample, although two of the labels may have internal edges. The discarded signs still give an exact identity for the average cost on the complement. A finite certificate combines it with cuts and conditional squares.
 
-[Integer certificate](independence.json) · [Standalone checker](check_independence.py) · [Sources and checks](INDEPENDENCE-AUDIT.md)
+[Integer certificate](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-triangle-free-bipartization/independence.json) · [Standalone checker](check_independence.py) · [Sources and checks](INDEPENDENCE-AUDIT.md)
 
 ## A marked independent set
 

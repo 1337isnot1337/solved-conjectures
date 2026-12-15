@@ -1,6 +1,6 @@
 # Simultaneous minimality at orders three and four
 
-[Issue 1713](https://github.com/1337isnot1337/solved-conjectures/issues/1713) asks whether an asymptotic basis of order three can remain minimal at order four. This is the remaining consecutive pair in the [Erdős–Nathanson question](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2) after the order-two theorem and the [construction starting at four](../erdos-nathanson-simultaneous-orders/README.md).
+[Issue 1713](https://github.com/1337isnot1337/solved-conjectures/issues/1713) asks whether an asymptotic basis of order three can remain minimal at order four. This is the remaining consecutive pair in the [Erdős–Nathanson question](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2) after the order-two theorem and the [construction starting at four](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-nathanson-simultaneous-orders/README.md).
 
 **Partial theorem, 12 December 2026.** In any such basis, the unordered pairs whose sums have more than one representation must be disjoint, even allowing doubled elements. Every nonzero difference has at most two representations. The argument below also gives a restriction for the limit inferior in [Grekos, Section 6](https://doi.org/10.5281/zenodo.8346384). The existence question remains open here.
 
@@ -13,7 +13,7 @@ B_x=A\setminus\{x\},\qquad
 M=\{x\in A:4B_x\text{ misses arbitrarily large integers}\}.
 ```
 
-The question is whether $`M=A`$ is possible. This is equivalent to $`N(3)\ge5`$ in Grekos's notation, since elements whose deletion leaves no basis at all already belong to $`M`$. The [upper bound on the limit superior](../grekos-typical-order/upper.md) gives $`N(3)\le I(3)\le S(3)\le5`$. An [infinite family of successful deletions](../grekos-typical-order/lower.md) leaves the minimum and the limit inferior undecided.
+The question is whether $`M=A`$ is possible. This is equivalent to $`N(3)\ge5`$ in Grekos's notation, since elements whose deletion leaves no basis at all already belong to $`M`$. The [upper bound on the limit superior](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/grekos-typical-order/upper.md) gives $`N(3)\le I(3)\le S(3)\le5`$. An [infinite family of successful deletions](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/grekos-typical-order/lower.md) leaves the minimum and the limit inferior undecided.
 
 Call $`y\in A`$ a partner of $`x\in A`$ if $`x+y`$ has a second unordered representation by elements of $`A`$. This symmetric relation allows $`x=y`$. An alternative pair is disjoint from the original one by cancellation.
 
@@ -61,7 +61,7 @@ If there are three columns, take three rows. The diagonal is a forbidden triangl
 * Consequently even cofiniteness of $`M`$ implies $`|A\cap[1,X]|=O(\sqrt X)`$. For pairs in $`M\cap[1,X]`$ there are at most two occurrences of each positive difference. There are only finitely many other elements to add back. In particular a construction with a positive-density subset, or with arbitrarily long arithmetic progressions, cannot work.
 * If $`M=A`$, among any $`k`$ elements at most $`k`$ unordered pairs, counting loops, can have a nonunique sum in the whole basis. This controls incidence, not the maximum number of representations of a single sum.
 
-The proof is a written argument by OpenAI Codex for Cinna Davis. It uses the replacement idea in the [five-term upper bound](../grekos-typical-order/upper.md). Here four-term omissions force reflected elements instead of immediately ruling out a repeated pair. No independent review or formal verification has been performed.
+The proof is a written argument by OpenAI Codex for Cinna Davis. It uses the replacement idea in the [five-term upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/grekos-typical-order/upper.md). Here four-term omissions force reflected elements instead of immediately ruling out a repeated pair. No independent review or formal verification has been performed.
 
 ## A finite construction
 

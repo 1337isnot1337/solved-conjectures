@@ -31,7 +31,7 @@ for b in 83 84 86 93; do
 done
 ```
 
-The completed enumeration summaries are in [widths 2–63](runs/modscan.txt) and [widths 64–94](runs/modscan128.txt). The [83–92 masks](runs/mod83-92-all.txt) and [93 masks](runs/mod93-all.txt) let the interface checks be rerun immediately. In a mask line, the two decimal words encode the high and low 64 bits.
+The completed enumeration summaries are in [widths 2–63](runs/modscan.txt) and [widths 64–94](runs/modscan128.txt). The [83–92 masks](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-271-stanley-sequences/experiments/runs/mod83-92-all.txt) and [93 masks](runs/mod93-all.txt) let the interface checks be rerun immediately. In a mask line, the two decimal words encode the high and low 64 bits.
 
 ## Other searches
 

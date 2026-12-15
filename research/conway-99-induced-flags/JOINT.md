@@ -1,6 +1,6 @@
 # Joint counts and an obstruction from a signed eigenvector
 
-[Research question and first vector](README.md) · [Second vector](joint11.txt) · [Joint checker](joint.py) · [Source notes](SOURCES.md)
+[Research question and first vector](README.md) · [Second vector](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-induced-flags/joint11.txt) · [Joint checker](joint.py) · [Source notes](SOURCES.md)
 
 **12 December 2026.** The second vector keeps all counts through ten from the repaired assignment. It satisfies the full one-vertex extension equations through eleven, the same 48 archived inequalities and the binary pair, triangle and moment tests below. Yet an inequality involving edges between outside vertices excludes this vector. This is a comparison of finite tests. Changing the eleven-vertex counts can avoid this obstruction as well.
 

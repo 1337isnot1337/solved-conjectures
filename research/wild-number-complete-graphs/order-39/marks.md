@@ -48,7 +48,7 @@ For $c=d$, the two cuts still have independent bits. Contract the edges of that 
 
 For each fixed $T$, relative to a single matching there are four possible types, distinguished by an internal edge and the presence of the root mate. They are orbits since the ordinary matched pairs can be permuted and their ends interchanged. Use the four representatives in the code, with root 0 and mates related by toggling the last binary digit. With the two bits in the order just stated, the code uses $00,10,01,11$.
 
-For each representative, the [price file](prices.json.gz) supplies rational prices $p_e$ on ordinary pairs, constant on the classes generated in the checker. All 9,139 triples $D$ are tested for
+For each representative, the [price file](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/order-39/prices.json.gz) supplies rational prices $p_e$ on ordinary pairs, constant on the classes generated in the checker. All 9,139 triples $D$ are tested for
 
 ```math
 \sum_{e\subset D}p_e \ge

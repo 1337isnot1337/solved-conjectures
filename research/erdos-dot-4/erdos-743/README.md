@@ -9,7 +9,7 @@ orders 2 through n. No proof, disproof, or reservation.
   step needs additional hypotheses.
 - [Exact interpolation check](test_projection_symmetry.py)
 - [Initial audit script](initial-audit.py) and
-  [search receipt](initial-audit-results.json)
+  [search receipt](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-dot-4/erdos-743/initial-audit-results.json)
 - [Checkpoint 02](checkpoint-02.md): scope of recent claims, a path
   criterion for spoke-only transfers, and a fixed-packing spider extension.
 - [Exact spoke-path construction check](test_spoke_paths.py)

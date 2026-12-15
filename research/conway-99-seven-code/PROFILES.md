@@ -1,6 +1,6 @@
 # Short words in the kernel
 
-[Code reconstruction](README.md) · [Certificate](cuts.txt) · [Replay](check.py)
+[Code reconstruction](README.md) · [Certificate](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-seven-code/cuts.txt) · [Replay](check.py)
 
 Throughout $`K=\ker(I+2A-J)`$ over $`\mathbb F_7`$. Let $x$ be a word, $s$ its sum and $`c=4s`$. Let $n_i$ count sites of symbol $i$. For a vertex of symbol $a$, let $d_i$ count neighbors with symbol $i$. Indices range from 0 through 6 unless specified. Then
 
@@ -40,7 +40,7 @@ For nonzero indices $i,j$ use the following functions on a single profile. Their
 
 The last line counts ordered distinct pairs by a common neighbor, then adds adjacency. The other two follow from regularity and edge reversal.
 
-Each line of [cuts.txt](cuts.txt) gives an integer linear combination $F$ followed by a colon and the histograms to which it applies. Each string of six hexadecimal digits records $`n_1,\ldots,n_6`$ in order. For each listed histogram the verifier checks
+Each line of [cuts.txt](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-seven-code/cuts.txt) gives an integer linear combination $F$ followed by a colon and the histograms to which it applies. Each string of six hexadecimal digits records $`n_1,\ldots,n_6`$ in order. For each listed histogram the verifier checks
 
 ```math
 \sum_{a:n_a>0} n_a \min_{d\text{ allowed at }a} F(a,d)

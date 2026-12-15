@@ -6,7 +6,7 @@ Let $`P(t)=\mathop{\mathrm{per}}((1-t)J+tA)/d_n`$ for a doubly stochastic $A$, w
 | --- | --- |
 | Four | $7v/108$ by the [hand certificate](four.md) |
 | Five | $v/10$ by [29 squares](order5.json) |
-| Six | $v/400$ by [56 squares](order6.json) |
+| Six | $v/400$ by [56 squares](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/minc/hwang-curvature/order6.json) |
 
 Order two follows by expanding the quadratic, and [Hwang's original paper](https://doi.org/10.1080/03081089108818095) gives strict convexity in order three. At that order the second derivative can vanish at the midpoint. These finite cases and the [eventual theorem](README.md) leave a gap in the orders.
 

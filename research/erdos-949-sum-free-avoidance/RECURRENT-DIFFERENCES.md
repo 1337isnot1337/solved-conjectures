@@ -15,7 +15,7 @@ Let $V$ be a rational vector space of singular cardinality $`\kappa`$ with $`\mu
 
 Then $W$ contains an admissible set of size $`\kappa`$.
 
-In particular, take $W=V$. The multiplicities for different displacements may be unbounded below $`\kappa`$. This removes the uniformity assumption in the [thin-intersection result](THIN-INTERSECTIONS.md) for these vector spaces. The proof uses the [regular-cardinal result](../bounty-continuation-2026-11-21/erdos949/regular-cardinal.md) to supply the smaller admissible sets. For a general graph, small codegrees alone would not suffice at a singular cardinal.
+In particular, take $W=V$. The multiplicities for different displacements may be unbounded below $`\kappa`$. This removes the uniformity assumption in the [thin-intersection result](THIN-INTERSECTIONS.md) for these vector spaces. The proof uses the [regular-cardinal result](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-continuation-2026-11-21/erdos949/regular-cardinal.md) to supply the smaller admissible sets. For a general graph, small codegrees alone would not suffice at a singular cardinal.
 
 We prove a stronger statement allowing even $`\kappa`$ many exceptional displacements.
 

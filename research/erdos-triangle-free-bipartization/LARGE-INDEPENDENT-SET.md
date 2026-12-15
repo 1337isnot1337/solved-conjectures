@@ -4,7 +4,7 @@
 
 In particular, for $N$ ordinary vertices, this gives the Erdős bound of $`\lfloor N^2/25\rfloor`$ deletions whenever at least half the vertices form an independent set. It also applies if a vertex has degree at least $N/2$, since its neighbourhood is independent. There is no restriction on the chromatic number of the complement of the independent set. The full [Erdős problem](https://www.erdosproblems.com/23) remains open.
 
-[Certificate](large_independent_set.json) · [Checker](check_large.py) · [Source and audit record](INDEPENDENCE-AUDIT.md)
+[Certificate](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-triangle-free-bipartization/large_independent_set.json) · [Checker](check_large.py) · [Source and audit record](INDEPENDENCE-AUDIT.md)
 
 ## Why there is a parameter at the boundary
 
@@ -67,7 +67,7 @@ Write $t=u/m$. All tests depending on the unknown $u$ are affine in $t$. Their c
 
 Each term has a selector. A selector $-1$ means use the test with its parameter, and selectors $0,1$ mean multiply by $1-t,t$ respectively. The full score on any one state is therefore affine on the entire interval. There is no need for the sampling law to be the same at different values of $u$. For the actual law and the actual $u$ the score has nonnegative expectation. For each orbit separately, it suffices to check strict negativity of the orbit average at both endpoints.
 
-The [data](large_independent_set.json) use the [same encodings](INDEPENDENCE.md#reading-the-certificate), with the selector preceding each linear or cut entry and preceding the tag inside each square descriptor. The [checker](check_large.py) multiplies the scores by $470000$ for integer arithmetic and shares the state enumeration with [the first checker](check_independence.py). Run `python3 check_large.py`. With exact integers and rational averages, it reports
+The [data](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-triangle-free-bipartization/large_independent_set.json) use the [same encodings](INDEPENDENCE.md#reading-the-certificate), with the selector preceding each linear or cut entry and preceding the tag inside each square descriptor. The [checker](check_large.py) multiplies the scores by $470000$ for integer arithmetic and shares the state enumeration with [the first checker](check_independence.py). Run `python3 check_large.py`. With exact integers and rational averages, it reports
 
 ```text
 orbits 469 labelled states 67017
