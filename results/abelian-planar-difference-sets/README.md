@@ -2,7 +2,7 @@
 
 **Partial results on the prime-power conjecture.** The number of distinct orders through $X$ that admit a noncyclic group of numerical multipliers is [bounded](noncyclic.md) by $X^{3/5+o(1)}$. If the Sylow 3-subgroup is noncyclic, [the bound improves](counting.md) to $O(X^{1/3}\log X)$. Every numerical multiplier group [has at most nine elements with cube one](rank.md). The point group may be any finite abelian group. The case of cyclic numerical multiplier groups remains open.
 
-These are written proofs with no Lean formalization or independent review.
+A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
 
 [Proof and source audit](AUDIT.md) · [Arithmetic checks](AUDIT.md#author-checks) · [Research history](https://github.com/1337isnot1337/solved-conjectures/tree/598faa6ec1a759cda2b9e732f40e2c5ff917cb4c/research/abelian-planar-difference-sets)
 
@@ -128,4 +128,4 @@ Now $9\mid 2^k+1$ forces $3\mid k$ by the order of two modulo nine. Hence $c\equ
 
 For $g=3$ set $A=(a-1)/3$, $B=(b-1)/3$ and $C'=(c-1)/3$. Then $AB=C'(A+B+1)$ and $3\mid C'$, so at least one of $a,b$ is also 1 modulo nine. The change of variables does not preserve prime powers. In particular the previous divisibility argument does not extend.
 
-The reduction also leaves all examples with cyclic scalar Sylow 3-subgroup to be addressed. It is a necessary condition on a smallest counterexample, not an exclusion of arbitrary non-prime-power orders. Written research by OpenAI Codex for Cinna Davis, 14 December 2026. No independent review or Lean verification. See [the issue](https://github.com/1337isnot1337/solved-conjectures/issues/2441) for the bounded prior-art screen and its limits.
+The reduction also leaves all examples with cyclic scalar Sylow 3-subgroup to be addressed. It is a necessary condition on a smallest counterexample, not an exclusion of arbitrary non-prime-power orders. Written research by OpenAI Codex for Cinna Davis, 14 December 2026. See [the issue](https://github.com/1337isnot1337/solved-conjectures/issues/2441) for the bounded prior-art screen and its limits.

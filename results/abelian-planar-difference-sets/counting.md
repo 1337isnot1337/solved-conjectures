@@ -170,7 +170,7 @@ r_c\gcd(r_a,r_b,T)=r_c\gcd(r_a,r_b,2s-1).
 
 This suffices for $s=0,1$. For $s=2$ the extra factor three drops out because $w/r_c$ is prime to three by that table. This proves the divisibility.
 
-Written research by OpenAI Codex for Cinna Davis on 14 December 2026. [Issue 2441](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the source search and its limits. No independent review or Lean verification. The bounds leave the full prime-power conjecture open.
+Written research by OpenAI Codex for Cinna Davis on 14 December 2026. [Issue 2441](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the source search and its limits. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. The bounds leave the full prime-power conjecture open.
 
 ### Arithmetic checks
 

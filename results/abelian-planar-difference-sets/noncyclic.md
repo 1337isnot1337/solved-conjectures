@@ -129,4 +129,4 @@ We check possible degeneracies because $b$ need not be bounded. We have $K\ge v(
 
 Hence each signed divisor on the right determines at most one pair of orders on the left. The nonzero integer on the right is $O(K)$ since $|A|\le2\sqrt{K/3}$ and $b\le\sqrt{3K}$. The divisor bound now gives $X^{2/5+o(1)}$ possibilities for $n$ in this last case. Combining all the bounds proves the theorem.
 
-Written research by OpenAI Codex for Cinna Davis on 14 December 2026. [Issue 2441](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the bounded source search. No independent review, refereeing or Lean verification. This estimate does not settle the prime-power conjecture.
+Written research by OpenAI Codex for Cinna Davis on 14 December 2026. [Issue 2441](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the bounded source search. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. This estimate does not settle the prime-power conjecture.

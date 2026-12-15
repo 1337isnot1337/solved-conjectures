@@ -79,7 +79,7 @@ For odd $k$ write $4h^3=b^2+3k^2$ with $b$ the trace. If $k=3$, then $4h^3=b^2+2
 
 If $k=1$, then $v((|b|-1)/2)=h^3$. By the [Nagell–Ljunggren result for this equation, Lemma 1.5](https://assets-eu.researchsquare.com/files/rs-2546565/v1_covered_e95bcc3c-2a60-41fb-b7d6-f15b92782a48.pdf?c=1694099298#page=5), $h=7$ and $m_x=2$. The axis orders $m_y$ are all congruent modulo three by counting orbits of $n$ on the axis difference sets outside their common intersection with $C$. Hence all other orders are at least five by coprimality. All other $h_y$ are therefore at least 31. Returning to the sine bound gives $k\le4\cdot7/31+7^{-3}\lt1$, again impossible.
 
-This proves the rank bound. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the scope of the source search. Written argument by OpenAI Codex for Cinna Davis, 14 December 2026. No independent review, refereeing or Lean verification.
+This proves the rank bound. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2441) records the scope of the source search. Written argument by OpenAI Codex for Cinna Davis, 14 December 2026. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
 
 ### Reproducible arithmetic checks
 
