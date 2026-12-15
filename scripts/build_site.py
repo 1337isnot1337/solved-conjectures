@@ -251,6 +251,7 @@ PARTIAL_CATEGORIES = {
     "niho-four-values": "Combinatorics",
     "conway-99-transport": "Graph theory and discrete geometry",
     "shallit-divisibility": "Number theory, packing and partitions",
+    "cerny-two-positions": "Combinatorics",
     "terwilliger-graph-finiteness": "Graph theory and discrete geometry",
     "erdos-609-short-odd-cycles": "Graph theory and discrete geometry",
     "erdos-1158-affine-boxes": "Graph theory and discrete geometry",
@@ -316,6 +317,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
     "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",
     "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Square-lattice hard-core model (partial)": "hard-core-square",
     "Periodic De Gregorio regularity": "de-gregorio-circle",
     "Binary symmetric channel reliability": "bsc-reliability",
     "Trifference and the weighted fourth moment (partial)": "trifference",
@@ -804,6 +806,7 @@ STATUS_LABEL_SLUGS = {
     "Rank and affine obstructions for the Erdős box problem": "erdos-1158-affine-boxes",
     "Fishburn’s regular-polygon threshold": "fishburn-polygon-rigidity",
     "Shallit’s divisibility problem for finite automata": "shallit-divisibility",
+    "Černý’s conjecture for swaps and directed three-cycles (partial)": "cerny-two-positions",
     "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture with seven orders remaining": "wild-number-complete-graphs",
 }
 
