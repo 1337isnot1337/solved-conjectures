@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Cycles inside deficient in-neighborhoods
+
+The [Caccetta–Häggkvist supplement](results/caccetta-haggkvist/deficient-in-neighborhoods.md) localizes the triangle criterion to deficient predecessors of one vertex. [Cyclic descent](results/caccetta-haggkvist/cyclic-support-descent.md) rules out a specified support structure in a smallest example. The [review and checks](results/caccetta-haggkvist/INCOMING-AUDIT.md) record the degree hypotheses. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/302) remains open. The ranked results are unchanged.
+
 ## 15 December 2026 — Signed triples in trifferent codes
 
 The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.

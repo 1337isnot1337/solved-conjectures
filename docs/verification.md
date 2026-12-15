@@ -333,6 +333,8 @@ dependencies and proof scope are separate from the site checks.
 
 [Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Check product periods, exact nonnormal coset return lifting, and the equality defect identity. Direct written self-audit only.
 
+For the [in-neighborhood and descent arguments](../results/caccetta-haggkvist/INCOMING-AUDIT.md), run `python3 -I -B results/caccetta-haggkvist/check_deficient_intervals.py` and `python3 -I -B results/caccetta-haggkvist/check_cyclic_descent.py`. The [interval](../results/caccetta-haggkvist/check_deficient_intervals.py) and [support](../results/caccetta-haggkvist/check_cyclic_descent.py) checks test the recurrence through length 101 and the attachment, gap and displacement bounds at orders 4, 7, 10 and 13. The proofs apply to arbitrary orders under their stated hypotheses.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.

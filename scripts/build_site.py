@@ -308,6 +308,7 @@ STATUS_LABEL_SLUGS = {
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
+    "Caccetta–Häggkvist conjecture (partial)": "caccetta-haggkvist",
     "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",

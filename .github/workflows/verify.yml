@@ -128,6 +128,11 @@ jobs:
       - name: Check Ramsey covering bounds and inverse identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v551,') }}
         run: python3 -I -B results/erdos-77-ramsey-limit/check.py
+      - name: Check deficient in-neighborhoods and cyclic support descent
+        if: ${{ !contains(steps.scope.outputs.skip, ',v560,') }}
+        run: |
+          python3 -I -B results/caccetta-haggkvist/check_deficient_intervals.py
+          python3 -I -B results/caccetta-haggkvist/check_cyclic_descent.py
       - name: Check the three-uniform jump restrictions
         if: ${{ !contains(steps.scope.outputs.skip, ',v012,') }}
         run: |
