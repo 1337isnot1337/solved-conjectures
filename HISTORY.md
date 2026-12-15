@@ -4,6 +4,18 @@
 
 The [matroid theorem](results/stanley-pure-o-sequence/) proves Stanley purity at sufficiently large cogirth and across flats meeting explicit size or cogirth hypotheses when the contraction is laminar. It includes arbitrary rank-two contractions. A separate half-weight criterion covers all matroids containing a spanning projective geometry. This is an unranked partial result. [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) remains open.
 
+## 14 December 2026 — Saxton–Yu’s permanent conjecture
+
+The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
+
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
+## 14 December 2026 — Unused Lean certificates moved to a release
+
+The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -11,6 +23,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
+
+## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
+
+[Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
 
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
