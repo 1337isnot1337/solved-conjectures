@@ -203,6 +203,10 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
           python3 results/gyarfas-sumner-set-defined/hasse/check.py
+      - name: Check comb extensions and first-contact switches for Gyárfás–Sumner
+        if: ${{ !contains(steps.scope.outputs.skip, ',v511,') }}
+        run: |
+          python3 -I -B -O results/gyarfas-sumner-set-defined/combs/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v032,') }}
         run: |
@@ -1157,6 +1161,9 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
+        run: python3 -I -B results/square-lattice-saw/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
@@ -1220,6 +1227,12 @@ jobs:
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
+      - name: Check affine supports and cubic coefficients for abelian planar difference sets
+        if: ${{ !contains(steps.scope.outputs.skip, ',v544,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_rank.py
+      - name: Check divisor identities for numerical multiplier groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v545,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_counting.py
       - name: Check finite fields and exponent bounds for perfect differences
         if: ${{ !contains(steps.scope.outputs.skip, ',v233,') }}
         run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
@@ -1698,6 +1711,9 @@ jobs:
       - name: Check the Markoff collision identities and bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: python3 -B results/markov-uniqueness/check_power.py
+      - name: Check sharp examples and clearing identities for Koiran’s real tau problem
+        if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
+        run: python3 -I -B results/koiran-real-tau/check.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
