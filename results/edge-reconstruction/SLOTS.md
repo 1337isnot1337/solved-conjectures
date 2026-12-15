@@ -2,7 +2,7 @@
 
 [ProofAtlas 407](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w045049-edge-reconstruction-conjecture)
 · [Issue 2444](https://github.com/1337isnot1337/solved-conjectures/issues/2444)
-· [Notation and dichotomy](CORE.md)
+· [Notation and move rule](CORE.md)
 
 Assume $q=0$ in a hypothetical equal-deck pair **and** that at least
 one second layer contains an edge. The [move rule](CORE.md#what-stays-fixed-in-a-move)

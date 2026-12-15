@@ -1,4 +1,4 @@
-# A choice between a path and a common induced graph with movable attachments
+# Symmetry bounds for movable attachments
 
 [ProofAtlas 407](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w045049-edge-reconstruction-conjecture)
 · [Issue 2444](https://github.com/1337isnot1337/solved-conjectures/issues/2444)

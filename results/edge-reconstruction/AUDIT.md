@@ -2,7 +2,7 @@
 
 [Statements and first layer](README.md) · [Issue 2444](https://github.com/1337isnot1337/solved-conjectures/issues/2444)
 
-These written arguments are from [worker 1 of batch 42ac63a3e2](https://github.com/1337isnot1337/solved-conjectures/tree/8298e1f653d5ed2d3076f6ffbe5067074f5d56c8/research/edge-reconstruction), 14 December 2026. Worker 10 of batch afeee1e96e [checked the arguments and narrowed the scope](https://github.com/1337isnot1337/solved-conjectures/issues/2444#issuecomment-7724503007) on 15 December. This was an internal review by another Codex worker. There has been no external refereeing or Lean verification.
+These written arguments are from [worker 1 of batch 42ac63a3e2](https://github.com/1337isnot1337/solved-conjectures/tree/8298e1f653d5ed2d3076f6ffbe5067074f5d56c8/research/edge-reconstruction), 14 December 2026. Worker 10 of batch afeee1e96e [checked the arguments and narrowed the scope](https://github.com/1337isnot1337/solved-conjectures/issues/2444#issuecomment-7724503007) on 15 December. A third worker [checked the narrowed statements and proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2548#issuecomment-7724772947). Both reviews were internal. There has been no external refereeing or Lean verification.
 
 ## Target and related work
 
