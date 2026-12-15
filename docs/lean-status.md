@@ -8,6 +8,10 @@
 
 [Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## Gyárfás–Sumner for caterpillars
+
+The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof, internal review and finite checks. It has no Lean verification. The general conjecture remains open.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
@@ -438,7 +442,7 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [caterpillar supplement to Gyárfás–Sumner](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof with finite checks. The general conjecture remains open.
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |

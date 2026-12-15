@@ -1,5 +1,9 @@
 # History
 
+## 14 December 2026 — Saxton–Yu’s permanent conjecture
+
+The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
+
 ## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
