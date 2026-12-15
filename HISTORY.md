@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Routing two positions in synchronizing automata
+
+The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.

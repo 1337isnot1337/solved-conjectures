@@ -2142,6 +2142,9 @@ jobs:
       - name: Check regular divisors and modular endings in automatic relations
         if: ${{ !contains(steps.scope.outputs.skip, ',v442,') }}
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check two-position routing for swaps and directed three-cycles
+        if: ${{ !contains(steps.scope.outputs.skip, ',v552,') }}
+        run: python3 -I -B results/cerny-two-positions/check_two_positions.py
       - name: Check the cycle identities in Terwilliger's finiteness problem
         if: ${{ !contains(steps.scope.outputs.skip, ',v443,') }}
         run: python3 results/terwilliger-graph-finiteness/check_cycles.py
