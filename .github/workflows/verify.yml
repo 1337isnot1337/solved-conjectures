@@ -200,6 +200,9 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
           python3 results/gyarfas-sumner-set-defined/hasse/check.py
+      - name: Check comb extensions and first-contact switches for Gyárfás–Sumner
+        if: ${{ !contains(steps.scope.outputs.skip, ',v511,') }}
+        run: |
           python3 -I -B -O results/gyarfas-sumner-set-defined/combs/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v032,') }}
