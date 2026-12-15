@@ -1,6 +1,6 @@
 # Audit of the connected 2-plex transfer
 
-This is a written self-audit of the [binary deletion argument](README.md) and [affine partition theorem](TRANSFER.md), 14 December 2026. No independent mathematical review or Lean verification. The [research commit](https://github.com/1337isnot1337/solved-conjectures/commit/4cd63795fc59c24888c439aee7524d5d64a8c014) also contains a separate reduction for general arrays. The publication covers only the block theorems.
+This is a written self-audit of the [binary deletion argument](README.md) and [affine partition theorem](TRANSFER.md), 14 December 2026. The 15 December publication check below covers the subsequent internal review. No Lean verification. The [research commit](https://github.com/1337isnot1337/solved-conjectures/commit/4cd63795fc59c24888c439aee7524d5d64a8c014) also contains a separate reduction for general arrays. The publication covers only the block theorems.
 
 ## Target and sources
 
