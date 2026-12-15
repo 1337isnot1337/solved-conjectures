@@ -2027,6 +2027,9 @@ jobs:
       - name: Check graph packing probabilities with centered triangle weights
         if: ${{ !contains(steps.scope.outputs.skip, ',v507,') }}
         run: python3 results/bec-matched-triangle-factors/check_triangle_stability.py
+      - name: Check GNRS edge-sum estimates
+        if: ${{ !contains(steps.scope.outputs.skip, ',v539,') }}
+        run: python3 -I -B results/gnrs-edge-sums/check.py
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
