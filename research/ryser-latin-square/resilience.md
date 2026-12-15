@@ -81,7 +81,7 @@ These choices work while at most $`10^{-4}n`$ vertices in total are unavailable,
 
 **The template.** Use [Montgomery's robustly matchable bipartite graph, as stated in Müyesser–Pokrovskiy, Lemma 5.17](https://arxiv.org/pdf/2204.09666v3#page=33). For all large $h$ it has maximum degree 100, a left set of size $`3h`$ and right sets $`Y,Y'`$ each of size $`2h`$. The left set can be matched perfectly to $Y$ together with **any** $h$ members of $`Y'`$.
 
-Use a separate copy for each part with $`h=M-k`$. On the right identify $`Y'`$ with the $M$ pool pairs in that part and $`2h-M`$ fresh pairs. For $Y$ take $`2h`$ more fresh pairs. Reserve all right sets before building the switches. At each left vertex apply the bounded-list construction to the pairs in its neighborhood, using fresh auxiliary sets across all vertices and parts. There is always enough room. The total number of vertices removed or used at any stage is bounded by
+Use a separate copy for each part with $`h=M-k`$. As $`h\le M\le 2h`$, restrict $`Y'`$ to just $M$ positions before assigning any vertices. Delete the other $`2h-M`$ positions and their incident edges. Every $h$-subset of the retained positions is still an eligible choice in the original graph. In particular no left vertex is isolated. Identify the retained positions with the $M$ pool pairs in that part. For $Y$ take $`2h`$ fresh pairs. Reserve exactly these $`M+2h`$ pairs per part before building the switches. At each left vertex apply the bounded-list construction to the pairs in its neighborhood, using fresh auxiliary sets across all vertices and parts. There is always enough room. The total number of vertices removed or used at any stage is bounded by
 
 ```math
 3\delta n+24h+3\cdot 3h\cdot600\lt 10^{-4}n.

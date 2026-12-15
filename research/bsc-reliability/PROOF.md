@@ -41,6 +41,8 @@ and the same identity holds with both limsups replaced by liminfs. For a channel
 
 Thus optimizing the pair bound is exponentially exact throughout the subcritical regime. Evaluating that optimum at all low rates remains open.
 
+[Section 6](#6-sharp-order-on-a-subcritical-interval) proves a third unconditional theorem, determining the polynomial factor in the optimal error on an explicit interval. Section 7 gives a separate conditional application.
+
 ## 1. A one-bit inequality
 
 Use the constants
@@ -217,7 +219,119 @@ At $R=R_c$, take any fixed $t\lt s\lt 1/2$ and condition the noise on weight $`\
 
 Finally the probability of receiving a particular other word under crossover $q$ equals $`(1-q)^n z^{d(x,x')}`$. Summation gives $`U_n^*=(1+z)^{-n}S_n^*`$, proving the detection statement.
 
-## 6. Conditional consequence for the known linear interval
+## 6. Sharp order on a subcritical interval
+
+**Theorem 3.** Let $`\tau=1/2-\sqrt z/(1+z)=1/2-\sqrt{q(1-q)}`$ and $R_1=h(\tau)$. For $`0\lt R\lt1`$ and $`M=\lceil 2^{nR}\rceil`$, use the minima from Theorem 2 with this size and define the energy ratio
+
+```math
+B_n(R)=\frac{S_n^*}{M\,2^{-na}}=\frac{U_n^*}{M\,2^{-n}}.
+```
+
+For every fixed $`R_1\lt R\lt 1`$, $`1-e^{-\Omega(n)}\le B_n(R)\le 1`$. At $R=R_1$ the liminf of this ratio is at least $1/2$. In particular, whenever $`R_1\le R\lt R_c`$, Theorem 2 gives
+
+```math
+P_n^*=\Theta_{p,R}\left(n^{-1/2}2^{-n(a-R)}\right).
+```
+
+The interval can be empty. For example, at $p=1/10$ it is nonempty since $z=3/5$, $R_1$ is about $0.118$ and $R_c$ about $0.189$. The exponent on this interval is classical. Here we obtain the order including the power of $n$.
+
+### A lower bound by stopping twice
+
+Use the continuous-time random walk $X_s$ on the binary cube starting at zero, flipping each coordinate independently at rate one. In this section $T=-(\ln z)/2$ and $|u|$ denotes Hamming weight. For a fixed vertex $v$ of weight $j$ let
+
+```math
+b_s(j)=\Pr(X_s=v)=
+\left(\frac{1-e^{-2s}}2\right)^j
+\left(\frac{1+e^{-2s}}2\right)^{n-j}.
+```
+
+In particular $`b_T(0)=2^{-na}`$. For $`\chi_v(u)=(-1)^{v\cdot u}`$ the characteristic function is $`F_s(u)=\mathbb E\chi_{X_s}(u)=e^{-2s|u|}`$. Our desired kernel is $F_T$.
+
+Fix an integer $`1\le k\le n/2`$. Write $H$ for the first time the walk has weight $k$, $\mu$ for its law, and $K(u)$ for the average of $\chi_v(u)$ over vertices of weight $k$. By symmetry the hitting vertex is uniform there conditional on the hitting time. Put $`A_s(u)=\mathbb E[\chi_{X_s}(u)\mathbf1_{\{H\gt s\}}]`$. The strong Markov property and multiplication of characters give
+
+```math
+F_s=A_s+K\int_0^s F_{s-r}\,d\mu(r).
+```
+
+Substitute this identity once in the integral at time $T$. Then
+
+```math
+\begin{aligned}
+f&=A_T+K\int_0^T A_{T-r}\,d\mu(r),\\[3pt]
+F_T-f&=K^2\int_{r+s\le T} F_{T-r-s}\,d\mu(r)\,d\mu(s)\ge 0
+\end{aligned}
+```
+
+pointwise. The second stop measures displacement **from the first hitting vertex**. The two waiting times are independent copies of $H$. Every character coefficient of $f$ is nonnegative, since products of characters are characters. Its constant coefficient is $`\widehat f(0)=\Pr(X_T=0,H\gt T)`$. The second term of $f$ has zero constant coefficient because the weights $k$ and strictly less than $k$ cannot cancel. Therefore
+
+```math
+S(C)\ge\frac1M\sum_{x,x'\in C}f(x+x')-f(0)
+\ge M\widehat f(0)-f(0).
+```
+
+Addition here is modulo two. The last step drops nonnegative multiples of squared character sums.
+
+Write $`V=\sum_{j=0}^{k-1}\binom nj`$. The first term of $f(0)$ is at most $Vb_T(0)$. The hitting density at time $s$ is at most $`n\binom n{k-1}b_s(k-1)`$ by counting all jumps from weight $k-1$ to weight $k$. Since $b_s$ is decreasing in its weight argument,
+
+```math
+b_s(k-1)A_{T-s}(0)
+\le\sum_{j=0}^{k-1}\binom nj b_s(j)b_{T-s}(j)
+\le b_T(0).
+```
+
+The last bound uses convolution at the origin. Thus for every code,
+
+```math
+\frac{S(C)}{M b_T(0)}
+\ge \Pr\left(\max_{0\le s\le T}|X_s|\lt k\,\middle|\,X_T=0\right)
+-\frac{(1+nT)V}{M}. \tag{5}
+```
+
+### Maximum weight under the return condition
+
+Condition on $X_T=0$. The coordinates are still independent as processes. At each time $s$ the weight $W_s=|X_s|$ has binomial law with parameter
+
+```math
+m(s)=\frac{(1-e^{-2s})(1-e^{-2(T-s)})}{2(1+e^{-2T})}.
+```
+
+The unique maximum of $m$ occurs at $s_0=T/2$ and equals $\tau$. Under the conditioning, a zero bit flips at rate $\tanh(T-s)$ and a one bit flips at rate $\coth(T-s)$ for $s\lt T$. These follow by multiplying the original rate by the ratio of the two return probabilities after and before a jump.
+
+For $R\gt R_1$ choose $`\tau\lt\kappa\lt 1/2`$ with $h(\kappa)\lt R$ and take $`k=\lfloor n\kappa\rfloor`$. The probability of reaching $k$ is bounded by the expected number of upward crossings, at most $`nT\Pr(\mathrm{Bin}(n,\tau)\ge k-1)`$ since the upward rate is at most $n$. This is exponentially small by the binomial tail bound. The volume term in (5) is also exponentially small by $`V\le 2^{nh(k/n)}`$. The random subset estimate in Section 5 gives $B_n(R)\le1$.
+
+For $R=R_1$ take $`k=\lfloor n\tau-n^{1/3}\rfloor`$. The volume term still tends to zero because $h'(\tau)>0$. We show that under the conditioning
+
+```math
+\frac{\max_s W_s-n\tau}{\sqrt n}
+\ \longrightarrow\ \mathcal N(0,\tau(1-\tau))
+\quad\text{in distribution}.
+```
+
+Here are details for passing from the midpoint to the maximum. On $`[0,3T/4]`$, the two rates per bit are bounded. Subtract the mean from the weight and divide by $\sqrt n$ to get $Z_s$. The compensated jump process gives
+
+```math
+Z_s=N_s-\int_0^s(\tanh(T-r)+\coth(T-r))Z_r\,dr.
+```
+
+Indeed the drift of the unscaled weight is $`(n-W_s)\tanh(T-s)-W_s\coth(T-s)`$, and the mean satisfies the averaged drift equation. The martingale $N$ starts at zero and has expected squared increments at most $C|s-r|$ since the squared jump size is $1/n$ and the total rate at most $Cn$. Doob's squared maximal inequality followed by Gronwall's inequality gives $`\mathbb E\sup_s |Z_s|^2=O(1)`$ on this interval. Time reversal of the conditioned walk preserves its law by symmetry of transition probabilities, so this bound holds on the entire interval. On $`[s_0-\delta,s_0+\delta]`$ for $`0\lt\delta\lt T/4`$, applying the same maximal inequality to increments from the left endpoint and bounding the drift integral by $`O(\delta)\sup_s|Z_s|`$ gives
+
+```math
+\mathbb E\sup_{|s-s_0|\le\delta}|Z_s-Z_{s_0}|^2=O(\delta+\delta^2).
+```
+
+For fixed $\delta$ the deterministic mean outside that neighborhood is below the maximum by a positive multiple of $n$, so with probability tending to one the maximum lies inside it. There the mean is at most $n\tau$. Letting $\delta$ decrease to zero shows that the maximum exceeds $W_{s_0}$ by $`o_{\Pr}(\sqrt n)`$. The binomial central limit theorem at $s_0$ proves the assertion. The probability in (5) consequently tends to $1/2$, as required.
+
+More generally, for fixed real $b$ and $`R_n=R_1+b/\sqrt n`$, take $`k=\lfloor n\tau+b\sqrt n/h'(\tau)-n^{1/3}\rfloor`$. Concavity of $h$ gives $`nh(k/n)\le nR_n-h'(\tau)n^{1/3}`$, so (5) gives
+
+```math
+\liminf_{n\to\infty}B_n(R_n)
+\ge\Phi\left(\frac{b}{h'(\tau)\sqrt{\tau(1-\tau)}}\right)
+```
+
+with $\Phi$ the standard normal distribution function. This is a one-sided estimate in a shrinking rate interval.
+
+
+## 7. Conditional consequence for the known linear interval
 
 This section alone uses an external, unverified result. Assume the energy formula in [Agentic Information Theory, 12 December 2026, Claim 2](https://github.com/gokhanmergen/agentic-information-theory/blob/c47d6eab75d1b6cc0be94bf94e6717323bde902e/attempts/bsc-reliability-function/2026-12-12-codex-parallel-r1-b.md). It uses the function $J$ of [Salmon, equation (1.1)](https://arxiv.org/pdf/2610.21263v1), the asymptotic rate of the binary Delsarte linear program for minimum distance. Put
 

@@ -6,27 +6,29 @@ Let $H$ be a finite clutter of rank at most three with the packing property.
 The **link** of a vertex $x$ here is the graph of pairs that form a triple
 with $x$. Write $m_x$ for its matching number.
 
-**Partial theorem.** Either of the following conditions implies the max-flow
-min-cut property (MFMC) for $H$, with no bound on its size or capacities.
+**Partial theorem.** Any of the following conditions implies the max-flow
+min-cut property (MFMC) for $H$, for all nonnegative integer capacities.
 
 1. Some set of at most three vertices meets every triple. It need not meet
    any of the shorter edges.
 2. Every link has matching number at most three. Here even the number of
    pairwise disjoint triples can be arbitrarily large.
+3. The ground set has at most 15 vertices.
 
 **General reduction in rank three.** It suffices to test the weights
 obtained by halving the vertex degrees in certain families of triples of
 $H$. The family must be linear (two triples share at most one vertex),
 have all degrees even, have no nonempty proper subfamily with all degrees
-even, and have covering number at least four. In particular, on $n$
+even, and have covering number at least four. It cannot contain three
+triples meeting in pairs at three different vertices. In particular, on $n$
 vertices it suffices to test integer weights satisfying
 
 ```math
 0\le w_x\le\min\left\{\left\lfloor m_x/2\right\rfloor,
-\left\lfloor (n-3)/4\right\rfloor\right\}
+\left\lfloor (n-4)/6\right\rfloor\right\}
 ```
 
-for every vertex when $n\ge 3$. A failed test can always be witnessed by
+for every vertex when $n\ge 4$. A failed test can always be witnessed by
 a half-integral optimum fractional packing. This last assertion concerns
 the existence of a witness if MFMC fails. It does not assert
 half-integrality at every weight.
@@ -190,65 +192,106 @@ The symmetric assertion holds through $u$ in $P_u$.
 
 Call a vertex heavy if its weight is at least two. Some heavy vertex
 exists by the packing property. For any such $h$, the $2w_h$ triples
-through $h$ use $4w_h$ distinct other vertices by linearity. They
-avoid $u,v$ by the unit-weight observation. This proves both bounds
-in the displayed test and the assertion about links, since these
-triples give a matching of size $2w_h$ in the link of $h$. The bounds
-for unit vertices follow from linearity and the existence of $h$.
-Upon returning from $G$ to $H$, extend the weights by zero. This
-preserves the two optima and can only increase the available link
-matching numbers.
+through $h$ use $4w_h$ distinct other vertices by linearity.
+Thus $m_h\ge 2w_h$, and the same link bound holds
+for every vertex by linearity. Upon returning from $G$ to $H$,
+extend the weights by zero. This preserves the two optima and can
+only increase the available link matching numbers.
 
-## Why three vertices cannot meet all the witness triples
+## No triangle with three different intersections
 
-For a heavy vertex $h$, choose a triple of $P_v$ through $h$. Its
-mate contains the triple and $v$, so $w_h+3\le t+1$ and $t\ge4$.
+Suppose three members of $S$ meet in pairs at three distinct vertices.
+By linearity their union consists of these three shared vertices
+and three private ones. Denote the set of shared vertices by $D$.
 
-Suppose $K$ of size at most three meets every triple in $S$. By the
-half-packing, $w(K)\ge t$, so $K$ has a heavy vertex. It has at least
-two unit vertices. Indeed, if both $u,v$ are present this is immediate.
-Otherwise one of them is absent, and its two triples require distinct
-unit vertices in $K$. Hence $K$ consists of a heavy $h$ and two unit
-vertices. The preceding bound forces $w_h=t-2$.
+For each shared vertex, take an original minimum cover through it.
+This cover meets each of the three triples exactly once. Hence it
+restricts on their union to that shared vertex and the private vertex
+of the opposite triple. These three pairs partition the six vertices.
+Every edge of $G$ inside the union has to meet each pair, so has size
+three and takes exactly one vertex from each pair.
 
-Put $k=w_h$. The packing $P_v$ has two triples through $v$ and $k$
-through $h$. These groups are disjoint and exhaust $P_v$, and likewise
-with $u$ in $P_u$. For an edge $`E=\{h,a,b\}`$ of $P_v$, its
-mate contains $h,a,b,v$. These vertices already cost at least
-$k+3=t+1$. Hence $a,b$ have weight one and
+Restrict $G$ to the six vertices by deletion. The three triples have
+empty common intersection, so by the packing property this restriction
+contains two disjoint edges. They are complementary transversals of
+the three pairs. There are only four complementary pairs of transversals.
+Three involve the three original triples, respectively, and are impossible.
+Indeed the mate of any one of those triples restricts to precisely that
+triple, since it already meets the other two at the shared vertices.
+It forbids the complementary edge.
+
+Consequently $D$ itself is an edge. Every original minimum cover hits
+$D$ exactly once, since any two of its vertices occur together on one
+of the three triples. Thus $D$ has a mate containing it. That mate hits
+each of the three original triples at least twice, so its incidence count
+on $S$ is at least $2t+3$, exceeding $2(t+1)$. This proves the exclusion.
+
+Fix any vertex $x$. Its $2w_x$ triples have $4w_x$ distinct neighbors
+of $x$ in total. Each neighbor occurs on another triple, since its degree
+is even. These additional triples avoid $x$ and are all distinct. Indeed
+one such triple taking two neighbors would either repeat a pair or form
+the triangle just excluded. Therefore
 
 ```math
-B_E=\{h,a,b,v\}.
+2t\ge 2w_x+4w_x,\qquad w_x\le t/3.
 ```
 
-The two edges through $u$ in $P_u$ avoid $h,v$, so they must meet this
-cover at $a,b$. Their outside vertices are distinct. As $E$ ranges
-over the $k$ edges through $h$, the resulting $2k$ vertices are distinct
-by unit capacity. They lie among the four outside vertices of the two
-edges through $u$ in $P_u$. Hence $k=2$, since $h$ is heavy.
+In particular $t\ge6$ since a heavy vertex exists. Three vertices
+cannot meet every member of $S$. Such a set must include at least two
+unit vertices, either $u,v$ themselves or two distinct neighbors of
+a missing one of them. Its weight is at most $2+t/3$, strictly less
+than the half-packing value $t$.
 
-Write $X$ for the four outside vertices on the $h$ edges of $P_v$
-and $Y$ for those on the $v$ edges. These are disjoint and exhaust
-the vertices outside $`\{h,u,v\}`$ by saturation and unit weights.
-We just proved that the $u$ edges of $P_u$ use precisely $X$, so its
-$h$ edges use precisely $Y$.
+## Counting independent minimum covers
 
-On $`X\cup\{h,u\}`$, take the two $h$ edges from $P_v$ and the two
-$u$ edges from $P_u$, each with coefficient one half. This gives a
-unit-capacity fractional packing of value two. Every cover of this
-deletion restriction has size at least two, so the packing property
-gives two disjoint edges there. The same argument on
-$`Y\cup\{h,v\}`$ gives two more. The restrictions share only $h$,
-of capacity two. Together the four edges realize $t=4$, the final
-contradiction.
+Let $N$ be the number of vertices of $G$. The $2t$ incidence rows of
+$S$ are independent over the reals. Their products with the transposed
+matrix of their mates give $J+2I$, the all-ones matrix plus twice the
+identity, which is invertible.
+
+Let $b$ be the dimension of the real span of all minimum cover vectors.
+The incidence matrix of $S$ sends every such vector to the all-ones
+vector. Its kernel thus has dimension at least $b-1$, giving
+
+```math
+N\ge 2t+b-1.
+```
+
+Choose $b$ minimum covers forming a basis of that span. The label of
+each vertex has a nonempty trace on this basis. Otherwise its coordinate
+would vanish on every minimum cover. Moreover equal traces imply equal
+labels, since the two coordinate functionals agree on the span.
+
+A heavy vertex has a unique label by the equal-label result. Its label
+cannot be inclusion-minimal. Thus it properly contains another label,
+and the two traces are also properly nested. In particular every heavy
+vertex belongs to at least two basis covers.
+
+Suppose $b\le4$. Each member of $S$ meets each basis cover once, so its
+three nonempty traces partition the basis. At most one vertex on the
+triple can be heavy. Four distinct triples, the two through $u$ and the
+two through $v$, have no heavy vertex. If $r$ is the number of heavy
+vertices, counting heavy incidences gives
+
+```math
+2(3t-N+r)=2\sum_{x:\,w_x\ge2} w_x\le 2t-4.
+```
+
+For $r\ge2$ this gives $N\ge2t+4$. For $r=1$ the sole heavy vertex has
+weight at most $t/3$, so $N\ge 3t-t/3+1\ge 2t+4$ since $t\ge6$.
+When $b\ge5$ the kernel bound already gives the same conclusion.
+
+Thus $n\ge N\ge2t+4\ge16$ and $w_x\le (n-4)/6$. Together with the
+link matching bound this proves the stated test. For $n$ below 16
+there is no counterexample in rank at most three.
 
 ## Scope and checks
 
 This is a written argument with a self-check, without independent review
 or Lean verification. The proof permits shorter edges. It uses rank three
 to force a mate to contain the whole tight edge, and tracks the adjacent
-interior weights separately at the two endpoints. In the last step the
-packing property is applied to vertex deletions, without assuming it for
+interior weights separately at the two endpoints. In the triangle argument the
+packing property is applied to a vertex deletion restriction, without assuming it for
 arbitrary subfamilies of edges.
 
 The bounded search on 14 December included the issue and catalogue checks
@@ -259,7 +302,7 @@ and three-uniform variants. The cover-two theorem above, the
 [uniform case with edge size two below the ground set size](https://arxiv.org/abs/2510.15864)
 do not cover the statement here. No claim of exhaustive priority is made.
 
-This proves the reduction and both sufficient conditions. It leaves open
+This proves the reduction and the three sufficient conditions. It leaves open
 whether a linear family as above with a vertex of degree at least four
 can ever witness failure inside a rank-three clutter with the packing
 property. A packing may use edges outside the family. In particular the

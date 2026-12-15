@@ -13,6 +13,11 @@ slope before saturation. We do not establish that restriction in general.
 A [second argument](endpoint-commutator.md) bounds the mixing window by
 the discrepancy between extending a common segment at its two ends.
 
+The [radial profile theorem](radial-profiles.md) identifies the limiting
+curves in square-root windows and transfers them through growing covers.
+The [converse construction](profile-realization.md) realizes every such
+curve from a chosen vertex of a regular expander, without transitivity.
+
 ## Question and notation
 
 Consider finite connected undirected vertex-transitive graphs of order

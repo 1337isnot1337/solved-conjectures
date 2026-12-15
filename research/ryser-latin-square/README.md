@@ -1,5 +1,13 @@
 # Ryser’s Latin square conjecture
 
+**14 December 2026, odd-order obstruction.** A [many-character theorem](many.md)
+forces arbitrarily many nearly orthogonal approximate characters in any
+sequence of odd Latin squares without transversals whose orders tend to
+infinity. It uses [finite abelian sum correction](correction.md) and
+[matching within fibers](fibers.md). See the [audit](many-audit.md) for
+even counterexamples to this conclusion and the finite checks. The case
+of unboundedly many approximate characters remains open.
+
 **14 December 2026, inverse theorem.** A large Latin square with no transversal
 must have [nearly unbiased unit-circle labels](phases.md) on its three parts.
 Row times column predicts symbol with mean squared error of order at most

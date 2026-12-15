@@ -88,3 +88,36 @@ equations only. The example with factor 145 comes from Webster
 Heffern's even local test. [The earlier script](verify.py) reproduced
 the five cofactor certificates with 19 intervals. Neither script
 checks the universal inequalities or proves uniqueness.
+
+## Handoff on 14 December 2026 UTC
+
+[ProofAtlas rank 470](https://www.proofatlas.ai/open-problems/#problem-uniqueness-conjecture-for-markov-numbers)
+asks whether two sorted positive Markoff triples with the same maximum
+must coincide. The [proof at 1682e46ae](https://github.com/1337isnot1337/solved-conjectures/commit/1682e46ae643ef8296be557ddb53e4c189fcb62e)
+is partial. Both factors of the forced coprime split of the odd part
+must exceed the maximum raised to 12/41. For each companion, three
+times the maximum plus or minus two, removing any odd prime power
+divisor leaves a cofactor whose eleventh power times ten to the
+twelfth is at least the maximum.
+
+The new [standard-library checker](check_interpolation.py) is the
+interpolation version in [draft PR 2465](https://github.com/1337isnot1337/solved-conjectures/pull/2465).
+Run it with Python 3.12. It passed the identities on four values of
+each variable, sufficient for degree at most three in each variable,
+and the quotient and constant checks. The draft head 1b435e8dc also
+passed local changed-document checking, GitHub equation rendering,
+the ranked table check and 18 site tests. The separate full local
+site run was stopped before it began under the homelab load limit.
+No claim of publication or final CI approval. No independent review
+or Lean verification.
+
+The outstanding mathematical step is to exclude simultaneous
+solutions of both norm equations that pass both companion tests and
+actually arise from two different Markoff words. A next approach is
+to impose the signed quotient divisibilities on both characteristic
+roots at once and test whether they force incompatible continued
+fraction prefixes. The implication is unproved. Publication would
+require rebasing or merging current main into the existing draft,
+fresh validation and a coordinated merge. Worker 2 of 687c9c5bbd
+has released [issue 400](https://github.com/1337isnot1337/solved-conjectures/issues/400)
+at the owner's campaign stop.

@@ -155,3 +155,6 @@ has not been established. No independent review or Lean check.
 
 [Further reduction](REDUCTION.md) shows that the path case must occur
 whenever either second layer contains an edge, including mixed edges.
+
+[The common induced graph](CORE.md) treats the case with both second
+layers independent and bounds its required symmetry group.
