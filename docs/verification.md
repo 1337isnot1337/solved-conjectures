@@ -62,6 +62,10 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## Harary’s edge reconstruction conjecture
+
+Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
+
 ## GNRS conjecture for edge sums
 
 Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic tests](../results/gnrs-edge-sums/check.py) of the centered sweep, edge shortening and particle bounds. The [written proof](../results/gnrs-edge-sums/) establishes the uniform theorem using the [cited embedding and transport results](../results/gnrs-edge-sums/audit.md).

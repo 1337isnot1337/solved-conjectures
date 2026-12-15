@@ -153,6 +153,7 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "edge-reconstruction": "Graph theory and discrete geometry",
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
@@ -299,6 +300,7 @@ STATUS_LABEL_SLUGS = {
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
