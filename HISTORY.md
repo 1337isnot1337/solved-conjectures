@@ -140,6 +140,10 @@ The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian no
 
 The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
 
+## 14 December 2026 — EFX completion for additive goods
+
+[The crossing criterion](results/efx-additive-goods/) gives a sufficient condition for completing any partial EFX allocation without utility losses. The [ordered extension](results/efx-additive-goods/ORDER.md) uses only bundle comparisons. The [successive-groups result](results/efx-additive-goods/LAYERS.md) covers two ranges for three types of goods. This unranked partial result has an author audit, an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) and exact examples.
+
 ## 14 December 2026 — Joint cycles of free-group words
 
 The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gives the joint macroscopic law for fixed words in the same random permutations, including inverse letters and powers. See the [audit](results/feray-nonpower-words/JOINT-AUDIT.md) and [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428). The original Lean status and catalogue rank remain unchanged.
