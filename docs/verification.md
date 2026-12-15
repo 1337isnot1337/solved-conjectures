@@ -4087,3 +4087,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Independent-fibre Hamiltonicity](../results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) has a written self-audit and a [bounded quotient-cut and Euler-lift replay](../results/chvatal-toughness/check_independent_fibre_hamilton.js). No independent review or Lean verification.
 
 [Simplicial singleton lifts](../results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) have a written self-audit and a [bounded residual replay](../results/chvatal-toughness/check_simplicial_singleton_lifts.js). No independent review or Lean verification.
+
+[Paired fibre linkage](../results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) has a written self-audit and a [bounded routing and residual replay](../results/chvatal-toughness/check_paired_fibre_linkage.js). No independent review or Lean verification.
