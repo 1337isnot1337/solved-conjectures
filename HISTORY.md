@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: Hamilton-connected independent blow-ups
+
+[Written theorem](results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) establishes Hamiltonicity and prescribed Hamilton path endpoints under toughness of the blow-up with independent fibres of size at least two. It also shows that arbitrarily tough triangle-free Hamiltonian graphs can force unbounded-degree square deletion. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: private-cycle bypasses and girth factors
 
 [Written theorem](results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) supplies high-girth spanning factors at stated toughness when local short-cycle incidence is bounded, and a 2-connected subcubic factor under bounded four-cycle incidence. No full Hamiltonicity resolution or rank change.
