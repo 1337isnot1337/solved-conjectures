@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Repetition and two final rows in Rota’s basis conjecture
+
+The [existing partial entry](results/rota-flag-block-tilings/) now includes an [arbitrary-matroid repetition bound](results/rota-flag-block-tilings/TRANSVERSAL-REPAIR.md), [joint completion for every prescribed cycle of missing pairs](results/rota-flag-block-tilings/TWO-ROW-COMPLETION.md) and [a Hall repair](results/rota-flag-block-tilings/HALL-REPAIR.md). The [review](results/rota-flag-block-tilings/REPAIR-AUDIT.md) distinguishes sequential arrivals and records finite checks. [The one-copy problem](https://github.com/1337isnot1337/solved-conjectures/issues/298) remains open. The ranked catalogue is unchanged.
+
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
