@@ -1692,6 +1692,17 @@ Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enable
 Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
 
 
+## Online bipartite matching in random vertex order
+
+The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md).
+
+```sh
+python3 -I -O -B results/random-order-online-matching/check_policy.py
+python3 -I -O -B results/random-order-online-matching/certificate.py
+python3 -O -B results/random-order-online-matching/check_information.py
+python3 -O -B results/random-order-online-matching/check_perfect.py
+```
+
 ## Zamir’s modular linear hashing problem
 
 Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
