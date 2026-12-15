@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Shannon capacity and finite product tests
+
+The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
+
 ## 15 December 2026 — Signed triples in trifferent codes
 
 The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
