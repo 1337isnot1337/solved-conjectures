@@ -60,6 +60,10 @@ The [slope classification](../results/relay-initial-slope/) and [finite-length c
 
 The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. There is no Lean formalization. Unrestricted uniqueness remains open.
 
+## Ryser–Brualdi–Stein near-transversals
+
+The [binary extension theorem and affine transfer](../results/ryser-brualdi-stein/) have [written status](lean-status-written.md). The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No Lean verification or independent review.
+
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
