@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Mixing profiles on regular expanders
+
+The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
+
 ## 15 December 2026 — Chvátal: saturated detour certificates
 
 [Written theorem](results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) repairs missing joins even with every core vertex a detour endpoint, provided specified quotas and support conditions hold. [Spectral pairing extension](results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) proves pairing extension for a separate mixing class without thick joins. No unrestricted claim or rank change.
