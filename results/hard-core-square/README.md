@@ -2,7 +2,9 @@
 
 [Issue 2459](https://github.com/1337isnot1337/solved-conjectures/issues/2459) · [ProofAtlas rank 392](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-critical-activity-for-the-hard-core-model-on-z-2) · [Local pattern tests](patterns.md) · [Sign obstruction](strips.md) · [Examples passing the tests](paired-squares.md) · [Exact checks](check.py)
 
-**Partial result, 14 December 2026.** Written proof only. No Lean verification.
+**Partial result, 14 December 2026.**
+
+**Lean status:** none. Written proof with finite checks.
 
 I give a finite-volume criterion for losing checkerboard order as the activity increases. It removes all sufficiently thin disagreement components, even ones of unbounded size, and all components with sufficiently small size times sublattice imbalance. A family of strictly negative sums shows why one cannot simply prove positivity separately for each size and closed neighborhood.
 
