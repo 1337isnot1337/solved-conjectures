@@ -45,6 +45,18 @@ theorem independent_bundle (F : J → RankTest) :
   rw [← stickUnit_map,ProbabilityMeasure.toMeasure_map,
     integral_map measurable_subtype_coe.aemeasurable (F j).continuous.aestronglyMeasurable]
 
+theorem lift_unit_convergence {P : ℕ → ProbabilityMeasure (J → UnitRanks)}
+    {Q : ProbabilityMeasure (J → UnitRanks)}
+    (ha : Tendsto (fun N => (P N).map unitFamily) atTop (𝓝 (Q.map unitFamily))) :
+    Tendsto P atTop (𝓝 Q) := by
+  apply tendsto_of_forall_isClosed_limsup_le'
+  intro C hC
+  obtain ⟨D,hD,rfl⟩ := inducing_unitFamily.isClosed_iff.mp hC
+  have he := ProbabilityMeasure.limsup_measure_closed_le_of_tendsto ha hD
+  simp only [ProbabilityMeasure.toMeasure_map,Measure.map_apply
+    inducing_unitFamily.continuous.measurable hD.measurableSet] at he
+  exact he
+
 theorem unit_convergence {P : ℕ → ProbabilityMeasure (J → UnitRanks)}
     (h : ∀ F : J → RankTest, Tendsto
       (fun N => ∫ z, ∏ j, F j (z j).val ∂(P N : Measure (J → UnitRanks))) atTop
@@ -61,13 +73,7 @@ theorem unit_convergence {P : ℕ → ProbabilityMeasure (J → UnitRanks)}
       inducing_unitFamily.continuous.measurable.aemeasurable
         (bundle F).continuous.aestronglyMeasurable]
     rfl
-  apply tendsto_of_forall_isClosed_limsup_le'
-  intro C hC
-  obtain ⟨D,hD,rfl⟩ := inducing_unitFamily.isClosed_iff.mp hC
-  have he := ProbabilityMeasure.limsup_measure_closed_le_of_tendsto ha hD
-  simp only [ProbabilityMeasure.toMeasure_map,Measure.map_apply
-    inducing_unitFamily.continuous.measurable hD.measurableSet] at he
-  exact he
+  exact lift_unit_convergence ha
 
 namespace Circuits
 

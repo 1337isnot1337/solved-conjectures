@@ -19,7 +19,7 @@ There is also separation from the small cycles. Let $`C_n`$ collect all cycle co
 
 For instance, the limits for $`u`$ and $`u^2`$ share a partition. The square splits precisely the even-tagged parts in half. Words $`u,v`$ with distinct root classes have independent limiting partitions, even if the same generators occur many times in both.
 
-This is a written supplement to the [positive-word theorem](PROOF.md). Féray mentions inverse letters in [Problem 5](https://ems.press/content/serial-article-files/53596?nt=1#page=66) and sets them aside. The joint and power statements here are extensions. See the [scope and audit](JOINT-AUDIT.md). Lean verifies the original positive two-letter theorem. The [Lean progress report](JOINT-LEAN.md) covers the joint unmarked limit, the fixed finite marked sample limit with independent uniform residues on distinct sampled parts and separation from short counts of powers.
+This is a written supplement to the [positive-word theorem](PROOF.md). Féray mentions inverse letters in [Problem 5](https://ems.press/content/serial-article-files/53596?nt=1#page=66) and sets them aside. The joint and power statements here are extensions. See the [scope and audit](JOINT-AUDIT.md). Lean verifies the original positive two-letter theorem. The [Lean progress report](JOINT-LEAN.md) covers the joint ranked limit for lists of positive powers of selected signed roots, the uniform covariance bound and the fixed-label distribution, with the root representatives and exponents supplied.
 
 ## 1. A joint law for the phases
 
