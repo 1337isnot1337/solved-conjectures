@@ -143,7 +143,7 @@ $`\lambda`$ put
  \\ (|\lambda|+\sqrt{\lambda^2-4q})/(2q) & |\lambda|\gt2\sqrt q .
  \end{cases}
  \qquad
- S_N=\sum_{\lambda\ {\rm new}}\beta(\lambda)^{2\ell}.
+ S_N=\sum_{\lambda\ \mathrm{new}}\beta(\lambda)^{2\ell}.
 ```
 Count with multiplicities only on the orthogonal complement of the
 functions pulled back from $`H`$. No density condition is imposed
@@ -214,7 +214,7 @@ In the radial mixture the gap between $`\ell+u\sqrt T`$ and
 $`\ell`$ has limiting probability tending to zero as $`u\uparrow0`$.
 Use (1) with its variable threshold extension, replacing the base
 vertex excess by the edge excess on the long radii. The limit is
-$`\Pr(z+Z\lt0)+\mathbb E[{\bf1}_{z+Z\ge0} f(z+Z)]`$, which is (3).
+$`\Pr(z+Z\lt0)+\mathbb E[\mathbf{1}_{z+Z\ge0} f(z+Z)]`$, which is (3).
 
 Under the weaker cutoff hypothesis we only have $`\log A=o(L)`$.
 Use $`s=(\log A)/\gamma=o(L)`$ in the finite upper bound. At any

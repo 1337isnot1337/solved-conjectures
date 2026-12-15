@@ -173,7 +173,7 @@ $`2q/((q-1)v^2)`$, giving the stated variance.
 As $`b-j_i\sim n`$ uniformly, the central limit theorem now gives
 ```math
  \frac{\tau_b-n/v-\Delta m_i}{\sqrt{n/v^3}}
- \ \Longrightarrow\ {\cal N}(0,1)
+ \ \Longrightarrow\ \mathcal{N}(0,1)
  \quad\text{conditional on } I=i,
  \tag{2}
 ```
