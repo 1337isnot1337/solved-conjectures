@@ -112,7 +112,8 @@ theorem multipliers_track (h : ∀ F : J → RankTest, tracks P Q (bundle F))
   have he := hf 1 hu (fun _ => 1)
   simpa only [bundle_one,mul_one] using he
 
-theorem product_convergence (h : ∀ F : J → RankTest, tracks P Q (bundle F)) :
+theorem separating_convergence (A : Subalgebra ℝ C(J → CompactRanks, ℝ))
+    (hs : A.SeparatesPoints) (h : ∀ f ∈ A, tracks P Q f) :
     Tendsto P atTop (𝓝 Q) := by
   apply ProbabilityMeasure.tendsto_iff_forall_integral_tendsto.mpr
   intro f
@@ -120,9 +121,9 @@ theorem product_convergence (h : ∀ F : J → RankTest, tracks P Q (bundle F)) 
   intro ε hε
   have hp : 0 < ε / 4 := by positivity
   obtain ⟨g,hg⟩ := ContinuousMap.exists_mem_subalgebra_near_continuous_of_separatesPoints
-    (multipliers P Q) (multiplier_separation P Q) f f.continuous _ hp
+    A hs f f.continuous _ hp
   let u := g.val
-  have hu := multipliers_track P Q h g.property
+  have hu := h _ g.property
   have hd (ν : ProbabilityMeasure (J → CompactRanks)) :
       |(∫ x, u x ∂(ν : Measure (J → CompactRanks))) -
         ∫ x, f x ∂(ν : Measure (J → CompactRanks))| ≤ ε / 4 := by
@@ -139,6 +140,11 @@ theorem product_convergence (h : ∀ F : J → RankTest, tracks P Q (bundle F)) 
   unfold u at hn hq
   exact abs_lt.mpr (by constructor <;> linarith only [abs_le.mp hn,abs_le.mp hq,abs_lt.mp hN])
 
+
+theorem product_convergence (h : ∀ F : J → RankTest, tracks P Q (bundle F)) :
+    Tendsto P atTop (𝓝 Q) := by
+  exact separating_convergence P Q _ (multiplier_separation P Q)
+    (fun _ hg => multipliers_track P Q h hg)
 
 end
 end FerayNonpower.Joint
