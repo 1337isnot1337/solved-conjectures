@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Signed triples in trifferent codes
+
+The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.

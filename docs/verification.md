@@ -6,6 +6,10 @@
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
 
+## Trifference and the weighted fourth moment
+
+Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
