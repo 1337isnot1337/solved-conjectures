@@ -53,7 +53,7 @@ Interchange roots to have $m\le n$. Pair off private targets on opposite sides a
 
 ### Reducing the parameters
 
-1. Whenever $n\ge m+2$, set aside two private targets of $v$ and reduce $\ell$ by one. Restoring the pair adds one place in each slot of $Q$. Permit a different slot at each restored target. Thus $n=m+p$ with $p\in\{0,1\}$ suffices.
+1. Whenever $n\ge m+2$, set aside two private targets of $v$ and reduce $\ell$ by one. Restoring the pair adds one place in each slot of $Q$. Permit a different slot at each restored target. Thus $n=m+p$ with $`p\in\{0,1\}`$ suffices.
 2. Suppose $a\ge m+d+3$. If at least three $x_i$ vanish, use those three slots at $u$. Since $k\ge m+d$, the remaining vertices cannot overload them. Choose the three least loaded slots at $v$ counting $u$ as fixed if $e=1$. The capacity inequality of observation 2 with $f=b+e\gt0$ works even at reduced degree one.
 3. Otherwise at least six $x_i$ are positive. Reduce $a$ by two and $k$ by one. Start the new loads at $\min(k,\max(0,x_i-1))$, using the old $k$. Their sum is at most $3(a-2)$, and $k\le a-2$. Increase entries as needed to reach sum $3(a-2)$, keeping each at most $a-2$. Slots with $x_i\ge k+1$ are unusable in the reduced instance. For the others, residual capacities can only increase on returning to the old loads. These are abstract loads, so we never change an exterior assignment.
 
@@ -93,7 +93,7 @@ A sum at least $2m+p$ suffices by the preceding test with $t=2$. The private val
 
 ### At least four slots usable at both roots
 
-Let $G$ consist of slots with $A_i,B_i\ge0$. Suppose $|G|\ge4$. Start with a fractional assignment of mass one per role, total mass one half per slot, temporarily allowing negative values. Put $U=\{i:A_i\le B_i\}$ and let $V$ be the other slots.
+Let $G$ consist of slots with $A_i,B_i\ge0$. Suppose $|G|\ge4$. Start with a fractional assignment of mass one per role, total mass one half per slot, temporarily allowing negative values. Put $`U=\{i:A_i\le B_i\}`$ and let $V$ be the other slots.
 
 If $s=|U|\ge4$, put $q=1-2/s$. At each slot price $q/2$ mass at $A_i$ and $(1-q)/2$ at $B_i$, before the private bonuses.
 
@@ -120,7 +120,7 @@ By integrality it suffices to exceed $2m+p-1$. Checking the two endpoints of the
 
 ### Fewer than four such slots
 
-Assume $|G|\le3$ and $m\ge4$. Put $X=\{i:A_i\lt0\}$ and $Y=\{i:B_i\lt0\}$. The parameter bounds, odd parity and $x_i\le a$ leave only these possibilities for $i\in X$.
+Assume $|G|\le3$ and $m\ge4$. Put $`X=\{i:A_i\lt0\}`$ and $`Y=\{i:B_i\lt0\}`$. The parameter bounds, odd parity and $x_i\le a$ leave only these possibilities for $i\in X$.
 
 | $d$ | $a$ | $k-d$ | Required $x_i$ |
 | --- | --- | --- | --- |

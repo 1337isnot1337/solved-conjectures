@@ -34,7 +34,7 @@ Use the following nine vertices first. The table gives all their outgoing rows. 
 | $y$ | $z,w,v$ | 2 | 478 |
 | $z,w$ | $x$ | 3 | 567 at $z$, 568 at $w$ |
 
-For each of the six pairs $(p,h_i)$ with $p\in\{y,z\}$, add a fresh directed triangle. Each of its three vertices also points to $p$ and $h_i$. There are no other arcs. The only terminal strong component is the [five-vertex example of Ben-Ameur and Maddaloni](EIGHT-THIRDS.md#sharpness) on $a,v,h_1,h_2,h_3$, giving the lower bound. Give every new vertex color 1 and slots 123. It has one hit in its triangle and none outside. The table verifies safety elsewhere.
+For each of the six pairs $(p,h_i)$ with $`p\in\{y,z\}`$, add a fresh directed triangle. Each of its three vertices also points to $p$ and $h_i$. There are no other arcs. The only terminal strong component is the [five-vertex example of Ben-Ameur and Maddaloni](EIGHT-THIRDS.md#sharpness) on $a,v,h_1,h_2,h_3$, giving the lower bound. Give every new vertex color 1 and slots 123. It has one hit in its triangle and none outside. The table verifies safety elsewhere.
 
 Suppose there were a paired cover. Call the two copies of $A$ the repeated slots. Each vertex outside $A$ takes one slot in each of the three pairs. Each vertex in $A$ takes both repeated slots and just one further slot. Write $L(u)$ for the three slots of vertex $u$.
 

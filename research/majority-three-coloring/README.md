@@ -97,12 +97,13 @@ These are separate partial results from the [external contribution](https://gith
 
 | Result | What the argument gives |
 | --- | --- |
-| [One exception in tournaments](ONE.md) | At most one violation in an equitable three-coloring of every tournament, without a minimum degree hypothesis. Includes a [deterministic polynomial-time construction](construct_one.py). |
+| [One exception in tournaments](ONE.md) | An equitable three-coloring of every tournament with at most one violation. It can have only one excess win at odd outdegree below $31$. Includes a [deterministic polynomial-time construction](construct_one.py). |
+| [Zero violations](ONE.md#allowing-one-outdegree-of-21) | Exact if every odd degree is at least 23, allowing one of degree 21. This includes minimum outdegree at least 22. A terminal pair also suffices for an ordinary majority coloring by a separate argument. |
+| [Removing vertices](REDUCTIONS.md) | In a smallest tournament counterexample every vertex has at least three odd-outdegree predecessors. Every pair has at least three outside odd-outdegree vertices beating exactly one member. |
 | [Fractional majority coloring](FRACTIONAL.md) | Cost below $3.484$ on all digraphs and below $3.296$ with a directed cycle factor, by sampling triples and making a random correction on the acyclic remainder. |
-| [Eight sets covering each vertex three times](EIGHT-THIRDS.md) | The sharp $8/3$ bound when two vertices suffice to meet all odd directed cycles, excluding a terminal strong component isomorphic to a directed triangle. Includes an eight-vertex example with uniform dual weights. |
-| [One large outdegree per strong component](SPARSE.md) | An exact characterization for five slots of multiplicity two and eight slots of multiplicity three. Includes a family with exact fractional cost. |
-| [Eight slots with a repeated set](PAIRED.md) | Through order eight, with no terminal directed triangle, the cover can be chosen to also yield three ordinary majority colorings. Includes a reduction explaining the all-orders question. |
-| [Rounding at small degrees](ROUNDING.md) | Rounding up is needed in the guarantee only for odd outdegrees below $59$. A terminal triple suffices for an exact majority coloring. |
+| [Eight slots when two vertices meet all odd directed cycles](EIGHT-THIRDS.md) | A sharp $8/3$ bound excluding a terminal strong component isomorphic to a directed triangle. Includes an eight-vertex example with uniform dual weights. |
+| [At most two large outdegrees per strong component](TWO-HIGH.md) | The same sharp $8/3$ bound when each component has at most two vertices of outdegree above two. With at most one there is also an [exact five-slot criterion](SPARSE.md). |
+| [Eight slots with a repeated set and three disjoint pairs](PAIRED.md) | With the same triangle exclusion, this stronger condition holds through order eight but fails at 27. The counterexample has both a majority three-coloring and an eight-slot cover of multiplicity three. |
 | [Limits of local repair](REPAIR.md) | In regular tournaments with a single violation of excess one, a specified equal-size coloring can require logarithmically many changes. An explicit example has exact distance four. |
 
 ### Reproduction and scope
@@ -111,16 +112,16 @@ Run these commands beside this file with Python 3.8 or newer and assertions enab
 
 ```sh
 python3 check_one.py
+python3 construct_one.py 2 4 1
 python3 check_fractional.py
-python3 check_rounding.py
 python3 check_repair.py
 ```
 
-The two tournament inequalities are computer-assisted. [The first verifier](check_one.py) uses [signed weights](one-weights.txt) on actual positions and checks all one-vertex interval inequalities. [The rounding verifier](check_rounding.py) uses a different [integer table](rounding-weights.txt) ordered by internal outdegree. Neither verifier requires an optimizer. The guarantees concern separate colorings.
+The tournament bounds are computer-assisted. [The verifier](check_one.py) uses [signed weights](one-weights.txt) and [tie adjustments](one-ties.txt) in general, and [a second table](zero-weights.txt) with [its own adjustments](zero-ties.txt) for restricted degrees. It checks the one-vertex interval inequalities using integer and rational arithmetic. The verifier and construction need no optimizer. The arc and vertex reductions are written proofs.
 
-The fractional checker verifies the constants, eleven deficit cases, 218 cases on triangles and five-cycles, 22,491 block profiles through 24 positions, and all subsets of the eight-vertex example. The general sampling and structural cover proofs are written arguments. The repair checker counts the successful moves on the earlier example, constructs the 219-vertex tournament and checks the witnesses excluding all smaller repairs together with one four-vertex repair. Its asymptotic proof is independent of the finite examples.
+The fractional checker verifies the constants, eleven deficit cases, 218 cases on triangles and five-cycles, 22,491 block profiles through 24 positions and all subsets of the eight-vertex equality example. The general sampling argument is a written proof. The repair checker counts successful moves on the earlier example, constructs the 219-vertex tournament and checks the witnesses excluding all smaller repairs together with one four-vertex repair. The asymptotic proof is independent of the finite examples.
 
-The [separate finite condition](PAIRED.md) has its own [C++17 verifier](check_eight.cpp) and replay instructions. The all-orders results do not depend on that computation.
+Two computations use separate C++17 checkers, with commands in their respective notes. The [two-root calculation](TWO-HIGH.md#finite-cases) uses [direct assignments](check_two_high.cpp) for the finite cases and a path argument for four remaining profiles. The [through-eight calculation](PAIRED.md#two-counts-and-a-witness-check) uses [a separate verifier](check_eight.cpp) with OpenMP. None of the all-orders theorems relies on the through-eight enumeration.
 
 ### Sources and review
 
@@ -128,4 +129,4 @@ The tournament notes build on the argument above and the [earlier forced cycle](
 
 A targeted search on 14 December, with a follow-up on 15 December, checked the source papers and citations, both permanent branches, issues and pull requests, arXiv and author pages, Crossref, DataCite, OpenAlex, Semantic Scholar and the [listed venues](../../docs/prior-art-venues.md). Among the close matches, [Graph Theory AI](https://graph-theory-ai.github.io/graph-conjectures/arxiv/AX_majority_coloring_tournaments_3_colors/) tracks the tournament question, [other finite experiments](https://github.com/aleksanderkatan/majority-coloring-brute-attempts) address individual greedy moves, and the existing note here controls the number of violations. We found no matching resolution. Some indices were incomplete or rate-limited, and direct MathDB and Erdős pages were inaccessible. This search cannot establish priority.
 
-Clear1nsight directed this follow-up using OpenAI Codex and two GPT-6.3-Astra research roles. The researchers exchanged drafts for cross-checks. Fresh sessions reviewed the proofs, and separate exact calculations reproduced the tournament certificates. An end-to-end rational calculation checked the sampling and correction on all 11,646 maximal cycle packings across 4,166 labelled digraphs through order four. The finite cover verifier recomputes each accepted witness and compares its labelled total with a separate count. These are contributor checks on an external host. No maintainer replay, independent human review or Lean verification is claimed.
+Clear1nsight directed this follow-up using OpenAI Codex and two GPT-6.3-Astra research roles. The researchers exchanged drafts for cross-checks. Fresh sessions reviewed the proofs, and separate exact calculations reproduced the tournament certificates. An end-to-end rational calculation checked the sampling and correction on all 11,646 maximal cycle packings across 4,166 labelled digraphs through order four. For the two-root bound a separate enumeration and a generating function count gave the same 30,037,011 profiles. The through-eight verifier recomputes each accepted witness and compares its labelled total with a separate count. Two SAT solvers also checked failure of the paired condition at order 27. These are contributor checks on an external host. No maintainer replay, independent human review or Lean verification is claimed.

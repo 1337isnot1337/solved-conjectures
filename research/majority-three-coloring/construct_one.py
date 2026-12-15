@@ -2,6 +2,7 @@
 
 Use construct(rows) with integer masks of outgoing neighbors in vertex order.
 The result gives the colors and the list of exceptional vertices.
+At most one vertex can miss its quota, by one at an odd degree below 31.
 """
 
 from functools import lru_cache
@@ -10,23 +11,41 @@ from math import comb
 
 
 def count(mask):
-    return bin(mask).count("1")
+    return bin(mask).count("1")  # noqa: FURB161 - support Python 3.8 and 3.9
+
+
+DEGREE_CAP = 43
+CUTOFF = 31
+
+
+def restricted(degrees):
+    # All odd degrees are at least 23, except possibly one 21.
+    return all(d % 2 == 0 or d >= 21 for d in degrees) and degrees.count(21) <= 1
 
 
 def local_order(rows):
     """Improve by moving one vertex across an adjacent interval."""
     order = list(range(len(rows)))
+    degrees = list(map(count, rows))
+    exact = restricted(degrees)
+    rank = [23 if exact and d == 21 else min(d, DEGREE_CAP) for d in degrees]
     while True:
         for index, v in enumerate(order):
             for direction in (-1, 1):
                 # Positive steps favor leaving the vertex in its present position.
                 surplus = 0
+                largest = -1
                 for j in range(
                     index + direction, -1 if direction < 0 else len(order), direction
                 ):
                     hit = (rows[v] >> order[j]) & 1
                     surplus += direction * (1 - 2 * hit)
-                    if surplus < 0:
+                    largest = max(largest, rank[order[j]])
+                    # A tied move to the left that crosses a higher clipped
+                    # degree strictly increases the secondary objective.
+                    if surplus < 0 or (
+                        direction < 0 and not surplus and largest > rank[v]
+                    ):
                         order.insert(j, order.pop(index))
                         break
                 else:
@@ -61,7 +80,12 @@ def construct(rows, trace=None):
     colors = [None] * n
     members = [0, 0, 0]
     remaining = [[0] * 4 for _ in rows]
-    quota = [count(row) // 2 for row in rows]
+    degrees = list(map(count, rows))
+    quota = [d // 2 for d in degrees]
+    exact = restricted(degrees)
+    # In the restricted case score all violations twice, so a final
+    # score below two certifies no violations.
+    relax = [int(not exact and d % 2 == 1 and d < CUTOFF) for d in degrees]
     for triple in triples:
         mask = sum(1 << v for v in triple)
         for v, row in enumerate(rows):
@@ -80,8 +104,12 @@ def construct(rows, trace=None):
             numerators = tails(a, b)
             for col in range(3) if undecided else (colors[v],):
                 fixed = count(row & members[col])
-                steps = max(0, min(a + b + 1, a + b + f + fixed - quota[v]))
-                ans += numerators[steps] * 3**power
+                # The second tail repeats the first except at small odd
+                # degrees, where one extra same-color win is allowed.
+                length = a + b + f + fixed - quota[v]
+                n0 = max(0, min(a + b + 1, length))
+                n1 = max(0, min(a + b + 1, length - relax[v]))
+                ans += (numerators[n0] + numerators[n1]) * 3**power
         return ans
 
     value = score(len(triples))
@@ -94,26 +122,32 @@ def construct(rows, trace=None):
             if v not in triple:
                 remaining[v][count(row & mask)] -= 1
 
-        def apply(perm):
+        def apply(triple, perm):
             for v, col in zip(triple, perm):
                 colors[v] = col
                 members[col] |= 1 << v
 
         options = []
         for perm in permutations(range(3)):
-            apply(perm)
+            apply(triple, perm)
             options.append((score(len(triples) - i - 1), perm))
             for col in range(3):
                 members[col] &= ~mask
         assert sum(t for t, _ in options) == 2 * value
         value, best = min(options)
-        apply(best)
+        apply(triple, best)
         if trace is not None:
             trace.append((value, 3 ** (len(triples) - i - 1)))
     sizes = list(map(count, members))
     assert max(sizes) - min(sizes) <= 1
-    bad = [v for v, row in enumerate(rows) if count(row & members[colors[v]]) > quota[v]]
+    bad = [
+        v for v, row in enumerate(rows) if count(row & members[colors[v]]) > quota[v]
+    ]
     assert len(bad) == value <= 1
+    assert not exact or not bad
+    assert all(
+        relax[v] and count(rows[v] & members[colors[v]]) == quota[v] + 1 for v in bad
+    )
     return colors, bad
 
 
@@ -121,7 +155,9 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("row", nargs="+", type=int, help="outgoing bit mask, in vertex order")
+    parser.add_argument(
+        "row", nargs="+", type=int, help="outgoing bit mask, in vertex order"
+    )
     args = parser.parse_args()
     try:
         coloring, exceptions = construct(args.row)
