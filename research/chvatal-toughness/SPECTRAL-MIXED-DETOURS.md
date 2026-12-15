@@ -115,3 +115,21 @@ Combine with $x\ge0$. Since $1-1/t\ge0$, substituting the lower bound for $x$ gi
 Use a maximum, not just maximal, matching for the padding, so $K=(N+\Delta)/2$. The upper-bound calculations after thinning depend only on $K$ and injective entries and exits, not on which matching is used. The orientation and semidegree argument of the preceding section, with $D$ in place of $a$, leaves the same fixed margin. The matching is internal to $W$ and thus never consumes an endpoint of a prescribed detour. For the endpoint corollary, use the virtual pair before choosing the matching, as above.
 
 Tutte–Berge, the directed absorption theorem, and the basic independent-set bound are prior results. For comparison, [toughness and k-factors](https://doi.org/10.1002/jgt.3190090106) concerns spanning factors without prescribed exterior paths, and [pseudorandom Hamilton resilience](https://arxiv.org/abs/2507.22807) does not establish the occupancy-dependent estimate here. This is a sufficient criterion in the stated spectral model. It does not show that arbitrary tough graphs admit such cores, and there is no priority or independent review claim.
+
+## Sharp asymptotic matching deficiency in the full upper-mixing class
+
+Put $z=\max(0,f-p)$ and $s=p+z=\max(p,f)$. The exact worst-case asymptotic matching deficiency at fixed fractions $f,p$ and fixed $t\ge1$ in this class is
+```math
+ Q=\max\!\left(0,\min(s/t,1-s)-z\right).
+```
+Specifically, uniformly over input terminal sets, $\Delta/N\le Q+o(1)$, and there are dense examples achieving $Q+o(1)$ at each fixed limiting occupancy $p$. This is sharpness of matching padding, not of Hamiltonian detour extension. The semidegree corollary above can use $Q$ in place of $D$.
+
+**Upper bound.** In the previous proof, on any subsequence with positive linear deficiency, the same witness has $x\ge z-o(1)$. The number of odd components is bounded both by toughness and by the number of surviving vertices, so
+```math
+ \Delta/N\le\min((p+x)/t,1-p-x)-x.
+```
+The right side is the minimum of two nonincreasing functions of $x$, since $t\ge1$. Substituting $z$ loses only $o(1)$. Any fixed positive violation supplies the requisite subsequence because $Q\ge0$.
+
+**Construction.** Take an even terminal count within two of $pN$, rounded down. Build a universal clique $S$ of size $\lceil sN\rceil$, an independent set $I$ of size $\min(N-|S|,\max(0,\lfloor |S|/t\rfloor-1))$, and a clique $B$ on the remaining vertices. No edge joins $I$ to $B$. Choose all terminals in $S$. If any member of $S$ survives a deletion, the residual graph is connected, and otherwise it has at most $|I|+1$ components. When $I$ is nonempty, $|S|\ge t(|I|+1)$ by construction; when $I$ is empty the whole graph is complete. Thus the graph is $t$-tough. Every vertex has degree at least $\min(N-1,|S|)\ge f(N-1)$. With $d=N-1$ and $\lambda=1$, the all-set bound follows from $e(A,C)\le |A||C|$ and $|A||C|/N\le\sqrt{|A||C|}$. These parameters have the required growth. After removing the terminals, $I$ can only be matched to $S\setminus P$, leaving at least $\max(0,|I|-|S\setminus P|)$ unmatched. Dividing by $N$ gives $Q+o(1)$; the upper bound gives equality in the limit. Actual exterior two-edge paths, if desired, can realize any pairing of these even-many terminals.
+
+This uses a standard split-graph construction and classical odd-component counts; compare [Minimal toughness in special graph classes](https://dmtcs.episciences.org/en/articles/12553) and [Bauer et al. on Tutte sets](https://doi.org/10.1016/j.dam.2007.02.002). The dense construction does not certify sharpness in a fixed sparse graph family. Written self-audit; no independent review or priority claim.
