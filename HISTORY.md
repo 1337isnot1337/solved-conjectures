@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: simplicial singleton lifts
+
+[A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: Hamilton-connected independent blow-ups
 
 [Written theorem](results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) establishes Hamiltonicity and prescribed Hamilton path endpoints under toughness of the blow-up with independent fibres of size at least two. It also shows that arbitrarily tough triangle-free Hamiltonian graphs can force unbounded-degree square deletion. No unrestricted result or rank change.

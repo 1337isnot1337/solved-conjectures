@@ -112,3 +112,5 @@ require("./check_square_splice_obstruction.js");
 require("./check_private_cycle_bypass.js");
 
 require("./check_independent_fibre_hamilton.js");
+
+require("./check_simplicial_singleton_lifts.js");
