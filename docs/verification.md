@@ -2,13 +2,23 @@
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
+## Binary symmetric channel reliability
+
+Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
 
-## Friedgut–Kalai conjecture: gated Fourier phase extensions
+## Friedgut–Kalai Fourier entropy–influence conjecture
 
-[Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+
+Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for the exact Walsh, clique and conditional projection checks. These illustrate identities used in the written proof.
+
+## Sample compression and fractional Helly order
+
+The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
@@ -17,6 +27,10 @@
 ## Tuza’s conjecture: single-spine triangles
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## Relay channels, initial slope and exponential converse
+
+The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and the exponential converses with [one auxiliary](../results/relay-initial-slope/EXPONENT.md) and [two auxiliaries](../results/relay-initial-slope/TWO-AUXILIARIES.md) are analytic. The latter uses causal coupling after conditioning on correct decoding. The proofs have no computational dependency. A [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) by another Codex worker checked all three arguments.
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
@@ -38,6 +52,10 @@
 
 Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-arc proof](../results/de-gregorio-circle/ARCS.md) with the [source and sign checks](../results/de-gregorio-circle/AUDIT.md). Check the pressure coefficient after the time change, the mixed terms for signed tails, and the arc correction on either side of the upward transition. Neither written argument relies on computation.
 
+## Local stability of the Gaussian tetrahedron
+
+Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The analytic proof and [voting transfer](../results/standard-simplex/FOUR_VOTE.md) are local results with an [internal mathematical review](https://github.com/1337isnot1337/solved-conjectures/pull/2475#issuecomment-7718462879) and no external refereeing or Lean verification.
+
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
 [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
@@ -46,9 +64,28 @@ Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-ar
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
 
+## Ryser’s Latin square conjecture
+
+For the [many-character obstruction](../results/ryser-latin-square/) run the following component checks from the repository root.
+
+```sh
+python3 -I -B -O results/ryser-latin-square/check_many.py
+python3 -I -B -O results/ryser-latin-square/check_phases.py
+python3 -I -B -O results/ryser-latin-square/check_mixing.py
+python3 -I -B -O results/ryser-latin-square/check_resilience.py
+```
+
+These check integer reserves, group block counts, phase averages, walk identities and switches. The [audit](../results/ryser-latin-square/many-audit.md) gives the limits of these tests. The proof is written and the conjecture remains open.
+
 ## Erdős Matching Conjecture: matroid basis families
 
-[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+
+```sh
+python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
+```
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
@@ -90,6 +127,10 @@ Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-ar
 
 [Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
 
+## Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). Check the steep directions at collapsed fibers, the largest endpoint slope including the infinite case, the perturbation at each tied neighbor and the two opposite supporting planes. Reverse both edge and height before comparing slopes. The stability step uses compactness and the near-cube theorem of Livshyts and Tikhomirov. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2469#issuecomment-7718418283) checked the projection argument.
+
 ## Illumination conjecture: mixed smooth products
 
 [Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. Direct written self-audit only.
@@ -122,7 +163,13 @@ Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-ar
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
-[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. For the [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md), check the thin tree cut bound on the double cover, the affine matchings, the conditional switching count and the two-sided allocations. See the [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md).
+
+## Square-lattice connective constant
+
+[Box proof](../results/square-lattice-saw/) · [Locality](../results/square-lattice-saw/LOCALITY.md) · [Sources and audit](../results/square-lattice-saw/SOURCES.md)
+
+Run `python3 -I -B results/square-lattice-saw/check.py` to check perpendicular gluing, random grid cuts and the first lower endpoint by exact enumeration. The all-width inequalities use the written argument. The exact value remains open.
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
@@ -1655,6 +1702,17 @@ Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enable
 Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
 
 
+## Online bipartite matching in random vertex order
+
+The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md).
+
+```sh
+python3 -I -O -B results/random-order-online-matching/check_policy.py
+python3 -I -O -B results/random-order-online-matching/certificate.py
+python3 -O -B results/random-order-online-matching/check_information.py
+python3 -O -B results/random-order-online-matching/check_perfect.py
+```
+
 ## Zamir’s modular linear hashing problem
 
 Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
@@ -1695,6 +1753,16 @@ Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two inde
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
+
+## Markov uniqueness conjecture
+
+Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
+
+```sh
+python3 results/markov-uniqueness/check_power.py
+```
+
+The script checks polynomial identities, both signs in the division argument and numerical constants. The inequalities have a written proof. The full conjecture remains open.
 
 ## Primitivity of generalized doubly nonnegative matrices
 
@@ -3301,6 +3369,10 @@ Run `python3 -I -O -B results/permutation-group-expanders/check.py` to test reco
 
 Run `python3 -I -B results/bapat-gurvits-stability/check_stability.py` from the repository root. The script uses the standard library. It checks the trace identities, rescalings and constants, computes mixed discriminants of complex Hermitian tuples by inclusion-exclusion, and tests elementary symmetric examples. The [proof](../results/bapat-gurvits-stability/stability.md) works in all dimensions and is independent of the examples. See the [source and proof audit](../results/bapat-gurvits-stability/AUDIT.md).
 
+## Saxton–Yu’s permanent conjecture
+
+Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../results/saxton-yu/AUDIT.md). Run `python3 -I -B results/saxton-yu/check.py` with assertions enabled. The standard-library script checks squarefree coefficients, the logarithmic wedge test in strict cases and sharp covers through dimension 12. The written proof has an [internal review by a second AI worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing or Lean verification.
+
 ## Perron root of permanental compounds
 
 Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. They do not implement the permanent approximation sampler or prove the FPRAS's unbounded scope; those claims depend on the [written proof](../results/perron-root-permanental-compounds/proof.md), Gurvits's theorem and the Jerrum–Sinclair–Vigoda theorem. The result has no Lean verification or computer-assisted proof badge.
@@ -3754,6 +3826,10 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The limiting assertions rest on the written proofs. No Lean verification.
 
+## Realizable limit shapes in planar first-passage percolation
+
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+
 ## Féray’s cycle limits for positive non-power words
 
 Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
@@ -4027,3 +4103,45 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: six-reserve terminal closure
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) and [audit](../results/chvatal-toughness/SIX-RESERVE-AUDIT.md). The existing separator workflow step also replays the six-reserve support, isolate and matching checks. No independent review or Lean.
+
+### Chvátal: integral mixed shores and fractional endpoints
+
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.
+
+The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.
+
+### Chvátal: leaf sponsorship and nonclique separators
+
+[Written proof and scope](../results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) and [core replay](../results/chvatal-toughness/check_leaf_sponsored_nonclique.js). The existing Chvátal replay entry runs this explicit protected-cycle and budget check. No independent mathematical review or Lean formalization.
+
+### Chvátal: laminar cut transfers and prescribed forests
+
+[Factor transfer](../results/chvatal-toughness/LAMINAR-TWO-FACTOR-TRANSFER.md), [linear-forest extension](../results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md), and the [bounded replay](../results/chvatal-toughness/check_laminar_two_factor_transfer.js). The direct replay checks the subdivided-prism blossom obstruction, matching-deletion bookkeeping and representative selections; it is not an independent mathematical review or Lean verification.
+
+### Chvátal: bypass resilience and prescribed factors
+
+[Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
+
+[Color-aware bypass resilience](../results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) extends the exact-cut fixture replay in the same package. The proof is written only and does not assert a connected factor.
+
+### Chvátal: triangle-free spanning factors
+
+[Absolute toughness partial theorem](../results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md), [nonuniform cap transfer](../results/chvatal-toughness/CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md), and [finite arithmetic replay](../results/chvatal-toughness/check_triangle_free_factor_charges.js). The proof uses Hartvigsen's min-max criterion as a cited theorem, not an independent review of it. No Lean or independent mathematical review.
+
+[Alternating factor quotients](../results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) have a written proof and [finite exact parity replay](../results/chvatal-toughness/check_alternating_factor_quotients.js). No Lean or independent mathematical review.
+
+[Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
+
+[Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
+
+[Independent-fibre Hamiltonicity](../results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) has a written self-audit and a [bounded quotient-cut and Euler-lift replay](../results/chvatal-toughness/check_independent_fibre_hamilton.js). No independent review or Lean verification.
+
+[Simplicial singleton lifts](../results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) have a written self-audit and a [bounded residual replay](../results/chvatal-toughness/check_simplicial_singleton_lifts.js). No independent review or Lean verification.
+
+[Paired fibre linkage](../results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) has a written self-audit and a [bounded routing and residual replay](../results/chvatal-toughness/check_paired_fibre_linkage.js). No independent review or Lean verification.
+
+[Per-interface robustness](../results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) has a written self-audit and a [bounded cut and sparse-support replay](../results/chvatal-toughness/check_fibre_connectivity_retention.js). No independent review or Lean verification.
+
+[Mixed-module toughness](../results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) has a written self-audit and a [bounded quotient-cut and path-cover replay](../results/chvatal-toughness/check_mixed_module_toughness.js). No independent review or Lean verification.
+
+[Exceptional wide cores](../results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) and [distributed path absorption](../results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) have a written self-audit with bounded [exception matching](../results/chvatal-toughness/check_exceptional_wide_core.js) and [prescribed path expansion](../results/chvatal-toughness/check_distributed_path_absorption.js) replays. No independent review or Lean verification.

@@ -89,3 +89,37 @@ for (const file of [
  'check_six_reserve_singleton_boundary.js',
  'check_five_one_singleton.js',
 ]) require('./' + file);
+
+// Endpoint transfers in the same Chvátal package; keep the repository-wide
+// step declaration unchanged and exercise the additions from its entry point.
+require('./check_mixed_clique_separator_shores.js');
+require('./check_fractional_prescribed_paths.js');
+
+require("./check_recursive_clique_separator_shores.js");
+
+require("./check_leaf_sponsored_nonclique.js");
+
+require("./check_laminar_two_factor_transfer.js");
+
+require("./check_bypass_reserve_factor.js");
+
+require("./check_triangle_free_factor_charges.js");
+
+require("./check_alternating_factor_quotients.js");
+
+require("./check_square_splice_obstruction.js");
+
+require("./check_private_cycle_bypass.js");
+
+require("./check_independent_fibre_hamilton.js");
+
+require("./check_simplicial_singleton_lifts.js");
+
+require("./check_paired_fibre_linkage.js");
+
+require("./check_fibre_connectivity_retention.js");
+
+require("./check_mixed_module_toughness.js");
+
+require("./check_exceptional_wide_core.js");
+require("./check_distributed_path_absorption.js");
