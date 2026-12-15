@@ -62,7 +62,7 @@ def check_degree_21():
     assert largest == Fraction(240787456, 31381059609) < Fraction(77, 10000)
 
 
-def tables(K, weighted, restricted):
+def tables(K, cost):
     # -1 denotes an impossible clipped degree. At H include zero even
     # without a finite case, to allow a degree at least D.
     A = [
@@ -82,18 +82,10 @@ def tables(K, weighted, restricted):
                 row = A[c][min(a, K - 1)][min(b, K - 1)]
                 for f in range((D - 1 - a - 2 * b - c) // 3 + 1):
                     d = a + 2 * b + 3 * f + c
-                    if restricted and d % 2 and d < 23:
+                    w = cost(a, b, f, c, d, tails, den)
+                    if w is None:
                         continue
-                    length = max(0, a + b + f - d // 2)
-                    # Score 1 for a violation and another 1 if the
-                    # violation is not a unit excess at an odd d below 31.
-                    if not weighted:
-                        mass = tails[length]
-                    elif d % 2 == 0 or d >= 31:
-                        mass = 2 * tails[length]
-                    else:
-                        mass = tails[length] + tails[max(0, length - 1)]
-                    w = (M * mass + den - 1) // den
+                    assert w >= 0
                     t = min(f, K - 1)
                     s = min(d, H)
                     row[t][s] = max(row[t][s], w)
@@ -146,14 +138,9 @@ def side(row, i, surplus, earlier, strict=False):
     return [(a, b, f, p) for (a, b, f), p in states.items()]
 
 
-def check(weighted=False, restricted=False):
-    assert not (weighted and restricted)
-    if restricted:
-        name, K, entries = "zero", 31, 1166
-    else:
-        name, K, entries = "one", 30, 1636
+def bound(name, K, entries, cost, tail_factor):
     W, bonus, deduction = read_weights(name, K, entries)
-    A, plain = tables(K, weighted, restricted)
+    A, plain = tables(K, cost)
 
     def score(i, r, c):
         v = 3 * i + r
@@ -194,9 +181,34 @@ def check(weighted=False, restricted=False):
         for i in range(K, B)
     )
     assert Fraction(8, 9) ** 3 < Fraction(11, 12) ** 4
-    err = (1 + int(weighted)) * (
+    err = tail_factor * (
         3 * B * Fraction(8, 9) ** (D // 2) + 36 * Fraction(11, 12) ** B
     )
+    return priced, later, err
+
+
+def check(weighted=False, restricted=False):
+    assert not (weighted and restricted)
+    if restricted:
+        name, K, entries = "zero", 31, 1166
+    else:
+        name, K, entries = "one", 30, 1636
+
+    def cost(a, b, f, c, d, tails, den):
+        if restricted and d % 2 and d < 23:
+            return None
+        length = max(0, a + b + f - d // 2)
+        # Score 1 for a violation and another 1 if the
+        # violation is not a unit excess at an odd d below 31.
+        if not weighted:
+            mass = tails[length]
+        elif d % 2 == 0 or d >= 31:
+            mass = 2 * tails[length]
+        else:
+            mass = tails[length] + tails[max(0, length - 1)]
+        return (M * mass + den - 1) // den
+
+    priced, later, err = bound(name, K, entries, cost, 1 + int(weighted))
     print("Score with the extra penalty" if weighted else "Ordinary count")
     if restricted:
         print("Restricted outdegrees")

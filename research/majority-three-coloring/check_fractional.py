@@ -4,7 +4,6 @@ from fractions import Fraction as F
 from itertools import product
 from math import comb
 
-
 b = F(19, 45)
 r = b * (1 - b)
 
@@ -184,8 +183,8 @@ def strict_tails(limit):
 def uniform_example():
     # Each digit is one vertex, in the order in EIGHT-THIRDS.md.
     vertices = set("01234567")
-    out = dict(zip(sorted(vertices), map(set, "137 367 4 257 3 1 0 5".split())))
-    cover = list(map(set, "023 025 012 456 147 356 147 367".split()))
+    out = dict(zip(sorted(vertices), map(set, ["137", "367", "4", "257", "3", "1", "0", "5"])))
+    cover = list(map(set, ["023", "025", "012", "456", "147", "356", "147", "367"]))
     assert all(v not in out[v] and out[v] <= vertices for v in vertices)
     for start in vertices:
         reached = {start}

@@ -23,11 +23,11 @@ def restricted(degrees):
     return all(d % 2 == 0 or d >= 21 for d in degrees) and degrees.count(21) <= 1
 
 
-def local_order(rows):
+def local_order(rows, *, promote_21=True):
     """Improve by moving one vertex across an adjacent interval."""
     order = list(range(len(rows)))
     degrees = list(map(count, rows))
-    exact = restricted(degrees)
+    exact = promote_21 and restricted(degrees)
     rank = [23 if exact and d == 21 else min(d, DEGREE_CAP) for d in degrees]
     while True:
         for index, v in enumerate(order):

@@ -6,6 +6,8 @@ Equitable means that the class sizes differ by at most one. There is no minimum 
 
 The [earlier proof](README.md) of OpenAI Codex and Cinna Davis gives two exceptions in general and one for minimum outdegree at least 12. It gives zero for minimum outdegree at least 28. We keep their random permutations of consecutive triples, generating polynomial and tail estimate. We add signed weights at pairs of positions and use the effect of moving one vertex across every interval on either side. A secondary ordering rule gives extra information when a move preserves the number of backward arcs.
 
+[The subsequent tournament theorem](TOURNAMENT.md) removes all violations when the class sizes may vary. Its proof uses the order and interval bounds below with a different score.
+
 ## Consequences
 
 * Any [smallest tournament counterexample](REDUCTIONS.md#consequences-for-a-smallest-counterexample) would need an odd outdegree at most 19 or at least two vertices of outdegree 21.

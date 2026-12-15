@@ -55,7 +55,7 @@ A suitable deletion exists in all 36,112 orientations on the ten transitive layo
 
 In the general digraph class, for every ordered pair $x,y$ of distinct vertices there must be an odd-outdegree vertex outside the pair beating $y$ but not $x$. In particular each vertex has at least two odd-outdegree predecessors. The same statements hold for a smallest counterexample among digraphs with maximum outdegree at most a fixed bound.
 
-In the tournament class, a smallest counterexample would satisfy all of the following.
+The following intermediate conditions were derived for a smallest tournament counterexample. The [subsequent proof](TOURNAMENT.md) rules it out, using a stronger reduction for [two vertices with three wins](TOURNAMENT.md#two-vertices-with-three-wins-each).
 
 1. Every outdegree is at least three by the pair replacement. By [the tournament bound](ONE.md), some odd outdegree is at most 19 or at least two vertices have outdegree 21.
 2. Every vertex has at least three odd-outdegree predecessors by the singleton case of the lemma.

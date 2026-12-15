@@ -4,7 +4,7 @@ This concerns a proposed way to use the [two-violation theorem](README.md) in [i
 
 **Theorem.** For all sufficiently large integers $t$, some regular tournament of order $n=12t+3$ has an equal-size three-coloring with just one violation, of excess one, for which every repair has distance greater than $\lfloor(\log_6 n)/5\rfloor$.
 
-Consequently even a bounded sequence of bounded moves, allowed to pass through worse colorings, cannot always repair such a starting point. A single swap or a cyclic exchange on three vertices need not reduce the violation count. The tournament itself admits a majority three-coloring by the minimum-degree result in the [original note](README.md). The problem here is proximity to a *specified* coloring. This argument leaves open the possibility of finding better starting points, including by the original randomized construction.
+Consequently even a bounded sequence of bounded moves, allowed to pass through worse colorings, cannot always repair such a starting point. A single swap or a cyclic exchange on three vertices need not reduce the violation count. The tournament itself admits a majority three-coloring by the minimum-degree result in the [original note](README.md). The problem here is proximity to a *specified* coloring. The [subsequent tournament proof](TOURNAMENT.md) controls the number of vertices at their limit as well as the violations, so the colorings chosen on reduced instances admit a repair within four changes.
 
 ## Two finite examples
 

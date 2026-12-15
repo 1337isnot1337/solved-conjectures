@@ -14,6 +14,8 @@ If $D$ is a tournament or has a directed cycle factor, meaning vertex-disjoint d
 \chi^*_{\rm maj}(D)\le \frac{4100625}{1244386}\lt 3.296.
 ```
 
+The later [integral tournament theorem](TOURNAMENT.md) improves the tournament bound to $3$ by taking its three color classes with unit mass. This is sharp for the directed triangle, where every majority-stable set has at most one vertex. The fractional argument below still applies to digraphs with a directed cycle factor.
+
 For any nonnegative vertex weights, a cover of cost $K$ guarantees a majority-stable set of at least $1/K$ of the total weight, by averaging. Integral three-colorability would imply $`\chi^*_{\rm maj}\le 3`$. The converse is not used. The bounds here leave both [the integral question](https://arxiv.org/pdf/1608.03040v1#page=1) and the fractional questions of $3$ and $8/3$ in [Ben-Ameur and Maddaloni, §7](https://arxiv.org/pdf/2610.11997v1#page=19) open.
 
 ## Strategy and prior work
