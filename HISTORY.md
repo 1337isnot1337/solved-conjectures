@@ -20,6 +20,10 @@ The [prescribed-start classification](results/transitive-expander-cutoff/) ident
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
 
+## 15 December 2026 — Paths in Harary’s edge reconstruction problem
+
+The [path and spectral tests](results/edge-reconstruction/) constrain hypothetical pairs with the same edge deck. The [scope correction](results/edge-reconstruction/AUDIT.md) identifies a missing completion in the broader dichotomy.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
