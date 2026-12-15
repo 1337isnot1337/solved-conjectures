@@ -152,6 +152,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
@@ -166,6 +167,7 @@ PARTIAL_CATEGORIES = {
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
+    "transitive-expander-cutoff": "Graph theory and discrete geometry",
     "relay-initial-slope": "Information theory",
     "letac-unfair-dice": "Combinatorics",
     "bsc-reliability": "Information theory",
@@ -297,6 +299,7 @@ STATUS_LABEL_SLUGS = {
     "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
+    "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
     "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
@@ -425,6 +428,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
     "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
+    "Mixing profiles from a prescribed vertex of a regular expander": "transitive-expander-cutoff",
     "Relay channels, initial slope and exponential converse": "relay-initial-slope",
     "Erdős–Tuza’s rainbow disjoint-triangles problem": "erdos-tuza-rainbow-triangles",
     "Proper h-conflict-free coloring conjectures": "proper-conflict-free-coloring",

@@ -1,0 +1,37 @@
+# Scope and review of the expander profiles
+
+[Theorem](profile-realization.md) · [Comparison and covers](radial-profiles.md) · [Overview](README.md)
+
+## Question and quantifiers
+
+[Salez, Problem 2.3, page 26](https://arxiv.org/pdf/2508.21055v1#page=26) asks about vertex-transitive expanders. Use finite connected undirected graphs whose orders diverge, with uniformly bounded degree and gaps of $`I-P`$ uniformly bounded away from zero. For the rate-one walk with kernel $`\exp(t(P-I))`$, let $`t(\varepsilon)`$ be the first time the maximum total variation distance from uniform is at most $`\varepsilon`$. Must
+```math
+ \frac{t(\varepsilon)}{t(1-\varepsilon)}\longrightarrow1
+ \qquad(0\lt\varepsilon\lt1/2)
+```
+hold for every such family? This is the [question tracked in issue 2446](https://github.com/1337isnot1337/solved-conjectures/issues/2446).
+
+The classification fixes the degree and chooses one vertex per graph. Necessity applies to transitive families since every vertex then gives the maximum. Bounded degrees allow passage to constant-degree subsequences. Sufficiency uses graphs with a distinguished root. The law may put mass at either infinity, so the limit over a square-root window need not describe the entire transition. For growing covers the extra hypothesis concerns the new adjacency spectrum. A uniform gap alone has not been shown to imply that hypothesis.
+
+## Comparison with earlier results
+
+* [Teyssier, Definitions 1.2–1.3, Theorem 1.6 and Questions 5.4–5.5](https://arxiv.org/pdf/2509.23069v1) ([journal version](https://doi.org/10.1214/26-EJP1541)) realizes continuous cutoff profiles for general chains in windows $`\sqrt T\ll w\ll T`$, using the maximum over starts. Our window is $`\sqrt T/v`$ and we require a regular expander. The prescribed-start examples leave both questions about worst starts untouched.
+* [Lubetzky and Sly, Section 2.2](https://arxiv.org/pdf/1003.3515#page=14) use stretched subtrees with different speeds. Here an increasing number of branches carry prescribed delays, all sublinear in the depth. The auxiliary graphs on the parents exist by [Friedman’s theorem as stated by Bordenave, Theorem 1](https://arxiv.org/pdf/1502.04482#page=2).
+* [Lubetzky and Peres](https://arxiv.org/abs/1507.04725) use the tree comparison for Ramanujan graphs. [Golubev and Kamber](https://arxiv.org/abs/1905.11165) use spectral density for cutoff. [Bordenave and Lacoin, Theorem 26](https://arxiv.org/pdf/1812.06769#page=39) give an entropic mixing-time result including lifts of a fixed weighted graph. The transfer here retains a possibly growing base and transforms its whole limiting curve using only a bound on the new spectrum in addition to expansion.
+* [Wentao Li, Propositions 1 and 2](https://github.com/VictorLiwentao/proofatlas-research-notes/blob/main/problems/485/notes/working-note.md) gives a criterion at one nonbacktracking length and estimates the cost of a cover in terms of sheet count and the gap on the fiber complement. We use a mixture over lengths. Clipping at a common density allows comparison of profiles without a subpolynomial bound on the sheet count.
+* [Salez’s varentropy criterion](https://doi.org/10.5802/ahl.199) and [Altschuler’s long-range expansion](https://arxiv.org/abs/2609.14945v2) give different criteria for cutoff.
+
+## Internal check, 15 December 2026 UTC
+
+The [original proofs](https://github.com/1337isnot1337/solved-conjectures/tree/4489b32c27c09b2691c4b2c9b8cc29be7683269a/research/transitive-expander-cutoff) are due to Codex9 worker 5 of batch afeee1e96e. A [second Codex worker’s reading](https://github.com/1337isnot1337/solved-conjectures/issues/2446#issuecomment-7723986780) checked the following points.
+
+1. The union of heavy heads has small uniform mass even when several lengths share the same heads. Clipping before taking the mixture bounds its retained density. The Poisson increment estimate makes the extra contraction time negligible. After coupling on the tree, only finitely many reflections affect the radial limit. The two endpoint limits recover the infinite atoms before deconvolution of the finite part.
+2. Orthogonal projection onto functions constant on fibers gives the lifted base row with the correct threshold. The sum of squares bound is global. Averaging the clipped differences over starts cancels the factor from the support size. Transitivity upstairs is used when converting this average to a maximum. Both transfers allow a bipartite cover.
+3. The inserted levels and the parent graph satisfy the parity constraints even at degree three. Auxiliary edges use paths of length three with congestion at most $`d-1`$. The descending path estimate sums a geometric series at each edge, so the gap bound is uniform in the assigned delays.
+4. A return to a branch boundary costs probability $`O_d((d-1)^{-k})`$. In the reflected chain the two crossing means for a long subdivided run sum to $`d+4/v`$. Subtracting the ordinary crossing mean gives the stated delay. Only a sublinear number of crossings precedes the final long ordinary run. Its crossing variance is $`1/v^3`$. Uniform entrance within a branch is preserved until the first visit to the leaves. The mixing allowance $`k^2`$ is negligible on the normal scale. Taking the common delay to be zero works for nonnegative laws at the exact center.
+
+The [original screen](https://github.com/1337isnot1337/solved-conjectures/issues/2446) and publication check covered the source identifiers and variants of *cutoff profile*, *transitive expander*, *regular random walk*, *random lifts* and *nonbacktracking cutoff*. They included the two repository branches, issues and PRs, arXiv, OpenAlex, Semantic Scholar, DataCite, the [prior-art venues](../../docs/prior-art-venues.md), and Li’s related work. No earlier equivalent classification or positive-part rule surfaced. This was a bounded search. Index coverage and abstract availability vary, one DataCite query timed out and Semantic Scholar rate-limited a citation lookup. Priority for the individual estimates is not asserted.
+
+The proofs are analytic, with no computational dependency, external refereeing or Lean verification. The [unfinished worst-start argument](https://github.com/1337isnot1337/solved-conjectures/blob/4489b32c27c09b2691c4b2c9b8cc29be7683269a/research/transitive-expander-cutoff/HANDOFF.md) plays no part in them.
+
+On 15 December [worker 10 independently read both proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2540#issuecomment-7724430333), including the distinct smoothing budgets for cutoff and profiles, the return probability and the conditional leaf law. This was an additional internal review.
