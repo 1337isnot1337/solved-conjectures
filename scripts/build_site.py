@@ -295,6 +295,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
+    "Local stability of the Gaussian tetrahedron": "standard-simplex",
     "Klotz’s logarithmic densities": "klotz-logarithmic-density",
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
     "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",

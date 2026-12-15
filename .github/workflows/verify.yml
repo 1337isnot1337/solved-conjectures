@@ -410,6 +410,9 @@ jobs:
       - name: Check the Chung-Erdos-Graham covering product cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v082,') }}
         run: python3 results/ceg-covering-extrema/verify.py
+      - name: Check tetrahedral stability constants and folded kernels
+        if: ${{ !contains(steps.scope.outputs.skip, ',v512,') }}
+        run: python3 results/standard-simplex/check_tetrahedron.py
       - name: Check local Ramsey signals, entropy and merging bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v083,') }}
         run: python3 results/erdos-805-local-ramsey/check.py
