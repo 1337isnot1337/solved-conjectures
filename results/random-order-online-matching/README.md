@@ -1,6 +1,6 @@
 # A 0.8169 upper bound for online bipartite matching in random vertex order
 
-Written proof with integer certificates and an [internal review and correction](audit.md#publication-review-and-correction-15-december-2026-utc) by a second AI worker. No Lean verification.
+**Lean status:** none. Written proof with integer certificates and an [internal review and correction](audit.md#publication-review-and-correction-15-december-2026-utc) by a second AI worker. No external refereeing.
 
 **Partial theorem, 14 December 2026.** For unweighted online bipartite matching on a fixed graph with one side arriving in uniformly random order, the supremum competitive ratio is at most $0.8169$. In fact the bound below is strictly smaller. It holds even for balanced graphs. We also give an [exact optimal policy for nested hidden sets](policy.md). The [bounded-degree and information extension](information.md) keeps the 0.8169 bound when every arrival has at most 256 neighbors and the algorithm receives sublinear advice.
 
