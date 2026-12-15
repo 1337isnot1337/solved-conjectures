@@ -62,7 +62,40 @@ def arithmetic():
     cost = (1+extra)/c
     assert cost == F(34674885, 9955088) < F(3484, 1000)
     assert 1/c == F(4100625, 1244386) < F(3296, 1000)
-    print("general", cost, "cycle factor", 1/c)
+    print("general", cost, "cycle factor or tournament", 1/c)
+
+
+def tournaments():
+    c = lower(3, F(1, 2))
+    assert F(1, 3) > c
+    assert all(lower(d, 0) >= c for d in range(2, 15, 2))
+    assert (2*b)**3 < F(2, 3)
+
+    def failure(sizes, d):
+        n = sum(sizes)
+        return sum(
+            F(k, n) * F(comb(d, i) * comb(n-1-d, k-1-i), comb(n-1, k-1))
+            for k in sizes for i in range(d//2+1, k)
+        )
+
+    assert [failure([3, 2, 2], d) for d in (1, 3, 5)] == [F(5, 21), F(3, 35), 0]
+    sizes = [4, 4, 3]
+    assert [33*failure(sizes, d) for d in (1, 3, 5, 7, 9)] == [9, 5, 2, 0, 0]
+    mono3, mono4 = (F(sum(comb(k, m) for k in sizes), comb(11, m)) for m in (3, 4))
+    assert mono3 == F(3, 55) and mono4 == F(1, 165)
+    assert 2*mono4 < mono3
+    maxima = [0, 0, 0]
+    for a, h, e in product(range(3), range(12), range(3)):
+        if 2*h > 11-3*a+e:
+            continue
+        num = 22+3*a+h+2*e
+        maxima[a] = max(maxima[a], num)
+        if num >= 33:
+            assert (a == 1 and h >= 4) or (a == 2 and h >= 1)
+            saving = (h-1)*2*mono4 if a == 1 else mono3 + h*2*mono4
+            assert F(num, 33) - saving < 1
+    assert maxima == [32, 34, 35]
+    print("tournament endpoint estimates and terminal components verified")
 
 
 def triple(order, triangle):
@@ -185,6 +218,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     arithmetic()
+    tournaments()
     small_cycles()
     strict_tails(24)
     uniform_example()

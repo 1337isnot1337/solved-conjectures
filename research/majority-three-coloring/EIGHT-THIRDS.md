@@ -99,7 +99,96 @@ Assign the outstanding single labels from $P$ by cycling through $1,2,3$ at all 
 
 If $p$ anchors are successors of $v$, then $v$ points to the entirety of each of those $p$ cycles. Besides each such anchor there are two distinct successors using slot 8. Thus at most $d(v)-3p$ successors need a single label from $P$. Since $d(v)\le3k(v)$, balancing uses each label at most $k(v)-p$ times in addition to the anchors. This proves the theorem.
 
-### Sharpness
+## Three exceptional vertices under a degree condition
+
+**Proposition.** Let $F$ consist of three vertices, called roots $1,2,3$. Suppose any binary precoloring of $F$ extends so that every nonroot is safe in its binary class. For root $i$ write $d_i$ for its outdegree, $a_i$ for the number of successors in $F$, $k_i=\lfloor d_i/2\rfloor$ and $K_i=k_i-a_i$. If
+
+```math
+d_i-a_i\le3K_i\qquad(i=1,2,3),
+```
+
+then eight safe sets cover every vertex exactly three times.
+
+For example, the inequality holds at all three roots if they are pairwise nonadjacent and each has outdegree at least two. For $a_i=1$ it holds at degree four or at least six. For $a_i=2$ it holds at degree eight or at least ten.
+
+The extension hypothesis holds if each strong component of $D-F$ is bipartite or symmetric. It also holds if every nonroot has outdegree at most two and can reach $F$. In this case, for each nonroot choose a successor a step closer to $F$ on a shortest path and assign the opposite color in order of increasing distance.
+
+### Balancing three sets
+
+Call successors of a root outside $F$ its targets. Color the roots alike and extend. Write $A$ for the nonroots of their color, $B$ for the other class and $E_i$ for the targets of root $i$ in $A$. We have $|E_i|\le d_i-a_i\le3K_i$.
+
+Try to label $A$ by $1,2,3$ with every label used at most $K_i$ times in $E_i$. This suffices. Take three copies of $B$, two copies of $A$ and three slots each consisting of all roots and the corresponding label class. The nonroots are safe by restriction to subsets of the binary classes. Root $i$ has at most $K_i$ hits among targets and at most $a_i$ among other roots.
+
+Elements of exactly one $E_i$ can be labeled last, since enough places in total remain there. Elements in no set can take any label. Others belong to all three sets or exactly two. For each of these four membership types set aside groups of three elements with one of each label, reducing the capacity at each incident set by one per group. Write $t$ for the residual common count and $r_i$ for the residual count in the pair missing $i$. Each lies between zero and two. Permute the sets so $r_1\le r_2\le r_3$. Put
+
+```math
+M_i=t+r_1+r_2+r_3-r_i,\qquad R_i=\lceil M_i/3\rceil .
+```
+
+The residual capacities are at least $R_i$. The following assignments work at these capacities except in the two starred cells. Each cell gives the labels in the three pair types, in order. A dash denotes an empty type. Give the common elements the first $t$ labels, except in the bottom right cell where both get 1.
+
+| $r_1r_2r_3$ | $t=0$ | $t=1$ | $t=2$ |
+| --- | --- | --- | --- |
+| 000 | − − − | − − − | − − − |
+| 001 | − − 1 | − − 2 | − − 3 |
+| 002 | − − 12 | − − 23 | − − 12 |
+| 011 | − 1 2 | − 2 3 | − 3 3 |
+| 012 | − 1 23 | − 2 23 | − 3 12 |
+| 022 | − 12 12 | − 23 23 | − 13 23 |
+| 111 | 1 2 3 | * | 1 2 3 |
+| 112 | * | 2 3 12 | 1 3 23 |
+| 122 | 1 23 23 | 1 23 23 | 3 13 23 |
+| 222 | 12 12 12 | 12 23 23 | 23 23 23 |
+
+In both starred cases the three $R_i$ are one. Any additional capacity suffices.
+
+* For 111 with $t=1$, by symmetry let the first capacity be at least two. Use 1 on the common element and $2,3,3$ on the three pair types.
+* For 112 with $t=0$, use $1,2,23$ if the first capacity is at least two. Exchange the first two sets if needed. If the third capacity is at least two, use $1,1,23$.
+
+### Separating one root
+
+In the remaining cases the residual capacities are one. For $i=1,2$ we have $M_i=3$. Counting also the groups set aside, at least $3K_i$ targets are nonprivate elements in $A$. Thus every target of either root lies in $A$. The same holds for root 3 in case 111 with $t=1$. In case 112 with $t=0$ we have $M_3=2$, so at most one of its targets lies outside $A$.
+
+If all targets lie in $A$, give one root the color opposite the other two and extend. Use two copies of $A$ and three slots within each of the two new classes. In each class use its roots and its nonroots outside $A$ in all three slots. Give each member of $A$ in that class one slot. At the one or two roots in the class distribute targets among those slots within capacities $K_i$. For two roots, first spread common targets evenly, then fill private targets. Each total is at most three times its capacity. No nonroot outside $A$ is a target.
+
+We may therefore assume there is a target $w$ in $B$, necessarily of root 3 only. If $a_3\ge1$ use the same construction with root 3 opposite the other two. Its arcs to other roots cross the cut, leaving room for $w$ even in all three slots since $K_3+1\le k_3$.
+
+### The last configuration
+
+Now $a_3=0$ and root 3 has $3K_3$ targets, including $w$. Hence $3k_3=d_3\le2k_3+1$, so $k_3=1$ and $d_3=3$. No group of three set aside earlier involved this root. Every such group therefore consists of targets shared only by roots 1 and 2. Write $r$ for the number of these groups. The complete target sets are
+
+```math
+1\to H,c,\qquad 2\to H,d,\qquad 3\to c,d,w,
+```
+
+where $|H|=3r+2$ and all targets except $w$ lie in $A$. For $i=1,2$ we have $K_i=r+1$ and
+
+```math
+d_i=3K_i+a_i\le2k_i+1=2K_i+2a_i+1.
+```
+
+Thus $a_i\ge r$ and $k_i\ge2r+1$.
+
+Now give root 1 the color opposite roots 2 and 3 and extend. Write $C,D'$ for the full new classes containing 1 and 2 respectively. If root 1 is safe in $C$, take $C$ three times. Use $D'$ without the roots twice, then three slots within $D'$ containing both roots and each nonroot once across these slots, balancing targets as above.
+
+Otherwise root 1 has at least $k_1+1$ hits in $C$, all targets, so $|H\cap C|\ge k_1$. Choose distinct $a,b\in H$, both in $C$ if possible. Write $X=H\setminus\{a,b\}$. Use $B$ twice, four slots within $A\cup F$, then one slot from each of $C,D'$. Include every untargeted nonroot in its $C$ or $D'$ slot. Include untargeted members of $A$ also in the first two of the four $A\cup F$ slots. The table gives the remaining memberships with one addition for $X$ below. Strings now name **vertices**.
+
+| Condition | Four slots in $A\cup F$ | Slot in $C$ | Slot in $D'$ |
+| --- | --- | --- | --- |
+| $a,b\in C$ | `123b`, `3abc`, `13ad`, `12cd` | All targets in $C$ | 2 and all targets in $D'$ |
+| Otherwise | `123b`, `13ad`, `12cd`, `abcd` | All targets in $C$ except $d$ | 2, 3 and all targets in $D'$ except $d$ |
+
+In the first row add all of $X$ to the second of the four $A\cup F$ slots, which contains neither 1 nor 2. Give each member of $X$ one more of these four slots, distributing $r$ to each of the other three. At either of the first two roots when present we have at most $r+1=K_i$ hits from targets. Root 3 has at most one. Root 2 is the only root in the $D'$ slot. There it has at most $|H\setminus C|+1$ hits, at most one if $r=0$ since then both members of $H$ lie in $C$. For $r\ge1$ the bound is at most
+
+```math
+3r+3-k_1\le r+2\le2r+1\le k_2.
+```
+
+In the second row $r=0$ since $|H\cap C|\ge2r+1$. Exactly one of $a,b$ lies in $C$, and so does $c$ since root 1 violates. In the last slot root 2 can hit only the other of $a,b$ among its targets and root 3 can hit at most $w$. In each of the four $A\cup F$ slots each included root has at most one hit among its targets. Hits between roots were reserved separately.
+
+Every root has three memberships. In the four $A\cup F$ slots, $a,b,c$ and every member of $X$ occur twice each, and $d$ occurs twice in the first row or three times in the second. Vertex $w$ already has two memberships from $B$. The $C,D'$ slots complete all counts and every nonroot is safe by restriction to subsets of its binary classes. This proves the proposition.
+
+## Sharpness
 
 In the [five-vertex example of Ben-Ameur and Maddaloni](https://arxiv.org/pdf/2610.11997v1#page=19), the arcs are $a\to b$, $b\to c_i$ and $c_i\to a$ for $1\le i\le3$. Give weights $1$ to $a$, $2/3$ to $b$ and $1/3$ to each $c_i$. A safe set containing $a$ contains no other vertex. One containing $b$ has at most one $c_i$. Every safe set therefore weighs at most one while the total weight is $8/3$. Deleting $a$ destroys all cycles. This proves equality by summing the vertex coverage inequalities against those weights.
 

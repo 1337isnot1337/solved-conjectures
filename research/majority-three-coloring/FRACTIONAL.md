@@ -8,7 +8,7 @@ A set $S$ of vertices of a finite loopless digraph is **majority-stable** if eac
 \chi^*_{\rm maj}(D)\le \frac{34674885}{9955088}\lt 3.484.
 ```
 
-If $D$ has a directed cycle factor, meaning vertex-disjoint directed cycles covering all vertices, then
+If $D$ is a tournament or has a directed cycle factor, meaning vertex-disjoint directed cycles covering all vertices, then
 
 ```math
 \chi^*_{\rm maj}(D)\le \frac{4100625}{1244386}\lt 3.296.
@@ -177,5 +177,55 @@ Every included vertex passes its actual cutoff. Adding mass $\lambda$ times this
 ```math
 \frac{1+\lambda}{c}=\frac{34674885}{9955088}\lt 3.484.
 ```
+
+## All tournaments
+
+We show that the cycle-factor bound $1/c$ holds for **every tournament**. [Ben-Ameur and Maddaloni, Theorem 10](https://arxiv.org/pdf/2610.11997v1) obtained $45927/13820\lt3.324$. We use their path matching when a suitable endpoint is available. Otherwise we treat the terminal component separately and use [the one-exception theorem](ONE.md) on the outside tournament.
+
+A nonempty tournament has its strong components linearly ordered by dominance. Let $K$ be the last component and $s=|K|$. Every outside vertex beats all of $K$. Outdegrees in $K$ are internal.
+
+Each nonsingleton strong tournament has a directed Hamilton cycle. Indeed take a longest directed cycle. An outside vertex with both a win and a loss on it could be inserted, so each outside vertex beats the entire cycle or loses to the entire cycle. If any are outside, strong connectivity gives an arc from a vertex losing to the entire cycle to one beating it, so both could be inserted. Cutting the cycles in the components and concatenating the paths, including singleton components, gives a Hamilton path ending at any prescribed vertex of $K$.
+
+### A path or a large last component
+
+If $K$ contains a vertex of even outdegree or of outdegree at least 15, end the path there. Choose a parity uniformly and take the edges of that parity along the path as exclusive pairs. Unmatched vertices are singletons. Each nonlast vertex has its path successor in its pair with probability $1/2$, so the strict-tail comparison gives preliminary survival at least $L_d(1/2)\ge c$. At the last vertex we have at least $L_d(0)$ for $d\ge1$, and $b$ for a sink. This suffices since $L_{15}(0)\ge c$, the odd terms at $q=0$ increase and $L_d(0)\ge c$ directly for $d=2,4,\ldots,14$.
+
+If $s\ge15$, we can also sample on a Hamilton cycle of $K$ with the usual cycle blocks and take singleton blocks everywhere else. Outside outdegrees are at least $s$. Thus the preliminary survivors suffice at every vertex, with no correction.
+
+### An even last component of order at least six
+
+Sample on a Hamilton cycle in $K$ alone and let $U$ be its preliminary survivors. Every vertex of $K$ has marginal at least $c$. There are $s/2$ exclusive pairs, so $|U|\le s/2$. Equality requires selecting a vertex in every pair, hence
+
+```math
+\Pr(|U|=s/2)\le(2b)^{s/2}\le(38/45)^3\lt2/3.
+```
+
+Color the outside tournament by [the one-exception theorem](ONE.md). Join to $U$ one color class, giving each color probability $1/3$ overall. Without an exception choose uniformly. If there is an exception, choose its color only when $|U|\lt s/2$. If that event has probability $p$, choose the exceptional color conditionally with probability $1/(3p)$ on the event and zero otherwise, splitting the remaining probability equally between the other two colors. This is feasible since $p\gt1/3$.
+
+Every included outside vertex gains $s-2|U|$ in outdegree minus twice its same-color wins. This is nonnegative and strictly positive whenever the exceptional vertex is included. Its only possible deficit was one. The vertices in $K$ have no outgoing arcs to the outside, and every outside marginal is $1/3\gt c$.
+
+### Small last components with all degrees odd
+
+If every degree in $K$ is odd, $s(s-1)/2$ and $s$ have the same parity, so $s$ is 0 or 3 modulo 4. Order four cannot be strong with all degrees odd, since all would have to be one. The remaining orders are $3,7,11$. We prove that $K$ has an equitable majority three-coloring in each case. This gives an equitable majority three-coloring of the entire tournament by the [terminal-set argument](ONE.md#consequences). One uniform class gives all marginals $1/3$.
+
+Order three is immediate. At order seven use a uniform coloring with class sizes $3,2,2$. The probabilities of violation at degrees $1,3,5$ are respectively $5/21,3/35,0$, by [sampling without replacement](README.md#the-dense-digraph-case). The counts of degrees one and five agree by the degree sum. The expectation is $3/5+n_1/15\lt1$, where $n_1\le3$ is the count of vertices of outdegree one.
+
+At order eleven take uniform classes of sizes $4,4,3$. Let $a,h,e$ be the counts of degrees $1,3,9$. We have $a,e\le2$ since three vertices of degree one would form a terminal triangle and three of degree nine an initial triangle, both contradicting strong connectivity. The degree sum gives $11-3a-2h+e$ vertices of degree five. The violation probabilities at degrees $1,3,5,7,9$ are respectively $9/33,5/33,2/33,0,0$. Thus the expectation is
+
+```math
+(22+3a+h+2e)/33.
+```
+
+Using $e\le2$ and $2h\le11-3a+e$, the numerator is at most $32,34,35$ for $a=0,1,2$ respectively. Suppose it is at least 33. We need $h\ge4$ if $a=1$, and $h\ge1$ if $a=2$.
+
+Choose a degree-one vertex $x$ with sole win $x\to y$, taking $y$ also of degree one if $a=2$ by naming the two vertices in the order of their arc. Write $E_v$ for a violation at $v$. Separating out $E_x$ gives
+
+```math
+\Pr\Bigl(\bigcup_v E_v\Bigr)\le\sum_v\Pr(E_v)-\sum_{v\ne x}\Pr(E_x\cap E_v).
+```
+
+Every degree-three vertex $v$ outside $x,y$ beats $x$. If $v$ beats $y$, a monochromatic triple $x,y,v$ suffices for both violations and has probability $3/55$. Otherwise each of the two other wins $z$ of $v$ gives a sufficient monochromatic four-set $x,y,v,z$. The two events are disjoint and each has probability $1/165$, since no class has size five and $2/\binom{11}{4}=1/165$. Thus each such $v$ saves at least $2/165$.
+
+When $a=1$ there are at least three such vertices, saving at least $6/165\gt1/33$. When $a=2$ there is at least one, and $E_x\cap E_y$ also has probability $3/55$ because $x,y$ and the sole successor of $y$ must be monochromatic. This saves at least $11/165\gt2/33$. In each case the probability of any violation is below one, completing the proof.
 
 See the [research and review record](README.md#follow-up-on-issue-1762) for scope and credit.

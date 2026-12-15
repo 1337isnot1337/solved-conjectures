@@ -15,7 +15,7 @@ The [earlier proof](README.md) of OpenAI Codex and Cinna Davis gives two excepti
 
 ## Order and distribution
 
-Let $n$ be the original order. Number positions from zero, write $d_j$ for the outdegree at position $j$ and put $e_j=\min(d_j,43)$. Choose an order in which no single-vertex insertion improves the following pair of objectives lexicographically.
+Let $n$ be the original order. Number positions from zero, write $d_j$ for the outdegree at position $j$ and put $e_j=\min(d_j,43)$. For the proof choose an order in which no single-vertex insertion improves the following pair of objectives lexicographically. The algorithm only needs the interval inequalities and the priority rule for ties to the left derived below.
 
 1. Maximize the number of arcs pointing toward earlier vertices.
 2. Maximize $\sum_j j(n+1)^{e_j}$.
