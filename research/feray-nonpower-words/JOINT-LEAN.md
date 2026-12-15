@@ -184,8 +184,52 @@ For every generator, run the limiting marked transition independently on the sel
 2. For a closed target set, take the [closures of all inputs](../../lean/Conjectures/JointWordLateInputs.lean) from degree indices beyond each cutoff whose observations lie in the set. At a point of their intersection that satisfies the sequential convergence criterion, the limiting observation belongs to that closed set. The closed-set bound for weak convergence then applies even though the observations vary with the degree. [Clipping at the common bound](../../lean/Conjectures/JointWordSampleExpectation.lean) gives convergence of expectations.
 3. Apply this to [products after fixed numbers of moves](../../lean/Conjectures/JointWordArrayDraw.lean). [Both expectations](../../lean/Conjectures/JointWordArrayAverage.lean) converge on the same subsequence. Their difference tends to zero by the finite sample comparison, giving [exact stationarity for these tests](../../lean/Conjectures/JointWordArrayStationary.lean).
 
+## Iterating the sample identities
+
+[The repeated-round comparison](../../lean/Conjectures/JointWordSampleRounds.lean) holds for the product of sample tests after any fixed number of rounds, even when the numbers of moves differ among the circuits. The proof needs no stationarity for names of individual slots.
+
+### What two more labels reveal
+
+An observation on $`k`$ probes after one move can be evaluated on $`k+2`$ probes before it. The first two probes are the independent hits used for the move.
+
+1. [A map on individual samples](../../lean/Conjectures/JointWordDrawMap.lean) transports every finite sample. For [independent pairs](../../lean/Conjectures/JointWordPairDraw.lean), sample the two coordinates separately.
+2. At a split, [toss a coin for each probe](../../lean/Conjectures/JointWordCoinIndex.lean) with success probability equal to the split fraction. [Use this choice](../../lean/Conjectures/JointWordRoute.lean) only for probes on the split part. At a merger identify both hit indices. [The original equality relation and marks](../../lean/Conjectures/JointWordNextRecord.lean) determine the new ones given those choices and the new split residue.
+3. [Average the new observation](../../lean/Conjectures/JointWordPullSample.lean) over the independent choices and integrate the fraction. [Interchanging the countable sum and integral](../../lean/Conjectures/JointWordKernelDraw.lean) is justified by the original bound. The resulting identity is exact.
+4. [Pad by ignored probes](../../lean/Conjectures/JointWordRepresented.lean) so the separate circuits use a common sample size. This allows another application of the stationary identity.
+
+### A bound for products
+
+[Linearity on unit partitions](../../lean/Conjectures/JointWordSlotLinear.lean) permits a separate sign at each time in the [mass gain argument](../../lean/Conjectures/JointWordSignedRewards.lean). After choosing those signs at the starting state, one obtains a bound for the sum of absolute errors. [Testing one circuit](../../lean/Conjectures/JointWordOneCircuit.lean) gives the stationary expectation of any cost represented by a bounded finite sample. [Keep that circuit](../../lean/Conjectures/JointWordFocus.lean) and bound the remaining factors by their common bound. The [integrated estimate](../../lean/Conjectures/JointWordFocusBound.lean) then controls the product by the expected cost and the initial small-mass term whenever the stated conditional error bound holds.
+
+## Identifying the finite marked samples
+
+The [finite-sample limit](../../lean/Conjectures/JointWordSampleLimit.lean) uses the original shared random permutations. On each selected circuit, draw a fixed number of independent uniform labels with replacement. Observe which pairs lie on the same cycle, and the length of each label's cycle modulo a fixed positive integer. The limiting expectation of a product of bounded functions of these observations has the following description.
+
+* Use independent ranked stick partitions for the different root classes. Draw each probe from its partition by mass.
+* Give every **distinct** part hit in a sample an independent uniform residue. [Use the same residue](../../lean/Conjectures/JointWordRecolor.lean) for each repeated hit. One representative of each equivalence class of probes suffices.
+* Take the product of the single-circuit expectations. This holds also after adding one copy of each input in a robust event. [Removing those extra copies](../../lean/Conjectures/JointWordSampleSeparation.lean) proves separation from events on the fixed short counts of powers, including events depending on the degree.
+
+### When does centering work?
+
+Subtract from one test its average over fresh residues, keeping the equality pattern fixed. Take $`k`$ probes for the test from a larger sample of $`n`$ probes. If the larger sample hits at least $`k+1`$ distinct slots in the cluster and all the tested probes are in it, [a spare slot exists](../../lean/Conjectures/JointWordSpareSlot.lean). It can absorb the constraint on the total residue. The conditional mean of the centered test then vanishes.
+
+The [bound for an arbitrary tuple](../../lean/Conjectures/JointWordProbeCharge.lean) uses three other cases. Charge a small seed separately. If the seed is large and some large slot is outside the cluster, charge the expected mass gain. Otherwise the only costs left are too few distinct slots or a probe on a small slot. For a test bounded by $`M`$, a partition $`x`$ and a further sample of size $`L`$, the [averaged cost](../../lean/Conjectures/JointWordTraceCharge.lean) for these last two exceptions is bounded by
+
+```math
+2M\,\mathbb P_x(\text{at most }k\text{ slots in }n\text{ probes})
++4Mn\sum_i x_i(1-x_i)^L .
+```
+
+[Linearity](../../lean/Conjectures/JointWordWeightLinear.lean) and [padding with ignored probes](../../lean/Conjectures/JointWordPenalty.lean) make this cost a bounded sample observation, so the stationary estimate applies.
+
+1. A slot of mass less than $`1/(2L+1)`$ has [missing probability at least one half](../../lean/Conjectures/JointWordTinyProbe.lean) in the further sample. The series is the probability that [the first probe is missed by all the others](../../lean/Conjectures/JointWordMissSlot.lean). [Summing over the larger sample](../../lean/Conjectures/JointWordRareSlot.lean) supplies the factor $`n`$.
+2. Seeing too few slots means that at least one of the first 2. Seeing too few slots k+1`$ slots [was missed](../../lean/Conjectures/JointWordFewSlots.lean). Each has [positive mass almost surely](../../lean/Conjectures/JointWordPositiveRanks.lean) because the minimum of the corresponding unsorted stick pieces is positive.
+3. Send $`L`$ to infinity first at fixed $`n`$. Each summand of the series tends to zero and is bounded by $`x_i`$. The seed cost also vanishes. Then send $`n`$ to infinity, using the finite union bound in step 2. [The pointwise limits](../../lean/Conjectures/JointWordCostLimits.lean) give the [corresponding integral limits](../../lean/Conjectures/JointWordExpectedCost.lean) by domination.
+
+This [annihilates the centered product](../../lean/Conjectures/JointWordCenterZero.lean). [Replace one factor](../../lean/Conjectures/JointWordReplaceOne.lean) and then [all the factors](../../lean/Conjectures/JointWordResample.lean). The refreshed tests depend only on the masses, so the unmarked projection gives [the product law](../../lean/Conjectures/JointWordSampleProduct.lean). Every subsequence admits a further subsequence with this same limit.
+
 ## Scope and reproduction
 
-Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordArraySubsequence.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordSampleSeparation.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
 
-The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The joint limit covers arbitrary bounded continuous tests in the sum norm on distinct unmarked roots. These ranked lists separate asymptotically from events on the short counts of fixed powers. The one-circuit residue comparison assumes stationarity for the stated tests. The transition limit treats independent uniform cuts from matching sequences of actual permutations. Every subsequential limit satisfies exact stationarity for products of tests on finite marked samples. Establishing the joint marked limit from the finite word model, the limiting ranked lists for powers and the corresponding marked independence result still requires Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
+The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The joint limit covers arbitrary bounded continuous tests in the sum norm on distinct unmarked roots. These ranked lists separate asymptotically from events on the short counts of fixed powers. The one-circuit residue comparison assumes stationarity for the stated tests. The transition limit treats independent uniform cuts from matching sequences of actual permutations. The unconditional finite marked sample limit and its separation from short counts are proved for the original shared permutations. Passing to entire marked partitions, the joint ranked lists for powers and the labelled-cycle consequence still requires Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
