@@ -74,11 +74,16 @@ function mark(res,n,b,R){
  ans.forEach((q,i)=>assert.equal(q.length,R[i]));
  return ans;
 }
-let cases=0,cancellations=0,marks=0,splices=0,repairs=0,paths=0,closed=0,odd=0,detours=0;
-for(let trial=0;trial<18;trial++){
- const n=17,d=1+trial%2,b=Array.from({length:n},()=>16*d+8+rnd(4));
- const V=b.map((m,v)=>Array.from({length:m},(_,i)=>100*v+i)),part=x=>Math.floor(x/100);
- const mode=trial%3,ends=mode===0?[]:[V[0][0],mode===1?V[n-1][0]:V[0][1]];
+let cases=0,cancellations=0,marks=0,splices=0,repairs=0,paths=0,closed=0,odd=0,detours=0,multis=0,shorts=0;
+for(let trial=0;trial<30;trial++){
+ const n=17,d=1+trial%2,p=trial<18?1:2+trial%3,b=Array.from({length:n},()=>16*d+8+(p>1?16*p:0)+rnd(4));
+ const V=b.map((m,v)=>Array.from({length:m},(_,i)=>1000*v+i)),part=x=>Math.floor(x/1000);
+ const mode=p>1?1+trial%2:trial%3,mainEnds=mode===0?[]:[V[0][0],mode===1?V[n-1][0]:V[0][1]],extraEnds=[];
+ for(let i=0;i<p-1;i++){
+   const a=(i*3+1)%n, b0=(a+i)%n;
+   extraEnds.push([V[a][2+2*i],V[b0][3+2*i]]);
+ }
+ const ends=[...mainEnds,...extraEnds.flat()];
  const usedPort=[];
  for(let v=0;v<n;v++){
   const pool=V[v].filter(x=>!ends.includes(x));
@@ -89,14 +94,30 @@ for(let trial=0;trial<18;trial++){
  for(let i=usedPort.length-1;i>0;i--){const j=rnd(i+1);[usedPort[i],usedPort[j]]=[usedPort[j],usedPort[i]];}
  const red=[];for(let i=0;i<usedPort.length;i+=2)red.push({u:part(usedPort[i]),v:part(usedPort[i+1]),ports:[usedPort[i],usedPort[i+1]]});
  const R=b.map(()=>0);red.forEach(({u,v})=>{R[u]++;R[v]++;});
- const back=[],dd=b.map((_,v)=>2*b[v]-R[v]-(v===0||v===n-1?4:8)-(mode===2&&v===0?2:0)+(mode===1&&v>0&&v<n-1?2:0));
+ const back=[];
+ for(let v=1;v<n;v++)for(let i=0;i<(mode===1?3:4);i++)back.push({u:v-1,v});
+ const other=[],short=[];
+ for(const [x,y] of extraEnds){
+   const u=part(x),v=part(y);let labels;
+   if(u===v)labels=[u,u===n-1?u-1:u+1,u];
+   else if(Math.abs(u-v)===1)labels=[u,v,u,v];
+   else labels=Array.from({length:Math.abs(u-v)+1},(_,i)=>u+i*Math.sign(v-u));
+   const seq=[];
+   for(let i=1;i<labels.length;i++){
+      seq.push(2*(back.length+other.length));other.push({u:labels[i-1],v:labels[i]});
+   }
+   short.push({seq,x,y});
+ }
+ const reserve=[...back,...other],db=b.map(()=>0),eCnt=b.map(()=>0);
+ reserve.forEach(({u,v})=>{db[u]++;db[v]++;});ends.forEach(x=>eCnt[part(x)]++);
+ const dd=b.map((z,v)=>2*z-R[v]-db[v]-eCnt[v]);
  assert.ok(dd.every((r,v)=>r>=b[v]&&r<=2*b[v]));
  odd+=dd.filter(x=>x%2).length;
- for(let v=1;v<n;v++)for(let i=0;i<(mode===1?3:4);i++)back.push({u:v-1,v});
  const D=dd.slice(),w=matrix(n);
+ assert.ok(dd.reduce((a,v)=>a+v,0)%2===0,JSON.stringify({dd,ends,mode,p,db,n,trial}));
  while(D.some(Boolean)){
   const o=D.map((_,v)=>v).sort((a,b)=>D[b]-D[a]),[v,u]=o;
-  assert.ok(D[u]>0);D[v]--;D[u]--;change(w,v,u,1);
+  assert.ok(D[u]>0,JSON.stringify({D,dd,ends,trial,mode,p,u,v}));D[v]--;D[u]--;change(w,v,u,1);
  }
  let cyc;
  while((cyc=evenCycle(w))){
@@ -106,7 +127,7 @@ for(let trial=0;trial<18;trial++){
  assert.deepEqual(w.map(row=>row.reduce((a,x)=>a+x,0)),dd);
  const res=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=0;k<w[i][j];k++)res.push({u:i,v:j});
  const marked=mark(res,n,b,R);marks+=red.length*2;
- const offset=back.length,redOffset=offset+res.length,edges=[...back,...res,...red];
+ const offset=reserve.length,redOffset=offset+res.length,edges=[...reserve,...res,...red];
  const all=Array.from({length:2*edges.length},(_,i)=>i),mate=all.map(()=>-1);
  const vertex=h=>h%2?edges[h>>1].v:edges[h>>1].u;
  const isRed=h=>(h>>1)>=redOffset;
@@ -116,7 +137,8 @@ for(let trial=0;trial<18;trial++){
  for(let i=1;i<skeleton.length;i++)link(skeleton[i-1]^1,skeleton[i]);
  if(!mode)link(skeleton.at(-1)^1,skeleton[0]);
  const fixedEnd=mode?[skeleton[0],skeleton.at(-1)^1]:[];
- if(mode)assert.deepEqual(fixedEnd.map(vertex),ends.map(part));
+ if(mode)assert.deepEqual(fixedEnd.map(vertex),mainEnds.map(part));
+ for(const {seq} of short)for(let i=1;i<seq.length;i++)link(seq[i-1]^1,seq[i]);
  for(let v=0;v<n;v++){
   const selected=marked[v].map(h=>2*offset+h), rr=all.filter(h=>vertex(h)===v&&isRed(h));
   assert.equal(rr.length,selected.length);
@@ -134,34 +156,45 @@ for(let trial=0;trial<18;trial++){
   return {g,k};
  }
  let C=comps();
- while(C.k>1){
-  const core=C.g[skeleton[0]];
-  const a=all.find(h=>C.g[h]!==core&&mate[h]>=0&&!isRed(h)&&!isRed(mate[h]));
+ while(C.k>1+short.length){
+  const core=C.g[skeleton[0]], protectedGroups=new Set(short.map(({seq})=>C.g[seq[0]]));
+  const a=all.find(h=>C.g[h]!==core&&!protectedGroups.has(C.g[h])&&mate[h]>=0&&!isRed(h)&&!isRed(mate[h]));
   assert.notEqual(a,undefined);
   const c=all.find(h=>C.g[h]===core&&vertex(a)===vertex(h)&&mate[h]>=0&&!isRed(h)&&!isRed(mate[h]));
   assert.notEqual(c,undefined);
   const b0=mate[a],d0=mate[c];link(a,d0);link(b0,c);splices++;
   const next=comps();assert.equal(next.k,C.k-1);C=next;
  }
- const seq=[];let h=skeleton[0];
- do{seq.push(h);h=mate[h^1];}while(h>=0&&h!==skeleton[0]);
- assert.equal(seq.length,edges.length);
- const occ=seq.map((h,i)=>[i?seq[i-1]^1:mode?-1:seq.at(-1)^1,h]);
- if(mode)occ.push([seq.at(-1)^1,-1]);
- const pos=occ.map(([x,y])=>vertex(x>=0?x:y));
- const lab=occ.map(([x,y],i)=>{
-   if(mode&&i===0)return ends[0];if(mode&&i===occ.length-1)return ends[1];
-   const z=[x,y].filter(h=>h>=0&&isRed(h));assert.ok(z.length<=1);
-   return z.length?edges[z[0]>>1].ports[z[0]%2]:-1;
- });
- const nb=lab.map(()=>[]);
- for(let i=0;i<seq.length;i++)if(!isRed(seq[i])){
-   const j=(i+1)%occ.length;
-   assert.ok(lab[i]<0||lab[j]<0);
-   nb[i].push(j);nb[j].push(i);
+ const main=[];let h=skeleton[0];
+ do{main.push(h);h=mate[h^1];}while(h>=0&&h!==skeleton[0]);
+ if(mode)short.push({seq:main,x:mainEnds[0],y:mainEnds[1]});
+ else short.push({seq:main});
+ const globalEdges=short.flatMap(x=>x.seq);
+ assert.equal(globalEdges.length,edges.length);
+ assert.equal(new Set(globalEdges.map(h=>h>>1)).size,edges.length);
+ const pos=[],lab=[],nb=[],steps=[];
+ const markedPaths=[];
+ for(const {seq,x,y} of short){
+   const open=x!==undefined,offset=pos.length;
+   const occ=seq.map((h,i)=>[i?seq[i-1]^1:open?-1:seq.at(-1)^1,h]);
+   if(open)occ.push([seq.at(-1)^1,-1]);
+   for(const [i,[a,b0]] of occ.entries()){
+     pos.push(vertex(a>=0?a:b0));nb.push([]);
+     if(open&&i===0){lab.push(x);continue;}
+     if(open&&i===occ.length-1){lab.push(y);continue;}
+     const z=[a,b0].filter(h=>h>=0&&isRed(h));assert.ok(z.length<=1);
+     lab.push(z.length?edges[z[0]>>1].ports[z[0]%2]:-1);
+   }
+   if(open)markedPaths.push([offset,offset+occ.length-1,x,y]);
+   seq.forEach((h,i)=>{
+     const a=offset+i,j=offset+(i+1)%occ.length;
+     steps.push([h,a,j]);
+     if(!isRed(h)){assert.ok(lab[a]<0||lab[j]<0);nb[a].push(j);nb[j].push(a);}
+   });
  }
+ for(const {seq} of short.slice(0,-1))assert.ok(seq.every(h=>!isRed(h)));
  const support=b.map(()=>new Set());
- for(const {u,v} of [...back,...res]){support[u].add(v);support[v].add(u);}
+ for(const {u,v} of [...reserve,...res]){support[u].add(v);support[v].add(u);}
  const remaining=new Set(b.map((_,v)=>v)),order=[];
  while(remaining.size){
    const v=[...remaining].find(v=>[...support[v]].filter(w=>remaining.has(w)).length<=4);
@@ -180,7 +213,7 @@ for(let trial=0;trial<18;trial++){
    const avail=V[v].filter(x=>!used.has(x));assert.equal(pending.length,avail.length);
    const forbids=(i,u)=>nb[i].some(j=>lab[j]>=0&&bad.get(u).has(lab[j]));
    assert.ok(pending.every(i=>avail.filter(u=>forbids(i,u)).length<=2*d));
-   assert.ok(avail.every(u=>pending.filter(i=>forbids(i,u)).length<=8*d+Math.ceil(b[v]/4)+2));
+   assert.ok(avail.every(u=>pending.filter(i=>forbids(i,u)).length<=8*d+Math.ceil(b[v]/4)+2*p));
    const M=new Map();
    function aug(i,seen){
     for(const u of avail)if(!seen.has(u)&&!forbids(i,u)){
@@ -193,14 +226,13 @@ for(let trial=0;trial<18;trial++){
    for(const [u,i] of M){lab[i]=u;repairs++;}
  }
  assert.equal(new Set(lab).size,pool.length);assert.equal(lab.length,pool.length);
- seq.forEach((h,i)=>{
-  const j=(i+1)%lab.length;
-  if(isRed(h)){
-    const e=edges[h>>1];assert.equal(lab[i],e.ports[h%2]);assert.equal(lab[j],e.ports[1-h%2]);detours++;
-  }else assert.ok(part(lab[i])!==part(lab[j])&&!bad.get(lab[i]).has(lab[j]));
- });
- if(mode){assert.equal(lab[0],ends[0]);assert.equal(lab.at(-1),ends[1]);paths++;}
- else closed++;
+ for(const [h,i,j] of steps){
+    if(isRed(h)){const e=edges[h>>1];assert.equal(lab[i],e.ports[h%2]);assert.equal(lab[j],e.ports[1-h%2]);detours++;}
+    else assert.ok(part(lab[i])!==part(lab[j])&&!bad.get(lab[i]).has(lab[j]));
+ }
+ for(const [i,j,x,y] of markedPaths){assert.equal(lab[i],x);assert.equal(lab[j],y);}
+ if(mode)paths++;else closed++;
+ if(p>1){multis++;shorts+=p-1;}
  cases++;
 }
-console.log('Oriented blue capacity: '+cases+' complete replays, '+cancellations+' cancellations, '+marks+' marked arcs, '+splices+' protected splices, '+repairs+' clone assignments, '+detours+' detours, '+closed+' cycles and '+paths+' endpoint paths, '+odd+' odd residual vertices.');
+console.log('Oriented blue capacity: '+cases+' complete replays, '+cancellations+' cancellations, '+marks+' marked arcs, '+splices+' protected splices, '+repairs+' clone assignments, '+detours+' detours, '+closed+' cycles and '+paths+' endpoint paths, '+odd+' odd residual vertices, '+multis+' paired linkages and '+shorts+' other reserved paths.');
