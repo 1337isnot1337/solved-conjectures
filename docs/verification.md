@@ -4071,3 +4071,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
 
 [Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
+
+[Independent-fibre Hamiltonicity](../results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) has a written self-audit and a [bounded quotient-cut and Euler-lift replay](../results/chvatal-toughness/check_independent_fibre_hamilton.js). No independent review or Lean verification.
