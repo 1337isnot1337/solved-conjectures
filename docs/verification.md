@@ -16,6 +16,10 @@ Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity
 
 Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for the exact Walsh, clique and conditional projection checks. These illustrate identities used in the written proof.
 
+## EFX completion for additive goods
+
+Read the [proof](../results/efx-additive-goods/), [ordered extension](../results/efx-additive-goods/ORDER.md), [successive-groups argument](../results/efx-additive-goods/LAYERS.md) and [audit](../results/efx-additive-goods/SOURCES.md). Check the two strict champion inequalities, the equality case for the crossing parameters and the disjoint source paths. Run `python3 results/efx-additive-goods/check.py` for small exact examples, including a full-rank matrix. The general proof of the sufficient conditions is written.
+
 ## Sample compression and fractional Helly order
 
 The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
@@ -1318,6 +1322,10 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Ryser–Brualdi–Stein near-transversals
+
+The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. The [Hamiltonian lift](../results/ryser-brualdi-stein/CYCLES.md) uses four explicit binary cycles, each checked for bijectivity of the two sum maps. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
 
 ## Rainbow four-cycles in typical Latin squares
 
