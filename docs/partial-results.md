@@ -14,7 +14,7 @@ For Bressoud–Goulden, the check mark covers Yassine Smara’s inversion counte
 
 For the 🟢 Lonely Runner results, the written proofs reduce the classification to finitely many cases. Exact computations exhaust those cases, with some results drawing on archived searches from cited papers. Completing the Lean proofs requires formalizing the remaining reductions and cited bounds and checking the remaining search certificates in Lean. The [verification guide](verification.md#computational-checks) gives the replay commands, and the [Lean status report](lean-status.md) gives the remaining steps for each result.
 
-The [Hasse diagram supplement](../results/gyarfas-sumner-set-defined/hasse/PROOF.md) to Gyárfás–Sumner forces an induced comb or ladder. It settles the case of a path with one leaf added at each of any nonconsecutive positions in Hasse diagrams.
+The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/PROOF.md) to Gyárfás–Sumner forces induced combs with a leaf at every path vertex in Hasse diagrams, strengthening the earlier [comb or ladder alternative](../results/gyarfas-sumner-set-defined/hasse/PROOF.md). In shift-colorable graphs it forces every fixed caterpillar. The arbitrary-tree problem remains open.
 
 For Pomerance–Sárközy’s fluctuation conjecture, the Lean scope covers the quarter-root Gaussian law and the square-root convergence in probability of the original counting function. The [formalization scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md) records the two declarations and the remaining written results.
 
