@@ -266,6 +266,7 @@ PARTIAL_CATEGORIES = {
     "rainbow-seven-cycle": "Graph theory and discrete geometry",
     "induced-cycles-short-factors": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "markov-uniqueness": "Number theory, packing and partitions",
     "gdn-primitivity": "Nonnegative matrices",
     "gyires-rank-two": "Permanent minima",
     "balan-jiang-factorization": "Matrix analysis",
@@ -284,6 +285,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
@@ -588,6 +590,7 @@ STATUS_LABEL_SLUGS = {
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
+    "Realizable limit shapes in planar first-passage percolation": "fpp-limit-shapes",
     "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
@@ -728,6 +731,7 @@ STATUS_LABEL_SLUGS = {
     "Loneliness on a fixed hyperplane": "loneliness-on-a-hyperplane",
     "Graffiti.pc Conjecture 318": "graffiti-pc-318",
     "Li coefficient sign": "li-coefficient-sign",
+    "Markov uniqueness conjecture": "markov-uniqueness",
     "Primitivity of generalized doubly nonnegative matrices": "gdn-primitivity",
     "Sparse random Cayley graphs and forbidden sums": "random-cayley-independence",
     "Erdős–Graham odd-cycle Ramsey ratios": "erdos-554-odd-cycle-ratios",

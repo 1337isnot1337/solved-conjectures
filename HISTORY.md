@@ -1,5 +1,29 @@
 # History
 
+## 15 December 2026 — Chvátal: simultaneous matching prescriptions
+
+[Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
+
+## 15 December 2026 — Chvátal: bypass reserves for prescribed factors
+
+[Written partial results](results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) bound the loss of toughness after edge deletion and extend large matchings admitting bypass reserves. No unrestricted resolution, independent review, or ranking change.
+
+## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
+
+[Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
+
+## 14 December 2026 — Saxton–Yu’s permanent conjecture
+
+The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
+
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
+## 14 December 2026 — Unused Lean certificates moved to a release
+
+The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -8,9 +32,25 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
+
+[Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
+
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
+
+## 14 December 2026 — Markov uniqueness
+
+[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
+
+## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
+
+The [window theorem](results/erdos-124-powers/window.md) extends the written density supplement. It bounds the total weight below any cutoff with a fixed positive density excess. See the [scope and checks](results/erdos-124-powers/window-audit.md). The [unrestricted Erdős question](https://github.com/1337isnot1337/solved-conjectures/issues/1813) remains open.
+
+## 14 December 2026 — Planar first-passage limit shapes
+
+The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. A second Codex worker reviewed the written proof.
 
 ## 14 December 2026 — Tutte limits of regular graphs
 

@@ -16,6 +16,10 @@
 
 The [Tutte growth theorem](../results/random-cluster-regular/) has a written proof and [finite checks](../results/random-cluster-regular/AUDIT.md). Its [status](lean-status-written.md) is not formalized.
 
+## Realizable limit shapes in planar first-passage percolation
+
+The [geometric criterion](../results/fpp-limit-shapes/) has a written proof. Its [status](lean-status-written.md) is not formalized.
+
 ## Féray’s cycle limits for positive non-power words
 
 Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a written proof and no Lean verification.
@@ -27,6 +31,10 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
 [Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
+## Markov uniqueness and large prime powers
+
+The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. There is no Lean formalization. Unrestricted uniqueness remains open.
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
@@ -442,7 +450,7 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |

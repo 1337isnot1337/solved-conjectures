@@ -83,6 +83,7 @@ If the exact conjecture is already resolved, keep its original catalogue row, at
 - No `sorry`, custom axioms, or native-computation axioms in accepted proofs. The only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 - Unformalized published mathematical results remain explicit hypotheses of intermediate lemmas. A complete result must discharge those hypotheses.
 - Shared Lean package: `lean`; pinned toolchain and Mathlib manifest are authoritative. Run `scripts/verify_lean.sh` to rebuild, audit project axioms, and replay the kernel. Add new proof modules to the root import, audit requirements, and kernel-recheck script.
+- Every Lean module on `main` must be imported, directly or through other modules, by `lean/Conjectures.lean`, `lean/Solitaire.lean` or `lean/ProofAudit.lean`; the `markdown` check rejects the rest. Keep candidate modules on `research` while a claim is active. Put large generated certificates that the build does not import in a GitHub release: tag the commit that holds them, attach one archive per proof with `SHA256SUMS`, state what was and was not verified, and link the release from the tracking issue. [`lean-certificates-2026-12-14`](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) is the model.
 - Update `docs/lean-status.md` and `docs/formalization.md` at meaningful checked milestones. Push work-in-progress checkpoints to `research`; publish reviewed final milestones to `main`. Report local and hosted validation separately.
 
 ## Lean documentation

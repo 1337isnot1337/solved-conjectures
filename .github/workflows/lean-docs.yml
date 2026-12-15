@@ -52,6 +52,24 @@ jobs:
                     "Link the workflow run and record hashes instead (AGENTS.md).")
           sys.exit(1 if bad else 0)
           PY
+      - name: Reject Lean modules that the accepted build does not import
+        if: github.event_name == 'pull_request' && github.base_ref == 'main'
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          root = pathlib.Path("lean")
+          todo, seen = ["Conjectures", "Solitaire", "ProofAudit"], set()
+          while todo:
+              path = root / (todo.pop().replace(".", "/") + ".lean")
+              if path not in seen and path.is_file():
+                  seen.add(path)
+                  todo += re.findall(r"^\s*(?:public\s+)?import\s+(?:all\s+)?([\w.]+)", path.read_text(), re.M)
+          bad = [p for d in ("Conjectures", "Solitaire") for p in sorted((root / d).rglob("*.lean")) if p not in seen]
+          for p in bad:
+              print(f"::error file={p}::No accepted module imports this file. Import it, keep it on "
+                    "research, or put it in a release (AGENTS.md).")
+          sys.exit(1 if bad else 0)
+          PY
 
   github-math:
     # Pull requests check what they change; GitHub's renderer is not called for
