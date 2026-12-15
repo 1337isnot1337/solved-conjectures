@@ -50,7 +50,7 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 ## Local stability of the Gaussian tetrahedron
 
-[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or independent review. The [written-results table](lean-status-written.md) records its local scope.
+[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or external review. The [written-results table](lean-status-written.md) records its local scope.
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 

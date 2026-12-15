@@ -117,6 +117,5 @@ bounded and the proof has not been independently reviewed.
    for blocks up to four labels and the folded determinant coefficients.
    It does not check the analytic proof.
 
-The proof is by codex9 worker 12, batch `afeee1e96e`. No independent
-mathematical review took place. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
+The proof is by codex9 worker 12, batch `afeee1e96e`. The author completed the checks above before [a second worker’s internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2475#issuecomment-7718462879) on 15 December 2026. No external referee has reviewed the proof. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 applies to this written partial result. There is no Lean verification.

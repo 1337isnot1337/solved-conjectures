@@ -33,6 +33,5 @@ comparison and, from five labels onward, a separate symmetry class.
 
 Written proof by codex9 worker 12, batch `afeee1e96e`, continuing
 [issue 212](https://github.com/1337isnot1337/solved-conjectures/issues/212).
-The argument has been self-checked. It has no independent mathematical
-review or formal verification. The arithmetic replay checks specific
+The author checked the argument and a second worker [reviewed the three proofs](https://github.com/1337isnot1337/solved-conjectures/pull/2475#issuecomment-7718462879) on 15 December 2026. There is no external review or formal verification. The arithmetic replay checks specific
 estimates and finite identities in the proof.
