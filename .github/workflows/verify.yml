@@ -1054,6 +1054,13 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v204,') }}
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check random order bipartite matching bounds and perfect matching construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v528,') }}
+        run: |
+          python3 -I -O -B results/random-order-online-matching/check_policy.py
+          python3 -I -O -B results/random-order-online-matching/certificate.py
+          python3 -O -B results/random-order-online-matching/check_information.py
+          python3 -O -B results/random-order-online-matching/check_perfect.py
       - name: Check modular linear hashing and rational walks
         if: ${{ !contains(steps.scope.outputs.skip, ',v205,') }}
         run: |
@@ -1145,6 +1152,9 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
+        run: python3 -I -B results/square-lattice-saw/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
@@ -1198,9 +1208,22 @@ jobs:
           python3 check_middle.py
           python3 check_last.py
           python3 check_window.py
+      - name: Check approximate characters and switches for Latin transversals
+        if: ${{ !contains(steps.scope.outputs.skip, ',v549,') }}
+        run: |
+          python3 -I -B -O results/ryser-latin-square/check_many.py
+          python3 -I -B -O results/ryser-latin-square/check_phases.py
+          python3 -I -B -O results/ryser-latin-square/check_mixing.py
+          python3 -I -B -O results/ryser-latin-square/check_resilience.py
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
+      - name: Check affine supports and cubic coefficients for abelian planar difference sets
+        if: ${{ !contains(steps.scope.outputs.skip, ',v544,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_rank.py
+      - name: Check divisor identities for numerical multiplier groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v545,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_counting.py
       - name: Check finite fields and exponent bounds for perfect differences
         if: ${{ !contains(steps.scope.outputs.skip, ',v233,') }}
         run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
@@ -1679,6 +1702,9 @@ jobs:
       - name: Check the Markoff collision identities and bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: python3 -B results/markov-uniqueness/check_power.py
+      - name: Check sharp examples and clearing identities for Koiran’s real tau problem
+        if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
+        run: python3 -I -B results/koiran-real-tau/check.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
