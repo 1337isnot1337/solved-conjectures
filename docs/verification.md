@@ -4029,3 +4029,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 [Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.
 
 The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.
+
+### Chvátal: leaf sponsorship and nonclique separators
+
+[Written proof and scope](../results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) and [core replay](../results/chvatal-toughness/check_leaf_sponsored_nonclique.js). The existing Chvátal replay entry runs this explicit protected-cycle and budget check. No independent mathematical review or Lean formalization.
