@@ -1,5 +1,13 @@
 # History
 
+## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
+
+[Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
+
+[A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: simplicial singleton lifts
 
 [A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
@@ -156,6 +164,10 @@ The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.m
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## 14 December 2026 — Relay channels, initial slope and exponential converse
+
+The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/TWO-AUXILIARIES.md) bounds correct decoding above the El Gamal–Gohari–Nair two-auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has an author audit and a [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) within the project.
+
 ## 14 December 2026 — Tuza’s conjecture: single-spine triangles
 
 [Proof and audit](results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
@@ -263,6 +275,10 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 ## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
 
 [Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration. [Quota bounds and equality](results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes.
+
+## 14 December 2026 — Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md) classifies equality for arbitrary interval fibers over a parallelotope, including singleton corner fibers. In every fixed dimension $d\ge 3$, if a projection along a line is sufficiently close to a parallelotope in affine coordinates, $2^d-1$ directions suffice unless the body is a parallelotope. This supplements the existing unranked [illumination entry](results/illumination-smooth-planar-products/). [The general problem](https://github.com/1337isnot1337/solved-conjectures/issues/363) remains open.
 
 ## 14 December 2026 — Exact mixed-product illumination
 
