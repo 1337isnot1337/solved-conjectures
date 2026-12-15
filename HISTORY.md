@@ -1,5 +1,17 @@
 # History
 
+## 15 December 2026 — Two tests for the square-lattice hard-core gas
+
+The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
+## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
+
+The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
+
+## 15 December 2026 — Mixing profiles on regular expanders
+
+The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
@@ -68,10 +80,14 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
 
+## 14 December 2026 — Replication in rank three
+
+A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size and for all rank-three instances on at most 15 vertices. The general question remains open.
 
 ## 14 December 2026 — Near-transversals from connected 2-plexes
 
 The [Ryser–Brualdi–Stein partial result](results/ryser-brualdi-stein/) counts near-transversals in binary extensions and constructs disjoint connected 2-plexes across affine blocks. The [Hamiltonian extension](results/ryser-brualdi-stein/CYCLES.md) preserves a spanning cycle for the stated prime-power block sizes. The all-orders question remains open. The result is unranked.
+
 ## 14 December 2026 — Unused Lean certificates moved to a release
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
