@@ -1,6 +1,6 @@
 # Target and prior work
 
-The exact target in [#1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is the vanishing of unrestricted success probabilities in the many-player game. A second target is the independent sampling gap in the same paper. The [group-sum result](README.md) and [observation bounds](observations.md) prove vanishing under restrictions. The [graph counterexample](../afkk-random-induced-subgraphs/README.md) concerns the second target.
+The exact target in [#1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is the vanishing of unrestricted success probabilities in the many-player game. A second target is the independent sampling gap in the same paper. The [group-sum result](README.md) and [observation bounds](observations.md) prove vanishing under restrictions. The [graph counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/afkk-random-induced-subgraphs/README.md) concerns the second target.
 
 ## Primary sources and distinctions
 

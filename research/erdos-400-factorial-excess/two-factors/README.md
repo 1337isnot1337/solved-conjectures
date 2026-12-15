@@ -18,7 +18,7 @@ The proof keeps almost every binary carry. It uses the remaining binary choices 
 * [Fourier compression](compression.md) turns those entropy bounds into sparse trigonometric polynomials that tolerate later choices of digits.
 * [Averaging over the relative scales](transfer.md) shows that the combined cost, 0.332, fits inside the decay exponent 0.333 of the binary construction after averaging. This step allows arbitrary relations among the logarithms beyond pairwise multiplicative independence of the primes.
 
-The finite inequalities use [the verifier](verify.py) and the two integer tables [for 3](code3.txt) and [for 5](code5.txt). See [sources and scope](../SOURCES.md) for the original page and the earlier lower bounds. The [general lower bounds](../README.md) are separate from the proof here.
+The finite inequalities use [the verifier](verify.py) and the two integer tables [for 3](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-400-factorial-excess/two-factors/code3.txt) and [for 5](code5.txt). See [sources and scope](../SOURCES.md) for the original page and the earlier lower bounds. The [general lower bounds](../README.md) are separate from the proof here.
 
 ## 1. What is required at each prime
 

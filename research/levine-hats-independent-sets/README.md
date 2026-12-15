@@ -4,7 +4,7 @@ The [large-message estimate](fibres.md) gives a second route to vanishing succes
 
 [Research issue #1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) · [Scope and literature](SOURCES.md) · [Finite checks](verify.py)
 
-Separate bounds cover [limited observations and short stacks](observations.md) and [positive clause certificates](monotone-certificates.md). The [graph sampling conjectures](../afkk-random-induced-subgraphs/README.md) have a separate counterexample.
+Separate bounds cover [limited observations and short stacks](observations.md) and [positive clause certificates](monotone-certificates.md). The [graph sampling conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/afkk-random-induced-subgraphs/README.md) have a separate counterexample.
 
 **Partial theorem, 11 December 2026.** The [Levine conjecture](https://arxiv.org/pdf/2208.06858v2#page=1) asks whether the probability that all players pick black hats tends to zero. Here is a proof for a class of strategies in which each player uses the sum of labels on the other stacks. The group, the labels and the decoders may all change as the number of players grows.
 

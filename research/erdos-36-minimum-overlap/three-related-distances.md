@@ -46,7 +46,7 @@ the mixture with weights $`a_s/S`$ has weighted slope divided by $`m`$ at most
 \frac{D\sum_j h_j b_j+16\cdot1024\max(0,\max_\omega R_\omega)}
      {D S\cdot1024}.
 ```
-The term with 16 bounds the residual using nonnegativity and total mass. The verifier checks strict comparison with $`-1/256`$ in every terminal triangle. A mixture with weighted slope below the threshold must have at least one such column. This completes the minimax argument. The partition and multipliers were found by numerical linear programming. The proof checks only integers. [Exact verifier](check_related_distances.py) · [Compressed JSON certificate](related-distance-certificates.json.xz)
+The term with 16 bounds the residual using nonnegativity and total mass. The verifier checks strict comparison with $`-1/256`$ in every terminal triangle. A mixture with weighted slope below the threshold must have at least one such column. This completes the minimax argument. The partition and multipliers were found by numerical linear programming. The proof checks only integers. [Exact verifier](check_related_distances.py) · [Compressed JSON certificate](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-36-minimum-overlap/related-distance-certificates.json.xz)
 
 The common denominator is 41,943,040,000,000. The threshold numerator is −163,840,000,000. Each listed upper numerator is the largest over the completed triangles in that case.
 

@@ -81,7 +81,7 @@ by the same period count using $`N/r`$. The product of the two signed square roo
 
 ## 3. Three lists certify a continuum of ratios
 
-The [data](packets.txt) consist of blocks separated by a blank line. A header gives the left and right endpoints in thousandths and $`e`$ in hundredths. A row $`p,q,w`$ adds weight $`w`$ at both $`\pm(p+qr)/2`$ (once for the identically zero center). Coincident atoms are added with multiplicity. The lists came from numerical optimization followed by integer rounding. No claim about that optimization is needed.
+The [data](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/paired-four-term-equations/packets.txt) consist of blocks separated by a blank line. A header gives the left and right endpoints in thousandths and $`e`$ in hundredths. A row $`p,q,w`$ adds weight $`w`$ at both $`\pm(p+qr)/2`$ (once for the identically zero center). Coincident atoms are added with multiplicity. The lists came from numerical optimization followed by integer rounding. No claim about that optimization is needed.
 
 Let $`X=2E_1,\ Y=2E_r,\ Z_0=4H`$. The [integer verifier](check_packets.py) proves strict positivity of
 ```math

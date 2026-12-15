@@ -19,7 +19,7 @@ The proof separates the reciprocal sums of edited blocks at distances below the 
 
 ## Earlier height estimates
 
-[Tienxion's September 2026 note](https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf) already gives the exponential tail-product obstruction and bounds under denominator ceilings. See the [project's earlier audit](../bounty-session-2026-11-21/erdos295/README.md). We retain the following estimates as background.
+[Tienxion's September 2026 note](https://github.com/tienxion/ai-erdos/blob/f617fef443d3cdd94d23243f664d4c3b4d990881/erdos295_reviewed_lower_bounds.pdf) already gives the exponential tail-product obstruction and bounds under denominator ceilings. See the [project's earlier audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-session-2026-11-21/erdos295/README.md). We retain the following estimates as background.
 
 For a finite set of denominators $`D\subset[N,\infty)\cap\mathbb Z`$ with $`\sum_{a\in D}1/a=1`$, write $`k=|D|`$, $`A=\max D`$, and $`s=k-(e-1)N+3`$. Then for all sufficiently large $`N`$:
 ```math

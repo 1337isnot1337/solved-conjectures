@@ -6,7 +6,7 @@ Let $I$ be any interval of $M\ge3$ positive integers. For any set of primes $P$ 
 \sum_{m=1}^M H_2(X(m))\le \sum_{b\in I}H_1(X(b))+O(M/\log M).
 ```
 
-This is uniform in the location of $I$ and the choice of $P$. If $\sum_{p\le M,\ p\in P}1/p\ge10$, the inequality holds with **zero** error. The same conclusions hold when distinct prime factors are counted. In particular this gives an $o(n)$ error for every binary weight choice when $M=o(n\log M)$ in [Erdős #708](https://www.erdosproblems.com/708). The general fractional dual uses arbitrary weights between zero and one. [Previous project record](../bounty-continuation-2026-11-21/erdos708/README.md)
+This is uniform in the location of $I$ and the choice of $P$. If $\sum_{p\le M,\ p\in P}1/p\ge10$, the inequality holds with **zero** error. The same conclusions hold when distinct prime factors are counted. In particular this gives an $o(n)$ error for every binary weight choice when $M=o(n\log M)$ in [Erdős #708](https://www.erdosproblems.com/708). The general fractional dual uses arbitrary weights between zero and one. [Previous project record](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-continuation-2026-11-21/erdos708/README.md)
 
 ## A truncated inclusion–exclusion polynomial
 

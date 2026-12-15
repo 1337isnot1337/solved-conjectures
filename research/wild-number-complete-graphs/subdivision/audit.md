@@ -33,10 +33,10 @@ Each row links the compressed integer data. The final column is the exact coeffi
 
 | Order | Identities | Inequalities | Gram matrices | Cycle types | Coefficient |
 | --- | --- | --- | --- | --- | --- |
-| [19](prices19.json.gz) | 30 | 1,097 | 64 | 22 | 1791358808577259/50000000000000 |
-| [25](prices25.json.gz) | 45 | 2,125 | 92 | 56 | 1008941351940699/50000000000000 |
-| [31](prices31.json.gz) | 45 | 2,125 | 92 | 135 | 610530330476947/50000000000000 |
-| [45](prices45.json.gz) | 51 | 1,632 | 135 | 792 | 3592752611789977/20000000000000 |
+| [19](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/subdivision/prices19.json.gz) | 30 | 1,097 | 64 | 22 | 1791358808577259/50000000000000 |
+| [25](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/subdivision/prices25.json.gz) | 45 | 2,125 | 92 | 56 | 1008941351940699/50000000000000 |
+| [31](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/subdivision/prices31.json.gz) | 45 | 2,125 | 92 | 135 | 610530330476947/50000000000000 |
+| [45](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/subdivision/prices45.json.gz) | 51 | 1,632 | 135 | 792 | 3592752611789977/20000000000000 |
 
 All costs here are rounded up in units of $10^{-12}$. The first three numeric columns bound the two cycle-type maxima before the residual allowance, and the allowance itself. The last column gives the minimum difference after rounding both bounds outwards.
 

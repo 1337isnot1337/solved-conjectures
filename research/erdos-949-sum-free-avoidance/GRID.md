@@ -8,7 +8,7 @@ For a regular cardinal this sort of common choice of shifts would follow by pige
 
 ## Statement
 
-Let $`V`$ be a rational vector space of singular cardinality $`\kappa`$, let $`S\subset V`$ be sum-free including doubles, and write $`R=S\cap(-S)`$. A good set $`A`$ satisfies $`(A\cup(A+A))\cap S=\varnothing`$. For the original question take $`V=\mathbb R`$. The [regular case](../bounty-continuation-2026-11-21/erdos949/regular-cardinal.md) is known.
+Let $`V`$ be a rational vector space of singular cardinality $`\kappa`$, let $`S\subset V`$ be sum-free including doubles, and write $`R=S\cap(-S)`$. A good set $`A`$ satisfies $`(A\cup(A+A))\cap S=\varnothing`$. For the original question take $`V=\mathbb R`$. The [regular case](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-continuation-2026-11-21/erdos949/regular-cardinal.md) is known.
 
 **Theorem.** Suppose there is no good set of size $`\kappa`$. Fix $`n\ge1`$, any finite nonempty list of nonzero rational linear forms $`L_j`$ in $`n`$ variables and any finite set of nonzero directions $`D\subset\mathbb Q^n`$. We can choose fixed translations $`b_{j,t}\in V`$ for all dyadic $`0\lt t\le1`$ so that every finite subsystem of
 

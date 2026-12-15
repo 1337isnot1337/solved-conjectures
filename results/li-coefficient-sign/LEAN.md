@@ -246,7 +246,7 @@ evidence must bind the same unchanged object files.
 The hosted equivalent, now retired, was
 [`.github/workflows/lean-li-exact.yml`](https://github.com/1337isnot1337/solved-conjectures/blob/858e21895be44fa5efaaf506d905574270da9eee/.github/workflows/lean-li-exact.yml).
 The source inventory is
-[`docs/li-exact-sources.json`](../../docs/li-exact-sources.json). A successful
+[`docs/li-exact-sources.json`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/li-exact-sources.json). A successful
 run writes a machine-readable `receipt.json` and detailed logs into the
 artifact directory. Importing a previously built object or running
 `#print axioms` only on a few public endpoints is not the complete check.

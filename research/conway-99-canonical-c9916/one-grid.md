@@ -52,7 +52,7 @@ These use the two sites of each sign, the negative eigenvalue equation, and symm
 
 ## Verification
 
-Run `python3 one.py` with NumPy and assertions enabled. The [verifier](one.py) uses [these multipliers](one-grid.json.gz) together with the [shared matrix and certificate routines](faces.py) and [six-cycle certificate](proofs.json.gz). No prior diagram file or solver is required.
+Run `python3 one.py` with NumPy and assertions enabled. The [verifier](one.py) uses [these multipliers](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/one-grid.json.gz) together with the [shared matrix and certificate routines](faces.py) and [six-cycle certificate](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/proofs.json.gz). No prior diagram file or solver is required.
 
 | Terminal test | Leaves |
 | --- | ---: |

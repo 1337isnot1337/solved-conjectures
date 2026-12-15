@@ -23,7 +23,7 @@ Additional screens used Omega trureturing, Principia MathDB, LeeMarshall1113 rel
 
 ## Checks
 
-Run `python3 check.py` from this directory. The [standard-library script](check.py) checks all 243 ternary Seidel-kernel words on the nine-site rook graph as a control for the counting identities. It then checks the 30 affine profiles, the full normalized histogram census and every [integer cut](cuts.txt). It checks no existence or nonexistence assertion. The mathematical argument was self-audited, without independent review, Lean verification or refereeing.
+Run `python3 check.py` from this directory. The [standard-library script](check.py) checks all 243 ternary Seidel-kernel words on the nine-site rook graph as a control for the counting identities. It then checks the 30 affine profiles, the full normalized histogram census and every [integer cut](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-seven-code/cuts.txt). It checks no existence or nonexistence assertion. The mathematical argument was self-audited, without independent review, Lean verification or refereeing.
 
 ## Lifting and completion
 

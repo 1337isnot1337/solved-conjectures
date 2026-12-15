@@ -116,7 +116,7 @@ Such a site of $O$ has $`\alpha=\beta`$. If it sees $m$ sites in $P$, its contac
 
 ### Exact finite check
 
-The [replay](check_cubic.py) uses the [integer multipliers](cubic-cases.txt). Run `python3 -I check_cubic.py` here with assertions enabled. The proof uses a list of possible row types and an inequality on vertices and edges. It allows every incidence matrix respecting the proved restrictions.
+The [replay](check_cubic.py) uses the [integer multipliers](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-rooted/extension/cubic-cases.txt). Run `python3 -I check_cubic.py` here with assertions enabled. The proof uses a list of possible row types and an inequality on vertices and edges. It allows every incidence matrix respecting the proved restrictions.
 
 For each vertex let $v$ list membership indicators in this order.
 

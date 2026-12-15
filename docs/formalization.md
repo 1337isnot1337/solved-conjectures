@@ -146,7 +146,7 @@ Lean proves both global minimum clauses of Conjecture 2 for the actual facets of
 
 ## Ma–Tang’s random subset-sum threshold conjecture
 
-[Incomplete lower-bound checkpoint](../research/ma-tang-lean-core/README.md): twenty Init-only modules establish the exact uniform kernel law, iid coverage bound, birthday conditioning, actual subset-sum coverage and uniform unordered subset probability. The endpoints `uniform_subset_coverage_scaled` and `uniform_subset_below_half` prove covering fraction at most 1/(4*2^r) and strictly below one half on the explicit mixed-group dimension sequence for every r≥4. Strict Lean 4.35.0 builds, transitive axiom checks of all 449 source-named declarations, and stock kernel replay passed ([log](../research/ma-tang-lean-core/verification/uniform-reproduction.log)). Threshold monotonicity, limiting real-log statement, universal upper bound, environment-wide audit and aggregate gate remain unverified. Count zero; uncompiled Mathlib alternatives remain in [draft #583](https://github.com/1337isnot1337/solved-conjectures/pull/583).
+[Incomplete lower-bound checkpoint](../research/ma-tang-lean-core/README.md): twenty Init-only modules establish the exact uniform kernel law, iid coverage bound, birthday conditioning, actual subset-sum coverage and uniform unordered subset probability. The endpoints `uniform_subset_coverage_scaled` and `uniform_subset_below_half` prove covering fraction at most 1/(4*2^r) and strictly below one half on the explicit mixed-group dimension sequence for every r≥4. Strict Lean 4.35.0 builds, transitive axiom checks of all 449 source-named declarations, and stock kernel replay passed ([log](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/ma-tang-lean-core/verification/uniform-reproduction.log)). Threshold monotonicity, limiting real-log statement, universal upper bound, environment-wide audit and aggregate gate remain unverified. Count zero; uncompiled Mathlib alternatives remain in [draft #583](https://github.com/1337isnot1337/solved-conjectures/pull/583).
 
 ## Mazák–Zrubák conjecture on complete graphs minus an edge
 
@@ -310,7 +310,7 @@ The [conditional joint-law reduction](../lean/Conjectures/AgnosticVC/Conditional
 
 [The full proper threshold theorem](../lean/Conjectures/SteinkeZakynthinou.lean) is checked. The finite learner uses the rational shifted-tree rule, noise scales with ratio $3/4$, and label-first rounding. In the CMI proof, giving the two pool slots in a row consecutive tags keeps the learner's order on selected samples. Summing row charges under the common iid selected-sample law bounds the information on the augmented output. A finite rank code then decodes the successor or maximum into the learner's actual threshold.
 
-Gröchenig’s upper-density result is excluded after a [checked earlier resolution](../research/bounty-continuation-2026-11-21/grochenig-prior-resolution/). Its independent proof and verification receipts remain in [immutable Git history](https://github.com/1337isnot1337/solved-conjectures/blob/628270dc5e07d7924de265d2ac1beee4b5634b80/docs/verification/lean-grochenig-20261121/receipt.json). The reused KVZ results remain active.
+Gröchenig’s upper-density result is excluded after a [checked earlier resolution](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/bounty-continuation-2026-11-21/grochenig-prior-resolution). Its independent proof and verification receipts remain in [immutable Git history](https://github.com/1337isnot1337/solved-conjectures/blob/628270dc5e07d7924de265d2ac1beee4b5634b80/docs/verification/lean-grochenig-20261121/receipt.json). The reused KVZ results remain active.
 
 The objective is to formalize every result in this repository, preserving its
 quantifiers and discharging every mathematical dependency. Accepted work goes
@@ -862,7 +862,7 @@ passed their complete hosted gates. A complete p179 root candidate is now
 published in 14 modules; only its cache, packed oracle, helper, and first
 part have local source evidence so far. Its full hosted gate remains
 pending. See [the exact scope](five-speed-root179-candidate.md) and
-[component receipts](five-speed-receipts/hosted-component-index.json).
+[component receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/five-speed-receipts/hosted-component-index.json).
 
 
 ## Frankl counting components — 19 November 2026
@@ -1918,4 +1918,4 @@ Partial Lean verification: exact genuine-series endpoint bounds and upper sum in
 
 ## Erdős–Selfridge least-common-multiple witnesses
 
-Lean proves the binomial witness condition from interval digit tests and Mathlib’s Lucas congruence. All 448 rows of the published witness file and the small-index computation give exactly three exceptions through index 100,000. Separate lemmas verify the coverage and geometry of the finite-sieve blocks and turn the integer margin into a bound on the scaled discrepancy. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+Lean proves the binomial witness condition from interval digit tests and Mathlib’s Lucas congruence. All 448 rows of the published witness file and the small-index computation give exactly three exceptions through index 100,000. Separate lemmas verify the coverage and geometry of the finite-sieve blocks and turn the integer margin into a bound on the scaled discrepancy. [Scope and commands](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).

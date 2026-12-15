@@ -92,7 +92,7 @@ By (E3), $`\mathcal L D=D`$.
 
 ### Predicting a frequency digit
 
-The integer tables [for 3](code3.txt) and [for 5](code5.txt) specify probability vectors by normalizing each row by its sum. Any positive integer rows giving the inequalities below would suffice. No assumption about optimal prediction is used.
+The integer tables [for 3](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-400-factorial-excess/two-factors/code3.txt) and [for 5](code5.txt) specify probability vectors by normalizing each row by its sum. Any positive integer rows giving the inequalities below would suffice. No assumption about optimal prediction is used.
 
 Use $a=b=2$ for $p=3$ and $a=b=1$ for $p=5$ in the rest of this section, now denoting history and lookahead lengths. For a position $j$ with these digits available, the row indices in lexicographic order, with the last varying fastest, are
 ```math
