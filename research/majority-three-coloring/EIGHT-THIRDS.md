@@ -171,7 +171,7 @@ Thus $a_i\ge r$ and $k_i\ge2r+1$.
 
 Now give root 1 the color opposite roots 2 and 3 and extend. Write $C,D'$ for the full new classes containing 1 and 2 respectively. If root 1 is safe in $C$, take $C$ three times. Use $D'$ without the roots twice, then three slots within $D'$ containing both roots and each nonroot once across these slots, balancing targets as above.
 
-Otherwise root 1 has at least $k_1+1$ hits in $C$, all targets, so $|H\cap C|\ge k_1$. Choose distinct $a,b\in H$, both in $C$ if possible. Write $X=H\setminus\{a,b\}$. Use $B$ twice, four slots within $A\cup F$, then one slot from each of $C,D'$. Include every untargeted nonroot in its $C$ or $D'$ slot. Include untargeted members of $A$ also in the first two of the four $A\cup F$ slots. The table gives the remaining memberships with one addition for $X$ below. Strings now name **vertices**.
+Otherwise root 1 has at least $k_1+1$ hits in $C$, all targets, so $|H\cap C|\ge k_1$. Choose distinct $a,b\in H$, both in $C$ if possible. Write $`X=H\setminus\{a,b\}`$. Use $B$ twice, four slots within $A\cup F$, then one slot from each of $C,D'$. Include every untargeted nonroot in its $C$ or $D'$ slot. Include untargeted members of $A$ also in the first two of the four $A\cup F$ slots. The table gives the remaining memberships with one addition for $X$ below. Strings now name **vertices**.
 
 | Condition | Four slots in $A\cup F$ | Slot in $C$ | Slot in $D'$ |
 | --- | --- | --- | --- |
