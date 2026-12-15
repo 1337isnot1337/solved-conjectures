@@ -1,5 +1,7 @@
 # Kelly–Ulam: alternating-port graphs with arbitrarily many anonymous card matches
 
+**Prior-art addendum (2026-12-15):** [Ivanov, arXiv:2608.11930v1](https://arxiv.org/abs/2608.11930v1) already uses even-only port actions and consecutive sizes to produce common cards through a repeated-size transposition. The overlap mechanism is not new. See [the quantitative follow-up](NEAR-FULL-COSPECTRAL-OVERLAP.md) for the comparison and narrower claims.
+
 **2026-12-15.** Generalizes the [oriented three-port trade](ANONYMOUS-THREE-PORT-TRADE.md) to t ports. For every t≥3 it realizes the t-variable alternating histogram trade as actual graph cards. This is a restricted common-card construction, not a full-deck counterexample. Direct written proof and audit; no independent review, formal verification or priority claim.
 
 ## Result
