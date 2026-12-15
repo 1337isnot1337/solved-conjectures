@@ -73,3 +73,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Sharp 2/3 subtour cap](SHARP-SUBTOUR-FACTOR-CAP.md): every larger uniform cap permits a strictly positive subtour vector outside the 2-factor hull on arbitrarily large complete graphs. This is a vector obstruction to a proof route, not a graph counterexample.
 
 [Simultaneous matching prescriptions](COLOR-AWARE-BYPASS-RESERVES.md) use colored bypass resilience to include and exclude matchings in the same spanning 2-factor at toughness 16 under a disjoint-interior bypass hypothesis. Written partial theorem, no independent review or general resolution.
+
+[Triangle-free spanning 2-factors at toughness 20](TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) need no structural graph assumption; the factor need not be connected. [Capped-subtour transfer](CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md) gives another sufficient condition on nonuniform weights. Both use Hartvigsen's tri-blossom criterion; written self-audit only.
