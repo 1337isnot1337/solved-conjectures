@@ -38,12 +38,29 @@ def arithmetic():
     assert lower(2, 0) > a
     alpha = (c - r) / b**2
     assert alpha == F(676, 2025) and r + alpha*b*(b - c) >= a
-    gains = [lower(2*j + 1, 0) + b**(j+1) * (b - c) for j in range(4)]
-    h = min(gains)
-    assert a < h == gains[2] == F(104865912431, 373669453125) < c
-    assert lower(9, 0) >= h
-    cost = (1 + 2*(c - h) + (h - a)) / c
-    assert cost == F(15324957719, 4361333625) < F(3514, 1000)
+    assert lower(15, 0) >= c
+    deficit = {}
+    for j in range(7):
+        for t in range(j + 1):
+            gain = sum(comb(j+s, j) * (1-b)**s for s in range(j-t+1))
+            proposal = lower(2*j+1, 0) + b**(j+1) * (b-c) * gain
+            if proposal < c:
+                deficit[j, t] = c - proposal
+    assert len(deficit) == 11 and max(deficit.values()) == deficit[2, 2]
+    extra = F(57, 1000)
+    q, p = (c-a)/extra, deficit[2, 2]/extra
+    assert 0 < p <= q <= 1
+    for (j, t), missing in deficit.items():
+        n = 2*j + 1 - t
+        if t == j:
+            bounds = [q**n, p]
+        else:
+            assert t == j-1
+            bounds = [q**n + n*q**(n-1)*(1-q), p + q**(n-1), 2*p]
+        assert extra * (1-max(bounds)) >= missing
+    print(len(deficit), "positive deficits, all correction inequalities passed")
+    cost = (1+extra)/c
+    assert cost == F(34674885, 9955088) < F(3484, 1000)
     assert 1/c == F(4100625, 1244386) < F(3296, 1000)
     print("general", cost, "cycle factor", 1/c)
 

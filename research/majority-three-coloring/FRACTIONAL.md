@@ -5,7 +5,7 @@ A set $S$ of vertices of a finite loopless digraph is **majority-stable** if eac
 **Theorem.** Every such digraph $D$ satisfies
 
 ```math
-\chi^*_{\rm maj}(D)\le \frac{15324957719}{4361333625}\lt 3.514.
+\chi^*_{\rm maj}(D)\le \frac{34674885}{9955088}\lt 3.484.
 ```
 
 If $D$ has a directed cycle factor, meaning vertex-disjoint directed cycles covering all vertices, then
@@ -21,7 +21,7 @@ For any nonnegative vertex weights, a cover of cost $K$ guarantees a majority-st
 [Anastos, Lamaison, Steiner and Szabó](https://arxiv.org/abs/1911.01954) used random selection and deletion. [Ben-Ameur and Maddaloni, Theorems 1 and 2](https://arxiv.org/pdf/2610.11997v1) obtained $523/140$ in general and $19683/5740$ with a cycle factor. We use their cycle packing, exclusive pairs, comparison of strict upper tails, and correction on an acyclic remainder. We make two changes.
 
 * On odd cycles, replace the unmatched vertex and one pair with a triple. This gives every cycle vertex the same lower bound on its average protection as an alternating matching on an even cycle.
-* Process the acyclic remainder in reverse topological order. A vertex that was sampled but declined can give its predecessors an extra chance to survive. We quantify this gain on one part of the remainder. The other part is itself majority-stable and can be covered more cheaply.
+* Process the acyclic remainder in reverse topological order. A vertex that was sampled but declined can give its predecessors an extra chance to survive. We count disjoint gains at successive replacements, then use a separate random set to cover the remaining deficits.
 
 If a random majority-stable set contains every vertex with probability at least $c$, we can give each set its probability divided by $c$ as mass. The cycle-factor case will follow this way. In general we will add some mass before scaling.
 
@@ -129,34 +129,53 @@ On $A\setminus T$ the proposal probability is at least $a$, since every prelimin
 r+\alpha b(b-c)\ge a.
 ```
 
-### An extra chance on H
+### Counting each improvement on H
 
-Let $x\in H$ have outdegree $2j+1$. At least $j+1$ out-neighbors are in $R$. List all out-neighbors in exposure order, with $C$ first. The middle vertex $y$ and the last $j$ vertices are in $R$. All are processed before $x$.
+Consider $x\in H$ of odd outdegree $2j+1$. Order its successors as they are exposed, with the $t$ successors in $C$ first, so $t\le j$. For outdegree $2j+2$, first omit any one successor in $R$ and use the same notation for the list of length $2j+1$. Indeed, at least $j+2$ successors are then in $R$. Passing cutoff $j$ on this shorter list suffices for the actual cutoff $j+1$. Use the same omitted successor in the later correction.
 
-With probability at least $b-c$, vertex $y$ is selected but unreserved. This event and the number $k$ of raw selections among the first $j$ neighbors are determined at the turn of $y$. The final $j$ raw choices on this list are still independent Bernoulli trials of parameter $b$, as is the choice at $x$. The chance of exactly $j-k$ selections among those $j$ is at least $b^j$, since even a single pattern has probability at least $b^j$. On that event there are exactly $j+1$ raw selections on the list, including the unreserved $y$. Thus if selected, $x$ is proposed despite failing the raw test. The two disjoint ways to qualify give proposal probability at least
+Start with raw selections throughout this list. Replace the indicator of each $R$ successor in turn by its reservation indicator, in exposure order. These changes never increase the count. The chance that $x$ is selected and the initial count is at most $j$ is at least $L_{2j+1}(0)$. We add disjoint events in which a specific replacement is the first to lower the count to $j$.
 
-```math
-L_{2j+1}(0)+b^{j+1}(b-c).
-```
+Consider position $i$ with $t+1\le i\le j+1$, indexing from one. This successor is selected but unreserved with probability at least $b-c$. At its turn we know whether this happened and the count $z$ on the preceding positions after their replacements. Put $s=j+1-i$. The remaining $j+s$ raw indicators are still independent Bernoulli trials of parameter $b$, as is the choice at $x$.
 
-This includes $j=0$, when the unique successor is in $R$. For outdegree $2j+2$ discard any one neighbor from the analysis. At least $j+1$ of the remaining $2j+1$ are in $R$. Passing the stricter cutoff $j$ on this shorter list suffices for the original cutoff $j+1$. Apply both disjoint events above to this list, including the raw comparison on the shorter list.
-
-For $j=0,1,2,3$ direct substitution shows that this expression is at least
+We need exactly $j-z$ raw selections in the suffix. Since $0\le z\le i-1$, we have $s\le j-z\le j$. The binomial mass function on this interval is smallest at an endpoint by unimodality. The two endpoint counts have the same binomial coefficient and $b\le1/2$, so the smaller mass is at $j$. The conditional probability is therefore at least
 
 ```math
-h=L_5(0)+b^3(b-c)=\frac{104865912431}{373669453125}.
+\binom{j+s}{j}b^j(1-b)^s.
 ```
 
-For $j\ge4$, already $L_9(0)\ge h$ and the odd terms increase. We have $a\lt h\lt c$, so thinning preserves the lower bounds $a$ on $A$ and $h$ on $H$.
-
-## Completing the cover
-
-Two-color $R$ in reverse topological order, using the less frequent color among already colored out-neighbors, with ties arbitrary. Both classes are majority-stable even in the whole digraph, as their same-color count is at most half the outdegree within $R$. Add mass $c-h$ to each class and mass $h-a$ to $A$. Every vertex has now received mass at least $c$. Scaling by $1/c$ gives total cost
+On this event, when the current successor is selected but unreserved, the replacement lowers the count from $j+1$ to $j$. Multiplying also by the independent chance $b$ of selection at $x$ and summing gives a lower bound on the proposal probability,
 
 ```math
-\frac{1+2(c-h)+(h-a)}{c}
-=\frac{1+2c-a-h}{c}
-=\frac{15324957719}{4361333625}.
+G(j,t)=L_{2j+1}(0)+b^{j+1}(b-c)
+\sum_{s=0}^{j-t}\binom{j+s}{j}(1-b)^s.
 ```
 
-See [check_fractional.py](check_fractional.py) for the exact inequalities and finite tests, and the [research and review record](README.md#follow-up-on-issue-1762) for scope and credit.
+After thinning, the shortfall from $c$ is at most $D(j,t)=\max(0,c-G(j,t))$. It vanishes for $j\ge7$ since $L_{15}(0)\ge c$ and the odd terms increase. Exact arithmetic for $0\le t\le j\le6$ leaves eleven positive deficits, all with $t=j$ or $t=j-1$. Their maximum is $D(2,2)$.
+
+## A random correction on the remainder
+
+Set
+
+```math
+\lambda=\frac{57}{1000},\qquad q=\frac{c-a}{\lambda},
+\qquad p=\frac{D(2,2)}{\lambda}.
+```
+
+Construct a second random safe set contained in $R$. Include members of $A$ independently with probability $q$. Each is safe even if all of $R$ is included. Then process $H$ in reverse topological order. Skip vertices with zero deficit. At every other vertex use the preceding list of length $2j+1$. Call the vertex eligible if at most $j$ successors on the list have been included. All successor decisions on the list are already fixed.
+
+We show that the probability of eligibility is at least $D(j,t)/\lambda$. We can then thin eligible vertices with independent coins to give exactly that marginal, as before. Inductively, every earlier member of $H$ has inclusion probability at most $p$.
+
+Let $r'=2j+1-t$ be the number of $R$ successors on the list. All $C$ successors are absent.
+
+* If $t=j$, failure of eligibility requires all $r'=j+1$ successors in $R$. This has probability $q^{r'}$ if they all lie in $A$, and at most $p$ if any is in $H$.
+* If $t=j-1$, failure requires at least $r'-1$ of the $r'=j+2$ successors. When they are all in $A$, this probability is $q^{r'}+r'q^{r'-1}(1-q)$. With exactly one in $H$, either that one is included or all the others are. This gives the upper bound $p+q^{r'-1}$. With $m\ge2$ in $H$, at least $m-1$ of those have to be included. Markov's inequality gives the upper bound $mp/(m-1)\le2p$.
+
+For each of the eleven cases, subtracting any applicable upper bound from one gives at least $D(j,t)/\lambda$. The [arithmetic checker](check_fractional.py) verifies all these inequalities. This proves the induction without assuming independence of the choices in $H$.
+
+Every included vertex passes its actual cutoff. Adding mass $\lambda$ times this distribution to the first one supplies the missing $c-a$ on $A$ and every deficit on $H$. All vertices now have mass at least $c$. Scaling by $1/c$ gives cost
+
+```math
+\frac{1+\lambda}{c}=\frac{34674885}{9955088}\lt 3.484.
+```
+
+See the [research and review record](README.md#follow-up-on-issue-1762) for scope and credit.
