@@ -12,6 +12,6 @@ The proof works more generally for a summable union of scaled shifted-power sets
 - [Independent Lean statement and proof review](LEAN_REVIEW.md)
 - [Original-conjecture Lean endpoint](../../lean/Conjectures/HajduSarkozyProducts.lean)
 - [Full summable-family Lean theorem](../../lean/Conjectures/HajduSarkozyProductsFamily.lean)
-- [Complete proof verification receipt](verification/receipt.json)
-- [Publication registration and source binding](verification/publication-binding.json)
+- [Complete proof verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/receipt.json)
+- [Publication registration and source binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json)
 - [Discovery issue #418](https://github.com/1337isnot1337/solved-conjectures/issues/418)

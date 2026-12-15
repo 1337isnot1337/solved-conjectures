@@ -78,8 +78,8 @@ Leyou Xu and Bo Zhou. Credit to the earlier results for individual
 parameter slices, and the limits on the priority search, are unchanged.
 [Discovery and verification issue #487](https://github.com/1337isnot1337/solved-conjectures/issues/487).
 
-The [original bound receipt](verification/receipt.json) and the
-[combined sharpness receipt](verification/sharpness/receipt.json) record
+The [original bound receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/receipt.json) and the
+[combined sharpness receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record
 strict compilation, the all-owned axiom audit, and pinned stock-kernel
 replay. The combined closure checks 410 owned declarations across 27
 modules and 16 named endpoints. Reproduce it with

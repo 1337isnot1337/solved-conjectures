@@ -37,5 +37,5 @@ python3 scripts/verify_lean_target.py \
   --out results/ferreira-simon-diagonal/verification
 ```
 
-The [receipt](verification/receipt.json) records the scoped strict build, audit
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ferreira-simon-diagonal/verification/receipt.json) records the scoped strict build, audit
 of all owned declarations, and stock-kernel replay.

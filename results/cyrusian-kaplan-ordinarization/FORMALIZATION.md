@@ -32,7 +32,7 @@ The exact 10-module closure passed strict Lean 4.35.0 compilation,
 an audit of all 229 owned declarations (68 private), 12
 required endpoints and the pinned stock per-module kernel replay. Only
 the standard axioms `propext`, `Classical.choice` and `Quot.sound` are allowed.
-[Scoped receipt](verification/encoding/receipt.json).
+[Scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/encoding/receipt.json).
 
 ## Exact growth and baseline comparison
 
@@ -50,7 +50,7 @@ These statements alone do not prove the quasipolynomial assertion.
 The entire 17-module closure passed strict Lean compilation,
 the all-owned audit (321 declarations, 240 theorems,
 133 private, 9 named endpoints) and
-the per-module stock kernel replay. [Growth receipt](verification/growth/receipt.json).
+the per-module stock kernel replay. [Growth receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/growth/receipt.json).
 The Ehrhart stratum counts and common leading correction coefficient remain
 to be verified. The exact degree and eventual strict monotonicity of the
 actual count are not claimed as Lean results.
@@ -71,7 +71,7 @@ All 12 modules passed strict Lean compilation,
 the all-owned axiom audit (122 declarations,
 94 theorems, 31 private,
 8 named endpoints) and stock per-module replay.
-[Open-simplex receipt](verification/simplex/receipt.json).
+[Open-simplex receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/simplex/receipt.json).
 The exact rational triangulation of the actual ordinarization strata
 and the common leading correction coefficient remain to be verified.
 The entry remains partial.
@@ -95,7 +95,7 @@ This checks the lattice reduction, not the common leading coefficient.
 All 24 modules passed strict Lean compilation, the all-owned audit
 (572 declarations, 390 theorems,
 145 private, 12 named endpoints) and the stock
-per-module kernel replay. [Arrangement receipt](verification/arrangement/receipt.json).
+per-module kernel replay. [Arrangement receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/arrangement/receipt.json).
 The open Ehrhart stratum counts and the asymptotic correction estimate
 remain outside the Lean verification. The entry stays partial.
 
@@ -115,7 +115,7 @@ All 13 modules passed strict Lean compilation,
 the all-owned axiom audit (291 declarations,
 199 theorems, 57 private,
 7 named endpoints), and stock per-module replay.
-[Rational-polytope receipt](verification/rational-polytope/receipt.json).
+[Rational-polytope receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/rational-polytope/receipt.json).
 No rational triangulation, ordinary-stratum count, common correction
 coefficient, or full eventual monotonicity is asserted in this checkpoint.
 
@@ -134,7 +134,7 @@ All 23 modules passed strict Lean compilation,
 the all-owned axiom audit (369 declarations,
 254 theorems, 72 private,
 9 named endpoints), and stock per-module replay.
-[Triangulation receipt](verification/triangulation/receipt.json).
+[Triangulation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/triangulation/receipt.json).
 This checkpoint is geometric; the exact summed lattice count and
 eventual monotonicity are not asserted by these modules.
 
@@ -154,7 +154,7 @@ All 53 modules passed strict Lean compilation,
 the all-owned axiom audit (783 declarations,
 562 theorems, 209 private,
 8 named endpoints), and stock-kernel replay.
-[Exact-degree receipt](verification/exact-degree/receipt.json).
+[Exact-degree receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/exact-degree/receipt.json).
 This settles the named quasipolynomial assertion in Lean. The
 additional eventual-monotonicity conclusion of the written entry
 has not been included in this checkpoint.
@@ -182,5 +182,5 @@ All 86 modules passed strict Lean compilation,
 the all-owned axiom audit (1118 declarations,
 837 theorems, 345 private,
 16 named endpoints), and stock-kernel replay.
-[Complete scope and replay receipt](verification/full/receipt.json).
+[Complete scope and replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cyrusian-kaplan-ordinarization/verification/full/receipt.json).
 The aggregate repository check is separate.
