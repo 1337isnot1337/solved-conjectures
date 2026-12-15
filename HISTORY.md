@@ -100,6 +100,10 @@ For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of tw
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 15 December 2026 — Order restriction for recursive Hamiltonicity
+
+The [recursive clique-separator theorem](results/chvatal-toughness/RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) requires at least three vertices for a Hamilton cycle. Smaller complete graphs remain valid shores in the induction. The [review](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the correction. Chvátal’s general conjecture remains open.
+
 ## 14 December 2026 — Edge sums in the GNRS conjecture
 
 The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.

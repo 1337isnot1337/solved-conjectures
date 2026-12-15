@@ -2,7 +2,7 @@
 
 **Partial theorem for Chvátal’s toughness conjecture.** Let G be a finite simple 2-tough graph with a clique separator S. For each component H_i of G minus S, let B_i be its neighborhood in S. Suppose every vertex of H_i is adjacent to every vertex of B_i. Suppose each H_i is chordal or contains no induced pair of disjoint edges (is 2K2-free); different shores may use different alternatives. Then G has a Hamilton cycle. There is no restriction on the number of shores, path-cover demands, width, or incidence excess.
 
-This is an integral graph theorem in the stated complete-interface class, not a universal toughness threshold. It uses [Chen–Tang’s chordal Hamilton-connectedness result](https://arxiv.org/html/2612.16583v1) and [Chen–Fan–Liu’s proof of the Ota–Sanka 3/2-tough 2K2-free result](https://arxiv.org/html/2612.05315v2), both as cited inputs, not independently reverified. Written same-author audit only; no priority claim. Chvátal’s unrestricted conjecture remains open.
+This is an integral graph theorem in the stated complete-interface class, not a universal toughness threshold. It uses [Chen–Tang’s chordal Hamilton-connectedness result](https://arxiv.org/html/2612.16583v1) and [Chen–Fan–Liu’s proof of the Ota–Sanka 3/2-tough 2K2-free result](https://arxiv.org/html/2612.05315v2), both as cited inputs, not independently reverified. See the [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) of the stitching argument. No priority claim. Chvátal’s unrestricted conjecture remains open.
 
 ## Local path covers with integer charges
 
