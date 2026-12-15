@@ -132,6 +132,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
 
+## 14 December 2026 — The periodic De Gregorio equation
+
+The [single-zero concentration and arc collapse estimates](results/de-gregorio-circle/) give necessary conditions for smooth finite-time breakdown. The general question remains open. This written partial result is unranked.
+
 ## 14 December 2026 — Locality of self-avoiding walk growth
 
 [Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
