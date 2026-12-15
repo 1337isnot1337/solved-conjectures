@@ -153,6 +153,7 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
     "arithmetic-kakeya": "Number theory, packing and partitions",
@@ -295,6 +296,7 @@ STATUS_LABEL_SLUGS = {
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",

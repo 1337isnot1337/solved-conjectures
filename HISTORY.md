@@ -88,6 +88,10 @@ For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of tw
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 14 December 2026 — Edge sums in the GNRS conjecture
+
+The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.
+
 ## 14 December 2026 — Random-order online bipartite matching
 
 The [nested hidden sets](results/random-order-online-matching/) give a certified upper bound below 0.8169. The [perfect-matching extension](results/random-order-online-matching/perfect.md) retains a bound below 0.8169 even for bounded degrees and logarithmic girth. This is an unranked partial result on [ProofAtlas 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals).
