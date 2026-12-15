@@ -16,6 +16,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 15 December 2026 — Order restriction for recursive Hamiltonicity
+
+The [recursive clique-separator theorem](results/chvatal-toughness/RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) requires at least three vertices for a Hamilton cycle. Smaller complete graphs remain valid shores in the induction. The [review](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the correction. Chvátal’s general conjecture remains open.
+
 ## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
 
 [Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.

@@ -4026,7 +4026,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 
 ### Chvátal: integral mixed shores and fractional endpoints
 
-[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. The [internal review](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the order restriction on the recursive theorem. No Lean verification.
 
 The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.
 
