@@ -44,6 +44,10 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## GNRS conjecture for edge sums
+
+Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic tests](../results/gnrs-edge-sums/check.py) of the centered sweep, edge shortening and particle bounds. The [written proof](../results/gnrs-edge-sums/) establishes the uniform theorem using the [cited embedding and transport results](../results/gnrs-edge-sums/audit.md).
+
 ## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
 [Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
