@@ -39,7 +39,7 @@ the three path edges erased. This includes equality of the external
 neighbor sets of any two path vertices. The argument does not require
 a labelling of the original deck.
 
-Write $K$ for the graph induced outside $L$, $T$ for its degree-$d$ vertices
+Write $K$ for the graph induced outside $L$, $T$ for its degree-$`d`$ vertices
 and $W$ for the rest of $K$. The next results apply to a hypothetical
 pair as above, with these sets recomputed in each graph.
 

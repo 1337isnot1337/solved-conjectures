@@ -12,7 +12,7 @@ First suppose the low neighbor of $b$ misses $c$. If $c$ has $s\ge3$ low neighbo
 
 ## Five fixed positions
 
-The five vertices consisting of $b,c$ and their three low neighbors induce a tree. The center has three neighbors in the tree, two leaves and a vertex of degree two. Each of the five vertices has $d-1$ neighbors outside, none low. In the rest of the proof use letters for positions in this tree, with **$b$ now denoting the center**. Freeze every edge except those within the five positions. For distinct $b,c,e$ among the five labels, let $F(b,c,e)$ be the [signed weight](README.md#the-signed-equation-on-paths) of the graph on adding
+The five vertices consisting of $b,c$ and their three low neighbors induce a tree. The center has three neighbors in the tree, two leaves and a vertex of degree two. Each of the five vertices has $d-1$ neighbors outside, none low. In the rest of the proof use letters for positions in this tree, with **$`b`$ now denoting the center**. Freeze every edge except those within the five positions. For distinct $b,c,e$ among the five labels, let $F(b,c,e)$ be the [signed weight](README.md#the-signed-equation-on-paths) of the graph on adding
 
 ```math
  ab,\quad bz,\quad bc,\quad ce,
