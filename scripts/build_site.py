@@ -315,6 +315,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
     "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",
     "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Square-lattice hard-core model (partial)": "hard-core-square",
     "Periodic De Gregorio regularity": "de-gregorio-circle",
     "Binary symmetric channel reliability": "bsc-reliability",
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
