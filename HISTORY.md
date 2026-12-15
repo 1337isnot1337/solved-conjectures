@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
 
 ## 14 December 2026 — Near-transversals from connected 2-plexes
 

@@ -96,3 +96,5 @@ require('./check_mixed_clique_separator_shores.js');
 require('./check_fractional_prescribed_paths.js');
 
 require("./check_recursive_clique_separator_shores.js");
+
+require("./check_leaf_sponsored_nonclique.js");
