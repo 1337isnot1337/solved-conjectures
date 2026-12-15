@@ -4075,3 +4075,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Alternating factor quotients](../results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) have a written proof and [finite exact parity replay](../results/chvatal-toughness/check_alternating_factor_quotients.js). No Lean or independent mathematical review.
 
 [Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
+
+[Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
