@@ -68,6 +68,10 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
 
+## 15 December 2026 — Lonely Runner stability in residue classes
+
+The [written supplement](results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) proves stability for a bounded majority under residue closure and separation hypotheses. Its [finite consequence](results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) uses a preprint of Ren. The unrestricted problem remains open. The existing two-insertion theorem retains its checked scope.
+
 ## 14 December 2026 — Replication in rank three
 
 A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size and for all rank-three instances on at most 15 vertices. The general question remains open.

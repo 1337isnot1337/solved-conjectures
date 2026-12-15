@@ -1422,11 +1422,13 @@ class Builder:
                 snippet = re.sub(r"\s*Credited to @JesterInABarrel\.?\s*$", "", snippet)
             description = excerpt(credit_prefix + scope_prefix + role_prefix + snippet)
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><a href="{self.url(f"results/{result.slug}/")}">{escape(result.title)}</a>'
-            # The ranked entry verifies two global hypotheses. Its new site-centered notes use neither.
+            # These written supplements fall outside the parent entry’s formalization.
             page_status = result.status
             if document.source in {
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+                "results/lonely-runner-two-insertions/RESIDUE-STABILITY.md",
+                "results/lonely-runner-two-insertions/RESIDUE-AUDIT.md",
             }:
                 page_status = "none"
             status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
