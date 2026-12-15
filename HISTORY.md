@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: exact square-splice optimization and an obstruction
+
+[Written structural result](results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) gives an exact matching test for one batch and a high-toughness triangle-free failure of universally merging all supplied squares at once. No Hamiltonicity counterexample or rank change.
+
 ## 15 December 2026 — Chvátal: alternating quotients for factor components
 
 [Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.

@@ -77,3 +77,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Triangle-free spanning 2-factors at toughness 20](TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) need no structural graph assumption; the factor need not be connected. [Capped-subtour transfer](CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md) gives another sufficient condition on nonuniform weights. Both use Hartvigsen's tri-blossom criterion; written self-audit only.
 
 [Alternating factor quotients](ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) bound the number of components in a minimum-component factor and bound its induced-square components. The proof uses the bridge of a unique perfect matching and preserves a given lower bound on cycle length. No full resolution or independent review.
+
+[Exact square-splice batches](SQUARE-SPLICE-BATCH-OBSTRUCTION.md) are optimized by a perfect matching in the parity quotient. A triangle-free construction of unbounded toughness rules out a universal one-batch square-elimination rule, not square-free factors or Hamiltonicity themselves. Written self-audit only.
