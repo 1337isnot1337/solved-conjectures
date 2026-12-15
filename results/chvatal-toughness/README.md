@@ -65,3 +65,13 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. No general resolution or independent review.
 
 [Leaf sponsorship](LEAF-SUPPORTED-INCOMPLETE-INTERFACES.md) removes depth and branching-rank dependence under explicit conditions. [Nonclique sponsored separators](LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) also allow missing edges within the separator, with a matching-preserving closure and a branch-proportional missing-degree corollary. Written partial results only, not independently reviewed.
+
+[Prescribed forests in spanning 2-factors](LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) need no structural separator hypothesis, but the factor need not be connected. [Laminar factor transfer](LAMINAR-TWO-FACTOR-TRANSFER.md) gives the exact weighted cut test and explains why a strictly fractional subtour vector need not be a mixture of actual 2-factors. The general transfer and connectedness remain open here. Written self-audit only.
+
+[Bypass reserves for prescribed factors](BYPASS-RESERVE-FACTOR-EXTENSION.md) allow arbitrarily large prescriptions under a bounded internal path-load hypothesis, and yield explicit removal-toughness bounds. There is no assertion of connectedness or a universal bypass certificate. Written self-audit only.
+
+[Sharp 2/3 subtour cap](SHARP-SUBTOUR-FACTOR-CAP.md): every larger uniform cap permits a strictly positive subtour vector outside the 2-factor hull on arbitrarily large complete graphs. This is a vector obstruction to a proof route, not a graph counterexample.
+
+[Simultaneous matching prescriptions](COLOR-AWARE-BYPASS-RESERVES.md) use colored bypass resilience to include and exclude matchings in the same spanning 2-factor at toughness 16 under a disjoint-interior bypass hypothesis. Written partial theorem, no independent review or general resolution.
+
+[Triangle-free spanning 2-factors at toughness 20](TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) need no structural graph assumption; the factor need not be connected. [Capped-subtour transfer](CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md) gives another sufficient condition on nonuniform weights. Both use Hartvigsen's tri-blossom criterion; written self-audit only.
