@@ -1127,6 +1127,12 @@ jobs:
       - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
         if: ${{ !contains(steps.scope.outputs.skip, ',v478,') }}
         run: python3 docs/conway-99-crossings/check_all.py
+      - name: Check Erdős matching thresholds and covers
+        if: ${{ !contains(steps.scope.outputs.skip, ',v509,') }}
+        run: |
+          python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+          python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+          python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
@@ -1661,6 +1667,9 @@ jobs:
           python3 results/chern-fu-lin-joint-eulerian/joint-certificate.py
           python results/gilmore-crossing-nesting/verify.py
           python results/chow-conjecture/verify.py
+      - name: Check the Markoff collision identities and bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
+        run: python3 -B results/markov-uniqueness/check_power.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
@@ -2239,6 +2248,9 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v491,') }}
         run: |
           python3 -B results/chvatal-toughness/check_separator_signature_circuits.py
+      - name: Check Fourier entropy marginals and incidence projections
+        if: ${{ !contains(steps.scope.outputs.skip, ',v508,') }}
+        run: python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py
       - name: Check Féray phase colors and simultaneous cycle cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v492,') }}
         run: python3 -I -B results/feray-nonpower-words/check.py
