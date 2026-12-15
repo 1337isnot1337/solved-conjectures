@@ -22,7 +22,7 @@ There is no representability hypothesis on $M$. In particular, any uniform restr
 
 ## Evidence and credit
 
-**Lean status:** none. These are written proofs with finite cross-checks. No independent mathematical review or external refereeing. The [cogirth](cogirth-sources.md), [flat](flat-audit.md) and [laminar](laminar-audit.md) records give the source comparisons, self-checks and limitations. See the [verification guide](../../docs/verification.md#stanleys-pure-o-sequence-conjecture) for commands.
+**Lean status:** none. These are written proofs with finite cross-checks. A second AI worker provided an [internal review](laminar-audit.md#publication-review-15-december-2026-utc). No external refereeing. The [cogirth](cogirth-sources.md), [flat](flat-audit.md) and [laminar](laminar-audit.md) records give the source comparisons, self-checks and limitations. See the [verification guide](../../docs/verification.md#stanleys-pure-o-sequence-conjecture) for commands.
 
 The question is due to Richard Stanley. OpenAI Codex developed these arguments for Cinna Davis's project. The work builds on Stanley's result on matroid complexes, Mason's inequality, the layer comparisons of Wu and Peng and the rank-five work of Peng and Wu, as detailed in the source records. Please credit the original authors, [Cinna Davis](https://itsdavis.com/) and the specific proof used.
 

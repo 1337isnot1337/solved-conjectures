@@ -96,7 +96,7 @@ To see the order comparison, ignore the common factor $z$. In the raw order, bef
 
 Consider the join of $\Delta|S$ and the independence complex of $N/S$. This is a subcomplex of $\Delta$, since an independent set after contraction can be added one element at a time to any face on $S$, always increasing rank. We show the products allowed in (4) and (3) form the entire standard family for the join.
 
-For a remaining node $B$, the matroid on its remaining leaves after contracting the selected leaf sets inside it is described by the residual capacities $r'_D$ in that subtree. Indeed one can extend a union of bases of the selected sets precisely by respecting these capacities. This description allows zero ranks and loops.
+For a remaining node $B$, first work in the matroid at $B$ before the truncations at its strict ancestors. After contracting the selected leaf sets inside $B$, the local matroid on its remaining leaves is described by the residual capacities $r'_D$ in that subtree. Any violation of a local capacity is also a violation in the full contraction, even if an ancestor imposes a tighter bound. Indeed one can extend a union of bases of the selected sets precisely by respecting these capacities. This description allows zero ranks and loops.
 
 Work first locally at $B$, keeping the parameters of the selected nodes inside $B$ as free variables, together with the original remaining leaf variables modulo the nonfaces of this residual independence complex. In this ring set $P_B=0$. The equations eliminate all those free parameters, since their coefficient columns are independent. To check this, choose a basis at each selected node. Its parameter columns are invertible there, and the union remains independent at $B$. The remaining equations represent the contracted matroid, by projecting away those columns. Thus the resulting ring is an Artinian reduction of the residual matroid's face ring. It vanishes in degrees above $r'_B$ by its $h$-polynomial.
 
@@ -116,7 +116,7 @@ Indeed the selected part is free over its parameters by (2), and elimination at 
 
 We prove (1) by induction on the forest. For a single leaf the only complex is its full simplex, and both sides are one. The direct-sum step follows from Section 2 and the multiplication argument of the [direct-sum rule](flat.md#4-direct-sums).
 
-Consider a tree with internal root $B$, rank $s$, and untruncated child sum $N^+$ of rank $`s+d_B`$. Complete $\Delta$ to a complex $\Delta^+$ closed under rank-increasing additions in $N^+$ by repeatedly making those additions. This preserves downward closure, since an addition increasing rank over a set does so over every subset. All added faces have rank **strictly above** $s$ in $N^+$. In fact the first extra addition must start at rank at least $s$, and all later ones obey the same bound.
+Consider a tree with internal root $B$, rank $s$, and untruncated child sum $N^+$ of rank $`s+d_B`$. Complete $\Delta$ to a complex $\Delta^+$ closed under rank-increasing additions in $N^+$ by adding all such extensions simultaneously in each round until the complex stops changing. This preserves downward closure, since an addition increasing rank over a set does so over every subset. All added faces have rank **strictly above** $s$ in $N^+$. In fact the first extra addition must start at rank at least $s$, and all later ones obey the same bound.
 
 Write a monomial as $my$, with $y$ in the root block $Y_B$ and $m$ on the children. Use $g^+$ for the sum at the children. We claim that whenever $`g^+(m)+\deg y\le s`$,
 

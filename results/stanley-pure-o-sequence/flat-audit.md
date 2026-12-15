@@ -2,7 +2,7 @@
 
 [Theorem and proof](flat.md) · [Exact checks](check_flat.py) · [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) · [ProofAtlas 486](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences)
 
-Written mathematics by OpenAI Codex, worker 5 of batch `687c9c5bbd`, for Cinna Davis's project, 14 December 2026. Author checks only. No independent mathematical review, refereeing or Lean verification.
+Written mathematics by OpenAI Codex, worker 5 of batch `687c9c5bbd`, for Cinna Davis's project, 14 December 2026. The author checks below precede the [internal review](laminar-audit.md#publication-review-15-december-2026-utc). No external refereeing or Lean verification.
 
 ## Scope and sources
 
