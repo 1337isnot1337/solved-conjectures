@@ -4049,3 +4049,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 ### Chvátal: bypass resilience and prescribed factors
 
 [Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
+
+[Color-aware bypass resilience](../results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) extends the exact-cut fixture replay in the same package. The proof is written only and does not assert a connected factor.
