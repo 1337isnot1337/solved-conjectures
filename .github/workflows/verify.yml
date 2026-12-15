@@ -111,6 +111,9 @@ jobs:
       - name: Check square-modulus density estimates for Erdos problem 676
         if: ${{ !contains(steps.scope.outputs.skip, ',v011,') }}
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check Pareto-preserving EFX completion examples
+        if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
+        run: python3 results/efx-additive-goods/check.py
       - name: Check the three-uniform jump restrictions
         if: ${{ !contains(steps.scope.outputs.skip, ',v012,') }}
         run: |
@@ -203,6 +206,10 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
           python3 results/gyarfas-sumner-set-defined/hasse/check.py
+      - name: Check comb extensions and first-contact switches for Gyárfás–Sumner
+        if: ${{ !contains(steps.scope.outputs.skip, ',v511,') }}
+        run: |
+          python3 -I -B -O results/gyarfas-sumner-set-defined/combs/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v032,') }}
         run: |
@@ -727,6 +734,14 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
+      - name: Check Stanley purity for cyclic flat weights, large cogirth and laminar contractions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v521,') }}
+        run: |
+          python3 -B results/stanley-pure-o-sequence/check_cogirth.py
+          python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
+          python3 -B results/stanley-pure-o-sequence/check_flat.py
+          python3 -B results/stanley-pure-o-sequence/check_laminar.py
+          python3 -B results/stanley-pure-o-sequence/check_half.py
       - name: Check tree chromatic Ramsey estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v143,') }}
         run: |
@@ -1108,6 +1123,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check binary near-transversals and connected affine lifts
+        if: ${{ !contains(steps.scope.outputs.skip, ',v522,') }}
+        run: python3 -I -B results/ryser-brualdi-stein/check.py
       - name: Check the rainbow rectangle counts for typical Latin squares
         if: ${{ !contains(steps.scope.outputs.skip, ',v216,') }}
         run: |
@@ -1215,6 +1233,12 @@ jobs:
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
+      - name: Check affine supports and cubic coefficients for abelian planar difference sets
+        if: ${{ !contains(steps.scope.outputs.skip, ',v544,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_rank.py
+      - name: Check divisor identities for numerical multiplier groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v545,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_counting.py
       - name: Check finite fields and exponent bounds for perfect differences
         if: ${{ !contains(steps.scope.outputs.skip, ',v233,') }}
         run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
@@ -1693,6 +1717,9 @@ jobs:
       - name: Check the Markoff collision identities and bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: python3 -B results/markov-uniqueness/check_power.py
+      - name: Check sharp examples and clearing identities for Koiran’s real tau problem
+        if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
+        run: python3 -I -B results/koiran-real-tau/check.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
@@ -2006,6 +2033,9 @@ jobs:
       - name: Check graph packing probabilities with centered triangle weights
         if: ${{ !contains(steps.scope.outputs.skip, ',v507,') }}
         run: python3 results/bec-matched-triangle-factors/check_triangle_stability.py
+      - name: Check GNRS edge-sum estimates
+        if: ${{ !contains(steps.scope.outputs.skip, ',v539,') }}
+        run: python3 -I -B results/gnrs-edge-sums/check.py
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py

@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
@@ -60,9 +64,21 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
 
+
+## 14 December 2026 — Near-transversals from connected 2-plexes
+
+The [Ryser–Brualdi–Stein partial result](results/ryser-brualdi-stein/) counts near-transversals in binary extensions and constructs disjoint connected 2-plexes across affine blocks. The [Hamiltonian extension](results/ryser-brualdi-stein/CYCLES.md) preserves a spanning cycle for the stated prime-power block sizes. The all-orders question remains open. The result is unranked.
 ## 14 December 2026 — Unused Lean certificates moved to a release
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
+## 14 December 2026 — Gyárfás–Sumner for caterpillars in two graph classes
+
+The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
+
+## 14 December 2026 — Stanley’s conjecture across a flat
+
+The [matroid theorem](results/stanley-pure-o-sequence/) proves Stanley purity at sufficiently large cogirth and across flats meeting explicit size or cogirth hypotheses when the contraction is laminar. It includes arbitrary rank-two contractions. A separate half-weight criterion covers all matroids containing a spanning projective geometry. This is an unranked partial result. [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) remains open.
 
 ## 14 December 2026 — Stability for graph packing
 
@@ -72,9 +88,17 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
 
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
+
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
+
+## 14 December 2026 — Edge sums in the GNRS conjecture
+
+The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.
 
 ## 14 December 2026 — Random-order online bipartite matching
 
@@ -112,6 +136,10 @@ The [single-zero concentration and arc collapse estimates](results/de-gregorio-c
 
 [Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
 
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
+
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
 The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
@@ -119,6 +147,10 @@ The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian no
 ## 14 December 2026 — Decoding and detection on binary symmetric channels
 
 The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
+
+## 14 December 2026 — EFX completion for additive goods
+
+[The crossing criterion](results/efx-additive-goods/) gives a sufficient condition for completing any partial EFX allocation without utility losses. The [ordered extension](results/efx-additive-goods/ORDER.md) uses only bundle comparisons. The [successive-groups result](results/efx-additive-goods/LAYERS.md) covers two ranges for three types of goods. This unranked partial result has an author audit, an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) and exact examples.
 
 ## 14 December 2026 — Joint cycles of free-group words
 
