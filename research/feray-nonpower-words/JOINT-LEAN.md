@@ -129,7 +129,7 @@ Under those assumptions, `Window.uniform` proves that the centered test has expe
 
 The theorem `marked_steps` in [JointWordActualSteps.lean](../../lean/Conjectures/JointWordActualSteps.lean) starts with a sequence of permutations of growing degree. Sort the normalized cycle lengths and attach each original integer length modulo a fixed positive integer. Assume the masses converge coordinatewise to a unit partition and the marks eventually agree at every slot of positive limiting mass. Then, after any fixed number of independent uniform transpositions, expectations of bounded measurable tests which respect relabelling and are continuous under this matching converge to those of the marked transition above.
 
-This is a transition limit with specified starting states. It still takes a separate argument to replace a switch of a generator shared across words by independent transpositions on each circuit.
+This is a transition limit with specified starting states. The comparison below treats switches of generators shared across words, for tests of a finite sample.
 
 ### The two choices at a split
 
@@ -144,8 +144,48 @@ This is a transition limit with specified starting states. It still takes a sepa
 
 [Relabelling the slots](../../lean/Conjectures/JointWordReindex.lean) respects the transition, with the new split slot matched to the new split slot. [Sorting](../../lean/Conjectures/JointWordSort.lean) permutes a finite list padded with zeros, even with repeated masses. [The sorted updates](../../lean/Conjectures/JointWordSortMoves.lean) coincide with the ranked operations. [Integer arithmetic](../../lean/Conjectures/JointWordGridTags.lean) identifies both marks after a split and the combined mark after a merger. [The finite average](../../lean/Conjectures/JointWordInputMove.lean) includes directed distance zero, so it agrees with sampling two labels with replacement.
 
+## Shared switches and finite marked samples
+
+For each selected root, sample a fixed finite number of labels with replacement. Record which labels lie on the same cycle and each sampled cycle length modulo a fixed positive integer. Apply a bounded test on each circuit and multiply the results.
+
+* [The absolute comparison](../../lean/Conjectures/JointWordMarkedTransfer.lean) holds in the finite root model. Compare one uniform transposition of a shared generator with independent transpositions at each occurrence in the words. In both cases take the conditional expectation of the product given the input permutations. The mean absolute difference tends to zero.
+* [The uniform comparison](../../lean/Conjectures/JointWordMarkedUniform.lean) gives approximate stationarity under the independent moves. Add a copy of each input in any event on the bounded-length counts of fixed positive powers. The error in the expectation tends to zero uniformly over the events. The empty event gives the ordinary law.
+* These are statements for finite samples. The next section describes how to pass to a limiting law for these tests.
+
+### What moving an endpoint preserves
+
+Consider a block of vertices visited by a cycle. Keep a probe outside the block. Move one endpoint of a transposition within the block, holding the other endpoint fixed outside.
+
+* In [a union of whole cycles](../../lean/Conjectures/JointWordClosedResidue.lean), the external probe either keeps its original length or sees the addition of one cycle. Record the residue of each original cycle.
+* On a proper arc, [use the negative distance to an outside point](../../lean/Conjectures/JointWordTracks.lean) as phase. The [cycle count comparison](../../lean/Conjectures/JointWordMovingProbe.lean) preserves the membership of each external vertex in the new probe cycle. It also handles the edge from the other endpoint back into the arc.
+* [Add a telescoping phase difference](../../lean/Conjectures/JointWordTelescope.lean) to the unit length of each edge in the probe cycle. The sum is unchanged modulo the chosen integer. Every internal edge now contributes zero. For endpoints of equal phase the [remaining contributions](../../lean/Conjectures/JointWordArcResidue.lean), including both correction terms from the swap, agree.
+* Move [both endpoints](../../lean/Conjectures/JointWordMovePair.lean), then [all the pairs](../../lean/Conjectures/JointWordMovingRows.lean) in the word. Distinct touched blocks ensure that each new comparison retains the original edges on the relevant blocks.
+
+### Which colors to compare
+
+[Attach one bit and a residue](../../lean/Conjectures/JointWordDyed.lean) to each block color. The bit selects the update rule. The residue advances by one on an arc and stays fixed on a union of cycles. The same permutation of the refined palette works everywhere except at the block boundaries. [Probe errors](../../lean/Conjectures/JointWordMarkedSample.lean) are bounded by the chance a sample hits a touched block.
+
+[One palette](../../lean/Conjectures/JointWordMarkedCover.lean) works for the whole family at each accuracy. Match the refined colors in the [joint comparison](../../lean/Conjectures/JointWordMarkedMany.lean), but count collisions on the original blocks. [The exceptional probability](../../lean/Conjectures/JointWordMarkedCost.lean) uses the existing phase estimate for the fixed twist.
+
+## Stationarity on products of finite marked samples
+
+[The subsequence theorem](../../lean/Conjectures/JointWordArraySubsequence.lean) now applies to the signed roots themselves, including the sample enlarged by a robust event. From every sequence of degrees tending to infinity one can extract a limit of the ranked masses together with their residue marks. Its projection onto masses is the product of the ranked stick laws.
+
+For every generator, run the limiting marked transition independently on the selected circuits. Each circuit makes as many moves as there are occurrences of that generator in either orientation. The limit preserves the expectation of every product of bounded tests of the finite marked samples. For every circuit there is such an update with at least one move there. This leaves the identification of the joint law of the marks from these stationarity identities.
+
+### Matching a finite sample with the slot process
+
+* [Product weights](../../lean/Conjectures/JointWordChance.lean) on all tuples of sampled slots sum to one. [Sampling from the array](../../lean/Conjectures/JointWordDraw.lean) is invariant under relabelling. [Continuity](../../lean/Conjectures/JointWordDrawLimit.lean) only needs eventual agreement of marks on positive limiting slots. A tuple including any zero limiting mass has probability tending to zero.
+* [Assign the cycles to the sorted slots](../../lean/Conjectures/JointWordCycleSlots.lean) by matching the counts at each mass. This keeps different cycles distinct even at a tie. [The resulting slot index](../../lean/Conjectures/JointWordIndexCycles.lean) has the correct probabilities, equality relation and marks. [Independent sampling with replacement](../../lean/Conjectures/JointWordSampleSlots.lean) consequently gives exactly the same observations at each finite degree.
+
+### Passing to the limit
+
+1. Record [subpartitions and discrete marks](../../lean/Conjectures/JointWordArrays.lean) in a compact space. [The projection](../../lean/Conjectures/JointWordArrayLaw.lean) onto the masses converges by the unmarked result, so [all the mass is present](../../lean/Conjectures/JointWordStickProjection.lean) almost surely in every subsequential limit.
+2. For a closed target set, take the [closures of all inputs](../../lean/Conjectures/JointWordLateInputs.lean) from degree indices beyond each cutoff whose observations lie in the set. At a point of their intersection that satisfies the sequential convergence criterion, the limiting observation belongs to that closed set. The closed-set bound for weak convergence then applies even though the observations vary with the degree. [Clipping at the common bound](../../lean/Conjectures/JointWordSampleExpectation.lean) gives convergence of expectations.
+3. Apply this to [products after fixed numbers of moves](../../lean/Conjectures/JointWordArrayDraw.lean). [Both expectations](../../lean/Conjectures/JointWordArrayAverage.lean) converge on the same subsequence. Their difference tends to zero by the finite sample comparison, giving [exact stationarity for these tests](../../lean/Conjectures/JointWordArrayStationary.lean).
+
 ## Scope and reproduction
 
-Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordActualSteps.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root with the pinned Lean toolchain. This builds and checks the import closure of the [root module](../../lean/Conjectures/JointWordArraySubsequence.lean), audits all owned declarations and replays the kernel. It reuses the original [phase definitions](../../lean/Conjectures/NonpowerWordPhases.lean), [entropy equality](../../lean/Conjectures/NonpowerWordEntropy.lean) and [continuity lemmas](../../lean/Conjectures/NonpowerWordStability.lean).
 
-The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The joint limit covers arbitrary bounded continuous tests in the sum norm on distinct unmarked roots. These ranked lists separate asymptotically from events on the short counts of fixed powers. The one-circuit residue comparison assumes stationarity for the stated tests. The transition limit treats independent uniform cuts from matching sequences of actual permutations. Establishing the joint marked limit from the finite word model, the limiting ranked lists for powers and the corresponding marked independence result still requires Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
+The estimate now applies to random permutations under the finite root tests. The formal statement uses a common palette, fixed twists and a common fixed exception bound. The joint limit covers arbitrary bounded continuous tests in the sum norm on distinct unmarked roots. These ranked lists separate asymptotically from events on the short counts of fixed powers. The one-circuit residue comparison assumes stationarity for the stated tests. The transition limit treats independent uniform cuts from matching sequences of actual permutations. Every subsequential limit satisfies exact stationarity for products of tests on finite marked samples. Establishing the joint marked limit from the finite word model, the limiting ranked lists for powers and the corresponding marked independence result still requires Lean proofs. No independent mathematical review is claimed. The [complete verification of the original theorem](FORMALIZATION.md) applies to positive words in two letters.
