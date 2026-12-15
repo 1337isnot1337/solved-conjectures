@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Binary symmetric channel reliability
+
+The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -67,6 +71,10 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## Ryser’s Latin square conjecture
+
+The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
 
 ## Erdős Matching Conjecture: matroid basis families
 

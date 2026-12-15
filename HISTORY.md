@@ -68,6 +68,10 @@ The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/so
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
 
+## 14 December 2026 — Approximate characters in odd Latin squares
+
+The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
+
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
@@ -103,6 +107,10 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
 The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
+
+## 14 December 2026 — Decoding and detection on binary symmetric channels
+
+The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
 
 ## 14 December 2026 — Joint cycles of free-group words
 
