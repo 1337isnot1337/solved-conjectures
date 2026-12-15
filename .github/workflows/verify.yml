@@ -111,6 +111,9 @@ jobs:
       - name: Check square-modulus density estimates for Erdos problem 676
         if: ${{ !contains(steps.scope.outputs.skip, ',v011,') }}
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check Pareto-preserving EFX completion examples
+        if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
+        run: python3 results/efx-additive-goods/check.py
       - name: Check the three-uniform jump restrictions
         if: ${{ !contains(steps.scope.outputs.skip, ',v012,') }}
         run: |
