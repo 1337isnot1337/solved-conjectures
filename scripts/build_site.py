@@ -164,6 +164,7 @@ PARTIAL_CATEGORIES = {
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
+    "relay-initial-slope": "Information theory",
     "letac-unfair-dice": "Combinatorics",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "generalized-stars": "Graph theory and discrete geometry",
