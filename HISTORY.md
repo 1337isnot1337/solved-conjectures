@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: saturated detour certificates
+
+[Written theorem](results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) repairs missing joins even with every core vertex a detour endpoint, provided specified quotas and support conditions hold. [Spectral pairing extension](results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) proves pairing extension for a separate mixing class without thick joins. No unrestricted claim or rank change.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
