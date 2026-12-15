@@ -438,7 +438,7 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
