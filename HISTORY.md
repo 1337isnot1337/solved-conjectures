@@ -80,6 +80,10 @@ The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/so
 
 The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
 
+## 14 December 2026 — Stanley’s conjecture across a flat
+
+The [matroid theorem](results/stanley-pure-o-sequence/) proves Stanley purity at sufficiently large cogirth and across flats meeting explicit size or cogirth hypotheses when the contraction is laminar. It includes arbitrary rank-two contractions. A separate half-weight criterion covers all matroids containing a spanning projective geometry. This is an unranked partial result. [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) remains open.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -127,6 +131,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 ## 14 December 2026 — Tutte limits of regular graphs
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — The periodic De Gregorio equation
+
+The [single-zero concentration and arc collapse estimates](results/de-gregorio-circle/) give necessary conditions for smooth finite-time breakdown. The general question remains open. This written partial result is unranked.
 
 ## 14 December 2026 — Locality of self-avoiding walk growth
 

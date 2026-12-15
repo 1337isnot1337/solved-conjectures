@@ -48,6 +48,20 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 [Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
 
+## Stanley’s pure O-sequence conjecture
+
+[Statement and proofs](../results/stanley-pure-o-sequence/) · [Cogirth and hyperplanes](../results/stanley-pure-o-sequence/cogirth-sources.md) · [Flats](../results/stanley-pure-o-sequence/flat-audit.md) · [Laminar contractions](../results/stanley-pure-o-sequence/laminar-audit.md)
+
+```sh
+python3 -B results/stanley-pure-o-sequence/check_cogirth.py
+python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
+python3 -B results/stanley-pure-o-sequence/check_flat.py
+python3 -B results/stanley-pure-o-sequence/check_laminar.py
+python3 -B results/stanley-pure-o-sequence/check_half.py
+```
+
+The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples. These are finite checks of written partial theorems.
+
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
@@ -63,6 +77,10 @@ Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic t
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Periodic De Gregorio regularity
+
+Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-arc proof](../results/de-gregorio-circle/ARCS.md) with the [source and sign checks](../results/de-gregorio-circle/AUDIT.md). Check the pressure coefficient after the time change, the mixed terms for signed tails, and the arc correction on either side of the upward transition. Neither written argument relies on computation.
 
 ## Local stability of the Gaussian tetrahedron
 

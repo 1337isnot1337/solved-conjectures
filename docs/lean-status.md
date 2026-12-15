@@ -24,6 +24,10 @@ The [superlinear construction](../results/koiran-real-tau/LOWER.md) and [sharp b
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## Stanley’s pure O-sequence conjecture
+
+The [half-weight, large-cogirth and flat theorems](../results/stanley-pure-o-sequence/) are written partial results with [finite checks](verification.md#stanleys-pure-o-sequence-conjecture). Their status is recorded in the [written results table](lean-status-written.md).
+
 ## Bencs–Csikvári’s Tutte limit for regular graphs
 
 The [Tutte growth theorem](../results/random-cluster-regular/) has a written proof and [finite checks](../results/random-cluster-regular/AUDIT.md). Its [status](lean-status-written.md) is not formalized.
@@ -83,6 +87,10 @@ The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finit
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Periodic De Gregorio regularity
+
+The [necessary conditions for blowup](../results/de-gregorio-circle/) have written proofs only. The [written status table](lean-status-written.md) records the remaining global question.
 
 ## Local stability of the Gaussian tetrahedron
 
