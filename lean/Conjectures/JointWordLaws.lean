@@ -54,9 +54,10 @@ theorem marginal_subsequence (i : I) (n : ℕ) (d : ℕ → ℕ) :
 
 variable {μ : Measure (ℕ → ℝ)} [IsProbabilityMeasure μ] {φ : ℕ → ℕ}
 
-theorem Roots.unit (h : c.Roots len) (hi : s.base i = i) (hn : len i = n)
-    (hφ : Tendsto φ atTop atTop) (hs : ∀ᵐ x ∂μ, subPartition x)
-    (hl : Marginal ht i n φ μ) : ∀ᵐ x ∂μ, massPartition x := by
+/-- Uniform capture by finitely many ranks excludes dust for any limit law. -/
+theorem full_of_heads (hs : ∀ᵐ x ∂μ, subPartition x)
+    (hc : ∀ ε : ℝ, 0 < ε → ∃ m, 1 - ε ≤ ∫ x, headSum m x ∂μ) :
+    ∀ᵐ x ∂μ, massPartition x := by
   have ht' : Integrable rankMass μ := by
     refine Integrable.of_bound (Measurable.tsum (fun j : ℕ =>
       measurable_pi_apply (X := fun _ => ℝ) j)).aestronglyMeasurable 1 ?_
@@ -71,11 +72,7 @@ theorem Roots.unit (h : c.Roots len) (hi : s.base i = i) (hn : len i = n)
     refine le_antisymm ?_ (integral_nonneg_of_ae hp)
     rw [integral_sub (integrable_const 1) ht',integral_const,probReal_univ,one_smul]
     refine sub_nonpos.mpr (le_of_forall_pos_le_add fun ε hε => ?_)
-    obtain ⟨m,hm⟩ := h.tight ht hi hn hε
-    have he : 1 - ε ≤ ∫ x, headSum m x ∂μ := by
-      refine ge_of_tendsto (hl _ (continuous_headSum m)) ?_
-      filter_upwards [hφ.eventually hm] with k hk
-      exact (hk m le_rfl).1
+    obtain ⟨m,he⟩ := hc ε hε
     have hu : Integrable (headSum m) μ := by
       refine Integrable.of_bound (continuous_headSum m).aestronglyMeasurable 1 ?_
       filter_upwards [hs] with x hx
@@ -90,6 +87,15 @@ theorem Roots.unit (h : c.Roots len) (hi : s.base i = i) (hn : len i = n)
   filter_upwards [hs,he] with x hx h1
   have heq : (∑' j, x j) = 1 := (sub_eq_zero.mp (show 1 - rankMass x = 0 from h1)).symm
   exact ⟨hx.1,hx.2.1,heq ▸ (subPartition_sum hx).1.hasSum⟩
+
+theorem Roots.unit (h : c.Roots len) (hi : s.base i = i) (hn : len i = n)
+    (hφ : Tendsto φ atTop atTop) (hs : ∀ᵐ x ∂μ, subPartition x)
+    (hl : Marginal ht i n φ μ) : ∀ᵐ x ∂μ, massPartition x := by
+  refine full_of_heads hs fun ε hε => ?_
+  obtain ⟨m,hm⟩ := h.tight ht hi hn hε
+  refine ⟨m,ge_of_tendsto (hl _ (continuous_headSum m)) ?_⟩
+  filter_upwards [hφ.eventually hm] with k hk
+  exact (hk m le_rfl).1
 
 omit [IsProbabilityMeasure μ] in
 theorem Roots.invariant (h : c.Roots len) (hi : s.base i = i) (hn : len i = n)

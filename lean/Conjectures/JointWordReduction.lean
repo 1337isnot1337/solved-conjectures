@@ -73,9 +73,10 @@ def afterCuts (len : I → ℕ) (S : Finset I) (r : I → ℕ) (F : I → RankTe
     ∏ i ∈ S, (oneCut^[r i] (atRank (F i) N)) (walk ht a i (len i))
 
 omit [Fintype I] in
-theorem kernel_transfer (len : I → ℕ) (S : Finset I) (r : I → ℕ) (F : I → RankTest) :
-    Tendsto (fun N => afterCuts ht len S r F N -
-      productMean (family ht len) S (advance r F) N) atTop (𝓝 0) := by
+theorem absolute_transfer (len : I → ℕ) (S : Finset I) (r : I → ℕ) (F : I → RankTest) :
+    Tendsto (fun N => uniformMean fun a : {z // target z = true} → Perm (Fin (N+1)) =>
+      |(∏ i ∈ S, (oneCut^[r i] (atRank (F i) N)) (walk ht a i (len i))) -
+        productTest S coord (advance r F) (family ht len N a)|) atTop (𝓝 0) := by
   let f := fun N (a : {z // target z = true} → Perm (Fin (N+1))) i =>
     (oneCut^[r i] (atRank (F i) N)) (walk ht a i (len i))
   let g := fun N (a : {z // target z = true} → Perm (Fin (N+1))) i =>
@@ -88,8 +89,20 @@ theorem kernel_transfer (len : I → ℕ) (S : Finset I) (r : I → ℕ) (F : I 
     (fun i _ _ he => (uniform_stack (r i) (F i) he).mono fun _ hN _ => hN _)
     (half_pos hε)
   filter_upwards [hu] with N hN
-  rw [Real.dist_eq,sub_zero]
-  exact (mean_diff hN).trans_lt (half_lt_self hε)
+  rw [Real.dist_eq,sub_zero,abs_of_nonneg ((mean_const 0).ge.trans
+    (mean_mono fun _ => abs_nonneg _))]
+  exact ((mean_mono hN).trans_eq (mean_const _)).trans_lt (half_lt_self hε)
+
+omit [Fintype I] in
+theorem kernel_transfer (len : I → ℕ) (S : Finset I) (r : I → ℕ) (F : I → RankTest) :
+    Tendsto (fun N => afterCuts ht len S r F N -
+      productMean (family ht len) S (advance r F) N) atTop (𝓝 0) := by
+  have he := absolute_transfer ht len S r F
+  rw [Metric.tendsto_nhds]
+  intro ε hε
+  filter_upwards [he.eventually (gt_mem_nhds hε)] with N hN
+  rw [Real.dist_eq,sub_zero,afterCuts,productMean,← mean_sub]
+  exact (mean_abs _).trans_lt hN
 
 def Roots.FiniteCuts (h : c.Roots len) (S : Finset I) :=
   ∀ t ⊆ S, ∀ b : {z // target z = true}, ∀ F : I → RankTest,
