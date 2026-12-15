@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
@@ -115,6 +119,10 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 ## 14 December 2026 — Locality of self-avoiding walk growth
 
 [Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
+
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
 
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
