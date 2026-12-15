@@ -4,6 +4,10 @@
 
 The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
 
+## Trifference and the weighted fourth moment
+
+The [weighted estimate](../results/trifference/) has a [written review](../results/trifference/REVIEW.md) and finite checks. There is no Lean formalization.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -11,6 +15,10 @@ The [written partial theorem](../results/bsc-reliability/) has finite checks and
 ## Friedgut–Kalai Fourier entropy–influence conjecture
 
 [Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+
+## Černý’s conjecture for swaps and directed three-cycles
+
+The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. No Lean formalization.
 
 ## Sample compression and fractional Helly order
 
@@ -87,6 +95,10 @@ The [binary extension theorem and affine transfer](../results/ryser-brualdi-stei
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
 
 ## GNRS conjecture for edge sums
 

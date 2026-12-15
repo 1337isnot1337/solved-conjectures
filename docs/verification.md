@@ -6,6 +6,10 @@
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
 
+## Trifference and the weighted fourth moment
+
+Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -77,6 +81,10 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
 
 ## GNRS conjecture for edge sums
 
@@ -3515,6 +3523,10 @@ The [checker](../results/wild-number-complete-graphs/order-51/verify_51.py) chec
 ## Shallit’s divisibility problem for finite automata
 
 Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
+
+## Černý’s conjecture for swaps and directed three-cycles
+
+Run `python3 -I -B results/cerny-two-positions/check_two_positions.py`. The [checker](../results/cerny-two-positions/check_two_positions.py) searches forward from every occupied set of size at least two for each minimal connected family on two through five labeled states. It checks 275,985 set and target choices, and verifies equality on path examples. The [proof](../results/cerny-two-positions/TWO-POSITIONS.md) is independent of this calculation.
 
 ## The binomial equation conjecture of Deng, Tidor and Zhao
 

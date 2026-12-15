@@ -154,6 +154,7 @@ SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "U
 PARTIAL_CATEGORIES = {
     "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "edge-reconstruction": "Graph theory and discrete geometry",
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
@@ -173,6 +174,7 @@ PARTIAL_CATEGORIES = {
     "relay-initial-slope": "Information theory",
     "letac-unfair-dice": "Combinatorics",
     "bsc-reliability": "Information theory",
+    "trifference": "Information theory",
     "efx-additive-goods": "Combinatorics",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "generalized-stars": "Graph theory and discrete geometry",
@@ -251,6 +253,7 @@ PARTIAL_CATEGORIES = {
     "niho-four-values": "Combinatorics",
     "conway-99-transport": "Graph theory and discrete geometry",
     "shallit-divisibility": "Number theory, packing and partitions",
+    "cerny-two-positions": "Combinatorics",
     "terwilliger-graph-finiteness": "Graph theory and discrete geometry",
     "erdos-609-short-odd-cycles": "Graph theory and discrete geometry",
     "erdos-1158-affine-boxes": "Graph theory and discrete geometry",
@@ -304,6 +307,7 @@ STATUS_LABEL_SLUGS = {
     "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
     "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
@@ -319,6 +323,7 @@ STATUS_LABEL_SLUGS = {
     "Square-lattice hard-core model (partial)": "hard-core-square",
     "Periodic De Gregorio regularity": "de-gregorio-circle",
     "Binary symmetric channel reliability": "bsc-reliability",
+    "Trifference and the weighted fourth moment (partial)": "trifference",
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
@@ -805,6 +810,7 @@ STATUS_LABEL_SLUGS = {
     "Rank and affine obstructions for the Erdős box problem": "erdos-1158-affine-boxes",
     "Fishburn’s regular-polygon threshold": "fishburn-polygon-rigidity",
     "Shallit’s divisibility problem for finite automata": "shallit-divisibility",
+    "Černý’s conjecture for swaps and directed three-cycles (partial)": "cerny-two-positions",
     "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture with seven orders remaining": "wild-number-complete-graphs",
 }
 

@@ -77,6 +77,11 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check trifference projections and the weighted polynomial transfer
+        if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
+        run: |
+          python3 -I -B results/trifference/check.py
+          python3 -I -B results/trifference/check_transfer.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py
@@ -2151,6 +2156,9 @@ jobs:
       - name: Check regular divisors and modular endings in automatic relations
         if: ${{ !contains(steps.scope.outputs.skip, ',v442,') }}
         run: python3 results/shallit-divisibility/check_regular_divisors.py
+      - name: Check two-position routing for swaps and directed three-cycles
+        if: ${{ !contains(steps.scope.outputs.skip, ',v552,') }}
+        run: python3 -I -B results/cerny-two-positions/check_two_positions.py
       - name: Check the cycle identities in Terwilliger's finiteness problem
         if: ${{ !contains(steps.scope.outputs.skip, ',v443,') }}
         run: python3 results/terwilliger-graph-finiteness/check_cycles.py
