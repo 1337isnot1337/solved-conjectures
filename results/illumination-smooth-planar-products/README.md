@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written self-audit only. No independent review or priority claim.
+**Lean status:** none. The original product results have an author audit. A second worker [reviewed the cubical projection argument](https://github.com/1337isnot1337/solved-conjectures/pull/2469#issuecomment-7718418283) on 15 December 2026. No external review or priority claim.
 
 [Strict illumination from a nearly cubical projection](CUBICAL-PROJECTIONS.md). If a line projection is sufficiently close to a parallelotope in affine coordinates, only parallelotopes require all $2^d$ directions. The proof first classifies equality for an exact projection, including arbitrary collapsed corner fibers. The tolerance depends on dimension.
 
