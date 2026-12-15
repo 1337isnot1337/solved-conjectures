@@ -20,6 +20,12 @@ The input on idealness is due to [Cornuéjols, Guenin and Margot](https://doi.or
 The minimum-cover and mate arguments build on
 [Abdi and Schwarcz, Lemma 8 and Theorem 14](https://arxiv.org/pdf/2606.16543v2)
 and [Fischetti, Lemma 2.2](https://www.dei.unipd.it/~fisch/papers/2026_conforti_cornuejols_rank3.pdf).
+Fischetti’s Theorem 1 treats rank at most three and ordinary covering
+number at most two. His Theorem 4 also treats ideal clutters of rank at
+most three where one vertex meets every triple, regardless of the shorter
+edges. The first condition here permits a set of three vertices meeting the
+triples and assumes the packing property. Neither prior conclusion gives
+the link test or the bound of fifteen in this rank.
 The additional argument uses the two endpoint packings of a pair of
 vertices indistinguishable by minimum covers. The
 [first research proof](https://github.com/1337isnot1337/solved-conjectures/commit/93680de505f5a11c579ffd1312c9c5c128299230)
@@ -78,3 +84,15 @@ and the [uniform case of edge size two below ground-set size](https://arxiv.org/
 also have different hypotheses. I found no earlier proof covering the
 stated reduction. Search coverage and API limits preclude an exhaustive
 priority claim.
+
+## Publication check, 15 December 2026
+
+A second Codex worker checked the proof against the cited hypotheses and
+[recorded the review](https://github.com/1337isnot1337/solved-conjectures/pull/2482#issuecomment-7718531160).
+In the transfer between vertices with equal labels, a cover minimizing the
+old weight still minimizes the new one. Since such covers together contain
+every vertex, equality in the packing bound forces saturation even at the
+endpoint splits. The subsequent six-vertex restriction uses only deletions.
+This distinction matters because a subfamily chosen by dropping arbitrary
+edges need not inherit the packing property. The cases with larger link
+matchings and no three-vertex cover of the triples remain open in general.
