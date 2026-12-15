@@ -68,6 +68,9 @@ jobs:
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
+      - name: Check BSC pair, shell and random walk bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
+        run: python3 -I -B results/bsc-reliability/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py
@@ -108,6 +111,9 @@ jobs:
       - name: Check square-modulus density estimates for Erdos problem 676
         if: ${{ !contains(steps.scope.outputs.skip, ',v011,') }}
         run: python3 results/erdos-676-square-density/check.py
+      - name: Check Pareto-preserving EFX completion examples
+        if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
+        run: python3 results/efx-additive-goods/check.py
       - name: Check the three-uniform jump restrictions
         if: ${{ !contains(steps.scope.outputs.skip, ',v012,') }}
         run: |
@@ -200,6 +206,10 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
           python3 results/gyarfas-sumner-set-defined/hasse/check.py
+      - name: Check comb extensions and first-contact switches for Gyárfás–Sumner
+        if: ${{ !contains(steps.scope.outputs.skip, ',v511,') }}
+        run: |
+          python3 -I -B -O results/gyarfas-sumner-set-defined/combs/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         if: ${{ !contains(steps.scope.outputs.skip, ',v032,') }}
         run: |
@@ -410,6 +420,9 @@ jobs:
       - name: Check the Chung-Erdos-Graham covering product cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v082,') }}
         run: python3 results/ceg-covering-extrema/verify.py
+      - name: Check tetrahedral stability constants and folded kernels
+        if: ${{ !contains(steps.scope.outputs.skip, ',v512,') }}
+        run: python3 results/standard-simplex/check_tetrahedron.py
       - name: Check local Ramsey signals, entropy and merging bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v083,') }}
         run: python3 results/erdos-805-local-ramsey/check.py
@@ -1045,6 +1058,13 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v204,') }}
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check random order bipartite matching bounds and perfect matching construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v528,') }}
+        run: |
+          python3 -I -O -B results/random-order-online-matching/check_policy.py
+          python3 -I -O -B results/random-order-online-matching/certificate.py
+          python3 -O -B results/random-order-online-matching/check_information.py
+          python3 -O -B results/random-order-online-matching/check_perfect.py
       - name: Check modular linear hashing and rational walks
         if: ${{ !contains(steps.scope.outputs.skip, ',v205,') }}
         run: |
@@ -1139,6 +1159,9 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
+        run: python3 -I -B results/square-lattice-saw/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py
@@ -1192,9 +1215,22 @@ jobs:
           python3 check_middle.py
           python3 check_last.py
           python3 check_window.py
+      - name: Check approximate characters and switches for Latin transversals
+        if: ${{ !contains(steps.scope.outputs.skip, ',v549,') }}
+        run: |
+          python3 -I -B -O results/ryser-latin-square/check_many.py
+          python3 -I -B -O results/ryser-latin-square/check_phases.py
+          python3 -I -B -O results/ryser-latin-square/check_mixing.py
+          python3 -I -B -O results/ryser-latin-square/check_resilience.py
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
+      - name: Check affine supports and cubic coefficients for abelian planar difference sets
+        if: ${{ !contains(steps.scope.outputs.skip, ',v544,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_rank.py
+      - name: Check divisor identities for numerical multiplier groups
+        if: ${{ !contains(steps.scope.outputs.skip, ',v545,') }}
+        run: python3 -I -B results/abelian-planar-difference-sets/check_counting.py
       - name: Check finite fields and exponent bounds for perfect differences
         if: ${{ !contains(steps.scope.outputs.skip, ',v233,') }}
         run: python3 -I -O -B results/erdos-1194-perfect-differences/check.py
@@ -1673,6 +1709,9 @@ jobs:
       - name: Check the Markoff collision identities and bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v506,') }}
         run: python3 -B results/markov-uniqueness/check_power.py
+      - name: Check sharp examples and clearing identities for Koiran’s real tau problem
+        if: ${{ !contains(steps.scope.outputs.skip, ',v518,') }}
+        run: python3 -I -B results/koiran-real-tau/check.py
       - name: Check the quadratic APN component identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v349,') }}
         run: python3 -I -B results/quadratic-apn-mask-bound/check.py
@@ -1986,6 +2025,9 @@ jobs:
       - name: Check graph packing probabilities with centered triangle weights
         if: ${{ !contains(steps.scope.outputs.skip, ',v507,') }}
         run: python3 results/bec-matched-triangle-factors/check_triangle_stability.py
+      - name: Check GNRS edge-sum estimates
+        if: ${{ !contains(steps.scope.outputs.skip, ',v539,') }}
+        run: python3 -I -B results/gnrs-edge-sums/check.py
       - name: Verify the Oravcová–Soták distance-graph classification
         if: ${{ !contains(steps.scope.outputs.skip, ',v414,') }}
         run: python3 results/oravcova-sotak/verify.py
@@ -2251,6 +2293,9 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v491,') }}
         run: |
           python3 -B results/chvatal-toughness/check_separator_signature_circuits.py
+      - name: Check Fourier entropy marginals and incidence projections
+        if: ${{ !contains(steps.scope.outputs.skip, ',v508,') }}
+        run: python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py
       - name: Check Féray phase colors and simultaneous cycle cuts
         if: ${{ !contains(steps.scope.outputs.skip, ',v492,') }}
         run: python3 -I -B results/feray-nonpower-words/check.py
