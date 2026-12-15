@@ -30,7 +30,7 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 ## Ryser–Brualdi–Stein near-transversals
 
-The [binary extension theorem and affine transfer](../results/ryser-brualdi-stein/) have [written status](lean-status-written.md). The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances. No Lean verification or independent review.
+The [binary extension theorem and affine transfer](../results/ryser-brualdi-stein/) have [written status](lean-status-written.md). The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No Lean verification or independent review.
 
 ## Rota’s basis conjecture: common-reference exchange distance
 

@@ -21,4 +21,12 @@ I compared both permanent branches, issue and pull request records, including th
 
 ## Replay
 
-Run `python3 -I -B results/ryser-brualdi-stein/check.py` with assertions enabled. The [checker](check.py) enumerated 64 and 384 binary cases respectively, found explicit partitions of the four test blocks at sizes three and four, and obtained all 168 matrices in binary dimension three as products of two allowed ones. These are finite cross-checks. The proof uses no exhaustive classification or computer lemma.
+Run `python3 -I -B results/ryser-brualdi-stein/check.py` with assertions enabled. The [checker](check.py) enumerated 64 and 384 binary cases respectively, found explicit partitions of the four test blocks at sizes three and four, and obtained all 168 matrices in binary dimension three as products of two allowed ones. These are finite cross-checks for the connectivity and binary deletion proofs.
+
+## Hamiltonian extension and publication check, 15 December 2026
+
+The [prime-power strengthening](CYCLES.md) comes from the [released research argument](https://github.com/1337isnot1337/solved-conjectures/blob/1a17d964c17e18c4a64f54acc9b3d8a6689ac4fd/research/ryser-brualdi-stein/CYCLES.md). It assumes a Hamiltonian cycle in the cubic graph. It makes no assertion that a connected 2-plex automatically has one. The proof uses an explicit list of four finite permutation witnesses in binary dimensions four through seven, reproduced in the [checker](check.py). Run the same command above with assertions enabled. At sizes 16, 32, 64 and 128 it verifies that the cycle visits all vectors, that the linear map is invertible and that both required sums permute the vectors. The induction adds dimension four at a time.
+
+A second Codex worker checked the linear and nonlinear passages. Place the sole nonlinear map first when computing the return. The remaining maps compose linearly on the images of all offsets, so the offsets can cancel pairwise even though the return itself is nonlinear. The three-factor argument uses the left and right actions of the first-row subgroup. A nonzero left character space is invariant under the full right action, which justifies the second multiplicity factor. In dimension four the lower bound on each multiplicity factor is seven, enough for the strict mixing inequality.
+
+The [related work on complete mappings](https://www.sciencedirect.com/science/article/pii/S0021869321004580) concerns cycle types. The present claim prescribes a return around the base cycle and simultaneously partitions all selected affine blocks. The extra screen covered connected duplexes, Hamiltonian lifts and complete mappings. No identical partition theorem surfaced. No external refereeing or Lean verification.

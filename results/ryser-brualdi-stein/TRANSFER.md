@@ -65,6 +65,8 @@ For $q=2$, the edges outside $C$ form a perfect matching. Choose opposite bits a
 
 In either plex the two entries at each vertex are adjacent by the matching coordinate. The two cycle edges at a vertex each give a bijection of the two entries there with the entries at the next vertex along that edge. Thus the edges above $C$ give either one spanning cycle or two cycles each projecting bijectively onto $C$. In the second case remove the two edges above one base cycle edge and join the two paths by the within-block edges at its ends. This gives a Hamiltonian cycle.
 
+The [prime-power extension](CYCLES.md) also lifts a prescribed Hamiltonian cycle for arbitrary odd block sizes that are prime powers at least five and binary vector spaces of dimension at least four.
+
 Connectivity alone would not justify that binary construction. With the same choice of a perfect matching but several cycles in its complement, the construction would give separate components above the cycles.
 
 ## Products of allowed matrices

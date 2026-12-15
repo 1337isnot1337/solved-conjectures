@@ -86,6 +86,40 @@ def affine_lifts(q):
     print("connected partition on four blocks of size", q)
 
 
+def binary_cycles():
+    # (binary reduction polynomial as an integer, orbit of the successor map)
+    data = [
+        (19, [0, 8, 2, 15, 4, 5, 14, 7, 9, 6, 12, 11, 13, 3, 10, 1]),
+        (37, [0, 25, 4, 6, 24, 2, 31, 8, 15, 23, 22, 3, 30, 16, 9, 11, 1, 20, 29, 12,
+              21, 10, 5, 28, 13, 19, 18, 17, 14, 27, 26, 7]),
+        (67, [0, 19, 34, 59, 12, 8, 29, 55, 17, 45, 16, 11, 44, 4, 43, 5, 6, 52, 50, 53,
+              60, 3, 54, 25, 13, 56, 41, 22, 28, 33, 2, 51, 57, 38, 37, 30, 49, 48, 62,
+              32, 40, 27, 23, 47, 20, 10, 21, 18, 61, 46, 9, 63, 26, 35, 36, 7, 31, 15,
+              58, 39, 14, 1, 42, 24]),
+        (131, [0, 111, 110, 37, 34, 115, 8, 78, 81, 49, 74, 15, 67, 55, 1, 28, 102, 68,
+              17, 98, 97, 21, 65, 120, 86, 14, 7, 121, 40, 41, 116, 95, 123, 92, 32, 52,
+              27, 71, 22, 61, 75, 9, 82, 118, 29, 113, 122, 105, 64, 99, 79, 63, 103,
+              127, 66, 45, 117, 62, 124, 57, 25, 73, 54, 33, 89, 125, 83, 19, 6, 85, 90,
+              47, 30, 16, 114, 69, 126, 36, 58, 20, 76, 100, 31, 5, 3, 119, 51, 23, 53,
+              60, 108, 39, 12, 109, 38, 43, 72, 87, 48, 44, 56, 93, 70, 91, 106, 84, 24,
+              26, 42, 104, 4, 107, 18, 101, 13, 10, 112, 88, 35, 2, 77, 59, 50, 96, 46,
+              80, 11, 94]),
+    ]
+    for d, (poly, orbit) in enumerate(data, 4):
+        q = 1 << d
+        space = set(range(q))
+        assert q <= poly < 2*q
+
+        def linear(x):
+            return (x << 1) ^ (poly if x >= q//2 else 0)
+
+        assert len(orbit) == q and set(orbit) == space
+        assert {linear(x) for x in space} == space
+        assert {x ^ linear(x) for x in space} == space
+        assert {x ^ linear(y) for x, y in zip(orbit, orbit[1:] + orbit[:1])} == space
+        print("binary cycle and both sum permutations", q)
+
+
 def matrix_products():
     # Images of the three basis vectors of F_2^3 determine the map.
     group = set()
@@ -105,3 +139,4 @@ if __name__ == "__main__":
     affine_lifts(3)
     affine_lifts(4)
     matrix_products()
+    binary_cycles()

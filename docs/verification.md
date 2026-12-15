@@ -1260,7 +1260,7 @@ Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [
 
 ## Ryser–Brualdi–Stein near-transversals
 
-The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
+The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. The [Hamiltonian lift](../results/ryser-brualdi-stein/CYCLES.md) uses four explicit binary cycles, each checked for bijectivity of the two sum maps. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
 
 ## Rainbow four-cycles in typical Latin squares
 
