@@ -102,3 +102,11 @@ require("./check_leaf_sponsored_nonclique.js");
 require("./check_laminar_two_factor_transfer.js");
 
 require("./check_bypass_reserve_factor.js");
+
+require("./check_triangle_free_factor_charges.js");
+
+require("./check_alternating_factor_quotients.js");
+
+require("./check_square_splice_obstruction.js");
+
+require("./check_private_cycle_bypass.js");

@@ -1,5 +1,21 @@
 # History
 
+## 15 December 2026 — Chvátal: private-cycle bypasses and girth factors
+
+[Written theorem](results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) supplies high-girth spanning factors at stated toughness when local short-cycle incidence is bounded, and a 2-connected subcubic factor under bounded four-cycle incidence. No full Hamiltonicity resolution or rank change.
+
+## 15 December 2026 — Chvátal: exact square-splice optimization and an obstruction
+
+[Written structural result](results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) gives an exact matching test for one batch and a high-toughness triangle-free failure of universally merging all supplied squares at once. No Hamiltonicity counterexample or rank change.
+
+## 15 December 2026 — Chvátal: alternating quotients for factor components
+
+[Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.
+
+## 15 December 2026 — Chvátal: triangle-free spanning factors
+
+[Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
+
 ## 15 December 2026 — Chvátal: simultaneous matching prescriptions
 
 [Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
@@ -155,6 +171,10 @@ The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.m
 ## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## 14 December 2026 — Erdős matching bound for matroid bases and covers
+
+The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The [chain argument](results/erdos-matching-matroid-bases/NESTED.md) handles Schubert matroid nonbases and unions of two tests without that bound. The general conjecture remains open.
 
 ## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
 
