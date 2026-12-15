@@ -1,6 +1,6 @@
 # Mixed clique-separator shores with incomplete interfaces
 
-14 December 2026. Structural partial theorem toward [Chvátal’s toughness conjecture #390](https://github.com/1337isnot1337/solved-conjectures/issues/390). Same-author written audit; no independent mathematical review, formalization, or priority claim. The unrestricted conjecture remains open.
+14 December 2026. Structural partial theorem toward [Chvátal’s toughness conjecture #390](https://github.com/1337isnot1337/solved-conjectures/issues/390). Written proof with an [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction). No formalization or priority claim. The unrestricted conjecture remains open.
 
 **Theorem.** Let S be a clique separator of a finite simple graph G. For each component H_i of G minus S, put B_i = N_G(H_i) ∩ S. Suppose each shore is chordal or induced-2K2-free, and each vertex of H_i is nonadjacent to at most d vertices of B_i, where d is a nonnegative integer. If G is (2+d)-tough, then G is Hamiltonian. The condition limits missing edges per shore vertex, not per separator vertex; overlaps among the B_i can be arbitrary.
 
