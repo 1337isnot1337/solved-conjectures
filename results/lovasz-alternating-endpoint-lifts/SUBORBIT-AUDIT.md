@@ -4,7 +4,7 @@
 
 ## The question and the partial answer
 
-[ProofAtlas rank 320](https://www.proofatlas.ai/open-problems/#problem-lovasz-conjecture-on-hamiltonian-paths-in-vertex-transitive-graphs) asks for a path through every vertex exactly once in every finite connected vertex-transitive graph. See [Lovász, Problem 11, Calgary proceedings, p. 497](https://mathconjectures.com/references/Lovasz1969ProblemSession) for the bibliographic record. The statement was checked against [Bucić et al.](https://arxiv.org/abs/2606.09742) and [Groenland et al.](https://doi.org/10.1112/blms.70134). The original printed page was not inspected.
+[ProofAtlas rank 320](https://www.proofatlas.ai/open-problems/#problem-lovasz-conjecture-on-hamiltonian-paths-in-vertex-transitive-graphs) asks for a path through every vertex exactly once in every finite connected vertex-transitive graph. This is the modern positive formulation. [Kühn and Osthus, p. 3](https://web.mat.bham.ac.uk/D.Osthus/icmsurvey6short.pdf#page=3) explain that Lovász originally requested a counterexample. See [Lovász, Problem 11, Calgary proceedings, p. 497](https://mathconjectures.com/references/Lovasz1969ProblemSession) for the bibliographic record. The statement was checked against [Bucić et al.](https://arxiv.org/abs/2606.09742) and [Groenland et al.](https://doi.org/10.1112/blms.70134). The original printed page was not inspected.
 
 The supplement gives a spanning cycle if some elementary abelian normal subgroup of a transitive automorphism group has a point stabilizer moving a neighbor through an orbit of sufficiently large absolute size. This condition concerns the stabilizer in that subgroup. A large degree, a large vertex orbit or a large stabilizer alone does not verify it. In particular the proof gives no such conclusion merely from a regular action.
 
@@ -30,3 +30,11 @@ Take any two finite connected vertex-transitive graphs $Y,Z$ of positive degree.
 Translations and permutations induced by automorphisms of the factors act transitively, with the translation subgroup normal and faithful. The stabilizers generate $K$, so connectedness follows by lifting walks and using invariance under the stabilizers. A step in $Y$ has neighbor orbit size $2^a$, whereas a step in $Z$ has size two. For $2^a\ge M$ the theorem applies. Neither kind of step alone connects the quotient, and the small steps still have nontrivial stabilizer orbits. This example checks hypotheses and does not assert that these particular graphs lacked other constructions.
 
 Written proof and author audit by Cinna Davis and OpenAI Codex, 14 December 2026. No independent mathematical review, Lean verification or computer-assisted proof. The unrestricted problem remains open.
+
+## Publication checks, 15 December 2026
+
+A second Codex worker checked the proof and the cited hypotheses. The [thin tree theorem, Theorem 1.1](https://github.com/openai/math/blob/main/preprints/The-strong-thin-tree-conjecture-September-23-2026/paper.pdf) applies to each connected component of the double cover, including a component of order two. The PDF checked has SHA-256 `a2b847ce72f66109dee2db00ea456bad74c13889b93bc7666e5ad9abefc23da4`. The cut argument bounds the demand difference even when the neighborhood is the entire other side.
+
+For the switching estimate, removing the two oppositely oriented edges leaves two paths, one with both ends on the left and one with both ends on the right. Reconnecting across sides gives one cycle. Given the image and the specified edge, choosing one of two neighbors at each end gives at most four inverse choices. This count is valid after conditioning on earlier required edges because those edges are never removed. The local lemma uses independence between choices in distinct cosets within the current occurrence, with earlier occurrences fixed.
+
+In the final join, a selected edge uses the outgoing slot of its tail and the incoming slot of its head. Its two other slots are cover slots, since selected edges are disjoint and avoid the reserved vertices. Thus the turn connections used in the final connectivity argument survive every selection. This check covers the large-orbit supplement only.
