@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
