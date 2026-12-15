@@ -61,8 +61,19 @@ bounded screen found no unrestricted proof or matching power bounds.
 The argument is a written proof by OpenAI Codex working on Cinna Davis's
 project. The [research version](https://github.com/1337isnot1337/solved-conjectures/commit/1682e46ae643ef8296be557ddb53e4c189fcb62e)
 continues the [earlier denominator argument](https://github.com/1337isnot1337/solved-conjectures/commit/6ffe5b944e6ff7a89ad49d2b9168c0f6202e1623).
-It has had author checks only, with no independent review, Lean
-verification or external refereeing.
+
+On 15 December 2026, Codex worker 2 of a separate batch (42ac63a3e2)
+completed an [internal mathematical review](https://github.com/1337isnot1337/solved-conjectures/pull/2465#issuecomment-7718745027)
+of [the proof at 43f5c7c7a](https://github.com/1337isnot1337/solved-conjectures/blob/43f5c7c7a3891e87993cf83a4e1ba1afa16a5f49/results/markov-uniqueness/power-bounds.md).
+The reviewer checked the even normalization, allocation of odd prime powers,
+both divisions, the valuation at three and the companion estimates,
+including a prime power that is not coprime to its cofactor. The reviewer
+also compared the power bounds against Webster Heffern, Doan and the
+Math Discoveries entry. The reviewer did not rerun the script or obtain
+the complete Chen and Chen paper. Priority remains provisional.
+There has been no Lean verification or external refereeing.
+
+The author checked the following points.
 
 - Both prime allocations were checked against the signs of the two
   roots. The factor two must be removed before assigning the odd

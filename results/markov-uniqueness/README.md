@@ -24,4 +24,5 @@ with the maximum. The full conjecture remains open.
 
 The proof uses elementary integer arithmetic. The
 [interpolation checks](check_power.py) test identities and constants.
-There is no Lean formalization or independent mathematical review.
+A second Codex worker completed an [internal mathematical review](https://github.com/1337isnot1337/solved-conjectures/pull/2465#issuecomment-7718745027).
+There has been no external refereeing or Lean verification.
