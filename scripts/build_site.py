@@ -589,6 +589,7 @@ STATUS_LABEL_SLUGS = {
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Friedgut–Kalai Fourier entropy–influence conjecture": "fei-gated-phase-extensions",
     "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
+    "Realizable limit shapes in planar first-passage percolation": "fpp-limit-shapes",
     "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
