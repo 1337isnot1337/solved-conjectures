@@ -44,6 +44,10 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
 
+## Local stability of the Gaussian tetrahedron
+
+Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The analytic proof and [voting transfer](../results/standard-simplex/FOUR_VOTE.md) are local results with an [internal mathematical review](https://github.com/1337isnot1337/solved-conjectures/pull/2475#issuecomment-7718462879) and no external refereeing or Lean verification.
+
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
 [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
@@ -4112,3 +4116,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Per-interface robustness](../results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) has a written self-audit and a [bounded cut and sparse-support replay](../results/chvatal-toughness/check_fibre_connectivity_retention.js). No independent review or Lean verification.
 
 [Mixed-module toughness](../results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) has a written self-audit and a [bounded quotient-cut and path-cover replay](../results/chvatal-toughness/check_mixed_module_toughness.js). No independent review or Lean verification.
+
+[Exceptional wide cores](../results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) and [distributed path absorption](../results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) have a written self-audit with bounded [exception matching](../results/chvatal-toughness/check_exceptional_wide_core.js) and [prescribed path expansion](../results/chvatal-toughness/check_distributed_path_absorption.js) replays. No independent review or Lean verification.

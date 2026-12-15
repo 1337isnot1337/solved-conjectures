@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
+
+[Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: mixed modular substitutions
 
 [Written theorem](results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) gives Hamilton cycles and prescribed-endpoint paths for sufficiently tough complete substitutions of path-admissible modules and modules with a uniform independence ratio. No unrestricted resolution or rank change.
@@ -95,6 +99,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 ## 14 December 2026 — Tutte limits of regular graphs
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — Local stability of the Gaussian tetrahedron
+
+The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
 
 ## 14 December 2026 — Joint cycles of free-group words
 
