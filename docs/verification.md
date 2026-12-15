@@ -1094,6 +1094,10 @@ For the first explicit bound run `python3 -I -B results/erdos-616-local-transver
 
 Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
 
+## Erdős similarity for two summands
+
+Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
+
 ## Growing totals in two harmonic intervals
 
 Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python 3.12. The [audit](../results/erdos-288-harmonic-intervals/audit.md) lists the exact rational examples for the inverse expansions, pivots, Taylor orders and derivative ranks. The [uniform separation estimate](../results/erdos-288-harmonic-intervals/proof.md) is a written argument.
@@ -1102,7 +1106,7 @@ Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python
 
 Read the [written proofs](../results/erdos-124-powers/) and [source and proof checks](../results/erdos-124-powers/density-audit.md). Run `python3 results/erdos-124-powers/check_paths.py` to check the index arithmetic on 481,738 far and 107,918 nearby crossing pairs. The general translation bound and the limiting assertions are analytic.
 
-For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). They use the same finite-prefix lemma and require no computation.
+For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). For the [window theorem](../results/erdos-124-powers/window.md), check the [deletion and averaging argument](../results/erdos-124-powers/window-audit.md). These proofs use the same finite-prefix lemma and require no computation.
 
 ## Overlap-one permutation packings
 
@@ -4023,3 +4027,9 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 ### Chvátal: six-reserve terminal closure
 
 [Written proof](../results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) and [audit](../results/chvatal-toughness/SIX-RESERVE-AUDIT.md). The existing separator workflow step also replays the six-reserve support, isolate and matching checks. No independent review or Lean.
+
+### Chvátal: integral mixed shores and fractional endpoints
+
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.
+
+The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.

@@ -219,7 +219,7 @@ These downloaded, preserved, validated or pruned the receipts above, or ran once
 
 ## Unreferenced Lean modules (6)
 
-No lakefile root, `scripts/verify_lean.sh` target or `ProofAudit` reaches these modules. Only `LonelinessFiveSpeedPlaneFiber1P1789` imports one of them (`LonelinessFiveSpeedScalarMask1789`), and no document, script or data file names any of them.
+No lakefile root, `scripts/verify_lean.sh` target or `ProofAudit` reaches these modules. Only `LonelinessFiveSpeedPlaneFiber1P1789` imports one of them (`LonelinessFiveSpeedScalarMask1789`), and no document, script or data file names any of them. They are also in the [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14), with 3,089 other modules that the accepted build does not import.
 
 - [`Conjectures.LonelinessEightSpeedFiniteSound`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedFiniteSound.lean)
 - [`Conjectures.LonelinessEightSpeedPrimeBounds`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/lean/Conjectures/LonelinessEightSpeedPrimeBounds.lean)
