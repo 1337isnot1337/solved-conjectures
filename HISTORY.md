@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
@@ -64,6 +68,10 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
 
+## 14 December 2026 — Gyárfás–Sumner for caterpillars in two graph classes
+
+The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -72,6 +80,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
 
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
+
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
@@ -79,6 +91,10 @@ The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary i
 ## 15 December 2026 — Order restriction for recursive Hamiltonicity
 
 The [recursive clique-separator theorem](results/chvatal-toughness/RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) requires at least three vertices for a Hamilton cycle. Smaller complete graphs remain valid shores in the induction. The [review](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the correction. Chvátal’s general conjecture remains open.
+
+## 14 December 2026 — Edge sums in the GNRS conjecture
+
+The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.
 
 ## 14 December 2026 — Random-order online bipartite matching
 
@@ -108,6 +124,14 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
 
+## 14 December 2026 — Locality of self-avoiding walk growth
+
+[Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
+
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
+
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
 The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
@@ -115,6 +139,10 @@ The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian no
 ## 14 December 2026 — Decoding and detection on binary symmetric channels
 
 The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
+
+## 14 December 2026 — EFX completion for additive goods
+
+[The crossing criterion](results/efx-additive-goods/) gives a sufficient condition for completing any partial EFX allocation without utility losses. The [ordered extension](results/efx-additive-goods/ORDER.md) uses only bundle comparisons. The [successive-groups result](results/efx-additive-goods/LAYERS.md) covers two ranges for three types of goods. This unranked partial result has an author audit, an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) and exact examples.
 
 ## 14 December 2026 — Joint cycles of free-group words
 

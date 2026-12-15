@@ -93,3 +93,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Mixed-module toughness](MIXED-MODULE-TOUGHNESS.md) establishes spanning cycles and prescribed-endpoint paths for complete substitutions of path-admissible modules mixed with modules of a fixed minimum independence ratio. Written self-audit only.
 
 [Exceptional wide cores](EXCEPTIONAL-WIDE-CORE.md) use Hall's theorem on minimum-cover endpoints to absorb an arbitrary exceptional set into prescribed spanning paths under stated bounds. [Distributed path absorption](DISTRIBUTED-PATH-ABSORPTION.md) handles unboundedly many supplied detours by same-fibre block contraction, or arbitrary cross-fibre ports by two-colour Euler splicing with complete joins. Written self-audit only.
+
+[Oriented blue capacity](ORIENTED-BLUE-CAPACITY.md) handles sparse prescribed cross-fibre ports even with incomplete joins, by directing marks into bounded receiving capacities and splicing into a reserved backbone. It also supports a designated detour path within prescribed spanning linkage. Written self-audit only.

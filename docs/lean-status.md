@@ -16,6 +16,10 @@ The [written partial theorem](../results/bsc-reliability/) has finite checks and
 
 The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bounds for intersections and for first-representative votes. No Lean formalization. The [scope audit](../results/sample-compression-votes/AUDIT.md) explains why the message-size question remains open.
 
+## Koiran’s real τ-conjecture for two products
+
+The [superlinear construction](../results/koiran-real-tau/LOWER.md) and [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md) are written partial results with no Lean formalization. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
@@ -31,6 +35,14 @@ The [geometric criterion](../results/fpp-limit-shapes/) has a written proof. Its
 ## Féray’s cycle limits for positive non-power words
 
 Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a written proof and no Lean verification.
+
+## Abelian planar difference sets
+
+The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs without Lean verification. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
+
+## Gyárfás–Sumner for caterpillars
+
+The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof, internal review and finite checks. It has no Lean verification. The general conjecture remains open.
 
 ## Tuza’s conjecture: single-spine triangles
 
@@ -51,6 +63,10 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## GNRS conjecture for edge sums
+
+The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finite checks](../results/gnrs-edge-sums/audit.md). Its [status](lean-status-written.md) is not formalized.
 
 ## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
@@ -165,6 +181,10 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
 [Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). No Lean formalization or independent review; restricted transfers only. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. The [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) is a written proof with an [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2496#issuecomment-7718640068) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
+
+## Self-avoiding walks on the square lattice
+
+The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
