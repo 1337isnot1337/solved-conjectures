@@ -586,6 +586,7 @@ STATUS_LABEL_SLUGS = {
     "Cilleruelo’s infinite quasi-sum-Sidon question": "cilleruelo-infinite-quasi-sidon",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
+    "Friedgut–Kalai Fourier entropy–influence conjecture": "fei-gated-phase-extensions",
     "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
     "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",

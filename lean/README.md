@@ -84,6 +84,17 @@ the remaining repository results. See the repository-wide
 Run `scripts/verify_lean.sh` from the repository root to build and kernel-recheck
 all formalizations and audit every project theorem for additional axioms.
 
+## Certificates outside this package
+
+Generated certificates and candidate modules from unfinished proofs (the bounded
+five-speed enumeration, higher-speed planes, Frankl span-four, the Hadamard
+quotient-133 search and the three-pile CUT certificate) are in the
+[`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14).
+The build does not import them, and no listed result depends on them. The release
+notes give each family's verification status and explain how to unpack it here.
+Some scripts and source manifests in this repository still name those modules and
+need the matching archive unpacked first.
+
 ## Pham denominator degree
 
 `Conjectures.DenominatorTheorem` proves the primary and reverse-complement

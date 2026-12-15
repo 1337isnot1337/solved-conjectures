@@ -2,11 +2,11 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written audit only; no independent review or priority claim.
+**Lean status:** none. The incidence theorem has an internal review by a second AI worker. There is no claim of external review or priority.
 
 ## Monomial incidence theorem
 
-Write a Boolean sign as a parity of distinct monomials in independent fair bits. If each set of $`t`$ variables occurs together in at most $`D`$ monomials, the Fourier entropy is at most $`C(t,D)`$ times the total influence. For example, if two monomials share at most one variable, this gives a universal bound with no ordering or degree restriction. The dependence on the incidence parameters leaves [ProofAtlas rank 305](https://www.proofatlas.ai/open-problems/#problem-fourier-entropy-influence-conjecture) open.
+Write a Boolean sign as a parity of distinct monomials in independent fair bits. Fix integers $`t\ge2`$ and $`D\ge1`$. If each set of $`t`$ variables occurs together in at most $`D`$ monomials, the Fourier entropy is at most $`C(t,D)`$ times the total influence. For example, if every two distinct monomials share at most one variable, this gives a universal bound with no ordering or degree restriction. The dependence on the incidence parameters leaves [ProofAtlas rank 305](https://www.proofatlas.ai/open-problems/#problem-fourier-entropy-influence-conjecture) open.
 
 [Pair case](incidence/README.md) · [General incidence theorem](incidence/BICLIQUES.md) · [Sources and checks](incidence/AUDIT.md)
 
