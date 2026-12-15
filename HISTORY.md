@@ -116,6 +116,10 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 
 [Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
 
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
+
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
 The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
