@@ -68,6 +68,9 @@ jobs:
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
+      - name: Check BSC pair, shell and random walk bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
+        run: python3 -I -B results/bsc-reliability/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py
@@ -413,6 +416,9 @@ jobs:
       - name: Check the Chung-Erdos-Graham covering product cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v082,') }}
         run: python3 results/ceg-covering-extrema/verify.py
+      - name: Check tetrahedral stability constants and folded kernels
+        if: ${{ !contains(steps.scope.outputs.skip, ',v512,') }}
+        run: python3 results/standard-simplex/check_tetrahedron.py
       - name: Check local Ramsey signals, entropy and merging bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v083,') }}
         run: python3 results/erdos-805-local-ramsey/check.py
