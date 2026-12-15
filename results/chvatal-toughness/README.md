@@ -85,3 +85,9 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Independent-fibre Hamiltonicity](INDEPENDENT-FIBRE-HAMILTON.md) proves Hamiltonicity and Hamilton-connectedness under a toughness bound for independent blow-ups with every fibre of size at least two. It also separates Hamiltonicity from bounded-degree deletion of all squares. Written self-audit only.
 
 [Simplicial singleton lifts](SIMPLICIAL-SINGLETON-LIFTS.md) allow arbitrarily many independent unit fibres with clique neighborhoods in the quotient of a 4-tough blow-up. The proof gives Hamilton cycles and prescribed-endpoint spanning paths, with an explicit limit of the all-leaves tree strategy. Written self-audit only.
+
+[Paired fibre linkage](PAIRED-FIBRE-LINKAGE.md) gives disjoint spanning paths between prescribed terminal pairs under width and toughness bounds, including bounded missing joins and a separator obstruction. Written self-audit only.
+
+[Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
+
+[Mixed-module toughness](MIXED-MODULE-TOUGHNESS.md) establishes spanning cycles and prescribed-endpoint paths for complete substitutions of path-admissible modules mixed with modules of a fixed minimum independence ratio. Written self-audit only.
