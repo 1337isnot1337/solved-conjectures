@@ -2,6 +2,10 @@
 
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
+## Binary symmetric channel reliability
+
+Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
