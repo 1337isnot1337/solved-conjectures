@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
+
+[Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
 
 [A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
