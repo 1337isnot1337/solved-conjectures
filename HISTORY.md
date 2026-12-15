@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Two tests for the square-lattice hard-core gas
+
+The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.

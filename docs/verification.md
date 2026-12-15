@@ -74,6 +74,18 @@ Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic t
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
 
+## Square-lattice hard-core model
+
+Read the [pressure and component proof](../results/hard-core-square/), [neighborhood theorem](../results/hard-core-square/neighborhoods.md) and [fixed-size proof](../results/hard-core-square/canonical.md). Run the following from the repository root.
+
+```sh
+python3 -I -B results/hard-core-square/check.py
+python3 -I -B results/hard-core-square/check_frames.py
+python3 -I -B results/hard-core-square/check_canonical.py
+```
+
+The scripts check component probabilities, the signs of grouped strip contributions, pinned patterns, reflected attachments, and insertion identities for two involutions. They do not establish the infinite-volume claims.
+
 ## Periodic De Gregorio regularity
 
 Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-arc proof](../results/de-gregorio-circle/ARCS.md) with the [source and sign checks](../results/de-gregorio-circle/AUDIT.md). Check the pressure coefficient after the time change, the mixed terms for signed tails, and the arc correction on either side of the upward transition. Neither written argument relies on computation.
