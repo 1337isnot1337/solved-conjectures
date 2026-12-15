@@ -91,3 +91,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
 
 [Mixed-module toughness](MIXED-MODULE-TOUGHNESS.md) establishes spanning cycles and prescribed-endpoint paths for complete substitutions of path-admissible modules mixed with modules of a fixed minimum independence ratio. Written self-audit only.
+
+[Exceptional wide cores](EXCEPTIONAL-WIDE-CORE.md) use Hall's theorem on minimum-cover endpoints to absorb an arbitrary exceptional set into prescribed spanning paths under stated bounds. [Distributed path absorption](DISTRIBUTED-PATH-ABSORPTION.md) handles unboundedly many supplied detours by same-fibre block contraction, or arbitrary cross-fibre ports by two-colour Euler splicing with complete joins. Written self-audit only.

@@ -68,6 +68,9 @@ jobs:
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
+      - name: Check BSC pair, shell and random walk bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
+        run: python3 -I -B results/bsc-reliability/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py
@@ -410,6 +413,9 @@ jobs:
       - name: Check the Chung-Erdos-Graham covering product cases
         if: ${{ !contains(steps.scope.outputs.skip, ',v082,') }}
         run: python3 results/ceg-covering-extrema/verify.py
+      - name: Check tetrahedral stability constants and folded kernels
+        if: ${{ !contains(steps.scope.outputs.skip, ',v512,') }}
+        run: python3 results/standard-simplex/check_tetrahedron.py
       - name: Check local Ramsey signals, entropy and merging bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v083,') }}
         run: python3 results/erdos-805-local-ramsey/check.py
@@ -1053,6 +1059,13 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v204,') }}
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check random order bipartite matching bounds and perfect matching construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v528,') }}
+        run: |
+          python3 -I -O -B results/random-order-online-matching/check_policy.py
+          python3 -I -O -B results/random-order-online-matching/certificate.py
+          python3 -O -B results/random-order-online-matching/check_information.py
+          python3 -O -B results/random-order-online-matching/check_perfect.py
       - name: Check modular linear hashing and rational walks
         if: ${{ !contains(steps.scope.outputs.skip, ',v205,') }}
         run: |
@@ -1197,6 +1210,13 @@ jobs:
           python3 check_middle.py
           python3 check_last.py
           python3 check_window.py
+      - name: Check approximate characters and switches for Latin transversals
+        if: ${{ !contains(steps.scope.outputs.skip, ',v549,') }}
+        run: |
+          python3 -I -B -O results/ryser-latin-square/check_many.py
+          python3 -I -B -O results/ryser-latin-square/check_phases.py
+          python3 -I -B -O results/ryser-latin-square/check_mixing.py
+          python3 -I -B -O results/ryser-latin-square/check_resilience.py
       - name: Check phases and intervals for two summands in Erdos similarity
         if: ${{ !contains(steps.scope.outputs.skip, ',v510,') }}
         run: python3 -I -B -O results/erdos-120-similarity/check_sumsets.py
