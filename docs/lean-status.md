@@ -60,6 +60,10 @@ The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the t
 
 The [profile classification and cover transfer](../results/transitive-expander-cutoff/) have written proofs and an [internal review](../results/transitive-expander-cutoff/AUDIT.md). There is no Lean formalization.
 
+## Ramsey growth, balanced colourings and stability
+
+The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). There is no Lean formalization.
+
 ## Relay channels, initial slope and exponential converse
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
@@ -91,6 +95,10 @@ The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finit
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
 [Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Square-lattice hard-core model
+
+The [two tests for a return to uniqueness](../results/hard-core-square/) have written proofs and finite checks. The [written status table](lean-status-written.md) records the scope. There is no Lean verification.
 
 ## Periodic De Gregorio regularity
 
