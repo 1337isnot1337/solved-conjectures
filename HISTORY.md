@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Restrictions on a counterexample to the Erdős–Turán conjecture
+
+The [partial results](results/erdos-turan-additive-basis/) prove power-law peaks for bases whose numerals form a multiple context-free language, give exponential lower bounds on two kinds of prefix descriptions and construct bounded-representation sets that no bounded-representation basis can contain. [Erdős problem 28](https://github.com/1337isnot1337/solved-conjectures/issues/379) remains open. The entry is unranked.
+
 ## 15 December 2026 — Two tests for the square-lattice hard-core gas
 
 The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
