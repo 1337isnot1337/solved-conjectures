@@ -22,14 +22,18 @@ theorem blockCost_nonneg (S : Finset J) (L : J → Type*) [∀ j, Fintype (L j)]
   unfold blockCost
   positivity
 
-theorem blocks_compare (S : Finset J) (e : ∀ j, L j ↪ I)
+/-- Match the fine colors but charge collisions of coarse colors. -/
+theorem blocks_refined {U : Type*} (S : Finset J) (e : ∀ j, L j ↪ I)
     (hd : ∀ i ∈ S, ∀ j ∈ S, i ≠ j → ∀ k l, e i k ≠ e j l)
     (F : ∀ j, (L j → V) → (L j → V) → ℝ)
-    (d : J → V → C) (p : (I → V) → I → C) (a : V → I → V)
+    (d : J → V → C) (coarse : J → V → U) (p : (I → V) → I → C) (a : V → I → V)
     (hp : ∀ j ∈ S, ∀ x, p x ∘ e j = d j ∘ (x ∘ e j))
     {M ρ : ℝ} (hM : 1 ≤ M) (hρ : 0 ≤ ρ)
     (hf : ∀ j ∈ S, ∀ x y, |F j x y| ≤ M)
-    (hc : ∀ j ∈ S, Thin (d j) ρ ∧ ColorStable (d j) (F j) ρ)
+    (hc : ∀ j ∈ S, Thin (coarse j) ρ ∧
+      ∀ x y u v, d j ∘ x = d j ∘ u → d j ∘ y = d j ∘ v →
+        Function.Injective (bothRows (coarse j ∘ x) (coarse j ∘ y)) →
+          |F j x y - F j u v| ≤ ρ)
     (he : ∀ H : (I → C) → (I → C) → ℝ, (∀ r s, |H r s| ≤ M ^ S.card) →
       |pairMean (fun u v => H (p (a u)) (p (a v))) -
         pairMean (fun x y => H (p x) (p y))| ≤ 4 * M ^ S.card * ρ) :
@@ -37,7 +41,7 @@ theorem blocks_compare (S : Finset J) (e : ∀ j, L j ↪ I)
       ∏ j ∈ S, pairMean (F j)| ≤ blockCost S L M * ρ := by
   have hm : 0 ≤ M := zero_le_one.trans hM
   let G (x y : I → V) := ∏ j ∈ S, F j (x ∘ e j) (y ∘ e j)
-  let D (j : J) (x y : I → V) := loss (d j) M ρ (x ∘ e j) (y ∘ e j)
+  let D (j : J) (x y : I → V) := loss (coarse j) M ρ (x ∘ e j) (y ∘ e j)
   have hg (x y) : |G x y| ≤ M ^ S.card := by
     rw [show G x y = _ from rfl,Finset.abs_prod,← prod_const]
     exact Finset.prod_le_prod₀ (fun _ _ => abs_nonneg _) fun j hj => hf j hj _ _
@@ -66,6 +70,20 @@ theorem blocks_compare (S : Finset J) (e : ∀ j, L j ↪ I)
   exact mul_le_mul_of_nonneg_left (sum_le_sum fun j hj =>
     loss_bound hm hρ (hc j hj).1 (e j)) (by positivity)
 
+theorem blocks_compare (S : Finset J) (e : ∀ j, L j ↪ I)
+    (hd : ∀ i ∈ S, ∀ j ∈ S, i ≠ j → ∀ k l, e i k ≠ e j l)
+    (F : ∀ j, (L j → V) → (L j → V) → ℝ)
+    (d : J → V → C) (p : (I → V) → I → C) (a : V → I → V)
+    (hp : ∀ j ∈ S, ∀ x, p x ∘ e j = d j ∘ (x ∘ e j))
+    {M ρ : ℝ} (hM : 1 ≤ M) (hρ : 0 ≤ ρ)
+    (hf : ∀ j ∈ S, ∀ x y, |F j x y| ≤ M)
+    (hc : ∀ j ∈ S, Thin (d j) ρ ∧ ColorStable (d j) (F j) ρ)
+    (he : ∀ H : (I → C) → (I → C) → ℝ, (∀ r s, |H r s| ≤ M ^ S.card) →
+      |pairMean (fun u v => H (p (a u)) (p (a v))) -
+        pairMean (fun x y => H (p x) (p y))| ≤ 4 * M ^ S.card * ρ) :
+    |pairMean (fun u v => ∏ j ∈ S, F j (a u ∘ e j) (a v ∘ e j)) -
+      ∏ j ∈ S, pairMean (F j)| ≤ blockCost S L M * ρ :=
+  blocks_refined S e hd F d d p a hp hM hρ hf (fun j hj => ⟨(hc j hj).1,(hc j hj).2⟩) he
 
 end
 end FerayNonpower.Joint

@@ -16,6 +16,25 @@ variable {I A V C : Type*} [Fintype I] [Fintype V] [Nonempty V] [Fintype C]
     (ht : ∀ a, target (c.flip a) = !target a) (b : {a // target a = true})
     (g : {a // target a = true} → Perm V) {B : ℕ} {ρ M : ℝ}
 
+theorem near_colors (d : I → V → C) (near : error ht b g s d < ρ)
+    (hM : 0 ≤ M)
+    (H : (I → C) → (I → C) → ℝ) (hH : ∀ r t, |H r t| ≤ M) :
+    let p := paint (fun j => d (s.base j))
+    let a := lifted ht b g s
+    |pairMean (fun u v => H (p (a u)) (p (a v))) -
+      pairMean (fun x y => H (p x) (p y))| ≤ 4 * M * ρ := by
+  intro p a
+  have he (v : V) : shifted b ht g (row ht g s d) v = p (a v) :=
+    funext (lifted_color ht b g s d v)
+  have hu (f : (I → C) → ℝ) (hf : ∀ z, |f z| ≤ M) :
+      |uniformMean (fun v => f (p (a v))) - uniformMean (fun x => f (p x))| ≤ 2 * M * ρ := by
+    have hh := color_test _ (fun j => d (s.base j)) (shifted_marginal b ht g s d) f hf
+    have h₁ := hh.trans (mul_le_mul_of_nonneg_left near.le (by positivity : 0 ≤ 2 * M))
+    simp_rw [he] at h₁
+    exact h₁
+  refine (double_test (fun v => p (a v)) p H hH hu).trans_eq ?_
+  ring
+
 theorem Roots.all_colors (h : c.Roots len) (d : I → V → C)
     (ha : Allowed ht g len s (fun _ => 1) d B) (hx : ¬ exceptionalRow ht g C B ρ)
     (hM : 0 ≤ M)
@@ -34,16 +53,7 @@ theorem Roots.all_colors (h : c.Roots len) (d : I → V → C)
       simp [shiftedTwist,restore,wrap,← Perm.inv_def]
     rw [heq] at hf
     exact hx ⟨_,hf,hfar⟩
-  have he (v : V) : shifted b ht g (row ht g s d) v = p (a v) :=
-    funext (lifted_color ht b g s d v)
-  have hu (f : (I → C) → ℝ) (hf : ∀ z, |f z| ≤ M) :
-      |uniformMean (fun v => f (p (a v))) - uniformMean (fun x => f (p x))| ≤ 2 * M * ρ := by
-    have hh := color_test _ (fun j => d (s.base j)) (shifted_marginal b ht g s d) f hf
-    have h₁ := hh.trans (mul_le_mul_of_nonneg_left near.le (by positivity : 0 ≤ 2 * M))
-    simp_rw [he] at h₁
-    exact h₁
-  refine (double_test (fun v => p (a v)) p H hH hu).trans_eq ?_
-  ring
+  exact near_colors ht b g d near hM H hH
 
 omit [Fintype V] [Nonempty V] [Fintype C] in
 theorem Roots.align_all (h : c.Roots len) (s : c.Starts) (S : Finset I)
