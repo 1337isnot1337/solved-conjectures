@@ -1,5 +1,17 @@
 # History
 
+## 15 December 2026 — Chvátal: mixed modular substitutions
+
+[Written theorem](results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) gives Hamilton cycles and prescribed-endpoint paths for sufficiently tough complete substitutions of path-admissible modules and modules with a uniform independence ratio. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
+
+[Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
+
+[A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: simplicial singleton lifts
 
 [A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
@@ -152,9 +164,17 @@ The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.m
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## 14 December 2026 — Sample compression and fractional Helly order
+
+The [unranked partial result](results/sample-compression-votes/) determines the worst-case number of first representatives needed for strict majority and the sharp fractional Helly order in terms of primal VC dimension. [Linear sample compression](https://github.com/1337isnot1337/solved-conjectures/issues/2456) remains open. [Author checks and internal review](results/sample-compression-votes/AUDIT.md) accompany the written proof.
+
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Relay channels, initial slope and exponential converse
+
+The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/TWO-AUXILIARIES.md) bounds correct decoding above the El Gamal–Gohari–Nair two-auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has an author audit and a [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) within the project.
 
 ## 14 December 2026 — Tuza’s conjecture: single-spine triangles
 
@@ -264,6 +284,10 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 
 [Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration. [Quota bounds and equality](results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes.
 
+## 14 December 2026 — Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md) classifies equality for arbitrary interval fibers over a parallelotope, including singleton corner fibers. In every fixed dimension $d\ge 3$, if a projection along a line is sufficiently close to a parallelotope in affine coordinates, $2^d-1$ directions suffice unless the body is a parallelotope. This supplements the existing unranked [illumination entry](results/illumination-smooth-planar-products/). [The general problem](https://github.com/1337isnot1337/solved-conjectures/issues/363) remains open.
+
 ## 14 December 2026 — Exact mixed-product illumination
 
 [Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes. [Fractional product rates and angle-scheme limits](results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Fractional tensorization gives exact rates and uniform product savings; cyclic covers characterize equality at the ordinary planar slicing bound.
@@ -297,6 +321,8 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 [Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
 
 ## 14 December 2026 — Lovász alternating endpoint lifts
+
+The [large neighbor orbit theorem](results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) gives a Hamilton cycle when a vertex stabilizer in an elementary abelian normal subgroup of a transitive automorphism group has a sufficiently large orbit on a neighbor. The threshold is absolute. [Author audit](results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). This extends the existing partial result without a quotient Hamilton path. The general problem remains open.
 
 [Written proof](results/lovasz-alternating-endpoint-lifts/PROOF.md). A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open. The [voltage interface criterion](results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. No solved count changes. The [two-stage lift](results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
 
