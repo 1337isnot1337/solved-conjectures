@@ -589,6 +589,7 @@ STATUS_LABEL_SLUGS = {
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
+    "Realizable limit shapes in planar first-passage percolation": "fpp-limit-shapes",
     "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
