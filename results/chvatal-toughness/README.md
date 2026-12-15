@@ -87,3 +87,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Simplicial singleton lifts](SIMPLICIAL-SINGLETON-LIFTS.md) allow arbitrarily many independent unit fibres with clique neighborhoods in the quotient of a 4-tough blow-up. The proof gives Hamilton cycles and prescribed-endpoint spanning paths, with an explicit limit of the all-leaves tree strategy. Written self-audit only.
 
 [Paired fibre linkage](PAIRED-FIBRE-LINKAGE.md) gives disjoint spanning paths between prescribed terminal pairs under width and toughness bounds, including bounded missing joins and a separator obstruction. Written self-audit only.
+
+[Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
