@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
+
+[A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: simplicial singleton lifts
 
 [A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
