@@ -36,6 +36,10 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
+## Ramsey growth, balanced colourings and stability
+
+Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
+
 ## Relay channels, initial slope and exponential converse
 
 The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and the exponential converses with [one auxiliary](../results/relay-initial-slope/EXPONENT.md) and [two auxiliaries](../results/relay-initial-slope/TWO-AUXILIARIES.md) are analytic. The latter uses causal coupling after conditioning on correct decoding. The proofs have no computational dependency. A [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) by another Codex worker checked all three arguments.

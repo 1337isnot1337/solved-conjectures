@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
+
+The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
