@@ -75,3 +75,21 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Simultaneous matching prescriptions](COLOR-AWARE-BYPASS-RESERVES.md) use colored bypass resilience to include and exclude matchings in the same spanning 2-factor at toughness 16 under a disjoint-interior bypass hypothesis. Written partial theorem, no independent review or general resolution.
 
 [Triangle-free spanning 2-factors at toughness 20](TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) need no structural graph assumption; the factor need not be connected. [Capped-subtour transfer](CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md) gives another sufficient condition on nonuniform weights. Both use Hartvigsen's tri-blossom criterion; written self-audit only.
+
+[Alternating factor quotients](ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) bound the number of components in a minimum-component factor and bound its induced-square components. The proof uses the bridge of a unique perfect matching and preserves a given lower bound on cycle length. No full resolution or independent review.
+
+[Exact square-splice batches](SQUARE-SPLICE-BATCH-OBSTRUCTION.md) are optimized by a perfect matching in the parity quotient. A triangle-free construction of unbounded toughness rules out a universal one-batch square-elimination rule, not square-free factors or Hamiltonicity themselves. Written self-audit only.
+
+[Private-cycle bypasses](PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) give spanning factors of prescribed minimum cycle length when local short-cycle incidence is bounded. In particular bounded four-cycle incidence gives a 2-connected spanning factor of degrees two or three at the stated toughness, not a Hamilton cycle. Written self-audit only.
+
+[Independent-fibre Hamiltonicity](INDEPENDENT-FIBRE-HAMILTON.md) proves Hamiltonicity and Hamilton-connectedness under a toughness bound for independent blow-ups with every fibre of size at least two. It also separates Hamiltonicity from bounded-degree deletion of all squares. Written self-audit only.
+
+[Simplicial singleton lifts](SIMPLICIAL-SINGLETON-LIFTS.md) allow arbitrarily many independent unit fibres with clique neighborhoods in the quotient of a 4-tough blow-up. The proof gives Hamilton cycles and prescribed-endpoint spanning paths, with an explicit limit of the all-leaves tree strategy. Written self-audit only.
+
+[Paired fibre linkage](PAIRED-FIBRE-LINKAGE.md) gives disjoint spanning paths between prescribed terminal pairs under width and toughness bounds, including bounded missing joins and a separator obstruction. Written self-audit only.
+
+[Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
+
+[Mixed-module toughness](MIXED-MODULE-TOUGHNESS.md) establishes spanning cycles and prescribed-endpoint paths for complete substitutions of path-admissible modules mixed with modules of a fixed minimum independence ratio. Written self-audit only.
+
+[Exceptional wide cores](EXCEPTIONAL-WIDE-CORE.md) use Hall's theorem on minimum-cover endpoints to absorb an arbitrary exceptional set into prescribed spanning paths under stated bounds. [Distributed path absorption](DISTRIBUTED-PATH-ABSORPTION.md) handles unboundedly many supplied detours by same-fibre block contraction, or arbitrary cross-fibre ports by two-colour Euler splicing with complete joins. Written self-audit only.
