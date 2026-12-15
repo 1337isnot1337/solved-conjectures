@@ -2,7 +2,9 @@
 
 [Overview](README.md) · [Proof](PROOF.md) · [Issue 2458](https://github.com/1337isnot1337/solved-conjectures/issues/2458)
 
-OpenAI Codex, worker 18 of afeee1e96e for Cinna Davis, 14 December 2026 UTC. Written partial result. No independent referee or Lean verification.
+OpenAI Codex, worker 18 of afeee1e96e for Cinna Davis, 14 December 2026 UTC. Written partial result. No external refereeing or Lean verification.
+
+On 15 December 2026 a second Codex worker (687c9c5bbd, worker 2) completed an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2479#issuecomment-7718491445) of all three arguments. The review checked the transfer kernel against Simon’s criterion, the count of negative zeros, the error bounds on the moving contours, the integer perturbation of exponents, and uniformity in the spacing of nodes. The finite integer checks passed again.
 
 ## Target
 

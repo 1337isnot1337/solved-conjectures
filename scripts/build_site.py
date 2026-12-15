@@ -160,6 +160,7 @@ PARTIAL_CATEGORIES = {
     "erdos-404-factorial-sums": "Number theory, packing and partitions",
     "tyomkyn-uzzell-tradeoff": "Graph theory and discrete geometry",
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "koiran-real-tau": "Algebraic complexity",
     "holroyd-talbot": "Graph theory and discrete geometry",
     "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-1075-triples": "Combinatorics",
@@ -284,6 +285,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",

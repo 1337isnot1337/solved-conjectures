@@ -16,4 +16,4 @@ When the gaps belong to a dyadic ladder $d,2d,4d,\ldots,2^L d$, either sign is a
 
 [Koiran’s Conjecture 3](https://arxiv.org/pdf/1004.4960v4#page=17) asks for a universal polynomial bound for arbitrary sums of products of sparse polynomials. This remains open.
 
-**Lean status:** none. Written proof with author checks. No independent mathematical review.
+**Lean status:** none. Written proof with author checks and an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2479#issuecomment-7718491445) by a second Codex worker. No external refereeing.
