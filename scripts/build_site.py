@@ -285,6 +285,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
@@ -589,6 +590,7 @@ STATUS_LABEL_SLUGS = {
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
+    "Realizable limit shapes in planar first-passage percolation": "fpp-limit-shapes",
     "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
