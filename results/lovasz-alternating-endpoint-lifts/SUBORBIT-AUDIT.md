@@ -29,7 +29,7 @@ Take any two finite connected vertex-transitive graphs $Y,Z$ of positive degree.
 
 Translations and permutations induced by automorphisms of the factors act transitively, with the translation subgroup normal and faithful. The stabilizers generate $K$, so connectedness follows by lifting walks and using invariance under the stabilizers. A step in $Y$ has neighbor orbit size $2^a$, whereas a step in $Z$ has size two. For $2^a\ge M$ the theorem applies. Neither kind of step alone connects the quotient, and the small steps still have nontrivial stabilizer orbits. This example checks hypotheses and does not assert that these particular graphs lacked other constructions.
 
-Written proof and author audit by Cinna Davis and OpenAI Codex, 14 December 2026. No independent mathematical review, Lean verification or computer-assisted proof. The unrestricted problem remains open.
+Written proof and author audit by Cinna Davis and OpenAI Codex, 14 December 2026. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2496#issuecomment-7718640068) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. The unrestricted problem remains open.
 
 ## Publication checks, 15 December 2026
 
