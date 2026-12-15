@@ -7,6 +7,7 @@
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "transitive-expander-cutoff": ["Peres", "Salez Problem 2.3", "TV cutoff", "random walks", "Gaussian mixture", "nonbacktracking", "graph covers", "vertex-transitive expanders", "ProofAtlas 461"],
   "erdos-77-ramsey-limit": ["Erdős 77", "Erdős 627", "cochromatic number", "diagonal Ramsey growth constant", "chromatic number", "clique number", "ProofAtlas 343"],
+  "shannon-capacity": ["Shannon capacity", "independence numbers", "strong products", "Boche and Deppe", "graph spectrum", "product tests", "ProofAtlas 275"],
   "relay-initial-slope": ["binary symmetric channel", "primitive relay", "stochastic degradation", "Gökhan Mergen", "initial capacity slope", "exponential converse", "El Gamal Gohari Nair", "ProofAtlas 129"],
   "arithmetic-kakeya": ["Katz–Tao", "Katz Tao", "sum-difference exponent", "finite rational slopes", "Green Ruzsa", "Bourgain", "arXiv:math/0102135", "arXiv:1712.02108", "self-powers"],
   "koiran-real-tau": ["Koiran real tau conjecture", "real τ", "SPS polynomials", "sums of products of sparse polynomials", "binomial powers", "1004.4960", "1806.00417"],
