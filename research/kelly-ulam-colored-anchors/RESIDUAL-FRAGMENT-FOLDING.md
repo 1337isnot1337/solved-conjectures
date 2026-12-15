@@ -20,7 +20,7 @@ Fix m>=2. Start with a rigid colored A and a recognizable vertex a of A for whic
 
 - Three markers w_i^0,w_i^1,w_i^2 for each i, one old color per triple.
 - One center q_s for every tuple s=(s_1,...,s_m) of permutations of {0,1,2} with even product of signs. All centers have their own old color.
-- One connector c_(s,i,j) for each center and each i and j in {0,1,2}. Its old color depends on (i,j) but not s. Join it to the center q_s and to w_i^(s_i(j)).
+- One connector c_(s,i,j) for each center, each i from 1 through m, and each j in {0,1,2}. Its old color depends on (i,j) but not s. Join it to the center q_s and to w_i^(s_i(j)).
 
 These are all exterior edges outside A. The exterior automorphism group on the markers is the subgroup of the product of m copies of S_3 in which the product of signs is even. To prove this, a marker permutation tuple tau forces the center q_s to go to q_(tau s), because the connector colors identify every slot j inside every i. This preserves the center set exactly when the product of signs of tau is even. Conversely every such tau gives the indicated center and connector permutation. The action on the markers is faithful: a center has a unique marker-coordinate pattern and then its connectors are specified by their colors.
 
