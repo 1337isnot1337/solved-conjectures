@@ -74,3 +74,93 @@ test([6,5,3],[5,5,5],[[0,5],[0,10],[1,6]],[[0,7,1]]);
 test([2,5,2],[5,5,5],[],[[0,5,10],[1,6,11]]);
 assert.ok(nonGlobal>0);
 console.log('Fibre connectivity: '+fixtures+' fixtures, '+subsets+' residual subsets, '+proofs+' rounded cut witnesses, '+pathCount+' induced paths, '+nonGlobal+' clones above the per-interface budget globally.');
+function evenCycle(w){
+ const n=w.length;
+ function dfs(start,seq,seen){
+   const v=seq.at(-1);
+   if(seq.length>=4&&seq.length%2===0&&w[v][start]>0)return seq;
+   for(let u=start+1;u<n;u++)if(!(seen&(1<<u))&&w[u][v]>0){
+     const ans=dfs(start,[...seq,u],seen|1<<u);
+     if(ans)return ans;
+   }
+   return null;
+ }
+ for(let s=0;s<n;s++){const hits=dfs(s,[s],1<<s);if(hits)return hits;}
+ return null;
+}
+const matrix=n=>Array.from({length:n},()=>Array(n).fill(0));
+const degrees=w=>w.map(r=>r.reduce((a,x)=>a+x,0));
+function undirected(w,i,j,d){w[i][j]+=d;w[j][i]+=d;}
+let sparse=0, cancelled=0, repaired=0;
+for(let trial=0;trial<18;trial++){
+ const n=7+trial%3,t=matrix(n),w=matrix(n),d=1+trial%2;
+ const mode=trial%3, root=0, end=mode===2?n-1:0;
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)undirected(w,i,j,10+2*rnd(4));
+ for(let i=1;i<n;i++) {const p=rnd(i);undirected(t,p,i,1);undirected(w,p,i,1);}
+ if(mode===2)undirected(w,root,end,-1);
+ const before=degrees(w);
+ let seq;
+ while((seq=evenCycle(w))){
+  const dec=Math.min(...seq.filter((_,i)=>i%2===0).map((u,i)=>w[u][seq[2*i+1]]));
+  seq.forEach((u,i)=>undirected(w,u,seq[(i+1)%seq.length],i%2?dec:-dec));
+  cancelled++;
+ }
+ assert.deepEqual(degrees(w),before);
+ const h=w.map((r,i)=>r.map((v,j)=>v+t[i][j]));
+ const todo=new Set(h.map((_,i)=>i)), order=[];
+ while(todo.size){
+  const v=[...todo].find(u=>[...todo].filter(j=>h[u][j]).length<=4);
+  assert.notEqual(v,undefined);todo.delete(v);order.push(v);
+ }
+ order.reverse();sparse++;
+ const inc=h.map(()=>[]);let count=0;
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=0;k<h[i][j];k++){
+   inc[i].push([j,count]);inc[j].push([i,count++]);
+ }
+ const stack=[root], reverse=[], used=new Set();
+ while(stack.length){
+  const u=stack.at(-1);
+  if(inc[u].length){const [v,i]=inc[u].pop();if(!used.has(i)){used.add(i);stack.push(v);}}
+  else reverse.push(stack.pop());
+ }
+ const path=reverse.reverse();assert.equal(used.size,count);assert.equal(path.at(-1),end);
+ if(mode===0)path.pop();
+ const b=h.map((_,i)=>path.filter(v=>v===i).length);
+ assert.ok(b.every(x=>x>=10*d+4));
+ const vertices=b.map((k,i)=>Array.from({length:k},(_,j)=>i*1000+j));
+ const group=i=>Math.floor(i/1000);
+ const pool=vertices.flat(), bad=new Map(pool.map(v=>[v,new Set()]));
+ const partmiss=(u,j)=>[...bad.get(u)].filter(v=>group(v)===j).length;
+ for(let i=0;i<pool.length*18;i++){
+  const u=pool[rnd(pool.length)],v=pool[rnd(pool.length)],a=group(u),b=group(v);
+  if(a!==b&&!bad.get(u).has(v)&&partmiss(u,b)<d&&partmiss(v,a)<d){
+    bad.get(u).add(v);bad.get(v).add(u);
+  }
+ }
+ const lab=Array(path.length).fill(-1);
+ if(mode){lab[0]=vertices[root][0];lab[lab.length-1]=vertices[end][end===root?1:0];}
+ const nb=i=>(mode?[i-1,i+1].filter(j=>j>=0&&j<lab.length):[(i+lab.length-1)%lab.length,(i+1)%lab.length]);
+ for(const v of order){
+   const idx=path.map((u,i)=>u===v&&lab[i]<0?i:-1).filter(i=>i>=0);
+   const existing=new Set(lab.filter(u=>u>=0&&group(u)===v));
+   const avail=vertices[v].filter(u=>!existing.has(u));
+   assert.equal(idx.length,avail.length);
+   const forbidden=(i,u)=>nb(i).some(j=>lab[j]>=0&&bad.get(u).has(lab[j]));
+   assert.ok(idx.every(i=>avail.filter(u=>forbidden(i,u)).length<=2*d));
+   assert.ok(avail.every(u=>idx.filter(i=>forbidden(i,u)).length<=8*d+2));
+   const match=new Map();
+   function aug(i,seen){
+      for(const u of avail)if(!seen.has(u)&&!forbidden(i,u)){
+        seen.add(u);
+        if(!match.has(u)||aug(match.get(u),seen)){match.set(u,i);return true;}
+      }
+      return false;
+   }
+   for(const i of idx)assert.ok(aug(i,new Set()));
+   for(const [u,i] of match)lab[i]=u;
+ }
+ assert.equal(new Set(lab).size,pool.length);
+ assert.ok(lab.every((u,i)=>group(u)===path[i]&&nb(i).every(j=>!bad.get(u).has(lab[j]))));
+ repaired++;
+}
+console.log('Sparse fibre support: '+sparse+' support orders, '+cancelled+' cancellations, '+repaired+' per-interface matching repairs.');
