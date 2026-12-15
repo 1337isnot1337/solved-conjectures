@@ -1,6 +1,6 @@
 # Session 9d37ccc7 screening record (2026-11-28)
 
-On 2026-11-28, ten screening agents read 109 numbered Erdős problems. For each problem they read the statement, the site's remarks, the forum thread and the formal-conjectures docstring, then ran a literature search. Each group then tried its most tractable problem. The per-problem verdicts for the 78 problems that were not already reserved are rows in [`../verdicts.tsv`](../verdicts.tsv). This page keeps the analysis behind each group's best candidate, which does not fit in a one-line verdict.
+On 2026-11-28, ten screening agents read 109 numbered Erdős problems. For each problem they read the statement, the site's remarks, the forum thread and the formal-conjectures docstring, then ran a literature search. Each group then tried its most tractable problem. The per-problem verdicts for the 78 problems that were not already reserved are rows in [`../verdicts.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/verdicts.tsv). This page keeps the analysis behind each group's best candidate, which does not fit in a one-line verdict.
 
 None of these is a resolution. Everything below is unreviewed working analysis. "Proved" means sketched by a screening agent; nobody has checked these arguments independently.
 

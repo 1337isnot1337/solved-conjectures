@@ -2,7 +2,7 @@
 
 For [Erdős 949](https://www.erdosproblems.com/949) assume a counterexample $`S`$ in a rational vector space $`V`$ of singular size $`\kappa`$. Thus $`S`$ is sum-free and every set $`A`$ with $`(A\cup(A+A))\cap S=\varnothing`$ has size below $`\kappa`$. Call such sets admissible. Write $`\mu=\mathop{\mathrm{cf}}(\kappa)`$.
 
-This note isolates a uniform conclusion from the [earlier gluing method](../bounty-continuation-2026-11-21/erdos949/singular-gluing.md) and the [level argument of Dominik-O22, Lemma 3.5](https://github.com/Dominik-O22/erdos949-regular/blob/5af72c5/docs/zfc.md). It also gives an application with several successive choices. The [singular case](SINGULAR-AUDIT.md) remains open here.
+This note isolates a uniform conclusion from the [earlier gluing method](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-continuation-2026-11-21/erdos949/singular-gluing.md) and the [level argument of Dominik-O22, Lemma 3.5](https://github.com/Dominik-O22/erdos949-regular/blob/5af72c5/docs/zfc.md). It also gives an application with several successive choices. The [singular case](SINGULAR-AUDIT.md) remains open here.
 
 ## A uniform hitting set
 

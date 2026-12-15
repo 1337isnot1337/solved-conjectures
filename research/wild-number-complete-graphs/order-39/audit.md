@@ -21,7 +21,7 @@ python3 verify_39.py wild-number
 
 The driver extracts the relevant source at `94729409d8ef452d4998e4e6e83ae3c95839bf37` into temporary storage. It compiles the pivot enumeration and the marked-pair counter with bounds and signed-overflow checks. The latter holds up to $9139^2$ signed 64-bit entries for a single cycle type. Allow about 1 GiB of memory and several minutes of CPU time.
 
-Two compressed JSON files are data. [inequalities.json.gz](inequalities.json.gz) contains scaled integer multipliers and rows of squared norms. [prices.json.gz](prices.json.gz) contains pair prices in units of $10^{-14}$, ordered by the sorted role triples in [diagonal.py](diagonal.py) or the sorted canonical pair masks in [offdiagonal.py](offdiagonal.py). Numerical semidefinite and linear optimization with Clarabel and HiGHS helped find them. Neither solver is used for verification.
+Two compressed JSON files are data. [inequalities.json.gz](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/order-39/inequalities.json.gz) contains scaled integer multipliers and rows of squared norms. [prices.json.gz](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/order-39/prices.json.gz) contains pair prices in units of $10^{-14}$, ordered by the sorted role triples in [diagonal.py](diagonal.py) or the sorted canonical pair masks in [offdiagonal.py](offdiagonal.py). Numerical semidefinite and linear optimization with Clarabel and HiGHS helped find them. Neither solver is used for verification.
 
 ## Arithmetic checks
 

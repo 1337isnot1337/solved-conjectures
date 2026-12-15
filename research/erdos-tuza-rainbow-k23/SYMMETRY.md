@@ -8,7 +8,7 @@ Continue the [six-color problem](README.md) under [issue 1827](https://github.co
 2. Some split has a class of size strictly larger than $n/66$. For any group of color-preserving automorphisms, the greatest common divisor of its vertex orbit sizes is at most 65.
 3. Even if the group acts transitively on vertices while permuting the six colors, we must have $n\le325$, equivalently $d\le54$.
 
-Here the third assertion requires a single permutation of the colors for each automorphism, valid on all edges. The theorem leaves unrestricted, asymmetric hosts open. It addresses the [six-color bipartite case of Erdős 811](https://www.erdosproblems.com/811). The [prior direction construction](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L384-L391) shows the first conclusion is sharp. The [Cayley result on two disjoint triangles](../erdos-tuza-rainbow-triangles/all-cayley.md) concerns a different graph.
+Here the third assertion requires a single permutation of the colors for each automorphism, valid on all edges. The theorem leaves unrestricted, asymmetric hosts open. It addresses the [six-color bipartite case of Erdős 811](https://www.erdosproblems.com/811). The [prior direction construction](https://github.com/6l5uar/erdos-811/blob/e11092399de5a6ebe5d1db57aa4ef1a9587b1af2/paper/erdos811.tex#L384-L391) shows the first conclusion is sharp. The [Cayley result on two disjoint triangles](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-tuza-rainbow-triangles/all-cayley.md) concerns a different graph.
 
 ## The case without a shared split
 

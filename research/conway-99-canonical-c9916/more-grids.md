@@ -73,7 +73,7 @@ This excludes the last three-grid case. Counting point-grid incidences gives at 
 
 ## Reproduction
 
-Run `python3 faces.py`, `python3 one.py` and `python3 more_grids.py` in this directory with NumPy installed and assertions enabled. The [additional checker](more_grids.py) reads the [two-grid](grids-2.json.gz), [six-outgoing](high.json.gz) and [three-grid](grids-3.json.gz) certificates. The last column marks the single case settled above by comparing all three points.
+Run `python3 faces.py`, `python3 one.py` and `python3 more_grids.py` in this directory with NumPy installed and assertions enabled. The [additional checker](more_grids.py) reads the [two-grid](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/grids-2.json.gz), [six-outgoing](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/high.json.gz) and [three-grid](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/grids-3.json.gz) certificates. The last column marks the single case settled above by comparing all three points.
 
 | Diagrams | Total | Basic | Signed inequalities | Words | Signed words | Equal counts | Paired lifts | Alternating | Exceptional |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

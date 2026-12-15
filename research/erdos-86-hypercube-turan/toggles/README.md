@@ -2,7 +2,7 @@
 
 **Partial result for [Erdős 86](https://www.erdosproblems.com/86), 12 December 2026.** A square-free subgraph described by a three-by-three table of allowed endpoint labels has asymptotic edge density at most **0.515044**. The table may vary with the axis. The conclusion survives a vanishing fraction of errors. For the table of unequal colors, the four-face relaxation specified below has optimum strictly between **0.515040** and **0.515044**.
 
-The unrestricted half-density problem remains open. [Claim and sources](https://github.com/1337isnot1337/solved-conjectures/issues/1203#issuecomment-7655019242) · [Earlier search](../prior-art.md) · [Integer verifier](check.py) · [Path certificates](paths.json) · [Four-face certificates](certificate.json)
+The unrestricted half-density problem remains open. [Claim and sources](https://github.com/1337isnot1337/solved-conjectures/issues/1203#issuecomment-7655019242) · [Earlier search](../prior-art.md) · [Integer verifier](check.py) · [Path certificates](paths.json) · [Four-face certificates](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-86-hypercube-turan/toggles/certificate.json)
 
 ## Statement
 
@@ -69,7 +69,7 @@ Define five count matrices $N_s$ for a fixed labeled face. Start at zero and sum
 * For the vertex root, indexed by `-`, require color zero at the origin. The first two axes give the triple $`(a_1,a_2,a_{12})`$ with the first two entries sorted. The last two give the analogous triple. Add one at the entry of $N_-$ indexed by these two triples.
 * For the square root take $`s=(a_\varnothing,a_1,a_2,a_{12})`$. If $s$ is one of `0000`, `0001`, `0011`, `0012`, form the ordered square of colors in the same order after flipping axis three, and likewise after flipping axis four. Add one at the entry of $N_s$ indexed by these two ordered squares.
 
-Encode both kinds of indices in base three, first digit most significant. The counts are symmetric by swapping extensions. The [four-face file](certificate.json) gives five positive definite matrices $D_s$ under `dual`. The keys list indices in increasing order. Read each row through the diagonal and divide by $`10^{12}`$. Extend by zero on all unlisted indices. The diagonal entries are below 39 for the vertex matrix and 1040 for the square matrices.
+Encode both kinds of indices in base three, first digit most significant. The counts are symmetric by swapping extensions. The [four-face file](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-86-hypercube-turan/toggles/certificate.json) gives five positive definite matrices $D_s$ under `dual`. The keys list indices in increasing order. Read each row through the diagonal and divide by $`10^{12}`$. Extend by zero on all unlisted indices. The diagonal entries are below 39 for the vertex matrix and 1040 for the square matrices.
 
 For each legal labeling with $e$ predicted edges, the exact inequality is
 

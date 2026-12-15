@@ -142,7 +142,7 @@ Multiply the endpoints bounding $b$ in each range by each nonnegative field and 
 
 ## Reading the certificate
 
-[receipt.py](receipt.py) consumes the [integer multipliers](inequalities.json.gz) in the order just specified by the executable generators. With scale $L$, identities have signed multipliers divided by $L$, inequalities have nonnegative multipliers divided by $L$, and each matrix $G$ contributes a sum of $v^{\mathsf T}Gv/L^2$ for stored integer vectors $v$. Call the sum $Q$. We have proved $Q\ge0$ under the no-win assumption.
+[receipt.py](receipt.py) consumes the [integer multipliers](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/wild-number-complete-graphs/order-39/inequalities.json.gz) in the order just specified by the executable generators. With scale $L$, identities have signed multipliers divided by $L$, inequalities have nonnegative multipliers divided by $L$, and each matrix $G$ contributes a sum of $v^{\mathsf T}Gv/L^2$ for stored integer vectors $v$. Call the sum $Q$. We have proved $Q\ge0$ under the no-win assumption.
 
 Subtract $\mathcal E$ symbolically. All residual variables besides unconditional counts and $\delta,\rho$ have absolute value at most 39. Indeed on pass $U^2\le39U$ and the unconditional mean formula is at most one at all used sizes. Absolute field values are bounded by $U$ or one, including the extra fields on child pass. Cauchy–Schwarz bounds the products. The remaining masses and normalized degree quantities are at most one. Thus 39 times the sum of absolute residual coefficients bounds the rounding loss.
 

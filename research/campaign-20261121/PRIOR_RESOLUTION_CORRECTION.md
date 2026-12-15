@@ -26,7 +26,7 @@ so the required log-convexity ratio is strictly below one. It supplies the recur
 
 Earlier direct archive checks included names and identifiers in file paths but did not search all mathematical content in numeric directories. The two proofs live under `mathdb/368345` and `site-backup/mathdb-332483`. A filename screen cannot rule out such records, and its negative result was given too much weight.
 
-The strengthened [Principia audit](../2026-11-21-principia-fulltext-audit/PRINCIPIA_FULL_TEXT_AUDIT.md) verifies every one of the 1728 file blobs against the pinned repository, extracts all 274 PDFs and searches native and embedded text. It records both exact collisions, the scope comparisons for other candidate matches and its limits. Other archives are receiving equivalent full-content checks. None of these bounded audits establishes the absence of every unpublished or unindexed proof.
+The strengthened [Principia audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-principia-fulltext-audit/PRINCIPIA_FULL_TEXT_AUDIT.md) verifies every one of the 1728 file blobs against the pinned repository, extracts all 274 PDFs and searches native and embedded text. It records both exact collisions, the scope comparisons for other candidate matches and its limits. Other archives are receiving equivalent full-content checks. None of these bounded audits establishes the absence of every unpublished or unindexed proof.
 
 ## Repository correction
 

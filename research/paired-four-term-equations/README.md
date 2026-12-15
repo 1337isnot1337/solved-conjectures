@@ -5,7 +5,7 @@
 **Partial result.** Let $`r`$ be the larger absolute coefficient divided by the smaller. Let $`r_0`$ be the unique root above 3 of $`13r^3-60r^2+38r-11=0`$.
 
 * For $`1\lt r\lt r_0`$, a chain of frequencies gives a fixed saving below the random benchmark. This includes all ratios in $`(1,157/40]`$.
-* For every $`1\lt r\le101/25`$, the equation is uncommon. A [localized packet construction](PACKETS.md) extends the exact weighted counterexamples through and beyond ratio four for every denominator. It uses [three integer lists](packets.txt) and [a rational inequality check](check_packets.py) on a continuum of ratios.
+* For every $`1\lt r\le101/25`$, the equation is uncommon. A [localized packet construction](PACKETS.md) extends the exact weighted counterexamples through and beyond ratio four for every denominator. It uses [three integer lists](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/paired-four-term-equations/packets.txt) and [a rational inequality check](check_packets.py) on a continuum of ratios.
 * For $`r\ge233/40`$, the equation is common in the exact finite-grid sense. The [proof for arbitrary denominators](STRIPS.md) combines a Fourier sampling estimate with matrices in which two independent insertions cover all sufficiently large sizes. The [first proof](PROOF.md) gives a shorter argument for $`r\ge16`$.
 * At $`r=4`$, [the periodic certificate](RATIO-FOUR.md) proves uncommonness in the exact sense, even though the random benchmark is asymptotically optimal. The smoothed operator is positive definite. More generally its positive semidefiniteness characterizes asymptotic optimality for the whole paired family.
 

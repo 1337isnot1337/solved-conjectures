@@ -58,6 +58,6 @@ From the repository root run `python3 research/erdos-tuza-rainbow-bowtie/check_l
 
 ## Remaining question
 
-The row and permutation can vary from vertex to vertex. The [disjoint-triangles theorem](../erdos-tuza-rainbow-triangles/proof.md) gives two complementary palettes somewhere for $d\ge104$. To answer the bowtie question affirmatively one must still force complementary palettes at the same vertex for all sufficiently large admissible orders. The local tests alone do not do this.
+The row and permutation can vary from vertex to vertex. The [disjoint-triangles theorem](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-tuza-rainbow-triangles/proof.md) gives two complementary palettes somewhere for $d\ge104$. To answer the bowtie question affirmatively one must still force complementary palettes at the same vertex for all sufficiently large admissible orders. The local tests alone do not do this.
 
 Cinna Davis and GPT-6.3 Astra, 12 December 2026. Computer-assisted partial result. No independent mathematical review or Lean verification.

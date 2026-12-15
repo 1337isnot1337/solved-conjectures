@@ -360,7 +360,7 @@ detours in general remain unresolved in this work.
 
 ## Search record and limits
 
-[Query ledger](queries.tsv) gives UTC times, public URLs with exact
+[Query ledger](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-gyarfas-conjecture/incremental-sat/queries.tsv) gives UTC times, public URLs with exact
 parameters and response hashes for a reproducible subset of the screen.
 For discussion searches the URL gives the equivalent web query. The
 response hash is for GitHub GraphQL search, discussion type, first 50.

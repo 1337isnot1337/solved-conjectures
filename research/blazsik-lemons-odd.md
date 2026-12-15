@@ -1,6 +1,6 @@
 # Small color classes in the one-intersection problem
 
-**Earlier partial bound, 12 December 2026.** The [subsequent counterexample](gyarfas-one-intersection/PROOF.md) settles [Blázsik and Lemons, Problem 3.3](https://arxiv.org/pdf/2406.12118v1#page=5) and [Gyárfás, Riasanovsky and Sherman-Bennett, Question 12](https://arxiv.org/pdf/1509.00551) by taking odd $k\ge3$ and even uniformity at least four. The bounds below restrict the order of such examples. They also apply to even $k\ge4$ with the same minimum-size hypothesis. The separate even-color conjecture is tracked in [issue #842](https://github.com/1337isnot1337/solved-conjectures/issues/842).
+**Earlier partial bound, 12 December 2026.** The [subsequent counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/gyarfas-one-intersection/PROOF.md) settles [Blázsik and Lemons, Problem 3.3](https://arxiv.org/pdf/2406.12118v1#page=5) and [Gyárfás, Riasanovsky and Sherman-Bennett, Question 12](https://arxiv.org/pdf/1509.00551) by taking odd $k\ge3$ and even uniformity at least four. The bounds below restrict the order of such examples. They also apply to even $k\ge4$ with the same minimum-size hypothesis. The separate even-color conjecture is tracked in [issue #842](https://github.com/1337isnot1337/solved-conjectures/issues/842).
 
 ## Theorem
 

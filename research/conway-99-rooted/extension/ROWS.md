@@ -86,7 +86,7 @@ There is a rank cost for the largest cores. The matrix $`3I-H+J/9`$ is positive 
 
 ## Failure of separate row extension
 
-**For each of the fourteen pairs $`(h,n)`$ above**, the [data](signed-cases.txt) specify 21 fixed signed rows and a common symmetric adjacency $H$ on $K$ with the following properties.
+**For each of the fourteen pairs $`(h,n)`$ above**, the [data](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-rooted/extension/signed-cases.txt) specify 21 fixed signed rows and a common symmetric adjacency $H$ on $K$ with the following properties.
 
 * The 21 rows are pairwise compatible. Every remaining position separately admits a row with one zero, fourteen positives, sum $-70$, reciprocal signs and product 49 against all 21 fixed rows. On $K$ it also respects the prescribed $H$.
 * All 99 individual rows obey the five projected equations. The scalar is $-36$ and all entries of $`\rho`$ are nonnegative.

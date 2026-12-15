@@ -12,7 +12,7 @@ The relevance to canonical generation is that any instance with a point outside 
 
 ## Check
 
-Run `python3 faces.py` in this directory with NumPy installed and Python assertions enabled. The [checker](faces.py) reconstructs all matrices and reads [integer multipliers](proofs.json.gz). The expected counts are 101 direct, 4 using signed inequalities and 6 using the wing equations, the last group requiring 364 joint cases in addition to one common six-cycle check. No optimizer is needed to verify these certificates. The search for separating multipliers used floating-point linear programming. Only exact inequalities enter the proof.
+Run `python3 faces.py` in this directory with NumPy installed and Python assertions enabled. The [checker](faces.py) reconstructs all matrices and reads [integer multipliers](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/conway-99-canonical-c9916/proofs.json.gz). The expected counts are 101 direct, 4 using signed inequalities and 6 using the wing equations, the last group requiring 364 joint cases in addition to one common six-cycle check. No optimizer is needed to verify these certificates. The search for separating multipliers used floating-point linear programming. Only exact inequalities enter the proof.
 
 ## Root diagram
 

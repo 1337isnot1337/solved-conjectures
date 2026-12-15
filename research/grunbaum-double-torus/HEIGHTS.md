@@ -17,7 +17,7 @@ D=\min\{r,s/2\},\qquad n=2g-2.
 
 For $`g\ge2`$ a Grünbaum coloring exists if $`D>6n^{3/2}`$. One can replace this last bound by $`D>Cn\log(2n)`$ for an absolute constant C. Thus **width of order $`g\log(2g)`$ suffices** on orientable surfaces. Width means the length of a shortest essential cycle, equivalently the representativity of a triangulation.
 
-The result leaves the general [simple double torus](README.md) open. It quantifies the orientable case of [Kotrbčík et al., Theorem 17](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=15). That paper also asks about a bound independent of the surface. Our argument allows nonzero color periods around the handles. A proper vertex four-coloring is a stronger requirement, addressed [separately](../hutchinson-richter-seymour/README.md).
+The result leaves the general [simple double torus](README.md) open. It quantifies the orientable case of [Kotrbčík et al., Theorem 17](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=15). That paper also asks about a bound independent of the surface. Our argument allows nonzero color periods around the handles. A proper vertex four-coloring is a stronger requirement, addressed [separately](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/hutchinson-richter-seymour/README.md).
 
 ## Rounding a real coordinate
 
@@ -99,7 +99,7 @@ by joining the segment from $`-3u`$ to $`3u`$ to a top point. If a has zero seco
 
 ## More handles
 
-For general g use the [lattice estimate proved in the vertex-coloring study](../hutchinson-richter-seymour/PERIODS.md) on V with its lattice L and shift $`a/3`$. The preceding dual bound applies to all nonzero dual vectors. The estimate gives $`z\in L`$ with
+For general g use the [lattice estimate proved in the vertex-coloring study](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/hutchinson-richter-seymour/PERIODS.md) on V with its lattice L and shift $`a/3`$. The preceding dual bound applies to all nonzero dual vectors. The estimate gives $`z\in L`$ with
 
 ```math
 \lVert a/3-z\rVert\le A(n)/D,
