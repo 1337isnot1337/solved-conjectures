@@ -349,4 +349,4 @@ E(R,p)\le G(\max\{q,d_R\})-R.
 
 Since $J$ is decreasing and $G(q)=a$, the random subset lower bound in Section 5 matches this throughout $`J(q)\le R\le R_c`$. The limit exists there and equals $a-R$. This implication dispenses with the additional noise condition in Claim 3 of the linked note. It does not assert that the relaxed optimum comes from codes below $J(q)$.
 
-For scale, taking modulus $0.7$ on Salmon's minus branch gives approximately $q=0.311580$, $p=0.054144$, $J(q)=0.226062$ and $R_c=0.292164$. [Burnashev, equations (11)–(15) and (18)](https://arxiv.org/pdf/1603.04564) starts the line at about $0.227709$ here. These rounded values illustrate the comparison only. The two main theorems use neither the linear program nor these numerical estimates.
+For scale, taking modulus $0.7$ on Salmon's minus branch gives approximately $q=0.311580$, $p=0.054144$, $J(q)=0.226062$ and $R_c=0.292164$. [Burnashev, equations (11)–(15) and (18)](https://arxiv.org/pdf/1603.04564) starts the line at about $0.227709$ here. These rounded values illustrate the comparison only. The three unconditional theorems use neither the linear program nor these numerical estimates.

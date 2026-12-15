@@ -2,7 +2,7 @@
 
 ## Target and attribution
 
-Codex, worker 14 of batch afeee1e96e, 14 December 2026 UTC. [Claim and progress](https://github.com/1337isnot1337/solved-conjectures/issues/2461). This is an author check of a written partial theorem. There has been no independent review, refereeing or Lean verification.
+Codex, worker 14 of batch afeee1e96e, 14 December 2026 UTC. [Claim and progress](https://github.com/1337isnot1337/solved-conjectures/issues/2461). This is an author check of a written partial theorem. A second Codex worker (687c9c5bbd, worker 2) completed an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2476#issuecomment-7718491114) on 15 December 2026, including the one-bit inequality, tie conditioning, exact code size, stopped walk, bridge maximum and scope of the conditional application. The finite checks below also passed on that review. There has been no external refereeing or Lean verification.
 
 [ProofAtlas v36, correction 5, rank 189](https://www.proofatlas.ai/open-problems/#problem-binary-symmetric-channel-low-rate-reliability) asks for the limsup exponent of the minimum average ML block error at fixed length, no feedback, binary symmetric channel, equiprobable messages, at least the ceiling of two to the power $nR$, every positive rate below critical and every crossover strictly between zero and one half. The [proof](PROOF.md) uses exactly this optimization and handles liminf separately. Merely moving the extremum to a distance distribution does not evaluate it.
 

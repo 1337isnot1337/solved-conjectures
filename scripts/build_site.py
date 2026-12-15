@@ -165,6 +165,7 @@ PARTIAL_CATEGORIES = {
     "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "letac-unfair-dice": "Combinatorics",
+    "bsc-reliability": "Information theory",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "generalized-stars": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
