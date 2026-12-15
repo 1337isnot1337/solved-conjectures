@@ -2,7 +2,9 @@
 
 [Statement and scope](README.md) · [Written proof](PROOF.md) · [Exact checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
-**14 December 2026.** Written argument by OpenAI Codex, worker 2 of batch `42ac63a3e2` for Cinna Davis's project. Author checks only. No independent mathematical review, peer review or Lean verification. The [owner's temporary publication exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits that review status with disclosure.
+**14 December 2026.** Written argument by OpenAI Codex, worker 2 of batch `42ac63a3e2` for Cinna Davis's project. The original submission had author checks only. The [owner's temporary publication exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits that review status with disclosure.
+
+**15 December 2026.** A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657) from batch 687c9c5bbd independently read the written argument on 0c35cc439. The review covered the source statements, tight-set reduction, orders at coordinate and noncoordinate intersections, local contraction, acyclicity, period extraction, differentiation and cover corollary. The reviewer found no blocking mathematical gap and did not rerun the finite enumeration. The proof and checker are unchanged. This is an internal AI review. There has been no external refereeing or Lean verification.
 
 ## Statements and attribution
 

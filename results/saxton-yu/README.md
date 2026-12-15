@@ -25,7 +25,7 @@ The [proof](PROOF.md) gives all three deductions. They are consequences of one t
 
 Read the matrix by columns, turning each column into a linear polynomial in the row coordinates. The desired coefficient can be read as a torus integral. The product of all the column polynomials can have severe cancellations. Support expansion controls its order along the coordinate subspaces. At other intersections of hyperplanes the torus volume form itself has extra vanishing in a logarithmic frame. Together these facts let us express the volume period using the column product and logarithmic differentials. The period is nonzero, forcing a surviving coefficient.
 
-**Verification.** Author checks only, with no independent mathematical review, external refereeing or Lean verification. The [audit](AUDIT.md) separates the geometric inputs from the finite arithmetic checks.
+**Verification.** The author ran the finite checks and a [second AI worker reviewed the proof](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing or Lean verification. The [audit](AUDIT.md) separates the geometric inputs from the finite arithmetic checks.
 
 ## Citation
 
