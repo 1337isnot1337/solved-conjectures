@@ -1,5 +1,13 @@
 # History
 
+## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
+
+[Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
+
+[A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: simplicial singleton lifts
 
 [A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
@@ -155,6 +163,10 @@ The [unranked partial result](results/sample-compression-votes/) determines the 
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Relay channels, initial slope and exponential converse
+
+The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/TWO-AUXILIARIES.md) bounds correct decoding above the El Gamal–Gohari–Nair two-auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has an author audit and a [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) within the project.
 
 ## 14 December 2026 — Tuza’s conjecture: single-spine triangles
 

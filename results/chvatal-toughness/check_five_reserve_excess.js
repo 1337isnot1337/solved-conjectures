@@ -114,3 +114,7 @@ require("./check_private_cycle_bypass.js");
 require("./check_independent_fibre_hamilton.js");
 
 require("./check_simplicial_singleton_lifts.js");
+
+require("./check_paired_fibre_linkage.js");
+
+require("./check_fibre_connectivity_retention.js");
