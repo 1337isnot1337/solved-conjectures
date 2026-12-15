@@ -1,5 +1,7 @@
 # Kelly–Ulam: oriented-subset cores for alternating leaf decks
 
+**Prior-art addendum (2026-12-15):** [Ivanov, arXiv:2608.11930v1](https://arxiv.org/abs/2608.11930v1) already uses even-only port actions and consecutive sizes to produce common cards through a repeated-size transposition. The overlap mechanism is not new. See [the quantitative follow-up](NEAR-FULL-COSPECTRAL-OVERLAP.md) for the comparison and narrower claims.
+
 **2026-12-15. Restricted research result.** Replaces the factorial tuple core in [Alternating-port leaf decks](ALTERNATING-PORT-LEAF-DECKS.md) with an explicit exponential core. The two full decks differ. Direct proof and audit; no independent review, formal verification, optimality or priority claim.
 
 ## Statement
