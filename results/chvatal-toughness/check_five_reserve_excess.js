@@ -106,3 +106,5 @@ require("./check_bypass_reserve_factor.js");
 require("./check_triangle_free_factor_charges.js");
 
 require("./check_alternating_factor_quotients.js");
+
+require("./check_square_splice_obstruction.js");
