@@ -1098,6 +1098,12 @@ Both complete arguments passed independent internal mathematical review. They ar
 | --- | --- | --- | --- |
 | [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | For Hermitian positive semidefinite matrices summing to the identity with trace one each, the log excess over the minimum controls the sum of squared Frobenius deviations with constant 1/50 in every dimension. The proof applies to balanced real stable polynomials. | ⬜ Not formalized | [Proof](results/bapat-gurvits-stability/stability.md) · [Sources and audit](results/bapat-gurvits-stability/AUDIT.md) · [Exact checks](results/bapat-gurvits-stability/check_stability.py) |
 
+## Permanent rank and essential covers
+
+| Result | Finding | Lean | Evidence |
+| :--- | :--- | :---: | :--- |
+| [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | Over characteristic zero the weighted row-support condition forces a nonzero squarefree coefficient. This gives the exact minimum of ⌈n/2⌉ + 1 hyperplanes in an essential cover of the Boolean cube and the sharp half-term-rank bound. | Not formalized | [Proof](results/saxton-yu/PROOF.md) · [Sources and audit](results/saxton-yu/AUDIT.md) · [Finite checks](results/saxton-yu/check.py) |
+
 ## Permanent minima
 
 | Result | Finding | Lean | Evidence |

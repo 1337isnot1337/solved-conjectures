@@ -4,6 +4,7 @@ This table tracks written results without a registered proof in the shared Lean 
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Saxton–Yu’s permanent conjecture | Not formalized | [Weighted theorem and essential-cover corollary](../results/saxton-yu/PROOF.md) in characteristic zero. [Finite checks](../results/saxton-yu/check.py) cover coefficients and small covers. |
 | Bencs–Csikvári’s Tutte limit for regular graphs | Not formalized | [Written proof](../results/random-cluster-regular/) for the full positive quadrant and the stated axes. [Exact checks](../results/random-cluster-regular/check.py) cover finite identities only. |
 | Realizable limit shapes in planar first-passage percolation | Not formalized | [Written proof](../results/fpp-limit-shapes/PROOF.md) of a countable necessary and sufficient criterion. [Direct audit](../results/fpp-limit-shapes/AUDIT.md) only. |
 | Signed sets with heterogeneous and biased labels | Not formalized | [Written supplements](../results/borg-signed-set-strictness/) on heterogeneous alphabets and biased labels. [Prior work and scope](../results/borg-signed-set-strictness/AUDIT.md). No independent review. |
