@@ -261,6 +261,9 @@ lookup declarations and all certificate statements. The dispatcher imports
 those modules; the ordered `CutPeriodParts3.modules` manifest now has 72 entries.
 The full dependent chain and its kernel replay are still pending. None of
 these experimental three-pile modules is registered as an accepted certificate.
+The 39 generated modules are in the
+[`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14),
+not in `lean/`.
 
 The four-plus-four construction has 968 product states, 564 raw subset states,
 and 15 minimized states. Its checked generic composition theorem removes
