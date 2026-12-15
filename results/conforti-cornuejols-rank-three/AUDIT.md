@@ -1,7 +1,8 @@
 # Source comparison and proof audit
 
-Written self-review on 14 December 2026. No independent mathematical review,
-external refereeing, Lean verification or computer-assisted proof is claimed.
+The author checked the proof on 14 December 2026. A second Codex worker
+reviewed it on 15 December as recorded below. There was no external
+refereeing, Lean verification or computer-assisted proof.
 
 ## Source and scope
 

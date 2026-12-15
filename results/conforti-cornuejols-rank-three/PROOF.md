@@ -287,8 +287,8 @@ there is no counterexample in rank at most three.
 
 ## Scope and checks
 
-This is a written argument with a self-check, without independent review
-or Lean verification. The proof permits shorter edges. It uses rank three
+The [audit](AUDIT.md) records the author check and a second Codex review.
+There was no external refereeing or Lean verification. The proof permits shorter edges. It uses rank three
 to force a mate to contain the whole tight edge, and tracks the adjacent
 interior weights separately at the two endpoints. In the triangle argument the
 packing property is applied to a vertex deletion restriction, without assuming it for
