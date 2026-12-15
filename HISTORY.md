@@ -76,6 +76,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
 
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
+
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
@@ -107,6 +111,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 ## 14 December 2026 — Tutte limits of regular graphs
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — Locality of self-avoiding walk growth
+
+[Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
 
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
