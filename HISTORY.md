@@ -1,5 +1,21 @@
 # History
 
+## 15 December 2026 — Signed triples in trifferent codes
+
+The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
+## 15 December 2026 — Routing two positions in synchronizing automata
+
+The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
+
+## 15 December 2026 — Two tests for the square-lattice hard-core gas
+
+The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
+## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
+
+The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
+
 ## 15 December 2026 — Mixing profiles on regular expanders
 
 The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
@@ -7,6 +23,10 @@ The [prescribed-start classification](results/transitive-expander-cutoff/) ident
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
+## 15 December 2026 — Paths in Harary’s edge reconstruction problem
+
+The [path and spectral tests](results/edge-reconstruction/) constrain hypothetical pairs with the same edge deck. The [scope correction](results/edge-reconstruction/AUDIT.md) identifies a missing completion in the broader dichotomy.
 
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
