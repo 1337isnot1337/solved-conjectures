@@ -123,3 +123,5 @@ require("./check_mixed_module_toughness.js");
 
 require("./check_exceptional_wide_core.js");
 require("./check_distributed_path_absorption.js");
+
+require("./check_oriented_blue_capacity.js");
