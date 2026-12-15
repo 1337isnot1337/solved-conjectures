@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Exact intersections in the Property B problem
+
+The existing [Erdős–Lovász entry](results/erdos-901-property-b/) now gives simultaneous restrictions on the exact intersections of many edges in a small non-two-colorable family. A [two-colorable example](results/erdos-901-property-b/CONTACT-AUDIT.md) shows the limitation of the extracted structure. The asymptotic order in [Erdős 901](https://github.com/1337isnot1337/solved-conjectures/issues/1607) remains open.
+
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
