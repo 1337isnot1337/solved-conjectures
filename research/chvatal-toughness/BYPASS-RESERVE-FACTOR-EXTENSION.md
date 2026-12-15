@@ -17,3 +17,17 @@ In particular, **at toughness eight**, any matching, of any size, with a bypass 
 **Why the separate hypothesis matters.** Two disjoint odd cliques joined by a full matching are arbitrarily tough when the clique orders grow. Their full crossing matching has no bypass paths at all after deleting it, and it cannot be included in a 2-factor: it would give an odd cut intersection. Thus high original toughness without a bypass hypothesis cannot give arbitrary matching extension. By contrast, a chain of wide clique layers with all consecutive joins supports a crossing matching meeting every prefix cut, with eight distinct common-neighbor reserves per edge by choosing the matching endpoints and reserves inside suitably large layers. That example is already Hamiltonian; it shows that the certificate can be independent of the size of a long nested cut family, not that every laminar family has a certificate.
 
 **Attribution.** The toughness criterion for exact demands is the cited external result. The deletion proof is a separate component count using the internal-vertex load capacity. Related [work on prescribed (g,f)-factors](https://combinatorialpress.com/ars-articles/volume-167/toughness-and-gf-factors-in-graphs-with-prescribed-properties/) treats different constraints. Searches for matching deletion, bypass path charges, and toughness resilience did not certify priority. The [general conjecture is open](https://arxiv.org/html/2612.16583v1#S1); a universal construction of a suitable reserve, or another way to handle unbounded laminar support, is still missing.
+
+## A single bypass per prescribed matching edge
+
+When F is a matching M, the same bypass hypothesis gives a complementary bound valid even for small q:
+```text
+toughness(G−M) ≥ min(tq/(2(q+1)), (|V(G)|−2)/2).
+```
+Fix a cut X of H=G−M leaving c≥2 components and let j count the crossing matched edges as before, so j≤|X|/q. Choose a representative vertex from each component. For each crossing matched edge not joining two representatives, delete one of its nonrepresentative endpoints. This costs at most j additional vertices and leaves only a matching between representatives crossing the former components. Thus for c≥3 at least ceil(c/2) different components remain, at least two, and toughness of G yields
+```text
+(1+1/q)|X| ≥ |X|+j ≥ t ceil(c/2) ≥ tc/2.
+```
+For c=2 with a nonsingleton component, fix the other representative and choose the nonsingleton representative not joined to it by M; there is at most one forbidden choice. Both components then survive separately, giving the stronger bound |X|+j≥2t. For two singleton components, |X|=|V(G)|−2. This completes all cases.
+
+In particular, in any 16-tough graph, an arbitrarily large matching extends to a spanning 2-factor if it has a single bypass path for each edge, with pairwise disjoint internal vertex sets and none of the matching edges used on the paths. This is q=1 and the residual bound is four when the order is at least ten. A smaller 16-tough graph is complete because a nonedge gives a cut of size n−2 leaving two vertices. The order-at-least-three complete case extends directly as before. Distinct common neighbors for all matched pairs are one way, but not the only way, to satisfy the single-bypass certificate. This uses the matching-specific representative deletion and does not follow from the general edge-set bound at q=1.
