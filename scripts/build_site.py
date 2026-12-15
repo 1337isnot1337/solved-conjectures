@@ -461,6 +461,7 @@ STATUS_LABEL_SLUGS = {
     "Sharp GTZ bound for six equal-norm rows": "gtz-real-submatrices",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
     "Erdős’s edge-distance problem": "erdos-934-line-diameter",
+    "EFX allocations for additive goods (partial)": "efx-additive-goods",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
     "Erdős–Hajnal local triangles and global cliques": "erdos-813-local-triangle",
