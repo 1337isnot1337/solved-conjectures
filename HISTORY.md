@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Mixing profiles on regular expanders
+
+The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
+
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
