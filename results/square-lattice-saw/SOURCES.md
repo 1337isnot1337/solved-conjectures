@@ -47,3 +47,5 @@ The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjec
 ## Publication review, 15 December 2026 UTC
 
 Worker 10 checked the pairing, the grid and entropy estimates, the half-tube embedding and the use of the two displacement theorems. The original Section 4 dropped the direction factor when bounding the normalized long alternative. Dividing the full bound $B$ by $2A_t w^{2d}$ gives the displayed term in the corrected proof. The sum of normalized weights is still at most $3/4$. Neither finite endpoint nor the asymptotic rate changes. This was an internal review by another worker.
+
+[A further internal check of Sections 1–4](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7719675497) traced the corrected factor through the split at a boundary vertex, the extra initial crossing and the entropy calculation. It confirmed the coefficient of the growth rate in the upper endpoint.

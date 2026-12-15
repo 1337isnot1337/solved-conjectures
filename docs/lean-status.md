@@ -156,7 +156,7 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 ## Self-avoiding walks on the square lattice
 
-The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. No Lean formalization or independent review. The exact connective constant remains open.
+The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
