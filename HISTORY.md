@@ -1,5 +1,13 @@
 # History
 
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
+## 14 December 2026 — Unused Lean certificates moved to a release
+
+The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -11,6 +19,10 @@ The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary i
 ## 14 December 2026 — Random-order online bipartite matching
 
 The [nested hidden sets](results/random-order-online-matching/) give a certified upper bound below 0.8169. The [perfect-matching extension](results/random-order-online-matching/perfect.md) retains a bound below 0.8169 even for bounded degrees and logarithmic girth. This is an unranked partial result on [ProofAtlas 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals).
+
+## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
+
+[Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
 
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 

@@ -90,7 +90,7 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 ## Online bipartite matching in random vertex order
 
-The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. No independent mathematical review or Lean verification.
+The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.
 
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 

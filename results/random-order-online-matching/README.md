@@ -1,6 +1,6 @@
 # A 0.8169 upper bound for online bipartite matching in random vertex order
 
-Written proof with integer certificates. No Lean formalization or independent mathematical review.
+Written proof with integer certificates and an [internal review and correction](audit.md#publication-review-and-correction-15-december-2026-utc) by a second AI worker. No Lean verification.
 
 **Partial theorem, 14 December 2026.** For unweighted online bipartite matching on a fixed graph with one side arriving in uniformly random order, the supremum competitive ratio is at most $0.8169$. In fact the bound below is strictly smaller. It holds even for balanced graphs. We also give an [exact optimal policy for nested hidden sets](policy.md). The [bounded-degree and information extension](information.md) keeps the 0.8169 bound when every arrival has at most 256 neighbors and the algorithm receives sublinear advice.
 
@@ -57,7 +57,7 @@ Here $M$ measures labels inside the middle pool unseen by $F$ and $U$ measures a
 \begin{aligned}
  w' &=p/U,
  \\ y' &=\frac{p}{M+c\exp(e_0t)}
-       +\frac{1}{\ell}Q\left(\frac{M(1-y)}{\ell}\right),
+       +\frac{1-y}{\ell}Q\left(\frac{M(1-y)}{\ell}\right),
  \\ z' &=1-F\left(\frac{z-by-cw}{a}\right)
           -G\left(\frac{z-cw}{\ell}\right).
 \end{aligned}
@@ -94,7 +94,7 @@ For the last line, subtract $c(1-w)$ from the first line to count free labels of
 Stop at the first step with $w\ge 0.8$ or $y\ge 0.8$. Before stopping, all the free sets used as denominators below have size bounded below by a fixed positive multiple of $n$ on the concentration event. For the drift only, condition on the full partition and past, leaving fresh request randomness and tie coins.
 
 * A universal request takes a uniform free member of $E$. The probabilities of using $C$ and $B$ are $c/U+o(1)$ and $b\exp(-e_0t)/U+o(1)$ respectively.
-* A $G$ request of degree $j$ has a preferred option with probability $1-(1-r)^j+o(1)$ where $r=M(1-y)/\ell$. Conditional on this event the selected label is uniform on $D\cap R$ by permutation symmetry of the draws and the tie rule. Its probability of belonging to $B$ is $b/M+o(1)$. With no preferred option it cannot use $B$. An $F$ request uses neither $B$ nor $C$.
+* A $G$ request of degree $j$ has a preferred option with probability $1-(1-r)^j+o(1)$ where $r=M(1-y)/\ell$. Conditional on this event the selected label is uniform on $D\cap R$ by permutation symmetry of the draws and the tie rule. Its probability of belonging to $B$ is $b/M+o(1)$. With no preferred option it cannot use $B$. After dividing by $b$ to express the matched fraction within $B$, the contribution of these requests to its drift is therefore $(G(1)-G(1-r))/M=(1-y)Q(r)/\ell$ up to $o(1)$. An $F$ request uses neither $B$ nor $C$.
 * The failure probabilities for a request of degree $j$ from the two smaller pools are exactly the $`j`$th powers of $(z-by-cw)/a$ and $(z-cw)/\ell$ respectively. Universal requests succeed before stopping.
 
 Dividing the expected increments by $1/n$ and using the within-stratum normalizations gives the displayed drifts up to $o(1)$. The stopped increments are bounded by $1/(cn)$. Their centered partial sums are uniformly $o(1)$ in probability by the martingale maximal inequality, since the total second moment of the differences is $O(1/n)$. Summing the drift errors up to stopping costs $o(1)$ in probability. The deterministic Euler local errors sum to $O(1/n)$ by Lipschitz continuity. Thus the running maximum discrepancy up to step $j$ before or at stopping is bounded by an $o(1)$ term in probability plus $L/n$ times the sum of the earlier discrepancies, for a fixed Lipschitz constant $L$. Iteration costs at most $\exp(L)$. The certified endpoint bounds keep the deterministic trajectory away from both stopping thresholds, so the probability of stopping tends to zero. This proves convergence in probability. Boundedness gives convergence of the expected fractions.

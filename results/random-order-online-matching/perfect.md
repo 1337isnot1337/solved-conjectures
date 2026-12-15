@@ -100,4 +100,4 @@ Thus $0.81689m-\mathbb E T\ge23\cdot10^{-6} n$ for sufficiently large $n$. The t
 
 ## Verification and scope
 
-This uses the [original source and prior-work audit](audit.md), with further searches for random-order matching under perfect-matching promises, bounded degrees, high girth and advice. Edge arrivals and graphic matroid secretary instances have different information models. I found no matching resolution of the general problem. No independent mathematical review, formal verification or priority claim. The advice rate and degree constants were chosen for the proof and are not claimed sharp.
+This uses the [original source and prior-work audit](audit.md), with further searches for random-order matching under perfect-matching promises, bounded degrees, high girth and advice. Edge arrivals and graphic matroid secretary instances have different information models. I found no matching resolution of the general problem. The audit records an internal review. No formal verification or priority claim. The advice rate and degree constants were chosen for the proof and are not claimed sharp.

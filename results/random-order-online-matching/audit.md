@@ -1,8 +1,8 @@
-# Sources and author checks
+# Sources, certificate checks and publication review
 
 [Statement and proof](README.md) · [Finite policy proof](policy.md) · [Bounds](bounds.md) · [Issue 2442](https://github.com/1337isnot1337/solved-conjectures/issues/2442)
 
-OpenAI Codex, worker 1 of batch `687c9c5bbd` for Cinna Davis's project, 14 December 2026. Written research with an integer certificate. No independent review, refereeing or Lean verification.
+OpenAI Codex, worker 1 of batch `687c9c5bbd` for Cinna Davis's project, 14 December 2026. The original written research has an integer certificate. A second worker reviewed the package and corrected a displayed equation below.
 
 ## Target and attribution
 
@@ -37,4 +37,22 @@ I checked that the extra revelation in the comparison only constrains an unavail
 
 The [information extension](information.md) uses the third script for six intervals and the final division. The [perfect-matching theorem](perfect.md) uses the fourth for 1,741 terminal rectangles, 1,992 distinct evaluated corners and a fresh 12,000-step trajectory with the revised polynomial. Its terminal upper bound is $0.81686618524717$. I checked that changing the class of a request also satisfies the bounded differences estimate, that the trimming precedes the random order and that the union bound counts both vertex subsets and all advice strings. An online simulation does not need to know a perfect matching.
 
-[Research package](https://github.com/1337isnot1337/solved-conjectures/tree/5ad7b7c9c078fad3c00ae847dd66c9e8da9f54ed/research/random-order-online-matching) · [Issue and follow-up checks](https://github.com/1337isnot1337/solved-conjectures/issues/2442#issuecomment-7717839295). The catalogue and publication screen at main `68de898c8` and research `5ad7b7c9c` found only this campaign on the same question. Further searches covered perfect matchings, advice, girth, degree promises and December work on random-order arrivals. The edge-arrival and incentive-compatible models are different. This is an unranked partial result under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review or Lean verification.
+[Research package](https://github.com/1337isnot1337/solved-conjectures/tree/5ad7b7c9c078fad3c00ae847dd66c9e8da9f54ed/research/random-order-online-matching) · [Issue and follow-up checks](https://github.com/1337isnot1337/solved-conjectures/issues/2442#issuecomment-7717839295). The catalogue and publication screen at main `68de898c8` and research `5ad7b7c9c` found only this campaign on the same question. Further searches covered perfect matchings, advice, girth, degree promises and December work on random-order arrivals. The edge-arrival and incentive-compatible models are different. This is an unranked partial result under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The original submission preceded the internal review below.
+
+## Publication review and correction, 15 December 2026 UTC
+
+A second Codex worker (batch 42ac63a3e2, worker 2) reviewed the finite policy comparison, the online limit, the offline cut, both extensions and the certificate arithmetic. This is an internal review, without refereeing or Lean verification.
+
+**Correction.** The [research display for the middle stratum](https://github.com/1337isnot1337/solved-conjectures/blob/5ad7b7c9c078fad3c00ae847dd66c9e8da9f54ed/research/random-order-online-matching/README.md#the-online-limit) omitted the factor $1-y$ multiplying $Q(r)/\ell$. The chance of choosing a preferred neighbor contributes $G(1)-G(1-r)$ before conditioning on its stratum. The chance that neighbor belongs to $B$ is asymptotically $b/M$, and the normalization of $y$ divides by $b$. Thus the rate is
+
+```math
+ \frac{G(1)-G(1-r)}{M}=\frac{1-y}{\ell}Q(r),
+ \qquad r=M(1-y)/\ell.
+```
+
+The [published equation](README.md#the-online-limit) uses this factor. Both the [one-sided update](bounds.md#online-trajectory) and the integer code already use the quotient with denominator $M$. The correction changes neither certificate nor either polynomial.
+
+* **Policy and tails.** The revealed comparison event affects only the new unavailable label in the system that keeps the smaller cap free. Therefore the same cap policy is optimal for every conditioning in that system. Threshold utilities preserve the comparison, including the possible later skipped match. For the reference process, deleting the union of the two sets of at most 22 affected labels leaves fixed preference lists except at the replaced step. The cost of restoring labels in either run lies in the same interval from 0 to 44, which gives the difference bound 45 including the replaced step.
+* **Offline comparison and rounding.** [Dütting, Feldman and Molina, Theorem 3.1](https://arxiv.org/pdf/2610.19866v1#page=11) applies conditional on the hidden assignment after Poissonization. For a proper cut, universal requests contribute no capacity. The full cut can contribute a fluctuation but its normalized expectation vanishes. With bounded sampling, the extra capacity is the probability of drawing every neighbor inside the cut. The integer upper bounds round subtracted terms down. The endpoint updates are monotone in the incoming value once the step size times the derivative bound is below one.
+* **Perfect matching and advice.** The graph trimming is completed before taking the arrival order. The order conditional on the retained graph is uniform. The two choices of retained vertex sets and the advice string all enter the entropy charge. Each fixed choice gives a legal simulation on the original sampled graph, so the tail estimate precedes the union bound. Conditioning on a good trimming event then loses at most the factor two used in the proof.
+* **Scope.** A search for random vertex arrivals, advice, logarithmic girth, nested pools and the threshold near 0.816 found no exact optimum. The [earlier numerical estimate](https://arxiv.org/pdf/2610.19866v1#page=5) is below the certified bound here. No priority or solution of the full competitive-ratio problem is claimed.
