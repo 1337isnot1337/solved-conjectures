@@ -71,6 +71,11 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check trifference projections and the weighted polynomial transfer
+        if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
+        run: |
+          python3 -I -B results/trifference/check.py
+          python3 -I -B results/trifference/check_transfer.py
       - name: Check correspondence packing probabilities and multiplier tails
         if: ${{ !contains(steps.scope.outputs.skip, ',v002,') }}
         run: python3 results/triangle-free-correspondence-packing/check.py

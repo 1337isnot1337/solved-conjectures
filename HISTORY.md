@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Signed triples in trifferent codes
+
+The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
 ## 15 December 2026 — Mixing profiles on regular expanders
 
 The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
