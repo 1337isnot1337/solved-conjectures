@@ -54,7 +54,9 @@ We may therefore suppose all heads have distance two. For each choose a path $h\
 
 In either case, a required avoidance at $w$ outside $`\{v\}\cup H\cup I`$ is possible when completing along paths. It can avoid both a chosen successor's pair and one prescribed label, leaving at least two choices. All vertices assigned earlier are safe regardless of this completion except for the indicated single requirement. If neither case applies, every head and image has degree one. Strong connectivity leaves no other vertices, giving exactly the exceptional form. This proves the theorem.
 
-## Why the component restriction matters
+## Why the component restriction matters for five slots
+
+The [eight-slot conclusion extends to two large outdegrees per component](TWO-HIGH.md). The five-slot criterion does not.
 
 Two vertices of outdegree three in one component already allow fractional cost $8/3$ without the displayed exceptional form. On vertices 0 through 5 use the outgoing rows
 
