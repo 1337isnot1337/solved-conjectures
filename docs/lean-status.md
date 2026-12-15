@@ -8,6 +8,10 @@
 
 [Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
 
+## Sample compression and fractional Helly order
+
+The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bounds for intersections and for first-representative votes. No Lean formalization. The [scope audit](../results/sample-compression-votes/AUDIT.md) explains why the message-size question remains open.
+
 ## Koiran’s real τ-conjecture for two products
 
 The [superlinear construction](../results/koiran-real-tau/LOWER.md) and [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md) are written partial results with no Lean formalization. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
@@ -148,7 +152,7 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
-[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). No Lean formalization or independent review; restricted transfers only. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). No Lean formalization or independent review; restricted transfers only. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. The [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) is a written proof with an [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2496#issuecomment-7718640068) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
