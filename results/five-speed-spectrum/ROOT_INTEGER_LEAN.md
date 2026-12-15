@@ -10,6 +10,9 @@ treated as errors, the transitive axiom audit, and separate stock
 combined root semantics and integer namespaces. It found only
 `propext`, `Classical.choice`, and `Quot.sound`.
 
+The accepted build does not import these modules. They are in the
+[`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14).
+
 The theorem retains its explicit finite-cover and prime-product inputs.
 It does not by itself complete the five-speed classification.
 
