@@ -40,6 +40,10 @@ Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZA
 
 The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs without Lean verification. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
 
+## Gyárfás–Sumner for caterpillars
+
+The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof, internal review and finite checks. It has no Lean verification. The general conjecture remains open.
+
 ## Conforti–Cornuéjols replication in rank three
 
 The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the three sufficient conditions have a written proof only. See the [written status table](lean-status-written.md).
@@ -63,6 +67,10 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## GNRS conjecture for edge sums
+
+The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finite checks](../results/gnrs-edge-sums/audit.md). Its [status](lean-status-written.md) is not formalized.
 
 ## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
