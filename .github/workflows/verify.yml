@@ -207,7 +207,12 @@ jobs:
           python3 "$d/verify_star_leaf_A.py"
           python3 "$d/verify_five_palette_certificate.py"
           c++ -O2 -std=c++17 "$d/check_six.cpp" -o "$RUNNER_TEMP/check-six"
-          "$RUNNER_TEMP/check-six" < "$d/six-weights.txt"
+          curl -fsSL --retry 5 --retry-all-errors \
+            -o "$RUNNER_TEMP/erdos-tuza-six-weights.tar.gz" \
+            https://github.com/1337isnot1337/solved-conjectures/releases/download/repo-archives-2026-12-15/erdos-tuza-six-weights.tar.gz
+          echo "898fd531cb21b2acc1bd2083d312a45bc72d13db7b0c1b2278a5950a7cd8a96c  $RUNNER_TEMP/erdos-tuza-six-weights.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/erdos-tuza-six-weights.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/check-six" < "$RUNNER_TEMP/$d/six-weights.txt"
           q=docs/research-results/erdos-tuza-rainbow-triangles
           python3 "$q/palettes.py"
           python3 "$q/four_vertex.py"

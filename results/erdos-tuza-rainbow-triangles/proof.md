@@ -26,7 +26,7 @@ The third property exploits the finite base. We do not assume a uniform lower bo
 
 ## Six-point certificate
 
-For a coloring $F$ of five labeled vertices write $w(F,i,c)$ for an integer attached to a marked vertex $i$ and a color $c$. The [integer table](six-weights.txt) and [verifier](check_six.cpp) establish the following finite facts.
+For a coloring $F$ of five labeled vertices write $w(F,i,c)$ for an integer attached to a marked vertex $i$ and a color $c$. The [integer table](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/erdos-tuza-rainbow-triangles/six-weights.txt) and [verifier](check_six.cpp) establish the following finite facts.
 
 1. For every $F$ with palettes contained in $\mathcal B$ and every $i$, the six entries sum to zero.
 2. For every coloring $G$ of six vertices with palettes contained in $\mathcal B$, allowing all triangles with a repeated color, the following score is nonnegative.
@@ -59,11 +59,15 @@ Finally it appends a sixth vertex to each table root in every possible way, prun
 | Least positive score | 10859082903102753874822496256 |
 | Largest score | 3388839364575579340800000000000000 |
 
-The labeled totals weight each extension by its five-vertex root's orbit size. From the directory containing the [checker](check_six.cpp) and [weights](six-weights.txt) use a C++17 compiler and the header-only Boost.Multiprecision library.
+The labeled totals weight each extension by its five-vertex root's orbit size. From the repository root, download the [six-weights archive](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15), verify its SHA-256 checksum, unpack it, and compile the [checker](check_six.cpp) with a C++17 compiler and the header-only Boost.Multiprecision library.
 
 ```sh
-c++ -O2 -std=c++17 check_six.cpp -o /tmp/check-erdos-tuza-six
-/tmp/check-erdos-tuza-six < six-weights.txt
+curl -fsSL -o /tmp/erdos-tuza-six-weights.tar.gz \
+  https://github.com/1337isnot1337/solved-conjectures/releases/download/repo-archives-2026-12-15/erdos-tuza-six-weights.tar.gz
+echo "898fd531cb21b2acc1bd2083d312a45bc72d13db7b0c1b2278a5950a7cd8a96c  /tmp/erdos-tuza-six-weights.tar.gz" | sha256sum -c -
+tar -xzf /tmp/erdos-tuza-six-weights.tar.gz -C /tmp
+c++ -O2 -std=c++17 results/erdos-tuza-rainbow-triangles/check_six.cpp -o /tmp/check-erdos-tuza-six
+/tmp/check-erdos-tuza-six < /tmp/results/erdos-tuza-rainbow-triangles/six-weights.txt
 ```
 
 The search used real-valued optimization, then rational elimination on the zero-score equations, iterative refinement and integer scaling. These steps only found the table. Verification uses the displayed finite sum and the supplied integers without any numerical tolerance or optimization dependency.

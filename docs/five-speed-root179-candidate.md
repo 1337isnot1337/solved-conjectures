@@ -34,7 +34,7 @@ python3 results/five-speed-spectrum/generate_lean_root_quick.py \
 Five scalar/plane groups have now passed hosted source compilation, their
 transitive axiom audits, and independent stock-kernel replay of every local
 module. Their exact receipts and artifact digests are recorded in the
-[component index](five-speed-receipts/hosted-component-index.json).
+[component index](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/five-speed-receipts/hosted-component-index.json).
 The 227-module finite-assembly closure also passed all three checks. Its
 coverage hypotheses remain explicit and must still be discharged.
 

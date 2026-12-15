@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Non-Lean data, verification receipts and retired pipeline files moved to a release
+
+The [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15) holds 1,236 files (35.9 MB) moved out of `main` alongside archived `research`-branch material: retired Frankl cyclic/span-four candidate data and generators (10.1 MB), `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB, now fetched and SHA-256-verified on demand by `verify.yml`), non-Markdown logs/receipts/inventories under `results/*/verification/` (7.5 MB), and retired Lean candidate-pipeline scripts, manifests, receipts and continuation data (12.1 MB). All accepted Lean modules under `lean/`, listed catalogue results, proof statuses and rankings are unchanged.
+
 ## 15 December 2026 — Shannon capacity and finite product tests
 
 The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
@@ -1424,7 +1428,7 @@ Cinna Davis’s proofs settle Erdős–Galvin–Hajnal Problem 9/C (1975) by rel
 
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
-Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
 
 ## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
 
@@ -2626,15 +2630,15 @@ Tomdif’s [PR #660](https://github.com/1337isnot1337/solved-conjectures/pull/66
 
 ## 2026-11-25 — Verify Athanasiadis–Chapoton polar duality in Lean
 
-Lean proves Conjecture 6.2 for every finite preorder. The actual polar dilates have equivalent lattice-point sets, hence equal Ehrhart series and numerators. The real transfer is a positively homogeneous homeomorphism. [Lean scope](results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md) · [Receipt](results/athanasiadis-chapoton-polar-duality/verification/receipt.json).
+Lean proves Conjecture 6.2 for every finite preorder. The actual polar dilates have equivalent lattice-point sets, hence equal Ehrhart series and numerators. The real transfer is a positively homogeneous homeomorphism. [Lean scope](results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/athanasiadis-chapoton-polar-duality/verification/receipt.json).
 
 ## 2026-11-25 — Verify part of the ordinary D’Arcais root conjecture in Lean
 
-Lean verifies the ordinary generating-function recurrence, the strict root comparisons for indices 6–50 and all real parameters at least 1, and the central Fourier integral bound under explicit saddle estimates. [Lean scope](results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md) · [Receipt](results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json).
+Lean verifies the ordinary generating-function recurrence, the strict root comparisons for indices 6–50 and all real parameters at least 1, and the central Fourier integral bound under explicit saddle estimates. [Lean scope](results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json).
 
 ## 2026-11-25 — Verify the second-largest-terminal decomposition and limit reduction in Lean
 
-Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](results/pantone-bona-second-largest-terminal/FORMALIZATION.md) · [Receipt](results/pantone-bona-second-largest-terminal/verification/receipt.json).
+Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](results/pantone-bona-second-largest-terminal/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pantone-bona-second-largest-terminal/verification/receipt.json).
 
 ## 2026-11-25 — Identify Rossi’s face polynomials in Lean
 
@@ -2756,7 +2760,7 @@ Lean checks the factorial moment identity and proves equivalence of the literal 
 
 ## 2026-11-25 — Revised Tan–Zhou conjecture
 
-Completed Lean verification of the revised monotone conjecture using unreduced Lüroth denominators. The proof formalizes the cylinder upper bound and obtains the lower bound from a nested interval construction with a Hölder inverse address map. See the [formalization](results/revised-tan-zhou-luroth/FORMALIZATION.md) and [local receipt](results/revised-tan-zhou-luroth/verification/receipt.json).
+Completed Lean verification of the revised monotone conjecture using unreduced Lüroth denominators. The proof formalizes the cylinder upper bound and obtains the lower bound from a nested interval construction with a Hölder inverse address map. See the [formalization](results/revised-tan-zhou-luroth/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json).
 
 ## 2026-11-25 — Nuttall calculus of repeated tails
 
@@ -2820,7 +2824,7 @@ On 24 November 2026 the [complete original conjecture disproof](results/benfield
 
 ## 2026-11-25 — Ma–Tang’s random subset-sum threshold conjecture
 
-Completed the exact original Lean formalization, including the actual second-order limsup, the third-log lower correction and convergence along the mixed orders. The published mathematical result and rank are unchanged. The separate bounded-remainder refinements are outside the Lean scope. [Scope](results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Receipt](results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
+Completed the exact original Lean formalization, including the actual second-order limsup, the third-log lower correction and convergence along the mixed orders. The published mathematical result and rank are unchanged. The separate bounded-remainder refinements are outside the Lean scope. [Scope](results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
 
 ## 2026-11-24: Exact rank threshold for the Caiolo–Ferroni–Hoster conjecture
 
@@ -2828,11 +2832,11 @@ A [supplement](results/caiolo-ferroni-hoster/RANKS.md) to the existing entry pro
 
 ## 2026-11-24 — Gravgaard–Lee’s Lüroth diameter question
 
-Completed Lean verification of the exact positive sum hull, including equality of the total diameter, and the exact threshold for coverage modulo one. Direct cylinder refinement replaces the use of the general thickness theorem. See the [formalization](results/gravgaard-lee-diameter-condition/FORMALIZATION.md) and [local receipt](results/gravgaard-lee-diameter-condition/verification/receipt.json).
+Completed Lean verification of the exact positive sum hull, including equality of the total diameter, and the exact threshold for coverage modulo one. Direct cylinder refinement replaces the use of the general thickness theorem. See the [formalization](results/gravgaard-lee-diameter-condition/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json).
 
 ## 2026-11-24 — Ulas’s disjoint-block square-product conjecture
 
-Completed Lean verification of the common-length theorem for every positive length. The proof fills the prime-avoiding tail gap in the research branch’s partial formalization and retains the affine construction and residue argument. The catalogue row keeps its established position. See the [scope](results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](results/ulas-disjoint-square-blocks/verification/receipt.json).
+Completed Lean verification of the common-length theorem for every positive length. The proof fills the prime-avoiding tail gap in the research branch’s partial formalization and retains the affine construction and residue argument. The catalogue row keeps its established position. See the [scope](results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json).
 
 ## 2026-11-24 — Verify Braun–Bruegge’s minimum facet conjecture in Lean
 
@@ -2995,7 +2999,7 @@ Four later proof packages targeted conjectures already present in the collection
 - [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/): Both previously unresolved avoidance classes have the same maximum-insertion tree and the recorded algebraic generating function. The earlier first class is credited.
 - [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
-The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
+The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sokal-apery-moment-threshold/verification/receipt.json).
 - [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/): Uniform refutation of the original genus bound. The maximum leaf type at every large genus has leading coefficient two thirds and a sharp square-root-order deficit.
 - [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/): A very ample, IDP counterfamily fails at the first three interior counts, answering Question 5.12(a). The already resolved part (b) is distinct.
 - [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/): Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.
@@ -3031,7 +3035,7 @@ The [written disproof](results/coulangeon-lazzarini-two-shells/) gives a dimensi
 
 ## 2026-11-25 — Verify Alexandersson’s parking excedance counterexample in Lean
 
-AlexisFimeyer’s [contribution in #630](https://github.com/1337isnot1337/solved-conjectures/pull/630) proves the marked counting recurrence and its bijection with actual parking words, identifies the exact length-17 coefficient row, and proves the existence of a nonreal root. One-step kernel certificates reduce replay memory without changing the theorem. The scoped strict build, axiom audit, and stock-kernel replay passed. [Lean scope](results/alexandersson-parking-excedance/FORMALIZATION.md) · [Receipt](results/alexandersson-parking-excedance/verification/receipt.json).
+AlexisFimeyer’s [contribution in #630](https://github.com/1337isnot1337/solved-conjectures/pull/630) proves the marked counting recurrence and its bijection with actual parking words, identifies the exact length-17 coefficient row, and proves the existence of a nonreal root. One-step kernel certificates reduce replay memory without changing the theorem. The scoped strict build, axiom audit, and stock-kernel replay passed. [Lean scope](results/alexandersson-parking-excedance/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-parking-excedance/verification/receipt.json).
 
 ## 2026-11-24: Refute Alexandersson’s parking-function excedance conjecture
 

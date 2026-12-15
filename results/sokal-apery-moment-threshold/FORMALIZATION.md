@@ -50,5 +50,5 @@ python3 scripts/verify_lean_target.py \
   --out results/sokal-apery-moment-threshold/verification
 ```
 
-The [receipt](verification/receipt.json) records strict compilation, the
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sokal-apery-moment-threshold/verification/receipt.json) records strict compilation, the
 all-owned axiom audit, and stock-kernel replay of the six-module closure.

@@ -41,7 +41,7 @@ This argument discharges the lower bound directly with the pinned Mathlib.
 
 ## Verification
 
-The [local receipt](verification/receipt.json) records strict compilation,
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json) records strict compilation,
 the complete owned-declaration transitive axiom audit, and stock-kernel
 replay with the pinned Lean and Mathlib versions. Reproduce the scoped
 check from the repository root.

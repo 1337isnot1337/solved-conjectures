@@ -58,7 +58,7 @@ the exact fairness theorem, and the full-alphabet restriction and extremizers
 remain outside the Lean scope. The fixed-pair probability expansion is needed
 to identify the source score with the leading coefficient of the win gap.
 
-Reproduce the [strict source, axiom, and kernel-replay receipt](verification/receipt.json)
+Reproduce the [strict source, axiom, and kernel-replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ekhad-zeilberger-unfair-bet/verification/receipt.json)
 using `scripts/verify_lean_target.py` with root
 `Conjectures.EkhadZeilbergerOverlapOptimum`, `--per-module-replay`, and the endpoints
 in the receipt.

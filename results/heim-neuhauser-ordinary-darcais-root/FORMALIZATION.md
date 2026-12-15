@@ -59,9 +59,9 @@ python3 scripts/verify_lean_target.py \
   --out results/heim-neuhauser-ordinary-darcais-root/verification
 ```
 
-The [receipt](verification/receipt.json) records strict compilation, an axiom
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json) records strict compilation, an axiom
 audit of every owned declaration, and stock-kernel replay of the seven-module
 closure. The permitted transitive axioms are `propext`, `Classical.choice`,
 and `Quot.sound`.
 
-The [ordinary Fourier receipt](verification/fourier-receipt.json) records strict compilation of 22 modules, an audit of 440 owned declarations including 371 theorems, and stock-kernel replay. Two independent runs verified all 29 registered endpoints and the same proof-source hashes.
+The [ordinary Fourier receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/fourier-receipt.json) records strict compilation of 22 modules, an audit of 440 owned declarations including 371 theorems, and stock-kernel replay. Two independent runs verified all 29 registered endpoints and the same proof-source hashes.
