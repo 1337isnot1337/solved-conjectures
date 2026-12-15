@@ -165,6 +165,12 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. For the [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md), check the thin tree cut bound on the double cover, the affine matchings, the conditional switching count and the two-sided allocations. See the [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md).
 
+## Square-lattice connective constant
+
+[Box proof](../results/square-lattice-saw/) · [Locality](../results/square-lattice-saw/LOCALITY.md) · [Sources and audit](../results/square-lattice-saw/SOURCES.md)
+
+Run `python3 -I -B results/square-lattice-saw/check.py` to check perpendicular gluing, random grid cuts and the first lower endpoint by exact enumeration. The all-width inequalities use the written argument. The exact value remains open.
+
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
 [Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). Check the leaf deletion invariant, local one-spare packing, the residual capacitated Hall inequality, and the attribution to Ma et al. for the all-present perfect-block case. No computation or independent review. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows a missing edge in each offered alternating pattern. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under explicit loss budgets, and the [feedback-edge certificate](../results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) applies to general supports but fails on a positive dense family. [Certificate recognition](../results/aharoni-berger-cycle-blocks/PIVOT-RECOGNITION.md) is NP-complete on disjoint 6-cycles and reduces to 2-SAT on disjoint 4-cycles. The [modular Hall reduction](../results/aharoni-berger-cycle-blocks/MODULAR-NEAR-PERFECT.md) assembles verified near-perfect local packings across arbitrarily many cycle blocks.
@@ -1695,6 +1701,17 @@ Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enable
 
 Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
 
+
+## Online bipartite matching in random vertex order
+
+The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md).
+
+```sh
+python3 -I -O -B results/random-order-online-matching/check_policy.py
+python3 -I -O -B results/random-order-online-matching/certificate.py
+python3 -O -B results/random-order-online-matching/check_information.py
+python3 -O -B results/random-order-online-matching/check_perfect.py
+```
 
 ## Zamir’s modular linear hashing problem
 

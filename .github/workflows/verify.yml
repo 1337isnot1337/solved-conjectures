@@ -1051,6 +1051,13 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         if: ${{ !contains(steps.scope.outputs.skip, ',v204,') }}
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check random order bipartite matching bounds and perfect matching construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v528,') }}
+        run: |
+          python3 -I -O -B results/random-order-online-matching/check_policy.py
+          python3 -I -O -B results/random-order-online-matching/certificate.py
+          python3 -O -B results/random-order-online-matching/check_information.py
+          python3 -O -B results/random-order-online-matching/check_perfect.py
       - name: Check modular linear hashing and rational walks
         if: ${{ !contains(steps.scope.outputs.skip, ',v205,') }}
         run: |
@@ -1142,6 +1149,9 @@ jobs:
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
+      - name: Check self-avoiding walk gluing, grid marks and finite bridge polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v517,') }}
+        run: python3 -I -B results/square-lattice-saw/check.py
       - name: Check finite states for Sylver Coinage after 4
         if: ${{ !contains(steps.scope.outputs.skip, ',v220,') }}
         run: python3 -I -B results/sylver-coinage-grundy-four/check.py

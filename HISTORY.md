@@ -80,6 +80,10 @@ For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of tw
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 14 December 2026 — Random-order online bipartite matching
+
+The [nested hidden sets](results/random-order-online-matching/) give a certified upper bound below 0.8169. The [perfect-matching extension](results/random-order-online-matching/perfect.md) retains a bound below 0.8169 even for bounded degrees and logarithmic girth. This is an unranked partial result on [ProofAtlas 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals).
+
 ## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
 
 [Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
@@ -103,6 +107,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 ## 14 December 2026 — Tutte limits of regular graphs
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — Locality of self-avoiding walk growth
+
+[Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
 
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
