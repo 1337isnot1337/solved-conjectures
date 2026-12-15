@@ -6,9 +6,11 @@
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
 
-## Friedgut–Kalai conjecture: gated Fourier phase extensions
+## Friedgut–Kalai Fourier entropy–influence conjecture
 
-[Proof and audit](../results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+
+Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for the exact Walsh, clique and conditional projection checks. These illustrate identities used in the written proof.
 
 ## Sample compression and fractional Helly order
 
@@ -48,7 +50,13 @@ The [audit and internal review](../results/sample-compression-votes/AUDIT.md) ch
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+
+```sh
+python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
+```
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
@@ -4065,3 +4073,17 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
 
 [Color-aware bypass resilience](../results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) extends the exact-cut fixture replay in the same package. The proof is written only and does not assert a connected factor.
+
+### Chvátal: triangle-free spanning factors
+
+[Absolute toughness partial theorem](../results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md), [nonuniform cap transfer](../results/chvatal-toughness/CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md), and [finite arithmetic replay](../results/chvatal-toughness/check_triangle_free_factor_charges.js). The proof uses Hartvigsen's min-max criterion as a cited theorem, not an independent review of it. No Lean or independent mathematical review.
+
+[Alternating factor quotients](../results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) have a written proof and [finite exact parity replay](../results/chvatal-toughness/check_alternating_factor_quotients.js). No Lean or independent mathematical review.
+
+[Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
+
+[Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
+
+[Independent-fibre Hamiltonicity](../results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) has a written self-audit and a [bounded quotient-cut and Euler-lift replay](../results/chvatal-toughness/check_independent_fibre_hamilton.js). No independent review or Lean verification.
+
+[Simplicial singleton lifts](../results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) have a written self-audit and a [bounded residual replay](../results/chvatal-toughness/check_simplicial_singleton_lifts.js). No independent review or Lean verification.
