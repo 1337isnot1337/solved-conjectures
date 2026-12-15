@@ -60,7 +60,7 @@ Thus the edge incidence columns occur in the matrix with rows $x\in V_v$ and col
 indexed by strings $b$ of $k$ letters, with entries
 
 ```math
-\prod_{i\in K}{\bf 1}_{x_i\ne b_i}.
+\prod_{i\in K}\mathbf{1}_{x_i\ne b_i}.
 ```
 
 Over $`\mathbb F_2`$ the three-by-three inequality matrix has rank two.
@@ -122,7 +122,7 @@ first for a fixed projection. The diagonal pairs add $`B=\sum_x a_x^2`$ at zero.
 ```math
 \sum_w t^{|w|}|S(w)|^4
 =\mathbb E_I\sum_{\mathrm{supp}(w)\subseteq I}|S(w)^2|^2
-=\mathbb E_I 4^{|I|}\sum_v |R_v+{\bf1}_{v=0}B|^2 .
+=\mathbb E_I 4^{|I|}\sum_v |R_v+\mathbf{1}_{v=0}B|^2 .
 ```
 
 The square root of the right side is an $`\ell^2`$ norm over the projection
@@ -222,7 +222,7 @@ $`b=c\ne a`$, exactly one of $b,c$ equal to $a$, and all distinct. These are
 exactly the four values of
 
 ```math
-2^{-{\bf1}_{a\ne b}-{\bf1}_{a\ne c}}
+2^{-\mathbf{1}_{a\ne b}-\mathbf{1}_{a\ne c}}
 (1+(1+2p)\eta_{ab}\eta_{ac}).
 ```
 
@@ -248,7 +248,7 @@ $`L=(9/2)^{1/4}`$. Then
 
 To prove this, apply the same restriction as for (5). The extra weight on a
 surviving triple in one coordinate is
-$`W(a,b,c)=E^{{\bf1}_{a\ne b}+{\bf1}_{a\ne c}-1}`$.
+$`W(a,b,c)=E^{\mathbf{1}_{a\ne b}+\mathbf{1}_{a\ne c}-1}`$.
 Expand this as a sum of products of a function of $a$ with a function of
 $(b,c)$. We bound the sum of the products of their respective supremum norms.
 
