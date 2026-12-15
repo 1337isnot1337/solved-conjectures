@@ -1,6 +1,6 @@
 # Two necessary conditions for blowup in the periodic De Gregorio equation
 
-**Partial result on an open problem.** Written proofs with an author audit. No Lean formalization or independent mathematical review.
+**Partial result on an open problem.** Written proofs with an author audit and [an internal review by a second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2489#issuecomment-7718527930) on 15 December 2026. No Lean formalization or external review.
 
 For a smooth periodic vorticity, the De Gregorio equation transports the vorticity and stretches it at a rate given by its Hilbert transform. The [global regularity question](https://www.proofatlas.ai/open-problems/#problem-global-regularity-of-the-de-gregorio-model-on-the-circle) asks whether every smooth initial profile stays smooth.
 
