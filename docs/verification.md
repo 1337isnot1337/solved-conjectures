@@ -60,6 +60,19 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
 
+## Ryser’s Latin square conjecture
+
+For the [many-character obstruction](../results/ryser-latin-square/) run the following component checks from the repository root.
+
+```sh
+python3 -I -B -O results/ryser-latin-square/check_many.py
+python3 -I -B -O results/ryser-latin-square/check_phases.py
+python3 -I -B -O results/ryser-latin-square/check_mixing.py
+python3 -I -B -O results/ryser-latin-square/check_resilience.py
+```
+
+These check integer reserves, group block counts, phase averages, walk identities and switches. The [audit](../results/ryser-latin-square/many-audit.md) gives the limits of these tests. The proof is written and the conjecture remains open.
+
 ## Erdős Matching Conjecture: matroid basis families
 
 [Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
