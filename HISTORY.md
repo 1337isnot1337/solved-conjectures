@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: triangle-free spanning factors
+
+[Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
+
 ## 15 December 2026 — Chvátal: simultaneous matching prescriptions
 
 [Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
