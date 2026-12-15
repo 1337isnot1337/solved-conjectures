@@ -44,6 +44,20 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 [Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
 
+## Stanley’s pure O-sequence conjecture
+
+[Statement and proofs](../results/stanley-pure-o-sequence/) · [Cogirth and hyperplanes](../results/stanley-pure-o-sequence/cogirth-sources.md) · [Flats](../results/stanley-pure-o-sequence/flat-audit.md) · [Laminar contractions](../results/stanley-pure-o-sequence/laminar-audit.md)
+
+```sh
+python3 -B results/stanley-pure-o-sequence/check_cogirth.py
+python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
+python3 -B results/stanley-pure-o-sequence/check_flat.py
+python3 -B results/stanley-pure-o-sequence/check_laminar.py
+python3 -B results/stanley-pure-o-sequence/check_half.py
+```
+
+The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples. These are finite checks of written partial theorems.
+
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
@@ -1318,6 +1332,10 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Ryser–Brualdi–Stein near-transversals
+
+The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. The [Hamiltonian lift](../results/ryser-brualdi-stein/CYCLES.md) uses four explicit binary cycles, each checked for bijectivity of the two sum maps. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
 
 ## Rainbow four-cycles in typical Latin squares
 
