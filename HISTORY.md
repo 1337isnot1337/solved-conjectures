@@ -160,6 +160,10 @@ The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.m
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## 14 December 2026 — Sample compression and fractional Helly order
+
+The [unranked partial result](results/sample-compression-votes/) determines the worst-case number of first representatives needed for strict majority and the sharp fractional Helly order in terms of primal VC dimension. [Linear sample compression](https://github.com/1337isnot1337/solved-conjectures/issues/2456) remains open. [Author checks and internal review](results/sample-compression-votes/AUDIT.md) accompany the written proof.
+
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
