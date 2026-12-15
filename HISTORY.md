@@ -76,6 +76,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 
 The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
 
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
+
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
