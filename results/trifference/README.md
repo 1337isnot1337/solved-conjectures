@@ -33,7 +33,9 @@ python3 -I -B check_transfer.py
 The [first check](check.py) compares projected energies with direct Fourier
 sums. The [second](check_transfer.py) compares the polynomial with an
 enumeration of restrictions using rational arithmetic. These are small
-examples for a written proof. No Lean verification or external refereeing.
+examples for a written proof. There has been no external refereeing.
+
+**Lean status:** none.
 
 [Research source and internal review](https://github.com/1337isnot1337/solved-conjectures/tree/d1972cb01b89564466d166201b556c619dcfb4f1/research/trifference)
 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2445)
