@@ -9,6 +9,14 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `MajorityTournament.majority_three_coloring,
+    `MajorityTournament.majority_three_colorable,
+    `MajorityTournament.start,
+    `MajorityTournament.reduced_start,
+    `MajorityTournament.reduction,
+    `MajorityTournament.pair_reduction,
+    `MajorityTournament.repair,
+    `MajorityTournament.repair_within_four,
     `Conjectures.Ruzsa.coloring,
     `Conjectures.Ruzsa.uniformProgressions,
     `Conjectures.Ruzsa.ruzsa,

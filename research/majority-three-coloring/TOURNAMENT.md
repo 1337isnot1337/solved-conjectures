@@ -4,6 +4,8 @@
 
 This is a computer-assisted proof submitted for review of [Kreutzer, Oum, Seymour, van der Zypen and Wood, Section 5, Question 2](https://arxiv.org/pdf/1608.03040v1#page=7) ([journal](https://doi.org/10.37236/6410)). Their [Conjecture 2](https://arxiv.org/pdf/1608.03040v1#page=1) for arbitrary digraphs remains open here. No balance condition on the color classes is imposed. A directed triangle requires three colors.
 
+[The Lean proof](LEAN.md) establishes the existence statement for every finite tournament and the four-change repair lemma. It uses its own checked finite tables. The polynomial-time bound below is a written argument.
+
 ## Why the starting coloring matters
 
 Say $v$ beats $u$ if $v\to u$. At a vertex of outdegree $d=2k+\eta$, where $\eta$ is zero or one, write $a_j$ for the number of wins against color $j$. If its own color is $i$, its **slack** is $s=k-a_i$. Our goal is nonnegative slack everywhere.
@@ -254,4 +256,4 @@ The first three programs verify the pair lemma, the expected score and the repai
 
 ### Scope and credit
 
-This [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762) follow-up uses the consecutive-triple argument developed by OpenAI Codex under Cinna Davis's direction and the [one-exception certificate](ONE.md). Clear1nsight directed the follow-up using OpenAI Codex and two GPT-6.3-Astra research roles. The checkers are part of the proof. The contributor also cross-checked the arithmetic and local searches with separate implementations. This research submission has no Lean verification or independent human review.
+This [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762) follow-up uses the consecutive-triple argument developed by OpenAI Codex under Cinna Davis's direction and the [one-exception certificate](ONE.md). Clear1nsight directed the follow-up using OpenAI Codex and two GPT-6.3-Astra research roles. The checkers are part of the written proof. The contributor cross-checked the arithmetic and local searches with separate implementations. The [formal proof](../../lean/Conjectures/MajorityTournament.lean) uses Lean's kernel to check its certificates directly. This research submission awaits independent human review.

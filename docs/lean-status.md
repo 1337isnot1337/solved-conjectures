@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Majority three-coloring of finite tournaments
+
+**Complete Lean proof of the tournament case.** [The theorem](../lean/Conjectures/MajorityTournament.lean) gives a coloring with no violations and imposes no balance condition. The [verification guide](../research/majority-three-coloring/LEAN.md) gives the checks and the differences from the written calculation. The unrestricted digraph conjecture and a formal running-time bound are outside this result.
+
 ## Féray’s positive non-power words
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).

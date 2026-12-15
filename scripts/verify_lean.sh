@@ -27,6 +27,75 @@ PY
 trap 'rm -f "$verification_config"' EXIT
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.MajorityTournament.Basic
+  Conjectures.MajorityTournament.Order
+  Conjectures.MajorityTournament.Transport
+  Conjectures.MajorityTournament.Index
+  Conjectures.MajorityTournament.Padding
+  Conjectures.MajorityTournament.ReductionLow
+  Conjectures.MajorityTournament.ReductionPlan
+  Conjectures.MajorityTournament.ReductionCode
+  Conjectures.MajorityTournament.ReductionLayout
+  Conjectures.MajorityTournament.ReductionPartition
+  Conjectures.MajorityTournament.ReductionLocal
+  Conjectures.MajorityTournament.ReductionLift
+  Conjectures.MajorityTournament.ReductionTables
+  Conjectures.MajorityTournament.Reduction
+  Conjectures.MajorityTournament.RepairMask
+  Conjectures.MajorityTournament.RepairCheck
+  Conjectures.MajorityTournament.RepairEnumerate
+  Conjectures.MajorityTournament.RepairRows
+  Conjectures.MajorityTournament.RepairCounts
+  Conjectures.MajorityTournament.RepairAssignment
+  Conjectures.MajorityTournament.RepairReply
+  Conjectures.MajorityTournament.RepairSound
+  Conjectures.MajorityTournament.RepairLayout
+  Conjectures.MajorityTournament.RepairFinite
+  Conjectures.MajorityTournament.Repair
+  Conjectures.MajorityTournament.Blocks
+  Conjectures.MajorityTournament.Profile
+  Conjectures.MajorityTournament.Moments
+  Conjectures.MajorityTournament.Distribution
+  Conjectures.MajorityTournament.Score
+  Conjectures.MajorityTournament.Lanes
+  Conjectures.MajorityTournament.Certificates
+  Conjectures.MajorityTournament.CostData
+  Conjectures.MajorityTournament.CostBase
+  Conjectures.MajorityTournament.Transfer
+  Conjectures.MajorityTournament.Budget
+  Conjectures.MajorityTournament.Cost0A
+  Conjectures.MajorityTournament.Cost0B
+  Conjectures.MajorityTournament.Cost1A
+  Conjectures.MajorityTournament.Cost1B
+  Conjectures.MajorityTournament.Cost2A
+  Conjectures.MajorityTournament.Cost2B
+  Conjectures.MajorityTournament.CostCheck
+  Conjectures.MajorityTournament.TransferSum
+  Conjectures.MajorityTournament.LaneBasic
+  Conjectures.MajorityTournament.TailPrefix
+  Conjectures.MajorityTournament.ExpectedBudget
+  Conjectures.MajorityTournament.TailRow
+  Conjectures.MajorityTournament.Tail
+  Conjectures.MajorityTournament.Expected
+  Conjectures.MajorityTournament.Walk
+  Conjectures.MajorityTournament.Dynamic
+  Conjectures.MajorityTournament.LaneCompare
+  Conjectures.MajorityTournament.LaneProof
+  Conjectures.MajorityTournament.Stack
+  Conjectures.MajorityTournament.WalkDP
+  Conjectures.MajorityTournament.WalkIntervals
+  Conjectures.MajorityTournament.WalkRows
+  Conjectures.MajorityTournament.WeightData
+  Conjectures.MajorityTournament.RowChecks
+  Conjectures.MajorityTournament.HeadRow
+  Conjectures.MajorityTournament.Rows0
+  Conjectures.MajorityTournament.Rows1
+  Conjectures.MajorityTournament.Rows2
+  Conjectures.MajorityTournament.Rows3
+  Conjectures.MajorityTournament.Rows
+  Conjectures.MajorityTournament.WeightFacts
+  Conjectures.MajorityTournament.Weighted
+  Conjectures.MajorityTournament
   Conjectures.RuzsaUniformColoringDigits
   Conjectures.RuzsaBlocksHamming
   Conjectures.RuzsaBlocksNorm
