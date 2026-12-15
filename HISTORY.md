@@ -80,6 +80,10 @@ The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearl
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
 
+## 14 December 2026 — Random-order online bipartite matching
+
+The [nested hidden sets](results/random-order-online-matching/) give a certified upper bound below 0.8169. The [perfect-matching extension](results/random-order-online-matching/perfect.md) retains a bound below 0.8169 even for bounded degrees and logarithmic girth. This is an unranked partial result on [ProofAtlas 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals).
+
 ## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
 
 [Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
