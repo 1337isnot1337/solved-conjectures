@@ -1115,6 +1115,9 @@ jobs:
       - name: Check the earlier row rotations and carries for Erdős 66
         if: ${{ !contains(steps.scope.outputs.skip, ',v215,') }}
         run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
+      - name: Check binary near-transversals and connected affine lifts
+        if: ${{ !contains(steps.scope.outputs.skip, ',v522,') }}
+        run: python3 -I -B results/ryser-brualdi-stein/check.py
       - name: Check the rainbow rectangle counts for typical Latin squares
         if: ${{ !contains(steps.scope.outputs.skip, ',v216,') }}
         run: |

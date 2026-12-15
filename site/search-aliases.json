@@ -61,6 +61,7 @@
   "ulam-multiple-decompositions": ["Chung Erdos Graham", "U-decompositions", "simultaneous Ulam", "isomorphic subhypergraphs", "common edge partitions", "10.1016/0097-3165(82)90023-1"],
   "generalized-stars": ["generalised stars", "Bucic Draganic Sudakov Tran", "arXiv:2011.12944 Question 6.4", "branching degrees", "nested sunflowers", "10.1016/j.jctb.2021.06.010"],
   "erdos-616-local-transversals": ["Erdős problem 616", "Erdos 616", "Erdos Hajnal Tuza", "local constraints ensuring small representing sets", "10.1016/0097-3165(91)90074-Q", "covering number"],
+  "ryser-brualdi-stein": ["Ryser Brualdi Stein", "Latin squares", "partial transversal", "near transversal", "rainbow matching", "connected 2-plex", "binary extension", "ProofAtlas 491"],
   "erdos-810-typical-latin": ["Erdős problem 810", "Erdos 810", "Burr Erdős Graham Sós", "rainbow C4", "random Latin squares", "nearly induced matchings", "intercalates", "Sidorenko exponent"],
   "triangle-free-independence-ratio": ["Davies Jenssen Perkins Roberts", "DJPR Conjecture 1", "arXiv:1606.01043", "triangle-free graphs", "average independent set size", "maximum to mean ratio", "hard-core model", "large girth", "occupancy fraction"],
   "strong-colorability": ["Strong 2Δ-colorability", "strong colouring", "Aharoni Alon Haxell", "strong chromatic number", "partial independent transversals", "10.1007/s00493-007-2086-y", "1711.08214"],
