@@ -97,7 +97,7 @@ earlier leaf when a later vertex would spoil the induced tree.
 * [Scope, sources and checks](combs/README.md) · [Finite diagnostics](combs/check.py)
 * Earlier [comb or ladder proof](hasse/PROOF.md), [audit](hasse/AUDIT.md) and [tests](hasse/check.py)
 
-These are written results without independent review or Lean verification.
+The caterpillar supplement has an internal review by a second AI worker. The earlier arguments have author checks only. None of these results has Lean verification.
 The shift-witness Conjecture 1.11 and the [unrestricted Gyárfás–Sumner
 conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320)
 remain outside the conclusions.
