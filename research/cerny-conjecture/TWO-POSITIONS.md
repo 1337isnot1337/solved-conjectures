@@ -1,6 +1,6 @@
 # A sharp two-position bound for swaps and directed three-cycles
 
-Research checkpoint for [issue 2484](https://github.com/1337isnot1337/solved-conjectures/issues/2484), [ProofAtlas rank 270](https://www.proofatlas.ai/open-problems/#problem-cerny-conjecture-on-shortest-reset-words-of-synchronizing-automata). Partial result on Černý's conjecture.
+Reviewed partial result for [issue 2484](https://github.com/1337isnot1337/solved-conjectures/issues/2484), [ProofAtlas rank 270](https://www.proofatlas.ai/open-problems/#problem-cerny-conjecture-on-shortest-reset-words-of-synchronizing-automata). The general conjecture remains open.
 
 ## Statement
 
@@ -43,7 +43,9 @@ Otherwise take a path to $q$ of minimum **number of arcs** from a token in $Y\ca
 
 ### The only possible excess
 
-Suppose $d>0$. Every head of a cost-two arc points directly to $p$ in $D$. There are at most $r-d+1$ vertices pointing directly to $p$. They were all empty in $X$, and the shortest initial path has $d-1$ empty vertices at distances $0,2,3,\ldots,d-1$ from $p$ when $d\ge 2$ (only distance zero when $d=2$). For $d=1$ the bound follows just from emptiness. Hence
+Suppose $d>0$. If $d=1$, simply use $t\le h\le r=r-d+1$. In this case a vertex pointing to $p$ may already be occupied in $X$.
+
+For $d\ge 2$, every head of a cost-two arc points directly to $p$ in $D$. All vertices pointing to $p$ were empty in $X$, since otherwise $d$ would be at most one. Of the $d$ initial holes on the first shortest path, only its penultimate vertex can point to $p$. The remaining $d-1$ include $p$ itself. Thus at most $r-d+1$ vertices point to $p$. The cost-two arcs have distinct heads because the second path is simple. In both cases
 
 ```math
 t\le r-d+1,\qquad d+h+t\le 2r+1.
@@ -77,6 +79,6 @@ For $n=2m$ take the path transpositions and the letter $c$ sending $i$ to $\lcei
 
 The theorem concerns the actual letters available at unit cost. Merely generating a transitive group, or even the symmetric group, does not supply this routing argument. A longer cycle through $p$ can break the two-cost rule. For example, rotations alone cannot change the cyclic separation of a pair. No reduction of the general conjecture to the hypotheses above is known here.
 
-For the general question see [Volkov's survey](https://arxiv.org/html/2508.15655) and the [historical note](https://jalc.de/issues/2019/issue_24_2-4/pp-119-121.pdf). Compare [Zhu's transitive-group theorem](https://doi.org/10.4230/LIPIcs.FSTTCS.2024.34) with a restriction on letter ranks, [Thompson's regular-cluster approach](https://hexagonmath.org/pdf/2611.01512v1) requiring a regular action on the cluster, and [the pair digraph problem](https://arxiv.org/abs/1704.04047). The bound here varies with the number of holes. The search in [issue 2484](https://github.com/1337isnot1337/solved-conjectures/issues/2484) and additional searches on small supports, swaps and three-cycles did not identify this statement. The search is bounded.
+For the general question see [Volkov's survey](https://arxiv.org/html/2508.15655) and the [historical note](https://jalc.de/issues/2019/issue_24_2-4/pp-119-121.pdf). For the earlier pair-routing and synchronization theorem, see [Ruszil](https://doi.org/10.1007/978-3-031-33264-7_17) and the [detailed comparison](ROUTING-AUDIT.md#comparison-with-previous-results). Compare [Zhu's transitive-group theorem](https://doi.org/10.4230/LIPIcs.FSTTCS.2024.34) with a restriction on letter ranks, [Thompson's regular-cluster approach](https://hexagonmath.org/pdf/2611.01512v1) requiring a regular action on the cluster, and [the pair digraph problem](https://arxiv.org/abs/1704.04047). The bound here varies with the number of holes. The search in [issue 2484](https://github.com/1337isnot1337/solved-conjectures/issues/2484) and additional searches on small supports, swaps and three-cycles did not identify this statement. The search is bounded.
 
-Written argument and self-check only. The proof checks separately the empty component, the nonconsecutive shortcut and the two-hole case. There has been no independent review or Lean verification.
+This is a written proof. The [publication review](ROUTING-AUDIT.md) includes a separate check of the two-hole case and a [finite replay](check_two_positions.py). No external refereeing or Lean verification.
