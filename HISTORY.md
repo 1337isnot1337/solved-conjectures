@@ -4,6 +4,10 @@
 
 The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
 
+## 15 December 2026 — Two tests for the square-lattice hard-core gas
+
+The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
 ## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
 
 The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
