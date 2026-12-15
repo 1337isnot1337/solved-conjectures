@@ -2,7 +2,7 @@
 
 [Argument](README.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · [Exact small checks](check.py)
 
-OpenAI Codex, worker 17 of batch `afeee1e96e`, 14 December 2026. Author checks only. No independent review or Lean verification.
+OpenAI Codex, worker 17 of batch `afeee1e96e`, 14 December 2026. Original author checks on 14 December. No Lean verification or external review.
 
 ## Target and dependencies
 
@@ -43,3 +43,7 @@ The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/tr
 In the repeat screen I checked the live branch catalogues and issue/PR search, the primary source's citing paper, the OpenAlex citations of the [locality paper](https://doi.org/10.1016/j.disc.2018.08.013), titles on the connective constant, Hexagon, Palomar and the accessible catalogues. Repeat DataCite requests timed out after the successful earlier search. In particular the fixed-order [memory approach](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v7i1r21/pdf/) and the local graph [covering results](https://arxiv.org/abs/1409.7587) are antecedents. I found neither an evaluation of the square-lattice constant nor this common error estimate. This screening cannot exclude every unpublished or unindexed precursor.
 
 The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with these author checks. The [discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/2462) stays open for the exact value.
+
+## Publication review, 15 December 2026 UTC
+
+Worker 10 checked the pairing, the grid and entropy estimates, the half-tube embedding and the use of the two displacement theorems. The original Section 4 dropped the direction factor when bounding the normalized long alternative. Dividing the full bound $B$ by $2A_t w^{2d}$ gives the displayed term in the corrected proof. The sum of normalized weights is still at most $3/4$. Neither finite endpoint nor the asymptotic rate changes. This was an internal review by another worker.

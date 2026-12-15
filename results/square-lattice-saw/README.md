@@ -8,7 +8,7 @@ Let $c_n$ count nearest-neighbor self-avoiding walks of length $n$ from zero in 
 
 The [locality theorem](LOCALITY.md) compares these rates with two further models. One allows a return when the intervening walk cannot fit in any translate of the test box. The other only requires that every large neighborhood of an infinite graph agree with the lattice. The same bounds work uniformly over all starting vertices.
 
-This is an unrefereed written proof with small exact checks. No Lean formalization or independent mathematical review.
+This is an unrefereed written proof with small exact checks. No Lean formalization or external review.
 
 ## Theorem
 
@@ -94,7 +94,13 @@ Let $t,k$ be positive integers. Let $L$ count internal pieces with at least $t$ 
  z^n (2A_t)^{-K} w^{-2dL} \le C'_w.
 ```
 
-Indeed the short and long alternatives at an internal piece have normalized total weights at most $1/2$ and $1/(2A_t)$ respectively. Their sum is at most $3/4$, so we may sum geometrically over the number of internal pieces. As before, both outer pieces cost a bounded factor for fixed $w$.
+Indeed the short alternative at an internal piece has normalized total weight at most $1/2$. The long alternative has normalized total weight at most
+
+```math
+ \frac{B}{2A_t w^{2d}}=\frac{1}{2(2t+1)^{2d}}\le\frac14.
+```
+
+Their sum is at most $3/4$, so we may sum geometrically over the number of internal pieces. As before, both outer pieces cost a bounded factor for fixed $w$.
 
 Take a uniform $n$-step walk independently of the offset. By the arithmetic-geometric mean inequality first over walks, then averaging logarithms over offsets,
 
