@@ -285,13 +285,14 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
-    "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
+    "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
+    "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
     "Klotz’s logarithmic densities": "klotz-logarithmic-density",
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
