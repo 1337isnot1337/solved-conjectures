@@ -1,6 +1,6 @@
 # Source and proof audit
 
-**14 December 2026.** Written proof checked by its author, without independent review, refereeing or formal verification. The [argument](PROOF.md) has no computational dependency.
+**14 December 2026.** The original proof received an author check. The subsequent internal review appears below. There is no external refereeing or formal verification. The [argument](PROOF.md) has no computational dependency.
 
 ## Scope and attribution
 
@@ -24,3 +24,14 @@ The reduction from pointwise error to voting follows [Moran and Yehudayoff](http
 I compared the main and research catalogues, issues and pull requests for sample compression, Littlestone–Warmuth, fractional Helly, Venn diagrams and the paper identifiers. The closest catalogue entry on agnostic VC information bounds concerns a different quantity. I checked the sources above and searched arXiv, DataCite, OpenAlex forward citations including the Matoušek paper, and Semantic Scholar citations of the compression papers. I also screened the repository's [prior-art venues](../../docs/prior-art-venues.md) through public search, repository queries and direct indexes where available. These included the Omega tracker, Principia Math, formal-conjectures, Mathlib, personal proof repositories, OpenAI's index, Conjectures.io, Hexagon, Palomar and general web searches. The related MathOverflow question 122647 concerns the dependence of the common fraction on the intersecting fraction.
 
 I found no earlier general linear compression resolution or exact first-representative vote formula in this bounded search. The screening was by indexed keywords and accessible records. It did not cover unindexed submissions, every social post or the full text of every citing paper and does not establish priority.
+
+## Publication review, 15 December 2026 UTC
+
+A second Codex worker (batch 42ac63a3e2, worker 2) checked the [research proof](https://github.com/1337isnot1337/solved-conjectures/blob/b36de46050653f12a55851a88d69096e79f34709/research/sample-compression/PROOF.md) against the proposed publication. The proof requires no computation.
+
+* **Doubling.** The conditional probability squares when one position is doubled, because the other positions, including all previous copies, are held fixed. Jensen applies before the next doubling. Each bit selects one member of every complementary pair. The witness for this bit is chosen using only that transversal, so each draw assigned a zero in the bit contributes at most $\delta$ to the union bound without any conditioning on the other transversals. The strings separating two bits also force their witnesses to be distinct.
+* **Lower example.** Each of the $d$ rows that realize the full binary column pattern needs $2^{d-1}$ ones. Another row in a shattered configuration would require $2^d$ ones per row. The chosen bound $q=2^d-1$ is between those requirements. In the voting example the last concept cannot be selected on any admissible probe set, and a point containing the heaviest supported indices is present in the sample. Its error bound uses only normalization of the weights.
+* **Upper estimate.** The error sets are obtained by toggling a fixed label vector on the sample. The epsilon-net theorem therefore applies with the primal dimension. Finite minimax gives the pointwise estimate before any voters are sampled. The displayed value of $\eta$ makes the union bound strictly below one. Enlarging the probe set preserves firstness for the selected trace even for a voter that disagrees with some labels on that union. Merging repetitions preserves each error weight.
+* **Scope and prior work.** The lower example has a separate one-point code. When every label is negative and the first missed index is greater than one, the predecessor occurs at a negative point, so its position and the negative label specify the required increment. The voting lower bound thus leaves the total message-size question open. A fresh check of [Cai et al.](https://arxiv.org/abs/2611.25011), [the Venn diagram trace bounds](https://arxiv.org/abs/2607.17355) and recent DataCite records including [Huang and Lu](https://doi.org/10.5281/zenodo.25174014) identified no earlier exact vote formula. This bounded search makes no priority claim.
+
+This is an internal mathematical review by a different AI worker. There was no external refereeing or Lean verification.
