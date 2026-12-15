@@ -108,6 +108,10 @@ The [support-function criterion](results/fpp-limit-shapes/) characterizes the sh
 
 The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
 
+## 14 December 2026 — Locality of self-avoiding walk growth
+
+[Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
+
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 
 The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.

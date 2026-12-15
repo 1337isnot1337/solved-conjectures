@@ -294,6 +294,7 @@ STATUS_LABEL_SLUGS = {
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
