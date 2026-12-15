@@ -81,3 +81,11 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Exact square-splice batches](SQUARE-SPLICE-BATCH-OBSTRUCTION.md) are optimized by a perfect matching in the parity quotient. A triangle-free construction of unbounded toughness rules out a universal one-batch square-elimination rule, not square-free factors or Hamiltonicity themselves. Written self-audit only.
 
 [Private-cycle bypasses](PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) give spanning factors of prescribed minimum cycle length when local short-cycle incidence is bounded. In particular bounded four-cycle incidence gives a 2-connected spanning factor of degrees two or three at the stated toughness, not a Hamilton cycle. Written self-audit only.
+
+[Independent-fibre Hamiltonicity](INDEPENDENT-FIBRE-HAMILTON.md) proves Hamiltonicity and Hamilton-connectedness under a toughness bound for independent blow-ups with every fibre of size at least two. It also separates Hamiltonicity from bounded-degree deletion of all squares. Written self-audit only.
+
+[Simplicial singleton lifts](SIMPLICIAL-SINGLETON-LIFTS.md) allow arbitrarily many independent unit fibres with clique neighborhoods in the quotient of a 4-tough blow-up. The proof gives Hamilton cycles and prescribed-endpoint spanning paths, with an explicit limit of the all-leaves tree strategy. Written self-audit only.
+
+[Paired fibre linkage](PAIRED-FIBRE-LINKAGE.md) gives disjoint spanning paths between prescribed terminal pairs under width and toughness bounds, including bounded missing joins and a separator obstruction. Written self-audit only.
+
+[Per-interface robustness](FIBRE-CONNECTIVITY-RETENTION.md) gives a quantitative vertex-connectivity retention bound after induced path deletion and a sparse-support spanning linkage theorem with per-interface, rather than per-clone global, missing-edge budgets. Written self-audit only.
