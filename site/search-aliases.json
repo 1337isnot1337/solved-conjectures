@@ -143,6 +143,7 @@
   "erdos-86-ternary": ["Erdős problem 86", "Erdos 86", "hypercube Turán problem", "C4-free subgraphs", "four-cycle", "ternary tables", "0.515044"],
   "audenaert-norm-compression": ["Koenraad M. R. Audenaert", "arXiv:math/0702186", "10.1016/j.laa.2007.08.007", "On a Norm Compression Inequality for 2XN Partitioned Block Matrices", "Conjecture 1", "Schatten norm", "two block rows", "penalized corner completion", "trace norm equality", "four thirds"],
   "szymanski-almost-all": ["Szymanski", "Szymański", "bidirected hypercube", "permutation routing", "arc-disjoint paths", "Gu and Tamaki", "rearrangeability"],
+  "erdos-szekeres-ordered-cluster-profiles": ["Erdős problem 107", "Erdos Szekeres convex polygon", "happy ending problem", "cup and cap", "ordered clusters", "weighted obstructions"],
   "erdos-1075-triples": ["Erdős Problem 1075", "Erdos 837", "2/9", "jumping constant", "3-uniform hypergraphs", "hypergraph Lagrangian", "minimal witness", "Baber Talbot"],
   "erdos-1075-uniformity-four": ["Erdős Problem 1075", "Erdos 1075", "Erdős 837", "3/32", "1/256", "four-uniform hypergraphs", "jumping constant", "non-jump", "Lagrangian", "Turán density", "Qiyuan Gu"],
   "afkk-random-induced-subgraphs": ["AFKK", "Alon Friedgut Kalai Kindler", "random vertex sampling", "independence number", "arXiv:2208.06858", "Conjecture 2.9", "bounded blockers", "Conjecture 5.1"],

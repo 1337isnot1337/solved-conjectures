@@ -181,6 +181,14 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
 
+Check the [two-end count](../results/erdos-szekeres-ordered-cluster-profiles/ARBITRARY-SLOPES.md#4-comparing-the-masses) and [minimality arguments](../results/erdos-szekeres-ordered-cluster-profiles/WEIGHTED-OBSTRUCTIONS.md) against the [review](../results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md). To verify the 12-point example and 160,190 saturated pairs through capacity 128 run
+
+```sh
+python3 -I -B results/erdos-szekeres-ordered-cluster-profiles/check_slopes.py
+```
+
+The finite examples support the written proof. They give no asymptotic cutoff.
+
 ## Strict illumination from a nearly cubical projection
 
 [Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). Check the steep directions at collapsed fibers, the largest endpoint slope including the infinite case, the perturbation at each tied neighbor and the two opposite supporting planes. Reverse both edge and height before comparing slopes. The stability step uses compactness and the near-cube theorem of Livshyts and Tikhomirov. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2469#issuecomment-7718418283) checked the projection argument.

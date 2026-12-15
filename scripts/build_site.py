@@ -446,6 +446,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős–Szekeres convex polygon conjecture (partial)": "erdos-szekeres-ordered-cluster-profiles",
     "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",

@@ -4,6 +4,10 @@
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
 
+## 15 December 2026 — Convex polygons with arbitrary cluster slopes
+
+The [ordered-cluster supplement](results/erdos-szekeres-ordered-cluster-profiles/) allows splitting lines through the representative polygon for sufficiently large capacities. It also gives necessary conditions on a smallest weighted obstruction at each fixed capacity. The [review](results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md) corrects the count across the two ends of the circular order.
+
 ## 15 December 2026 — Two tests for the square-lattice hard-core gas
 
 The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
