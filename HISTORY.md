@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 
 [Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
@@ -64,6 +68,10 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
 
+## 14 December 2026 — Gyárfás–Sumner for caterpillars in two graph classes
+
+The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -71,6 +79,10 @@ The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-fact
 ## 14 December 2026 — Approximate characters in odd Latin squares
 
 The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
+
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
 
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
@@ -111,6 +123,10 @@ The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikv�
 ## 14 December 2026 — Locality of self-avoiding walk growth
 
 [Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
+
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
 
 ## 14 December 2026 — Local stability of the Gaussian tetrahedron
 

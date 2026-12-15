@@ -77,21 +77,27 @@ deleted. Those deletions need not preserve the original equality test.
 * [Source and verification record](shift/AUDIT.md)
 * [Finite checks for the two reductions](shift/check.py)
 
-## A comb or a ladder in Hasse diagrams
+## Full combs in Hasse diagrams
 
-For every fixed $`n\ge2`$, sufficiently high chromatic number forces
-an induced path with one extra leaf at every vertex or an induced
-ladder, with $`n`$ vertices on the spine or each rail. Both contain
-every caterpillar obtained by adding one leaf at each of any
-nonconsecutive spine positions. This answers that case of
-[Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9).
-The case of an arbitrary excluded tree in Hasse diagrams remains open.
+For every fixed path length, sufficiently high chromatic number forces
+an induced path with one extra leaf at **every vertex**, including
+consecutive positions. This gives every caterpillar of maximum degree
+at most three. The case of an arbitrary excluded tree in
+[Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9)
+remains open.
 
-* [Proof using shift labels](hasse/PROOF.md)
-* [Source, scope and audit](hasse/AUDIT.md)
-* [Tests of the two path arguments](hasse/check.py)
+For graphs that map to a shift graph, **every fixed caterpillar** is
+forced, with no restriction on how many vertices receive the same
+pair of labels. The proof covers multiple leaves per position in this
+case. The [coloring lemma](combs/COLORING.md) controls differences of
+unions of neighborhoods. In a Hasse diagram the proof switches to an
+earlier leaf when a later vertex would spoil the induced tree.
 
-These are written results without independent review or Lean verification.
+* [Proofs of the three caterpillar results](combs/PROOF.md)
+* [Scope, sources and checks](combs/README.md) · [Finite diagnostics](combs/check.py)
+* Earlier [comb or ladder proof](hasse/PROOF.md), [audit](hasse/AUDIT.md) and [tests](hasse/check.py)
+
+The caterpillar supplement has an internal review by a second AI worker. The earlier arguments have author checks only. None of these results has Lean verification.
 The shift-witness Conjecture 1.11 and the [unrestricted Gyárfás–Sumner
 conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320)
 remain outside the conclusions.
@@ -102,7 +108,7 @@ remain outside the conclusions.
 If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
 and cite the [edge-stable proof](edge-stable/PROOF.md),
 [geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md),
-[shift-subgraph proof](shift/PROOF.md) or [Hasse diagram proof](hasse/PROOF.md)
+[shift-subgraph proof](shift/PROOF.md) or [Hasse diagram proof](combs/PROOF.md)
 you used. For the Hasse result credit OpenAI Codex and Cinna Davis.
 Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
 the line, sphere and Hasse diagram questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
