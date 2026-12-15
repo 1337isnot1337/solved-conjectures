@@ -32,6 +32,10 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## Conforti–Cornuéjols replication in rank three
+
+The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+
 ## Tuza’s conjecture: single-spine triangles
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
