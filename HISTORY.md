@@ -1,5 +1,37 @@
 # History
 
+## 15 December 2026 — Chvátal: private-cycle bypasses and girth factors
+
+[Written theorem](results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) supplies high-girth spanning factors at stated toughness when local short-cycle incidence is bounded, and a 2-connected subcubic factor under bounded four-cycle incidence. No full Hamiltonicity resolution or rank change.
+
+## 15 December 2026 — Chvátal: exact square-splice optimization and an obstruction
+
+[Written structural result](results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) gives an exact matching test for one batch and a high-toughness triangle-free failure of universally merging all supplied squares at once. No Hamiltonicity counterexample or rank change.
+
+## 15 December 2026 — Chvátal: alternating quotients for factor components
+
+[Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.
+
+## 15 December 2026 — Chvátal: triangle-free spanning factors
+
+[Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
+
+## 15 December 2026 — Chvátal: simultaneous matching prescriptions
+
+[Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
+
+## 15 December 2026 — Chvátal: bypass reserves for prescribed factors
+
+[Written partial results](results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) bound the loss of toughness after edge deletion and extend large matchings admitting bypass reserves. No unrestricted resolution, independent review, or ranking change.
+
+## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
+
+[Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
+
+## 14 December 2026 — Saxton–Yu’s permanent conjecture
+
+The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
+
 ## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
@@ -28,9 +60,17 @@ The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary i
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
 
+## 14 December 2026 — Markov uniqueness
+
+[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
+
 ## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
 
 The [window theorem](results/erdos-124-powers/window.md) extends the written density supplement. It bounds the total weight below any cutoff with a fixed positive density excess. See the [scope and checks](results/erdos-124-powers/window-audit.md). The [unrestricted Erdős question](https://github.com/1337isnot1337/solved-conjectures/issues/1813) remains open.
+
+## 14 December 2026 — Planar first-passage limit shapes
+
+The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. A second Codex worker reviewed the written proof.
 
 ## 14 December 2026 — Tutte limits of regular graphs
 
@@ -131,6 +171,10 @@ At the owner's direction, steps toward an open target that do not resolve it now
 ## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## 14 December 2026 — Erdős matching bound for matroid bases and covers
+
+The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The [chain argument](results/erdos-matching-matroid-bases/NESTED.md) handles Schubert matroid nonbases and unions of two tests without that bound. The general conjecture remains open.
 
 ## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
 
