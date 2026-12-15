@@ -61,3 +61,5 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 [Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) extends the integral mixed-shore theorem to every finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
 
 [Incomplete root interfaces](INCOMPLETE-MIXED-SHORE-INTERFACES.md): toughness 2+d suffices when each shore vertex misses at most d vertices of its own root boundary, with the stated local path-cover charge. The unrestricted conjecture remains open.
+
+[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. No general resolution or independent review.
