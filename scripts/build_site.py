@@ -298,6 +298,7 @@ STATUS_LABEL_SLUGS = {
     "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
+    "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
     "Square-lattice connective constant": "square-lattice-saw",
