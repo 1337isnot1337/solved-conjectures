@@ -4,6 +4,14 @@
 
 The [existing partial entry](results/rota-flag-block-tilings/) now includes an [arbitrary-matroid repetition bound](results/rota-flag-block-tilings/TRANSVERSAL-REPAIR.md), [joint completion for every prescribed cycle of missing pairs](results/rota-flag-block-tilings/TWO-ROW-COMPLETION.md) and [a Hall repair](results/rota-flag-block-tilings/HALL-REPAIR.md). The [review](results/rota-flag-block-tilings/REPAIR-AUDIT.md) distinguishes sequential arrivals and records finite checks. [The one-copy problem](https://github.com/1337isnot1337/solved-conjectures/issues/298) remains open. The ranked catalogue is unchanged.
 
+## 15 December 2026 — Shannon capacity and finite product tests
+
+The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
+
+## 15 December 2026 — Signed triples in trifferent codes
+
+The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
@@ -23,6 +31,10 @@ The [prescribed-start classification](results/transitive-expander-cutoff/) ident
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
 [Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
+## 15 December 2026 — Paths in Harary’s edge reconstruction problem
+
+The [path and spectral tests](results/edge-reconstruction/) constrain hypothetical pairs with the same edge deck. The [scope correction](results/edge-reconstruction/AUDIT.md) identifies a missing completion in the broader dichotomy.
 
 ## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
 

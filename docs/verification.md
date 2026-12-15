@@ -6,6 +6,10 @@
 
 Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
 
+## Trifference and the weighted fourth moment
+
+Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -48,6 +52,10 @@ The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md
 
 Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
 
+## Shannon capacity and the limits of finite product tests
+
+The [review](../results/shannon-capacity/AUDIT.md) checks the [promise reduction](../results/shannon-capacity/INITIAL-POWERS.md), the [consecutive comparisons](../results/shannon-capacity/PRODUCT-TESTS.md), [binary splits](../results/shannon-capacity/ALL-SPLITS.md), [growing test orders](../results/shannon-capacity/GROWING-TESTS.md) and [finite witness bounds](../results/shannon-capacity/FINITE-CERTIFICATES.md). The capacity criterion uses a disjoint-union identity. The general converse from the research draft is excluded. The proofs require no numerical verifier.
+
 ## Relay channels, initial slope and exponential converse
 
 The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and the exponential converses with [one auxiliary](../results/relay-initial-slope/EXPONENT.md) and [two auxiliaries](../results/relay-initial-slope/TWO-AUXILIARIES.md) are analytic. The latter uses causal coupling after conditioning on correct decoding. The proofs have no computational dependency. A [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) by another Codex worker checked all three arguments.
@@ -73,6 +81,10 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
 
 ## GNRS conjecture for edge sums
 

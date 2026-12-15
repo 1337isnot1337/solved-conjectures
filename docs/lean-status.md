@@ -4,6 +4,10 @@
 
 The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
 
+## Trifference and the weighted fourth moment
+
+The [weighted estimate](../results/trifference/) has a [written review](../results/trifference/REVIEW.md) and finite checks. There is no Lean formalization.
+
 ## Hadamard conjecture: sparse cut certificates and compression
 
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
@@ -68,6 +72,10 @@ The [profile classification and cover transfer](../results/transitive-expander-c
 
 The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). There is no Lean formalization.
 
+## Shannon capacity and the limits of finite product tests
+
+The [reduction and finite test bounds](../results/shannon-capacity/) have written proofs and an [internal review](../results/shannon-capacity/AUDIT.md). There is no Lean formalization.
+
 ## Relay channels, initial slope and exponential converse
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
@@ -87,6 +95,10 @@ The [binary extension theorem and affine transfer](../results/ryser-brualdi-stei
 ## Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
 
 ## GNRS conjecture for edge sums
 
