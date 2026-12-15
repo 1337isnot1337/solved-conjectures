@@ -1,5 +1,29 @@
 # History
 
+## 15 December 2026 — Chvátal: simplicial singleton lifts
+
+[A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: Hamilton-connected independent blow-ups
+
+[Written theorem](results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) establishes Hamiltonicity and prescribed Hamilton path endpoints under toughness of the blow-up with independent fibres of size at least two. It also shows that arbitrarily tough triangle-free Hamiltonian graphs can force unbounded-degree square deletion. No unrestricted result or rank change.
+
+## 15 December 2026 — Chvátal: private-cycle bypasses and girth factors
+
+[Written theorem](results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) supplies high-girth spanning factors at stated toughness when local short-cycle incidence is bounded, and a 2-connected subcubic factor under bounded four-cycle incidence. No full Hamiltonicity resolution or rank change.
+
+## 15 December 2026 — Chvátal: exact square-splice optimization and an obstruction
+
+[Written structural result](results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) gives an exact matching test for one batch and a high-toughness triangle-free failure of universally merging all supplied squares at once. No Hamiltonicity counterexample or rank change.
+
+## 15 December 2026 — Chvátal: alternating quotients for factor components
+
+[Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.
+
+## 15 December 2026 — Chvátal: triangle-free spanning factors
+
+[Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
+
 ## 15 December 2026 — Chvátal: simultaneous matching prescriptions
 
 [Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
@@ -116,6 +140,10 @@ At the owner's direction, steps toward an open target that do not resolve it now
 
 [Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
 
+## 14 December 2026 — Fourier entropy and monomial incidence
+
+The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.md) bounds Fourier entropy by a constant times influence for every fixed forbidden complete bipartite incidence graph. This removes the ordering and fresh-variable conditions from the linear hypergraph case. The [Friedgut–Kalai conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2389) remains open. Written proof with [identity checks and internal review](results/fei-gated-phase-extensions/incidence/AUDIT.md). No Lean verification.
+
 ## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
@@ -155,6 +183,10 @@ The [classification](results/relay-initial-slope/) gives a criterion for unit sl
 ## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## 14 December 2026 — Erdős matching bound for matroid bases and covers
+
+The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The [chain argument](results/erdos-matching-matroid-bases/NESTED.md) handles Schubert matroid nonbases and unions of two tests without that bound. The general conjecture remains open.
 
 ## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
 
@@ -231,6 +263,10 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 ## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
 
 [Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration. [Quota bounds and equality](results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes.
+
+## 14 December 2026 — Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md) classifies equality for arbitrary interval fibers over a parallelotope, including singleton corner fibers. In every fixed dimension $d\ge 3$, if a projection along a line is sufficiently close to a parallelotope in affine coordinates, $2^d-1$ directions suffice unless the body is a parallelotope. This supplements the existing unranked [illumination entry](results/illumination-smooth-planar-products/). [The general problem](https://github.com/1337isnot1337/solved-conjectures/issues/363) remains open.
 
 ## 14 December 2026 — Exact mixed-product illumination
 
