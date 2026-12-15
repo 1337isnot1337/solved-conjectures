@@ -1,6 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
-let seed = 491, tested = 0, matchings = 0, cuts = 0;
+let seed = 491, tested = 0, matchings = 0, cuts = 0, colorTests = 0;
 function rand(n) { seed ^= seed << 13; seed ^= seed >>> 17; seed ^= seed << 5; return (seed >>> 0) % n; }
 function components(A, mask) {
   let c = 0;
@@ -57,7 +57,26 @@ for (let trial = 0; trial < 950; ++trial) {
   if(matching) {
     assert(leq(min([n-2,2],[t[0]*q,2*(q+1)*t[1]]),actual)); ++matchings;
   }
+  const col = Array(n).fill(-1), d = Array(n).fill(0);
+  for (const [u,v] of F) { ++d[u]; ++d[v]; }
+  for (let u = 0; u < n; ++u) {
+    const blocked = new Set();
+    for (const [x,y] of F) {
+      const v = x === u ? y : y === u ? x : -1;
+      if (v >= 0 && col[v] >= 0) blocked.add(col[v]);
+    }
+    let i = 0;
+    while (blocked.has(i)) ++i;
+    col[u] = i;
+  }
+  assert(F.every(([u,v]) => col[u] !== col[v]));
+  const r = Math.max(2, 1+Math.max(...col)), delta = Math.max(...d);
+  const colored = min([q*t[0], r*(q+1)*t[1]], [n-r*delta,r]);
+  if (colored[0] > 0) {
+    assert(leq(colored,actual)); ++colorTests;
+  }
   ++tested;
 }
+console.log("Color-aware bypass toughness: "+colorTests+" positive exact fixture bounds.");
 console.log("Bypass toughness: "+tested+" graph fixtures ("+matchings+
   " matching prescriptions), "+cuts+" residual vertex-cut comparisons.");
