@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "searles-counterexample": ExternalCredit(
+        "@farilyaz",
+        f"{REPOSITORY}/pull/1312",
+        "The contributor supplied the counterexample, proof and integer certificate.",
+    ),
     "babson-steingrimsson-integrality": ExternalCredit(
         "@NSXSHINOBI",
         f"{REPOSITORY}/pull/1268",
@@ -300,6 +305,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Searles’ Fibonacci conjecture": "searles-counterexample",
     "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",

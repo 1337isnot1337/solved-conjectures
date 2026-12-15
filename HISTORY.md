@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — An eight-atom counterexample to Searles’ conjecture
+
+[@farilyaz’s certificate](results/searles-counterexample/) from [#1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312) gives 35 representable flips and 35 facets where the formula predicts 34. The [review](results/searles-counterexample/PUBLICATION-REVIEW.md) checks the original submission and gives an independent check of all 35 walls. The two maxima need not be determined to refute their predicted values.
+
 ## 15 December 2026 — Signed triples in trifferent codes
 
 The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.

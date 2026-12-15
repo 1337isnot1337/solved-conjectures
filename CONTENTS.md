@@ -456,6 +456,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | The unique spectral maximizer also attains the exact edge maximum for $`K_{r+1}`$-free graphs requiring at least $`r+k`$ colors when $`k\ge2`$, $`3r\ge4k`$ and the order is sufficiently large for fixed parameters. An algorithm gives the eventual spectral maximizers for every fixed chromatic lower bound. | ⬜ Not formalized | [Structure](results/chromatic-turan-second-layer/STRUCTURE.md) · [Edge theorem](results/chromatic-turan-second-layer/PROOF.md) · [Spectral theorem](results/chromatic-turan-second-layer/SPECTRAL.md) · [Path extension](results/chromatic-turan-second-layer/PATHS.md) · [Checks](results/chromatic-turan-second-layer/REVIEW.md) |
 
+## Comparative probability orders
+
+| Result | Finding | Lean | Evidence |
+| :--- | :--- | :---: | :--- |
+| [Searles’ Fibonacci conjecture](results/searles-counterexample/) | An eight-atom order has 35 flippable pairs and 35 chamber facets, exceeding the predicted 34 for both maxima. [@farilyaz](https://github.com/farilyaz) supplied the proof and integer certificate. | Not formalized | [Proof](results/searles-counterexample/PROOF.md) · [Review](results/searles-counterexample/PUBLICATION-REVIEW.md) · [Flip check](results/searles-counterexample/verify.py) · [Wall check](results/searles-counterexample/check_walls.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |

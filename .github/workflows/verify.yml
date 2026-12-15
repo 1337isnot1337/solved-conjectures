@@ -77,6 +77,11 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check Searles flips and comparison walls
+        if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
+        run: |
+          python3 -I -B results/searles-counterexample/verify.py
+          python3 -I -B results/searles-counterexample/check_walls.py
       - name: Check trifference projections and the weighted polynomial transfer
         if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
         run: |
