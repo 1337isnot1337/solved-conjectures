@@ -894,7 +894,6 @@ jobs:
         run: |
           python3 results/erdos-761-orientations/checks/check-forbidden-colour-record.py
           python3 results/erdos-761-orientations/recursive/check_covers.py
-          python3 results/erdos-761-orientations/recursive/check_nested.py
       - name: Check the shutout risk updates and Breaker strategy
         if: ${{ !contains(steps.scope.outputs.skip, ',v174,') }}
         run: python3 results/cioba-savvas-shutout-number/verify.py
@@ -1130,6 +1129,7 @@ jobs:
         run: |
           python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
           python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+          python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
       - name: Check signed interpolation and Tutte growth identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v503,') }}
         run: python3 -I -B results/random-cluster-regular/check.py
