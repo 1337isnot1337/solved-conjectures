@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: bypass reserves for prescribed factors
+
+[Written partial results](results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) bound the loss of toughness after edge deletion and extend large matchings admitting bypass reserves. No unrestricted resolution, independent review, or ranking change.
+
 ## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
 
 [Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
