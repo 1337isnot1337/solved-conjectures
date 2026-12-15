@@ -8,6 +8,10 @@ The [weighted fourth moment](results/trifference/) improves a signed-triple esti
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
 
+## 15 December 2026 — Integral strong edge coloring
+
+The [partial results on Erdős–Nešetřil](results/erdos-nesetril/) give size bounds under a preprint input and separate degree reductions via center deletions. The [review](results/erdos-nesetril/AUDIT.md) records the scope and an independent Graph Atlas replay.
+
 ## 15 December 2026 — Two tests for the square-lattice hard-core gas
 
 The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.

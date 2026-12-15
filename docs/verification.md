@@ -78,6 +78,16 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## Erdős–Nešetřil conjecture
+
+Check the [reciprocal clique lemma and center counts](../results/erdos-nesetril/PROOF.md) with the [input and review notes](../results/erdos-nesetril/AUDIT.md). For the Graph Atlas examples use Python 3.12 and NetworkX 3.7.
+
+```sh
+python3 -B results/erdos-nesetril/verify.py
+```
+
+The replay covers 1,253 host graphs through order seven. The size theorem relies on Peng and Wu’s reciprocal inequality. This script does not replay their certificate.
+
 ## Harary’s edge reconstruction conjecture
 
 Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.

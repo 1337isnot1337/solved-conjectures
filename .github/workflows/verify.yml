@@ -65,6 +65,11 @@ jobs:
       - name: Check Saxton–Yu coefficient identities and essential cube covers
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 -I -B results/saxton-yu/check.py
+      - name: Check strong coloring inequalities on the Graph Atlas
+        if: ${{ !contains(steps.scope.outputs.skip, ',v561,') }}
+        run: |
+          python3 -m pip install networkx==3.7
+          python3 -B results/erdos-nesetril/verify.py
       - name: Check square-lattice disagreement and insertion identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v553,') }}
         run: |
