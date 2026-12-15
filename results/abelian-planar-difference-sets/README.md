@@ -1,5 +1,7 @@
 # Numerical multipliers of abelian planar difference sets
 
+**Lean status:** none.
+
 **Partial results on the prime-power conjecture.** The number of distinct orders through $X$ that admit a noncyclic group of numerical multipliers is [bounded](noncyclic.md) by $X^{3/5+o(1)}$. If the Sylow 3-subgroup is noncyclic, [the bound improves](counting.md) to $O(X^{1/3}\log X)$. Every numerical multiplier group [has at most nine elements with cube one](rank.md). The point group may be any finite abelian group. The case of cyclic numerical multiplier groups remains open.
 
 A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
