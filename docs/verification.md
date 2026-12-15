@@ -4041,3 +4041,7 @@ The same entry point runs the recursive clique-separator allocation budget repla
 ### Chvátal: laminar cut transfers and prescribed forests
 
 [Factor transfer](../results/chvatal-toughness/LAMINAR-TWO-FACTOR-TRANSFER.md), [linear-forest extension](../results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md), and the [bounded replay](../results/chvatal-toughness/check_laminar_two_factor_transfer.js). The direct replay checks the subdivided-prism blossom obstruction, matching-deletion bookkeeping and representative selections; it is not an independent mathematical review or Lean verification.
+
+### Chvátal: bypass resilience and prescribed factors
+
+[Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
