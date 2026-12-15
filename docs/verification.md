@@ -32,6 +32,10 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## Conforti–Cornuéjols replication in rank three
+
+The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+
 ## Tuza’s conjecture: single-spine triangles
 
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
@@ -4142,7 +4146,7 @@ The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_wi
 
 ### Chvátal: integral mixed shores and fractional endpoints
 
-[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. No Lean or independent review of these new proofs.
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. The [internal review](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the order restriction on the recursive theorem. No Lean verification.
 
 The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.
 

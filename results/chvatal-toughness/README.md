@@ -56,13 +56,13 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 
 [Six-reserve separator theorem](SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md): for integer t≥12, width q≤2t+1 and incidence excess D≤6t−1, a connected even assignment exists in the balanced complete-interface model without any terminal-size restriction. The model assumptions remain essential to this proof. [Audit](SIX-RESERVE-AUDIT.md): no independent review or Lean.
 
-[Mixed-shore Hamiltonicity and prescribed ends](MIXED-CLIQUE-SEPARATOR-SHORES.md) apply at a clique separator with complete interfaces, allowing chordal and induced-2K2-free shores to mix. [Fractional Hamilton paths with prescribed ends](FRACTIONAL-PRESCRIBED-PATHS.md) apply to arbitrary 2-tough graphs using the cited chordal theorem, but are not integral. [Audit and scope](ENDPOINT-TRANSFERS-AUDIT.md).
+[Mixed-shore Hamiltonicity and prescribed ends](MIXED-CLIQUE-SEPARATOR-SHORES.md) apply at a clique separator with complete interfaces, allowing chordal and induced-2K2-free shores to mix. [Fractional Hamilton paths with prescribed ends](FRACTIONAL-PRESCRIBED-PATHS.md) exist in every 2-tough graph of order at least three by the cited chordal theorem and the fractional transfer. The proof gives fractional feasibility. [Audit and scope](ENDPOINT-TRANSFERS-AUDIT.md).
 
-[Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) extends the integral mixed-shore theorem to every finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
+[Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) gives Hamiltonicity at toughness two for graphs of order at least three in the recursive class, at any finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
 
 [Incomplete root interfaces](INCOMPLETE-MIXED-SHORE-INTERFACES.md): toughness 2+d suffices when each shore vertex misses at most d vertices of its own root boundary, with the stated local path-cover charge. The unrestricted conjecture remains open.
 
-[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. No general resolution or independent review.
+[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. The [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) covers these five endpoint and stitching arguments. The full conjecture remains open.
 
 [Leaf sponsorship](LEAF-SUPPORTED-INCOMPLETE-INTERFACES.md) removes depth and branching-rank dependence under explicit conditions. [Nonclique sponsored separators](LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) also allow missing edges within the separator, with a matching-preserving closure and a branch-proportional missing-degree corollary. Written partial results only, not independently reviewed.
 
