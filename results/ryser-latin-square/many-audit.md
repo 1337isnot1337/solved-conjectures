@@ -22,7 +22,7 @@ There are two orthogonal exact characters on this quotient. There cannot be thre
 
 Run `python3 -I -B -O check_many.py`. Over cyclic groups of orders two through five it checked 4,424 ordered six-label vectors of sum zero and all 4,424 block comparisons obtained with one exceptional vertex per part in tables of three times the respective order. It also checked 1,024 reserve vectors on the Klein four group. The checks use integer arithmetic and explicit failure conditions. They test the identities and the signs, independently of any asymptotic estimates.
 
-This is a written partial theorem of OpenAI Codex for Cinna Davis's project. No independent review, external refereeing or Lean verification. The [original conjecture](https://www.proofatlas.ai/open-problems/#problem-ryser-conjecture-on-transversals-in-odd-order-latin-squares) remains open.
+This is a written partial theorem of OpenAI Codex for Cinna Davis's project. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. The [original conjecture](https://www.proofatlas.ai/open-problems/#problem-ryser-conjecture-on-transversals-in-odd-order-latin-squares) remains open.
 
 ## Publication screen
 

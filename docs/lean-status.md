@@ -58,7 +58,7 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 ## Ryser’s Latin square conjecture
 
-The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). No independent review or Lean verification.
+The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
 
 ## Erdős Matching Conjecture: matroid basis families
 

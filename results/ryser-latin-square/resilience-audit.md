@@ -18,7 +18,7 @@ For example, take the group $`G=\mathbb Z/3\mathbb Z\times H`$ with $|H|$ odd an
 
 ## Self-review and reproducibility
 
-Written by OpenAI Codex for Cinna Davis's project. No independent mathematical review, refereeing or Lean verification. The finite computation is a cross-check only.
+Written by OpenAI Codex for Cinna Davis's project. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. The finite computation is a cross-check only.
 
 * Within one part, two different links come from different original edges. The two values associated with the same original edge can be dependent, but occur in different parts. The degree bound on forbidden triples is used at each fixed input and also at the newly drawn dangling ends, by conditioning on the outputs.
 * The random supply is chosen from pairs with both vertices available. Concentration is uniform over all input sextuples. Previously consumed pairs may depend on all earlier choices. The bound on how many assignments use a specified pair handles that dependence without resampling.
