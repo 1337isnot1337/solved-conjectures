@@ -68,6 +68,10 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
 
+## 14 December 2026 — Gyárfás–Sumner for caterpillars in two graph classes
+
+The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
+
 ## 14 December 2026 — Stability for graph packing
 
 The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
@@ -83,6 +87,10 @@ For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of tw
 ## 14 December 2026 — Two summands in the Erdős similarity conjecture
 
 The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
+
+## 14 December 2026 — Edge sums in the GNRS conjecture
+
+The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.
 
 ## 14 December 2026 — Random-order online bipartite matching
 
