@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
 ## 14 December 2026 — Unused Lean certificates moved to a release
 
 The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
