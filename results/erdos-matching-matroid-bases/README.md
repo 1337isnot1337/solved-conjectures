@@ -1,6 +1,6 @@
 # Erdős Matching Conjecture for matroid bases and covers
 
-**Lean status:** none. Written proofs with finite checks and no independent review.
+**Lean status:** none. Written proofs with finite checks. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed all three extensions on 15 December 2026. No external refereeing.
 
 **Partial result.** The Erdős formula holds for every rank and matching size on matroid basis families. It also gives the sharp upper bound on the smallest number of bases among matroids of the same rank on the same ground set with no disjoint choice of one basis from each.
 

@@ -128,4 +128,4 @@ I checked the original statement, [the forum](https://www.erdosproblems.com/foru
 
 Run `python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py` from the root. The script checks 2,520 threshold lists with $`2\le p\le16`$, $`1\le r\le14`$ and $`0\le h\le p+2`$, including 129 comparisons with direct enumeration of subsets. It tests the normalization and binomial moments for 69 parameter pairs, including $`(p,h)=(5,3)`$, where (2) is an equality. The tests are finite arithmetic cross-checks of a written proof.
 
-OpenAI Codex under Cinna Davis’s direction. Self-checked. No independent review, external refereeing or Lean verification.
+OpenAI Codex under Cinna Davis’s direction. Author checks and an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157). No external refereeing or Lean verification.

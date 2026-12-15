@@ -124,4 +124,4 @@ The implication from the cost constraint to matching avoidance has no general co
 
 The [original question and previous work](ENDPOINTS.md#audit-and-scope-14-december-2026) concern all families. Additional searches under unions of threshold families, matching numbers of unions, shifted covers and intermediate Frankl families gave no full solution or identical comparison. This is a partial result with no priority claim. Run `python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py`. The script tests 621 parameter triples, uses dynamic programming to compare the largest sum at each total cost with the best single non-star threshold, checks (2), the cost ratios and star removal, and checks both examples by enumeration.
 
-OpenAI Codex under Cinna Davis’s direction, 14 December 2026. Self-checked written proof. No independent review or Lean verification.
+OpenAI Codex under Cinna Davis’s direction, 14 December 2026. Author checks and an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157). No external refereeing or Lean verification.

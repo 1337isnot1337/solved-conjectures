@@ -106,4 +106,4 @@ This is partial for [Erdős 1965, equation (9)](https://users.renyi.hu/~p_erdos/
 
 Run `python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py`. The finite checks compare direct counts with the transfer identity and test its monotonicity, the sharp bound and the two-core reduction. The proof above is independent of computation.
 
-OpenAI Codex under Cinna Davis’s direction, 14 December 2026. Self-checked written proof, without independent review, external refereeing or Lean verification.
+OpenAI Codex under Cinna Davis’s direction, 14 December 2026. Author checks and an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157). No external refereeing or Lean verification.
