@@ -34,7 +34,7 @@ The [window theorem](results/erdos-124-powers/window.md) extends the written den
 
 ## 14 December 2026 — Planar first-passage limit shapes
 
-The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. The proof is written and self-audited.
+The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. A second Codex worker reviewed the written proof.
 
 ## 14 December 2026 — Tutte limits of regular graphs
 
