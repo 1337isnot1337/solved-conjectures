@@ -285,7 +285,7 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
-    "Binary symmetric channel reliability": "bsc-reliability",
+    "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
@@ -297,6 +297,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
     "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",
     "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Binary symmetric channel reliability": "bsc-reliability",
     "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
     "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
