@@ -48,7 +48,13 @@ Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Proof and audit](../results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+
+```sh
+python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
+```
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
@@ -1695,6 +1701,16 @@ Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two inde
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
+
+## Markov uniqueness conjecture
+
+Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
+
+```sh
+python3 results/markov-uniqueness/check_power.py
+```
+
+The script checks polynomial identities, both signs in the division argument and numerical constants. The inequalities have a written proof. The full conjecture remains open.
 
 ## Primitivity of generalized doubly nonnegative matrices
 
@@ -3758,6 +3774,10 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The limiting assertions rest on the written proofs. No Lean verification.
 
+## Realizable limit shapes in planar first-passage percolation
+
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+
 ## Féray’s cycle limits for positive non-power words
 
 Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
@@ -4041,3 +4061,23 @@ The same entry point runs the recursive clique-separator allocation budget repla
 ### Chvátal: leaf sponsorship and nonclique separators
 
 [Written proof and scope](../results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) and [core replay](../results/chvatal-toughness/check_leaf_sponsored_nonclique.js). The existing Chvátal replay entry runs this explicit protected-cycle and budget check. No independent mathematical review or Lean formalization.
+
+### Chvátal: laminar cut transfers and prescribed forests
+
+[Factor transfer](../results/chvatal-toughness/LAMINAR-TWO-FACTOR-TRANSFER.md), [linear-forest extension](../results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md), and the [bounded replay](../results/chvatal-toughness/check_laminar_two_factor_transfer.js). The direct replay checks the subdivided-prism blossom obstruction, matching-deletion bookkeeping and representative selections; it is not an independent mathematical review or Lean verification.
+
+### Chvátal: bypass resilience and prescribed factors
+
+[Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
+
+[Color-aware bypass resilience](../results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) extends the exact-cut fixture replay in the same package. The proof is written only and does not assert a connected factor.
+
+### Chvátal: triangle-free spanning factors
+
+[Absolute toughness partial theorem](../results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md), [nonuniform cap transfer](../results/chvatal-toughness/CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md), and [finite arithmetic replay](../results/chvatal-toughness/check_triangle_free_factor_charges.js). The proof uses Hartvigsen's min-max criterion as a cited theorem, not an independent review of it. No Lean or independent mathematical review.
+
+[Alternating factor quotients](../results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) have a written proof and [finite exact parity replay](../results/chvatal-toughness/check_alternating_factor_quotients.js). No Lean or independent mathematical review.
+
+[Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
+
+[Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
