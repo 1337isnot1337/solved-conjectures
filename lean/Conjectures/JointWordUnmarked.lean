@@ -16,9 +16,10 @@ variable {I A : Type*} [Fintype I] [Fintype A]
     {c : Circuits I A} {target : A → Bool} {len : I → ℕ} {s : c.Starts}
     (ht : ∀ a, target (c.flip a) = !target a)
 
-theorem Roots.finite_cuts (h : c.Roots len) (S : Finset I) (hs : ∀ i ∈ S, s.base i = i) :
-    h.FiniteCuts ht S := by
-  intro t hsub b G
+theorem Roots.absolute_cuts (h : c.Roots len) (t : Finset I) (hs : ∀ i ∈ t, s.base i = i)
+    (b : {z // target z = true}) (G : I → RankTest) :
+    Tendsto (fun N => uniformMean fun f => |jointCut ht b f len t G (N := N) -
+      jointFresh ht f len t (h.times b) G|) atTop (𝓝 0) := by
   have : ∀ i, NeZero (len i) := fun i => ⟨(h.pos i).ne'⟩
   let M := 1 + ∑ i, ‖G i‖
   have hM : 1 ≤ M := le_add_of_nonneg_right (sum_nonneg fun _ _ => norm_nonneg _)
@@ -39,14 +40,27 @@ theorem Roots.finite_cuts (h : c.Roots len) (S : Finset I) (hs : ∀ i ∈ S, s.
     tendsto_atTop_mono (fun _ => Nat.le_succ _) tendsto_id
   have hlim := (h.follows_limit ht (fun _ => (1 : Perm (Fin m))) (B+B) hp).comp hl
   filter_upwards [hc,hlim.eventually (gt_mem_nhds hp)] with N hN hsmall
-  rw [Real.dist_eq,sub_zero]
-  refine (h.mean_bound ht b t (fun i hi => hs i (hsub hi)) G hM hp.le hG hN).trans_lt ?_
+  rw [Real.dist_eq,sub_zero,abs_of_nonneg ((mean_const 0).ge.trans
+    (mean_mono fun _ => abs_nonneg _))]
+  refine (h.mean_absolute ht b t hs G hM hp.le hG hN).trans_lt ?_
   calc
     _ ≤ blockCost t (fun i => Fin (len i)) M * ρ + 2 * M ^ t.card * ρ :=
       add_le_add le_rfl (mul_le_mul_of_nonneg_left hsmall.le (by positivity))
     _ = K * ρ := by unfold K; ring
     _ = ε / 2 := by unfold ρ; field_simp
     _ < ε := half_lt_self hε
+
+theorem Roots.finite_cuts (h : c.Roots len) (S : Finset I) (hs : ∀ i ∈ S, s.base i = i) :
+    h.FiniteCuts ht S := by
+  intro t hsub b G
+  have he := h.absolute_cuts ht t (fun i hi => hs i (hsub hi)) b G
+  rw [Metric.tendsto_nhds]
+  intro ε hε
+  filter_upwards [he.eventually (gt_mem_nhds hε)] with N hN
+  rw [Real.dist_eq,sub_zero,← joint_stationary ht b]
+  unfold afterCuts
+  rw [← mean_sub]
+  exact (mean_abs _).trans_lt hN
 
 theorem Roots.unmarked_limit (h : c.Roots len) (S : Finset I) (hs : ∀ i ∈ S, s.base i = i)
     (F : I → RankTest) :

@@ -4,7 +4,7 @@
 
 **Complete Lean proof on research.** The [two general statements](../lean/Conjectures/NonpowerWordConclusions.lean) now follow unconditionally. The [guide](../research/feray-nonpower-words/FORMALIZATION.md) covers the uniqueness comparison and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
-**Joint supplement, partial Lean verification on research.** Lean verifies [the individual sum-norm limits and joint product tests for distinct signed roots](../research/feray-nonpower-words/JOINT-LEAN.md). The marked law and the short-count conclusion remain open in Lean.
+**Joint supplement, partial Lean verification on research.** Lean verifies [the joint unmarked limit, the uniform covariance bound for short counts and a conditional residue comparison](../research/feray-nonpower-words/JOINT-LEAN.md). The marked stationarity argument and the limiting ranked lists for powers remain open in Lean.
 
 ## Féray’s conjugate-power word-measure conjectures
 

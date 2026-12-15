@@ -71,6 +71,18 @@ private theorem failure_fraction {N : ℕ} (C : Type*) [Fintype C] (B : ℕ) (ρ
   unfold fails exceptionalRow
   exact fraction_irrel _
 
+theorem Roots.mean_absolute (h : c.Roots len) [∀ i, NeZero (len i)]
+    (S : Finset I) (hs : ∀ i ∈ S, s.base i = i)
+    (G : I → RankTest) (hM : 1 ≤ M) (hp : 0 ≤ ρ) (hG : ∀ i, ‖G i‖ ≤ M)
+    (hc : ∀ i, ∀ P : Perm (Fin (N+1)),
+      CutCover C (c.mask (n := len i) b i) true B ρ ρ (atRank (G i) N) P) :
+    uniformMean (fun f => |jointCut ht b f len S G (N := N) - jointFresh ht f len S (h.times b) G|) ≤
+      blockCost S (fun i => Fin (len i)) M * ρ +
+        2 * M ^ S.card * fails (Fin (N+1)) ht (fun _ => (1 : Perm C)) (B+B) ρ := by
+  have hh := mean_mono fun a => h.joint_bound ht b a S hs G hM hp hG (fun i => hc i _)
+  rw [mean_add,mean_const,mean_smul,mean_event,failure_fraction ht] at hh
+  exact hh
+
 theorem Roots.mean_bound (h : c.Roots len) [∀ i, NeZero (len i)]
     (S : Finset I) (hs : ∀ i ∈ S, s.base i = i)
     (G : I → RankTest) (hM : 1 ≤ M) (hp : 0 ≤ ρ) (hG : ∀ i, ‖G i‖ ≤ M)
@@ -79,8 +91,7 @@ theorem Roots.mean_bound (h : c.Roots len) [∀ i, NeZero (len i)]
     |productMean (family ht len) S G N - afterCuts ht len S (h.times b) G N| ≤
       blockCost S (fun i => Fin (len i)) M * ρ +
         2 * M ^ S.card * fails (Fin (N+1)) ht (fun _ => (1 : Perm C)) (B+B) ρ := by
-  have hh := mean_mono fun a => h.joint_bound ht b a S hs G hM hp hG (fun i => hc i _)
-  rw [mean_add,mean_const,mean_smul,mean_event,failure_fraction ht] at hh
+  have hh := h.mean_absolute ht b S hs G hM hp hG hc
   have hu := (mean_abs _).trans hh
   rw [mean_sub,joint_stationary] at hu
   exact hu
