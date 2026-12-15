@@ -6,6 +6,8 @@ This addresses the tournament question in [Kreutzer, Oum, Seymour, van der Zypen
 
 For the computer-assisted proof, start with the [three lemmas and reproduction commands](TOURNAMENT.md). The earlier argument below provides the ordering and random triples used in the [follow-up results](#follow-up-on-issue-1762).
 
+**[Regular digraphs (Question 4)](REGULAR.md).** Every regular degree at least 113 works, even for [lists of three colors](REGULAR-LISTS.md). At degrees five and six an equitable coloring exists through order 15. The same note gives strongly connected examples where every maximum three-cut fails. The [regular question](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open in general.
+
 ## Original equitable bounds
 
 **Theorem.** Every tournament has an equitable three-coloring with at most two violations. If its minimum outdegree is at least $12$, at most one violation is needed. If it is at least $28$, none are needed. In addition, every $n$-vertex digraph with minimum outdegree greater than $7n/17$ has an equitable majority three-coloring.
