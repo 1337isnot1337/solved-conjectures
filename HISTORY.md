@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: mixed modular substitutions
+
+[Written theorem](results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) gives Hamilton cycles and prescribed-endpoint paths for sufficiently tough complete substitutions of path-admissible modules and modules with a uniform independence ratio. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
 
 [Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
