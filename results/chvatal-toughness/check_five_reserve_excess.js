@@ -100,3 +100,5 @@ require("./check_recursive_clique_separator_shores.js");
 require("./check_leaf_sponsored_nonclique.js");
 
 require("./check_laminar_two_factor_transfer.js");
+
+require("./check_bypass_reserve_factor.js");

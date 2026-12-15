@@ -1,7 +1,7 @@
 {
   "saxton-yu": ["David Saxton", "Yang Yu", "permanent rank", "perrank", "essential covers of the Boolean cube", "Linial Radhakrishnan", "Kahn Tarsi", "Shader", "term rank", "squarefree products", "L7.3", "202603.0035", "10.1016/j.jcta.2013.02.002"],
   "random-cluster-regular": ["Bencs Csikvari", "Márton Borbényi", "Tutte polynomial", "large girth", "locally tree-like", "random-cluster model", "free energy", "2105.06798", "2205.06565"],
-  "stanley-pure-o-sequence": ["Richard Stanley", "ProofAtlas 486", "matroid h-vectors", "independence complex", "pure O-sequences", "pure multicomplex", "laminar contractions", "large cogirth", "monomial order ideal"],
+  "markov-uniqueness": ["Markoff numbers", "Markov triples", "Frobenius unicity conjecture", "prime power", "unitary divisors", "companion numbers"],
   "borg-signed-set-strictness": ["Borg signed sets", "signed Erdős–Ko–Rado", "signed-set conjecture", "binary exception", "strict star property", "heterogeneous label alphabets"],
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "arithmetic-kakeya": ["Katz–Tao", "Katz Tao", "sum-difference exponent", "finite rational slopes", "Green Ruzsa", "Bourgain", "arXiv:math/0102135", "arXiv:1712.02108", "self-powers"],
@@ -223,6 +223,7 @@
     "Mersenne division"
   ],
   "random-sumset-progressions": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "longest arithmetic progression", "random sumset", "coverage threshold", "missing sums", "Miyazaki", "Talia", "Gumbel", "Gaussian", "Hecke"],
+  "stanley-pure-o-sequence": ["Richard Stanley", "ProofAtlas 486", "matroid h-vectors", "independence complex", "pure O-sequences", "pure multicomplex", "laminar contractions", "large cogirth", "monomial order ideal"],
   "xie-xu-matroid-quotients": ["Yan-Ting Xie", "Shou-Jun Xu", "arXiv:2408.09152", "10.37236/13310", "Conjecture 17", "Conjecture 4.4", "ultra log-concavity", "additive 2-matroid", "matroid quotient", "paired item", "Lorentzian polynomials"],
   "rivero-tail-equivalence": [
     "Víctor Rivero",
