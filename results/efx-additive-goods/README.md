@@ -1,6 +1,6 @@
 # Pareto-preserving EFX completion for additive goods
 
-Written partial theorem, not formalized. The proof has had a self-audit only.
+**Lean status:** none. Written partial theorem with an author audit and an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) by a second Codex worker.
 
 The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.
 

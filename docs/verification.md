@@ -12,7 +12,7 @@
 
 ## EFX completion for additive goods
 
-Read the [proof](../results/efx-additive-goods/), [ordered extension](../results/efx-additive-goods/ORDER.md) and [self-audit](../results/efx-additive-goods/SOURCES.md). Check the two strict champion inequalities, the equality case for the crossing parameters and the disjoint source paths. Run `python3 results/efx-additive-goods/check.py` for small exact examples, including a full-rank matrix. The general proof of the sufficient conditions is written.
+Read the [proof](../results/efx-additive-goods/), [ordered extension](../results/efx-additive-goods/ORDER.md), [successive-groups argument](../results/efx-additive-goods/LAYERS.md) and [audit](../results/efx-additive-goods/SOURCES.md). Check the two strict champion inequalities, the equality case for the crossing parameters and the disjoint source paths. Run `python3 results/efx-additive-goods/check.py` for small exact examples, including a full-rank matrix. The general proof of the sufficient conditions is written.
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 

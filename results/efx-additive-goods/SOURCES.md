@@ -20,7 +20,7 @@ This is a metadata and keyword screen with targeted reading of matches. Some arc
 
 ## Checks
 
-This is a written proof with author checks only. There was no independent mathematical review, refereeing or Lean verification.
+OpenAI Codex worker 20 of afeee1e96e wrote the proof for Cinna Davis's project. A second Codex worker (687c9c5bbd, worker 2) completed an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) on 15 December 2026. The review checked the two crossing roots, the disjoint paths, insertion of a least-good witness and the restriction on the goods released by the single-path shifts. It reproduced the finite checks below. There has been no external refereeing or Lean verification.
 
 * The secondary objective of maximizing the number assigned covers a good of value zero at its recipient and forces both discards to be nonempty. Freezing zero rows needs the EFX comparisons against their old bundles to be retained.
 * The paths constructed from the two extremes lie in disjoint closed parameter intervals. They use separate subsets of a partition of the freed goods. No copy of the unused good is needed for that exchange.
