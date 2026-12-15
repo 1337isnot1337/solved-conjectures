@@ -1,5 +1,13 @@
 # History
 
+## 15 December 2026 — Chvátal: simultaneous matching prescriptions
+
+[Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
+
+## 15 December 2026 — Chvátal: bypass reserves for prescribed factors
+
+[Written partial results](results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) bound the loss of toughness after edge deletion and extend large matchings admitting bypass reserves. No unrestricted resolution, independent review, or ranking change.
+
 ## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
 
 [Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
@@ -31,6 +39,10 @@ The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary i
 ## 14 December 2026 — Counts and gaps for expanding algebraic bases
 
 The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
+
+## 14 December 2026 — Markov uniqueness
+
+[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
 
 ## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
 
