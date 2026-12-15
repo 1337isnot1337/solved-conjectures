@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: alternating quotients for factor components
+
+[Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.
+
 ## 15 December 2026 — Chvátal: triangle-free spanning factors
 
 [Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
