@@ -8,6 +8,10 @@
 
 [Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
 
+## Sample compression and fractional Helly order
+
+The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bounds for intersections and for first-representative votes. No Lean formalization. The [scope audit](../results/sample-compression-votes/AUDIT.md) explains why the message-size question remains open.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
