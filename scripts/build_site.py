@@ -311,6 +311,7 @@ STATUS_LABEL_SLUGS = {
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
     "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
+    "Berge–Fulkerson conjecture (partial)": "berge-fulkerson",
     "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
     "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
     "Local stability of the Gaussian tetrahedron": "standard-simplex",

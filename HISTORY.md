@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Extending two given perfect matchings
+
+The [Berge–Fulkerson supplement](results/berge-fulkerson/PRESCRIBED-PAIR.md) proves NP-completeness of extending a specified pair, even with girth and cyclic edge-connectivity above any fixed bound and a supplied three-edge-coloring. The [review](results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) details why unrestricted covers exist on every output graph. [The conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/297) remains open. No ranked entry changed.
+
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
