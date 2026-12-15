@@ -83,3 +83,111 @@ for(let trial=0;trial<36;trial++){
  }
 }
 console.log('Distributed path absorption: '+cuts+' compressed cuts, '+joins+' interface budgets, '+detours+' detours, '+expansions+' physical expansions, '+hall+' Hall subsets.');
+let routeCases=0,splices=0,pointSplices=0,crossRed=0,fullPorts=0;
+for(let t=0;t<24;t++){
+ const pathMode=t%3!==0,n=t%4===0?14:8,b=6,m=n*b;
+ const sameEnds=t%3===2;
+ const endpoints=pathMode?[0,sameEnds?1:b*(n-1)]:[];
+ const E=[],add=(u,v,red,ports=[])=>E.push({u,v,red,ports});
+ const fibre=x=>Math.floor(x/b),deg=Array(n).fill(0),need=Array(n).fill(2*b);
+ endpoints.forEach(v=>need[fibre(v)]--);
+ const port=Array.from({length:m},(_,i)=>i).filter(i=>!endpoints.includes(i));
+ for(let i=port.length-1;i>0;i--){const j=random(i+1);[port[i],port[j]]=[port[j],port[i]];}
+ let redCount=t%2===0?port.length/2:Math.floor(port.length/4);
+ if(redCount===m/2)fullPorts++;
+ for(let i=0;i<redCount;i++){
+   const x=port[2*i],y=port[2*i+1],a=fibre(x),b=fibre(y);
+   add(a,b,true,[x,y]);deg[a]++;deg[b]++;if(a!==b)crossRed++;
+ }
+ for(let i=0;i+1<n;i++){add(i,i+1,false);need[i]--;need[i+1]--;}
+ need.forEach((_,i)=>{need[i]-=deg[i];assert.ok(need[i]>=2);});
+ const bad=(i,j)=>n===14&&((i===0&&j===2)||(i===2&&j===0));
+ function complete(R){
+   if(R.every(x=>x===0))return true;
+   const order=R.map((_,i)=>i).sort((a,b)=>R[b]-R[a]),u=order[0];
+   if(order.some(i=>R[i]>R.reduce((x,z,j)=>x+(i!==j&&!bad(i,j)?z:0),0)))return false;
+   for(const v of order.slice(1))if(R[v]>0&&!bad(u,v)){
+      R[u]--;R[v]--;add(u,v,false);
+      if(complete(R))return true;
+      E.pop();R[u]++;R[v]++;
+   }
+   return false;
+ }
+ assert.ok(complete(need.slice()));
+ const fibreOf=h=>h%2?E[h>>1].v:E[h>>1].u;
+ const isRed=h=>E[h>>1].red;
+ const hs=Array.from({length:2*E.length},(_,i)=>i),mate=hs.map(()=>-1),fixed=Array(n).fill(0);
+ endpoints.forEach(u=>fixed[fibre(u)]++);
+ const join=(a,b)=>{mate[a]=b;mate[b]=a;};
+ for(let v=0;v<n;v++){
+  const inc=hs.filter(x=>fibreOf(x)===v);
+  const rr=inc.filter(isRed),bb=inc.filter(x=>!isRed(x));
+  bb.splice(0,fixed[v]);
+  for(const a of rr)join(a,bb.pop());
+  while(bb.length)join(bb.pop(),bb.pop());
+ }
+ function parts(){
+  const group=hs.map(()=>-1);let k=0;
+  for(const h of hs)if(group[h]<0){
+    const stack=[h];group[h]=k;
+    while(stack.length){
+      const a=stack.pop();
+      for(const v of [a^1,mate[a]])if(v>=0&&group[v]<0){group[v]=k;stack.push(v);}
+    }k++;
+  }
+  return {group,k};
+ }
+ let q=parts();
+ while(q.k>1){
+  let done=false;
+  for(let v=0;v<n&&!done;v++){
+    const inc=hs.filter(h=>fibreOf(h)===v);
+    for(const i of inc){
+      const j=inc.find(k=>q.group[k]!==q.group[i]);
+      if(j===undefined)continue;
+      const a=mate[i],b=mate[j];
+      if(a<0||b<0){
+        const loose=a<0?i:j,x=loose===i?j:i,y=mate[x];assert.ok(y>=0&&!isRed(loose));
+        const next=!isRed(x)?x:y,other=next===x?y:x;
+        assert.ok(!isRed(next));mate[next]=-1;join(loose,other);pointSplices++;
+      }else{
+        const valid=(x,y)=>!(isRed(x)&&isRed(y));
+        if(valid(i,j)&&valid(a,b)){join(i,j);join(a,b);}
+        else{assert.ok(valid(i,b)&&valid(a,j));join(i,b);join(a,j);}
+      }
+      done=true;splices++;break;
+    }
+  }
+  assert.ok(done);
+  const before=q.k;
+  q=parts();assert.equal(q.k,before-1);
+ }
+ if(pathMode)assert.deepEqual(hs.filter(h=>mate[h]<0).map(fibreOf).sort((a,b)=>a-b),endpoints.map(fibre).sort((a,b)=>a-b));
+ const free=hs.filter(h=>mate[h]<0),start=pathMode?free.find(h=>fibreOf(h)===fibre(endpoints[0])):0;
+ const route=[];let h=start;
+ do{route.push(h);h=mate[h^1];}while(h>=0&&h!==start);
+ assert.equal(route.length,E.length);
+ assert.equal(new Set(route.map(v=>v>>1)).size,E.length);
+ const occurrences=route.map((h,i)=>[i?route[i-1]^1:(pathMode?-1:route.at(-1)^1),h]);
+ if(pathMode)occurrences.push([route.at(-1)^1,-1]);
+ const chosen=occurrences.map(([a,b],i)=>{
+   const pins=[a,b].filter(h=>h>=0&&isRed(h));assert.ok(pins.length<=1);
+   if(pathMode&&i===0){assert.equal(pins.length,0);return endpoints[0];}
+   if(pathMode&&i===occurrences.length-1){assert.equal(pins.length,0);return endpoints[1];}
+   return pins.length?E[pins[0]>>1].ports[pins[0]%2]:-1;
+ });
+ const seen=new Set(chosen.filter(x=>x>=0));
+ occurrences.forEach(([a,b],i)=>{
+   const v=fibreOf(a>=0?a:b);
+   if(chosen[i]<0){let u=v*6;while(seen.has(u))u++;assert.ok(u<(v+1)*6);chosen[i]=u;seen.add(u);}
+   assert.equal(fibre(chosen[i]),v);
+ });
+ assert.equal(new Set(chosen).size,m);assert.equal(chosen.length,m);
+ route.forEach((h,i)=>{
+   const e=E[h>>1],a=chosen[i],b=chosen[(i+1)%chosen.length];
+   if(e.red){assert.equal(a,e.ports[h%2]);assert.equal(b,e.ports[1-h%2]);}
+   else assert.ok(fibre(a)!==fibre(b)&&!bad(fibre(a),fibre(b)));
+ });
+ routeCases++;
+}
+console.log('Two-colour transitions: '+routeCases+' quotient routes, '+splices+' splices, '+pointSplices+' endpoint splices, '+crossRed+' cross-fibre detours, '+fullPorts+' saturated-port cycle fixtures.');
