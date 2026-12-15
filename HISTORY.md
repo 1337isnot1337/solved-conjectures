@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: mixed modular substitutions
+
+[Written theorem](results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) gives Hamilton cycles and prescribed-endpoint paths for sufficiently tough complete substitutions of path-admissible modules and modules with a uniform independence ratio. No unrestricted resolution or rank change.
+
 ## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
 
 [Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
@@ -160,6 +164,10 @@ The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.m
 
 [Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
 
+## 14 December 2026 — Sample compression and fractional Helly order
+
+The [unranked partial result](results/sample-compression-votes/) determines the worst-case number of first representatives needed for strict majority and the sharp fractional Helly order in terms of primal VC dimension. [Linear sample compression](https://github.com/1337isnot1337/solved-conjectures/issues/2456) remains open. [Author checks and internal review](results/sample-compression-votes/AUDIT.md) accompany the written proof.
+
 ## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
@@ -313,6 +321,8 @@ Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-
 [Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
 
 ## 14 December 2026 — Lovász alternating endpoint lifts
+
+The [large neighbor orbit theorem](results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) gives a Hamilton cycle when a vertex stabilizer in an elementary abelian normal subgroup of a transitive automorphism group has a sufficiently large orbit on a neighbor. The threshold is absolute. [Author audit](results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). This extends the existing partial result without a quotient Hamilton path. The general problem remains open.
 
 [Written proof](results/lovasz-alternating-endpoint-lifts/PROOF.md). A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open. The [voltage interface criterion](results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. No solved count changes. The [two-stage lift](results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
 

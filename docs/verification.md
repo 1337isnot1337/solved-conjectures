@@ -16,6 +16,10 @@ Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for
 
 Read the [proof](../results/efx-additive-goods/), [ordered extension](../results/efx-additive-goods/ORDER.md), [successive-groups argument](../results/efx-additive-goods/LAYERS.md) and [audit](../results/efx-additive-goods/SOURCES.md). Check the two strict champion inequalities, the equality case for the crossing parameters and the disjoint source paths. Run `python3 results/efx-additive-goods/check.py` for small exact examples, including a full-rank matrix. The general proof of the sufficient conditions is written.
 
+## Sample compression and fractional Helly order
+
+The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
@@ -138,7 +142,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
-[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. For the [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md), check the thin tree cut bound on the double cover, the affine matchings, the conditional switching count and the two-sided allocations. See the [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md).
 
 ## Aharoni–Berger conjecture: two-pattern cycle blocks
 
@@ -4099,3 +4103,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Paired fibre linkage](../results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) has a written self-audit and a [bounded routing and residual replay](../results/chvatal-toughness/check_paired_fibre_linkage.js). No independent review or Lean verification.
 
 [Per-interface robustness](../results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) has a written self-audit and a [bounded cut and sparse-support replay](../results/chvatal-toughness/check_fibre_connectivity_retention.js). No independent review or Lean verification.
+
+[Mixed-module toughness](../results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) has a written self-audit and a [bounded quotient-cut and path-cover replay](../results/chvatal-toughness/check_mixed_module_toughness.js). No independent review or Lean verification.
