@@ -3765,6 +3765,10 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The limiting assertions rest on the written proofs. No Lean verification.
 
+## Realizable limit shapes in planar first-passage percolation
+
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+
 ## Féray’s cycle limits for positive non-power words
 
 Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
