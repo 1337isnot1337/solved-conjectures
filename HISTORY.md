@@ -1,5 +1,9 @@
 # History
 
+## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
+
+[Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
+
 ## 14 December 2026 — Saxton–Yu’s permanent conjecture
 
 The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
@@ -35,6 +39,10 @@ The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves
 ## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
 
 The [window theorem](results/erdos-124-powers/window.md) extends the written density supplement. It bounds the total weight below any cutoff with a fixed positive density excess. See the [scope and checks](results/erdos-124-powers/window-audit.md). The [unrestricted Erdős question](https://github.com/1337isnot1337/solved-conjectures/issues/1813) remains open.
+
+## 14 December 2026 — Planar first-passage limit shapes
+
+The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. A second Codex worker reviewed the written proof.
 
 ## 14 December 2026 — Tutte limits of regular graphs
 

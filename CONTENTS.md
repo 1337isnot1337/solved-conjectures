@@ -1163,6 +1163,12 @@ Both complete arguments passed independent internal mathematical review. They ar
 | [CUT Family B: nim-sequence threshold](results/cut-family-b/PROOF.md) | Later derivation of a proof first posted in the [Omega Institute tracker, 21 October 2026](https://github.com/the-omega-institute/trureturing/issues/19829). Unranked; not counted as a new resolution. For Family B, the nim-sequence agrees with the base game at every positive pile size exactly when the least odd cut above 1 exceeds three times the least even cut. The sufficient direction is Ellis–Thanatipanonda’s Conjecture 2. | ☑ | [Proof](results/cut-family-b/PROOF.md) · [Check](results/cut-family-b/verify.py) |
 | [CUT arithmetic periodicity with a preperiod](results/cut-arithmetic-periodicity/PROOF.md) | Finite-cut-set case of Dailly et al., Open Problem 4. A terminating test verifies a supplied arithmetic tail with its prefix. Both examples have preperiod 6, period 12 and saltus 8. | Complete for the supplied-candidate test and the two examples | [Proof](results/cut-arithmetic-periodicity/PROOF.md) · [Check](results/cut-arithmetic-periodicity/verify.py) |
 
+## Probability and random geometry
+
+| Result | Finding | Lean | Evidence |
+| :--- | :--- | :---: | :--- |
+| [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | A compact convex set occurs for i.i.d. square-lattice times under the shape theorem hypotheses exactly when its support values pass finite rational tests at all precisions for one fixed class index. The construction gives certified two-sided approximations to each entire class. | ⬜ Not formalized | [Proof](results/fpp-limit-shapes/PROOF.md) · [Scope and audit](results/fpp-limit-shapes/AUDIT.md) |
+
 ## Graph theory and discrete geometry
 
 | Result | Finding | Lean | Evidence |
