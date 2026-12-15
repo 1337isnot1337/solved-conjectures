@@ -95,3 +95,23 @@ In particular, if the actual core is $t$-tough for a fixed $t>0$, take $a=1/(t+1
 Equivalently, for any fixed $\gamma>0$, relative minimum degree $1/2+\gamma$ suffices after imposing an appropriate constant toughness, for instance any fixed $t\ge1/\gamma$ with $\eta=\min(\gamma/2,1/16)$. This meets near-half relative resilience after a separate toughness hypothesis; it is **not** a proof from toughness alone because the upper-mixing, growth, and degree hypotheses are still needed. No sharpness is claimed for the toughness-sensitive threshold.
 
 Relevant distinctions remain as in the preceding sections. In particular, [Glock–Kühn–Osthus, Lemma 7.2](https://pure-oai.bham.ac.uk/ws/files/30373137/cycledec4.pdf) gives spanning linkage for small matchings in dense lower-regular graphs; the above conclusion instead keeps an arbitrary number of disjoint supplied detours in one cycle, allowing virtual pairs and sparse upper-mixing cores. The independent-set bound for toughness is standard. Written self-audit; no priority or independent review claim.
+
+## Occupancy-sensitive improvement from odd components
+
+Retain the all-set upper mixing and growth assumptions. Fix toughness $t\ge1$ and a lower relative minimum-degree bound $0<f\le1$. Write $P$ for the prescribed terminals, $p=|P|/N$, $W=V(H)\setminus P$, and $\Delta=|W|-2\nu(H[W])$ for the number missed by a maximum matching of the unused vertices. Uniformly over terminal sets,
+```math
+ \frac{\Delta}{N}\le
+ \max\!\left(0,\frac{p}{t}-\left(1-\frac1t\right)\max(0,f-p)\right)+o(1).
+```
+In combining bounds, one can also use $\Delta/N\le 1-p$ and $\Delta/N\le 1/(t+1)+o(1)$ from the unmatched independent set. Let $D$ be the minimum of these three bounds without the $o(1)$ terms. For any fixed $0<\eta<1/8$, if $f\ge(1+D)/2+\eta$, the same mixed-detour extension holds, including at most $\lfloor\eta d/16\rfloor$ prescribed directions and the one-virtual-pair corollary (count both of its endpoints in $P$). In particular, if $p\le (1-1/t)f$, then it suffices that $f\ge1/2+\eta$. For example, a 2-tough mixing core at $f=0.55$ can route arbitrary detours occupying at most 27.5% of the core vertices, below the uniform-in-occupancy sufficient degree of $2d/3$ for $t=2$.
+
+**Proof and audit.** The Tutte–Berge formula (Berge, *Sur le couplage maximum d'un graphe*, C. R. Acad. Sci. Paris 247 (1958), 258–259) provides $X\subseteq W$ with $\Delta=o(H[W\setminus X])-|X|$, where $o(G)$ counts odd components. Put $x=|X|/N$. Consider any subsequence with $\Delta/N$ bounded away from zero. There are at least $\Delta$ odd components, so at least two eventually. Toughness on the actual deleted set $P\cup X$ gives $\Delta/N\le p/t-(1-1/t)x$. To bound $x$ from below, put $L=\lfloor\sqrt d\rfloor$ and take $A$ to be the union of odd components of order at most $L$. At most $N/(L+1)=o(N)$ odd components are omitted, so $|A|\ge\Delta-o(N)$ and hence is linear on this subsequence. Each vertex of $A$ has at most $L-1=o(d)$ neighbours in its own surviving component, and none in any other surviving component. Thus its remaining neighbours lie in $P\cup X$. Averaging upper mixing from $A$ to $P\cup X$ gives
+```math
+ f\le p+x + \frac{L-1}{d}+\frac{\lambda}{d}\sqrt{\frac{|P\cup X|}{|A|}}
+      =p+x+o(1).
+```
+Combine with $x\ge0$. Since $1-1/t\ge0$, substituting the lower bound for $x$ gives the claimed upper bound. Uniformity follows by contradiction: any fixed positive violation would give exactly such a subsequence with linear deficiency, as the right-hand side without the error is nonnegative. This also handles empty or connected leftovers, and makes no assertion of a perfect matching at equality.
+
+Use a maximum, not just maximal, matching for the padding, so $K=(N+\Delta)/2$. The upper-bound calculations after thinning depend only on $K$ and injective entries and exits, not on which matching is used. The orientation and semidegree argument of the preceding section, with $D$ in place of $a$, leaves the same fixed margin. The matching is internal to $W$ and thus never consumes an endpoint of a prescribed detour. For the endpoint corollary, use the virtual pair before choosing the matching, as above.
+
+Tutte–Berge, the directed absorption theorem, and the basic independent-set bound are prior results. For comparison, [toughness and $k$-factors](https://doi.org/10.1002/jgt.3190090106) concerns spanning factors without prescribed exterior paths, and [pseudorandom Hamilton resilience](https://arxiv.org/abs/2507.22807) does not establish the occupancy-dependent estimate here. This is a sufficient criterion in the stated spectral model. It does not show that arbitrary tough graphs admit such cores, and there is no priority or independent review claim.
