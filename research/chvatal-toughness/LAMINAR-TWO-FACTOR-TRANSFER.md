@@ -21,7 +21,7 @@ Indeed the two mixed strategies choose a distribution over factors and a distrib
 
 ## The box bound that would suffice, and why positivity is not enough
 
-For a vector x with degree two, bounds in [0,1], and subtour cuts at least two, the [capacitated b-matching polytope](https://doi.org/10.1007/BF01580121) says x lies in P exactly when its blossom inequalities hold. In this case for each S and odd subset F of delta(S) they are
+For a vector x with degree two, bounds in [0,1], and subtour cuts at least two, the [capacitated b-matching polytope](https://doi.org/10.1007/BF01580113) says x lies in P exactly when its blossom inequalities hold. In this case for each S and odd subset F of delta(S) they are
 ```text
 sum_{e in delta(S) minus F} x_e + sum_{e in F} (1−x_e) ≥ 1.
 ```
@@ -34,3 +34,5 @@ Subdivide one vertical weight-one edge repeatedly to obtain positive support on 
 ## Literature and next bottleneck
 
 [Chen–Tang](https://arxiv.org/html/2612.16583v1) prove ordinary fractional Hamiltonicity for 2-tough graphs; the exact 2/3-capacity strengthening above is not supplied by their stated theorem. [Enomoto et al.](https://doi.org/10.1002/jgt.3190090106) prove existence of a spanning 2-factor at toughness two, which does not address all laminar tests simultaneously. [Recent prescribed-factor work](https://combinatorialpress.com/ars-articles/volume-167/toughness-and-gf-factors-in-graphs-with-prescribed-properties/) provides related edge forcing for (g,f)-factors; edgewise inclusion alone need not control weighted cut coverage. The next missing step is a universal toughness hypothesis under which every weighted laminar family has an actual spanning 2-factor meeting its aggregate cut demand, or a counterexample to that stronger-than-fractional property at unbounded toughness. Neither is proved here. Even a positive answer would still require a connected-factor rounding step to settle Chvátal's conjecture.
+
+One integral sufficient condition illustrates how much still needs to be shown: a 4-edge-connected spanning 4-factor supplies x_e=1/2 on its edges and zero elsewhere. The cuts are then at least two and the capacity test applies. An arbitrary 4-factor does not have the needed cut bounds; [connected [a,b]-factor results](https://doi.org/10.1002/jgt.10019) do not by their stated conclusion give a 4-edge-connected spanning 4-factor. This is a candidate route, not an existence claim.
