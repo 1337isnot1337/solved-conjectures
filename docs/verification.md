@@ -20,6 +20,10 @@ Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for
 
 The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
 
+## Koiran’s real τ-conjecture for two products
+
+Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses only the standard library. The [script](../results/koiran-real-tau/check.py) checks a reciprocal unit-binomial example at three rational points, counts positive roots in the first two sharp examples, and checks additional products and clearing identities. See the [superlinear construction](../results/koiran-real-tau/LOWER.md), [comparable-gap theorem](../results/koiran-real-tau/COMPARABLE.md) and [divisibility-chain bound](../results/koiran-real-tau/PROOF.md). See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
+
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
 [Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
