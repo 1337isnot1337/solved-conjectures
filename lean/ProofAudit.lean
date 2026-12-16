@@ -9,6 +9,15 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `RegularMajority.majority_three_coloring,
+    `RegularMajority.majority_regular,
+    `RegularMajority.correspondence_window,
+    `RegularMajority.correspondence,
+    `RegularMajority.list_regular,
+    `RegularMajority.crossing,
+    `RegularMajority.controlled,
+    `RegularMajority.seed_check,
+    `RegularMajority.has_budget,
     `MajorityTournament.majority_three_coloring,
     `MajorityTournament.majority_three_colorable,
     `MajorityTournament.start,
