@@ -197,7 +197,7 @@ theorem grow_budget {s : ℕ} {w : ℕ → ℝ} (hs : 42 ≤ s) (c : Budget s (2
     Budget (s+1) (2*(s+1)+2) (raised s w) X85 (cap (s+1)) L85 := by
   have hl : 0 < L85 := by unfold L85; positivity
   have last : raised s w (2*s+2) = 8*L85/9*w (2*s) := by simp [raised]
-  refine ⟨c.nx, by unfold cap; positivity, c.small, c.large, cap_price _, ?_, ?_, ?_, ?_⟩
+  refine ⟨⟨c.nx, by unfold cap; positivity, c.small, c.large, cap_price _, ?_, ?_, ?_⟩, ?_⟩
   · intro m
     have h1 := c.nn (2*s)
     have h2 := c.nn (m-1)

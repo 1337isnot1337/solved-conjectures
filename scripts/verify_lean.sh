@@ -40,6 +40,12 @@ modules=(
   Conjectures.MajorityRegular.Factor
   Conjectures.MajorityRegular.Incident
   Conjectures.MajorityRegular.Marked
+  Conjectures.MajorityRegular.Grid
+  Conjectures.MajorityRegular.Average
+  Conjectures.MajorityRegular.Gains
+  Conjectures.MajorityRegular.Exceptions
+  Conjectures.MajorityRegular.Flux
+  Conjectures.MajorityRegular.Marks
   Conjectures.MajorityRegular
   Conjectures.MajorityTournament.Basic
   Conjectures.MajorityTournament.Order

@@ -105,12 +105,13 @@ lemma Shift.nn (p : Shift n r g H) (j : ℕ) : 0 ≤ rate n g j := by
   simp only [rate,p.stop (j+1) (by omega),neg_zero,mul_zero,add_zero]
   positivity
 
-/-- Weight the crossing by the number of hits outside D. The normalizer is independent of d. -/
-theorem weighted_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (hds : d ≤ s)
+/-- Transfer lower levels to the crossing. Only the average over marks
+needs to satisfy the bound on the right. -/
+theorem averaged_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (hds : d ≤ s)
     (p : Shift (T.card-d) (s-d) g H)
     (P : Draw V → Prop) (Q : Finset V → Draw V → Prop) (M : ℝ)
-    (hQ : ∀ D ∈ T.powersetCard d,
-      (∑ c, rate (T \ D).card g (hits (T \ D) b c) * mark (Q D c)) ≤ M)
+    (hQ : (∑ D ∈ T.powersetCard d,
+      (∑ c, rate (T \ D).card g (hits (T \ D) b c) * mark (Q D c))) ≤ ((T.powersetCard d).card : ℝ) * M)
     (relax : ∀ D ∈ T.powersetCard d, ∀ c c', P c → fixedAt b U c →
       outside (U ∪ D) c c' →
       (∀ x ∈ D, c x ≠ b x → c x = c' x) → Q D c') :
@@ -158,7 +159,9 @@ theorem weighted_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (
     split <;> simp [W,f]
   have rhs : (∑ D ∈ T.powersetCard d, ∑ R ∈ T.powerset, G D R) ≤
       ((T.powersetCard d).card : ℝ) * (2^(T.card-s) * M) := by
-    rw [← nsmul_eq_mul,← sum_const]
+    rw [mul_left_comm _ ((2:ℝ)^_)]
+    refine le_trans ?_ (mul_le_mul_of_nonneg_left hQ (by positivity))
+    rw [mul_sum]
     apply sum_le_sum
     intro D hD
     obtain ⟨hs,hc⟩ := mem_powersetCard.mp hD
@@ -168,7 +171,6 @@ theorem weighted_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (
     simp_rw [unmarked_hits]
     unfold f
     rw [← size]
-    exact mul_le_mul_of_nonneg_left (hQ D hD) (by positivity)
   have bound := (compare_weighted T s d B W G
     (fun D R => mul_nonneg (by positivity) (mul_nonneg (p.nn _) (mass_nn _)))
     (by intro σ D R; simp [W,← map_sdiff]) key).trans
@@ -183,7 +185,21 @@ theorem weighted_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (
   push_cast
   exact le_of_eq (by ring)
 
-end Crossing
+/-- Weight the crossing by the number of hits outside D. The normalizer is independent of d. -/
+theorem weighted_crossing (b : Draw V) (hu : Disjoint U T) (hd : d ≤ T.card) (hds : d ≤ s)
+    (p : Shift (T.card-d) (s-d) g H)
+    (P : Draw V → Prop) (Q : Finset V → Draw V → Prop) (M : ℝ)
+    (hQ : ∀ D ∈ T.powersetCard d,
+      (∑ c, rate (T \ D).card g (hits (T \ D) b c) * mark (Q D c)) ≤ M)
+    (relax : ∀ D ∈ T.powersetCard d, ∀ c c', P c → fixedAt b U c →
+      outside (U ∪ D) c c' →
+      (∀ x ∈ D, c x ≠ b x → c x = c' x) → Q D c') :
+    (3:ℝ)^U.card * levelCount T.card s *
+      mass (fun c => hits T b c = s ∧ fixedAt b U c ∧ P c) ≤ layer T.card s * M := by
+  apply averaged_crossing b hu hd hds p P Q M _ relax
+  rw [← nsmul_eq_mul, ← sum_const]
+  exact sum_le_sum hQ
 
+end Crossing
 end
 end RegularMajority

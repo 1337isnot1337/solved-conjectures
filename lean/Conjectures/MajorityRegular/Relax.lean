@@ -34,7 +34,7 @@ lemma fits_trim (hf : Fits t S) (v : V) (K : Finset I) : Fits t (trim S v K) := 
   · exact (erase_subset _ _).trans (hf i)
   exact hf i
 
-lemma normalized_drop (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma normalized_drop (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) {i : I} (hi : i ∈ S.keys) :
     (1-X) * Z t s (excise S {i}) ≤ Z t s S := by
   let R := excise S {i}
@@ -59,7 +59,7 @@ lemma normalized_drop (ht : Limited t s B) (hb : Budget s B w X Y L)
   change (1-X) * Z t s R ≤ _
   linarith only [cover,step]
 
-lemma drop_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma drop_cost (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) (i : I) :
     Z t s (excise S {i}) ≤ 1/(1-X) * Z t s S := by
   have hx : 0 < 1-X := sub_pos.mpr hb.small
@@ -72,7 +72,7 @@ lemma drop_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
 
 /-- Deactivation costs only the conditional pivotal probability at the
 new row length, divided by the one-constraint survival bound. -/
-lemma trim_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma trim_cost (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) (v : V) (i : I) :
     Z t s (trim S v {i}) ≤ (1 + Y/(1-X)) * Z t s S := by
   have hx : 0 < 1-X := sub_pos.mpr hb.small
@@ -125,7 +125,7 @@ lemma trim_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
       simpa [trim,erase_eq_of_notMem no] using htj
     · simpa [trim,hji] using htj
 
-lemma excise_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma excise_cost (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) (K : Finset I) :
     Z t s (excise S K) ≤ (1/(1-X))^K.card * Z t s S := by
   induction K using Finset.induction_on with
@@ -141,7 +141,7 @@ lemma excise_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
     exact (drop_cost ht hb ih (S := excise S K) hf hn' i).trans
       (mul_le_mul_of_nonneg_left hk (div_nonneg zero_le_one (sub_nonneg.mpr hb.small.le)))
 
-lemma deactivate_cost (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma deactivate_cost (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) (v : V) (K : Finset I) :
     Z t s (trim S v K) ≤ (1+Y/(1-X))^K.card * Z t s S := by
   induction K using Finset.induction_on with
@@ -166,7 +166,7 @@ structure Aligned (t : Tests V I) (b : Draw V) (W : Finset V)
   active : ∀ i, R.active i ⊆ S.active i
   agree : ∀ i ∈ R.keys, ∀ v ∈ W, (t.center i = v ∨ v ∈ R.active i) → t.word i v = b v
 
-theorem align_sites (ht : Limited t s B) (hb : Budget s B w X Y L)
+theorem align_sites (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hf : Fits t S) (hn : S.keys.card ≤ n) (b : Draw V) (W : Finset V) :
     ∃ R, Aligned t b W S R ∧ Z t s R ≤ L^W.card * Z t s S := by
   induction W using Finset.induction_on with
@@ -237,7 +237,7 @@ lemma accepts_after {U D : Finset V} {R : System V I} {c c' b : Draw V}
 
 /-- The extra single-site relaxation is applied to the system already
 aligned on U ∪ D. Its increase in mass pays for the transfer on T \ D. -/
-lemma marked_pivot (ht : Limited t s B) (hb : Budget s B w X Y L)
+lemma marked_pivot (ht : Limited t s B) (hb : Account s B w X Y L)
     (ih : Earlier t s w n) (hs : Fits t S) (hn : S.keys.card ≤ n)
     {U T : Finset V} {d : ℕ} {g : ℕ → ℝ} {H : ℝ}
     (hu : Disjoint U T) (hd : d ≤ T.card) (hds : d ≤ s)

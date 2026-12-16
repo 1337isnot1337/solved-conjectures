@@ -50,8 +50,8 @@ def Z (t : Tests V I) (s : ℕ) (S : System V I) : ℝ := mass (accepts t s S)
 def pivot (t : Tests V I) (s : ℕ) (i : I) (T : Finset V) (u : V) (c : Draw V) : Prop :=
   hits T (t.word i) c = s ∧ fixedAt (t.word i) {t.center i, u} c
 
-/-- Sufficient numerical hypotheses. No independence of tests is assumed. -/
-structure Budget (s B : ℕ) (w : ℕ → ℝ) (X Y L : ℝ) : Prop where
+/-- Bounds for dropping constraints and deactivating trials. -/
+structure Account (s B : ℕ) (w : ℕ → ℝ) (X Y L : ℝ) : Prop where
   nx : 0 ≤ X
   ny : 0 ≤ Y
   small : X < 1
@@ -60,6 +60,9 @@ structure Budget (s B : ℕ) (w : ℕ → ℝ) (X Y L : ℝ) : Prop where
   nn : ∀ m, 0 ≤ w m
   total : ∑ m ∈ range (2*s+1), w m ≤ X
   largest : ∀ m ≤ 2*s, w m ≤ Y
+
+/-- A uniform crossing bound in addition to the common price assumptions. -/
+structure Budget (s B : ℕ) (w : ℕ → ℝ) (X Y L : ℝ) : Prop extends Account s B w X Y L where
   count : ∀ m, s ≤ m → m ≤ 2*s → 0 < levelCount m s ∧
     ∃ d ≤ s, ∃ g H, Shift (m-d) (s-d) g H ∧
       (layer m s : ℝ) * ((1 + ((m-d : ℕ) : ℝ) * H * (L-1)) * L^(2+d)) ≤
@@ -97,7 +100,7 @@ lemma new_violation {i : I} {T : Finset V} {u : V} (hu : u ∉ T)
     simpa [reaches,hits,filter_insert,he] using h.2
 
 /-- Activate the trials in any order and sum their pivotal bounds. -/
-theorem whole (ht : Limited t s B) (hb : Budget s B w X Y L) (h : Controlled t s w S)
+theorem whole (ht : Limited t s B) (hb : Account s B w X Y L) (h : Controlled t s w S)
     {i : I} (hi : i ∉ S.keys) {T : Finset V} (hT : T ⊆ t.trials i) :
     mass (fun c => violation t s i T c ∧ accepts t s S c) ≤ X * Z t s S := by
   have pre : mass (fun c => violation t s i T c ∧ accepts t s S c) ≤

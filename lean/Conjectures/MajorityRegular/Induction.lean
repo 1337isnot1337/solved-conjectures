@@ -45,7 +45,7 @@ theorem controlled (ht : Limited t s B) (hb : Budget s B w X Y L)
         rcases mem_insert.mp hx with he|he
         · exact ht.loopless i (he ▸ hT h)
         · exact hn' ((mem_singleton.mp he) ▸ h)
-      have a := marked_pivot ht hb earlier hr hn.le hdis (hd.trans hh) hd p (t.word i)
+      have a := marked_pivot ht hb.toAccount earlier hr hn.le hdis (hd.trans hh) hd p (t.word i)
       rw [hcard,show (3:ℝ)^2 = 9 by norm_num,← mul_assoc _ _ (Z t s R)] at a
       apply le_of_mul_le_mul_left _ (show 0 < 9 * levelCount T.card s by positivity)
       simp only [pivot,and_assoc]
@@ -78,7 +78,7 @@ theorem survival (ht : Limited t s B) (hb : Budget s B w X Y L)
       have before := ih _ smaller (excise R {i}) rfl hr
       have hctrl : Earlier t s w n := fun _ h _ => controlled ht hb h
       exact lt_of_lt_of_le (mul_pos (sub_pos.mpr hb.small) before)
-        (normalized_drop ht hb hctrl hr hn.le hi)
+        (normalized_drop ht hb.toAccount hctrl hr hn.le hi)
   exact pre _ S rfl hf
 
 theorem feasible [Fintype I] (ht : Limited t s B) (hb : Budget s B w X Y L) :

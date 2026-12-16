@@ -127,8 +127,8 @@ lemma price85 : (1/(1-X85))^2 * (1+Y85/(1-X85))^(2*86) ≤ L85 := by
   norm_num [X85,Y85,L85]
 
 theorem budget85 : Budget 42 86 weight85 X85 Y85 L85 := by
-  refine ⟨by norm_num [X85], by norm_num [Y85], by norm_num [X85], by norm_num [L85],
-    price85, by intro m; unfold weight85; positivity, ?_, ?_, ?_⟩
+  refine ⟨⟨by norm_num [X85], by norm_num [Y85], by norm_num [X85], by norm_num [L85],
+    price85, by intro m; unfold weight85; positivity, ?_, ?_⟩, ?_⟩
   · rw [weight_sum85,show 2*42+1 = 85 by decide,check85.2]
     norm_num [X85]
   · intro m hm

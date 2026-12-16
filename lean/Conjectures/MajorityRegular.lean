@@ -1,6 +1,7 @@
 module
 
 public import Conjectures.MajorityRegular.Induction
+public import Conjectures.MajorityRegular.Marks
 public import Conjectures.MajorityRegular.Advance
 public import Conjectures.MajorityRegular.Factor
 public import Conjectures.MajorityRegular.Incident
@@ -79,14 +80,51 @@ lemma graph_limited (p : Scheme V) (F : V → Finset V)
       have hi' : i.1 ∈ col G y := mem_filter.mpr ⟨mem_univ _,(mem_filter.mp (hf i.1 hi)).2⟩
       exact mem_biUnion.mpr ⟨_,hi',opp _ _ _ h⟩
 
+namespace Smooth
+
+lemma graph_setup (p : Scheme V) (F : V → Finset V)
+    (hloop : ∀ x, ¬G x x) (hcol : ∀ y, (col G y).card ≤ 84)
+    (hf : ∀ x, F x ⊆ row G x) (hn : ∀ x, (F x).card = 83) :
+    Setup (graphTests p F) := by
+  have h := graph_limited (s := 41) p F hloop hcol hf hn
+  let allAt := fun x : V => (univ : Finset Label).image fun a => (x,a)
+  have small (x) : (allAt x).card ≤ 3 := by
+    refine card_image_le.trans ?_
+    simp [Label]
+  have mem (i : Event V) : i ∈ allAt i.1 := mem_image.mpr ⟨i.2,mem_univ _,rfl⟩
+  refine ⟨h,?_,?_⟩
+  · intro x
+    refine ⟨_,small x,?_⟩
+    intro i hi
+    change i.1 = x at hi
+    rw [← hi]
+    exact mem i
+  · intro v
+    refine ⟨(col G v).biUnion allAt,?_,?_⟩
+    · refine card_biUnion_le.trans ((sum_le_sum (fun x _ => small x)).trans ?_)
+      rw [sum_const,smul_eq_mul]
+      exact Nat.mul_le_mul_right 3 (hcol v)
+    · intro i hi
+      have hi' : i.1 ∈ col G v := mem_filter.mpr ⟨mem_univ _,
+        (mem_filter.mp (hf i.1 hi)).2⟩
+      exact mem_biUnion.mpr ⟨_,hi',mem i⟩
+
+end Smooth
+
 /-- No balance assumption is needed within these adjacent outdegrees. -/
-theorem correspondence_window (hs : 42 ≤ s) (hloop : ∀ x, ¬G x x)
+theorem correspondence_window (hs : 41 ≤ s) (hloop : ∀ x, ¬G x x)
     (hrow : ∀ x, 2*s+1 ≤ (row G x).card ∧ (row G x).card ≤ 2*s+2)
     (hcol : ∀ y, (col G y).card ≤ 2*s+2) (p : Scheme V) :
     ∃ c, Corresponds G p c := by
   choose F hf hn using fun x => exists_subset_card_eq (hrow x).1
-  obtain ⟨w,hw⟩ := all_budgets hs
-  obtain ⟨c,hc⟩ := feasible (graph_limited p F hloop hcol hf hn) hw
+  have avoid : ∃ c, ∀ i, ¬violation (graphTests p F) s i (F i.1) c := by
+    by_cases h : 42 ≤ s
+    · obtain ⟨w,hw⟩ := all_budgets h
+      exact feasible (graph_limited p F hloop hcol hf hn) hw
+    have e : s = 41 := by omega
+    subst s
+    exact Smooth.feasible (Smooth.graph_setup p F hloop hcol hf hn)
+  obtain ⟨c,hc⟩ := avoid
   refine ⟨c, fun x => ?_⟩
   let f := fun y => c y = p x y (c x)
   have good : ((F x).filter f).card ≤ s := by
@@ -112,20 +150,20 @@ theorem correspondence_window (hs : 42 ≤ s) (hloop : ∀ x, ¬G x x)
   change 2 * ((row G x).filter f).card ≤ _
   omega
 
-theorem correspondence (hg : Regular G k) (hk : 85 ≤ k) (p : Scheme V) :
+theorem correspondence (hg : Regular G k) (hk : 83 ≤ k) (p : Scheme V) :
     ∃ c, Corresponds G p c := by
   let s := (k-1)/2
   apply correspondence_window (s := s) (by unfold s; omega) hg.loopless _ _ p
   · intro x; rw [hg.outdeg]; unfold s; omega
   · intro y; rw [hg.indeg]; unfold s; omega
 
-/-- Question 4 for every regular degree at least 85. -/
-theorem majority_regular (hk : 85 ≤ k) : AtDegree V k := by
+/-- Question 4 for every regular degree at least 83. -/
+theorem majority_regular (hk : 83 ≤ k) : AtDegree V k := by
   intro G hg
   exact correspondence hg hk (fun _ _ => Equiv.refl _)
 
 /-- A direct statement with the degree hypotheses and conclusion expanded. -/
-theorem majority_three_coloring (G : V → V → Prop) (k : ℕ) (hk : 85 ≤ k)
+theorem majority_three_coloring (G : V → V → Prop) (k : ℕ) (hk : 83 ≤ k)
     (loopless : ∀ x, ¬G x x)
     (outdeg : ∀ x, (univ.filter (G x)).card = k)
     (indeg : ∀ y, (univ.filter fun x => G x y).card = k) :
@@ -170,7 +208,7 @@ theorem complete_matching (f g : Label ↪ α) :
   exact g.injective (he.symm.trans (equal x))
 
 /-- The ambient type of colors need not be finite. -/
-theorem list_regular (hg : Regular G k) (hk : 85 ≤ k)
+theorem list_regular (hg : Regular G k) (hk : 83 ≤ k)
     (lists : V → Finset α) (hl : ∀ x, (lists x).card = 3) :
     ∃ c : V → α, (∀ x, c x ∈ lists x) ∧
       ∀ x, 2 * ((row G x).filter fun y => c y = c x).card ≤ (row G x).card := by
@@ -205,15 +243,15 @@ theorem majority_small (hk : k ≤ 4 ∨ k = 6) : AtDegree V k := by
   intro G h
   exact Incident.small_ordinary G k hk h.loopless h.outdeg h.indeg
 
-/-- This is conditional on the 40 odd degrees from 5 through 83.
+/-- This is conditional on the 39 odd degrees from 5 through 81.
 There is no bound on the order of the graph. -/
 theorem odd_degree_reduction
-    (odd : ∀ r : ℕ, 2 ≤ r → r ≤ 41 → AtDegree V (2*r+1)) :
+    (odd : ∀ r : ℕ, 2 ≤ r → r ≤ 40 → AtDegree V (2*r+1)) :
     ∀ k, AtDegree V k := by
   intro n
   by_cases small : n ≤ 4 ∨ n = 6
   · exact majority_small small
-  by_cases big : 85 ≤ n
+  by_cases big : 83 ≤ n
   · exact majority_regular big
   by_cases even : n % 2 = 0
   · let r := (n-2)/2
