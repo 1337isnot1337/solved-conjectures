@@ -55,7 +55,7 @@ Two facts justify this step. A primary hit in $E$ at $x$ can be redrawn with any
 
 ## Four integer tables
 
-The following recurrence proves (1). The initial width $|W|$ selects an interval $[\ell,h]$. At depth $d$, there are $n=79-d$ positions left, and the current width $w$ satisfies $\max(0,\ell-d)\le w\le h$, where $t_+=\max(0,t)$. We use integer payments $a_d$ at the three depths shown and zero elsewhere.
+The following recurrence proves (1). The initial width $|W|$ selects an interval $[\ell,h]$. At depth $d$, there are $n=79-d$ positions left, and the current width $w$ satisfies $\max(0,\ell-d)\le w\le h$. We use integer payments $a_d$ at the three depths shown and zero elsewhere.
 
 | Initial width | $a_0$ | $a_5$ | $a_{15}$ | $u$ | $v$ | $C_0$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -71,13 +71,13 @@ Start at $G_{15}(j)=C_{15}=a_{15}$. For $d$ decreasing to zero let $\sigma(q)$ b
  H_d(j)=3G_{d+1}(j)-2M_d(j).
 ```
 
-With $j$ hits off $x$, give $H_d(j)$ to an original hit and $M_d(j)$ to each eligible miss. If the original hit occurs in $E$, the three labels in $E_x$ cover their combined weight. Otherwise each eligible miss pays for itself since $M_d(j)\le G_{d+1}(j)$. Now sum over $x$. A draw with $j$ hits has at least $(n-j-h)_+$ eligible misses. The average next cost factor is $L(1-w/(10n))$, at most $L(1-(\ell-d)_+/790)$. Therefore set
+With $j$ hits off $x$, give $H_d(j)$ to an original hit and $M_d(j)$ to each eligible miss. If the original hit occurs in $E$, the three labels in $E_x$ cover their combined weight. Otherwise each eligible miss pays for itself since $M_d(j)\le G_{d+1}(j)$. Now sum over $x$. A draw with $j$ hits has at least $\max(0,n-j-h)$ eligible misses. The average next cost factor is $L(1-w/(10n))$, at most $L(1-\max(0,\ell-d)/790)$. Therefore set
 
 ```math
  \begin{aligned}
  G_d(j)&=a_d+\left\lfloor
- \frac{j H_d(j-1)+(n-j-h)_+ M_d(j)}{n}\right\rfloor,
- \\ C_d&=a_d+\left\lceil L\bigl(1-(\ell-d)_+/790\bigr)C_{d+1}\right\rceil.
+ \frac{j H_d(j-1)+\max(0,n-j-h) M_d(j)}{n}\right\rfloor,
+ \\ C_d&=a_d+\left\lceil L\bigl(1-\max(0,\ell-d)/790\bigr)C_{d+1}\right\rceil.
  \end{aligned}
 ```
 
