@@ -136,4 +136,47 @@ theorem diverges {N : ℕ} (hN : 0 < N) : Tendsto (mean N) atTop atTop := by
     log_nat_top.eventually (eventually_gt_atTop 0)] with k hk hlog
   exact (le_div_iff₀ hlog).mp hk
 
+/-- Every power strictly below the limiting lower-tail exponent works. -/
+theorem stretched {N : ℕ} (hN : 0 < N) {b d : ℝ} (hb : 0 < b) (hd : 0 < d)
+    (hl : Real.log μ * (2*N*b) + d < 1) :
+    ∀ᶠ k : ℕ in atTop, lowerTail N k (level b k) ≤ 2 * Real.exp (-((k:ℝ)^d)) := by
+  have lim := ((const_over_log (Real.log 100)).add (rate hN hb)).add (tendsto_const_nhds (x := d))
+  rw [zero_add] at lim
+  filter_upwards [lim.eventually_lt_const hl, eventually_gt_atTop (0 : ℕ),
+    log_nat_top.eventually (eventually_gt_atTop 0), (level_top hb).eventually
+      (eventually_gt_atTop 0)] with k hk kn hkpos hlev
+  let t := level b k
+  let c := (space (2*(N*(t+1)+2))).card
+  have hc : (1:ℝ) ≤ c := by exact_mod_cast space_pos (2*(N*(t+1)+2))
+  have hp : (0:ℝ) < t := by exact_mod_cast hlev
+  have hn : (0:ℝ) < k := by exact_mod_cast kn
+  have hc' : (0:ℝ) < c := by linarith
+  have hr : 1 ≤ (k:ℝ)^d := Real.one_le_rpow (by exact_mod_cast kn) hd.le
+  have bound : 100 * (34 * (t:ℝ) * c) * (k:ℝ)^d < k := by
+    rw [← Real.log_lt_log_iff (by positivity) hn,Real.log_mul (by positivity) (by positivity),
+      Real.log_rpow hn,Real.log_mul (by norm_num) (by positivity),
+      Real.log_mul (by positivity) hc'.ne',Real.log_mul (by norm_num) hp.ne']
+    rw [← add_div,← lt_sub_iff_add_lt,div_lt_iff₀ hkpos] at hk
+    rw [sub_mul,one_mul] at hk
+    rw [← lt_sub_iff_add_lt]
+    exact hk
+  have ht : 0 < 5*t := by positivity
+  have room : k ≤ 5*t * (groups k t + 4) := by
+    have h₁ := Nat.mod_lt k ht
+    have h₂ := Nat.mod_add_div k (5*t)
+    have h₃ : k/(5*t)+1 ≤ groups k t+4 := by unfold groups;omega
+    apply le_trans _ (Nat.mul_le_mul_left (5*t) h₃)
+    rw [Nat.mul_add,mul_one]
+    omega
+  have hroom : (k:ℝ) ≤ 5*t * ((groups k t : ℝ)+4) := by exact_mod_cast room
+  apply (exponential_lower_tail hN hlev k).trans
+  apply mul_le_mul_of_nonneg_left _ (by norm_num)
+  rw [Real.exp_le_exp,neg_div,neg_le_neg_iff]
+  change (k:ℝ)^d ≤ (groups k t : ℝ) / (24*c)
+  rw [le_div_iff₀ (by positivity)]
+  apply le_of_mul_le_mul_left _ hp
+  have e := mul_le_mul_of_nonneg_left (one_le_mul_of_one_le_of_one_le hc hr) hp.le
+  linarith
+
+
 end MarbleWalk
