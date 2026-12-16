@@ -31,18 +31,22 @@ theorem list_above (hg : Regular G k) (hk : 83 ≤ k)
   exact mem_filter.mpr ⟨h1,hp x y _ _ h2.symm⟩
 
 /-- The ambient type of colors need not be finite. -/
-theorem list_regular (hg : Regular G k) (hk : 81 ≤ k)
+theorem list_regular (hg : Regular G k) (hk : 79 ≤ k)
     (lists : V → Finset α) (hl : ∀ x, (lists x).card = 3) :
     ∃ c : V → α, (∀ x, c x ∈ lists x) ∧
       ∀ x, 2 * ((row G x).filter fun y => c y = c x).card ≤ (row G x).card := by
   by_cases high : 83 ≤ k
   · exact list_above hg high lists hl
-  apply ListBound.list_window hg.loopless _ _ lists hl
-  · intro x; rw [hg.outdeg]; omega
-  · intro y; rw [hg.indeg]; omega
+  by_cases upper : 81 ≤ k
+  · apply ListBound.list_window .upper hg.loopless _ _ lists hl
+    · intro x; rw [hg.outdeg]; simp only [ListBound.Window.s]; omega
+    · intro y; rw [hg.indeg]; simp only [ListBound.Window.s]; omega
+  apply ListBound.list_window .lower hg.loopless _ _ lists hl
+  · intro x; rw [hg.outdeg]; simp only [ListBound.Window.s]; omega
+  · intro y; rw [hg.indeg]; simp only [ListBound.Window.s]; omega
 
-/-- Question 4 for every regular degree at least 81. -/
-theorem majority_regular (hk : 81 ≤ k) : AtDegree V k := by
+/-- Question 4 for every regular degree at least 79. -/
+theorem majority_regular (hk : 79 ≤ k) : AtDegree V k := by
   intro G hg
   obtain ⟨c,_,hc⟩ := list_regular hg hk (fun _ => (univ : Finset Label)) (by simp [Label])
   refine ⟨c,fun x => le_trans ?_ (hc x)⟩
@@ -53,7 +57,7 @@ theorem majority_regular (hk : 81 ≤ k) : AtDegree V k := by
   exact hy
 
 /-- A direct statement with the degree hypotheses and conclusion expanded. -/
-theorem majority_three_coloring (G : V → V → Prop) (k : ℕ) (hk : 81 ≤ k)
+theorem majority_three_coloring (G : V → V → Prop) (k : ℕ) (hk : 79 ≤ k)
     (loopless : ∀ x, ¬G x x)
     (outdeg : ∀ x, (univ.filter (G x)).card = k)
     (indeg : ∀ y, (univ.filter fun x => G x y).card = k) :
@@ -82,15 +86,15 @@ theorem majority_small (hk : k ≤ 4 ∨ k = 6) : AtDegree V k := by
   intro G h
   exact Incident.small_ordinary G k hk h.loopless h.outdeg h.indeg
 
-/-- This is conditional on the 38 odd degrees from 5 through 79.
+/-- This is conditional on the 37 odd degrees from 5 through 77.
 There is no bound on the order of the graph. -/
 theorem odd_degree_reduction
-    (odd : ∀ r : ℕ, 2 ≤ r → r ≤ 39 → AtDegree V (2*r+1)) :
+    (odd : ∀ r : ℕ, 2 ≤ r → r ≤ 38 → AtDegree V (2*r+1)) :
     ∀ k, AtDegree V k := by
   intro n
   by_cases small : n ≤ 4 ∨ n = 6
   · exact majority_small small
-  by_cases big : 81 ≤ n
+  by_cases big : 79 ≤ n
   · exact majority_regular big
   by_cases even : n % 2 = 0
   · let r := (n-2)/2

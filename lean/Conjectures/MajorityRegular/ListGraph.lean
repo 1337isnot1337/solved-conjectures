@@ -4,7 +4,7 @@ public import Conjectures.MajorityRegular.Graph
 public import Conjectures.MajorityRegular.ListInduction
 
 /-!
-# List tests only compare actual colors at common positions
+# List tests compare actual colors at common positions
 -/
 
 @[expose] public section
@@ -27,12 +27,12 @@ def listTests (f : V → Label ↪ α) (p : Scheme V) (F : V → Finset V) :
   word := target p
   trials := fun i => (F i.1).filter fun y => f y (target p i y) = f i.1 i.2
 
-lemma graph_setup (f : V → Label ↪ α) (p : Scheme V) (F : V → Finset V)
-    (hloop : ∀ x, ¬D x x) (hcol : ∀ y, (col D y).card ≤ 82)
-    (hf : ∀ x, F x ⊆ row D x) (hn : ∀ x, (F x).card = 81) :
-    Setup (listTests f p F) := by
+lemma graph_setup {s : ℕ} (f : V → Label ↪ α) (p : Scheme V) (F : V → Finset V)
+    (hloop : ∀ x, ¬D x x) (hcol : ∀ y, (col D y).card ≤ 2*s+2)
+    (hf : ∀ x, F x ⊆ row D x) (hn : ∀ x, (F x).card = 2*s+1) :
+    Separated (listTests f p F) s (2*s+2) := by
   let t := listTests f p F
-  have h := graph_limited (s := 40) p F hloop hcol hf hn
+  have h := graph_limited (s := s) p F hloop hcol hf hn
   have sub (i : Event V) : t.trials i ⊆ (graphTests p F).trials i := filter_subset _ _
   have color (i : Event V) (x : V) (hx : x ∈ insert (t.center i) (t.trials i)) :
       f x (t.word i x) = f i.1 i.2 := by
@@ -52,11 +52,14 @@ lemma graph_setup (f : V → Label ↪ α) (p : Scheme V) (F : V → Finset V)
       ← color i x (mem_insert_of_mem hx)]
     exact congrArg (f x) eq
 
-/-- A finite loopless digraph with outdegrees 81 or 82 and indegrees at
-most 82 is majority three-choosable. The common color type is arbitrary. -/
-theorem list_window (hloop : ∀ x, ¬D x x)
-    (hrow : ∀ x, 81 ≤ (row D x).card ∧ (row D x).card ≤ 82)
-    (hcol : ∀ y, (col D y).card ≤ 82)
+/-- Convert feasibility of separated tests at threshold s to a list
+coloring in the full (2s+1, 2s+2) window. -/
+theorem list_window_of_feasible {s : ℕ}
+    (solve : ∀ t : Tests V (Event V), Separated t s (2*s+2) →
+      ∃ c, ∀ i, ¬violation t s i (t.trials i) c)
+    (hloop : ∀ x, ¬D x x)
+    (hrow : ∀ x, 2*s+1 ≤ (row D x).card ∧ (row D x).card ≤ 2*s+2)
+    (hcol : ∀ y, (col D y).card ≤ 2*s+2)
     (lists : V → Finset α) (hl : ∀ x, (lists x).card = 3) :
     ∃ c : V → α, (∀ x, c x ∈ lists x) ∧
       ∀ x, 2 * ((row D x).filter fun y => c y = c x).card ≤ (row D x).card := by
@@ -65,10 +68,10 @@ theorem list_window (hloop : ∀ x, ¬D x x)
   let f : V → Label ↪ α := fun x => (e x).toEmbedding.trans (Function.Embedding.subtype _)
   choose p hp using fun x y => complete_matching (f x) (f y)
   choose F hf hn using fun x => exists_subset_card_eq (hrow x).1
-  obtain ⟨c,hc⟩ := feasible (graph_setup f p F hloop hcol hf hn)
+  obtain ⟨c,hc⟩ := solve _ (graph_setup (s := s) f p F hloop hcol hf hn)
   refine ⟨fun x => f x (c x),fun x => (e x (c x)).2,fun x => ?_⟩
   let same := fun y => f y (c y) = f x (c x)
-  have good : ((F x).filter same).card ≤ 40 := by
+  have good : ((F x).filter same).card ≤ s := by
     by_contra! h
     apply hc (x,c x)
     refine ⟨by simp [listTests,target,pin],le_trans h (card_le_card ?_)⟩
@@ -91,6 +94,16 @@ theorem list_window (hloop : ∀ x, ¬D x x)
   have := hrow x
   change 2 * ((row D x).filter same).card ≤ _
   omega
+
+/-- Either of the two consecutive pairs of degrees, with a common
+indegree bound given by the upper end of the pair. -/
+theorem list_window (θ : Window) (hloop : ∀ x, ¬D x x)
+    (hrow : ∀ x, 2*θ.s+1 ≤ (row D x).card ∧ (row D x).card ≤ 2*θ.s+2)
+    (hcol : ∀ y, (col D y).card ≤ 2*θ.s+2)
+    (lists : V → Finset α) (hl : ∀ x, (lists x).card = 3) :
+    ∃ c : V → α, (∀ x, c x ∈ lists x) ∧
+      ∀ x, 2 * ((row D x).filter fun y => c y = c x).card ≤ (row D x).card :=
+  list_window_of_feasible (s := θ.s) (fun _ ht => feasible ht) hloop hrow hcol lists hl
 
 end Graph
 end
