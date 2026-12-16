@@ -2,7 +2,7 @@
 
 [Question 4 in §5 of Kreutzer, Oum, Seymour, van der Zypen and Wood, p. 8](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i2p25/pdf/#page=8) asks whether every regular digraph has a majority three-coloring. Here a finite loopless digraph has at most one arc in each direction between distinct vertices. Opposite arcs are allowed. Every vertex has exactly $k$ incoming and $k$ outgoing arcs. It may have at most $\lfloor k/2\rfloor$ outgoing neighbors of its color.
 
-**Partial results for [#2572](https://github.com/1337isnot1337/solved-conjectures/issues/2572), within [#1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).** Every regular degree at least 77 works, even for lists of three colors. The first degree still open here is five. By the odd-to-even reduction below it now suffices to settle the 36 odd degrees $5,7,\ldots,75$. The [Lean reduction](REGULAR-LEAN.md) on its own leaves 39 odd degrees through 81.
+**Partial results for [#2572](https://github.com/1337isnot1337/solved-conjectures/issues/2572), within [#1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).** Every regular degree at least 77 works, even for lists of three colors. The first degree still open here is five. By the odd-to-even reduction below it now suffices to settle the 36 odd degrees $5,7,\ldots,75$. The [Lean reduction](REGULAR-LEAN.md) on its own leaves 38 odd degrees through 79.
 
 | Scope | Result | Evidence |
 | --- | --- | --- |
@@ -11,7 +11,8 @@
 | $k=5,6$, at most 17 vertices | An equitable majority coloring, with class sizes differing by at most one | [Counting and finite search below](#degrees-five-and-six-through-order-17) |
 | Every $k$ | A sufficient condition is that distinct directed walks with common endpoints have combined length at least 29. In particular this covers oriented graphs of underlying girth at least 29. | [Walks and random palettes](REGULAR-WALKS.md) with exact checks |
 | $k=77,78$ | Arbitrary lists of three colors | [Direct suppression](REGULAR-77.md) and [a paired estimate](REGULAR-PAIRED.md) with exact checks |
-| $79\le k\le82$ | Arbitrary lists of three colors | [Weighted increments](REGULAR-WEIGHTED.md) with exact checks |
+| $k=79,80$ | Arbitrary lists of three colors | [Weighted increments](REGULAR-WEIGHTED.md) with exact checks |
+| $k=81,82$ | Arbitrary lists of three colors | [Weighted comparison](REGULAR-81.md) and [Lean proof](REGULAR-LEAN.md) |
 | $k=83,84$ | Arbitrary arc permutations, hence also arbitrary lists of three colors | [Nine-site averaging](REGULAR-83.md) and [Lean proof](REGULAR-LEAN.md) |
 | $k\ge85$ | Arbitrary arc permutations, hence also arbitrary lists of three colors | [Pivotal estimate](REGULAR-PIVOTAL.md) and [Lean proof](REGULAR-LEAN.md) |
 

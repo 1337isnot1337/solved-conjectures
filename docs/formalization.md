@@ -6,7 +6,7 @@
 
 ## Majority three-coloring of regular digraphs
 
-The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
+The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. A [weighted comparison for lists](../research/majority-three-coloring/REGULAR-81.md) covers degrees 81 and 82. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
 
 ## Ruzsa’s question on progressions in uniform sets
 
