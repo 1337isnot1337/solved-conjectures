@@ -60,8 +60,10 @@ structure Budget (s B : ℕ) (w : ℕ → ℝ) (X Y L : ℝ) : Prop where
   nn : ∀ m, 0 ≤ w m
   total : ∑ m ∈ range (2*s+1), w m ≤ X
   largest : ∀ m ≤ 2*s, w m ≤ Y
-  count : ∀ m, s ≤ m → m ≤ 2*s → ∃ d ≤ m, 0 < crossingCount m s d ∧
-    (layer m s : ℝ) * L^(2+d) ≤ 9 * crossingCount m s d * w m
+  count : ∀ m, s ≤ m → m ≤ 2*s → 0 < levelCount m s ∧
+    ∃ d ≤ s, ∃ g H, Shift (m-d) (s-d) g H ∧
+      (layer m s : ℝ) * ((1 + ((m-d : ℕ) : ℝ) * H * (L-1)) * L^(2+d)) ≤
+        9 * levelCount m s * w m
 
 variable {t : Tests V I} {S : System V I} {w : ℕ → ℝ} {X Y L : ℝ}
 

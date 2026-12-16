@@ -107,13 +107,15 @@ lemma sum_act_two (T : Finset V) (d : ℕ) (σ : Perm T) (G : Finset V → Finse
     rw [mem_powerset, mem_powerset, Equiv.finsetCongr_apply, act_sub]
   exact fun _ _ => rfl
 
-/-- A witness at every crossing bounds the total load on the middle layer. -/
-theorem compare_layers (T : Finset V) (s d : ℕ) (B W : Finset V → ℝ)
+/-- Average a simultaneous relabeling of a marked set and a hit set. -/
+theorem compare_weighted (T : Finset V) (s d : ℕ) (B : Finset V → ℝ)
+    (W : Finset V → Finset V → ℝ)
     (G : Finset V → Finset V → ℝ) (hn : ∀ D R, 0 ≤ G D R)
-    (hw : ∀ (σ : Perm T) R, W (R.map (act T σ).toEmbedding) = W R)
+    (hw : ∀ (σ : Perm T) D R,
+      W (D.map (act T σ).toEmbedding) (R.map (act T σ).toEmbedding) = W D R)
     (h : ∀ D ∈ T.powersetCard d, ∀ R ∈ T.powerset,
-      ∀ I ∈ T.powersetCard s, R ⊆ I → I ⊆ R ∪ D → W R * B I ≤ G D R) :
-    (∑ D ∈ T.powersetCard d, ∑ R ∈ T.powerset, if crosses s R D then W R else 0) *
+      ∀ I ∈ T.powersetCard s, R ⊆ I → I ⊆ R ∪ D → W D R * B I ≤ G D R) :
+    (∑ D ∈ T.powersetCard d, ∑ R ∈ T.powerset, if crosses s R D then W D R else 0) *
       (∑ I ∈ T.powersetCard s, B I) ≤
     (T.card.choose s : ℝ) * (∑ D ∈ T.powersetCard d, ∑ R ∈ T.powerset, G D R) := by
   let N : ℝ := Fintype.card (Perm T)
@@ -147,7 +149,7 @@ theorem compare_layers (T : Finset V) (s d : ℕ) (B W : Finset V → ℝ)
     rw [mul_sum]
     apply sum_le_sum
     intro σ _
-    rw [← hw σ R]
+    rw [← hw σ D R]
     apply h _ ((act_layer σ _).mpr hd) _
       (mem_powerset.mpr ((act_sub σ R).mpr (mem_powerset.mp hr))) _ ((act_layer σ I).mpr hi)
       (map_subset_map.mpr hri)

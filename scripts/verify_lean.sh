@@ -29,11 +29,14 @@ lake() { command lake -f "$verification_config" "$@"; }
 modules=(
   Conjectures.MajorityRegular.Basic
   Conjectures.MajorityRegular.Shuffle
+  Conjectures.MajorityRegular.Words
+  Conjectures.MajorityRegular.Transfer
   Conjectures.MajorityRegular.Crossing
   Conjectures.MajorityRegular.System
   Conjectures.MajorityRegular.Relax
   Conjectures.MajorityRegular.Induction
   Conjectures.MajorityRegular.Certificate
+  Conjectures.MajorityRegular.Advance
   Conjectures.MajorityRegular.Factor
   Conjectures.MajorityRegular.Incident
   Conjectures.MajorityRegular.Marked

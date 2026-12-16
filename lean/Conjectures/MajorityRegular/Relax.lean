@@ -235,19 +235,43 @@ lemma accepts_after {U D : Finset V} {R : System V I} {c c' b : Draw V}
   obtain ⟨hx',he⟩ := mem_filter.mp hx
   exact mem_filter.mpr ⟨h.active i hx',back x (Or.inr hx') he⟩
 
+/-- The extra single-site relaxation is applied to the system already
+aligned on U ∪ D. Its increase in mass pays for the transfer on T \ D. -/
 lemma marked_pivot (ht : Limited t s B) (hb : Budget s B w X Y L)
     (ih : Earlier t s w n) (hs : Fits t S) (hn : S.keys.card ≤ n)
-    {U T : Finset V} {d : ℕ} (hu : Disjoint U T) (hd : d ≤ T.card) (b : Draw V) :
-    (3:ℝ)^U.card * crossingCount T.card s d *
+    {U T : Finset V} {d : ℕ} {g : ℕ → ℝ} {H : ℝ}
+    (hu : Disjoint U T) (hd : d ≤ T.card) (hds : d ≤ s)
+    (p : Shift (T.card-d) (s-d) g H) (b : Draw V) :
+    (3:ℝ)^U.card * levelCount T.card s *
       mass (fun c => hits T b c = s ∧ fixedAt b U c ∧ accepts t s S c) ≤
-      layer T.card s * (L^(U.card+d) * Z t s S) := by
+      layer T.card s * (((1 + ((T.card-d : ℕ) : ℝ) * H * (L-1)) * L^(U.card+d)) * Z t s S) := by
   choose R ha hz using fun D : Finset V => align_sites ht hb ih hs hn b (U ∪ D)
-  apply crossing b hu hd s (accepts t s S) (fun D => accepts t s (R D))
+  apply weighted_crossing b hu hd hds p (accepts t s S) (fun D => accepts t s (R D))
   · intro D hD
-    refine (hz D).trans (mul_le_mul_of_nonneg_right ?_ (mass_nn _))
-    apply pow_le_pow_right₀ hb.large
-    rw [← (mem_powersetCard.mp hD).2]
-    exact card_union_le _ _
+    obtain ⟨hsD,hcD⟩ := mem_powersetCard.mp hD
+    have hfr : Fits t (R D) := fun i => ((ha D).active i).trans (hs i)
+    have hnr := (card_le_card (ha D).keys).trans hn
+    refine (rate_cost (T \ D) b p.bounds (accepts t s (R D)) L ?_).trans ?_
+    · intro v _
+      obtain ⟨A,ha',hz'⟩ := align_sites ht hb ih hfr hnr b (∅ ∪ {v})
+      refine ⟨accepts t s A,by simpa [Z] using hz',?_,?_⟩
+      · intro c h
+        exact accepts_after ha' h (by simp [fixedAt]) (fun _ _ => rfl) (fun _ _ _ => rfl)
+      · intro c h
+        apply accepts_after ha' h (by simp [fixedAt])
+        · intro x hx
+          have e : x ∉ ({v} : Finset V) := fun hm => hx (mem_union_right _ hm)
+          simp [splice,e]
+        · intro x hx he
+          simp [splice,hx] at he
+    · have hH := (p.bounds 0).1.trans (p.bounds 0).2
+      have hL := sub_nonneg.mpr hb.large
+      rw [card_sdiff_of_subset hsD,hcD,mul_assoc _ (L^_)]
+      apply mul_le_mul_of_nonneg_left _ (by positivity)
+      refine (hz D).trans (mul_le_mul_of_nonneg_right ?_ (mass_nn _))
+      apply pow_le_pow_right₀ hb.large
+      rw [← hcD]
+      exact card_union_le _ _
   · intro D _ _ _ hc hf ho he
     exact accepts_after (ha D) hc hf ho he
 

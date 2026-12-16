@@ -33,7 +33,7 @@ theorem controlled (ht : Limited t s B) (hb : Budget s B w X Y L)
         have bound := (card_le_card (insert_subset hu hT)).trans (ht.width i)
         rw [card_insert_of_notMem hn'] at bound
         omega
-      obtain ⟨d,hd,pos,coeff⟩ := hb.count T.card hh hc
+      obtain ⟨pos,d,hd,g,H,p,coeff⟩ := hb.count T.card hh hc
       let U : Finset V := {t.center i, u}
       have hv : t.center i ≠ u := by
         intro e
@@ -45,9 +45,9 @@ theorem controlled (ht : Limited t s B) (hb : Budget s B w X Y L)
         rcases mem_insert.mp hx with he|he
         · exact ht.loopless i (he ▸ hT h)
         · exact hn' ((mem_singleton.mp he) ▸ h)
-      have a := marked_pivot ht hb earlier hr hn.le hdis hd (t.word i)
+      have a := marked_pivot ht hb earlier hr hn.le hdis (hd.trans hh) hd p (t.word i)
       rw [hcard,show (3:ℝ)^2 = 9 by norm_num,← mul_assoc _ _ (Z t s R)] at a
-      apply le_of_mul_le_mul_left _ (show 0 < 9 * crossingCount T.card s d by positivity)
+      apply le_of_mul_le_mul_left _ (show 0 < 9 * levelCount T.card s by positivity)
       simp only [pivot,and_assoc]
       rw [← mul_assoc _ (w T.card)]
       exact a.trans (mul_le_mul_of_nonneg_right coeff (mass_nn _))
