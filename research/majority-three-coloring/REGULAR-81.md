@@ -55,7 +55,7 @@ Two facts justify this step. A primary hit in $E$ at $x$ can be redrawn with any
 
 ## Four integer tables
 
-The following recurrence proves (1). The initial width $|W|$ selects an interval $[\ell,h]$. At depth $d$, there are $n=79-d$ positions left, and the current width $w$ satisfies $(\ell-d)_+\le w\le h$, where $t_+=\max(0,t)$. We use integer payments $a_d$ at the three depths shown and zero elsewhere.
+The following recurrence proves (1). The initial width $|W|$ selects an interval $[\ell,h]$. At depth $d$, there are $n=79-d$ positions left, and the current width $w$ satisfies $\max(0,\ell-d)\le w\le h$, where $t_+=\max(0,t)$. We use integer payments $a_d$ at the three depths shown and zero elsewhere.
 
 | Initial width | $a_0$ | $a_5$ | $a_{15}$ | $u$ | $v$ | $C_0$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
