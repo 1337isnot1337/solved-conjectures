@@ -4,6 +4,7 @@ public import Conjectures.MajorityRegular.Induction
 public import Conjectures.MajorityRegular.Certificate
 public import Conjectures.MajorityRegular.Factor
 public import Conjectures.MajorityRegular.Incident
+public import Conjectures.MajorityRegular.Marked
 
 /-!
 # Majority correspondence coloring

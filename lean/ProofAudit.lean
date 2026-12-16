@@ -20,6 +20,8 @@ run_cmd do
     `RegularMajority.has_budget,
     `RegularMajority.Incident.avoids_threshold,
     `RegularMajority.Incident.small_regular,
+    `RegularMajority.Marked.marked_five,
+    `RegularMajority.Marked.with_digons,
     `RegularMajority.majority_small,
     `RegularMajority.cycle_factor,
     `RegularMajority.odd_to_even,
