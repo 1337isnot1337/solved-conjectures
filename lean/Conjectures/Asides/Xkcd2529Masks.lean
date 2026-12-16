@@ -67,6 +67,15 @@ theorem v2_vec (g : Path → ℕ) : v2 g = vec (fun r => g r.2) := by
 
 theorem ones_vec : ones = vec fun _ => 1 := v1_vec _
 
+theorem mask_not (P : Pair → Prop) : ones - mask P = mask (fun r => ¬ P r) := by
+  simp only [mask_def,ones_vec,vec_def]
+  rw [bits_not]
+  unfold bits pack
+  apply encode_congr
+  intro r _
+  apply congrArg Bool.toNat
+  exact Bool.eq_iff_iff.mpr (by simp)
+
 theorem vec_mul (c : ℕ) (f : Pair → ℕ) : c * vec f = vec (fun r => c * f r) := by
   rw [vec_def, vec_def]
   exact encode_mul _ _ _ _

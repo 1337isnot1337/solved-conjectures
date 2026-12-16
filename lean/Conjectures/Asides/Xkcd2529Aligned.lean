@@ -4,7 +4,7 @@ import Conjectures.Asides.Xkcd2529Collision
 
 namespace MarbleWalk.Example
 
-private theorem t1_mask {a : Path} (ha : SAW 4 a) :
+theorem t1_mask {a : Path} (ha : SAW 4 a) :
     t1 a = mask (fun r => col origin (tip a) (tip r.1)) := by
   simp only [t1, X, Y, ones_vec, v1_vec, vec_mul, vec_add, mul_one]
   refine (same_mask ?_ ?_).trans (mask_congr ?_)
@@ -26,7 +26,7 @@ private theorem t1_mask {a : Path} (ha : SAW 4 a) :
     simp only [col, origin, sub_zero]
     constructor <;> intro h <;> linear_combination h
 
-private theorem t2_mask {a : Path} (ha : SAW 4 a) :
+theorem t2_mask {a : Path} (ha : SAW 4 a) :
     t2 a = mask (fun r => col origin (tip a) (tip r.1 + tip r.2)) := by
   simp only [t2, X, Y, U, V, ones_vec, v1_vec, v2_vec, vec_mul, vec_add, mul_one]
   refine (same_mask ?_ ?_).trans (mask_congr ?_)
@@ -50,7 +50,7 @@ private theorem t2_mask {a : Path} (ha : SAW 4 a) :
     simp only [col, origin, sub_zero, Prod.fst_add, Prod.snd_add]
     constructor <;> intro h <;> linear_combination h
 
-private theorem t3_mask :
+theorem t3_mask :
     t3 = mask (fun r => col origin (tip r.1) (tip r.1 + tip r.2)) := by
   simp only [t3, X, Y, U, V, XV, YU, v1_vec, v2_vec, outer_vec, vec_mul, vec_add]
   refine (same_mask ?_ ?_).trans (mask_congr ?_)
@@ -72,7 +72,7 @@ private theorem t3_mask :
     simp only [col, origin, sub_zero, Prod.fst_add, Prod.snd_add]
     constructor <;> intro h <;> linear_combination h
 
-private theorem t4_mask {a : Path} (ha : SAW 4 a) :
+theorem t4_mask {a : Path} (ha : SAW 4 a) :
     t4 a = mask (fun r => col (tip a) (tip r.1) (tip r.1 + tip r.2)) := by
   simp only [t4, X, Y, U, V, XV, YU, ones_vec, v1_vec, v2_vec, outer_vec, vec_mul, vec_add, mul_one]
   refine (same_mask ?_ ?_).trans (mask_congr ?_)
@@ -135,5 +135,32 @@ theorem alignment {q : Quad} (hq : q ∈ admissible) :
     simp [or_comm, or_assoc]
   rw [maximum, e, three_iff nd', four_iff nd']
   simp only [hasThree, hasFour, A, C, D, O, col_shift, and_self]
+
+/-- Chronological indices 1 through 4. -/
+def atMark (w : Path) (i : ℕ) := ((marks 4 4 w)[4-i]?).getD origin
+
+private theorem flip (a b c : Point) : col a b c ↔ col b a c := by
+  unfold col
+  constructor <;> intro h <;> linear_combination -h
+
+theorem triples {l r : Pair} (hq : (l,r) ∈ admissible) :
+    let z := atMark (assemble (l,r))
+    (col (z 1) (z 2) (z 3) ↔ col origin (tip l.1) (tip r.1)) ∧
+    (col (z 1) (z 2) (z 4) ↔ col origin (tip l.1) (tip r.1 + tip r.2)) ∧
+    (col (z 1) (z 3) (z 4) ↔ col (tip l.1) (tip r.1) (tip r.1 + tip r.2)) ∧
+    (col (z 2) (z 3) (z 4) ↔ col origin (tip r.1) (tip r.1 + tip r.2)) := by
+  obtain ⟨hl,hr,_⟩ := mem_admissible.mp hq
+  have h := marked_sites (q := (l,r)) (List.mem_product.mpr ⟨hl,hr⟩)
+  let p := -(tip l.1 + tip l.2)
+  change marks 4 4 (assemble (l,r)) =
+    [p + (tip r.1 + tip r.2),p + tip r.1,p + origin,p + tip l.1] at h
+  dsimp only [atMark]
+  rw [h]
+  change (col (p+tip l.1) (p+origin) (p+tip r.1) ↔ _) ∧
+    (col (p+tip l.1) (p+origin) (p+(tip r.1+tip r.2)) ↔ _) ∧
+    (col (p+tip l.1) (p+tip r.1) (p+(tip r.1+tip r.2)) ↔ _) ∧
+    (col (p+origin) (p+tip r.1) (p+(tip r.1+tip r.2)) ↔ _)
+  simp only [col_shift,iff_self,and_true]
+  exact ⟨flip _ _ _,flip _ _ _⟩
 
 end MarbleWalk.Example

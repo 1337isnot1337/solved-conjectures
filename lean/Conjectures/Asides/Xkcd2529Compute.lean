@@ -5,7 +5,7 @@ import Conjectures.Asides.Xkcd2529Radix
 
 A row fixes the two pieces left of the midpoint. Each of its 10000
 fields tests one ordered pair of four-step walks to the right. The final
-integer stores three counts in base 10^9. The bound in "space_bound"
+integer stores seven counts in base 10^9. The bound in "space_bound"
 ensures no carries between counts.
 -/
 
@@ -72,14 +72,43 @@ def four (a : Path) := t1 a &&& t2 a
 def tally (a b : Path) : ℕ :=
   if self a b then
     let v := firstOk a &&& secondOk a b
+    let u := v &&& (ones - four a)
     v % 16383 + 1000000000 * ((v &&& three a) % 16383) +
-      1000000000000000000 * ((v &&& four a) % 16383)
+      1000000000000000000 * ((v &&& four a) % 16383) +
+      1000000000000000000000000000 * ((u &&& t1 a) % 16383) +
+      1000000000000000000000000000000000000 * ((u &&& t2 a) % 16383) +
+      1000000000000000000000000000000000000000000000 * ((u &&& t4 a) % 16383) +
+      1000000000000000000000000000000000000000000000000000000 * ((u &&& t3) % 16383)
   else 0
 
 def row (a : Path) := (blocks.map fun b => tally a b).sum
 def total := (blocks.map row).sum
 
+/-- Compute in four pieces to bound peak kernel memory. The four certificates
+are checked separately and do not require a symmetry assumption. -/
+private def rows (s : List Path) := (s.map row).sum
+
+private theorem split_rows (s : List Path) : rows s = rows (s.take 25) + rows (s.drop 25) := by
+  simp only [rows,← List.sum_append,← List.map_append,List.take_append_drop]
+
+private def quarter := 426374000230334000230632000446000000060125001393465004311333
+
 set_option maxRecDepth 20000 in
-theorem reduced : total = 240500005573860017245332 := by decide +kernel
+private theorem part1 : rows (blocks.take 25) = quarter := by decide +kernel
+
+set_option maxRecDepth 20000 in
+private theorem part2 : rows ((blocks.drop 25).take 25) = quarter := by decide +kernel
+
+set_option maxRecDepth 20000 in
+private theorem part3 : rows ((blocks.drop 50).take 25) = quarter := by decide +kernel
+
+set_option maxRecDepth 20000 in
+private theorem part4 : rows (blocks.drop 75) = quarter := by decide +kernel
+
+theorem reduced : total = 1705496000921336000922528001784000000240500005573860017245332 := by
+  change rows blocks = _
+  rw [split_rows,part1,split_rows,part2,List.drop_drop,show 25+25 = 50 from rfl,
+    split_rows,part3,List.drop_drop,show 50+25 = 75 from rfl,part4]
+  rfl
 
 end MarbleWalk.Example

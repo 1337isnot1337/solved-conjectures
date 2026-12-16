@@ -4,9 +4,21 @@ import Conjectures.Asides.Xkcd2529Aligned
 
 namespace MarbleWalk.Example
 
+/-- A collinear triple, excluding the case where all four lie on the line. -/
+def onlyTriple (i j k : ℕ) (w : Path) : Prop :=
+  ¬ 4 ≤ maximum 4 4 w ∧ col (atMark w i) (atMark w j) (atMark w k)
+
+instance (i j k : ℕ) (w : Path) : Decidable (onlyTriple i j k w) := by
+  unfold onlyTriple col
+  infer_instance
+
 def weight (w : Path) : ℕ :=
   1 + 1000000000 * (if 3 ≤ maximum 4 4 w then 1 else 0) +
-    1000000000000000000 * (if 4 ≤ maximum 4 4 w then 1 else 0)
+    1000000000000000000 * (if 4 ≤ maximum 4 4 w then 1 else 0) +
+    1000000000000000000000000000 * (if onlyTriple 1 2 3 w then 1 else 0) +
+    1000000000000000000000000000000000000 * (if onlyTriple 1 2 4 w then 1 else 0) +
+    1000000000000000000000000000000000000000000000 * (if onlyTriple 1 3 4 w then 1 else 0) +
+    1000000000000000000000000000000000000000000000000000000 * (if onlyTriple 2 3 4 w then 1 else 0)
 
 noncomputable def value (q : Quad) : ℕ := by
   classical
@@ -25,9 +37,8 @@ private theorem tally_eq {l : Pair} (hl : l ∈ pairs) :
   · have ha := (mem_pairs.mp hl).1
     rw [tally, ite_eq_left ((self_iff hl).mpr il)]
     dsimp only
-    rw [compatible hl, three_mask ha, four_mask ha, mask_and, mask_and,
-      mask_sum, mask_sum, mask_sum, Finset.mul_sum, Finset.mul_sum,
-      ← Finset.sum_add_distrib, ← Finset.sum_add_distrib]
+    simp only [compatible hl, three_mask ha, four_mask ha, mask_not, t1_mask ha, t2_mask ha,
+      t3_mask, t4_mask ha, mask_and, mask_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
     refine Finset.sum_congr rfl ?_
     intro r hr
     by_cases hr' : inside r ∧ apart l r
@@ -37,7 +48,8 @@ private theorem tally_eq {l : Pair} (hl : l ∈ pairs) :
       change hasThree l.1 r ↔ _ at e₁
       change hasFour l.1 r ↔ _ at e₂
       have hf : fits (l,r) := ⟨il,hr'⟩
-      simp only [value, hf, hr', weight, ite_true, true_and, e₁, e₂]
+      obtain ⟨h₁,h₂,h₃,h₄⟩ := triples hq
+      simp only [value, hf, hr', weight, ite_true, true_and, e₁, e₂, onlyTriple, h₁, h₂, h₃, h₄]
     · have hf : ¬ fits (l,r) := fun h => hr' h.2
       simp [value, hf, hr']
   · have e : ¬ self l.1 l.2 = true := fun h => il ((self_iff hl).mp h)
@@ -74,18 +86,40 @@ def tail (h : ℕ) : ℕ := ((space 16).filter fun w => h ≤ maximum 4 4 w).car
 private theorem weighted_sum (s : Finset Path) :
     (∑ w ∈ s, weight w) =
       s.card + 1000000000 * (s.filter fun w => 3 ≤ maximum 4 4 w).card +
-        1000000000000000000 * (s.filter fun w => 4 ≤ maximum 4 4 w).card := by
+        1000000000000000000 * (s.filter fun w => 4 ≤ maximum 4 4 w).card +
+        1000000000000000000000000000 * (s.filter (onlyTriple 1 2 3)).card +
+        1000000000000000000000000000000000000 * (s.filter (onlyTriple 1 2 4)).card +
+        1000000000000000000000000000000000000000000000 * (s.filter (onlyTriple 1 3 4)).card +
+        1000000000000000000000000000000000000000000000000000000 * (s.filter (onlyTriple 2 3 4)).card := by
   simp only [weight, Finset.sum_add_distrib, ← Finset.mul_sum, Finset.sum_boole, Nat.cast_id,
     Finset.sum_const, smul_eq_mul, mul_one]
 
-private theorem unpack {x y z : ℕ}
-    (enc : x + 1000000000 * y + 1000000000000000000 * z = 240500005573860017245332)
-    (hx : x ≤ 100000000) (hy : y ≤ x) :
-    x = 17245332 ∧ y = 5573860 ∧ z = 240500 := by omega
+def tripleCount (i j k : ℕ) := ((space 16).filter (onlyTriple i j k)).card
 
-theorem unpacked : (space 16).card = 17245332 ∧ tail 3 = 5573860 ∧ tail 4 = 240500 := by
-  unfold tail
+private theorem unpack {x y z a b c d : ℕ}
+    (enc : x + 1000000000 * y + 1000000000000000000 * z +
+      1000000000000000000000000000 * a +
+      1000000000000000000000000000000000000 * b +
+      1000000000000000000000000000000000000000000000 * c +
+      1000000000000000000000000000000000000000000000000000000 * d =
+      1705496000921336000922528001784000000240500005573860017245332)
+    (hx : x ≤ 100000000) (hy : y ≤ x) (hz : z ≤ x)
+    (ha : a ≤ x) (hb : b ≤ x) (hc : c ≤ x) :
+    x = 17245332 ∧ y = 5573860 ∧ z = 240500 ∧
+    a = 1784000 ∧ b = 922528 ∧ c = 921336 ∧ d = 1705496 := by omega
+
+private theorem totals : (space 16).card = 17245332 ∧ tail 3 = 5573860 ∧ tail 4 = 240500 ∧
+    tripleCount 1 2 3 = 1784000 ∧ tripleCount 1 2 4 = 922528 ∧
+    tripleCount 1 3 4 = 921336 ∧ tripleCount 2 3 4 = 1705496 := by
+  unfold tail tripleCount
   exact unpack ((weighted_sum (space 16)).symm.trans (total_eq.symm.trans reduced))
-    space_bound (Finset.card_filter_le _ _)
+    space_bound (Finset.card_filter_le _ _) (Finset.card_filter_le _ _)
+    (Finset.card_filter_le _ _) (Finset.card_filter_le _ _) (Finset.card_filter_le _ _)
+
+theorem unpacked : (space 16).card = 17245332 ∧ tail 3 = 5573860 ∧ tail 4 = 240500 :=
+  ⟨totals.1,totals.2.1,totals.2.2.1⟩
+
+theorem triple_counts : tripleCount 1 2 3 = 1784000 ∧ tripleCount 1 2 4 = 922528 ∧
+    tripleCount 1 3 4 = 921336 ∧ tripleCount 2 3 4 = 1705496 := totals.2.2.2
 
 end MarbleWalk.Example

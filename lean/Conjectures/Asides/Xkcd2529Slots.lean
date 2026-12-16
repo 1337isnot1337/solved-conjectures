@@ -9,8 +9,12 @@ In particular no condition on the walk outside a slot is needed.
 namespace MarbleWalk.Slots
 
 def shape (long : Bool) : Path :=
-  [(4,1),(3,1),(3,0),(2,0),(2,1),(1,1),(1,0),(0,0),(0,1),(0,2),(0,3),(1,3)] ++
-    (if long then [(1,2),(2,2)] else []) ++ [(2,3),(3,3),(3,2),(4,2)]
+  if long then
+    [(4,1),(3,1),(3,0),(2,0),(2,1),(1,1),(1,0),(0,0),(0,1),(0,2),(0,3),(1,3),(1,2),(2,2),
+      (2,3),(3,3),(3,2),(4,2)]
+  else
+    [(4,1),(3,1),(3,0),(2,0),(1,0),(0,0),(0,1),(1,1),(1,2),(0,2),(0,3),(1,3),(2,3),(3,3),
+      (3,2),(4,2)]
 
 def size (long : Bool) := if long then 18 else 16
 
@@ -26,7 +30,7 @@ theorem slot_head (f : Bool) (x : Point) : (slot f x).head? = some (x + (4,1)) :
 theorem slot_last (f : Bool) (x : Point) : (slot f x).getLast? = some (x + (4,2)) := by
   cases f <;> rfl
 
-private def holes : Path := [(1,2),(2,2)]
+private def holes : Path := [(2,1),(2,2)]
 
 private instance adjDec : DecidableRel Adj := fun p q => by unfold Adj; infer_instance
 
@@ -86,9 +90,11 @@ private theorem contains {p x : Point} {f g : Bool} (hp : p ∈ slot g x) :
   have h : ∀ z ∈ shape g, z ∈ shape f ∨ z ∈ holes := by cases f <;> cases g <;> decide +kernel
   exact (h q hq).imp (fun e => shift_mem.mpr ⟨_,e,rfl⟩) (fun e => shift_mem.mpr ⟨_,e,rfl⟩)
 
-theorem substitute {a b : Path} {n m : ℕ} {f : Bool} {x : Point}
-    (h : SAW n (a ++ slot f x ++ b)) (g : Bool)
-    (len : (a ++ slot g x ++ b).length = m+1) : SAW m (a ++ slot g x ++ b) := by
+theorem reroute {a b u : Path} {n m : ℕ} {f : Bool} {x : Point}
+    (h : SAW n (a ++ slot f x ++ b)) (hc : u.IsChain Adj) (hs : u.Nodup)
+    (hu : u.head? = some (x + (4,1))) (hv : u.getLast? = some (x + (4,2)))
+    (inside : ∀ p ∈ u, p ∈ slot true x)
+    (len : (a ++ u ++ b).length = m+1) : SAW m (a ++ u ++ b) := by
   obtain ⟨ha,hb,hab⟩ := List.isChain_append.mp h.chain
   obtain ⟨hl,_,hle⟩ := List.isChain_append.mp ha
   obtain ⟨hd,hdb,hsep⟩ := List.nodup_append.mp h.2.2
@@ -106,20 +112,29 @@ theorem substitute {a b : Path} {n m : ℕ} {f : Bool} {x : Point}
     have hr := avoids hc' hn' ((List.head?_reverse).trans (slot_last f x)) (safe_last x)
       fun hp eq => (shield (f := f) hp eq).imp_right fun y => ⟨List.mem_reverse.mpr y.1,y.2.2⟩
     exact fun p hp => hr p (List.mem_reverse.mpr hp)
-  obtain ⟨hc,hs⟩ := valid g x
   refine saw_iff.mpr ⟨len,?_,?_,?_⟩
-  · exact (hl.append hc (by rwa [slot_head, ← slot_head f] )).append hb
-      (by rwa [List.getLast?_append,slot_last,← slot_last f,← List.getLast?_append])
+  · exact (hl.append hc (by rwa [hu, ← slot_head f])).append hb
+      (by rwa [List.getLast?_append,hv,← slot_last f,← List.getLast?_append])
   · have := h.last
-    simp only [List.getLast?_append,slot_last] at this ⊢
+    simp only [List.getLast?_append,slot_last,hv] at this ⊢
     exact this
   · refine List.nodup_append.mpr ⟨List.nodup_append.mpr ⟨hdl,hs,?_⟩,hdb,?_⟩
     · rintro p hp q hq rfl
-      exact (contains (f := f) hq).elim (fun e => hdis _ hp _ e rfl) (el _ hp)
+      exact (contains (f := f) (inside _ hq)).elim (fun e => hdis _ hp _ e rfl) (el _ hp)
     · rintro p hp q hq rfl
       apply hsep _ _ _ hq rfl
       rcases List.mem_append.mp hp with hp|hp
       · exact List.mem_append_left _ hp
-      · exact List.mem_append_right _ ((contains (f := f) hp).resolve_right (er _ hq))
+      · exact List.mem_append_right _ ((contains (f := f) (inside _ hp)).resolve_right (er _ hq))
+
+theorem substitute {a b : Path} {n m : ℕ} {f : Bool} {x : Point}
+    (h : SAW n (a ++ slot f x ++ b)) (g : Bool)
+    (len : (a ++ slot g x ++ b).length = m+1) : SAW m (a ++ slot g x ++ b) := by
+  obtain ⟨hc,hs⟩ := valid g x
+  refine reroute h hc hs (slot_head g x) (slot_last g x) ?_ len
+  intro p hp
+  obtain ⟨q,hq,rfl⟩ := shift_mem.mp hp
+  have e : ∀ q ∈ shape g, q ∈ shape true := by cases g <;> decide +kernel
+  exact shift_mem.mpr ⟨q,e _ hq,rfl⟩
 
 end MarbleWalk.Slots
