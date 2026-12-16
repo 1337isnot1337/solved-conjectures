@@ -10,7 +10,7 @@ Let $`E_s`$ denote the extraspecial group of order $`3^{2s+1}`$ and exponent thr
 d(E_s\times C_3^r)=4s+2r+3.
 ```
 
-In particular $`d(E_2\times C_3^{1673})=3357`$. The proposed value is 3356. The threshold here is sufficient. We do not identify the least rank of failure.
+In particular $`d(E_2\times C_3^{1673})=3357`$. The proposed value is 3356. Andreas Volkmann’s [rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) give the same equality for $`s+r\ge33`$ under the other hypotheses above. The least rank of failure for $`s=2`$ remains open.
 
 This proof uses the [equation file](equations.txt) for the numerical threshold. An alternative [realization theorem](REALIZATION.md) disproves the all-rank formula without this file, using the degree theorem of [Volkmann](https://arxiv.org/pdf/2611.31324v1#page=2).
 
