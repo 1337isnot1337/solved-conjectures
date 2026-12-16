@@ -1,4 +1,4 @@
-// Exhaust the five residual profiles in REGULAR.md. Use C++17, assertions on.
+// Exhaust the residual profiles in REGULAR.md. Use C++17, assertions on.
 #include <algorithm>
 #include <array>
 #include <bitset>
@@ -13,17 +13,18 @@
 #endif
 
 namespace {
-constexpr int n = 10;
-constexpr int limit = 1 << n;
-using Cuts = std::bitset<126>; // choose the part of size five containing vertex 0
-using Row = std::bitset<n>;
-
-struct Choice {
-    Row out;
-    Cuts bad;
-};
-
+template<int n>
 struct Search {
+    static_assert(n == 10 || n == 11);
+    static constexpr int limit = 1 << n;
+    using Cuts = std::bitset<n == 10 ? 126 : 462>;
+    using Row = std::bitset<n>;
+
+    struct Choice {
+        Row out;
+        Cuts bad;
+    };
+
     std::array<int, n> degree{};
     std::array<std::vector<Choice>, n> choices;
     std::array<Row, n> selected{};
@@ -42,18 +43,24 @@ struct Search {
                 if (out[x] || int(out.count()) != degree[x]) continue;
                 Cuts bad;
                 int idx = 0;
-                for (int s = 1; s < limit; s += 2) {
+                for (int s = 1; s < limit; s += (n == 10 ? 2 : 1)) {
                     Row part(s);
                     if (part.count() != 5) continue;
                     if (!part[x]) part.flip();
                     if ((out & part).count() >= 3) bad.set(idx);
                     ++idx;
                 }
-                assert(idx == 126);
-                assert(bad.count() == (degree[x] == 5 ? 45 : degree[x] == 4 ? 21 : 6));
+                assert(idx == int(bad.size()));
+                if (n == 10)
+                    assert(bad.count() == (degree[x] == 5 ? 45 : degree[x] == 4 ? 21 : 6));
+                else
+                    assert(bad.count() == (degree[x] == 5 ? 181 : degree[x] == 4 ? 91 : 28));
                 choices[x].push_back({out, bad});
             }
-            assert(choices[x].size() == (degree[x] == 3 ? 84 : 126));
+            if (n == 10)
+                assert(choices[x].size() == (degree[x] == 3 ? 84 : 126));
+            else
+                assert(choices[x].size() == (degree[x] == 3 ? 120 : degree[x] == 4 ? 210 : 252));
         }
     }
 
@@ -100,19 +107,31 @@ struct Search {
     }
 };
 
-const std::array<std::string, 5> profiles{
-    "44444444", "444444433", "5444433333", "54444433", "5444444"
+const std::array<std::string, 8> profiles{
+    "44444444", "444444433", "5444433333", "54444433", "5444444",
+    "553333333", "55443333", "5544443"
 };
 
-void check_degrees(int m, int left, int last, int sum, int charge, std::string active) {
-    if (sum > 5 * (m - 5) + 10 || charge >= 2) return;
+// Enumerate the entire descending degree sequence, including its inactive tail.
+void check_degrees(int m, bool six, int left, int last, int sum,
+                   int zeros, int ones, int fives, std::string active) {
     if (left) {
         for (int d = 0; d <= last; ++d)
-            check_degrees(m, left - 1, d, sum + d, charge + 2 * (d == 0) + (d == 1) + (d == 5),
+            check_degrees(m, six, left - 1, d, sum + d,
+                          zeros + (d == 0), ones + (d == 1), fives + (d == 5),
                           d >= 3 ? active + char('0' + d) : active);
         return;
     }
-    for (const auto& p : profiles) {
+    if (six) {
+        assert(m == 10);
+        if (sum > 32 || 3 * (fives * (fives - 1) / 2) + zeros * std::max(0, sum - 26) >= 9)
+            return;
+    } else if (sum > 5 * (m - 5) + 10 || 2 * zeros + ones + fives >= 2) {
+        return;
+    }
+    const unsigned count = six ? 8 : 5;
+    for (unsigned h = 0; h < count; ++h) {
+        const auto& p = profiles[h];
         if (p.size() < active.size()) continue;
         bool dominates = true;
         for (unsigned i = 0; i < active.size(); ++i)
@@ -122,13 +141,23 @@ void check_degrees(int m, int left, int last, int sum, int charge, std::string a
     std::cerr << "Uncovered degree pattern " << active << '\n';
     assert(false);
 }
+const std::array<std::string, 10> profiles11{
+    "44443333333", "4444433333", "44444433", "54433333333", "544433333",
+    "5444433", "5533333333", "55433333", "554433", "55533"
+};
+
+template<int n>
+void check(const std::string& p) {
+    Search<n> search(p);
+    using Cuts = typename Search<n>::Cuts;
+    assert(!search.can_cover(0, Cuts().set()));
+    std::cout << n << " vertices  " << p << "  prefixes " << search.prefixes << "  no cover\n";
+}
 } // namespace
 
 int main() {
-    for (int m : {9, 10}) check_degrees(m, m, 5, 0, 0, "");
-    for (const auto& p : profiles) {
-        Search search(p);
-        assert(!search.can_cover(0, Cuts().set()));
-        std::cout << p << "  prefixes " << search.prefixes << "  no cover\n";
-    }
+    for (int m : {9, 10}) check_degrees(m, false, m, 5, 0, 0, 0, 0, "");
+    check_degrees(10, true, 10, 5, 0, 0, 0, 0, "");
+    for (const auto& p : profiles) check<10>(p);
+    for (const auto& p : profiles11) check<11>(p);
 }

@@ -6,7 +6,7 @@ This addresses the tournament question in [Kreutzer, Oum, Seymour, van der Zypen
 
 For the computer-assisted proof, start with the [three lemmas and reproduction commands](TOURNAMENT.md). The earlier argument below provides the ordering and random triples used in the [follow-up results](#follow-up-on-issue-1762).
 
-**[Regular digraphs (Question 4)](REGULAR.md).** Every regular degree at least 113 works, even for [lists of three colors](REGULAR-LISTS.md). At degrees five and six an equitable coloring exists through order 15. The same note gives strongly connected examples where every maximum three-cut fails. The [regular question](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open in general.
+**[Regular digraphs (Question 4)](REGULAR.md).** Every regular degree at least 77 works for lists of three colors. The [Lean proofs](REGULAR-LEAN.md) cover degrees 0–4, 6 and at least 87, plus a [degree-five condition](REGULAR-DIGONS.md). Degrees five and six also have equitable colorings through order 17. The [short-walk theorem](REGULAR-WALKS.md) gives one sufficient hypothesis for all degrees. The regular question remains open in general.
 
 ## Original equitable bounds
 

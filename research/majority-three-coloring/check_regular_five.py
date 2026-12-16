@@ -28,6 +28,41 @@ def check_expectations():
     assert 8 * Fraction(comb(4, 3), comb(7, 3)) == Fraction(32, 35)
 
 
+def check_sixteen():
+    # For the two centers u and v, a and b indicate the two possible arcs
+    # between them. They have c common successors away from the centers.
+    # Interchanging u,v lets us assume a >= b.
+    total_x = 16 * sum(comb(5, d) * comb(10, 5 - d) for d in (3, 4, 5))
+    assert total_x == 8016
+    for a, b in [(0, 0), (1, 0), (1, 1)]:
+        row = []
+        for c in range(6 - max(a, b)):
+            l, r = 5 - a - c, 5 - b - c
+            rest = 14 - l - r - c
+            h = y = j = total = 0
+            for x, z, i, m, f in product(range(2), range(2), range(l + 1), range(r + 1), range(c + 1)):
+                t = 6 - x - z - i - m - f
+                if not 0 <= t <= rest:
+                    continue
+                w = comb(l, i) * comb(r, m) * comb(c, f) * comb(rest, t)
+                total += w
+                p, q = a * z + i + f, b * x + m + f
+                if x and z and min(p, q) >= 3:
+                    h += w
+                if not x and not z and p == q == 0:
+                    y += w
+                if (x, z, p, q) in [(1, 0, 2, 5), (0, 1, 5, 2)]:
+                    j += w
+            assert total == comb(16, 6)
+            value = 3 * (h - y) - j
+            assert value >= 6 * (a + b + c - 1)
+            row.append(value)
+        print("order 16, arcs between centers", a + b, row)
+    bound = 9 * (total_x - comb(16, 6)) - 6 * (16 * comb(6, 2) - comb(16, 2))
+    assert bound == -648
+    print("order 16, total score at most", bound)
+
+
 CUT = [
     (5, 10, 8, 9, 4), (6, 7, 9, 10, 11), (7, 4, 6, 11, 8), (4, 5, 11, 8, 7),
     (3, 2, 9, 10, 0), (0, 3, 10, 11, 9), (1, 0, 11, 8, 10), (2, 1, 8, 9, 3),
@@ -98,5 +133,6 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
     check_expectations()
+    check_sixteen()
     check_cut()
     check_first()
