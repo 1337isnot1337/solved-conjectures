@@ -34,6 +34,8 @@ modules=(
   Conjectures.MajorityRegular.Relax
   Conjectures.MajorityRegular.Induction
   Conjectures.MajorityRegular.Certificate
+  Conjectures.MajorityRegular.Factor
+  Conjectures.MajorityRegular.Incident
   Conjectures.MajorityRegular
   Conjectures.MajorityTournament.Basic
   Conjectures.MajorityTournament.Order

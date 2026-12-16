@@ -2,6 +2,8 @@ module
 
 public import Conjectures.MajorityRegular.Induction
 public import Conjectures.MajorityRegular.Certificate
+public import Conjectures.MajorityRegular.Factor
+public import Conjectures.MajorityRegular.Incident
 
 /-!
 # Majority correspondence coloring
@@ -27,20 +29,6 @@ abbrev Scheme (V : Type*) := V → V → Equiv.Perm Label
 abbrev Event (V : Type*) := V × Label
 
 variable {V : Type*} [Fintype V] {G : V → V → Prop} {s k : ℕ}
-
-def row (G : V → V → Prop) (x : V) := univ.filter (G x)
-def col (G : V → V → Prop) (y : V) := univ.filter fun x => G x y
-
-structure Regular (G : V → V → Prop) (k : ℕ) : Prop where
-  loopless : ∀ x, ¬G x x
-  outdeg : ∀ x, (row G x).card = k
-  indeg : ∀ y, (col G y).card = k
-
-def Valid (G : V → V → Prop) (c : V → Fin 3) : Prop :=
-  ∀ x, 2 * ((row G x).filter fun y => c y = c x).card ≤ (row G x).card
-
-def AtDegree (V : Type*) [Fintype V] (k : ℕ) : Prop :=
-  ∀ G : V → V → Prop, Regular G k → ∃ c, Valid G c
 
 def Corresponds (G : V → V → Prop) (p : Scheme V) (c : Draw V) : Prop :=
   ∀ x, 2 * ((row G x).filter fun y => c y = p x y (c x)).card ≤ (row G x).card
@@ -196,6 +184,45 @@ theorem list_regular (hg : Regular G k) (hk : 87 ≤ k)
   intro y hy
   obtain ⟨h1,h2⟩ := mem_filter.mp hy
   exact mem_filter.mpr ⟨h1,hp x y _ _ h2.symm⟩
+
+end
+end RegularMajority
+
+/-!
+# The remaining regular degrees
+-/
+
+namespace RegularMajority
+noncomputable section
+open Finset
+open scoped Classical
+
+variable {V : Type*} [Fintype V] {k : ℕ}
+
+/-- Unconditional uniform small cases, including degree six. -/
+theorem majority_small (hk : k ≤ 4 ∨ k = 6) : AtDegree V k := by
+  intro G h
+  exact Incident.small_ordinary G k hk h.loopless h.outdeg h.indeg
+
+/-- This is conditional on the 41 odd degrees from 5 through 85.
+There is no bound on the order of the graph. -/
+theorem odd_degree_reduction
+    (odd : ∀ r : ℕ, 2 ≤ r → r ≤ 42 → AtDegree V (2*r+1)) :
+    ∀ k, AtDegree V k := by
+  intro n
+  by_cases small : n ≤ 4 ∨ n = 6
+  · exact majority_small small
+  by_cases big : 87 ≤ n
+  · exact majority_regular big
+  by_cases even : n % 2 = 0
+  · let r := (n-2)/2
+    have he : n = 2*r+2 := by dsimp [r]; omega
+    rw [he]
+    exact odd_to_even (odd r (by dsimp [r]; omega) (by dsimp [r]; omega))
+  · let r := n/2
+    have he : n = 2*r+1 := by dsimp [r]; omega
+    rw [he]
+    exact odd r (by dsimp [r]; omega) (by dsimp [r]; omega)
 
 end
 end RegularMajority
