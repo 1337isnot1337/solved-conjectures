@@ -63,7 +63,7 @@ theorem Tall.score {N k m : ℕ} {w : Path} {x : ℤ} (hN : 0 < N) (hw : SAW (N*
   rw [Finset.card_image_of_injective _ inj, Finset.card_univ, Fintype.card_fin] at bound
   exact bound
 
-private theorem avoid_infix {t a b c : Path} (hb : b ≠ [])
+theorem avoid_infix {t a b c : Path} (hb : b ≠ [])
     (h : t <:+: a ++ b ++ c) (d : ∀ x ∈ t, x ∉ b) : t <:+: a ∨ t <:+: c := by
   rw [List.append_assoc, List.infix_append_iff] at h
   rcases h with h | h | ⟨u,v,rfl,hu,hv⟩

@@ -42,8 +42,8 @@ private theorem split_selected (hl : LocalEvent P) (hs : S ⊆ range (k+1)) :
     rw [piece_of_left ha hb he] at e
     exact hl _ _ e
 
-theorem selected_weight (hl : LocalEvent P) (ex : Excess N u)
-    (hp : chance N P ≤ Real.exp z) (hs : S ⊆ range k) :
+theorem selected_weight_raw (hl : LocalEvent P) (ex : Excess N u)
+    (hp : weight N P ≤ Real.exp u * Real.exp z) (hs : S ⊆ range k) :
     weight (N*k) (Selected N S P) ≤ Real.exp (k*u + S.card*z) := by
   induction k generalizing S with
   | zero =>
@@ -66,8 +66,7 @@ theorem selected_weight (hl : LocalEvent P) (ex : Excess N u)
     by_cases h : k ∈ S
     · have e : weight N (fun w => k ∈ S → P w) ≤ Real.exp u * Real.exp z := by
         simp only [h,true_implies]
-        rw [weight_eq N P]
-        exact mul_le_mul (ex.bound le_rfl) hp (chance_nonneg _ _) (Real.exp_pos _).le
+        exact hp
       apply (mul_le_mul e b (weight_nonneg _ _) (by positivity)).trans
       have hc : ((S.erase k).card : ℝ) + 1 = S.card := by
         exact_mod_cast card_erase_add_one h
@@ -79,6 +78,13 @@ theorem selected_weight (hl : LocalEvent P) (ex : Excess N u)
       apply (mul_le_mul e b (weight_nonneg _ _) (Real.exp_pos _).le).trans
       rw [erase_eq_of_notMem h,← Real.exp_add,Real.exp_le_exp,Nat.cast_succ]
       exact le_of_eq (by ring)
+
+theorem selected_weight (hl : LocalEvent P) (ex : Excess N u)
+    (hp : chance N P ≤ Real.exp z) (hs : S ⊆ range k) :
+    weight (N*k) (Selected N S P) ≤ Real.exp (k*u + S.card*z) := by
+  apply selected_weight_raw hl ex _ hs
+  rw [weight_eq N P]
+  exact mul_le_mul (ex.bound le_rfl) hp (chance_nonneg _ _) (Real.exp_pos _).le
 
 theorem selected_chance {s t : ℕ} (hi : 0 < k) (size : N*k = s + N*(k-1) + t)
     (hs : s ≤ N) (ht : t ≤ N) (hl : LocalEvent P) (ex : Excess N u)

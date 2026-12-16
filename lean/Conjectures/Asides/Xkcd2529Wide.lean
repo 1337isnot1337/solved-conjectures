@@ -1,5 +1,6 @@
 import Conjectures.Asides.Xkcd2529Scale
 import Conjectures.Asides.Xkcd2529Excess
+import Conjectures.Asides.Xkcd2529Frequency
 
 /-! # Exponentially unlikely scores at wide spacing -/
 
@@ -35,12 +36,12 @@ private theorem control {h : ℕ} {D d b : ℝ} (hD : 0 < D) (hd : 0 < d) (hb : 
 
 /-- At any positive linear threshold above two, the exponential rate in k
 can be made arbitrarily large by taking N sufficiently large. -/
-theorem wide_bound (sb : SubBallistic) (pt : PatternFrequency)
+theorem wide_bound (sb : SubBallistic)
     {B ρ : ℝ} (hB : 0 < B) (hr : 0 < ρ) :
     ∀ᶠ N : ℕ in atTop, ∀ k : ℕ, 0 < k →
       chance (N*k) (fun w => 2+2*ρ*k ≤ (maximum N k w : ℝ)) ≤
         (1+(k:ℝ)^2) * 2^k * Real.exp (-B*(ρ*k)) := by
-  obtain ⟨α,c,ha,hc,hp⟩ := pt
+  obtain ⟨α,c,ha,hc,hp⟩ := pattern_frequency
   let D := max 1 (1003 / (α^2 * Real.exp (-B)))
   have hD : 1 ≤ D := le_max_left _ _
   have hd : 0 < D := by linarith
