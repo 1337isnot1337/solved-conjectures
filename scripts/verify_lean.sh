@@ -46,6 +46,14 @@ modules=(
   Conjectures.MajorityRegular.Exceptions
   Conjectures.MajorityRegular.Flux
   Conjectures.MajorityRegular.Marks
+  Conjectures.MajorityRegular.ListPrices
+  Conjectures.MajorityRegular.ListPlans
+  Conjectures.MajorityRegular.ListTransfer
+  Conjectures.MajorityRegular.ListEvents
+  Conjectures.MajorityRegular.ListFlux
+  Conjectures.MajorityRegular.ListInduction
+  Conjectures.MajorityRegular.Graph
+  Conjectures.MajorityRegular.ListGraph
   Conjectures.MajorityRegular
   Conjectures.MajorityTournament.Basic
   Conjectures.MajorityTournament.Order
