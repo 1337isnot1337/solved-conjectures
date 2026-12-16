@@ -44,7 +44,7 @@ Delete $i$ and align $v$ in the remaining system, giving $R_i$ with $Z(R_i)\le L
 The key estimate for each explanation is
 
 ```math
- 80\,\mathbb E\bigl[{\bf1}_E g_{j+1}\bigr]\le 33.2D. \tag{1}
+ 80\,\mathbb E\bigl[\mathbf{1}_E g_{j+1}\bigr]\le 33.2D. \tag{1}
 ```
 
 ## Marking one of the other 79 trials
@@ -81,7 +81,13 @@ With $j$ hits off $x$, give $H_d(j)$ to an original hit and $M_d(j)$ to each eli
  \end{aligned}
 ```
 
-Terms of multiplicity zero are zero. Backwards induction gives $\mathbb E[{\bf1}_E G_d(j)]\le C_d D$ for the event and budget at that depth. The [integer checks](../../lean/Conjectures/MajorityRegular/ListPlans.lean) show $G_0(j)\ge800000g_{j+1}$ for $0\le j\lt40$ and $C_0\le332000$. At larger $j$ the required weight vanishes. Division by 10000 proves (1). In the [formal transfer](../../lean/Conjectures/MajorityRegular/ListTransfer.lean) the index counts $15-d$ remaining steps, so `tariff p 15` is $C_0$.
+Terms of multiplicity zero are zero. Backwards induction gives the following estimate for the event and budget at depth $d$.
+
+```math
+ \mathbb E\bigl[\mathbf{1}_E G_d(j)\bigr]\le C_d D.
+```
+
+The [integer checks](../../lean/Conjectures/MajorityRegular/ListPlans.lean) show $G_0(j)\ge800000g_{j+1}$ for $0\le j\lt40$ and $C_0\le332000$. At larger $j$ the required weight vanishes. Division by 10000 proves (1). In the [formal transfer](../../lean/Conjectures/MajorityRegular/ListTransfer.lean) the index counts $15-d$ remaining steps, so `tariff p 15` is $C_0$.
 
 ## Final bound
 
