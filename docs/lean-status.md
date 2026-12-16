@@ -6,7 +6,7 @@
 
 ## Majority three-coloring of regular digraphs
 
-**Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 85 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) distinguishes the reduction to 40 odd degrees from the stronger written bounds. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
+**Partial Lean proof on research.** The [regular family](../lean/Conjectures/MajorityRegular.lean) covers degrees 0 through 4, degree 6, every degree at least 83 and a [marked-arc criterion at degree five](../lean/Conjectures/MajorityRegular/Marked.lean). The [verification guide](../research/majority-three-coloring/REGULAR-LEAN.md) distinguishes the reduction to 39 odd degrees from the stronger written bounds. [Question 4](https://github.com/1337isnot1337/solved-conjectures/issues/2572) remains open.
 
 ## Féray’s positive non-power words
 

@@ -1,5 +1,7 @@
 # Majority three-choosability at degrees 79 through 86
 
+This argument supplies the list bounds for 79 through 82. It also gives an independent check at 83 through 86, where the [Lean proof](REGULAR-LEAN.md) permits arbitrary arc permutations.
+
 **Theorem.** Let $`k\in\{79,81,83,85\}`$. The majority three-list conclusion of [the pivotal argument](REGULAR-PIVOTAL.md) holds if all outdegrees belong to $`\{k,k+1\}`$ and the maximum indegree is at most $k+1$. Combined with that argument this covers every regular degree at least 79.
 
 Delete an arbitrary outgoing arc at each vertex of degree $k+1$ and use the notation of the pivotal proof. Put $s=(k-1)/2$, $B=k+1$. Use the same systems $S$ of partially active constraints with at most one per vertex and color, and the same induction on their size. For each pivotal event of an absent pair with $m$ previously active successors we will bound its conditional probability, given avoidance of $S$, by $w_m$. As before $w_m=0$ for $m<s$. We will have $\sum_m w_m\le X$ and $\max_m w_m\le Y$. Consequently dropping a constraint or deactivating one successor costs a factor at most $P$ or $Q$, respectively, by the smaller systems in the induction. Here
