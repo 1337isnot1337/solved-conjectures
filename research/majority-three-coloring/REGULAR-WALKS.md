@@ -55,7 +55,7 @@ labels. Thus the same applies in degree two.
 
 Degree zero is immediate. In particular the single sufficient bound $g=29$ works for every
 regular degree. The table records what the arguments here prove,
-without claiming the thresholds are necessary. The [unrestricted correspondence estimate](REGULAR-PIVOTAL.md) already applies from degree 87. We include the last two rows to keep this proof self-contained.
+without claiming the thresholds are necessary. The [unrestricted correspondence estimate](REGULAR-PIVOTAL.md) already applies from degree 85. We include the last two rows to keep this proof self-contained.
 
 We now assume $k=2s+1$. The two constructions below use independent
 random choices at the vertices. When exploring an outward tree we may
@@ -185,10 +185,12 @@ Start with $U_0=z$, $D_0=0$. Conditional on any of these statuses
 and the support size, the omitted label is uniform by color symmetry.
 For a resolved request, the assigned label is likewise uniform.
 
-For $m=k$ or $k-1$ write $a_{mi}$ for the number of choices of labels
-at $m$ children, $i$ specifying omitted labels and the rest assigned
-singletons, such that both of two designated parent labels occur
-in at least $m-s$ possible sets. One has
+For $m=k$ or $k-1$, fix a set of $i$ unresolved positions among
+the $m$ children. Write $a_{mi}$ for the number of label choices
+(one omitted label at each of these $i$ positions and one assigned
+singleton at every other position) such that both designated parent
+labels occur in at least $m-s$ possible sets. The choice of the
+positions themselves is counted separately in $P_m$. One has
 
 ```math
 a_{mi}=\sum_{j=0}^i\sum_{h=0}^{m-i}

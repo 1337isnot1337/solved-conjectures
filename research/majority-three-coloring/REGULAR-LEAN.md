@@ -1,6 +1,6 @@
 # What Lean proves for regular digraphs
 
-[Question 4](REGULAR.md) concerns **all** regular degrees. The formal results cover some degrees without restrictions, give a sufficient condition at degree five, and reduce the general question to 41 specified odd degrees. The stronger [list estimates](REGULAR-WEIGHTED.md) and [short-walk theorem](REGULAR-WALKS.md) are separate written proofs.
+[Question 4](REGULAR.md) concerns **all** regular degrees. The formal results cover some degrees without restrictions, give a sufficient condition at degree five, and reduce the general question to 40 specified odd degrees. The [estimates for 77 and 78](REGULAR-77.md), [list estimates from 79](REGULAR-WEIGHTED.md) and [short-walk theorem](REGULAR-WALKS.md) are separate written proofs.
 
 ## Statements
 
@@ -12,10 +12,10 @@ The main file is [MajorityRegular.lean](../../lean/Conjectures/MajorityRegular.l
 | `Incident.small_regular` and `majority_small` | Degrees 0 through 4 and 6 at every order. The former allows permutations. |
 | [`Marked.marked_five`](../../lean/Conjectures/MajorityRegular/Marked.lean) | The [marked-arc condition](REGULAR-DIGONS.md) at degree five, with ordinary colors. |
 | `Marked.with_digons` | In particular, degree five whenever every vertex belongs to a digon. |
-| `correspondence_window` | Outdegrees in $`\{2s+1,2s+2\}`$ and indegrees at most $2s+2$, for every $s\ge43$, with arbitrary permutations. |
-| `correspondence`, `list_regular` and `majority_three_coloring` | Every regular degree $k\ge87$. These cover permutations, arbitrary lists of three distinct colors and the explicit ordinary coloring statement, respectively. |
+| `correspondence_window` | Outdegrees in $`\{2s+1,2s+2\}`$ and indegrees at most $2s+2$, for every $s\ge42$, with arbitrary permutations. |
+| `correspondence`, `list_regular` and `majority_three_coloring` | Every regular degree $k\ge85$. These cover permutations, arbitrary lists of three distinct colors and the explicit ordinary coloring statement, respectively. |
 | [`cycle_factor` and `odd_to_even`](../../lean/Conjectures/MajorityRegular/Factor.lean) | A regular bipartite matching deletes one incoming and one outgoing arc per vertex. A theorem for a given odd degree therefore implies the next even degree. |
-| `odd_degree_reduction` | If the assertion holds at the odd degrees $5,7,\ldots,85$ on a given finite vertex type, then it holds at every degree on that type. |
+| `odd_degree_reduction` | If the assertion holds at the odd degrees $5,7,\ldots,83$ on a given finite vertex type, then it holds at every degree on that type. |
 
 The family uses a binary relation on a finite type to encode the arcs, so there are no parallel arcs. The hypotheses explicitly forbid loops. The last row is conditional. In particular, the degree-five results in the table do not discharge its degree-five hypothesis.
 
@@ -45,7 +45,9 @@ The guards in the two proofs express the first-change argument. At the incident 
 
 ## The large-degree proof
 
-The [pivotal estimate](REGULAR-PIVOTAL.md) bounds the cost of activating a successor by counting an exact level. [Basic](../../lean/Conjectures/MajorityRegular/Basic.lean), [Shuffle](../../lean/Conjectures/MajorityRegular/Shuffle.lean) and [Crossing](../../lean/Conjectures/MajorityRegular/Crossing.lean) count words and permute the tested positions. [System](../../lean/Conjectures/MajorityRegular/System.lean), [Relax](../../lean/Conjectures/MajorityRegular/Relax.lean) and [Induction](../../lean/Conjectures/MajorityRegular/Induction.lean) prove the system bound. [Certificate](../../lean/Conjectures/MajorityRegular/Certificate.lean) verifies the integer table at degree 87 by kernel evaluation and extends the estimates to all larger degrees. The list and graph specializations and the odd-degree reduction are in the main file.
+The [pivotal estimate](REGULAR-PIVOTAL.md) bounds the cost of activating a successor by counting an exact level. [Basic](../../lean/Conjectures/MajorityRegular/Basic.lean), [Shuffle](../../lean/Conjectures/MajorityRegular/Shuffle.lean) and [Words](../../lean/Conjectures/MajorityRegular/Words.lean) count words and permute tested positions. [Transfer](../../lean/Conjectures/MajorityRegular/Transfer.lean) moves mass between consecutive numbers of unmarked hits. [Crossing](../../lean/Conjectures/MajorityRegular/Crossing.lean) shows how the new weights recover the whole lower tail.
+
+[System](../../lean/Conjectures/MajorityRegular/System.lean), [Relax](../../lean/Conjectures/MajorityRegular/Relax.lean) and [Induction](../../lean/Conjectures/MajorityRegular/Induction.lean) prove the system bound. [Certificate](../../lean/Conjectures/MajorityRegular/Certificate.lean) verifies the integer table at degree 85 by kernel evaluation. [Advance](../../lean/Conjectures/MajorityRegular/Advance.lean) bounds the same transfer when an extra trial is available and extends the proof to all larger degrees. The main file applies the result to graphs and lists and proves the odd-degree reduction.
 
 ## Reproduction
 
@@ -56,8 +58,8 @@ Use the repository's [toolchain](../../lean/lean-toolchain) and [pinned dependen
 bash scripts/verify_lean.sh
 ```
 
-The family has eleven modules. The [audit](../../lean/ProofAudit.lean) names seventeen declarations from this family, including the expanded theorem, the integer certificate and the conditional reduction. No external computation is an axiom of these proofs.
+The family has fourteen modules. The [audit](../../lean/ProofAudit.lean) names twenty declarations from this family, including the expanded theorem, the integer certificate and the conditional reduction. No external computation is an axiom of these proofs.
 
 ## Checks on the contributor host
 
-Lean 4.35.0 built the modular family. An assembled single-file version compiled with warnings treated as errors and passed a separate kernel replay. For all seventeen named declarations the reported axiom sets are contained in `propext`, `Classical.choice` and `Quot.sound`. The repository-wide replay is pending. Hosted CI and independent human review of the Q4 additions are also pending.
+Lean 4.35.0 built the modular family. An assembled single-file version compiled with warnings treated as errors. For all twenty named declarations the reported axiom sets are contained in `propext`, `Classical.choice` and `Quot.sound`. The repository-wide replay is pending. Hosted CI and independent human review of the Q4 additions are also pending.

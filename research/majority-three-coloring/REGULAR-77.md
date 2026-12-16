@@ -107,7 +107,7 @@ violated predecessor row, even if it also violated a center row.
 For a predecessor $y$ remove
 the affected constraints at $y$, at most two of them, obtaining $S'$.
 A newly surviving coloring originally violating such a row must
-realise its pivotal event with $u=x$. It must also avoid $`(S')^{*x}`$
+realize its pivotal event with $u=x$. It must also avoid $`(S')^{*x}`$
 because this system is a relaxation of the new system. Item 3 gives
 $2YZ(S')$ as an upper bound, with item 2 and (1) sufficing for a single
 row. Since $Z(S)\ge(1-2X)Z(S')$ this proves the last term. If there

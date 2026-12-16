@@ -1,4 +1,4 @@
-"""Exact integer checks for the two directed walk arguments in HIGHER.md."""
+"""Exact integer checks for the two directed walk arguments in REGULAR-WALKS.md."""
 
 from functools import cache
 from math import comb
