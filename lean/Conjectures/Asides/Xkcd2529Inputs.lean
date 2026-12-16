@@ -2,9 +2,9 @@ import Conjectures.Asides.Xkcd2529Union
 
 /-! # Three published estimates used by the upper bounds
 
-These are propositions, not added axioms. They occur as explicit parameters
-of the limit theorems. The exact finite answer and the logarithmic lower
-bound have no such parameters.
+The upper limits take SubBallistic and PatternFrequency as explicit
+arguments. SubBallistic.walkExcess derives the third estimate by unfolding.
+The exact answer and the logarithmic lower bound need no outside estimates.
 -/
 
 namespace MarbleWalk

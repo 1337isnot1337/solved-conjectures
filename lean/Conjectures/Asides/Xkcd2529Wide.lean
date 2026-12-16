@@ -1,4 +1,5 @@
 import Conjectures.Asides.Xkcd2529Scale
+import Conjectures.Asides.Xkcd2529Excess
 
 /-! # Exponentially unlikely scores at wide spacing -/
 
@@ -34,7 +35,7 @@ private theorem control {h : ℕ} {D d b : ℝ} (hD : 0 < D) (hd : 0 < d) (hb : 
 
 /-- At any positive linear threshold above two, the exponential rate in k
 can be made arbitrarily large by taking N sufficiently large. -/
-theorem wide_bound (sb : SubBallistic) (hw : WalkExcess) (pt : PatternFrequency)
+theorem wide_bound (sb : SubBallistic) (pt : PatternFrequency)
     {B ρ : ℝ} (hB : 0 < B) (hr : 0 < ρ) :
     ∀ᶠ N : ℕ in atTop, ∀ k : ℕ, 0 < k →
       chance (N*k) (fun w => 2+2*ρ*k ≤ (maximum N k w : ℝ)) ≤
@@ -55,7 +56,7 @@ theorem wide_bound (sb : SubBallistic) (hw : WalkExcess) (pt : PatternFrequency)
     tendsto_atTop_mono (fun _ => Nat.le_mul_of_pos_left _ (by decide)) (radius_top hd)
   have hh : Tendsto (fun n => b * radius D n) atTop atTop :=
     (tendsto_natCast_atTop_atTop.comp (radius_top hd)).const_mul_atTop hb
-  filter_upwards [scale_eventual hD,excess_radius hw hd hδ,
+  filter_upwards [scale_eventual hD,excess_radius sb.walkExcess hd hδ,
     margin_top.eventually hp, rad.eventually ht,
     hh.eventually (eventually_ge_atTop (4*Real.log 3)),
     hh.eventually (eventually_ge_atTop (4*B))] with N hs ex freq diam lg lg'
