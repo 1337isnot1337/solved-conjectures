@@ -133,7 +133,7 @@ For the new last index $2s+2$, use the former last row with one more mark and we
  F(2s+2,s+1)-F(2s,s)=\frac{4b(2s,s+1)-b(2s,s)}9\ge0.
 ```
 
-Here $r$ stays fixed but $n$ increases by one. Write $g'_j$ for the new transfer. Then $(n+1)g'_j\le ng_j$ for every $j$. This holds at zero. For $j<r$ use $ng_{j+1}\ge1$ and the induction hypothesis to obtain
+Here $r$ stays fixed but $n$ increases by one. Write $`g'_j`$ for the new transfer. Then $`(n+1)g'_j\le ng_j`$ for every $j$. This holds at zero. For $j<r$ use $ng_{j+1}\ge1$ and the induction hypothesis to obtain
 
 ```math
  \begin{aligned}
