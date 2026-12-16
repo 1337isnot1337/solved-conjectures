@@ -1,6 +1,6 @@
 # What Lean proves for regular digraphs
 
-[Question 4](REGULAR.md) concerns **all** regular degrees. The formal results cover some degrees without restrictions, give a sufficient condition at degree five, and reduce the general question to 38 specified odd degrees. The [estimates for 77 and 78](REGULAR-77.md), [list estimates for 79 and 80](REGULAR-WEIGHTED.md) and [short-walk theorem](REGULAR-WALKS.md) are separate written proofs.
+[Question 4](REGULAR.md) concerns **all** regular degrees. The formal results cover some degrees without restrictions, give a sufficient condition at degree five, and reduce the general question to 37 specified odd degrees. The [estimates for 77 and 78](REGULAR-77.md), [alternative weighted estimates](REGULAR-WEIGHTED.md) and [short-walk theorem](REGULAR-WALKS.md) are separate written proofs.
 
 ## Statements
 
@@ -14,10 +14,10 @@ The main file is [MajorityRegular.lean](../../lean/Conjectures/MajorityRegular.l
 | `Marked.with_digons` | In particular, degree five whenever every vertex belongs to a digon. |
 | `correspondence_window` | Outdegrees in $`\{2s+1,2s+2\}`$ and indegrees at most $2s+2$, for every $s\ge41$, with arbitrary permutations. |
 | [`correspondence`](../../lean/Conjectures/MajorityRegular/Graph.lean) | Every regular degree $k\ge83$, with arbitrary permutations. |
-| [`ListBound.list_window`](../../lean/Conjectures/MajorityRegular/ListGraph.lean) | Outdegrees 81 or 82 and indegrees at most 82, with arbitrary lists of three distinct colors. |
-| `list_regular` and `majority_three_coloring` | Every regular degree $k\ge81$, for three-element lists and ordinary coloring respectively. |
+| [`ListBound.list_window`](../../lean/Conjectures/MajorityRegular/ListGraph.lean) | Outdegrees 79 or 80 and indegrees at most 80, or outdegrees 81 or 82 and indegrees at most 82. Both cases allow lists of three distinct colors. |
+| `list_regular` and `majority_three_coloring` | Every regular degree $k\ge79$, for three-element lists and ordinary coloring respectively. |
 | [`cycle_factor` and `odd_to_even`](../../lean/Conjectures/MajorityRegular/Factor.lean) | A regular bipartite matching deletes one incoming and one outgoing arc per vertex. A theorem for a given odd degree therefore implies the next even degree. |
-| `odd_degree_reduction` | If the assertion holds at the odd degrees $5,7,\ldots,79$ on a given finite vertex type, then it holds at every degree on that type. |
+| `odd_degree_reduction` | If the assertion holds at the odd degrees $5,7,\ldots,77$ on a given finite vertex type, then it holds at every degree on that type. |
 
 The family uses a binary relation on a finite type to encode the arcs, so there are no parallel arcs. The hypotheses explicitly forbid loops. The last row is conditional. In particular, the degree-five results in the table do not discharge its degree-five hypothesis.
 
@@ -53,7 +53,7 @@ The [pivotal estimate](REGULAR-PIVOTAL.md) bounds the cost of activating a succe
 
 For [degrees 83 and 84](REGULAR-83.md) the uniform estimate is too large. [Grid](../../lean/Conjectures/MajorityRegular/Grid.lean) verifies the numerical certificate. [Average](../../lean/Conjectures/MajorityRegular/Average.lean) and [Gains](../../lean/Conjectures/MajorityRegular/Gains.lean) use nine positions outside a second pivotal event to reduce its contribution. [Exceptions](../../lean/Conjectures/MajorityRegular/Exceptions.lean) counts the trials that may lack these positions. [Flux](../../lean/Conjectures/MajorityRegular/Flux.lean) and [Marks](../../lean/Conjectures/MajorityRegular/Marks.lean) sum the gains, average over the marks and complete the induction. This works even when two tests agree at some common trials and disagree at others.
 
-For [degrees 81 and 82](REGULAR-81.md), the proof uses the consistency of actual colors shared between lists. [ListPrices](../../lean/Conjectures/MajorityRegular/ListPrices.lean) checks the shorter rows and [ListPlans](../../lean/Conjectures/MajorityRegular/ListPlans.lean) verifies four tables for the final row. [ListTransfer](../../lean/Conjectures/MajorityRegular/ListTransfer.lean) combines estimates at zero, five and fifteen marks. [ListEvents](../../lean/Conjectures/MajorityRegular/ListEvents.lean), [ListFlux](../../lean/Conjectures/MajorityRegular/ListFlux.lean) and [ListInduction](../../lean/Conjectures/MajorityRegular/ListInduction.lean) bound the conflicting tests. [ListGraph](../../lean/Conjectures/MajorityRegular/ListGraph.lean) checks that each test uses actual list colors.
+For [degrees 79 through 82](REGULAR-79.md), the proof uses the consistency of actual colors shared between lists. [ListPrices](../../lean/Conjectures/MajorityRegular/ListPrices.lean) checks the shorter rows and [ListPlans](../../lean/Conjectures/MajorityRegular/ListPlans.lean) verifies sixteen plans for the last two rows in each pair of degrees. [ListTransfer](../../lean/Conjectures/MajorityRegular/ListTransfer.lean) combines estimates at zero, five and fourteen marks. [ListEvents](../../lean/Conjectures/MajorityRegular/ListEvents.lean), [ListFlux](../../lean/Conjectures/MajorityRegular/ListFlux.lean) and [ListInduction](../../lean/Conjectures/MajorityRegular/ListInduction.lean) bound the conflicting tests. [ListGraph](../../lean/Conjectures/MajorityRegular/ListGraph.lean) checks that each test uses actual list colors.
 
 ## Reproduction
 
@@ -64,8 +64,8 @@ Use the repository's [toolchain](../../lean/lean-toolchain) and [pinned dependen
 bash scripts/verify_lean.sh
 ```
 
-The family has twenty-eight modules. The [audit](../../lean/ProofAudit.lean) names thirty-two declarations from this family, including the expanded theorem, the integer certificate and the conditional reduction. No external computation is an axiom of these proofs.
+The family has twenty-eight modules. The [audit](../../lean/ProofAudit.lean) names thirty-four declarations from this family, including the expanded theorem, the integer certificate and the conditional reduction. No external computation is an axiom of these proofs.
 
 ## Checks on the contributor host
 
-Lean 4.35.0 built the modular family. An assembled single-file version compiled with warnings treated as errors. For all thirty-two named declarations the reported axiom sets are contained in `propext`, `Classical.choice` and `Quot.sound`. The repository-wide replay is pending. Hosted CI and independent human review of the Q4 additions are also pending.
+Lean 4.35.0 built the modular family. An assembled single-file version compiled with warnings treated as errors. For all thirty-four named declarations the reported axiom sets are contained in `propext`, `Classical.choice` and `Quot.sound`. The repository-wide replay is pending. Hosted CI and independent human review of the Q4 additions are also pending.

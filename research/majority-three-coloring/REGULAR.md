@@ -2,7 +2,7 @@
 
 [Question 4 in §5 of Kreutzer, Oum, Seymour, van der Zypen and Wood, p. 8](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v24i2p25/pdf/#page=8) asks whether every regular digraph has a majority three-coloring. Here a finite loopless digraph has at most one arc in each direction between distinct vertices. Opposite arcs are allowed. Every vertex has exactly $k$ incoming and $k$ outgoing arcs. It may have at most $\lfloor k/2\rfloor$ outgoing neighbors of its color.
 
-**Partial results for [#2572](https://github.com/1337isnot1337/solved-conjectures/issues/2572), within [#1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).** Every regular degree at least 77 works, even for lists of three colors. The first degree still open here is five. By the odd-to-even reduction below it now suffices to settle the 36 odd degrees $5,7,\ldots,75$. The [Lean reduction](REGULAR-LEAN.md) on its own leaves 38 odd degrees through 79.
+**Partial results for [#2572](https://github.com/1337isnot1337/solved-conjectures/issues/2572), within [#1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).** Every regular degree at least 77 works, even for lists of three colors. The first degree still open here is five. By the odd-to-even reduction below it now suffices to settle the 36 odd degrees $5,7,\ldots,75$. The [Lean reduction](REGULAR-LEAN.md) on its own leaves 37 odd degrees through 77.
 
 | Scope | Result | Evidence |
 | --- | --- | --- |
@@ -11,12 +11,11 @@
 | $k=5,6$, at most 17 vertices | An equitable majority coloring, with class sizes differing by at most one | [Counting and finite search below](#degrees-five-and-six-through-order-17) |
 | Every $k$ | A sufficient condition is that distinct directed walks with common endpoints have combined length at least 29. In particular this covers oriented graphs of underlying girth at least 29. | [Walks and random palettes](REGULAR-WALKS.md) with exact checks |
 | $k=77,78$ | Arbitrary lists of three colors | [Direct suppression](REGULAR-77.md) and [a paired estimate](REGULAR-PAIRED.md) with exact checks |
-| $k=79,80$ | Arbitrary lists of three colors | [Weighted increments](REGULAR-WEIGHTED.md) with exact checks |
-| $k=81,82$ | Arbitrary lists of three colors | [Weighted comparison](REGULAR-81.md) and [Lean proof](REGULAR-LEAN.md) |
+| $79\le k\le82$ | Arbitrary lists of three colors | [Transfer for one occurrence](REGULAR-79.md) and [Lean proof](REGULAR-LEAN.md) |
 | $k=83,84$ | Arbitrary arc permutations, hence also arbitrary lists of three colors | [Nine-site averaging](REGULAR-83.md) and [Lean proof](REGULAR-LEAN.md) |
 | $k\ge85$ | Arbitrary arc permutations, hence also arbitrary lists of three colors | [Pivotal estimate](REGULAR-PIVOTAL.md) and [Lean proof](REGULAR-LEAN.md) |
 
-The [earlier overlap proof](REGULAR-LISTS.md) gives a separate result at unequal degrees, including minimum outdegree 123 and maximum indegree 129. At degree five, [every maximum three-cut can fail](#a-linear-loss-for-maximum-three-cuts). A strongly connected family has linearly many violations at every optimum and a linear extra cost for a majority coloring.
+The [weighted increments argument](REGULAR-WEIGHTED.md) gives a second proof for the two pairs of degrees from 79 through 82. The [earlier overlap proof](REGULAR-LISTS.md) gives a separate result at unequal degrees, including minimum outdegree 123 and maximum indegree 129. At degree five, [every maximum three-cut can fail](#a-linear-loss-for-maximum-three-cuts). A strongly connected family has linearly many violations at every optimum and a linear extra cost for a majority coloring.
 
 The general regular question remains open here. The [tournament theorem](TOURNAMENT.md) assumes exactly one arc between each pair. The regular question allows missing pairs and digons.
 
@@ -205,6 +204,7 @@ python3 check_regular_walks.py
 python3 check_regular_weighted.py
 python3 check_regular_paired.py
 python3 check_regular_77.py
+python3 check_regular_79.py
 python3 check_regular_83.py
 ```
 
@@ -216,4 +216,4 @@ The original journal question explicitly gives the range $k\ge144$. [Anastos et 
 
 The search on 15 December 2026 covered the journal and preprint, the sparse and [fractional](https://arxiv.org/abs/2610.11997) follow-ups, citation searches, the repository's two permanent branches, issue and PR discussions and the [prior-art venues](../../docs/prior-art-venues.md). We also checked [Wang and Wu](https://ijmttjournal.org/public/assets/volume-69/issue-1/IJMTT-V69I1P505.pdf), the public abstract of [Cai, Xia and Yan](https://doi.org/10.1007/s10255-025-0002-0), the [Graph Theory AI Eulerian argument](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/main/attacks/1608.03040__04/output.md) and [finite experiments](https://github.com/aleksanderkatan/majority-coloring-brute-attempts). The Eulerian argument states a regular threshold of 197. The search found no full resolution of Question 4. The search was bounded, some requests were rate-limited and several direct database pages were inaccessible. A follow-up on 16 December checked regular and high-girth variants, including [work on random processes](https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.70010). We make no claim of priority or optimality.
 
-Clear1nsight directed the research using OpenAI Codex, six GPT-6.3-Astra research roles and two GPT-6-Luna research support roles. Astra researchers developed and cross-checked the probabilistic estimates, structural arguments and obstructions. An Astra researcher developed and formalized the weighted crossing at degree 85 and the nine-site refinement at 83. Codex developed the incident degree proof, extended the transfer to all higher degrees, integrated the Lean proofs and checked the finite cases and numerical certificates. Luna checked proposed arguments, including conditioning, tie breaks and the scope of partial conclusions. Independent implementations agreed on the residual profiles, the weighted estimates and the two halves of the degree-77 calculation. A separate calculation of the walk bounds used polynomial convolution and upper bounds from secants. These checks ran on the external contributor host. Independent human review and a maintainer replay of Question 4 are pending.
+Clear1nsight directed the research using OpenAI Codex, six GPT-6.3-Astra research roles and two GPT-6-Luna research support roles. Astra researchers developed and cross-checked the probabilistic estimates, structural arguments and obstructions. An Astra researcher developed and formalized the weighted crossing at degree 85, the nine-site refinement at 83 and the list arguments at 81 and 79. Codex developed the incident degree proof, extended the transfer to all higher degrees, combined the two list cases in one proof, integrated the Lean proofs and checked the finite cases and numerical certificates. Luna checked proposed arguments, including conditioning, tie breaks and the scope of partial conclusions. Independent implementations agreed on the residual profiles, the weighted estimates and the two halves of the degree-77 calculation. A separate calculation of the walk bounds used polynomial convolution and upper bounds from secants. These checks ran on the external contributor host. Independent human review and a maintainer replay of Question 4 are pending.
