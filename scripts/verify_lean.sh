@@ -54,6 +54,24 @@ modules=(
   Conjectures.MajorityRegular.ListInduction
   Conjectures.MajorityRegular.Graph
   Conjectures.MajorityRegular.ListGraph
+  Conjectures.MajorityRegular.ProfileData
+  Conjectures.MajorityRegular.ProfileGrid
+  Conjectures.MajorityRegular.ProfileRadix
+  Conjectures.MajorityRegular.ProfileMasks
+  Conjectures.MajorityRegular.ProfileChecks
+  Conjectures.MajorityRegular.ProfileDual
+  Conjectures.MajorityRegular.ProfileDraws
+  Conjectures.MajorityRegular.ProfileOrder
+  Conjectures.MajorityRegular.ProfileBound
+  Conjectures.MajorityRegular.ProfileSystem
+  Conjectures.MajorityRegular.PairedPrices
+  Conjectures.MajorityRegular.PairedTransfer
+  Conjectures.MajorityRegular.PairedOverlap
+  Conjectures.MajorityRegular.PairedCosts
+  Conjectures.MajorityRegular.PairedSites
+  Conjectures.MajorityRegular.PairedFlux
+  Conjectures.MajorityRegular.PairedPivots
+  Conjectures.MajorityRegular.PairedInduction
   Conjectures.MajorityRegular
   Conjectures.MajorityTournament.Basic
   Conjectures.MajorityTournament.Order
