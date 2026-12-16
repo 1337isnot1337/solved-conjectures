@@ -18,11 +18,11 @@ private theorem absorb (k : ℕ) : (1+(k:ℝ)^2) * 2^k ≤ Real.exp (3*k) := by
   rw [← Real.exp_add,Real.exp_le_exp]
   linarith
 
-private theorem wide_linear (sb : SubBallistic)
+private theorem wide_linear
     {ε : ℝ} (he : 0 < ε) :
     ∃ n : ℕ, ∀ N ≥ n, ∀ k : ℕ, 4 < ε*k →
       chance (N*k) (fun w => ε*k ≤ (maximum N k w:ℝ)) ≤ Real.exp (-(k:ℝ)) := by
-  obtain ⟨n,hn⟩ := eventually_atTop.mp (wide_bound sb (show 0 < 16/ε by positivity)
+  obtain ⟨n,hn⟩ := eventually_atTop.mp (wide_bound (show 0 < 16/ε by positivity)
     (show 0 < ε/4 by positivity))
   refine ⟨n,fun N hN k hk => ?_⟩
   have hk' : 0 < k := Nat.pos_of_ne_zero fun e => by norm_num [e] at hk
@@ -33,14 +33,14 @@ private theorem wide_linear (sb : SubBallistic)
     rw [← Real.exp_add,Real.exp_le_exp]
     exact le_of_eq (by field_simp; ring)
 
-theorem uniform_exponential (sb : SubBallistic)
+theorem uniform_exponential
     {ε : ℝ} (he : 0 < ε) :
     ∃ c : ℝ, 0 < c ∧ ∀ᶠ k : ℕ in atTop, ∀ N : ℕ, 0 < N →
       chance (N*k) (fun w => ε*k ≤ (maximum N k w:ℝ)) ≤ Real.exp (-c*k) := by
-  obtain ⟨n,hn⟩ := wide_linear sb he
+  obtain ⟨n,hn⟩ := wide_linear he
   let v := ε / (2*((n:ℝ)+1))
   have hv : 0 < v := by unfold v; positivity
-  obtain ⟨d,hd,H⟩ := sb.diam hv
+  obtain ⟨d,hd,H⟩ := sub_ballistic.diam hv
   obtain ⟨m,hm⟩ := eventually_atTop.mp H
   refine ⟨min 1 d,lt_min zero_lt_one hd,?_⟩
   have he' : Tendsto (fun k : ℕ => ε*k) atTop atTop :=
@@ -66,7 +66,7 @@ theorem uniform_exponential (sb : SubBallistic)
     exact mul_le_mul (min_le_right _ _) (Nat.cast_le.mpr kn) (by positivity) hd.le
 
 /-- With a fixed number of marks, even a single aligned triple becomes unlikely. -/
-theorem triple_vanishes (sb : SubBallistic)
+theorem triple_vanishes
     {k : ℕ} (hk : 0 < k) :
     Tendsto (fun N => chance (N*k) (fun w => 3 ≤ maximum N k w)) atTop (𝓝 0) := by
   have hk' : (0:ℝ) < k := by exact_mod_cast hk
@@ -81,7 +81,7 @@ theorem triple_vanishes (sb : SubBallistic)
   have hA : 0 < A := by unfold A; positivity
   let B := 2*(|Real.log (ε/A)|+1)
   have hB : 0 < B := by unfold B; positivity
-  filter_upwards [wide_bound sb hB hr] with N hN
+  filter_upwards [wide_bound hB hr] with N hN
   apply lt_of_le_of_lt (chance_mono ?_) ((hN k hk).trans_lt ?_)
   · intro w _ hw'
     have h' : (3:ℝ) ≤ maximum N k w := by exact_mod_cast hw'

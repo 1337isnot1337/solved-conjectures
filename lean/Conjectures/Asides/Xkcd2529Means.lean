@@ -47,13 +47,10 @@ theorem mean_cutoff {N k : ℕ} {x : ℝ} (hx : 0 ≤ x) (P : Path → Prop)
   · rw [bit_false hp,mul_zero,add_zero]
     exact h w (mem_space.mp hw) hp
 
-variable (sb : SubBallistic)
-include sb
-
 theorem fixed_marks {k : ℕ} (hk : 2 ≤ k) :
     Tendsto (fun N => mean N k) atTop (𝓝 2) := by
   have h := (tendsto_const_nhds (x := (2:ℝ))).add
-    ((triple_vanishes sb (show 0 < k by omega)).const_mul (k:ℝ))
+    ((triple_vanishes (show 0 < k by omega)).const_mul (k:ℝ))
   rw [mul_zero,add_zero] at h
   apply tendsto_of_tendsto_of_tendsto_of_le_of_le' tendsto_const_nhds h
   · filter_upwards [eventually_gt_atTop (0:ℕ)] with N hN using two_le_mean hN hk
@@ -63,7 +60,7 @@ theorem fixed_marks {k : ℕ} (hk : 2 ≤ k) :
 
 theorem uniform_ratio {ε : ℝ} (he : 0 < ε) :
     ∀ᶠ k : ℕ in atTop, ∀ N : ℕ, 0 < N → mean N k / k < ε := by
-  obtain ⟨c,hc,h⟩ := uniform_exponential sb (half_pos he)
+  obtain ⟨c,hc,h⟩ := uniform_exponential (half_pos he)
   have e : Tendsto (fun k : ℕ => Real.exp (-c*k)) atTop (𝓝 0) := by
     simpa only [Function.comp_def,neg_mul] using
       Real.tendsto_exp_neg_atTop_nhds_zero.comp
@@ -83,18 +80,18 @@ theorem fixed_spacing {N : ℕ} (hN : 0 < N) :
   refine tendsto_order.mpr ⟨fun _ h => Eventually.of_forall fun k =>
     h.trans_le (div_nonneg (mean_nonneg _ _) (Nat.cast_nonneg _)),?_⟩
   intro ε he
-  filter_upwards [uniform_ratio sb he] with k h using h N hN
+  filter_upwards [uniform_ratio he] with k h using h N hN
 
 /-- Uniform convergence of (mean N k − 2) / k to zero as N k tends to infinity,
 with k at least two. -/
 theorem uniform_product {ε : ℝ} (he : 0 < ε) :
     ∃ m : ℕ, ∀ N k : ℕ, 0 < N → 2 ≤ k → m ≤ N*k → |(mean N k - 2)/k| < ε := by
-  obtain ⟨K,hK⟩ := eventually_atTop.mp (uniform_ratio sb he)
+  obtain ⟨K,hK⟩ := eventually_atTop.mp (uniform_ratio he)
   have e : ∀ᶠ N in atTop, ∀ k ∈ range K, 2 ≤ k → mean N k < 2 + ε := by
     apply (range K).eventually_all.mpr
     intro k _
     by_cases hk : 2 ≤ k
-    · filter_upwards [(fixed_marks sb hk).eventually_lt_const (lt_add_of_pos_right 2 he)]
+    · filter_upwards [(fixed_marks hk).eventually_lt_const (lt_add_of_pos_right 2 he)]
         with N h using fun _ => h
     · exact Eventually.of_forall fun _ h => (hk h).elim
   obtain ⟨n,hn⟩ := eventually_atTop.mp e

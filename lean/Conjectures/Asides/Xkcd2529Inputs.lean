@@ -2,10 +2,9 @@ import Conjectures.Asides.Xkcd2529Union
 
 /-! # Three published estimates used by the upper bounds
 
-The upper limits take SubBallistic as an explicit argument.
-SubBallistic.walkExcess derives the second estimate by unfolding.
-The two required cases of Kesten's pattern theorem are proved directly.
-The exact answer and the logarithmic lower bound need no outside estimates.
+The proofs are in this development. See sub_ballistic, walk_excess
+and pattern_frequency. The reduction lemmas here state the inputs
+separately to keep their use visible.
 -/
 
 namespace MarbleWalk

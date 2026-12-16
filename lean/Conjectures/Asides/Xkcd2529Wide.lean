@@ -1,12 +1,15 @@
 import Conjectures.Asides.Xkcd2529Scale
 import Conjectures.Asides.Xkcd2529Excess
 import Conjectures.Asides.Xkcd2529Frequency
+import Conjectures.Asides.Xkcd2529Subballistic
 
 /-! # Exponentially unlikely scores at wide spacing -/
 
 namespace MarbleWalk
 open Filter Slots Blocks
 noncomputable section
+
+theorem walk_excess : WalkExcess := sub_ballistic.walkExcess
 
 private theorem defect_decay {N h : ℕ} {D α b δ : ℝ}
     (hs : Scale N h D) (ex : Excess N (δ*h))
@@ -36,7 +39,7 @@ private theorem control {h : ℕ} {D d b : ℝ} (hD : 0 < D) (hd : 0 < d) (hb : 
 
 /-- At any positive linear threshold above two, the exponential rate in k
 can be made arbitrarily large by taking N sufficiently large. -/
-theorem wide_bound (sb : SubBallistic)
+theorem wide_bound
     {B ρ : ℝ} (hB : 0 < B) (hr : 0 < ρ) :
     ∀ᶠ N : ℕ in atTop, ∀ k : ℕ, 0 < k →
       chance (N*k) (fun w => 2+2*ρ*k ≤ (maximum N k w : ℝ)) ≤
@@ -48,7 +51,7 @@ theorem wide_bound (sb : SubBallistic)
   have he : 1003 ≤ D * α^2 * Real.exp (-B) := by
     rw [mul_assoc, ← div_le_iff₀ (by positivity)]
     exact le_max_right _ _
-  obtain ⟨d,hd',ht⟩ := sb.diam (show 0 < 1/(4*D) by positivity)
+  obtain ⟨d,hd',ht⟩ := sub_ballistic.diam (show 0 < 1/(4*D) by positivity)
   let b := min c d
   have hb : 0 < b := lt_min hc hd'
   let δ := min (b/12) (ρ*b/8)
@@ -57,7 +60,7 @@ theorem wide_bound (sb : SubBallistic)
     tendsto_atTop_mono (fun _ => Nat.le_mul_of_pos_left _ (by decide)) (radius_top hd)
   have hh : Tendsto (fun n => b * radius D n) atTop atTop :=
     (tendsto_natCast_atTop_atTop.comp (radius_top hd)).const_mul_atTop hb
-  filter_upwards [scale_eventual hD,excess_radius sb.walkExcess hd hδ,
+  filter_upwards [scale_eventual hD,excess_radius walk_excess hd hδ,
     margin_top.eventually hp, rad.eventually ht,
     hh.eventually (eventually_ge_atTop (4*Real.log 3)),
     hh.eventually (eventually_ge_atTop (4*B))] with N hs ex freq diam lg lg'
