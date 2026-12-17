@@ -28,7 +28,7 @@ classification still require their own proofs.
 | Source, gate, and toolchain hashes | 51 SHA-256 entries |
 | Exported object hashes | 44 `.olean` and 7 `.ilean` files |
 
-The [original receipt](verification/five-speed-root-quick179-c5d11dd3.json)
+The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/verification/five-speed-root-quick179-c5d11dd3.json)
 was recovered from `receipts/root-quick179.json` in the original hosted
 artifact. Its historical status remains
 `checked candidate; not registered in accepted roots`; that field records
@@ -96,9 +96,9 @@ import, 35 previously unregistered entries to the sequential verification
 list, and the gate's exact 50 required names to `ProofAudit.lean`.
 The other nine closure modules were already registered.
 
-The [p179 inventory](../results/five-speed-spectrum/root-quick179-candidate.json)
+The [p179 inventory](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/root-quick179-candidate.json)
 lists the 14 target files, unchanged source hashes, 40 nontrivial bases, and
-50 required endpoints. The [hosted component index](five-speed-receipts/hosted-component-index.json)
+50 required endpoints. The [hosted component index](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/five-speed-receipts/hosted-component-index.json)
 records this pass separately from the other five-speed components.
 
 Proof code, literal certificate data, the candidate gate, the axiom whitelist,

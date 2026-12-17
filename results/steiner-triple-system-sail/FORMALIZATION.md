@@ -26,7 +26,7 @@ For $n\ge5$, one such family satisfies $4802\lvert M\rvert\ge n-196$. This gives
 
 ## Verification
 
-Two independent runs compiled all 14 modules with warnings treated as errors and audited 191 declarations, including 160 theorems, one private declaration and all 73 named endpoints. Both replayed the pinned stock Lean kernel. The axiom audit found only propositional extensionality, classical choice and quotient soundness. [Verification receipt](verification/lean-receipt.json).
+Two independent runs compiled all 14 modules with warnings treated as errors and audited 191 declarations, including 160 theorems, one private declaration and all 73 named endpoints. Both replayed the pinned stock Lean kernel. The axiom audit found only propositional extensionality, classical choice and quotient soundness. [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steiner-triple-system-sail/verification/lean-receipt.json).
 
 The original checker covered all 4,224 colorings at orders seven and nine, including 24,576 disjoint opposite-colored block pairs, and fourteen larger colorings at orders 87 and 127. A second checker enumerated four-block subfamilies directly, identified 1,780 distinct sails on four systems of orders seven through 21, and checked 4,352 colorings. At order 21 it constructed a one-color packing of three disjoint sails. [Original verifier](verify.py) · [Four-block and packing verifier](check_packing.py).
 

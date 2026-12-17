@@ -26,5 +26,5 @@ the submitted cyclic colouring on the literal graph edges.
 [The final theorem](../../lean/Conjectures/TomdifCircularIndexBounds.lean)
 proves the actual real circular chromatic index is in the required open
 interval for all seven maximum degrees. It also proves the six exact
-values and the degree-15 bracket stated in the table. The later [combined Lean theorem](FORMALIZATION.md) supplies the three earlier constructions and proves the all-degree corollary. See the [finite-data receipt](verification/receipt.json) and
-[real-index receipt](verification/real-index/receipt.json).
+values and the degree-15 bracket stated in the table. The later [combined Lean theorem](FORMALIZATION.md) supplies the three earlier constructions and proves the all-degree corollary. See the [finite-data receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-upper-half-remaining-deltas/verification/receipt.json) and
+[real-index receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-upper-half-remaining-deltas/verification/real-index/receipt.json).

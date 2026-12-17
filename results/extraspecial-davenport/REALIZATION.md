@@ -9,6 +9,8 @@ Let $`F=\mathbf F_3`$, let $`U`$ be a finite dimensional vector space over $`F`$
 1. For some integer $`k\ge0`$ there are $`2k+3`$ columns $`(\ell_i,q_i)\in U\oplus F^k`$ such that every nonempty selection with $`\sum q_i=0`$ has $`\sum\ell_i\in A`$.
 2. There is no polynomial on $`U`$ of total degree at most two taking value one at zero and zero throughout $`A`$.
 
+Andreas Volkmann independently proved this equivalence in [his December manuscripts](https://doi.org/10.5281/zenodo.25151812). Section 5 of the rank-166 version expresses condition 2 using weights with total $`-1`$ and vanishing first and second moments. These weights are the negatives of the coefficients $`\lambda_a`$ below.
+
 The first condition, once true, holds for every larger $`k`$. Append two columns with a new quotient coordinate one, all other entries zero, and pad the old columns by zero.
 
 **Necessity.** Given the columns and such a polynomial $`p`$, on the Boolean cube the function

@@ -16,4 +16,4 @@ After installing the pinned Mathlib cache, run from the repository root:
 python3 scripts/verify_lean_target.py --root Conjectures.BursteinDescentTop --require Conjectures.BursteinDescentTop.not_descent_top_shape_wilf --require Conjectures.BursteinDescentTop.not_ascent_bottom_shape_wilf --out /tmp/burstein-shape-wilf-check
 ```
 
-The [receipt](verification/receipt.json) binds the strict build, all-owned axiom audit, and independent stock kernel replay to the exact proof source and tools. It does not certify the repository-wide gate.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/burstein-descent-top-shape-wilf/verification/receipt.json) binds the strict build, all-owned axiom audit, and independent stock kernel replay to the exact proof source and tools. It does not certify the repository-wide gate.
