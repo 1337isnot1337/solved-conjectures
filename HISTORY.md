@@ -1,5 +1,9 @@
 # History
 
+## 16 December 2026 — Lean verification of Féray’s joint cycle laws
+
+The [joint theorem](lean/Conjectures/JointWordFreeGroup.lean) treats fixed finite families of nonidentity free-group words on the same random permutations. It proves joint convergence of ranked cycle lengths, separation from fixed short-cycle counts and the prescribed-label limit for each word. The [proof guide](results/feray-nonpower-words/JOINT-LEAN.md) explains how powers share a marked partition and records the scoped verification for [#2433](https://github.com/1337isnot1337/solved-conjectures/issues/2433), coordinated by Wade Davis (@WadeDavis) with Lean development assisted by OpenAI Codex.
+
 ## 16 December 2026 — Andreas Volkmann’s independent disproof and sharper bounds
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
