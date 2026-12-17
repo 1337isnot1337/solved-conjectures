@@ -1943,6 +1943,14 @@ Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled
 
 Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks.
 
+For the [exact intersection results](../results/erdos-901-property-b/CONTACT-AUDIT.md), the following examples check saturation and sampling probabilities, repeated labels and deletion counts, and the balanced restriction and load estimates.
+
+```sh
+python3 -I -B -O results/erdos-901-property-b/check_dense_contacts.py
+python3 -I -B -O results/erdos-901-property-b/check_cross_centers.py
+python3 -I -B -O results/erdos-901-property-b/check_spread.py
+```
+
 ## Komjáth’s stable-core reduction
 
 Run `python3 results/komjath-property-b/verify_core_repair.py` to check each legal recoloring choice on the finite test families, including initially split edges whose coloring changes. The transfinite deletion and limit-stage protection arguments are in the [proof](../results/komjath-property-b/LOW-CODEGREE-PEELING.md). [Independent review](../results/komjath-property-b/PEELING-REVIEW.md)

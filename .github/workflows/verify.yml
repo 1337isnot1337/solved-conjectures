@@ -574,6 +574,12 @@ jobs:
       - name: Check Property B codegrees and rank integrals
         if: ${{ !contains(steps.scope.outputs.skip, ',v114,') }}
         run: python3 results/erdos-901-property-b/check_codegrees.py
+      - name: Check Property B contact sampling, pattern counts and balanced restrictions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v557,') }}
+        run: |
+          python3 -I -B -O results/erdos-901-property-b/check_dense_contacts.py
+          python3 -I -B -O results/erdos-901-property-b/check_cross_centers.py
+          python3 -I -B -O results/erdos-901-property-b/check_spread.py
       - name: Check the diameter graph trace and Fourier constants for Erdős 1045
         if: ${{ !contains(steps.scope.outputs.skip, ',v115,') }}
         run: |

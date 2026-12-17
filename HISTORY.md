@@ -8,6 +8,10 @@ Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790)
 
 The [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15) holds 1,236 files (35.9 MB) moved out of `main` alongside archived `research`-branch material: retired Frankl cyclic/span-four candidate data and generators (10.1 MB), `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB, now fetched and SHA-256-verified on demand by `verify.yml`), non-Markdown logs/receipts/inventories under `results/*/verification/` (7.5 MB), and retired Lean candidate-pipeline scripts, manifests, receipts and continuation data (12.1 MB). All accepted Lean modules under `lean/`, listed catalogue results, proof statuses and rankings are unchanged.
 
+## 15 December 2026 — Exact intersections in the Property B problem
+
+The existing [Erdős–Lovász entry](results/erdos-901-property-b/) now gives simultaneous restrictions on the exact intersections of many edges in a small non-two-colorable family. A [two-colorable example](results/erdos-901-property-b/CONTACT-AUDIT.md) shows the limitation of the extracted structure. The asymptotic order in [Erdős 901](https://github.com/1337isnot1337/solved-conjectures/issues/1607) remains open.
+
 ## 15 December 2026 — Shannon capacity and finite product tests
 
 The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
