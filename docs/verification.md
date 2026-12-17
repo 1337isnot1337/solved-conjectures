@@ -3068,6 +3068,8 @@ The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFOR
 
 ## Analytic proofs without computation
 
+- The [Lonely Runner residue stability proof](../results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) uses logarithmic averaging, elementary sieves and Parseval. The [audit](../results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) checks the order of limits and the use of Ren's local theorem for the finite consequence. This written supplement has no computational or Lean component.
+
 - [Tom–Vailaya’s weighted trace conjecture](../results/tom-vailaya-weighted-trace/PROOF.md): the proof of journal Conjecture 74 is algebraic and does not use the supplementary checker. Run `python3 results/tom-vailaya-weighted-trace/verify.py` to compare independent integer evaluations from forest triples and proper multigraph colorings; see the [source audit](../results/tom-vailaya-weighted-trace/AUDIT.md) and [Lean scope and receipt](../results/tom-vailaya-weighted-trace/FORMALIZATION.md) for the finite-color closure trace, multiplication under endpoint gluing, independence of the weighted path rows, the exact weighted path column identities, symbolic color-basis invertibility, endpoint reflection, and the conditional trace comparison.
 
 - [Nuttall's conjecture](../results/nuttall-cumulants/PROOF.md): Complete proposed proof of Conjecture 1 in §4.5: for each finite order r, every sufficiently high repeated-tail cumulant of the Riemann theta kernel is strictly reverse regular through order r on the entire nonnegative node domain. The separate RH-equivalent Toeplitz positivity problem remains unresolved. [Audit](../results/nuttall-cumulants/AUDIT.md).
