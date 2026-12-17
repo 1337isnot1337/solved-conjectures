@@ -38,4 +38,4 @@ python3 scripts/verify_lean_target.py --root Conjectures.AlmironMoyanoWilfClassi
   --out /tmp/wilf-module-replay
 ```
 
-The scoped audit passed for 427 declarations, including 386 theorems and 119 private declarations. All ten modules passed independent stock-kernel replay. [Verification receipt](verification/lean-receipt.json).
+The scoped audit passed for 427 declarations, including 386 theorems and 119 private declarations. All ten modules passed independent stock-kernel replay. [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/almiron-moyano-wilf-module-questions/verification/lean-receipt.json).

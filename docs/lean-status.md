@@ -1,5 +1,281 @@
 # Lean verification status
 
+## Binary symmetric channel reliability
+
+The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
+
+## Trifference and the weighted fourth moment
+
+The [weighted estimate](../results/trifference/) has a [written review](../results/trifference/REVIEW.md) and finite checks. There is no Lean formalization.
+
+## Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
+## Friedgut–Kalai Fourier entropy–influence conjecture
+
+[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+
+## Černý’s conjecture for swaps and directed three-cycles
+
+The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. No Lean formalization.
+
+## Sample compression and fractional Helly order
+
+The [written proof](../results/sample-compression-votes/PROOF.md) gives sharp bounds for intersections and for first-representative votes. No Lean formalization. The [scope audit](../results/sample-compression-votes/AUDIT.md) explains why the message-size question remains open.
+
+## Koiran’s real τ-conjecture for two products
+
+The [superlinear construction](../results/koiran-real-tau/LOWER.md) and [sharp bound for divisibility chains](../results/koiran-real-tau/PROOF.md) are written partial results with no Lean formalization. The [exact checks](../results/koiran-real-tau/check.py) cover examples.
+
+## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## Stanley’s pure O-sequence conjecture
+
+The [half-weight, large-cogirth and flat theorems](../results/stanley-pure-o-sequence/) are written partial results with [finite checks](verification.md#stanleys-pure-o-sequence-conjecture). Their status is recorded in the [written results table](lean-status-written.md).
+
+## Bencs–Csikvári’s Tutte limit for regular graphs
+
+The [Tutte growth theorem](../results/random-cluster-regular/) has a written proof and [finite checks](../results/random-cluster-regular/AUDIT.md). Its [status](lean-status-written.md) is not formalized.
+
+## Realizable limit shapes in planar first-passage percolation
+
+The [geometric criterion](../results/fpp-limit-shapes/) has a written proof. Its [status](lean-status-written.md) is not formalized.
+
+## Féray’s cycle limits for positive non-power words
+
+Lean proves the [general cycle limits](../results/feray-nonpower-words/FORMALIZATION.md), including convergence in the sum norm. The [specific word στσ²τ²](../results/feray-conjugate-power-word/) has additional mixing and rate theorems. The [joint free-group extension](../results/feray-nonpower-words/JOINT-CYCLES.md) has a written proof and no Lean verification.
+
+## Abelian planar difference sets
+
+The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs without Lean verification. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
+
+## Gyárfás–Sumner for caterpillars
+
+The [caterpillar supplement](../results/gyarfas-sumner-set-defined/combs/README.md) has a written proof, internal review and finite checks. It has no Lean verification. The general conjecture remains open.
+
+## Conforti–Cornuéjols replication in rank three
+
+The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the three sufficient conditions have a written proof only. See the [written status table](lean-status-written.md).
+
+## Tuza’s conjecture: single-spine triangles
+
+[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## Mixing profiles from a prescribed vertex of a regular expander
+
+The [profile classification and cover transfer](../results/transitive-expander-cutoff/) have written proofs and an [internal review](../results/transitive-expander-cutoff/AUDIT.md). There is no Lean formalization.
+
+## Ramsey growth, balanced colourings and stability
+
+The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). There is no Lean formalization.
+
+## Shannon capacity and the limits of finite product tests
+
+The [reduction and finite test bounds](../results/shannon-capacity/) have written proofs and an [internal review](../results/shannon-capacity/AUDIT.md). There is no Lean formalization.
+
+## Relay channels, initial slope and exponential converse
+
+The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
+
+## Five-cycle double cover conjectures: exact cubic boundary replacements
+
+[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
+## Markov uniqueness and large prime powers
+
+The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. There is no Lean formalization. Unrestricted uniqueness remains open.
+
+## Ryser–Brualdi–Stein near-transversals
+
+The [binary extension theorem and affine transfer](../results/ryser-brualdi-stein/) have [written status](lean-status-written.md). The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No Lean verification or independent review.
+
+## Rota’s basis conjecture: common-reference exchange distance
+
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
+
+## GNRS conjecture for edge sums
+
+The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finite checks](../results/gnrs-edge-sums/audit.md). Its [status](lean-status-written.md) is not formalized.
+
+## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
+
+[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+
+## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
+
+[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Square-lattice hard-core model
+
+The [two tests for a return to uniqueness](../results/hard-core-square/) have written proofs and finite checks. The [written status table](lean-status-written.md) records the scope. There is no Lean verification.
+
+## Periodic De Gregorio regularity
+
+The [necessary conditions for blowup](../results/de-gregorio-circle/) have written proofs only. The [written status table](lean-status-written.md) records the remaining global question.
+
+## Local stability of the Gaussian tetrahedron
+
+[Written four-cell theorem](../results/standard-simplex/). The proof has no Lean verification or external review. The [written-results table](lean-status-written.md) records its local scope.
+
+## Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
+## Stanley’s tree-isomorphism conjecture: joint core reconstruction
+
+[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## Ryser’s Latin square conjecture
+
+The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
+
+## Erdős Matching Conjecture: matroid basis families
+
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification.
+
+## Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
+## Kelly–Ulam reconstruction conjecture: non-main spectral width
+
+[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+
+## Linear arboricity conjecture: anchored independent blow-ups
+
+[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+
+## Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
+## Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
+## Gallai’s path decomposition conjecture: signed endpoint absorption
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
+## Loebl–Komlós–Sós conjecture: high-degree cores
+
+[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
+## Gallai’s path decomposition conjecture: uniform independent blow-ups
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
+
+## Erdős similarity for two summands
+
+The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay of one summand. The [exact checks](../results/erdos-120-similarity/check_sumsets.py) illustrate the argument. No independent review or Lean verification. Erdős 120 remains open.
+
+## Online bipartite matching in random vertex order
+
+The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.
+
+## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
+
+[Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.
+
+[Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). No Lean formalization or independent review.
+
+[Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
+
+## Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No external review or Lean formalization. The unrestricted conjecture remains open.
+
+## Illumination conjecture: mixed smooth products
+
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). No Lean formalization or independent review. Restricted product result only.
+
+[Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
+
+## Gyárfás–Lehel tree packing conjecture: nested-label recognition
+
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
+
+[Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). No Lean formalization or independent review.
+
+## Woodall’s conjecture: balanced single-sink interfaces
+
+[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.
+
+## Cereceda’s conjecture: weighted recoloring fibers
+
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.
+
+[Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). No Lean formalization or independent review.
+
+## Vizing’s domination conjecture: representative-cross projections
+
+[Written proof and audit](../results/vizing-representative-projections/PROOF.md). No Lean formalization or independent review. Exact restricted theorem, not an unrestricted resolution.
+
+## Reed’s ω, Δ, χ conjecture: substitution surplus
+
+[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). No Lean formalization or independent review. A restricted theorem, not a resolution. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
+
+## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
+
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). No Lean formalization or independent review; restricted transfers only. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. The [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) is a written proof with an [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2496#issuecomment-7718640068) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
+
+## Self-avoiding walks on the square lattice
+
+The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
+
+## Aharoni–Berger conjecture: two-pattern cycle blocks
+
+[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). No Lean formalization or independent mathematical review. This is a restricted theorem on an open conjecture. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows a missing edge in each offered alternating pattern. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under explicit loss budgets, and the [feedback-edge certificate](../results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) applies to general supports but fails on a positive dense family. [Certificate recognition](../results/aharoni-berger-cycle-blocks/PIVOT-RECOGNITION.md) is NP-complete on disjoint 6-cycles and reduces to 2-SAT on disjoint 4-cycles. The [modular Hall reduction](../results/aharoni-berger-cycle-blocks/MODULAR-NEAR-PERFECT.md) assembles verified near-perfect local packings across arbitrarily many cycle blocks.
+
+## Rota’s basis conjecture (flag-block transfer)
+
+[Written proof](../results/rota-flag-block-tilings/PROOF.md), no Lean formalization or independent review. This is a restricted transfer, not a resolution. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+
+## 1/3–2/3 conjecture (method theorem)
+
+[Written proof and audit](../results/one-third-two-thirds/PROOF.md); no Lean formalization or independent review, including the written [rank-one](../results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and [one-sided limit](../results/one-third-two-thirds/ONE-SIDED-LIMIT.md) follow-ups. The [chain-star theorem](../results/one-third-two-thirds/CHAIN-STAR-SEAM.md) is likewise written only, as are the [golden partition](../results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam chain](../results/one-third-two-thirds/SEAM-CHAINS.md) refinements and the [two-chain transfer](../results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md), [interface associations](../results/one-third-two-thirds/INTERFACE-FKG.md), and [crossing obstruction](../results/one-third-two-thirds/CROSSING-OBSTRUCTION.md). The conjecture remains open. The [interface threshold criteria](../results/one-third-two-thirds/INTERFACE-THRESHOLD-GOLD.md) are also written only. The [survival-weighted sweep](../results/one-third-two-thirds/SURVIVAL-WEIGHTED-SWEEP.md) bounds late jumps, the [exact reinsertion count](../results/one-third-two-thirds/INTERFACE-EXACT-JUMP.md) gives a two-sided test, and [survival log-concavity](../results/one-third-two-thirds/SURVIVAL-LOG-CONCAVITY.md) constrains realizable weights. A [rank sweep](../results/one-third-two-thirds/INTERFACE-RANK-SWEEP.md) bounds the pooled no-crossing tail.
+
+## Szymanski endpoint-switch certificate (method boundary)
+
+[Written proof and audit](../results/szymanski-almost-all/ENDPOINT-SWITCH.md); no Lean formalization. The [residual rematching theorem](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) is also written only, as is its [exchange-distance follow-up](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md). The [antipodal repair construction and obstruction](../results/szymanski-almost-all/ANTIPODAL-REPAIR.md) also have no Lean formalization. The [four-start result](../results/szymanski-almost-all/FOUR-START.md) uses a written lift and exact finite certificates; it is not formalized. The [repetition-coset extension](../results/szymanski-almost-all/REPETITION-COSETS.md) is a written result only. Unrestricted routing remains open.
+
+## List Edge-Coloring (method barrier)
+
+[Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) are written only as well. The full conjecture remains open.
+
+## Hajós cycle decomposition (partial theorem)
+
+[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
+
+## Tutte 3-flow terminal pairing (partial theorem)
+
+[Written proof and audit](../results/tutte-three-flow/PROOF.md); no Lean formalization. This includes the forest-incidence transfer and girth barrier. [Fixed-routing hardness](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) is also a written proof only. The unrestricted conjecture remains open. The [one-sided saturation theorem](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](../results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](../results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate.
+
+## Berge–Fulkerson parity-switch forests (partial theorem)
+
+[Written proof and audit](../results/berge-fulkerson/PROOF.md); no Lean formalization. The original conjecture remains open. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles.
+
+[Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
+
+## Tuza's shared-edge interface criterion (partial theorem)
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
+
+## Caccetta–Häggkvist deficient-vertex equality (partial theorem)
+
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md); no Lean formalization. The original conjecture remains open.
+
+[Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). No Lean formalization or independent mathematical review.
+
+[Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). No Lean formalization or independent review.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 [Read the full verification receipt](lean-status-selected-receipts.md#receipt-1).
@@ -249,7 +525,7 @@ rebuilt sources, checked the standard axiom whitelist, independently replayed
 every project kernel object, and confirmed unchanged sources. These older receipts retain their original scope; the table below records
 subsequent registrations. In particular, the adapter retains its five-speed
 bound and primitive six-speed classification hypotheses. Exact job links and
-scopes are in [`loneliness-75df-component-receipts.json`](loneliness-75df-component-receipts.json).
+scopes are in [`loneliness-75df-component-receipts.json`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/loneliness-75df-component-receipts.json).
 
 A complete formalization here means that Lean checks the mathematical conclusion
 from the definitions in the indicated files. The correspondence between those
@@ -262,7 +538,7 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
@@ -271,35 +547,36 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Alexandersson’s transportation polytope conjecture | Complete | Lean proves the full-support counterexample and the square-root-logarithmic growth of nonreal roots, counted with multiplicity, for the Ehrhart numerators of the actual lattice polytopes. [Lean theorems and verification receipt](../results/alexandersson-transportation/FORMALIZATION.md). |
 | Wang–Yang's Fuss–Narayana conjecture | Complete | All six matrices of Conjecture 4.1 for every integer parameter `m ≥ 2` and every finite minor: TN for `[B(n, k)]`, `[A(n, k)]`, `[B(n, n - k)]`, `[A(n, n - k)]`, and STP for `[B(n + k, k)]`, `[A(n + k, k)]`, including self-contained Lean proofs of Krattenthaler Lemma 3, Cauchy–Binet, and Galvin–Pacurar Theorem 1.2. Five-module strict build, 322-declaration all-owned axiom audit (270 theorems), and stock-kernel replay passed. [Lean scope and receipt](../results/wang-yang-fuss-narayana/FORMALIZATION.md). |
 | Pantone–Bóna’s second-largest-terminal asymptotic conjecture | Partial | Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](../results/pantone-bona-second-largest-terminal/FORMALIZATION.md) |
-| Hartke–Stolee–West–Yancey matching-excess conjecture | Complete | Original Conjecture 9.15 for actual finite simple graphs, with exact extremal stabilization and quantitative bounds for both constants and tail minima. All 22 strict sources, the all-owned/private audit and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) · [Receipt](verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). |
+| Hartke–Stolee–West–Yancey matching-excess conjecture | Complete | Original Conjecture 9.15 for actual finite simple graphs, with exact extremal stabilization and quantitative bounds for both constants and tail minima. All 22 strict sources, the all-owned/private audit and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). |
 | Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture | Complete: original Conjecture 4.4 refuted | Lean verifies the genus-66 leaf of type 33 using actual numerical-semigroup leaf and pseudo-Frobenius definitions. The separate family and sharp asymptotic remain written only. [Scope and source](../results/chappelon-ramirez-stamate-leaf-type/LEAN.md). |
-| Feldheim–Feldheim’s weighted tail conjecture | Complete original Conjecture 1 | Every positive weight below one and arbitrary independent nonnegative noncompact laws, including atoms; literal infinite limsup. Norm and finite-threshold supplements remain unformalized. [Scope](../results/feldheim-weighted-tail/FORMALIZATION.md) · [Receipt](../results/feldheim-weighted-tail/verification/receipt.json). |
+| Feldheim–Feldheim’s weighted tail conjecture | Complete original Conjecture 1 | Every positive weight below one and arbitrary independent nonnegative noncompact laws, including atoms; literal infinite limsup. Norm and finite-threshold supplements remain unformalized. [Scope](../results/feldheim-weighted-tail/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/feldheim-weighted-tail/verification/receipt.json). |
 | Hajdu–Sárközy’s shifted-power perturbation conjecture | Complete original conjecture and general-shift symmetric-difference theorem | All exponents at least two, actual little-o counts, arbitrary nontrivial positive factor sets, and every finite modification. Eleven modules passed strict compilation, complete declaration/axiom audit, and stock replay. The weaker retained-limsup supplement remains unformalized. [Scope](../results/hajdu-sarkozy-shifted-power-perturbations/FORMALIZATION.md). |
 | Hajdu–Sárközy’s shifted-product total primitivity conjecture | Complete original conjecture, summable-family theorem and two-variable perturbations | Every exponent pair, every nonzero shift, actual real-threshold counts and every finite modification. Twenty-four modules passed strict compilation, complete axiom audit and stock replay; thirteen modules are new. The optional extension to more than two variables is not separately formalized. [Scope](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md). |
 | Ruzsa’s question on progressions in uniform sets | Complete | [Both theorems and Problem 3.2](../lean/Conjectures/RuzsaUniform.lean), including exact cardinalities, the simultaneous limit superior and the nonzero Fourier fourth moment. [Proof and audit](../results/ruzsa-uniform-progressions/audit.md) · [Receipt](verification/ruzsa-uniform-20261213/receipt.json). |
-| Ma–Tang’s random subset-sum threshold conjecture | Complete for the original conjecture | Exact real-log limsup, the written third-log correction and convergence on the mixed orders. The separate bounded-remainder refinements remain unformalized. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](../results/ma-tang-random-subset-sums/verification/limsup-receipt.json). |
-| Féray’s conjugate-power word-measure conjectures | Partial Lean | Lean verifies the word identity, conditional factor counts, exponential cycle moment and cycle cutoff for both factors on the original uniform inputs. The mixing theorem, sharp rate and two cycle limits retain written proofs. [Theorems and review](../results/feray-conjugate-power-word/FORMALIZATION.md). |
+| Ma–Tang’s random subset-sum threshold conjecture | Complete for the original conjecture | Exact real-log limsup, the written third-log correction and convergence on the mixed orders. The separate bounded-remainder refinements remain unformalized. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json). |
+| Féray’s cycle limits for positive non-power words | Complete | Lean proves the uniform marked-cycle limit and the ranked Poisson–Dirichlet limit for every fixed positive non-power word. [Checked statements](../results/feray-nonpower-words/FORMALIZATION.md#the-checked-statements) and [reproduction](../results/feray-nonpower-words/FORMALIZATION.md#reproduction). |
+| Féray’s conjugate-power word-measure conjectures | Complete | Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. [Theorems and verification](../results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions). |
 | Larsson–Saha–Yokoo’s Figure 17 question | Complete | `LSYFigure17.figure_17` identifies the losing positions of every scaled game with the three families, and `LSYFigure17Grundy.complete_value` gives the unique Sprague–Grundy function. [Port record](../results/lsy-figure-17-arithmetic-additive/AUDIT.md#lean-port). |
 | Fernandes et al.’s two-token chromatic conjecture | Complete for Conjecture A.1 | [Lean](../lean/Conjectures/FernandesTwoTokenChromatic.lean) builds the eleven-vertex graph from the five cycle factors and proves it is connected and not complete, with `χ(G) = 6` and `χ(F₂(G)) = 5`. It refutes both the only-if direction and the two-sided classification over all finite graphs. The supplementary [join family](../results/fernandes-two-token-chromatic/JOINS.md) is not formalized. |
 | Bevan’s two-coin asymptotic (OEIS A165885) | Complete | [Lean](../lean/Conjectures/BevanTwoCoin.lean) defines $`a(n)`$ as the least sum of a finite set of positive integers paying every amount up to $`n`$ with at most two coins, and proves $`a(n)/n^{4/3}\to\frac34\sqrt[3]{2}`$. NHLOCAL’s Lean 4.19 original was ported with the renamings recorded in the [audit](../results/bevan-two-coin-asymptotic/AUDIT.md). |
 | Xu–Zhou’s diameter–Laplacian conjecture | Complete for Conjecture 1.1 | Lean proves the original all-parameter bound for the actual connected simple graph and the closed interval, with eigenvalue multiplicity. It also proves attainment for unbounded `c` using `4*t+1` layers and `t` doubled layers. [Lean scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md). |
 | Pomerance–Sárközy’s fluctuation conjecture | Partial | The quarter-root Gaussian law and the square-root convergence in probability hold for the original count on the full uniform sample. The written proof supplies the single density-one set and the second-moment asymptotic. [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits). |
-| Ulas’s disjoint-block square-product conjecture | Complete | Original Conjecture 4 and the stronger common-length theorem at every positive length. The nine-module strict build, owned-declaration axiom audit, and kernel replay passed. [Scope](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) · [Receipt](../results/ulas-disjoint-square-blocks/verification/receipt.json). |
-| Revised Tan–Zhou conjecture | Complete | Exact Hausdorff dimension with unreduced Lüroth denominators and every lower order, including zero and infinity. Strict compilation, all-owned axiom audit, and stock-kernel replay passed. [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) · [local receipt](../results/revised-tan-zhou-luroth/verification/receipt.json). |
+| Ulas’s disjoint-block square-product conjecture | Complete | Original Conjecture 4 and the stronger common-length theorem at every positive length. The nine-module strict build, owned-declaration axiom audit, and kernel replay passed. [Scope](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json). |
+| Revised Tan–Zhou conjecture | Complete | Exact Hausdorff dimension with unreduced Lüroth denominators and every lower order, including zero and infinity. Strict compilation, all-owned axiom audit, and stock-kernel replay passed. [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) · [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json). |
 | Gravgaard–Lee’s mixed Lüroth sumset conjecture | Complete | Proves that the mixed bounded-digit Lüroth sum represents every residue modulo one, with an explicit ordinary interval in the sum. |
 | Gravgaard–Lee’s large-digit Lüroth sumset conjecture | Complete | Gives a positive-length ordinary sum interval for every lower digit threshold, using two expansions whose combined digits strictly increase. |
-| Gravgaard–Lee’s Lüroth diameter question | Complete | Exact positive sum hull for actual infinite expansions and the exact threshold for coverage modulo one. The strict build, owned-declaration axiom audit, and stock-kernel replay passed. [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) · [local receipt](../results/gravgaard-lee-diameter-condition/verification/receipt.json). |
-| Gravgaard–Lee’s mixed upper/lower Lüroth conjecture | Complete | Exact interval equality and original modulo-one conclusion for every k≥2, with actual infinite upper/lower expansions. All 12 strict sources, the complete axiom audit and exact stock replay passed. [Scope](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) · [Receipt](verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json). |
+| Gravgaard–Lee’s Lüroth diameter question | Complete | Exact positive sum hull for actual infinite expansions and the exact threshold for coverage modulo one. The strict build, owned-declaration axiom audit, and stock-kernel replay passed. [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) · [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json). |
+| Gravgaard–Lee’s mixed upper/lower Lüroth conjecture | Complete | Exact interval equality and original modulo-one conclusion for every k≥2, with actual infinite upper/lower expansions. All 12 strict sources, the complete axiom audit and exact stock replay passed. [Scope](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json). |
 | Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture | Partial | Lean checks the actual direct and skew displacement shifts, diagonal fiber counts, and the separation of distinct children at skew nodes. Lean constructs the alternating tree permutations and verifies the finite spine-record counts. Lean checks the exact tree enumeration, critical weights, and conditional transfer from finite record probabilities. The asymptotic and almost-sure hit arguments remain. [Scope and receipt](../results/separable-derangements-limit/FORMALIZATION.md). |
 | McNamara–Steingrímsson’s interval rank-unimodality conjecture | Complete | Original Conjecture 9.4, with the exact three literal rank counts and strict dip. [Lean proof and receipt](../results/mcnamara-steingrimsson-rank-unimodality/FORMALIZATION.md). |
 | Shumyatsky’s conjugate prime-spectrum conjecture | Partial | Lean proves the exact finite-group statement under four explicit finite-simple-group automorphism and generation inputs. It checks the abelian and nonabelian reductions, actual factor actions, local lifts under those hypotheses, and Gaschütz’s lifting lemma. [Scope and receipts](../results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md). |
 | Dukes’s revstack interlacing conjecture | Partial | Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Lean scope](../results/dukes-revstack/FORMALIZATION.md). |
 | Almirón–Moyano-Fernández’s Wilf-module questions | Complete | Lean proves the threshold-two counterexample family, all six normalized module clauses, the gap-antichain classification and the exact thresholds over every two-generated semigroup. [Scope and receipt](../results/almiron-moyano-wilf-module-questions/LEAN.md). |
-| Defant–Engen–Miller’s Lassalle refinement conjecture | Partial | Lean checks all 53 base rows, the eventual interval and error bounds, and the Bessel root bracket. The exact permutation conjecture follows conditionally on the count bridge and classical Bessel product data. [Lean scope](../results/defant-engen-miller-lassalle/FORMALIZATION.md). |
+| Defant–Engen–Miller’s Lassalle refinement conjecture | Partial | Lean checks all 53 base rows, the eventual interval and error bounds, and the Bessel root bracket. The exact permutation conjecture follows conditionally on the count bridge and classical Bessel product data. [Lean scope](../results/defant-engen-miller-lassalle/FORMALIZATION.md). · [External Lean](verification/prior-art-audit-20261214/lean-credit.md) |
 | Sagan–Wilson’s plactic coefficient-mode conjecture | Partial | Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Lean scope](../results/sagan-wilson-plactic-mode/FORMALIZATION.md) |
 | Juhnke’s arbitrary-step lattice-path log-concavity conjecture | Complete | Log-concavity and unimodality of the literal original path counts for every dimension `d ≥ 2` and every step count. All 18 modules passed strict compilation, the all-owned audit (577 declarations, 502 theorems), and stock-kernel replay. [Scope and receipt](../results/juhnke-lattice-paths/LEAN-AUDIT.md). |
 | Athanasiadis–Chapoton’s polar preorder duality conjecture | Complete | Lean proves Conjecture 6.2 for every finite preorder. The actual polar dilates have equivalent lattice-point sets, hence equal Ehrhart series and numerators. The real transfer is a positively homogeneous homeomorphism. [Lean scope](../results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md) |
-| Gawron–Miska–Ulas’s Thue–Morse valuation conjecture | Complete | Lean proves the literal disproof of Conjecture 5.2 using exponent 17 and verifies the aligned family for every k ≥ 11. All three modules passed strict compilation, the all-owned axiom audit and stock-kernel replay. [Lean](../lean/Conjectures/ThueMorseValuation.lean) · [Local receipt](../docs/verification/lean-thue-morse-valuation-20261124/receipt.json). |
+| Gawron–Miska–Ulas’s Thue–Morse valuation conjecture | Complete | Lean proves the literal disproof of Conjecture 5.2 using exponent 17 and verifies the aligned family for every k ≥ 11. All three modules passed strict compilation, the all-owned axiom audit and stock-kernel replay. [Lean](../lean/Conjectures/ThueMorseValuation.lean) · [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-20261124/receipt.json). |
 | Sobolewski–Ulas’s binary-partition exception regularity conjecture | Partial | Lean proves the exact source-layer power-of-two obstruction, all actual partition congruences, and inclusion in the exception set. The converse of Legendre’s criterion and the Cobham–Durand implication remain external. [Lean scope](../results/sobolewski-ulas-exception-regularity/FORMALIZATION.md). |
 | Gawron–Ulas’s partition-sign nonperiodicity conjecture | Complete for the original conjecture | Lean proves non-eventual periodicity of the signs for parts congruent to 1 modulo 3. The stronger sign assertions on every index progression and for other part moduli remain in the written proof. [Lean scope and receipt](../results/gawron-ulas-partition-signs/FORMALIZATION.md). |
 | Steinerberger’s greedy-energy Fourier conjecture | Complete | An actual infinite van der Corput sequence satisfies the greedy rule and violates every eventual logarithmic bound for the stated weighted absolute Fourier sum. Four modules, complete owned/private axiom audit and stock-kernel replay; sharp-constant and all-tie-breaking supplements remain unformalized. |
@@ -326,9 +603,9 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Coulangeon–Lazzarini’s two-shell conjecture | Complete | The real dimension-ten counterexample and the elementary arbitrary-delay family. Orthogonal indecomposability and height extensions remain open in Lean. |
 | Alexandersson’s parking-function excedance conjecture | Complete | Lean proves the marked counting recurrence and its bijection with actual parking words, identifies the exact length-17 coefficient row, and proves the existence of a nonreal root. [Lean scope](../results/alexandersson-parking-excedance/FORMALIZATION.md) |
 | Tom–Vailaya’s weighted trace conjecture | Partial | Lean verifies the finite-color trace under literal endpoint closure with directed arc multiplicity, loop vanishing, the matrix product for endpoint gluing, the edge transfer, independence of the weighted path test rows, the path action, symbolic color-basis invertibility, the conditional trace comparison, and endpoint reflection. The general forest-triple matrix identification remains written. [Lean scope](../results/tom-vailaya-weighted-trace/FORMALIZATION.md). |
-| Csordas–Vishnyakova conjecture | Complete | Original Conjecture 3.6, including all real arguments and all Taylor orders, with the actual approximation definition. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) · [Exact receipt](../results/csordas-vishnyakova/verification/lean-receipt.json). |
+| Csordas–Vishnyakova conjecture | Complete | Original Conjecture 3.6, including all real arguments and all Taylor orders, with the actual approximation definition. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) · [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/csordas-vishnyakova/verification/lean-receipt.json). |
 | Cardon–Forgács–Piotrowski–Sorensen–White conjecture | Complete: Question 6.1 and uniform small-damping obstruction | Lean checks the exact cubic at p = 3 and proves failure throughout a small positive-damping interval for each real p > 2. [Scope and source](../results/cardon-zero-sector/LEAN.md). |
-| Byrne–Tait’s odd-length Sidon-set question | Complete | The [Lean proof](../lean/Conjectures/ByrneTaitOddSidon.lean) gives the explicit density estimate and the uniform gap for finite groups with an abelian subgroup of bounded index, for every word length at least two. [Kernel replay and axiom audit](../results/byrne-tait-odd-sidon/verification/receipt.json). |
+| Byrne–Tait’s odd-length Sidon-set question | Complete | The [Lean proof](../lean/Conjectures/ByrneTaitOddSidon.lean) gives the explicit density estimate and the uniform gap for finite groups with an abelian subgroup of bounded index, for every word length at least two. [Kernel replay and axiom audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/byrne-tait-odd-sidon/verification/receipt.json). |
 | Nathanson’s linear-form Sidon systems conjecture | Complete | Lean proves all three original questions, the lower bound from the two largest absolute coefficients, the finite upper bound with the common coefficient divisor, and the exact bilinear limit for every choice of nonzero signed coefficients. [Lean scope](../results/nathanson-sidon-systems/FORMALIZATION.md). |
 | Fiscus–Hurlbert–Myzelev–Pence grid conjecture | Complete | Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 positions and identifies all four winning openings. [Lean scope](../results/fiscus-grid-game/FORMALIZATION.md). |
 | The Steiner triple system sail problem | Complete | Lean proves the uniform count, existence from order 84, the limiting lower density of 1/49, the one-color disjoint packing with limiting lower rate 1/4802, and the fixed disjoint-union Ramsey consequence. [Lean theorems and verification receipt](../results/steiner-triple-system-sail/FORMALIZATION.md). |
@@ -340,7 +617,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Asgarli–Ghioca–Yip blocking-pencil problem | Complete for the stated pencil and all-graph bounds | Lean proves `regularOrderingEstimate`, `missing_lines` and `pencil_bounds` with no geometric hypothesis. [Scope and replay](../results/asgarli-ghioca-yip-blocking-pencil/FORMALIZATION.md). |
 | Erdős–Gyárfás point-degree spectrum conjecture | Complete | Lean bounds the degree spectrum in nontrivial finite linear spaces, rules out the proposed square-root deficit and proves the same bound for real planar sets of at least three points. [Lean scope](../results/erdos-gyarfas-point-degree-spectrum/FORMALIZATION.md). |
 | Gyárfás’s planar degree-repetition problem | Complete | For every order from 16, Lean constructs noncollinear rational points in the real plane, proves optimal maximum degree multiplicity two and determines the entire interval of distinct degrees. [Lean scope](../results/gyarfas-planar-degree-repetition/FORMALIZATION.md). |
-| Caiolo–Ferroni–Hoster conjecture | Complete | For every prime power q ≥ 17, Lean constructs the simple rank-five matroid, counts its flat flags, and proves both dual polynomials fail to split over the reals. The quartic is positive on the real line; the quintic has the single simple real root −1. [Theorem](../lean/Conjectures/CaioloFerroniHoster.lean) · [Review and replay](../results/caiolo-ferroni-hoster/LEAN_REVIEW.md) · Supplement: dual Chow real-rootedness holds exactly in ranks at most four ([theorem](../lean/Conjectures/CaioloFerroniHosterRanks.lean), [scope](../results/caiolo-ferroni-hoster/RANKS.md)). The [inverse-KL first-index supplement](../results/caiolo-ferroni-hoster/FIRST-INDEX.md) has independent written review and exact arithmetic checks. Its inverse-polynomial assertions have no Lean formalization. |
+| Caiolo–Ferroni–Hoster conjecture | Complete | For every prime power q ≥ 17, Lean constructs the simple rank-five matroid, counts its flat flags, and proves both dual polynomials fail to split over the reals. The quartic is positive on the real line; the quintic has the single simple real root −1. [Theorem](../lean/Conjectures/CaioloFerroniHoster.lean) · [Review and replay](../results/caiolo-ferroni-hoster/LEAN_REVIEW.md) · Supplement: dual Chow real-rootedness holds exactly in ranks at most four ([theorem](../lean/Conjectures/CaioloFerroniHosterRanks.lean), [scope](../results/caiolo-ferroni-hoster/RANKS.md)). The [inverse-KL first-index supplement](../results/caiolo-ferroni-hoster/FIRST-INDEX.md) has independent written review and exact arithmetic checks. Its inverse-polynomial assertions have no Lean formalization. · [External Lean](verification/prior-art-audit-20261214/lean-credit.md) |
 | Higashitani–Kummer–Michałek conjecture | Complete for Conjecture 4.10 | Lean constructs the unique literal Ehrhart polynomial for the six-pair witness, establishes every natural-dilation count and the degree bound, and proves an off-line root. The independent Wronskian certificate and the stronger interlacing witness remain written. [Lean scope](../results/hkm-ehrhart/FORMALIZATION.md). |
 | Steinke–Zakynthinou’s agnostic VC learning conjecture | Partial | Lean verifies the fixed-pool rate and empirical accuracy. The iid information and measurable learner results retain the hypotheses in the [scope audit](../results/steinke-zakynthinou-agnostic-vc/SCOPE.md). The [Borel selection supplement](../results/steinke-zakynthinou-agnostic-vc/BOREL-AUDIT.md) has a written proof only. |
 | Steinke–Zakynthinou agnostic threshold problem | Complete | Lean proves the proper real-threshold prize statement, including measurability, original CMI for arbitrary iid labeled distributions, and empirical accuracy on every fixed sample. The exact source bounds follow with the common constant 1024. The [scope review](../results/steinke-zakynthinou-thresholds/LEAN_REVIEW.md) checks the constant-zero comparator, the Borel Markov kernel, and the KL of the selector and the actual cutoff. |
@@ -363,19 +640,19 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Ferreira–Simon's diagonal Mittag–Leffler conjecture | Partial | Lean proves strict monotonicity of the explicit Pollard density integral and checks termwise differentiation of the Mittag–Leffler series. The diagonal inequality follows under the local Pollard representation hypothesis. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md) |
 | Chen–Kitaev–Zhang's record conjectures | Complete | Lean proves the original Conjectures 1 and 3 for actual separable-permutation classes and all four record statistics, with every stated length and singleton case. The credited source-pinned trureturing proof supplies the previously resolved Conjecture 2 tail and permutation decomposition; direct Pell certificates prove the remaining low-record comparisons. Strict standalone compilation, a 1,132-theorem axiom audit and isolated stock-kernel replay passed; the combined repository gate is pending. |
 | Zhu's generalized Jacobi–Stirling conjecture | Complete source formalization; merged-package gate pending | Lean proves the original recurrence, the 3×3 determinant identity, the exact coefficient −4, the negation of coefficientwise positivity of all finite Hankel minors, and the stated counterexample region over every linearly ordered field. The standalone source passed strict compilation, an all-owned axiom audit, and stock-kernel replay. The combined repository gate has not yet passed for this registration. |
-| Circulants with circular chromatic index in the upper half | Partial overall; main theorems and all stored positive examples complete | Lean proves the actual `4g`-regular and `4g`-connected graph with real circular index `4g+2/3` for every `g ≥ 2`, and the complete degree/connectivity/index statements for C25, C31 and C33. The real-colouring lower bound and atom/subgroup connectivity arguments are proved internally. Strict sources, an all-owned audit of 601 declarations/500 theorem declarations and 171 required endpoints, and exact stock-kernel replay passed. [Local receipt](verification/lean-named-20261121/circular-receipt.json). Lean also verifies all 17 nonregular positive examples in Section 7.3. The additional general structural and insertion lemmas and the complete set of Section 7.4 search exclusions remain outside these receipts. [Nonregular verification](../results/circular-index-upper-half-circulants/FORMALIZATION.md). |
+| Circulants with circular chromatic index in the upper half | Partial overall; main theorems and all stored positive examples complete | Lean proves the actual `4g`-regular and `4g`-connected graph with real circular index `4g+2/3` for every `g ≥ 2`, and the complete degree/connectivity/index statements for C25, C31 and C33. The real-colouring lower bound and atom/subgroup connectivity arguments are proved internally. Strict sources, an all-owned audit of 601 declarations/500 theorem declarations and 171 required endpoints, and exact stock-kernel replay passed. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json). Lean also verifies all 17 nonregular positive examples in Section 7.3. The additional general structural and insertion lemmas and the complete set of Section 7.4 search exclusions remain outside these receipts. [Nonregular verification](../results/circular-index-upper-half-circulants/FORMALIZATION.md). |
 | Graphs with circular chromatic index in the upper half for Δ ≡ 2 mod 4 | Complete | Lean proves Theorems 1 and 1′, Proposition 2 and Corollary 3, including every even maximum degree from 8 and every degree congruent to 1 modulo 4 from 21. It also verifies the base exclusions at parameters 3, 4 and 5. [Lean scope](../results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md). |
 | Graphs with circular chromatic index in the upper half for Δ ≡ 3 mod 4 | Complete | Lean proves Theorem A for every permitted packing, all nine graphs in Proposition B, Corollary C and the additional claims in Sections 3, 6 and 8. [Lean scope](../results/circular-index-upper-half-delta-3-mod-4/FORMALIZATION.md). |
 | Mazák–Zrubák conjecture on complete graphs minus an edge | Partial | The actual order, run rigidity, special columns, first-position labels and all assertions of Lemma 5 are verified. The boundary comparisons and final lower bound remain unverified in Lean. [Scope and receipt](../results/circular-index-complete-minus-edge/FORMALIZATION.md). |
 | Circular chromatic index of complete graphs minus a few edges | Partial | Lean checks all 32 labelled colourings, including 14 exact indices, six strict upper-half examples and the counterexample on 11 vertices. The other exclusions and the general single-edge theorem are separate. [Lean scope](../results/circular-index-complete-minus-edges/FORMALIZATION.md). |
-| Baricz–Pogány's asymptotic-coefficient positivity conjecture | Complete | Original factorial products, formal division, all-degree strict positivity and the explicit lower bound are proved. The source coefficient recurrence uniquely determines the same sequence; its inequality is now an explicit endpoint. Strict compilation, an all-owned audit of 65 declarations/55 theorem declarations and all seven required endpoints, and stock-kernel replay passed. [Local receipt](verification/lean-named-20261121/baricz-receipt.json); combined repository gate pending. Source-access and priority limits are unchanged. |
-| Oravcová–Soták conjecture for five to eight distances | Partial | The formalization uses the actual distance graph on the integers. Its unconditional results include the greedy upper bound, periodic-word transport, loop concatenation, integer base change, the four unbounded one-parameter coloring families, the full two-parameter family, and the exceptional chromatic numbers. Theorem A, the Oravcová–Soták clique conclusion, and the primitive triangle-free corollary retain the explicitly named propositions `R5`, `R6`, `R7`, and `R8` as hypotheses. Those four real-loneliness classifications are not proved by this closure. All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](verification/lean-named-20261121/oravcova-receipt.json). Combined package gate remains pending. |
-| Johnson–Kaya–Matzke conjecture on Babai spectra of paths | Complete | Lean proves the exact spectrum interval for every `n ≥ 2` and `1 ≤ k < n`, using the actual `SimpleGraph.chromaticNumber` of the distance graph on `Fin n`. It proves the independence and coloring bounds, greedy coloring, and modular-coloring/clique realization of every allowed value. Strict compilation, an all-owned audit of 43 declarations/39 theorem declarations and all 12 required endpoints, and stock-kernel replay passed. No published input remains a hypothesis. [Local receipt](verification/lean-named-20261121/babai-receipt.json); the combined repository gate and hosted validation remain separate. |
+| Baricz–Pogány's asymptotic-coefficient positivity conjecture | Complete | Original factorial products, formal division, all-degree strict positivity and the explicit lower bound are proved. The source coefficient recurrence uniquely determines the same sequence; its inequality is now an explicit endpoint. Strict compilation, an all-owned audit of 65 declarations/55 theorem declarations and all seven required endpoints, and stock-kernel replay passed. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json); combined repository gate pending. Source-access and priority limits are unchanged. |
+| Oravcová–Soták conjecture for five to eight distances | Partial | The formalization uses the actual distance graph on the integers. Its unconditional results include the greedy upper bound, periodic-word transport, loop concatenation, integer base change, the four unbounded one-parameter coloring families, the full two-parameter family, and the exceptional chromatic numbers. Theorem A, the Oravcová–Soták clique conclusion, and the primitive triangle-free corollary retain the explicitly named propositions `R5`, `R6`, `R7`, and `R8` as hypotheses. Those four real-loneliness classifications are not proved by this closure. All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json). Combined package gate remains pending. The [multiple-colouring supplement](../results/oravcova-sotak/PACKING.md) (global $`5\le k\le 8`$ application conditional on R5–R8; no independent review) is not Lean-formalized. |
+| Johnson–Kaya–Matzke conjecture on Babai spectra of paths | Complete | Lean proves the exact spectrum interval for every `n ≥ 2` and `1 ≤ k < n`, using the actual `SimpleGraph.chromaticNumber` of the distance graph on `Fin n`. It proves the independence and coloring bounds, greedy coloring, and modular-coloring/clique realization of every allowed value. Strict compilation, an all-owned audit of 43 declarations/39 theorem declarations and all 12 required endpoints, and stock-kernel replay passed. No published input remains a hypothesis. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json); the combined repository gate and hosted validation remain separate. |
 | Ferreira–Simon's Wright log-concavity conjecture | Complete original-conjecture disproof | The actual infinite Wright series has a continuous beta-zero counterexample family, with admissible alpha approaching one. Strict compilation, the complete 25-declaration owned audit including eight private declarations, and independent stock-kernel replay passed. The positive-beta refinements in the written proof and the combined repository gate remain separate and pending. |
 | Karp–Vishnyakova–Zhang's gamma-quotient conjecture | Complete | Lean proves the literal gamma quotient on every strictly ordered real grid with c>d and positive denominator arguments. Noninteger differences are strict at every order; integer m gives nonzero minors through order m+1 and zero larger minors. The exact signature and third-order correction are checked. All 15 modules passed strict sources, the complete owned/private audit, and stock-kernel replay. The combined repository gate remains pending. |
 | Alexandersson's Fuss–Catalan conjecture | Complete | Lean proves the literal Fuss–Dyck enumeration and closed formula, real-rootedness, the exact simple-negative-root count, and scalar reduction to the ordinary case. It proves that any ordinary-case relation between root multisets transfers; the cited ordinary-case interlacing theorems themselves are not re-proved. Strict standalone compilation, all-owned axiom audit and isolated stock-kernel replay passed; the combined repository gate is pending. |
-| Bernardi–Morales's delta-process conjecture | Complete | Lean proves published Conjectures 27–28 for all admissible parameters: the literal delta-map tree count for every fixed color map, and the complete marked interval-event count and source probability determinant for every fixed surjection. Full subsets, singleton complements and the singular averaging case are included. The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](verification/lean-named-20261121/bernardi-receipt.json). Combined package gate and hosted validation remain separate. |
-| Gilmore's crossing–nesting conjecture | Complete | Lean proves the full crossing–nesting identity for the stabilized product-defined matrix, with alignment and size refinements, over every commutative ring. Canonical matching lists enumerate exactly the literal perfect matchings; their weights count the actual crossing, nesting and alignment inequalities. Fresh strict compilation, the all-owned audit of 449 declarations (346 theorem declarations, including private declarations) and all 20 required endpoints, and stock-kernel replay passed. [Local receipt](verification/lean-named-20261121/gilmore-receipt.json). The combined repository gate and hosted validation are separate. |
+| Bernardi–Morales's delta-process conjecture | Complete | Lean proves published Conjectures 27–28 for all admissible parameters: the literal delta-map tree count for every fixed color map, and the complete marked interval-event count and source probability determinant for every fixed surjection. Full subsets, singleton complements and the singular averaging case are included. The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-receipt.json). Combined package gate and hosted validation remain separate. |
+| Gilmore's crossing–nesting conjecture | Complete | Lean proves the full crossing–nesting identity for the stabilized product-defined matrix, with alignment and size refinements, over every commutative ring. Canonical matching lists enumerate exactly the literal perfect matchings; their weights count the actual crossing, nesting and alignment inequalities. Fresh strict compilation, the all-owned audit of 449 declarations (346 theorem declarations, including private declarations) and all 20 required endpoints, and stock-kernel replay passed. [Local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/gilmore-receipt.json). The combined repository gate and hosted validation are separate. |
 | Strict consecutive interlacing of type-D Eulerian polynomials | Complete | For the ordinary, unweighted even-signed permutation enumerators, Lean proves weak interlacing from rank two and strict interlacing from rank three. The 11-module proof derives the refinement recurrence and root inequalities internally and passed strict compilation, the declaration audit and stock-kernel replay. The weighted extension has only a written proof. |
 | Németh–Seberry–Shu conjecture | Complete | Unconditional prime-order limit, quadratic total count, and linear per-row counts in both the near-full and middle-density intervals. [Scope](../results/nemeth-seberry-shu/FORMALIZATION.md). |
 | Sonntag–Teichert conjecture | Complete source formalization; merged-package gate pending | Lean proves the tournament theorem, the forward classification of separated oriented-graph cases as two stars, and an explicit realization for every pair of stars with arbitrary additional isolated vertices. The standalone strict source check, all-owned axiom audit and stock-kernel replay passed; the combined repository gate is pending. |
@@ -389,10 +666,10 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Loneliness on a fixed hyperplane | Complete | Original ordered positive distinct sample; deterministic maximum and velocity bound; uniform O(1/N) error over all shifts; fixed and independent Haar-shift laws; exact finite-subspace and positive-N quasipolynomial counts with degree bound; full-support endpoint formula including k=2; sharp (1,2,3) example. The complete 72-module closure passed strict sources, all-owned/private audit and exact stock replay. |
 | Graffiti.pc Conjecture 318 ([@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334)) | Complete | The all-order theorem uses actual graph distances and undirected complement-edge counts. Every total dominating set contains an adjacent total dominating pair; every minimal set has size two. The stated five-vertex graph proves sharpness of a one-unit relaxation. |
 | Hadamard order-2396 partial results | Partial overall; automorphism, fixed-border construction and symmetry, and length-598 obstruction complete | The full signed-automorphism group excludes order 479, with both norm proofs checked. The fixed-border common multiplier group is cyclic of order dividing four and every preserving subgroup leaves at least 151 sign orbits. On any finite abelian group with a subgroup of index four, the original four sign rows and raw correlation equations yield an actual bordered Hadamard matrix; normalization, the literal finite border, and all fourteen size-149 baseline patterns are proved. The length-598 order-eleven obstruction is complete. The actual two-row Hadamard construction and quotient transport are checked. For length 1197, the actual common multiplier order is proved to divide 27; exclusion of order 27 and the finite quotient/no-lift certificates remain candidates. |
-| Lonely-runner two insertions | Complete | Every `p ≥ 3` and arbitrary positive integer speeds have a common witness in `[1/(p+2),1/p]` with clearance at least `1/(p+2)`. The unbounded branch, all small cases, interval-good base insertion, Goddyn–Wong acceleration criterion, common-dilation value bound, and literal three-insertion obstruction are proved. |
+| Lonely-runner two insertions | Complete | Every `p ≥ 3` and arbitrary positive integer speeds have a common witness in `[1/(p+2),1/p]` with clearance at least `1/(p+2)`. The unbounded branch, all small cases, interval-good base insertion, Goddyn–Wong acceleration criterion, common-dilation value bound, and literal three-insertion obstruction are proved. The separate residue stability theorem and its finite consequence are unformalized. |
 | Zhang's Question 8.4: deletion values of the lonely runner | Complete theorem; full gate pending | Lean proves the exact values in both ranges for every n≥3, 1≤r≤n−1, and the strict inequality for n≥4, using actual real distances and speeds. The small-deletion upper bound is proved internally via rational maximizers and the modular certificate; Liu's theorem is not assumed. The seven-module closure passed local kernel replay, and the theorem endpoints use only allowed axioms. Full repository gate pending. · [Current scoped replay](../results/zhang-deletion-values/FORMALIZATION.md). |
 | Seven upper-half circular chromatic index certificates | Complete | Lean checks the seven literal examples and proves the combined upper-half existence theorem for every maximum degree from eight. At degree 15 it establishes the stated bracket. [Complete scope](../results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md). |
-| Shifted lonely runner minimizers and strict covers | Partial | [Lean](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) verifies exact maxima and attainment at 18–57. The [minimizer theorems and covers at 81 and 84](../results/shifted-lonely-runner-counterexamples/) have no Lean verification. |
+| Shifted lonely runner minimizers and strict covers | Partial | [Lean](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) verifies exact maxima and attainment at 18–57. The [minimizer theorems and covers at 81 and 84](../results/shifted-lonely-runner-counterexamples/) and the [phase perturbation supplement](../results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) for Ma’s 64- and 66-runner covers have no Lean verification. |
 | Erdős–Gyárfás abelian covers | Complete for the voltage-cover theorem and sharpness | Lean verifies the bound 32, arbitrary abelian normalization, the 64-node certificate and the sharp 95-vertex example. Other results, including the cut and matching-block proofs, are written only. [Scope and proof index](../results/erdos-gyarfas-abelian-covers/). One-block reduction is written. The conjecture remains open. |
 | Li coefficient sign | Complete for the explicit counterexample | Full coefficients +29 and −6304, all 6,842 partition types, exact count eight, and `2^30` genuine connected partitions. All 44 source checks, 25 literal contracts, owned and raw-occurrence audits, and 44 exact stock replays passed. Alternative Python proof implementations remain outside this Lean scope. |
 | Frankl generating families | Partial: both frequency bounds complete; cyclic span-four pending | The all-point high-girth bound is checked for every `k ≥ 3`: incidence girth at least 16 and exactly three generators through each point imply frequency at least `518208/1000000` among distinct unions. The `k ≥ 15` linear-family bound is also checked with frequency `657/1000`. Both include the empty union. The complete Vaughan shortcut, small-cycle cases, local checker semantics, and conditional all-period assembly are checked. The remaining cyclic span-four graph/transport certificates and unconditional assembly are still being verified. |
@@ -951,13 +1228,15 @@ Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) i
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
+The [triangle density stability theorem](../results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) has a written proof and a finite check of the first round. No independent review or Lean verification. The general packing conjecture remains open.
+
 Not formalized. The [written packing results](../results/bec-matched-triangle-factors/), [audit](../results/bec-matched-triangle-factors/AUDIT.md), and [chronology](../results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) cover the structured subcases. No independent review or Lean. Unrestricted BEC remains open. The [cap-ratio-free moderate-population supplement](../results/bec-matched-triangle-factors/HALF-CAP-UNBALANCED-MODERATE.md) is written only. The [balanced source-row theorem](../results/bec-matched-triangle-factors/BALANCED-SOURCE-ROWS.md) is also written only. The [blue-buffer extension](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) has the same written-only status. The [mixed-interior buffer criterion](../results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) is also written only. The [asymmetric quota, mean-deficit and carrier extensions](../results/bec-matched-triangle-factors/#exact-asymmetric-mean-deficit-and-carrier-extensions) are written only; no independent review. The [fractional-interface all-counts theorem](../results/bec-matched-triangle-factors/FRACTIONAL-INTERFACE-ALL-COUNTS.md) is written, with no independent review. [Balanced red block palettes](../results/bec-matched-triangle-factors/BALANCED-BLOCK-PALETTES.md) is a written partial theorem only. [Residue-free red block palettes](../results/bec-matched-triangle-factors/RESIDUE-FREE-BLOCK-PALETTES.md) is a written partial theorem only. [Perturbed blue parts and balanced donors](../results/bec-matched-triangle-factors/PERTURBED-BLUE-BALANCED-DONORS.md) is a written partial theorem only. [Paired blue perturbations against arbitrary red](../results/bec-matched-triangle-factors/PAIRED-BLUE-PERTURBATIONS.md) is a written partial theorem only. The [filler pruning proofs](../results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) extend the booked-clique model, with no change to verification status.
 
 The [compatible-pair estimate](../results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) has a written proof only.
 
 The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) is directly audited in writing, without Lean or independent review. The [sharp local repair theorem](../results/bec-matched-triangle-factors/DENSE-FACTOR-SHARP-REPAIR.md) has the same verification status. So does the [higher-degree extension](../results/bec-matched-triangle-factors/DEGREE-LOAD-REPAIR.md).
 
-[The red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) likewise have no Lean formalization or independent review. [The exceptional-red, weighted-layout, zero-slack, linked-piece, heavy-tree, quotient-gain, flexible-transition, quotient-completion, affine-path, palette-feasibility, cactus-completion, forest, coset-block and forest-resampling supplements](../results/bec-matched-triangle-factors/AUDIT.md) are written self-audits only, without independent review or Lean.
+[The red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) and [linear colour pools](../results/bec-matched-triangle-factors/COLOUR-POOLS.md) likewise have no Lean formalization or independent review. [The exceptional-red, weighted-layout, zero-slack, linked-piece, heavy-tree, quotient-gain, flexible-transition, quotient-completion, affine-path, palette-feasibility, cactus-completion, forest, coset-block and forest-resampling supplements](../results/bec-matched-triangle-factors/AUDIT.md) are written self-audits only, without independent review or Lean.
 
 ## Behzad–Vizing Total Colouring Conjecture (partial)
 
@@ -994,3 +1273,7 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Behzad–Vizing logarithmic two-sided Hall supplement
 
 [Read checkpoint](lean-checkpoints-4.md#behzadvizing-logarithmic-two-sided-hall-supplement).
+
+## Holroyd–Talbot trace limits and signed lifts
+
+The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) are written only. The [signed-lift equality theorem](../results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. No Lean or independent mathematical review.

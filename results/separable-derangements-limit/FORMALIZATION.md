@@ -61,9 +61,9 @@ conditional hit probabilities remain outside this checked scope.
 The pinned Lean 4.35.0 gates rebuilt the scoped modules with warnings
 as errors, audited every declaration owned by the closure, and
 independently replayed their objects with the stock kernel.
-[Diagonal-count receipt](verification/diagonal-counts/receipt.json) ·
-[Spine-record receipt](verification/spine-records/receipt.json) ·
-[Critical-weight receipt](verification/critical-weights/receipt.json) ·
-[Spine-limit receipt](verification/spine-limit/receipt.json) ·
-[Tree-enumeration receipt](verification/tree-enumeration/receipt.json) ·
+[Diagonal-count receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/separable-derangements-limit/verification/diagonal-counts/receipt.json) ·
+[Spine-record receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/separable-derangements-limit/verification/spine-records/receipt.json) ·
+[Critical-weight receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/separable-derangements-limit/verification/critical-weights/receipt.json) ·
+[Spine-limit receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/separable-derangements-limit/verification/spine-limit/receipt.json) ·
+[Tree-enumeration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/separable-derangements-limit/verification/tree-enumeration/receipt.json) ·
 [Tracking issue #732](https://github.com/1337isnot1337/solved-conjectures/issues/732).

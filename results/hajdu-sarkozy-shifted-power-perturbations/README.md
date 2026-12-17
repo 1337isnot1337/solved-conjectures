@@ -11,6 +11,6 @@ A determinant forbids four-cycles in thin multiplicative intervals. Summing the 
 - [Exact Lean scope and reproduction](FORMALIZATION.md)
 - [Independent Lean statement and proof review](LEAN_REVIEW.md)
 - [Lean endpoint](../../lean/Conjectures/HajduSarkozy.lean)
-- [Publication verification receipt](verification/receipt.json)
-- [Original frozen lane receipt](verification/lane/receipt.json)
+- [Publication verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json)
+- [Original frozen lane receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/lane/receipt.json)
 - [Discovery issue #416](https://github.com/1337isnot1337/solved-conjectures/issues/416)

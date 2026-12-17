@@ -1,6 +1,6 @@
 # Oravcová–Soták conjecture for five to eight distances under the spectrum classifications
 
-[Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
+[Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Multiple colourings and local reduction](PACKING.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
 
 **Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted and unrefereed. The note is unrefereed.
 
@@ -8,7 +8,7 @@
 
 **Lean status:** partial. The formalization uses the actual distance graph on the integers. Its unconditional results include the greedy upper bound, periodic-word transport, loop concatenation, integer base change, the four unbounded one-parameter coloring families, the full two-parameter family, and the exceptional chromatic numbers. Theorem A, the Oravcová–Soták clique conclusion, and the primitive triangle-free corollary retain the explicitly named propositions `R5`, `R6`, `R7`, and `R8` as hypotheses. Those four real-loneliness classifications are not proved by this closure.
 
-All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](../../docs/verification/lean-named-20261121/oravcova-receipt.json), [source records](../../docs/verification/lean-named-20261121/oravcova-source-evidence.json), [complete inventory](../../docs/verification/lean-named-20261121/oravcova-all-owned-inventory.json).
+All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json), [source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-source-evidence.json), [complete inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-all-owned-inventory.json).
 
 The five initial source checks were repeated with complete contemporaneous records and reproduced the audited objects exactly. The combined repository gate and hosted validation remain separate. The original proof and certificates remain credited to @aadrianvv.
 
@@ -32,15 +32,20 @@ Run from the repository root with Python 3.10 or later and no other dependencies
 
 ```sh
 python3 results/oravcova-sotak/verify.py
+python3 results/oravcova-sotak/check_packing.py
 ```
 
-The script checks all six groups listed in the [proof](PROOF.md#verification) in about one second. Inside the repository it also compares the seven- and eight-speed tables with `../../results/*/sporadic.txt`. It prints one line per group and exits with status 0 only if every check passes.
+The first script checks all six groups listed in the [proof](PROOF.md#verification) in about one second. Inside the repository it also compares the seven- and eight-speed tables with `../../results/*/sporadic.txt`. It prints one line per group and exits with status 0 only if every check passes.
+
+The second script checks the finite cases of the [multiple-colouring and local-reduction supplement](PACKING.md) contributed by [@orda-aska](https://github.com/orda-aska): exhaustive sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations. The local independent-triple reduction and family formulas hold unconditionally, while the global $`5\le k\le 8`$ multiple-colouring application is **conditional on R5–R8**. Direct written self-audit and Python checks only; no independent review or Lean verification.
 
 An independent brute-force scan, [`search/bruteforce_scan.py`](search/bruteforce_scan.py), uses neither the spectrum classifications nor the certificates. Its output is [`search/bruteforce_scan.txt`](search/bruteforce_scan.txt). It decides the chromatic number of every primitive $k$-set with maximum at most 80, 60, 48 and 42 for $k=5,6,7,8$, using SAT. In that range it agrees with the theorem. It needs `python-sat`.
 
 ## Files
 
 - [`PROOF.md`](PROOF.md): statement, lemmas, proof and sources.
+- [`PACKING.md`](PACKING.md): written supplement giving exact $`b`$-fold colouring excess, shortest non-$`kb`$-colourable interval lengths, and the unconditional $`k\ge5`$ local independent-triple reduction (with the global $`5\le k\le 8`$ application conditional on R5–R8; no independent review or Lean verification).
+- [`check_packing.py`](check_packing.py): standard-library finite verifier for [`PACKING.md`](PACKING.md).
 - [`certificates.json`](certificates.json): the 65 table sets with their exact $L(D)$, the 62 periodic colourings, the three shortest non-colourable intervals, the loop certificates for the families A5, A6, W2 and W3, and the base loops for the two-parameter family.
 - [`verify.py`](verify.py): standard-library checker for everything in the certificate.
 - [`search/`](search): the SAT search scripts that produced the certificates, and the brute-force scan. None of them is needed to check the proof. See [`search/NOTES.md`](search/NOTES.md).

@@ -2,6 +2,14 @@
 
 **Lean status:** none.
 
+## Stability at the degree-product threshold
+
+[The triangle density theorem](TRIANGLE-STABILITY.md) shows that any sequence of counterexamples of growing order must have one graph that can be turned into disjoint cliques of almost maximum size and isolated vertices by editing a vanishing fraction of its edge count. More precisely, in a graph of order n and maximum degree d, divide six times the number of triangles by n times d squared. If both ratios stay a fixed amount below one and both degrees are sufficiently large, packing holds even with a fixed multiplicative gain over the usual degree product. Either graph may contain many clique components.
+
+[Proof checks and scope](AUDIT.md#triangle-density-stability) · [Exact first-round check](check_triangle_stability.py). The near-clique regime and possible finite counterexamples remain open. Written self-review only.
+
+## Matched clusters
+
 **Unranked structural partial.** For sufficiently large even class size s and even class count L at least s + 2, arbitrary red graphs of maximum degree at most s pack against blue matched-cluster cycle factors. The cycle length profile, cluster interiors, and interface matchings may be arbitrary within this model. At L = s + 2, full interfaces and clique-minus-perfect-matching interiors reach the exact degree-product threshold with both degree caps s. A separate proof covers every prescribed quotient forest of fixed maximum degree, including branching trees, under the same conditions. Neither proof covers general branching quotients with cycles or settles the unrestricted conjecture.
 
 - [Arbitrary cycle factors: theorem and proof](CYCLE-FACTORS.md)
@@ -73,6 +81,7 @@ These are separate sufficient conditions within the equal-size clustered model. 
 - [Sparse blue interfaces, arbitrary red](SPARSE-INTERFACES.md): the quotient degree may be proportional to its order under the stated per-interface edge and external-degree bounds.
 - [Large red color pools, growing blue external degree](LARGE-COLOR-POOLS.md): unrestricted quotient and interface shapes, no divisibility, and both actual graph maxima may grow.
 - [Macroscopic red colors, linear blue external degree](LINEAR-EXTERNAL-DEGREE.md): a fixed positive fraction of blue neighbors may lie outside each vertex's own cluster.
+- [Linear red colour bound, arbitrary bounded-degree quotient](COLOUR-POOLS.md) ([finite checks](check_pools.py), contributed by [@orda-aska](https://github.com/orda-aska)): deterministic Dirac-and-Hall packing for $`s\ge32`$, $`L\ge s+2`$, $`A\ge16(D+1)`$, at most $`L/(4(A+1)(D+1))`$ red colours, and blue external degree at most $`\lfloor(A-10)/2\rfloor`$, with no matching-interface requirement.
 - Supporting proofs: [bipartite red](BIPARTITE-RED.md), [color pools](COLOR-POOLS.md), [chromatic bound](CHROMATIC-RED.md), [local red criteria](RED-CRITERIA.md), [constant slack](CONSTANT-RED-SLACK.md), and [slot lift](SLOT-LIFT.md).
 
 The unrestricted exact BEC conjecture remains open. These proofs have direct written self-audits only, with no independent review or Lean formalization.

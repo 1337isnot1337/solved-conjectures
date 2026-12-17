@@ -1,5 +1,543 @@
 # History
 
+## 16 December 2026 — Andreas Volkmann’s independent disproof and sharper bounds
+
+Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
+
+## 15 December 2026 — Non-Lean data, verification receipts and retired pipeline files moved to a release
+
+The [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15) holds 1,236 files (35.9 MB) moved out of `main` alongside archived `research`-branch material: retired Frankl cyclic/span-four candidate data and generators (10.1 MB), `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB, now fetched and SHA-256-verified on demand by `verify.yml`), non-Markdown logs/receipts/inventories under `results/*/verification/` (7.5 MB), and retired Lean candidate-pipeline scripts, manifests, receipts and continuation data (12.1 MB). All accepted Lean modules under `lean/`, listed catalogue results, proof statuses and rankings are unchanged.
+
+## 15 December 2026 — Shannon capacity and finite product tests
+
+The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
+
+## 15 December 2026 — Signed triples in trifferent codes
+
+The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
+## 15 December 2026 — Routing two positions in synchronizing automata
+
+The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
+
+## 15 December 2026 — Two tests for the square-lattice hard-core gas
+
+The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
+## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
+
+The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
+
+## 15 December 2026 — Mixing profiles on regular expanders
+
+The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
+
+## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
+
+[Written theorem](results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) forces cross-fibre detours under per-interface defects and sparse port occupancy; an extension puts all detours on a designated path of a paired spanning linkage. No unrestricted result or rank change.
+
+## 15 December 2026 — Paths in Harary’s edge reconstruction problem
+
+The [path and spectral tests](results/edge-reconstruction/) constrain hypothetical pairs with the same edge deck. The [scope correction](results/edge-reconstruction/AUDIT.md) identifies a missing completion in the broader dichotomy.
+
+## 15 December 2026 — Chvátal: exceptional paths and prescribed detours
+
+[Exceptional wide cores](results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) absorb arbitrary exceptional sets under stated width and toughness hypotheses. [Distributed path absorption](results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) contracts same-fibre paired ports in the missing-join setting and uses two-colour Euler splicing for arbitrary cross-fibre detours under complete joins. No unrestricted result or rank change.
+
+## 15 December 2026 — Chvátal: mixed modular substitutions
+
+[Written theorem](results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) gives Hamilton cycles and prescribed-endpoint paths for sufficiently tough complete substitutions of path-admissible modules and modules with a uniform independence ratio. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: per-interface defects and connectivity retention
+
+[Written results](results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) give a vertex-connectivity retention bound after induced removals, and a sparse quotient support upgrading paired spanning linkage to per-interface missing-edge budgets. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: paired spanning paths in wide independent blow-ups
+
+[A written theorem](results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) gives paired spanning paths in sufficiently wide independent blow-ups, allows bounded missing-join degree, and shows a linear width obstruction. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: simplicial singleton lifts
+
+[A written theorem](results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) absorbs unboundedly many independent simplicial unit fibres in a 4-tough independent blow-up with other fibres of size at least three. It also separates the all-leaves tree strategy from Hamiltonicity. No unrestricted resolution or rank change.
+
+## 15 December 2026 — Chvátal: Hamilton-connected independent blow-ups
+
+[Written theorem](results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) establishes Hamiltonicity and prescribed Hamilton path endpoints under toughness of the blow-up with independent fibres of size at least two. It also shows that arbitrarily tough triangle-free Hamiltonian graphs can force unbounded-degree square deletion. No unrestricted result or rank change.
+
+## 15 December 2026 — Chvátal: private-cycle bypasses and girth factors
+
+[Written theorem](results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) supplies high-girth spanning factors at stated toughness when local short-cycle incidence is bounded, and a 2-connected subcubic factor under bounded four-cycle incidence. No full Hamiltonicity resolution or rank change.
+
+## 15 December 2026 — Chvátal: exact square-splice optimization and an obstruction
+
+[Written structural result](results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) gives an exact matching test for one batch and a high-toughness triangle-free failure of universally merging all supplied squares at once. No Hamiltonicity counterexample or rank change.
+
+## 15 December 2026 — Chvátal: alternating quotients for factor components
+
+[Written partial result](results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) controls the number of factor components and induced squares by independence, through alternating cycle merges. No resolution or ranking change.
+
+## 15 December 2026 — Chvátal: triangle-free spanning factors
+
+[Written theorem](results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md) gives an absolute toughness guarantee for a spanning 2-factor with no triangle components, using Hartvigsen's criterion. It does not give a connected factor. No rank change.
+
+## 15 December 2026 — Chvátal: simultaneous matching prescriptions
+
+[Color-aware bypass reserves](results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) give explicit resilience and support simultaneous inclusion and exclusion in a spanning 2-factor. An unrestricted Hamiltonicity result is not claimed.
+
+## 15 December 2026 — Chvátal: bypass reserves for prescribed factors
+
+[Written partial results](results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) bound the loss of toughness after edge deletion and extend large matchings admitting bypass reserves. No unrestricted resolution, independent review, or ranking change.
+
+## 15 December 2026 — Chvátal: prescribed forests and laminar factor transfer
+
+[Written partial results](results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md) extend a bounded prescribed forest to a spanning 2-factor without assuming separators, and give a laminar cut certificate for further fractional-to-integral work. No unrestricted resolution or rank change.
+
+## 14 December 2026 — Saxton–Yu’s permanent conjecture
+
+The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighted squarefree product criterion in characteristic zero. It gives the exact essential-cover number of the Boolean cube, the full-term-rank doubled case and Shader’s sharp bound on permanent rank. [Sources, checks and review limits](results/saxton-yu/AUDIT.md) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935).
+
+## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
+
+[Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
+## 15 December 2026 — Lonely Runner stability in residue classes
+
+The [written supplement](results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) proves stability for a bounded majority under residue closure and separation hypotheses. Its [finite consequence](results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) uses a preprint of Ren. The unrestricted problem remains open. The existing two-insertion theorem retains its checked scope.
+
+## 14 December 2026 — Replication in rank three
+
+A [partial result on the Conforti–Cornuéjols conjecture](results/conforti-cornuejols-rank-three/) reduces rank-three tests to linear families of triples with even degrees. It proves MFMC for two classes with unbounded ground-set size and for all rank-three instances on at most 15 vertices. The general question remains open.
+
+## 14 December 2026 — Near-transversals from connected 2-plexes
+
+The [Ryser–Brualdi–Stein partial result](results/ryser-brualdi-stein/) counts near-transversals in binary extensions and constructs disjoint connected 2-plexes across affine blocks. The [Hamiltonian extension](results/ryser-brualdi-stein/CYCLES.md) preserves a spanning cycle for the stated prime-power block sizes. The all-orders question remains open. The result is unranked.
+
+## 14 December 2026 — Unused Lean certificates moved to a release
+
+The [`lean-certificates-2026-12-14` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/lean-certificates-2026-12-14) holds 3,095 Lean modules (225 MB) that the accepted build never imports. They come mostly from unfinished proofs: the bounded five-speed enumeration, higher-speed planes, Frankl span-four and the Hadamard quotient-133 search. `main` no longer carries them. No listed result, proof status or ranking changes.
+
+## 14 December 2026 — Gyárfás–Sumner for caterpillars in two graph classes
+
+The [new argument](results/gyarfas-sumner-set-defined/combs/PROOF.md) forces the full induced comb in high-chromatic Hasse diagrams, removing the spacing condition on leaves. It also forces any fixed caterpillar in shift-colorable graphs with arbitrary label multiplicities. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. This strengthens the existing written entry without changing its rank or verification status.
+
+## 14 December 2026 — Stanley’s conjecture across a flat
+
+The [matroid theorem](results/stanley-pure-o-sequence/) proves Stanley purity at sufficiently large cogirth and across flats meeting explicit size or cogirth hypotheses when the contraction is laminar. It includes arbitrary rank-two contractions. A separate half-weight criterion covers all matroids containing a spanning projective geometry. This is an unranked partial result. [Issue 336](https://github.com/1337isnot1337/solved-conjectures/issues/336) remains open.
+
+## 14 December 2026 — Stability for graph packing
+
+The [Bollobás–Eldridge–Catlin supplement](results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md) proves a fixed degree-product gain when both graphs have a fixed deficit in normalized triangle count and both maximum degrees are sufficiently large. Consequently a growing sequence of counterexamples must approach the disjoint-clique case on at least one side. The conjecture remains open. Written self-review only.
+
+## 14 December 2026 — Approximate characters in odd Latin squares
+
+The [inverse theorem](results/ryser-latin-square/) forces arbitrarily many nearly orthogonal approximate characters along any growing sequence of odd Latin squares without transversals. It includes [finite group sum correction](results/ryser-latin-square/correction.md) and a [local deletion theorem](results/ryser-latin-square/resilience.md) for odd abelian tables. This is an unranked partial result. Ryser’s Latin square conjecture remains open.
+
+## 14 December 2026 — Superlinear root counts for two products
+
+For [Koiran’s real τ-conjecture](results/koiran-real-tau/), differences of two products of $k$ unit binomials attain at least $(2/\pi^2-o(1))k\log k$ distinct positive roots. A separate theorem gives the exact maximum $2p$ for $p\ge1$ powered positive binomial bases on a divisibility chain. The unrestricted real-root question remains open.
+
+## 14 December 2026 — Two summands in the Erdős similarity conjecture
+
+The [two-summand theorem](results/erdos-120-similarity/) permits one arbitrary infinite summand when the other has finite blocks satisfying a near-quadratic logarithmic gap bound. Examples include reciprocal factorials plus any infinite set. This is an unranked partial result on [Erdős 120](https://www.erdosproblems.com/120).
+
+## 15 December 2026 — Order restriction for recursive Hamiltonicity
+
+The [recursive clique-separator theorem](results/chvatal-toughness/RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) requires at least three vertices for a Hamilton cycle. Smaller complete graphs remain valid shores in the induction. The [review](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the correction. Chvátal’s general conjecture remains open.
+
+## 14 December 2026 — Edge sums in the GNRS conjecture
+
+The [edge-sum theorem](results/gnrs-edge-sums/) bounds distortion independently of the number of pieces if each becomes bounded-genus after one vertex deletion. The [two-apex reduction](results/gnrs-edge-sums/two-apices.md) isolates an upward-cut question on planar graphs of maximum degree three. This is an unranked partial result.
+
+## 14 December 2026 — Random-order online bipartite matching
+
+The [nested hidden sets](results/random-order-online-matching/) give a certified upper bound below 0.8169. The [perfect-matching extension](results/random-order-online-matching/perfect.md) retains a bound below 0.8169 even for bounded degrees and logarithmic girth. This is an unranked partial result on [ProofAtlas 499](https://www.proofatlas.ai/open-problems/#problem-strictly-greater-than-1-1-e-competitiveness-in-online-bipartite-matching-with-random-arrivals).
+
+## 14 December 2026 — Chvátal: mixed-shore and fractional endpoint transfers
+
+[Written partial results](results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md) distinguish integral stitching through arbitrary finite depth in the specified clique-interface class from fractional endpoint paths on arbitrary 2-tough graphs. No unrestricted resolution or ranking change.
+
+## 14 December 2026 — Counts and gaps for expanding algebraic bases
+
+The [Komornik supplement](results/komornik-upper-gaps/expanding-bases.md) proves uniform counts down to shrinking windows and Hölder continuity of the digit density when the alphabet size equals the absolute norm. This gives matching upper and lower gap bounds for every binary Garsia base below the golden ratio. [Scope and checks](results/komornik-upper-gaps/expanding-checks.md) · [Open general question](https://github.com/1337isnot1337/solved-conjectures/issues/1759).
+
+## 14 December 2026 — Markov uniqueness
+
+[Power bounds for repeated maxima](results/markov-uniqueness/) raise the necessary lower exponent for each factor in the coprime split of the odd part to $`12/41`$. Two further tests allow growing cofactors of prime powers in the companion integers. [Frobenius’s conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/400) remains open.
+
+## 14 December 2026 — Natural density of subset sums under a logarithmic growth bound
+
+The [window theorem](results/erdos-124-powers/window.md) extends the written density supplement. It bounds the total weight below any cutoff with a fixed positive density excess. See the [scope and checks](results/erdos-124-powers/window-audit.md). The [unrestricted Erdős question](https://github.com/1337isnot1337/solved-conjectures/issues/1813) remains open.
+
+## 14 December 2026 — Planar first-passage limit shapes
+
+The [support-function criterion](results/fpp-limit-shapes/) characterizes the shapes for i.i.d. square-lattice passage times. Each level uses finitely many rational boxes. The infinite test does not decide the square case. A second Codex worker reviewed the written proof.
+
+## 14 December 2026 — Tutte limits of regular graphs
+
+The [combined theorem](results/random-cluster-regular/) answers Bencs and Csikvári’s positive-quadrant question, including the axes with the stated bridge qualification. Worker 12’s component interpolation and c8-03’s signed extension are published together with [the audit and earlier Durham credit](results/random-cluster-regular/AUDIT.md). The random-cluster comparison is part of this result. Written proof with finite checks, no Lean verification.
+
+## 14 December 2026 — The periodic De Gregorio equation
+
+The [single-zero concentration and arc collapse estimates](results/de-gregorio-circle/) give necessary conditions for smooth finite-time breakdown. The general question remains open. This written partial result is unranked.
+
+## 14 December 2026 — Locality of self-avoiding walk growth
+
+[Finite box tests](results/square-lattice-saw/) bound the growth rates on both sides of the lattice model, from narrow tubes to walks allowed to return after leaving a large box. The [locality theorem](results/square-lattice-saw/LOCALITY.md) gives a uniform rate without a transitivity assumption. This is an unranked partial result for the square-lattice connective constant.
+
+## 14 December 2026 — Numerical multipliers of abelian planar difference sets
+
+The [unranked partial result](results/abelian-planar-difference-sets/) bounds the number of orders with noncyclic numerical multiplier groups and the rank of their Sylow 3-subgroups. The [prime-power conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2441) remains open.
+
+## 14 December 2026 — Local stability of the Gaussian tetrahedron
+
+The [four-cell theorem](results/standard-simplex/) gives a quadratic Gaussian noise-stability deficit near the tetrahedral orbit for every fixed positive correlation below one, uniformly in dimension. The [discrete bound](results/standard-simplex/FOUR_VOTE.md) covers low-influence rules near four-way plurality. This is an unranked partial result on Plurality Is Stablest. The global problem remains open.
+
+## 14 December 2026 — Decoding and detection on binary symmetric channels
+
+The [unranked partial theorem](results/bsc-reliability/) controls overlap of pairwise errors under a maximum-error hypothesis and identifies the optimal subcritical exponent with the minimum pair-energy exponent. A stopped random walk gives the sharp order of optimal error on part of the linear interval. [The full problem](https://github.com/1337isnot1337/solved-conjectures/issues/2461) remains open.
+
+## 14 December 2026 — EFX completion for additive goods
+
+[The crossing criterion](results/efx-additive-goods/) gives a sufficient condition for completing any partial EFX allocation without utility losses. The [ordered extension](results/efx-additive-goods/ORDER.md) uses only bundle comparisons. The [successive-groups result](results/efx-additive-goods/LAYERS.md) covers two ranges for three types of goods. This unranked partial result has an author audit, an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) and exact examples.
+
+## 14 December 2026 — Joint cycles of free-group words
+
+The [written Féray supplement](results/feray-nonpower-words/JOINT-CYCLES.md) gives the joint macroscopic law for fixed words in the same random permutations, including inverse letters and powers. See the [audit](results/feray-nonpower-words/JOINT-AUDIT.md) and [#2428](https://github.com/1337isnot1337/solved-conjectures/issues/2428). The original Lean status and catalogue rank remain unchanged.
+
+## 14 December 2026 — External Lean proofs and prior work
+
+[The source review](docs/verification/prior-art-audit-20261214/README.md) records the catalogue screen. [The Lean comparison](docs/verification/prior-art-audit-20261214/lean-credit.md) separates dates, authorship, statement reuse and proof dependencies. It also corrects the status of the unrestricted Erdős 104 question while retaining the stronger bounds on curves. No new conjecture or verification badge is claimed.
+
+## 14 December 2026 — Chvátal: six-reserve separator theorem
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) reaches D≤6t−1 at q≤2t+1 for t≥12 with no terminal-size condition. No change to the unrestricted conjecture or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: low-excess separator theorem
+
+[Consolidated written partial theorem](results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) raises the full-width slot-model incidence-excess limit to 5t−1 for t≥4. No change to the unrestricted target or ranking.
+
+## 14 December 2026 — Lean verification of Féray’s general cycle limits
+
+The [formal proof](results/feray-nonpower-words/FORMALIZATION.md) establishes both cycle limits for every fixed positive non-power word, including convergence of the ranked lengths in the sum norm. It proves stationary uniqueness directly by comparing matched and unmatched parts. This upgrades the existing result from [#2388](https://github.com/1337isnot1337/solved-conjectures/issues/2388) without changing its rank or scope. [Verification record](https://github.com/1337isnot1337/solved-conjectures/issues/2394).
+
+## 14 December 2026 — Chvátal’s toughness conjecture: inward branching
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) gives exact branching cuts and a sufficient reserve bound with dedicated gates. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: ordered core passages
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) gives fixed-order cut tests and a high-reserve obstruction to imposing acyclicity. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: joint direct routing
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) chooses direct sources and heterogeneous returns jointly without disjoint repair slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: core return repair
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) repairs heterogeneous return destinations using disjoint core slots. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: connected-core fans
+
+[Written partial theorem](results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) routes from an already connected core and assigns returns to their actual origins. No change to target status or ranking.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: universal-label fans
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-UNIVERSAL-HUB.md): full universal-label width at arbitrary quotas and exact prescribed-star fan cuts. No rank or status change.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: exact slot decomposition
+
+[Written partial results](results/chvatal-toughness/SEPARATOR-SLOT-DECOMPOSITION.md): sharp two-hub bundles, exact common-boundary and shared-anchor splices, and laminar realizations at arbitrary width. No rank or status change.
+
+## 14 December 2026 — Campaign steps stay on the research branch
+
+At the owner's direction, steps toward an open target that do not resolve it now stay on `research`: case exclusions, reductions and restricted or conditional lemmas, even when each is proved and checked. A campaign reaches `main` once, as a consolidated, independently reviewed package, when it resolves its target or proves a partial theorem that merits its own entry. Each campaign keeps at most one open pull request and updates its branch instead of replacing the pull request. Packages already on `main` are unchanged. See [`AGENTS.md`](AGENTS.md).
+
+## 14 December 2026 — Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
+## 14 December 2026 — Chvátal’s toughness conjecture: arbitrary two-pole protections
+
+[Proof and replay](results/chvatal-toughness/SEPARATOR-THETA-HOST.md). No failed terminal host in the balanced complete-interface width range admits a spanning two-pole protection, with arbitrary channel lengths. Unranked partial theorem, not independently reviewed.
+
+## 14 December 2026 — Fourier entropy and monomial incidence
+
+The [incidence theorem](results/fei-gated-phase-extensions/incidence/BICLIQUES.md) bounds Fourier entropy by a constant times influence for every fixed forbidden complete bipartite incidence graph. This removes the ordering and fresh-variable conditions from the linear hypergraph case. The [Friedgut–Kalai conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/2389) remains open. Written proof with [identity checks and internal review](results/fei-gated-phase-extensions/incidence/AUDIT.md). No Lean verification.
+
+## 14 December 2026 — Friedgut–Kalai conjecture: gated Fourier phase extensions
+
+[Proof and audit](results/fei-gated-phase-extensions/PROOF.md). A bounded-interface phase extension yields an entropy–influence bound for unbounded-degree monomial XOR under explicit private-variable or linearity hypotheses. The unrestricted conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Sample compression and fractional Helly order
+
+The [unranked partial result](results/sample-compression-votes/) determines the worst-case number of first representatives needed for strict majority and the sharp fractional Helly order in terms of primal VC dimension. [Linear sample compression](https://github.com/1337isnot1337/solved-conjectures/issues/2456) remains open. [Author checks and internal review](results/sample-compression-votes/AUDIT.md) accompany the written proof.
+
+## 14 December 2026 — Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Relay channels, initial slope and exponential converse
+
+The [classification](results/relay-initial-slope/) gives a criterion for unit slope under stochastic degradation of the relay marginal and conditional independence. The binary converse answers the strict-slope part of [Mergen’s Section VIII, question 2](https://doi.org/10.5281/zenodo.25173659). An [exponential converse](results/relay-initial-slope/TWO-AUXILIARIES.md) bounds correct decoding above the El Gamal–Gohari–Nair two-auxiliary bound for all finite relay channels. The [general relay capacity problem](https://github.com/1337isnot1337/solved-conjectures/issues/2463) remains open. This unranked partial result has an author audit and a [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) within the project.
+
+## 14 December 2026 — Tuza’s conjecture: single-spine triangles
+
+[Proof and audit](results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Five-cycle double cover conjectures: exact cubic boundary replacements
+
+[Ordinary boundary proof](results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Rota’s basis conjecture: common-reference exchange distance
+
+[Proof and audit](results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
+
+[Proof and audit](results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+
+## 14 December 2026 — Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
+
+[Proof and audit](results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## 14 December 2026 — Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
+## 14 December 2026 — Stanley’s tree-isomorphism conjecture: joint core reconstruction
+
+[Proof and audit](results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## 14 December 2026 — Erdős matching bound for matroid bases and covers
+
+The [endpoint theorem](results/erdos-matching-matroid-bases/ENDPOINTS.md) completes the matroid comparison below. The [cover theorem](results/erdos-matching-matroid-bases/COVERS.md) treats arbitrary overlapping thresholds under a total cost bound. The [chain argument](results/erdos-matching-matroid-bases/NESTED.md) handles Schubert matroid nonbases and unions of two tests without that bound. The general conjecture remains open.
+
+## 14 December 2026 — Erdős Matching Conjecture: matroid basis families
+
+[Proof and audit](results/erdos-matching-matroid-bases/PROOF.md). Matroid-union obstruction, exact optimal size expressions, and single crossing; no unrestricted result or independent review.
+
+## 14 December 2026 — Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
+## 14 December 2026 — Kelly–Ulam reconstruction conjecture: non-main spectral width
+
+[Proof and audit](results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+
+## 14 December 2026 — Linear arboricity conjecture: anchored independent blow-ups
+
+[Proof and audit](results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+
+## 14 December 2026 — Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
+## 14 December 2026 — Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
+## 14 December 2026 — Gallai signed endpoint absorption
+
+[Proof and audit](results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
+## 14 December 2026 — Loebl–Komlós–Sós conjecture: high-degree cores
+
+[Proofs and audit](results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
+## 14 December 2026 — Féray’s cycle limits for non-power words
+
+The [general positive-word theorem](results/feray-nonpower-words/PROOF.md) gives both cycle limits for any fixed non-power word on two independent uniform permutations. The [audit](results/feray-nonpower-words/AUDIT.md) records the source, the limits of the prior-work search and the absence of independent review. This written result is distinct from the [Lean-verified sharp mixing theorem for στσ²τ²](results/feray-conjugate-power-word/).
+
+## 14 December 2026 — Féray’s two cycle limits and sharp rate verified in Lean
+
+The [completed formalization](results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions) proves the two cycle limits, total-variation mixing and the sharp leading asymptotic for στσ²τ². Counting marked subsets supplies the character estimate. Counting their possible coefficient restrictions bounds the reciprocal dimensions. This changes the verification status of the existing entry and preserves its scope, rank and attribution.
+
+## 14 December 2026 — Intermediate dimensions for Féray’s word
+
+The [formal reduction](results/feray-conjugate-power-word/MIXING-REDUCTION.md#estimates-only-in-intermediate-dimensions) identifies the low characters by their invariant vectors under a pair stabilizer. A column bound sums the high-dimensional terms without external estimates. Only intermediate dimensions enter the two remaining Lean hypotheses for the sharp asymptotic and the three limits.
+
+## 14 December 2026 — A common reduction for Féray’s word
+
+Lean [bounds the remaining signed mass](results/feray-conjugate-power-word/MIXING-REDUCTION.md#four-conclusions-from-two-estimates) after removing the fixed-point term. The sharp asymptotic, total-variation mixing and both cycle limits now follow from the same two hypotheses on the higher characters. The growth estimate and restricted dimension sum remain open in Lean.
+
+## 14 December 2026 — Leading term for Féray’s word
+
+Lean [identifies the standard character and computes its exact coefficient](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-leading-term-in-total-variation). It verifies sign cancellation and the derangement error. The sharp total-variation estimate follows in Lean conditional on a quadratic bound for the remaining mass. Verification stays partial.
+
+## 14 December 2026 — Féray’s ranked cycles
+
+Lean [couples the ranked lengths of a uniform permutation to stick breaking](results/feray-conjugate-power-word/MIXING-REDUCTION.md#ranked-cycles-and-stick-breaking) and proves the Poisson–Dirichlet limit for Féray’s word conditional on mixing. Both cycle limits now follow from the same two character and dimension estimates. Verification remains partial.
+
+## 14 December 2026 — Féray’s marked cycle
+
+Lean [bounds the marked-cycle CDF error](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-cycle-containing-the-marked-point) by the word’s total-variation distance plus one grid step. This gives Féray’s first cycle limit conditional on mixing. The verification status remains partial.
+
+## 14 December 2026 — Parity-coset energy for Féray’s word
+
+Lean [proves the finite energy bound](results/feray-conjugate-power-word/MIXING-REDUCTION.md#the-finite-energy-bound) for every degree. The conditional mixing theorem now needs only the uniform character and reciprocal-dimension estimates. The verification status remains partial.
+
+## 14 December 2026 — Gallai uniform independent blow-ups
+
+[Proof and audit](results/gallai-uniform-independent-blowups/PROOF.md). Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open. No solved count changes.
+
+## 14 December 2026 — Separator signature circuits
+
+[Separator signature circuits](results/chvatal-toughness/SEPARATOR-SIGNATURE-CIRCUITS.md) gives exact endpoint-signature circuits and connected reserve closures under stated conditions.
+
+## 14 December 2026 — Erdős–Szekeres ordered cluster profiles
+
+[Proof and audit](results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open. No solved count changes. [Recursive sharp joint profile](results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Compatible convex substitutions preserve the full joint cap–cup–polygon bound, so the sharp threshold holds under iteration. [Quota bounds and equality](results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes.
+
+## 14 December 2026 — Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md) classifies equality for arbitrary interval fibers over a parallelotope, including singleton corner fibers. In every fixed dimension $d\ge 3$, if a projection along a line is sufficiently close to a parallelotope in affine coordinates, $2^d-1$ directions suffice unless the body is a parallelotope. This supplements the existing unranked [illumination entry](results/illumination-smooth-planar-products/). [The general problem](https://github.com/1337isnot1337/solved-conjectures/issues/363) remains open.
+
+## 14 December 2026 — Exact mixed-product illumination
+
+[Proof and audit](results/illumination-smooth-planar-products/PROOF.md). Exact mixed-product illumination for an even-dimensional smooth factor with any number of smooth planar factors, and a parity formula for one planar factor. The construction also works for uniformly narrow normal cones. Unrestricted real illumination remains open. No solved count changes. [Fractional product rates and angle-scheme limits](results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Fractional tensorization gives exact rates and uniform product savings; cyclic covers characterize equality at the ordinary planar slicing bound.
+
+## 14 December 2026 — Gyárfás–Lehel nested-label tree packings
+
+[Proof and audit](results/gyarfas-lehel-nested-label-packing/PROOF.md). Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open. No solved count changes. [Double brooms, spiders, and rooted switches](results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Zigzag path switches pack any largest double broom or spider with all smaller paths, and handle further branching families.
+
+## 14 December 2026 — Woodall balanced single-sink interfaces
+
+[Proof and audit](results/woodall-balanced-sink-interfaces/PROOF.md). Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open. No solved count changes.
+
+## 14 December 2026 — Cereceda weighted recoloring through independent fibers
+
+[Proof and audit](results/cereceda-weighted-recoloring-fibers/PROOF.md). Balanced sections give exact weighted distances for synchronized fiber colorings; separate dominated-fiber and iterative identification theorems give quadratic diameter for the stated classes. A connected example shows that edgewise balance alone is insufficient. The unrestricted conjecture remains open. No solved count changes. [Chordal substitution theorem](results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Nested chordal substitutions have quadratic diameter at one spare color for bounded chromatic number.
+
+## 14 December 2026 — Caccetta–Häggkvist abelian cyclic layers
+
+[Abelian cyclic layers](results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). The theorem gives a sharp normalized girth bound for abelian cyclic layers, including unequal layers and the asymmetric bipartite criterion in this class. The unrestricted conjecture remains open. No solved count changes. [Nonabelian layers and equality cases](results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Two nonabelian product certificates preserve the lap bound; the abelian supplement classifies equality and quantifies the gap.
+
+## 14 December 2026 — Vizing representative-cross projections
+
+[Written proof](results/vizing-representative-projections/PROOF.md). The exact Cartesian domination bound holds for domination-preserving quotients with representative fibers of sizes at least two and three, and under separate averaging and binary-placement conditions. The unrestricted conjecture remains open. The [one-sided saturation theorem](results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate. No solved count changes.
+
+## 14 December 2026 — Reed chromatic substitution surplus
+
+[Written proof](results/reed-chromatic-substitution-surplus/PROOF.md). Reed’s bound holds after uniform substitution over a connected noncomplete claw-free quotient, even with arbitrary inner graphs. A separate exact comparison treats local bounds under nonuniform substitution. The general conjecture remains open. No solved count changes. The [fractional recovery](results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
+
+## 14 December 2026 — Flexible expander excursions and port trees
+
+[Flexible excursion routing](results/chvatal-toughness/FLEXIBLE-EXCURSION-ROUTING.md) lifts linearly many reorderable excursions and strengthens minimal-counterexample compression. [Matched blocks](results/chvatal-toughness/MATCHED-EXPANDER-BLOCKS.md) give physically disjoint trees and rule out a universal sublinear visit bound. No general resolution or independent review.
+
+## 14 December 2026 — Lovász alternating endpoint lifts
+
+The [large neighbor orbit theorem](results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md) gives a Hamilton cycle when a vertex stabilizer in an elementary abelian normal subgroup of a transitive automorphism group has a sufficiently large orbit on a neighbor. The threshold is absolute. [Author audit](results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md). This extends the existing partial result without a quotient Hamilton path. The general problem remains open.
+
+[Written proof](results/lovasz-alternating-endpoint-lifts/PROOF.md). A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open. The [voltage interface criterion](results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. No solved count changes. The [two-stage lift](results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor.
+
+## 14 December 2026 — Simultaneous sparse expander cores
+
+[Simultaneous sparse cores](results/chvatal-toughness/SIMULTANEOUS-SPARSE-CORES.md) give a conditional contraction and lifting theorem without global joinedness or a clique skeleton. No general resolution or independent review.
+
+## 14 December 2026 — Physical receivers for independent cut lifting
+
+[Dense receivers](results/chvatal-toughness/DENSE-RECEIVERS.md) lift real separator ports through nonclique components. [Universal cores](results/chvatal-toughness/UNIVERSAL-CORE.md) remove rank dependence with aggregate clique capacity. No independent review or resolution of Chvátal’s conjecture.
+
+## 14 December 2026 — Chvátal expander pruning and absorption
+
+[Pruned expander cores](results/chvatal-toughness/PRUNED-EXPANDER-CORE.md) give a conditional Hamiltonicity criterion and an obstruction to shortest-path routing with excluded terminals. [Clique-boundary compression](results/chvatal-toughness/CLIQUE-BOUNDARY-COMPRESSION.md) preserves toughness while reducing the size of a joined counterexample under a routing budget. No resolution or independent review.
+
+## 14 December 2026 — Aharoni–Berger two-pattern cycle blocks
+
+[Written proof](results/aharoni-berger-cycle-blocks/PROOF.md). The exact full-rainbow threshold holds on pseudoforest supports when every color offers an entire alternating pattern or nothing on each cycle. Colors may skip different cycles; forest edges are unrestricted. The general conjecture is open. No solved count changes. The [one-hole theorem](results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows a missing edge in each offered alternating pattern. The [cactus-pivot theorem](results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under explicit loss budgets, and the [feedback-edge certificate](results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) applies to general supports but fails on a positive dense family. [Certificate recognition](results/aharoni-berger-cycle-blocks/PIVOT-RECOGNITION.md) is NP-complete on disjoint 6-cycles and reduces to 2-SAT on disjoint 4-cycles. The [modular Hall reduction](results/aharoni-berger-cycle-blocks/MODULAR-NEAR-PERFECT.md) assembles verified near-perfect local packings across arbitrarily many cycle blocks.
+
+## 14 December 2026 — Borg common-mode and higher-intersection supplements
+
+[Support-dependent modal labels](results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. The general higher-intersection conjecture remains open.
+
+## 14 December 2026 — Rota prescribed flag blocks
+
+The [written criteria](results/rota-flag-block-tilings/) give exact missing-degree budgets for factors with prescribed blocks and a transfer for adapted matroid flags. General Rota remains open. [Irregular block factors](results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+
+## 14 December 2026 — Holroyd–Talbot trace limits and signed lifts
+
+The [near-extremal obstruction](results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. The [signed-lift equality theorem](results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. The general graph conjecture remains open.
+
+## 14 December 2026 — Borg signed-set strictness
+
+**Priority correction.** [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) predates the [14 December derivation](https://github.com/1337isnot1337/solved-conjectures/blob/0241d20af6277e6f5f089649d3f0d0a4b7267503/results/borg-signed-set-strictness/PROOF.md) of the same strictness criterion. The entry has been removed from the ranked list and the duplicate proof retired. The [remaining supplements](results/borg-signed-set-strictness/) treat heterogeneous alphabets, biased product labels and related extensions. [Comparison](results/borg-signed-set-strictness/AUDIT.md).
+
+## 14 December 2026 — Uniform clique attachments on outerplanar support
+
+[Written proof](results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) gives Hamiltonicity from 1-toughness when an independent cut has uniformly attached clique components and the support is outerplanar. No clique-size restriction, independent review, or resolution of Chvátal’s conjecture.
+
+## 14 December 2026 — Degree-bounded separator quotient lifting
+
+[Rank-two and bounded-rank proofs](results/chvatal-toughness/BOUNDED-RANK.md) give uniform clique receiver criteria with no support restriction. Rank two allows arbitrary clique sizes at toughness four. No independent review or resolution of Chvátal’s conjecture.
+
+## 14 December 2026 — Uniform clique attachments on outerplanar support
+
+[Written proof](results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) gives Hamiltonicity from 1-toughness when an independent cut has uniformly attached clique components and the support is outerplanar. No clique-size restriction, independent review, or resolution of Chvátal’s conjecture.
+
+## 14 December 2026 — Toughness across independent and tight cuts
+
+[Independent-cut packing and Euler lifting](results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) give the exact separator tests and a sufficient integral theorem for uniform clique components. The [tight-cut obstruction](results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) gives an unbounded vertex-suppression repair cost, not a non-Hamiltonian example. The conjecture remains open; no independent review.
+
+## 14 December 2026 — Integral Hamilton stitching across a separator
+
+[Capacitated attachment and stitching](results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) combine flexible spanning paths and fixed local covers. [Rotation–matching closure](results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) gives an integral sufficient condition with low-chromatic clique complement. Chvátal’s conjecture remains open.
+
+## 14 December 2026 — Exact skeletal visits from a subcubic tree
+
+The [written proof](results/chvatal-toughness/TUTTE-PADDING.md) uses Tutte matching on residual clone demands. In particular, 3-toughness suffices for an exact two-visit walk. The bound is sharp for preserving every supplied subcubic tree. This does not settle Chvátal’s conjecture.
+
+## 14 December 2026 — Chvátal port substitution
+
+The [written criteria](results/chvatal-toughness/PROOF.md) reduce cut toughness to weighted vertex deletions in an arbitrary skeleton and Hamiltonicity to Euler visits constrained by terminal path covers. The conjecture remains open. No independent review.
+
+## 14 December 2026 — Poset comparison locality
+
+[Written proof](results/one-third-two-thirds/PROOF.md) gives a sharp window reset probability, an exponential locality bound, and an exact boundary-state certificate for local comparisons. Follow-ups describe [rank-one boundary factors](results/one-third-two-thirds/RANK-ONE-BOUNDARY.md) and a [one-sided limit obstruction](results/one-third-two-thirds/ONE-SIDED-LIMIT.md). A [chain-star seam](results/one-third-two-thirds/CHAIN-STAR-SEAM.md) transfers a half-balanced side comparison or supplies a balanced cross comparison. The [golden chain-star](results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md) and [seam chain](results/one-third-two-thirds/SEAM-CHAINS.md) follow-ups obtain the stronger adaptive two-comparison property under their respective hypotheses. [Two-chain transfer](results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md) and [interface correlations](results/one-third-two-thirds/INTERFACE-FKG.md) extend the method, while an [infinite family](results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) shows that high crossing need not create a balanced cross pair. The finite-state cutoff criterion is conditional on the choice of certificates. The 1/3–2/3 conjecture remains open. The [interface threshold criteria](results/one-third-two-thirds/INTERFACE-THRESHOLD-GOLD.md) give fixed two-comparison certificates under conditional fairness or suitable exposed-chain conditions. The [survival-weighted sweep](results/one-third-two-thirds/SURVIVAL-WEIGHTED-SWEEP.md) bounds late jumps, the [exact reinsertion count](results/one-third-two-thirds/INTERFACE-EXACT-JUMP.md) gives a two-sided test, and [survival log-concavity](results/one-third-two-thirds/SURVIVAL-LOG-CONCAVITY.md) constrains realizable weights. A [rank sweep](results/one-third-two-thirds/INTERFACE-RANK-SWEEP.md) bounds the pooled no-crossing tail.
+
+## 14 December 2026 — Szymanski repetition cosets
+
+[Written proof](results/szymanski-almost-all/REPETITION-COSETS.md) routes independent pattern-compatible cosets and prefix patches by partitioning the canonical antipodal arc pools. The theorem includes simultaneous arbitrary requests on cosets of a shared partition into at most four blocks. No full conjecture resolution, Lean formalization, or independent review.
+
+## 14 December 2026 — Szymanski four-start perturbations
+
+[All-dimensional theorem](results/szymanski-almost-all/FOUR-START.md): every permutation agreeing with the antipodal map off at most four starts has an arc-disjoint routing, allowing at most seven additional baseline paths to change. Repeated-coordinate lifting reduces the four-cycle cases to 96 exact checked routing certificates. The full conjecture remains open.
+
+## 14 December 2026 — Szymanski antipodal repair
+
+[Written proof](results/szymanski-almost-all/ANTIPODAL-REPAIR.md) routes every perturbation of the antipodal permutation on at most three starting vertices, and every product of two disjoint transpositions. It gives longer cycles that defeat the frozen common-coordinate-order method. Unrestricted routing remains open; no independent review or formal verification.
+
+## 14 December 2026 — Szymanski residual rematching
+
+The [residual rematching theorem](results/szymanski-almost-all/RESIDUAL-REMATCHING.md) constructs a Boolean family of realizable terminal matchings in the unused arcs. It counts alternative matchings and does not prove that a prescribed one is feasible. A [separate construction](results/szymanski-almost-all/EXCHANGE-DISTORTION.md) proves that distances in the feasible exchange graph can be twice the ambient transposition distance. Written self-audit; no independent review or formal verification.
+
+## 14 December 2026 — Szymanski endpoint-switch obstruction
+
+[Written partial](results/szymanski-almost-all/ENDPOINT-SWITCH.md) proves that a natural one-coordinate induction certificate is exponentially rare and gives the sharp exponent. This does not rule out unrestricted paths. No independent review or formal verification.
+
+## 14 December 2026 — List Edge-Coloring kernel barrier
+
+[Written partial](results/list-edge-coloring/PROOF.md) characterizes exact regular and half-degree kernel certificates and bounds slack outside the exact budget. [Absorbing bands](results/list-edge-coloring/ABSORBING-BANDS.md) prove list colouring under a positive two-sided separation criterion. [Prefix slack](results/list-edge-coloring/PREFIX-SLACK.md) forces quadratic total excess on complete graphs. No conjecture is newly counted as solved and no independent review is claimed.
+
+## 14 December 2026 — Hajós cycle decomposition: routed even cuts
+
+[Written partial](results/hajos-cycle-decomposition/PROOF.md) gives a weighted splice across cuts of arbitrary size, including one missing route and a hub test for global or near-minimum cuts. No conjecture is newly counted as solved and no independent review is claimed.
+
+## 14 December 2026 — Tutte 3-flow terminal pairing and residual cuts
+
+[Written partial](results/tutte-three-flow/PROOF.md) gives a common-pair Eulerian completion, a residual phase-cut test, an acyclic component-phase transfer, and a girth barrier. [Fixed-routing hardness](results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) shows the limit of this method even on graphs with a known 3-flow. No new conjecture is counted; no independent review or formal verification is claimed.
+
+## 14 December 2026 — Berge–Fulkerson parity-switch forests
+
+[Written partial](results/berge-fulkerson/PROOF.md) gives a conditional completion using alternating switches and an exact rectangle-cost certificate. No independent review or formal verification is claimed, and no conjecture is newly counted as solved. [Port matching](results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and full-span criterion. [Cycle completion](results/berge-fulkerson/CYCLE-COMPLETION.md) handles partially labeled cycles and gives matching-span rigidity. [Universal boundary replacement](results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity.
+
+## 14 December 2026 — Tuza's edge-interface packing profiles
+
+[Written partial](results/tuza-conjecture/PROOF.md) gives a matroid-union transfer, a rank-defect bound and small-adhesion gluing. The [mixed construction](results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) allows pair synergies, and the [anti-Gallai criterion](results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) gives a separate graph class and certificates. No new conjecture is counted; no independent review or formal verification is claimed.
+
+## 14 December 2026 — Caccetta–Häggkvist deficient-vertex equality and cyclic cores
+
+[Written equality criterion](results/caccetta-haggkvist/PROOF.md) and [cyclic-core criterion](results/caccetta-haggkvist/CYCLE-CORES.md) prove the exact triangle bound under the stated structural hypotheses. No new conjecture is counted, and the proofs have no independent review or formal verification.
+
 ## 14 December 2026 — README shows the top-ranked results first
 
 The README's Results section now opens with the top-ranked entries, through the tie boundary nearest 50 (61 entries, through rank 9), and puts every later rank in a dropdown below. The ranking, links and verification marks are unchanged.
@@ -32,17 +570,33 @@ Corrected two reservation estimates in [CUTS.md](results/bec-matched-triangle-fa
 
 Published NHLOCAL’s partial result on van Doorn, Monticone and Nathanson’s signed postage-stamp problem, developed with OpenAI ChatGPT (GPT-6.2). Earlier results left only the odd class $`h\equiv 59 \pmod{60}`$ for three-element sets. For $`h=60k-1`$ the largest initial interval is Stöhr’s optimum minus 4, or minus 6 when $`7\mid k`$, and all extremal sets are classified. The review was by a repository agent, with no independent human review. [Result](results/signed-three-stamp-exceptional-class/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
 
+## 14 December 2026 — Composite parameters and estimate corrections for Filipin–Fujita–Jurasić
+
+[Supplement](results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md) contributed by [@orda-aska](https://github.com/orda-aska): extends non-extendibility of the triangular $`D(n)`$-pair $`\{n,2n\}`$ to products of inert primes $`p`$ ($`3, 5 \pmod 8`$), including even $`n`$. Direct written self-audit and exact integer/rational checks only; no independent review or Lean verification. This change also corrects two lines in the published [prime proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md): identifying the sole Zone 2 survivor $`(l,j)=(6,21)`$ of the coarse gcd inequalities and stating that the rational Taylor prefactors equal $`2`$ in (1)–(2). No new conjecture is counted.
+
 ## 14 December 2026 — The sharp i-Mark gap and a cyclic additive (511, 7, 1)-design
 
 Published two results from NHLOCAL’s submission, developed with OpenAI ChatGPT (GPT-6.2). In i-Mark with moves −1, ÷2 and ÷3, Grundy value 3 recurs within every 240 positions and 240 is optimal, answering Friman and Nivasch’s open question. An explicit cyclic EA(2⁹)-additive (511, 7, 1)-design answers the least open case of Buratti, Galici, Montinaro, Nakić and Wassermann. The repository wrote its own checkers; the review was by a repository agent, with no independent human review. [i-Mark result](results/imark-grundy-three-gap/) · [Design](results/cyclic-additive-steiner-511/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 14 December 2026 — Phase perturbation profiles for Ma’s shifted-runner covers
+
+[Supplement](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) contributed by [@orda-aska](https://github.com/orda-aska): determines the exact piecewise-linear minimum covering radius $`F_n(x)`$ over all phase perturbations up to $`1/1000`$ turn around Zehao Ma’s 64- and 66-runner covers ([doi:10.5281/zenodo.25010443](https://doi.org/10.5281/zenodo.25010443)), valid across covering-order changes. Direct written self-audit and exact rational checks ([check_ma_profile.py](results/shifted-lonely-runner-counterexamples/check_ma_profile.py)) only; no independent review or Lean verification. No new conjecture or runner size is counted.
 
 ## 14 December 2026 — Bevan’s two-coin asymptotic
 
 Published NHLOCAL’s proof of David Bevan’s 2009 OEIS A165885 conjecture, developed with OpenAI ChatGPT (GPT-6.2). The least total value of a coin set paying every amount up to $n$ with at most two coins is asymptotic to $`\frac34\sqrt[3]{2}\,n^{4/3}`$. The contributor’s Lean proof was ported to the repository toolchain and checks the stated limit; the review was by a repository agent, with no independent human review. [Result and proof](results/bevan-two-coin-asymptotic/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/992)
 
+## 14 December 2026 — Multiple colourings and local reduction for Oravcová–Soták
+
+[Supplement](results/oravcova-sotak/PACKING.md) contributed by [@orda-aska](https://github.com/orda-aska): classifies $`b`$-fold chromatic excess and shortest non-$`kb`$-colourable intervals unconditionally under the local independent-triple hypothesis on $`[0,2k-1]`$ for all $`k\ge 5`$, shows equivalence of Conjecture 2.7 to that local exclusion, and extends the $`b`$-fold classification globally for $`5\le k\le 8`$ conditional on R5–R8. Direct written self-audit and finite Python checks ([check_packing.py](results/oravcova-sotak/check_packing.py)) only; no independent review or Lean verification. No new conjecture is counted.
+
 ## 14 December 2026 — Fishburn priority correction
 
 We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) from the ranked table. [jeanfelixM](https://github.com/jeanfelixM) made public a [proof of the same eventual threshold and extremizers](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md) on 2 December 2026, nine days before our [11 December work](https://github.com/1337isnot1337/solved-conjectures/issues/1502). Our files remain as a later proof by a different argument, with a prior-work note. The outside Lean verification contributed in [issue #1774](https://github.com/1337isnot1337/solved-conjectures/issues/1774) stays linked from the result page.
+
+## 14 December 2026 — Linear red colour pools for arbitrary BEC cluster quotients
+
+Added the [colour-pool packing theorem](results/bec-matched-triangle-factors/COLOUR-POOLS.md) and [finite boundary checker](results/bec-matched-triangle-factors/check_pools.py), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). For $`s\ge32`$, $`L\ge s+2`$, $`D\ge1`$, and $`A\ge16(D+1)`$, deterministic Dirac-path remainder transfers and simultaneous Hall matchings pack any red graph of maximum degree at most $s$ with at most $`L/(4(A+1)(D+1))`$ colours against any clustered blue graph of quotient maximum degree at most $D$ and external degree at most $`\lfloor(A-10)/2\rfloor`$, without requiring matching interfaces. Direct written self-audit and finite checks only; no independent review or Lean formalization. Unrestricted BEC remains open.
 
 ## 14 December 2026 — Continuous integration scoped to changed packages
 
@@ -51,6 +605,10 @@ We removed [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rig
 ## 14 December 2026 — Rank-four interlacing counterexample for Caiolo–Ferroni–Hoster
 
 The [rank-threshold supplement](results/caiolo-ferroni-hoster/RANKS.md#rank-four-interlacing-counterexample) now records that dual Chow interlacing fails in rank four, by silverdolphin863's counterexample ([Zenodo 10.5281/zenodo.24934444](https://doi.org/10.5281/zenodo.24934444), 7 December 2026): a simple rank-four matroid on 66,437,973,073,711 points. Checked by a repository agent; no independent human review. Interlacing therefore holds for all matroids of rank r exactly when r ≤ 3. Rank four for the augmented polynomial is still not settled here. No new conjecture is counted.
+
+## 14 December 2026 — Conway–99 two-cross-edge triangle-pair lower bound
+
+[Conway–99 crossing notes](docs/conway-99-crossings/README.md), contributed by [@orda-aska](https://github.com/orda-aska) (split from [#1739](https://github.com/1337isnot1337/solved-conjectures/pull/1739)). Any strongly regular graph with parameters $`(99,14,1,2)`$ has at least 1,224 unordered pairs of disjoint triangles joined by exactly two edges (with equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, sharpening Cinna Davis’s 1,188 bound (and Tom Maciejewski’s 495 / 209,781-hexagon bound). Written proof with exact Python and $`2^{21}`$-mask C++20 local checks; existence remains open, with no Lean verification or independent review.
 
 ## 14 December 2026 — Rank-four interlacing classes for Caiolo–Ferroni–Hoster
 
@@ -139,6 +697,10 @@ The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the 
 ## 14 December 2026 — Stable-return linkage criterion for Bermond–Thomassen
 
 [Counterexample reduction](results/bermond-thomassen-digons/STABLE-RETURN-LINKAGES.md). The minimum sink-boundary surplus equals the minimum independent-set exterior-linkage surplus by a directed separator argument.
+
+## 14 December 2026 — Partial Lean verification of Féray’s word law
+
+Lean [computes the character moment and reduces mixing to three spectral estimates](results/feray-conjugate-power-word/MIXING-REDUCTION.md). At this checkpoint the three estimates, the sharp asymptotic and the two cycle limits remained open in Lean.
 
 ## 14 December 2026 — Compatible pairs at the BEC threshold
 
@@ -252,6 +814,10 @@ The [two-mark allowed-component chain](results/erdos-gyarfas-abelian-covers/UNMA
 [Written partial](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES.md) for two and three contacts. The cycle length is divisible by four, with no conformality or dyadic claim. [Scope](results/erdos-gyarfas-abelian-covers/RESIDUAL-FOUR-DIVISIBLE-CYCLES-AUDIT.md).
 
 [Two-mark determinant condensation](results/erdos-gyarfas-abelian-covers/TWO-MARK-PORT-FREE-CONDENSATION.md) gives a port-free conformal cycle of length divisible by four at both separate contacts. This is a written unranked partial, not an exact power-of-two theorem and not independently reviewed. The [two-chain extension](results/erdos-gyarfas-abelian-covers/TWO-CHAIN-PORT-FREE-CONDENSATION.md) includes a length-three and length-five pair; the [conditional three-mark theorem](results/erdos-gyarfas-abelian-covers/THREE-MARK-AFFINE-COMPLETION.md) forces a nonzero third sign interaction under its additional hypotheses.
+
+## 14 December 2026 — Repository maintenance: copied CI receipts removed
+
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read, one-off receipt scripts and six unreferenced Lean modules left `main`; links now point to permalinks at the last commit that held them. No verification step changed. The `markdown` check now rejects new receipts, logs and evidence tarballs.
 
 ## 13 December 2026 — Bounded-defect uniquely matched shores force dyadic cycles
 
@@ -870,7 +1436,7 @@ Cinna Davis’s proofs settle Erdős–Galvin–Hajnal Problem 9/C (1975) by rel
 
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
-Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
 
 ## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
 
@@ -2072,15 +2638,15 @@ Tomdif’s [PR #660](https://github.com/1337isnot1337/solved-conjectures/pull/66
 
 ## 2026-11-25 — Verify Athanasiadis–Chapoton polar duality in Lean
 
-Lean proves Conjecture 6.2 for every finite preorder. The actual polar dilates have equivalent lattice-point sets, hence equal Ehrhart series and numerators. The real transfer is a positively homogeneous homeomorphism. [Lean scope](results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md) · [Receipt](results/athanasiadis-chapoton-polar-duality/verification/receipt.json).
+Lean proves Conjecture 6.2 for every finite preorder. The actual polar dilates have equivalent lattice-point sets, hence equal Ehrhart series and numerators. The real transfer is a positively homogeneous homeomorphism. [Lean scope](results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/athanasiadis-chapoton-polar-duality/verification/receipt.json).
 
 ## 2026-11-25 — Verify part of the ordinary D’Arcais root conjecture in Lean
 
-Lean verifies the ordinary generating-function recurrence, the strict root comparisons for indices 6–50 and all real parameters at least 1, and the central Fourier integral bound under explicit saddle estimates. [Lean scope](results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md) · [Receipt](results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json).
+Lean verifies the ordinary generating-function recurrence, the strict root comparisons for indices 6–50 and all real parameters at least 1, and the central Fourier integral bound under explicit saddle estimates. [Lean scope](results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json).
 
 ## 2026-11-25 — Verify the second-largest-terminal decomposition and limit reduction in Lean
 
-Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](results/pantone-bona-second-largest-terminal/FORMALIZATION.md) · [Receipt](results/pantone-bona-second-largest-terminal/verification/receipt.json).
+Lean verifies the literal four-pattern class, its canonical split by a unique marker gap, the binomial interleaving count, and the block-deletion lemma for tableau walks. The exact leading amplitude follows in Lean from explicit counting and gap estimates. [Lean scope](results/pantone-bona-second-largest-terminal/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pantone-bona-second-largest-terminal/verification/receipt.json).
 
 ## 2026-11-25 — Identify Rossi’s face polynomials in Lean
 
@@ -2202,7 +2768,7 @@ Lean checks the factorial moment identity and proves equivalence of the literal 
 
 ## 2026-11-25 — Revised Tan–Zhou conjecture
 
-Completed Lean verification of the revised monotone conjecture using unreduced Lüroth denominators. The proof formalizes the cylinder upper bound and obtains the lower bound from a nested interval construction with a Hölder inverse address map. See the [formalization](results/revised-tan-zhou-luroth/FORMALIZATION.md) and [local receipt](results/revised-tan-zhou-luroth/verification/receipt.json).
+Completed Lean verification of the revised monotone conjecture using unreduced Lüroth denominators. The proof formalizes the cylinder upper bound and obtains the lower bound from a nested interval construction with a Hölder inverse address map. See the [formalization](results/revised-tan-zhou-luroth/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json).
 
 ## 2026-11-25 — Nuttall calculus of repeated tails
 
@@ -2266,7 +2832,7 @@ On 24 November 2026 the [complete original conjecture disproof](results/benfield
 
 ## 2026-11-25 — Ma–Tang’s random subset-sum threshold conjecture
 
-Completed the exact original Lean formalization, including the actual second-order limsup, the third-log lower correction and convergence along the mixed orders. The published mathematical result and rank are unchanged. The separate bounded-remainder refinements are outside the Lean scope. [Scope](results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Receipt](results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
+Completed the exact original Lean formalization, including the actual second-order limsup, the third-log lower correction and convergence along the mixed orders. The published mathematical result and rank are unchanged. The separate bounded-remainder refinements are outside the Lean scope. [Scope](results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
 
 ## 2026-11-24: Exact rank threshold for the Caiolo–Ferroni–Hoster conjecture
 
@@ -2274,11 +2840,11 @@ A [supplement](results/caiolo-ferroni-hoster/RANKS.md) to the existing entry pro
 
 ## 2026-11-24 — Gravgaard–Lee’s Lüroth diameter question
 
-Completed Lean verification of the exact positive sum hull, including equality of the total diameter, and the exact threshold for coverage modulo one. Direct cylinder refinement replaces the use of the general thickness theorem. See the [formalization](results/gravgaard-lee-diameter-condition/FORMALIZATION.md) and [local receipt](results/gravgaard-lee-diameter-condition/verification/receipt.json).
+Completed Lean verification of the exact positive sum hull, including equality of the total diameter, and the exact threshold for coverage modulo one. Direct cylinder refinement replaces the use of the general thickness theorem. See the [formalization](results/gravgaard-lee-diameter-condition/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json).
 
 ## 2026-11-24 — Ulas’s disjoint-block square-product conjecture
 
-Completed Lean verification of the common-length theorem for every positive length. The proof fills the prime-avoiding tail gap in the research branch’s partial formalization and retains the affine construction and residue argument. The catalogue row keeps its established position. See the [scope](results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](results/ulas-disjoint-square-blocks/verification/receipt.json).
+Completed Lean verification of the common-length theorem for every positive length. The proof fills the prime-avoiding tail gap in the research branch’s partial formalization and retains the affine construction and residue argument. The catalogue row keeps its established position. See the [scope](results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json).
 
 ## 2026-11-24 — Verify Braun–Bruegge’s minimum facet conjecture in Lean
 
@@ -2286,7 +2852,7 @@ Lean proves the exact global lower bound and the unique class of minimizers for 
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
+Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
@@ -2306,7 +2872,7 @@ On 24 November 2026 the [complete Lean formalization](docs/kovalev-fractional-ta
 
 ## 2026-11-24: Formalize the Thue–Morse valuation disproof
 
-The [Lean proof](lean/Conjectures/ThueMorseValuation.lean) verifies the exponent-17 witness and the full uniform counterexample family for every k ≥ 11. See the [local build, axiom audit and kernel replay receipt](docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
+The [Lean proof](lean/Conjectures/ThueMorseValuation.lean) verifies the exponent-17 witness and the full uniform counterexample family for every k ≥ 11. See the [local build, axiom audit and kernel replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json).
 
 ## 2026-11-24 — Verify Ferroni–Higashitani Question 5.12(a) in Lean
 
@@ -2441,7 +3007,7 @@ Four later proof packages targeted conjectures already present in the collection
 - [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/): Both previously unresolved avoidance classes have the same maximum-insertion tree and the recorded algebraic generating function. The earlier first class is credited.
 - [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
-The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
+The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sokal-apery-moment-threshold/verification/receipt.json).
 - [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/): Uniform refutation of the original genus bound. The maximum leaf type at every large genus has leading coefficient two thirds and a sharp square-root-order deficit.
 - [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/): A very ample, IDP counterfamily fails at the first three interior counts, answering Question 5.12(a). The already resolved part (b) is distinct.
 - [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/): Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.
@@ -2477,7 +3043,7 @@ The [written disproof](results/coulangeon-lazzarini-two-shells/) gives a dimensi
 
 ## 2026-11-25 — Verify Alexandersson’s parking excedance counterexample in Lean
 
-AlexisFimeyer’s [contribution in #630](https://github.com/1337isnot1337/solved-conjectures/pull/630) proves the marked counting recurrence and its bijection with actual parking words, identifies the exact length-17 coefficient row, and proves the existence of a nonreal root. One-step kernel certificates reduce replay memory without changing the theorem. The scoped strict build, axiom audit, and stock-kernel replay passed. [Lean scope](results/alexandersson-parking-excedance/FORMALIZATION.md) · [Receipt](results/alexandersson-parking-excedance/verification/receipt.json).
+AlexisFimeyer’s [contribution in #630](https://github.com/1337isnot1337/solved-conjectures/pull/630) proves the marked counting recurrence and its bijection with actual parking words, identifies the exact length-17 coefficient row, and proves the existence of a nonreal root. One-step kernel certificates reduce replay memory without changing the theorem. The scoped strict build, axiom audit, and stock-kernel replay passed. [Lean scope](results/alexandersson-parking-excedance/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-parking-excedance/verification/receipt.json).
 
 ## 2026-11-24: Refute Alexandersson’s parking-function excedance conjecture
 

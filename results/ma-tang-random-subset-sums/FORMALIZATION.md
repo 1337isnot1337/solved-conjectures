@@ -8,7 +8,7 @@
 
 The upper proof formalizes the smoothing route from [Erdős–Rényi, Theorem 2](https://www.renyi.hu/~p_erdos/1965-15.pdf) using exact translation-energy and missing-count identities. The lower proof uses the repository’s existing mixed binary/ternary obstruction. The history, mathematical authorship and priority qualifications of the written result are unchanged. The separate fourth-log and bounded-error refinements in [BOUNDED-REMAINDER.md](BOUNDED-REMAINDER.md), and the prime-order sharp coefficient, are not part of this formalization.
 
-Pinned Lean 4.35.0 strict compilation and stock replay passed for all 32 modules. The all-owned transitive axiom gate checked 1514 declarations (1099 theorems, 96 private) and 31 required endpoints. [Receipt](verification/limsup-receipt.json) · [Exact endpoint audit](verification/TargetAudit.lean).
+Pinned Lean 4.35.0 strict compilation and stock replay passed for all 32 modules. The all-owned transitive axiom gate checked 1514 declarations (1099 theorems, 96 private) and 31 required endpoints. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json) · [Exact endpoint audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/TargetAudit.lean).
 
 Reproduce the exact scoped check from the repository root using the pinned dependencies:
 

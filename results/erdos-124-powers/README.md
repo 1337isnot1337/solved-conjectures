@@ -39,8 +39,15 @@ square of each new term is eventually at most three times the sum of the
 earlier squares plus a fixed constant. This includes Ruzsa’s doubling
 theorem and allows unbounded jumps. Under the separate bounded-gap
 assumption, a [product estimate](product.md) permits the coefficient
-to increase by $`O(1/\log n)`$. The general question remains open.
-[Sources and checks](quadratic-checks.md).
+to increase by $`O(1/\log n)`$. [Sources and checks](quadratic-checks.md).
+
+The [window theorem](window.md) proves natural density when each
+new label is at most a constant times the previous sum divided by
+its logarithm. It also allows the quadratic bound to take over at
+other steps. For a given shift, different initial sums may use
+different representations of that shift. This leads to a restriction
+on any counterexample to the [general question](https://github.com/1337isnot1337/solved-conjectures/issues/1813),
+which remains open. [Scope and checks](window-audit.md).
 
 ## How the argument works
 

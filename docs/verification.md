@@ -1,5 +1,352 @@
 # Verification
 
+[External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
+
+## Binary symmetric channel reliability
+
+Run `python3 results/bsc-reliability/check.py` for the one-bit remainder, parity-extended distance shells and stopped random walk checks. The [proof](../results/bsc-reliability/PROOF.md) establishes the exponent identity analytically. The [audit](../results/bsc-reliability/AUDIT.md) describes the scope of the checks.
+
+## Trifference and the weighted fourth moment
+
+Run `python3 -I -B results/trifference/check.py` and `python3 -I -B results/trifference/check_transfer.py`. The [projection check](../results/trifference/check.py) tests two choices of weights on 111 small codes. The [transfer check](../results/trifference/check_transfer.py) compares the two polynomial expansions and the survival normalization in 662 exact evaluations. The [proof](../results/trifference/MOMENT.md) is independent of these examples.
+
+## Hadamard conjecture: sparse cut certificates and compression
+
+[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+
+## Friedgut–Kalai Fourier entropy–influence conjecture
+
+[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+
+Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for the exact Walsh, clique and conditional projection checks. These illustrate identities used in the written proof.
+
+## EFX completion for additive goods
+
+Read the [proof](../results/efx-additive-goods/), [ordered extension](../results/efx-additive-goods/ORDER.md), [successive-groups argument](../results/efx-additive-goods/LAYERS.md) and [audit](../results/efx-additive-goods/SOURCES.md). Check the two strict champion inequalities, the equality case for the crossing parameters and the disjoint source paths. Run `python3 results/efx-additive-goods/check.py` for small exact examples, including a full-rank matrix. The general proof of the sufficient conditions is written.
+
+## Sample compression and fractional Helly order
+
+The [audit and internal review](../results/sample-compression-votes/AUDIT.md) check independence of the intersection witnesses from the unselected draws, the finite minimax step and the order of the quantifiers in the lower bound. The [proof](../results/sample-compression-votes/PROOF.md) is analytic and has no computational dependency.
+
+## Koiran’s real τ-conjecture for two products
+
+Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses only the standard library. The [script](../results/koiran-real-tau/check.py) checks a reciprocal unit-binomial example at three rational points, counts positive roots in the first two sharp examples, and checks additional products and clearing identities. See the [superlinear construction](../results/koiran-real-tau/LOWER.md), [comparable-gap theorem](../results/koiran-real-tau/COMPARABLE.md) and [divisibility-chain bound](../results/koiran-real-tau/PROOF.md). See the [audit](../results/koiran-real-tau/AUDIT.md) for scope and sources.
+
+## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
+
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+
+## Conforti–Cornuéjols replication in rank three
+
+The [proof](../results/conforti-cornuejols-rank-three/PROOF.md) is analytic. The [audit](../results/conforti-cornuejols-rank-three/AUDIT.md) checks lifting through a contraction, both endpoint capacities, parity, triangle exclusion and the dimension count. There is no numerical or Lean dependency.
+
+## Tuza’s conjecture: single-spine triangles
+
+[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+
+## Mixing profiles from a prescribed vertex of a regular expander
+
+The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md) bounds the error from clipping nonbacktracking endpoint probabilities. The [converse](../results/transitive-expander-cutoff/profile-realization.md) constructs expanders with controlled branch delays. The [internal review](../results/transitive-expander-cutoff/AUDIT.md) checks the uniform gap, passage times, limiting laws and the extra spectral hypotheses for covers. Both arguments are analytic and require no numerical verifier.
+
+## Ramsey growth, balanced colourings and stability
+
+Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
+
+## Shannon capacity and the limits of finite product tests
+
+The [review](../results/shannon-capacity/AUDIT.md) checks the [promise reduction](../results/shannon-capacity/INITIAL-POWERS.md), the [consecutive comparisons](../results/shannon-capacity/PRODUCT-TESTS.md), [binary splits](../results/shannon-capacity/ALL-SPLITS.md), [growing test orders](../results/shannon-capacity/GROWING-TESTS.md) and [finite witness bounds](../results/shannon-capacity/FINITE-CERTIFICATES.md). The capacity criterion uses a disjoint-union identity. The general converse from the research draft is excluded. The proofs require no numerical verifier.
+
+## Relay channels, initial slope and exponential converse
+
+The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support components, the divergence bound for dependent inputs and the order of limits in the rare-event construction. The [slope proof](../results/relay-initial-slope/PROOF.md) and the exponential converses with [one auxiliary](../results/relay-initial-slope/EXPONENT.md) and [two auxiliaries](../results/relay-initial-slope/TWO-AUXILIARIES.md) are analytic. The latter uses causal coupling after conditioning on correct decoding. The proofs have no computational dependency. A [second reading](https://github.com/1337isnot1337/solved-conjectures/pull/2471#issuecomment-7718431955) by another Codex worker checked all three arguments.
+
+## Five-cycle double cover conjectures: exact cubic boundary replacements
+
+[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+
+## Stanley’s pure O-sequence conjecture
+
+[Statement and proofs](../results/stanley-pure-o-sequence/) · [Cogirth and hyperplanes](../results/stanley-pure-o-sequence/cogirth-sources.md) · [Flats](../results/stanley-pure-o-sequence/flat-audit.md) · [Laminar contractions](../results/stanley-pure-o-sequence/laminar-audit.md)
+
+```sh
+python3 -B results/stanley-pure-o-sequence/check_cogirth.py
+python3 -B results/stanley-pure-o-sequence/check_hyperplane.py
+python3 -B results/stanley-pure-o-sequence/check_flat.py
+python3 -B results/stanley-pure-o-sequence/check_laminar.py
+python3 -B results/stanley-pure-o-sequence/check_half.py
+```
+
+The first two check the algebraic dimensions, degree bounds and hyperplane construction. The next two check the graded identities, divisor closure, extension and comparison under truncation. The [half-weight check](../results/stanley-pure-o-sequence/half.md#scope-and-checks) tests quotient dimensions and exterior ranks on six examples. These are finite checks of written partial theorems.
+
+## Rota’s basis conjecture: common-reference exchange distance
+
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+
+## Harary’s edge reconstruction conjecture
+
+Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
+
+## GNRS conjecture for edge sums
+
+Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic tests](../results/gnrs-edge-sums/check.py) of the centered sweep, edge shortening and particle bounds. The [written proof](../results/gnrs-edge-sums/) establishes the uniform theorem using the [cited embedding and transport results](../results/gnrs-edge-sums/audit.md).
+
+## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
+
+[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+
+## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
+
+[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+
+## Square-lattice hard-core model
+
+Read the [pressure and component proof](../results/hard-core-square/), [neighborhood theorem](../results/hard-core-square/neighborhoods.md) and [fixed-size proof](../results/hard-core-square/canonical.md). Run the following from the repository root.
+
+```sh
+python3 -I -B results/hard-core-square/check.py
+python3 -I -B results/hard-core-square/check_frames.py
+python3 -I -B results/hard-core-square/check_canonical.py
+```
+
+The scripts check component probabilities, the signs of grouped strip contributions, pinned patterns, reflected attachments, and insertion identities for two involutions. They do not establish the infinite-volume claims.
+
+## Periodic De Gregorio regularity
+
+Read the [single-zero proof](../results/de-gregorio-circle/PROOF.md) and [two-arc proof](../results/de-gregorio-circle/ARCS.md) with the [source and sign checks](../results/de-gregorio-circle/AUDIT.md). Check the pressure coefficient after the time change, the mixed terms for signed tails, and the arc correction on either side of the upward transition. Neither written argument relies on computation.
+
+## Local stability of the Gaussian tetrahedron
+
+Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational estimates and finite identities. The [audit](../results/standard-simplex/AUDIT.md) separates those checks from the [analytic proof](../results/standard-simplex/TETRAHEDRAL_STABILITY.md). The analytic proof and [voting transfer](../results/standard-simplex/FOUR_VOTE.md) are local results with an [internal mathematical review](https://github.com/1337isnot1337/solved-conjectures/pull/2475#issuecomment-7718462879) and no external refereeing or Lean verification.
+
+## Frankl’s conjecture: conditional occupancy along induced paths
+
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+
+## Stanley’s tree-isomorphism conjecture: joint core reconstruction
+
+[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+
+## Ryser’s Latin square conjecture
+
+For the [many-character obstruction](../results/ryser-latin-square/) run the following component checks from the repository root.
+
+```sh
+python3 -I -B -O results/ryser-latin-square/check_many.py
+python3 -I -B -O results/ryser-latin-square/check_phases.py
+python3 -I -B -O results/ryser-latin-square/check_mixing.py
+python3 -I -B -O results/ryser-latin-square/check_resilience.py
+```
+
+These check integer reserves, group block counts, phase averages, walk identities and switches. The [audit](../results/ryser-latin-square/many-audit.md) gives the limits of these tests. The proof is written and the conjecture remains open.
+
+## Erdős Matching Conjecture: matroid basis families
+
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. The unrestricted conjecture remains open. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. No external refereeing or Lean verification. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+
+```sh
+python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_covers.py
+python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
+```
+
+## Alon–Tarsi conjecture: fixed autotopism strata
+
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+
+## Kelly–Ulam reconstruction conjecture: non-main spectral width
+
+[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+
+## Linear arboricity conjecture: anchored independent blow-ups
+
+[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+
+## Berge’s strong path-partition conjecture: directed cographs
+
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+
+## Linial’s path-partition conjecture: joins and substitutions
+
+[Proofs and audit](../results/linial-path-partition-join-closure/README.md). Exact bidirected joins and packing profiles; directed cographs and profile-based module replacement. Restricted partial proofs only, with direct written audit and no independent review or formalization.
+
+## Gallai’s path decomposition conjecture: signed endpoint absorption
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
+
+## Loebl–Komlós–Sós conjecture: high-degree cores
+
+[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+
+## Gallai’s path decomposition conjecture: uniform independent blow-ups
+
+[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
+
+## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
+
+[Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
+
+[Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
+
+[Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
+
+## Strict illumination from a nearly cubical projection
+
+[Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). Check the steep directions at collapsed fibers, the largest endpoint slope including the infinite case, the perturbation at each tied neighbor and the two opposite supporting planes. Reverse both edge and height before comparing slopes. The stability step uses compactness and the near-cube theorem of Livshyts and Tikhomirov. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2469#issuecomment-7718418283) checked the projection argument.
+
+## Illumination conjecture: mixed smooth products
+
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. Direct written self-audit only.
+
+[Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Check fractional slicing and rounding, Hausdorff stability, and the odd-dimensional fixed-angle obstruction. Direct written self-audit only.
+
+## Gyárfás–Lehel tree packing conjecture: nested-label recognition
+
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
+
+[Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
+
+## Woodall’s conjecture: balanced single-sink interfaces
+
+[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). Check cuts after capping, equality of incoming and outgoing cap color sets, and removal of the port sink from a missing-color shore. Direct written self-audit only.
+
+## Cereceda’s conjecture: weighted recoloring fibers
+
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.
+
+[Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Check separate endpoint compressions, fixed token counts, global spare reconciliation, and strict chromatic decrease. Direct written self-audit only.
+
+## Vizing’s domination conjecture: representative-cross projections
+
+[Written proof and audit](../results/vizing-representative-projections/PROOF.md). Check witness retention, macro-cell occupancies, binary sign conditions, and the explicit Aliabadi–Krop 2/3 premise. No independent review.
+
+## Reed’s ω, Δ, χ conjecture: substitution surplus
+
+[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
+
+## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
+
+[Written proof and audit](../results/lovasz-alternating-endpoint-lifts/PROOF.md). Check semiregular path lifting, color-preserving subgroup splices, index-two path transfer, and the cyclic controller obstruction. No computation or independent review. The [voltage interface criterion](../results/lovasz-alternating-endpoint-lifts/VOLTAGE-INTERFACE-CAPACITY.md) gives the exact slot budget for merging a fixed abelian quotient-cycle lift by stock switches. The [two-stage lift](../results/lovasz-alternating-endpoint-lifts/TWO-STAGE-LIFT.md) uses repeated interfaces to repair zero voltage after passing to the subgroup of shared directions. The [odd-controller obstruction](../results/lovasz-alternating-endpoint-lifts/ODD-CONTROLLER-OBSTRUCTION.md) gives infinite Hamiltonian vertex-transitive families where the all-spoke path or monotone stock-switch method fails. The [one-cut phase criterion](../results/lovasz-alternating-endpoint-lifts/ONE-CUT-PHASE-PATH.md) supplies a separate path strategy and characterizes exactly when it can use a fixed stock 2-factor. For the [large neighbor orbit theorem](../results/lovasz-alternating-endpoint-lifts/LARGE-SUBORBITS.md), check the thin tree cut bound on the double cover, the affine matchings, the conditional switching count and the two-sided allocations. See the [author audit](../results/lovasz-alternating-endpoint-lifts/SUBORBIT-AUDIT.md).
+
+## Square-lattice connective constant
+
+[Box proof](../results/square-lattice-saw/) · [Locality](../results/square-lattice-saw/LOCALITY.md) · [Sources and audit](../results/square-lattice-saw/SOURCES.md)
+
+Run `python3 -I -B results/square-lattice-saw/check.py` to check perpendicular gluing, random grid cuts and the first lower endpoint by exact enumeration. The all-width inequalities use the written argument. The exact value remains open.
+
+## Aharoni–Berger conjecture: two-pattern cycle blocks
+
+[Written proof and audit](../results/aharoni-berger-cycle-blocks/PROOF.md). Check the leaf deletion invariant, local one-spare packing, the residual capacitated Hall inequality, and the attribution to Ma et al. for the all-present perfect-block case. No computation or independent review. The [one-hole theorem](../results/aharoni-berger-cycle-blocks/ONE-HOLE-PATTERNS.md) allows a missing edge in each offered alternating pattern. The [cactus-pivot theorem](../results/aharoni-berger-cycle-blocks/CACTUS-PIVOT-BUDGETS.md) handles arbitrary cycle slices under explicit loss budgets, and the [feedback-edge certificate](../results/aharoni-berger-cycle-blocks/FEEDBACK-THREAT-MATCHINGS.md) applies to general supports but fails on a positive dense family. [Certificate recognition](../results/aharoni-berger-cycle-blocks/PIVOT-RECOGNITION.md) is NP-complete on disjoint 6-cycles and reduces to 2-SAT on disjoint 4-cycles. The [modular Hall reduction](../results/aharoni-berger-cycle-blocks/MODULAR-NEAR-PERFECT.md) assembles verified near-perfect local packings across arbitrarily many cycle blocks.
+
+## Rota’s basis conjecture: prescribed blocks
+
+The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. No computational verification or independent review. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+
+## Signed sets with heterogeneous and biased labels
+
+[Support-dependent modal labels](../results/borg-signed-set-strictness/SUPPORT-DEPENDENT-MODES.md) extend strictness, and the [higher-intersection template theorem](../results/borg-signed-set-strictness/HIGHER-INTERSECTION-TEMPLATES.md) treats only one complete-intersection trace template at a time. Both supplements are written only.
+
+See the [priority correction](../results/borg-signed-set-strictness/AUDIT.md) for the common alphabet. In the [heterogeneous extension](../results/borg-signed-set-strictness/HETEROGENEOUS.md), check the order inside each block when exchanging the blocks. For [biased labels](../results/borg-signed-set-strictness/WEIGHTED-PRODUCT-LABELS.md), check the one-half cap and the equality conditions when reversing a compression.
+
+### Chvátal outerplanar support
+
+[Written proof](../results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) and [replay](../results/chvatal-toughness/check_outerplanar_support.py) (244 literal tests) distinguish outerplanar support from outerplanarity of the original graph. No resolution or independent review.
+
+### Chvátal outerplanar support
+
+[Written proof](../results/chvatal-toughness/OUTERPLANAR-SUPPORT.md) and [replay](../results/chvatal-toughness/check_outerplanar_support.py) (244 literal tests) distinguish outerplanar support from outerplanarity of the original graph. No resolution or independent review.
+
+### Chvátal bounded-rank separators
+
+[Rank-two proof](../results/chvatal-toughness/BOUNDED-QUOTIENT-TREES.md) and [replay](../results/chvatal-toughness/check_bounded_quotient.py) (432 cut comparisons, 78 positive lifts) verify the quotient cut model. [Bounded-rank proof](../results/chvatal-toughness/BOUNDED-RANK.md) and [replay](../results/chvatal-toughness/check_bounded_rank.py) cover 280 label checks and 180 split-cut inequalities. These are written restricted results, with no independent review.
+
+### Chvátal pruned expander cores
+
+The [finite replay](../results/chvatal-toughness/check_pruned_expander_core.py) checks deficit and switches; a [second replay](../results/chvatal-toughness/check_clique_boundary_compression.py) checks exact outside-boundary counts and torso cuts. Neither substitutes for the written arguments.
+
+### Chvátal physical receivers and universal cores
+
+[Dense receiver proof](../results/chvatal-toughness/DENSE-RECEIVERS.md) and [exact replay](../results/chvatal-toughness/check_dense_receivers.py) cover 900 prescribed covers, 585 noncomplete. [Universal core proof](../results/chvatal-toughness/UNIVERSAL-CORE.md) gives a separate rank-free sufficient condition. Direct written self-audit only.
+
+### Chvátal simultaneous sparse cores
+
+The [finite replay](../results/chvatal-toughness/check_simultaneous_sparse_cores.py) checks torso cuts, repeated ports and the independent-start accounting. It does not replace the linkage or expander arguments.
+
+### Chvátal flexible excursions and matched blocks
+
+The [excursion replay](../results/chvatal-toughness/check_flexible_excursion_routing.py) checks the adaptive budget and cyclic reassembly. The [cover replay](../results/chvatal-toughness/check_matched_expander_blocks.py) checks cut repair and conflict explosions. Neither replaces the written proofs.
+
+### Chvátal separator signature circuits
+
+The [literal replay](../results/chvatal-toughness/check_separator_signature_circuits.py) checks exact signature decisions, matching bundles, rainbow reserves, and universal-port degrees. It supplements the written proof.
+
+### Chvátal independent and tight cuts
+
+Run python3 with the [independent-cut replay](../results/chvatal-toughness/check_independent_cut.py) to compare 2,550 separator-cut and partition models and 800 literal Hamilton-cycle and Euler-quotient models. The [written independent-cut proof](../results/chvatal-toughness/INDEPENDENT-CUT-HYPERTREES.md) uses the Frank–Király–Kriesell packing theorem and Hall's theorem; neither the replay nor the [written suppression obstruction](../results/chvatal-toughness/TIGHT-CUT-SUPPRESSION.md) resolves the unrestricted conjecture.
+
+
+## Integral separator stitching
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-ATTACHMENTS.md) compares a min-cut with the real vertex cut and uses matching-preserving closure. Run `python3 -B results/chvatal-toughness/check_separator_attachments.py` for 1,600 direct assignment comparisons. The [written rotation audit](../results/chvatal-toughness/ROTATION-MATCHING-CLOSURE.md) checks immutable initial path edges and slot accounting separately. Run `python3 -B results/chvatal-toughness/check_rotation_matching.py` for the 500-graph, 737-state replay. No independent review or Lean verification.
+
+## Chvátal port substitution
+
+[Written proof and audit](../results/chvatal-toughness/PROOF.md). Replay with `python3 -B results/chvatal-toughness/check_port_substitution.py` to compare 645 exact cut classifications. Check separately the isolated-index contribution and the Euler-circuit lifting proof. The [Hall padding supplement](../results/chvatal-toughness/HALL-PADDING.md) checks prescribed visit counts; run `python3 -B results/chvatal-toughness/check_hall_padding.py`. The [split-graph exact-walk proof](../results/chvatal-toughness/EXACT-SPLIT-WALKS.md) has a separate replay `python3 -B results/chvatal-toughness/check_exact_spider.py`. [Tree completion](../results/chvatal-toughness/TUTTE-PADDING.md) uses a projected Tutte criterion; run `python3 -B results/chvatal-toughness/check_tutte_padding.py` for 5,721 direct clone-matching comparisons. No independent review or Lean verification.
+
+## 1/3–2/3 conjecture: comparison windows
+
+[Written proof and audit](../results/one-third-two-thirds/PROOF.md). Check the ideal-order reset injection, the forward and backward coupling margins, the local description of feasible boundary ideals, and the finite-state characterization. For the [rank-one refinement](../results/one-third-two-thirds/RANK-ONE-BOUNDARY.md), check the product count over nested ideals. For the [one-sided limit](../results/one-third-two-thirds/ONE-SIDED-LIMIT.md), check the uniform backward comparison and connected-prefix extraction. For the [chain-star criterion](../results/one-third-two-thirds/CHAIN-STAR-SEAM.md), check the exact prefix insertion count and the discrete crossing-probability sweep. In the [golden upgrade](../results/one-third-two-thirds/GOLDEN-CHAIN-STAR.md), check the adaptive branch masses. In the [seam-chain theorem](../results/one-third-two-thirds/SEAM-CHAINS.md), check the bridge orientation, transfer weights, and disjoint swap bijection. Check the [two-chain transfer](../results/one-third-two-thirds/TWO-CHAIN-INTERFACE.md) by its exposed prefix and suffix count, the [association theorem](../results/one-third-two-thirds/INTERFACE-FKG.md) by the lattice weight identity, and the [crossing obstruction](../results/one-third-two-thirds/CROSSING-OBSTRUCTION.md) by its five exact weighted orders. Supplemental finite replay is linked, not a premise. No computation is a premise and no independent review or Lean formalization is claimed. Check the [threshold tests](../results/one-third-two-thirds/INTERFACE-THRESHOLD-GOLD.md) by the branch masses, weighted swap, and exposed-chain sweep. The [survival-weighted sweep](../results/one-third-two-thirds/SURVIVAL-WEIGHTED-SWEEP.md) bounds late jumps, the [exact reinsertion count](../results/one-third-two-thirds/INTERFACE-EXACT-JUMP.md) gives a two-sided test, and [survival log-concavity](../results/one-third-two-thirds/SURVIVAL-LOG-CONCAVITY.md) constrains realizable weights. A [rank sweep](../results/one-third-two-thirds/INTERFACE-RANK-SWEEP.md) bounds the pooled no-crossing tail.
+
+[One-deletion final planar audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) checks all four-interleaver virtual face words and the forced short extensions.
+## List Edge-Coloring: balanced kernel-orientation barrier
+
+[Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
+
+## Hajós cycle decomposition: routed even cuts
+
+[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, the hub cut capacity, and disjointness of all insertions in one cycle. No independent review or Lean formalization.
+
+## Tutte 3-flow terminal pairing and residual cuts
+
+[Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, the low-support and acyclic-incidence algorithms, and the girth obstruction. Direct self-audit only; no independent review or Lean verification. The [hardness boundary](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) applies only to the fixed-routing problem, even when a general 3-flow is given.
+
+## Berge–Fulkerson parity-switch forests
+
+[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
+
+[Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
+
+## Tuza's shared-edge interface criterion
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.
+
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
+## Caccetta–Häggkvist deficient-vertex equality
+
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md) and [cyclic-core supplement](../results/caccetta-haggkvist/CYCLE-CORES.md). Check the weighted second-neighborhood equalities, the source-cycle weight sum and the degree count around a putative four-vertex support. Direct written self-audit only; no independent review or Lean formalization.
+
+[Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). Check the orbit lift, Kneser quotient and period saturation, integer lap bound, and projection. No independent mathematical review.
+
+[Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Check product periods, exact nonnormal coset return lifting, and the equality defect identity. Direct written self-audit only.
+
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
+
+[Marked simple planar brace exclusion](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-FOUR-DECAGONS.md) is a self-audited written partial. Its proof uses the face-incidence and perimeter constraints; no independent review or Lean verification is claimed.
+
+
+[Marked tight-leaf and triple exclusions](../results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-CLEAN-TIGHT-LEAVES.md) is written, with the explicit cap and matching transfer arguments. No independent review or Lean verification is claimed.
+
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
@@ -25,6 +372,8 @@ python3 results/erdos-ruzsa-prime-covers/check_missing.py
 The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples.
 
 ## Holroyd–Talbot and unanchored double partitions
+
+The [near-extremal obstruction](../results/holroyd-talbot/NEAR-EXTREMAL-TRACE-OBSTRUCTION.md) and [recognition theorem](../results/holroyd-talbot/TRACE-RECOGNITION.md) delimit the independent-trace hypothesis. The [signed-lift equality theorem](../results/holroyd-talbot/SIGNED-LIFT-RIGIDITY.md) classifies maximizers when the unsigned base is EKR. Check the four witnesses, exact exclusions, literal choices, and the antipodal projection argument. No computation is a premise.
 
 The [audit](../results/holroyd-talbot/trace-review.md) describes the finite tests of the cyclic inequalities, exact available sets, balanced profiles and separator merges. Run both scripts with Python 3.12 from the repository root.
 
@@ -96,8 +445,12 @@ d=results/erdos-tuza-rainbow-triangles
 python3 "$d/connected_palette_orbits.py"
 python3 "$d/verify_star_leaf_A.py"
 python3 "$d/verify_five_palette_certificate.py"
+curl -fsSL -o /tmp/erdos-tuza-six-weights.tar.gz \
+  https://github.com/1337isnot1337/solved-conjectures/releases/download/repo-archives-2026-12-15/erdos-tuza-six-weights.tar.gz
+echo "898fd531cb21b2acc1bd2083d312a45bc72d13db7b0c1b2278a5950a7cd8a96c  /tmp/erdos-tuza-six-weights.tar.gz" | sha256sum -c -
+tar -xzf /tmp/erdos-tuza-six-weights.tar.gz -C /tmp
 c++ -O2 -std=c++17 "$d/check_six.cpp" -o /tmp/check-erdos-tuza-six
-/tmp/check-erdos-tuza-six < "$d/six-weights.txt"
+/tmp/check-erdos-tuza-six < "/tmp/$d/six-weights.txt"
 ```
 
 Expect four link-family orbits. The four-point minimum is 16. The five-point minimum is 72 for the original family and the penalty is 699,516 per triangle of one extra palette. The six-point checker covers 3,329,856 labeled roots and checks 3,901,025 extensions of their representatives. See the [verification receipt](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) for scope and counts.
@@ -363,6 +716,8 @@ Run `python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py` from the repos
 
 Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py` from the repository root (requires Python 3.12+). It verifies all five exact Padé Taylor identities, Rickert integrality/determinant/contour bounds ($`k = 1, \dots, 8`$), certified 80-digit `Decimal` ratio and window-overlap bounds, Zone 2 Pell-divisibility constants and exact integer elimination of $`(6, 21)`$, all 14 small-$`l`$ tuples (489 candidate pairs from raw triangularity), and 2,821 pairs across 42 primes. [Proof](../results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review](../results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md)
 
+Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/check_inert.py` for the [composite supplement](../results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md). It checks 583 pairs at small indices, 540 separated index bounds and 13 consecutive cases, using only integers and rational numbers.
+
 ## Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
 
 Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It certifies exact rational primal/Farkas convex-hull lattice membership on small graphs, independently interpolates the full degree-$`d`$ Ehrhart polynomials of all six headline counterexamples through $`t = d + 4`$, checks $`[t^1]E \lt 0`$ in exact rational arithmetic for all $`14 \le a \le 160`$ and $`15 \le a \le 180`$, and certifies the pure-rational monotonic tail bounds at $`a = 160, 180`$. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md)
@@ -370,6 +725,26 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 ## Parashar’s regular constituent conjecture
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
+
+## Erdős’s barrier heights for prime factors and divisors
+
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md)
+
+## Friman–Nivasch’s Grundy-value-three gap question for i-Mark
+
+Run `python3 -I -B results/imark-grundy-three-gap/check_imark_gap.py` from the repository root (requires python-sat; CI uses 1.9.dev27). It checks the gap directly for every position below 3,888, verifies the SHA-256 of the [thirteen window certificates](../results/imark-grundy-three-gap/imark_windows.json) and decides each with CaDiCaL, then computes the first 147,707,821 values to confirm that the gap 240 is attained. It takes about a minute; `--skip-sharp` omits the last computation. [Proof](../results/imark-grundy-three-gap/PROOF.md) · [Audit](../results/imark-grundy-three-gap/AUDIT.md)
+
+## Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question
+
+Run `python3 -I -B results/cyclic-additive-steiner-511/check_steiner_511.py` from the repository root. It uses only the standard library and runs in under a second. It builds the 6,205 blocks from the twelve base blocks and the 73 cosets of the subgroup of order 7, then checks the difference family, that every block sums to zero, that each of the 130,305 pairs of points lies in exactly one block, and that multiplication by a primitive element and squaring preserve the blocks. [Proof](../results/cyclic-additive-steiner-511/PROOF.md) · [Audit](../results/cyclic-additive-steiner-511/AUDIT.md)
+
+## van Doorn–Monticone–Nathanson’s signed three-stamp problem, h ≡ 59 (mod 60)
+
+Run `python3 -I -B results/signed-three-stamp-exceptional-class/check_signed_stamps.py` from the repository root. It uses only the standard library and runs in about a second. It compares the interval criterion with direct sumsets on 5,236 small triples, recomputes the maximum range and every extremal set for h = 60k − 1 (k = 1, …, 14 by full search, and k = 22, 77 and 154 by a band search), and confirms the extremal sets for h = 59, 419 and 839 from their sumsets. The theorem for every k is the [written proof](../results/signed-three-stamp-exceptional-class/PROOF.md). [Audit](../results/signed-three-stamp-exceptional-class/AUDIT.md)
+
+## Larsson–Saha–Yokoo’s Figure 17 question
+
+The Lean module [`LSYFigure17.lean`](../lean/Conjectures/LSYFigure17.lean) proves the answer on the whole board and is part of the `scripts/verify_lean.sh` package gate. For an independent finite cross-check, run `python3 -I -B results/lsy-figure-17-arithmetic-additive/check_figure_17.py` from the repository root. For a = 1, 2 and 3 it compares brute-force Sprague–Grundy values on a 240 × 480 box with the closed formula. For a = 1 it also runs the Figure 17 colouring rules from their seeds and checks that they give exactly the 31,592 losing positions. Pass a width as the argument for a larger box. [Proof](../results/lsy-figure-17-arithmetic-additive/PROOF.md) · [Audit](../results/lsy-figure-17-arithmetic-additive/AUDIT.md)
 
 ## Dukes’s step-two inversion conjecture
 
@@ -442,7 +817,7 @@ The [two coefficient estimates](../results/sokal-boros-moll/) have written proof
 
 ## Jin–Nebel’s unimodality conjecture
 
-The scoped Lean gate rebuilds the sixty-four modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. The kernel-evaluated finite certificates are sharded across independent modules under `CertRun/` and `KernelCert/` so every module stays within `-M8192` (peaking at about 7.3 GB). [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json)
+The scoped Lean gate rebuilds the sixty-four modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. The kernel-evaluated finite certificates are sharded across independent modules under `CertRun/` and `KernelCert/` so every module stays within `-M8192` (peaking at about 7.3 GB). [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/receipt.json)
 
 ```sh
 python3 scripts/verify_lean_target.py \
@@ -455,7 +830,7 @@ python3 scripts/verify_lean_target.py \
 
 ## Bressoud–Goulden’s unimodality conjecture
 
-The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json)
+The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/receipt.json)
 
 ```sh
 python3 scripts/verify_lean_target.py \
@@ -506,7 +881,7 @@ operations. The moment calculation needs several GiB of memory.
 
 ## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 
-The scoped Lean gate rebuilds the nine modules under `Conjectures.FuTangHanZengGamma` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](../results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](../results/fu-tang-han-zeng-gamma/verification/receipt.json)
+The scoped Lean gate rebuilds the nine modules under `Conjectures.FuTangHanZengGamma` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](../results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/fu-tang-han-zeng-gamma/verification/receipt.json)
 
 ```sh
 python3 scripts/verify_lean_target.py \
@@ -526,7 +901,9 @@ For the [line and sphere applications](../results/gyarfas-sumner-set-defined/alg
 
 Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs.
 
-For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PROOF.md), see the [path audit](../results/gyarfas-sumner-set-defined/hasse/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/hasse/check.py` to check 2,233 incidence patterns and 167 possible step patterns. All five scripts use the standard library with assertions enabled. The proofs for unrestricted sizes are written.
+For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PROOF.md), see the [path audit](../results/gyarfas-sumner-set-defined/hasse/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/hasse/check.py` to check 2,233 incidence patterns and 167 possible step patterns. These five scripts use the standard library with assertions enabled.
+
+For the [full comb and caterpillar results](../results/gyarfas-sumner-set-defined/combs/README.md), run `python3 -I -B -O results/gyarfas-sumner-set-defined/combs/check.py`. It tests the fork switch, exceptional paths with repeated labels and the union comparisons. The two-sided induction and the arguments for unrestricted sizes are written.
 
 ## Erdős’s triangle degree-sum problem
 
@@ -832,6 +1209,10 @@ For the first explicit bound run `python3 -I -B results/erdos-616-local-transver
 
 Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
 
+## Erdős similarity for two summands
+
+Run `python3 -I -B -O results/erdos-120-similarity/check_sumsets.py`. The [audit](../results/erdos-120-similarity/AUDIT.md) explains the exact phase, interval and probability checks. The [two-summand theorem](../results/erdos-120-similarity/SUMSETS.md) is a written partial result.
+
 ## Growing totals in two harmonic intervals
 
 Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python 3.12. The [audit](../results/erdos-288-harmonic-intervals/audit.md) lists the exact rational examples for the inverse expansions, pivots, Taylor orders and derivative ranks. The [uniform separation estimate](../results/erdos-288-harmonic-intervals/proof.md) is a written argument.
@@ -840,7 +1221,7 @@ Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python
 
 Read the [written proofs](../results/erdos-124-powers/) and [source and proof checks](../results/erdos-124-powers/density-audit.md). Run `python3 results/erdos-124-powers/check_paths.py` to check the index arithmetic on 481,738 far and 107,918 nearby crossing pairs. The general translation bound and the limiting assertions are analytic.
 
-For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). They use the same finite-prefix lemma and require no computation.
+For the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). For the [window theorem](../results/erdos-124-powers/window.md), check the [deletion and averaging argument](../results/erdos-124-powers/window-audit.md). These proofs use the same finite-prefix lemma and require no computation.
 
 ## Overlap-one permutation packings
 
@@ -980,6 +1361,10 @@ Run `python3 results/gyires-rank-two/centered/check.py` for the [spectral theore
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
+For [triangle density stability](../results/bec-matched-triangle-factors/TRIANGLE-STABILITY.md), run `python3 results/bec-matched-triangle-factors/check_triangle_stability.py`. This checks exact conditional probabilities, fixing marginals and prohibition counts on two small graphs. The [audit](../results/bec-matched-triangle-factors/AUDIT.md#triangle-density-stability) describes the written argument for arbitrary degree growth and its limits.
+
+For the [linear colour-pool theorem](../results/bec-matched-triangle-factors/COLOUR-POOLS.md), run `python3 results/bec-matched-triangle-factors/check_pools.py`. This checks finite boundary cases of the remainder transfer and the simultaneous Hall step. The general proof is written, with direct self-audit only and no independent review or Lean formalization.
+
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization. [Robust common-neighborhood packing](../results/bec-matched-triangle-factors/ROBUST-COMMON-NEIGHBORHOOD-PACKING.md) proves exact degree-product packing under robust cut hypotheses. The [pair-only theorem](../results/bec-matched-triangle-factors/PAIR-ONLY-ROBUST-CUT-PACKING.md) weakens those hypotheses, and [the lower-pair theorem](../results/bec-matched-triangle-factors/LOWER-PAIR-CUT-PACKING.md) removes all triple assumptions. [Two-hit expansion](../results/bec-matched-triangle-factors/BALANCED-TWO-HIT-PACKING.md) gives an exact-product theorem for balanced growing degrees in its host class; the [follow-on](../results/bec-matched-triangle-factors/TWO-HIT-PACKING-NO-CLUSTERING.md) removes its local clustering assumption. [The component theorem](../results/bec-matched-triangle-factors/SEPARATE-EXPANDING-COMPONENTS.md) covers unions of locally expanding targets; [the interface theorem](../results/bec-matched-triangle-factors/EXPANDING-BLOCKS-SPARSE-INTERFACES.md) permits sparse arbitrary connections and [dense islands](../results/bec-matched-triangle-factors/DENSE-ISLANDS-EXPANDING-CORE.md) can be prepacked by independent classes; [spectral interfaces](../results/bec-matched-triangle-factors/SPECTRAL-INTERFACES.md) allow larger cut-controlled links; [fixed relative degree](../results/bec-matched-triangle-factors/FIXED-RELATIVE-DEGREE-INTERFACES.md) permits interfaces of order b under regularity and a spectral bound. [Irregular interfaces](../results/bec-matched-triangle-factors/IRREGULAR-INTERFACES.md) use large-cut discrepancy and explicit degree budgets; the [growing-block theorem](../results/bec-matched-triangle-factors/GROWING-IRREGULAR-BLOCKS.md) permits a growing number of parts. Unrestricted BEC remains open. The [spectral-host theorem](../results/bec-matched-triangle-factors/EXACT-SPECTRAL-HOSTS.md) proves exact-product packing against every capped source under its centered norm and degree hypotheses, without the lower expansion tests. The [upper-cut extension](../results/bec-matched-triangle-factors/UPPER-CUT-HOSTS.md) admits larger localized defects. The verification is a direct written self-audit only. [Two-sided incidence grids](../results/bec-matched-triangle-factors/TWO-SIDED-SPARSE-INTERFACES.md) pack sparse-interface partitions, with [oriented doubles](../results/bec-matched-triangle-factors/ORIENTED-DOUBLE-SLOTS.md) for overfull pieces. [Robust asymptotic list packing](../results/bec-matched-triangle-factors/ASYMPTOTIC-LIST-PACKING.md) gives an exact-product transfer with a fixed residual target degree gap and no cut condition. [Exceptional neighborhoods](../results/bec-matched-triangle-factors/EXCEPTIONAL-NEIGHBORHOODS.md) and [island prepacking](../results/bec-matched-triangle-factors/ISLAND-PREPACKING.md) extend the upper-cut method under the stated structural hypotheses. [Locally sparse inputs](../results/bec-matched-triangle-factors/LOCALLY-SPARSE-INPUTS.md) give exact packing without cut hypotheses on either graph, using [uniform forbidden boards](../results/bec-matched-triangle-factors/UNIFORM-FORBIDDEN-BOARD.md) for completion. A [fixed product gain](../results/bec-matched-triangle-factors/LOCALLY-SPARSE-PRODUCT-GAIN.md) is also possible under the local hypothesis. [Mixed signed grids](../results/bec-matched-triangle-factors/MIXED-NEUTRAL-GRIDS.md) also permit underfull and overfull pieces together; the [surplus-flow version](../results/bec-matched-triangle-factors/MIXED-SURPLUS-GRIDS.md) requires no neutral parts under its stated bound. The [bounded-deviation corollary](../results/bec-matched-triangle-factors/BOUNDED-DEVIATION-GRIDS.md) requires no sign-pattern condition. [Forced-carrier routing](../results/bec-matched-triangle-factors/SIGN-FREE-FORCED-CARRIERS.md) uses only the mandatory pairs under a load-sensitive exterior bound. [Later carrier refinements](../results/bec-matched-triangle-factors/README.md#beyond-the-original-carrier-bounds) strengthen the exterior and deviation regimes. [Joint routing](../results/bec-matched-triangle-factors/JOINT-ROUTING-LINEAR-PROFILES.md) permits arbitrary linear deviation profiles under the stated exterior bounds. [Grid-count extensions](../results/bec-matched-triangle-factors/README.md#grid-count-offsets) treat both oversized and undersized base grids under their respective capacity tests. [Mixed-axis and local-recognition results](../results/bec-matched-triangle-factors/README.md#mixed-axes-and-recognizable-partitions) address the orientation-capacity test and how to extract pieces from neighborhood hypotheses. [Recognition extensions](../results/bec-matched-triangle-factors/README.md#low-degree-and-bounded-error-recognition) address low-degree remainders and bounded arithmetic errors. [Cap-ratio-free recognition](../results/bec-matched-triangle-factors/README.md#cap-ratio-free-recognition-and-growing-error) includes rapidly disparate caps and growing bounded errors. [Moderate-degree recognition](../results/bec-matched-triangle-factors/MODERATE-DEGREE-NEAR-CLIQUES.md) avoids a supplied partition for another structured class. [Half-cap recognition](../results/bec-matched-triangle-factors/HALF-CAP-NEIGHBORHOOD-DEFECT.md) removes the degree gap and moderate-degree fractions below the half-cap neighborhood defect. [Hybrid grids](../results/bec-matched-triangle-factors/HYBRID-SURPLUS-PARTS.md) allow unequal structural regimes on the two sides. [High-defect clique control](../results/bec-matched-triangle-factors/HALF-CAP-BAD-CLIQUE-NUMBER.md) allows exceptions to the half-cap bound when their induced clique number is small. [Sharp pivot oversize](../results/bec-matched-triangle-factors/SHARP-PIVOT-OVERSIZE.md) proves the best size limit and a spare complement pair in each oversized piece. [Asymmetric pivot packing](../results/bec-matched-triangle-factors/HYBRID-PIVOT-OVERSIZE.md) handles a moderate-degree population on one side and bounded near-regular errors on the other. [Directional pin balancing](../results/bec-matched-triangle-factors/DIRECTIONAL-PIN-BALANCING.md) removes the source defect-coefficient limit using the earlier pieces' forward cuts. [Sublinear moderate populations](../results/bec-matched-triangle-factors/RESEARCH-CHRONOLOGY.md) include a cap-scale asymmetric theorem and a two-sided threshold tradeoff. The [blue-buffer proof](../results/bec-matched-triangle-factors/UNIFORM-RED-RESERVE.md) adds random reserves and deterministic local switches. The [mixed-interior buffer proof](../results/bec-matched-triangle-factors/MIXED-BUFFER-INTERIORS.md) also bounds permutation events with both pins in one block. The [dense buffer proof](../results/bec-matched-triangle-factors/CONCENTRATED-BUFFER-INTERFACES.md) adds a two-stage equitable coloring and a lopsided local lemma for core and buffer conflicts. The [filler pruning proofs](../results/bec-matched-triangle-factors/PREBOOKED-LAYOUT-PRUNING.md) extend the booked-clique model, with no change to verification status.
 
 The [overlap proof](../results/bec-matched-triangle-factors/COMPATIBLE-PAIR-OVERLAP-RESERVE.md) counts disjoint two-hit events. The [audit](../results/bec-matched-triangle-factors/AUDIT.md#compatible-pair-overlap-reserve) checks the thinning rule and the scope of the concentration bounds.
@@ -991,6 +1376,10 @@ The [hard placement-list supplement](../results/bec-matched-triangle-factors/CYC
 ## Xie–Xu for two successive matroid quotients
 
 Run `python3 -I -B results/xie-xu-matroid-quotients/check.py`. This checks the [two linear inequalities](../results/xie-xu-matroid-quotients/proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../results/xie-xu-matroid-quotients/audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+## Ryser–Brualdi–Stein near-transversals
+
+The [written proofs](../results/ryser-brualdi-stein/) give a block transfer theorem and exact lift counts. The [Hamiltonian lift](../results/ryser-brualdi-stein/CYCLES.md) uses four explicit binary cycles, each checked for bijectivity of the two sum maps. Run [the finite controls](../results/ryser-brualdi-stein/check.py) with `python3 -I -B results/ryser-brualdi-stein/check.py`. The [audit](../results/ryser-brualdi-stein/AUDIT.md) records their scope and the limitations of the argument.
 
 ## Rainbow four-cycles in typical Latin squares
 
@@ -1143,6 +1532,10 @@ python3 check_window.py
 
 They cover the counting inequalities, clique search, integer evaluations, constructions, saturation and twin classes. See the [test scope and source review](../results/tyomkyn-uzzell-tradeoff/REVIEW.md). The general integer problem remains open.
 
+## Abelian planar difference sets
+
+Run `python3 -I -B results/abelian-planar-difference-sets/check_rank.py` and `python3 -I -B results/abelian-planar-difference-sets/check_counting.py` to check affine supports, cubic coefficients, divisor identities and exponents. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) distinguishes these bounded checks from the written proofs.
+
 ## Erdős’s problem on perfect difference sets
 
 Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
@@ -1187,7 +1580,7 @@ Run `python3 results/erdos-1192-quadratic-energy/check_algebra.py` to compare si
 
 ## Szymanski’s hypercube routing conjecture
 
-Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md).
+Run `python3 -I -B results/szymanski-almost-all/verify.py` to check fractional loads, drift compensation, overlap counts and exponents as detailed in the [audit](../results/szymanski-almost-all/REVIEW.md). The asymptotic weighted bound follows from the [written proof](../results/szymanski-almost-all/PROOF.md). The [endpoint-switch note](../results/szymanski-almost-all/ENDPOINT-SWITCH.md) includes the port reconstruction, factorial estimates and exact 2-SAT comparisons. The [residual rematching proof](../results/szymanski-almost-all/RESIDUAL-REMATCHING.md) uses Euler circuit insertion and a spanning forest, with no computational premise. Check the forest-component invariant and the adjacent-setting successor exchange; neither has independent review or Lean verification. For the [exchange-distance example](../results/szymanski-almost-all/EXCHANGE-DISTORTION.md), check the four-switch obstruction and the single-bridge Cartesian-product rule. The proof of the unbounded family does not rely on finite search. The [antipodal repair note](../results/szymanski-almost-all/ANTIPODAL-REPAIR.md) checks the local cyclic splice and the tree-cut pattern count in writing, with explicit finite route and coordinate-order checks linked separately. For the [four-start theorem](../results/szymanski-almost-all/FOUR-START.md), run `python3 -I -B results/szymanski-almost-all/check_szymanski_four_start.py`. It derives and checks all 96 compressed cases, reconstructing the unchanged routes and checking the entire directed-arc packing. The lift is a written argument; an extra repeated-column and constant-column replay is supplementary. In the [coset extension](../results/szymanski-almost-all/REPETITION-COSETS.md), verify ownership of each block segment by its baseline start, the subdivision converse for one frozen coset, and independence of compatible prefix patches.
 
 ## Rank and affine obstructions for the Erdős box problem
 
@@ -1298,9 +1691,10 @@ python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
 python3 -I -B results/komornik-upper-gaps/check-squares.py
 python3 -I -B results/komornik-upper-gaps/check-sparse.py
 python3 -I -B results/komornik-upper-gaps/check-universal.py
+python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
 ```
 
-The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The linked written proofs establish the infinite claims.
+The first checks interpolation, strict estimates and 56 exact residue witnesses for [geometric floors](../results/erdos-349-geometric-completeness/single-ray.md). The second uses integer interval arithmetic for three finite nets in the [upper gap problem](../results/komornik-upper-gaps/square-pisot.md). The third tests [sparse signed words](../results/komornik-upper-gaps/sparse-remainders.md) at five rational bases and checks a common interval of admissible means. The fourth checks two entire intervals of starting values and 15,345 finite sumsets for the [universal expansion theorem](../results/komornik-upper-gaps/universal-expansions.md). The fifth compares 2,331 window counts with two explicit densities and tests cubic bases on both sides of the threshold for [expanding bases](../results/komornik-upper-gaps/expanding-checks.md). The linked written proofs establish the infinite claims.
 
 ## Audenaert’s two-row norm-compression conjecture
 
@@ -1384,6 +1778,17 @@ Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enable
 Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
 
 
+## Online bipartite matching in random vertex order
+
+The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md).
+
+```sh
+python3 -I -O -B results/random-order-online-matching/check_policy.py
+python3 -I -O -B results/random-order-online-matching/certificate.py
+python3 -O -B results/random-order-online-matching/check_information.py
+python3 -O -B results/random-order-online-matching/check_perfect.py
+```
+
 ## Zamir’s modular linear hashing problem
 
 Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
@@ -1424,6 +1829,16 @@ Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two inde
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
+
+## Markov uniqueness conjecture
+
+Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
+
+```sh
+python3 results/markov-uniqueness/check_power.py
+```
+
+The script checks polynomial identities, both signs in the division argument and numerical constants. The inequalities have a written proof. The full conjecture remains open.
 
 ## Primitivity of generalized doubly nonnegative matrices
 
@@ -1805,7 +2220,7 @@ The [sharp-maximum checker](../results/barrett-evans-hall-kempton-dandelion/chec
 
 Run `python3 results/liang-slice-period/check.py` for the exact recurrence on 684 transfer representatives. The [audit](../results/liang-slice-period/AUDIT.md) gives instructions for the independent labeled C++ evaluator. The [all-three-heap supplement](../results/liang-slice-period/THREE-HEAPS.md) has its own [exact checker](../results/liang-slice-period/all_three.py).
 
-The scoped Lean gate rebuilds `Conjectures.LiangSlicePeriod` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
+The scoped Lean gate rebuilds `Conjectures.LiangSlicePeriod` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/liang-slice-period/verification/receipt.json)
 
 ```sh
 python3 scripts/verify_lean_target.py \
@@ -1882,6 +2297,10 @@ For the [binary bounds](../results/conway-99-transport/binary-incidence/README.m
 
 For the [even-set size bound](../results/conway-99-transport/binary-incidence/WEIGHT-60.md), run `python3 results/conway-99-transport/binary-incidence/check_sixty.py`. The integer checker covers connected triangle-free cubic graphs on sixteen vertices with repetitions. It tests binary rank, the second eigenvalue and coverage of edge pairs by matchings. The [audit](../results/conway-99-transport/binary-incidence/SCREEN-60.md) includes a second calculation with a different graph generator.
 
+## Conway’s 99-graph two-cross-edge triangle-pair lower bound
+
+Run `python3 docs/conway-99-crossings/check_all.py` (requires Python 3.12+ and a C++20 compiler). It verifies the finite degree-profile, fiber-derangement, red-row, and endpoint checks across [verify_base.py](conway-99-crossings/verify_base.py), [refinement.py](conway-99-crossings/refinement.py), and [crossings.py](conway-99-crossings/crossings.py), and compiles and runs [check_labeled.cpp](conway-99-crossings/check_labeled.cpp) over all $`2^{21}=2{,}097{,}152`$ labeled seven-vertex graphs (`1,142,968` without degree five). These check the finite local inequalities and arithmetic; the geometric and double-counting steps are written arguments with no independent review or Lean verification. [Research notes](conway-99-crossings/README.md) · [Stronger crossing bound](conway-99-crossings/CROSSINGS.md).
+
 ## Fishburn’s regular-polygon threshold
 
 Run `python3 -I -O -B results/fishburn-polygon-rigidity/verify.py` to check the interwoven regular polygons and single deletions. The [eventual lower bound](../results/fishburn-polygon-rigidity/proof.md) is a written argument.
@@ -1944,7 +2363,7 @@ Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avo
 
 ## Gawron–Ulas’s partition-sign nonperiodicity conjecture
 
-The [Lean verification receipt](../results/gawron-ulas-partition-signs/verification/receipt.json) covers the four-module closure for Conjecture 4.3. The [formalization page](../results/gawron-ulas-partition-signs/FORMALIZATION.md) gives the statement, scope, and commands for strict compilation, all-owned axiom auditing, and stock-kernel replay.
+The [Lean verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gawron-ulas-partition-signs/verification/receipt.json) covers the four-module closure for Conjecture 4.3. The [formalization page](../results/gawron-ulas-partition-signs/FORMALIZATION.md) gives the statement, scope, and commands for strict compilation, all-owned axiom auditing, and stock-kernel replay.
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture
 
@@ -1983,7 +2402,7 @@ The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems)
 
 Run `python3 results/asgarli-ghioca-yip-blocking-pencil/verify.py` for 266,184 shift sets over eight fields, 367 regular seed instances, 8,577 graph–line intersections and both squarefree quartic twists without rational roots over the field of order three. A second researcher checked the general proofs and the order-32 hyperplane computation. [Proof](../results/asgarli-ghioca-yip-blocking-pencil/PROOF.md) · [Independent review and source audit](../results/asgarli-ghioca-yip-blocking-pencil/AUDIT.md).
 
-The [complete scoped Lean proof](../results/asgarli-ghioca-yip-blocking-pencil/FORMALIZATION.md) eliminates `RegularOrderingEstimate` as a hypothesis. The [31-module receipt](../results/asgarli-ghioca-yip-blocking-pencil/verification/receipt.json) records strict source compilation, the all-owned axiom audit and stock kernel replay. The finite Python checks are supplementary.
+The [complete scoped Lean proof](../results/asgarli-ghioca-yip-blocking-pencil/FORMALIZATION.md) eliminates `RegularOrderingEstimate` as a hypothesis. The [31-module receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/asgarli-ghioca-yip-blocking-pencil/verification/receipt.json) records strict source compilation, the all-owned axiom audit and stock kernel replay. The finite Python checks are supplementary.
 
 ## Mallik–Diwan–Kothari degree-count conjecture
 
@@ -2170,7 +2589,7 @@ check from the repository root. It builds the exact import closure with
 warnings as errors, audits all its owned declarations, and replays it
 with the stock kernel checker. The aggregate workflow includes the
 same endpoint module and requires both declarations.
-[Exact replay receipt](../results/pomerance-sarkozy-fluctuations/verification/source-fluctuations/receipt.json) · [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits) · [Aggregate workflow](../.github/workflows/lean.yml).
+[Exact replay receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pomerance-sarkozy-fluctuations/verification/source-fluctuations/receipt.json) · [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits) · [Aggregate workflow](../.github/workflows/lean.yml).
 
 ```bash
 python3 scripts/verify_lean_target.py \
@@ -2215,11 +2634,11 @@ Complete for Conjecture 9.4. Lean proves that the actual repeated-sum interval h
 
 ## Athanasiadis–Chapoton’s polar preorder duality conjecture
 
-The [scoped Lean receipt](../results/athanasiadis-chapoton-polar-duality/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay of the four-module closure. The original exact Python checker also passed. [Lean scope](../results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md)
+The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/athanasiadis-chapoton-polar-duality/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay of the four-module closure. The original exact Python checker also passed. [Lean scope](../results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md)
 
 ## Heim–Neuhauser’s ordinary D’Arcais root conjecture
 
-The [finite and central-integral receipt](../results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json) and [ordinary Fourier receipt](../results/heim-neuhauser-ordinary-darcais-root/verification/fourier-receipt.json) record strict compilation, the axiom audit and stock-kernel replay of their respective proof modules. The exact small-index, GMP, and rational Fourier checkers also replayed successfully. [Lean scope](../results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md)
+The [finite and central-integral receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/receipt.json) and [ordinary Fourier receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/heim-neuhauser-ordinary-darcais-root/verification/fourier-receipt.json) record strict compilation, the axiom audit and stock-kernel replay of their respective proof modules. The exact small-index, GMP, and rational Fourier checkers also replayed successfully. [Lean scope](../results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md)
 
 ## Rossi’s permutohedron characteristic-polynomial conjecture
 
@@ -2243,28 +2662,28 @@ Run `python3 results/chen-diameter-conjecture/check.py` from the repository root
 
 ## Xu–Zhou’s diameter–Laplacian conjecture
 
-The [original bound receipt](../results/xu-zhou-laplacian-diameter/verification/receipt.json) and [combined sharpness receipt](../results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record strict compilation, the all-owned axiom audit, and stock-kernel replay for the full literal Laplacian and diameter argument and the family attaining the bound for every `c ≥ 0`. [Statement scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md).
+The [original bound receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/receipt.json) and [combined sharpness receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record strict compilation, the all-owned axiom audit, and stock-kernel replay for the full literal Laplacian and diameter argument and the family attaining the bound for every `c ≥ 0`. [Statement scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md).
 
 ## Higashitani–Kummer–Michałek conjecture
 
-The [local receipt](../results/hkm-ehrhart/verification/receipt.json) covers strict compilation, the all-owned axiom audit and stock replay for the `Conjectures.HKMEhrhartDegreeBridge` closure. It includes exact lattice membership, polynomial counting at every dilation, the degree bound, uniqueness, and the off-line root of the literal Ehrhart polynomial. [Lean scope](../results/hkm-ehrhart/FORMALIZATION.md).
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hkm-ehrhart/verification/receipt.json) covers strict compilation, the all-owned axiom audit and stock replay for the `Conjectures.HKMEhrhartDegreeBridge` closure. It includes exact lattice membership, polynomial counting at every dilation, the degree bound, uniqueness, and the off-line root of the literal Ehrhart polynomial. [Lean scope](../results/hkm-ehrhart/FORMALIZATION.md).
 
 ## Ferreira–Simon’s diagonal Mittag–Leffler conjecture
 
-The [local receipt](../results/ferreira-simon-diagonal/verification/receipt.json) records the strict build, all-owned axiom audit, and stock-kernel replay of the one-module closure of `Conjectures.FerreiraSimonDiagonal`. The checked scope is partial. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ferreira-simon-diagonal/verification/receipt.json) records the strict build, all-owned axiom audit, and stock-kernel replay of the one-module closure of `Conjectures.FerreiraSimonDiagonal`. The checked scope is partial. [Lean scope](../results/ferreira-simon-diagonal/FORMALIZATION.md).
 
 ## Revised Tan–Zhou conjecture
 
-The [local receipt](../results/revised-tan-zhou-luroth/verification/receipt.json) covers the strict build, transitive owned-declaration audit, and stock-kernel replay of the eleven-module closure of `Conjectures.RevisedTanZhou`. The [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) gives the scoped command. The new modules and endpoints are registered in the [aggregate workflow](../.github/workflows/lean.yml).
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json) covers the strict build, transitive owned-declaration audit, and stock-kernel replay of the eleven-module closure of `Conjectures.RevisedTanZhou`. The [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) gives the scoped command. The new modules and endpoints are registered in the [aggregate workflow](../.github/workflows/lean.yml).
 
 
 ## Nuttall's conjecture
 
-The complete [scoped receipt](../results/nuttall-cumulants/verification/full/receipt.json) records strict compilation, transitive all-owned axiom verification, and stock-kernel replay of the twenty-module closure. It checks the exact least-order conjecture and the eventual sign-reverse regularity of the literal kernel. The aggregate repository gate is separate. [Lean scope](../results/nuttall-cumulants/FORMALIZATION.md).
+The complete [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/nuttall-cumulants/verification/full/receipt.json) records strict compilation, transitive all-owned axiom verification, and stock-kernel replay of the twenty-module closure. It checks the exact least-order conjecture and the eventual sign-reverse regularity of the literal kernel. The aggregate repository gate is separate. [Lean scope](../results/nuttall-cumulants/FORMALIZATION.md).
 
 ## Németh–Seberry–Shu conjecture
 
-The 32-module scoped closure for `Conjectures.NemethSeberryShu` checks strict source compilation, the all-owned transitive axiom audit, and stock-kernel replay. Required endpoints include the prime-order limit, the negation of an eventual linear bound, the quadratic count, and the near-full per-row families. [Lean scope and command](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Receipt](../results/nemeth-seberry-shu/verification/full/receipt.json).
+The 32-module scoped closure for `Conjectures.NemethSeberryShu` checks strict source compilation, the all-owned transitive axiom audit, and stock-kernel replay. Required endpoints include the prime-order limit, the negation of an eventual linear bound, the quadratic count, and the near-full per-row families. [Lean scope and command](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/nemeth-seberry-shu/verification/full/receipt.json).
 
 The middle-density endpoint is `Conjectures.NemethSeberryShuCoreInjection`. Its four audit requirements cover the numbered-core cardinality inequality, both permanent-to-determinant estimates and the unconditional per-row families. [Proof scope](../results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
 
@@ -2290,19 +2709,19 @@ The unchanged original proof and two extension modules passed pinned strict Lean
 
 ## Csordas–Vishnyakova conjecture
 
-The exact source of `Conjectures.CsordasVishnyakova` passed pinned strict compilation, all-owned transitive axiom audit and stock replay. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) includes the focused reproduction command and [Exact receipt](../results/csordas-vishnyakova/verification/lean-receipt.json) gives the source digest. The repository-wide aggregate gate is separate.
+The exact source of `Conjectures.CsordasVishnyakova` passed pinned strict compilation, all-owned transitive axiom audit and stock replay. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) includes the focused reproduction command and [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/csordas-vishnyakova/verification/lean-receipt.json) gives the source digest. The repository-wide aggregate gate is separate.
 
 ## Ma–Tang’s random subset-sum threshold conjecture
 
-The exact 32-module closure was strict-built and stock-replayed with pinned Lean 4.35.0; the complete transitive axiom gate checked 1,514 declarations and 31 explicit endpoints. The aggregate repository run is separate. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) includes the scoped reproducible command; see the [Exact receipt](../results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
+The exact 32-module closure was strict-built and stock-replayed with pinned Lean 4.35.0; the complete transitive axiom gate checked 1,514 declarations and 31 explicit endpoints. The aggregate repository run is separate. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) includes the scoped reproducible command; see the [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
 
 ## Gravgaard–Lee’s Lüroth diameter question
 
-The [local receipt](../results/gravgaard-lee-diameter-condition/verification/receipt.json) covers strict compilation, all-owned transitive axiom audit, and pinned stock-kernel replay for the closure of `Conjectures.GravgaardLeeDiameter`. See the [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) for the scoped command. The imports and required endpoints are registered in the [aggregate workflow](../.github/workflows/lean.yml).
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json) covers strict compilation, all-owned transitive axiom audit, and pinned stock-kernel replay for the closure of `Conjectures.GravgaardLeeDiameter`. See the [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) for the scoped command. The imports and required endpoints are registered in the [aggregate workflow](../.github/workflows/lean.yml).
 
 ## Ulas’s disjoint-block square-product conjecture
 
-The [local receipt](../results/ulas-disjoint-square-blocks/verification/receipt.json) records the strict Lean build, transitive axiom audit, and stock-kernel replay for the nine-module closure of `Conjectures.UlasDisjointSquareBlocks`. The [Lean formalization](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) gives the scoped command. The [aggregate workflow](../.github/workflows/lean.yml) uses the registered imports, audit endpoints, and replay list.
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json) records the strict Lean build, transitive axiom audit, and stock-kernel replay for the nine-module closure of `Conjectures.UlasDisjointSquareBlocks`. The [Lean formalization](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) gives the scoped command. The [aggregate workflow](../.github/workflows/lean.yml) uses the registered imports, audit endpoints, and replay list.
 
 
 ## Arista–Rivero's uniqueness conjecture
@@ -2311,7 +2730,7 @@ The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check 
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_feldheim_weighted_tail.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-feldheim-weighted-tail.yml), now retired, ran the same fresh strict source builds, complete all-owned/private transitive axiom audit and exact stock-kernel replay for the registered twenty-module closure. The [proof-lane receipt](../results/feldheim-weighted-tail/verification/lane/receipt.json) and [independent final validation](../results/feldheim-weighted-tail/verification/FINAL_INDEPENDENT_VALIDATION.json) cover 179 declarations, 161 theorems and all thirty required endpoints. The [publication receipt](../results/feldheim-weighted-tail/verification/receipt.json) checks the portable runner and current registrations separately. [Scope and reviews](../results/feldheim-weighted-tail/LEAN_REVIEW.md) retain all laws and all positive weights; higher-dimensional norm and finite-threshold supplements are unformalized. Aggregate verification and current-mode public deployment remain separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+From `lean/`, run `lake env python3 ../scripts/verify_feldheim_weighted_tail.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-feldheim-weighted-tail.yml), now retired, ran the same fresh strict source builds, complete all-owned/private transitive axiom audit and exact stock-kernel replay for the registered twenty-module closure. The [proof-lane receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/feldheim-weighted-tail/verification/lane/receipt.json) and [independent final validation](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/feldheim-weighted-tail/verification/FINAL_INDEPENDENT_VALIDATION.json) cover 179 declarations, 161 theorems and all thirty required endpoints. The [publication receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/feldheim-weighted-tail/verification/receipt.json) checks the portable runner and current registrations separately. [Scope and reviews](../results/feldheim-weighted-tail/LEAN_REVIEW.md) retain all laws and all positive weights; higher-dimensional norm and finite-threshold supplements are unformalized. Aggregate verification and current-mode public deployment remain separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Alon–Pham’s all-density question for random sumsets
 
@@ -2319,7 +2738,7 @@ Run `python3 -I -B results/random-sumset-progressions/check_witnesses.py` with a
 
 ## Hajdu–Sárközy’s shifted-product total primitivity conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy_products.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-products.yml), now retired, ran the same full strict source builds, all-owned/private transitive axiom audit, and exact stock-kernel replay. The [frozen proof receipt](../results/hajdu-sarkozy-shifted-products/verification/receipt.json) covers all twenty-four modules and fifty-three required endpoints. The [publication binding](../results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) separately validates unchanged proof sources, the exact local closure, registrations, and the pinned checker; it does not claim an additional rebuild. [Scope and independent review](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md) distinguish the complete original/summable-family/two-variable results from the optional more-than-two-variable supplement. Aggregate verification and current-mode public deployment are separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy_products.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-products.yml), now retired, ran the same full strict source builds, all-owned/private transitive axiom audit, and exact stock-kernel replay. The [frozen proof receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/receipt.json) covers all twenty-four modules and fifty-three required endpoints. The [publication binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) separately validates unchanged proof sources, the exact local closure, registrations, and the pinned checker; it does not claim an additional rebuild. [Scope and independent review](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md) distinguish the complete original/summable-family/two-variable results from the optional more-than-two-variable supplement. Aggregate verification and current-mode public deployment are separate obligations in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture
 
@@ -2327,17 +2746,17 @@ The three-module source closure of `Conjectures.ThueMorseSignDensity` passed str
 
 ## Ferroni–Higashitani’s first-three interior Ehrhart question
 
-The [scoped receipt](verification/lean-ferroni-higashitani-complete-20261124/receipt.json) covers the full `Conjectures.FerroniHigashitaniEhrhart` closure, including the closed and interior counts, the polynomial reflection identity, and the original inequality. Run `python3 scripts/verify_lean_target.py --root Conjectures.FerroniHigashitaniEhrhart --require FerroniHigashitani.question_5_12a --out /tmp/ferroni-lean` from the repository root with pinned Lean and Mathlib installed. The [aggregate workflow](../.github/workflows/lean.yml) uses the updated imports, audit endpoints, and replay registry. The exact Python checker remains a supplementary independent computation.
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-ferroni-higashitani-complete-20261124/receipt.json) covers the full `Conjectures.FerroniHigashitaniEhrhart` closure, including the closed and interior counts, the polynomial reflection identity, and the original inequality. Run `python3 scripts/verify_lean_target.py --root Conjectures.FerroniHigashitaniEhrhart --require FerroniHigashitani.question_5_12a --out /tmp/ferroni-lean` from the repository root with pinned Lean and Mathlib installed. The [aggregate workflow](../.github/workflows/lean.yml) uses the updated imports, audit endpoints, and replay registry. The exact Python checker remains a supplementary independent computation.
 
 ## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
-Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
+Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth modules are not recounted. The mixed bounded-digit dependency retains its original proof already published through [PR #547](https://github.com/1337isnot1337/solved-conjectures/pull/547).
 
 Reproduce the isolated closure with `cd lean && lake env python3 ../scripts/verify_gravgaard_lee_upper_lower.py`. The protected aggregate attempt is preserved with its failed dependency-cache result; it does not assert an aggregate pass.
 
 ## Steinerberger’s greedy-energy Fourier conjecture
 
-The [publication receipt](../results/steinerberger-greedy-fourier/verification/receipt.json) records the exact four-module closure: fresh strict source builds, the all-owned/private audit of 113 declarations and all 15 required endpoints, and unchanged stock-kernel replay. The only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The [independent review](../results/steinerberger-greedy-fourier/LEAN_REVIEW.md) separately audits the original conjecture and full counterexample.
+The [publication receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/receipt.json) records the exact four-module closure: fresh strict source builds, the all-owned/private audit of 113 declarations and all 15 required endpoints, and unchanged stock-kernel replay. The only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The [independent review](../results/steinerberger-greedy-fourier/LEAN_REVIEW.md) separately audits the original conjecture and full counterexample.
 
 With the pinned Lean and Mathlib dependencies installed, reproduce the scoped check from `lean/`:
 
@@ -2345,13 +2764,13 @@ With the pinned Lean and Mathlib dependencies installed, reproduce the scoped ch
 lake env python3 ../scripts/verify_steinerberger_greedy.py
 ```
 
-The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-steinerberger-greedy.yml), now retired, used that same runner on proof, registration, toolchain and verifier changes. The [original lane receipt](../results/steinerberger-greedy-fourier/verification/lane/receipt.json) preserves its three unsuccessful replay attempts and the subsequent passing single-thread replay. The publication receipt is a fresh check of the registered candidate. It does not claim the aggregate repository gate or a public-site deployment has passed; those obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-steinerberger-greedy.yml), now retired, used that same runner on proof, registration, toolchain and verifier changes. The [original lane receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/lane/receipt.json) preserves its three unsuccessful replay attempts and the subsequent passing single-thread replay. The publication receipt is a fresh check of the registered candidate. It does not claim the aggregate repository gate or a public-site deployment has passed; those obligations are tracked in [issue #563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 
 
 ## Coulangeon–Lazzarini’s two-shell counterexample
 
-The [scoped receipt](verification/lean-coulangeon-lazzarini-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-coulangeon-lazzarini-20261124/receipt.json)
 records strict compilation, the all-owned axiom audit and pinned replay
 for the integer shell theorem and its full-rank real lattice realization.
 The registered endpoints include first-shell order, moment equivalence and
@@ -2359,25 +2778,25 @@ the dimension-ten refutation.
 
 ## Gravgaard–Lee’s mixed Lüroth sumset
 
-The [scoped receipt](verification/lean-gravgaard-lee-mixed-luroth-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-mixed-luroth-20261124/receipt.json)
 records strict compilation, an all-owned axiom audit and pinned kernel replay
 for both modules in the local closure. The source intervals and every real
 residue are covered by the registered endpoints.
 
 ## Gravgaard–Lee’s large-digit Lüroth sumset
 
-The [scoped receipt](verification/lean-gravgaard-lee-large-luroth-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-gravgaard-lee-large-luroth-20261124/receipt.json)
 records strict compilation, the all-owned axiom audit and stock-kernel replay
 for `Conjectures.GravgaardLeeLargeLuroth`. The registered endpoints cover the
 source series, the witness expansions and Conjecture 2.12.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
-From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-power.yml), now retired, performed the same strict source builds, complete all-owned/private axiom audit, and exact stock-kernel replay. The [publication receipt](../results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) binds all eleven sources and their controls, objects, logs, and declaration inventory. The complete original and general-shift scope, optional unformalized supplement, [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md), original lane receipt, and interrupted-run evidence are retained in the existing entry. The aggregate package gate and hosted deployment remain separate checks.
+From `lean/`, run `lake env python3 ../scripts/verify_hajdu_sarkozy.py`. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/dd96eeac1ac8abc7822b60ce724c52fdd4d5ccb1/.github/workflows/lean-hajdu-sarkozy-shifted-power.yml), now retired, performed the same strict source builds, complete all-owned/private axiom audit, and exact stock-kernel replay. The [publication receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) binds all eleven sources and their controls, objects, logs, and declaration inventory. The complete original and general-shift scope, optional unformalized supplement, [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md), original lane receipt, and interrupted-run evidence are retained in the existing entry. The aggregate package gate and hosted deployment remain separate checks.
 
 ## An exact power-rank formula for a rank-six recurrence
 
-The [complete closure receipt](verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow, now retired, reproduced the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
+The [complete closure receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/receipt.json), finished 24 November 2026 at 17:09:57 UTC, records 17 fresh strict module builds, the unchanged audit of 286 owned declarations (261 theorems and five private declarations), 11 required endpoints, and complete stock-kernel replay. The only transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The `lean-rowland-sistos-barron.yml` workflow, now retired, reproduced the target gate. The whole-repository gate and hosted deployment remain separate. The [exact supplemental checker](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/supplementary-check.json) was rerun through exponent 180 and supplies no assumption to the unbounded proof.
 
 ## Eriksson’s quantum Schrijver and Bethe conjectures
 
@@ -2385,7 +2804,7 @@ Run `python3 -I -B results/quantum-schrijver/check_bounds.py` from the repositor
 
 ## Johnson's conjecture
 
-The [complete closure receipt](verification/johnson-20261124/receipt.json), finished 24 November 2026 at 17:06:28 UTC, records thirty fresh strict module compilations, the unchanged audit of all 1,195 owned declarations (1,006 theorems and 28 private declarations), eight required endpoints, and unchanged stock-kernel replay. It checks the full finite-tuple source statement and the general circular-product theorem. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted.
+The [complete closure receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json), finished 24 November 2026 at 17:06:28 UTC, records thirty fresh strict module compilations, the unchanged audit of all 1,195 owned declarations (1,006 theorems and 28 private declarations), eight required endpoints, and unchanged stock-kernel replay. It checks the full finite-tuple source statement and the general circular-product theorem. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted.
 
 The `lean-johnson.yml` workflow, now retired, reproduced this target check. The target receipt does not assert the repository-wide gate for unrelated entries; hosted and aggregate results remain separate. The existing Python checker is a supplementary diagnostic, not a proof premise.
 
@@ -2411,9 +2830,11 @@ python3 results/caiolo-ferroni-hoster/verify_first_index.py
 python3 results/caiolo-ferroni-hoster/check_first_index_incidence.py
 ```
 
+For the [rank-four interlacing supplement](../results/caiolo-ferroni-hoster/RANK-FOUR.md), run `python3 -I -B results/caiolo-ferroni-hoster/verify_rank_four.py` from the repository root. It uses only the standard library and exact arithmetic. It checks every spanning subset of PG(3,2) (all 31,232 simple binary rank-four matroids), seeded subsets of PG(3,3) and PG(3,5), the affine identities that give the flag formulas, and the margins for ternary matroids and planes of at most 11 points. These checks support the written proof; they do not replace it.
+
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 
-The [complete target receipt](verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
+The [complete target receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/juhnke-20261124/receipt.json) records fresh strict compilation of all 18 project modules, the unchanged audit of all 577 owned declarations (502 theorems and 11 required endpoints), and unchanged stock-kernel replay. The pinned Lean version is 4.35.0; the only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. The complete source statement and literal-path bridge were independently reviewed against the original report.
 
 The dedicated `lean-juhnke.yml` workflow, now retired, reproduced the target check with `scripts/verify_lean_target.py`. Its target receipt does not claim repository-wide verification of unrelated entries. The existing exact diagnostic checker also passed dimensions 3 through 62; the Lean theorem has unbounded dimension and step-count parameters.
 
@@ -2488,11 +2909,11 @@ fresh stock replay remains pending. This nineteen-module replay shares
 only seven modules with that closure and does not certify its other nine
 modules.
 
-See the [stable-Hall receipt](verification/lean-cks-hall-20261121/receipt.json).
+See the [stable-Hall receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-hall-20261121/receipt.json).
 
 ## KVZ complete local verification
 
-The full gamma-quotient theorem has an exact 15-module closure. The [receipt](verification/lean-kvz-20261121/receipt.json)
+The full gamma-quotient theorem has an exact 15-module closure. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kvz-20261121/receipt.json)
 records all strict source commands, frozen source and object hashes, the
 complete owned/private audit, and stock-kernel replay. All 62 required
 endpoints passed. The mathematical scope includes arbitrary real translated
@@ -2513,12 +2934,12 @@ remain separate pending checks.
 
 All 16 existing modules passed fresh strict Lean 4.35 compilation with warnings treated as errors. The complete owned/private audit checked 1,454 declarations, including 1,254 theorem declarations, 816 private declarations and all 49 required endpoints. Only `propext`, `Classical.choice` and `Quot.sound` are allowed. Independent stock-kernel replay of the revised closure and the combined repository gate remain pending. The README badge remains partial.
 
-[Receipt](verification/lean-cks-compatibility-20261121/receipt.json) and [complete owned audit](verification/lean-cks-compatibility-20261121/audit.log). The current endpoints use the standard monic triangular Macdonald eigenfunctions. Stable Hall orthogonality followed by specialization is being formalized separately. The manuscript's literal truncated finite-variable Hall pairing conflicts with that convention; the [degree-three diagnostic](https://github.com/1337isnot1337/solved-conjectures/issues/201#issuecomment-7065320695) must be reconciled before claiming a full literal-source formalization.
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-compatibility-20261121/receipt.json) and [complete owned audit](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-compatibility-20261121/audit.log). The current endpoints use the standard monic triangular Macdonald eigenfunctions. Stable Hall orthogonality followed by specialization is being formalized separately. The manuscript's literal truncated finite-variable Hall pairing conflicts with that convention; the [degree-three diagnostic](https://github.com/1337isnot1337/solved-conjectures/issues/201#issuecomment-7065320695) must be reconciled before claiming a full literal-source formalization.
 
 ## Chow complete local verification
 
 The unweighted strict strengthening and its weak initial case have a checked 11-module closure. The positive-parameter extension remains written only.
-The [receipt](verification/lean-chow-20261121/receipt.json) records every strict
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-chow-20261121/receipt.json) records every strict
 source command, all source and object hashes, the complete owned/private
 axiom audit, and exact stock-kernel replay. All 48 required endpoints passed.
 The source bridge uses actual signed permutations and their descent statistic.
@@ -2526,13 +2947,13 @@ The combined repository gate and hosted verification remain separate.
 
 ## Oravcová–Soták local verification checkpoint
 
-All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](verification/lean-named-20261121/oravcova-receipt.json) binds the exact project sources and objects, the full declaration audit and the kernel replay. [Source records](verification/lean-named-20261121/oravcova-source-evidence.json) cover every new file. The [literal data comparison](verification/lean-named-20261121/oravcova-literal-data-comparison.json) independently matches the source certificate tables. `R5`–`R8` remain explicit inputs. The combined package gate and hosted validation are separate.
+All nine new modules passed strict compilation with warnings treated as errors. The exact 28-module project closure passed an all-owned audit of 1239 declarations (1084 theorem declarations and 40 required endpoints) and independent stock-kernel replay. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json) binds the exact project sources and objects, the full declaration audit and the kernel replay. [Source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-source-evidence.json) cover every new file. The [literal data comparison](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-literal-data-comparison.json) independently matches the source certificate tables. `R5`–`R8` remain explicit inputs. The combined package gate and hosted validation are separate.
 
 ## Vishnyakova complete local verification
 
 The original sampled-sequence and weighted root-radius theorems have a
 checked 17-module closure. The
-[receipt](verification/lean-vishnyakova-20261121/complete-receipt.json)
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-vishnyakova-20261121/complete-receipt.json)
 records source and object hashes, strict source commands, the complete axiom
 audit, and stock-kernel replay. The audit covers all 439 declarations,
 including 172 private declarations and all 66 required endpoints.
@@ -2543,11 +2964,11 @@ repository gate and hosted verification of this checkpoint remain separate.
 
 ## Bernardi–Morales local verification checkpoint
 
-The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](verification/lean-named-20261121/bernardi-receipt.json) records exact source/object hashes and toolchain pins; [source records](verification/lean-named-20261121/bernardi-source-evidence.json) preserve all 13 strict successes; the [kernel log](verification/lean-named-20261121/bernardi-kernel.log) covers the exact local module union. The scope is the full fixed-map tree and fixed-surjection event identities, including their source semantics. The combined repository gate is not claimed by this checkpoint.
+The 13-module closure passed strict compilation with warnings treated as errors, an all-owned audit of 269 declarations (205 theorem declarations and 23 required endpoints), and independent replay by the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are permitted. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-receipt.json) records exact source/object hashes and toolchain pins; [source records](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-source-evidence.json) preserve all 13 strict successes; the [kernel log](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/bernardi-kernel.log) covers the exact local module union. The scope is the full fixed-map tree and fixed-surjection event identities, including their source semantics. The combined repository gate is not claimed by this checkpoint.
 
 ## Ekhad–Zeilberger’s most unfair bet conjecture
 
-The partial [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md) and [receipt](../results/ekhad-zeilberger-unfair-bet/verification/receipt.json) cover the exact finite overlap covariance identity and the unrestricted normalized overlap-score optimization, including equality. The asymptotic probability formula is not part of this Lean closure.
+The partial [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ekhad-zeilberger-unfair-bet/verification/receipt.json) cover the exact finite overlap covariance identity and the unrestricted normalized overlap-score optimization, including equality. The asymptotic probability formula is not part of this Lean closure.
 
 Run `python results/ekhad-zeilberger-unfair-bet/verify.py`. It compares squared asymptotic advantages by integer cross-multiplication for all unordered pairs in the listed alphabet and word-length ranges. The all-length variance bound is in the [proof](../results/ekhad-zeilberger-unfair-bet/PROOF.md).
 
@@ -2565,7 +2986,7 @@ With SymPy 1.14 installed, run `python results/kauers-koutschan-recurrence/verif
 
 ## Circular-index local verification checkpoint
 
-The main circulant theorems and C31/C33 regular examples have a checked 19-module closure. The [receipt](verification/lean-named-20261121/circular-receipt.json), [all-owned inventory](verification/lean-named-20261121/circular-all-owned-inventory.json), and [raw kernel log](verification/lean-named-20261121/circular-kernel.log) record the exact source/object hashes, compiler/checker pins, 171 required theorem endpoints, and replay of only that closure. The receipt distinguishes the individual strict source checks from the subsequent combined audit and replay. It does not attest to the complete shared-package gate or to the nonregular Section 7 certificates.
+The main circulant theorems and C31/C33 regular examples have a checked 19-module closure. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-receipt.json), [all-owned inventory](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-all-owned-inventory.json), and [raw kernel log](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/circular-kernel.log) record the exact source/object hashes, compiler/checker pins, 171 required theorem endpoints, and replay of only that closure. The receipt distinguishes the individual strict source checks from the subsequent combined audit and replay. It does not attest to the complete shared-package gate or to the nonregular Section 7 certificates.
 
 ## Requirements
 
@@ -2647,6 +3068,8 @@ The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFOR
 
 ## Analytic proofs without computation
 
+- The [Lonely Runner residue stability proof](../results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) uses logarithmic averaging, elementary sieves and Parseval. The [audit](../results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) checks the order of limits and the use of Ren's local theorem for the finite consequence. This written supplement has no computational or Lean component.
+
 - [Tom–Vailaya’s weighted trace conjecture](../results/tom-vailaya-weighted-trace/PROOF.md): the proof of journal Conjecture 74 is algebraic and does not use the supplementary checker. Run `python3 results/tom-vailaya-weighted-trace/verify.py` to compare independent integer evaluations from forest triples and proper multigraph colorings; see the [source audit](../results/tom-vailaya-weighted-trace/AUDIT.md) and [Lean scope and receipt](../results/tom-vailaya-weighted-trace/FORMALIZATION.md) for the finite-color closure trace, multiplication under endpoint gluing, independence of the weighted path rows, the exact weighted path column identities, symbolic color-basis invertibility, endpoint reflection, and the conditional trace comparison.
 
 - [Nuttall's conjecture](../results/nuttall-cumulants/PROOF.md): Complete proposed proof of Conjecture 1 in §4.5: for each finite order r, every sufficiently high repeated-tail cumulant of the Riemann theta kernel is strictly reverse regular through order r on the entire nonnegative node domain. The separate RH-equivalent Toeplitz positivity problem remains unresolved. [Audit](../results/nuttall-cumulants/AUDIT.md).
@@ -2703,7 +3126,7 @@ Run `python3 results/rossi-permutohedron-roots/check.py` for the 8,000 exact fin
 
 Run the exact checkers listed in the [leaf-type](../results/chappelon-ramirez-stamate-leaf-type/) and [Ehrhart](../results/ferroni-higashitani-early-interior-ehrhart/) result packages. Their proofs, and the convex-log-tail rate test, are analytic.
 
-Run `python3 results/fan-tringali-power-monoid-lengths/check.py` and `python3 results/burstein-a218225-enumeration/check.py` for the graph-gadget and generating-tree replays. The [Apéry moment threshold](../results/sokal-apery-moment-threshold/) is proved analytically. The [scoped Lean receipt](../results/sokal-apery-moment-threshold/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay for the six-module partial formalization. [Lean scope](../results/sokal-apery-moment-threshold/FORMALIZATION.md)
+Run `python3 results/fan-tringali-power-monoid-lengths/check.py` and `python3 results/burstein-a218225-enumeration/check.py` for the graph-gadget and generating-tree replays. The [Apéry moment threshold](../results/sokal-apery-moment-threshold/) is proved analytically. The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sokal-apery-moment-threshold/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay for the six-module partial formalization. [Lean scope](../results/sokal-apery-moment-threshold/FORMALIZATION.md)
 
 The two [shifted-power perturbation](../results/hajdu-sarkozy-shifted-power-perturbations/) and [shifted-product](../results/hajdu-sarkozy-shifted-products/) proofs, and the [distinct D’Arcais-zero theorem](../results/darcais-distinct-right-half-plane-zeros/), are analytic and have no executable dependency.
 
@@ -2717,7 +3140,7 @@ The separate [differential-equation certificate](../results/pantone-bona-asympto
 
 Run `python3 results/pantone-bona-second-largest-terminal/verify.py` to compare the exact canonical gap formula with literal pattern filtering. The [proof](../results/pantone-bona-second-largest-terminal/PROOF.md) derives the asymptotic equivalence without the finite enumeration.
 
-The [scoped Lean receipt](../results/pantone-bona-second-largest-terminal/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay. The exact Python checker also passed. [Lean scope](../results/pantone-bona-second-largest-terminal/FORMALIZATION.md)
+The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pantone-bona-second-largest-terminal/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay. The exact Python checker also passed. [Lean scope](../results/pantone-bona-second-largest-terminal/FORMALIZATION.md)
 
 ## Pantone–Bóna third-largest-terminal asymptotic
 
@@ -2791,7 +3214,7 @@ The standard-library verifier independently checks 4258 rational median brackets
 
 ## Exact parking-function excedance counterexample
 
-Run `python3 results/alexandersson-parking-excedance/verify.py`. The script checks two exact enumerations through length 17, direct word enumeration through length 6, and the negative Laguerre expression at −1/5. The [proof](../results/alexandersson-parking-excedance/PROOF.md) explains why this refutes the named conjecture. All computations in the Python check are exact. The [Lean receipt](../results/alexandersson-parking-excedance/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay for the five-module closure. [Lean scope](../results/alexandersson-parking-excedance/FORMALIZATION.md)
+Run `python3 results/alexandersson-parking-excedance/verify.py`. The script checks two exact enumerations through length 17, direct word enumeration through length 6, and the negative Laguerre expression at −1/5. The [proof](../results/alexandersson-parking-excedance/PROOF.md) explains why this refutes the named conjecture. All computations in the Python check are exact. The [Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-parking-excedance/verification/receipt.json) records strict compilation, the all-owned axiom audit, and stock-kernel replay for the five-module closure. [Lean scope](../results/alexandersson-parking-excedance/FORMALIZATION.md)
 
 ## Computational checks
 
@@ -2914,7 +3337,7 @@ The [Wright Lean module](../lean/Conjectures/FerreiraSimonWright.lean) now prove
 the original universal conjecture false through its continuous beta-zero
 family, directly from the infinite series. Strict compilation, the full
 owned-declaration axiom audit, and stock-kernel replay passed; the
-[receipt](verification/lean-wright-20261121/wright-receipt.json) records the
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-wright-20261121/wright-receipt.json) records the
 exact source, objects, compiler, audit, and replay. The written positive-beta
 refinements are not formalized, and the combined repository gate is pending.
 
@@ -3024,6 +3447,10 @@ Run `python3 -I -O -B results/permutation-group-expanders/check.py` to test reco
 
 Run `python3 -I -B results/bapat-gurvits-stability/check_stability.py` from the repository root. The script uses the standard library. It checks the trace identities, rescalings and constants, computes mixed discriminants of complex Hermitian tuples by inclusion-exclusion, and tests elementary symmetric examples. The [proof](../results/bapat-gurvits-stability/stability.md) works in all dimensions and is independent of the examples. See the [source and proof audit](../results/bapat-gurvits-stability/AUDIT.md).
 
+## Saxton–Yu’s permanent conjecture
+
+Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../results/saxton-yu/AUDIT.md). Run `python3 -I -B results/saxton-yu/check.py` with assertions enabled. The standard-library script checks squarefree coefficients, the logarithmic wedge test in strict cases and sharp covers through dimension 12. The written proof has an [internal review by a second AI worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing or Lean verification.
+
 ## Perron root of permanental compounds
 
 Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. They do not implement the permanent approximation sampler or prove the FPRAS's unbounded scope; those claims depend on the [written proof](../results/perron-root-permanental-compounds/proof.md), Gurvits's theorem and the Jerrum–Sinclair–Vigoda theorem. The result has no Lean verification or computer-assisted proof badge.
@@ -3042,7 +3469,7 @@ Run `python3 results/pula-song-wanless/verify.py` with assertions enabled and Sy
 
 ## Mazák–Zrubák complete graphs minus an edge
 
-Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertions enabled. The standard-library script enumerates the 2160 proper 5-edge-colourings of `K_5-e`, checks Lemmas 2, 3, 4 and 5(1) on the 180 with acyclic digraph, and shows that no edge ordering with the properties of Lemma 3 exists for `d=6`. The optional `verify_sat.py` and `review/sat_levels.py` check `d=6` directly from the definition, need `python-sat`, and are not run by CI; the other `review/` scripts are the referee pass's independent checks. The [written proof](../results/circular-index-complete-minus-edge/PROOF.md) covers every even `d >= 6`; no script completed `d=8`. The [scoped Lean receipt](../results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) covers Steps 1–3. The [Step 4 receipt](../results/circular-index-complete-minus-edge/verification/step-four/receipt.json) covers actual run rigidity. The [paired-column receipt](../results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json) checks the first two Step 5 assertions. The [occurrence-interval receipt](../results/circular-index-complete-minus-edge/verification/actual-table/receipt.json) checks the third. The final equality remains outside the Lean scope.
+Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertions enabled. The standard-library script enumerates the 2160 proper 5-edge-colourings of `K_5-e`, checks Lemmas 2, 3, 4 and 5(1) on the 180 with acyclic digraph, and shows that no edge ordering with the properties of Lemma 3 exists for `d=6`. The optional `verify_sat.py` and `review/sat_levels.py` check `d=6` directly from the definition, need `python-sat`, and are not run by CI; the other `review/` scripts are the referee pass's independent checks. The [written proof](../results/circular-index-complete-minus-edge/PROOF.md) covers every even `d >= 6`; no script completed `d=8`. The [scoped Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) covers Steps 1–3. The [Step 4 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/step-four/receipt.json) covers actual run rigidity. The [paired-column receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json) checks the first two Step 5 assertions. The [occurrence-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/actual-table/receipt.json) checks the third. The final equality remains outside the Lean scope.
 
 ## Circular chromatic index of complete graphs minus a few edges
 
@@ -3103,6 +3530,10 @@ The [checker](../results/wild-number-complete-graphs/order-51/verify_51.py) chec
 
 Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assertions enabled to check divisor loops, row congruences and small modular orbits. The [written proof](../results/shallit-divisibility/regular-divisors.md) gives the general equivalence. The [source audit](../results/shallit-divisibility/source-and-checks.md) explains the role of the shorter residue representatives and the literature on divisibility tests.
 
+## Černý’s conjecture for swaps and directed three-cycles
+
+Run `python3 -I -B results/cerny-two-positions/check_two_positions.py`. The [checker](../results/cerny-two-positions/check_two_positions.py) searches forward from every occupied set of size at least two for each minimal connected family on two through five labeled states. It checks 275,985 set and target choices, and verifies equality on path examples. The [proof](../results/cerny-two-positions/TWO-POSITIONS.md) is independent of this calculation.
+
 ## The binomial equation conjecture of Deng, Tidor and Zhao
 
 Run `python3 -I -B results/binomial-sidon/verify.py`. The [checker](../results/binomial-sidon/verify.py) reconstructs all 31,250 triples in two small six-term models and 200 longer samples. An exact difference-set test checks the ten-term example on 1,048,576 ordered inputs. The [proof](../results/binomial-sidon/proof.md) is independent of these tests.
@@ -3121,7 +3552,7 @@ Run `python3 results/circular-index-upper-half-remaining-deltas/verify.py`.
 The [certificate note](../results/circular-index-upper-half-remaining-deltas/README.md)
 gives tomdif’s seven graphs and exact bounds. Together with the earlier
 construction notes they cover every maximum degree at least eight.
-The optional SAT search is not needed for verification. The [scoped Lean replay](../results/circular-index-upper-half-remaining-deltas/verification/real-index/receipt.json) checks the real circular-index result for the seven new literal graphs.
+The optional SAT search is not needed for verification. The [scoped Lean replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-upper-half-remaining-deltas/verification/real-index/receipt.json) checks the real circular-index result for the seven new literal graphs.
 
 ## Zhang's Question 8.5: shifted lonely runner counterexamples
 
@@ -3139,17 +3570,21 @@ Run `python3 results/shifted-lonely-runner-counterexamples/generate_lean.py --ch
 
 Run `python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py` to check the exact optimum, the full interval of optimal phases and the stability margin for adding one runner to the fixed 57-runner seed. [Statement and proof](../results/shifted-lonely-runner-counterexamples/FROZEN_EXTENSION.md).
 
+Run `python3 results/shifted-lonely-runner-counterexamples/check_ma_profile.py` to verify the [exact phase perturbation bounds](../results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) for Ma’s 64- and 66-runner counterexamples.
+
 ## Baricz–Pogány coefficient positivity
 
-The existing result package's standard-library diagnostic is `python3 results/baricz-pogany-coefficients/verify.py`. It checks the formal-series identities and finite source fixtures described in its [landing page](../results/baricz-pogany-coefficients/). The full coefficient theorem and source-recurrence endpoint are Lean-verified; the [local receipt](verification/lean-named-20261121/baricz-receipt.json) records strict source compilation, the all-owned axiom audit, and stock-kernel replay.
+The existing result package's standard-library diagnostic is `python3 results/baricz-pogany-coefficients/verify.py`. It checks the formal-series identities and finite source fixtures described in its [landing page](../results/baricz-pogany-coefficients/). The full coefficient theorem and source-recurrence endpoint are Lean-verified; the [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json) records strict source compilation, the all-owned axiom audit, and stock-kernel replay.
 
 ## Oravcová–Soták distance-graph classification
 
-Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+
+Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It checks all sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
 
 ## Johnson–Kaya–Matzke path spectra
 
-Run `python3 results/babai-spectrum-paths/verify.py` with assertions enabled. The standard-library script computes the chromatic number of every distance graph of `P_n` with `2 <= n <= 14`, 16,369 distance sets in all, and checks that each `Spec(P_n,k)` is the interval from `ceil(n/(n-k))` to `k+1`. It also checks the independence bound by exhaustive search for `n <= 10` and the integer `m` of Johnson–Kaya–Matzke's Theorem 2.3. The [Lean formalization](../lean/Conjectures/BabaiPathSpectrum.lean) proves both bounds and every realization for all admissible `n,k`; [local validation](verification/lean-named-20261121/babai-receipt.json) passed strict sources, all-owned axioms, and stock-kernel replay. The finite Python check is supplementary.
+Run `python3 results/babai-spectrum-paths/verify.py` with assertions enabled. The standard-library script computes the chromatic number of every distance graph of `P_n` with `2 <= n <= 14`, 16,369 distance sets in all, and checks that each `Spec(P_n,k)` is the interval from `ceil(n/(n-k))` to `k+1`. It also checks the independence bound by exhaustive search for `n <= 10` and the integer `m` of Johnson–Kaya–Matzke's Theorem 2.3. The [Lean formalization](../lean/Conjectures/BabaiPathSpectrum.lean) proves both bounds and every realization for all admissible `n,k`; [local validation](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json) passed strict sources, all-owned axioms, and stock-kernel replay. The finite Python check is supplementary.
 
 ## Lean proofs
 
@@ -3190,7 +3625,7 @@ The [status report](lean-status.md) records the exact statements checked and dep
 
 The two `results/bernardi-morales-delta/` verifiers use only the Python standard library. `verify.py` directly constructs the delta process and checks all membership coefficients for 71 fixed maps and 111,721 process pairs, including nonsurjective maps. It also checks 25 arbitrary-matrix determinant identities in sizes two through six. `verify_events.py` builds the source's cyclic I/J event matrices literally and compares every membership coefficient for 342 marked-surjection profiles and 438,952 exact determinants. These are independent finite checks of the [tree proof](../results/bernardi-morales-delta/PROOF.md) and [event proof](../results/bernardi-morales-delta/EVENT_PROOF.md), which cover every admissible parameter.
 
-`results/gilmore-crossing-nesting/verify.py` compares the literal matrix product and the independently implemented recurrence through row seven, and compares the first column with all perfect matchings on at most twelve vertices. All four variables remain formal. The [written proof](../results/gilmore-crossing-nesting/PROOF.md) proves the identity in every row. The complete Lean proof and its [local validation receipt](verification/lean-named-20261121/gilmore-receipt.json) cover every row; the finite Python checks are supplementary.
+`results/gilmore-crossing-nesting/verify.py` compares the literal matrix product and the independently implemented recurrence through row seven, and compares the first column with all perfect matchings on at most twelve vertices. All four variables remain formal. The [written proof](../results/gilmore-crossing-nesting/PROOF.md) proves the identity in every row. The complete Lean proof and its [local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/gilmore-receipt.json) cover every row; the finite Python checks are supplementary.
 
 `results/chow-conjecture/verify.py` compares signed-permutation enumeration with the refined recurrence through rank six, checks the separate Stembridge identity through rank 32, and checks exact degree, squarefreeness, consecutive gcd, and cutoff identities. These are finite consistency checks. The [written proof](../results/chow-conjecture/PROOF.md) uses Savage–Visontai's published theorem and a separate strictness argument for every rank.
 
@@ -3236,7 +3671,7 @@ final rectangle audit checked 587 theorem declarations. See the
 The accepted plane development includes all 64 finite certificate blocks and
 their normalization and geometric soundness proofs. The matrix checks all
 122,880 indexed cases by kernel reduction. The two complete hosted matrix
-runs passed; [the source receipts](../results/five-speed-spectrum/plane-certificate-receipts.json)
+runs passed; [the source receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/plane-certificate-receipts.json)
 bind their sources and generator. Run `python3 scripts/verify_plane_certificates.py --row N` for one row, with `0 ≤ N < 8`. The full accepted package is checked
 by `scripts/verify_lean.sh`.
 
@@ -3301,8 +3736,8 @@ evidence before writing a passing receipt.
 [Run 44524198858/job 135562276051](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44524198858/job/135562276051)
 passed for source snapshot `9f51470529423e8135c08de881cd56f5b1fd9a95`.
 It checked 563 owned declarations, including 424 theorems and 11 private
-declarations. The [original receipt](verification/two-insertions-exact-44524198858/receipt.json)
-and [authenticated original evidence](verification/two-insertions-exact-44524198858/)
+declarations. The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858/receipt.json)
+and [authenticated original evidence](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/two-insertions-exact-44524198858)
 are public. Receipt preservation performs byte and policy validation;
 it is not an additional Lean proof run. This component pass is separate
 from the full merged-package gate.
@@ -3321,8 +3756,8 @@ all 11 modules as exact singleton stock-kernel targets. Source, configuration,
 transitive helper, compiler, checker, object and process-evidence hashes are
 fixed and rechecked.
 
-The [passed original receipt](verification/six-spectrum-realization-44527134869/receipt.json)
-and [authenticated evidence](verification/six-spectrum-realization-44527134869/)
+The [passed original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/six-spectrum-realization-44527134869/receipt.json)
+and [authenticated evidence](https://github.com/1337isnot1337/solved-conjectures/tree/8ee7de041cd5/docs/verification/six-spectrum-realization-44527134869)
 cover 392 owned declarations, 306 theorems and 30 private declarations.
 The gate establishes realization of the proposed six-speed values; universal
 classification and the full accepted-package verification are separate.
@@ -3352,9 +3787,9 @@ endpoints. Only `propext`, `Classical.choice` and `Quot.sound`
 were allowed. All 72 modules passed exact singleton stock-kernel replay in
 fresh one-worker processes.
 
-The [unchanged raw receipt](verification/hyperplane-main-exact-44531509741/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/receipt.json)
 has SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
-The [preservation record](verification/hyperplane-main-exact-44531509741/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hyperplane-main-exact-44531509741/preservation.json)
 authenticates the actual original source, object, audit, log and progress
 bytes. Artifact `14535236819` has ZIP SHA-256 `27d65f3b5d667260dfad8d639f6d1182a3b5e54c032a2e2954d7764e060fe638`.
 
@@ -3382,9 +3817,9 @@ all 25 required theorem endpoints, and all 81 exact singleton stock-kernel
 replays. Sources and audit used warnings as errors without a linter override;
 the only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`.
 
-The [unchanged receipt](verification/loneliness-large-norm-exact-44530735399/receipt.json)
+The [unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/receipt.json)
 has SHA-256 `fba4b952a87271f9691e983dd69dafc0be5c07617e412884eb82f2894ec2fef5`.
-The [preservation record](verification/loneliness-large-norm-exact-44530735399/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/loneliness-large-norm-exact-44530735399/preservation.json)
 authenticates the actual original sources, objects, audit and process records.
 Artifact `14535137698` has ZIP SHA-256
 `b6678fb2e27c872d01a2bbd6bea9982abc42411e79999b6c4113961195ab3366`.
@@ -3447,7 +3882,7 @@ Run `python3 results/hkm-ehrhart/check_sturm.py` and `python3 results/hkm-ehrhar
 
 ## Sagan–Wilson coefficient mode certificate
 
-Run `python3 results/sagan-wilson-plactic-mode/check.py` to verify the exact length-ten witness. The [proof](../results/sagan-wilson-plactic-mode/PROOF.md) also gives the general asymptotic position independently of the finite check. The [Lean receipt](../results/sagan-wilson-plactic-mode/verification/receipt.json) records strict compilation, the complete axiom audit and stock-kernel replay. Run `python3 results/sagan-wilson-plactic-mode/check_tableaux.py` for the direct insertion comparison.
+Run `python3 results/sagan-wilson-plactic-mode/check.py` to verify the exact length-ten witness. The [proof](../results/sagan-wilson-plactic-mode/PROOF.md) also gives the general asymptotic position independently of the finite check. The [Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sagan-wilson-plactic-mode/verification/receipt.json) records strict compilation, the complete axiom audit and stock-kernel replay. Run `python3 results/sagan-wilson-plactic-mode/check_tableaux.py` for the direct insertion comparison.
 
 ## Bicyclic facets and complete-graph specialization
 
@@ -3469,18 +3904,36 @@ Run `python3 results/xu-zhou-laplacian-diameter/check.py` for exact rational ine
 
 The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md), its [remainder supplement](../results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md) and [Han’s simultaneous saturation proof](../results/han-spherical-harmonic-saturation/PROOF.md) are analytic arguments independently checked against their primary sources. No finite-range search or Lean proof is used.
 
+## Bencs–Csikvári’s Tutte limit for regular graphs
+
+Read the [theorem](../results/random-cluster-regular/), [signed argument](../results/random-cluster-regular/signed.md) and [source and proof audit](../results/random-cluster-regular/AUDIT.md). Run `python3 -I -B results/random-cluster-regular/check.py` from the repository root. It uses rational arithmetic to check root deletions, derivatives, a domain correction, terminal partitions and pin comparisons. It also checks the activity argument on every tree and order of a square with a diagonal. The limiting assertions rest on the written proofs. No Lean verification.
+
+## Realizable limit shapes in planar first-passage percolation
+
+Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. No external refereeing or Lean verification.
+
+## Féray’s cycle limits for positive non-power words
+
+Read the [proof](../results/feray-nonpower-words/PROOF.md) together with the [source and argument audit](../results/feray-nonpower-words/AUDIT.md). The theorem covers the two cycle limits. Its proof uses the unit-mass split–merge uniqueness theorem after accounting for possible missing mass.
+
+Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository root. The [script](../results/feray-nonpower-words/check.py) checks the ordered switch identity, the successor and gap reconstruction, finite entropy equality cases with periodic controls, and split–merge weights and drift through size 10. These finite checks supplement the proof.
+
+Run `python3 scripts/verify_feray_nonpower_candidate.py` with the pinned toolchain. The [scoped checker](../scripts/verify_feray_nonpower_candidate.py) builds the 140-module import closure, requires 658 theorems, audits every declaration and replays the kernel. The [Lean guide](../results/feray-nonpower-words/FORMALIZATION.md) explains the direct uniqueness argument, the [two cycle limits](../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean). The full-library workflow includes these modules through `scripts/verify_lean.sh`.
+
+For the [written joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks. This extension has no Lean verification or independent review.
+
 ## Permutation word mixing and small eigenfunction norms
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.
 
-For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned Lean toolchain and Mathlib. It compiles seven modules, audits all their declarations and replays both project import closures with the stock kernel. The checked results include conditional factor counts and the cycle moment in every degree, and the logarithmic cutoff for both factors of the original uniform input pair in positive degree. [Setup, exact scope and verification receipt](../results/feray-conjugate-power-word/FORMALIZATION.md).
+For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned Lean toolchain. It checks all four theorems, audits the transitive axioms and replays the 74 modules with the stock kernel. Next run `python3 scripts/check_feray_word_statements.py` to check the exact word, eight definition identities and all four posted statements in that environment. Run `python3 scripts/check_feray_word_degrees.py` for separate exact checks of character tables, stabilizer averages and the weighted subset counts in degrees six through fourteen. [Theorems and verification](../results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions).
 
 ## Fractional powers of geometric sums and sharp coefficient-segment bounds
 
-Run `cd lean && lake env python3 ../scripts/verify_kovalev_zero_free.py` for the full registered 21-module closure. It freshly builds the sources with warnings as errors, audits all owned declarations including private ones, and replays the exact project closure with the pinned stock kernel. The [receipt](verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) and [scope review](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) cover the full original square-root conjecture. The general-exponent and segment supplements are not claimed. The scoped gate does not replace the aggregate repository command or certify public deployment.
+Run `cd lean && lake env python3 ../scripts/verify_kovalev_zero_free.py` for the full registered 21-module closure. It freshly builds the sources with warnings as errors, audits all owned declarations including private ones, and replays the exact project closure with the pinned stock kernel. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-kovalev-zero-free-complete-20261124-162051/receipt.json) and [scope review](../docs/kovalev-fractional-taylor-sections/LEAN_REVIEW.md) cover the full original square-root conjecture. The general-exponent and segment supplements are not claimed. The scoped gate does not replace the aggregate repository command or certify public deployment.
 ## Thue–Morse valuation conjecture
 
-The [Lean proof](../lean/Conjectures/ThueMorseValuation.lean) checks the original general clause’s disproof, the exponent-17 witness and the uniform family for k ≥ 11. The integer packing certificate is checked by ordinary kernel reduction. The [local receipt](../docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json) records source hashes, the complete owned/private axiom audit and stock-kernel replay.
+The [Lean proof](../lean/Conjectures/ThueMorseValuation.lean) checks the original general clause’s disproof, the exponent-17 witness and the uniform family for k ≥ 11. The integer packing certificate is checked by ordinary kernel reduction. The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-valuation-publication-20261124/receipt.json) records source hashes, the complete owned/private axiom audit and stock-kernel replay.
 
 From the repository root, build and replay the exact local closure with the pinned toolchain.
 
@@ -3492,7 +3945,7 @@ lake env python3 ../scripts/replay_lean.py --root Conjectures.ThueMorseValuation
 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
-The complete 22-module closure passed fresh strict source builds, the all-owned/private audit (505 declarations, 435 theorems, 32 private declarations, 42 required endpoints), and exact stock-kernel replay. The [receipt](verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json), [statement correspondence](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), and [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) bind the checks to the original all-count tail-minimum conjecture. Only the three allowed standard axioms occur. The portable command is `cd lean && lake env python3 ../scripts/verify_hartke_matching_excess.py`; the dedicated workflow preserves its result separately. The aggregate dependency-artifact and public-site obligations remain tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+The complete 22-module closure passed fresh strict source builds, the all-owned/private audit (505 declarations, 435 theorems, 32 private declarations, 42 required endpoints), and exact stock-kernel replay. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json), [statement correspondence](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), and [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) bind the checks to the original all-count tail-minimum conjecture. Only the three allowed standard axioms occur. The portable command is `cd lean && lake env python3 ../scripts/verify_hartke_matching_excess.py`; the dedicated workflow preserves its result separately. The aggregate dependency-artifact and public-site obligations remain tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 
 ## First short-proof Lean batch
 
@@ -3504,7 +3957,7 @@ The [scoped verification receipt](verification/first-short-proof-lean-batch.md) 
 
 ## Benfield–Lippard’s stable Waring-gap symmetry conjecture
 
-`WaringGapSymmetryCore.source_symmetry_counterexample` proves the counterexample at each of exponents 64 and 128 with the paper’s uniform cutoff. The [source-matched receipt](../results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records the exact strict build, all-owned axiom audit and stock-kernel replay. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetryUniform --require WaringGapSymmetryCore.source_symmetry_counterexample --out .candidate-artifacts/waring-gap-symmetry`.
+`WaringGapSymmetryCore.source_symmetry_counterexample` proves the counterexample at each of exponents 64 and 128 with the paper’s uniform cutoff. The [source-matched receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records the exact strict build, all-owned axiom audit and stock-kernel replay. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetryUniform --require WaringGapSymmetryCore.source_symmetry_counterexample --out .candidate-artifacts/waring-gap-symmetry`.
 
 The seven-module source closure of `Conjectures.WaringGapSymmetry` passed strict compilation, all-owned axiom audit (335 declarations, 248 theorems, 108 private declarations, 14 required endpoints), and stock-kernel replay at `1229c35ae49d53008b91239b105c2dd15fdde6af`. The [result-level receipt](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) records the source hashes and exact conjecture scope. Reproduce using `python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetry --require WaringGapSymmetryCore.not_conjecture10_1 --require WaringGapSymmetryCore.not_reflection_conjecture --out .candidate-artifacts/waring-gap-symmetry`. Package-wide verification is separate.
 
@@ -3685,10 +4138,94 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Meyniel’s conjecture: capacitated staging
 
-[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
+[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open. The [one-sided saturation theorem](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](../results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](../results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate.
 
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 
 The Erdős–Gyárfás [matching-block reduction](../results/erdos-gyarfas-abelian-covers/AT-MOST-TWO-MATCHING-COMPONENTS.md) and [Pfaffian witness](../results/erdos-gyarfas-abelian-covers/ODD-THREE-MARK-PFAFFIAN-WITNESSES.md) are written structural arguments. No Lean verification or independent review is claimed.
 
 [The two-nonplanar-block exclusion](../results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) and [occupied-slot switching](../results/erdos-gyarfas-abelian-covers/EVEN-INTERACTION-WITH-OCCUPIED-PORT-SLOTS.md) are written structural partials. No Lean or independent review.
+
+### Chvátal’s toughness conjecture: two-pole protections
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-THETA-HOST.md) and [Node replay](../results/chvatal-toughness/check_theta_host.js) check the two-channel deletion property and the counting bounds. This is a scoped structural exclusion, not a general resolution or independent review.
+
+### Chvátal: oriented slot trees and exact decompositions
+
+The [orientation-pair audit](../results/chvatal-toughness/check_two_owner_bundles.js), and [decomposition audit](../results/chvatal-toughness/check_slot_decomposition.js) supplement the written Hall and Euler-tour arguments. They are finite replays of general identities and constructions, not independent review.
+
+### Chvátal: universal-label full width
+
+The [full-width replay](../results/chvatal-toughness/check_universal_hub_full_width.js) checks quota assignments, cycle removal, gate reuse and exact flow splitting. The [companion replay](../results/chvatal-toughness/check_universal_hub.js) checks the fan criteria. Neither is independent review.
+
+### Chvátal: connected-core fans
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CONNECTED-CORE-FANS.md) and [Node replay](../results/chvatal-toughness/check_connected_core_fans.js) verify origin-specific return balance and connectivity. Partial theorem only.
+
+### Chvátal: core return repair
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-REPAIR.md) and [Node replay](../results/chvatal-toughness/check_core_repair.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: joint direct routing
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-DIRECT-JOINT.md) and [Node replay](../results/chvatal-toughness/check_core_direct_joint.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: ordered core passages
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-ORDERED-PASSAGE.md) and [Node replay](../results/chvatal-toughness/check_core_ordered_passage.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: inward branching
+
+[Proof](../results/chvatal-toughness/SEPARATOR-CORE-BRANCHING.md) and [Node replay](../results/chvatal-toughness/check_core_branching.js) compare exact cut feasibility to exhaustive repairs. Partial theorem only.
+
+### Chvátal: full-width low-excess separator theorem
+
+[Consolidated proof](../results/chvatal-toughness/SEPARATOR-FIVE-RESERVE-EXCESS.md) and [six Node replays](../results/chvatal-toughness/check_five_reserve_excess.js) cover the balanced model only. The entry is unranked and has no independent mathematical review.
+
+### Chvátal: six-reserve terminal closure
+
+[Written proof](../results/chvatal-toughness/SEPARATOR-SIX-RESERVE-FULL-CLOSURE.md) and [audit](../results/chvatal-toughness/SIX-RESERVE-AUDIT.md). The existing separator workflow step also replays the six-reserve support, isolate and matching checks. No independent review or Lean.
+
+### Chvátal: integral mixed shores and fractional endpoints
+
+[Scope and audit](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md). The existing Chvátal package workflow entry also runs the two direct endpoint replays. The [internal review](../results/chvatal-toughness/ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) records the order restriction on the recursive theorem. No Lean verification.
+
+The same entry point runs the recursive clique-separator allocation budget replay for the endpoint variants.
+
+### Chvátal: leaf sponsorship and nonclique separators
+
+[Written proof and scope](../results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) and [core replay](../results/chvatal-toughness/check_leaf_sponsored_nonclique.js). The existing Chvátal replay entry runs this explicit protected-cycle and budget check. No independent mathematical review or Lean formalization.
+
+### Chvátal: laminar cut transfers and prescribed forests
+
+[Factor transfer](../results/chvatal-toughness/LAMINAR-TWO-FACTOR-TRANSFER.md), [linear-forest extension](../results/chvatal-toughness/LINEAR-FOREST-TWO-FACTOR-EXTENSION.md), and the [bounded replay](../results/chvatal-toughness/check_laminar_two_factor_transfer.js). The direct replay checks the subdivided-prism blossom obstruction, matching-deletion bookkeeping and representative selections; it is not an independent mathematical review or Lean verification.
+
+### Chvátal: bypass resilience and prescribed factors
+
+[Bypass-reserve proof](../results/chvatal-toughness/BYPASS-RESERVE-FACTOR-EXTENSION.md) with [exhaustive-cut replay on finite fixtures](../results/chvatal-toughness/check_bypass_reserve_factor.js) is written only; no independent review or Lean verification.
+
+[Color-aware bypass resilience](../results/chvatal-toughness/COLOR-AWARE-BYPASS-RESERVES.md) extends the exact-cut fixture replay in the same package. The proof is written only and does not assert a connected factor.
+
+### Chvátal: triangle-free spanning factors
+
+[Absolute toughness partial theorem](../results/chvatal-toughness/TOUGH-TRIANGLE-FREE-TWO-FACTOR.md), [nonuniform cap transfer](../results/chvatal-toughness/CAPPED-SUBTOUR-TRIANGLE-FREE-FACTOR.md), and [finite arithmetic replay](../results/chvatal-toughness/check_triangle_free_factor_charges.js). The proof uses Hartvigsen's min-max criterion as a cited theorem, not an independent review of it. No Lean or independent mathematical review.
+
+[Alternating factor quotients](../results/chvatal-toughness/ALTERNATING-CYCLE-FACTOR-COMPONENTS.md) have a written proof and [finite exact parity replay](../results/chvatal-toughness/check_alternating_factor_quotients.js). No Lean or independent mathematical review.
+
+[Square-splice obstruction](../results/chvatal-toughness/SQUARE-SPLICE-BATCH-OBSTRUCTION.md) includes a [bounded prism cut replay](../results/chvatal-toughness/check_square_splice_obstruction.js), not independent review or formalization.
+
+[Private-cycle bypass factors](../results/chvatal-toughness/PRIVATE-CYCLE-BYPASS-GIRTH-FACTORS.md) use a written resilience argument and [bounded cycle-hitting replay](../results/chvatal-toughness/check_private_cycle_bypass.js). No independent review or Lean verification.
+
+[Independent-fibre Hamiltonicity](../results/chvatal-toughness/INDEPENDENT-FIBRE-HAMILTON.md) has a written self-audit and a [bounded quotient-cut and Euler-lift replay](../results/chvatal-toughness/check_independent_fibre_hamilton.js). No independent review or Lean verification.
+
+[Simplicial singleton lifts](../results/chvatal-toughness/SIMPLICIAL-SINGLETON-LIFTS.md) have a written self-audit and a [bounded residual replay](../results/chvatal-toughness/check_simplicial_singleton_lifts.js). No independent review or Lean verification.
+
+[Paired fibre linkage](../results/chvatal-toughness/PAIRED-FIBRE-LINKAGE.md) has a written self-audit and a [bounded routing and residual replay](../results/chvatal-toughness/check_paired_fibre_linkage.js). No independent review or Lean verification.
+
+[Per-interface robustness](../results/chvatal-toughness/FIBRE-CONNECTIVITY-RETENTION.md) has a written self-audit and a [bounded cut and sparse-support replay](../results/chvatal-toughness/check_fibre_connectivity_retention.js). No independent review or Lean verification.
+
+[Mixed-module toughness](../results/chvatal-toughness/MIXED-MODULE-TOUGHNESS.md) has a written self-audit and a [bounded quotient-cut and path-cover replay](../results/chvatal-toughness/check_mixed_module_toughness.js). No independent review or Lean verification.
+
+[Exceptional wide cores](../results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) and [distributed path absorption](../results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) have a written self-audit with bounded [exception matching](../results/chvatal-toughness/check_exceptional_wide_core.js) and [prescribed path expansion](../results/chvatal-toughness/check_distributed_path_absorption.js) replays. No independent review or Lean verification.
+
+[Oriented blue capacity](../results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) has a written self-audit and an [end-to-end bounded replay](../results/chvatal-toughness/check_oriented_blue_capacity.js) of markings, splices, and physical repair. No independent review or Lean verification.

@@ -33,7 +33,7 @@ axiom audit, and independent stock-kernel replay. The audit covers 329
 declarations, including 286 theorem declarations and 149 private declarations.
 All 48 required endpoints passed. See the
 [formal theorem](../../lean/Conjectures/Chow.lean) and
-[verification receipt](../../docs/verification/lean-chow-20261121/receipt.json).
+[verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-chow-20261121/receipt.json).
 The combined repository gate remains a separate pending check.
 
 The script checks the formula conventions by direct enumeration of signed permutations for $2\le n\le6$, independently compares the refined recurrence with Stembridge's identity for $2\le n\le32$, and checks the cutoff and row-difference identities exactly. It requires Python and SymPy. Run:

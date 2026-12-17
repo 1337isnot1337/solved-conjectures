@@ -14,7 +14,9 @@ bounded-size block algorithm for the positive direction.
 - [Exact regression checks](verify.py)
 - [Discovery and review issue #996](https://github.com/1337isnot1337/solved-conjectures/issues/996)
 
-Lean status: none. The proof is combinatorial.
+**External Lean proof.** [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeStableDominationThreshold/degree_two_scheme.lean#L980) verifies the degree-two approximation scheme with bounded recourse. The degree-three obstruction remains a written result. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+
+The written proof is combinatorial. The shared Lean package has no registered proof.
 
 - [Independent mathematical review](REVIEW.md)
 - [Sharp dependence on the error tolerance](SHARP-RECOURSE.md)

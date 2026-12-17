@@ -27,6 +27,16 @@ can build up on routes using the same pair of resources.
 The exponent was chosen for the proof. The estimate is asymptotic and
 can leave many requests unrouted. The exact conjecture remains open here.
 
+[Endpoint-switch limit](ENDPOINT-SWITCH.md): when routing is restricted to switching into and out of one half at the two endpoint ports, the certificate is exponentially rare. This does not obstruct unrestricted paths.
+
+[Residual rematching](RESIDUAL-REMATCHING.md): the unused arcs after a partial routing can realize a Boolean family of matchings for the remaining requests. The theorem counts alternatives; it does not force a prescribed matching. [Exchange distance](EXCHANGE-DISTORTION.md) can double when every intermediate matching must be feasible.
+
+[Antipodal repair](ANTIPODAL-REPAIR.md) handles every change on at most three starting vertices and every two disjoint transpositions. The same frozen-route method fails on some longer cycles in every support size from four upward.
+
+[Four-start routing](FOUR-START.md) uses repeated-coordinate lifting and exact routing certificates to handle every perturbation on at most four starts in any dimension, releasing at most seven additional baseline paths.
+
+[Repetition cosets](REPETITION-COSETS.md) can instead route independent, arbitrarily large patches of requests when their coordinate blocks share a compatible order.
+
 **Lean status:** none. Written proof and finite checks. No independent
 mathematical review is claimed. Run `python3 -I -B verify.py` in this
 directory with Python 3.12 or later.

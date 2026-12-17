@@ -2,6 +2,8 @@
 
 **Positive answer to [Erdős 1035](https://www.erdosproblems.com/1035).** There is a constant $`c>0`$, independent of $`d`$, such that every graph on exactly $`2^d`$ vertices with minimum degree greater than $`(1-c)2^d`$ contains a spanning $`d`$-dimensional cube.
 
+**External Lean proof.** [Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/README.md#related-work) cite this project’s strategy and contemporaneous proof. Their [Lean proof](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/Erdos1035.lean#L6018-L6025) uses uniform completions and joint moments to prove the same theorem. The argument here uses a weighted permutation and pair measures. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+
 [Written proof](proof.md) · [Source and prior work](sources.md) · [Mathematical audit](audit.md) · [Finite checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1151)
 
 A vertex of the cube is a binary word. Each of its $`d`$ neighbors changes one bit. We need to assign the words to the vertices of the given graph so that every one-bit change gives an edge. The graph and the cube have the same number of vertices, so every vertex has to be used exactly once.
@@ -18,6 +20,6 @@ For all sufficiently large $`d`$, the proof gives the stronger bipartite stateme
 
 The question is due to [Paul Erdős](https://doi.org/10.1080/16073606.1993.9631741). The argument was developed in Cinna Davis’s project with OpenAI Codex. It builds on the hidden-label and Hamming-ball methods of the [OpenAI hypercube Ramsey paper](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf). The [source record](sources.md) explains which parts of the exact-order problem require further arguments.
 
-This is a written proof with an author self-audit and supplementary finite checks. It has no independent mathematical review, external refereeing or Lean verification.
+This is a written proof with an author self-audit and supplementary finite checks. The written argument has received no independent mathematical review or external refereeing. Its Lean verification remains separate from the external proof.
 
 If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/), the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1035-spanning-hypercube/proof.md) and the original problem. Where author context helps, please link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).

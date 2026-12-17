@@ -1,8 +1,10 @@
 # Erdős’s bounded blocking-set problem
 
-**Lean status:** none.
+**Lean status:** none in the shared package. See the separately checked mission below.
 
 Translation planes of bounded dimension over a kernel field of bounded characteristic have blocking sets meeting each line in a uniformly bounded number of points.
+
+**External Lean proof.** [Jaaaayden’s Lean proof](https://github.com/Jaaaayden/erdos-lean-proofs/blob/0bececa0313285a61ee2ecaee9c04bc044e8d076/ErdosLeanProofs/Prove2MeErdosBlockingTranslationPlanes/spread_plane_bound.lean#L870) uses this project’s definitions and covers the translation-plane bound, including the line at infinity. The unrestricted question is separate. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 The bound is uniform over the extension degree and the choice of spread. The proof gives an explicit construction, including a non-Desarguesian example. The absolute bound for all finite projective planes remains open. [Erdős problem 1159 and its original references](https://www.erdosproblems.com/1159)
 

@@ -63,4 +63,4 @@ Required endpoints:
 
 This is the exact **scoped** proof verification. Package-wide and hosted integration gates are separate.
 
-The [fresh publication receipt](../../docs/verification/lean-thue-morse-sign-density-publication-20261124/receipt.json) records the same complete closure on the current publication candidate.
+The [fresh publication receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-thue-morse-sign-density-publication-20261124/receipt.json) records the same complete closure on the current publication candidate.
