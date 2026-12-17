@@ -188,6 +188,10 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.
 
+## Erdős–Turán additive basis conjecture
+
+The [numeral-language and prescribed-subset results](../results/erdos-turan-additive-basis/) have written proofs. The example checks cover grammar substitutions and read-once paths. See the [written status table](lean-status-written.md).
+
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.

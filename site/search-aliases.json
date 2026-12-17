@@ -94,6 +94,7 @@
   "ryser-latin-square": ["Ryser conjecture", "odd Latin squares", "transversals", "approximate characters", "rainbow perfect matching", "ProofAtlas 485", "1801.02893"],
   "erdos-120-similarity": ["Erdős 120", "Erdos similarity conjecture", "measure universal", "affine copies", "two-fold sumsets", "reciprocal factorials", "2607.03584"],
   "abelian-planar-difference-sets": ["ProofAtlas 487", "prime power conjecture", "abelian Singer groups", "numerical multipliers", "planar difference sets", "projective planes", "Gordon", "Erdos 723"],
+  "erdos-turan-additive-basis": ["Erdos Turan additive bases", "Erdős problem 28", "ProofAtlas 374", "bounded representation function", "multiple context-free grammars", "read-once branching programs", "Sidon sets", "reflected patterns"],
   "erdos-1194-perfect-differences": ["Erdős problem 1194", "Erdos 1194", "perfect difference sets", "unique difference basis", "Sidon sequences", "representation endpoints"],
   "hhp-restricted-sumset-gaps": ["Hegyvári Hennecart Plagne", "restricted sumsets", "bounded gaps", "distinct summands", "additive basis", "mixed radix", "double logarithm"],
   "erdos-263-dyadic": ["Erdős problem 263(i)", "Erdos 263", "Erdős and Graham", "irrationality sequences", "doubly exponential reciprocal sums", "Jongsma square root", "dyadic perturbations"],
