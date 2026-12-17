@@ -41,32 +41,32 @@ estimate from the sole analytic source decomposition specified in
 That implication also verifies the normalized nonnegative-series tail
 and the product bound from the two power sums.
 
-The [analytic-reduction receipt](verification/analytic-reduction/receipt.json)
+The [analytic-reduction receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/analytic-reduction/receipt.json)
 checks this estimate from the stated decomposition.
 
 ## All base rows and the literal conjecture
 
 Lean verifies the exact inverse-Catalan recurrence and strict inequalities
 at every internal index of all 53 base rows. The zero-order row is vacuous.
-The [current finite-base receipt](verification/finite-row-memory/receipt.json)
+The [current finite-base receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/finite-row-memory/receipt.json)
 checks the same theorem through row 53. Rows 31 through 42 now use individual
 kernel checks, combined by the generic pointwise-to-batch lemma. The three
 affected modules also compiled under the package's `-M4500` setting, which
 the earlier multirow reductions exceeded in the aggregate build. The
-[original finite-base receipt](verification/finite-through-53/receipt.json)
+[original finite-base receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/finite-through-53/receipt.json)
 records the earlier source layout.
 
 Lean also proves continuity and opposite endpoint signs for the real
 Bessel series, hence an actual zero in the stated rational interval.
 It identifies that zero as the first and checks the remaining two power-sum
 bounds conditional on the classical enumeration and reciprocal moments.
-See [the root-bracket receipt](verification/root-bracket/receipt.json).
+See [the root-bracket receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/root-bracket/receipt.json).
 
 The [literal theorem](../../lean/Conjectures/LassalleLiteralConditional.lean)
 checks the original West-permutation assertion from two explicit inputs:
 the bridge from the permutation count to the Catalan quotient and the
 classical Bessel product data. No project-specific axiom is added.
-The [composition receipt](verification/literal-composition/receipt.json)
+The [composition receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/literal-composition/receipt.json)
 records the owned-declaration audit and independent stock replay of the two new
 modules over four independently checked source closures. The full result
 remains partial because the two source bridges are not formalized. See
@@ -74,6 +74,6 @@ remains partial because the two source bridges are not formalized. See
 unimodality and finite log-concavity work. The source proof and prior
 attribution remain unchanged.
 
-The [receipt](verification/interval-coverage/receipt.json) records
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/interval-coverage/receipt.json) records
 strict compilation, every owned declaration audit, and independent
 pinned stock-kernel replay.

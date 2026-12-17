@@ -35,7 +35,7 @@ states than starting positions. A repeated state forces subsequent
 repetition, which contradicts the proved unbounded remainder.
 
 Lean also checks the positive gap bound of twelve. The [power-of-two
-receipt](verification/powers-of-two/receipt.json) covers these statements.
+receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/powers-of-two/receipt.json) covers these statements.
 ## Reduction of the original conjecture
 
 The [original statement](../../lean/Conjectures/SobolewskiUlasExceptionOriginalReduction.lean)
@@ -60,7 +60,7 @@ automatic sequences and the uniform substitution representation,
 gives ultimate periodicity, contradicting the verified nonperiodicity.
 Lean takes this last implication as an explicit hypothesis.
 
-The [original-reduction receipt](verification/original-reduction/receipt.json)
+The [original-reduction receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/original-reduction/receipt.json)
 records this decomposition of the proof. The next checkpoint discharges
 the arithmetic part of the classification.
 
@@ -83,10 +83,10 @@ exception. For the reverse inclusion, the sufficiency direction of
 Legendre’s three-square theorem is still an explicit assumption. Lean
 checks the literal positive-index tail in Conjecture 7.1, conditionally on
 Legendre for powers of two and on Legendre plus Durand for all bases.
-The [pinned replay](verification/actual-congruences/receipt.json) checks
+The [pinned replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/actual-congruences/receipt.json) checks
 this closure. The conjecture remains marked partial; neither missing
 theorem is a project axiom.
 
-The [receipt](verification/normalized-counting/receipt.json) records
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sobolewski-ulas-exception-regularity/verification/normalized-counting/receipt.json) records
 strict compilation, the audit of all owned declarations, and stock
 kernel replay for the pinned seven-module closure.

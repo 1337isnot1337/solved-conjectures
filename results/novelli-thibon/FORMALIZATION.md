@@ -116,11 +116,11 @@ existence and stability of that expansion, general LLT symmetry,
 the noncommutative lift, Conjecture 5.4, and trace assertions are not
 independently formalized here.
 
-- [Finite-alphabet comparison replay](verification/finite-alphabet-comparison/receipt.json)
-- [Diagram and first-order replay](verification/diagram-first-order/receipt.json)
-- [Pieri and diagram-chain replay](verification/pieri-diagram-chains/receipt.json)
-- [Standard tableau and Laurent product replay](verification/tableau-laurent-product/receipt.json)
-- [Source graph to formal Laurent polynomial replay](verification/source-laurent-certificate/receipt.json)
-- [Signed hook cell product and determinant replay](verification/signed-hook-cell-product/receipt.json)
-- [Virtual-alphabet interpolation replay](verification/virtual-alphabet-interpolation/receipt.json)
-- [Jacobi–Trudi and hook coefficient replay](verification/jacobi-trudi-and-hook-coefficients/receipt.json)
+- [Finite-alphabet comparison replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/finite-alphabet-comparison/receipt.json)
+- [Diagram and first-order replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/diagram-first-order/receipt.json)
+- [Pieri and diagram-chain replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/pieri-diagram-chains/receipt.json)
+- [Standard tableau and Laurent product replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/tableau-laurent-product/receipt.json)
+- [Source graph to formal Laurent polynomial replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/source-laurent-certificate/receipt.json)
+- [Signed hook cell product and determinant replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/signed-hook-cell-product/receipt.json)
+- [Virtual-alphabet interpolation replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/virtual-alphabet-interpolation/receipt.json)
+- [Jacobi–Trudi and hook coefficient replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/jacobi-trudi-and-hook-coefficients/receipt.json)
