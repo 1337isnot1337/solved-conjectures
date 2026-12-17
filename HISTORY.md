@@ -32,6 +32,10 @@ The [finite-volume criteria](results/hard-core-square/) give necessary condition
 
 The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
 
+## 15 December 2026 — Reed’s bound for large substitutions
+
+On a connected quotient of bounded order, [large substitutions](results/reed-chromatic-substitution-surplus/modules.md) inherit the rounded bound from their modules. The [same package](results/reed-chromatic-substitution-surplus/) gives an explicit order cutoff and stability near clique substitutions. This extends the existing partial entry. The unrestricted conjecture remains open.
+
 ## 15 December 2026 — Mixing profiles on regular expanders
 
 The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
