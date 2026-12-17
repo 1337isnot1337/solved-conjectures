@@ -373,6 +373,7 @@ STATUS_LABEL_SLUGS = {
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
     "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
+    "Berge–Fulkerson conjecture (partial)": "berge-fulkerson",
     "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
     "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
     "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",

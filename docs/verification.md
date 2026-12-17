@@ -335,6 +335,8 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
+For [prescribed-pair extension](../results/berge-fulkerson/PRESCRIBED-PAIR.md), the [written review](../results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) checks the Euler circuit encoding, auxiliary girth, explicit three-edge-coloring and cyclic cut bounds. The auxiliary orders depend only on the fixed threshold. No computation is required.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.

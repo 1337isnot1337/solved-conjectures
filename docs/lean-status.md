@@ -276,6 +276,8 @@ The [supplement](../results/rota-flag-block-tilings/REPAIR-AUDIT.md) gives a qua
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
+The [prescribed-pair theorem](../results/berge-fulkerson/PRESCRIBED-PAIR.md) has an [internal written review](../results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) and no Lean formalization. Unrestricted covers exist by construction on its output graphs.
+
 ## Tuza's shared-edge interface criterion (partial theorem)
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.

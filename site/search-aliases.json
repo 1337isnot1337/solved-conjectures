@@ -65,6 +65,7 @@
   "yan-peng-sparse-perfection": ["Zilong Yan", "Yuejian Peng", "arXiv:2209.13250", "Conjecture 1.12", "Lagrangian density", "lambda-perfect", "λ-perfect", "linear hyperpath", "hypergraph packing", "sparse hypergraphs", "extensions", "Turán numbers", "degree stability"],
   "botsford-cycle-spectra": ["Elias Botsford", "positive difference sets", "distance sets", "OEIS A067247", "decorated hub graphs", "cycle spectra", "Question 10.3", "Erdős–Faudree", "Erdos 84", "Erdős problem 84", "22966207", "24356011"],
   "fpp-limit-shapes": ["FPP", "Auffinger Damron Hanson", "1511.03262", "ProofAtlas 306", "limit shape realizability", "time constant", "square lattice", "Cox Durrett"],
+  "berge-fulkerson": ["Berge-Fulkerson conjecture", "prescribed perfect matchings", "cyclic edge-connectivity", "Fulkerson cover", "ProofAtlas 429"],
   "erdos-1032-order": ["Erdős problem 1032 quantitative order", "Erdos 1032", "4-critical graphs", "edge critical", "maximum minimum degree", "g(n,4)", "Simonovits and Toft", "Ethan Yang", "n/log n"],
   "shallit-divisibility": ["Shallit Problem 14", "ACCEPTS-INTEGER", "automatic sets of rational numbers", "synchronous automata", "regular divisor languages", "arXiv:1702.01394"],
   "cerny-two-positions": ["Cerny conjecture", "Černý conjecture", "ProofAtlas 270", "synchronizing automata", "reset words", "pair digraph", "coinciding cycles", "two-position theorem"],
