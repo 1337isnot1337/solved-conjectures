@@ -12,7 +12,7 @@ included.
 | --- | --- | --- | --- | --- | --- |
 | evaluator | `df244bd98eb43f1efc32d92d8e002dc461be58bb` | 65 | 15 | `14522030744` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-evaluator-df244bd9.json) |
 | rational-intervals | `ad125705ce715d289be1a89a74e42d6ac095402b` | 46 | 8 | `14524491171` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/motzkin-rational-intervals-ad125705.json) |
-| prime-257 minimum-pair-20 | `10ebb0e4cc69c25871fd339f8207ced070a018d7` | 33 | 14 | `14524375870` | [JSON](loneliness-support257-10ebb0e4.json) |
+| prime-257 minimum-pair-20 | `10ebb0e4cc69c25871fd339f8207ced070a018d7` | 33 | 14 | `14524375870` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/verification/loneliness-support257-10ebb0e4.json) |
 | fibers | `e911b12c6ee8eb2ae02a0226e855f9314b24237e` | 2 | 5 | `14521441889` | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/hadamard598-fibers-e911b12c.json) |
 
 ## Archive SHA-256 values

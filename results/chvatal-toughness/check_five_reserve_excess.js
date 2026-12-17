@@ -125,3 +125,7 @@ require("./check_exceptional_wide_core.js");
 require("./check_distributed_path_absorption.js");
 
 require("./check_oriented_blue_capacity.js");
+
+require("./check_saturated_interface_repair.js");
+require("./check_scarce_interface_reservation.js");
+require("./check_undirected_saturated_repair.js");

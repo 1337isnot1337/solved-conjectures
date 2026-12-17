@@ -56,6 +56,6 @@ python3 scripts/verify_lean_target.py \
   --out results/pantone-bona-second-largest-terminal/verification
 ```
 
-The [receipt](verification/receipt.json) records strict compilation, the audit
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/pantone-bona-second-largest-terminal/verification/receipt.json) records strict compilation, the audit
 of every owned declaration, and stock-kernel replay of the four-module closure.
 The allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.

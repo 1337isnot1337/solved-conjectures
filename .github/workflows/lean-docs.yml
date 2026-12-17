@@ -46,6 +46,7 @@ jobs:
           ALLOW = ("docs/verification/ruzsa-uniform-20261213/",)  # verify.yml step v063
           added = [p for p in open(sys.argv[1]).read().splitlines() if p and not p.startswith(ALLOW)]
           bad = [p for p in added if (p.startswith("docs/verification/") and not p.endswith(".md"))
+                 or (p.startswith("results/") and "/verification/" in p and not p.endswith(".md"))
                  or p.endswith((".log", ".tar.gz"))]
           for p in bad:
               print(f"::error file={p}::Do not commit CI receipts, logs or evidence tarballs. "

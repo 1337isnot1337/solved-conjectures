@@ -14,7 +14,7 @@ The [Lean proof](../../lean/Conjectures/AsgarliGhiocaYipComplete.lean) uses exac
 
 ## Verification
 
-Lean `4.35.0`, with the repository's pinned Mathlib. The [scoped receipt](verification/receipt.json) records a strict source build of 31 project modules, the all-owned audit (including private declarations), and stock `leanchecker` replay. Only `propext`, `Classical.choice`, and `Quot.sound` occur in the transitive axiom union. The receipt is for this exact closure, not for the entire catalogue.
+Lean `4.35.0`, with the repository's pinned Mathlib. The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/asgarli-ghioca-yip-blocking-pencil/verification/receipt.json) records a strict source build of 31 project modules, the all-owned audit (including private declarations), and stock `leanchecker` replay. Only `propext`, `Classical.choice`, and `Quot.sound` occur in the transitive axiom union. The receipt is for this exact closure, not for the entire catalogue.
 
 From the repository root with the pinned packages installed, run the target-scoped build:
 

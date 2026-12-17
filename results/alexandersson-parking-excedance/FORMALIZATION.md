@@ -45,5 +45,5 @@ python3 scripts/verify_lean_target.py \
   --out results/alexandersson-parking-excedance/verification
 ```
 
-The [receipt](verification/receipt.json) records strict compilation, the
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-parking-excedance/verification/receipt.json) records strict compilation, the
 all-owned axiom audit, and stock-kernel replay of the five-module closure.
