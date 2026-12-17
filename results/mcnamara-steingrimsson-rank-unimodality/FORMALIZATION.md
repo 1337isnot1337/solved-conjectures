@@ -31,7 +31,7 @@ The conjecture and discovery attribution remain as recorded in the
   has a bijection between each actual rank and its qualifying layer
   words. For the two small endpoints `[α,π]` in the written proof, the
   size of rank `r` is exactly `25.choose r`, for all `r`. The
-  [pointed-interval receipt](verification/pointed/receipt.json) includes this result.
+  [pointed-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/mcnamara-steingrimsson-rank-unimodality/verification/pointed/receipt.json) includes this result.
 
 - [Split at the host boundary](../../lean/Conjectures/McNamaraSteingrimssonSplitSound.lean):
   each literal pattern of a direct sum factors at the actual crossing
@@ -44,7 +44,7 @@ The conjecture and discovery attribution remain as recorded in the
   the prefix size, so each distinct permutation is counted once.
   Lean proves the exact sum of the downset count and the convolution
   of the proper-prefix and pointed-interval counts. The
-  [two-summand receipt](verification/two-summand/receipt.json) records the check.
+  [two-summand receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/mcnamara-steingrimsson-rank-unimodality/verification/two-summand/receipt.json) records the check.
 
 - [Repeated-sum factorization](../../lean/Conjectures/McNamaraSteingrimssonRepeatedActualFactors.lean):
   any literal intermediate permutation for the repeated endpoints
@@ -55,7 +55,7 @@ The conjecture and discovery attribution remain as recorded in the
   exactly the relative rank, so it is nonempty and proper at every
   interior rank. The endpoint lengths 109051 and 109118 are also
   checked. The
-  [repeated-factor receipt](verification/repeated-factors/receipt.json)
+  [repeated-factor receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/mcnamara-steingrimsson-rank-unimodality/verification/repeated-factors/receipt.json)
   records the check. This is an existence theorem for the
   factorization, not the required disjoint enumeration.
 
@@ -71,7 +71,7 @@ The conjecture and discovery attribution remain as recorded in the
   maximum and those retaining it are disjoint. The two families
   give the written downset-polynomial coefficients (the small
   overlap terms have degree at most two). The
-  [rank-structure receipt](verification/rank-structure/receipt.json)
+  [rank-structure receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/mcnamara-steingrimsson-rank-unimodality/verification/rank-structure/receipt.json)
   records these scopes. These are not yet the final repeated-sum counts.
 
 - [Exact repeated interval census](../../lean/Conjectures/McNamaraSteingrimssonRepeatedCount.lean):
@@ -87,7 +87,7 @@ The conjecture and discovery attribution remain as recorded in the
   disproves the original all-interval statement in the classical
   permutation pattern poset. It proves that the stated interval is
   comparable and that its actual rank sequence is not weakly unimodal.
-  The [complete receipt](verification/complete/receipt.json) reports
+  The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/mcnamara-steingrimsson-rank-unimodality/verification/complete/receipt.json) reports
   strict compilation, the all-owned axiom audit, and stock kernel replay.
 
 This is a complete disproof of Conjecture 9.4 (Vatter's Conjecture 2.2),

@@ -22,4 +22,4 @@ lake env lean -j1 -DwarningAsError=true ../results/fmp-cylindric/verification/Ta
 lake env leanchecker Conjectures.FMPCylindric
 ```
 
-Use a prepared Lake build directory and dependencies. [Exact receipt](verification/lean-receipt.json): strict source build, 256 owned declarations including 182 theorems and 149 private declarations, 14 named theorem endpoints, and stock kernel replay passed. The replay covers this proof module, not the aggregate CI run.
+Use a prepared Lake build directory and dependencies. [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/fmp-cylindric/verification/lean-receipt.json): strict source build, 256 owned declarations including 182 theorems and 149 private declarations, 14 named theorem endpoints, and stock kernel replay passed. The replay covers this proof module, not the aggregate CI run.

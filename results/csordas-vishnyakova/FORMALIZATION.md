@@ -6,7 +6,7 @@ The exact Lean endpoint [`CsordasVishnyakova.csordasVishnyakova_conj3_6_false`](
 
 This formalizes the [published written counterexample](PROOF.md) and retains its [source audit and attribution](AUDIT.md). It does not refute the preceding theorem with the extra genus restriction. No change to the conjecture count or priority caveats.
 
-Pinned Lean 4.35.0 passed strict compilation, the complete owned-declaration audit (49 declarations, 40 theorems, 21 private, nine required endpoints), and stock kernel replay. The [exact receipt](verification/lean-receipt.json) records source and toolchain inputs; the [audit](verification/TargetAudit.lean) checks only the standard axioms.
+Pinned Lean 4.35.0 passed strict compilation, the complete owned-declaration audit (49 declarations, 40 theorems, 21 private, nine required endpoints), and stock kernel replay. The [exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/csordas-vishnyakova/verification/lean-receipt.json) records source and toolchain inputs; the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/csordas-vishnyakova/verification/TargetAudit.lean) checks only the standard axioms.
 
 ```sh
 python3 scripts/verify_lean_target.py \

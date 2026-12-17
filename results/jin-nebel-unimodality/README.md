@@ -33,7 +33,7 @@ The proof writes $`{m \brack n-1}_q`$ as the generating function $`G(a,b)`$ of p
 | --- | --- |
 | [Proof](PROOF.md) | Complete Markdown transcription of the paper (Sections 1–8, the constants table, the formalization notes, the declaration of AI use and the references). It is not a summary. |
 | [Lean root module](../../lean/Conjectures/JinNebel.lean) | Sixty-four-module development; the statement is in [Statement.lean](../../lean/Conjectures/JinNebel/Statement.lean) and the theorem in [Final.lean](../../lean/Conjectures/JinNebel/Final.lean). |
-| [Verification receipt](verification/receipt.json) · [Audit source](verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
+| [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/receipt.json) · [Audit source](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
 
 - Paper: Y. Smara, *Unimodality of $`(1+q^n)`$ times a Gaussian binomial coefficient: a proof of the Jin–Nebel conjecture*, December 4, 2026, [DOI 10.5281/zenodo.24805344](https://doi.org/10.5281/zenodo.24805344).
 - Lean development: [github.com/Krabs-dev/jin-nebel-lean](https://github.com/Krabs-dev/jin-nebel-lean) (release v1.0, commit `d23f664`), archived as [DOI 10.5281/zenodo.24805380](https://doi.org/10.5281/zenodo.24805380).
@@ -58,7 +58,7 @@ python3 scripts/verify_lean_target.py \
   --out "$(mktemp -d)"
 ```
 
-The [receipt](verification/receipt.json) records a local run on 8 December 2026 under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All 64 modules (63 proof modules and the root) compiled with `-j1 -DwarningAsError=true`. The all-owned audit covered 2089 declarations, 1797 theorems and 51 private declarations, with the required endpoints `JinNebel.Conjecture` and `JinNebel.main` present. Only `propext`, `Classical.choice` and `Quot.sound` occur, and `native_decide` is not used. The stock `leanchecker` replay of the local import closure passed, one scoped module per process. The receipt does not certify the repository-wide `scripts/verify_lean.sh` gate, which was not run.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/jin-nebel-unimodality/verification/receipt.json) records a local run on 8 December 2026 under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All 64 modules (63 proof modules and the root) compiled with `-j1 -DwarningAsError=true`. The all-owned audit covered 2089 declarations, 1797 theorems and 51 private declarations, with the required endpoints `JinNebel.Conjecture` and `JinNebel.main` present. Only `propext`, `Classical.choice` and `Quot.sound` occur, and `native_decide` is not used. The stock `leanchecker` replay of the local import closure passed, one scoped module per process. The receipt does not certify the repository-wide `scripts/verify_lean.sh` gate, which was not run.
 
 ## Credit
 

@@ -50,5 +50,5 @@ python3 scripts/verify_lean_target.py \
   --out results/athanasiadis-chapoton-polar-duality/verification
 ```
 
-The [receipt](verification/receipt.json) records strict compilation, the
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/athanasiadis-chapoton-polar-duality/verification/receipt.json) records strict compilation, the
 all-owned axiom audit, and stock-kernel replay of the four-module closure.

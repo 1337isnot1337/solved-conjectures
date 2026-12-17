@@ -127,9 +127,9 @@ That gate checked 163 project theorems, 38 required endpoints, and every module 
 python3 scripts/verify_frankl_local_candidate.py mask-domains
 ```
 
-The [candidate input](../results/frankl-generator-families/width_four_weight_candidates.json)
+The [candidate input](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/width_four_weight_candidates.json)
 contains all 9,088 original width-four rows in their reproduced order.
-The [provenance manifest](../results/frankl-generator-families/width_four_weight_candidates_manifest.json)
+The [provenance manifest](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/frankl-generator-families/width_four_weight_candidates_manifest.json)
 records the source and input hashes.
 The independent literal replay checks actual distinct local unions at periods seven, eight and nine.
 Its 27,264 row-period checks are computational evidence; they are not a full-data Lean proof.

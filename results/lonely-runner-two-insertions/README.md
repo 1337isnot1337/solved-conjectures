@@ -34,3 +34,9 @@ Mathlib cache, reproduce the exact component gate with:
 ```sh
 python3 scripts/verify_two_insertions_exact.py
 ```
+
+## Residue stability with a bounded majority
+
+A separate [written theorem](RESIDUE-STABILITY.md) concerns one stationary runner and $`N-1`$ positive integer speeds. After a common dilation, the model consists of initial segments in residue classes modulo $`m=o(N)`$ with least prime divisor tending to infinity. A fixed majority has height at most $`CN`$ before dilation. The theorem allows a separated set of much faster runners and $`o(N)`$ edits.
+
+If the measure of times when all runners clear $`1/N`$ strictly tends to zero, the speed set differs from the dilated initial interval by $`o(N)`$ elements. A finite consequence uses Ren's local spectrum theorem. The [audit](RESIDUE-AUDIT.md) gives the precise dependence and checks. Both notes are unformalized and outside the two-insertion verification above.
