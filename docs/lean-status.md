@@ -298,6 +298,10 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 [Read checkpoint](lean-checkpoints-3.md#shapiros-separated-generators).
 
+## Erdős–Hajnal conjecture
+
+The [purity equivalence](../results/erdos-hajnal-lifts/) has a written argument only. See the [written status table](lean-status-written.md). No Lean verification.
+
 ## Erdős–Hajnal local triangles and global cliques (partial theorem)
 
 [Read checkpoint](lean-checkpoints-3.md#erdőshajnal-local-triangles-and-global-cliques-partial-theorem).
