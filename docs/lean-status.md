@@ -552,6 +552,8 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
+The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. This package has no shared Lean proof.
+
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |

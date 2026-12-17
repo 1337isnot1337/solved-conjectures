@@ -4,6 +4,10 @@
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
 
+## 15 December 2026 — An eight-atom counterexample to Searles’ conjecture
+
+[@farilyaz’s certificate](results/searles-counterexample/) from [#1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312) gives 35 representable flips and 35 facets where the formula predicts 34. The [review](results/searles-counterexample/PUBLICATION-REVIEW.md) checks the original submission and gives an independent check of all 35 walls. The two maxima need not be determined to refute their predicted values.
+
 ## 15 December 2026 — Non-Lean data, verification receipts and retired pipeline files moved to a release
 
 The [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15) holds 1,236 files (35.9 MB) moved out of `main` alongside archived `research`-branch material: retired Frankl cyclic/span-four candidate data and generators (10.1 MB), `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB, now fetched and SHA-256-verified on demand by `verify.yml`), non-Markdown logs/receipts/inventories under `results/*/verification/` (7.5 MB), and retired Lean candidate-pipeline scripts, manifests, receipts and continuation data (12.1 MB). All accepted Lean modules under `lean/`, listed catalogue results, proof statuses and rankings are unchanged.
