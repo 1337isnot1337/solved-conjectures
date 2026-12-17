@@ -339,6 +339,7 @@ STATUS_LABEL_SLUGS = {
     "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
+    "Rota’s basis conjecture (flag-block transfer)": "rota-flag-block-tilings",
     "Letac’s dice conjecture with at most two representations per sum": "letac-unfair-dice",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
