@@ -192,6 +192,8 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 [Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
 
+[Arbitrary slopes and weighted obstructions](../results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md) have an internal review. The finite checks illustrate a geometric example and paired inequalities. No Lean verification.
+
 ## Strict illumination from a nearly cubical projection
 
 [Strict illumination from a nearly cubical projection](../results/illumination-smooth-planar-products/CUBICAL-PROJECTIONS.md). The projection theorem and its qualitative stability corollary are written proofs. No external review or Lean formalization. The unrestricted conjecture remains open.

@@ -76,6 +76,9 @@ jobs:
           python3 -I -B results/hard-core-square/check.py
           python3 -I -B results/hard-core-square/check_frames.py
           python3 -I -B results/hard-core-square/check_canonical.py
+      - name: Check convex cluster orientations and paired binomial bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v559,') }}
+        run: python3 -I -B results/erdos-szekeres-ordered-cluster-profiles/check_slopes.py
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
