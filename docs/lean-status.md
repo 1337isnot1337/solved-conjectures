@@ -96,6 +96,10 @@ The [binary extension theorem and affine transfer](../results/ryser-brualdi-stei
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## Erdős–Nešetřil conjecture
+
+The [component and extension theorems](../results/erdos-nesetril/) have written proofs. See the [written status table](lean-status-written.md). No Lean verification.
+
 ## Harary’s edge reconstruction conjecture
 
 The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
