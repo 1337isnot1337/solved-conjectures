@@ -17,4 +17,4 @@ lake env lean -j1 -DwarningAsError=true ../results/curgus-mascioni-frechet/verif
 lake env leanchecker Conjectures.CurgusMascioniQuadratic
 ```
 
-Pinned strict build, all 50 owned declarations (42 theorems), eight named endpoints, and stock kernel replay passed. [Exact scoped receipt](verification/lean-receipt.json). Aggregate CI is separate.
+Pinned strict build, all 50 owned declarations (42 theorems), eight named endpoints, and stock kernel replay passed. [Exact scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/curgus-mascioni-frechet/verification/lean-receipt.json). Aggregate CI is separate.

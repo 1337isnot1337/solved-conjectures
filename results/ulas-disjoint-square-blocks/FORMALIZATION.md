@@ -53,7 +53,7 @@ family.
 
 ## Verification
 
-The [local receipt](verification/receipt.json) records the nine-module
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json) records the nine-module
 strict build, complete owned-declaration axiom audit, and stock-kernel replay
 with Lean 4.35.0. The only allowed transitive axioms are `propext`,
 `Classical.choice`, and `Quot.sound`. Run the scoped check from the repository

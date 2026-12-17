@@ -39,7 +39,7 @@ The [major-index supplement](../../docs/research-results/bressoud-goulden-major-
 | --- | --- |
 | [Proof](PROOF.md) | Complete Markdown transcription of the paper, including the six-pattern table, the infinite family (Proposition 4), the remarks and the declaration of AI use. |
 | [Lean root module](../../lean/Conjectures/BressoudGoulden.lean) | Four-module development; the statement is in [Statement.lean](../../lean/Conjectures/BressoudGoulden/Statement.lean). |
-| [Verification receipt](verification/receipt.json) · [Audit source](verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
+| [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/receipt.json) · [Audit source](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/TargetAudit.lean) | Scoped Lean gate in this repository. |
 
 - Paper: Y. Smara, *A counterexample to the Bressoud–Goulden unimodality conjecture*, December 3, 2026, [DOI 10.5281/zenodo.24799614](https://doi.org/10.5281/zenodo.24799614).
 - Lean development: [github.com/Krabs-dev/bressoud-goulden-lean](https://github.com/Krabs-dev/bressoud-goulden-lean), archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713).
@@ -64,7 +64,7 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/bressoud-goulden-unimodality-check
 ```
 
-The [receipt](verification/receipt.json) records the 9 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 401 declarations, including 341 theorems, eight private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/bressoud-goulden-unimodality/verification/receipt.json) records the 9 December 2026 UTC run under `leanprover/lean4:v4.35.0` and the pinned Mathlib. All five modules compiled under `-j1 -DwarningAsError=true`. The audit covered 401 declarations, including 341 theorems, eight private declarations and all five required endpoints. It found only `propext`, `Classical.choice` and `Quot.sound`. The stock `leanchecker` replayed the entire local import closure.
 
 After running the target verifier, the following commands reproduce the two changed modules’ strict checks at the repository-wide build limit. The coefficient module completed in 52 seconds with 4.77 GiB peak resident memory on macOS arm64.
 

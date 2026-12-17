@@ -19,4 +19,4 @@ done
 lake env lean -j1 -DwarningAsError=true ../results/cardon-zero-sector/verification/TargetAudit.lean
 ```
 
-The exact three modules passed strict compilation and stock kernel replay. The all-owned audit checked 68 declarations (54 theorems, 35 private) and nine named endpoints. [Exact receipt](verification/lean-receipt.json). The previously reported aggregate CI failure is separate from this scoped replay and is not claimed as fixed.
+The exact three modules passed strict compilation and stock kernel replay. The all-owned audit checked 68 declarations (54 theorems, 35 private) and nine named endpoints. [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/cardon-zero-sector/verification/lean-receipt.json). The previously reported aggregate CI failure is separate from this scoped replay and is not claimed as fixed.
