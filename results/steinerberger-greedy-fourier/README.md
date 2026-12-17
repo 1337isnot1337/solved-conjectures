@@ -9,8 +9,8 @@
 - [Lean scope and statement correspondence](FORMALIZATION.md)
 - [Independent Lean review](LEAN_REVIEW.md)
 - [Lean endpoint](../../lean/Conjectures/SteinerbergerGreedy.lean)
-- [Publication verification receipt](verification/receipt.json)
-- [Original frozen lane evidence](verification/lane/receipt.json)
+- [Publication verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/receipt.json)
+- [Original frozen lane evidence](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/lane/receipt.json)
 - [Discovery issue #436](https://github.com/1337isnot1337/solved-conjectures/issues/436)
 - [Repository-wide verification and deployment follow-up #563](https://github.com/1337isnot1337/solved-conjectures/issues/563)
 

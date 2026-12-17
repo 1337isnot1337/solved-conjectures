@@ -1,6 +1,6 @@
 # Lean verification: Wang–Yang's Fuss–Narayana conjecture
 
-[Lean entry module](../../lean/Conjectures/WangYangFussNarayana.lean) · [Written proof](proof.md) · [Source audit](sources.md) · [Target audit](verification/TargetAudit.lean) · [Verification receipt](verification/receipt.json)
+[Lean entry module](../../lean/Conjectures/WangYangFussNarayana.lean) · [Written proof](proof.md) · [Source audit](sources.md) · [Target audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wang-yang-fuss-narayana/verification/TargetAudit.lean) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wang-yang-fuss-narayana/verification/receipt.json)
 
 The five-module Lean 4 formalization proves the complete statement of Conjecture 4.1 of Yi Wang and Arthur L. B. Yang (*Total positivity of Narayana matrices*, Discrete Mathematics **341**, 2018) for every integer parameter `m ≥ 2` and every finite minor on arbitrary strictly increasing row and column selections (using Mathlib's `Matrix.IsTotallyNonneg` and the matching strict positivity predicate `IsStrictlyTotallyPos`):
 
@@ -14,7 +14,7 @@ The five-module Lean 4 formalization proves the complete statement of Conjecture
 
 All external results cited in [proof.md](proof.md) are formalized from scratch inside the closure with zero unproved hypotheses: Krattenthaler's product determinant (Lemma 3), the Cauchy–Binet identity, the consecutive-column strict positivity criterion, the lower-triangular flag-minor test, and Galvin–Pacurar's Newton change-of-basis theorem (Theorem 1.2).
 
-Adam Benazouz contributed the five Lean source files. Two independent builds using the pinned repository inputs verified all seven endpoints. Both used only propositional extensionality, classical choice and quotient soundness. The archived receipt records the exact published file bytes. [Original Lean contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840) · [Verification receipt](verification/receipt.json).
+Adam Benazouz contributed the five Lean source files. Two independent builds using the pinned repository inputs verified all seven endpoints. Both used only propositional extensionality, classical choice and quotient soundness. The archived receipt records the exact published file bytes. [Original Lean contribution](https://github.com/1337isnot1337/solved-conjectures/pull/840) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wang-yang-fuss-narayana/verification/receipt.json).
 
 For each parameter $m\ge 2$, the two square matrices satisfy the strict inequality below for every pair of strictly increasing index lists $I,J$ of equal finite length, with $T$ equal to either $A$ or $B$.
 
@@ -47,4 +47,4 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/wang-yang-fuss-narayana-check
 ```
 
-The [receipt](verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned transitive axiom audit (5 modules, 322 declarations, 270 theorems, 79 private declarations, 7 required endpoints; only `propext`, `Classical.choice`, `Quot.sound`), and independent stock-kernel replay (`leanchecker` via `scripts/replay_lean.py`) to the exact proof source and pinned manifest. The repository-wide aggregate gate (`scripts/verify_lean.sh`) is separate.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wang-yang-fuss-narayana/verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned transitive axiom audit (5 modules, 322 declarations, 270 theorems, 79 private declarations, 7 required endpoints; only `propext`, `Classical.choice`, `Quot.sound`), and independent stock-kernel replay (`leanchecker` via `scripts/replay_lean.py`) to the exact proof source and pinned manifest. The repository-wide aggregate gate (`scripts/verify_lean.sh`) is separate.

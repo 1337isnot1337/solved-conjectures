@@ -269,7 +269,7 @@ Lean proves strict monotonicity of the explicit Pollard density integral and che
 
 ## Revised Tan–Zhou conjecture
 
-The [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) proves the full monotone conjecture, including zero and infinite lower order. Direct cylinder covers give the upper bound. Finite digit-tail estimates control the stopping scale, and a uniformly branching interval construction gives an inverse Hölder map for the lower bound. See the [local receipt](../results/revised-tan-zhou-luroth/verification/receipt.json).
+The [Lean formalization](../results/revised-tan-zhou-luroth/FORMALIZATION.md) proves the full monotone conjecture, including zero and infinite lower order. Direct cylinder covers give the upper bound. Finite digit-tail estimates control the stopping scale, and a uniformly branching interval construction gives an inverse Hölder map for the lower bound. See the [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/revised-tan-zhou-luroth/verification/receipt.json).
 
 
 ## Nuttall's conjecture
@@ -302,19 +302,19 @@ Partial for the two-part written resolution. The exact thirteen-cell witness dis
 
 ## Csordas–Vishnyakova conjecture
 
-Complete for original Conjecture 3.6. The quartic and real entire function meet the paper’s hypotheses. All required Taylor coefficients are nonnegative and locally uniform limits of real-rooted polynomials cannot produce the witness. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) · [Exact receipt](../results/csordas-vishnyakova/verification/lean-receipt.json).
+Complete for original Conjecture 3.6. The quartic and real entire function meet the paper’s hypotheses. All required Taylor coefficients are nonnegative and locally uniform limits of real-rooted polynomials cannot produce the witness. [Lean scope](../results/csordas-vishnyakova/FORMALIZATION.md) · [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/csordas-vishnyakova/verification/lean-receipt.json).
 
 ## Ma–Tang’s random subset-sum threshold conjecture
 
-The full original real-log limsup uses the actual least one-half-coverage threshold for unordered random subsets of all finite abelian groups. Both finite threshold bounds, convergence along the mixed orders and the third-log correction are proved in Lean. The separate bounded-remainder refinements are outside scope. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](../results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
+The full original real-log limsup uses the actual least one-half-coverage threshold for unordered random subsets of all finite abelian groups. Both finite threshold bounds, convergence along the mixed orders and the third-log correction are proved in Lean. The separate bounded-remainder refinements are outside scope. [Lean scope](../results/ma-tang-random-subset-sums/FORMALIZATION.md) · [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ma-tang-random-subset-sums/verification/limsup-receipt.json).
 
 ## Gravgaard–Lee’s Lüroth diameter question
 
-The [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) proves compact interval coverage by simultaneous affine cylinder refinement and removes the finite endpoints by a two-scale alternating digit construction. The final witnesses are genuine infinite expansions. It also proves the exact modulo-one threshold and checks the equality example. See the [local receipt](../results/gravgaard-lee-diameter-condition/verification/receipt.json).
+The [Lean formalization](../results/gravgaard-lee-diameter-condition/FORMALIZATION.md) proves compact interval coverage by simultaneous affine cylinder refinement and removes the finite endpoints by a two-scale alternating digit construction. The final witnesses are genuine infinite expansions. It also proves the exact modulo-one threshold and checks the equality example. See the [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json).
 
 ## Ulas’s disjoint-block square-product conjecture
 
-The checked affine construction and residue reduction now have unconditional prime-avoiding tail counts. The even- and odd-length arguments use adjacent block characters and a maximal independent separated family. The odd-prime argument uses orthogonality over the prime field. The final theorem preserves the fixed-length, eventual fixed-count quantifiers. See the [Lean formalization](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](../results/ulas-disjoint-square-blocks/verification/receipt.json).
+The checked affine construction and residue reduction now have unconditional prime-avoiding tail counts. The even- and odd-length arguments use adjacent block characters and a maximal independent separated family. The odd-prime argument uses orthogonality over the prime field. The final theorem preserves the fixed-length, eventual fixed-count quantifiers. See the [Lean formalization](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) and [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/ulas-disjoint-square-blocks/verification/receipt.json).
 
 ## Braun–Bruegge’s bicyclic facet conjectures
 
@@ -334,7 +334,7 @@ The twenty-module closure passed fresh strict builds, an all-owned/private audit
 
 The [complete Lean formalization](../results/hajdu-sarkozy-shifted-products/FORMALIZATION.md) proves the original conjecture for every exponent pair at least two and every finite modification. It also proves every nonzero-shift two-variable symmetric-difference perturbation at the inverse minimum-exponent scale, and the full summable-family theorem with actual real-threshold counts and a positive retained-count limsup. Coefficient representations may overlap, and the candidate factor sets may be infinite.
 
-The twenty-four-module closure, comprising thirteen new modules and eleven unchanged dependencies, passed strict builds, the complete all-owned/private axiom audit, and exact stock-kernel replay. All fifty-three required endpoints are checked, and only the three standard axioms occur. The [independent review](../results/hajdu-sarkozy-shifted-products/LEAN_REVIEW.md), [proof receipt](../results/hajdu-sarkozy-shifted-products/verification/receipt.json), and [publication binding](../results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) distinguish the proof gate from metadata-only registration checks. The optional extension to more than two variables is not separately formalized. Existing credits, priority uncertainty, and catalogue rank are retained; reused dependencies and corollaries are not additional results.
+The twenty-four-module closure, comprising thirteen new modules and eleven unchanged dependencies, passed strict builds, the complete all-owned/private axiom audit, and exact stock-kernel replay. All fifty-three required endpoints are checked, and only the three standard axioms occur. The [independent review](../results/hajdu-sarkozy-shifted-products/LEAN_REVIEW.md), [proof receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/receipt.json), and [publication binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json) distinguish the proof gate from metadata-only registration checks. The optional extension to more than two variables is not separately formalized. Existing credits, priority uncertainty, and catalogue rank are retained; reused dependencies and corollaries are not additional results.
 
 
 ## Gawron–Ulas’s partition-sign nonperiodicity conjecture
@@ -378,7 +378,7 @@ Complete for original Conjecture 2.6 and the stronger exact interval equality, f
 
 The [complete Lean disproof](../results/steinerberger-greedy-fourier/FORMALIZATION.md) constructs one actual infinite sequence satisfying the exact Bernoulli-kernel minimization rule. Its actual truncated harmonic-weighted sum of absolute Fourier magnitudes violates every eventual logarithmic bound. The proof establishes greedy admissibility directly and does not assume a characterization of minimizers.
 
-The [independent review](../results/steinerberger-greedy-fourier/LEAN_REVIEW.md) checks the original source, all sequence and Fourier definitions, the truncation and injectivity of the selected frequencies, and the final asymptotic negation. The four-module closure has 113 owned declarations, including 96 theorems and three private declarations, and 15 required endpoints. The [verification receipt](../results/steinerberger-greedy-fourier/verification/receipt.json) records fresh strict builds, the complete axiom audit and stock-kernel replay. Only the original conjecture is marked complete; the written sharp-constant and all-tie-breaking supplements remain unformalized. The recorded argument and prior dyadic results retain their attribution and priority qualification.
+The [independent review](../results/steinerberger-greedy-fourier/LEAN_REVIEW.md) checks the original source, all sequence and Fourier definitions, the truncation and injectivity of the selected frequencies, and the final asymptotic negation. The four-module closure has 113 owned declarations, including 96 theorems and three private declarations, and 15 required endpoints. The [verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/receipt.json) records fresh strict builds, the complete axiom audit and stock-kernel replay. Only the original conjecture is marked complete; the written sharp-constant and all-tie-breaking supplements remain unformalized. The recorded argument and prior dyadic results retain their attribution and priority qualification.
 
 ## Coulangeon–Lazzarini’s two-shell conjecture
 
@@ -414,7 +414,7 @@ The [written solution](../results/ackelsberg-richter-density-stability/PROOF.md)
 
 The [complete Lean formalization](../results/hajdu-sarkozy-shifted-power-perturbations/FORMALIZATION.md) proves the original conjecture for every exponent at least two and the stronger nonzero-shift symmetric-difference theorem. The actual real-threshold error is little-o of the root scale; arbitrary nontrivial positive-integer product decompositions are excluded after every finite modification. The original root-zero convention is included.
 
-The eleven-module closure passed strict compilation, the all-owned/private transitive axiom audit, and exact stock-kernel replay. The audit covers 185 declarations, 157 theorems, and twenty required endpoints, allowing only `propext`, `Classical.choice`, and `Quot.sound`. The [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md) checks the exact source statement, the full argument and the frozen verification evidence. The [portable receipt](../results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) is distinct from the retained lane and interrupted-run records. The optional weaker-hypothesis retained-limsup supplement remains unformalized. Existing proposer/proof-author credits and bounded priority uncertainty are retained; this is one existing conjecture entry.
+The eleven-module closure passed strict compilation, the all-owned/private transitive axiom audit, and exact stock-kernel replay. The audit covers 185 declarations, 157 theorems, and twenty required endpoints, allowing only `propext`, `Classical.choice`, and `Quot.sound`. The [independent review](../results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md) checks the exact source statement, the full argument and the frozen verification evidence. The [portable receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-power-perturbations/verification/receipt.json) is distinct from the retained lane and interrupted-run records. The optional weaker-hypothesis retained-limsup supplement remains unformalized. Existing proposer/proof-author credits and bounded priority uncertainty are retained; this is one existing conjecture entry.
 
 ## An exact power-rank formula for a rank-six recurrence
 
@@ -1037,7 +1037,7 @@ passed their complete hosted gates. A complete p179 root candidate is now
 published in 14 modules; only its cache, packed oracle, helper, and first
 part have local source evidence so far. Its full hosted gate remains
 pending. See [the exact scope](five-speed-root179-candidate.md) and
-[component receipts](five-speed-receipts/hosted-component-index.json).
+[component receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/five-speed-receipts/hosted-component-index.json).
 
 
 ## Frankl counting components — 19 November 2026
@@ -2087,7 +2087,7 @@ Complete Lean verification of the original tail-minimum divergence conjecture an
 
 ## Benfield–Lippard’s stable Waring-gap symmetry conjecture
 
-[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. `WaringGapSymmetryCore.source_symmetry_counterexample` proves uniform stabilization, the actual largest gaps and both strict gap-count defects with reflected witnesses. The [source-matched receipt](../results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records strict compilation, all-owned axiom audit and stock-kernel replay of the exact closure.
+[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. `WaringGapSymmetryCore.source_symmetry_counterexample` proves uniform stabilization, the actual largest gaps and both strict gap-count defects with reflected witnesses. The [source-matched receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records strict compilation, all-owned axiom audit and stock-kernel replay of the exact closure.
 
 ## The separable derangement limit
 

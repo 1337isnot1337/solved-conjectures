@@ -46,7 +46,7 @@ respects both digit bounds. A finite induction repairs all coordinates.
 
 ## Verification
 
-The [local receipt](verification/receipt.json) records the eight-module
+The [local receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gravgaard-lee-diameter-condition/verification/receipt.json) records the eight-module
 strict build, the complete owned-declaration transitive axiom audit, and
 stock-kernel replay with Lean 4.35.0. Reproduce the scoped check from the
 repository root with the pinned dependencies installed.

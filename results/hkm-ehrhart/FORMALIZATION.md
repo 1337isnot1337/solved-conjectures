@@ -74,7 +74,7 @@ give the conjecture and written-proof attribution.
 
 ## Verification
 
-The [scoped receipt](verification/receipt.json) lists the exact input hashes
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hkm-ehrhart/verification/receipt.json) lists the exact input hashes
 and endpoints for strict Lean compilation, the audit of all owned declarations,
 and stock-kernel replay. Reproduce with `scripts/verify_lean_target.py` and
 root `Conjectures.HKMEhrhartDegreeBridge`, the endpoints in the receipt, and
