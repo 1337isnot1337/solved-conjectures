@@ -87,21 +87,21 @@ complete-minus-edge specialization as an implicit assumption.
 
 This checkpoint restores the exact ten proof files from
 [the checked archival commit](https://github.com/1337isnot1337/solved-conjectures/blob/acf92b0ec3296007e27f0ced3f5c143f3e1e6425/results/circular-index-complete-minus-edge/FORMALIZATION.md).
-The [original receipt](verification/steps-1-3/original-receipt.json) has SHA-256
+The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/original-receipt.json) has SHA-256
 `274987ac5b90724de1be2ff3a401efa84cf533143c05d5af319759662faa307e` and is preserved unchanged, along with its audit and raw kernel log.
 The original steps, audit inventory and verification controls also remain in
 [the archived evidence directory](https://github.com/1337isnot1337/solved-conjectures/blob/acf92b0ec3296007e27f0ced3f5c143f3e1e6425/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/).
 
 The independent pinned build on the same sixteen source files checked the
 complete import closure, including six unchanged dependencies. Its
-[receipt](verification/steps-1-3/receipt.json) records 526 owned declarations,
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/receipt.json) records 526 owned declarations,
 417 theorems, 0 private declarations,
 all 12 required endpoints. The original stock replay is reused only because all sixteen newly built object files, the compiler and checker match the replayed bytes exactly. The binding receipt claims no new stock replay.
 Only `propext`, `Classical.choice`, and `Quot.sound` are allowed.
 
 The independent build subsequently completed a fresh per-module stock-kernel
-replay of all sixteen modules. See its [separate completion receipt](verification/steps-1-3/independent-replay.json)
-and [raw replay log](verification/steps-1-3/independent-kernel.log). The closure
+replay of all sixteen modules. See its [separate completion receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-replay.json)
+and [raw replay log](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/steps-1-3/independent-kernel.log). The closure
 and theorem scope are unchanged.
 
 The files are registered in `scripts/verify_lean.sh` and `lean/ProofAudit.lean`.
@@ -144,7 +144,7 @@ All 24 modules passed strict Lean compilation,
 the all-owned axiom audit (669 declarations,
 549 theorems, 31 private,
 9 named endpoints), and pinned stock-kernel replay.
-[Step 4 receipt](verification/step-four/receipt.json).
+[Step 4 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/step-four/receipt.json).
 Steps 5–8 and the final lower bound and equality remain outside this checkpoint.
 
 ## Special column pairing and normal starts (Step 5)
@@ -163,7 +163,7 @@ The full 39-module strict build, every-owned
 axiom audit (816 declarations,
 688 theorems, 53 private,
 9 named endpoints), and fresh stock-kernel replay passed.
-[Paired-column receipt](verification/paired-columns/receipt.json).
+[Paired-column receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/paired-columns/receipt.json).
 The row-interval structure in Step 5(3), Steps 6–8, and the final index
 equality are not asserted here. Credit remains with @aadrianvv for the
 written argument and Ján Mazák and Filip Zrubák for the conjecture.
@@ -184,6 +184,6 @@ All 47 scoped modules passed strict Lean and stock-kernel replay.
 The audit covers 891 declarations,
 758 theorems, 53 private
 declarations and 11 named endpoints, with standard axioms only.
-[Occurrence-interval receipt](verification/actual-table/receipt.json).
+[Occurrence-interval receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/circular-index-complete-minus-edge/verification/actual-table/receipt.json).
 The boundary bijections following Lemma 5, Steps 6–8, and the final
 circular-index equality remain separate.

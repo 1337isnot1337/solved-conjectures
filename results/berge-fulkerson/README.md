@@ -19,3 +19,5 @@ Four packed matchings in the doubled graph can be completed using a copy-disjoin
 [Prescribed-cycle completion](CYCLE-COMPLETION.md). Prescribed cycles can be completed exactly by a common radical and prefix tests; every perfect matching of a non-3-edge-colorable graph has label span at least three.
 
 [Universal boundary replacement](UNIVERSAL-BOUNDARY.md). Exact parity-preserving extensions at arbitrary arity.
+
+[Extending two given matchings](PRESCRIBED-PAIR.md) is NP-complete even when their symmetric difference is one circuit, a proper three-edge-coloring is supplied, and girth and cyclic edge-connectivity exceed any prescribed constant. Doubling the color classes gives an unrestricted cover. The [review](PRESCRIBED-PAIR-AUDIT.md) explains the distinction and the fixed-parameter construction.

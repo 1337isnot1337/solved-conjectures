@@ -198,26 +198,26 @@ replayed every module.
 The pinned Lean 4.35.0 gate strictly recompiles each module, audits
 all declarations owned by it, and replays the objects with the stock
 checker. The abelian reduction and cyclic normalization passed their exact scoped gates.
-[Prime-spectrum receipt](verification/prime-spectrum/receipt.json) ·
-[Cycle-label receipt](verification/cycle-labels/receipt.json) ·
-[Factor-action receipt](verification/factor-action/receipt.json) ·
-[Simple-factor receipt](verification/simple-factors/receipt.json) ·
-[Walk-label receipt](verification/walk-labels/receipt.json) ·
-[Cyclic-transport receipt](verification/cyclic-transport/receipt.json) ·
-[Factor-stabilizer receipt](verification/stabilizer/receipt.json) ·
-[Permutation-cycle receipt](verification/permutation-cycles/receipt.json) ·
-[Spanning-tree receipt](verification/cycle-forest/receipt.json) ·
-[Directed-moves receipt](verification/directed-moves/receipt.json) ·
-[Independent-walk receipt](verification/independent-walks/receipt.json) ·
-[Multifactor-lift receipt](verification/multifactor-lift/receipt.json) ·
-[Simultaneous-assembly receipt](verification/socle-assembly/receipt.json) ·
-[Prime-kernel checkpoint](verification/prime-kernel-lift/receipt.json) ·
-[Abelian-reduction receipt](verification/abelian-reduction/receipt.json) ·
-[Cyclic-normalization receipt](verification/cyclic-normalization/receipt.json) ·
-[Actual-socle receipt](verification/socle-structure/receipt.json) ·
-[Simple-power receipt](verification/simple-power/receipt.json) ·
-[Coprime-quotient receipt](verification/coprime-quotient/receipt.json) ·
-[Single-factor receipt](verification/single-factor/receipt.json) ·
-[Gaschütz receipt](verification/gaschutz/receipt.json) ·
-[Socle-factor action receipt](verification/socle-factor-action/receipt.json) ·
-[Conditional conclusion receipt](verification/conditional-reduction/receipt.json).
+[Prime-spectrum receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/prime-spectrum/receipt.json) ·
+[Cycle-label receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/cycle-labels/receipt.json) ·
+[Factor-action receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/factor-action/receipt.json) ·
+[Simple-factor receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/simple-factors/receipt.json) ·
+[Walk-label receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/walk-labels/receipt.json) ·
+[Cyclic-transport receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/cyclic-transport/receipt.json) ·
+[Factor-stabilizer receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/stabilizer/receipt.json) ·
+[Permutation-cycle receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/permutation-cycles/receipt.json) ·
+[Spanning-tree receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/cycle-forest/receipt.json) ·
+[Directed-moves receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/directed-moves/receipt.json) ·
+[Independent-walk receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/independent-walks/receipt.json) ·
+[Multifactor-lift receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/multifactor-lift/receipt.json) ·
+[Simultaneous-assembly receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/socle-assembly/receipt.json) ·
+[Prime-kernel checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/prime-kernel-lift/receipt.json) ·
+[Abelian-reduction receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/abelian-reduction/receipt.json) ·
+[Cyclic-normalization receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/cyclic-normalization/receipt.json) ·
+[Actual-socle receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/socle-structure/receipt.json) ·
+[Simple-power receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/simple-power/receipt.json) ·
+[Coprime-quotient receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/coprime-quotient/receipt.json) ·
+[Single-factor receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/single-factor/receipt.json) ·
+[Gaschütz receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/gaschutz/receipt.json) ·
+[Socle-factor action receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/socle-factor-action/receipt.json) ·
+[Conditional conclusion receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/shumyatsky-conjugate-prime-spectrum/verification/conditional-reduction/receipt.json).

@@ -1,4 +1,5 @@
 {
+  "searles-counterexample": ["Dominic Searles", "Ilya Chevyrev", "Arkadii Slinko", "Maclagan numbers", "flippable pairs", "comparative probability orders", "Fibonacci facets", "farilyaz", "1103.3938"],
   "caccetta-haggkvist": ["Caccetta-Haggkvist conjecture", "directed girth", "directed triangle", "deficient vertices", "cyclic descent", "ProofAtlas 432"],
   "saxton-yu": ["David Saxton", "Yang Yu", "permanent rank", "perrank", "essential covers of the Boolean cube", "Linial Radhakrishnan", "Kahn Tarsi", "Shader", "term rank", "squarefree products", "L7.3", "202603.0035", "10.1016/j.jcta.2013.02.002"],
   "random-cluster-regular": ["Bencs Csikvari", "Márton Borbényi", "Tutte polynomial", "large girth", "locally tree-like", "random-cluster model", "free energy", "2105.06798", "2205.06565"],
@@ -8,10 +9,12 @@
   "erdos-177-discrepancy": ["Erdős problem 177", "Erdos 177", "arithmetic progressions", "positive entropy", "automatic sequences", "square-root discrepancy"],
   "transitive-expander-cutoff": ["Peres", "Salez Problem 2.3", "TV cutoff", "random walks", "Gaussian mixture", "nonbacktracking", "graph covers", "vertex-transitive expanders", "ProofAtlas 461"],
   "erdos-77-ramsey-limit": ["Erdős 77", "Erdős 627", "cochromatic number", "diagonal Ramsey growth constant", "chromatic number", "clique number", "ProofAtlas 343"],
+  "shannon-capacity": ["Shannon capacity", "independence numbers", "strong products", "Boche and Deppe", "graph spectrum", "product tests", "ProofAtlas 275"],
   "relay-initial-slope": ["binary symmetric channel", "primitive relay", "stochastic degradation", "Gökhan Mergen", "initial capacity slope", "exponential converse", "El Gamal Gohari Nair", "ProofAtlas 129"],
   "arithmetic-kakeya": ["Katz–Tao", "Katz Tao", "sum-difference exponent", "finite rational slopes", "Green Ruzsa", "Bourgain", "arXiv:math/0102135", "arXiv:1712.02108", "self-powers"],
   "koiran-real-tau": ["Koiran real tau conjecture", "real τ", "SPS polynomials", "sums of products of sparse polynomials", "binomial powers", "1004.4960", "1806.00417"],
   "erdos-404-factorial-sums": ["Erdős problem 404", "Erdos 404", "Erdős–Graham factorial sums", "factorial subsums", "Hankel determinants", "factorial residues", "p-adic cancellation", "valuation of sums of distinct factorials", "consecutive products"],
+  "erdos-nesetril": ["Erdős problem 149", "Erdos Nesetril", "strong edge coloring", "strong chromatic index", "induced matching", "conflict graph"],
   "edge-reconstruction": ["Harary edge reconstruction", "edge-deleted cards", "edge deck", "minimum-degree layers", "path completions", "Laplacian spectral projections"],
   "gnrs-edge-sums": ["GNRS", "Gupta Newman Rabinovich Sinclair", "flow-cut gap", "L1 distortion", "clique sums", "2-sum conjecture", "Lee Poore", "apex graphs", "10.1007/s00493-004-0015-x"],
   "tyomkyn-uzzell-tradeoff": ["Tyomkyn Uzzell", "Strong Turan stability", "Question 5.3", "Question 3.14", "1409.8665", "10.37236/4717", "vertices with twins", "twin classes", "maximal triangle-free graphs", "saturated graphs", "equal open neighborhoods"],
@@ -32,6 +35,7 @@
   "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation", "heavy primes", "cube-root threshold", "simultaneous residue estimate"],
   "davies-kang-occupancy": ["Ewan Davies", "Ross J. Kang", "arXiv:2501.03379", "Conjecture A", "Caro–Wei", "hard-core model", "occupancy fraction", "expected independent set size", "fugacity", "Sah Sawhney Stoner Zhao"],
   "efx-additive-goods": ["EFX", "EFX0", "envy-free up to any good", "fair division", "indivisible goods", "Pareto completion", "rank two valuations", "single crossing", "ProofAtlas 390", "2208.08782", "2601.03438"],
+  "rota-flag-block-tilings": ["Rota basis conjecture", "rainbow bases", "transversal bases", "matroid saturation", "repeated decompositions", "Hall repair", "ProofAtlas 453"],
   "letac-unfair-dice": ["Letac", "Green 28", "unfair dice", "independent sums", "uniform convolution", "unfair 0-1 polynomial", "Amiot", "MathOverflow 339137", "two representations", "difference triples"],
   "triangle-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 12", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "kitaev-word-representation": ["word representation number", "apex crown graph", "Akgün Gent Kitaev Zantema Conjecture 7", "arXiv:1808.01215 Conjecture 2", "arXiv:1705.05924", "semi-transitive orientations", "MathDB 340004"],
@@ -62,6 +66,7 @@
   "yan-peng-sparse-perfection": ["Zilong Yan", "Yuejian Peng", "arXiv:2209.13250", "Conjecture 1.12", "Lagrangian density", "lambda-perfect", "λ-perfect", "linear hyperpath", "hypergraph packing", "sparse hypergraphs", "extensions", "Turán numbers", "degree stability"],
   "botsford-cycle-spectra": ["Elias Botsford", "positive difference sets", "distance sets", "OEIS A067247", "decorated hub graphs", "cycle spectra", "Question 10.3", "Erdős–Faudree", "Erdos 84", "Erdős problem 84", "22966207", "24356011"],
   "fpp-limit-shapes": ["FPP", "Auffinger Damron Hanson", "1511.03262", "ProofAtlas 306", "limit shape realizability", "time constant", "square lattice", "Cox Durrett"],
+  "berge-fulkerson": ["Berge-Fulkerson conjecture", "prescribed perfect matchings", "cyclic edge-connectivity", "Fulkerson cover", "ProofAtlas 429"],
   "erdos-1032-order": ["Erdős problem 1032 quantitative order", "Erdos 1032", "4-critical graphs", "edge critical", "maximum minimum degree", "g(n,4)", "Simonovits and Toft", "Ethan Yang", "n/log n"],
   "shallit-divisibility": ["Shallit Problem 14", "ACCEPTS-INTEGER", "automatic sets of rational numbers", "synchronous automata", "regular divisor languages", "arXiv:1702.01394"],
   "cerny-two-positions": ["Cerny conjecture", "Černý conjecture", "ProofAtlas 270", "synchronizing automata", "reset words", "pair digraph", "coinciding cycles", "two-position theorem"],
@@ -145,6 +150,7 @@
   "erdos-86-ternary": ["Erdős problem 86", "Erdos 86", "hypercube Turán problem", "C4-free subgraphs", "four-cycle", "ternary tables", "0.515044"],
   "audenaert-norm-compression": ["Koenraad M. R. Audenaert", "arXiv:math/0702186", "10.1016/j.laa.2007.08.007", "On a Norm Compression Inequality for 2XN Partitioned Block Matrices", "Conjecture 1", "Schatten norm", "two block rows", "penalized corner completion", "trace norm equality", "four thirds"],
   "szymanski-almost-all": ["Szymanski", "Szymański", "bidirected hypercube", "permutation routing", "arc-disjoint paths", "Gu and Tamaki", "rearrangeability"],
+  "erdos-szekeres-ordered-cluster-profiles": ["Erdős problem 107", "Erdos Szekeres convex polygon", "happy ending problem", "cup and cap", "ordered clusters", "weighted obstructions"],
   "erdos-1075-triples": ["Erdős Problem 1075", "Erdos 837", "2/9", "jumping constant", "3-uniform hypergraphs", "hypergraph Lagrangian", "minimal witness", "Baber Talbot"],
   "erdos-1075-uniformity-four": ["Erdős Problem 1075", "Erdos 1075", "Erdős 837", "3/32", "1/256", "four-uniform hypergraphs", "jumping constant", "non-jump", "Lagrangian", "Turán density", "Qiyuan Gu"],
   "afkk-random-induced-subgraphs": ["AFKK", "Alon Friedgut Kalai Kindler", "random vertex sampling", "independence number", "arXiv:2208.06858", "Conjecture 2.9", "bounded blockers", "Conjecture 5.1"],
@@ -183,7 +189,7 @@
   "fishburn-polygon-rigidity": ["Fishburn", "Convex polygons with few intervertex distances", "regular polygon containment", "concentric circles"],
   "erdos-934-line-diameter": ["Erdős Problem 934", "Erdos 934", "truncated Witt graph", "distance-regular graphs", "Kumar Mohar Pragada", "Erdős–Nešetřil", "line graph diameter", "strong clique", "edge degree diameter", "Cambie", "Cames van Batenburg", "Korsky", "Pragada", "arXiv:2103.11898", "arXiv:2607.02698", "arXiv:2608.03965"],
   "erdos-609-short-odd-cycles": ["Erdős Problem 609", "Erdos 609", "Erdős–Graham", "multicolour Ramsey numbers", "monochromatic odd girth", "Janzer and Yip", "Clifford matrices"],
-  "erdos-901-property-b": ["Erdős Problem 901", "Erdos 901", "Erdos Lovasz", "property B", "non-two-colorable hypergraphs", "internal codegrees", "partial Steiner systems"],
+  "erdos-901-property-b": ["Erdős Problem 901", "Erdos 901", "Erdos Lovasz", "property B", "non-two-colorable hypergraphs", "internal codegrees", "partial Steiner systems", "exact intersections", "ProofAtlas 433"],
   "erdos-local-transversals": ["Erdős Problem 644", "Erdos 644", "Erdős–Hajnal–Tuza", "Fon-Der-Flaass", "Kostochka", "two-point cover", "three-point cover", "local transversal number", "fixed local cover size", "property (p,t)", "property (p,2)", "property (7,2)", "seven members", "local score thresholds", "property (p,3)", "Bucić Korándi Sudakov", "Bradač Bucić", "1902.05055", "2109.02569", "local covers", "monochromatic trees"],
   "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "three-colourable triangle-free graphs", "3-colorable", "tripartite", "domination number three", "three dominating vertices", "large independent set", "independent mass", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
   "off-diagonal-ramsey-order": ["off diagonal Ramsey numbers", "r(s,t)", "r(4,t)", "Ajtai Komlos Szemeredi", "Bradač", "arXiv:2605.28793", "ordered flags", "flag streams", "independent sets in projective planes", "projective incidence", "Good–Toulmin", "iterated logarithm", "Sharp Logarithmic Exponents for Fixed Off-Diagonal Ramsey Numbers"],
@@ -646,6 +652,7 @@
   ],
   "erdos-132-rare-distances": ["Erdős Problem 132", "Erdos 132", "Erdos Pach", "Erdős Fishburn", "rare distances", "distance multiplicities", "Dwij Mehta"],
   "erdos-951-shapiro": ["Erdős problem 951", "Erdos 951", "Shapiro conjecture", "Beurling generalized primes", "Pisot generators", "golden ratio"],
+  "erdos-hajnal-lifts": ["Erdős problem 61", "Erdos Hajnal conjecture", "forbidden induced graph", "Nguyen purity", "two-labeled lifts", "polynomial Rodl property"],
   "erdos-813-local-triangle": ["Erdős problem 813", "Erdos 813", "Erdos Hajnal local triangle", "Moser spindle", "K4 H7", "independent triples", "seven vertices", "Bucić Sudakov", "Demin", "8/19", "11/8"],
   "erdos-general-position-pinned-distances": [
     "Erdos problem 654 general position variant",
@@ -838,7 +845,9 @@
   "lonely-runner-two-insertions": [
     "lonely runner conjecture",
     "two added speeds",
-    "Goddyn Wong simultaneous acceleration"
+    "Goddyn Wong simultaneous acceleration",
+    "Lonely Runner residue stability",
+    "bounded majority of speeds"
   ],
   "nonmixed-gap-packing": [
     "Natalchenko Sagdeev packing conjecture",
@@ -850,6 +859,13 @@
     "Pham denominator degree conjecture",
     "binary necklaces",
     "limiting level generating functions"
+  ],
+  "reed-chromatic-substitution-surplus": [
+    "Reed omega delta chi",
+    "fractional Reed equality",
+    "nonuniform graph substitution",
+    "clique expansions",
+    "ProofAtlas 414"
   ],
   "rectangle-partition-asymptotics": [
     "Gajdzica Zakarczemny Remark 5.9",

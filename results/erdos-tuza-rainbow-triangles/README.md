@@ -2,7 +2,7 @@
 
 **Yes for all sufficiently large orders.** If each vertex of $K_{6d+1}$ has exactly $d$ incident edges in each of six colors and $d\ge104$, then two vertex-disjoint triangles together use all six colors. The first admissible order covered is 625.
 
-[Proof](proof.md) · [Explicit reduction](palette-reduction.md) · [Audit](audit.md) · [Six-point checker](check_six.cpp) · [Integer weights](six-weights.txt)
+[Proof](proof.md) · [Explicit reduction](palette-reduction.md) · [Audit](audit.md) · [Six-point checker](check_six.cpp) · [Integer weights](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/erdos-tuza-rainbow-triangles/six-weights.txt)
 
 ## Why six points suffice
 

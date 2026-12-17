@@ -946,7 +946,7 @@ modules passed their six-declaration audit and separate stock kernel replays.
 This does not establish the enumeration of the bounded tuples.
 See [the plane proof](../results/five-speed-spectrum/PLANE_REDUCTION_LEAN.md),
 [the cutoff proof](../results/five-speed-spectrum/PIGEONHOLE_REDUCTION_LEAN.md),
-and [the finite receipts](../results/five-speed-spectrum/plane-certificate-receipts.json).
+and [the finite receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/five-speed-spectrum/plane-certificate-receipts.json).
 
 ## Combined rectangle and plane integration, 19 November 2026
 
@@ -972,7 +972,7 @@ build and complete combined kernel replay are a separate validation run;
 no hosted result for this publication was available when this receipt was
 written.
 
-The [integration receipt](rectangle-plane-integration-receipt.json) records
+The [integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/rectangle-plane-integration-receipt.json) records
 the exact accepted source hashes, root hashes, and gate results.
 
 
@@ -1056,7 +1056,7 @@ These checks and the separate 338-module rectangle/plane receipt establish
 component coverage. The full 352-module hosted rebuild, combined audit,
 and whole-package kernel replay remain a separate pending check.
 
-The [integration receipt](cut-line-integration-receipt.json) records the
+The [integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/cut-line-integration-receipt.json) records the
 frozen accepted sources and both validation scopes. Unregistered line-size
 and Motzkin candidates are excluded from the accepted roots and replay list.
 
@@ -1091,7 +1091,7 @@ hosted gate in run 44451283317. No interrupted broad local Lake build is
 counted as a full build; the full merged hosted package gate remains a
 separate check after this publication.
 
-See the [source hashes and gate receipts](graph-family-hyperplane-integration-receipt.json).
+See the [source hashes and gate receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/graph-family-hyperplane-integration-receipt.json).
 
 
 ## Concurrent registration union
@@ -1322,7 +1322,7 @@ passed their complete hosted gates. A complete p179 root candidate is now
 published in 14 modules; only its cache, packed oracle, helper, and first
 part have local source evidence so far. Its full hosted gate remains
 pending. See [the exact scope](five-speed-root179-candidate.md) and
-[component receipts](five-speed-receipts/hosted-component-index.json).
+[component receipts](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/five-speed-receipts/hosted-component-index.json).
 
 
 ## Frankl counting components — 19 November 2026
@@ -1868,7 +1868,7 @@ The exact closure at `10ebb0e4cc69c25871fd339f8207ced070a018d7` passed
 deterministic data reproduction, strict source compilation, the standard-axiom
 audit of 1,202 project theorems, and independent replay of all 33 project
 modules. [Passing job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44507989478/job/135507165330)
-· [Exact receipt](verification/loneliness-support257-10ebb0e4.json).
+· [Exact receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/docs/verification/loneliness-support257-10ebb0e4.json).
 Twenty-three newly registered modules comprise thirteen literal-certificate
 modules and ten generic search/encoding dependencies.
 
