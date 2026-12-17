@@ -4,6 +4,10 @@
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
 
+## 15 December 2026 — Cycles inside deficient in-neighborhoods
+
+The [Caccetta–Häggkvist supplement](results/caccetta-haggkvist/deficient-in-neighborhoods.md) localizes the triangle criterion to deficient predecessors of one vertex. [Cyclic descent](results/caccetta-haggkvist/cyclic-support-descent.md) rules out a specified support structure in a smallest example. The [review and checks](results/caccetta-haggkvist/INCOMING-AUDIT.md) record the degree hypotheses. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/302) remains open. The ranked results are unchanged.
+
 ## 15 December 2026 — An eight-atom counterexample to Searles’ conjecture
 
 [@farilyaz’s certificate](results/searles-counterexample/) from [#1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312) gives 35 representable flips and 35 facets where the formula predicts 34. The [review](results/searles-counterexample/PUBLICATION-REVIEW.md) checks the original submission and gives an independent check of all 35 walls. The two maxima need not be determined to refute their predicted values.
