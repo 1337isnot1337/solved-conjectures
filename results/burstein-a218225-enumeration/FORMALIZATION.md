@@ -33,7 +33,7 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/burstein-a218225-check
 ```
 
-The [receipt](verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned axiom audit (815 declarations, 719 theorems, only `propext`, `Classical.choice`, `Quot.sound`), and independent stock kernel replay (`leanchecker`) to the exact proof source and tools. It does not certify the repository-wide gate.
+The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/burstein-a218225-enumeration/verification/receipt.json) binds the strict build (`-j1 -DwarningAsError=true`), the all-owned axiom audit (815 declarations, 719 theorems, only `propext`, `Classical.choice`, `Quot.sound`), and independent stock kernel replay (`leanchecker`) to the exact proof source and tools. It does not certify the repository-wide gate.
 
 ## Independent integration check
 
@@ -45,5 +45,5 @@ checkout/tool-script hash differences in that receipt are explained by
 CRLF versus LF line endings; the independent receipt binds the repository
 bytes.
 
-[Independent receipt](verification/maintainer-replay/receipt.json) ·
-[Literal statement check](verification/maintainer-replay/StatementCheck.lean)
+[Independent receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/burstein-a218225-enumeration/verification/maintainer-replay/receipt.json) ·
+[Literal statement check](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/burstein-a218225-enumeration/verification/maintainer-replay/StatementCheck.lean)

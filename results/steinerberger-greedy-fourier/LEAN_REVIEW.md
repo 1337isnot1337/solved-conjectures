@@ -61,7 +61,7 @@ The entry's written argument also proves exact magnitudes for all singleton init
 
 ## Verification evidence
 
-The frozen lane receipt is [`verification/lane/receipt.json`](verification/lane/receipt.json). I independently checked the four source hashes against both the author's lane and the copied root-repository modules; checked the verifier, compiler, stock checker, generated audit, inventory, all step logs, and compiled-object hashes against the receipt; reran the repository's audit-log validator; and re-extracted the exact stock-kernel replay set from its log.
+The frozen lane receipt is [`verification/lane/receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/steinerberger-greedy-fourier/verification/lane/receipt.json). I independently checked the four source hashes against both the author's lane and the copied root-repository modules; checked the verifier, compiler, stock checker, generated audit, inventory, all step logs, and compiled-object hashes against the receipt; reran the repository's audit-log validator; and re-extracted the exact stock-kernel replay set from its log.
 
 The final receipt records four fresh strict builds with warnings treated as errors, 113 audited declarations including 96 theorems and 3 private declarations, all 15 required theorem endpoints, and a successful exact replay of the four project modules. Its only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
