@@ -13,6 +13,10 @@ The [status table](docs/lean-status.md) distinguishes formal coverage from
 the scope of the underlying mathematical questions. The ranks and the set
 of catalogue entries are unchanged.
 
+## 18 December 2026 — Correction to the Grinshpan proof
+
+The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
+
 ## 16 December 2026 — Andreas Volkmann’s independent disproof and sharper bounds
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
