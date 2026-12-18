@@ -15096,6 +15096,7 @@ run_cmd do
     `EventualComplement.question_5_1,
     `E176.fixed_length,
     `E176.superexponential,
+    `E176.simultaneous,
     `E866.structure_theorem,
     `E866.lower,
     `E866.classification,

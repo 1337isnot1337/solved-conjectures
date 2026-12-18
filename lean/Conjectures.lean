@@ -2432,7 +2432,7 @@ import Conjectures.Erdos917Critical
 import Conjectures.HHPGapSpectrum
 import Conjectures.PropertySUniform
 import Conjectures.EventualComplementLimit
-import Conjectures.Erdos176Proportional
+import Conjectures.Erdos176Simultaneous
 import Conjectures.Erdos866PositiveFive
 import Conjectures.ContinuumStarProblemSix
 import Conjectures.PerturbedSquaresSharp

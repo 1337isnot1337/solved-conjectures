@@ -48,7 +48,7 @@ theorem exactFrac (B : ℕ) (θ : Fin D → ℝ) (a : ℤ) (d i j : ℕ) (r : Fi
   have hh := (line B θ a d i j r).frac
   simpa only [L, yval, Int.fract_fract] using hh
 
-private theorem quad (k : ℕ) (x z : ℝ) (h : Rel ((k:ℝ)*x) z) :
+theorem quad (k : ℕ) (x z : ℝ) (h : Rel ((k:ℝ)*x) z) :
     Rel ((k:ℝ)*Int.fract x ^ 2) ((k:ℝ)*x^2 - 2*(⌊x⌋:ℝ)*z) := by
   obtain ⟨w, hw⟩ := h
   refine ⟨k * ⌊x⌋^2 - 2 * ⌊x⌋ * w, ?_⟩

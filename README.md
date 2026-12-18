@@ -7,7 +7,7 @@ Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cin
 ## Selected results
 
 - [Steinke–Zakynthinou’s threshold problem](results/steinke-zakynthinou-thresholds/). A proper threshold learner with conditional mutual information at most 300 nats. Lean verified.
-- [Erdős problem 176](results/erdos-176-proportional/). On intervals of superexponential length in $`k`$, a two-coloring can keep every $`k`$-term progression nearly balanced.
+- [Erdős problem 176](results/erdos-176-proportional/). On intervals of superexponential length in $`k`$, a two-coloring can keep every $`k`$-term progression nearly balanced. Lean verified.
 - [Ruzsa’s uniform sets](results/ruzsa-uniform-progressions/). At small enough density $`p`$, Fourier-uniform sets can have four-term progression density below $`p^b`$ for any fixed $`b>0`$. Lean verified.
 - [Fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/). A fast linear map nearly preserves all pairwise distances across the full parameter range.
 
@@ -24,7 +24,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
 | **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ⬜ |
-| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | 🟡 | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ⬜ |
+| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ⬜ |
 | **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | 🟡 |
 | **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ⬜ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
 | **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |

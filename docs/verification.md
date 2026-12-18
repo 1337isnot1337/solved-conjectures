@@ -593,7 +593,7 @@ Run `python3 results/babson-steingrimsson-integrality/verify.py` from the reposi
 
 ## Erdős–Graham’s proportional discrepancy question (Erdős 176)
 
-Run `python3 -I -B -O results/erdos-176-proportional/check_scales.py`. It checks the scale decomposition, the modular phase calculation and separation on common-box triples, including rounding on nested grids. The word count and the existence of the signs are [written arguments](../results/erdos-176-proportional/PAIRED-SCALES.md). See also the [simultaneous version](../results/erdos-176-proportional/ONE-COLORING.md) and [audit](../results/erdos-176-proportional/AUDIT.md).
+Run `python3 -I -B -O results/erdos-176-proportional/check_scales.py`. It checks the scale decomposition, the modular phase calculation and separation on common-box triples, including rounding on nested grids. Lean verifies the [paired scales argument](../lean/Conjectures/Erdos176Proportional.lean) and [one signing for all lengths](../lean/Conjectures/Erdos176Simultaneous.lean). See also the [simultaneous version](../results/erdos-176-proportional/ONE-COLORING.md) and [audit](../results/erdos-176-proportional/AUDIT.md).
 
 ## Costello–Elvin’s interval Ramsey multiplicity limit
 

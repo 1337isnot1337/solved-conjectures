@@ -718,18 +718,20 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
 ```
 
-## Erdos176Proportional
+## Erdos176Simultaneous
 
-**[Erdős–Graham’s proportional discrepancy question (Erdős 176)](../../results/erdos-176-proportional/) · Partial** · [Source](../../lean/Conjectures/Erdos176Proportional.lean) · [Record #1498](https://github.com/1337isnot1337/solved-conjectures/issues/1498)
+**[Erdős–Graham’s proportional discrepancy question (Erdős 176)](../../results/erdos-176-proportional/) · Complete** · [Source](../../lean/Conjectures/Erdos176Simultaneous.lean) · [Record #1498](https://github.com/1337isnot1337/solved-conjectures/issues/1498)
 
-For each positive interior proportion and each sufficiently large length, Lean constructs a signing of all integers at the stated step scale. Every forcing length eventually exceeds every fixed exponential. The single signing for all lengths remains written.
+For every positive discrepancy proportion, one signing of all integers works for every sufficiently large length, all starting points and all positive steps up to the stated exponential bound. At each fixed interior proportion the forcing length eventually exceeds every fixed exponential.
 
 Original formalization of the [paired scales proof](../../results/erdos-176-proportional/PAIRED-SCALES.md) by OpenAI Codex for Cinna Davis. The proof counts threshold patterns by shattering and uses the unnormalized coordinate difference to detect a repeated label. The [source audit](../../results/erdos-176-proportional/AUDIT.md) records the earlier van der Waerden construction and the distinction between thresholds.
 
-Checked 11 project modules with source digest `22aa43ff951087eec4be6a8d5d9f9839bdad18927cbcfc8283125c983249c3cd`.
+The [one-coloring argument](../../results/erdos-176-proportional/ONE-COLORING.md) uses rounded grids. Lean takes integral block lengths `M j 4^j` and dimensions `16 · 2^j`. Nine Gram coefficients per observation account for the quotient carries. Counting assignments after deleting a word’s support gives the required local lemma, and an ultrafilter on finite word families yields one signing. The block estimate charges each crossing to an increase of the grid quotient.
+
+Checked 32 project modules with source digest `9589bd02c8eee340a13bd29a42d683ba4cedfea41fd138c0666d7c68a04e7fbe`.
 
 ```bash
-python3 scripts/verify_lean_target.py --root Conjectures.Erdos176Proportional --out "$out/Erdos176Proportional" --require E176.fixed_length --require E176.superexponential
+python3 scripts/verify_lean_target.py --root Conjectures.Erdos176Simultaneous --out "$out/Erdos176Simultaneous" --require E176.fixed_length --require E176.superexponential --require E176.simultaneous
 ```
 
 ## Erdos866PositiveFive

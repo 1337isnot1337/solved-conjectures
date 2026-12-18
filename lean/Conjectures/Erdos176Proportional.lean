@@ -13,7 +13,7 @@ open Finset Filter Real
 open scoped Classical
 noncomputable section
 
-private theorem rebase (a : ℤ) (d i j : ℕ) (h : i ≤ j) :
+theorem rebase (a : ℤ) (d i j : ℕ) (h : i ≤ j) :
     pt (pt a d i) d (j-i) = pt a d j := by
   unfold pt
   rw [Int.ofNat_sub h]

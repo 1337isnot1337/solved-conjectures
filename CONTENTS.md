@@ -380,7 +380,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | For every fixed $`0<c<1`$, $`N(k,ck)`$ exceeds $`\exp(b_c k^{3/2}/\sqrt{\log k})`$ for all large $`k`$ and some $`b_c>0`$. One signing of all integers works for all sufficiently large lengths and every step up to this scale. | Partial | [Proof](results/erdos-176-proportional/PAIRED-SCALES.md) · [One coloring](results/erdos-176-proportional/ONE-COLORING.md) · [Sources and author audit](results/erdos-176-proportional/AUDIT.md) · [Checks](results/erdos-176-proportional/check_scales.py) · [Lean scope](docs/verification/shared-lean-20261218.md#erdos176proportional) |
+| [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | For every fixed $`0<c<1`$, $`N(k,ck)`$ exceeds $`\exp(b_c k^{3/2}/\sqrt{\log k})`$ for all large $`k`$ and some $`b_c>0`$. One signing of all integers works for all sufficiently large lengths and every step up to this scale. | Complete | [Proof](results/erdos-176-proportional/PAIRED-SCALES.md) · [One coloring](results/erdos-176-proportional/ONE-COLORING.md) · [Sources and author audit](results/erdos-176-proportional/AUDIT.md) · [Checks](results/erdos-176-proportional/check_scales.py) · [Lean scope](docs/verification/shared-lean-20261218.md#erdos176simultaneous) |
 
 ## Arithmetic Ramsey multiplicity
 

@@ -2,8 +2,9 @@
 
 ## 18 December 2026 — Lean proofs for existing results
 
-The [shared package](docs/verification/shared-lean-20261218.md) now checks 37 published statements in full
-and additional theorems for 18 entries with remaining gaps.
+The [shared package](docs/verification/shared-lean-20261218.md) now checks 38 published statements in full
+and additional theorems for 17 entries with remaining gaps.
+For [Erdős 176](results/erdos-176-proportional/), one coloring works for all sufficiently large lengths.
 The [status table](docs/lean-status.md) distinguishes formal coverage from
 the scope of the underlying mathematical questions. The ranks and the set
 of catalogue entries are unchanged.

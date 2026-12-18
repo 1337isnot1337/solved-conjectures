@@ -11,7 +11,7 @@ noncomputable section
 
 variable {B D : ℕ}
 
-private theorem identity (x y z u v p q k : ℝ) (h : p*v = q*u)
+theorem identity (x y z u v p q k : ℝ) (h : p*v = q*u)
     (hy : y-x = k*u) (hz : z-x = k*v) :
     p^2*(z^2-x^2) - p*q*(y^2-x^2) = q*(q-p)*k^2*u^2 := by
   rw [show y = x+k*u by linarith, show z = x+k*v by linarith]
@@ -42,7 +42,7 @@ theorem quadratic (hb : 10 ≤ B) {a : ℤ} {d p q : ℕ} (hpos : 0 < p)
   rw [he]
   linear_combination (B:ℝ)^(E-j.val) * hi
 
-private theorem detect (hb : 10 ≤ B) {p q : ℕ} (hp : 0 < p) (hpq : p < q) (hq : q ≤ B)
+theorem detect (hb : 10 ≤ B) {p q : ℕ} (hp : 0 < p) (hpq : p < q) (hq : q ≤ B)
     {z : ℝ} (hl : 1 ≤ (B:ℝ)^6*z) (hu : (B:ℝ)^6*z < B) :
     1 ≤ (B:ℝ)^6*((q:ℝ)*(q-p)*z) ∧ |(q:ℝ)*(q-p)*z| < 1/4 := by
   have h10 : (10:ℝ) ≤ B := by exact_mod_cast hb

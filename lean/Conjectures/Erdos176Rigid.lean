@@ -44,7 +44,7 @@ theorem proportional (hb : 10 ≤ B) {a : ℤ} {d p q : ℕ} (hpB : p ≤ B) (hq
   change |(p:ℝ)*delta B D a d q z.val r| + |(q:ℝ)*delta B D a d p z.val r| < 1
   linarith
 
-private theorem base_small (hb : 10 ≤ B) {x : ℝ} (hx : (B:ℝ)^6*x^2 < B) :
+theorem base_small (hb : 10 ≤ B) {x : ℝ} (hx : (B:ℝ)^6*x^2 < B) :
     (B:ℝ)*|x| < 1/4 := by
   have h10 : (10:ℝ) ≤ B := by exact_mod_cast hb
   have h3 : (16:ℝ) ≤ (B:ℝ)^3 :=

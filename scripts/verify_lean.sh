@@ -4607,6 +4607,27 @@ modules=(
   Conjectures.Erdos176Moments
   Conjectures.Erdos176Threshold
   Conjectures.Erdos176Proportional
+  Conjectures.Erdos176Grid
+  Conjectures.Erdos176Readout
+  Conjectures.Erdos176Tracks
+  Conjectures.Erdos176Gram
+  Conjectures.Erdos176GridWords
+  Conjectures.Erdos176Counting
+  Conjectures.Erdos176Local
+  Conjectures.Erdos176Tail
+  Conjectures.Erdos176Compact
+  Conjectures.Erdos176Rounding
+  Conjectures.Erdos176Scale
+  Conjectures.Erdos176Gap
+  Conjectures.Erdos176Three
+  Conjectures.Erdos176Family
+  Conjectures.Erdos176Assign
+  Conjectures.Erdos176Tile
+  Conjectures.Erdos176Parameters
+  Conjectures.Erdos176Schedule
+  Conjectures.Erdos176Complexity
+  Conjectures.Erdos176Length
+  Conjectures.Erdos176Simultaneous
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference
