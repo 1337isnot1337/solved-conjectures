@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the plateaued Fourier rank and bent family bounds
+
+New Lean modules prove every theorem of the [plateaued Fourier rank entry](results/plateaued-fourier-rank/FORMALIZATION.md): the sharp inequality between affine rank and the largest scaled Fourier coefficient, the plateaued rank bounds and the maximum dimension $`2^{m+1}-1`$ of affine spaces of bent functions, each with a construction attaining it. They use only the standard axioms. The ranked results are unchanged.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
