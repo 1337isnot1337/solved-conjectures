@@ -1,3 +1,5 @@
+import Conjectures.MajorityRegular
+import Conjectures.MajorityTournament
 import Conjectures.RuzsaUniformColoringDigits
 import Conjectures.RuzsaBlocksHamming
 import Conjectures.RuzsaBlocksNorm

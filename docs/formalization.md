@@ -1,5 +1,13 @@
 # Full formalization campaign
 
+## Majority three-coloring of finite tournaments
+
+[The formal proof](../lean/Conjectures/MajorityTournament.lean) handles low outdegrees by induction. On each remaining tournament, cyclic shifts yield a coloring of score at most 18 and at most four changes repair it. [The verification guide](../research/majority-three-coloring/LEAN.md) explains the kernel-checked integer bounds, repair certificates and exact scope for [issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762).
+
+## Majority three-coloring of regular digraphs
+
+The [regular digraph proof](../lean/Conjectures/MajorityRegular.lean) combines an incident degree argument with a pivotal probability estimate. The latter counts exact levels, checks an integer certificate at degree 85 and extends the bound to all larger degrees. [Averaging over nine positions](../research/majority-three-coloring/REGULAR-83.md) gives degrees 83 and 84. A [weighted comparison for lists](../research/majority-three-coloring/REGULAR-79.md) covers degrees 79 through 82. A [paired list estimate](../research/majority-three-coloring/REGULAR-LEAN.md#the-paired-comparison-at-77-and-78) gives degrees 77 and 78. The [degree-five proof](../lean/Conjectures/MajorityRegular/Marked.lean) applies when selected single arcs satisfy a local inequality, in particular when every vertex belongs to a digon. The [guide](../research/majority-three-coloring/REGULAR-LEAN.md) records formal coverage and the remaining hypotheses.
+
 ## Ruzsa’s question on progressions in uniform sets
 
 Lean proves the [coloring theorem and the uniform-set theorem](../lean/Conjectures/RuzsaUniform.lean) for every fixed span and every fixed nonempty finite family of increasing integer patterns of common length at least four. The [four-term specialization](../lean/Conjectures/RuzsaUniformDensityFourTerm.lean) bounds the full nonzero Fourier fourth moment and gives Ruzsa’s requested coefficient one for every fixed power. [Scope and reproduction](../research/deng-tidor-zhao-symmetric-progressions/coloring/audit.md) · [Closure receipt](verification/ruzsa-uniform-20261213/receipt.json).
