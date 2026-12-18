@@ -43,7 +43,7 @@ theorem equal_parameters (hd : ∀ j ≤ m, a.d j = a.e j)
     nlinarith [hv j hj,norm_nonneg (v j)]
   refine ⟨fun j hj => ⟨le_rfl,hp j hj⟩,fun j hj => ?_⟩
   simp only [debit,hd j hj.le,div_self (a.ep j).ne',sub_self,mul_zero,zero_mul]
-  linarith [hp j hj.le,hp (j+1) hj]
+  linarith [hp j hj.le]
 
 end
 end Grinshpan.Flow

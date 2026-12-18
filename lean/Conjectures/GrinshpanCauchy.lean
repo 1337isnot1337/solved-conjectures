@@ -25,17 +25,16 @@ theorem debit_eq (h : a.d j = a.e j + 2) :
   rw [h]
   ring
 
-/-- At a derivative index the five comparison terms are bounded separately.
+/-- At a derivative index the four comparison terms are bounded separately.
 The sums of the two Cauchy factors encode (17) and the share of the
 available terms assigned to this index. -/
 structure Comparison (a : Parameters) (r z v : ℕ → ℂ) (b : ℕ → ℝ) (j : ℕ)
-    (x f g : Fin 5 → ℝ) : Prop where
+    (x f g : Fin 4 → ℝ) : Prop where
   bound : size a z j ≤ ∑ i, x i
   pos : ∀ i, 0 ≤ f i ∧ 0 ≤ g i
   component : ∀ i, x i ^ 2 ≤ f i * g i
   test : multiplier a j * (∑ i, f i) ≤ 1
-  budget : (∑ i, g i) ≤ b j +
-    ((income a r z v j - b j) + (income a r z v (j+1) - b (j+1))) / 2
+  budget : (∑ i, g i) ≤ income a r z v j - b j + b (j+1)
 
 theorem payment (hp : ∀ j ≤ m, 0 ≤ b j ∧ b j ≤ income a r z v j)
     (hd : ∀ j < m, a.d j = a.e j + 2)
