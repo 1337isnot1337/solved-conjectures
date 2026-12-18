@@ -377,3 +377,74 @@ theorem Prove2MeTwoKTwoPathPerfect.counterfamily (N : ℕ) :
     exact (show N ≤ N + 4 by omega).trans (Nat.le_add_right _ _)
   · rw [TKTSol.chrom_G, TKTSol.pathSpan_eq _ hm]
     push_cast; rfl
+
+/-! ## Vertex criticality
+
+Additional proof for the paired-group family from the written construction.
+After deleting a group representative use the chosen bit of each transversal
+in that group. After deleting a clique vertex give its unused color to all
+transversals and match representatives to the opposite bit.
+-/
+
+namespace TKTSol
+
+open SimpleGraph
+
+variable {m : ℕ}
+
+private def removedVertex (j : Fin m) (bit : Bool) (rep : Bool) : V m :=
+  if rep then .inl j else .inr (.inl (j, bit))
+
+private def paint (j : Fin m) (bit : Bool) (rep : Bool) : V m → ℕ
+  | .inl i => enc i (!bit)
+  | .inr (.inl (i, b)) => enc i b
+  | .inr (.inr U) => enc j (if rep then U j else bit)
+
+private lemma paint_lt (j : Fin m) (bit rep : Bool) (x : V m) : paint j bit rep x < 2 * m := by
+  rcases x with i | (⟨i, b⟩ | U) <;> exact enc_lt _ _
+
+private lemma paint_valid (j : Fin m) (bit rep : Bool) (x y : V m)
+    (hx : x ≠ removedVertex j bit rep) (hy : y ≠ removedVertex j bit rep) (h : (G0 m).Adj x y) :
+    paint j bit rep x ≠ paint j bit rep y := by
+  intro hxy
+  rcases x with i | (⟨i, s⟩ | U) <;> rcases y with k | (⟨k, t⟩ | R) <;>
+    simp only [G0, adjR, paint] at h hxy
+  · exact h (enc_inj hxy).1
+  · exact h (enc_inj hxy).1
+  · obtain ⟨rfl, hb⟩ := enc_inj hxy
+    cases rep <;> simp [removedVertex] at hx hb
+  · exact h (enc_inj hxy).1.symm
+  · obtain ⟨rfl, rfl⟩ := enc_inj hxy
+    exact h rfl
+  · obtain ⟨rfl, hb⟩ := enc_inj hxy
+    cases rep
+    · exact hx (by simp [removedVertex, hb])
+    · exact h hb.symm
+  · obtain ⟨rfl, hb⟩ := enc_inj hxy
+    cases rep <;> simp [removedVertex] at hy hb
+  · obtain ⟨rfl, hb⟩ := enc_inj hxy
+    cases rep
+    · exact hy (by simp [removedVertex, ← hb])
+    · exact h hb
+
+private lemma deletion_colors (v : V m) :
+    ∃ f : V m → ℕ, (∀ x, x ≠ v → f x < 2 * m) ∧
+      ∀ x y, x ≠ v → y ≠ v → (G0 m).Adj x y → f x ≠ f y := by
+  rcases v with j | (⟨j, b⟩ | T)
+  · exact ⟨paint j false true, fun x _ => paint_lt _ _ _ x, paint_valid j false true⟩
+  · exact ⟨paint j b false, fun x _ => paint_lt _ _ _ x, paint_valid j b false⟩
+  · exact ⟨col T, col_lt T, fun x y _ _ => col_valid T x y⟩
+
+theorem vertex_critical (m : ℕ) (v : Fin (Fintype.card (V m))) :
+    ((G m).induce {x | x ≠ v}).chromaticNumber < (G m).chromaticNumber := by
+  obtain ⟨f, hf, good⟩ := deletion_colors ((e m).symm v)
+  rw [chrom_G]
+  have lower : (2 * m : ℕ) < (↑(2 * m + 1 : ℕ) : ℕ∞) := by exact_mod_cast Nat.lt_succ_self _
+  refine lt_of_le_of_lt (Colorable.chromaticNumber_le ?_) lower
+  have ne (x : {x // x ≠ v}) : (e m).symm x.val ≠ (e m).symm v :=
+    fun eq => x.property ((e m).symm.injective eq)
+  refine ⟨Coloring.mk (fun x => ⟨f ((e m).symm x.1), hf _ (ne x)⟩) ?_⟩
+  intro x y h heq
+  exact good _ _ (ne x) (ne y) h (congrArg Fin.val heq)
+
+end TKTSol
