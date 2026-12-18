@@ -1,4 +1,4 @@
-import Conjectures.EightCycleBridge
+import Conjectures.EightCycleCrossing
 
 namespace EightCycle.Shifts.System
 open Finset
