@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of rank obstructions for the Erdős box problem
+
+A new Lean module proves the [four-part rank obstruction](results/erdos-1158-affine-boxes/FORMALIZATION.md) for $`d\ge8`$ over every finite field and for $`d\ge6`$ over fields of odd order, and the odd-characteristic three-part theorem. Even fields with $`d\in\{6,7\}`$ and the even-characteristic classification remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
