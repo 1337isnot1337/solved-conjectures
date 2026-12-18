@@ -8,6 +8,7 @@
 -- Ported to Lean 4.35 with explicit imports and the repository mission
 -- definitions from integrations/prove2me/Definitions/Def_Prove2MeKomjathTwoOccurrenceObstruction.lean (MIT).
 
+import Conjectures.KomjathPeelCore
 import Mathlib.Basic.Denumerable
 import Mathlib.Data.Nat.Pairing
 import Mathlib.Data.Set.Card
