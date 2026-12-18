@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 59 existing entries. A complete check applies to the
+These checks cover 60 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,24 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## PostageMain
+
+**[Faust–Tait’s fixed-order postage stamp limit](../../results/faust-tait-postage-limit/) · Complete** · [Source](../../lean/Conjectures/PostageMain.lean) · [Record #1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642)
+
+Lean proves Conjecture 1.5 for every fixed order at least two with integer or nonnegative denominations. The formulas for the constants, the iterated limit and the restricted problem remain in the written proof.
+
+The [definitions](../../lean/Conjectures/PostageCore.lean) require every integer from one through the range endpoint. Padding a sum with zeros allows up to the prescribed number of terms and retains repeated summands. [Postage.fixed_order](../../lean/Conjectures/PostageMain.lean) gives a finite real limit and `Postage.liminf_eq_limsup` gives the equality asked in [Conjecture 1.5, p. 5](https://arxiv.org/pdf/2507.23627v1#page=5). The proof uses no estimates from the withdrawn preprint.
+
+The starting point is an optimal basis for a large finite interval. Choose a representation for each target below the endpoint and [discard those with repeated labels](../../lean/Conjectures/PostageSeed.lean). Copy the labels, attach [low](../../lean/Conjectures/PostageTiles.lean) and [high digits](../../lean/Conjectures/PostageJoint.lean) and average over translations. [One deletion](../../lean/Conjectures/PostageFirstDeletion.lean) separates the labels within each bucket of nearby sums. [A second](../../lean/Conjectures/PostageSecondDeletion.lean) rules out an edge whose vertices all appear in a different bucket. The [collision bound](../../lean/Conjectures/PostageCollision.lean) and the [count of surviving edges](../../lean/Conjectures/PostageMass.lean) give a [choice of translations](../../lean/Conjectures/PostageChoose.lean) with few deficient sums.
+
+The [placement](../../lean/Conjectures/PostagePlaces.lean) now supplies the slots needed for an [exact lift](../../lean/Conjectures/PostageLifting.lean). After [repairing the gaps](../../lean/Conjectures/PostageRepair.lean), the [comparison of scales](../../lean/Conjectures/PostageConvergence.lean) rules out two distinct limiting values. This direct argument avoids the optimization over measures in the written proof.
+
+Checked 128 project modules with source digest `5a2f8edcbaa8d7e4b132f68715a9c945fbcdfef40b625c7a5edb35225be394c7`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.PostageMain --out "$out/PostageMain" --require Postage.fixed_order --require Postage.signed --require Postage.nonnegative --require Postage.liminf_eq_limsup --require Postage.Lift.lifting --require Postage.Joint.joint --require Postage.Place.places --require Postage.primes_in_progressions
 ```
 
 ## SaxtonMain
