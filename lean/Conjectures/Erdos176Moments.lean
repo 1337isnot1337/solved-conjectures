@@ -36,7 +36,7 @@ theorem two {w : Fin B → α} (h : Sparse w) (x : α) :
   change S.card ≤ 2
   simp [not_nonempty_iff_eq_empty.mp hS]
 
-private theorem moment [Fintype α] {w : Fin B → α} (h : Sparse w) (t : ℝ) :
+theorem moment [Fintype α] {w : Fin B → α} (h : Sparse w) (t : ℝ) :
     (∑ σ : α → Bool, exp (t * disc w σ)) ≤
       (2:ℝ)^(Fintype.card α) * exp (t^2 * B) := by
   let m := fun x => ((univ.filter fun i => w i = x).card : ℝ)
