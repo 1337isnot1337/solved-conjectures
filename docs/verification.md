@@ -601,6 +601,8 @@ Run `python3 -I -B -O results/erdos-176-proportional/check_scales.py`. It checks
 
 Run `python3 -I -B -O results/costello-elvin-interval-limit/check_templates.py`. It checks polygon volumes against direct counts, valuation sublattices, right periods in the Heisenberg group and the digit test on circle grids. The [main theorem](../results/costello-elvin-interval-limit/PROOF.md), [transfer](../results/costello-elvin-interval-limit/TRANSFER.md) and [orbit calculation](../results/costello-elvin-interval-limit/ORBITS.md) are written proofs. The [audit](../results/costello-elvin-interval-limit/AUDIT.md) records the analytic inputs and exact scope. A [progression application](../results/costello-elvin-interval-limit/PROGRESSIONS.md) leaves the order in the length open.
 
+The [Lean proof](verification/shared-lean-20261218.md#costellomain) answers the two-color convergence question for every homogeneous integer equation, allowing repeated coordinates, zero coefficients and intervals without solutions.
+
 ## Dong–Mani–Pham–Tidor’s odd-length conjecture
 
 Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint convolution checks the signed corner formula on five equations, including the equal-magnitude families of lengths five and seven. The [proof](../results/odd-linear-equations/PROOF.md) handles every odd length and the simultaneous balanced construction. The [audit](../results/odd-linear-equations/AUDIT.md) records the source, previous results and scope.

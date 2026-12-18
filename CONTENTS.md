@@ -386,7 +386,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the closure of the distributions from finite residue tables on subintervals. | ⬜ Not formalized | [Proof](results/costello-elvin-interval-limit/PROOF.md) · [Transfer](results/costello-elvin-interval-limit/TRANSFER.md) · [Orbit lemma](results/costello-elvin-interval-limit/ORBITS.md) · [Author audit](results/costello-elvin-interval-limit/AUDIT.md) · [Exact checks](results/costello-elvin-interval-limit/check_templates.py) |
+| [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the closure of the distributions from finite residue tables on subintervals. | Complete for the two-color question | [Lean proof](lean/Conjectures/CostelloMain.lean) · [Checks](docs/verification/shared-lean-20261218.md#costellomain) · [Proof](results/costello-elvin-interval-limit/PROOF.md) · [Transfer](results/costello-elvin-interval-limit/TRANSFER.md) · [Orbit lemma](results/costello-elvin-interval-limit/ORBITS.md) · [Author audit](results/costello-elvin-interval-limit/AUDIT.md) · [Exact checks](results/costello-elvin-interval-limit/check_templates.py) |
 
 ## Uncommon linear equations on intervals
 

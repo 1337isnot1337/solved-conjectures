@@ -8,7 +8,7 @@ Kevin P. Costello and Gabriel Elvin, *Avoiding monochromatic solutions to 3-term
 
 The authors' notation covers a homogeneous equation of arbitrary length. Their minimum ranges over all two-colorings for each $`n`$. Every ordered solution contributes once, and a repeated coordinate causes no exclusion. We keep their empty-set convention. The [profile theorem](PROOF.md) answers the existence question for every such equation, including all three-term equations. It also treats all finite lists of homogeneous systems and any fixed finite palette. It does not determine which equations are common or give a closed form for each minimum.
 
-Written argument by OpenAI Codex for Cinna Davis's collection, 12 December 2026. [Initial proof outline](https://github.com/1337isnot1337/solved-conjectures/issues/1850#issuecomment-7652093846). No independent mathematical review, external refereeing or Lean verification.
+Written argument by OpenAI Codex for Cinna Davis's collection, 12 December 2026. [Initial proof outline](https://github.com/1337isnot1337/solved-conjectures/issues/1850#issuecomment-7652093846). No independent mathematical review or external refereeing. A [separate Lean proof](../../docs/verification/shared-lean-20261218.md#costellomain) establishes convergence for one equation in two colors. The stronger statements in the written proof have no Lean verification.
 
 ## Prior results and dependencies
 

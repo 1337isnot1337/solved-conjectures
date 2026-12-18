@@ -1,11 +1,12 @@
 # History
 ## 18 December 2026 — Lean proofs for existing results
 
-The [shared package](docs/verification/shared-lean-20261218.md) now checks 40 published statements in full
+The [shared package](docs/verification/shared-lean-20261218.md) now checks 41 published statements in full
 and additional theorems for 17 entries with remaining gaps.
 For [Erdős 176](results/erdos-176-proportional/), one coloring works for all sufficiently large lengths.
 The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities.
 The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a whole list of equations.
+The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous integer equation.
 The [status table](docs/lean-status.md) distinguishes formal coverage from
 the scope of the underlying mathematical questions. The ranks and the set
 of catalogue entries are unchanged.

@@ -4760,6 +4760,59 @@ modules=(
   Conjectures.OddEquationMargin
   Conjectures.OddEquationFamily
   Conjectures.OddEquationMain
+  Conjectures.CostelloCore
+  Conjectures.CostelloCharacters
+  Conjectures.CostelloCarry
+  Conjectures.CostelloCube
+  Conjectures.CostelloProgression
+  Conjectures.CostelloCoordinate
+  Conjectures.CostelloSteps
+  Conjectures.CostelloInterpolation
+  Conjectures.CostelloParseval
+  Conjectures.CostelloForms
+  Conjectures.CostelloUnits
+  Conjectures.CostelloCompatibility
+  Conjectures.CostelloExtrapolate
+  Conjectures.CostelloTests
+  Conjectures.CostelloKernel
+  Conjectures.CostelloTransport
+  Conjectures.CostelloGrowth
+  Conjectures.CostelloSmooth
+  Conjectures.CostelloAgreement
+  Conjectures.CostelloBoundary
+  Conjectures.CostelloSeparation
+  Conjectures.CostelloCrossing
+  Conjectures.CostelloMoment
+  Conjectures.CostelloMismatch
+  Conjectures.CostelloPalette
+  Conjectures.CostelloChange
+  Conjectures.CostelloUnitBound
+  Conjectures.CostelloParameters
+  Conjectures.CostelloSpectrum
+  Conjectures.CostelloTransfer
+  Conjectures.CostelloScale
+  Conjectures.CostelloInterval
+  Conjectures.CostelloEmbedding
+  Conjectures.CostelloMixture
+  Conjectures.CostelloBinary
+  Conjectures.CostelloProjection
+  Conjectures.CostelloRepeats
+  Conjectures.CostelloRounding
+  Conjectures.CostelloPull
+  Conjectures.CostelloPush
+  Conjectures.CostelloRoundBound
+  Conjectures.CostelloDensities
+  Conjectures.CostelloPerturb
+  Conjectures.CostelloScatter
+  Conjectures.CostelloPositive
+  Conjectures.CostelloRich
+  Conjectures.CostelloFlat
+  Conjectures.CostelloFlatCounts
+  Conjectures.CostelloHalves
+  Conjectures.CostelloFree
+  Conjectures.CostelloChains
+  Conjectures.CostelloSparse
+  Conjectures.CostelloMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

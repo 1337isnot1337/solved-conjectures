@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 57 existing entries. A complete check applies to the
+These checks cover 58 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,24 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## CostelloMain
+
+**[Costello–Elvin’s interval limit question](../../results/costello-elvin-interval-limit/) · Complete** · [Source](../../lean/Conjectures/CostelloMain.lean) · [Record #1850](https://github.com/1337isnot1337/solved-conjectures/issues/1850)
+
+For every homogeneous integer equation, the minimum monochromatic proportion for two colors converges. The template formula and the result on joint distributions for systems remain written proofs.
+
+The [minimum](../../lean/Conjectures/CostelloInterval.lean) runs over all red-blue colorings of the first n positive integers. Solutions are ordered and may have equal coordinates. An empty solution set contributes zero.
+
+The proof uses a finite cyclic group large enough to [preserve the integer equation](../../lean/Conjectures/CostelloEmbedding.lean). With at least three nonzero coefficients, a [Fourier estimate](../../lean/Conjectures/CostelloChange.lean) controls the error of smoothing the coloring. A [transfer argument](../../lean/Conjectures/CostelloTransfer.lean) copies the weights and the interval to all large lengths in an arithmetic progression by preserving a finite set of frequency relations. The [rounding step](../../lean/Conjectures/CostelloRounding.lean) fixes one color at a time and charges the loss to tuples with repeated coordinates.
+
+Both the minimum count and the total count can only increase with the length. This [fills the gaps](../../lean/Conjectures/CostelloInterpolation.lean) between terms of the progression. If a positive solution exists, [perturbing a multiple of it](../../lean/Conjectures/CostelloScatter.lean) gives a positive limiting denominator after normalization. With fewer than three nonzero coefficients, the [remaining cases](../../lean/Conjectures/CostelloSparse.lean) use alternating colors on chains or a balanced split of the interval.
+
+Checked 54 project modules with source digest `cd1f75dfc45edb530132570eb6efac36cc847af015da1051f3ab550db54315d4`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.CostelloMain --out "$out/CostelloMain" --require Costello.interval_limit --require Costello.rich_limit --require Costello.transfer --require Costello.total_limit --require Costello.least_limit --require Costello.flat_limit --require Costello.Two.limit
 ```
 
 ## OddEquationMain

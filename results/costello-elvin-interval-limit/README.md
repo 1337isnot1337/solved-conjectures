@@ -16,4 +16,6 @@ For [Erdős 1186](https://www.erdosproblems.com/1186) this gives a limiting dens
 
 ## Verification
 
-Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. Author audit only. No independent review or Lean verification. Run `python3 -I -B -O check_templates.py` in this directory for exact checks of the finite calculations.
+[Lean proves the Costello–Elvin question](../../lean/Conjectures/CostelloMain.lean) for one equation and two colors. The [formal proof](../../docs/verification/shared-lean-20261218.md#costellomain) uses finite Fourier analysis. The formula for the limit, the joint result on systems and the bounds for long progressions remain written arguments.
+
+Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. Author audit only. The Lean proof passed local compilation, an axiom audit and kernel replay. No independent review. Run `python3 -I -B -O check_templates.py` in this directory for exact checks of the finite calculations.
