@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Correction to the Grinshpan proof
+
+The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
+
 ## 16 December 2026 — Lean verification of Féray’s joint cycle laws
 
 The [joint theorem](lean/Conjectures/JointWordFreeGroup.lean) treats fixed finite families of nonidentity free-group words on the same random permutations. It proves joint convergence of ranked cycle lengths, separation from fixed short-cycle counts and the prescribed-label limit for each word. The [proof guide](results/feray-nonpower-words/JOINT-LEAN.md) explains how powers share a marked partition and records the scoped verification for [#2433](https://github.com/1337isnot1337/solved-conjectures/issues/2433), coordinated by Wade Davis (@WadeDavis) with Lean development assisted by OpenAI Codex.
