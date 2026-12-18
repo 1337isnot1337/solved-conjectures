@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the Skolem pivot obstruction and the linear Rosa bound
+
+New Lean modules prove the [negative answer to Question 2](results/rosa-skolem-pivots/FORMALIZATION.md), the deterministic core of Question 1, the necessity of both coverage tests and the linear bound for Rosa’s conjecture at a hub. The last uses the published existence half of Simpson’s theorem as an explicit hypothesis. The exponential decay and the counting formula remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

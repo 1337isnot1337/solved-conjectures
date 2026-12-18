@@ -14978,7 +14978,14 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `RosaSkolemPivots.windmill_not_pivot_labelable,
+    `RosaSkolemPivots.hub_label_zero,
+    `RosaSkolemPivots.heavy_meets,
+    `RosaSkolemPivots.disjoint_heavy_card_le,
+    `RosaSkolemPivots.path_criterion_necessary,
+    `RosaSkolemPivots.private_corner_necessary,
+    `RosaSkolemPivots.rosa_linear_hub]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
