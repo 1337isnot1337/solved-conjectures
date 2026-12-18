@@ -1,4 +1,4 @@
-import Conjectures.GrinshpanLarge
+import Conjectures.GrinshpanScalar
 import Conjectures.GrinshpanCauchy
 
 namespace Grinshpan.Scalar

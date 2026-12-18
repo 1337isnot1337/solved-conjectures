@@ -1,6 +1,5 @@
 import Conjectures.GrinshpanLogarithm
-import Conjectures.GrinshpanEndpoint
-import Conjectures.GrinshpanCauchy
+import Conjectures.GrinshpanAnalytic
 import Conjectures.GrinshpanError
 
 namespace Grinshpan
@@ -21,13 +20,13 @@ structure Model (r : ℕ → PowerSeries ℂ) : Prop where
   direct : ∀ p m, 0 < p → Flow.Represents (factors r p) (factors target p) m
   removed : ∀ p m, Window p m → ∃ (u v : PowerSeries ℂ) (V : PowerSeries ℝ),
     factors r p = u * v ∧ factors target p = kernel * V ∧ Major u kernel ∧
-      ∀ i ≤ m, Flow.Represents v V i
+      ∀ i ≤ m, Flow.OnePower p i v V
 
 theorem Model.input {r : ℕ → PowerSeries ℂ} (h : Model r) : Input r := by
   refine ⟨h.small,fun p m hp => Flow.squares (h.direct p m hp),?_⟩
   intro p m hw
   obtain ⟨u,v,V,hf,hF,hu,hv⟩ := h.removed p m hw
-  exact ⟨u,v,V,hf,hF,hu,fun i hi => Flow.squares (hv i hi)⟩
+  exact ⟨u,v,V,hf,hF,hu,fun i hi => Flow.estimate (by unfold Window at hw ⊢; omega : Window p i) (hv i hi)⟩
 
 /-- Conditional coefficient bound. The existence of the model, the inverse
 relation and both coefficient majorizations are explicit assumptions. -/
