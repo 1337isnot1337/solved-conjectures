@@ -5044,6 +5044,77 @@ modules=(
   Conjectures.PostageAssembly
   Conjectures.PostagePlaces
   Conjectures.PostageMain
+  Conjectures.CompoundTraceCore
+  Conjectures.CompoundTraceInsert
+  Conjectures.CompoundTraceDecompose
+  Conjectures.CompoundTraceBipartite
+  Conjectures.CompoundTraceCorrelations
+  Conjectures.CompoundTraceRayleigh
+  Conjectures.CompoundTracePatch
+  Conjectures.CompoundTraceOpening
+  Conjectures.CompoundTraceWires
+  Conjectures.CompoundTraceMonomers
+  Conjectures.CompoundTraceUnwire
+  Conjectures.CompoundTracePorts
+  Conjectures.CompoundTracePerfect
+  Conjectures.CompoundTraceBlock
+  Conjectures.CompoundTraceJoin
+  Conjectures.CompoundTraceLayers
+  Conjectures.CompoundTraceRadius
+  Conjectures.CompoundTraceEigen
+  Conjectures.CompoundTraceScaled
+  Conjectures.CompoundTraceUniform
+  Conjectures.CompoundTraceSection
+  Conjectures.CompoundTraceSpectrum
+  Conjectures.CompoundTraceGraph
+  Conjectures.CompoundTraceBijections
+  Conjectures.CompoundTracePermanent
+  Conjectures.CompoundTraceCompounds
+  Conjectures.CompoundTraceInterlace
+  Conjectures.CompoundTraceSeries
+  Conjectures.CompoundTraceWitness
+  Conjectures.CompoundTraceMatching
+  Conjectures.CompoundTraceActivity
+  Conjectures.CompoundTraceMass
+  Conjectures.CompoundTraceMatchPower
+  Conjectures.CompoundTraceFirstWire
+  Conjectures.CompoundTraceFactor
+  Conjectures.CompoundTraceSharp
+  Conjectures.CompoundTraceEstimate
+  Conjectures.CompoundTraceGrowth
+  Conjectures.CompoundTraceLimit
+  Conjectures.CompoundTraceConcavity
+  Conjectures.CompoundTraceScale
+  Conjectures.CompoundTraceUnit
+  Conjectures.CompoundTraceExtend
+  Conjectures.CompoundTraceSupport
+  Conjectures.CompoundTraceTruncation
+  Conjectures.CompoundTracePacking
+  Conjectures.CompoundTraceBound
+  Conjectures.CompoundTraceHeight
+  Conjectures.CompoundTraceLower
+  Conjectures.CompoundTraceSeparate
+  Conjectures.CompoundTraceGrid
+  Conjectures.CompoundTraceExponents
+  Conjectures.CompoundTraceRounding
+  Conjectures.CompoundTraceBisect
+  Conjectures.CompoundTraceApproximate
+  Conjectures.CompoundTraceScore
+  Conjectures.CompoundTraceStable
+  Conjectures.CompoundTraceRange
+  Conjectures.CompoundTraceRounded
+  Conjectures.CompoundTraceRational
+  Conjectures.CompoundTraceNumerical
+  Conjectures.CompoundTraceAssignment
+  Conjectures.CompoundTraceNetwork
+  Conjectures.CompoundTraceChain
+  Conjectures.CompoundTraceQuery
+  Conjectures.CompoundTraceDecision
+  Conjectures.CompoundTraceUnion
+  Conjectures.CompoundTraceGuarantee
+  Conjectures.CompoundTraceCost
+  Conjectures.CompoundTraceBits
+  Conjectures.CompoundTraceMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

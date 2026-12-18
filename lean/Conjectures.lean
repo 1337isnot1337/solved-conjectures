@@ -2438,6 +2438,7 @@ import Conjectures.OddEquationMain
 import Conjectures.CostelloMain
 import Conjectures.SaxtonMain
 import Conjectures.PostageMain
+import Conjectures.CompoundTraceMain
 import Conjectures.Erdos866PositiveFive
 import Conjectures.ContinuumStarProblemSix
 import Conjectures.PerturbedSquaresSharp

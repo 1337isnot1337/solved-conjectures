@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 60 existing entries. A complete check applies to the
+These checks cover 61 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,24 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## CompoundTraceMain
+
+**[Perron root of permanental compounds](../../results/perron-root-permanental-compounds/) · Partial** · [Source](../../lean/Conjectures/CompoundTraceMain.lean) · [Record #140](https://github.com/1337isnot1337/solved-conjectures/issues/140)
+
+Lean proves the trace bounds, log-concavity, exact zero test and reduction to ordinary permanents. The probability bound assumes the accuracy of the permanent calls. The sampler and the polynomial running time remain outside Lean.
+
+The [compound entries](../../lean/Conjectures/CompoundTraceCompounds.lean) are Mathlib permanents of submatrices. Each index records the rows or columns omitted, and its degree counts those retained. The [spectral radius](../../lean/Conjectures/CompoundTraceEigen.lean) is the maximum modulus of the complex eigenvalues, with zero included.
+
+The formal proof uses [two deletion inequalities](../../lean/Conjectures/CompoundTraceRayleigh.lean) for weighted matchings. [Opening one boundary pair](../../lean/Conjectures/CompoundTraceOpening.lean) costs at most a factor of two after scaling. This gives the [trace estimates](../../lean/Conjectures/CompoundTraceEstimate.lean) without a stability-preservation hypothesis. The [matching-size inequalities](../../lean/Conjectures/CompoundTraceMatching.lean) apply to the sums of entries of powers of the compounds. Their [root limits](../../lean/Conjectures/CompoundTraceLimit.lean) give log-concavity across degrees. Scaling the trace estimate at time one proves the [support criterion](../../lean/Conjectures/CompoundTraceTruncation.lean).
+
+The [reduction](../../lean/Conjectures/CompoundTraceGuarantee.lean) takes a maximum-weight assignment and rational estimates for a [finite grid](../../lean/Conjectures/CompoundTraceGrid.lean). Its [query matrices](../../lean/Conjectures/CompoundTraceQuery.lean) have one layer per time step. A rational comparison selects the smallest normalized estimate, and [bisection](../../lean/Conjectures/CompoundTraceBisect.lean) rounds its root. With a finite joint law for the estimates, the proof needs only the success probability for each call. No independence assumption is necessary. This does not verify a polynomial-time assignment solver or the Jerrum–Sinclair–Vigoda algorithm.
+
+Checked 71 project modules with source digest `44635b6ac83758e07431bdc02f43e5397477bbb18b0a5a8a8fbbd7fb40794296`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.CompoundTraceMain --out "$out/CompoundTraceMain" --require CompoundTrace.entry --require CompoundTrace.root_value --require CompoundTrace.estimate --require CompoundTrace.stronger --require CompoundTrace.ordinary --require CompoundTrace.matching --require CompoundTrace.log_totals --require CompoundTrace.log_roots --require CompoundTrace.supporting --require CompoundTrace.cycles --require CompoundTrace.assignment --require CompoundTrace.deterministic --require CompoundTrace.order --require CompoundTrace.query_nn --require CompoundTrace.query_value --require CompoundTrace.bisect_rounds --require CompoundTrace.accurate_answer --require CompoundTrace.answer_nn --require CompoundTrace.guarantee --require CompoundTrace.requests --require CompoundTrace.call_count --require CompoundTrace.duration_range --require CompoundTrace.reduction_bound
 ```
 
 ## PostageMain
