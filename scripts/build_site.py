@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "searles-counterexample": ExternalCredit(
+        "@farilyaz",
+        f"{REPOSITORY}/pull/1312",
+        "The contributor supplied the counterexample, proof and integer certificate.",
+    ),
     "babson-steingrimsson-integrality": ExternalCredit(
         "@NSXSHINOBI",
         f"{REPOSITORY}/pull/1268",
@@ -154,10 +159,12 @@ SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "U
 PARTIAL_CATEGORIES = {
     "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "erdos-nesetril": "Graph theory and discrete geometry",
     "edge-reconstruction": "Graph theory and discrete geometry",
     "gnrs-edge-sums": "Graph theory and discrete geometry",
     "meyniel-cop-number": "Graph theory and discrete geometry",
     "erdos-177-discrepancy": "Combinatorics",
+    "erdos-turan-additive-basis": "Number theory, packing and partitions",
     "arithmetic-kakeya": "Number theory, packing and partitions",
     "klotz-logarithmic-density": "Number theory, packing and partitions",
     "erdos-404-factorial-sums": "Number theory, packing and partitions",
@@ -261,6 +268,7 @@ PARTIAL_CATEGORIES = {
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "three-space-chromatic": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
+    "erdos-hajnal-lifts": "Graph theory and discrete geometry",
     "erdos-813-local-triangle": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
     "erdos-132-rare-distances": "Graph theory and discrete geometry",
@@ -301,14 +309,17 @@ SOURCE_TITLES = {
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
 LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Searles’ Fibonacci conjecture": "searles-counterexample",
     "Saxton–Yu’s permanent conjecture": "saxton-yu",
     "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
     "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
     "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
     "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
     "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Erdős–Nešetřil conjecture (partial)": "erdos-nesetril",
     "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
     "GNRS conjecture (partial)": "gnrs-edge-sums",
+    "Caccetta–Häggkvist conjecture (partial)": "caccetta-haggkvist",
     "Square-lattice connective constant": "square-lattice-saw",
     "Meyniel’s conjecture": "meyniel-cop-number",
     "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
@@ -330,6 +341,7 @@ STATUS_LABEL_SLUGS = {
     "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
+    "Rota’s basis conjecture (flag-block transfer)": "rota-flag-block-tilings",
     "Letac’s dice conjecture with at most two representations per sum": "letac-unfair-dice",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
@@ -363,6 +375,7 @@ STATUS_LABEL_SLUGS = {
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
     "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
+    "Berge–Fulkerson conjecture (partial)": "berge-fulkerson",
     "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
     "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
     "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
@@ -376,6 +389,7 @@ STATUS_LABEL_SLUGS = {
     "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
     "Guy’s Sylver Coinage Question 11": "sylver-coinage-grundy-four",
     "Erdős–Herzog–Piranian disk-covering conjecture": "erdos-509-disk-covering",
+    "Erdős–Turán additive basis conjecture (partial)": "erdos-turan-additive-basis",
     "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
     "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
     "Turán density on one more vertex than the uniformity": "turan-growing-facets",
@@ -450,6 +464,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős–Szekeres convex polygon conjecture (partial)": "erdos-szekeres-ordered-cluster-profiles",
     "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
@@ -496,6 +511,7 @@ STATUS_LABEL_SLUGS = {
     "EFX allocations for additive goods (partial)": "efx-additive-goods",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
+    "Erdős–Hajnal conjecture (partial)": "erdos-hajnal-lifts",
     "Erdős–Hajnal local triangles and global cliques": "erdos-813-local-triangle",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
@@ -1433,11 +1449,13 @@ class Builder:
                 snippet = re.sub(r"\s*Credited to @JesterInABarrel\.?\s*$", "", snippet)
             description = excerpt(credit_prefix + scope_prefix + role_prefix + snippet)
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><a href="{self.url(f"results/{result.slug}/")}">{escape(result.title)}</a>'
-            # The ranked entry verifies two global hypotheses. Its new site-centered notes use neither.
+            # These written supplements fall outside the parent entry’s formalization.
             page_status = result.status
             if document.source in {
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
                 "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+                "results/lonely-runner-two-insertions/RESIDUE-STABILITY.md",
+                "results/lonely-runner-two-insertions/RESIDUE-AUDIT.md",
             }:
                 page_status = "none"
             status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'

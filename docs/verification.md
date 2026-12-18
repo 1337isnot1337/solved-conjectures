@@ -82,6 +82,16 @@ The first two check the algebraic dimensions, degree bounds and hyperplane const
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## Erdős–Nešetřil conjecture
+
+Check the [reciprocal clique lemma and center counts](../results/erdos-nesetril/PROOF.md) with the [input and review notes](../results/erdos-nesetril/AUDIT.md). For the Graph Atlas examples use Python 3.12 and NetworkX 3.7.
+
+```sh
+python3 -B results/erdos-nesetril/verify.py
+```
+
+The replay covers 1,253 host graphs through order seven. The size theorem relies on Peng and Wu’s reciprocal inequality. This script does not replay their certificate.
+
 ## Harary’s edge reconstruction conjecture
 
 Check the [five-position cancellation](../results/edge-reconstruction/REDUCTION.md), [inverse Laplacian comparison](../results/edge-reconstruction/RESOLVENT.md) and [symmetry bounds](../results/edge-reconstruction/CORE.md) with the [review and scope limits](../results/edge-reconstruction/AUDIT.md). The private-neighbor result assumes an edge in a second layer. The written arguments require no computational input.
@@ -181,6 +191,14 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
 
+## Erdős–Turán additive basis conjecture
+
+The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
+
+```sh
+python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
+```
+
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
@@ -188,6 +206,14 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
 
 [Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
+
+Check the [two-end count](../results/erdos-szekeres-ordered-cluster-profiles/ARBITRARY-SLOPES.md#4-comparing-the-masses) and [minimality arguments](../results/erdos-szekeres-ordered-cluster-profiles/WEIGHTED-OBSTRUCTIONS.md) against the [review](../results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md). To verify the 12-point example and 160,190 saturated pairs through capacity 128 run
+
+```sh
+python3 -I -B results/erdos-szekeres-ordered-cluster-profiles/check_slopes.py
+```
+
+The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Strict illumination from a nearly cubical projection
 
@@ -221,7 +247,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
-[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). Check the palette equality, complement matching bound, local module numerators and rounding, and known clique-proxy coloring theorems. No independent review. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
+The [written review](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) checks the supporting matrix, stable-set swaps, lattice rounding, exceptional colors and the state bound for the [explicit order cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md). It includes a reproducible finite check on the graph atlas through seven vertices. The proofs use no enumeration. For the [earlier result](../results/reed-chromatic-substitution-surplus/PROOF.md) check the palette comparison, complement matching, module numerators and rounding.
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
@@ -240,6 +266,8 @@ Run `python3 -I -B results/square-lattice-saw/check.py` to check perpendicular g
 ## Rota’s basis conjecture: prescribed blocks
 
 The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. No computational verification or independent review. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+
+The [supplement review](../results/rota-flag-block-tilings/REPAIR-AUDIT.md) checks the cost of exchanges, rounding, completion on prescribed cycles and a Hall repair. Run `python3 -I -B results/rota-flag-block-tilings/check_repair.py` for [2,885 exact budget checks](../results/rota-flag-block-tilings/check_repair.py) on 37 cuts. Run `python3 -B results/rota-flag-block-tilings/check_two_rows.py` for [the Hall example, 96 ternary placements and two sets of 128 Vámos trials](../results/rota-flag-block-tilings/check_two_rows.py). These are finite illustrations of the written proofs.
 
 ## Signed sets with heterogeneous and biased labels
 
@@ -315,6 +343,8 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
+For [prescribed-pair extension](../results/berge-fulkerson/PRESCRIBED-PAIR.md), the [written review](../results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) checks the Euler circuit encoding, auxiliary girth, explicit three-edge-coloring and cyclic cut bounds. The auxiliary orders depend only on the fixed threshold. No computation is required.
+
 ## Tuza's shared-edge interface criterion
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.
@@ -336,6 +366,8 @@ dependencies and proof scope are separate from the site checks.
 [Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). Check the orbit lift, Kneser quotient and period saturation, integer lap bound, and projection. No independent mathematical review.
 
 [Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). Check product periods, exact nonnormal coset return lifting, and the equality defect identity. Direct written self-audit only.
+
+For the [in-neighborhood and descent arguments](../results/caccetta-haggkvist/INCOMING-AUDIT.md), run `python3 -I -B results/caccetta-haggkvist/check_deficient_intervals.py` and `python3 -I -B results/caccetta-haggkvist/check_cyclic_descent.py`. The [interval](../results/caccetta-haggkvist/check_deficient_intervals.py) and [support](../results/caccetta-haggkvist/check_cyclic_descent.py) checks test the recurrence through length 101 and the attachment, gap and displacement bounds at orders 4, 7, 10 and 13. The proofs apply to arbitrary orders under their stated hypotheses.
 
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
@@ -1810,6 +1842,10 @@ python3 -I -O -B results/three-space-chromatic/check_ten.py
 
 The first two scripts check rational reflections, slice profiles, sign counts and transitions for the two sphere radii. The third checks the small persistent complexes and the octahedral signs. The fourth checks loss of sign information under projection, the remaining graphs and 435,474 assignments of their vertices to the two lists and the omitted set. It also verifies the rational estimates for the curved shell. The written proofs are independent of these programs. See the [three-space audit](../results/three-space-chromatic/ten-sources.md), [unit-sphere audit](../results/three-space-chromatic/sources.md) and [four-space audit](../results/three-space-chromatic/fourteen.md).
 
+## Erdős–Hajnal conjecture
+
+Read the [relaxed lift proof](../results/erdos-hajnal-lifts/free-lifts.md) and [purity equivalence](../results/erdos-hajnal-lifts/sparse-reduction.md) with the [source and review notes](../results/erdos-hajnal-lifts/AUDIT.md). Check the pair replay, complement choices in the class descent, trimmed error sums and order of exponent choices. The [ordinary lift theorem](../results/erdos-hajnal-lifts/iterated-lifts.md) has a separate finite game argument. No computation enters the proofs.
+
 ## Erdős–Hajnal local triangles and global cliques
 
 Read Sections 1–3 and 6 of the [two-threshold argument](../results/erdos-813-local-triangle/TWO-THRESHOLDS.md) with the [weighted degree proof](../results/erdos-813-local-triangle/WEIGHTED.md). Run `python3 results/erdos-813-local-triangle/check_two_thresholds.py` with assertions enabled. This checks the seven-vertex reduction, the counting estimates on finite examples and the exponent arithmetic. The [author checks](../results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) give the limits of this evidence. The asymptotic bound is a written partial theorem with no independent review or Lean formalization.
@@ -1920,6 +1956,14 @@ Run `python3 results/sylver-coinage-16/check_columns.py` with assertions enabled
 ## Erdős–Lovász Property B problem
 
 Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks.
+
+For the [exact intersection results](../results/erdos-901-property-b/CONTACT-AUDIT.md), the following examples check saturation and sampling probabilities, repeated labels and deletion counts, and the balanced restriction and load estimates.
+
+```sh
+python3 -I -B -O results/erdos-901-property-b/check_dense_contacts.py
+python3 -I -B -O results/erdos-901-property-b/check_cross_centers.py
+python3 -I -B -O results/erdos-901-property-b/check_spread.py
+```
 
 ## Komjáth’s stable-core reduction
 
@@ -3068,6 +3112,8 @@ The [ear supplements audit](../results/erdos-gyarfas-abelian-covers/LEAST-CONFOR
 
 ## Analytic proofs without computation
 
+- The [Lonely Runner residue stability proof](../results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) uses logarithmic averaging, elementary sieves and Parseval. The [audit](../results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) checks the order of limits and the use of Ren's local theorem for the finite consequence. This written supplement has no computational or Lean component.
+
 - [Tom–Vailaya’s weighted trace conjecture](../results/tom-vailaya-weighted-trace/PROOF.md): the proof of journal Conjecture 74 is algebraic and does not use the supplementary checker. Run `python3 results/tom-vailaya-weighted-trace/verify.py` to compare independent integer evaluations from forest triples and proper multigraph colorings; see the [source audit](../results/tom-vailaya-weighted-trace/AUDIT.md) and [Lean scope and receipt](../results/tom-vailaya-weighted-trace/FORMALIZATION.md) for the finite-color closure trace, multiplication under endpoint gluing, independence of the weighted path rows, the exact weighted path column identities, symbolic color-basis invertibility, endpoint reflection, and the conditional trace comparison.
 
 - [Nuttall's conjecture](../results/nuttall-cumulants/PROOF.md): Complete proposed proof of Conjecture 1 in §4.5: for each finite order r, every sufficiently high repeated-tail cumulant of the Riemann theta kernel is strictly reverse regular through order r on the entire nonnegative node domain. The separate RH-equivalent Toeplitz positivity problem remains unresolved. [Audit](../results/nuttall-cumulants/AUDIT.md).
@@ -3444,6 +3490,10 @@ Run `python3 -I -O -B results/permutation-group-expanders/check.py` to test reco
 ## Eriksson’s dimension-free Bapat–Gurvits stability question
 
 Run `python3 -I -B results/bapat-gurvits-stability/check_stability.py` from the repository root. The script uses the standard library. It checks the trace identities, rescalings and constants, computes mixed discriminants of complex Hermitian tuples by inclusion-exclusion, and tests elementary symmetric examples. The [proof](../results/bapat-gurvits-stability/stability.md) works in all dimensions and is independent of the examples. See the [source and proof audit](../results/bapat-gurvits-stability/AUDIT.md).
+
+## Searles’ Fibonacci conjecture
+
+Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../results/searles-counterexample/PUBLICATION-REVIEW.md). Run `python3 -I -B results/searles-counterexample/verify.py` to check the translated adjacencies and 35 flipped orders. Then run `python3 -I -B results/searles-counterexample/check_walls.py` to check 3280 oriented comparisons at each of the 35 wall points. Both scripts require assertions enabled and use the [same witness table](../results/searles-counterexample/witnesses.csv).
 
 ## Saxton–Yu’s permanent conjecture
 
@@ -4229,3 +4279,5 @@ The same entry point runs the recursive clique-separator allocation budget repla
 [Exceptional wide cores](../results/chvatal-toughness/EXCEPTIONAL-WIDE-CORE.md) and [distributed path absorption](../results/chvatal-toughness/DISTRIBUTED-PATH-ABSORPTION.md) have a written self-audit with bounded [exception matching](../results/chvatal-toughness/check_exceptional_wide_core.js) and [prescribed path expansion](../results/chvatal-toughness/check_distributed_path_absorption.js) replays. No independent review or Lean verification.
 
 [Oriented blue capacity](../results/chvatal-toughness/ORIENTED-BLUE-CAPACITY.md) has a written self-audit and an [end-to-end bounded replay](../results/chvatal-toughness/check_oriented_blue_capacity.js) of markings, splices, and physical repair. No independent review or Lean verification.
+
+[Saturated interface repair](../results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) has a written self-audit, [undirected switch replay](../results/chvatal-toughness/check_undirected_saturated_repair.js), [same-interface repair replay](../results/chvatal-toughness/check_saturated_interface_repair.js) and [scarce-quota replay](../results/chvatal-toughness/check_scarce_interface_reservation.js). [Spectral pairing extension](../results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) uses a written audit of all hypotheses of the cited directed Hamiltonicity theorem. No independent review or Lean verification.

@@ -96,6 +96,10 @@ The [binary extension theorem and affine transfer](../results/ryser-brualdi-stei
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
+## Erdős–Nešetřil conjecture
+
+The [component and extension theorems](../results/erdos-nesetril/) have written proofs. See the [written status table](lean-status-written.md). No Lean verification.
+
 ## Harary’s edge reconstruction conjecture
 
 The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
@@ -172,6 +176,10 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
 
+## Erdős–Lovász Property B problem
+
+The [internal codegree and exact intersection theorems](../results/erdos-901-property-b/) have written proofs and small exact checks. The [supplementary audit](../results/erdos-901-property-b/CONTACT-AUDIT.md) includes a colorable example. There is no Lean verification.
+
 ## Erdős similarity for two summands
 
 The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay of one summand. The [exact checks](../results/erdos-120-similarity/check_sumsets.py) illustrate the argument. No independent review or Lean verification. Erdős 120 remains open.
@@ -180,6 +188,10 @@ The [written theorem](../results/erdos-120-similarity/) permits arbitrary decay 
 
 The [upper bound](../results/random-order-online-matching/) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md) have written proofs with [integer certificates](../results/random-order-online-matching/audit.md). The optimal competitive ratio remains open. A second AI worker reviewed the argument. No Lean verification.
 
+## Erdős–Turán additive basis conjecture
+
+The [numeral-language and prescribed-subset results](../results/erdos-turan-additive-basis/) have written proofs. The example checks cover grammar substitutions and read-once paths. See the [written status table](lean-status-written.md).
+
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
 [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). No Lean formalization or independent review. Restricted cluster result only.
@@ -187,6 +199,8 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). No Lean formalization or independent review.
 
 [Quota bounds and equality](../results/erdos-szekeres-ordered-cluster-profiles/QUOTA-RIGIDITY.md). Sharp total and maximizing block profiles for supported convex quotients with minimum outward-chain sizes. Direct written audit only; no independent review or formal verification.
+
+[Arbitrary slopes and weighted obstructions](../results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md) have an internal review. The finite checks illustrate a geometric example and paired inequalities. No Lean verification.
 
 ## Strict illumination from a nearly cubical projection
 
@@ -220,7 +234,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
-[Written proof and audit](../results/reed-chromatic-substitution-surplus/PROOF.md). No Lean formalization or independent review. A restricted theorem, not a resolution. The [fractional recovery](../results/reed-chromatic-substitution-surplus/FRACTIONAL-SURPLUS.md) absorbs rounding with module surplus; the [finite quotient certificates](../results/reed-chromatic-substitution-surplus/FINITE-BLOWUP-CONES.md) test all clique weights via bounded cone generators; the [dual equality criterion](../results/reed-chromatic-substitution-surplus/FRACTIONAL-EQUALITY.md) identifies when the fractional bound is strict. The [affine-ray theorem](../results/reed-chromatic-substitution-surplus/AFFINE-RAY-PERIODICITY.md) describes eventual behavior on arbitrary mixed size rays, and the equality proof gives an explicit strict fractional gap under its common-neighborhood hypothesis.
+The [earlier substitution comparison](../results/reed-chromatic-substitution-surplus/PROOF.md), [eventual inheritance theorem](../results/reed-chromatic-substitution-surplus/modules.md), [stability theorem](../results/reed-chromatic-substitution-surplus/exceptional.md) and [effective cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md) are written partial results without formalization. See the [review and scope](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) for the supporting lemmas and finite checks.
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts
 
@@ -237,6 +251,8 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 ## Rota’s basis conjecture (flag-block transfer)
 
 [Written proof](../results/rota-flag-block-tilings/PROOF.md), no Lean formalization or independent review. This is a restricted transfer, not a resolution. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+
+The [supplement](../results/rota-flag-block-tilings/REPAIR-AUDIT.md) gives a quantitative repetition threshold for arbitrary matroids and two-row completion results with a prescribed prefix. It has an internal written review and finite checks. No Lean verification.
 
 ## 1/3–2/3 conjecture (method theorem)
 
@@ -264,6 +280,8 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
+The [prescribed-pair theorem](../results/berge-fulkerson/PRESCRIBED-PAIR.md) has an [internal written review](../results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) and no Lean formalization. Unrestricted covers exist by construction on its output graphs.
+
 ## Tuza's shared-edge interface criterion (partial theorem)
 
 [Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
@@ -275,6 +293,8 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 [Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). No Lean formalization or independent mathematical review.
 
 [Nonabelian layers and equality cases](../results/caccetta-haggkvist/NONABELIAN-LAYERS-AND-EQUALITY.md). No Lean formalization or independent review.
+
+The [in-neighborhood criterion](../results/caccetta-haggkvist/deficient-in-neighborhoods.md) and [conditional cyclic descent](../results/caccetta-haggkvist/cyclic-support-descent.md) have an [internal written review and finite checks](../results/caccetta-haggkvist/INCOMING-AUDIT.md). No Lean formalization.
 
 ## Bressoud–Goulden’s unimodality conjecture
 
@@ -291,6 +311,10 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 ## Shapiro’s separated generators
 
 [Read checkpoint](lean-checkpoints-3.md#shapiros-separated-generators).
+
+## Erdős–Hajnal conjecture
+
+The [purity equivalence](../results/erdos-hajnal-lifts/) has a written argument only. See the [written status table](lean-status-written.md). No Lean verification.
 
 ## Erdős–Hajnal local triangles and global cliques (partial theorem)
 
@@ -538,6 +562,8 @@ partial formalization with a computer-assisted proof, 🟡 for partial
 formalization, and ⬜ when a result has no Lean verification. Essential computer-assisted
 proofs are documented separately in the catalogue and result package.
 
+The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. This package has no shared Lean proof.
+
 Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [Saxton–Yu proof](../results/saxton-yu/) uses logarithmic forms and has no Lean verification.
 
 | Note | Status | Checked scope and remaining gap |
@@ -666,7 +692,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Loneliness on a fixed hyperplane | Complete | Original ordered positive distinct sample; deterministic maximum and velocity bound; uniform O(1/N) error over all shifts; fixed and independent Haar-shift laws; exact finite-subspace and positive-N quasipolynomial counts with degree bound; full-support endpoint formula including k=2; sharp (1,2,3) example. The complete 72-module closure passed strict sources, all-owned/private audit and exact stock replay. |
 | Graffiti.pc Conjecture 318 ([@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334)) | Complete | The all-order theorem uses actual graph distances and undirected complement-edge counts. Every total dominating set contains an adjacent total dominating pair; every minimal set has size two. The stated five-vertex graph proves sharpness of a one-unit relaxation. |
 | Hadamard order-2396 partial results | Partial overall; automorphism, fixed-border construction and symmetry, and length-598 obstruction complete | The full signed-automorphism group excludes order 479, with both norm proofs checked. The fixed-border common multiplier group is cyclic of order dividing four and every preserving subgroup leaves at least 151 sign orbits. On any finite abelian group with a subgroup of index four, the original four sign rows and raw correlation equations yield an actual bordered Hadamard matrix; normalization, the literal finite border, and all fourteen size-149 baseline patterns are proved. The length-598 order-eleven obstruction is complete. The actual two-row Hadamard construction and quotient transport are checked. For length 1197, the actual common multiplier order is proved to divide 27; exclusion of order 27 and the finite quotient/no-lift certificates remain candidates. |
-| Lonely-runner two insertions | Complete | Every `p ≥ 3` and arbitrary positive integer speeds have a common witness in `[1/(p+2),1/p]` with clearance at least `1/(p+2)`. The unbounded branch, all small cases, interval-good base insertion, Goddyn–Wong acceleration criterion, common-dilation value bound, and literal three-insertion obstruction are proved. |
+| Lonely-runner two insertions | Complete | Every `p ≥ 3` and arbitrary positive integer speeds have a common witness in `[1/(p+2),1/p]` with clearance at least `1/(p+2)`. The unbounded branch, all small cases, interval-good base insertion, Goddyn–Wong acceleration criterion, common-dilation value bound, and literal three-insertion obstruction are proved. The separate residue stability theorem and its finite consequence are unformalized. |
 | Zhang's Question 8.4: deletion values of the lonely runner | Complete theorem; full gate pending | Lean proves the exact values in both ranges for every n≥3, 1≤r≤n−1, and the strict inequality for n≥4, using actual real distances and speeds. The small-deletion upper bound is proved internally via rational maximizers and the modular certificate; Liu's theorem is not assumed. The seven-module closure passed local kernel replay, and the theorem endpoints use only allowed axioms. Full repository gate pending. · [Current scoped replay](../results/zhang-deletion-values/FORMALIZATION.md). |
 | Seven upper-half circular chromatic index certificates | Complete | Lean checks the seven literal examples and proves the combined upper-half existence theorem for every maximum degree from eight. At degree 15 it establishes the stated bracket. [Complete scope](../results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md). |
 | Shifted lonely runner minimizers and strict covers | Partial | [Lean](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) verifies exact maxima and attainment at 18–57. The [minimizer theorems and covers at 81 and 84](../results/shifted-lonely-runner-counterexamples/) and the [phase perturbation supplement](../results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) for Ma’s 64- and 66-runner covers have no Lean verification. |

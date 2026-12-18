@@ -8,33 +8,77 @@ The [joint theorem](lean/Conjectures/JointWordFreeGroup.lean) treats fixed finit
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
 
+## 15 December 2026 — Cycles inside deficient in-neighborhoods
+
+The [Caccetta–Häggkvist supplement](results/caccetta-haggkvist/deficient-in-neighborhoods.md) localizes the triangle criterion to deficient predecessors of one vertex. [Cyclic descent](results/caccetta-haggkvist/cyclic-support-descent.md) rules out a specified support structure in a smallest example. The [review and checks](results/caccetta-haggkvist/INCOMING-AUDIT.md) record the degree hypotheses. [The general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/302) remains open. The ranked results are unchanged.
+
+## 15 December 2026 — An eight-atom counterexample to Searles’ conjecture
+
+[@farilyaz’s certificate](results/searles-counterexample/) from [#1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312) gives 35 representable flips and 35 facets where the formula predicts 34. The [review](results/searles-counterexample/PUBLICATION-REVIEW.md) checks the original submission and gives an independent check of all 35 walls. The two maxima need not be determined to refute their predicted values.
+
 ## 15 December 2026 — Non-Lean data, verification receipts and retired pipeline files moved to a release
 
 The [`repo-archives-2026-12-15` release](https://github.com/1337isnot1337/solved-conjectures/releases/tag/repo-archives-2026-12-15) holds 1,236 files (35.9 MB) moved out of `main` alongside archived `research`-branch material: retired Frankl cyclic/span-four candidate data and generators (10.1 MB), `results/erdos-tuza-rainbow-triangles/six-weights.txt` (6.2 MB, now fetched and SHA-256-verified on demand by `verify.yml`), non-Markdown logs/receipts/inventories under `results/*/verification/` (7.5 MB), and retired Lean candidate-pipeline scripts, manifests, receipts and continuation data (12.1 MB). All accepted Lean modules under `lean/`, listed catalogue results, proof statuses and rankings are unchanged.
+
+## 15 December 2026 — Exact intersections in the Property B problem
+
+The existing [Erdős–Lovász entry](results/erdos-901-property-b/) now gives simultaneous restrictions on the exact intersections of many edges in a small non-two-colorable family. A [two-colorable example](results/erdos-901-property-b/CONTACT-AUDIT.md) shows the limitation of the extracted structure. The asymptotic order in [Erdős 901](https://github.com/1337isnot1337/solved-conjectures/issues/1607) remains open.
 
 ## 15 December 2026 — Shannon capacity and finite product tests
 
 The [partial result](results/shannon-capacity/) reduces arbitrary capacity approximation to a promise with unique optimal short codes and bounds what product comparisons can certify. The [internal review](results/shannon-capacity/AUDIT.md) excluded a spectral converse and checked the separate finite criterion. [Computability](https://github.com/1337isnot1337/solved-conjectures/issues/2450) remains open. The ranked results are unchanged.
 
+## 15 December 2026 — Repetition and two final rows in Rota’s basis conjecture
+
+The [existing partial entry](results/rota-flag-block-tilings/) now includes an [arbitrary-matroid repetition bound](results/rota-flag-block-tilings/TRANSVERSAL-REPAIR.md), [joint completion for every prescribed cycle of missing pairs](results/rota-flag-block-tilings/TWO-ROW-COMPLETION.md) and [a Hall repair](results/rota-flag-block-tilings/HALL-REPAIR.md). The [review](results/rota-flag-block-tilings/REPAIR-AUDIT.md) distinguishes sequential arrivals and records finite checks. [The one-copy problem](https://github.com/1337isnot1337/solved-conjectures/issues/298) remains open. The ranked catalogue is unchanged.
+
+## 15 December 2026 — Restrictions on a counterexample to the Erdős–Turán conjecture
+
+The [partial results](results/erdos-turan-additive-basis/) prove power-law peaks for bases whose numerals form a multiple context-free language, give exponential lower bounds on two kinds of prefix descriptions and construct bounded-representation sets that no bounded-representation basis can contain. [Erdős problem 28](https://github.com/1337isnot1337/solved-conjectures/issues/379) remains open. The entry is unranked.
+
 ## 15 December 2026 — Signed triples in trifferent codes
 
 The [weighted fourth moment](results/trifference/) improves a signed-triple estimate of Girardi, Della Fiore, Lami and Dalai. The [review](results/trifference/REVIEW.md) separates this unranked partial result from the open problem of determining the optimal growth rate.
+
+## 15 December 2026 — Extending two given perfect matchings
+
+The [Berge–Fulkerson supplement](results/berge-fulkerson/PRESCRIBED-PAIR.md) proves NP-completeness of extending a specified pair, even with girth and cyclic edge-connectivity above any fixed bound and a supplied three-edge-coloring. The [review](results/berge-fulkerson/PRESCRIBED-PAIR-AUDIT.md) details why unrestricted covers exist on every output graph. [The conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/297) remains open. No ranked entry changed.
 
 ## 15 December 2026 — Routing two positions in synchronizing automata
 
 The [sharp routing bound](results/cerny-two-positions/) gives the conjectured reset length for connected systems of swaps and directed three-cycles with an arbitrary singular letter. The [review](results/cerny-two-positions/ROUTING-AUDIT.md) compares Ruszil’s coinciding-cycle argument. This unranked partial result leaves the general Černý conjecture open.
 
+## 15 December 2026 — Integral strong edge coloring
+
+The [partial results on Erdős–Nešetřil](results/erdos-nesetril/) give size bounds under a preprint input and separate degree reductions via center deletions. The [review](results/erdos-nesetril/AUDIT.md) records the scope and an independent Graph Atlas replay.
+
+## 15 December 2026 — Convex polygons with arbitrary cluster slopes
+
+The [ordered-cluster supplement](results/erdos-szekeres-ordered-cluster-profiles/) allows splitting lines through the representative polygon for sufficiently large capacities. It also gives necessary conditions on a smallest weighted obstruction at each fixed capacity. The [review](results/erdos-szekeres-ordered-cluster-profiles/SLOPE-AUDIT.md) corrects the count across the two ends of the circular order.
+
 ## 15 December 2026 — Two tests for the square-lattice hard-core gas
 
 The [finite-volume criteria](results/hard-core-square/) give necessary conditions for a return to uniqueness and exhibit negative terms that survive local frequency tests. The critical activity and the single-transition conjecture remain open.
+
+## 15 December 2026 — Purity for one forbidden induced graph
+
+The [Erdős–Hajnal reduction](results/erdos-hajnal-lifts/) shows that polynomially large blocks with pairwise extreme densities suffice for the polynomial homogeneous-set bound. It leaves the existence of these blocks open.
 
 ## 15 December 2026 — Ramsey growth and balance in nearly optimal colourings
 
 The [comparison and stability theorems](results/erdos-77-ramsey-limit/) relate diagonal Ramsey growth to cochromatic covers and the extremal chromatic-to-clique ratio. The [review](results/erdos-77-ramsey-limit/audit.md) identified earlier product endpoint identities by Adam Henriksson and removed the novelty claim for those formulas. This partial result is unranked. [Erdős 77 and 627](https://github.com/1337isnot1337/solved-conjectures/issues/2460) remain open.
 
+## 15 December 2026 — Reed’s bound for large substitutions
+
+On a connected quotient of bounded order, [large substitutions](results/reed-chromatic-substitution-surplus/modules.md) inherit the rounded bound from their modules. The [same package](results/reed-chromatic-substitution-surplus/) gives an explicit order cutoff and stability near clique substitutions. This extends the existing partial entry. The unrestricted conjecture remains open.
+
 ## 15 December 2026 — Mixing profiles on regular expanders
 
 The [prescribed-start classification](results/transitive-expander-cutoff/) identifies exactly the possible curves at square-root width and gives a profile transfer for growing covers under a bound on the new spectrum. This [internally reviewed](results/transitive-expander-cutoff/AUDIT.md) partial result is unranked. The [vertex-transitive cutoff problem](https://github.com/1337isnot1337/solved-conjectures/issues/2446) remains open.
+
+## 15 December 2026 — Chvátal: saturated detour certificates
+
+[Written theorem](results/chvatal-toughness/SATURATED-INTERFACE-REPAIR.md) repairs missing joins even with every core vertex a detour endpoint, provided specified quotas and support conditions hold. [Spectral pairing extension](results/chvatal-toughness/SPECTRAL-PAIRING-EXTENSION.md) proves pairing extension for a separate mixing class without thick joins. No unrestricted claim or rank change.
 
 ## 15 December 2026 — Chvátal: oriented capacity for forced cross-fibre detours
 
@@ -103,6 +147,10 @@ The [logarithmic period argument](results/saxton-yu/PROOF.md) proves the weighte
 ## 15 December 2026 — Chvátal: leaf-sponsored separator transfers
 
 [Written structural results](results/chvatal-toughness/LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) treat recursive incomplete and nonclique interfaces with explicit sponsorship and degree bounds. The broader conjecture remains open. Written self-review only; no rank change.
+
+## 15 December 2026 — Lonely Runner stability in residue classes
+
+The [written supplement](results/lonely-runner-two-insertions/RESIDUE-STABILITY.md) proves stability for a bounded majority under residue closure and separation hypotheses. Its [finite consequence](results/lonely-runner-two-insertions/RESIDUE-AUDIT.md) uses a preprint of Ren. The unrestricted problem remains open. The existing two-insertion theorem retains its checked scope.
 
 ## 14 December 2026 — Replication in rank three
 

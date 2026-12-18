@@ -65,18 +65,34 @@ jobs:
       - name: Check Saxton–Yu coefficient identities and essential cube covers
         if: ${{ !contains(steps.scope.outputs.skip, ',v505,') }}
         run: python3 -I -B results/saxton-yu/check.py
+      - name: Check strong coloring inequalities on the Graph Atlas
+        if: ${{ !contains(steps.scope.outputs.skip, ',v561,') }}
+        run: |
+          python3 -m pip install networkx==3.7
+          python3 -B results/erdos-nesetril/verify.py
       - name: Check square-lattice disagreement and insertion identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v553,') }}
         run: |
           python3 -I -B results/hard-core-square/check.py
           python3 -I -B results/hard-core-square/check_frames.py
           python3 -I -B results/hard-core-square/check_canonical.py
+      - name: Check convex cluster orientations and paired binomial bounds
+        if: ${{ !contains(steps.scope.outputs.skip, ',v559,') }}
+        run: python3 -I -B results/erdos-szekeres-ordered-cluster-profiles/check_slopes.py
       - name: Check Davies–Kang occupancy and squared vacancy identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v001,') }}
         run: python3 -I -B results/davies-kang-occupancy/check.py
+      - name: Check Erdős–Turán numeral substitutions and read-once paths
+        if: ${{ !contains(steps.scope.outputs.skip, ',v555,') }}
+        run: python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check Searles flips and comparison walls
+        if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
+        run: |
+          python3 -I -B results/searles-counterexample/verify.py
+          python3 -I -B results/searles-counterexample/check_walls.py
       - name: Check trifference projections and the weighted polynomial transfer
         if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
         run: |
@@ -125,9 +141,19 @@ jobs:
       - name: Check Pareto-preserving EFX completion examples
         if: ${{ !contains(steps.scope.outputs.skip, ',v520,') }}
         run: python3 results/efx-additive-goods/check.py
+      - name: Check Rota exchange budgets and joint two-row completions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v556,') }}
+        run: |
+          python3 -I -B results/rota-flag-block-tilings/check_repair.py
+          python3 -B results/rota-flag-block-tilings/check_two_rows.py
       - name: Check Ramsey covering bounds and inverse identities
         if: ${{ !contains(steps.scope.outputs.skip, ',v551,') }}
         run: python3 -I -B results/erdos-77-ramsey-limit/check.py
+      - name: Check deficient in-neighborhoods and cyclic support descent
+        if: ${{ !contains(steps.scope.outputs.skip, ',v560,') }}
+        run: |
+          python3 -I -B results/caccetta-haggkvist/check_deficient_intervals.py
+          python3 -I -B results/caccetta-haggkvist/check_cyclic_descent.py
       - name: Check the three-uniform jump restrictions
         if: ${{ !contains(steps.scope.outputs.skip, ',v012,') }}
         run: |
@@ -566,6 +592,12 @@ jobs:
       - name: Check Property B codegrees and rank integrals
         if: ${{ !contains(steps.scope.outputs.skip, ',v114,') }}
         run: python3 results/erdos-901-property-b/check_codegrees.py
+      - name: Check Property B contact sampling, pattern counts and balanced restrictions
+        if: ${{ !contains(steps.scope.outputs.skip, ',v557,') }}
+        run: |
+          python3 -I -B -O results/erdos-901-property-b/check_dense_contacts.py
+          python3 -I -B -O results/erdos-901-property-b/check_cross_centers.py
+          python3 -I -B -O results/erdos-901-property-b/check_spread.py
       - name: Check the diameter graph trace and Fourier constants for Erdős 1045
         if: ${{ !contains(steps.scope.outputs.skip, ',v115,') }}
         run: |
