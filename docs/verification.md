@@ -2285,7 +2285,7 @@ Run `python3 results/plambeck-siegel-03312/verify.py` to check the 9,570-state t
 
 ## Misère Domination Game
 
-Run `python3 results/misere-domination-game/verify.py` for exact minimax on octal partitions, direct graph outcomes, and parameter-family witnesses. The [written proof](../results/misere-domination-game/PROOF.md) applies to every path, every cycle, and every sum of octal 0.337 heaps.
+The Lean module [`MisereDominationGame.lean`](../lean/Conjectures/MisereDominationGame.lean) proves the path and cycle classification for every order and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/misere-domination-game/FORMALIZATION.md). Run `python3 results/misere-domination-game/verify.py` for exact minimax on octal partitions, direct graph outcomes, and parameter-family witnesses. The [written proof](../results/misere-domination-game/PROOF.md) applies to every path, every cycle, and every sum of octal 0.337 heaps.
 
 ## Builder–Blocker general position complexity conjecture
 

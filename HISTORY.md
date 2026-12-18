@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the misère domination game on paths and cycles
+
+New Lean modules prove the [winner classification](results/misere-domination-game/FORMALIZATION.md) of the misère domination game on every path and every cycle, with the game defined directly on Mathlib’s path and cycle graphs. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

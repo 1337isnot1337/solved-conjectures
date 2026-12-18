@@ -4178,6 +4178,16 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.MisereDominationGame.Heap
+  Conjectures.MisereDominationGame.Arith
+  Conjectures.MisereDominationGame.Game
+  Conjectures.MisereDominationGame.HeapEven
+  Conjectures.MisereDominationGame.HeapOdd
+  Conjectures.MisereDominationGame.Positions
+  Conjectures.MisereDominationGame.Runs
+  Conjectures.MisereDominationGame.Path
+  Conjectures.MisereDominationGame.Cycle
+  Conjectures.MisereDominationGame
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
