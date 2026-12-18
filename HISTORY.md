@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of typical orders in many abelian groups
+
+A new Lean module proves the [upper bound](results/grekos-group-orders/FORMALIZATION.md) $`S_G(h)\le 2h-1`$ in every infinite abelian group and the equality $`S_G(h)=2h-1`$ under the hypotheses of the symmetric construction, including all torsion-free and divisible groups and groups of exponent two. The remaining groups and the semigroup bounds stay written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

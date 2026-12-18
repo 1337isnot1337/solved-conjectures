@@ -14978,7 +14978,16 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `GrekosGroupOrders.S_le,
+    `GrekosGroupOrders.le_S_of_basis,
+    `GrekosGroupOrders.symmetric_construction,
+    `GrekosGroupOrders.S_eq_of_dilFull,
+    `GrekosGroupOrders.S_eq_of_torsionFree,
+    `GrekosGroupOrders.S_eq_of_divisible,
+    `GrekosGroupOrders.S_int,
+    `GrekosGroupOrders.S_eq_of_exponent_two,
+    `GrekosGroupOrders.main]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
