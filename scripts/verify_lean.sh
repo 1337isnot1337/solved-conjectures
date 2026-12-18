@@ -4628,6 +4628,73 @@ modules=(
   Conjectures.Erdos176Complexity
   Conjectures.Erdos176Length
   Conjectures.Erdos176Simultaneous
+  Conjectures.FastJLCore
+  Conjectures.FastJLCircuit
+  Conjectures.FastJLArrange
+  Conjectures.FastJLAverage
+  Conjectures.FastJLProcess
+  Conjectures.FastJLBlocks
+  Conjectures.FastJLSigns
+  Conjectures.FastJLButterfly
+  Conjectures.FastJLWalsh
+  Conjectures.FastJLSparse
+  Conjectures.FastJLCap
+  Conjectures.FastJLWeight
+  Conjectures.FastJLRound
+  Conjectures.FastJLNet
+  Conjectures.FastJLExtend
+  Conjectures.FastJLTrim
+  Conjectures.FastJLSignedPair
+  Conjectures.FastJLRisk
+  Conjectures.FastJLShuffle
+  Conjectures.FastJLLevels
+  Conjectures.FastJLBudget
+  Conjectures.FastJLQuartic
+  Conjectures.FastJLShells
+  Conjectures.FastJLPadding
+  Conjectures.FastJLAmplify
+  Conjectures.FastJLPowers
+  Conjectures.FastJLScatter
+  Conjectures.FastJLStrong
+  Conjectures.FastJLTriple
+  Conjectures.FastJLExponential
+  Conjectures.FastJLChoose
+  Conjectures.FastJLGates
+  Conjectures.FastJLWiring
+  Conjectures.FastJLSplit
+  Conjectures.FastJLLayer
+  Conjectures.FastJLFiber
+  Conjectures.FastJLContraction
+  Conjectures.FastJLRemove
+  Conjectures.FastJLChain
+  Conjectures.FastJLRight
+  Conjectures.FastJLMidpoint
+  Conjectures.FastJLFront
+  Conjectures.FastJLSide
+  Conjectures.FastJLNested
+  Conjectures.FastJLTwoSides
+  Conjectures.FastJLCompression
+  Conjectures.FastJLPayment
+  Conjectures.FastJLScale
+  Conjectures.FastJLScaleLayer
+  Conjectures.FastJLPhase
+  Conjectures.FastJLDemand
+  Conjectures.FastJLForest
+  Conjectures.FastJLInduct
+  Conjectures.FastJLTotal
+  Conjectures.FastJLCosh
+  Conjectures.FastJLPairMoment
+  Conjectures.FastJLDraw
+  Conjectures.FastJLGrid
+  Conjectures.FastJLTransfer
+  Conjectures.FastJLSubgaussian
+  Conjectures.FastJLPolar
+  Conjectures.FastJLRestricted
+  Conjectures.FastJLRIP
+  Conjectures.FastJLEmbeddings
+  Conjectures.FastJLCopies
+  Conjectures.FastJLAnyOrder
+  Conjectures.FastJLMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

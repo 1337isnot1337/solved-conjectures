@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 55 existing entries. A complete check applies to the
+These checks cover 56 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,22 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## FastJLMain
+
+**[Unrestricted fast Johnson–Lindenstrauss embeddings](../../results/fast-johnson-lindenstrauss/) · Complete** · [Source](../../lean/Conjectures/FastJLMain.lean) · [Record #1726](https://github.com/1337isnot1337/solved-conjectures/issues/1726)
+
+A finite distribution chosen before the data preserves every pair of distances and squared distances with probability at least 5/6. Lean checks the dimension and arithmetic cost, the submatrix bound and restricted isometry at every sparsity.
+
+[FastJLEmbeddings](../../lean/Conjectures/FastJLEmbeddings.lean) proves the [pairwise statement](../../lean/Conjectures/FastJLTransfer.lean) and the [uniform sparse-vector statement](../../lean/Conjectures/FastJLRIP.lean). Each [draw](../../lean/Conjectures/FastJLDraw.lean) is uniform on a nonempty finite space. The [circuit rules](../../lean/Conjectures/FastJLCircuit.lean) charge for additions and scalar multiplications, with wiring free. The bound holds for every outcome. It excludes finding the rotations or sampling the map.
+
+The proof adapts the [written construction](../../results/fast-johnson-lindenstrauss/power.md). It removes the exceptional sparse part at the [midpoint](../../lean/Conjectures/FastJLMidpoint.lean) of two chains of Walsh layers. The [induction](../../lean/Conjectures/FastJLInduct.lean) supplies one rotation that works for every support size. Taking copies handles every power of two, with the submatrix estimate raised to the 128th power. The same arithmetic bound holds for the transpose. Six improvements of the exponent suffice on this grid. Fresh block signs give the [probability bound](../../lean/Conjectures/FastJLSubgaussian.lean). This establishes the existence claims without having to reproduce the success probability of the particular mixer distribution in the written proof.
+
+Checked 67 project modules with source digest `b7dbf6a97d51e0af1d1142887692fbb51851cd0bb0eb0404221fa81a31570a8a`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.FastJLMain --out "$out/FastJLMain" --require FastJL.fast_johnson_lindenstrauss --require FastJL.restricted_isometry --require FastJL.small_submatrices
 ```
 
 ## Erdos176Simultaneous

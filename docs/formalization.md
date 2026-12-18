@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-See [38 full proofs and 17 partial checks](verification/shared-lean-20261218.md).
+[39 full proofs and 17 partial checks](verification/shared-lean-20261218.md).
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
@@ -160,7 +160,7 @@ automorphism and generation inputs.
 quarter-root law and its exact Gaussian variance. The corollary
 `PomeranceSarkozy.source_sqrt_converges_in_probability` gives a vanishing
 counting proportion at every fixed positive error tolerance. Both
-statements use the original arithmetic count and center at log log n. The [density-one proof](../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean) gives a single set with little-o error.
+statements use the original count and center at log log n. The [density-one theorem](../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean) gives little-o error on one set.
 [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits).
 
 
@@ -182,10 +182,8 @@ real-zero count. Schur-log-concavity is outside the stated result.
 
 ## Defant–Engen–Miller’s Lassalle refinement conjecture
 
-Complete. Lean identifies the first-entry permutation counts with the quotient
-rows. A direct inverse-series estimate supplies the uniform error bound.
-Together with all 53 base rows and the 205 interval boxes this proves
-strict log-concavity in the interior and the original Conjecture 7.1.
+Lean proves Conjecture 7.1 by identifying permutation counts with quotient
+rows and combining the inverse-series bound with 53 rows and 205 boxes.
 [Lean scope and receipt](../results/defant-engen-miller-lassalle/FORMALIZATION.md).
 
 ## Sobolewski–Ulas’s binary-partition exception regularity conjecture
