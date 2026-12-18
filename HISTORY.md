@@ -2,7 +2,7 @@
 ## 18 December 2026 — Lean proofs for existing results
 
 The [shared package](docs/verification/shared-lean-20261218.md) now checks 43 published statements in full
-and additional theorems for 18 entries with remaining gaps.
+and additional theorems for 19 entries with remaining gaps.
 For [Erdős 176](results/erdos-176-proportional/), one coloring works for all sufficiently large lengths.
 The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities.
 The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a whole list of equations.

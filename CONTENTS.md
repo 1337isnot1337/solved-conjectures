@@ -362,7 +362,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | Proves the several-variable Koebe extremum, equivalently the sharp coefficient bounds for every polynomial of degree at most $`P`$ in a univalent function at every $`n>P`$. The extension to all multivalent functions remains open. | ⬜ | [Proof](results/goodman-multivalent/all-degrees.md) · [Audit and correction](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) · [Checks](results/goodman-multivalent/check_energy.py) |
+| [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | Proves the several-variable Koebe extremum, equivalently the sharp coefficient bounds for every polynomial of degree at most $`P`$ in a univalent function at every $`n>P`$. The extension to all multivalent functions remains open. | Partial | [Lean estimate](lean/Conjectures/GrinshpanMain.lean) · [Scope](docs/verification/shared-lean-20261218.md#grinshpanmain) · [Proof](results/goodman-multivalent/all-degrees.md) · [Audit and correction](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) · [Checks](results/goodman-multivalent/check_energy.py) |
 
 ## Covering in uniform hypergraphs
 

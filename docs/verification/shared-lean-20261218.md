@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 61 existing entries. A complete check applies to the
+These checks cover 62 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,24 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## GrinshpanMain
+
+**[Grinshpan’s coefficient conjecture](../../results/goodman-multivalent/) · Partial** · [Source](../../lean/Conjectures/GrinshpanMain.lean) · [Record #1516](https://github.com/1337isnot1337/solved-conjectures/issues/1516#issuecomment-7838164811)
+
+Lean checks the sharp coefficient weights, the reduction to the first column and the corrected estimate in Section 4 under explicit analytic hypotheses. The proof of the analytic inputs remains written.
+
+The [polynomial argument](../../lean/Conjectures/GrinshpanPolynomial.lean) works with formal power series. It recovers every column from the first one. The [Koebe calculation](../../lean/Conjectures/GrinshpanPolynomial.lean) gives the sharp weights. The [logarithmic expansion](../../lean/Conjectures/GrinshpanLogarithm.lean) reduces the first column to bounds on the products in the energy argument.
+
+The original comparison in Section 4 [fails at two indices](../../lean/Conjectures/GrinshpanError.lean). The [correction](../../results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root. Lean checks the [adjacent-coefficient estimate](../../lean/Conjectures/GrinshpanAdjacent.lean), the [cubic improvement](../../lean/Conjectures/GrinshpanSource.lean) and [all the scalar comparisons](../../lean/Conjectures/GrinshpanTest.lean), including the unbounded range. It then [allocates the derivative terms](../../lean/Conjectures/GrinshpanRemoval.lean) and proves the [integrated estimate](../../lean/Conjectures/GrinshpanAnalytic.lean).
+
+The theorem `Grinshpan.composition_bound` assumes normalization, a formal inverse, coefficient bounds on the function and its inverse, and `Grinshpan.Model`. The model supplies the outer estimates and the two representations used in the energy proof. Deriving these inputs for all univalent functions, including the Loewner representation and the de Branges inequalities, remains outside Lean.
+
+Checked 68 project modules with source digest `ab3ede7a70b95dba2c5133443f22b1bef59c3b1232bef950d45a85c533b850c0`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.GrinshpanMain --out "$out/GrinshpanMain" --require Grinshpan.explicit --require Grinshpan.sharp --require Grinshpan.controlled --require Grinshpan.column_bound --require Grinshpan.reduce --require Grinshpan.target_convex --require Grinshpan.factorization --require Grinshpan.energy --require Grinshpan.single_term --require Grinshpan.Input.rows --require Grinshpan.all_columns --require Grinshpan.all_degrees --require Grinshpan.Scalar.obstruction --require Grinshpan.Scalar.obstruction_four --require Grinshpan.Flow.identity --require Grinshpan.Flow.paid --require Grinshpan.Flow.debit_eq --require Grinshpan.Flow.payment --require Grinshpan.Flow.derivative --require Grinshpan.Flow.nonnegative --require Grinshpan.Flow.equal_parameters --require Grinshpan.Flow.squares --require Grinshpan.Root.powers --require Grinshpan.Root.variance --require Grinshpan.Root.tail --require Grinshpan.Root.area_bound --require Grinshpan.Root.adjacent --require Grinshpan.Scalar.recurrence --require Grinshpan.Scalar.h_le --require Grinshpan.Scalar.window_finite --require Grinshpan.Scalar.universal --require Grinshpan.Scalar.all_tests --require Grinshpan.Flow.comparison --require Grinshpan.Flow.cubic --require Grinshpan.Flow.grouped --require Grinshpan.Flow.mismatch --require Grinshpan.Flow.allocation --require Grinshpan.Flow.removed_derivative --require Grinshpan.Flow.estimate --require Grinshpan.composition_bound
 ```
 
 ## CompoundTraceMain

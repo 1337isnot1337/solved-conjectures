@@ -5115,6 +5115,74 @@ modules=(
   Conjectures.CompoundTraceCost
   Conjectures.CompoundTraceBits
   Conjectures.CompoundTraceMain
+  Conjectures.GrinshpanCore
+  Conjectures.GrinshpanInitial
+  Conjectures.GrinshpanTriangle
+  Conjectures.GrinshpanRecurrence
+  Conjectures.GrinshpanCatalan
+  Conjectures.GrinshpanKoebe
+  Conjectures.GrinshpanWeights
+  Conjectures.GrinshpanRecursion
+  Conjectures.GrinshpanSharp
+  Conjectures.GrinshpanTriangular
+  Conjectures.GrinshpanPrescribe
+  Conjectures.GrinshpanEnergy
+  Conjectures.GrinshpanConvex
+  Conjectures.GrinshpanRatio
+  Conjectures.GrinshpanColumns
+  Conjectures.GrinshpanCoordinates
+  Conjectures.GrinshpanComposition
+  Conjectures.GrinshpanPolynomial
+  Conjectures.GrinshpanRows
+  Conjectures.GrinshpanFactors
+  Conjectures.GrinshpanSquares
+  Conjectures.GrinshpanRanges
+  Conjectures.GrinshpanLogarithm
+  Conjectures.GrinshpanPrefix
+  Conjectures.GrinshpanWeighted
+  Conjectures.GrinshpanDelete
+  Conjectures.GrinshpanTail
+  Conjectures.GrinshpanScalar
+  Conjectures.GrinshpanRepair
+  Conjectures.GrinshpanArea
+  Conjectures.GrinshpanVariance
+  Conjectures.GrinshpanStep
+  Conjectures.GrinshpanInitialValues
+  Conjectures.GrinshpanMass
+  Conjectures.GrinshpanDifferences
+  Conjectures.GrinshpanScalarRecursion
+  Conjectures.GrinshpanCoarse
+  Conjectures.GrinshpanTest3
+  Conjectures.GrinshpanTest4
+  Conjectures.GrinshpanTest5
+  Conjectures.GrinshpanTest6
+  Conjectures.GrinshpanTest7
+  Conjectures.GrinshpanTest8
+  Conjectures.GrinshpanTest9
+  Conjectures.GrinshpanWindow
+  Conjectures.GrinshpanUniversal
+  Conjectures.GrinshpanTest
+  Conjectures.GrinshpanLoss
+  Conjectures.GrinshpanBalance
+  Conjectures.GrinshpanIdentity
+  Conjectures.GrinshpanPay
+  Conjectures.GrinshpanCauchy
+  Conjectures.GrinshpanData
+  Conjectures.GrinshpanAdjacent
+  Conjectures.GrinshpanSource
+  Conjectures.GrinshpanGrouped
+  Conjectures.GrinshpanDirect
+  Conjectures.GrinshpanMismatch
+  Conjectures.GrinshpanCompare
+  Conjectures.GrinshpanShares
+  Conjectures.GrinshpanAssign
+  Conjectures.GrinshpanDifferential
+  Conjectures.GrinshpanTrajectory
+  Conjectures.GrinshpanEndpoint
+  Conjectures.GrinshpanRemoval
+  Conjectures.GrinshpanAnalytic
+  Conjectures.GrinshpanError
+  Conjectures.GrinshpanMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference
