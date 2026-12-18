@@ -26,4 +26,6 @@ Separate copies can introduce solutions involving several different scales. The 
 
 [Proof](proof.md) · [Limit argument](scale-limit.md) · [Source and prior work](prior-art.md) · [Verification and scope](audit.md)
 
-Written result with a self-check. No independent review, external refereeing, or Lean verification has been completed.
+Written result with a self-check. No independent review or external refereeing has been completed.
+
+**Lean status:** partial. [`KlotzLinearEquation.lean`](../../lean/Conjectures/KlotzLinearEquation.lean) proves for every equation that the limit exists and bounds both suprema by it, and proves the full equality when the coefficients sum to zero, have one sign, or include at most two nonzero entries. The main mixed-sign case is not formalized. See the [formalization scope](FORMALIZATION.md).

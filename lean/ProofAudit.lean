@@ -14978,7 +14978,14 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `KlotzLinearEquation.tendsto_L_div_log,
+    `KlotzLinearEquation.klotz_limit_exists_and_sup_le_limit,
+    `KlotzLinearEquation.klotzStatement_iff,
+    `KlotzLinearEquation.klotzStatement_of_sum_eq_zero,
+    `KlotzLinearEquation.klotzStatement_of_signDefinite,
+    `KlotzLinearEquation.klotzStatement_of_two_opposite,
+    `KlotzLinearEquation.klotzStatement_of_card_nonzero_le_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
