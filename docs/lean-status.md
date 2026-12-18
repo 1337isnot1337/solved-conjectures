@@ -288,7 +288,7 @@ The [prescribed-pair theorem](../results/berge-fulkerson/PRESCRIBED-PAIR.md) has
 
 ## Caccetta–Häggkvist deficient-vertex equality (partial theorem)
 
-[Written proof and audit](../results/caccetta-haggkvist/PROOF.md); no Lean formalization. The original conjecture remains open.
+[Written proof and audit](../results/caccetta-haggkvist/PROOF.md). The [headline theorem and its extension](../results/caccetta-haggkvist/FORMALIZATION.md) are formalized in Lean, with Seymour’s second-neighbourhood theorem as an explicit hypothesis, as in the written proof. The supplements remain written. The original conjecture remains open.
 
 [Abelian cyclic layers](../results/caccetta-haggkvist/ABELIAN-CYCLIC-LAYERS.md). No Lean formalization or independent mathematical review.
 
@@ -715,6 +715,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Seven-speed spectrum | Partial | Realization, the 27 displayed exceptional values, and sharp candidate bounds are checked. The critical-plane classification and large-norm family bridge are registered under explicit `LonelyRunnerBound 5` and primitive tight-six classification hypotheses. Unconditional tuple exhaustiveness remains open. |
 | Eight-speed spectrum | Partial | All three displayed product families are classified and evaluated within those families, including both exceptional `s=1` values. All 17 displayed sporadic values are checked. The norm bound and exhaustive classification outside the families remain open. |
 | Eleven-through-fourteen-runner equality | Partial | The displayed equality directions have their exact global values. Norm cutoffs and prime selection are checked under explicit smaller-dimensional runner bounds. Those bounds, modular exhaustiveness and uniqueness remain open. |
+| Caccetta–Häggkvist conjecture (partial) | Partial | `CaccettaHaggkvistPartial.caccetta_haggkvist_deficient_acyclic` proves that every $`r`$-outregular oriented graph on $`3r`$ vertices with indegree at least $`r-1`$ has a directed triangle when the vertices of indegree $`r-1`$ induce an acyclic digraph. `caccetta_haggkvist_minOutdeg_extension` proves the extension to positive minimum outdegree. Both take Seymour’s second-neighbourhood theorem, a cited preprint, as the explicit hypothesis `SecondNeighbourhoodTheorem`; `reverseWeighted_of_SNC` derives its weighted consequence in Lean. The cycle-core, layer and descent supplements are not formalized. [Scope](../results/caccetta-haggkvist/FORMALIZATION.md) · [Lean](../lean/Conjectures/CaccettaHaggkvistPartial.lean) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

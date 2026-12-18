@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the Caccetta–Häggkvist deficient-vertex theorem
+
+A new Lean module proves the [Caccetta–Häggkvist partial theorem](results/caccetta-haggkvist/FORMALIZATION.md) and its extension to positive minimum outdegree. As in the written proof, Seymour’s second-neighbourhood theorem enters as an explicit hypothesis; its weighted consequence is derived in Lean. It uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
