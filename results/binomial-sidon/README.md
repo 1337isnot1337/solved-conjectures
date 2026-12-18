@@ -10,6 +10,8 @@ The [general theorem](proof.md) obtains the counting exponent $`1/h`$ for linear
 - [Exact finite checks](verify.py)
 - [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1447)
 
-**Lean status:** none. Written proof with finite cross-checks. No independent mathematical review. Run `python3 -I -B verify.py` in this directory.
+**Lean status:** full. The six- and ten-term exponents are exactly three and five, using cancellation at each value. The quantitative single-set construction and counting bound hold for signed forms in every arity under the strict suffix gcd condition. The eight-term conjecture remains open. [Lean source](../../lean/Conjectures/BinomialSidonWeighted.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#binomialsidonweighted)
+
+No independent mathematical review. Run `python3 -I -B verify.py` in this directory for the finite checks.
 
 Developed by OpenAI Codex in Cinna Davis’s research project. The problem is due to Mingyang Deng, Jonathan Tidor and Yufei Zhao. The one-prime digit construction has precedents described in the audit. If you use this result, please credit the authors of the ingredients and cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](proof.md).

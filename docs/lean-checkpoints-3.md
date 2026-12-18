@@ -4,7 +4,7 @@
 
 ## Erdős–Selfridge least-common-multiple exceptions
 
-The exact exception list has an independently reviewed written proof and exact integer certificates. The classification has no Lean formalization. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
+The exact exception list has an independently reviewed written proof and exact integer certificates. For 2 ≤ k ≤ 5566 the only exceptions are 2, 3 and 6. For k ≥ 104000000 the sieve proves existence assuming an explicit Chebyshev estimate. The intervening range and the estimate remain outside this shared Lean check. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
 
 ## Shapiro’s separated generators
 
@@ -63,10 +63,10 @@ real-zero count. Schur-log-concavity is outside the stated result.
 
 ## Defant–Engen–Miller’s Lassalle refinement conjecture
 
-Partial. Lean checks the exact 205-box coverage, the 53 base rows,
-the Bessel root bracket, and the approximation estimate. The exact
-conjecture remains conditional on the original permutation-count bridge
-and classical Bessel product data.
+Complete. Lean identifies the first-entry permutation counts with the quotient
+rows. A direct inverse-series estimate supplies the uniform error bound.
+Together with all 53 base rows and the 205 interval boxes this proves
+strict log-concavity in the interior and the original Conjecture 7.1.
 [Lean scope and receipt](../results/defant-engen-miller-lassalle/FORMALIZATION.md).
 
 ## Sobolewski–Ulas’s binary-partition exception regularity conjecture

@@ -2,6 +2,8 @@
 
 [Fixed-length proof](PAIRED-SCALES.md) · [One coloring for all lengths](ONE-COLORING.md) · [Sources and audit](AUDIT.md) · [Integer checks](check_scales.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1498)
 
+**Lean status:** partial. For each positive interior proportion and each sufficiently large length, Lean constructs a signing of all integers at the stated step scale. Every forcing length eventually exceeds every fixed exponential. The single signing for all lengths remains written. [Lean source](../../lean/Conjectures/Erdos176Proportional.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos176proportional)
+
 **Negative answer.** Fix $`0<\varepsilon<1`$. For all sufficiently large $`k`$ one can two-color an interval of length
 
 ```math
@@ -20,4 +22,4 @@ Record coarse digits and fractional parts of scaled squared lengths. Two indices
 
 This answers the fixed-interior question posed by Erdős and Graham. The related two-color van der Waerden lower bound is a consequence. This result does not determine the optimal growth or address forcing at discrepancy two or at the square-root scale.
 
-Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. Author checks only. No independent mathematical review or Lean verification. Run `python3 -I -B -O check_scales.py` in this directory for the supporting exact-arithmetic checks.
+Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. No independent mathematical review. Run `python3 -I -B -O check_scales.py` in this directory for the supporting exact-arithmetic checks.

@@ -2,7 +2,9 @@
 
 **Disproof.** An isosceles triangle of sides $`(1716,1716,3003)`$ can be tiled by 5,577 congruent triangles of sides $`(16,33,28)`$. Its scale is $`13\lt14`$ in the conjecture. The construction gives infinitely many primitive tile shapes and saves a positive fraction of the proposed threshold along a sequence of them.
 
-**Lean status:** none. Written proof and [exact checks](verify.py). No independent review. [Sources and proof checks](REVIEW.md). [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
+**Lean status:** full. The parameterized dissection gives actual Euclidean tiles with the required sides, exact counts, full coverage and disjoint interiors. It includes both examples and the limiting scale ratio 7/4, disproving the double-angle exclusion. The general Erdős 634 problem remains open. [Lean source](../../lean/Conjectures/DoubleAngleDisproof.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#doubleangledisproof)
+
+Written proof and [exact checks](verify.py). No independent review. [Sources and proof checks](REVIEW.md). [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
 
 ## The conjecture
 

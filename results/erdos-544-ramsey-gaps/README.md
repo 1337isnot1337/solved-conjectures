@@ -1,5 +1,7 @@
 # Erdős–Sós on gaps between triangle Ramsey numbers
 
+**Lean status:** full. The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Unbounded gaps remain open here. [Lean source](../../lean/Conjectures/RamseyGapFour.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#ramseygapfour)
+
 **Partial theorem.** For every integer $`k\ge4`$,
 
 ```math
@@ -15,4 +17,4 @@ The key step replaces a four-cycle by the eight-vertex Wagner graph. Each outsid
 - [Finite checks of the two constructions](check_four.py)
 - [Tracking issue #1486](https://github.com/1337isnot1337/solved-conjectures/issues/1486) and [Erdős Problem 544](https://www.erdosproblems.com/544)
 
-Written proof with author-side checks. No Lean formalization, independent mathematical review or external refereeing.
+Written proof with author-side checks. No independent mathematical review or external refereeing.

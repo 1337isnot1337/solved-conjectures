@@ -1,5 +1,12 @@
 # Verification
 
+## Shared Lean proofs of 18 December 2026
+
+Start with the [proofs and reproduction commands](verification/shared-lean-20261218.md).
+Each command checks a theorem and its local imports, audits the axioms and
+replays the compiled declarations. The [repository check](../scripts/verify_lean.sh)
+also tests the combined imports and required declarations.
+
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
 ## Binary symmetric channel reliability
@@ -1659,7 +1666,7 @@ Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enable
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
-Read the [written argument](../results/erdos-544-ramsey-gaps/PROOF.md). Run `python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py` to compare both sides of the replacement for all 64 families of nonempty contact types. The same program checks the separated construction for degrees three through seven. The [source and review note](../results/erdos-544-ramsey-gaps/REVIEW.md) explains the general proof and the scope of the finite tests. No Lean formalization or independent review.
+Read the [written argument](../results/erdos-544-ramsey-gaps/PROOF.md). Run `python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py` to compare both sides of the replacement for all 64 families of nonempty contact types. The same program checks the separated construction for degrees three through seven. The [source and review note](../results/erdos-544-ramsey-gaps/REVIEW.md) explains the general proof and the scope of the finite tests. No independent review.
 
 ## Consecutive governors and Erdős’s binomial divisibility problems
 
@@ -2204,7 +2211,7 @@ Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` 
 
 ## Bonfioli’s double-angle tiling conjecture
 
-Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repository root. The [integer checks](../results/erdos-634-double-angle/REVIEW.md) cover all 1,600 and 5,577 tiles in two examples, including pairwise separation and coverage. The [general dissection](../results/erdos-634-double-angle/) is a written proof without Lean verification or independent review.
+Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repository root. The [integer checks](../results/erdos-634-double-angle/REVIEW.md) cover all 1,600 and 5,577 tiles in two examples, including pairwise separation and coverage. The [general dissection](../results/erdos-634-double-angle/) has a [Lean proof](../lean/Conjectures/DoubleAngleDisproof.lean). No independent review.
 
 ## Cosimple zonotope containment
 
@@ -2387,7 +2394,7 @@ Run `python3 results/welton-khudairi-tuite-lower-gp-product/verify.py`. It build
 
 ## Bollobás–Erdős–Tuza conjecture (Erdős 611)
 
-Run `python3 results/erdos-611-clique-transversals/check_linear_transversals.py` with Python 3.10 or newer and assertions enabled. It tests the colored selections, the cyclic shifts, the transfer of maximality along hyperedges and the sampling bound. See the [review and exact counts](../results/erdos-611-clique-transversals/LINEAR-REVIEW.md). The [first construction](../results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md), [probability lemma](../results/erdos-611-clique-transversals/PIN-PROBABILITY.md) and [threshold theorem](../results/erdos-611-clique-transversals/THRESHOLD.md) have written proofs. The examples in the checker have small parameters. There is no independent review or Lean verification of these arguments.
+Run `python3 results/erdos-611-clique-transversals/check_linear_transversals.py` with Python 3.10 or newer and assertions enabled. It tests the colored selections, the cyclic shifts, the transfer of maximality along hyperedges and the sampling bound. See the [review and exact counts](../results/erdos-611-clique-transversals/LINEAR-REVIEW.md). The [first construction](../results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md), [probability lemma](../results/erdos-611-clique-transversals/PIN-PROBABILITY.md) and [threshold theorem](../results/erdos-611-clique-transversals/THRESHOLD.md) have written proofs. The examples in the checker have small parameters. There is no independent review of these arguments. A [Lean proof](../lean/Conjectures/Erdos611AllCliques.lean) checks both conclusions, including the convention on singleton cliques.
 
 Run `python3 results/erdos-611-clique-transversals/check_phase_construction.py` to test the multipartite lift, the two grid separation properties, the choice of blocks and the final maximal independent sets with and without a selector. The [intermediate audit](../results/erdos-611-clique-transversals/PHASE-AUDIT.md) records the model sizes. The asymptotic bounds use the [written proof](../results/erdos-611-clique-transversals/TWO-MEASURES.md).
 
@@ -2557,7 +2564,7 @@ The [proof](../results/alexandersson-border-strip/ALL-DEGREES.md) uses four [exa
 
 ## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture
 
-Run `python3 results/ferroni-pagaria-vecchi-type-b/verify.py` to check 132 rational source-series comparisons and 352 exact cancellation and coefficient-sign identities. The [all-rank proof](../results/ferroni-pagaria-vecchi-type-b/PROOF.md) uses Descartes' rule and a weighted Rolle argument; it does not use the finite checks. [Source and audit](../results/ferroni-pagaria-vecchi-type-b/AUDIT.md). No Lean verification is claimed.
+Run `python3 results/ferroni-pagaria-vecchi-type-b/verify.py` to check 132 rational source-series comparisons and 352 exact cancellation and coefficient-sign identities. The [all-rank proof](../results/ferroni-pagaria-vecchi-type-b/PROOF.md) uses Descartes' rule and a weighted Rolle argument; it does not use the finite checks. [Source and audit](../results/ferroni-pagaria-vecchi-type-b/AUDIT.md).
 
 ## The seventeen nonregular graphs of the circulant construction
 
@@ -2628,6 +2635,8 @@ For the [extension to all limits in the outer thirds](../results/erdos-361-criti
 
 ## Pomerance–Sárközy’s fluctuation conjecture
 
+For the single-set conclusion use the [density-one check](verification/shared-lean-20261218.md#pomerancesarkozydensityoneset). The commands below cover the two arithmetic limits it uses.
+
 With the pinned Lean toolchain and Mathlib installed, run the target
 check from the repository root. It builds the exact import closure with
 warnings as errors, audits all its owned declarations, and replays it
@@ -2662,10 +2671,10 @@ real-zero count. Schur-log-concavity is outside the stated result.
 
 ## Defant–Engen–Miller’s Lassalle refinement conjecture
 
-Partial. Lean checks the exact 205-box coverage, the 53 base rows,
-the Bessel root bracket, and the approximation estimate. The exact
-conjecture remains conditional on the original permutation-count bridge
-and classical Bessel product data.
+Complete. Lean identifies the first-entry permutation counts with the quotient
+rows. A direct inverse-series estimate supplies the uniform error bound.
+Together with all 53 base rows and the 205 interval boxes this proves
+strict log-concavity in the interior and the original Conjecture 7.1.
 [Lean scope and receipt](../results/defant-engen-miller-lassalle/FORMALIZATION.md).
 
 ## Sobolewski–Ulas’s binary-partition exception regularity conjecture
@@ -3505,7 +3514,7 @@ Run `python3 results/perron-root-permanental-compounds/verify.py` with assertion
 
 ## Malek's conjecture
 
-Run `python3 results/malek-subpermanent/verify.py` with assertions enabled. The standard-library checker verifies the exact scalar upper constants, the two expansions used to compute them, the positive cubic certificate, the all-order shifted polynomial, and the remaining small-degree coefficient. These are algebraic checks of the [written proof](../results/malek-subpermanent/proof.md), not a finite matrix search. The unbounded statement rests on the analytic argument and its cited inputs. Two internal review receipts and a bounded source audit accompany it. No Lean verification is included.
+Run `python3 results/malek-subpermanent/verify.py` with assertions enabled. The standard-library checker verifies the exact scalar upper constants, the two expansions used to compute them, the positive cubic certificate, the all-order shifted polynomial, and the remaining small-degree coefficient. These are algebraic checks of the [written proof](../results/malek-subpermanent/proof.md), not a finite matrix search. The unbounded statement rests on the analytic argument and its cited inputs. Two internal review receipts and a bounded source audit accompany it. A [Lean proof](../lean/Conjectures/MalekSlice.lean) checks the scalar estimates.
 
 ## Currie's complexity 2n+1 conjecture
 

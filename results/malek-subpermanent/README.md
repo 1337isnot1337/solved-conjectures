@@ -1,6 +1,6 @@
 # Malek's conjecture
 
-**Lean status:** none
+**Lean status:** partial. The scalar bounds in the slice argument and the strict comparison from the two estimates are checked. Their matrix hypotheses and the full equality classification remain written. [Lean source](../../lean/Conjectures/MalekSlice.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#malekslice)
 
 For every nonnegative doubly stochastic matrix $`A`$ of order $`n\ge2`$ and every subpermanent degree $`0\le k\le n`$,
 
@@ -20,4 +20,4 @@ This is the historical conjecture attributed to Malek in Cheon–Wanless's 2005 
 - [Exact scalar identity checker](verify.py)
 - [Coordination issue](https://github.com/1337isnot1337/solved-conjectures/issues/145)
 
-Both internal reviews found no mathematical gap. The exact checker uses only Python's standard library and tests scalar proof identities, not a finite set of matrices. The proof is unrefereed, historical priority remains provisional, and no Lean verification is claimed.
+Both internal reviews found no mathematical gap. The exact checker uses only Python's standard library and tests scalar proof identities, not a finite set of matrices. The proof is unrefereed and historical priority remains provisional.

@@ -10,7 +10,7 @@ The [proof](PROOF.md) disproves the unrestricted extension at the same length li
 
 - NSXSHINOBI contributed this family with Codex in [PR #1268](https://github.com/1337isnot1337/solved-conjectures/pull/1268), opened 5 December 2026 at 17:10:45 UTC. The [reviewed tree](https://github.com/1337isnot1337/solved-conjectures/tree/28cf76d2150c69248fd6f48c4c04d065147fee11/results/babson-steingrimsson-integrality) and the [research merge](https://github.com/1337isnot1337/solved-conjectures/tree/c75c54233ccd293f0aaf049aa1f427732a1ad80e/research/babson-steingrimsson-integrality) have identical package trees. The publication keeps the written argument with editorial clarifications and the Python verifier.
 - The [independent written-proof review](https://github.com/1337isnot1337/solved-conjectures/pull/1268#pullrequestreview-6207205290) reconstructed the 64 assignments, the linear combinations and the transfer to patterns. This was a repository review. There is no claim of journal review.
-- The contributor’s [separate quartic formalization](https://github.com/1337isnot1337/solved-conjectures/blob/c75c54233ccd293f0aaf049aa1f427732a1ad80e/research/babson-steingrimsson-integrality/FORMALIZATION.md) uses `native_decide`. It is outside the accepted Lean package. No Lean verification is claimed here.
+- The contributor’s [separate quartic formalization](https://github.com/1337isnot1337/solved-conjectures/blob/c75c54233ccd293f0aaf049aa1f427732a1ad80e/research/babson-steingrimsson-integrality/FORMALIZATION.md) uses `native_decide`. It is outside the accepted Lean package. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#vincularpermutation) uses a separate proof of the quartic case.
 
 ## What the check establishes
 
