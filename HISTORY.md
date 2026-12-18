@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the negative answer to Draganić and Girão’s linear chord question
+
+New Lean modules prove the [full theorem](results/linear-chord-fraction/FORMALIZATION.md): for every minimum degree, girth bound and $`\varepsilon\gt0`$ there are arbitrarily large bipartite graphs in which every cycle of length $`\ell`$ has fewer than $`\varepsilon\ell`$ chords. The entry’s Lean status becomes complete. They use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

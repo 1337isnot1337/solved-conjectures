@@ -4178,6 +4178,22 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.LinearChordFraction.Basic
+  Conjectures.LinearChordFraction.Perm
+  Conjectures.LinearChordFraction.Pairs
+  Conjectures.LinearChordFraction.Components
+  Conjectures.LinearChordFraction.LemmaB
+  Conjectures.LinearChordFraction.Cut
+  Conjectures.LinearChordFraction.Claim
+  Conjectures.LinearChordFraction.Matching
+  Conjectures.LinearChordFraction.Extend
+  Conjectures.LinearChordFraction.Invariant
+  Conjectures.LinearChordFraction.Attach
+  Conjectures.LinearChordFraction.Node
+  Conjectures.LinearChordFraction.Step
+  Conjectures.LinearChordFraction.Base
+  Conjectures.LinearChordFraction.Cycles
+  Conjectures.LinearChordFraction
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

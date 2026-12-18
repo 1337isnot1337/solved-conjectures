@@ -14978,7 +14978,11 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `LinearChordFraction.linear_chord_fraction,
+    `LinearChordFraction.matching_lemma,
+    `LinearChordFraction.claim,
+    `LinearChordFraction.ind_all]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
