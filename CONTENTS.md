@@ -592,7 +592,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | In dimension $`n\ge3`$ every nonzero translation changes at least $`4\cdot2^n`$ entries of the differential support. In dimension $`2m\ge4`$ at most $`2^{2m}-2^m-m`$ components are bent. | ⬜ Not formalized | [Proof](results/carlet-apn-linear-structures/PROOF.md) · [Review](results/carlet-apn-linear-structures/REVIEW.md) · [Checks](results/carlet-apn-linear-structures/check.py) |
+| [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | In dimension $`n\ge3`$ every nonzero translation changes at least $`4\cdot2^n`$ entries of the differential support. In dimension $`2m\ge4`$ at most $`2^{2m}-2^m-m`$ components are bent. | Complete | [Proof](results/carlet-apn-linear-structures/PROOF.md) · [Review](results/carlet-apn-linear-structures/REVIEW.md) · [Checks](results/carlet-apn-linear-structures/check.py) · [Lean](lean/Conjectures/CarletAPNLinearStructures.lean) |
 
 ## Positive difference sets and cycle spectra
 

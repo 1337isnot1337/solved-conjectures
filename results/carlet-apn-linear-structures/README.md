@@ -15,4 +15,6 @@ The proof also gives two quantitative results, with $`N=2^n`$.
 
 The statements concern differential support and bent components. The [degree and single-point-change conjectures](https://github.com/1337isnot1337/solved-conjectures/issues/1613) remain open.
 
-**Verification.** Self-checked written proof with exact finite tests. No independent referee or Lean verification. The proof of the general results uses no search.
+**Verification.** Self-checked written proof with exact finite tests. No independent referee. The proof of the general results uses no search.
+
+**Lean status:** full. [Lean modules](../../lean/Conjectures/CarletAPNLinearStructures.lean) prove all three theorems in every dimension, with the equality cases for the cube maps on $\mathbb F_8$ and $\mathbb F_{16}$. [Formalization scope](FORMALIZATION.md).
