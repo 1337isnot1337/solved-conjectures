@@ -2444,6 +2444,7 @@ import Conjectures.DukesRevstackFiniteInterlacing
 import Conjectures.RohrbachBrackets
 import Conjectures.CoverProductMain
 import Conjectures.SumCurveMain
+import Conjectures.EightCycleGuarantee
 import Conjectures.Erdos866PositiveFive
 import Conjectures.ContinuumStarProblemSix
 import Conjectures.PerturbedSquaresSharp

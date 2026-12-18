@@ -1,6 +1,6 @@
 # Sources and proof audit
 
-The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1391) record the progression from a sparse estimate to the full exponent classification. The proofs have author checks only. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent review, Lean verification or peer review.
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1391) record the progression from a sparse estimate to the full exponent classification. The proofs have author checks only. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The [Lean proof](../../lean/Conjectures/EightCycleGuarantee.lean) covers the positive directions through β = 1/3, including the incident-edge condition. The converse and the sparse estimates remain written. There has been no independent review or peer review.
 
 ## Sources and scope
 

@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 65 existing entries. A complete check applies to the
+These checks cover 66 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -460,6 +460,22 @@ Checked 9 project modules with source digest `af7682bb75a0b399b5ee24ddbe510c4035
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.VincularPermutation --out "$out/VincularPermutation" --require VincularIntegrality.permutation_counterexample
+```
+
+## EightCycleGuarantee
+
+**[Fox–Sudakov’s eight-cycle exponent question](../../results/fox-sudakov-eight-cycles/) · Partial** · [Theorems](../../lean/Conjectures/EightCycleGuarantee.lean) · [Record #1391](https://github.com/1337isnot1337/solved-conjectures/issues/1391)
+
+Lean proves the finite incident-edge bound and both positive directions through β = 1/3. The power-saving converse and the sharp sparse estimates remain written.
+
+For any finite simple graph with n positive and m edges, write d = m/n. With d at least 32√n the [finite theorem](../../lean/Conjectures/EightCycleStrong.lean) proves the stated bound for a bipartite subgraph. The [cycle definition](../../lean/Conjectures/EightCycleCore.lean) requires distinct vertices, the closing edge, and both specified edges in the same cycle. All edges must belong to the subgraph itself. The [edge count](../../lean/Conjectures/EightCycleCounting.lean) agrees with Mathlib’s finite edge set.
+
+The [routing proof](../../lean/Conjectures/EightCycleRouting.lean) gives length at most eight for every distinct pair and at most six when they meet. The [selection proof](../../lean/Conjectures/EightCycleSelection.lean) counts orderings in which a vertex precedes each forbidden partner. This replaces the sampling estimate in the written proof. The [exponent bound](../../lean/Conjectures/EightCycleExponent.lean) gives the uniform coefficient 1/147520. Credit for the ordinary positive direction belongs to Eric Li. See [the sources and scope](../../results/fox-sudakov-eight-cycles/strong.md).
+
+Checked 25 project modules with source digest `4d8fcd5293a39b73fa92a8475e5b6a342f8438a822206577945d4adfe59b299a`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.EightCycleGuarantee --out "$out/EightCycleGuarantee" --require EightCycle.Router.ordinary --require EightCycle.Router.incident --require EightCycle.first_weight --require EightCycle.vote_bound --require EightCycle.select --require EightCycle.sides --require EightCycle.low_cost --require EightCycle.clean --require EightCycle.mass --require EightCycle.routed --require EightCycle.extract_weight --require EightCycle.edges_eq --require EightCycle.strong --require EightCycle.quadratic --require EightCycle.positive --require EightCycle.incident_positive --require EightCycle.ordinary_positive
 ```
 
 ## SumCurveMain

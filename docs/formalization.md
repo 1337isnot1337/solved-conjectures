@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[46 full proofs and 19 partial checks](verification/shared-lean-20261218.md).
+[46 full proofs and 20 partial checks](verification/shared-lean-20261218.md).
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

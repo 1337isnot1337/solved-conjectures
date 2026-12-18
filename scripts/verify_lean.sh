@@ -5428,6 +5428,31 @@ modules=(
   Conjectures.SumCurveDiscrete
   Conjectures.SumCurveContinuity
   Conjectures.SumCurveMain
+  Conjectures.EightCycleCore
+  Conjectures.EightCycleVote
+  Conjectures.EightCycleVolume
+  Conjectures.EightCycleCounting
+  Conjectures.EightCycleSelection
+  Conjectures.EightCycleDense
+  Conjectures.EightCycleMinimum
+  Conjectures.EightCyclePairs
+  Conjectures.EightCycleTrim
+  Conjectures.EightCycleHeavy
+  Conjectures.EightCycleBipartite
+  Conjectures.EightCycleAverage
+  Conjectures.EightCycleRoute
+  Conjectures.EightCyclePolygon
+  Conjectures.EightCycleSpokes
+  Conjectures.EightCycleBridge
+  Conjectures.EightCycleAnchors
+  Conjectures.EightCycleRouting
+  Conjectures.EightCycleRetain
+  Conjectures.EightCycleRouter
+  Conjectures.EightCycleStage
+  Conjectures.EightCycleConstants
+  Conjectures.EightCycleStrong
+  Conjectures.EightCycleExponent
+  Conjectures.EightCycleGuarantee
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference
