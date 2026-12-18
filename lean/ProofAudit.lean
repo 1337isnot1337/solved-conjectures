@@ -14978,7 +14978,18 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `BotsfordCycleSpectra.two_pow_half_le_d,
+    `BotsfordCycleSpectra.two_rpow_le_sqrt_two_mul_d,
+    `BotsfordCycleSpectra.two_rpow_isBigO_d,
+    `BotsfordCycleSpectra.dOn_eq_d,
+    `BotsfordCycleSpectra.d_eq_one_add_sum,
+    `BotsfordCycleSpectra.d_le_of_span_bound,
+    `BotsfordCycleSpectra.d_isTheta_iff_spanBound,
+    `BotsfordCycleSpectra.avoid_card_mul,
+    `BotsfordCycleSpectra.card_parityImg_le,
+    `BotsfordCycleSpectra.spanBound_of_stability_of_intervalCount,
+    `BotsfordCycleSpectra.d_isTheta_of_stability_of_intervalCount]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

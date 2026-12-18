@@ -1052,7 +1052,7 @@ Run `python3 -B results/carlet-apn-linear-structures/check.py` with assertions e
 
 ## Botsford’s interval-difference and cycle-spectrum conjectures
 
-Read the [boundary argument](../results/botsford-cycle-spectra/BOUNDARY.md) and [difference-set proof](../results/botsford-cycle-spectra/DIFFERENCES.md) together. The [review record](../results/botsford-cycle-spectra/REVIEW.md) identifies the required savings and the extra even lengths in the two-hub family. To reproduce the counts from the published tables and enumerate all small attachment patterns, run the following command from the repository root.
+The Lean module [`BotsfordCycleSpectra.lean`](../lean/Conjectures/BotsfordCycleSpectra.lean) proves the lower half of the interval-difference theorem and the parity-case count, and derives the upper half from two stated hypotheses; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/botsford-cycle-spectra/FORMALIZATION.md). Read the [boundary argument](../results/botsford-cycle-spectra/BOUNDARY.md) and [difference-set proof](../results/botsford-cycle-spectra/DIFFERENCES.md) together. The [review record](../results/botsford-cycle-spectra/REVIEW.md) identifies the required savings and the extra even lengths in the two-hub family. To reproduce the counts from the published tables and enumerate all small attachment patterns, run the following command from the repository root.
 
 ```sh
 python3 results/botsford-cycle-spectra/verify_counts.py

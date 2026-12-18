@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the lower half of Botsford’s interval-difference count
+
+A new Lean module proves the [lower half](results/botsford-cycle-spectra/FORMALIZATION.md) $`2^{m/2}=O(d(m))`$, the reduction to fixed endpoints and the parity-case count. The upper half is derived from the stability estimate and the interval-case count, which remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
