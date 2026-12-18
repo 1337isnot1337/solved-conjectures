@@ -90,7 +90,7 @@ The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written 
 
 ## Ryser–Brualdi–Stein near-transversals
 
-The [binary extension theorem and affine transfer](../results/ryser-brualdi-stein/) have [written status](lean-status-written.md). The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No Lean verification or independent review.
+The [last binary extension theorem](../results/ryser-brualdi-stein/README.md#last-binary-extension) is [formalized in Lean](../results/ryser-brualdi-stein/FORMALIZATION.md): exactly $`2^{m+1}`$ block near-transversals for each omitted cell of a connected 2-plex, four disjoint ones, at least $`2m\cdot 2^{m+1}`$ near-transversals in all, and the cyclic example of prime order. The affine transfer theorem, the Hamiltonian lifts and the towers remain written. The [checks](../results/ryser-brualdi-stein/AUDIT.md) cover small instances and the four witnesses in the [Hamiltonian extension](../results/ryser-brualdi-stein/CYCLES.md). No independent review.
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
@@ -715,6 +715,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Seven-speed spectrum | Partial | Realization, the 27 displayed exceptional values, and sharp candidate bounds are checked. The critical-plane classification and large-norm family bridge are registered under explicit `LonelyRunnerBound 5` and primitive tight-six classification hypotheses. Unconditional tuple exhaustiveness remains open. |
 | Eight-speed spectrum | Partial | All three displayed product families are classified and evaluated within those families, including both exceptional `s=1` values. All 17 displayed sporadic values are checked. The norm bound and exhaustive classification outside the families remain open. |
 | Eleven-through-fourteen-runner equality | Partial | The displayed equality directions have their exact global values. Norm cutoffs and prime selection are checked under explicit smaller-dimensional runner bounds. Those bounds, modular exhaustiveness and uniqueness remain open. |
+| Ryser–Brualdi–Stein near-transversals | Partial | `RyserBrualdiSteinPartial.card_blockNearTransversals` counts exactly $`2^{m+1}`$ near-transversals of any binary extension that use one cell in each block over a connected 2-plex except a chosen one. `exists_four_disjoint_blockNearTransversals` gives four disjoint ones, `le_card_nearTransversals` gives at least $`2m\cdot 2^{m+1}`$ near-transversals, and `binaryExtension_cyclic_prime` treats the cyclic square of prime order. The affine transfer theorem, the Hamiltonian lifts and the towers are not formalized. [Scope](../results/ryser-brualdi-stein/FORMALIZATION.md) · [Lean](../lean/Conjectures/RyserBrualdiSteinPartial.lean) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

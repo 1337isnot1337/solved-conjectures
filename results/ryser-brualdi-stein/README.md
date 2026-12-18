@@ -1,6 +1,6 @@
 # Ryser–Brualdi–Stein near-transversals through connected 2-plexes
 
-**Lean status:** none. [Written proof audit and prior work](AUDIT.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2487#issuecomment-7718531721) reviewed the arguments. No external refereeing.
+**Lean status:** partial. The [last binary extension theorem](#last-binary-extension) and its counts are [formalized in Lean](FORMALIZATION.md); the transfer and tower theorems remain written. [Written proof audit and prior work](AUDIT.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2487#issuecomment-7718531721) reviewed the arguments. No external refereeing.
 
 **Partial result for [ProofAtlas 491](https://www.proofatlas.ai/open-problems/#problem-ryser-brualdi-stein-partial-transversal-conjecture)** (importance ranking v36, correction 5). [Tracking issue #2443](https://github.com/1337isnot1337/solved-conjectures/issues/2443) records the target and bounded prior work screen. The Ryser–Brualdi–Stein question asks for $n-1$ cells of any Latin square of order $n$ in distinct rows, columns and symbols. See [Wanless, Conjecture 2](https://arxiv.org/pdf/0903.5142#page=5) and [Montgomery, Theorem 1.2](https://arxiv.org/pdf/2310.19779) for the sufficiently large order theorem. The result here has no lower size threshold but assumes a block structure.
 

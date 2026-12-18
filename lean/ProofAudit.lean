@@ -14978,7 +14978,15 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `RyserBrualdiSteinPartial.card_blockNearTransversals,
+    `RyserBrualdiSteinPartial.IsBlockNearTransversal.isNearTransversal,
+    `RyserBrualdiSteinPartial.exists_four_disjoint_blockNearTransversals,
+    `RyserBrualdiSteinPartial.exists_nearTransversal_of_connected_twoPlex,
+    `RyserBrualdiSteinPartial.card_blockNearTransversals_all,
+    `RyserBrualdiSteinPartial.le_card_nearTransversals,
+    `RyserBrualdiSteinPartial.twoDiagonals_connected_twoPlex,
+    `RyserBrualdiSteinPartial.binaryExtension_cyclic_prime]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

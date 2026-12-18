@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the last binary extension theorem
+
+A new Lean module proves the [last binary extension theorem](results/ryser-brualdi-stein/FORMALIZATION.md) of the Ryser–Brualdi–Stein entry: the exact count of near-transversals over a connected 2-plex, four disjoint ones and the cyclic example of prime order. It uses only the standard axioms. The transfer and tower theorems remain written.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
