@@ -13,10 +13,10 @@ variable {D d Q u v : ℕ} {C L : ℝ}
 /-- Fill the gaps in the polynomial sequence with the next larger basis. -/
 theorem Boost.eventual (hh : 0 < h) (hn : 0 < n) (hq : 0 < Q)
     (hf : Q ≤ F pos h n) (hk : k ≤ F pos h n+1)
-    (hb : Boost pos h n k Q) (hL : (loss h Q)^h * ratio pos h n < L) :
+    (hb : Boost pos h n k Q) (hL : (inflation h Q)^h * ratio pos h n < L) :
     ∀ᶠ m in atTop, ratio pos h m < L := by
   obtain ⟨D,d,hD,hd,hu⟩ := hb
-  have ht := (scale_ratio hD d h).const_mul ((loss h Q)^h * ratio pos h n)
+  have ht := (scale_ratio hD d h).const_mul ((inflation h Q)^h * ratio pos h n)
   rw [mul_one] at ht
   obtain ⟨u,hu⟩ := eventually_atTop.mp
     ((hu.and (ht.eventually (gt_mem_nhds hL))).and (eventually_gt_atTop 0))
@@ -42,12 +42,12 @@ theorem convergence (hh : 0 < h) (hr : Replicates pos h) :
     (isBoundedUnder_of_eventually_le (Eventually.of_forall (ratio_le pos hh)))
     (isBoundedUnder_of_eventually_ge (Eventually.of_forall (ratio_nonneg pos h)))
   rintro x _ y _ hxy ⟨hx,hy⟩
-  have ht := (loss_limit h).mul_const x
+  have ht := (inflation_limit h).mul_const x
   rw [one_mul] at ht
   obtain ⟨Q,hQ,hq⟩ := ((ht.eventually (gt_mem_nhds hxy)).and (eventually_gt_atTop 0)).exists
   obtain ⟨n,hl,ha,hf,hn⟩ := (hx.and_eventually
     ((hr Q hq).and ((eventually_large pos hh Q).and (eventually_gt_atTop 0)))).exists
-  have hlt := (mul_le_mul_of_nonneg_left hl.le (pow_nonneg (loss_pos h Q).le h)).trans_lt hQ
+  have hlt := (mul_le_mul_of_nonneg_left hl.le (pow_nonneg (inflation_pos h Q).le h)).trans_lt hQ
   exact hy ((ha.eventual hh hn hq hf le_rfl hlt).mono fun _ h => h.not_gt)
 
 end
