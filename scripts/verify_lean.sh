@@ -5366,6 +5366,68 @@ modules=(
   Conjectures.CoverProductMakeFragments
   Conjectures.CoverProductTest
   Conjectures.CoverProductMain
+  Conjectures.SumCurveCore
+  Conjectures.SumCurveRefine
+  Conjectures.SumCurvePriority
+  Conjectures.SumCurvePairs
+  Conjectures.SumCurveTeam
+  Conjectures.SumCurvePlan
+  Conjectures.SumCurveLiftWitness
+  Conjectures.SumCurveSeating
+  Conjectures.SumCurveLiftPrice
+  Conjectures.SumCurveLiftBound
+  Conjectures.SumCurveLiftSupply
+  Conjectures.SumCurveChart
+  Conjectures.SumCurveCombine
+  Conjectures.SumCurveOutput
+  Conjectures.SumCurveMaximum
+  Conjectures.SumCurveAccount
+  Conjectures.SumCurveSize
+  Conjectures.SumCurveRealize
+  Conjectures.SumCurveDensity
+  Conjectures.SumCurveLower
+  Conjectures.SumCurveImprove
+  Conjectures.SumCurveLimit
+  Conjectures.SumCurveRescale
+  Conjectures.SumCurveCurve
+  Conjectures.SumCurveMass
+  Conjectures.SumCurveInfimum
+  Conjectures.SumCurveScale
+  Conjectures.SumCurveMeasureCore
+  Conjectures.SumCurveMeasureDiagonal
+  Conjectures.SumCurveMeasureSpikes
+  Conjectures.SumCurveMeasureProduct
+  Conjectures.SumCurveMeasureUniform
+  Conjectures.SumCurveMeasureBins
+  Conjectures.SumCurveMeasureBand
+  Conjectures.SumCurveMeasureRows
+  Conjectures.SumCurveMeasureCarry
+  Conjectures.SumCurveMeasureDominance
+  Conjectures.SumCurveMarks
+  Conjectures.SumCurveCompare
+  Conjectures.SumCurveBound
+  Conjectures.SumCurveConvergence
+  Conjectures.SumCurveAttain
+  Conjectures.SumCurveSequence
+  Conjectures.SumCurveExcess
+  Conjectures.SumCurveSmooth
+  Conjectures.SumCurveMeasureHeight
+  Conjectures.SumCurveMeasureSlice
+  Conjectures.SumCurveMeasureStep
+  Conjectures.SumCurveMeasureRepeat
+  Conjectures.SumCurveMeasureSample
+  Conjectures.SumCurveMeasurePortion
+  Conjectures.SumCurveMeasureComplete
+  Conjectures.SumCurveMeasurePDF
+  Conjectures.SumCurveMeasureConvolution
+  Conjectures.SumCurveMeasureConstant
+  Conjectures.SumCurveMeasureIntegral
+  Conjectures.SumCurveMeasureCurve
+  Conjectures.SumCurveFrequency
+  Conjectures.SumCurveSharp
+  Conjectures.SumCurveDiscrete
+  Conjectures.SumCurveContinuity
+  Conjectures.SumCurveMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

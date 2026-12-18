@@ -462,11 +462,31 @@ Checked 9 project modules with source digest `af7682bb75a0b399b5ee24ddbe510c4035
 python3 scripts/verify_lean_target.py --root Conjectures.VincularPermutation --out "$out/VincularPermutation" --require VincularIntegrality.permutation_counterexample
 ```
 
+## SumCurveMain
+
+**[Erdős–Freud sumsets and quasi-Sidon sets](../../results/erdos-819-quasi-sidon/) · Complete** · [Theorems](../../lean/Conjectures/SumCurveMain.lean) · [Record #1366](https://github.com/1337isnot1337/solved-conjectures/issues/1366)
+
+Lean verifies the leading coefficient in Erdős 819, the sharp quasi-Sidon coefficient in 840 and the entire sumset curve in Pikhurko’s Problem 11. The numerical value of the autoconvolution constant is open.
+
+[The proof of 819](#erdos819final) counts only sums up to N. The other two questions count all distinct sums of two elements, including doubles.
+
+For 840 the [quasi-Sidon condition](../../lean/Conjectures/SumCurveSequence.lean) requires the set size to grow and the number of distinct sums divided by the square of that size to tend to one half. Lean proves the upper bound for every such family and constructs one attaining the bound as N runs through all positive integers. The [constant](../../lean/Conjectures/SumCurveMeasureConstant.lean) is the infimum of the essential suprema of the convolution squares of probability densities supported on the unit interval.
+
+For Problem 11 the [maximum](../../lean/Conjectures/SumCurveMaximum.lean) uses exactly k elements of the integer interval from 1 to N. The limit holds whenever k divided by √N tends to any positive c. The [formula](../../lean/Conjectures/SumCurveMeasureIntegral.lean) takes the supremum of integrals after scaling the convolution square by c²/2 and capping it at one.
+
+The lower bound uses a [finite construction](../../lean/Conjectures/SumCurveRealize.lean) and [refinement](../../lean/Conjectures/SumCurveImprove.lean). The [measure argument](../../lean/Conjectures/SumCurveMeasureCurve.lean) identifies the discrete optimum with the supremum over densities. The [convolution identity](../../lean/Conjectures/SumCurveMeasureConvolution.lean) connects the two formulations.
+
+Checked 210 project modules with source digest `0e402ab7921686cb6bf11d7ace91c095a059cc0639863580cfaf1dec9d23c484`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.SumCurveMain --out "$out/SumCurveMain" --require SumCurve.Profile.construction --require SumCurve.Profile.score_fine --require SumCurve.Density.without_slack --require SumCurve.Inside.score --require SumCurve.pikhurko_discrete --require SumCurve.saturation --require SumCurve.construct --require SumCurve.QuasiSidon.upper --require SumCurve.sharp_discrete --require SumCurve.ContinuousLaw.height_le --require SumCurve.Law.bound --require SumCurve.Portion.le_curve --require SumCurve.curve_measures --require SumCurve.PDF.convolution --require SumCurve.best_eq --require SumCurve.PDF.value_finite --require SumCurve.integral_formula --require SumCurve.continuity --require SumCurve.erdos840 --require SumCurve.pikhurko
+```
+
 ## Erdos819Final
 
-**[Erdős–Freud sumsets and quasi-Sidon sets](../../results/erdos-819-quasi-sidon/) · Partial** · [Source](../../lean/Conjectures/Erdos819Final.lean) · [Record #1366](https://github.com/1337isnot1337/solved-conjectures/issues/1366)
+**[Erdős–Freud sumsets and quasi-Sidon sets](../../results/erdos-819-quasi-sidon/) · Erdős 819** · [Source](../../lean/Conjectures/Erdos819Final.lean) · [Record #1366](https://github.com/1337isnot1337/solved-conjectures/issues/1366)
 
-The maximal number of sums up to N divided by N tends to one half for exactly floor(√N) positive summands in the set, with repetition allowed in each pair. The other sumset limits, including Erdős 840 and Pikhurko’s question, remain written.
+The maximal number of sums up to N divided by N tends to one half for exactly floor(√N) positive summands in the set, with repetition allowed in each pair. [SumCurveMain](#sumcurvemain) covers the other two questions.
 
 [Discovery Lab with Codex](https://github.com/yukari-C-byte/erdos-problem-819/tree/df4fa1527bdb4d3989f414476bf090aad1dd6de7), including [GPT Astra’s earlier restricted-basis library](https://github.com/yukari-C-byte/restricted-additive-2-bases/tree/e8da321f8ee2505bd352d2613b3c4c3cf797f0ca). The later proof uses a different argument. See [Davis’s earlier solution](https://github.com/1337isnot1337/solved-conjectures/issues/1366#issuecomment-7639013117) and the [source history](https://github.com/yukari-C-byte/erdos-problem-819/blob/df4fa1527bdb4d3989f414476bf090aad1dd6de7/CREDITS.md).
 

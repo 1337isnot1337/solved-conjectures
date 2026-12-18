@@ -1130,7 +1130,7 @@ python3 results/erdos-819-quasi-sidon/check_digits.py
 python3 results/erdos-819-quasi-sidon/sharp/verify.py
 ```
 
-These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
+These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). The [Lean record](verification/shared-lean-20261218.md#sumcurvemain) gives commands for all three limits. See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
 
 ## Rohrbach’s two-stamp problem (Erdős 791)
 

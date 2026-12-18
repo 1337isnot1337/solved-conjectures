@@ -1,8 +1,8 @@
 # History
 ## 18 December 2026 — Lean proofs for existing results
 
-The [shared package](docs/verification/shared-lean-20261218.md) now checks 45 published statements in full
-and additional theorems for 20 entries with remaining gaps.
+The [shared package](docs/verification/shared-lean-20261218.md) now checks 46 published statements in full
+and additional theorems for 19 entries with remaining gaps.
 For [Erdős 176](results/erdos-176-proportional/), one coloring works for all sufficiently large lengths.
 The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities.
 The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a whole list of equations.
@@ -11,6 +11,7 @@ An algebraic [Saxton–Yu proof](results/saxton-yu/) gives the weighted theorem,
 The [Faust–Tait proof](results/faust-tait-postage-limit/) gives convergence for both choices of denominations at each fixed order.
 The [two-stamp proof](results/rohrbach-finite-bases/) gives the leading constant for Erdős 791 and rules out π/8 for the range ratio.
 The [covering product proof](results/ceg-covering-extrema/) determines both extrema and characterizes equality for all n ≥ r ≥ 3.
+The [sumset proofs](results/erdos-819-quasi-sidon/) cover Erdős 819, Erdős 840 and Pikhurko’s limit for every positive density parameter.
 The [status table](docs/lean-status.md) distinguishes formal coverage from
 the scope of the underlying mathematical questions. The ranks and the set
 of catalogue entries are unchanged.
