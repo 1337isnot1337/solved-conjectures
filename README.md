@@ -104,7 +104,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **105.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **242.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | 🟡 |
 | **105.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ⬜ | **242.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
 | **105.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **242.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
-| **105.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | ⬜ | **242.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
+| **105.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **242.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **105.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **242.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **105.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **250.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
 | **105.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **250.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ⬜ |
