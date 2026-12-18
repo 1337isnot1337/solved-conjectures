@@ -36,10 +36,11 @@ theorem initial_bound (hu : ∀ i, 0 ≤ u i) (hb : 0 ≤ B₀) (hn : 0 < n)
 
 /-- A lower bound for the sum over m consecutive coefficients covers
 all but a short initial interval after two independent uniform shifts. -/
-theorem central (hm : 0 < m) (hu : ∀ i, 0 ≤ u i)
+theorem central_of (hm : 0 < m) (hu : ∀ i, 0 ≤ u i)
     (h : ∀ j, m ≤ j → j < n → B₀*(m-1:ℝ) ≤ n * window m (square u) j)
+    (hw : ∀ i, window m u i / m ≤ v i)
     (hs : 2*m ≤ s) (hs' : s < n) :
-    B₀*((m:ℝ)-1)/m ≤ n * square (padded m n B₀ u) s := by
+    B₀*((m:ℝ)-1)/m ≤ n * square v s := by
   have ht : (m:ℝ)*(B₀*((m:ℝ)-1)) ≤ n * window m (window m (square u)) s := by
     rw [window_formula _ (by omega),mul_sum]
     have hl := sum_le_sum (s:=range m) (f:=fun _ => B₀*((m:ℝ)-1))
@@ -49,11 +50,17 @@ theorem central (hm : 0 < m) (hu : ∀ i, 0 ≤ u i)
     simpa only [sum_const,card_range,nsmul_eq_mul] using hl
   have hh : (∀ i, 0 ≤ window m u i / m) :=
     fun i => div_nonneg (window_pos hu _ _) (Nat.cast_nonneg _)
-  apply le_trans _ (mul_le_mul_of_nonneg_left (square_mono hh (pad_lo u m n B₀) s)
+  apply le_trans _ (mul_le_mul_of_nonneg_left (square_mono hh hw s)
     (Nat.cast_nonneg n))
   rw [square_div,square_window,← mul_div_assoc]
   apply (le_div_iff₀ (by positivity : 0 < (m:ℝ)^2)).mpr
   exact le_trans (le_of_eq (by field_simp)) ht
+
+theorem central (hm : 0 < m) (hu : ∀ i, 0 ≤ u i)
+    (h : ∀ j, m ≤ j → j < n → B₀*(m-1:ℝ) ≤ n * window m (square u) j)
+    (hs : 2*m ≤ s) (hs' : s < n) :
+    B₀*((m:ℝ)-1)/m ≤ n * square (padded m n B₀ u) s :=
+  central_of hm hu h (pad_lo u m n B₀) hs hs'
 
 end
 end Rohrbach

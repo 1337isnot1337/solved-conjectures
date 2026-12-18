@@ -32,7 +32,7 @@ theorem strip_length (n m s : ℕ) :
 
 theorem strip_bounds {p : Point × Point} (hn : 0 < n)
     (h : addPair p ∈ strip n m s) :
-    s < cell n p.1 + cell n p.2 + m ∧ cell n p.1 + cell n p.2 ≤ s := by
+    s < bucket n p.1 + bucket n p.2 + m ∧ bucket n p.1 + bucket n p.2 ≤ s := by
   have hp : 0 < (n:ℝ) := by positivity
   have hl := (div_le_iff₀ hp).mp h.1
   have hu := (lt_div_iff₀ hp).mp h.2
@@ -41,7 +41,7 @@ theorem strip_bounds {p : Point × Point} (hn : 0 < n)
   have h₂ := Nat.floor_le (mul_nonneg hp.le p.2.property.1)
   have h₃ := Nat.lt_floor_add_one ((n:ℝ)*p.1.val)
   have h₄ := Nat.lt_floor_add_one ((n:ℝ)*p.2.val)
-  unfold cell
+  unfold bucket
   refine ⟨?_,Nat.lt_succ_iff.mp ?_⟩
   · exact_mod_cast (show (s:ℝ) < (⌊(n:ℝ)*p.1.val⌋₊:ℝ) + ⌊(n:ℝ)*p.2.val⌋₊ + m by
       linarith)
@@ -52,7 +52,7 @@ theorem strip_cover (hn : 0 < n) (m s : ℕ) :
   intro p hp
   obtain ⟨hl,hu⟩ := strip_bounds (p:=p) hn hp
   simp only [Set.mem_iUnion,mem_range]
-  exact ⟨s-(cell n p.1+cell n p.2),by omega,mem_boxes (by omega)⟩
+  exact ⟨s-(bucket n p.1+bucket n p.2),by omega,mem_boxes (by omega)⟩
 
 end
 end Rohrbach
