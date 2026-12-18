@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 63 existing entries. A complete check applies to the
+These checks cover 64 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -766,6 +766,22 @@ Checked 71 project modules with source digest `44635b6ac83758e07431bdc02f43e5397
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.CompoundTraceMain --out "$out/CompoundTraceMain" --require CompoundTrace.entry --require CompoundTrace.root_value --require CompoundTrace.estimate --require CompoundTrace.stronger --require CompoundTrace.ordinary --require CompoundTrace.matching --require CompoundTrace.log_totals --require CompoundTrace.log_roots --require CompoundTrace.supporting --require CompoundTrace.cycles --require CompoundTrace.assignment --require CompoundTrace.deterministic --require CompoundTrace.order --require CompoundTrace.query_nn --require CompoundTrace.query_value --require CompoundTrace.bisect_rounds --require CompoundTrace.accurate_answer --require CompoundTrace.answer_nn --require CompoundTrace.guarantee --require CompoundTrace.requests --require CompoundTrace.call_count --require CompoundTrace.duration_range --require CompoundTrace.reduction_bound
+```
+
+## RohrbachBrackets
+
+**[Rohrbach’s two-stamp problem (Erdős 791)](../../results/rohrbach-finite-bases/) · Complete** · [Theorem](../../lean/Conjectures/RohrbachMain.lean) · [Brackets](../../lean/Conjectures/RohrbachBrackets.lean) · [Record #1625](https://github.com/1337isnot1337/solved-conjectures/issues/1625)
+
+Lean proves both limits, the maximum over probability measures, the bound above 0.40316 and the contradiction to the proposed value π/8. It also proves the finite brackets and the rounding error for every positive denominator.
+
+The [basis size](../../lean/Conjectures/RohrbachBasis.lean) counts zero. Its square divided by the target has limit `2/β`. The [inverse relation](../../lean/Conjectures/RohrbachInverse.lean) gives the limit `β/2` for the range divided by the square of the size. The [optimization](../../lean/Conjectures/RohrbachMeasure.lean) allows atoms. A [weak limit of counting measures](../../lean/Conjectures/RohrbachMeasureAttain.lean) attains the bound. For the converse, [smooth the bin weights](../../lean/Conjectures/RohrbachMeasureBand.lean) and give every occupied mark [enough copies](../../lean/Conjectures/RohrbachCounts.lean) to pay for discarding diagonal pairs. This reduces the covering step to the [fixed-order construction](../../lean/Conjectures/PostageLifting.lean).
+
+[The table](../../lean/Conjectures/RohrbachTable.lean) contains the 648 integer heights. The [digit estimate](../../lean/Conjectures/RohrbachDigits.lean) bounds the coefficient read from the square of a single integer because the total mass squared is smaller than the base. Checking [both ends of each affine piece](../../lean/Conjectures/RohrbachCertify.lean) yields a range ratio of at least `35999939169432/89293673918089`. [The comparison](../../lean/Conjectures/RohrbachNumeric.lean) with π/8 uses Mathlib’s upper bound on π.
+
+Checked 177 project modules with source digest `5304ac8c3c16e4841346b7e09fe69249ba42ab78fa7d46c3f7ad7457a9b1fd2e`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.RohrbachBrackets --out "$out/RohrbachBrackets" --require Rohrbach.zero_counted --require Rohrbach.inverse --require Rohrbach.Limit.counted --require Rohrbach.Limit.range_limit --require Rohrbach.Weights.enough --require Rohrbach.Limit.recovery --require Rohrbach.Recovery.upper --require Rohrbach.Limit.attain --require Rohrbach.Majorizes.bands --require Rohrbach.Bands.bound --require Rohrbach.Limit.greatest --require Rohrbach.Witness.all_cells --require Rohrbach.Witness.digit_lower --require Rohrbach.Witness.certified --require Rohrbach.numeric --require Rohrbach.rohrbach --require Rohrbach.ford --require Rohrbach.peak_max --require Rohrbach.discrete_max --require Rohrbach.probability_vectors --require Rohrbach.brackets
 ```
 
 ## PostageMain

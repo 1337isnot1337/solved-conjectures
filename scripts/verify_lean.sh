@@ -5221,6 +5221,55 @@ modules=(
   Conjectures.DukesRevstackFiniteRows128To128
   Conjectures.DukesRevstackFiniteCuts120To127
   Conjectures.DukesRevstackFiniteInterlacing
+  Conjectures.RohrbachMeasure
+  Conjectures.RohrbachCore
+  Conjectures.RohrbachMeasureSample
+  Conjectures.RohrbachMeasureNet
+  Conjectures.RohrbachBasis
+  Conjectures.RohrbachPairMass
+  Conjectures.RohrbachMeasureEmpirical
+  Conjectures.RohrbachLimit
+  Conjectures.RohrbachInverse
+  Conjectures.RohrbachAsymptotic
+  Conjectures.RohrbachMeasureDiagonal
+  Conjectures.RohrbachMeasureCompact
+  Conjectures.RohrbachMeasureAttain
+  Conjectures.RohrbachMeasureBins
+  Conjectures.RohrbachMeasureInterval
+  Conjectures.RohrbachWindow
+  Conjectures.RohrbachAverage
+  Conjectures.RohrbachAtom
+  Conjectures.RohrbachSmoothed
+  Conjectures.RohrbachConvolve
+  Conjectures.RohrbachCounts
+  Conjectures.RohrbachRound
+  Conjectures.RohrbachTeams
+  Conjectures.RohrbachSparse
+  Conjectures.RohrbachPlacement
+  Conjectures.RohrbachRecovery
+  Conjectures.RohrbachNormalized
+  Conjectures.RohrbachSharp
+  Conjectures.RohrbachBands
+  Conjectures.RohrbachMeasureBand
+  Conjectures.RohrbachMeasureOptimal
+  Conjectures.RohrbachTable
+  Conjectures.RohrbachDigits
+  Conjectures.RohrbachCells
+  Conjectures.RohrbachTriangle
+  Conjectures.RohrbachProfile
+  Conjectures.RohrbachCertify
+  Conjectures.RohrbachNumeric
+  Conjectures.RohrbachMain
+  Conjectures.RohrbachBracket
+  Conjectures.RohrbachBracketMesh
+  Conjectures.RohrbachMeasureBox
+  Conjectures.RohrbachBracketRound
+  Conjectures.RohrbachMeasureMax
+  Conjectures.RohrbachBracketLower
+  Conjectures.RohrbachBracketFill
+  Conjectures.RohrbachBracketPad
+  Conjectures.RohrbachBracketUpper
+  Conjectures.RohrbachBrackets
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference
