@@ -91,7 +91,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **66.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **232.** [Misère Domination Game](results/misere-domination-game/) | ⬜ |
 | **66.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **233.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
 | **66.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | ⬜ | **233.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ⬜ |
-| **66.** [Grekos’s typical order problem](results/grekos-typical-order/) | ⬜ | **235.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ⬜ |
+| **66.** [Grekos’s typical order problem](results/grekos-typical-order/) | 🟡 | **235.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ⬜ |
 | **66.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ⬜ | **236.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | ⬜ |
 | **66.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **236.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
 | **66.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **236.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ⬜ |
