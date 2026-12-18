@@ -1,4 +1,7 @@
 import Conjectures.BressoudGoulden.Counterexample
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Zify
 
 /-!
 # The family `a = (1,1,1,1,m)` (Proposition 4 of the note)
@@ -37,6 +40,10 @@ theorem invPair_R_append (k : ℕ) (L : List (Fin 5)) :
     rw [R, List.replicate_succ, List.cons_append, invPair, ← R, ih, countP_R_append]
     have : T5.beats 4 4 = false := by decide
     simp [this]; ring
+
+/-- For the tournament `T5`, `INV_T(W)` counts the pairs of positions `k < l` with `W_l` beating `W_k`. -/
+theorem inv_eq_invPair (L : List (Fin 5)) : inv T5 L = invPair T5 L :=
+  BressoudGoulden.inv_eq_invPair T5 L
 
 /-! ### The words `W(w, x)` -/
 
