@@ -29,7 +29,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
 | **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |
 | **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ⬜ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
-| **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ⬜ | **10.** [Erdős–Graham’s two-set permutation problem](results/erdos-197-two-set-permutations/) | ⬜ |
+| **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős–Graham’s two-set permutation problem](results/erdos-197-two-set-permutations/) | ⬜ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ⬜ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ |
 | **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ⬜ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ⬜ |
 | **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ⬜ |

@@ -4695,6 +4695,71 @@ modules=(
   Conjectures.FastJLCopies
   Conjectures.FastJLAnyOrder
   Conjectures.FastJLMain
+  Conjectures.OddEquationCore
+  Conjectures.OddEquationResidue
+  Conjectures.OddEquationJumps
+  Conjectures.OddEquationRational
+  Conjectures.OddEquationAvoid
+  Conjectures.OddEquationCube
+  Conjectures.OddEquationExtreme
+  Conjectures.OddEquationKernel
+  Conjectures.OddEquationModulus
+  Conjectures.OddEquationTransform
+  Conjectures.OddEquationLead
+  Conjectures.OddEquationLeadingKernel
+  Conjectures.OddEquationVolume
+  Conjectures.OddEquationWave
+  Conjectures.OddEquationKnots
+  Conjectures.OddEquationCorner
+  Conjectures.OddEquationSaving
+  Conjectures.OddEquationLaw
+  Conjectures.OddEquationSteps
+  Conjectures.OddEquationError
+  Conjectures.OddEquationCounts
+  Conjectures.OddEquationProbabilities
+  Conjectures.OddEquationWeights
+  Conjectures.OddEquationQuota
+  Conjectures.OddEquationExcess
+  Conjectures.OddEquationDistinct
+  Conjectures.OddEquationFace
+  Conjectures.OddEquationSlot
+  Conjectures.OddEquationGeneric
+  Conjectures.OddEquationTangent
+  Conjectures.OddEquationSelection
+  Conjectures.OddEquationMatch
+  Conjectures.OddEquationTilt
+  Conjectures.OddEquationCalibration
+  Conjectures.OddEquationProfile
+  Conjectures.OddEquationDesign
+  Conjectures.OddEquationWeight
+  Conjectures.OddEquationGain
+  Conjectures.OddEquationVariation
+  Conjectures.OddEquationAmplitude
+  Conjectures.OddEquationSites
+  Conjectures.OddEquationMass
+  Conjectures.OddEquationBounds
+  Conjectures.OddEquationUniform
+  Conjectures.OddEquationExpansion
+  Conjectures.OddEquationSample
+  Conjectures.OddEquationRatio
+  Conjectures.OddEquationRationalGain
+  Conjectures.OddEquationModel
+  Conjectures.OddEquationEstimate
+  Conjectures.OddEquationPolynomial
+  Conjectures.OddEquationWeighted
+  Conjectures.OddEquationProjection
+  Conjectures.OddEquationDegrees
+  Conjectures.OddEquationStatistic
+  Conjectures.OddEquationLipschitz
+  Conjectures.OddEquationRepair
+  Conjectures.OddEquationDenominator
+  Conjectures.OddEquationObjective
+  Conjectures.OddEquationRound
+  Conjectures.OddEquationDiscrepancy
+  Conjectures.OddEquationBalancedRound
+  Conjectures.OddEquationMargin
+  Conjectures.OddEquationFamily
+  Conjectures.OddEquationMain
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

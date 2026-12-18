@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 56 existing entries. A complete check applies to the
+These checks cover 57 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,22 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## OddEquationMain
+
+**[Dong–Mani–Pham–Tidor’s odd-length conjecture](../../results/odd-linear-equations/) · Complete** · [Source](../../lean/Conjectures/OddEquationMain.lean) · [Record #1862](https://github.com/1337isnot1337/solved-conjectures/issues/1862)
+
+One balanced coloring beats the random benchmark for every equation on a finite list. The proof covers every odd length from three upward, every fixed number of colors from two upward and the exact two-color perturbation formula.
+
+The [equations](../../lean/Conjectures/OddEquationLaw.lean) have nonzero integer coefficients of both signs. The [count](../../lean/Conjectures/OddEquationCore.lean) includes ordered solutions with repeated coordinates. The [step function](../../lean/Conjectures/OddEquationSteps.lean) is a finite sum of rational jumps. Its integral is the sum of their heights times the lengths of their right tails.
+
+The proof uses [finite differences](../../lean/Conjectures/OddEquationTransform.lean) to count solutions on the integer grid. The [two-color identity](../../lean/Conjectures/OddEquationPolynomial.lean) has a positive rational coefficient and an error at most a constant divided by the interval length, uniformly for perturbations of magnitude at most one. For a [finite family](../../lean/Conjectures/OddEquationFamily.lean), the proof first makes a saving with probabilities arbitrarily close to uniform. It then [chooses colors one integer at a time](../../lean/Conjectures/OddEquationObjective.lean) and [balances the classes](../../lean/Conjectures/OddEquationRepair.lean). For two colors and one equation the upper bound loses at most a constant divided by the square root of the interval length.
+
+Checked 65 project modules with source digest `ac1598888d94eeb31bc679e60018b8a2552868b0c26febf3b3be597bfae9d533`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.OddEquationMain --out "$out/OddEquationMain" --require OddEquation.perturbation_formula --require OddEquation.weighted --require OddEquation.simultaneous --require OddEquation.uncommon --require OddEquation.balanced_formula
 ```
 
 ## FastJLMain

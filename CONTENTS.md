@@ -392,7 +392,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers. One balanced coloring beats all individual random benchmarks for any fixed finite list of these equations. | ⬜ Not formalized | [Proof](results/odd-linear-equations/PROOF.md) · [Author audit](results/odd-linear-equations/AUDIT.md) · [Exact checks](results/odd-linear-equations/check_odd.py) |
+| [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers. One balanced coloring beats all individual random benchmarks for any fixed finite list of these equations. | Complete | [Lean proof](lean/Conjectures/OddEquationMain.lean) · [Checks](docs/verification/shared-lean-20261218.md#oddequationmain) · [Proof](results/odd-linear-equations/PROOF.md) · [Author audit](results/odd-linear-equations/AUDIT.md) · [Exact checks](results/odd-linear-equations/check_odd.py) |
 
 ## Commuting graphs of finite matrix rings
 
