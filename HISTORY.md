@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the upper bound in Plagne’s typical order problem
+
+New Lean modules prove the [upper bound](results/grekos-order-growth/FORMALIZATION.md) $`S(h)\le 2h-1`$ for every $`h\ge2`$ and the cyclic group lemma behind the lower construction. The rest of the lower construction remains written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

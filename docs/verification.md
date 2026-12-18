@@ -1022,7 +1022,7 @@ Run `python3 -I -B results/grekos-typical-order/check.py`. It checks finite exam
 
 ## Plagne’s asymptotic typical order problem
 
-Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
+The Lean module [`GrekosOrderGrowth.lean`](../lean/Conjectures/GrekosOrderGrowth.lean) proves the upper bound $`S(h)\le 2h-1`$ and the cyclic group lemma and is part of the `scripts/verify_lean.sh` package gate; the lower construction enters only as a hypothesis. See the [formalization scope](../results/grekos-order-growth/FORMALIZATION.md). Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
 
 ## The logarithmic gap in Fourier dimension
 
