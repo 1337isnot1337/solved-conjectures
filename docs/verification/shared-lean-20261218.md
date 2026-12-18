@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 64 existing entries. A complete check applies to the
+These checks cover 65 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -766,6 +766,22 @@ Checked 71 project modules with source digest `44635b6ac83758e07431bdc02f43e5397
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.CompoundTraceMain --out "$out/CompoundTraceMain" --require CompoundTrace.entry --require CompoundTrace.root_value --require CompoundTrace.estimate --require CompoundTrace.stronger --require CompoundTrace.ordinary --require CompoundTrace.matching --require CompoundTrace.log_totals --require CompoundTrace.log_roots --require CompoundTrace.supporting --require CompoundTrace.cycles --require CompoundTrace.assignment --require CompoundTrace.deterministic --require CompoundTrace.order --require CompoundTrace.query_nn --require CompoundTrace.query_value --require CompoundTrace.bisect_rounds --require CompoundTrace.accurate_answer --require CompoundTrace.answer_nn --require CompoundTrace.guarantee --require CompoundTrace.requests --require CompoundTrace.call_count --require CompoundTrace.duration_range --require CompoundTrace.reduction_bound
+```
+
+## CoverProductMain
+
+**[Chung–Erdős–Graham’s covering product problem](../../results/ceg-covering-extrema/) · Complete** · [Theorem](../../lean/Conjectures/CoverProductMain.lean) · [Record #1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255)
+
+Lean proves both extrema and the tests for equality at all orders n ≥ r ≥ 3, including ties. The additional large-order classification and count remain written.
+
+For a finite vertex set and a family of r-sets without isolates, the [formula](../../lean/Conjectures/CoverProductFormula.lean) lists candidate pairs of cover numbers. [Every listed pair occurs](../../lean/Conjectures/CoverProductAttainment.lean). At n = 15 and r = 8 only a vertex cover number of 7 gives the maximum 21. At n = 16 and r = 9 both 4 and 5 give 20. The [test for equality](../../lean/Conjectures/CoverProductTest.lean) uses the family itself and the retained entries in the list.
+
+The [nine-point exclusion](../../lean/Conjectures/CoverProductNine.lean) reduces the existence of the design to a Boolean formula. Lean [checks the encoding](../../lean/Conjectures/CoverProductNineCheck.lean) and [replays the LRAT proof](../../lean/Conjectures/CoverProductNineReplay.lean). A [separate argument](../../lean/Conjectures/CoverProductEleven.lean) excludes the eleven-point case. The [block checker](../../lean/Conjectures/CoverProductBitsSound.lean) verifies the constructions at orders 7, 11, 13 and 15.
+
+Checked 96 project modules with source digest `7f3da0239e3da9fd9c26fdcacb22150045ab8325b4799778d9b43b3ac72254d8`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.CoverProductMain --out "$out/CoverProductMain" --require CoverProduct.minimum_product --require CoverProduct.attain_minimum --require CoverProduct.bounds --require CoverProduct.interior_exact --require CoverProduct.Bad.critical --require CoverProduct.Blocks.nine --require CoverProduct.Bad.eleven --require CoverProduct.attain_divisible --require CoverProduct.Design.attain --require CoverProduct.attain_special --require CoverProduct.listed --require CoverProduct.attain_maximum --require CoverProduct.maximum_product --require CoverProduct.forbidden_iff --require CoverProduct.extremal_test --require CoverProduct.covering_product --require CoverProduct.examples
 ```
 
 ## RohrbachBrackets

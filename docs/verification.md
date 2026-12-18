@@ -960,7 +960,7 @@ Compile and run both C++20 programs in [the result directory](../results/erdos-8
 
 ## Chung–Erdős–Graham’s covering product problem
 
-Run `python3 results/ceg-covering-extrema/verify.py` with assertions enabled. Only the standard library is required. The [finite checks](../results/ceg-covering-extrema/finite.md) reproduce the boundary table, test the divisibility obstructions, expand four block families and exclude the nine-point case by exhaustive branching. [The general argument](../results/ceg-covering-extrema/) and [structural classification](../results/ceg-covering-extrema/structure.md) are written proofs.
+Run `python3 results/ceg-covering-extrema/verify.py` with assertions enabled. Only the standard library is required. The [finite checks](../results/ceg-covering-extrema/finite.md) reproduce the boundary table, test the divisibility obstructions, expand four block families and exclude the nine-point case by exhaustive branching. [Lean](verification/shared-lean-20261218.md#coverproductmain) verifies both extrema and the equality tests. The additional [structural classification](../results/ceg-covering-extrema/structure.md) remains written.
 
 ## Plagne’s exact-order bound for additive bases
 

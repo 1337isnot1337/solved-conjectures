@@ -368,7 +368,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | Determines both extrema of the product of the vertex and edge cover numbers at every order n ≥ r ≥ 3 without isolates. Gives a test for equality including ties and classifies all maximizers explicitly for n−r+1 ≥ max(74, 2r²). | ⬜ Not formalized | [Proof](results/ceg-covering-extrema/README.md) · [Structure](results/ceg-covering-extrema/structure.md) · [Source and checks](results/ceg-covering-extrema/sources.md) · [Finite verifier](results/ceg-covering-extrema/verify.py) |
+| [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | Determines both extrema of the product of the vertex and edge cover numbers at every order n ≥ r ≥ 3 without isolates. Gives a test for equality including ties and classifies all maximizers explicitly for n−r+1 ≥ max(74, 2r²). | Complete | [Lean theorem](lean/Conjectures/CoverProductMain.lean) · [Scope](docs/verification/shared-lean-20261218.md#coverproductmain) · [Proof](results/ceg-covering-extrema/README.md) · [Structure](results/ceg-covering-extrema/structure.md) · [Source and checks](results/ceg-covering-extrema/sources.md) · [Finite verifier](results/ceg-covering-extrema/verify.py) |
 
 ## Hausdorff dimensions of matrix rings
 
