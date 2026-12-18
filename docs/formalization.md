@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[43 full proofs and 19 partial checks](verification/shared-lean-20261218.md).
+[43 full proofs and 20 partial checks](verification/shared-lean-20261218.md).
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
@@ -86,7 +86,7 @@ Lean proves the pointwise transfer inequality, the dimension threshold, the four
 
 ## Dukes’s revstack interlacing conjecture
 
-Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
+Lean proves the enumeration for all orders from three on and the 125 consecutive strict interlacings from 3→4 through 127→128. The uniform analytic estimate for larger orders remains in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
 
 ## Nathanson’s linear-form Sidon systems
 

@@ -5183,6 +5183,44 @@ modules=(
   Conjectures.GrinshpanAnalytic
   Conjectures.GrinshpanError
   Conjectures.GrinshpanMain
+  Conjectures.DukesRevstackHorner
+  Conjectures.DukesRevstackRows
+  Conjectures.DukesRevstackBrackets
+  Conjectures.DukesRevstackCutCertificate
+  Conjectures.DukesRevstackFiniteRows000To007
+  Conjectures.DukesRevstackFiniteRows008To015
+  Conjectures.DukesRevstackFiniteCuts003To007
+  Conjectures.DukesRevstackFiniteRows016To023
+  Conjectures.DukesRevstackFiniteCuts008To015
+  Conjectures.DukesRevstackFiniteRows024To031
+  Conjectures.DukesRevstackFiniteCuts016To023
+  Conjectures.DukesRevstackFiniteRows032To039
+  Conjectures.DukesRevstackFiniteCuts024To031
+  Conjectures.DukesRevstackFiniteRows040To047
+  Conjectures.DukesRevstackFiniteCuts032To039
+  Conjectures.DukesRevstackFiniteRows048To055
+  Conjectures.DukesRevstackFiniteCuts040To047
+  Conjectures.DukesRevstackFiniteRows056To063
+  Conjectures.DukesRevstackFiniteCuts048To055
+  Conjectures.DukesRevstackFiniteRows064To071
+  Conjectures.DukesRevstackFiniteCuts056To063
+  Conjectures.DukesRevstackFiniteRows072To079
+  Conjectures.DukesRevstackFiniteCuts064To071
+  Conjectures.DukesRevstackFiniteRows080To087
+  Conjectures.DukesRevstackFiniteCuts072To079
+  Conjectures.DukesRevstackFiniteRows088To095
+  Conjectures.DukesRevstackFiniteCuts080To087
+  Conjectures.DukesRevstackFiniteRows096To103
+  Conjectures.DukesRevstackFiniteCuts088To095
+  Conjectures.DukesRevstackFiniteRows104To111
+  Conjectures.DukesRevstackFiniteCuts096To103
+  Conjectures.DukesRevstackFiniteRows112To119
+  Conjectures.DukesRevstackFiniteCuts104To111
+  Conjectures.DukesRevstackFiniteRows120To127
+  Conjectures.DukesRevstackFiniteCuts112To119
+  Conjectures.DukesRevstackFiniteRows128To128
+  Conjectures.DukesRevstackFiniteCuts120To127
+  Conjectures.DukesRevstackFiniteInterlacing
   Conjectures.Erdos866Labels
   Conjectures.Erdos866Extend
   Conjectures.Erdos866Difference

@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 62 existing entries. A complete check applies to the
+These checks cover 63 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,20 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## DukesRevstackFiniteInterlacing
+
+**[Dukes’s revstack interlacing conjecture](../../results/dukes-revstack/) · Partial** · [Source](../../lean/Conjectures/DukesRevstackFiniteInterlacing.lean) · [Record #445](https://github.com/1337isnot1337/solved-conjectures/issues/445#issuecomment-7837575357)
+
+Lean proves the enumeration for all orders from three on and the 125 consecutive strict interlacings from 3→4 through 127→128. The uniform analytic estimate for larger orders remains in the written proof.
+
+The [original finite proof](https://github.com/1337isnot1337/solved-conjectures/commit/a9899dfa9a3cdfdcfaeac0a5d0aa33dd5a193218) was available on research. We checked it in the current package. The theorem `DukesRevstack.finite_interlacing` concludes `literalInterlaces n` for each starting order from 3 to 127. The kernel checks all the rational sign certificates.
+
+Checked 38 project modules with source digest `beaf7571b95722d6761ca8f2a6c010b7c3f154c26dafd0155633fcd991e36314`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.DukesRevstackFiniteInterlacing --out "$out/DukesRevstackFiniteInterlacing" --require DukesRevstack.finite_interlacing
 ```
 
 ## GrinshpanMain

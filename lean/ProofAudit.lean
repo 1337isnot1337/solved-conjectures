@@ -15196,6 +15196,7 @@ run_cmd do
     `Grinshpan.Flow.removed_derivative,
     `Grinshpan.Flow.estimate,
     `Grinshpan.composition_bound,
+    `DukesRevstack.finite_interlacing,
     `E866.structure_theorem,
     `E866.lower,
     `E866.classification,
