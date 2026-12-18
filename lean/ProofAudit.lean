@@ -14978,7 +14978,24 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `GajserMoharNormalCover.card_le_sum_pow,
+    `GajserMoharNormalCover.exists_normalCover_card_eq,
+    `SignedThreeStamp.M_eq_of_not_seven_dvd,
+    `SignedThreeStamp.M_eq_of_seven_dvd,
+    `SignedThreeStamp.extremal_iff_of_not_seven_dvd,
+    `SignedThreeStamp.extremal_iff_of_seven_dvd,
+    `SignedThreeStamp.main_theorem,
+    `CyclicAdditiveSteiner511.blocksE_isCyclicAdditiveSteinerDesign,
+    `CyclicAdditiveSteiner511.exists_cyclic_additive_steiner_511_of_elementary,
+    `CyclicAdditiveSteiner511.exists_cyclic_additive_steiner_511,
+    `PlanarSubtractionGame.win_binomial,
+    `PlanarSubtractionGame.win_line_iff_pow_two,
+    `PlanarSubtractionGame.line_not_eventually_periodic,
+    `PlanarSubtractionGame.losing_set_not_semilinear,
+    `PlanarSubtractionGame.winning_set_not_semilinear,
+    `PlanarSubtractionGame.larsson_saha_yokoo_conjecture57,
+    `PlanarSubtractionGame.gurvich_vyalyi_conjecture2_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

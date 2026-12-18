@@ -2388,3 +2388,7 @@ import Conjectures.FernandesTwoTokenChromatic
 import Conjectures.LiangSlicePeriod
 import Conjectures.BevanTwoCoin
 import Conjectures.LSYFigure17
+import Conjectures.GajserMoharNormalCover
+import Conjectures.SignedThreeStamp
+import Conjectures.CyclicAdditiveSteiner511
+import Conjectures.PlanarSubtractionGame

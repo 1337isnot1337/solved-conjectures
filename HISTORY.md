@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proofs for four written results
+
+New Lean modules check the [cyclic additive (511, 7, 1)-design](results/cyclic-additive-steiner-511/FORMALIZATION.md), the [signed three-stamp range for h ≡ 59 (mod 60)](results/signed-three-stamp-exceptional-class/FORMALIZATION.md) and the [planar subtraction game](results/planar-subtraction-games/FORMALIZATION.md) in full. The [Gajser–Mohar formalization](results/gajser-mohar-polynomial-normal-cover/FORMALIZATION.md) covers both main bounds but not the second, permutation upper bound. All four were written in the repository under the pinned toolchain and use only the standard axioms. The ranked results are unchanged.
+
 ## 16 December 2026 — Andreas Volkmann’s independent disproof and sharper bounds
 
 Volkmann’s [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records counterexamples at ranks 1,831 and 166 on 4 and 5 December, respectively. We [published our rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann released [both manuscripts](https://doi.org/10.5281/zenodo.25151812) on 13 December and [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814) on 15 December. The [small Davenport conjecture](results/extraspecial-davenport/) entry now credits both disproofs and records the sharper range.
