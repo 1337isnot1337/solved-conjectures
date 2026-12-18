@@ -1620,7 +1620,7 @@ Run `python3 -I -O -B results/erdos-1158-affine-boxes/verify.py` to compare all 
 
 ## Letac’s dice conjecture with at most two representations per sum
 
-Run `python3 -I -B results/letac-unfair-dice/check_r2.py`. The [checker](../results/letac-unfair-dice/check_r2.py) tests the arithmetic, sparse path polynomials and recovery of difference triples on small supports. The [proof](../results/letac-unfair-dice/README.md) works for arbitrary finite supports and is independent of those checks. The [audit](../results/letac-unfair-dice/audit.md) records the scope and limitations.
+The Lean module [`LetacUnfairDice.lean`](../lean/Conjectures/LetacUnfairDice.lean) proves the theorem in full generality and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/letac-unfair-dice/FORMALIZATION.md). For an independent finite cross-check, run `python3 -I -B results/letac-unfair-dice/check_r2.py`. The [checker](../results/letac-unfair-dice/check_r2.py) tests the arithmetic, sparse path polynomials and recovery of difference triples on small supports. The [proof](../results/letac-unfair-dice/README.md) works for arbitrary finite supports and is independent of those checks. The [audit](../results/letac-unfair-dice/audit.md) records the scope and limitations.
 
 ## Induced cycles with short factors
 

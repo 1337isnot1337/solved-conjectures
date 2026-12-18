@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of Letac’s dice theorem with two representations
+
+A new Lean module proves the [partial theorem on Letac’s dice conjecture](results/letac-unfair-dice/FORMALIZATION.md) for arbitrary finite integer supports and real probabilities. It uses only the standard axioms. The written proof and its review status are unchanged.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
