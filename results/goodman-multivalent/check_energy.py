@@ -12,24 +12,22 @@ def mass(a, j):
     return comb(2 * a + j - 1, j)
 
 
-def variance(a, j, i):
-    """Variance divided by squared mean for the count of parts equal to i."""
-    total = mass(a, j)
-    first = a * (i + 1) * mass(a - 1, j - i)
-    second = a * (a - 1) * (i + 1) ** 2 * mass(a - 2, j - 2 * i)
-    return F(total * (first + second), first**2) - 1
-
-
 def scalar_test():
+    # The row gives the degree, exclusive upper index and location and value
+    # of the maximum of the corrected comparison (17).
     cases = [
-        (3, 35, F(6894377, 8631360)),
-        (4, 76, F(115, 432)),
-        (5, 95, F(539, 3200)),
-        (6, 114, F(29, 250)),
+        (3, 35, 0, F(95, 96)),
+        (4, 76, 1, F(26813, 26880)),
+        (5, 95, 1, F(259979, 315000)),
+        (6, 114, 1, F(269987, 384912)),
+        (7, 133, 1, F(716803, 1177176)),
+        (8, 152, 1, F(17889, 33280)),
+        (9, 171, 1, F(19309729, 40153320)),
     ]
-    for p, limit, expected in cases:
+    for p, limit, argmax, expected in cases:
         a = p - 1
-        gamma = F(p, 3 * (2 * p - 1))
+        r = 2 * a - 1
+        source = F(5, 2) if p == 3 else F(3 * (2 * p - 1), p)
         h, q = F(1), F(0)
         values = []
         for j in range(limit):
@@ -41,57 +39,33 @@ def scalar_test():
                 for k in range(min(j, 2) + 1)
             )
             assert d * h * (1 - q) == weight
-            multiplier = 2 * e * h / (d + e) ** 2
+            multiplier = 2 * d * e * h / (d + e) ** 2
+            assert multiplier * F(d + e, e) ** 2 == d * h * (F(d, e) - 1)
             next_h = (next_weight + e * h) / (d + 1)
             next_q = e * h / ((d + 1) * next_h)
+            if j == 0 and p in (3, 4):
+                old_cost = F(3 * (2 * p - 1), p * weight) + 2 / (next_q * next_weight)
+                assert multiplier * old_cost == {3: F(23, 16), 4: F(115, 108)}[p]
+            tail = F(j**2, 3 * r * (2 * j + r))
+            zero = F(r, j + 1) if j else F(0)
+            left = F(5, 2) if j == 1 else F(2)
+            right = F(5, 3) if j == 0 else F(2)
+            if j:
+                assert 1 / prev_right + 1 / left == 1
+            prev_right = right
             value = multiplier * (
-                (1 / gamma + 2 * variance(a, j, 0) + 2 * q) / weight
-                + (2 * variance(a, j + 1, 1) + 2 / next_q) / next_weight
+                (source * (1 + tail / 3) + left * q) / weight
+                + (zero + right / next_q) / next_weight
             )
             assert 0 <= value < 1, (p, j, value)
             values.append(value)
             h, q = next_h, next_q
-        assert max(values) == expected
-        print(f"p = {p}, checked {limit} indices, maximum {max(values)}")
+        assert max(values) == values[argmax] == expected
+        print(f"p = {p}, checked {limit} indices, maximum {expected} at {argmax}")
 
 
 def koebe(p, j):
     return F(p * comb(2 * p + j, j), p + j)
-
-
-def compositions(a, j):
-    if a == 1:
-        yield (j,)
-        return
-    for i in range(j + 1):
-        for rest in compositions(a - 1, j - i):
-            yield (i,) + rest
-
-
-def moments():
-    """Check both moment formulas and the change of distinguished slot."""
-    count = 0
-    for a in range(2, 7):
-        for j in range(10):
-            adjusted = []
-            for i in (0, 1):
-                total = first = second = product = 0
-                for parts in compositions(a, j + i):
-                    w = y = 1
-                    for k in parts:
-                        w *= k + 1
-                        y *= 1 - k * 3
-                    n = parts.count(i)
-                    total += w
-                    first += w * n
-                    second += w * n * n
-                    product += w * n * y
-                assert total == mass(a, j + i)
-                assert variance(a, j + i, i) == F(total * second, first**2) - 1
-                adjusted.append(F(product, first))
-                count += 1
-            assert adjusted[1] == -2 * adjusted[0]
-    print(f"Checked {count} count variances and {count // 2} reweightings")
 
 
 # Truncated series operations for a separate formal check of the evolution.
@@ -114,6 +88,38 @@ def times(k, u):
 
 def euler(u):
     return tuple(j * x for j, x in enumerate(u))
+
+
+def shifts():
+    """Test the shift identity and the two squared error bounds on rational series."""
+    count = 0
+    for c in (tuple(F((-1)**j) for j in range(N + 1)),
+              tuple(F(1, j + 1) for j in range(N + 1)),
+              (F(1), F(0), F(4, 3)) + (F(0),) * (N - 2)):
+        assert all(sum(x*x for x in c[:k]) <= k for k in range(1, N + 2))
+        reciprocal = [F(1)]
+        for k in range(1, N + 1):
+            reciprocal.append(-sum(c[i] * reciprocal[k-i] for i in range(1, k + 1)))
+        tail = (F(0), F(0)) + tuple(reciprocal[2:])
+        power = ONE
+        for r in range(1, 16):
+            power = mul(power, c)
+            if r < 3 or r % 2 == 0:
+                continue
+            full = mul(c, power)
+            error = mul(tail, full)
+            mass_r = [comb(r + i, i) for i in range(N + 1)]
+            u = [x / y for x, y in zip(full, mass_r)]
+            assert u[0] == 1 and u[1] == c[1]
+            for j in range(N):
+                b = mass_r[j]
+                v = (power[j+1] - comb(r+j, j+1)*u[j+1]) / b
+                assert u[j+1] - c[1]*u[j] == v - error[j+1]/b
+                assert v*v <= F(r, j+1) * (1 - u[j+1]**2)
+                budget = sum((2*k-1)*tail[k]**2 for k in range(2, j+2))
+                assert (error[j+1]/b)**2 <= F(j**2, 3*r*(2*j+r)) * budget
+                count += 1
+    print(f"Checked {count} square-root shifts")
 
 
 def evolve(f, direction):
@@ -248,9 +254,8 @@ def energy_checks():
     print(f"Checked {count} rational energy identities")
 
 
-
 if __name__ == "__main__":
     scalar_test()
-    moments()
+    shifts()
     formal_checks()
     energy_checks()

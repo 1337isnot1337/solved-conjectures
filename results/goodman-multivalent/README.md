@@ -21,15 +21,14 @@ for all multivalent analytic functions remains open here.
 
 The [all-degree proof](all-degrees.md) uses a generating function for
 the first column of the coefficient problem. A weighted sum of squares
-controls products in its logarithmic expansion. Comparing the counts
-of two small parts in weighted compositions gives the remaining
-single-coefficient bound. The argument uses the quadratic, cubic and
-linear estimates below. It covers the possible exceptions in the
-earlier large-degree theorem.
+controls products in its logarithmic expansion. For a single factor
+the [corrected argument](all-degrees-audit.md#correction-of-18-december-2026)
+uses the area theorem and Robertson's inequality. The proof also uses
+the quadratic, cubic and linear estimates below.
 
 The [audit](all-degrees-audit.md) records the sources, attribution
 and scope. Run `python3 -B check_energy.py` from this directory to
-check all 320 finite comparisons, the count variances, reweighting,
+check all 776 finite comparisons, the square-root calculation,
 and sample identities for the evolution and its adjoint. The
 [verification guide](../../docs/verification.md) lists the full
 set of checks.
@@ -60,8 +59,10 @@ of earlier claims and the exact arithmetic in the
 [deletion](check_deletion.py) and [large-degree](check_degree.py) checks.
 [Open problem and research history](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
-**Lean status:** none. Written proofs with rational checks and author
-review. No independent review or external refereeing.
+The [verification record](all-degrees-audit.md#correction-of-18-december-2026)
+describes the partial Lean checks on the research branch. The analytic
+theorem has a written argument and author review. No independent
+review or external refereeing.
 
 <details>
 <summary>Citing this result</summary>
