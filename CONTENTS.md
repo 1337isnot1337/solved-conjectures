@@ -1136,7 +1136,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
-| [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | Over characteristic zero the weighted row-support condition forces a nonzero squarefree coefficient. This gives the exact minimum of ⌈n/2⌉ + 1 hyperplanes in an essential cover of the Boolean cube and the sharp half-term-rank bound. | Not formalized | [Proof](results/saxton-yu/PROOF.md) · [Sources and audit](results/saxton-yu/AUDIT.md) · [Finite checks](results/saxton-yu/check.py) |
+| [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | Over characteristic zero the weighted row-support condition forces a nonzero squarefree coefficient. This gives the exact minimum of ⌈n/2⌉ + 1 hyperplanes in an essential cover of the Boolean cube and the sharp half-term-rank bound. | Complete | [Lean proof](lean/Conjectures/SaxtonMain.lean) · [Checks](docs/verification/shared-lean-20261218.md#saxtonmain) · [Proof](results/saxton-yu/PROOF.md) · [Sources and audit](results/saxton-yu/AUDIT.md) · [Finite checks](results/saxton-yu/check.py) |
 
 ## Permanent minima
 

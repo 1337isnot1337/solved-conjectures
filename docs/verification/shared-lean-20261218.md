@@ -1,6 +1,6 @@
 # Shared Lean verification of existing results
 
-These checks cover 58 existing entries. A complete check applies to the
+These checks cover 59 existing entries. A complete check applies to the
 stated result. For a partial mathematical result such as the Ramsey gap
 bound, the broader question can remain open. A partial check names the
 additional parts of the published work that still need formal proofs.
@@ -716,6 +716,24 @@ Checked 6 project modules with source digest `a110c0ab8a6904aa57866823b36c068fa2
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.EventualComplementLimit --out "$out/EventualComplementLimit" --require EventualComplement.interior --require EventualComplement.bounded_excess --require EventualComplement.question_5_1 --per-module-replay
+```
+
+## SaxtonMain
+
+**[Saxton–Yu’s permanent conjecture](../../results/saxton-yu/) · Complete** · [Source](../../lean/Conjectures/SaxtonMain.lean) · [Record #1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
+
+The weighted squarefree coefficient, nonzero permanent and exact essential-cover bound hold over every field of characteristic zero. Lean also proves the block and doubling results and the sharp term-rank bound.
+
+[Saxton.matrix](../../lean/Conjectures/SaxtonMain.lean) selects distinct columns and computes the permanent of the submatrix with all rows retained. The [row-power theorem](../../lean/Conjectures/SaxtonSquarefree.lean) identifies the squarefree coefficient with a column coefficient multiplied by a product of factorials. [Saxton.quotient](../../lean/Conjectures/SaxtonQuotient.lean) states nonvanishing modulo the squares of the variables.
+
+The proof works directly in the given field. After the [tight-set reduction](../../lean/Conjectures/SaxtonInduction.lean), the [support inequalities](../../lean/Conjectures/SaxtonMatrixOrder.lean) control the order of a polynomial differential form at each span of column and coordinate vectors. A [deletion and restriction argument](../../lean/Conjectures/SaxtonHorizontal.lean) and [contraction](../../lean/Conjectures/SaxtonCartan.lean) give a [decomposition](../../lean/Conjectures/SaxtonLogarithmic.lean) into selected products and an exact form. One [coefficient](../../lean/Conjectures/SaxtonPeriod.lean) equals one on the starting form and zero on the exact term. If all the proposed column coefficients vanished, [every selected product](../../lean/Conjectures/SaxtonSelected.lean) would contribute zero. This contradiction proves [weighted selection](../../lean/Conjectures/SaxtonExistence.lean). The analytic and geometric lemmas used in the written proof are outside the formal argument.
+
+The [block and doubling theorems](../../lean/Conjectures/SaxtonBlocks.lean) use matchings of nonzero entries. [Shader’s bound](../../lean/Conjectures/SaxtonRank.lean) applies to each matching, including a maximum one. [Two-by-two sign blocks](../../lean/Conjectures/SaxtonOptimal.lean) attain equality. The [cover bound](../../lean/Conjectures/SaxtonCover.lean) uses the permanent theorem on the remaining coordinates after fixing a subfamily. The [Linial–Radhakrishnan construction](../../lean/Conjectures/SaxtonConstruction.lean) gives equality in every positive dimension.
+
+Checked 103 project modules with source digest `223f736b15a27a93e34824ff693a3a524de313b5c46ac77103cb2ba759c868c8`.
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.SaxtonMain --out "$out/SaxtonMain" --require Saxton.Log.logarithmic --require Saxton.Log.selection --require Saxton.squarefree_eq --require Saxton.squarefree --require Saxton.quotient --require Saxton.permanent --require Saxton.matrix --require Saxton.two_blocks --require Saxton.doubled --require Saxton.half --require Saxton.Sharp.optimal --require Saxton.essential_lower --require Saxton.Sharp.upper
 ```
 
 ## CostelloMain
