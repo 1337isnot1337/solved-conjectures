@@ -1,4 +1,4 @@
-import Conjectures.GrinshpanRecursion
+import Conjectures.GrinshpanScalarRecursion
 import Conjectures.GrinshpanUniversal
 
 namespace Grinshpan.Scalar
