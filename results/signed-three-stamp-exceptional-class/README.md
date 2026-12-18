@@ -4,4 +4,4 @@
 
 [NHLOCAL](https://github.com/NHLOCAL) contributed the theorem, its proof and a Lean 4.19 formalization, developed with OpenAI ChatGPT (GPT-6.2). The repository wrote its own exposition and checker. The review for this publication was done by a repository agent; there has been no independent human review. [Contributor’s submission](https://github.com/1337isnot1337/solved-conjectures/issues/997) · [Sources, prior partial results and provenance](AUDIT.md) · [Checker](check_signed_stamps.py)
 
-**Lean status:** full. The repository’s [Lean module](../../lean/Conjectures/SignedThreeStamp.lean) proves the value of $M(60k-1)$ for every $k\ge 1$ and every extremal set. It was written independently of the contributor’s Lean 4.19.0 development, which was not replayed. [Formalization scope](FORMALIZATION.md).
+**Lean status:** none in the repository. The contributor’s Lean 4.19.0 development was not replayed here.

@@ -4,4 +4,4 @@ A player faces two heaps and fifteen allowed subtractions. On one positive ratio
 
 [NHLOCAL](https://github.com/NHLOCAL) contributed the construction and proof with assistance from OpenAI ChatGPT (GPT-6.2). The repository wrote an independent exposition and checker and recorded a separate mathematical review. The contributor’s archive reports a successful Lean 4.19 verification. The repository has verified the written proof and finite arithmetic. [Contributor’s submission](https://github.com/1337isnot1337/solved-conjectures/issues/997) · [Source audit and formalization provenance](AUDIT.md) · [Independent review](REVIEW.md) · [Executable checks](check_planar_game.py) · [Focused tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1027)
 
-**Lean status:** full. The [Lean module](../../lean/Conjectures/PlanarSubtractionGame.lean) proves the binomial parity law, the nonperiodic line and the nonsemilinear winning and losing sets. [Formalization scope](FORMALIZATION.md).
+**Lean status:** none in the repository’s audited package.

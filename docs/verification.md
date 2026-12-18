@@ -770,13 +770,9 @@ Run `python3 -I -B results/imark-grundy-three-gap/check_imark_gap.py` from the r
 
 Run `python3 -I -B results/cyclic-additive-steiner-511/check_steiner_511.py` from the repository root. It uses only the standard library and runs in under a second. It builds the 6,205 blocks from the twelve base blocks and the 73 cosets of the subgroup of order 7, then checks the difference family, that every block sums to zero, that each of the 130,305 pairs of points lies in exactly one block, and that multiplication by a primitive element and squaring preserve the blocks. [Proof](../results/cyclic-additive-steiner-511/PROOF.md) · [Audit](../results/cyclic-additive-steiner-511/AUDIT.md)
 
-The Lean module [`CyclicAdditiveSteiner511.lean`](../lean/Conjectures/CyclicAdditiveSteiner511.lean) proves the design property and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cyclic-additive-steiner-511/FORMALIZATION.md).
-
 ## van Doorn–Monticone–Nathanson’s signed three-stamp problem, h ≡ 59 (mod 60)
 
 Run `python3 -I -B results/signed-three-stamp-exceptional-class/check_signed_stamps.py` from the repository root. It uses only the standard library and runs in about a second. It compares the interval criterion with direct sumsets on 5,236 small triples, recomputes the maximum range and every extremal set for h = 60k − 1 (k = 1, …, 14 by full search, and k = 22, 77 and 154 by a band search), and confirms the extremal sets for h = 59, 419 and 839 from their sumsets. The theorem for every k is the [written proof](../results/signed-three-stamp-exceptional-class/PROOF.md). [Audit](../results/signed-three-stamp-exceptional-class/AUDIT.md)
-
-The Lean module [`SignedThreeStamp.lean`](../lean/Conjectures/SignedThreeStamp.lean) proves the value and every extremal set and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/signed-three-stamp-exceptional-class/FORMALIZATION.md).
 
 ## Larsson–Saha–Yokoo’s Figure 17 question
 
@@ -2084,8 +2080,6 @@ It checks over two million tree-cover intersections and all rectangle
 partitions of the specified small matrices. These checks are supplementary
 to the written general proof.
 
-The Lean module [`GajserMoharNormalCover.lean`](../lean/Conjectures/GajserMoharNormalCover.lean) proves both main bounds, but not the permutation bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gajser-mohar-polynomial-normal-cover/FORMALIZATION.md).
-
 ## Even orders in the Erdős–Herzog–Piranian distance product problem
 
 Run both commands from the repository root with assertions enabled.
@@ -2128,7 +2122,7 @@ Run `python3 results/jeffries-hypertournaments/verify.py` with Python 3.12. The 
 
 ## Finite planar subtraction games
 
-Run `python3 results/planar-subtraction-games/check_planar_game.py` to verify the complete residue table and compare direct legal play on 397,440 positions with the binomial formula. The [proof](../results/planar-subtraction-games/PROOF.md) and [independent review](../results/planar-subtraction-games/REVIEW.md) cover the nonperiodic rational line and both nonsemilinearity conclusions. The contributor’s external Lean build is described in the [source receipt](../results/planar-subtraction-games/AUDIT.md). The repository’s Lean module [`PlanarSubtractionGame.lean`](../lean/Conjectures/PlanarSubtractionGame.lean) proves the binomial law and both conclusions and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/planar-subtraction-games/FORMALIZATION.md).
+Run `python3 results/planar-subtraction-games/check_planar_game.py` to verify the complete residue table and compare direct legal play on 397,440 positions with the binomial formula. The [proof](../results/planar-subtraction-games/PROOF.md) and [independent review](../results/planar-subtraction-games/REVIEW.md) cover the nonperiodic rational line and both nonsemilinearity conclusions. The contributor’s external Lean build is described in the [source receipt](../results/planar-subtraction-games/AUDIT.md).
 
 ## Cameron–Clow path-perfectness with a forbidden path and three isolates
 

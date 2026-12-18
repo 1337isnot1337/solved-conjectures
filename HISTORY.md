@@ -1,9 +1,5 @@
 # History
 
-## 18 December 2026 — Lean proofs for four written results
-
-New Lean modules check the [cyclic additive (511, 7, 1)-design](results/cyclic-additive-steiner-511/FORMALIZATION.md), the [signed three-stamp range for h ≡ 59 (mod 60)](results/signed-three-stamp-exceptional-class/FORMALIZATION.md) and the [planar subtraction game](results/planar-subtraction-games/FORMALIZATION.md) in full. The [Gajser–Mohar formalization](results/gajser-mohar-polynomial-normal-cover/FORMALIZATION.md) covers both main bounds but not the second, permutation upper bound. All four were written in the repository under the pinned toolchain and use only the standard axioms. The ranked results are unchanged.
-
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
