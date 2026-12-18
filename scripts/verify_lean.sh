@@ -4178,6 +4178,18 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.DaviesKangOccupancy.Scalar
+  Conjectures.DaviesKangOccupancy.Basic
+  Conjectures.DaviesKangOccupancy.Perturb
+  Conjectures.DaviesKangOccupancy.Variance
+  Conjectures.DaviesKangOccupancy.SqFKG
+  Conjectures.DaviesKangOccupancy.SqLocal
+  Conjectures.DaviesKangOccupancy.SqEntropy
+  Conjectures.DaviesKangOccupancy.SqGraph
+  Conjectures.DaviesKangOccupancy.Squares
+  Conjectures.DaviesKangOccupancy.Extremal
+  Conjectures.DaviesKangOccupancy.Final
+  Conjectures.DaviesKangOccupancy
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
