@@ -15102,7 +15102,11 @@ run_cmd do
     `Erdos1188CoveringSystems.main_theorem,
     `Erdos1188CoveringSystems.smoothPartBound,
     `Erdos1188CoveringSystems.mertens_tail_proved,
-    `Erdos1188CoveringSystems.isMinimal_iff_deletion]
+    `Erdos1188CoveringSystems.isMinimal_iff_deletion,
+    `InverseAPNSwitching.inverse_switch_isAPN_iff,
+    `InverseAPNSwitching.inverse_switch_card,
+    `InverseAPNSwitching.inverse_switch_finrank,
+    `InverseAPNSwitching.inverse_switch_EA]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

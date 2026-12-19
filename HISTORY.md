@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the classification of APN switches of inversion
+
+A new Lean module proves [Theorem 1](results/inverse-apn-switching/FORMALIZATION.md) for every odd $`n\ge3`$: the narrow APN switches of inversion form a $`2n`$-dimensional space of explicit trace functions, and each is EA equivalent to inversion. The graph-symmetry invariant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the lower bounds for minimal covering systems
 
 New Lean modules prove the [new lower bounds](results/erdos-1188-covering-systems/FORMALIZATION.md) $`k(x)\ge(1-\log2-o(1))x`$ and $`\log F(x)\ge(1-\log2-o(1))x\log x`$ for minimal covering systems with distinct moduli, with no hypotheses. Both limits follow from Martins’s published upper bounds, which enter as an explicit hypothesis, so the entry’s Lean status is partial. They use only the standard axioms.

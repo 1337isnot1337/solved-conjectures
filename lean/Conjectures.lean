@@ -2410,3 +2410,4 @@ import Conjectures.RosaSkolemPivots
 import Conjectures.LinearChordFraction
 import Conjectures.GeLeEssentialComponents
 import Conjectures.Erdos1188CoveringSystems
+import Conjectures.InverseAPNSwitching
