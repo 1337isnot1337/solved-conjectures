@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of rank obstructions for the Erdős box problem
+
+A new Lean module proves the [four-part rank obstruction](results/erdos-1158-affine-boxes/FORMALIZATION.md) for $`d\ge8`$ over every finite field and for $`d\ge6`$ over fields of odd order, and the odd-characteristic three-part theorem. Even fields with $`d\in\{6,7\}`$ and the even-characteristic classification remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the square-factor bound for induced cycles
 
 A new Lean module proves the [square-factor case](results/induced-cycles-short-factors/FORMALIZATION.md) of the induced-cycles theorem for every finite simple cubic graph, together with equality and connectivity for the joined examples on $`12t`$ vertices. The mixed theorem with triangles remains written, so the entry’s Lean status is partial. It uses only the standard axioms.

@@ -2,7 +2,7 @@
 
 [Affine obstruction](README.md) · [Classification](classification.md) · [Sources](sources.md) · [Verifier](verify.py)
 
-These are author checks. There is no independent review or Lean verification of the new results.
+These are author checks. There is no independent review of the new results. Part of them is Lean-verified; see the [formalization scope](FORMALIZATION.md).
 
 ## Proof audit
 

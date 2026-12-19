@@ -2401,3 +2401,4 @@ import Conjectures.DaviesKangOccupancy
 import Conjectures.MisereDominationGame
 import Conjectures.QuantumSchrijver
 import Conjectures.InducedCyclesShortFactors
+import Conjectures.Erdos1158AffineBoxes
