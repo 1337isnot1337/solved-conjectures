@@ -32,7 +32,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ⬜ | **10.** [Erdős–Graham’s two-set permutation problem](results/erdos-197-two-set-permutations/) | ⬜ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ⬜ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ |
 | **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ⬜ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ⬜ |
-| **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ⬜ |
+| **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | 🟡 |
 | **10.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **10.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ⬜ |
 | **10.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ⬜ | **10.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ |
 | **10.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ⬜ | **10.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ⬜ |

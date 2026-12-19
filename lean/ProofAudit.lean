@@ -15183,7 +15183,10 @@ run_cmd do
     `KohonenExtremalSymmetry.extremizer_not_symmetric,
     `GreenRuzsaPrimeSumsets.green_ruzsa_sumset_lower_bound,
     `GreenRuzsaPrimeSumsets.green_ruzsa_prediction_false,
-    `GreenRuzsaPrimeSumsets.SS_bound_finite]
+    `GreenRuzsaPrimeSumsets.SS_bound_finite,
+    `PackingBoundedCodegree.theorem2,
+    `PackingBoundedCodegree.packs_of_pairCodegree_explicit,
+    `PackingBoundedCodegree.packs_of_two_mul_lt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

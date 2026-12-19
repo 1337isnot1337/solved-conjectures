@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the pair-codegree packing bound
+
+A new Lean module proves the [pair-codegree bound](results/packing-bounded-codegree/FORMALIZATION.md) of the bounded-codegree packing entry: two $`n`$-vertex graphs with maximum degrees $`D,d`$ pack when every two vertices of the first share at most $`t`$ neighbours and $`n\ge D+30000\,t\,d^2`$. The logarithmic bound under triple codegrees remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the prime sumset lower bound
 
 A new Lean module proves the [sumset lower bound](results/green-ruzsa-prime-sumsets/FORMALIZATION.md) that disproves Green and Ruzsa’s prediction: for all large primes $`p`$ there are at least $`c\,p^{2+\alpha}(\log p)^{-2}2^{p/3}`$ distinct sumsets in $`\mathbb Z_p`$, with $`\alpha\gt1/3`$. The difference companion remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
