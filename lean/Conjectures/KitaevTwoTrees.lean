@@ -53,10 +53,10 @@ def EvenCovered (D : SemiTransitive G) (R : Finset V) : Prop :=
 
 namespace TwoTrees
 
-private def Routes (G : SimpleGraph V) (F : Costs V) (A P : Finset V) (g : V → ℤ) :=
+def Routes (G : SimpleGraph V) (F : Costs V) (A P : Finset V) (g : V → ℤ) :=
   ∀ x ∈ A, ∀ y ∈ A, Route G F P x y (g x - g y)
 
-private theorem glue {L W : Finset V} (hd : Disjoint P Q) (lp : L ⊆ P) (wq : W ⊆ Q)
+theorem glue {L W : Finset V} (hd : Disjoint P Q) (lp : L ⊆ P) (wq : W ⊆ Q)
     (first : ∃ f, MatchingOn G (P \ L) f) (last : ∃ f, MatchingOn G (Q \ W) f) :
     ∃ f, MatchingOn G ((P ∪ Q) \ (L ∪ W)) f := by
   have eq : (P ∪ Q) \ (L ∪ W) = (P \ L) ∪ (Q \ W) := by
@@ -68,7 +68,7 @@ private theorem glue {L W : Finset V} (hd : Disjoint P Q) (lp : L ⊆ P) (wq : W
   rw [eq]
   exact MatchingOn.join (hd.mono sdiff_subset sdiff_subset) first last
 
-private theorem singleton_rest (paths : Routes G D.costs A P g) (hx : x ∈ A) :
+theorem singleton_rest (paths : Routes G D.costs A P g) (hx : x ∈ A) :
     ∃ f, MatchingOn G (P \ {x}) f := by
   obtain ⟨vs,_,_,_,_,hx',_,_,_,rest⟩ := paths x hx x hx
   simpa only [hx' rfl,List.toFinset_cons,List.toFinset_nil,LawfulSingleton.insert_empty_eq] using rest
@@ -97,7 +97,7 @@ private theorem with_single (hd : Disjoint P Q) (good : Covered G D.costs P)
 
 /-- If no path closes cheaply, these particular route potentials
 satisfy the admissibility identity. -/
-private theorem internal (paths : Routes G D.costs A P g)
+theorem internal (paths : Routes G D.costs A P g)
     (ind : ∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) (bad : ¬Covered G D.costs P) :
     ∀ x ∈ A, ∀ y ∈ A, x ≠ y → (D.costs.c y x : ℤ) = 1 + g x - g y := by
   have high (x) (hx : x ∈ A) (y) (hy : y ∈ A) (ne : x ≠ y) :
@@ -153,17 +153,17 @@ private theorem join_paths {u v : V} (hd : Disjoint P Q)
   have := price' x
   omega
 
-private theorem incompatible (D : SemiTransitive G)
+/-- The two adjusted crossing costs can be made to sum to at most
+one, unless the two components share a potential function. -/
+theorem cross_pair (D : SemiTransitive G)
     (one : Routes G D.costs A P g) (two : Routes G D.costs C Q h)
     (ap : A ⊆ P) (cq : C ⊆ Q) (hd : Disjoint P Q)
     (ar : r ∈ A) (cs : s ∈ C)
     (ind : ∀ x ∈ A ∪ C, ∀ y ∈ A ∪ C, ¬G.Adj x y)
-    (fail : ¬Admissible D.costs (A ∪ C)) : EvenCovered D (P ∪ Q) := by
-  by_cases first : Covered G D.costs P
-  · exact with_single hd first (cq cs) (singleton_rest two cs)
-  by_cases last : Covered G D.costs Q
-  · rw [union_comm]
-    exact with_single hd.symm last (ap ar) (singleton_rest one ar)
+    (fail : ¬Admissible D.costs (A ∪ C))
+    (first : ¬Covered G D.costs P) (last : ¬Covered G D.costs Q) :
+    ∃ x ∈ A, ∃ y ∈ C, ∃ u ∈ A, ∃ v ∈ C,
+      (D.costs.c v u : ℤ) + h v - g u + ((D.costs.c x y : ℤ) + g x - h y) ≤ 1 := by
   have left := internal one (fun x hx y hy => ind x (mem_union_left _ hx) y (mem_union_left _ hy)) first
   have right := internal two (fun x hx y hy => ind x (mem_union_right _ hx) y (mem_union_right _ hy)) last
   have ac := hd.mono ap cq
@@ -175,12 +175,12 @@ private theorem incompatible (D : SemiTransitive G)
   let cross (x y : V) := (D.costs.c y x : ℤ) + h y - g x
   by_contra bad
   -- A strict comparison gives a pair of crossing steps. Thus, in the
-  -- absence of a balanced tour, the adjusted costs must all agree.
+  -- absence of such a pair, the adjusted costs must all agree.
   have compare (x) (hx : x ∈ A) (y) (hy : y ∈ C) (u) (hu : u ∈ A) (v) (hv : v ∈ C) :
       cross x y ≤ cross u v := by
     by_contra! lower
     apply bad
-    refine join_paths (g := g) (h := h) hd (one _ hx _ hu) (two _ hv _ hy) ?_
+    refine ⟨x,hx,y,hy,u,hu,v,hv,?_⟩
     have := pair x hx y hy
     unfold cross at lower
     omega
@@ -207,6 +207,21 @@ private theorem incompatible (D : SemiTransitive G)
   rw [onC _ cx,onC _ cy]
   have := right _ cx _ cy ne
   omega
+
+private theorem incompatible (D : SemiTransitive G)
+    (one : Routes G D.costs A P g) (two : Routes G D.costs C Q h)
+    (ap : A ⊆ P) (cq : C ⊆ Q) (hd : Disjoint P Q)
+    (ar : r ∈ A) (cs : s ∈ C)
+    (ind : ∀ x ∈ A ∪ C, ∀ y ∈ A ∪ C, ¬G.Adj x y)
+    (fail : ¬Admissible D.costs (A ∪ C)) : EvenCovered D (P ∪ Q) := by
+  by_cases first : Covered G D.costs P
+  · exact with_single hd first (cq cs) (singleton_rest two cs)
+  by_cases last : Covered G D.costs Q
+  · rw [union_comm]
+    exact with_single hd.symm last (ap ar) (singleton_rest one ar)
+  obtain ⟨x,hx,y,hy,u,hu,v,hv,cheap⟩ :=
+    cross_pair D one two ap cq hd ar cs ind fail first last
+  exact join_paths (g := g) (h := h) hd (one _ hx _ hu) (two _ hv _ hy) cheap
 
 end TwoTrees
 
