@@ -731,7 +731,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | A single sequence avoiding consecutive sums has reciprocal sum of order $`(\log\log x)^2`$ at every sufficiently large cutoff. This disproves the suggestion after (20) in 1992. Both density questions in Erdős 839 remain open. | ⬜ Not formalized | [Proof](results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) · [Sources and checks](results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md) |
+| [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | A single sequence avoiding consecutive sums has reciprocal sum of order $`(\log\log x)^2`$ at every sufficiently large cutoff. This disproves the suggestion after (20) in 1992. Both density questions in Erdős 839 remain open. | Partial | [Proof](results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) · [Sources and checks](results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md) · [Lean scope](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) |
 
 ## Denominators of harmonic numbers
 
