@@ -15125,7 +15125,10 @@ run_cmd do
     `Erdos1075UniformityFour.cycle_gain,
     `CernyTwoPositions.cerny_swaps_three_cycles,
     `CernyTwoPositions.two_positions,
-    `CernyTwoPositions.path_two_positions_sharp_iff]
+    `CernyTwoPositions.path_two_positions_sharp_iff,
+    `AFKKRandomInducedSubgraphs.main_theorem,
+    `AFKKRandomInducedSubgraphs.not_AFKKConjecture29,
+    `AFKKRandomInducedSubgraphs.padded_graphs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

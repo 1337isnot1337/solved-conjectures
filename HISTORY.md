@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the random independent-set counterexample
+
+A new Lean module proves the [construction](results/afkk-random-induced-subgraphs/FORMALIZATION.md): for every $`0\lt p\le1`$, graphs with independence ratio at least $`p/4096`$ keep their independence number under $`p`$-random vertex retention with probability tending to one, which disproves Conjecture 2.9 of Alon, Friedgut, Kalai and Kindler. Conjectures 2.8 and 5.1 remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Černý’s bound for swaps and directed three-cycles
 
 A new Lean module proves the [partial theorem](results/cerny-two-positions/FORMALIZATION.md): when swaps and directed three-cycles have connected supports, any singular letter yields a reset word of length at most $`(n-1)^2`$. The two-position routing theorem is proved as well. The entry’s Lean status becomes complete. The module uses only the standard axioms.

@@ -2417,3 +2417,4 @@ import Conjectures.DallaraDumitrescuCubeCovering
 import Conjectures.TuranAugmentedPentagon
 import Conjectures.Erdos1075UniformityFour
 import Conjectures.CernyTwoPositions
+import Conjectures.AFKKRandomInducedSubgraphs
