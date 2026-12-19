@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the upper bound for Grekos’s typical order
+
+A new Lean module proves the [upper bound](results/grekos-typical-order/FORMALIZATION.md) $`S(3)\le 5`$: at most two single deletions destroy order five in any basis of order at most three. The lower construction remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the triangle-free independence ratio bound
 
 A new Lean module proves the [linear bound](results/triangle-free-independence-ratio/FORMALIZATION.md) $`289m\lt n+208a`$ for triangle-free graphs and its four-thirds corollary at independence density at least $`4/35`$. The published Radziszowski–Kreher edge bound is an explicit hypothesis; every other step is proved. It uses only the standard axioms.

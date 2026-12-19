@@ -2396,3 +2396,4 @@ import Conjectures.PlateauedFourierRank
 import Conjectures.Erdos263Dyadic
 import Conjectures.CaccettaHaggkvistPartial
 import Conjectures.TriangleFreeIndependenceRatio
+import Conjectures.GrekosTypicalOrder

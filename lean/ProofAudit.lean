@@ -15013,7 +15013,13 @@ run_cmd do
     `CaccettaHaggkvistPartial.caccetta_haggkvist_minOutdeg_extension,
     `TriangleFreeIndependenceRatio.linear_bound_of_radziszowskiKreher,
     `TriangleFreeIndependenceRatio.linear_bound_nat_of_radziszowskiKreher,
-    `TriangleFreeIndependenceRatio.four_thirds_of_density_of_radziszowskiKreher]
+    `TriangleFreeIndependenceRatio.four_thirds_of_density_of_radziszowskiKreher,
+    `GrekosTypicalOrder.at_most_two_bad,
+    `GrekosTypicalOrder.bad_ncard_le_two,
+    `GrekosTypicalOrder.typicalOrder_le_five,
+    `GrekosTypicalOrder.S_three_le_five,
+    `GrekosTypicalOrder.typicalOrder_eq_five_of_lowerBoundBasis,
+    `GrekosTypicalOrder.S_three_eq_five_of_lowerBoundBasis]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

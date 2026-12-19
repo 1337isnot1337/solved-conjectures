@@ -1018,7 +1018,7 @@ The first checks the approximation of boxes, convexity and weighted matching est
 
 ## Grekos’s typical order problem
 
-Run `python3 -I -B results/grekos-typical-order/check.py`. It checks finite examples of the auxiliary construction at moduli 7, 11, 13 and 25, including repeated terms, the marked pair condition and replacement sums. The [upper bound](../results/grekos-typical-order/upper.md) and [lower construction](../results/grekos-typical-order/lower.md) are written arguments independent of these tests. See [sources and review](../results/grekos-typical-order/REVIEW.md) for the tested cases and proof checks. Self-review only, with no Lean formalization.
+The Lean module [`GrekosTypicalOrder.lean`](../lean/Conjectures/GrekosTypicalOrder.lean) proves the upper bound $`S(3)\le 5`$ and is part of the `scripts/verify_lean.sh` package gate; the lower construction enters only as a hypothesis. See the [formalization scope](../results/grekos-typical-order/FORMALIZATION.md). Run `python3 -I -B results/grekos-typical-order/check.py`. It checks finite examples of the auxiliary construction at moduli 7, 11, 13 and 25, including repeated terms, the marked pair condition and replacement sums. The [upper bound](../results/grekos-typical-order/upper.md) and [lower construction](../results/grekos-typical-order/lower.md) are written arguments independent of these tests. See [sources and review](../results/grekos-typical-order/REVIEW.md) for the tested cases and proof checks. Self-review only, with no Lean formalization.
 
 ## Plagne’s asymptotic typical order problem
 
