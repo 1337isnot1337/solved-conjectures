@@ -18,7 +18,7 @@ The [weighted estimate](../results/trifference/) has a [written review](../resul
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
-The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. No Lean formalization.
+The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. The [Lean formalization](../results/cerny-two-positions/FORMALIZATION.md) is complete.
 
 ## Sample compression and fractional Helly order
 
@@ -742,6 +742,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Dall’Ara–Dumitrescu’s higher-dimensional cube covering question | Complete | `DallaraDumitrescuCubeCovering.F_le` proves $`F(Q^d)\le2^{-d}-\frac1{1088}(2/7)^{d-2}`$ for every $`d\ge3`$, where $`F`$ is the infimum over finite families of axis-parallel closed cubes of the largest disjoint union volume divided by the union volume. `F_lt` gives the strict inequality $`F(Q^d)\lt2^{-d}`$. The planar gadget, the lifted families and the limit are all proved. [Scope](../results/dallara-dumitrescu-cube-covering/FORMALIZATION.md) |
 | Pikhurko–Yang–Zhu’s augmented pentagon problem | Partial | `TuranAugmentedPentagon.main_theorem` proves that for all $`n\ge r\ge2`$ there is an $`r`$-uniform hypergraph on $`n`$ vertices with at least $`\binom nr/(728r)`$ edges in which every link of an $`(r-2)`$-set is bipartite, so it contains no augmentation of any non-bipartite graph. The passage to the Turán density limit and the cited upper bound $`1/r`$ are not formalized. [Scope](../results/turan-augmented-pentagon/FORMALIZATION.md) |
 | Erdős’s jump conjecture for 4-graphs | Complete | `Erdos1075UniformityFour.not_isJump_three_thirtyseconds` proves that $`3/32`$ is not a jump for 4-uniform hypergraphs, with `IsJump` the Erdős–Frankl–Rödl definition. `main_theorem` gives the construction: for every $`\gamma\gt4^{-4}`$ there is $`\varepsilon\gt0`$ such that all large $`N`$ admit a 4-graph with at least $`(1+\varepsilon)(N/4)^4`$ edges in which every nonempty $`m`$-set spans fewer than $`\gamma m^4`$ edges. The Lagrangian bounds, the cycle gain and the blow-up are all proved. The classical fact that smaller thresholds are jumps is not formalized. [Scope](../results/erdos-1075-uniformity-four/FORMALIZATION.md) |
+| Černý’s conjecture for swaps and directed three-cycles (partial) | Complete | `CernyTwoPositions.cerny_swaps_three_cycles` proves that if a set of letters on $`n`$ states contains swaps and directed three-cycles with connected supports and also a singular letter, then some reset word has length at most $`(n-1)^2`$. `two_positions` proves the routing theorem: with at least two occupied positions and $`r`$ holes, any two positions can be filled in at most $`2r`$ moves, and `path_two_positions_sharp_iff` shows this is sharp on the path. [Scope](../results/cerny-two-positions/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

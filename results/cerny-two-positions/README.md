@@ -18,6 +18,6 @@ Choose a pair that the nonbijective letter identifies. Each time we fill these t
 
 ## Verification and credit
 
-**Lean status:** none. The [written proof](TWO-POSITIONS.md) has a [second AI worker’s review](ROUTING-AUDIT.md) and an independent [finite check](check_two_positions.py) through five states. No external refereeing. The computation checks examples and is unnecessary for the proof.
+**Lean status:** full. [`CernyTwoPositions.lean`](../../lean/Conjectures/CernyTwoPositions.lean) proves the reset bound $`(n-1)^2`$ and the two-position theorem for every $`n`$, using only the standard axioms. See the [formalization scope](FORMALIZATION.md). The [written proof](TWO-POSITIONS.md) has a [second AI worker’s review](ROUTING-AUDIT.md) and an independent [finite check](check_two_positions.py) through five states. No external refereeing. The computation checks examples and is unnecessary for the proof.
 
 OpenAI Codex developed the [original argument](https://github.com/1337isnot1337/solved-conjectures/commit/39c936d3f7ac3a449428b835dbf7a37a2fe3b9e9) and [reviewed version](https://github.com/1337isnot1337/solved-conjectures/commit/6f84fa769e4a0a6b799ddf4ab6e12012f490d766) for Cinna Davis’s project. If you use the result, please credit the authors and cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](TWO-POSITIONS.md).

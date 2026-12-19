@@ -3580,7 +3580,7 @@ Run `python3 results/shallit-divisibility/check_regular_divisors.py` with assert
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
-Run `python3 -I -B results/cerny-two-positions/check_two_positions.py`. The [checker](../results/cerny-two-positions/check_two_positions.py) searches forward from every occupied set of size at least two for each minimal connected family on two through five labeled states. It checks 275,985 set and target choices, and verifies equality on path examples. The [proof](../results/cerny-two-positions/TWO-POSITIONS.md) is independent of this calculation.
+The Lean module [`CernyTwoPositions.lean`](../lean/Conjectures/CernyTwoPositions.lean) proves the reset bound and the two-position theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cerny-two-positions/FORMALIZATION.md). Run `python3 -I -B results/cerny-two-positions/check_two_positions.py`. The [checker](../results/cerny-two-positions/check_two_positions.py) searches forward from every occupied set of size at least two for each minimal connected family on two through five labeled states. It checks 275,985 set and target choices, and verifies equality on path examples. The [proof](../results/cerny-two-positions/TWO-POSITIONS.md) is independent of this calculation.
 
 ## The binomial equation conjecture of Deng, Tidor and Zhao
 
