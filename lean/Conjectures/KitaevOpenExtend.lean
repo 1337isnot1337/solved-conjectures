@@ -31,7 +31,7 @@ private theorem initial (hw : w ∈ S) (hd : ∀ x ∈ xs, x ∉ S) :
 
 variable [DecidableEq V]
 
-private theorem fill_vertices (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 ↔ G.Adj x y))
+theorem fill_vertices (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 ↔ G.Adj x y))
     (sub : R ⊆ S) (fresh : ∀ x ∈ R, x ∉ xs) (un : xs.Nodup)
     {r : ℕ} (hr : 1 ≤ r) (cost : price G S F xs + 2 ≤ r + countIn S xs) :
     ∃ ys : List V, ys.Nodup ∧ (∀ x, x ∈ ys ↔ x ∈ R ∨ x ∈ xs) ∧

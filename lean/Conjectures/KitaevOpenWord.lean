@@ -4,8 +4,8 @@ import Conjectures.KitaevOpenCost
 /-!
 # Realizing an open list as a representing word
 
-Full visits have a legal intermediate vector that fixes the independent
-letters and advances the required neighbors. The initial permutation of
+At a full visit, a legal intermediate vector fixes the independent
+letters whose neighbors all get full visits. The initial permutation of
 independent letters is chosen after the rest of the walk is known.
 -/
 
@@ -68,22 +68,22 @@ private theorem seed_not_alt (hx : x ∈ A) (hy : y ∈ A) (hne : x ≠ y)
 
 private def start (A : Finset V) (x : V) : ℕ := if x ∈ A then 1 else 0
 
-private def Hit (h : V → ℕ) (w : List V) (g : V → ℕ) : Prop :=
+def Hit (h : V → ℕ) (w : List V) (g : V → ℕ) : Prop :=
   ∃ p q, w = p ++ q ∧ after h p = g
 
-private theorem Hit.left (hit : Hit h w g) (r : List V) : Hit h (w ++ r) g := by
+theorem Hit.left (hit : Hit h w g) (r : List V) : Hit h (w ++ r) g := by
   obtain ⟨p,q,rfl,e⟩ := hit
   exact ⟨p,q ++ r,List.append_assoc ..,e⟩
 
-private theorem Hit.right {b : V → ℕ} (hit : Hit g r b) (e : after h w = g) :
+theorem Hit.right {b : V → ℕ} (hit : Hit g r b) (e : after h w = g) :
     Hit h (w ++ r) b := by
   obtain ⟨p,q,rfl,he⟩ := hit
   exact ⟨w ++ p,q,(List.append_assoc ..).symm,by rw [after_append,e,he]⟩
 
-private theorem Hit.end_of (e : after h w = g) : Hit h w g :=
+theorem Hit.end_of (e : after h w = g) : Hit h w g :=
   ⟨w,[],by simp,e⟩
 
-private theorem Hit.spread {b : V → ℕ} (p : Hit h w g) (q : Hit h w b)
+theorem Hit.spread {b : V → ℕ} (p : Hit h w g) (q : Hit h w b)
     (alt : Alternates x y w) : g x + b y ≤ g y + b x + 1 := by
   obtain ⟨u,v,he,rfl⟩ := p
   obtain ⟨l,s,he',rfl⟩ := q
@@ -103,13 +103,13 @@ private def stop (F : Costs V) (S : Finset V) (i : V) (t : ℕ) : V → ℕ :=
 
 /-- The two endpoint vectors and the prescribed intermediate comparisons
 at every full visit. -/
-private def Seen (A S : Finset V) (F : Costs V) (h : V → ℕ) (w : List V) (i : V) : Prop :=
+private def Seen (G : SimpleGraph V) (A S : Finset V) (F : Costs V) (h : V → ℕ) (w : List V) (i : V) : Prop :=
   ∃ t, Hit h w (F.point i t) ∧ (i ∈ S → Hit h w (lastPoint F i t) ∧
-    ∃ b : V → ℕ, Hit h w b ∧ (∀ a ∈ A, b a = F.point i t a) ∧
+    ∃ b : V → ℕ, Hit h w b ∧ (∀ a ∈ A, (∀ j, G.Adj a j → j ∈ S) → b a = F.point i t a) ∧
       ∀ y ∉ S, y ∉ A → F.c i y = 0 → b y = 2+t)
 
-private theorem Seen.lift (seen : Seen A S F h w i)
-    (extend : ∀ b, Hit h w b → Hit g r b) : Seen A S F g r i := by
+private theorem Seen.lift (seen : Seen G A S F h w i)
+    (extend : ∀ b, Hit h w b → Hit g r b) : Seen G A S F g r i := by
   obtain ⟨t,first,full⟩ := seen
   refine ⟨t,extend _ first,fun hi => ?_⟩
   obtain ⟨final,b,mid,fixed,moved⟩ := full hi
@@ -190,11 +190,11 @@ private theorem envelope (F : Costs V) (cap : V → ℕ) :
   intro x
   simpa [F.diag] using low x x
 
-private theorem midpoint (H : Normalized G A D F) (i : V) (t : ℕ) :
+private theorem midpoint (H : Normalized G A D F) (S : Finset V) (i : V) (t : ℕ) :
     ∃ b, F.Legal b ∧ (∀ x, F.point i t x ≤ b x) ∧ (∀ x, b x ≤ lastPoint F i t x) ∧
-      (∀ a ∈ A, b a = F.point i t a) ∧
-      ∀ y ∉ neighbors G A, y ∉ A → F.c i y = 0 → b y = 2+t := by
-  let cap (x : V) := if x ∈ A then F.point i t x else lastPoint F i t x
+      (∀ a ∈ A, (∀ j, G.Adj a j → j ∈ S) → b a = F.point i t a) ∧
+      ∀ y ∉ S, y ∉ A → F.c i y = 0 → b y = 2+t := by
+  let cap (x : V) := if x ∈ A ∧ (∀ j, G.Adj x j → j ∈ S) then F.point i t x else lastPoint F i t x
   have range (x) : F.point i t x ≤ cap x ∧ cap x ≤ lastPoint F i t x := by
     have := bound F x i
     unfold cap point lastPoint
@@ -206,14 +206,14 @@ private theorem midpoint (H : Normalized G A D F) (i : V) (t : ℕ) :
     exact (F.legal_point i t x z).trans (Nat.add_le_add_right (range z).1 _)
   have end_ge (x) : b x ≤ lastPoint F i t x := (upper x).trans (range x).2
   refine ⟨b,legal,start_le,end_ge,?_,?_⟩
-  · intro a ha
-    exact ((upper a).trans_eq (ite_eq_left ha)).antisymm (start_le a)
+  · intro a ha keep
+    exact ((upper a).trans_eq (ite_eq_left ⟨ha,keep⟩)).antisymm (start_le a)
   intro y hy ny zero
   refine le_antisymm (by simpa [lastPoint,zero] using end_ge y) (lower y _ ?_)
   intro z
-  by_cases hz : z ∈ A
-  · have ne : z ≠ y := fun e => ny (e ▸ hz)
-    have no : ¬G.Adj z y := fun e => hy (mem_neighbors.mpr ⟨z,hz,e⟩)
+  by_cases hz : z ∈ A ∧ (∀ j, G.Adj z j → j ∈ S)
+  · have ne : z ≠ y := fun e => ny (e ▸ hz.1)
+    have no : ¬G.Adj z y := fun e => hy (hz.2 _ e)
     have eq := (F.pair z y ne).resolve_left (fun e => no ((H.graph z y ne).mp e))
     have := F.tri z i y
     simp only [cap,ite_eq_left hz,point]
@@ -223,10 +223,10 @@ private theorem midpoint (H : Normalized G A D F) (i : V) (t : ℕ) :
 
 private theorem visit (H : Normalized G A D F) (hh : F.Legal h)
     (head : ∀ x, h x ≤ F.point i t x) :
-    ∃ w, F.Walk h (stop F (neighbors G A) i t) w ∧ Seen A (neighbors G A) F h w i := by
+    ∃ w, F.Walk h (stop F S i t) w ∧ Seen G A S F h w i := by
   obtain ⟨p,hp⟩ := F.walk hh (F.legal_point i t) head
-  by_cases hi : i ∈ neighbors G A
-  · obtain ⟨b,legal,low,high,fixed,moved⟩ := midpoint H i t
+  by_cases hi : i ∈ S
+  · obtain ⟨b,legal,low,high,fixed,moved⟩ := midpoint H S i t
     obtain ⟨q,hq⟩ := F.walk (F.legal_point i t) legal low
     obtain ⟨r,hr⟩ := F.walk legal (last_legal F i t) high
     have startMid := F.join hp hq
@@ -253,12 +253,12 @@ private theorem next_le (H : Normalized G A D F) (t : ℕ) (hne : i ≠ y) (x : 
 
 private theorem realize (H : Normalized G A D F) (hh : F.Legal h)
     (head : ∀ x, h x ≤ F.point i t x) (vs : List V) (unique : (i :: vs).Nodup)
-    (budget : t + cost G (neighbors G A) F i vs + 2 ≤ k) :
-    ∃ w, F.Walk h (fun _ => k) w ∧ ∀ v ∈ i :: vs, Seen A (neighbors G A) F h w v := by
+    (budget : t + cost G S F i vs + 2 ≤ k) :
+    ∃ w, F.Walk h (fun _ => k) w ∧ ∀ v ∈ i :: vs, Seen G A S F h w v := by
   induction vs generalizing i t h with
   | nil =>
-    obtain ⟨p,hp,seen⟩ := visit H hh head
-    have le (x) : stop F (neighbors G A) i t x ≤ k := by
+    obtain ⟨p,hp,seen⟩ := visit (S := S) H hh head
+    have le (x) : stop F S i t x ≤ k := by
       have := bound F x i
       rw [cost] at budget
       unfold stop
@@ -271,7 +271,7 @@ private theorem realize (H : Normalized G A D F) (hh : F.Legal h)
     rw [List.mem_singleton.mp hv]
     exact seen.lift (fun _ h' => h'.left q)
   | cons y ys ih =>
-    obtain ⟨p,hp,seen⟩ := visit H hh head
+    obtain ⟨p,hp,seen⟩ := visit (S := S) H hh head
     obtain ⟨ne,tail⟩ := List.nodup_cons.mp unique
     have hne : i ≠ y := fun e => ne (List.mem_cons.mpr (.inl e))
     have legal := hp.2 p [] (by simp)
@@ -284,17 +284,20 @@ private theorem realize (H : Normalized G A D F) (hh : F.Legal h)
     · exact seen.lift (fun _ h' => h'.left q)
     exact (later v hv').lift (fun _ h' => h'.right hp.1)
 
-private theorem cross (H : Normalized G A D F) (hx : x ∈ A) (hy : y ∉ A)
-    (seen : ∀ v ∉ A, Seen A (neighbors G A) F (fun _ => 0) w v)
+private theorem cross (H : Normalized G A D F)
+    (skip : ∀ y ∉ S, y ∉ A → ∀ a ∈ A, ¬G.Adj a y → ∀ j, G.Adj a j → j ∈ S)
+     (hx : x ∈ A) (hy : y ∉ A)
+    (seen : ∀ v ∉ A, Seen G A S F (fun _ => 0) w v)
     (alt : Alternates x y w) : G.Adj x y := by
   obtain ⟨t,first,full⟩ := seen y hy
-  by_cases hs : y ∈ neighbors G A
+  by_cases hs : y ∈ S
   · have he := first.spread (full hs).1 alt
     simp only [point,lastPoint,F.diag] at he
     have ne : x ≠ y := fun e => hy (e ▸ hx)
     have := bound F y x
     exact (H.graph _ _ ne).mp ((F.pair _ _ ne).resolve_right (by omega))
-  exfalso
+  by_contra no
+  have keep := skip y hs hy x hx no
   by_cases b : Below G F x y
   · have e₁ : F.c x y = 1 := by rw [H.adjusted x hx y hy,ite_eq_left b]
     obtain ⟨u,e,zero⟩ := b
@@ -303,11 +306,11 @@ private theorem cross (H : Normalized G A D F) (hx : x ∈ A) (hy : y ∉ A)
       have := H.source x hx u e
       omega
     obtain ⟨t',_,full'⟩ := seen u hu
-    obtain ⟨_,m,mid,fixed,moved⟩ := full' (mem_neighbors.mpr ⟨x,hx,e⟩)
+    obtain ⟨_,m,mid,fixed,moved⟩ := full' (keep _ e)
     have h := first.spread mid alt
     have e₂ := (H.graph _ _ e.ne).mpr e
     have := H.source _ hx _ e
-    rw [fixed _ hx,moved _ hs hy zero] at h
+    rw [fixed _ hx keep,moved _ hs hy zero] at h
     simp only [point,F.diag] at h
     omega
   have initial : Hit (fun _ => 0) w (fun _ => 0) := ⟨[],w,rfl,after_nil _⟩
@@ -320,9 +323,11 @@ private theorem cross (H : Normalized G A D F) (hx : x ∈ A) (hy : y ∉ A)
 /-- An open list visiting all non-source letters realizes a uniform
 representing word. A transition out of a neighborhood letter across a
 graph edge costs one extra unit. The two end positions cost two in total. -/
-theorem word (H : Normalized G A D F) (u : V) (vs : List V)
+theorem short_word (H : Normalized G A D F)
+    (skip : ∀ y ∉ S, y ∉ A → ∀ a ∈ A, ¬G.Adj a y → ∀ j, G.Adj a j → j ∈ S)
+    (u : V) (vs : List V)
     (unique : (u :: vs).Nodup) (cover : ∀ v, v ∈ u :: vs ↔ v ∉ A)
-    (budget : cost G (neighbors G A) F u vs + 2 ≤ k) :
+    (budget : cost G S F u vs + 2 ≤ k) :
     ∃ out : List V, (∀ x, out.count x = k) ∧ Represents G out := by
   have nu := (cover u).mp List.mem_cons_self
   have low (x) : start A x ≤ F.point u 0 x := by
@@ -330,7 +335,7 @@ theorem word (H : Normalized G A D F) (u : V) (vs : List V)
     · have ne : x ≠ u := fun h => nu (h ▸ hx)
       simpa [start,hx,point] using in_pos H hx ne
     simp [start,hx]
-  obtain ⟨w,walk,seen⟩ := realize H (start_legal H) low vs unique (k := k) (by omega)
+  obtain ⟨w,walk,seen⟩ := realize (S := S) H (start_legal H) low vs unique (k := k) (by omega)
   have present (x) (hx : x ∈ A) : x ∈ w := by
     have h := congrFun walk.1 x
     simp [after,start,hx] at h
@@ -338,7 +343,7 @@ theorem word (H : Normalized G A D F) (u : V) (vs : List V)
   have init := seed_walk H present
   let out := seed A w ++ w
   have hw : F.Walk (fun _ => 0) (fun _ => k) out := F.join init walk
-  have targets (v) (hv : v ∉ A) : Seen A (neighbors G A) F (fun _ => 0) out v :=
+  have targets (v) (hv : v ∉ A) : Seen G A S F (fun _ => 0) out v :=
     (seen v ((cover v).mpr hv)).lift (fun _ h' => h'.right init.1)
   have copies (x) : out.count x = k := by simpa [after] using congrFun hw.1 x
   refine ⟨out,copies,fun x => List.count_pos_iff.mp (by rw [copies]; omega),?_⟩
@@ -348,14 +353,20 @@ theorem word (H : Normalized G A D F) (u : V) (vs : List V)
   by_cases hx : x ∈ A
   · by_cases hy : y ∈ A
     · exact (seed_not_alt hx hy ne (present x hx) alt).elim
-    exact cross H hx hy targets alt
+    exact cross H skip hx hy targets alt
   by_cases hy : y ∈ A
-  · exact (cross H hy hx targets (fun p q r h => (alt p q r h).symm)).symm
+  · exact (cross H skip hy hx targets (fun p q r h => (alt p q r h).symm)).symm
   have visits (v) (hv : v ∉ A) : F.Visits (fun _ => 0) out v := by
     obtain ⟨t,⟨p,q,e,eq⟩,_⟩ := targets _ hv
     exact ⟨p,q,t,e,eq⟩
   have he := F.visits_force (visits _ hx) (visits _ hy) alt
   exact (H.graph _ _ ne).mp ((F.pair _ _ ne).resolve_right (by omega))
+
+theorem word (H : Normalized G A D F) (u : V) (vs : List V)
+    (unique : (u :: vs).Nodup) (cover : ∀ v, v ∈ u :: vs ↔ v ∉ A)
+    (budget : cost G (neighbors G A) F u vs + 2 ≤ k) :
+    ∃ out : List V, (∀ x, out.count x = k) ∧ Represents G out :=
+  short_word H (fun _ _ _ a ha _ _ e => mem_neighbors.mpr ⟨a,ha,e⟩) u vs unique cover budget
 
 end
 end KitaevTours.OpenList
