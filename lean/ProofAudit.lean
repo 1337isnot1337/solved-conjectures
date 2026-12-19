@@ -15048,7 +15048,13 @@ run_cmd do
     `Erdos1158AffineBoxes.rect_test,
     `Erdos1158AffineBoxes.rect_test_at,
     `Erdos1158AffineBoxes.rect_test_dual,
-    `Erdos1158AffineBoxes.rect_test_at_dual]
+    `Erdos1158AffineBoxes.rect_test_at_dual,
+    `GrekosOrderGrowth.bad_finite,
+    `GrekosOrderGrowth.typicalOrder_le,
+    `GrekosOrderGrowth.S_le,
+    `GrekosOrderGrowth.le_S_of_basis,
+    `GrekosOrderGrowth.bounds_of_construction,
+    `GrekosOrderGrowth.cyclic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
