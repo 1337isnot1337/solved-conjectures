@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the last binary extension theorem
+
+A new Lean module proves the [last binary extension theorem](results/ryser-brualdi-stein/FORMALIZATION.md) of the Ryser–Brualdi–Stein entry: the exact count of near-transversals over a connected 2-plex, four disjoint ones and the cyclic example of prime order. It uses only the standard axioms. The transfer and tower theorems remain written.
+
 ## 18 December 2026 — Lean proof of Letac’s dice theorem with two representations
 
 A new Lean module proves the [partial theorem on Letac’s dice conjecture](results/letac-unfair-dice/FORMALIZATION.md) for arbitrary finite integer supports and real probabilities. It uses only the standard axioms. The written proof and its review status are unchanged.

@@ -14988,7 +14988,15 @@ run_cmd do
     `CarletAPNLinearStructures.theorem3_cube_sharp,
     `LetacUnfairDice.letac_unfair_dice_two_representations,
     `LetacUnfairDice.Setup.not_hasFrac,
-    `LetacUnfairDice.Setup.reps_card_le_one]
+    `LetacUnfairDice.Setup.reps_card_le_one,
+    `RyserBrualdiSteinPartial.card_blockNearTransversals,
+    `RyserBrualdiSteinPartial.IsBlockNearTransversal.isNearTransversal,
+    `RyserBrualdiSteinPartial.exists_four_disjoint_blockNearTransversals,
+    `RyserBrualdiSteinPartial.exists_nearTransversal_of_connected_twoPlex,
+    `RyserBrualdiSteinPartial.card_blockNearTransversals_all,
+    `RyserBrualdiSteinPartial.le_card_nearTransversals,
+    `RyserBrualdiSteinPartial.twoDiagonals_connected_twoPlex,
+    `RyserBrualdiSteinPartial.binaryExtension_cyclic_prime]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
