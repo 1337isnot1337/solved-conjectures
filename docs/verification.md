@@ -654,7 +654,7 @@ Run `python3 -I -B results/path-pairable-degree/verify.py` for the finite routin
 
 ## Johnson’s question on blocks in nearly Sidon sumsets
 
-Run `python3 results/johnson-nearly-sidon-blocks/verify.py` with assertions enabled. It uses the standard library to test modular and integer covers, the correction of signed carries and whole sumset and difference-set identities. The asymptotic claims use the [written proof](../results/johnson-nearly-sidon-blocks/). The [source record and audit](../results/johnson-nearly-sidon-blocks/REVIEW.md) describe the finite examples.
+The Lean modules [`JohnsonNearlySidonBlocks`](../lean/Conjectures/JohnsonNearlySidonBlocks.lean) prove the construction and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/johnson-nearly-sidon-blocks/FORMALIZATION.md). Run `python3 results/johnson-nearly-sidon-blocks/verify.py` with assertions enabled. It uses the standard library to test modular and integer covers, the correction of signed carries and whole sumset and difference-set identities. The asymptotic claims use the [written proof](../results/johnson-nearly-sidon-blocks/). The [source record and audit](../results/johnson-nearly-sidon-blocks/REVIEW.md) describe the finite examples.
 
 ## Micheli–Papikian’s Drinfeld isogeny stabilization conjecture
 

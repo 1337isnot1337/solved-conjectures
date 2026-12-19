@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the slowly growing block construction for nearly Sidon sumsets
+
+New Lean modules prove the [construction](results/johnson-nearly-sidon-blocks/FORMALIZATION.md) answering Johnson’s question: for any $`f\to\infty`$, sets of $`n`$ integers have nearly Sidon signed sumsets with at most $`f(n)`$ blocks, simultaneously for all sign patterns of a fixed order. The divergence theorem remains written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
