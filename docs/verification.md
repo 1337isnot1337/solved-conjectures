@@ -984,7 +984,7 @@ Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source com
 
 ## Green–Ruzsa’s prime sumset prediction
 
-The [sumset proof](../results/green-ruzsa-prime-sumsets/PROOF.md) counts distinct outputs after rotating the same input word. The [difference-set proof](../results/green-ruzsa-prime-sumsets/DIFFERENCES.md) handles symmetry under negation. See the [review record](../results/green-ruzsa-prime-sumsets/REVIEW.md) for the scope of the following finite checks.
+The Lean module [`GreenRuzsaPrimeSumsets.lean`](../lean/Conjectures/GreenRuzsaPrimeSumsets.lean) proves the sumset lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/green-ruzsa-prime-sumsets/FORMALIZATION.md). The [sumset proof](../results/green-ruzsa-prime-sumsets/PROOF.md) counts distinct outputs after rotating the same input word. The [difference-set proof](../results/green-ruzsa-prime-sumsets/DIFFERENCES.md) handles symmetry under negation. See the [review record](../results/green-ruzsa-prime-sumsets/REVIEW.md) for the scope of the following finite checks.
 
 ```sh
 python3 results/green-ruzsa-prime-sumsets/verify.py

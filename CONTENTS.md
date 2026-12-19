@@ -550,7 +550,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | The number of distinct sumsets divided by $`p^{7/3}2^{p/3}`$ tends to infinity, disproving the proposed bound. A companion theorem gives the asymptotic for distinct difference sets. | ⬜ Not formalized | [Sumsets](results/green-ruzsa-prime-sumsets/PROOF.md) · [Differences](results/green-ruzsa-prime-sumsets/DIFFERENCES.md) · [Review](results/green-ruzsa-prime-sumsets/REVIEW.md) · [Sources](results/green-ruzsa-prime-sumsets/SOURCES.md) |
+| [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | The number of distinct sumsets divided by $`p^{7/3}2^{p/3}`$ tends to infinity, disproving the proposed bound. A companion theorem gives the asymptotic for distinct difference sets. | Partial | [Sumsets](results/green-ruzsa-prime-sumsets/PROOF.md) · [Differences](results/green-ruzsa-prime-sumsets/DIFFERENCES.md) · [Review](results/green-ruzsa-prime-sumsets/REVIEW.md) · [Sources](results/green-ruzsa-prime-sumsets/SOURCES.md) · [Lean scope](results/green-ruzsa-prime-sumsets/FORMALIZATION.md) |
 
 ## Transversals of maximal cliques
 

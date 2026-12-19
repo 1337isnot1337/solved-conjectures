@@ -84,7 +84,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **66.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | ⬜ | **216.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **66.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ⬜ | **216.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
 | **66.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ⬜ | **216.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
-| **66.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | ⬜ | **228.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
+| **66.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **228.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
 | **66.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | ⬜ | **229.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **66.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **230.** [Mobile general position complexity](results/mobile-general-position-complexity/) | ⬜ |
 | **66.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **231.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |

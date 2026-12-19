@@ -14978,7 +14978,10 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `GreenRuzsaPrimeSumsets.green_ruzsa_sumset_lower_bound,
+    `GreenRuzsaPrimeSumsets.green_ruzsa_prediction_false,
+    `GreenRuzsaPrimeSumsets.SS_bound_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

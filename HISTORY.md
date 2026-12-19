@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the prime sumset lower bound
+
+A new Lean module proves the [sumset lower bound](results/green-ruzsa-prime-sumsets/FORMALIZATION.md) that disproves Green and Ruzsa’s prediction: for all large primes $`p`$ there are at least $`c\,p^{2+\alpha}(\log p)^{-2}2^{p/3}`$ distinct sumsets in $`\mathbb Z_p`$, with $`\alpha\gt1/3`$. The difference companion remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
