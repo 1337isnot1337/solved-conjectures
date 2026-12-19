@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the lower half of the clique-partition ratio
+
+A new Lean module proves the [lower half](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) of the Erdős–Faudree–Ordman answer: the four-periphery graphs give $`R_{7t}\ge1/56+11/(392t)`$, a strict excess for infinitely many orders and $`\liminf R_n\ge1/56`$. The computer-assisted upper bound remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the positive ten-cycle direction
 
 A new Lean module proves the [positive direction](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) of the ten-cycle threshold: for $`\beta\le1/2`$ one can keep $`\Omega(d^2)`$ edges, every two on a common cycle of length at most ten and incident pairs on one of length at most six. The sampled construction for $`\beta\gt1/2`$ remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.

@@ -42,7 +42,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **10.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ⬜ | **10.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ |
 | **10.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ⬜ | **10.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | 🟡 |
 | **10.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ⬜ | **10.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
-| **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ⬜ | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | 🟡 |
+| **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | 🟡 | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | 🟡 |
 | **10.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **10.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ |
 | **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ⬜ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ |
 | **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | 🟡 |

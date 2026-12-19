@@ -459,7 +459,7 @@ python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
 
 ## Clique partition ratio
 
-For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
+The Lean module [`ErdosFaudreeOrdmanCliqueRatio.lean`](../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the lower half and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md). For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
 
 ```sh
 python3 -m pip install numpy==2.5.5 scipy==1.18.1 highspy==1.16.1

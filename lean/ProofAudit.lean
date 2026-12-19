@@ -15172,7 +15172,11 @@ run_cmd do
     `DukeErdosRodlTenCycles.positive_theorem,
     `DukeErdosRodlTenCycles.positive_threshold_ceil,
     `DukeErdosRodlTenCycles.positive_threshold_floor,
-    `DukeErdosRodlTenCycles.negative_core_tenCycle]
+    `DukeErdosRodlTenCycles.negative_core_tenCycle,
+    `ErdosFaudreeOrdmanCliqueRatio.lower_half,
+    `ErdosFaudreeOrdmanCliqueRatio.R_seven_mul_ge,
+    `ErdosFaudreeOrdmanCliqueRatio.strict_infinitely_many,
+    `ErdosFaudreeOrdmanCliqueRatio.R_eventually_ge]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
