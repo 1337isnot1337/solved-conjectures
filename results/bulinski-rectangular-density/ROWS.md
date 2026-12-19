@@ -71,6 +71,8 @@ To see this, the pair $`(U,D_I)`$ and the pair $`(V,D_{I^c})`$ each determine $`
 
 By the entropy chain rule, the weighted average of $`H(D_I\mid U)`$ is at least $`q H(D_1,\ldots,D_b\mid U)`$. In index order, conditioning each included increment on **all** earlier increments can only decrease its conditional entropy. For the complements the weight is $`1-q`$ with conditioning on $`V`$. Substitute and use that $`(V,D_1,\ldots,D_b)`$ and $`(U,D_1,\ldots,D_b)`$ determine one another. This proves (3).
 
+[Arksine’s note](https://github.com/Arksine06/mmt-fractional-cover/blob/10b84ed04376ad76ab0f6cf6bc9723fad1ffc858/note.pdf) applies (3) to the fractional cover inequality in [Madiman, Marcus and Tetali, Conjecture 3.8](https://arxiv.org/pdf/0901.0055v3#page=17). A capacitated matching keeps the starting point uniform on all of $`A`$, so every sumset on the right uses the original set even though the left allows a subset.
+
 Use $`k-l`$ ordinary increments from $`X`$ and one distinguished increment from $`lB`$. Give weight $`1-q`$ to choosing $`r`$ ordinary increments uniformly. Give weight $`q`$ to choosing the distinguished increment and $`r-l`$ ordinary increments uniformly. These choices are possible since $`l\le r\le k-l`$. Each ordinary increment has inclusion weight
 
 ```math
