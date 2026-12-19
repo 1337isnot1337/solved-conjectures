@@ -598,7 +598,7 @@ Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint
 
 ## Zhu’s vertex coloring game questions
 
-Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
+The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) prove the theorem for all stated parameters and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zhu-coloring-game/FORMALIZATION.md). Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 

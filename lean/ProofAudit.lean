@@ -15155,7 +15155,10 @@ run_cmd do
     `EdgeReconstructionMinDegree.four_path,
     `EdgeReconstructionMinDegree.first_layer,
     `EdgeReconstructionMinDegree.second_layer_edge,
-    `EdgeReconstructionMinDegree.strip_isolates]
+    `EdgeReconstructionMinDegree.strip_isolates,
+    `ZhuColoringGame.zhu_reversal,
+    `ZhuColoringGame.gr_reversal,
+    `ZhuColoringGame.bobWins_iff_not_aliceWins]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

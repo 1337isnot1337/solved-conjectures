@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the reversal in Zhu’s coloring game
+
+New Lean modules prove the [reversal theorem](results/zhu-coloring-game/FORMALIZATION.md): for all $`6\le k\lt L`$ a connected graph has chromatic number and game chromatic number $`k`$, yet Bob wins with every palette from $`k+1`$ through $`L`$. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the minimum-degree conditions in edge reconstruction
 
 A new Lean module proves the [minimum-degree layers and the four-vertex path](results/edge-reconstruction/FORMALIZATION.md) for a hypothetical pair of nonisomorphic graphs with the same edge deck, after stripping isolated vertices. The spectral conditions remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

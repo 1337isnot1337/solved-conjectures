@@ -628,7 +628,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | For any integers $`6\le k\lt L`$, one connected graph has chromatic number and game chromatic number $k$, yet Bob wins with every palette size from $k+1$ through $L$. | ⬜ Not formalized | [Proof](results/zhu-coloring-game/reversal.md) · [Sources and checks](results/zhu-coloring-game/audit.md) |
+| [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | For any integers $`6\le k\lt L`$, one connected graph has chromatic number and game chromatic number $k$, yet Bob wins with every palette size from $k+1$ through $L$. | Complete | [Proof](results/zhu-coloring-game/reversal.md) · [Sources and checks](results/zhu-coloring-game/audit.md) · [Lean scope](results/zhu-coloring-game/FORMALIZATION.md) |
 
 ## Dense color-critical graphs
 
