@@ -1,6 +1,54 @@
 # Erdős–Hajnal conjecture
 
-**Status (2026-11-24).** The general conjecture remains open in this
+## Worker 3 handoff, 2026-12-14
+
+**Partial progress only. Claim released on [#332](https://github.com/1337isnot1337/solved-conjectures/issues/332).**
+The exact target is [ProofAtlas #93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture).
+For every finite graph $H$, find a constant $c(H)>0$ such that every
+nonempty induced-$`H`$-free graph on $n$ vertices contains a clique or
+independent set of size at least $n^{c(H)}$.
+
+**Proposed purity equivalence, unreviewed.** For each fixed finite graph, the
+[Erdős–Hajnal property is equivalent to Nguyen’s purity condition](sparse-reduction.md).
+Even average cross densities suffice. The [relaxed lift argument](free-lifts.md)
+allows the second labels to gain as well as lose edges. Establishing
+purity for every graph is still open.
+
+**Gap and next step.** The argument supplies no general construction of
+the required blocks. First audit the flexible-pair argument and the
+complement and error estimates in the sparse descent. Then try to prove
+the average-density block condition for arbitrary forbidden graphs.
+Even if the reduction checks out, that last step is essential.
+
+**Checks and publication status.** The earlier
+[research version](https://github.com/1337isnot1337/solved-conjectures/commit/f9b468ff9560646c683a966ff4c05320d95155b0)
+passed the changed-document and GitHub math checks. Its narrower
+[publication PR #2494](https://github.com/1337isnot1337/solved-conjectures/pull/2494)
+records the source audit and a failed site build due to the missing
+explicit Lean status in the landing page. That PR predates the general
+argument here. No independent review, Lean verification or full site
+build of this extension was performed. See #332 for the handoff checks.
+
+**Earlier reduction (2026-12-14).** Every sufficiently long sequence of
+[two-labeled lifts](iterated-lifts.md) contains any fixed induced graph,
+for every choice of optional edges. The [sparse-graph criterion](sparse-reduction.md)
+uses this to remove the separate wonderfulness hypothesis in the
+Huang–Ju–Zhou approach. For a graph with a leaf whose deletion has the
+Erdős–Hajnal property, Nguyen's purity condition is necessary and
+sufficient. This gives an equivalent problem for all forests. The
+unrestricted conjecture remains open.
+
+**Earlier steps (2026-12-14).** [ProofAtlas rank 93](https://www.proofatlas.ai/open-problems/#problem-erdos-hajnal-conjecture)
+matches [Erdős problem 61](https://www.erdosproblems.com/61).
+The [new mixed-block reduction](branching-trees.md) covers trees whose
+branching vertices lie in one closed neighborhood, conditional on the
+Erdős–Hajnal property after a specified leaf deletion. It leaves generalized
+niceness open. The [counting argument](limits-of-lifts.md) gives
+an asymptotically sharp limit on using one two-labeled lift for a general
+induction on the order of the forbidden graph. The full conjecture
+remains open in this investigation.
+
+**Earlier status (2026-11-24).** The general conjecture remains open in this
 investigation. The checkpoint gives a general sufficient condition for the
 mixed-block hypothesis in the Huang–Ju–Zhou reduction. It applies to all
 radius-two trees. It also identifies and proves an obstruction to using
@@ -16,7 +64,20 @@ or independent set of size at least $n^{c(H)}$. This would improve
 the general subpolynomial lower bound to a polynomial lower bound
 for every fixed forbidden induced graph.
 [Erdős–Hajnal, 1977](https://www.renyi.hu/~p_erdos/1977-19.pdf),
-[Erdős–Hajnal, 1989](https://users.renyi.hu/~p_erdos/1989-24.pdf).
+[Erdős–Hajnal, Ramsey-type theorems, 1989](https://doi.org/10.1016/0166-218X(89)90045-0).
+The second paper is entry 1989-30 of [the Erdős bibliography](https://users.renyi.hu/~p_erdos/Erdos.html).
+The former link to 1989-24 concerned the number of distinct induced
+subgraphs.
+
+The 14 December follow-up checked the [problem forum](https://www.erdosproblems.com/forum/thread/61),
+[aiXiv](https://aixiv.online/problems/erdos-hajnal-conjecture),
+[the problem report](https://www.erdosproblemaday.com/report/61),
+the papers below and recent citations, and indexed results for the
+induced-subgraph and hereditary formulations. [Hajebi, December 2026](https://arxiv.org/abs/2612.06264)
+gives counterexamples in directed and multicolor variants. These do
+not settle the ordinary two-color question. The search was bounded.
+See [the tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/332#issuecomment-7717320485)
+for scope and limitations.
 
 The 2026-11-24 search used the conjecture's standard name, its hereditary
 class formulation, and the exact induced-subgraph quantifier. It located

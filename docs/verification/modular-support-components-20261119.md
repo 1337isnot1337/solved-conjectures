@@ -47,9 +47,9 @@ decision. It retains the same numerical representatives and generic proof
 statements.
 
 Evidence:
-[original receipt](modular-support-multiplicities-44567771879/receipt.json),
-[preservation record](modular-support-multiplicities-44567771879/preservation.json),
-[source and audit evidence](modular-support-multiplicities-44567771879/evidence.tar.gz).
+[original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-multiplicities-44567771879/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-multiplicities-44567771879/preservation.json),
+[source and audit evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-multiplicities-44567771879/evidence.tar.gz).
 
 ## Unit-orbit transport
 
@@ -62,9 +62,9 @@ This is a conditional transport result. It does not supply a concrete exhaustive
 orbit table or remove the initial-support and terminal-soundness obligations.
 
 Evidence:
-[original receipt](modular-support-orbits-44567771805/receipt.json),
-[preservation record](modular-support-orbits-44567771805/preservation.json),
-[source and audit evidence](modular-support-orbits-44567771805/evidence.tar.gz).
+[original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-orbits-44567771805/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-orbits-44567771805/preservation.json),
+[source and audit evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-support-orbits-44567771805/evidence.tar.gz).
 
 ## Literal seven-speed binary roots
 
@@ -80,9 +80,9 @@ hypothesis. This check does not show that all initial supports reduce to those
 classification.
 
 Evidence:
-[original receipt](tight-seven-binary-roots-44565549252/receipt.json),
-[preservation record](tight-seven-binary-roots-44565549252/preservation.json),
-[source and audit evidence](tight-seven-binary-roots-44565549252/evidence.tar.gz).
+[original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/tight-seven-binary-roots-44565549252/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/tight-seven-binary-roots-44565549252/preservation.json),
+[source and audit evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/tight-seven-binary-roots-44565549252/evidence.tar.gz).
 
 ## Byte population counts
 
@@ -102,9 +102,9 @@ benchmark was interrupted after its shared data module passed, so it provides
 no comparison of the two evaluators' running times.
 
 Evidence:
-[original receipt](modular-cover-byte-counts-44573794011/receipt.json),
-[preservation record](modular-cover-byte-counts-44573794011/preservation.json),
-[source and audit evidence](modular-cover-byte-counts-44573794011/evidence.tar.gz).
+[original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-cover-byte-counts-44573794011/receipt.json),
+[preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-cover-byte-counts-44573794011/preservation.json),
+[source and audit evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/modular-cover-byte-counts-44573794011/evidence.tar.gz).
 
 The passing source commit is
 [`529aecd39bc98bd90dc3fa399dd4e3069540948e`](https://github.com/1337isnot1337/solved-conjectures/commit/529aecd39bc98bd90dc3fa399dd4e3069540948e).

@@ -12,6 +12,8 @@ For Sidon sets (one representation) Erdős proved that the answer is yes.
 
 **Status of this file: research notes, no resolution.** The lemmas below are proved. They explain why the known methods stop at Sidon sets and reduce a counterexample to one extension lemma. Neither direction is settled.
 
+The [rounded quadratic obstruction](rounded-quadratics.md) rules out a family of prospective counterexamples, including irrational shifts and certain unbounded smooth perturbations. The [integer checks](check_quadratics.py) test the identities used in that argument.
+
 ## Screening (2026-11-28)
 
 - erdosproblems.com lists #158 as open, with no proof claims. The only forum post (February 2026) is a greedy computation up to $`a_{2000}`$.

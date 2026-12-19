@@ -19,7 +19,7 @@ For each allowed prime, row sum and amplitude, the same support has the prescrib
 cardinality and simultaneous unnormalized Fourier error at most
 $4\sqrt{p\log p}$. The three prescribed means are computed in
 [`inclusionProbability_fourier`](../../lean/Conjectures/NemethSeberryShuFourierTarget.lean).
-The [scoped receipt](../../docs/verification/lean-nss-fourier-spectral-20261124/receipt.json)
+The [scoped receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nss-fourier-spectral-20261124/receipt.json)
 records the strict source check, full declaration audit and stock kernel replay.
 
 The [spectral module](../../lean/Conjectures/NemethSeberryShuFourierSpectral.lean)
@@ -45,11 +45,11 @@ The remaining proof in §2 uses the uniform permanent asymptotic of McCullagh in
 
 ## Source and credit
 
-The exact argument formalized is §3 of the existing [written disproof](PROOF.md). The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to Cinna Davis and GPT-6.2 Astra and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
+The exact argument formalized is §3 of the existing [written disproof](PROOF.md). The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to GPT Astra and Cinna Davis and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
 
 ## Verification
 
-[Machine-readable receipt](../../docs/verification/lean-nemeth-seberry-shu-20261124/receipt.json). An independent review checked both modules against §3, including Mathlib’s permanent convention, the fixed-point sign, and the uniform dense-row quantifiers; no gap was found within this partial scope.
+[Machine-readable receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-nemeth-seberry-shu-20261124/receipt.json). An independent review checked both modules against §3, including Mathlib’s permanent convention, the fixed-point sign, and the uniform dense-row quantifiers; no gap was found within this partial scope.
 
 Target closure verification completed on **24 November 2026 at 16:30:34 UTC**, using Lean `v4.35.0` and the repository's pinned manifest. Both modules also passed with `-DautoImplicit=false -DwarningAsError=true`.
 

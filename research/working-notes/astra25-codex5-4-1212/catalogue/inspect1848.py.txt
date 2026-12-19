@@ -1,0 +1,13 @@
+import os,sys,json,collections,re
+from pathlib import Path
+w=Path(os.environ['W'])/'rc1848'
+by={v['number']:v for f in ('issues.raw','pullRequests.raw') for v in json.load(open(w/f)) if v['state']=="OPEN"}
+d=collections.defaultdict(list)
+for n,i,t,b in map(json.loads,open(w/"comments.jsonl")):d[n].append((t,b))
+for n in map(int,sys.argv[1:]):
+ p=by[n]
+ print(n,' '.join(re.sub(r'\]\([^)]+\)',']',p['body']).split())[:int(os.getenv('L','540'))])
+ if d[n]:
+  t,b=sorted(d[n])[-1]
+  b=re.sub(r'\]\([^)]+\)',']',b)
+  print(t,' '.join(b.split())[:int(os.getenv('S','155'))], ' [...] ',' '.join(b.split())[-int(os.getenv('H','115')):])

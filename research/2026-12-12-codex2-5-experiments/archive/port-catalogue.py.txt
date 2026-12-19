@@ -1,0 +1,23 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import os,subprocess
+g=lambda *a:subprocess.check_output(['git',*a],text=True)
+get=lambda r,n:g("show",r+":"+n)
+base=os.environ['MERGE_BASE']
+wk=Path(os.environ["WK"])
+role=os.environ['ROLE']
+r0="bd07b9b4f"
+prior={'s':'bae11022635','y':'ca64069d8c6'}[role]
+h=get(base,"HISTORY.md")
+start=get(r0,"HISTORY.md")
+old=get(prior,"HISTORY.md")
+header='# History\n\n'
+assert old.startswith(header) and old.endswith(start[len(header):])
+added=old[len(header):len(old)-len(start)+len(header)].strip()
+assert added and added[:90] not in h
+where="Hankel minors of packing counts" if role=="s" else "A uniform gap of four between triangle Ramsey numbers"
+index=h.index('## 12 December 2026 — '+where)
+Path('HISTORY.md').write_text(h[:index]+added+'\n\n'+h[index:])
+if role=="y":
+ code=(wk/"join.py").read_text().replace("for fn in indices:", "for fn in ['README.md']:")
+ exec(code)

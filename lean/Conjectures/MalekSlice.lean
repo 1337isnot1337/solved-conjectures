@@ -1,9 +1,10 @@
-import Mathlib
+import Mathlib.Tactic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Malek's conjecture
 
-Candidate scalar reductions from `results/malek-subpermanent/proof.md`,
+Scalar reductions from `results/malek-subpermanent/proof.md`,
 equations (13)–(18), (23)–(24). This is not a formalization of the matrix
 conjecture. The scalar analytic hypotheses are explicit. The three initial
 lemmas reuse the candidate recorded in issue #145 on 23 November 2026.

@@ -4,7 +4,7 @@
 
 **Status:** Elementary written proof, checked by brute force for $`n\le 14`$. It settles Conjecture 2.1 of Johnson, Kaya and Matzke for every $`n`$. The note is unrefereed.
 
-**Lean status:** complete for every `n ≥ 2` and `1 ≤ k < n`. [`BabaiPathSpectrum.spectrum_eq_interval`](../../lean/Conjectures/BabaiPathSpectrum.lean) proves both inclusions using the actual finite graph chromatic number. The construction of every allowed value is formalized without assuming the published realization theorem. Strict source compilation, an all-owned declaration/axiom audit, and independent stock-kernel replay passed. [Local validation receipt](../../docs/verification/lean-named-20261121/babai-receipt.json). The combined repository gate and hosted validation are separate checks.
+**Lean status:** complete for every `n ≥ 2` and `1 ≤ k < n`. [`BabaiPathSpectrum.spectrum_eq_interval`](../../lean/Conjectures/BabaiPathSpectrum.lean) proves both inclusions using the actual finite graph chromatic number. The construction of every allowed value is formalized without assuming the published realization theorem. Strict source compilation, an all-owned declaration/axiom audit, and independent stock-kernel replay passed. [Local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-named-20261121/babai-receipt.json). The combined repository gate and hosted validation are separate checks.
 
 Primary source: P. Johnson, C. Kaya and R. W. Matzke, *Babai numbers and Babai spectra of paths and cycles*, [arXiv:2409.04869](https://arxiv.org/abs/2409.04869), Conjecture 2.1.
 
@@ -38,5 +38,5 @@ The theorem for general $`n`$ is proved in Lean. The Python script supplies an i
 
 - [`PROOF.md`](PROOF.md): statement, lemmas, proof and sources.
 - [`BabaiPathSpectrum.lean`](../../lean/Conjectures/BabaiPathSpectrum.lean): the complete formalization.
-- [Validation receipt](../../docs/verification/lean-named-20261121/babai-receipt.json): exact checked source/object hashes, commands, and local scope.
+- [Validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-named-20261121/babai-receipt.json): exact checked source/object hashes, commands, and local scope.
 - [`verify.py`](verify.py): standard-library brute-force check.

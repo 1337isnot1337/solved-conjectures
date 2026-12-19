@@ -1,0 +1,70 @@
+# A degree bound for five triples
+
+Research checkpoint for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155), 12 December 2026. The question is [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). Its upper bound must hold for **every** minimum proper colouring. The degree bound below gives a sufficient test on a particular colouring at order 15. Its sign in general is open.
+
+The [earlier large-order result](../../results/wild-number-complete-graphs/) and [NOELOO6's subsequent work](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37) leave this order open. I use the latter's [two-block cut reduction](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/README.md), [first-triple setup](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/first-triple.md) and [count by halves](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/half-splits.md). The step here is to combine **all five choices of the first triple** with weights determined by their degrees.
+
+[Conditional overlap bounds](conditional-overlap.md) constrain the joint blocking counts for two disjoint outside triples, including repeated closures. This is a separate test of proposed counting data.
+
+The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of the six ordinary vertices with no triple colour and at most four double colours meeting the root. Each has at least six admissible splits. Finding a successful completion on the last nine vertices remains open.
+
+[Simultaneous closures of two triples](paired-closures.md) bound the number of splits in which both triples and their union are closed. The bound allows repeated closures and applies to every odd order from 11.
+
+## The test
+
+In a proper 15-colouring of $K_{15}$ each colour consists of seven edges, since the 105 edges exhaust the 15 capacities. Each vertex misses one colour and each colour misses one vertex. Complete the matchings by pairing each missed vertex with an added root in its missing colour. Call a set closed if some completed matching pairs all its points within it.
+
+A triple of ordinary points is **eligible** if it does not form a closed four-set with the root. For each eligible triple $A$ let $N_A(d)$ count the unordered partitions of the other twelve ordinary points into four eligible triples, exactly $d$ of which form a closed six-set with $A$. Put $N(d)=\sum_A N_A(d)$ and let
+
+```math
+L = 12N(0)-18N(1)-8N(2)-3N(3).
+```
+
+**Claim.** At least $\lceil L/60\rceil$ partitions into five triples give ten wild edges, by taking a tree in each triple. In particular, $L>0$ implies the conjectured equality for this colouring.
+
+**Proof.** For one partition into eligible triples draw a simple graph on its five triples. Join two when their union is closed. There is no multiplicity even if more than one colour closes the same set. For any completed matching, a disconnected union with the five trees would have a component containing at most three of the six blocks, counting the root as its own block. Each component is a union of matched pairs, so it uses an even number of odd blocks. A smallest component must therefore consist of two blocks. Eligibility excludes a pair containing the root. Conversely, an edge of the simple graph witnesses a disconnected union for at least one colour. Deleting the root preserves connectivity in each test since it is a leaf. Thus precisely the edgeless graphs succeed. For completeness, every component of a wild edge set on the ordinary vertices has at least three points. A singleton would remain isolated for its missing colour, and a two-point component would remain isolated for the colour of its sole edge. Thus there are at most five components and at least ten edges.
+
+Each partition contributes once at each of its five vertices to the degree counts. It contributes 60 to $L$ if it succeeds. If it fails, let $t$ be the number of nonisolated vertices. Every nonisolated vertex has $d+1\le t$. Its coefficient in $L$ is $12-60/(d+1)$, and an isolated vertex has coefficient 12. So the partition contributes
+
+```math
+60-60\sum_{d_v>0}\frac{1}{d_v+1}\le 0.
+```
+
+Summation proves the claim. Equality in the last inequality holds exactly for a clique together with isolated vertices. In particular, fixing the isolated coefficient at 12, no individual coefficient can be increased in a bound that must hold separately on every simple graph. For degree $d>0$ use a clique of size $d+1$.
+
+## Computing the five counts
+
+Fix $A$. For each six-subset $S$ of its complement, let $p_S(z)$ sum one monomial per eligible subdivision of $S$ into two triples. The exponent is the number of those two triples forming a closed six-set with $A$. For the 462 unordered bisections of the complement of $A$ we have
+
+```math
+3\sum_{d=0}^4 N_A(d)z^d
+=\sum_{\text{bisections }(S,T)}p_S(z)p_T(z).
+```
+
+Each partition into four triples occurs once per pairing of its four parts, giving the factor three. The two factors only test incidences at $A$.
+
+[The standard-library checker](anchor.py) constructs the closed sets, checks the one-factorizations and evaluates the subdivision formula. Run `python3 research/wild-number-complete-graphs/anchor.py` from the repository root. The binary example colours an edge by bitwise addition modulo two in each coordinate. The cyclic example uses midpoints modulo 15 on the ordinary vertices. The third input is [NOELOO6's score-40 example](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/score40-trap.json), retaining its point labels and numbering colours from 1.
+
+| Input | Eligible anchors | Degree counts from 0 through 4 | $L$ | Guaranteed partitions |
+| --- | ---: | --- | ---: | ---: |
+| Binary | 420 | 2943360, 1471680, 241920, 20160, 0 | 6834240 | 113904 |
+| Cyclic | 360 | 1324020, 692220, 124260, 11940, 720 | 2398380 | 39973 |
+| Score 40 | 358 | 1320441, 649612, 109662, 8070, 225 | 3250770 | 54180 |
+
+I cross-checked these five totals for each input by enumerating the 15,400 partitions of the complement of each eligible anchor on homelab. These are tests on known examples. No independent review or formal verification is claimed.
+
+**Why an anchor-by-anchor proof cannot work as stated.** In the last input the anchor consisting of points 2, 6 and 12 has counts 3282, 2152, 490, 50 and 1. Its contribution is $-3422$ despite the positive global sum. One needs a joint inequality or further information about which graphs occur.
+
+## Further work
+
+[Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.
+
+The [order-43 proof](order-43/) gives the sharp value 29 at orders 43 and 44. The unrestricted conjecture, including order 15, is still open.
+
+The [seven-point argument](order-37/) proves the sharp value 25 at orders 37 and 38. For each minimum proper colouring at order 37, more than one in 3,500 partitions into eleven triples and one four-set succeeds. The [component counts](order-37/components.md) and [replay](order-37/audit.md) give the quantitative margin.
+
+The [subdivision argument](subdivision/) proves the sharp values 13 at 19 and 20, 17 at 25 and 26, 21 at 31 and 32, and 30 at 45 and 46. For the odd orders, the uniform success proportions are greater than 1 in 2,000, 1 in 400, 1 in 130 and 1 in 20,000 respectively. The [record](subdivision/audit.md) describes the sources, scope and exact checks.
+
+The [order-39 proof](order-39/) gives the sharp value 26 at orders 39 and 40. On a passing nine-point frame it compares the [energy required for every subdivision to fail](order-39/frames.md) with an [upper bound from marking one or two exterior triples](order-39/marks.md). The [audit](order-39/audit.md) records the check over all 385 rooted cycle types.
+
+The cases above, [Theorem 3.23 of the paper](https://arxiv.org/html/2610.22142v1#S3) and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) cover every order except 15, 21, 22, 27, 28, 33 and 34. In particular the formula holds at every order from 35 on. These are partial results on one conjecture.

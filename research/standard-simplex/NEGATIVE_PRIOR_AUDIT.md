@@ -44,7 +44,7 @@ The present proof uses that balanced theorem only after an explicit proportional
 
 ## Negative-specific public searches
 
-Both web engines were used afresh for the negative statement. Queries and returned GitHub issue metadata are recorded in [NEGATIVE_PRIOR_SEARCH.json](NEGATIVE_PRIOR_SEARCH.json). Representative query terms include:
+Both web engines were used afresh for the negative statement. Queries and returned GitHub issue metadata are recorded in [NEGATIVE_PRIOR_SEARCH.json](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/standard-simplex/NEGATIVE_PRIOR_SEARCH.json). Representative query terms include:
 
 - “standard simplex” with “negative,” “small,” and “all partitions”;
 - “regular simplex” with “negative correlations” and “arbitrary number”;
@@ -58,7 +58,7 @@ Five global GitHub issue queries returned 68, 95, 31, zero, and 14 records, resp
 
 ## Direct archive scope
 
-The six pinned archives and their decoding limits remain those of [LOW_CORRELATION_PRIOR_AUDIT.md](LOW_CORRELATION_PRIOR_AUDIT.md) and [LOW_CORRELATION_SCAN.json](LOW_CORRELATION_SCAN.json). They include 292,845 native UTF-8 bodies, 1,871 PDF conversions, and 19,795 embedded UTF-8 bodies in the main pass, with the separate AIM/OpenAI supplement and broader native residual documented there.
+The six pinned archives and their decoding limits remain those of [LOW_CORRELATION_PRIOR_AUDIT.md](LOW_CORRELATION_PRIOR_AUDIT.md) and [LOW_CORRELATION_SCAN.json](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/standard-simplex/LOW_CORRELATION_SCAN.json). They include 292,845 native UTF-8 bodies, 1,871 PDF conversions, and 19,795 embedded UTF-8 bodies in the main pass, with the separate AIM/OpenAI supplement and broader native residual documented there.
 
 The independent [NEGATIVE_ARCHIVE_COMPARISON.md](NEGATIVE_ARCHIVE_COMPARISON.md) rereads 22 relevant archive bodies and four primary texts, with exact paths, hashes, and reading scopes in [NEGATIVE_PRIOR_REREAD.json](NEGATIVE_PRIOR_REREAD.json). It checks the AIM unrestricted-mass negative record, three-cell and conditional results, the credited balanced first-moment theorem, the positive-only mass envelope, positive fan-only comparisons, and the unrestricted propeller objective. The mass-envelope source explicitly excludes its monotone-remainder argument at negative correlation. Its scope and the unequal prescribed-mass translated-simplex counterexample therefore do not settle the current central-simplex minimum. No new all-archive scan is claimed by reusing these bodies.
 

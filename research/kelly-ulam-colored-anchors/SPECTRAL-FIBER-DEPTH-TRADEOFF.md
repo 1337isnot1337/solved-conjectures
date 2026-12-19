@@ -1,0 +1,29 @@
+# Kelly–Ulam: spectral fiber size versus deletion depth
+
+18 December 2026, 22:21 UTC. Supporting result; written self-audit. Ordinary Kelly–Ulam remains open.
+
+**Theorem.** For every fixed 0<ε<1/2 there are c,δ>0 such that, for all sufficiently large n and integers 1≤k≤δn, there are at least 2^(c n/(k+1)) nonisomorphic n-vertex graphs with the same multiset of bivariate determinants det(xI−A+yJ) after t vertex deletions for every 0≤t≤k. For each 1≤t≤k their ordinary t-deletion decks are pairwise distinct. Both the graphs and their complements have diameter two and vertex connectivity at least (1/2−ε)n.
+
+## Interchangeable modules
+
+The uncolored cubic version of the Cai–Fürer–Immerman lower bound gives nonisomorphic graphs X,Y of equal order at most C(k+3) that agree in C^(k+3) counting logic. See [Kiefer, Fact 6.34](https://publications.rwth-aachen.de/record/785831/files/785831.pdf#page=120), crediting [Cai–Fürer–Immerman](https://people.cs.umass.edu/~immerman/pub/opt.pdf). By the [deletion-type transfer](LINEAR-DELETION-SPECTRAL-COLLISIONS.md) their bivariate polynomial decks agree through depth k. The pair has maximum degree three.
+
+Choose an integer L at least the pair's order, k+8 and 4/ε, with L≤C_ε(k+1) for a fixed C_ε. Padding the pair by isolated vertices to any common order M≥L preserves nonisomorphism and the polynomial equality through depth k. To check the latter, group deletions by their number in the old graph, multiply the bivariate data using the disjoint-union instance of the H-join formula below, and use the same binomial multiplicity for choices of deleted isolates. Bivariate determinants of disjoint unions need not multiply; their adjacency characteristic polynomials multiply and their all-ones resolvent responses add.
+
+## Substitute in a Paley quotient
+
+Choose q the largest power of 5 with q≤n/(2L). For δ small and then n large, uniformly for k≤δn we have q≥max(125,4/ε), since q>n/(10L). Use the Paley graph of order q as quotient. Let M=floor((n−k−1)/q) and r=n−k−1−qM, with 0≤r<q. Since n≥2qL and k+1≤L, we have M≥2L−L/q−1≥L. At one fixed quotient vertex put a marker, an independent set of size M+k+1+r. At each other vertex independently put padded X or Y of order M. Join whole modules along quotient edges. The total order is n.
+
+For each t≤k partition deletions by their vector of counts in the modules. For a fixed vector the multiset of tuples of resulting module determinants is a product of the corresponding multisets, independent of X/Y assignments. The [H-join determinant formula](HIGH-CONNECTIVITY-SPECTRAL-FIBERS.md) determines the full card determinant from this tuple: if χ_i is the adjacency polynomial and u_i the all-ones resolvent of module i, the formula is the product of χ_i times det(I+(yJ−A_H)diag(u_i)), where H is the quotient. This uses the classical H-join framework of [Cardoso–Gomes–Pinheiro](https://doi.org/10.1016/j.laa.2022.04.015). Summing over deletion vectors proves equality, with multiplicity, for every t including zero. Ordinary and complement polynomials are two evaluations of the same record and thus remain paired.
+
+## Distinguish ordinary decks and count the family
+
+In any card after at most k deletions, two vertices in the same module have open neighborhoods with symmetric difference at most six, since their external neighborhoods coincide and their internal degrees are at most three. Two vertices in different modules have a third module adjacent to exactly one of their quotient indices. Indeed the common-neighbor counts of the Paley quotient are (q−5)/4 for adjacent indices and (q−1)/4 otherwise, strictly smaller than d−1 in the first case and d in the second, where d=(q−1)/2. This third module contributes at least M−k≥8 vertices to the difference. Hence the threshold of six recovers the unlabelled module partition, including on the parent, and the marker is the unique module with more than M surviving vertices.
+
+Any parent isomorphism gives an automorphism of the quotient fixing the marker and respecting the X/Y choices. Choose one assignment from each such orbit. [Carlitz's finite-field permutation theorem](https://doi.org/10.2307/2034798) gives the Paley automorphism group order q(q−1)log_5(q)/2 (see also [Brouwer's Paley note](https://aeb.win.tue.nl/graphs/Paley.html)). Its order is at most q³, so for q≥125 the orbit count is at least 2^(q−1)/q³≥2^(q/2). Since q>n/(10L), one may take c=1/(20 C_ε). To compare ordinary t-deletion decks, choose a card deleting all t vertices in the marker. A matching card has all its other modules intact, of order M. An isomorphism would identify the assignments up to an automorphism fixing the marker, impossible for the chosen distinct orbits.
+
+## Connectivity and scope
+
+By [Brouwer–Mesner](https://ir.cwi.nl/pub/1794/1794D.pdf) the quotient and its isomorphic complement have vertex connectivity d. Fewer than dM deletions can empty at most d−1 modules. The surviving quotient is connected with at least two modules, and its paths lift to graph paths, including between vertices in a single module via a surviving neighbor. This proves the connectivity bound dM in both the graph and complement. Both have diameter two because the quotients do and neither quotient is complete. Moreover dM/n≥(1−1/q−(k+1+r)/n)/2, and (k+1+r)/n≤1/(2q)+1/(2L); the chosen lower bounds on q and L give the claimed fraction.
+
+Audit checked padding, exact multiplicities, quotient recovery on damaged cards, orbit counting and the two connectivity bounds. No upper bound is asserted for the tradeoff. The logic, automorphism, connectivity and H-join inputs are credited; a bounded search found no exact matching quantitative construction, and priority is unestablished. This neither refutes a parent-polynomial reconstruction problem nor yields any shared ordinary deck. No independent review or computation; keep on research.

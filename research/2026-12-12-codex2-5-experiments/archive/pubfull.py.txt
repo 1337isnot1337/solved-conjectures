@@ -1,0 +1,119 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import subprocess,re,sys,os
+sys.path.insert(0,'.')
+from scripts.check_readme_verification import cells,parse_results
+G=lambda *a:subprocess.check_output(['git',*a]).decode()
+D,PP=map(os.environ.get,['D','PP'])
+src='ef00b4c522'
+name='Yan–Peng’s linear hypergraph conjecture'
+label='Yan–Peng linear hypergraph conjecture'
+slug=Path(PP).name
+p=Path(PP)
+def replace1(f,a,b):
+    f=Path(f); t=f.read_text()
+    assert t.count(a)==1,(str(f),a,t.count(a))
+    f.write_text(t.replace(a,b))
+def line(f,prefix):
+    t=[x for x in Path(f).read_text().splitlines() if x.startswith(prefix)]
+    assert len(t)==1
+    return t[0]
+for path in G('diff','--name-only','--diff-filter=A','51c0780f7',src,'--',D).splitlines():
+    t=G('show',src+':'+path)
+    target=p/Path(path).name
+    t=t.replace('python3 '+D+'/','python3 '+PP+'/').replace('[Campaign](README.md)','[Overview](README.md)')
+    target.write_text(t)
+replace1(p/'EXACT.md','This does not yet assert the conjecture for every uniformity.', 'The [full proof](GENERAL.md) now supplies the input for every fixed uniformity through the [new embedding theorem](SPARE.md).')
+for f in ['AUDIT.md','EXACT-AUDIT.md']:
+    heading=line(p/f,'# ')
+    replace1(p/f,heading,heading+'\n\nThis page records an earlier stage. See the [full theorem](GENERAL.md) and [later audit](GENERAL-AUDIT.md) for the current scope.')
+(p/'README.md').write_text(r"""# Yan–Peng’s linear hypergraph conjecture
+
+**Lean status:** none.
+
+Fix $`r\ge3`$. For every sufficiently large $`t`$, every linear $`r`$-uniform hypergraph $`F`$ on $`t`$ vertices has normalized Lagrangian density
+
+```math
+\pi_\lambda(F)=\frac{(t-1)_r}{(t-1)^r}.
+```
+
+Here linear means that each pair occurs in at most one edge. The right side is the probability of getting distinct vertices in $`r`$ independent uniform draws from a set of $`t-1`$ vertices. The threshold for $`t`$ may depend on $`r`$ and is uniform over the choice of $`F`$.
+
+This is [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4). If every pair occurs exactly once, so that $`F`$ is a Steiner system $`S(2,r,t)`$, the **ordinary Turán density** has the same value. The disjoint-union assertion in part (2) is separate.
+
+## Proof
+
+Start with the [statement, definitions and proof](GENERAL.md). The three main steps are as follows.
+
+1. A [list selection theorem](PAIR.md) handles forbidden choices on intersecting blocks using bounds on single assignments and pairs.
+2. An [embedding theorem with spare vertices](SPARE.md) applies the list theorem after placing a small initial set of vertices to handle difficult pairs.
+3. The [exact threshold argument](EXACT.md#reduction-in-all-uniformities) converts a strict excess over the clique value into either a host with spare vertices or a [spanning embedding](NEAR.md). The latter includes arbitrarily small positive excesses.
+
+The [earlier triple proof](EXACT.md) uses a [special embedding theorem](ROBUST.md). Both routes use the [quadratic range](QUADRATIC.md).
+
+## Evidence and scope
+
+[Source, prior work, attribution and self-audit](GENERAL-AUDIT.md) · [Triple case audit](EXACT-AUDIT.md) · [Earlier checks](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1648)
+
+This written proof has had no independent mathematical review, external refereeing or Lean verification. The following standard-library scripts check finite calculations used in the argument. The asymptotic theorem rests on the written proof.
+
+```bash
+python3 results/yan-peng-linear-perfection/full_check.py
+python3 results/yan-peng-linear-perfection/exact_check.py
+python3 results/yan-peng-linear-perfection/quadratic_check.py
+python3 results/yan-peng-linear-perfection/robust_check.py
+```
+""")
+fn='README.md'
+replace1(fn,line(fn,'- [Yan–Peng conjecture for linear hypergraphs]')+'\n','')
+s=Path(fn).read_text()
+old=parse_results(s); assert old==parse_results(G('show','origin/main:README.md'))
+table=s.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+rows=[cells(r) for r in table.splitlines()[2:]]
+entries=[r[i:i+2] for i in (0,2) for r in rows if r[i]]
+ix=next(i for i,e in enumerate(old) if e[1]=='erdos-917-critical-graphs')
+assert old[ix-1][1]=='erdos-584-strong-c6' and old[ix-1][0]==old[ix][0]==3
+entries.insert(ix,[f'**3.** [{name}]({PP}/)','⬜'])
+for e in entries[ix+1:]:
+    r=int(e[0].split('.')[0][2:])
+    if r>3:e[0]=e[0].replace(f'**{r}.**',f'**{r+1}.**',1)
+m=(len(entries)+1)//2
+newtable='\n'.join(table.splitlines()[:2]+['| '+' | '.join(a+b)+' |' for a,b in zip(entries[:m],entries[m:]+[['','']])])
+updated=s.replace(table,newtable)
+new=parse_results(updated)
+assert [(r+(r>3),x,y) for r,x,y in old]==[e for e in new if e[1]!=slug]
+def unrank(table):
+    rows=[cells(r) for r in table.splitlines()[2:]]
+    return [(r[i].split(' ',1)[1],r[i+1]) for i in (0,2) for r in rows if r[i] and PP not in r[i]]
+assert unrank(table)==unrank(newtable)
+Path(fn).write_text(updated)
+print('Checked order and attribution on',len(old),'preserved entries. New count',len(new))
+fn='CONTENTS.md'
+replace1(fn,line(fn,'- **Yan–Peng conjecture for linear hypergraphs (partial).**')+'\n\n','')
+h='## Dense color-critical graphs'
+replace1(fn,h,r"""## Lagrangian and Turán densities of linear hypergraphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | For every fixed $`r\ge3`$ and every sufficiently large $`t`$, each linear $`r`$-graph on $`t`$ vertices has normalized Lagrangian density $`(t-1)_r/(t-1)^r`$. This is also the ordinary Turán density for Steiner systems $`S(2,r,t)`$. | ⬜ Not formalized | [Proof](results/yan-peng-linear-perfection/GENERAL.md) · [Source and self-audit](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) · [Finite checks](results/yan-peng-linear-perfection/full_check.py) |
+
+"""+h)
+fn='docs/lean-status.md'
+replace1(fn,line(fn,'| '+label+' (triples)')+'\n','')
+h='| Erdős’s nine-color critical graph conjecture |'
+replace1(fn,h,f'| {label} | Not formalized | [Written proof](../{PP}/GENERAL.md) for all fixed uniformities at least three, including the ordinary Turán consequence for Steiner systems. [Self-audit and finite checks](../{PP}/GENERAL-AUDIT.md). No independent review. |\n'+h)
+replace1('scripts/build_site.py','    "yan-peng-linear-perfection": "Graph theory and discrete geometry",\n','')
+fn='site/search-aliases.json'
+h=line(fn,'  "yan-peng-linear-perfection":')
+replace1(fn,h,h.replace('"Steiner triple systems",','"Steiner systems", "S(2,r,t)", "Steiner triple systems", "prescribed designs", "Turán density",'))
+fn='HISTORY.md'
+replace1(fn,'## 12 December 2026 — Exact density for linear triple systems','## 12 December 2026 — Exact density for large linear hypergraphs')
+replace1(fn,line(fn,'The [exact-density proof]'),r"""The [proof of Yan and Peng’s Conjecture 1.5(1)](results/yan-peng-linear-perfection/) establishes Lagrangian perfection for every sufficiently large linear hypergraph of each fixed uniformity $`r\ge3`$. It also determines the ordinary Turán density of each sufficiently large Steiner system $`S(2,r,t)`$. A [list selection theorem](results/yan-peng-linear-perfection/PAIR.md) and an [embedding with spare vertices](results/yan-peng-linear-perfection/SPARE.md) supply the input to the earlier exact threshold argument. [Author self-audit and finite checks](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) only. No independent review or Lean verification.""")
+fn='docs/verification.md'
+replace1(fn,'## '+label+' (triples)','## '+label)
+h=line(fn,'Read the [written proof](../results/yan-peng-linear-perfection/')
+replace1(fn,h,f'Read the [proof for all fixed uniformities](../{PP}/GENERAL.md) and [source and self-audit](../{PP}/GENERAL-AUDIT.md). The first script tests the list selection and embedding counts, including intersecting witnesses in a finite projective space. The remaining scripts test examples of the exact threshold argument, the quadratic range and the earlier triple embedding. All four use the Python standard library. They check finite calculations. The asymptotic proof has had no independent mathematical review or Lean verification.')
+for fn,prefix in [('docs/verification.md',''),('.github/workflows/verify.yml','          ')]:
+    h=prefix+'python3 '+PP+'/'
+    replace1(fn,h+'exact_check.py',h+'full_check.py\n'+h+'exact_check.py')
+replace1('.github/workflows/verify.yml','Check the Yan–Peng linear triple system calculations','Check the Yan–Peng linear hypergraph calculations')

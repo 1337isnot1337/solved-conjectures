@@ -13,7 +13,10 @@ The primary source is [Audenaert, Conjecture 1](https://arxiv.org/abs/math/07021
 
 ## This checkpoint
 
+- [Selective pinching](SELECTIVE.md) proves the lower inequality when a weighted sum of selected column Grams splits into row pairs. Columns with a nonpositive scalar gradient entry may be omitted. [Checks and a limitation of a separate interval argument](SELECTIVE-CHECKS.md).
+
 - [Source audit](SOURCE_AUDIT.md): exact source comparison, a correction to a misleading claimed-resolution summary, prior endpoint and interior work, and bounded archive coverage.
+- [Logarithmic comparison](LOGARITHMIC.md) gives a sufficient condition for every exponent and a local second-variation theorem for the logarithmic kernel. The global inequality is open.
 - [Entropy derivative](ENTROPY_DERIVATIVE.md): a self-contained necessary entropy inequality, including the derivative of the compressed entries and singular boundary cases. A strict entropy violation would refute the full conjecture on an interval of exponents around two. No such violation is supplied.
 - [Row and column entropy tradeoff](HOLEVO_TRADEOFF.md): an exact decomposition into two Holevo quantities. Neither term alone gives the required scalar entropy; the note states the additional comparison that remains unproved.
 - [Gram formulation](GRAM_FORMULATION.md): the equivalence of the two-row norm assertion and the prescribed-diagonal-block positive-matrix assertion when dimensions are universally quantified. This is a reduction, with no resolution or priority claim.

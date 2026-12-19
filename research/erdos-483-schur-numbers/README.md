@@ -8,6 +8,8 @@ The [finite abelian transfer theorem](finite-abelian-transfer.md) identifies the
 
 The [word-palette construction](word-palettes.md) retains the triangle-Ramsey growth rate with linear block indices at every stage. It bounds the probability of recovering the palette difference from a small-doubling labelling. The [endpoint rank bound](palette-rank.md) shows that single-colour witnesses on these indices require unbounded polynomial degree in almost every palette.
 
+The [coset-list bound](coset-lists.md) excludes unbounded binary dimension per colour if every layer of each class lies in a bounded list of parallel cosets with direction avoiding the earlier class, even with a bounded number of completely unrestricted colours. The bound charges logarithmically for each list. The four-dimensional example shows where one coset fails.
+
 ## Distance graphs and what they can certify
 
 For a colour class $A_i$, join $x,y$ in $V=[0,N]$ when their positive distance belongs to $A_i$. Write $G_i$ for this graph. A triangle would have side lengths $a,b,a+b$ in one class. Each pair of different vertices is joined in exactly one $G_i$. If $X_i$ is an independent set in $G_i$ for each $i$, their intersection therefore has size at most one.

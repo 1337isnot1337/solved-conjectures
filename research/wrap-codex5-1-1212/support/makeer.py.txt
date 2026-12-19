@@ -1,0 +1,87 @@
+import os, shutil, sys, subprocess
+from pathlib import Path
+d=Path(os.environ['d'])
+stem="erdos-ruzsa-prime-covers"
+work=Path((d/'erworkdir').read_text().strip())
+research=Path.cwd()/'research'/stem
+os.chdir(work)
+def git(*a):return subprocess.check_output(('git',)+a,text=True).strip()
+assert not git('status','--porcelain')
+assert git('rev-parse','origin/main')==git('rev-parse','HEAD')
+assert git('rev-parse','HEAD')=='c568ea65d55750500c3a29a1f12802b3fe9d41e6'
+idx=Path('README.md')
+old=idx.read_text()
+sys.path.insert(0,str(work/'scripts'))
+from check_readme_verification import parse_results
+from check_lean_docs import check_document, ROOT
+ranks=parse_results(old)
+print('base',len(ranks),'ranked rows')
+dest=Path('results')/stem
+dest.mkdir()
+for leaf in ['missing-primes.md','missing-primes-audit.md','sparse-gaps.md','check_missing.py']:
+ shutil.copy2(research/leaf,dest/leaf)
+def change(path,anchor,replacement):
+ p=Path(path)
+ t=p.read_text()
+ assert t.count(anchor)==1,(p,anchor,t.count(anchor))
+ p.write_text(t.replace(anchor,replacement))
+def before(path,anchor,addition):change(path,anchor,addition+anchor)
+for f in ['two-shifts.md','random-residues.md','uniform-sampling.md']:
+ change(dest/'missing-primes-audit.md',']('+f+')','](../../docs/research-results/erdos-ruzsa-prime-covers/'+f+')')
+(dest/'README.md').write_text(r"""# Erdős–Ruzsa prime covers and sparse Jacobsthal gaps
+
+**Partial result on [Erdős problem 1200](https://www.erdosproblems.com/1200).** Choose one residue class for each selected prime and let $K$ be the sum of the reciprocals of those primes. For every fixed $K$, even completely arbitrary classes leave a positive proportion of an interval of $N$ consecutive integers uncovered if all the primes are at most
+
+```math
+ N^{1/2+c e^{-K}}
+```
+
+for a sufficiently small absolute $c>0$ and sufficiently large $N$ depending on $K$. The [original question](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=18) allows primes up to $N$ and remains open here.
+
+The [main estimate](missing-primes.md) measures the contribution of each prime missing below the square root. A consequence for Jacobsthal's function is a fixed power saving over the quadratic exponent in the number of distinct prime factors whenever their reciprocal sum stays bounded.
+
+* [Lower sieve proof](missing-primes.md)
+* [Large prime classes, growing costs and Jacobsthal gaps](sparse-gaps.md)
+* [Sources, scope and audit](missing-primes-audit.md)
+* [Exact finite checks](check_missing.py)
+* [Earlier shift and random-class results](../../docs/research-results/README.md#partial-results-on-open-erdős-problems) and [the common-shift estimate](../../docs/erdos-ruzsa-research.md)
+
+Written proof with author self-audit and finite cross-checks. No independent review or Lean verification. [Issue 63](https://github.com/1337isnot1337/solved-conjectures/issues/63) tracks the general question.
+""")
+before(idx,'- [Bollobás–Eldridge–Catlin conjecture](results/bec-matched-triangle-factors/).','- [Erdős–Ruzsa prime covers and sparse Jacobsthal gaps](results/erdos-ruzsa-prime-covers/). For each bounded reciprocal cost, arbitrary classes leave a positive proportion uncovered up to a fixed power above the square root. The same sieve saves a power in the Jacobsthal bound for these prime sets.\n')
+assert parse_results(idx.read_text())==ranks
+before('CONTENTS.md','- **Bollobás–Eldridge–Catlin conjecture (partial).**',"""- **Erdős–Ruzsa prime covers and sparse Jacobsthal gaps.** The [missing-prime estimate](results/erdos-ruzsa-prime-covers/missing-primes.md) takes the arbitrary-class lower sieve beyond the square root for bounded reciprocal budgets. Its [consequences](results/erdos-ruzsa-prime-covers/sparse-gaps.md) include a power saving in Jacobsthal gaps under the same budget and a bound on the prime mass missing in any example with a nearly quadratic gap. [Scope and finite checks](results/erdos-ruzsa-prime-covers/missing-primes-audit.md). The unrestricted covering problem is open here.
+
+""")
+before('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold',"""## 12 December 2026 — Prime covers with bounded reciprocal cost
+
+Added a [lower sieve for arbitrary residue classes](results/erdos-ruzsa-prime-covers/) beyond the square root and the resulting structural estimate for long Jacobsthal gaps. These extend the earlier restricted results on Erdős 1200. The full conjecture remains open here. The proofs have author checks and finite regressions, without independent review or Lean verification.
+
+""")
+before('docs/lean-status.md','| Erdős–Gyárfás abelian covers |','| Erdős–Ruzsa prime covers and sparse Jacobsthal gaps | Not formalized | [Written estimates](../results/erdos-ruzsa-prime-covers/) beyond the square root and for sparse prime supports, with [finite checks](../results/erdos-ruzsa-prime-covers/check_missing.py). The unrestricted question remains open here. |\n')
+before('docs/verification.md','## Bollobás–Eldridge–Catlin matched clusters (partial results)',"""## Erdős–Ruzsa prime covers and sparse Jacobsthal gaps
+
+The [written argument](../results/erdos-ruzsa-prime-covers/missing-primes.md) gives the uniform error estimates used in the [covering and gap bounds](../results/erdos-ruzsa-prime-covers/sparse-gaps.md). For the exact filling, Selberg and probability identities run the standard-library check from the repository root.
+
+```bash
+python3 results/erdos-ruzsa-prime-covers/check_missing.py
+```
+
+The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples.
+
+""")
+change('docs/research-results/README.md','Unrestricted deterministic covers remain open. [Two-shift theorem]', 'A [later arbitrary-class sieve](../../results/erdos-ruzsa-prime-covers/) permits every prime up to a fixed power above the square root at bounded cost. Unrestricted deterministic covers remain open. [Two-shift theorem]')
+before('.github/workflows/verify.yml','      - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás',"""      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
+""")
+before('scripts/build_site.py','    "erdos-36-minimum-overlap": "Number theory, packing and partitions",','    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",\n')
+before('scripts/build_site.py','    "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",','    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",\n')
+before('site/search-aliases.json','  "erdos-23-vega": [','  "erdos-ruzsa-prime-covers": ["Erdos 1200", "Erdős problem 1200", "Erdos Ruzsa", "bounded-cost prime covers", "small sieve", "Jacobsthal function", "10.1016/0022-314X(80)90032-3"],\n')
+subprocess.check_call(['git','add','--','README.md','CONTENTS.md','HISTORY.md','docs/lean-status.md','docs/verification.md','docs/research-results/README.md','.github/workflows/verify.yml','scripts/build_site.py','site/search-aliases.json',str(dest)])
+paths=[Path(f) for f in git('diff','--cached','--name-only').splitlines() if f.endswith('.md')]
+errors=[f'{p}:{n}:{e}' for p in paths for n,e in check_document(ROOT,p,p.read_text())]
+print('Markdown',len(paths),'issues',len(errors),*errors[:10],sep='\n')
+assert not errors
+subprocess.check_call(['git','diff','--cached','--check'])
+subprocess.check_call(['git','commit','-m','Pass the square root in bounded-cost prime sieving and bound Jacobsthal gaps by missing prime mass (#63)'])
+print(git('rev-parse','HEAD'))

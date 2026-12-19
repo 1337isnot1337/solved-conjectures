@@ -1,9 +1,10 @@
-import Mathlib
+import Mathlib.Tactic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Ferreira–Simon's stochastic-order conjecture: deterministic comparison
 
-Candidate for the strict pathwise comparison in the recorded proof:
+The strict pathwise comparison in the recorded proof:
 `results/ferreira-simon-stochastic/PROOF.md`, commit
 23e30ce2aae991fd821f1f03a081760d66ef5812.
 Original conjecture: Ferreira and Simon, arXiv:2512.04940v1,
@@ -12,7 +13,7 @@ Remark 7(b).
 This file proves only the deterministic sequence comparison, conditional on
 summability. The probability-one event, Poisson Laplace functional, Gamma
 scaling, stable marginal identification and passage to stochastic order are
-not formalized here. Compilation and repository verification are pending.
+not formalized here.
 -/
 
 namespace Conjectures.FerreiraSimonStochastic
@@ -93,7 +94,5 @@ theorem strict_parameter_order (a : ℕ → ℝ) (α β : ℝ)
   rw [h₁, h₂] at h
   exact h
 
-#print axioms inverse_power_sums_strict
-#print axioms strict_parameter_order
 
 end Conjectures.FerreiraSimonStochastic

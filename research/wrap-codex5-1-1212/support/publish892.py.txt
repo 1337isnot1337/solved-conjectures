@@ -1,0 +1,60 @@
+from pathlib import Path
+import json,shutil,re,subprocess,sys,os
+src=Path(sys.argv[1]).resolve() / 'research/erdos-primitive-sequence'
+d=Path(os.environ['d'])
+slug='erdos-primitive-sequence'
+label='Erdős’s primitive sets at prescribed scales'
+out=Path('results')/slug
+old=Path('docs/research-results')/slug
+if not old.exists():raise RuntimeError('missing November package')
+out.mkdir(exist_ok=True)
+for fname in ['counting-test.md','divisor-obstruction.md','prime-factors.md','transport.md','check_divisors.py','check_transport.py']:
+    content=(src/fname).read_text()
+    content=content.replace('(prescribed-scales.md#','(../../docs/research-results/erdos-primitive-sequence/prescribed-scales.md#')
+    (out/fname).write_text(content)
+shutil.copy(d/'landing.md',out/'README.md')
+shutil.copy(d/'review.md',out/'REVIEW.md')
+def replace_once(p,mark,replacement):
+ p=Path(p)
+ s=p.read_text()
+ assert s.count(mark)==1,(p,mark)
+ p.write_text(s.replace(mark,replacement))
+def insert(p,mark,replacement):
+ replace_once(p,mark,replacement+mark)
+sys.path.insert(0, str(Path('scripts').resolve()))
+from check_readme_verification import parse_results
+old_entries=parse_results(Path('README.md').read_text())
+insert('README.md','- [Badalov’s first-index question]',"""- [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/). A counting test gives the sharp density threshold for regularly spaced exponents, including the critical case. For arbitrary prescribed cutoffs, feasibility is equivalent to a uniform gap in finite transport problems. This strengthens an earlier prefix-counting criterion.
+""")
+assert old_entries==parse_results(Path('README.md').read_text())
+insert('CONTENTS.md','## Open complexity research',"""## Primitive sets and divisibility
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/) | A convergent series characterizes the exponent sequences with gaps bounded below by a fixed fraction of their average gap. A finite transport criterion applies to arbitrary cutoffs. Unranked supplement to an earlier exact enumeration for the prescribed-density part of Erdős 892. | ⬜ Not formalized | [Threshold](results/erdos-primitive-sequence/counting-test.md) · [Transport](results/erdos-primitive-sequence/transport.md) · [Audit](results/erdos-primitive-sequence/REVIEW.md) |
+
+""")
+insert('docs/lean-status.md','| Erdős’s nine-color critical graph conjecture |',"""| Erdős’s primitive sets at prescribed scales | Not formalized | [Written counting theorem](../results/erdos-primitive-sequence/counting-test.md) under the stated gap condition and [transport criterion](../results/erdos-primitive-sequence/transport.md) without it. [Finite checks and source audit](../results/erdos-primitive-sequence/REVIEW.md). No independent review. |
+""")
+insert('docs/verification.md','## Erdős’s nine-color critical graph conjecture',"""## Erdős’s primitive sets at prescribed scales
+
+Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Both use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
+
+""")
+insert('.github/workflows/verify.yml','      - name: Check the grid colorings for Erdos problem 917',"""      - name: Check transport and divisor identities for primitive density peaks
+        run: |
+          python3 results/erdos-primitive-sequence/check_transport.py
+          python3 results/erdos-primitive-sequence/check_divisors.py
+""")
+insert('scripts/build_site.py','    # Kept as later derivations after a confirmed earlier public resolution.', '    "erdos-primitive-sequence",\n')
+insert('scripts/build_site.py','    "Erdős’s nine-color critical graph conjecture":', '    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",\n')
+insert('site/search-aliases.json','  "erdos-1146-expansion":', '  "erdos-primitive-sequence": ["Erdős 892", "Erdos problem 892", "primitive sequence", "prescribed dyadic peaks", "density peaks", "divisibility", "transport criterion"],\n')
+json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','## 11 December 2026 — Exact forbidden subset sums',"""## 12 December 2026 — Primitive sets at prescribed scales
+
+The [counting theorem](results/erdos-primitive-sequence/counting-test.md) gives a sharp threshold for positive density along prescribed powers of two under a spacing hypothesis. A [transport theorem](results/erdos-primitive-sequence/transport.md) covers arbitrary integer cutoffs by a uniform bound on finite linear programs. These extend the [November partial results](docs/research-results/erdos-primitive-sequence/) and are unranked in view of the [earlier prefix-counting test](results/erdos-primitive-sequence/REVIEW.md). No new solved-conjecture entry or Lean verification.
+
+""")
+replace_once(old/'README.md','The unrestricted characterization and the separate gcd-free domination question remain open.',"""These November results give sufficient families and an obstruction. The [December supplement](../../../results/erdos-primitive-sequence/) gives an analytic criterion under a gap condition and a transport criterion for all cutoffs. Its [source audit](../../../results/erdos-primitive-sequence/REVIEW.md) credits an earlier counting test and distinguishes the separate gcd-restricted question.""")
+replace_once('docs/research-results/README.md','The general characterization remains open. [Prescribed scales](erdos-primitive-sequence/prescribed-scales.md)','See the [December supplement](../../results/erdos-primitive-sequence/) for the counting and transport criteria. [Prescribed scales](erdos-primitive-sequence/prescribed-scales.md)')
+print('Ranked entries retained unchanged:',len(old_entries))

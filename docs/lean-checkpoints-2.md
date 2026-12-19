@@ -28,7 +28,7 @@ endpoints. Exact replay with the pinned, unchanged stock checker passed in
 72.750 seconds, with peak RSS 12,834,268 KiB. Every recorded source, object
 facet, compiler, checker, and gate hash was unchanged after checking.
 
-[Original receipt](verification/frankl-components-44516856625/high-girth-theorem.json) ·
+[Original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-components-44516856625/high-girth-theorem.json) ·
 [Hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516856625).
 The original receipt SHA-256 is
 `e872e48c8199c0c713d6a9cbc50e3d9ef42d8e32ed62e418ddcd282e104f65cf`.
@@ -78,8 +78,8 @@ formal power-series proof.
 
 | Final component | Snapshot | Modules | Audited project theorems | Passing job | Exact receipt |
 | --- | --- | ---: | ---: | --- | --- |
-| generating-evaluation | `daa7d2c5eb297ee0ebe5519cc256e418208db658` | 39 | 867 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44512719031/job/135523776951) | [JSON](verification/line-size-generating-evaluation-daa7d2c5.json) |
-| sharp-asymptotic | `36b137220a62a4c9170fcd6a96978dc5ac175bf9` | 78 | 1582 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44517650047/job/135537784932) | [JSON](verification/line-size-sharp-asymptotic-36b13722.json) |
+| generating-evaluation | `daa7d2c5eb297ee0ebe5519cc256e418208db658` | 39 | 867 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44512719031/job/135523776951) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/line-size-generating-evaluation-daa7d2c5.json) |
+| sharp-asymptotic | `36b137220a62a4c9170fcd6a96978dc5ac175bf9` | 78 | 1582 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44517650047/job/135537784932) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/line-size-sharp-asymptotic-36b13722.json) |
 
 Both closures passed strict source checks, the transitive standard-axiom
 whitelist, and independent replay with the unchanged pinned kernel checker.
@@ -104,8 +104,8 @@ The quotient transport is also checked. From the actual centered rows and an ord
 
 | Task | Modules | Audited project theorems | Passing job | Exact receipt |
 | --- | ---: | ---: | --- | --- |
-| construction | 5 | 87 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44519345569/job/135546487503) | [JSON](verification/hadamard-legendre-construction-20e04e58.json) |
-| quotient-data | 18 | 353 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44519345569/job/135546487631) | [JSON](verification/hadamard-legendre-quotient-data-20e04e58.json) |
+| construction | 5 | 87 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44519345569/job/135546487503) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-legendre-construction-20e04e58.json) |
+| quotient-data | 18 | 353 | [Job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44519345569/job/135546487631) | [JSON](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-legendre-quotient-data-20e04e58.json) |
 
 Both exact closures at `20e04e589d227086cc926579fc70806594d8f817` passed strict source checks with warnings treated as errors, the standard-axiom whitelist audit, and independent pinned-kernel replay. The 29 distinct source, verification-script, workflow and toolchain-pin paths in the two receipts were checked against current main before registration. 8 previously unregistered proof modules and 13 named endpoints are added; the accepted prebuild list grows from 878 to 886 proof modules, plus the two roots. Verification of the merged accepted package remains a separate gate.
 
@@ -140,11 +140,11 @@ to be theorems. Every module was then replayed as an exact singleton target
 in a fresh process by the unchanged pinned stock checker, with one worker.
 Only `propext`, `Classical.choice` and `Quot.sound` were allowed.
 
-The [unchanged raw receipt](verification/two-insertions-exact-44524198858/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/receipt.json)
 has SHA-256
 `215df211e3e47abf148fd306cf43eef6cd1827a4b1b4cb61140743b2de36f55a`.
-[Preserved audit, inventory, logs and controls](verification/two-insertions-exact-44524198858/)
-and the [archive verification record](verification/two-insertions-exact-44524198858/preservation.json)
+[Preserved audit, inventory, logs and controls](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858)
+and the [archive verification record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/preservation.json)
 authenticate the original artifact `14529194546`, whose ZIP SHA-256 is
 `bed76da06d98fda0721def565d9d451a3a79ce2071fe7ebe708bc723e8d7c248`.
 All 27 checked source hashes were guarded at registration. The accepted
@@ -180,10 +180,10 @@ All 11 modules passed exact singleton stock-kernel replay in fresh
 one-worker processes. Only `propext`, `Classical.choice` and
 `Quot.sound` were permitted.
 
-The [unchanged raw receipt](verification/six-spectrum-realization-44527134869/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-realization-44527134869/receipt.json)
 has SHA-256
 `6d0d9bb9f7215e2f5138e277d72debf13f99edf9e3519c26eca0bdf6595d8bb9`.
-The [preservation record](verification/six-spectrum-realization-44527134869/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-realization-44527134869/preservation.json)
 authenticates all 71 original archive files, including sources, proof
 objects, audit inventory and process evidence. Original artifact
 `14532651083` has ZIP SHA-256
@@ -224,9 +224,9 @@ endpoints. Only `propext`, `Classical.choice` and `Quot.sound`
 were allowed. All 72 modules passed exact singleton stock-kernel replay in
 fresh one-worker processes.
 
-The [unchanged raw receipt](verification/hyperplane-main-exact-44531509741/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hyperplane-main-exact-44531509741/receipt.json)
 has SHA-256 `1c0d6a6fbe2ea16bbcfa88808ec8d83f0e412217e76c03803780ff0737fa1c15`.
-The [preservation record](verification/hyperplane-main-exact-44531509741/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hyperplane-main-exact-44531509741/preservation.json)
 authenticates the actual original source, object, audit, log and progress
 bytes. Artifact `14535236819` has ZIP SHA-256 `27d65f3b5d667260dfad8d639f6d1182a3b5e54c032a2e2954d7764e060fe638`.
 
@@ -254,9 +254,9 @@ all 25 required theorem endpoints, and all 81 exact singleton stock-kernel
 replays. Sources and audit used warnings as errors without a linter override;
 the only allowed axioms were `propext`, `Classical.choice` and `Quot.sound`.
 
-The [unchanged receipt](verification/loneliness-large-norm-exact-44530735399/receipt.json)
+The [unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-large-norm-exact-44530735399/receipt.json)
 has SHA-256 `fba4b952a87271f9691e983dd69dafc0be5c07617e412884eb82f2894ec2fef5`.
-The [preservation record](verification/loneliness-large-norm-exact-44530735399/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/loneliness-large-norm-exact-44530735399/preservation.json)
 authenticates the actual original sources, objects, audit and process records.
 Artifact `14535137698` has ZIP SHA-256
 `b6678fb2e27c872d01a2bbd6bea9982abc42411e79999b6c4113961195ab3366`.
@@ -287,11 +287,11 @@ Only `propext`, `Classical.choice` and `Quot.sound` were allowed. The sibling
 seven/eight-speed job in this run failed; its candidate scope is not accepted
 by this receipt.
 
-The [unchanged raw receipt](verification/six-spectrum-arithmetic-exact-44537865221/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-arithmetic-exact-44537865221/receipt.json)
 has SHA-256 `7eeecaabb0f4c334857f415fd9b2e84025600e503c80098e340aa3ba6dd20c45`.
 Artifact `14535809302` has ZIP SHA-256
 `78561160c02bf670763318a1fe7ce8d02451995ae08ddef6d0f4b22912b820fa`.
-The [preservation record](verification/six-spectrum-arithmetic-exact-44537865221/preservation.json)
+The [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-arithmetic-exact-44537865221/preservation.json)
 records authentication of the original archived source and object bytes,
 reconstructed all-owned audit, and process records. Registration adds one
 proof module and eight required endpoints. The merged-package gate remains
@@ -306,7 +306,7 @@ The six public theorem endpoints prove the exact values of all nine listed spora
 
 The gate rebuilt all 13 project source modules with warnings treated as errors, audited all 465 owned/raw declarations (359 theorems, 33 private declarations, 14 required endpoints), and independently replayed all 13 exact module targets with the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed. Compiler and checker hashes, exact source bytes, all object facets, original audit source and inventory, process records, and log hashes were checked against artifact `14538960017` (ZIP SHA256 `87afb597432653a835959a50358b2f5145a8605b606d2831c1389f2046c1cf92`). The raw receipt SHA256 is `93d5a70e16e3b2d7b1586dc06f88dd9f80ac60689cc0451ec058520d37152a26`.
 
-Original receipt, audit, logs, progress records, archive member inventory, and preservation record are under [verification/six-sporadic-exact-44539038584](verification/six-sporadic-exact-44539038584/). Registration adds this one module and six endpoints; the full combined accepted-root gate remains a separate obligation. The six-speed spectrum directory remains partial because universal exhaustiveness has not been proved.
+Original receipt, audit, logs, progress records, archive member inventory, and preservation record are under [verification/six-sporadic-exact-44539038584](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-sporadic-exact-44539038584). Registration adds this one module and six endpoints; the full combined accepted-root gate remains a separate obligation. The six-speed spectrum directory remains partial because universal exhaustiveness has not been proved.
 
 
 ### Seven- and eight-speed spectrum realizations and exact candidate bounds
@@ -319,7 +319,7 @@ The 27 original seven-speed sporadic rows and 17 eight-speed rows have their sta
 
 The modules also prove that every listed candidate has a proposed spectrum value and identify every reduced numerator/denominator pair. Seven-speed reduced pairs have `q = 7*p+1` or are exactly `(3,23)`, `(5,37)`, `(9,65)`; eight-speed reduced pairs have `q = 8*p+1`. The corresponding denominator-defect conclusions follow for `KnownSeven` and `KnownEight`. These statements do not assert that every arbitrary low-value tuple belongs to the candidate classes. Universal seven/eight classification remains open in this campaign, so neither directory is marked complete.
 
-The gate freshly checked all 16 project sources with warnings treated as errors, audited all 647 owned/raw declarations (481 theorems, 16 private declarations, 26 required endpoints), and independently replayed all 16 exact module targets with the pinned stock kernel. The only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. Artifact `14538953168` has ZIP SHA256 `408e523f52846a868217f97aae153d74369ef3f89fa3868d92d45a2a6722e346`; its raw receipt SHA256 is `5ccd2ff37f0928feb38e10e153abcd1f36eb759b0cdd5c264e11ca910ddc9981`. Source and control hashes, every object facet, the original audit and inventory, process records and logs were authenticated before preserving the unchanged evidence in [verification/seven-eight-spectrum-exact-44541874811](verification/seven-eight-spectrum-exact-44541874811/). Registration adds three modules and 26 required endpoints; the combined accepted-root build/audit/replay remains separate.
+The gate freshly checked all 16 project sources with warnings treated as errors, audited all 647 owned/raw declarations (481 theorems, 16 private declarations, 26 required endpoints), and independently replayed all 16 exact module targets with the pinned stock kernel. The only allowed transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. Artifact `14538953168` has ZIP SHA256 `408e523f52846a868217f97aae153d74369ef3f89fa3868d92d45a2a6722e346`; its raw receipt SHA256 is `5ccd2ff37f0928feb38e10e153abcd1f36eb759b0cdd5c264e11ca910ddc9981`. Source and control hashes, every object facet, the original audit and inventory, process records and logs were authenticated before preserving the unchanged evidence in [verification/seven-eight-spectrum-exact-44541874811](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/seven-eight-spectrum-exact-44541874811). Registration adds three modules and 26 required endpoints; the combined accepted-root build/audit/replay remains separate.
 
 
 ## Five-runner lower-bound candidate
@@ -345,7 +345,7 @@ The final Zhu implications retain the precise primitive classification hypothesi
 
 The gate rebuilt all 34 project source modules with warnings treated as errors, audited all 1,024 owned/raw declarations (805 theorems, 36 private declarations, all 23 required endpoints), and independently replayed all 34 exact targets with the pinned stock kernel. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed. Artifact `14541661556` has ZIP SHA256 `7dfc4798aed3e9a21b50010b5d9d00108d134253494fab8b41051d5bd0b60291`; the raw receipt SHA256 is `42b1e5aa90a5eef82cd785d70445d6d3273ed1fe13b62b26a62e119abf41dcba`. All 47 original source/control/configuration/helper files match the exact Git tree at the passing commit. Every archived source and object hash, original audit and declaration inventory, process record, and log hash was authenticated.
 
-Unchanged receipt, audit, logs, progress records, archive-member inventory, and preservation record are under [verification/higher-triangle-exact-44545339492](verification/higher-triangle-exact-44545339492/). Registration adds one module and 23 required endpoints. The combined accepted-root gate remains separate, and no result directory is marked complete.
+Unchanged receipt, audit, logs, progress records, archive-member inventory, and preservation record are under [verification/higher-triangle-exact-44545339492](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/higher-triangle-exact-44545339492). Registration adds one module and 23 required endpoints. The combined accepted-root gate remains separate, and no result directory is marked complete.
 
 
 
@@ -363,16 +363,16 @@ Each gate rebuilt its complete project dependency closure with warnings treated 
 The Renault checkpoint proves all eight universal real phase lemmas from Renault's six-runner argument, together with constrained maximization, affine time changes, exact gcd orbits, third-shift obstructions, two-multiple fiber arithmetic, and reindexing. The phase-certificate producers also reproduced their frozen source payloads. These are proved components; the full five-speed lower bound was not part of this passing gate.
 
 [Renault run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44549206241/job/135648012899) ·
-[Unchanged receipt](verification/renault-foundations-44549206241/receipt.json) ·
-[Source, audit, and log evidence](verification/renault-foundations-44549206241/evidence.tar.gz) ·
-[Preservation record](verification/renault-foundations-44549206241/preservation.json).
+[Unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/renault-foundations-44549206241/receipt.json) ·
+[Source, audit, and log evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/renault-foundations-44549206241/evidence.tar.gz) ·
+[Preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/renault-foundations-44549206241/preservation.json).
 
 The prime-307 pilot proves the original support-checker propositions for minimum pairs 2 and 153. The larger root uses blocks of 32 frames and transports computation through the proved counted-bit checker. The pilot checks two selected roots; the remaining minimum pairs and the complete prime classification are still open.
 
 [Prime-307 run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44540677853/job/135617953079) ·
-[Unchanged receipt](verification/p307-pilot-44540677853/receipt.json) ·
-[Source, audit, and log evidence](verification/p307-pilot-44540677853/evidence.tar.gz) ·
-[Preservation record](verification/p307-pilot-44540677853/preservation.json).
+[Unchanged receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/p307-pilot-44540677853/receipt.json) ·
+[Source, audit, and log evidence](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/p307-pilot-44540677853/evidence.tar.gz) ·
+[Preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/p307-pilot-44540677853/preservation.json).
 
 The original artifact ZIPs and raw receipt hashes were authenticated against GitHub's artifact metadata and completed job logs. Every preserved source, object digest, audit inventory, and process log was revalidated after download. The evidence archives contain the original proof sources, controls, certificate data where present, audit inventories, logs, and process profiles. This preservation step did not perform a new local Lean replay.
 
@@ -416,7 +416,7 @@ The unchanged receipt has SHA256
 `7ed624c23f151717a7d2df018d77c994bbe26dbc9f6a20122eb353234a95adf7`.
 All 635 archive files were authenticated. The 425 original receipt, audit,
 log, and progress files are preserved in
-[verification/critical-seven-exact-44547965580](verification/critical-seven-exact-44547965580/),
+[verification/critical-seven-exact-44547965580](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/critical-seven-exact-44547965580),
 with archive-member hashes and an independent validation record.
 
 Registration adds 47 modules to the accepted module list and 23 required
@@ -433,7 +433,7 @@ remains separate from this exact component evidence.
 
 The original passing [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045), job `135655971010`, checked commit `aac4fff06ba8f6678d60a1665ab4790562cbbc5a`. It compiled all 17 project modules from fresh sources with warnings as errors, audited all 663 owned/raw declarations (494 theorems and 16 private declarations), required all eight endpoints, and replayed all 17 exact project-module targets separately with the unchanged stock checker. Only `propext`, `Classical.choice`, and `Quot.sound` were permitted. No linter override or cached project-proof acceptance was used.
 
-Artifact `14542014520` has ZIP SHA256 `256cfdb7f4e00cee8253f0f8c2e59037d9e3bcb4db428d3484054a7c7ed33077`; its unchanged raw receipt has SHA256 `4d5996deff454e567510b3445317d11bea3ba1b65e8e6047d3637c8e41c30211`. All 30 source/control/helper/configuration files matched the exact passing tree. The archive validator authenticated all 107 members and preserved 75 unchanged evidence files under [`docs/verification/seven-low-gap-exact-44551449045/`](verification/seven-low-gap-exact-44551449045/), including the original receipt, complete owned-declaration inventory, generated audit source, process logs and progress records. Failed or still-running sibling tasks are outside this acceptance checkpoint.
+Artifact `14542014520` has ZIP SHA256 `256cfdb7f4e00cee8253f0f8c2e59037d9e3bcb4db428d3484054a7c7ed33077`; its unchanged raw receipt has SHA256 `4d5996deff454e567510b3445317d11bea3ba1b65e8e6047d3637c8e41c30211`. All 30 source/control/helper/configuration files matched the exact passing tree. The archive validator authenticated all 107 members and preserved 75 unchanged evidence files under [`docs/verification/seven-low-gap-exact-44551449045/`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/seven-low-gap-exact-44551449045), including the original receipt, complete owned-declaration inventory, generated audit source, process logs and progress records. Failed or still-running sibling tasks are outside this acceptance checkpoint.
 
 
 ### Accepted six-plane direction coverage and certificate chunk joins
@@ -444,7 +444,7 @@ This checkpoint does not establish all 1,152,000 candidate-pair cases or the six
 
 Original [run 44551449045](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44551449045), job `135655971048`, passed at `aac4fff06ba8f6678d60a1665ab4790562cbbc5a`: 20 fresh strict source modules, all 414 owned/raw declarations (317 theorems, zero private declarations), all nine required endpoints, and 20 exact independent stock-kernel targets. The axiom whitelist was exactly `propext`, `Classical.choice`, and `Quot.sound`.
 
-Artifact `14543834207` has ZIP SHA256 `1a8fa5d2400e25a00ca381c16a98be42f765cf7b199a07e171dfbb648dce5067`; the unchanged receipt hash is `e648e84040f83963f18d44152638d02c3c800e1e3ee1624a2de96d50285c67ee`. All 33 source/control/helper/configuration files matched the original passing tree, and the proof sources still match the registered versions. All 125 archive members were authenticated. The 87 unchanged raw evidence files are preserved under [`docs/verification/six-plane-coverage-exact-44551449045/`](verification/six-plane-coverage-exact-44551449045/). Failed semantic sibling jobs and later whole-table jobs are outside this acceptance checkpoint.
+Artifact `14543834207` has ZIP SHA256 `1a8fa5d2400e25a00ca381c16a98be42f765cf7b199a07e171dfbb648dce5067`; the unchanged receipt hash is `e648e84040f83963f18d44152638d02c3c800e1e3ee1624a2de96d50285c67ee`. All 33 source/control/helper/configuration files matched the original passing tree, and the proof sources still match the registered versions. All 125 archive members were authenticated. The 87 unchanged raw evidence files are preserved under [`docs/verification/six-plane-coverage-exact-44551449045/`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-plane-coverage-exact-44551449045). Failed semantic sibling jobs and later whole-table jobs are outside this acceptance checkpoint.
 
 
 ### Six-speed norm geometry from an explicit plane gap
@@ -455,7 +455,7 @@ The norm bound is stronger than the original ambient bound `163350`. This compon
 
 Original [run 44555513834](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44555513834), job `135670390120`, passed at `f66de17709f2dd9f46c96cd1fc9b0ed3b60fda2a`: 52 fresh strict source modules, all 1,269 owned/raw declarations (1,051 theorems, 60 private declarations), five required endpoints, and 52 exact independent stock-kernel targets. The axiom whitelist was exactly `propext`, `Classical.choice`, and `Quot.sound`. Verification budgets and warning settings were unchanged.
 
-Artifact `14544624570` has ZIP SHA256 `541410f007a756a1a10fee1c5abebb53d6cd6c40ecf163c576d0df9a18f15a11`; the unchanged receipt hash is `1ac075b71fe894ee81f37c8bab28dc9679b4528371c9afaef61ee14f4fc81a5c`. All 65 original source/control/helper/configuration files matched the passing tree. All 317 archive members were authenticated. The 213 unchanged raw evidence files are preserved under [`verification/six-spectrum-norm-exact-44555513834/`](verification/six-spectrum-norm-exact-44555513834/), with a separate preservation record and archive inventory. `scripts/validate_six_spectrum_norm_archive.py` reproduces the offline provenance checks; it does not claim a new Lean execution. `LonelinessKZSmallData` and `LonelinessSixSpectrumNormGeometry` are now registered with the accepted root and verifier.
+Artifact `14544624570` has ZIP SHA256 `541410f007a756a1a10fee1c5abebb53d6cd6c40ecf163c576d0df9a18f15a11`; the unchanged receipt hash is `1ac075b71fe894ee81f37c8bab28dc9679b4528371c9afaef61ee14f4fc81a5c`. All 65 original source/control/helper/configuration files matched the passing tree. All 317 archive members were authenticated. The 213 unchanged raw evidence files are preserved under [`verification/six-spectrum-norm-exact-44555513834/`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-spectrum-norm-exact-44555513834), with a separate preservation record and archive inventory. `scripts/validate_six_spectrum_norm_archive.py` reproduces the offline provenance checks; it does not claim a new Lean execution. `LonelinessKZSmallData` and `LonelinessSixSpectrumNormGeometry` are now registered with the accepted root and verifier.
 
 
 ## Product-plane integer speed bridge (2026-11-19)
@@ -466,7 +466,7 @@ The theorem uses the actual rational plane spanned by `(W,0)` and the last coord
 
 This is a membership-to-family bridge. It does not prove that every low-value direction lies in one of these planes, discharge any finite classification premise, or complete the six-, seven-, or eight-speed spectrum result.
 
-The original artifact is `14545500562` (6,623,688 bytes), ZIP SHA-256 `03bfed1335de52058aacd5d81887684eb38368baad81102fc6d0121b539fc002`; the raw receipt SHA-256 is `6b416de0a4c875bfbacf0164c65cc3d8648b1c23f4ef388c367b6504ac11f0c5`. All 53 historical source/control/configuration files match the original Git blobs, and all 245 archived members were authenticated. The unchanged receipt, generated audit source, declaration inventory, process logs, progress records, archive manifest, and preservation record are under [`docs/verification/product-plane-speeds-exact-44553736720`](verification/product-plane-speeds-exact-44553736720/). The recorded validation command is `python3 scripts/verify_higher_spectrum_realization_exact.py product-plane-speeds` at that original source commit; preservation does not claim a new execution of that gate.
+The original artifact is `14545500562` (6,623,688 bytes), ZIP SHA-256 `03bfed1335de52058aacd5d81887684eb38368baad81102fc6d0121b539fc002`; the raw receipt SHA-256 is `6b416de0a4c875bfbacf0164c65cc3d8648b1c23f4ef388c367b6504ac11f0c5`. All 53 historical source/control/configuration files match the original Git blobs, and all 245 archived members were authenticated. The unchanged receipt, generated audit source, declaration inventory, process logs, progress records, archive manifest, and preservation record are under [`docs/verification/product-plane-speeds-exact-44553736720`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/product-plane-speeds-exact-44553736720). The recorded validation command is `python3 scripts/verify_higher_spectrum_realization_exact.py product-plane-speeds` at that original source commit; preservation does not claim a new execution of that gate.
 
 
 ## Five-speed norm and prime avoidance, 19 November 2026
@@ -501,7 +501,7 @@ For a coordinate-free rational two-dimensional plane in six coordinates with act
 
 This acceptance supplies the semantic bridge and exact coverage interface. It does not discharge `SporadicExhaustion`, supply the complete numerical pair certificate, or establish unconditional six-plane or six-speed spectrum classification. The later wrapper that discharges the four-speed hypothesis and the separate complete finite-data gate are outside this receipt. Result-level completion boxes are unchanged.
 
-Artifact `14550615276` contains 10,650,461 bytes and has ZIP SHA-256 `236667c95848500328181d1b15b1414ec6544a68daa31b27884e6974f19a4eeb`. The unchanged original receipt has SHA-256 `431d8358951a12ba901f94a124724a07a26802dcc7f43a65110ab5ba530f625a`. All 76 historical proof-source, helper, configuration, and controller Git blobs were authenticated; all 383 archive members, object hashes, process records, and audit data were checked. The 257 unchanged raw evidence files, archive inventory, and separate preservation record are under [`verification/six-plane-semantics-exact-44557816556/`](verification/six-plane-semantics-exact-44557816556/).
+Artifact `14550615276` contains 10,650,461 bytes and has ZIP SHA-256 `236667c95848500328181d1b15b1414ec6544a68daa31b27884e6974f19a4eeb`. The unchanged original receipt has SHA-256 `431d8358951a12ba901f94a124724a07a26802dcc7f43a65110ab5ba530f625a`. All 76 historical proof-source, helper, configuration, and controller Git blobs were authenticated; all 383 archive members, object hashes, process records, and audit data were checked. The 257 unchanged raw evidence files, archive inventory, and separate preservation record are under [`verification/six-plane-semantics-exact-44557816556/`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-plane-semantics-exact-44557816556).
 
 The original command was `python3 scripts/verify_higher_spectrum_realization_exact.py six-plane-semantics` at the stated source commit. `scripts/validate_spectrum_archive.py` reproduces the offline archive checks; preservation is not a new Lean execution. The eight new semantic modules, their seven previously unlisted five-speed dependencies, and the 31 required endpoints are appended to the accepted root, prebuild, and audit registries. `LonelinessSixPlaneDefs` and `LonelinessSixPlaneEnumeration` were already registered from the earlier coverage component.
 
@@ -517,7 +517,7 @@ Three fixed component gates passed fresh strict source compilation, complete own
 | Primitive classification transport | `58c9bcc77d97b970af006b00bb40f549fcf737b1` | 15 | 317 | 10 | 5 |
 | Distinct positive padding | `d59ba2141fb6015f5eb8b7460d75056d16439a71` | 16 | 327 | 15 | 4 |
 
-The axiom whitelist is exactly `propext`, `Classical.choice`, and `Quot.sound`. The original receipts, declaration inventories, proof sources, gate controls, logs, and process profiles are preserved under [renault-five-speed-44556621749](verification/renault-five-speed-44556621749/), [runner-bound-transport-44557243499](verification/runner-bound-transport-44557243499/), and [runner-bound-padding-44559299513](verification/runner-bound-padding-44559299513/). Each downloaded ZIP was checked against its GitHub artifact digest; every source, compiled object, control, log, profile, and declaration inventory was then revalidated. This preservation step did not rerun Lean locally.
+The axiom whitelist is exactly `propext`, `Classical.choice`, and `Quot.sound`. The original receipts, declaration inventories, proof sources, gate controls, logs, and process profiles are preserved under [renault-five-speed-44556621749](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/renault-five-speed-44556621749), [runner-bound-transport-44557243499](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/runner-bound-transport-44557243499), and [runner-bound-padding-44559299513](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/runner-bound-padding-44559299513). Each downloaded ZIP was checked against its GitHub artifact digest; every source, compiled object, control, log, profile, and declaration inventory was then revalidated. This preservation step did not rerun Lean locally.
 
 The padding result removes a smaller-runner premise from the transport itself: a primitive bound at exact length `k` extends to every positive distinct list of length at most `k`. Its classification version requires a classification of the closed sublevel `value ds ≤ 1/(k+1)` and a matching lower bound for every classified case. It does not prove those classifications or discharge lower-dimensional assumptions used inside their proofs.
 
@@ -535,7 +535,7 @@ The required endpoints in `Loneliness.SixSpectrumFields` are `triple_card`, `for
 
 Every prime cover, the prime-product comparison, the actual norm bound, positivity, and the strict real-value hypothesis remain explicit. This component does not discharge finite support/orbit coverage, prove sporadic exhaustion, or complete the six-speed spectrum classification. The larger support transport and coverage modules are separate candidates.
 
-Original artifact `14549736325` has 1,265,230 bytes and ZIP SHA-256 `6ce08dfa9c1cc41e58ebf718befd70143eaf23e35861df05e936c85095272f5f`. The unchanged raw receipt SHA-256 is `15e8e925d8cd36fc5df28d1f03e4e37dae5910f47e1bc80e13aa07960791f7cc`. All 22 historical source/control/configuration files match the original Git blobs. The unchanged receipt, declaration inventory, generated audit source, process logs, progress records, and complete archive manifest are preserved under [`docs/verification/six-fields-product-exact-44559208975`](verification/six-fields-product-exact-44559208975/). The original command was `python3 scripts/verify_higher_spectrum_realization_exact.py six-fields-product`; preservation does not claim a new execution of that gate.
+Original artifact `14549736325` has 1,265,230 bytes and ZIP SHA-256 `6ce08dfa9c1cc41e58ebf718befd70143eaf23e35861df05e936c85095272f5f`. The unchanged raw receipt SHA-256 is `15e8e925d8cd36fc5df28d1f03e4e37dae5910f47e1bc80e13aa07960791f7cc`. All 22 historical source/control/configuration files match the original Git blobs. The unchanged receipt, declaration inventory, generated audit source, process logs, progress records, and complete archive manifest are preserved under [`docs/verification/six-fields-product-exact-44559208975`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-fields-product-exact-44559208975). The original command was `python3 scripts/verify_higher_spectrum_realization_exact.py six-fields-product`; preservation does not claim a new execution of that gate.
 
 ## Conditional gcd shift test (19 November 2026)
 
@@ -564,7 +564,7 @@ merged-package gate remains separate from this component verification.
 
 ### Six-speed first-cover support reduction: accepted component
 
-The exact candidate at `3273ac1a24ea061b0cbd73244e2ac57c08d491ec` passed [run 44563135178, job 135701825289](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825289). The original [receipt](verification/six-fields-support-exact-44563135178/receipt.json), [declaration inventory](verification/six-fields-support-exact-44563135178/declaration-inventory.json), process logs, and [preservation record](verification/six-fields-support-exact-44563135178/preservation.json) are preserved unchanged. The ZIP is artifact `14550958428`, SHA256 `2bc3b08c68ae7ae155015b1c1e8d212871781df5653350de749b1bb9f0ac8a20`; the receipt SHA256 is `eca423609c80888ebc5eb19a024b81b58e82343c3e758100e50ff408bd3676bf`.
+The exact candidate at `3273ac1a24ea061b0cbd73244e2ac57c08d491ec` passed [run 44563135178, job 135701825289](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44563135178/job/135701825289). The original [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-fields-support-exact-44563135178/receipt.json), [declaration inventory](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-fields-support-exact-44563135178/declaration-inventory.json), process logs, and [preservation record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-fields-support-exact-44563135178/preservation.json) are preserved unchanged. The ZIP is artifact `14550958428`, SHA256 `2bc3b08c68ae7ae155015b1c1e8d212871781df5653350de749b1bb9f0ac8a20`; the receipt SHA256 is `eca423609c80888ebc5eb19a024b81b58e82343c3e758100e50ff408bd3676bf`.
 
 All **22 project modules** passed fresh strict source checks and separate exact stock-kernel replay. The audit checked **837 owned and raw declarations**, including **545 theorems**, **72 private declarations**, and **22 required theorem endpoints**, using only `propext`, `Classical.choice`, and `Quot.sound`. The registration adds `LonelinessModularMultiplicity`, `LonelinessModularSupportLists`, and the three `LonelinessSixSpectrumFieldsSupportDefs`, `LonelinessSixSpectrumFieldsTransform`, and `LonelinessSixSpectrumFieldsSupport` modules. The generic support modules were existing public sources and were checked again in this exact closure.
 
@@ -580,7 +580,7 @@ For any positive integer sextuple actually lying in a critical rational plane, t
 
 This component assumes actual critical-plane membership for its forward implications. It does not prove that every low-value plane is critical, discharge the remaining five-speed exhaustion, certify the complete six-plane finite table, or evaluate the full third family. Those obligations and result-level completion remain separate.
 
-Artifact `14549664948` has ZIP SHA256 `b9ad7ea510611134327c246572be59b5b1ce67a9f75d3ba26ef63249cd385989`; the unchanged raw receipt has SHA256 `d06c6f0e813120dfe3bf118f5d9c96b516e1abfd02620114c372944caeb155fe`. All 79 historical source/control/configuration Git blobs, every archived object, process log and progress record, and the reconstructed ownership audit were authenticated. The original evidence and separate preservation record are under [`verification/six-plane-families-exact-44563135178/`](verification/six-plane-families-exact-44563135178/). Registration adds one module and five endpoints; it preserves the concurrent FieldsSupport registration.
+Artifact `14549664948` has ZIP SHA256 `b9ad7ea510611134327c246572be59b5b1ce67a9f75d3ba26ef63249cd385989`; the unchanged raw receipt has SHA256 `d06c6f0e813120dfe3bf118f5d9c96b516e1abfd02620114c372944caeb155fe`. All 79 historical source/control/configuration Git blobs, every archived object, process log and progress record, and the reconstructed ownership audit were authenticated. The original evidence and separate preservation record are under [`verification/six-plane-families-exact-44563135178/`](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/six-plane-families-exact-44563135178). Registration adds one module and five endpoints; it preserves the concurrent FieldsSupport registration.
 
 ## Complete tight-five classification and independent finite lower bound (19 November 2026)
 
@@ -764,7 +764,7 @@ spectrum result remains partially formalized.
 
 The complete 60-module hosted gate passed at `e815f14555472b873683f491bc878eb16d4eb0a4` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44590263136/job/135794055426)). It checked all fresh strict sources, all owned and private declarations, all 50 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged receipt has SHA-256 `4a3f6a5df8723dc21f2b5eb2899a10ea55b47b9eb0538cd48927016c0195e4ee`. The merged accepted-package check remains a separate obligation.
 
-[Preserved receipt](verification/rectangular-lattice-exact-44590263136/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/rectangular-lattice-exact-44590263136/receipt.json).
 
 ## Prime filtering and proved runner classes, 19 November 2026
 
@@ -808,7 +808,7 @@ The plane gap remains an assumption. This theorem does not classify the 78 maps 
 
 The complete 13-module hosted gate passed at `6932e0ba9c532f86fbf9e5fb23aff9e55b8e99f9` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44593469748/job/135805428239)). It checked all fresh strict sources, all 295 owned declarations including 13 private declarations, all 6 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `b4722be2222c18d959a57252b8bc797e71a489c41d6c3c0b92647fadaf663de7`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/two-parameter-radius-exact-44593469748/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-parameter-radius-exact-44593469748/receipt.json).
 
 ## Six-speed norm bounds with the four-speed input discharged
 
@@ -818,7 +818,7 @@ The new endpoints end in `_of_plane_gap`. They remove the explicit `hfour` input
 
 The complete 113-module hosted gate passed at `14f3403c7afe204c85b376df0f02c68c86c7fea0` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44591091795/job/135796982020)). It checked all fresh strict sources, all 3108 owned declarations including 90 private declarations, all 3 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `af61227a92a04443c42d8c928139f13a9bb201b3bfd5b359f464138f2d3ae5ac`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/lattice-norm-four-speed-exact-44591091795/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lattice-norm-four-speed-exact-44591091795/receipt.json).
 
 ## Seven-coordinate implications with the five-speed input discharged
 
@@ -828,7 +828,7 @@ The quantitative results concern positive primitive natural speed vectors with E
 
 The complete 171-module hosted gate passed at `9c5b1203a4405508254332b1d13dd19f9bdefe38` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44592471446/job/135801829445)). It checked all fresh strict sources, all 4246 owned declarations including 850 private declarations, all 6 required theorem endpoints, and one exact stock-kernel target per module. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `25d85fa1a9a5fa514e1a1505d370790f273656bafa3a9c4b991316ba9f043b5e`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/critical-seven-five-speed-exact-44592471446/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/critical-seven-five-speed-exact-44592471446/receipt.json).
 
 ## Four-input prime filtering, 19 November 2026
 
@@ -953,7 +953,7 @@ This identifies the integer determinant factor in the earlier Gram/covolume comp
 
 The complete 20-module hosted gate passed at `a8577e5da31b851ce64333aa921b39c6623e0389` ([run and job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44606981694/job/135853171450)). It checked all fresh strict sources, selected declaration values and types for 446 owned names including 12 private names, all 5 required theorem endpoints, and one exact stock-kernel target per module. The audit includes raw/private-name visibility; it is not a separate audit of every duplicate theorem body occurrence. The permitted axioms were only `propext`, `Classical.choice`, and `Quot.sound`. The unchanged raw receipt has SHA-256 `62b4ab2b3b0dcdaa55b210e5de3e8322e7e6b57201b05e085983d8ff0882afa2`. A merged accepted-package source, audit and kernel pass remains a separate obligation.
 
-[Preserved receipt](verification/rational-lattice-quotient-exact-44606981694/receipt.json).
+[Preserved receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/rational-lattice-quotient-exact-44606981694/receipt.json).
 
 ## Complete Wright log-concavity disproof
 
@@ -976,7 +976,7 @@ Strict source compilation, an audit of all 25 declarations (22 theorems,
 eight private declarations), and the unchanged pinned stock-kernel replay
 of the exact one-module project closure passed. The audit admits only
 `propext`, `Classical.choice`, and `Quot.sound`. The
-[receipt](verification/lean-wright-20261121/wright-receipt.json) records the
+[receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-wright-20261121/wright-receipt.json) records the
 exact source and object hashes, audit source and records, and replay log.
 The additional positive-beta families and derivative refinements in the
 written proof are not formalized. The combined repository gate is pending.
@@ -986,19 +986,19 @@ written proof are not formalized. The combined repository gate is pending.
 
 Complete Lean verification of the original 2018 conjecture: every finite nonempty set of integers at least two is realized as the entire atom-length set in both the ordinary and restricted finitary power monoids of every Dedekind-finite monoid with infinitely many distinct positive powers. No ambient commutativity or cancellation is assumed. [`finite_spectrum_power_monoids`](../lean/Conjectures/FanTringaliMonoid.lean) proves the full transfer, and [`natural_length_system`](../lean/Conjectures/FanTringaliNaturalSystem.lean) proves the exact reduced-natural-number system.
 
-All 18 frozen modules passed strict source builds, the all-owned/private axiom audit (432 declarations, 350 theorems, three private declarations, 28 required endpoints), and stock kernel replay. [Scope and reproduction](../results/fan-tringali-power-monoid-lengths/LEAN.md), [statement review](../results/fan-tringali-power-monoid-lengths/LEAN_REVIEW.md), and [complete receipt](verification/lean-fan-tringali-complete-20261124-162051/receipt.json). The separate survey irreducible formulation, prescribed multiplicities and relative cancellativity remain unformalized. The scoped pass does not claim an aggregate repository pass or a current public deployment; those gates are reported separately, including the dependency-cache blocker in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). This is one completed existing entry.
+All 18 frozen modules passed strict source builds, the all-owned/private axiom audit (432 declarations, 350 theorems, three private declarations, 28 required endpoints), and stock kernel replay. [Scope and reproduction](../results/fan-tringali-power-monoid-lengths/LEAN.md), [statement review](../results/fan-tringali-power-monoid-lengths/LEAN_REVIEW.md), and [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json). The separate survey irreducible formulation, prescribed multiplicities and relative cancellativity remain unformalized. The scoped pass does not claim an aggregate repository pass or a current public deployment; those gates are reported separately, including the dependency-cache blocker in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). This is one completed existing entry.
 
 
 ## Ulas’s disjoint-block square-product conjecture
 
-Partial Lean verification: for every positive block length, a positive repeatable count exists and every positive multiple of it has infinitely many disjoint square-product collections. The [source-matched finite-collection development](../lean/Conjectures/UlasDisjointSquareBlocks.lean) also reduces eventual infinitude at every sufficiently large count to prime-avoiding tail collections. The analytic/probabilistic parity input and odd-prime binary-code argument remain explicit obligations, as recorded in the [scope report](../results/ulas-disjoint-square-blocks/FORMALIZATION.md). All six modules passed fresh strict builds, the all-owned axiom audit and exact stock-kernel replay; see the [receipt](verification/lean-ulas-20261124-162051/verification.json). This entry is not counted as completely formalized.
+Partial Lean verification: for every positive block length, a positive repeatable count exists and every positive multiple of it has infinitely many disjoint square-product collections. The [source-matched finite-collection development](../lean/Conjectures/UlasDisjointSquareBlocks.lean) also reduces eventual infinitude at every sufficiently large count to prime-avoiding tail collections. The analytic/probabilistic parity input and odd-prime binary-code argument remain explicit obligations, as recorded in the [scope report](../results/ulas-disjoint-square-blocks/FORMALIZATION.md). All six modules passed fresh strict builds, the all-owned axiom audit and exact stock-kernel replay; see the [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-ulas-20261124-162051/verification.json). This entry is not counted as completely formalized.
 
 
 
 ## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
-Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth entries are not recounted; this is one completed existing result.
+Complete for original Conjecture 2.6 and the stronger exact interval equality, for every k≥2. Lean constructs actual infinite expansions, proves the finite zero-tail repair, and includes the threshold-two boundary. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) and [independent review](../results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) record the correspondence. The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-gravgaard-lee-upper-lower-complete-20261124-162051/receipt.json) covers 12 strict source builds, 664 declarations, 475 theorems, 173 private declarations, 29 required endpoints, and exact stock replay. Only the three allowed standard axioms occur. Aggregate verification and public deployment remain separate in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). The two reused previously completed Lüroth entries are not recounted; this is one completed existing result.
 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Complete Lean verification of the original tail-minimum divergence conjecture and the recorded quantitative bounds for every matching count at least two. The 22-module closure proves actual graph matching/edge counts, both general constructions, a bounded and attained maximum over all finite even graph orders, exact eventual stabilization, and the uniform all-tail limit. All fresh strict builds, the complete audit of 505 declarations (435 theorems, 32 private declarations, 42 required endpoints), and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md), and [receipt](verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). One existing result; stronger growth and exact upper-bound questions remain outside scope. Aggregate/hosted/deployment status remains separate under [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
+Complete Lean verification of the original tail-minimum divergence conjecture and the recorded quantitative bounds for every matching count at least two. The 22-module closure proves actual graph matching/edge counts, both general constructions, a bounded and attained maximum over all finite even graph orders, exact eventual stabilization, and the uniform all-tail limit. All fresh strict builds, the complete audit of 505 declarations (435 theorems, 32 private declarations, 42 required endpoints), and exact stock replay passed. [Scope](../results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [independent review](../results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md), and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json). One existing result; stronger growth and exact upper-bound questions remain outside scope. Aggregate/hosted/deployment status remains separate under [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).

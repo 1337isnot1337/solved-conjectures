@@ -22,3 +22,21 @@ This gives $F_t(a)\le(3/2)a\sqrt{1+t F_{t-1}(a)/2}$ using upper bounds inductive
 Small-independence Steiner systems are known to exist. This argument applies to every system with the indicated independence bound. Arbitrary Steiner systems can have much larger independent sets, so the all-host multicolor question remains open. [Grable, Phelps and Rödl, *The minimum independence number for designs*](https://doi.org/10.1007/BF01200754).
 
 In the uniform random host model there is also a [positive multicolor sail density inside every linear-sized vertex subset](random-systems.md). This holds simultaneously for all block colorings and yields nearly spanning disjoint packings.
+
+For arbitrary hosts, the [complete graph criterion](matchings.md) shows that the all-color question is equivalent to a superlinear lower bound on the number of monochromatic matchings needed to partition a complete graph under a local triangle restriction.
+
+## Sparse monochromatic sails in arbitrary hosts
+
+For every sufficiently large admissible order, [a 45-color construction](mixed-fields.md) gives a system and a small set of points meeting every monochromatic sail in at least three points. The relative size of the set is smaller than every fixed inverse power of the logarithm of the order for sufficiently large orders. Thus neither a uniform positive density nor a linear packing extends to all hosts at every fixed palette size. The construction leaves the single-sail question open. [Finite checks](check_mixed.py)
+
+The [rank bound](obstruction.md) shows that a fixed number of logarithmic-dimensional tests of this form must leave many pairs uncovered, even if the field characteristics differ. It uses the biased submatrix lemma of Bhowmick, Dvir and Lovett.
+
+The [growing-modulus construction](large-modulus.md) improves the bound on the relative size of the exceptional set to $`\exp(-c\log N/\log\log N)`$ at the same 45 colors. It also raises the threshold for a complete admissible partition that would refute the one-copy conjecture. [Finite checks](check_modulus.py)
+
+The [quantitative equivalences](thresholds.md) show what would suffice for a counterexample. A polynomial saving in the number of uncovered pairs would do, as would a complete partition whose excess factor over linear cost is at most the exponential of a fixed power of the iterated logarithm. In the other direction, an affirmative answer for every fixed palette would force almost linear disjoint packings in a single color and at least $n^{2-o(1)}$ copies in total.
+
+The [common-label obstruction](common-labels.md) rules out a linear number of admissible matchings defined by fixed sums or differences under one abelian labeling, even on a graph missing a vanishing proportion of the pairs. The two types can coexist. [Finite checks](check_common_labels.py)
+
+The [tuple argument](tuple-records.md) gives a polynomial excess over linear cost for differences in one group, even a noncommutative group, when the missing fraction is polynomially small. More generally it tests whether two values on a triangle predict the third up to a short list.
+
+The [product of link matchings](induced-products.md) bounds the sail count in terms of the number of induced matchings of linear size in a Ruzsa–Szemerédi graph. The degree restrictions on this implication matter. [Finite checks for both arguments](check_products.py)

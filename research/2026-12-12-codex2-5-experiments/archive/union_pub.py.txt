@@ -1,0 +1,81 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import subprocess,re,sys,os
+sys.path.insert(0,'.')
+from scripts.check_readme_verification import cells,parse_results
+G=lambda *a:subprocess.check_output(['git',*a]).decode()
+D,PP=map(os.environ.get,['D','PP'])
+src='8757a853c3d11f1076d3e6589cdd52c5fbaefe20'
+name='Yan–Peng’s disjoint-union conjecture'
+label='Yan–Peng disjoint-union conjecture'
+slug=Path(PP).name
+p=Path(PP)
+def replace1(f,a,b):
+    f=Path(f); t=f.read_text()
+    assert t.count(a)==1,(str(f),a,t.count(a))
+    f.write_text(t.replace(a,b))
+def line(f,prefix):
+    t=[x for x in Path(f).read_text().splitlines() if x.startswith(prefix)]
+    assert len(t)==1
+    return t[0]
+def add_rank(name,anchor,preceding=None):
+    fn=Path('README.md')
+    s=fn.read_text()
+    old=parse_results(s)
+    assert old==parse_results(G('show','origin/main:README.md'))
+    table=s.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+    rows=[cells(r) for r in table.splitlines()[2:]]
+    entries=[r[i:i+2] for i in (0,2) for r in rows if r[i]]
+    ix=next(i for i,e in enumerate(old) if e[1]==anchor)
+    if preceding:assert old[ix-1][1]==preceding
+    rank=old[ix][0]
+    entries.insert(ix,[f'**{rank}.** [{name}]({PP}/)','⬜'])
+    for e in entries[ix+1:]:
+        r=int(e[0].split('.')[0][2:])
+        if r>rank:e[0]=e[0].replace(f'**{r}.**',f'**{r+1}.**',1)
+    m=(len(entries)+1)//2
+    newtable='\n'.join(table.splitlines()[:2]+['| '+' | '.join(a+b)+' |' for a,b in zip(entries[:m],entries[m:]+[['','']])])
+    updated=s.replace(table,newtable)
+    new=parse_results(updated)
+    assert [(r+(r>rank),x,y) for r,x,y in old]==[e for e in new if e[1]!=slug]
+    def unrank(table):
+        rows=[cells(r) for r in table.splitlines()[2:]]
+        return [(r[i].split(' ',1)[1],r[i+1]) for i in (0,2) for r in rows if r[i] and PP not in r[i]]
+    assert unrank(table)==unrank(newtable)
+    fn.write_text(updated)
+    print('Checked order and attribution on',len(old),'preserved entries. New count',len(new),new[ix-1:ix+2])
+p.mkdir(parents=True,exist_ok=True)
+for path in G('ls-tree','-r','--name-only',src,'--',D).splitlines():
+    t=G('show',src+':'+path)
+    target=p/Path(path).name
+    t=t.replace('python3 '+D+'/','python3 '+PP+'/')
+    target.write_text(t)
+add_rank(name,'erdos-361-critical','hegyvari-floor-doubling')
+h='## Dense color-critical graphs'
+replace1('CONTENTS.md',h,r"""## Disjoint unions of Lagrangian-perfect hypergraphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | For each fixed $`r\ge3`$, the disjoint union of two Lagrangian-perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the sum of the orders is sufficiently large. A separate corollary allows any fixed pattern as the smaller constituent. | ⬜ Not formalized | [Splitting proof](results/yan-peng-disjoint-unions/PROOF.md) · [Sources and audit](results/yan-peng-disjoint-unions/AUDIT.md) · [Finite checks](results/yan-peng-disjoint-unions/check.py) |
+
+"""+h)
+h='| Erdős’s nine-color critical graph conjecture |'
+replace1('docs/lean-status.md',h,f'| {label} | Not formalized | [Weighted splitting proof](../{PP}/PROOF.md) for all sufficiently large total orders, with [self-audit and finite checks](../{PP}/AUDIT.md). No independent review. |\n'+h)
+h='STATUS_LABEL_SLUGS = {\n'
+replace1('scripts/build_site.py',h,h+f'    "{label}": "{slug}",\n')
+h='  "erdos-1146-expansion":'
+replace1('site/search-aliases.json',h,f'  "{slug}": ["Yan Peng", "Zilong Yan", "Yuejian Peng", "Lagrangian perfection", "lambda-perfect hypergraphs", "disjoint union", "splitting weighted hypergraphs", "Lagrangian density", "1810.13077", "2209.13250", "Conjecture 1.5(2)", "Conjecture 1.6"],\n'+h)
+h='# History\n\n'
+replace1('HISTORY.md',h,h+r"""## 12 December 2026 — Disjoint unions of Lagrangian-perfect hypergraphs
+
+The [weighted splitting theorem](results/yan-peng-disjoint-unions/PROOF.md) proves Yan and Peng’s Conjecture 1.5(2) for every fixed uniformity at least three. It permits one constituent to stay bounded and describes the maximizing weights at equality. A further corollary removes the perfection hypothesis for the smaller constituent under order and degree bounds. [Self-audit and rational checks](results/yan-peng-disjoint-unions/AUDIT.md) only. No independent review or Lean verification.
+
+""")
+h='## Duke–Erdős–Rödl’s strong six-cycle problem'
+replace1('docs/verification.md',h,f"""## {label}
+
+Run `python3 {PP}/check.py` for exact-fraction examples of the sampling weights, random and deterministic rounding, and cancellation after deleting a set from a weighted host. See the [proof](../{PP}/PROOF.md) and [scope of the checks](../{PP}/AUDIT.md). The large-order theorem is a written argument with an author self-audit. No independent mathematical review or Lean verification.
+
+"""+h)
+h='      - name: Check the independent general-position inequalities'
+replace1('.github/workflows/verify.yml',h,f'      - name: Check the Yan–Peng disjoint-union calculations\n        run: python3 {PP}/check.py\n'+h)

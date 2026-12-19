@@ -1,0 +1,29 @@
+{
+  "problem": "Conway 99 graph",
+  "terms": [
+    "\"Conway\" \"99-graph\"",
+    "\"Conway\" \"99 graph\"",
+    "\"strongly regular\" \"99,14,1,2\"",
+    "\"99-graph\"",
+    "\"Conway\" \"graph\" \"strongly regular\"",
+    "\"srg(99,14,1,2)\"",
+    "\"2610.16266\"",
+    "\"2608.11211\"",
+    "\"alco.418\"",
+    "\"Conway 99\" \"Sum-of-Squares\""
+  ],
+  "ids": [
+    "10.5802/alco.418",
+    "10.48550/arXiv.2608.11211",
+    "10.48550/arXiv.2610.16266"
+  ],
+  "urls": {
+    "srg": "https://aeb.win.tue.nl/graphs/srg/srgtab51-100.html",
+    "primary": "https://alco.centre-mersenne.org/item/10.5802/alco.418.pdf",
+    "sos": "https://arxiv.org/pdf/2610.16266",
+    "bounds": "https://arxiv.org/pdf/2608.11211",
+    "prize": "https://www.openproblemgarden.org/op/conways_99_graph_problem",
+    "irsi": "https://irsi.ai/notes/frontiermath-open/",
+    "export": "https://export.arxiv.org/api/query?search_query=all:%2299-graph%22"
+  }
+}

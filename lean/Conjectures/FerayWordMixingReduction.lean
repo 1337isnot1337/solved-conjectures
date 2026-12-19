@@ -20,7 +20,7 @@ noncomputable def wordMass (n : ℕ) (z : S n) : ℝ := by
 noncomputable def wordTV (n : ℕ) : ℝ :=
   (∑ z : S n, |wordMass n z - 1 / (Fintype.card (S n) : ℝ)|) / 2
 
-private theorem mass_eq_average (n : ℕ) (z : S n) :
+theorem mass_eq_average (n : ℕ) (z : S n) :
     wordMass n z = averageAtom
       (fun c : S n => classProductAtom (ConjClasses.mk (c ^ 2)) (ConjClasses.mk c)) z := by
   classical

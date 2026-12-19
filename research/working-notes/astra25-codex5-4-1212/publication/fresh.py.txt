@@ -1,0 +1,75 @@
+from pathlib import Path
+import sys, subprocess as sp, os, re, json
+w=Path(os.environ['W'])
+def git(*args):return sp.check_output(['git',*args]).decode()
+kind=sys.argv[1]
+base=sys.argv[2]
+isB=kind=='pub'
+assert kind in ('pub','latpub')
+branch,expected,slug,no=(('review/babson-steingrimsson-integrality-publication','e14c9886488fd3ba50ce3173c99ec5c51c145e53','babson-steingrimsson-integrality','1747') if isB else ('review/erdos-810-typical-latin','90f967796509d8e9453064804eb6260548e7a300','erdos-810-typical-latin','1784'))
+os.chdir(w/'pubfresh')
+assert not git('branch','--show-current').strip()
+assert git('rev-parse','HEAD').strip()==expected
+assert git('rev-parse','origin/main').strip()==base
+assert not git('status','--porcelain')
+p=Path('results')/slug
+assert git('ls-tree',base,str(p))==''
+files=set(git('diff','--name-only',base+'...HEAD').splitlines())
+matching={'.github/workflows/verify.yml', 'CONTENTS.md', 'README.md','HISTORY.md', 'docs/verification.md','docs/lean-status.md', 'scripts/build_site.py', 'site/search-aliases.json'}
+assert matching=={s for s in files if not s.startswith(str(p)+'/')}
+assert len(files)==(12 if isB else 17)
+newa={}
+olda={}
+for path in matching:
+ olda[path]=git('show',base+':'+path)
+ assert slug not in olda[path],path
+def applysnippet(filename,src):
+ path=Path(filename)
+ newa[filename]=src
+def edit(filename,key,text,after=False):
+ data=newa.get(filename,olda[filename])
+ assert data.count(key)==1,(filename,key,data.count(key))
+ applysnippet(filename,data.replace(key,(key+text) if after else (text+key)))
+replace1=insert=edit
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results,cells
+assert git('show',base+':scripts/check_readme_verification.py')==Path('scripts/check_readme_verification.py').read_text()
+repo='https://github.com/1337isnot1337/solved-conjectures'
+if isB:
+ title='Babson–Steingrímsson’s higher-degree integrality question'
+ text=olda['README.md']
+ code=(w/'prepare_babson.py').read_text()
+ exec('old=parse_results(text)'+code.split('old=parse_results(text)')[1].split("Path('README.md').write_text(newtext)")[0])
+ applysnippet('README.md',newtext)
+ print('new',len(new),new[i-1:i+2])
+ exec("replace1('CONTENTS.md'"+code.split("replace1('CONTENTS.md'")[1].split('p.mkdir()')[0])
+else:
+ title='Rainbow four-cycles in typical Latin squares'
+ code=(w/'lat-prepare.py').read_text()
+ exec('intro=f'+code.split('intro=f')[1].split('current=Path(')[0])
+ assert parse_results(newa['README.md'])==parse_results(olda['README.md'])
+ print('unchanged',len(parse_results(olda['README.md'])))
+ exec("insert('CONTENTS.md'"+code.split("insert('CONTENTS.md'")[1].split('for f in p.glob')[0])
+assert set(newa)==matching
+json.loads(newa['site/search-aliases.json'])
+for file in matching-{'README.md'}:
+ data=newa[file]
+ assert slug in data,file
+ olditer=iter(data.splitlines())
+ assert all(line in olditer for line in olda[file].splitlines()),file
+print('All unrelated lines preserved',flush=True)
+merge=sp.run(['git','merge','--no-ff','--no-commit',base],text=True,capture_output=True)
+assert merge.returncode in (0,1),merge.stderr[:152]
+assert git('rev-parse','MERGE_HEAD').strip()==base
+assert set(git('diff','--name-only','--diff-filter=U').splitlines())<=matching
+for file in matching:
+ Path(file).write_text(newa[file])
+sp.run(['git','add','--',*matching],check=True)
+assert not git('diff','--name-only','--diff-filter=U')
+assert set(git('diff','--cached','--name-only',base).splitlines())==files
+assert not git('diff','--cached','--name-only','HEAD','--',str(p))
+sp.run(['git','diff','--cached','--check',base],check=True)
+sp.run([sys.executable,'scripts/check_readme_verification.py'],check=True)
+sp.run(['git','commit','-q','-m',f'Integrate #{no} with the expanded catalogue at {base[:9]}'],check=True)
+print(git('diff','--stat',base,'HEAD'))
+print(git('log','-1','--format=%H %P %T'))

@@ -1,0 +1,68 @@
+from pathlib import Path
+import os,shutil
+d=Path(os.environ['d'])
+root=d/'all'
+src=Path(os.environ['dest'])
+old='erdos-644-two-point-transversals'
+slug='erdos-local-transversals'
+topic='Local transversals of uniform hypergraphs'
+pub=root/'results'/slug
+(root/'results'/old).rename(pub)
+def edit(f,a,b):
+    path=root/f
+    txt=path.read_text()
+    assert txt.count(a)==1,(f,a)
+    path.write_text(txt.replace(a,b))
+def oneline(f,a,b):
+    path=root/f
+    rows=path.read_text().splitlines()
+    found=[r for r in rows if a in r]
+    assert len(found)==1,(f,a)
+    edit(f,found[0],b)
+for f in ('THREE-POINT.md','THREE-POINT-CHECKS.md','check_three_point.py'):
+    text=(src/f).read_text().replace('(LARGE-SAMPLE.md)','(PROOF.md)').replace('(LARGE-SAMPLE-CHECKS.md)','(AUDIT.md)')
+    (pub/f).write_text(text)
+(pub/'README.md').write_text(r'''# Sharp large-sample bounds for local transversals
+
+**Partial theorems for the [Erdős–Hajnal–Tuza problem](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf).** Let $`f(k,p,r)`$ denote the largest transversal number of a family of $`k`$-element sets in which every subfamily of at most $`p`$ sets can be met by at most $`r`$ vertices. For $`r=2`$ and for $`r=3`$,
+
+```math
+ f(k,p,r)=(1+o(1))\frac{k}{p^{1/r}}
+ \qquad\text{if }p\to\infty\text{ and }k/p^{1/r}\to\infty .
+```
+
+There is no restriction on the ground set or on the relative rates of growth. Complete uniform families attain the leading term. Both proofs also give the adjustment necessary if one tests exactly $`p`$ sets and admits smaller families.
+
+## The witness bounds
+
+Suppose no $`T`$ points meet every member. Each time we specify up to $`T`$ points, we can select a member missing all of them. Our aim is to eliminate all possible transversals of size $`r`$ using as few selections as possible. Both bounds give $`(1+o(1))(k/T)^r`$ selections when $`T`$ and $`k/T`$ grow.
+
+- **Two points.** The [quantitative proof](PROOF.md) bounds frequent and infrequent vertices together, then uses an array of lines for the remaining pairs. [Attribution and checks](AUDIT.md) · [Test program](check_large_sample.py)
+- **Three points.** The [three-point proof](THREE-POINT.md) first separates a set almost forced into the selected members. A quadratic array covers triples in that set and also handles certain triples with an external point. [Sources and checks](THREE-POINT-CHECKS.md) · [Test program](check_three_point.py)
+
+## What remains open
+
+Neither the proposed coefficient $`3/4`$ for seven sets nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. The full extremal function is also outside these conclusions. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
+
+**Verification.** Both are written proofs with author review and finite cross-checks. No independent mathematical review, external refereeing or Lean verification has been performed.
+''')
+oneline('README.md',old,r'''- [Local transversals of uniform hypergraphs](results/erdos-local-transversals/). For $`r=2,3`$, the maximum transversal number of a family of $`k`$-sets in which any subfamily of at most $`p`$ members can be met by $`r`$ points is asymptotic to $`k/p^{1/r}`$ when both $`p`$ and $`k/p^{1/r}`$ grow. The fixed-sample questions of Erdős 644 remain open.''')
+oneline('CONTENTS.md',old,r'''- **Local transversals of uniform hypergraphs (partial).** For local cover sizes $`r=2,3`$ we prove the sharp asymptotic $`(1+o(1))k/p^{1/r}`$ when the sample size $`p`$ and the predicted transversal number both grow without bound. Complete families attain the leading constant. The fixed-sample questions in Erdős 644 remain open. [Overview](results/erdos-local-transversals/) · [Two points](results/erdos-local-transversals/PROOF.md) · [Two-point checks](results/erdos-local-transversals/AUDIT.md) · [Three points](results/erdos-local-transversals/THREE-POINT.md) · [Three-point checks](results/erdos-local-transversals/THREE-POINT-CHECKS.md)''')
+edit('HISTORY.md','Two-point transversals for growing samples','Two- and three-point transversals for growing samples')
+oneline('HISTORY.md',old,'''The [local-transversal theorems](results/erdos-local-transversals/) give the sharp leading constant one for local covers of size two and three when the sample size and predicted transversal size both grow. They extend the [earlier restricted results](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [Two-point audit](results/erdos-local-transversals/AUDIT.md) · [Three-point audit](results/erdos-local-transversals/THREE-POINT-CHECKS.md)''')
+oneline('docs/lean-status.md',old,'''| Local transversals of uniform hypergraphs | Not formalized | Written large-sample bounds for two- and three-point transversals with finite checks. The fixed-sample questions of Erdős 644 remain open. [Proofs and scope](../results/erdos-local-transversals/) |''')
+edit('docs/verification.md','## Erdős’s two-point transversal problem','## '+topic)
+oneline('docs/verification.md',old,'''Read the [two-point proof](../results/erdos-local-transversals/PROOF.md) and [three-point proof](../results/erdos-local-transversals/THREE-POINT.md) with the corresponding [two-point](../results/erdos-local-transversals/AUDIT.md) and [three-point](../results/erdos-local-transversals/THREE-POINT-CHECKS.md) audits. Both arguments are written proofs. Run the following finite checks of the arrays, sampling estimates and algebraic bounds.
+
+```sh
+python3 -I -B results/erdos-local-transversals/check_large_sample.py
+python3 -I -B results/erdos-local-transversals/check_three_point.py
+```''')
+edit('scripts/build_site.py','"Erdős’s two-point transversal problem": "'+old+'"','"'+topic+'": "'+slug+'"')
+edit('scripts/build_site.py',old,slug)
+oneline('site/search-aliases.json',old,'''  "erdos-local-transversals": ["Erdős Problem 644", "Erdos 644", "Erdős–Hajnal–Tuza", "Fon-Der-Flaass", "Kostochka", "two-point cover", "three-point cover", "local transversal number", "property (p,2)", "property (p,3)"],''')
+edit('.github/workflows/verify.yml','''      - name: Check the two-point transversal arrays and sampling estimates
+        run: python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py''','''      - name: Check the local-transversal arrays and sampling estimates
+        run: |
+          python3 -I -B results/erdos-local-transversals/check_large_sample.py
+          python3 -I -B results/erdos-local-transversals/check_three_point.py''')

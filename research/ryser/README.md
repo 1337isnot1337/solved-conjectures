@@ -2,7 +2,9 @@
 
 Tracking issue: [#334](https://github.com/1337isnot1337/solved-conjectures/issues/334).
 
-**Partial result; no full resolution or claim of priority.** A range condition on the positive degrees in the parts proves Ryser’s bound by showing that an entire part is small enough to cover. It applies in every rank, handles nonlinear intersecting hypergraphs, and gives a matching-number-dependent condition for general hypergraphs.
+**External disproof, recorded 12 December 2026.** OpenAI's [balanced construction, Theorem 1.1](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf) gives, for every sufficiently large prime $`q`$, a finite intersecting $`(q+1)`$-partite $`(q+1)`$-uniform hypergraph with $`\tau=q+1`$ and $`\nu=1`$. The proposed upper bound would be $`q`$. The [extension-field construction, Theorem 1.1](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026/paper.pdf) also disproves the same statement. These are external results. The degree criterion below is retained as a restricted observation. No solution credit is claimed here.
+
+**Scope of this note.** A range condition on the positive degrees in the parts proves Ryser’s bound by showing that an entire part is small enough to cover. It applies in every rank, handles nonlinear intersecting hypergraphs, and gives a matching-number-dependent condition for general hypergraphs.
 
 ## Exact target and priority screen
 
