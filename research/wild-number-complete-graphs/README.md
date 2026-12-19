@@ -4,6 +4,8 @@ Research checkpoint for [#155](https://github.com/1337isnot1337/solved-conjectur
 
 The [earlier large-order result](../../results/wild-number-complete-graphs/) and [NOELOO6's subsequent work](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37) leave this order open. I use the latter's [two-block cut reduction](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/README.md), [first-triple setup](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/first-triple.md) and [count by halves](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/half-splits.md). The step here is to combine **all five choices of the first triple** with weights determined by their degrees.
 
+[Three-point teams with exceptional colours](triple-teams.md) give sufficient conditions at all seven orders. The note includes twelve team-respecting colours at order 15 and arbitrary near-one-factorizations of nine teams with two exceptions at order 27. The unrestricted cases remain open.
+
 [Conditional overlap bounds](conditional-overlap.md) constrain the joint blocking counts for two disjoint outside triples, including repeated closures. This is a separate test of proposed counting data.
 
 The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of the six ordinary vertices with no triple colour and at most four double colours meeting the root. Each has at least six admissible splits. Finding a successful completion on the last nine vertices remains open.
