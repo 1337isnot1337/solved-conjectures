@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the prime sumset lower bound
+
+A new Lean module proves the [sumset lower bound](results/green-ruzsa-prime-sumsets/FORMALIZATION.md) that disproves Green and Ruzsa’s prediction: for all large primes $`p`$ there are at least $`c\,p^{2+\alpha}(\log p)^{-2}2^{p/3}`$ distinct sumsets in $`\mathbb Z_p`$, with $`\alpha\gt1/3`$. The difference companion remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the finite bound for nearly symmetric two-stamp bases
 
 A new Lean module proves the [finite upper bound](results/kohonen-extremal-symmetry/FORMALIZATION.md) behind the answer to Kohonen’s symmetry question: a basis of size $`K\ge100000`$ with end discrepancy at most $`10^{-6}`$ has range below $`0.402995K^2`$. The asymmetry of extremizers follows with the ordinary lower construction as an explicit hypothesis. The restricted-basis extension remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
