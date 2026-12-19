@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the finite disproof of Bukh’s question
+
+New Lean modules formalize the [finite proof](results/bukh-independent-distances/FORMALIZATION.md): in every dimension from three up, no bound depending only on the dimension colours all distance graphs with algebraically independent forbidden distances. The planar argument and the exact rate remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
