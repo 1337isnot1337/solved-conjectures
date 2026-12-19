@@ -15054,7 +15054,14 @@ run_cmd do
     `GrekosOrderGrowth.S_le,
     `GrekosOrderGrowth.le_S_of_basis,
     `GrekosOrderGrowth.bounds_of_construction,
-    `GrekosOrderGrowth.cyclic]
+    `GrekosOrderGrowth.cyclic,
+    `KlotzLinearEquation.tendsto_L_div_log,
+    `KlotzLinearEquation.klotz_limit_exists_and_sup_le_limit,
+    `KlotzLinearEquation.klotzStatement_iff,
+    `KlotzLinearEquation.klotzStatement_of_sum_eq_zero,
+    `KlotzLinearEquation.klotzStatement_of_signDefinite,
+    `KlotzLinearEquation.klotzStatement_of_two_opposite,
+    `KlotzLinearEquation.klotzStatement_of_card_nonzero_le_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

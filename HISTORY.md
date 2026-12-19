@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the limit in Klotz’s linear-equation question
+
+A new Lean module proves, for every homogeneous linear equation, that the [optimal harmonic proportion](results/klotz-linear-equation/FORMALIZATION.md) $`L(N)/\log N`$ converges and bounds both density suprema. It proves the full equality for three special classes of equations. The main mixed-sign case remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the upper bound in Plagne’s typical order problem
 
 New Lean modules prove the [upper bound](results/grekos-order-growth/FORMALIZATION.md) $`S(h)\le 2h-1`$ for every $`h\ge2`$ and the cyclic group lemma behind the lower construction. The rest of the lower construction remains written, so the entry’s Lean status is partial. They use only the standard axioms.

@@ -2595,7 +2595,7 @@ Run `python3 -I -B results/erdos-1188-covering-systems/check.py` with assertions
 
 ## Klotz’s logarithmic density question for one linear equation
 
-The [proof](../results/klotz-linear-equation/proof.md) has no computational dependencies. Check the choice of fixed frequencies in the [limit lemma](../results/klotz-linear-equation/scale-limit.md), then the separation of different copies in Section 4 of the proof. The [audit](../results/klotz-linear-equation/audit.md) records the self-check and the [source notes](../results/klotz-linear-equation/prior-art.md) distinguish the question from unweighted density problems.
+The Lean module [`KlotzLinearEquation.lean`](../lean/Conjectures/KlotzLinearEquation.lean) proves the existence of the limit, both inequalities toward it and the full equality in three special classes; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/klotz-linear-equation/FORMALIZATION.md). The [proof](../results/klotz-linear-equation/proof.md) has no computational dependencies. Check the choice of fixed frequencies in the [limit lemma](../results/klotz-linear-equation/scale-limit.md), then the separation of different copies in Section 4 of the proof. The [audit](../results/klotz-linear-equation/audit.md) records the self-check and the [source notes](../results/klotz-linear-equation/prior-art.md) distinguish the question from unweighted density problems.
 
 ## Ge–Lê’s polynomial essential-component problem
 

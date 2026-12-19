@@ -2403,3 +2403,4 @@ import Conjectures.QuantumSchrijver
 import Conjectures.InducedCyclesShortFactors
 import Conjectures.Erdos1158AffineBoxes
 import Conjectures.GrekosOrderGrowth
+import Conjectures.KlotzLinearEquation
