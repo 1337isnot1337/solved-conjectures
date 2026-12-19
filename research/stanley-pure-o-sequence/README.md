@@ -1,5 +1,13 @@
 # Stanley's pure O-sequence conjecture
 
+**14 December 2026.** The [half-weight theorem](half.md) proves Stanley's assertion for coloopless matroids in which each element and each proper cyclic flat has less than half the total weight for some probability distribution. This includes arbitrary rank-preserving extensions of finite projective geometries. The proof also [improves the cogirth and flat bounds](half.md#smaller-bounds-across-a-flat). See the [six finite checks](check_half.py).
+
+The [flat construction](flat.md) extends the hyperplane argument to flats of arbitrary corank when the contraction is a direct sum of matroids with uniform simplifications. In particular every rank-two contraction qualifies. The [laminar extension](laminar.md) now permits an arbitrary forest of direct sums and truncations as the contraction. See its [separate checks](laminar-audit.md). The size or cogirth condition is imposed on the restriction to the flat. See the [scope and checks](flat-audit.md) and [verifier](check_flat.py). The full [ProofAtlas problem 486](https://www.proofatlas.ai/open-problems/#problem-stanley-conjecture-on-matroid-h-vectors-as-pure-o-sequences) remains open.
+
+The [small-flat and large-cogirth theorem](cogirth.md) proves the conjecture for every finite rank $`r\ge2`$ matroid with sufficiently large cogirth in terms of $`r`$, with an explicit bound and no representability assumption. A separate criterion uses hyperplane sizes in a restriction. See the [source record](cogirth-sources.md) and [supporting checks](check_cogirth.py). The unrestricted problem remains open.
+
+The [hyperplane extension](hyperplane.md) allows an arbitrary cocircuit, provided the restriction on its complement has sufficiently large cogirth or suitably small hyperplane intersections. In particular a sufficiently long uniform restriction of rank one below full rank suffices. It uses [fixed-exponent differences](hyperplane.md#a-fixed-exponent) and a [direct monomial construction](hyperplane.md#the-remaining-variables). [Supporting checks](check_hyperplane.py).
+
 **Partial research.** Pure monomial order ideals that record selected deletion and contraction minors can be combined under 2-sums, series connections and parallel connections. Uniform matroids and a marked family of paving matroids supply inputs. This gives pure realizations for assemblies of these blocks and reduces the missing step to constructing compatible ideals on other blocks. The unrestricted conjecture remains open. [Issue #336](https://github.com/1337isnot1337/solved-conjectures/issues/336)
 
 The [strict truncations follow-up](TRUNCATIONS.md) constructs compatible ideals at any one nonloop of a strict matroid truncation, including when its deletion has coloops.

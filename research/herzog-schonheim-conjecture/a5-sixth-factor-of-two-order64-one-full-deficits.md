@@ -16,9 +16,9 @@ The first loss $`1/36`$ leaves $`0.02305954\ldots<1/24`$. Suppose an additional 
 - If both are C5 parts reaching both points, they must agree in their $`K`$-arm at each point: both avoid the 288 arm and different arms would seal a point. Any 2304 C5 singleton must share that same arm where it occurs. At open and at closed with 384 a pair this would give five C5 cosets alongside 480's V4; at the singleton-384 closed point it would give three C5 alongside an extra D10. Both counts are forbidden by the exact census. Thus 2304 is absent from the exterior here too.
 
 So either there is no new $`t=1`$ five-free slice, costing $`1/88`$, or 2304 loses its full exterior row, costing $`1/72`$. The residual excess is at most
-\[
+```math
  S-1/36-1/88=0.01169590\ldots .
-\]
+```
 In particular 864 must cross both points and 1728 must reach the exterior, because either row's omission would cost $`1/54`$. If 2304 is absent, the tighter excess $`0.00917065\ldots<1/108`$ forces 1728 to take its full exterior pair.
 
 ## 576 has full weight, 1152 does not

@@ -1,0 +1,40 @@
+#!/bin/bash
+set -eu
+. "$d/env.sh"
+export realgh=$(command -v gh)
+export PATH="$d/ghmath:$PATH"
+cd "$1"
+topic=$2
+sha=$(git rev-parse --short HEAD)
+log="$d/check-$topic-$sha"
+export log
+mkdir -p "$log"
+test ! -s "$log/status"
+git rev-parse HEAD origin/main > "$log/refs"
+test -z "$(git status --porcelain)"
+git diff --check origin/main...HEAD
+git merge-base --is-ancestor origin/main HEAD
+printf 'Checking %s\n' "$log"
+check(){
+  local n=$1 rc=0
+  shift
+  { date -u; time "$@"; } > "$log/$n" 2>&1 || rc=$?
+  printf '%s %d\n' "$n" "$rc" | tee -a "$log/status"
+  return "$rc"
+}
+check readme python3 scripts/check_readme_verification.py &
+check math python3 scripts/check_github_math.py --changed-since origin/main &
+check docs python3 scripts/check_lean_docs.py &
+check tests python3 scripts/test_build_site.py &
+(check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && check site python3 scripts/check_site.py _site) &
+  check sieve python3 results/erdos-ruzsa-prime-covers/check_missing.py &
+  check traces python3 results/holroyd-talbot/check_double_partitions.py &
+  check trees python3 results/holroyd-talbot/check_clique_trees.py &
+  check transport python3 results/erdos-primitive-sequence/check_transport.py &
+  check divisors python3 results/erdos-primitive-sequence/check_divisors.py &
+  check intervals python3 results/erdos-primitive-sequence/check_intervals.py &
+
+wait
+sort "$log/status"
+git rev-parse HEAD origin/main > "$log/finalrefs"
+cmp "$log"/{refs,finalrefs}

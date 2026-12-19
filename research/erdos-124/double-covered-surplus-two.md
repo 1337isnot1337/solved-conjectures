@@ -10,11 +10,11 @@ four multiplicative classes, $F_0(n)\ge2$ for all aligned
 integer cuts $n>1$, and just one cut with $F_0(n)=2$.
 For every fixed tail, if its omissions are infinite they
 obey the [quantitative binary-tree bound](https://github.com/1337isnot1337/solved-conjectures/commit/996a44298bff6f1034c0e413eb0114ef71c48741):
-$$
+```math
  |H\cap[1,X]|\ge c\log X
  \exp\!\left(c'\left(
        \frac{\log\log X}{\log\log\log X}\right)^{1/5}\right)
-$$
+```
 for all sufficiently large $X$. In particular this applies
 to $(3,5,7,13)$ by the previous exact modular certificate:
 **no conjectural reciprocal-log independence is needed**.
@@ -35,7 +35,7 @@ three labels of weight $a$ produces a raw low remainder
 $r-a$ of margin at least $m$ exactly when
 $r-m\in[a,a+P]$.
 
-The four optional sums $A=\{0,u,v,u+v\}$ give double
+The four optional sums $`A=\{0,u,v,u+v\}`$ give double
 coverage on $[u,v+P]$. Indeed before $P$ use the
 intervals starting at $0,u$; between $P$ and $u+v$
 use those starting at $u,v$; after $u+v$ use those
@@ -81,9 +81,9 @@ trivial deficit bound by the coin value suffices
 since $G\sim 2y$. Beyond it, the same finite derivative
 test as in the [surplus-two proof](https://github.com/1337isnot1337/solved-conjectures/commit/6820dba09cf1774a1e6114e9a529fccc800ce2f3)
 guarantees this inequality: at each tight cut test
-$$
+```math
  \sum_b w_b p_b(n) U_b -nU_{c(n)}-2U_{\min}>0.
-$$
+```
 Here $u/y$ is the perturbed class scale near the
 limiting minimum, so the strict inequality survives
 the perturbation. The remaining aligned cuts and

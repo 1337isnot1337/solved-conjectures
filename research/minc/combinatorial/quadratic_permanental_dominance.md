@@ -2,7 +2,7 @@
 
 Research date: 20 November 2026 (America/Chicago). This is an open-target audit and a record of exact reductions. No proof or counterexample to the full conjecture is claimed.
 
-Correction, 20 November 2026: the standard-representation case and its total Fischer-deficit inequality below follow in every order from Pate's 2008 indicator-vector theorem. Their earlier treatment as unresolved is withdrawn. [The full deduction and source scope](../inequalities/pate_packet_correction.md) also establish the cumulative two-row-module bounds; they do not prove every individual irreducible-block inequality.
+**Correction, 11 December 2026.** The [revised source note](../inequalities/pate_packet_correction.md) explains why the claimed deduction of the standard-block and cumulative two-row bounds fails. The general indicator assertion has counterexamples.
 
 ## Exact target and connection to Minc's list
 
@@ -126,7 +126,7 @@ The inequalities worker independently checked the restriction, norm, and dimensi
 
 In particular, padding known permanent-on-top counterexamples of order at most five by identity blocks, or taking arbitrary direct sums of such matrices, cannot turn them into quadratic-conjecture counterexamples, using the order-five result in the inspected paper. The live page's subsequent order-six announcement gives the same consequence for blocks through order six if that additional result is used. The padding argument that extends permanent-on-top counterexamples to all larger orders does not extend to this weaker quadratic statement.
 
-## Established standard case and remaining two-row bounds
+## Standard case and cumulative two-row bounds
 
 Put $`\Gamma_{ij}=a_{ij}\mathop{\mathrm{per}}A(i\mid j)`$. This is the singleton permutation-module Fourier matrix, up to transpose, so $`\Gamma\succeq0`$ and $`\Gamma\mathbf1=p\mathbf1`$. The module is the direct sum of the trivial and standard representations. Hence
 
@@ -141,7 +141,7 @@ The standard-representation case is therefore equivalent to
 \le n(\mathop{\mathrm{per}}A)^2.
 ```
 
-This standard-representation inequality is established by applying Pate's indicator theorem to `A direct_sum conjugate(A)`, selecting the paired singleton subsets. The proof, valid in every order, is in [the Pate correction](../inequalities/pate_packet_correction.md). It is a consequence of an earlier theorem, not a new resolution counted by this campaign.
+The [conditional reduction](../inequalities/pate_packet_correction.md) asks for the indicator bound on paired singletons in `A direct_sum conjugate(A)`.
 
 The representation on $`j`$-element subsets similarly has matrix entries
 
@@ -157,7 +157,7 @@ up to a harmless transpose convention. For $`0\le j\le n/2`$, it decomposes into
 =\|C_j(A)\|_F^2-\|C_{j-1}(A)\|_F^2.
 ```
 
-Pate's theorem also gives `||C_j(A)||_F^2 <= binom(n,j) p^2`. This controls the sum of the two-row block norms. For `j>=2`, subtracting the upper bound for `j-1` is invalid: upper bounds on two quantities do not bound their difference. The separate bound for each remaining irreducible block is still unproved here.
+The paired-subset hypothesis would also give `||C_j(A)||_F^2 <= binom(n,j) p^2`. This controls the sum of the two-row block norms. For `j>=2`, subtracting the upper bound for `j-1` is invalid: upper bounds on two quantities do not bound their difference. The separate bound for each remaining irreducible block is still unproved here.
 
 ### Exact standard-block deficit formulation
 
@@ -179,7 +179,7 @@ The permanental Fischer inequality gives $`\delta_i\ge0`$. Also $`L\mathbf1=0`$ 
 \end{aligned}
 ```
 
-The total comparison is therefore established by the Pate deduction above. A stronger row-by-row statement would be
+The total comparison requires a separate proof. A stronger row-by-row statement would be
 
 ```math
 \sum_{j\ne i}|\Gamma_{ij}|^2\le\delta_i(2p-\delta_i)\quad\text{for every }i,
@@ -195,14 +195,14 @@ H=\frac14J_4+3uu^T.
 
 Then $`H\succeq0`$, $`H\mathbf1=\mathbf1`$, and every diagonal entry is one, but its eigenvalues are $`3,1,0,0`$, so $`\|H\|_F^2=10>4`$. This is a counterexample only to a proposed deduction from those abstract matrix constraints. No PSD matrix $`A`$ realizing $`H`$ as its normalized permanental cofactor matrix has been supplied, and $`H`$ is not a counterexample to the conjecture.
 
-Equivalently, if $`\ell_i`$ are the eigenvalues of $`L`$, the now-established compensation is
+Equivalently, if $`\ell_i`$ are the eigenvalues of $`L`$, the desired compensation is
 
 ```math
 \sum_{\ell_i<0}|\ell_i|(2p+|\ell_i|)
 \le\sum_{\ell_i>0}\ell_i(2p-\ell_i).
 ```
 
-The inequalities $`\ell_i\le p`$ and $`\sum_i\ell_i\ge0`$ do not by themselves give this weighted comparison; Pate's theorem supplies the additional permanent-specific constraint. The full conjecture still requires the remaining irreducible blocks.
+The inequalities $`\ell_i\le p`$ and $`\sum_i\ell_i\ge0`$ do not by themselves give this weighted comparison.
 
 The negative moment-matrix direction in the team's `chollet_gaussian_replacement.md` is an unfactored polynomial test. It is not a counterexample to the Fourier-block inequality. Conversely a proof of the latter would settle Chollet, so it cannot be treated as an already available tool for that conjecture.
 
@@ -272,7 +272,7 @@ The script `quadratic_rank_two_blocks.py` evaluates the two-row Fourier-block sq
 
 These are discovery checks, not proofs for an unbounded family, and not counted small-order results. Since the examples leave large slack, continuing the same repetition sweep is not a proposed route to a resolution.
 
-The following standard-block diagnostics predate the Pate source correction. Their logs are retained as history; they are not evidence needed for the now-established standard case. The separate `quadratic_circulant_probe.cpp` tests singular PSD circulants with Fourier weights in $`\{0,1,2\}`$, up to affine frequency equivalence, only in the standard block. The matrix is positive semidefinite by its prescribed nonnegative Fourier spectrum. Circulant symmetry makes every row of $`\Gamma`$ have the same squared norm, so one reverse subset-DP computes the needed quantity from the cofactors in row one. At orders seven through eleven, 3,916 classes were checked; no candidate violation occurred. The largest ratios, approximately 0.828 through 0.898, were all supplied by the scaled regular-simplex matrix with one missing Fourier mode. The log is `quadratic_circulant_probe.log`. This bounded floating-point exploration neither proves a circulant-family theorem nor checks other irreducible blocks. No enlargement of that finite search is justified by the present results.
+The following standard-block diagnostics predate the Pate source correction. Their logs are retained as history; they do not prove the standard case. The separate `quadratic_circulant_probe.cpp` tests singular PSD circulants with Fourier weights in $`\{0,1,2\}`$, up to affine frequency equivalence, only in the standard block. The matrix is positive semidefinite by its prescribed nonnegative Fourier spectrum. Circulant symmetry makes every row of $`\Gamma`$ have the same squared norm, so one reverse subset-DP computes the needed quantity from the cofactors in row one. At orders seven through eleven, 3,916 classes were checked; no candidate violation occurred. The largest ratios, approximately 0.828 through 0.898, were all supplied by the scaled regular-simplex matrix with one missing Fourier mode. The log is `quadratic_circulant_probe.log`. This bounded floating-point exploration neither proves a circulant-family theorem nor checks other irreducible blocks. No enlargement of that finite search is justified by the present results.
 
 ### Reproduction and checkpoint contents
 
@@ -286,4 +286,4 @@ g++ -std=c++17 -O2 quadratic_circulant_probe.cpp -o /tmp/quadratic_circulant_pro
 
 The checked-in logs record the outputs already obtained. Floating-point rounding can change their last digits. The C++ executable is not part of the research checkpoint.
 
-The focused checkpoint consists of this note, the [independent review](../inequalities/quadratic_dominance_review.md), and the two diagnostic source/log pairs named above. It establishes exact reductions and records failed structured counterexample routes. The missing all-order singular connected inequality remains for the other irreducible blocks. The standard block's total deficit formulation is established by the Pate deduction above. This checkpoint adds no resolved conjecture.
+The focused checkpoint consists of this note, the [independent review](../inequalities/quadratic_dominance_review.md), and the two diagnostic source/log pairs named above. It establishes exact reductions and records failed structured counterexample routes. The missing all-order singular connected inequality remains for the other irreducible blocks. The argument for the standard block's total deficit comparison is conditional. This checkpoint adds no resolved conjecture.

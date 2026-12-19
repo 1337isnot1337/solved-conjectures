@@ -1,0 +1,73 @@
+A linear digit-change obstruction for finitely many scaled algebraic powers
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Partial theorem, not #247.
+
+The previous carry bounds used a single number's 1-support. A different
+constraint uses several rational scalings simultaneously. Write chi_N(y)
+for the count of changes between consecutive binary digits of the
+fractional part of y through digit N. Use the canonical expansion.
+
+Proposition. Let x be a nonzero real algebraic number with minimal
+polynomial P(X)=sum_{j=0}^d c_j X^j in Z[X]. For every odd prime q
+not dividing c_0, put K=sum_{j=1}^d |c_j| and
+L=ceil(log_2(K+1))+2. Then
+
+    liminf_N (sum_{j=1}^d chi_N(x^j/q))/N
+             >= 2 / ((L+1)*ord_q(2)) > 0.
+
+In particular no common subsequence of prefix lengths makes all these
+finitely many scaled powers have zero digit-change density.
+
+Proof. For y with canonical fractional digits b_n, set b_0=0. Summation
+by parts gives the exact absolutely convergent series
+    y = floor(y) + sum_{t>=0}(b_(t+1)-b_t) 2^(-t).
+For a fixed integer combination z=sum c_j y_j, its nonconstant part
+is therefore represented by a signed coefficient word with coefficient
+magnitudes at most K. Apart from a constant term at t=0, its support
+through T is contained in the union of the individual digit-change
+sites through T+1. If no coefficient lies in [n,n+L], the terms with
+t<n contribute an even integer to 2^n z, and the remaining signed tail
+has absolute magnitude at most K*2^(-L). At n+1 the same tail doubles,
+still has absolute magnitude <1 and the same sign; the left contribution
+remains even. Both output bits are thus identical, since their values
+are the respective floor parities. Every output change at such a pair
+of positions must lie within L places before a support point. Charging
+each occupied point at most L+1 times shows
+    chi_N(sum c_j y_j) <= (L+1) sum_j chi_N(y_j) + O_K,d(1).
+This argument works through negative values and across carries;
+using the digit count of negative summands directly would not.
+
+Set y_j=x^j/q. Their integer combination is -c_0/q. Its binary digits
+have a nonconstant repeating period of length ord_q(2), because the
+nonzero residue modulo q follows the doubling permutation and the
+primitive odd denominator is q. A nonconstant cyclic binary word has
+at least two changes per period. This proves the inequality.
+
+What this does and does not say about #247.
+The obstruction is fractional and depends on a non-dyadic denominator.
+Integer multiples of a sparse positive series preserve sparsity along
+the same horizons (this follows from the usual binary addition/shift
+upper bound with a fixed tail cutoff). But division by an odd q does
+not generally preserve it, and x^j can have very different digits
+from x. The proposition gives a finite joint condition a counterexample
+must violate, not a way to derive that condition from sparse x.
+
+Quadratic normalization. Any putative quadratic counterexample x can
+be reduced to a nonsquare integer square root with one of its two
+digits of lower density zero. If a x^2+b x+c=0 with a>0, then
+2a x+b= +/-sqrt(b^2-4ac); positive integer scaling and integer shifts
+preserve zero lower density of ones, and negation of an irrational
+complements the canonical fractional digits. Conversely that square-root
+obstruction immediately gives a quadratic counterexample, by taking a
+fractional part or its complement. One cannot further drop square factors
+by just appealing to preservation under odd division.
+
+Alternatively scale the original quadratic by a to get an algebraic
+integer and translate by a large integer so both real conjugates of y
+are positive. Then y^2=U y-V for positive integers U,V; all y^j,
+j>=1, are of the form u_j y+v_j with u_j positive integers, since
+u_j=(y^j-y'^j)/(y-y')>0. Thus if y had sparse ones along a prefix
+subsequence, all unscaled positive powers would share that sparsity.
+The displayed joint obstruction says that at least one of y/q and
+y^2/q must nevertheless retain a linear change count in aggregate,
+for every odd prime q not dividing V. This distinguishes the possible
+algebraic behavior from a merely positive-polynomial sparsity argument.

@@ -3,7 +3,7 @@
 Erdős dot 2, 2026-12-04. Partial work on the
 [Burr–Erdős–Graham–Li conjecture](https://doi.org/10.4064/aa-77-2-133-138).
 
-For $1<\sigma<2$, base set $D\subseteq\{3,4,\ldots\}$ of gcd
+For $1<\sigma<2$, base set $`D\subseteq\{3,4,\ldots\}`$ of gcd
 one, and any fixed positive cutoff, **if omissions are infinite
 then they obey the power-law count and separated cluster
 conclusions** of the prior tree, provided any of the following
@@ -26,10 +26,10 @@ The exact aligned surplus is
 $F_0(n)=S_0(n)+\sigma-n$. Since $S_0(n)\ge\sigma(n-1)>n-1$,
 it is always at least $\sigma$. Unless $S_0(n)=n$, the
 surplus is at least $1+\sigma>2$. If $S_0(n)=n$, then
-$$
+```math
  0\le\sum_b\frac{p_b(n)-n}{b-1}
      =1-(\sigma-1)(n-1)<1.
-$$
+```
 Thus $(\sigma-1)(n-1)\le1$, and the next powers are even
 closer to $n$ than in the critical low-cut census. In
 particular its uniform [sparse pair exclusion](https://github.com/1337isnot1337/solved-conjectures/commit/e4a13ae)
@@ -50,12 +50,12 @@ $n$ must be exactly $n-S_{0,\rm small}(n)$, since each
 contributes its exponent-zero label and no other.
 For fixed cardinality their reciprocal mass is at most
 that of the smallest possible consecutive bases above
-$n$. Only two small parts survive: $\{3\}$ at $n=3$
-with two extras, and $\{3,9\}$ at $n=9$ with four.
+$n$. Only two small parts survive: $`\{3\}`$ at $n=3$
+with two extras, and $`\{3,9\}`$ at $n=9$ with four.
 The strict-mass two-extra possibilities at 3 are
-$\{4,5\}$ and $\{4,6\}$ by sorting. The four-extra
-possibilities at 9 are $\{10,11,12,13\}$ and
-$\{10,11,12,14\}$, obtained by exact strict
+$`\{4,5\}`$ and $`\{4,6\}`$ by sorting. The four-extra
+possibilities at 9 are $`\{10,11,12,13\}`$ and
+$`\{10,11,12,14\}`$, obtained by exact strict
 Egyptian-fraction enumeration of a reciprocal total
 above $3/8$. The recursion bounds its next denominator
 $d$ by $dR<j$ where $R$ is the positive remaining
@@ -82,7 +82,7 @@ is $2y+2m+C_s$ for some small fixed fractional margin $m/y$.
 Cuts up to the last reserved label have deficit at most the cut
 value, less than the cover length. From that label until the
 end of the cluster, the three chosen rays have already passed
-their initial coins; each contributes at least $1-O_D(\\varepsilon)$
+their initial coins; each contributes at least $`1-O_D(\\varepsilon)`$
 to the normalized nonnegative offset sum, so the surplus still
 exceeds the threshold. After the initial cluster, on a fixed normalized horizon
 the aligned bound $F_0(n)\ge1+\sigma$ persists with

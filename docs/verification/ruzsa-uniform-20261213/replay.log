@@ -1,0 +1,31 @@
+Replaying all 29 local project modules imported by Conjectures.RuzsaUniform, including that root (prefix Conjectures)
+replaying Conjectures.RuzsaUniformDensityRare
+replaying Conjectures.RuzsaUniformDensityLabels
+replaying Conjectures.RuzsaUniformDensityWeights
+replaying Conjectures.RuzsaUniformDensity
+replaying Conjectures.RuzsaUniformDensitySample
+replaying Conjectures.RuzsaUniformDensityCount
+replaying Conjectures.RuzsaBlocksCost
+replaying Conjectures.RuzsaUniformDensityCharts
+replaying Conjectures.RuzsaUniformDensityCube
+replaying Conjectures.RuzsaBlocksColor
+replaying Conjectures.RuzsaUniformColoringStatement
+replaying Conjectures.RuzsaHeights
+replaying Conjectures.RuzsaUniformDensityAdjust
+replaying Conjectures.RuzsaBlocksFinite
+replaying Conjectures.RuzsaUniformDensityFourier
+replaying Conjectures.RuzsaBlocksAssembly
+replaying Conjectures.RuzsaUniformColoringSelection
+replaying Conjectures.RuzsaUniformDensityFourTerm
+replaying Conjectures.RuzsaUniformDensityBudget
+replaying Conjectures.RuzsaBlocksNorm
+replaying Conjectures.RuzsaUniformDensityMoments
+replaying Conjectures.RuzsaUniformColoringDigits
+replaying Conjectures.RuzsaUniformDensityWeyl
+replaying Conjectures.RuzsaBlocksDigits
+replaying Conjectures.RuzsaUniformDensityColor
+replaying Conjectures.RuzsaBlocksHamming
+replaying Conjectures.RuzsaUniformDensityTransfer
+replaying Conjectures.RuzsaUniformDensityPatterns
+replaying Conjectures.RuzsaUniform
+PASS: the entire local import closure of Conjectures.RuzsaUniform completed the pinned kernel replay

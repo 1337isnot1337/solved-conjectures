@@ -1,0 +1,100 @@
+# Archival source only. Requires the original snapshot and working files.
+import os, subprocess, pathlib, requests, datetime, re, json, time, collections, sys
+P=pathlib.Path; root=P(os.environ["WK"])
+prefix=os.environ.get("RC","r10")
+path=root/prefix;path.mkdir(exist_ok=True)
+s=requests.Session()
+url='https://api.github.com/repos/1337isnot1337/solved-conjectures/'
+def fetch(part,body=None):
+    for t in range(4):
+        try:
+            response=s.get(url+part,timeout=140) if body is None else s.post("https://api.github.com/graphql",json=body,timeout=160)
+            if response.ok and "errors" not in response.json():return response
+            if response.status_code not in (500,502,503,504):
+                raise ValueError([part,response.status_code,response.text[:200]])
+        except requests.RequestException:
+            continue
+    raise RuntimeError(part)
+def dump(key,v):
+    tmp=path/(key+'.tmp')
+    tmp.write_text(json.dumps(v))
+    tmp.replace(path/(key+'.json'))
+def paginate(query):
+    cur=query
+    while cur:
+        r=fetch(cur)
+        rows=r.json()
+        yield from rows
+        nxt=r.links.get('next',{}).get('url','')
+        nxt=nxt.replace("https://api.github.com/repositories/1462295748/",url)
+        if nxt and not nxt.startswith(url):raise ValueError(nxt)
+        cur=nxt[len(url):]
+def cmd(*args):
+    return subprocess.check_output(args).decode().strip()
+def read(q):return json.loads(q.read_text())
+def now():return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
+start=now()
+print('START',start,flush=True)
+previous=root/os.environ.get("PREV","")
+since="2026-12-12T07:00:00Z" if previous==root else read(previous/'meta.json')['start']
+openRows={item['number']:item for item in paginate('issues?state=open&per_page=100&sort=created&direction=asc')}
+dump("all",list(openRows.values()))
+print('OPEN',len(openRows),now(),flush=True)
+ps={row['number']:row for row in paginate("pulls?state=open&sort=created&direction=asc&per_page=100")}
+dump('prs',list(ps.values()))
+print('PULLS',len(ps),now(),flush=True)
+a={int(k):{c["id"]:c for c in v} for k,v in read(previous/'complete.json').items()}
+def add(c,n):
+    a.setdefault(n,{})[c['node_id']]={"number":n,"createdAt":c["created_at"],"updatedAt":c["updated_at"],"id":c["node_id"],"url":c["html_url"],"body":c["body"]}
+changes=[]
+for c in paginate('issues/comments?since='+since+'&sort=updated&direction=asc&per_page=100'):
+    n=int(c["issue_url"].split('/')[-1])
+    add(c,n)
+    changes.append((n,c["node_id"]))
+print('DELTAS',len(changes),now(),flush=True)
+for n,issue in openRows.items():
+    old=[v for v in a.get(n,{}).values() if v['createdAt']<=start]
+    if len(old)<issue["comments"] and len(a.get(n,{}))>=issue["comments"]:continue
+    if len(old)==issue["comments"]:continue
+    if len(old)>issue["comments"] or len(a.get(n,{}))<issue["comments"]:
+        print("repair",n,issue['comments'],len(old),flush=True)
+        a[n]={}
+        for c in paginate(f'issues/{n}/comments?per_page=100'):add(c,n)
+cc={n:sorted(d.values(),key=lambda z: z['createdAt']) for n,d in a.items()}
+dump("complete",cc)
+dump("delta",changes)
+roll=[]
+cursor=None
+for step in range(30):
+    q='''query($cursor:String){repository(owner:"1337isnot1337",name:"solved-conjectures"){pullRequests(states:OPEN,first:100,after:$cursor){pageInfo{hasNextPage endCursor}nodes{number headRefOid baseRefName mergeable mergeStateStatus reviewDecision commits(last:1){nodes{commit{statusCheckRollup{state}}}}}}}}'''
+    rows=fetch('',{"query":q,"variables":{"cursor":cursor}}).json()['data']['repository']['pullRequests']
+    roll.extend(rows['nodes'])
+    if not rows['pageInfo']['hasNextPage']:break
+    cursor=rows['pageInfo']['endCursor']
+dump('rollup',roll)
+print('STATES',len(roll),collections.Counter(x["mergeStateStatus"] for x in roll),now(),flush=True)
+recentlyClosed=[i for i in paginate('issues?state=closed&since='+since+'&per_page=100&sort=updated&direction=asc') if i.get('closed_at') and i["closed_at"]>=since]
+dump('closed',recentlyClosed)
+print('CLOSED',len(recentlyClosed),flush=True)
+status={}
+for x in roll:
+    cr=x["commits"]["nodes"][0]["commit"]["statusCheckRollup"]
+    status[x["number"]]=[x["mergeStateStatus"],cr["state"] if cr else "-"]
+with (path/'review').open('w') as out,(path/'problem').open('w') as discover, (path/'hits').open('w') as hits:
+    for n,i in openRows.items():
+        comments=cc.get(n,[])
+        msg=comments[-1] if comments else None
+        stamp=msg['createdAt'] if msg else i['created_at']
+        labels=','.join(a['name'] for a in i['labels'])
+        recent=' '.join([(i.get('body')or'')]+[z.get('body')or'' for z in comments if z.get('updatedAt','')>=since])
+        if n in ps:
+            p=ps[n]
+            print(n,p['base']['ref'],*status.get(n,["-","-"]),p['head']['sha'][:9],i['title'],(msg['body'][:120] if msg else '').replace('\n',' '),file=out,sep='\t')
+            continue
+        print(n,stamp,labels,i['title'],(msg['body'][:150] if msg else '').replace('\n',' '),file=discover,sep='\t')
+        words=re.findall(r'(?i)\b(?:resolved|solved|completed? (?:proof|resolution|solution|answer)|prior[- ]resolution|already (?:proved|published|solved)|now on main|merged on|publish(?:ed|ing)|publication (?:blocked|pr)|no longer open|withdrawn|closed as|counterexample|should close)\b',recent)
+        if words and i['updated_at']>=since:
+            print(n,stamp,labels,','.join(sorted(set(w.lower() for w in words))),i['title'],(msg['body'][:170] if msg else '').replace('\n',' '),file=hits,sep='\t')
+meta={"start":start,"end":now(),"since":since,"open":len(openRows),"pr":len(ps),"delta":len(changes),"activecomments":sum(len(a.get(k,{})) for k in openRows),"closed":len(recentlyClosed),"baseline":cmd("git","rev-parse","origin/main","origin/research")}
+dump('meta',meta)
+print('DONE',meta)

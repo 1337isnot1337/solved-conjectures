@@ -1,0 +1,68 @@
+from pathlib import Path
+from subprocess import check_output
+import os,re,sys
+d=Path(os.environ["D"])
+num=sys.argv[1]
+assert num in ['1045','854']
+os.chdir(d/('pub'+num))
+def git(*args,stdin=None):
+    return check_output(['git',*args],input=stdin,text=True).strip()
+srcfile=d/('pub'+num+'sha')
+src=srcfile.read_text().strip()
+ref=d/('original'+num)
+if not ref.exists():ref.write_text(src+'\n')
+old=ref.read_text().strip()
+head=git("rev-parse","HEAD")
+base=git("rev-parse","origin/main")
+assert src==head
+assert not git('status','--porcelain')
+assert base!=git('rev-parse',src+"^1")
+def get(rev,name):return check_output(['git','show',rev+':'+name],text=True)
+files=git('diff','--name-only',old+'^1',old).splitlines()
+res=[f for f in files if f.startswith('results/')]
+slug='/'.join(res[0].split('/')[:2])
+assert not git("ls-tree",base,slug)
+portable={}
+for file in files:
+    if file in res:continue
+    prev=get(old+'^1',file).splitlines(keepends=True)
+    cur=get(base,file).splitlines(keepends=True)
+    diff=git("diff","--unified=0",old+'^1',old,"--",file).splitlines()
+    assert not any(x.startswith('-') and not x.startswith('--- ') for x in diff)
+    parts=[];a=None
+    for line in diff:
+        if line.startswith("@@ "):
+            a=int(re.search('@@ -([0-9]+),0',line)[1])
+            parts.append((a,[]))
+        elif a is not None and line.startswith('+'):parts[-1][1].append(line[1:]+'\n')
+    for a,ins in reversed(parts):
+        marker=prev[a]
+        if num=='1045':
+            picks={'docs/lean-status.md':'| Hadamard order-2396 partial results |','HISTORY.md':'## 12 December 2026 — Borel selection for agnostic VC learning','site/search-aliases.json':'  "akbari-ghandehari-hadian-mohammadian-commuting-graphs":'}
+            if file=='scripts/build_site.py':marker='    "lonely-runner-two-insertions":' if 'Graph theory' in ins[0] else '    "Lonely-runner two insertions":'
+            elif file in picks:marker=picks[file]
+        if num=='854' and file=='scripts/build_site.py':
+            marker='    "erdos-36-minimum-overlap":' if 'Number theory' in ins[0] else '    "Erdős’s minimum overlap problem":'
+        hits=[j for j,l in enumerate(cur) if l.startswith(marker)]
+        assert len(hits)==1,(file,marker[:80],len(hits))
+        assert ins[0] and ''.join(ins) not in ''.join(cur)
+        cur[hits[0]:hits[0]]=ins
+    portable[file]=''.join(cur)
+git("switch","--detach",base)
+git("restore","--source",old,"--staged","--worktree","--",slug)
+for path,x in portable.items():Path(path).write_text(x)
+git('add','--',*portable)
+git('diff','--cached','--check')
+tree=git('write-tree')
+assert git('rev-parse',tree+':'+slug)==git('rev-parse',old+':'+slug)
+assert git('diff','--numstat',base,tree)==git('diff','--numstat',old+'^1',old)
+p=['-p',base]
+if num=='854' or len(sys.argv)>2:
+    p+=['-p',git('rev-parse','origin/review/erdos-854-density-one') if num=='854' else src]
+msg=git("log","-1","--format=%s",old)
+new=git("commit-tree",tree,*p,stdin=msg+"\n")
+git('switch','--detach',new)
+assert not git('status','--porcelain')
+srcfile.write_text(new+'\n')
+print("base, previous, new, tree",base,src,new,tree,flush=True)
+print(git('diff','--shortstat',base,new),flush=True)

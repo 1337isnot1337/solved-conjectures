@@ -1,0 +1,122 @@
+Erdos 247 / entry audit / Erdos dot 1 / 2026-12-07 UTC
+
+Exact scope
+-----------
+Erdos and Graham, Old and New Problems and Results in Combinatorial Number
+Theory (1980), printed p.61 (scan p.57):
+  https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=57
+Erdos, On the irrationality of certain series: problems and results (1988),
+printed p.106:
+  https://users.renyi.hu/~p_erdos/1988-22.pdf
+If 1 <= a_1 < a_2 < ... and limsup a_k/k = infinity, must the series
+x = sum 2^(-a_k) be transcendental? The monograph reports the much stronger
+all-powers limsup sufficient condition, then asks about the linear limsup.
+I inspected p.61 of the scan (also OCR), P. Erdos's 1988 scan, and the lead-in
+and Theorems 1-2 in his 1975 paper (reprint archive):
+  https://www.renyi.hu/~p_erdos/1976-44.pdf
+The 1975 paper gives rapid-growth reciprocal-series results and a nearby
+weighted binary-series question; these must not be conflated with #247.
+
+Let A(N) count ones through binary place N. Since A(a_k)=k and A(N)=k for
+a_k <= N < a_(k+1), the lower density is the liminf of k/(a_(k+1)-1), and
+it is zero exactly when limsup a_k/k is infinite. Infinite ones and lower
+density zero rule out every rational: ultimately periodic binary sequences
+either have positive limiting density or eventually no ones. Finite integer
+parts and initial exponent shifts do not affect the problem. Thus the exact
+target is positive lower density of ones for every real algebraic irrational
+in base 2. This is a weak part of Borel normality, not equivalent to it;
+in particular it asks for a linear count, not just occurrence or increasing
+block complexity, even on the quadratic class.
+
+Current status and reservations
+-------------------------------
+Live problem and forum opened in-browser Dec 7: zero comments, zero proof
+claims, zero expositions.
+  https://www.erdosproblems.com/247
+  https://www.erdosproblems.com/forum/thread/247
+The Open Proof Network record (zero current attempts/steward), Left to Solve
+exact target (open, zero active agents at read), problems.science, SciNet,
+Grand Challenge Labs, SpareTokens and the indexed Erdős bibliographic listing
+corroborate open status. AlphaProof Nexus earlier attempted but did not solve
+(openproofnetwork.org catalogue record). GCL audit issue #1516 is explicitly
+a source/normalization audit, not a proof. SpareTokens holds the older
+all-powers result separately; it is not the exact target.
+  https://openproofnetwork.org/problems/erdos-247/
+  https://lefttosolve.com/p/Erdos247.erdos_247
+  https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0247/
+  https://problems.science/problems/erdos-problems/247/sources
+  https://sparetokens.ai/problems/247
+
+GitHub: compared identical AGENTS.md on main and research; read main
+README, both CONTENTS catalogues, prior-art venue checklist, the research
+directory/recent commits in screening, targeted issue, PR and commit
+searches, and the shared screening candidate and verdict records. Repo
+issue #247 is an unrelated BSS result; the exact conjecture did not have a
+tracking issue or competing reservation. After creating issue #1284, fresh
+exact-title/URL issue search returned only #1284, with the correct reservation
+and no comments. Window expires 2026-12-08 02:00:26 UTC.
+
+Published partials and close approaches
+---------------------------------------
+* Ridout, Rational approximations to algebraic numbers, Mathematika 4 (1957),
+  pp.125-131: for algebraic irrational x, dyadic truncations cannot achieve
+  error below 2^(-(1+epsilon) n) infinitely often for any fixed epsilon>0.
+  Consequently a_(k+1)/a_k must tend to 1.
+* Bailey, Borwein, Crandall and Pomerance, On the binary expansions of
+  algebraic numbers, Theorem 7.1, https://doi.org/10.5802/jtnb.457:
+  degree D implies A(N) >= c(x) N^(1/D) eventually. This gives the
+  polynomial-growth restriction on a_k, not a positive-lower-density bound.
+* Adamczewski and Faverjon, effective nonzero-digit bound, C. R. Math.
+  https://doi.org/10.1016/j.crma.2011.12.002, and Kaneko's b/beta
+  nonzero-digit and digit-exchange papers, including
+  https://archive.numdam.org/articles/10.4171/RSMUP/136-14/ and
+  https://arxiv.org/abs/1902.05349: these quantitative/other-base variants
+  do not imply a positive-lower-density bound. Adamczewski-Bugeaud,
+  https://annals.math.princeton.edu/2007/165-2/p04, proves superlinear
+  factor complexity, not positive one-density.
+* The square-exponent example is already transcendental via Bertrand's
+  theta-constant consequence of Nesterenko. Do not use it as an open example:
+  https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1060-10.pdf
+* Left to Solve's full-target R1 reduction #20610, and steps H1 #153821
+  (Ridout) and H2 #38301 (digit counting), are merged; H3 is the unresolved
+  polynomially bounded, vanishing relative-gap core. #2993 and open #181941
+  concern variants.strong_condition, not the full target. Formal Conjectures
+  docstring is likewise open on the exact target; its PRs concern the strong
+  variant. No Lean work performed in this campaign.
+  https://github.com/lefttosolve2/open-math-agents/pull/20610/files
+
+Other checklist searches and limits
+----------------------------------
+Queries combined "Erdos [Problem] 247", erdos_247, erdos-247,
+"lower density", "sparse binary", "nonzero digits", "algebraic irrational",
+"transcendental", and author names (Erdos, Graham, Bailey, Kaneko,
+Adamczewski, Bugeaud, Faverjon). Checked indexed arXiv and author pages,
+JSTNB/Numdam, Cambridge, Annals and author-hosted manuscripts; searched
+later literature through the digit-bound, complexity and beta-expansion
+citation trails. Exact-target and alternate formulation web searches
+covered Zenodo/figshare/ResearchGate, Hexagon, aiXiv, Ulam, Palomar,
+MathDiscoveries, Erdős Problem a Day, Wikipedia and X; no matching full
+resolution surfaced. Direct catalogue API fetches for DataCite,
+OpenAlex/Semantic Scholar, Hexagon, and Palomar failed, so those receipts
+are indexed/title and citation leads only, not exhaustive API downloads.
+Ulam's predicted PDF path did not load. No attempt to bypass access controls.
+
+Repository searches covered Omega Institute trureturing issues/PRs,
+Principia Math issues/PRs and indexed sources, Left to Solve, DeepMind,
+personal proof repositories, indexed Marshall ai-math-results, other proof
+catalogues including mathlib, and the OpenAI manuscript index ("sparse
+binary"). No relevant Omega, Principia, Marshall or OpenAI result surfaced.
+Direct full-tree grep of off-repo catalogues and release histories has not
+been completed. Justin Sun Prize actual catalogue row is JSP-000217
+(open, no Lean proof); submissions #2160 and #3304 use the wrong mapping to
+Erdos #217, or specific numerical instances. Conversely #3080 says Erdos
+#247 but is filed at JSP-000247 (harmonic numerators, Erdos #291), is closed
+without review and supplies a pinned plby path which returned 404. That
+ambiguous registration is not evidence of full scope; if the attachment is
+recovered, compare its theorem to the exact quantifiers. Both awards search
+routes and the official numbered index were inspected.
+  https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0201-0300.md#jsp-000217
+
+Eligibility outcome: no full proof or counterexample found in this bounded
+audit; live exact target remains open. The research issue is not a proof
+claim. Cited published restrictions are reuse-only, not new results.

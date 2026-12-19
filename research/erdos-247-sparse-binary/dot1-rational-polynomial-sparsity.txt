@@ -1,0 +1,159 @@
+Sparse digits after every fixed positive rational polynomial operation
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Construction and method barrier.
+
+There is an explicit packet construction producing continuum many real
+numbers x in (0,1) with the following simultaneous properties.
+
+* Their 1-position counts are between N*2^(-O(log(N)^(2/3))) and o(N);
+  successive 1-position ratios tend to 1. In particular, their kth
+  positions are k^(1+o(1)), outside the classical all-powers case.
+* For every rational polynomial Q, its value on any fixed finite tuple
+  of numbers from this same construction has the following digit
+  behavior. If the constant term is non-dyadic, the fractional binary
+  digits of Q agree with those of its constant term except on a set
+  of density zero. If the constant term is dyadic, Q has digit-change
+  density zero. If its nonconstant coefficients are also nonnegative,
+  Q has 1-digit density zero in the dyadic-constant case.
+* Every constructed x is transcendental: a nonzero algebraic x would
+  have a polynomial relation with nonzero constant term, which one
+  can rescale rationally to have a non-dyadic constant. The previous
+  clause would make its resulting zero value agree almost everywhere
+  with a nonconstant periodic expansion, a contradiction.
+
+This expands the earlier near-linear modular-bridge example to
+rational-coefficient polynomials, including all positive rational
+multiples of each fixed power. It is not a counterexample to #247.
+It also does not extend to arbitrary rational functions.
+
+1. Geometric packet locations
+
+Reuse the previous checkpoint's A (before encoding any digits).
+For j>=2 let H_j=2^(j^3) and M_j=2^(j^3+j). The base support contains
+all indices satisfying n mod M_i < H_i for every i. At level i it is
+augmented by O(i^2) bridge positions in [H_i,i M_i], each a multiple
+of M_(i-1). Thus A modulo M_j is contained in [0,H_j) together with
+O(j^2) exceptional residues. Its d-fold sumset, even with a left/right
+dilation of width O_d(log N), consequently has density zero through N:
+for j M_j<=N<(j+1) M_(j+1), it is covered by O_d(j^(2d)) residue
+intervals of length O_d(H_j+log N), whence
+O_d(j^(2d)2^(-j)) of the positions. The argument also applies with 0
+adjoined to A, which lies in the free residue interval. The support
+count is at least N*2^(-O(log(N)^(2/3))) and the relative gaps vanish;
+see dot1-log-sumset-coverage.txt.
+
+Fix q_j as the product of the positive odd integers at most j
+and let ell_j be its binary bit length. The q_j are odd, each
+divides the next, their union of divisors contains every odd
+integer, and ell_j=O(j log j). Stage j covers digit positions
+[H_j,H_(j+1)). Use its first ell_j places for a correction.
+From the remaining positions take the greedy increasing anchors in
+
+    A intersect [H_j+ell_j, H_(j+1)-2 ell_j]
+
+with successive spacing at least 2 ell_j. Reserve the 2 ell_j-place
+packet starting at each anchor. Fill all unreserved positions with
+zeros, including the positions before the first stage.
+
+2. Prefix divisibility and independent choices
+
+At stage j let P be the integer encoded by the existing binary prefix
+before H_j. To the correction slot append the ell_j-bit representation
+of the unique u in [0,q_j) satisfying
+    2^(ell_j) P + u = 0 mod q_j.
+After this slot the prefix integer is divisible by q_j. If the old
+prefix was divisible by q_(j-1), then u also is, since q_(j-1)
+divides q_j. In each ordinary packet independently choose the
+binary word for q_j either in its left or right ell_j positions,
+zero-padding the other half. Each full packet therefore represents
+q_j or 2^(ell_j) q_j and is divisible by q_j. Intervening zero
+digits preserve this divisibility. This proves the induction,
+including the zeros between stages.
+
+If q is a fixed odd denominator, take any stage after q divides
+q_j and begin just after its correction. The prefix integer and
+each later packet (including later corrections) are divisible by q.
+Dividing their positive integer values by q, leaving their binary
+place windows unchanged, represents x/q as a finite dyadic prefix
+plus a sequence of packets. No packet overflows its window under
+division. In particular the support of each x/q belongs to the same
+packet windows apart from finitely many initial positions. There is
+no claim that dividing an arbitrary sparse number by q works this way.
+
+The support lower bound survives encoding: after deleting the
+boundary regions, each unselected eligible index lies fewer than
+2 ell_i positions after an anchor in its own stage i. The total
+deleted through a stage j is O(sum_{i<=j}ell_i)=O(j^2 log j). The
+anchors therefore have at least the number of surviving raw indices
+through N divided by max_{i<=j}(2 ell_i). Every anchor contributes
+at least one binary 1 within 2 ell_i places; the incomplete final
+packet through N changes the lower bound by at most one. This gives
+the stated lower estimate. For relative gaps, deleting these
+boundary regions does not change the vanishing ratio of successive
+raw positions: each deletion interval at a boundary has length
+O(ell_j)=o(H_j), the boundaries have ratios tending to infinity,
+and there is a raw position at (1+o(1)) times any large index.
+Greedy thinning preserves vanishing relative gaps as well: every
+surviving raw position is at distance O(ell_j) after an anchor;
+to find one strictly after an index n, use a raw position after
+n+4 max(ell_j,ell_(j+1)) and then its preceding anchor. The next
+raw position after that cutoff is still (1+o(1))n, and lies in
+stage j or j+1 for large n. The chosen packet's 1 differs from
+its anchor by O(ell_j+ell_(j+1)). Thus the actual consecutive
+ones have ratio tending to one. There are infinitely many ordinary
+packets and the two placements yield distinct digits, without any
+subsequent choice changing them. This gives continuum many values.
+
+3. Polynomials and the rational-period fingerprint
+
+Fix a finite tuple from the construction and a polynomial Q in these
+values with rational coefficients and constant r. Each nonconstant
+monomial has at least one variable; absorb its rational denominator
+in that variable, using the packet representation of x_i/q and a
+fixed dyadic shift for the power-of-two part. The numerator is an
+integer scalar. Thus Q-r has a signed integer-coefficient expansion
+whose coefficients are polynomially bounded in the position t,
+by the number of fixed-degree tuples summing to t. Its raw
+support through N+O(log N) is contained in a finite union of
+d-fold sumsets of the common packet support, with fixed shifts.
+For the modular level used at scale N, all packet locations
+through N+O(log N) are within O(log N) of their anchors in A:
+ell_i=O(i log i)=o(log N) for stages beginning before that cutoff,
+and a correction is anchored at H_i, a bridge position. All
+exceptional finite-prefix positions of the quotients are in
+[0,H_j) for large j, so they obey the same residue restriction.
+Consequently every fixed-degree raw support still has density
+zero after arbitrary fixed multiples of logarithmic dilation,
+by section 1. In particular x itself has zero 1-density.
+
+Fix a large logarithmic buffer L_N. At any digit position n<=N
+outside the backward dilation, the terms of Q-r before n give an
+even integer to 2^n(Q-r), and the terms after n+L_N contribute
+a signed epsilon of magnitude o(1), uniformly by the geometric
+kernel and polynomial coefficient bound. For non-dyadic r, the
+distance of 2^n r to any integer is at least the reciprocal of
+the odd part of its denominator for all sufficiently large n.
+So epsilon cannot change the floor parity: that bit equals the
+bit of r. For dyadic r the integer part from r is even at every
+large n. At n+1 the same tail doubles, has magnitude <1, and has
+the same sign, so the two bits are identical. If the nonconstant
+coefficients are nonnegative, epsilon>=0 and the bit itself is
+zero. This proves all claims about density. A fixed polynomial
+relation for x would contradict the non-dyadic-constant case as
+noted above. The argument also shows no non-dyadic rational value
+can be a polynomial with zero constant in any finite tuple.
+
+Boundary with prior work. Rivoal's all-powers example in Corollary 2
+of his bits-counting paper uses a rapidly growing exponent sequence
+and addresses simple normality; see https://rivoal.perso.math.cnrs.fr/articles/binreal.pdf.
+Kaneko's 2012 sumset-tail method studies algebraic independence in
+other sparse regimes: https://math.tsukuba.ac.jp/~kanekoha/Acta_2012.pdf.
+Here the packet divisibility is a construction property, not a
+generic consequence of low 1-density. The joint algebraic obstruction
+in dot1-rational-power-digit-changes.txt can thus be violated by
+constructed sparse transcendental numbers, but the whole open case
+requires deriving more from an arbitrary sparse algebraic candidate.
+
+Finite check: check_packet_quotients.js tested 4,096 placements of
+the packet templates on four miniature stages and 16,384 exact
+quotient identities. This checks the divisibility and disjoint-window
+identities, not the limiting digit-density argument.

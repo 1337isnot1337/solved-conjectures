@@ -31,11 +31,11 @@ to be theorems. Every module was then replayed as an exact singleton target
 in a fresh process by the unchanged pinned stock checker, with one worker.
 Only `propext`, `Classical.choice` and `Quot.sound` were allowed.
 
-The [unchanged raw receipt](verification/two-insertions-exact-44524198858/receipt.json)
+The [unchanged raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/receipt.json)
 has SHA-256
 `215df211e3e47abf148fd306cf43eef6cd1827a4b1b4cb61140743b2de36f55a`.
-[Preserved audit, inventory, logs and controls](verification/two-insertions-exact-44524198858/)
-and the [archive verification record](verification/two-insertions-exact-44524198858/preservation.json)
+[Preserved audit, inventory, logs and controls](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858)
+and the [archive verification record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/preservation.json)
 authenticate the original artifact `14529194546`, whose ZIP SHA-256 is
 `bed76da06d98fda0721def565d9d451a3a79ce2071fe7ebe708bc723e8d7c248`.
 All 27 checked source hashes were guarded at registration. The accepted
@@ -87,8 +87,8 @@ at time `3/8`.
 The exact required theorem names, project closures, source SHA-256 hashes,
 gate hashes, and completed check names are preserved in the original receipts:
 
-- [Acceleration receipt](verification/two-insertion-accelerations-9c7610e7.json)
-- [Obstruction receipt](verification/two-insertion-obstruction-9c7610e7.json)
+- [Acceleration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertion-accelerations-9c7610e7.json)
+- [Obstruction receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertion-obstruction-9c7610e7.json)
 
 ### Historical receipt recovery and source boundary
 

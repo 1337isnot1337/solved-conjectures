@@ -13,21 +13,21 @@ or the retained-sum set has a regular spectral measure.
 Use any one selected base $d$ of a critical reserve and its exponent
 indices $j_1<j_2<\cdots$. For each fixed integer $L$, the long gap
 estimate gives
-$$
+```math
  \limsup_{N\to\infty}\frac1N
  \sum_{i:\,j_{i+1}\le N,\;j_{i+1}-j_i>L}(j_{i+1}-j_i)
  \le C e^{-cL}.
-$$
+```
 The last reserved exponent at or below $N$ is $N-O(\log N)$.
 Let $P_N(\theta)=\prod_{j_i\le N}|\cos(\pi d^{j_i}\theta)|$.
 For sufficiently small $a>0$, the finite-frequency level set
-$E_N(a)=\{\theta:P_N(\theta)\ge e^{-aN}\}$ has, for all sufficiently
+$`E_N(a)=\{\theta:P_N(\theta)\ge e^{-aN}\}`$ has, for all sufficiently
 large $N$ depending on $a$, a cover by at most
 $\exp(C_1 a^\eta N)$ intervals of length $d^{-N+O(\log N)}$ for
 some $\eta>0$ independent of $a$ and $N$.
 
 To prove this, put $\tau=[4(d^L+1)]^{-1}$.
-Since $|\cos(\pi t)|\le\exp(-2\|t\|^2)$, a point of $E_N(a)$
+Since $`|\cos(\pi t)|\le\exp(-2\|t\|^2)`$, a point of $E_N(a)$
 has at most $aN/(2\tau^2)$ bad indices (where the norm
 exceeds $\tau$). Put $B=\min(N,\lfloor aN/(2\tau^2)\rfloor)$
 and $\beta=a/(2\tau^2)$; choose parameters so $\beta<1/2$.
@@ -45,9 +45,9 @@ The total length of long edges is at most $2C N e^{-cL}$
 for $N$ sufficiently large. Short edges touching a bad endpoint
 have total length at most $2LB$. Including $d^{j_1}+1$ initial
 choices, the cover has logarithmic size at most
-$$
+```math
  O_d(1)+N H(\beta)+O_d(N e^{-cL}+L B).
-$$
+```
 Indeed each final nearest integer gives a single interval of
 length $d^{-j_k}$ for the last used index $j_k$. Take
 $L=\lfloor\log(1/a)/(4\log d)\rfloor$:
@@ -57,9 +57,9 @@ positive power of $a$. This yields the asserted cover.
 
 For example, the Hausdorff dimension of the limsup of $E_N(a)$ is
 $O(a^\eta)$ by summing the cover costs. In particular the set
-$$
+```math
  \{\theta:\limsup_{N\to\infty} N^{-1}\log P_N(\theta)=0\}
-$$
+```
 has dimension zero. This bound uses a product of *all* factors
 up to a given size, in contrast to the earlier fixed-tolerance
 bound that requires individual convergence along the reserve.
@@ -73,7 +73,7 @@ Choose $a>0$ small enough that $C_1a^\eta<s\log d/2$.
 The cover gives $\lambda(E_N(a))\le O_\lambda(e^{-c_sN})$
 since its interval lengths are $d^{-N+O(\log N)}$.
 On the complement $P_N^p\le e^{-paN}$ for each fixed $p>0$.
-Thus $\int P_N^p\,d\lambda=O_{\lambda,p}(e^{-\kappa N})$,
+Thus $`\int P_N^p\,d\lambda=O_{\lambda,p}(e^{-\kappa N})`$,
 a power saving in coin size. Without a rate, convergence
 to zero also holds for any finite positive measure assigning
 zero mass to all sets of Hausdorff dimension zero, by dominated
@@ -89,18 +89,18 @@ of exponent time in gaps longer than $L$ tends to zero,
 so it satisfies even the preceding exponential gap-tail bound.
 It has gaps $O((\log j)^2)$ (not the logarithmic bound
 of the actual mixed reserve). Let $\theta$ have a single
-base-$d$ digit $1$ at each place $k!+\lfloor k^2/2\rfloor$
+base-$`d`$ digit $1$ at each place $k!+\lfloor k^2/2\rfloor$
 and all other digits zero. These nonperiodic digits make
 $\theta$ irrational. Each nonintegral contribution from one
 such digit is summed only over $j<k!$ in the reserve, so
-$$
+```math
  \sum_{j\ \mathrm{kept}}\|d^j\theta\|
  \le \sum_{k\ge k_0}O_d(d^{-\lfloor k^2/2\rfloor})<1/100
-$$
-for large $k_0$. Let $S=\{n\ge0:n\theta\bmod1\in[0,1/4]\}$;
+```
+for large $k_0$. Let $`S=\{n\ge0:n\theta\bmod1\in[0,1/4]\}`$;
 it is syndetic by compactness and density of the forward
 irrational rotation. Every finite subset sum of reserve coins
-has rotation phase within $1/100$ of zero, so $S+\operatorname{FS}(C)$
+has rotation phase within $1/100$ of zero, so $`S+\mathop{\mathrm{FS}}(C)`$
 misses all positive integers with phase in $[1/3,5/6]$, a set
 of natural density $1/2$. The example can even have logarithmic
 gaps: replace $k^2$ everywhere by $k$ and the sum still converges,

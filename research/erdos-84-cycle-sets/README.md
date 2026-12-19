@@ -4,6 +4,24 @@
 
 **Status:** the lower-limit assertion $`f(n)/2^{n/2}\to\infty`$ remains open. The first assertion $`f(n)=o(2^n)`$ is [Verstraëte's theorem](https://mathweb.ucsd.edu/~jverstra/numcyc.pdf), strengthened by [Nenadov](https://arxiv.org/abs/2501.09904). [Botsford](https://zenodo.org/records/22966207) gives a constant-factor lower bound, not divergence. This note proves an exact obstruction for *all widths* of his zero-extra-vertex tile construction, including any final tile with the same terminal-path condition. It does not bound general cycle sets.
 
+## Boundary counts, 11 December 2026
+
+The [new proof](BOUNDARY.md) answers both parts of [Botsford's Question 10.3](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=21), subject to review. All headers together give
+
+```math
+ \sum_{U,Z}2^{-\lambda j(U,Z)}\ll_\lambda 2^{3L/2}
+```
+
+for any fixed $`\lambda>0`$ with no restriction on path heights. Here $`j`$ is the minimum total pendant height. The proof controls the markers contributed by a sparse source set even on paths carrying many marks. It treats the counting questions in [issue 1405](https://github.com/1337isnot1337/solved-conjectures/issues/1405). The unrestricted Erdős–Faudree question is separate.
+
+The paper's [September predecessor, Section 16](https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23), also asks about plain boundaries, interval differences and two graph families. The boundary proof gives exponential convergence of $`H_L/2^{3L/2}`$ on each parity, including a [uniform version for weighted counts](BOUNDARY.md#5-convergence-for-the-weighted-counts). The following arguments give the proposed orders of magnitude.
+
+1. [Interval differences](DIFFERENCES.md) gives $`d(m)=\Theta(2^{m/2})`$ for the number of different positive difference sets arising from subsets of an interval of $`m`$ integers. The [normalized counts](ASYMPTOTICS.md) converge exponentially on each parity class.
+2. [Unions of differences](BLOCKS.md) gives $`O(2^{n/2})`$ spectra even for arbitrary gluings of blocks which become paths on deleting a vertex.
+3. [Two hubs](TWO-HUBS.md) gives the same bound for a path with two hubs on opposite parity classes joined by a path of length two. It gives a strict exponential saving if each hub has at least two path neighbors.
+
+These are proofs for specific families. The conjecture about all graphs remains open. See the [source comparison](SOURCES.md) and the [author check and finite tests](REVIEW.md).
+
 ## The zero-cost theorem
 
 Let $`H`$ be a finite simple graph on $`2r+2`$ vertices with terminals $`s,t`$. Assume its set of odd lengths of simple $`s`$-to-$`t`$ paths is exactly $`\{2r+1\}`$. Define $`X=\{x:2x+1\text{ is an odd cycle length of }H\}`$ and $`Q=\{r+1-\ell/2:\ell\text{ is an even terminal path length}\}`$, as in Botsford §5.

@@ -1,0 +1,19 @@
+# Eleven-edge off-cell routes cannot coexist with full shortest identity
+
+Conditional Erdős–Gyárfás progress, not independently reviewed. Keep the uniform three-edge-arm conformal core and the matching layers of [the shortest-route relation](UNIFORM-SHORTEST-ROUTE-RELATION.md). Suppose all nine identity incidences $`l_{ij}\to r_{ij}`$ admit alternating exterior ears of length nine. Then every off-cell matching-alternating exterior ear has length at least $`25`$ if its labels share a row or column, and at least $`29`$ if they share neither. In particular, no off-cell length-eleven ear can occur. No conclusion is asserted for other arm lengths or without the full short identity hypothesis.
+
+For length eleven only the incident row-or-column case needs work: for disjoint cells there is a five-edge core path, closing a 16-cycle. By permuting rows and columns, and reversing direction and transposing if needed, suppose an eleven-edge ear $`W`$ goes from $`l_{00}`$ to $`r_{01}`$. For the five cells $`02,11,12,21,22`$, the core has the pairs of disjoint cross-completion paths listed below. For each cell these paths have total twelve and join the endpoints across $`W`$ and its identity ear, so disjointness of those two exterior ears would give a 32-cycle. Hence $`W`$ must meet **each** of the five identity ears. Choose one actual identity ear per cell; none shares either endpoint with $`W`$.
+
+But $`W`$ can meet at most four of the chosen five. It uses five exterior matching blocks. Its first and last are its root blocks, which cannot meet these other ears: roots on each side are distinct, root and third layers on that side are disjoint, and the two directional block sets are disjoint. Its second block can occur only as an input channel of an intersecting identity ear, and its fourth only as an output channel. If one is shared with an identity ear, it is a usable short channel and has at most two physical roots, one of which is already an endpoint of $`W`$. Thus each meets at most one of the chosen five. The middle block cannot be an input root (starting there instead shortens the exterior walk to length seven), nor an output root, by reversal. If shared with an identity ear it must therefore be a channel, on at most one side because the two directional block sets are disjoint. It is usable and can meet at most two of the chosen identity ears. This totals $`1+1+2=4`$, a contradiction. Intersecting a matched exterior vertex means sharing its block, so the count covers every possible intersection.
+
+The 4-, 8-, 16- and 32-cycle exclusions already give no length less than nine. The [shortest-route classification](UNIFORM-SHORTEST-ROUTE-RELATION.md) precludes off-cell length nine when all nine identities occur. For incident distinct cells, the core path lengths are $`3,9,11,13,15,17,19`$; their sums with odd exterior lengths $`13,\ldots,23`$ include 32. For nonincident cells, the core lengths $`5,7,9,11,13,15,17,19`$ forbid every odd exterior length nine through twenty-seven by a 16- or 32-cycle. This proves the floor. In particular, any fully routed bijection different from the identity would require at least two off-cell ears and total length at least $`7\cdot9+2\cdot25=113`$, if feasible. This does not exclude the shortest identity itself.
+
+For the five completions, the row labels specify the identity cell and the two listed simple core paths. They are vertex-disjoint within each row, have combined length twelve, and pair across the two exterior ears:
+
+```text
+11: l00 r00 L0 r02 l02 R2 l12 r12 L1 r11 | l11 R1 l01 r01
+12: l00 r00 L0 r02 l02 R2 l12 | r01 l01 R1 l11 r11 L1 r12
+21: l00 r00 L0 r02 l02 R2 l22 r22 L2 r21 | l21 R1 l01 r01
+22: l00 r00 L0 r02 l02 R2 l22 | r01 l01 R1 l21 r21 L2 r22
+02: l00 r00 L0 r02 | l02 R2 l12 r12 L1 r11 l11 R1 l01 r01
+```

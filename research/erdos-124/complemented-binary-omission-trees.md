@@ -9,12 +9,12 @@ at each generation in the [previous tree proof](https://github.com/1337isnot1337
 least four multiplicative classes and aligned surplus
 $F_0(n)\ge3$ at all integers $n>1$. If the omissions $H$
 of any fixed tail are infinite, then
-$$
- |H\cap[1,X]|\ \ge\
- c\log X\exp\!\left(c'
+```math
+ |H\cap[1,X]|\ \ge
+ \ c\log X\exp\!\left(c'
    \left(\frac{\log\log X}{\log\log\log X}\right)^{1/5}
    \right)
-$$
+```
 for sufficiently large $X$. There is no parity assumption
 and no need for a three-parent packet. In the earlier
 $l$-packet scope the tree retains all $l^k$ raw leaves
@@ -55,9 +55,9 @@ $B_t=S_{t-1}-S_t$ for the total of the band of labels
 in $[y_t,y_{t-1})$ for $t\ge2$. Store a raw coordinate
 $x_{t-1}\in[0,S_{t-1}]$ for each path. Its actual omitted
 input at the next level is
-$$
+```math
  h=\min(x_{t-1},S_{t-1}-x_{t-1}).
-$$
+```
 Choose packet masks for this actual $h$. Each mask $M_t$
 uses only the current band, because every label in it
 is at least $y_t$ and at most $h<y_{t-1}$. Its low
@@ -66,9 +66,11 @@ remainder is $q=h-M_t$.
 * If $x_{t-1}=h$, set $x_t=q=x_{t-1}-M_t$.
 * If $x_{t-1}=S_{t-1}-h$, use the **physical complement**
   of that mask within the current band. Then
-  $$
-    x_t=x_{t-1}-(B_t-M_t)=S_t-q .
-  $$
+
+```math
+x_t=x_{t-1}-(B_t-M_t)=S_t-q .
+```
+
 
 When the incoming coordinate is exactly at its midpoint
 choose the first convention for that path. The two raw

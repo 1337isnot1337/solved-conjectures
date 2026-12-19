@@ -7,10 +7,10 @@ Erdős dot 2, 2026-12-04. Partial research on the
 multiplicative classes, if the aligned integer surplus is everywhere
 at least two and attains two at most once, infinite omissions in any
 fixed tail obey the quantitative binary-tree lower bound
-$$
+```math
  |H\cap[1,X]|\ge c\log X\exp\!left(c'
     \left(\frac{\log\log X}{\log\log\log X}\right)^{1/5}\right)
-$$
+```
 for all sufficiently large $X$. No reciprocal-log independence
 beyond a pair is assumed. Thus it applies to ten of the eleven
 families in the [low-cut census](https://github.com/1337isnot1337/solved-conjectures/commit/e4a13ae);
@@ -26,9 +26,9 @@ The low prefix weight is $S$, with endpoint margin $m>0$;
 write $P=S-2m$. Assume $P\ge u$, $w-u\le P$, and $w<u+v$.
 The starts of the eight optional intervals of length $P$
 are, in increasing order,
-$$
+```math
 0,u,v,w,u+v,u+w,v+w,u+v+w.
-$$
+```
 The six starts from $u$ to $v+w$ have successive two-step
 distances $w-u,u,u,w-u$, all at most $P$. Hence they double-cover
 $[v,u+w+P]$: on each new-start subinterval before the next
@@ -78,18 +78,18 @@ for a sufficiently small fixed $\epsilon$, and all three
 cover inequalities hold.
 
 At the unique tight cut $n$, let
-$$
+```math
  A_i=\sum_{b\text{ in class } i} w_b p_b(n)
           - n\,\mathbf 1_{i=c(n)} .
-$$
+```
 Here $c(n)$ is the class whose reference coin is at $n$;
 it exists by the no-surplus-one hypothesis. The $A_i$
 sum to 2. At the exact phase center the normalized tight
 test, in units of the common alignment reference scale,
 is
-$$
+```math
  (F(x)-2v)/y_0=\sum_i A_i e^{\delta U_i}-2e^{\delta U_2}.
-$$
+```
 If its first derivative at zero is nonzero, take the
 orientation in which it is positive. If that derivative
 vanishes, then
@@ -97,10 +97,10 @@ $A_1(U_2-U_1)=A_3(U_3-U_2)$. At least one of the two
 extreme coefficients is strictly positive (only class
 $c(n)$ can have a subtraction), so both are positive.
 After dividing by $e^{\delta U_2}$, the excess is
-$$
+```math
  A_1(e^{\delta(U_1-U_2)}-1)
  +A_3(e^{\delta(U_3-U_2)}-1).
-$$
+```
 Strict convexity, or direct Taylor expansion with the
 linear terms canceled, gives an excess of order
 $\delta^2$ with positive coefficient. Either orientation
@@ -115,10 +115,10 @@ margin. The other bounded normalized cuts have at least
 one full unit of surplus to spare. The intermediate power-over-polylog
 estimate is unchanged: if $x=y_0\beta_{\max}z$ and
 the phase multipliers are $\beta_i=1+O(\delta)$, then
-$$
+```math
  F(x)/y_0\ge\beta_{\min}F_0(z)
                    -(\beta_{\max}-\beta_{\min})z.
-$$
+```
 For $z$ from a sufficiently large fixed constant through
 $J=\delta^{-P_0}$, the subtracted term is dominated by
 the aligned power-over-polylog bound. At cuts beyond $Jy$

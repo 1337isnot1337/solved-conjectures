@@ -1,6 +1,37 @@
 # Ryser’s Latin square conjecture
 
-**Status (2026-11-24).** The conjecture remains open in general.
+**14 December 2026, odd-order obstruction.** A [many-character theorem](many.md)
+forces arbitrarily many nearly orthogonal approximate characters in any
+sequence of odd Latin squares without transversals whose orders tend to
+infinity. It uses [finite abelian sum correction](correction.md) and
+[matching within fibers](fibers.md). See the [audit](many-audit.md) for
+even counterexamples to this conclusion and the finite checks. The case
+of unboundedly many approximate characters remains open.
+
+**14 December 2026, inverse theorem.** A large Latin square with no transversal
+must have [nearly unbiased unit-circle labels](phases.md) on its three parts.
+Row times column predicts symbol with mean squared error of order at most
+the inverse fortieth root of the order. This follows by [bounding information
+in a sequence of binary measurements](information.md). See the [checks](phase-audit.md).
+Exact relations can occur at odd order, so further work is needed.
+
+**14 December 2026, arbitrary Latin squares.** A [three-column walk](mixing.md)
+gives a sufficient spectral condition for completing every small partial transversal.
+For any fixed positive exponent below one twelfth, gap at least the
+reciprocal of that power of the order suffices at large orders. A large
+counterexample must have a [bottleneck of linear size](mixing.md#a-necessary-bottleneck-of-linear-size)
+in each choice of roles. [Examples and checks](mixing-audit.md) include
+the direct powers of the Fano square. Slow mixing remains possible.
+
+**14 December 2026, group tables.** The [local deletion theorem](resilience.md) gives a full
+transversal for every sufficiently large Latin square agreeing with an
+odd abelian group table outside a fixed small fraction of each row,
+column and symbol class. It also characterizes completion with a
+prescribed small set of changed cells. See the [sources and checks](resilience-audit.md).
+This is a written partial result for [ProofAtlas rank 485](https://www.proofatlas.ai/open-problems/#problem-ryser-conjecture-on-transversals-in-odd-order-latin-squares).
+The unrestricted conjecture remains open.
+
+**24 November 2026.** The conjecture remains open in general.
 This checkpoint proves that certain odd-order Latin squares
 admit a partition into transversals. It gives one construction
 uniformly for every sharply transitive set in any finite

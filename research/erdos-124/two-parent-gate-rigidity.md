@@ -9,9 +9,9 @@ It does not prove that omissions reach these gates often enough.
 Let $D$ be a fixed finite set of integer bases at least 3, and use
 the labelled power tail at level $s$. For a coin value $a$, write
 $S_{<a}$ for the sum of all labels strictly below it, and call
-$$
- r(a)=S_{<a}-a
-$$
+```math
+ r(a)=S_{\lt a}-a
+```
 the gate at the *first* labelled copy of $a$. Multiplicity of $a$
 is denoted by $m(a)$. All high cut statements refer to the original
 tail, not to an arbitrary thinned subsequence.
@@ -22,18 +22,18 @@ Fix a coefficient bound $B$ and $\eta\in(0,1)$. For every
 sufficiently large $X$, all nonzero integer $c(a)$ on the
 distinct values in $[X,2X)$, with $|c(a)|\le B$ and
 $\sum_a c(a)=0$, satisfy
-$$
+```math
  \left|\sum_a c(a)r(a)\right|\gg_{D,B,\eta} X^{1-\eta}.
-$$
+```
 To see this, write the distinct in-window values
 $a_1<\cdots<a_m$, allowing zero coefficients on values not queried.
 The initial prefix mass below $X$ cancels because $\sum_i c_i=0$.
 The exact remaining expansion is
-$$
+```math
  \sum_i c_i r(a_i)
  =\sum_{k=1}^m a_k
  \left(m(a_k)\sum_{i>k}c_i-c_k\right).
-$$
+```
 The coefficients on the right are uniformly bounded in terms of
 $D,B$: each base contributes at most one label in the window,
 so it has at most $|D|$ labels. They cannot all vanish, since
@@ -51,8 +51,8 @@ would give only finitely many possible ratios of their powers, and
 each ratio of independent powers arises from at most one pair of
 exponents. Finiteness is uniform because only finitely many coefficient
 lists can occur. Apply
-[Evertse's $S$-unit estimate](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=4)
-(Theorem 2, (13)–(14), with $T=\{\infty\}$) to the surviving nonzero
+[Evertse's S-unit estimate](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=4)
+(Theorem 2, (13)–(14), with $`T=\{\infty\}`$) to the surviving nonzero
 terms. The prime set is fixed after adding the primes of the bounded
 coefficients. All terms have magnitude at least $X$, proving the
 displayed estimate. The result is not claimed effective.
@@ -74,7 +74,7 @@ linearly independent over the rationals. If not, there is a
 nonzero integer row relation of bounded coefficients depending
 only on $|D|$: take a maximal independent set of rows among
 a dependent subset and use minors to express one more row; the
-matrices have bounded size and entries in $\{0,1,2\}$.
+matrices have bounded size and entries in $`\{0,1,2\}`$.
 Each row sums to 2, so the coefficients of the relation sum to 0.
 Evaluating the relation on the integer vertex values shows that
 the same relation among its gates is $O_D(X^\theta)$, contradicting
@@ -88,13 +88,13 @@ gates need at least $k$ different parent integers.
 
 Suppose $h$ is a missing subset sum just after adding the first
 copy of $a$, and lies in the overlap
-$$
- a\le h\le S_{<a},\qquad h<2a,\qquad S_{<a}-h<a.
-$$
+```math
+ a\le h\le S_{\lt a},\qquad h<2a,\qquad S_{\lt a}-h\lt a.
+```
 Its two parents
-$$
- u=h-a,\qquad v=S_{<a}-h
-$$
+```math
+ u=h-a,\qquad v=S_{\lt a}-h
+```
 are missing before adding $a$: the first by using $a$ if a
 representation existed, the second by complementing a representation
 inside the old prefix. Conversely those two omissions imply

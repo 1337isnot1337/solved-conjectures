@@ -1,0 +1,48 @@
+from pathlib import Path
+import subprocess as s,json,os
+d=Path(os.environ['d'])
+git=lambda *x:s.check_output(['git',*x],text=True).strip()
+base=git('rev-parse','MERGE_HEAD')
+assert base==git('rev-parse','origin/main')
+assert set(git('diff','--name-only','--diff-filter=U').splitlines())<=set(['site/search-aliases.json','HISTORY.md'])
+f='site/search-aliases.json'
+before=s.check_output(['git','show',base+':'+f],text=True)
+aliases=json.loads(before)
+old=s.check_output(['git','show','HEAD:'+f],text=True)
+slugs=['erdos-primitive-sequence','erdos-ruzsa-prime-covers','holroyd-talbot']
+extra={k:json.loads(old)[k] for k in slugs}
+assert set(aliases).isdisjoint(extra)
+lines=before.splitlines(True)
+i=next(k for k,s in enumerate(lines) if s.startswith('  "erdos-544-ramsey-gaps":'))
+add=[s for s in old.splitlines(True) if any(s.startswith('  "' + k + '":') for k in extra)]
+assert len(add)==3
+out=''.join(lines[:i]+add+lines[i:])
+assert json.loads(out)==aliases|extra
+Path(f).write_text(out)
+f='HISTORY.md'
+h=s.check_output(['git','show',base+':'+f],text=True)
+assert 'docs/history-2026-12-12.md' in h
+Path(f).write_text(h)
+f='docs/history-2026-12-12.md'
+pre='## 12 December 2026 — Ulam decompositions of two odd-uniform hypergraphs'
+h=s.check_output(['git','show',base+':'+f],text=True)
+assert h.count(pre)==1
+h=h.replace(pre,'''## 12 December 2026 — Primitive sets, prime covers and double partitions
+
+The [primitive-set estimates](../results/erdos-primitive-sequence/) give a sharp counting threshold under a spacing assumption and a uniform bound on the frequency of density peaks. The [prime-cover sieve](../results/erdos-ruzsa-prime-covers/) extends the bounded-cost range past the square root and gives bounds on Jacobsthal gaps. The [weighted star theorem](../results/holroyd-talbot/) removes the anchor for double partitions of width at least three. The three general questions remain open. These entries are unranked.
+
+'''+pre)
+Path(f).write_text(h)
+s.check_call(['git','add','--','HISTORY.md','site/search-aliases.json',f])
+t=git('write-tree')
+assert (set(git('diff','--name-only','ff106c752','020bd0f91').splitlines())-{'HISTORY.md'})|{f}==set(git('diff','--name-only',base,t).splitlines())
+for n in git('diff','--name-only',base,t).splitlines():
+ if n in ['HISTORY.md',f]: continue
+ assert git('diff','--numstat','ff106c752','020bd0f91','--',n)==git('diff','--numstat',base,t,'--',n),n
+for k in slugs:
+ assert git('rev-parse',t+':results/'+k)==git('rev-parse','020bd0f91:results/'+k)
+assert git('show',base+':README.md').split('## Major theorem')[0]==Path('README.md').read_text().split('## Major theorem')[0]
+s.check_call(['git','diff','--check',base,t])
+s.check_call(['git','commit','-qm','Preserve concurrently edited history and place the details in its linked December record'])
+head=git('rev-parse','HEAD');print('head',head,'base',base,t,flush=True)
+(d/'final-main-head').write_text(head+'\n')

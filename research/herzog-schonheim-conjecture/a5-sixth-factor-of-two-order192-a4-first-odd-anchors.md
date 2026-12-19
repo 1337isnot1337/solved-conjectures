@@ -9,10 +9,10 @@ Use the two free halves of the [boundary reduction](a5-sixth-factor-of-two-order
 If any piece had local pure index $`5^s,\ s\ge1`$, coprimality would force all local indices there to be divisible by 5. The normalized mass of the contained rows would then be at most $`3/4`$ (the full reciprocal sum of smooth $`2,3,5`$ numbers divisible by 5), too small even with the boundary contribution. This proves no local pure 5-power. In particular the $`6\cdot5^j`$ rows are absent: as shown in the alignment argument, their $`B`$-index must be 6, filling the projected free half with one local odd 5-power.
 
 The [global envelopes](a5-sixth-factor-of-two-order192-a4-alignment.md) after this debit are
-\[
+```math
  F^{A_4}_--1/24=0.0653907496\ldots,\qquad
  F^{A_4}_+-1/24=0.0732032496\ldots .
-\]
+```
 These are below $`1/12`$, forcing 12 and some $`2\cdot3^s,\ s\ge2`$. Index 12 has projected index 12 and is universal on 16 points wholly inside a free half: it cannot cross an $`A_4`$-fiber boundary into $`Z`$ because that would require at least eight $`Z`$-points. Its local index in that half is 2. Denote this half by $`E_A`$, and the other by $`E_B`$. The pure higher row $`2\cdot3^s`$ has projected index 6 and gives a local odd pure 3-power, hence must be in $`E_B`$.
 
 ## The next two anchors

@@ -1,0 +1,30 @@
+from pathlib import Path
+import requests, json, re, subprocess as sp
+out=Path('fresh892');out.mkdir(exist_ok=True)
+def get(k,name):
+ try:
+  if name.startswith('gh '):
+   r=sp.run(['gh','api',name[3:]],capture_output=True,text=True,timeout=30)
+   if r.returncode:print(k,r.stderr[:120]);return
+   c=r.stdout
+  else:
+   r=requests.get(name,timeout=25)
+   if not r.ok:print(k,r.status_code);return
+   c=r.text
+  (out/k).write_text(c)
+  print(k,len(c))
+ except Exception as e:print(k,str(e)[:110])
+for key,q in [('892a','"892" "primitive" repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents'),('892b','"892" "primitive" repo:the-omega-institute/trureturing repo:TheJustinSunPrize/awards'),('892c','"divisibility" "dyadic" "primitive" repo:the-omega-institute/trureturing repo:TheJustinSunPrize/awards'),('892d','"prescribed dyadic" "primitive"'),('self','"primitive" "892" repo:1337isnot1337/solved-conjectures')]:get(key,'gh search/issues?per_page=100&q='+requests.utils.quote(q))
+get("repo892","gh search/repositories?per_page=100&q=erdos-892")
+get("err","https://www.erdosproblems.com/892")
+get("for","https://www.erdosproblems.com/forum/thread/892")
+get("sources","https://www.erdoslibrary.org/")
+for k,title in [('1980','Problems and results in combinatorial number theory'),('ess','On divisibility properties of sequences of integers'),('mp','Primitive sets with large counting functions')]:
+ get('ss'+k,'https://api.semanticscholar.org/graph/v1/paper/search/match?query='+requests.utils.quote(title)+'&fields=title,authors,year,externalIds')
+ get('cr'+k,'https://api.crossref.org/works?query.title='+requests.utils.quote(title)+'&query.author='+('Martin' if k=='mp' else 'Erdos')+'&rows=8')
+get('oas','https://api.openalex.org/works?filter=title.search:primitive%20sets&per_page=100')
+get('sem892','https://api.semanticscholar.org/graph/v1/paper/arXiv:1009.1014/citations?fields=title,externalIds,publicationDate,abstract&limit=1000')
+for k,q in enumerate(['"primitive sets" AND Erdos','"primitive sequence" AND density','"prescribed scales"','"Erdős Problem 892"','"primitive domination"','"divisibility" AND "primitive"']):
+ get('dc'+str(k),'https://api.datacite.org/dois?page%5Bsize%5D=100&query='+requests.utils.quote(q))
+for site,q in [('hex','primitive'),('pal','primitive'),('hex','892')]:
+ get(site+q,('https://hexagonmath.org/api/v1/works?per_page=100&q=' if site=='hex' else 'https://data.palomar-registry.org/api/v1/results?q=')+q)

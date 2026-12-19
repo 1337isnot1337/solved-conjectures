@@ -11,7 +11,7 @@ If 24 occurs, **$`F_{24}`$** holds: a $`24\cdot5^j`$ part must avoid the 24 occu
 If 24 and 48 both occur, **$`F_{48}`$** holds. Here 48 is wholly in $`E`$ (a crossing would give a pure local 3-power at the exterior), so 12,24,48 fill 28 opposite-arm points. Any $`48\cdot5^j`$ part crossing both exterior points has $`h=16`$, $`v_3(t)=1`$, and a kernel 5-power, incompatible at the exterior with the index-192 pair's $`(t,\ell)=(1,6)`$. It cannot use an exterior-only mask or a crossing edge (its maximum projected index is 16). Thus it would be wholly in $`E`$ with at least four points, necessarily using $`h=16`$ and a pure five-power kernel. Again it must avoid the two $`E`$-points of 288, and only two points are usable.
 
 Now if 18 is absent, after $`F_6,F_{12}`$ the excess, including the omission of 18, is at most
-\[
+```math
  F_--1/24-1/48-1/18=0.01243936\ldots .
-\]
+```
 This forces 24 and 48, whose absence weights are larger, so both $`F_{24}`$ and $`F_{48}`$ apply and debit $`1/96+1/192=1/64`$, larger than the displayed excess. This contradiction proves the assertion. The higher-pure-absent alternative is not closed.

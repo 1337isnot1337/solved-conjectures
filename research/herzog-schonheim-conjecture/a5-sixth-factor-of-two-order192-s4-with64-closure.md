@@ -21,8 +21,8 @@ In fact no row of index $`144\cdot5^j`$ can occur, for $`j\ge1`$. Its projected 
 The $`144D_2`$ pool contributes at most $`W_5(D_2)/144`$. For mixed projected indices, any other possible visitor has 2-valuation three, projected index 24, and 3-valuation at least three by the relative-nine condition. Its incidence is at most $`4/8`$, giving at most $`1/3456`$. Indeed all mixed projected visitors have $`3\mid t`$ on the 18 mask, so higher 2-valuations are in $`144D_2`$ (the $`18D_5`$ cap). For pure-2 projections, 3-valuation one contributes at most $`1/1152`$ using lower bound 64 and parity incidence one third. All higher 3-valuations not counted in the main pool have $`u>2+2(a+b)`$ where $`a\ge2`$ and $`b\ge1`$ are the 3- and 5-valuations; the full geometric tail contributes at most $`1/10032`$.
 
 Consequently at most
-\[
+```math
  W_5(D_2)/144+1/3456+1/1152+1/10032
  =1/144-1/1728
-\]
+```
 can cover the selected region, a contradiction. In particular the compulsory index 720 is absent. This finishes the with-64 case.

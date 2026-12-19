@@ -1,0 +1,63 @@
+import os,subprocess as sp,re,hashlib
+from pathlib import Path
+r=Path.cwd(); w=Path(os.environ['D'])/'pub854'; pack=w/'results/erdos-854-primorial-gaps'; source=r/os.environ['J']
+def read(ref, path):
+    return sp.check_output(['git','show',ref+':'+str(path)],cwd=w,text=True)
+def anchor(text,key,new):
+    if text.count(key)!=1: raise RuntimeError((key,text.count(key)))
+    return text.replace(key,new+key)
+def store(name,s):
+    (w/name).write_text(s.replace('@@',chr(96)))
+s=read('HEAD','HISTORY.md')
+s=s.replace('# History\n\n','''# History
+
+## 12 December 2026 — Which gaps occur at a primorial?
+
+For [Erdős problem 854](results/erdos-854-primorial-gaps/), almost every even length through the maximum occurs for a set of indices of natural density one. A [sampling argument](results/erdos-854-primorial-gaps/short-transfer.md) reduces the exceptional count. At every sufficiently large index there is a [long initial interval of realized lengths](results/erdos-854-primorial-gaps/transfer.md#prescribed-lengths), with [an additional bound using that index’s maximum](results/erdos-854-primorial-gaps/same-level.md). The uniform comparison of the number of lengths with the maximum remains open.
+
+''',1)
+store('HISTORY.md',s)
+s=read('HEAD','docs/verification.md')
+s=anchor(s,'## Erdős’s minimum overlap problem\n','''## Erdős’s primorial gap problem
+
+Run the following from the repository root with assertions enabled.
+
+@@python3 -I -B results/erdos-854-primorial-gaps/check.py@@ checks 24,000 endpoint pairs and 78,072 finite sieve patterns with their complete-period Fourier means.
+
+@@python3 -B results/erdos-854-primorial-gaps/check_spares.py@@ checks window alignment and the effect of dropping several classes together.
+
+@@python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py@@ enumerates 26,880 ordered samples in 105 endpoint examples and checks 243 upper sieve and Fourier matrix examples. The [proof audit](../results/erdos-854-primorial-gaps/audit.md) covers the analytic steps and the exceptional set. These finite tests cannot certify the asymptotic estimates.
+
+''')
+store('docs/verification.md',s)
+s=read('HEAD','docs/lean-status.md')
+s=anchor(s,'| Erdős’s minimum overlap problem |','| Erdős’s primorial gap problem | Not formalized | Written proofs of the density-one theorem, exceptional count and initial interval bounds. [Scope and finite checks](../results/erdos-854-primorial-gaps/audit.md) |\n')
+store('docs/lean-status.md',s)
+s=read('HEAD','.github/workflows/verify.yml')
+s=anchor(s,'      - name: Check the minimum-overlap window and prefix estimates','''      - name: Check primorial gap repairs, sample translations and sieve identities
+        run: |
+          python3 -I -B results/erdos-854-primorial-gaps/check.py
+          python3 -B results/erdos-854-primorial-gaps/check_spares.py
+          python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py
+''')
+store('.github/workflows/verify.yml',s)
+s=read('HEAD','scripts/build_site.py')
+s=anchor(s,'    "erdos-36-minimum-overlap": "Number theory, packing and partitions",','    "erdos-854-primorial-gaps": "Number theory, packing and partitions",\n')
+s=anchor(s,'    "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",','    "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",\n')
+store('scripts/build_site.py',s)
+s=(w/'CONTENTS.md').read_text()
+s=re.sub(r'^- \*\*Erdős’s primorial gap problem\.\*\*.*$',lambda m:r'- **Erdős’s primorial gap problem.** Almost all even lengths through the maximum occur at almost all indices. The [exceptional count](results/erdos-854-primorial-gaps/short-transfer.md) saves any fixed logarithmic power below $@@3/4@@$ relative to the square root of the maximum. At every large index $@@k@@$ the first missing positive even length is $@@\gg k(\log k)^2/\log_3 k@@$. The uniform positive fraction remains open. [Proofs, audit and finite checks](results/erdos-854-primorial-gaps/).',s,flags=re.M)
+store('CONTENTS.md',s)
+s=(w/'README.md').read_text()
+assert s.split('## Partial results on open problems')[0]==read('HEAD','README.md').split('## Partial results on open problems')[0]
+assert s.count('results/erdos-854-primorial-gaps/')==1
+old=read('origin/review/erdos-854-density-one','results/erdos-854-primorial-gaps/README.md')
+for p in source.iterdir():
+ if p.suffix in ('.md','.py'): (pack/p.name).write_bytes(p.read_bytes())
+t=(pack/'README.md').read_text()
+t=old.split('Write $')[0]+'Write $'+t.split('Write $',1)[1]
+t=t.replace('## Density-one theorem','''The original density argument and initial interval bound come from the [11 December research package](https://github.com/1337isnot1337/solved-conjectures/tree/13e8bfeb08624aa2610321317efc3f08791d3fd0/research/erdos-854-primorial-gaps). The [same-index estimate](https://github.com/1337isnot1337/solved-conjectures/blob/6a8636188c1b27cf8d6b0437ef028cee5a986c77/research/erdos-854-primorial-gaps/same-level.md) and [shorter transfer](short-transfer.md) are separate 12 December continuations in Cinna Davis’s Astra research campaign.
+
+## Density-one theorem''')
+(pack/'README.md').write_text(t)
+print('Prepared',len(list(pack.iterdir())),'result files on current main. Ranked section unchanged.')

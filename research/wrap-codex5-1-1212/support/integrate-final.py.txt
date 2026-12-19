@@ -1,0 +1,46 @@
+from pathlib import Path
+import subprocess as s,json,os
+d=Path(os.environ['d'])
+git=lambda *x:s.check_output(['git',*x],text=True).strip()
+base=git('rev-parse','MERGE_HEAD')
+assert base==git('rev-parse','origin/main')
+assert set(git('diff','--name-only','--diff-filter=U').splitlines())<=set(['site/search-aliases.json','HISTORY.md'])
+f='site/search-aliases.json'
+before=s.check_output(['git','show',base+':'+f],text=True)
+aliases=json.loads(before)
+old=s.check_output(['git','show','HEAD:'+f],text=True)
+slugs=['erdos-primitive-sequence','erdos-ruzsa-prime-covers','holroyd-talbot']
+extra={k:json.loads(old)[k] for k in slugs}
+assert set(aliases).isdisjoint(extra)
+lines=before.splitlines(True)
+add=[s for s in old.splitlines(True) if any(s.startswith('  "' + k + '":') for k in extra)]
+assert len(add)==3
+out=''.join(lines[:7]+add+lines[7:])
+assert json.loads(out)==aliases|extra
+Path(f).write_text(out)
+f='HISTORY.md'
+h=s.check_output(['git','show',base+':'+f],text=True)
+pre='## 12 December 2026 — Proofs, counterexamples and partial results'
+short="""## 12 December 2026 — Unranked results
+
+Added [primitive peak thresholds](results/erdos-primitive-sequence/), [bounded-cost prime covers](results/erdos-ruzsa-prime-covers/) and [unanchored double partitions](results/holroyd-talbot/). The general questions remain open.
+
+"""
+assert h.count(pre)==1
+h=h.replace(pre,short+pre)
+print('history bytes',len(h.encode()),flush=True)
+assert len(h.encode())<400000
+Path(f).write_text(h)
+s.check_call(['git','add','--','HISTORY.md','site/search-aliases.json'])
+t=git('write-tree')
+assert git('diff','--name-only','ff106c752','020bd0f91')==git('diff','--name-only',base,t)
+for n in git('diff','--name-only',base,t).splitlines():
+ if n=='HISTORY.md': continue
+ assert git('diff','--numstat','ff106c752','020bd0f91','--',n)==git('diff','--numstat',base,t,'--',n),n
+for k in slugs:
+ assert git('rev-parse',t+':results/'+k)==git('rev-parse','020bd0f91:results/'+k)
+assert git('show',base+':README.md').split('## Major theorem')[0]==Path('README.md').read_text().split('## Major theorem')[0]
+s.check_call(['git','diff','--check',base,t])
+s.check_call(['git','commit','-qm','Keep current aliases and fit the three partials within the history render limit'])
+head=git('rev-parse','HEAD');print('head',head,'base',base,t,flush=True)
+(d/'final-main-head').write_text(head+'\n')

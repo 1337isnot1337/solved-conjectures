@@ -1,0 +1,6 @@
+m= 2 packings= 1 upper shapes= 1 all reachable
+m= 3 packings= 1 upper shapes= 2 all reachable
+m= 4 packings= 5 upper shapes= 3 all reachable
+Missed at m= 5 packing= (((0, 1), (0, 2), (1, 3), (2, 4)), ((1, 2), (1, 4), (2, 3)), ((0, 3), (0, 4)), ((3, 4),)) upper examples= [((0, 1), (0, 2), (1, 3), (2, 4), (3, 5))]
+49 odd orders 5..101: explicit path decomposition and two-parent obstruction verified
+Orders 5 and 7: independently enumerated all whole-donor-star exchanges

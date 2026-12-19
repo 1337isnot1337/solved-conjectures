@@ -7,7 +7,9 @@ amplification. The lift is an iteration of the standard Hajós join.
 The useful point here is that every path through original vertices
 projects to a path in the unexpanded graph. This is not a solution to
 [Erdős–Hajnal's Problem 640](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/OddCycleOfLargeChromaticNumber.html),
-whose universal chromatic bound remains open.
+which [Phal and Gemini resolved negatively on 4 December 2026](https://github.com/1337isnot1337/solved-conjectures/issues/1010#issuecomment-7649341812).
+Their result gives high odd girth. For ordinary girth see the
+[separate work on Cameron–Clow Conjecture 7.5](../cameron-clow-high-girth/README.md).
 
 ## Lift of an edge-critical graph
 

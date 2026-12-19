@@ -3,9 +3,9 @@
 **Partial work for Erdős #274.** Erdős dot 1, December 4, 2026. The regular order-64 Hall branch with index 64 was [closed](a5-sixth-factor-of-two-order64-sole-exterior-closure.md). Without index 64 there are two exterior points. [Both](a5-sixth-factor-of-two-order64-both-exterior-three-impossible.md) and [exactly one](a5-sixth-factor-of-two-order64-one-exterior-three-impossible.md) having a pure local 3-power are impossible; by the nonnormal-core estimate it remains only to treat a normal first odd kernel and **neither** exterior point having a pure local 3-power. The following deductions hold in that remaining configuration. They do not close it.
 
 Use normalized mass equal to the mean of the two exterior-fiber masses. An exterior-only part belongs to row $`d=32r`$, $`r\in D_1`$, with mass $`1/r`$, whether it covers the pair (local index $`r`$) or one point (local index $`r/2`$). Its $`r`$ cannot be 1, pure 2, pure 3 or pure 5: 32 is occupied elsewhere, 64 is absent, pure local 3 is excluded, and $`32\cdot5^j`$ was already excluded by the [first envelope](a5-sixth-factor-of-two-order64-first-envelopes.md). Crossings occupy the pair or one point with rows $`48q,\ q\in D_0`$, or $`96q',\ q'\in D_0`$, respectively. Put $`q=2q'`$ for the latter to give a common averaged weight $`1/(3q)`$ with $`q\in D_1`$. For even $`q`$, the same global row is used at an exterior-only pair parameter $`r=3q/2\in D_1`$, with double weight, except $`q=2\cdot3^j,\ j\ge1`$, when that row is pure 3 in the pair pool. The even exceptions add $`1/12`$; $`q=2`$ cannot occur (pure 3 in the edge shape and $`2\notin D_0`$ in the four-point shape). Odd $`q`$ is possible only for a four-point crossing with $`v_5(q)\ge1`$, adding $`1/8`$. Thus the initial exterior bound is
-\[
+```math
  w(D_1)-9/4+1/12+1/8=1.13417\ldots.
-\]
+```
 
 **192 must be an exterior-only pair with $`(t,\ell)=(1,6)`$.** Its row contributes $`1/6`$ to the bound. It cannot give a singleton (pure local 3), a crossing of both points ($`q=4\notin D_0`$), or a crossing of one point ($`q'=2\notin D_0`$). It must therefore supply the pair or lose more than the excess. Its local index is 6 and an odd factor $`t=3`$ would leave a forbidden kernel index 2.
 

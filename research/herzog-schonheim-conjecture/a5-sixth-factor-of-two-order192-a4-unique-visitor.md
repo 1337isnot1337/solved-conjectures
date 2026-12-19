@@ -9,7 +9,7 @@ The aligned higher pure-2 parts have common mask $`L`$. In the sparse layer ever
 Restrict a putative partition to the full preimage of an unvisited fiber. This is, after translation, a group with normal $`A_5^k`$ and quotient of 2-part 16. All pieces touching it are contained in its layer, because cross-layer masks do not reach the fiber. A projected mask either stays within that fiber or meets one other $`A_4`$-fiber with equal cardinality. Indeed in the layer its $`A_4`$-projection is a coset of a subgroup of $`V_4`$; order 4 would meet the index-4 anchor, leaving order one or two. The induced local indices are therefore $`d/12`$ (wholly interior) and $`d/6`$ (two-fiber crossing). A one-part partition is possible only from a wholly interior row of global index 12. A two-fiber crossing filling the entire unvisited fiber would also fill another fiber and have global index 6, which is already used in the sparse layer.
 
 Otherwise the [smaller-2-part result](a5-quotient-at-most-five-factors-of-two.md) supplies a repeated local index; since rows within each shape are distinct globally, it must be an interior row $`d_{\rm in}`$ and a two-fiber edge row $`d_{\rm edge}`$ satisfying
-\[
+```math
  d_{\rm in}=2d_{\rm edge}.
-\]
+```
 At least one of the two unvisited fibers must exhibit this relation, as index 12 can fill at most one. If index 12 does not fill either unvisited fiber then both have such a relation. These new collisions are in addition to the boundary collisions of each whole free half.

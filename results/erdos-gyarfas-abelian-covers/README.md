@@ -21,7 +21,7 @@ lengths 4, 8, and 16. Search soundness, symmetry reduction, and frontier
 completeness are proved in Lean. The seven-module closure passed strict
 source checks, a 288-theorem standard-axiom audit, and unchanged pinned-kernel
 replay.
-[Sharpness receipt](../../docs/verification/erdos-gyarfas-sharp-main-c6735b93.json).
+[Sharpness receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-sharp-main-c6735b93.json).
 
 `ErdosGyarfasVoltageNormalization.lean` constructs the actual graph
 isomorphism removing the four tree voltages for every abelian group and
@@ -31,7 +31,7 @@ through a homomorphism from integer chord-count vectors. The assignment
 `[0,0,0,0,1,8,0]` over `ZMod 19` is proved to give exactly the sharp graph.
 Its four-module closure passed the same three gates, auditing 131 project
 theorems.
-[Normalization receipt](../../docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
+[Normalization receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-voltage-normalization-0cf8667d.json) ·
 [Full scope](../../docs/lean-status.md#complete-sharp-95-vertex-example-and-arbitrary-voltage-normalization).
 
 
@@ -42,5 +42,5 @@ hypothesis. The 64-node literal certificate and every collision branch are
 checked in Lean. The 17-module closure passed deterministic input/source
 reproduction, strict sources, a 304-theorem standard-axiom audit, and
 independent pinned-kernel replay.
-[Universal receipt](../../docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
+[Universal receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/erdos-gyarfas-universal-daa7d2c5.json) ·
 [Exact statement and registration](../../docs/lean-status.md#complete-universal-abelian-cover-cycle-theorem).

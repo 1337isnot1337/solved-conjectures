@@ -1,6 +1,8 @@
 # Deletion values of the lonely runner: an answer to Zhang's Question 8.4
 
-**Status.** Complete elementary proof. Exact check for $n\le40$ in [`verify.py`](verify.py) (standard library only). No Lean formalization. Unrefereed.
+**Prior work (note added 29 November 2026).** Zhang's question already had a public answer when this proof was written. On 6 October 2026 the Omega Institute's `trureturing` tracker merged a Lean proof, [pull request 13635](https://github.com/the-omega-institute/trureturing/pull/13635), that deleting any one speed $`r\lt N`$ from $`1,\ldots,N`$ with $`N\ge3`$ leaves a Lonely Runner value strictly greater than $`1/N`$. That is the stronger form of Zhang's Question 2.11 in arXiv:2608.13599v2, restated as Question 8.4 in v3, and its witnesses are the ones used below. Yancheng Jason Peng, Zenodo, created 19 November 2026, [doi:10.5281/zenodo.24363090](https://doi.org/10.5281/zenodo.24363090), Theorem 2.1, also answers Question 8.4 by name. Priority belongs to those sources, and they should be cited for the answer. The proof below was first posted on 20 November 2026 in [issue #130](https://github.com/1337isnot1337/solved-conjectures/issues/130), and the repository's search at that time did not find either source. It is kept as a later derivation, with its contributor credit. It is not a first resolution, and it is not counted as one.
+
+**Status.** Complete elementary proof. Exact check for $n\le40$ in [`verify.py`](verify.py) (standard library only). Lean proves the two exact values and the strict inequality. The written proof is unrefereed. [Lean source](../../lean/Conjectures/ZhangDeletion.lean) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/b9e6bd5707adcecd84859c1a69b2d7e113140113/results/zhang-deletion-values/verification/lean-receipt.json).
 
 ## Statement
 

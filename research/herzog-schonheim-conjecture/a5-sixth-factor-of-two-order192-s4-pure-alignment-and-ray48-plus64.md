@@ -17,8 +17,8 @@ A proposed $`48\cdot5^j`$ row has projected index 48 with relative 5-power facto
 Every row meeting the original region over $`F`$ has 5-divisible global index. No projected index-6 row meets it. The contribution of indices in $`48D_2`$ is at most $`W_5(D_2)/48=1/64-1/3344`$. Among the remaining indices with 3-divisible projection, only 2-valuations two and three need be counted, as before. Their indices have forms $`12\cdot3^a5^b`$ and $`24\cdot3^a5^b`$ for $`a,b\ge1`$, respectively. A row of the first type has projected index at most 12; a row of the second at most 24. Thus the fractions meeting $`F`$ are at most $`4/16`$ and $`4/8`$, and the two categories contribute at most $`1/384`$ each.
 
 Every remaining pure-2 projected visitor now has $`3\mid t`$. Its 5-divisible index is of the form $`2^u3^a5^b`$, $`a,b\ge1`$. If $`u\le4+2(a+b)`$ it is already counted in $`48D_2`$ (its 2-valuation is at least six). Otherwise its total pool has weight at most $`1/(16\cdot11\cdot19)`$, summing the geometric tails. At most one third of each row's mass can meet $`F`$, since a pure-2 projection is uniform across the fibers of every parity it visits. The mass over $`F`$ is therefore at most
-\[
+```math
  1/64-1/3344+1/384+1/384+1/10032
    =1/48-1/5016<1/48.
-\]
+```
 This contradiction excludes every member of the ray and removes $`1/192`$ from the 64-present global excess. It does not yet exclude the ray without 64.

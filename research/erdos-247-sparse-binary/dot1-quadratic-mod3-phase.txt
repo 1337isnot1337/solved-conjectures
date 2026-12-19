@@ -1,0 +1,53 @@
+Sharp modulo-three phase constraint for a quadratic counterexample
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Necessary condition only.
+
+Suppose a real quadratic irrational x has binary ones of lower density
+zero. Multiplying by the positive leading coefficient of its primitive
+minimal polynomial gives a quadratic integer, and then translating by a
+large integer yields a quadratic integer y with both conjugates positive.
+The one-count of y is o(N) on the same subsequence: if m is a fixed
+positive integer and X=floor(2^N {x}), then
+floor(2^N m{x})=mX+u, 0<=u<m, whose bit count is at most the bit count
+of m times that of X plus O_m(1). Integer translations do not affect
+fractional digits. Choose the translation so the norm V of y is nonzero
+modulo 3; its monic quadratic norm as a polynomial of the translation
+has degree 2 mod 3 and cannot vanish at all three residues.
+
+Write y^2=U y-V, with positive integers U,V. Then the binary one-count
+of y^2 is o(N) on the same subsequence, by multiplication by U.
+The claim on those scales is
+
+    chi_N(y/3) + chi_N(y^2/3) >= N-o(N),
+
+where chi counts changes of adjacent binary fractional digits.
+For either u=y or u=y^2, write X_n=floor(2^n u), t_n={2^n u},
+and R_n=X_n mod 3 as 0,1,2. For all but o(N) indices n<=N,
+the next k input digits of u vanish for any fixed k: each 1
+spoils at most k such indices, including O(k) beyond the endpoint.
+For k>=3, t_n and t_(n+1) are small on this good set, and
+R_(n+1) is 2R_n mod 3. The fractional parts of the corresponding
+scaled orbit are (R_n+t_n)/3. If R_n=0, the next two bits of u/3
+are zero; if R_n=1 or 2 they are 01 or 10, respectively. Thus
+    chi_N(u/3) = #{0<=n<N : R_n != 0}+o(N).
+Take k also so large that 2^(-k)U<1. For all but o(N) positions n,
+    floor(2^n y^2) = U floor(2^n y)-V 2^n,
+so its residue modulo 3 is U R_n - V2^n. These two residues cannot
+both be zero because V is nonzero mod 3. Summation proves the claim.
+
+If the quadratic discriminant is nonzero mod 3, one may pick the
+large translation to make U=0 mod 3 (since 2 is invertible mod 3).
+The identity U^2-4V=discriminant then gives V!=0 mod 3 automatically.
+In that case chi_N(y^2/3)=N-o(N) on every sparse subsequence of y.
+More precisely its digits differ from those of -V/3 on only o(N)
+positions there, since the residue is exactly -V2^n mod 3 at every
+good n. If the discriminant is 0 mod 3, this particular trace-zero
+choice cannot also make the norm nonzero, so use the two-variable form.
+
+This improves the available coefficient-independent conditional
+obstruction for degree two: after a fixed affine normalization,
+one cannot simultaneously make the unscaled digits sparse and the
+two divided powers sparse in digit changes. It does not forbid
+sparse y itself. The dyadic prefix residues remain unconstrained by
+digit sparsity alone; the rational packet construction already
+exhibits sparse transcendental inputs with trivial phases at all
+fixed odd denominators.

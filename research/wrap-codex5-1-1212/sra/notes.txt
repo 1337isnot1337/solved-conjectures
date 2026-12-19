@@ -1,0 +1,61 @@
+UNFINISHED RESEARCH. Sra, Conjecture 4.1. 12 December 2026.
+Issue 207. https://hexagonmath.org/pdf/2610.00720v1#page=7
+Prior screen and discussion in research/sra-principal-turan.
+https://github.com/1337isnot1337/solved-conjectures/issues/207#issuecomment-7656947147
+
+Write B_j for the normalized Macdonald evaluation at the two geometric
+blocks, and c_j for e_j(1,t,...,t^(n-1)). One hoped to interpolate
+the evaluation-duality step with the roots of
+  E(y,x) = sum_j (-1)^j c_j B_j(x) y^(n-j).
+At x=1 and x=1/q the roots are explicit. If positive real roots
+persisted with ordered logarithmic speeds, the logarithmic derivatives
+would be sums of speeds weighted by inclusion probabilities in product-
+weighted j-subsets. That route would still require proving concavity of
+the contributions from initial segments of the roots.
+
+Numerical obstructions. For lambda=(4,0,0), q=.3, t=.7, x=1.1, the
+computed roots are near 1.73869704 and .53608406 +/- .03798653i.
+For (2,0,0), q=.5, t=.4, at x=1 the speeds are about 2.289256,
+-.289256 and 0. At x=1.1 the last roots .39250055 and .16 also fail
+t-separation. These are floating-point diagnostics of the auxiliary
+method. They give no counterexample to Sra's assertion. No exact
+certification of these diagnostics is claimed. The script reports
+only the first failure of each test. It returns early for complex roots.
+
+Run in a scratch directory with NumPy. Copy in sroots.py,
+screen_float.patch and the existing research/sra-principal-turan/screen.py.
+Run "patch -o scmod.py screen.py < screen_float.patch" and then
+"OPENBLAS_NUM_THREADS=1 python3 sroots.py". The patch only permits
+roundoff in the two exact assertions of the original screen.
+The original Macdonald calculation and tests stay unchanged upstream.
+
+Other working notes, unchecked.
+
+* For one row of degree m, put z=1/x, r=t^j and T=t^n. Up to a common
+  normalization and x^m the coefficient is
+  C_m = [u^m] (T z u;q)_inf (r u;q)_inf / ((u;q)_inf (rz u;q)_inf).
+  Seek convexity of z d/dz log C_m as a function of log r.
+  From the generating series,
+  (1-q^m) C_m = (1-Tz q^(m-1) + r(z-q^(m-1))) C_(m-1)
+                - rz(1-T q^(m-2)) C_(m-2), m >= 2.
+  C_0=1 and (1-q) C_1=1-Tz+r(z-1). The expansion of C_m/C_(m-1)
+  relative to its value at r=0 has linear term
+  -q^(m-1)(1-z)(1-Tz/q) / ((1-Tz q^(m-1))(1-Tz q^(m-2))).
+  This changes sign in the allowed range. Simple sign induction stalls.
+* In the Schur specialization q=t use D_j(x), the alternant at the
+  two blocks, exponents lambda_i+n-i. A Pluecker relation suggested
+  by the four boundary nodes x/t, xt^(j-1), t^j, t^n has the form
+  D_j(s)^2 = D_j(st)D_j(s/t) + D_(j-1)(s)D_(j+1)(s), s=x/t.
+  Homogeneous rescalings cancel. One can try subtracting the log equation
+  for the zero partition, then applying discrete second differences
+  in j. Controlling the sign after differentiation remains unresolved.
+* The positive branching process represents B_j as a generating
+  function of the size of the j-th partition. The target is strict
+  concavity of the corresponding tilted mean in level j. The tilts
+  depend on j, so a fixed-measure argument alone is insufficient.
+* At large x the degree is sum of the first j parts. At an equal
+  adjacent pair the leading logarithmic slopes cancel. One could study
+  the first cross-block transfer of a box and compare its normalized
+  coefficient on each such plateau. No general comparison obtained.
+
+No proof of Conjecture 4.1. No Lean development.

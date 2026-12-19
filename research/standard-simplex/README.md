@@ -6,6 +6,38 @@ Research checkpoint, 21 November 2026. Coordination: [issue 212](https://github.
 
 The directory also contains quantitative first-moment stability with a sharp exponent, the exact tail and noise comparisons used in the partial theorem, and a limit of an auxiliary-coordinate second-variation approach.
 
+## Positive correlations, 14 December 2026
+
+[Two tests for instability of the Gaussian simplex](INTERFACE_SPECTRUM.md)
+continues [ProofAtlas 402](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w050054-plurality-is-stablest-balanced-positive-correlation-clause).
+For every candidate count and every positive correlation below one, a
+positive constrained second variation would be detectable either by one
+scalar test or among fields alternating on a triple and a disjoint pair.
+For three and four candidates only the scalar test remains in that
+reduction.
+
+[Local tetrahedral stability](TETRAHEDRAL_STABILITY.md) proves the
+strict four-cell test and a dimension-independent quadratic deficit
+for arbitrary balanced measurable competitors sufficiently close in
+Gaussian mass, at every fixed positive correlation below one. Global
+optimality remains open here. Written research without independent
+review.
+
+[Discrete four-candidate theorem](FOUR_VOTE.md) transfers the local
+estimate to balanced low-influence rules with sufficiently large
+first-degree nuclear norm. This includes a fixed neighborhood of
+ordinary plurality. The quantitative deficit measures distance to a
+linear score rule chosen from the first-degree coefficients.
+
+The November audit below predates the December deposits of
+[Lu](https://doi.org/10.5281/zenodo.25177958) on three cells and
+[Henry](https://doi.org/10.5281/zenodo.25164967) on four cells up to
+correlation 3/20. Their stated ranges do not cover the full problem.
+See also [Wu and Peng](https://doi.org/10.5281/zenodo.24991297) for
+the three-cell spectral result and
+[Hexagon 2611.01281](https://hexagonmath.org/2611.01281)
+for small positive correlations.
+
 ## Exact original target
 
 The target is Isaksson–Mossel, *Maximally Stable Gaussian Partitions with Discrete Applications*, [arXiv:0903.3362v3](https://arxiv.org/pdf/0903.3362v3), Definition 1.3 and Conjecture 1.4, printed page 2; published in *Israel Journal of Mathematics* 189 (2012), 347–396, [DOI 10.1007/s11856-011-0181-7](https://doi.org/10.1007/s11856-011-0181-7).

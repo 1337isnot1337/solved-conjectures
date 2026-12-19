@@ -1,0 +1,19 @@
+import os, pathlib,subprocess,json
+w=pathlib.Path(os.environ['W'])
+repo='1337isnot1337/solved-conjectures'
+def read(n):
+ query='query{repository(owner:"1337isnot1337",name:"solved-conjectures"){'+('pullRequest' if n==1747 else 'issue')+'(number:'+str(n)+'){state comments(last:4){nodes{databaseId body url createdAt}}}}}'
+ for _ in range(6):
+  res=subprocess.run(['gh','api','graphql','-f','query='+query],text=True,capture_output=True)
+  if res.returncode==0:
+   d=json.loads(res.stdout)['data']['repository']['pullRequest' if n==1747 else 'issue']
+   assert d['state']=='OPEN'; return d['comments']['nodes']
+  print(res.stderr[:126],flush=True)
+ raise RuntimeError('cannot verify recent comments')
+import sys
+for n in sys.argv[1:]:
+ try:
+  t=read(int(n))
+  (w/('newclaim'+n+'.json')).write_text(json.dumps(t))
+  print(n,[(x['createdAt'],x['databaseId'],x['body'][:140]) for x in t[-2:]])
+ except Exception as e: print(n,type(e).__name__,str(e)[:75])

@@ -1,0 +1,87 @@
+"""Integrate only the three existing review packages into the clean catalogue."""
+from pathlib import Path
+from subprocess import check_output as co, check_call as run
+import json, collections, os, re, sys
+d=Path(os.environ["d"])
+def git(*a):return co(['git',*a],text=True).strip()
+base=git('rev-parse','HEAD')
+assert base==git('rev-parse','origin/main') and not git('status','--porcelain')
+parts={'ep':('48b20d9c4','erdos-primitive-sequence','Counting and frequency theorems'),
+       'er':('4d1039940','erdos-ruzsa-prime-covers','Missing primes and sparse gaps'),
+       'ht':('413d5c2d1','holroyd-talbot','Strict weighted star theorem')}
+add={};rem={}
+for t,(head,slug,desc) in parts.items():
+    assert not Path('results/'+slug).exists()
+    for s in (d/('update-'+t)).read_text().splitlines(True):
+        if s.startswith('+++ b/'):
+            name=s[6:].strip();add[t,name]=[];rem[t,name]=[]
+        elif s.startswith('+'):add[t,name].append(s[1:])
+        elif s.startswith('-') and not s.startswith('--- '):rem[t,name].append(s[1:])
+edits={}
+def now(f):
+    if f not in edits:edits[f]=Path(f).read_text()
+    return edits[f]
+def aset(t,f):
+    return ''.join(add[t,f]).strip('\n')+'\n'
+def insert(f,before,v):
+    data=now(f)
+    i=data.index(before)
+    assert i==0 or data[i-1]=='\n',(f,before)
+    edits[f]=data[:i]+v+data[i:]
+def select(f,t,prefix):
+    a=next(line for line in now(f).splitlines(True) if line.startswith(prefix))
+    insert(f,a,aset(t,f))
+for f,b in [('README.md',['- [Bollobás–Eldridge','- [Erdős’s triangle-free bipartization']),
+            ('CONTENTS.md',['- **Bollobás–Eldridge','- **Erdős’s triangle-free bipartization'])]:
+    for t,pre in zip(('er','ht'),b):select(f,t,pre)
+f='README.md'
+data=now(f);offset=data.index('## Supplements and corrections')
+i=data.index('- [',offset);i=data.index('\n',i)+1
+edits[f]=data[:i]+aset('ep',f)+data[i:]
+assert now(f).split('## Major theorem')[0]==Path(f).read_text().split('## Major theorem')[0]
+f='CONTENTS.md';insert(f,'## Open complexity research',aset('ep',f)+'\n')
+f='docs/lean-status.md'
+rows=''
+for t in parts:
+    head,slug,desc=parts[t]
+    prefix=aset(t,f).split(' | Not formalized')[0]
+    assert prefix.startswith('| ') and len(prefix)<100
+    rows+=prefix+' | Not formalized | ['+desc+'](../results/'+slug+'/). |\n'
+insert(f,'| Erdős–Sós on gaps between triangle Ramsey numbers |',rows)
+print('status bytes',len(now(f).encode()),flush=True)
+assert len(now(f).encode())<=204800
+f='HISTORY.md'
+insert(f,'## 12 December 2026 — Proofs, counterexamples and partial results',''.join(aset(t,f)+'\n' for t in parts))
+f='docs/verification.md'
+insert(f,'## Ulam decompositions of two odd-uniform hypergraphs',''.join(aset(t,f)+'\n' for t in parts))
+f='.github/workflows/verify.yml'
+insert(f,'      - name: Check correspondence packing probabilities and multiplier tails',''.join(aset(t,f) for t in parts))
+f='site/search-aliases.json'
+assert now(f).startswith('{\n')
+edits[f]='{\n'+''.join(aset(t,f) for t in parts)+now(f)[2:]
+assert len(json.loads(now(f)))==len(json.loads(Path(f).read_text()))+3
+f='scripts/build_site.py'
+for t in parts:
+    a,b=add[t,f]
+    for u,line in [(('UNRANKED_SUPPLEMENTS' if t=='ep' else 'PARTIAL_CATEGORIES'),a),('STATUS_LABEL_SLUGS',b)]:
+        pre=u+' = {\n'
+        assert now(f).count(pre)==1
+        edits[f]=now(f).replace(pre,pre+line)
+compile(now(f),f,'exec')
+for (t,f),v in rem.items():
+    if not v:continue
+    assert f.startswith('docs/research-results/') and len(v)==1 and now(f).count(v[0])==1,(f,t)
+    edits[f]=now(f).replace(v[0],aset(t,f))
+for t,(head,slug,desc) in parts.items():
+    run(['git','restore','--worktree','--staged','--source',head,'--','results/'+slug])
+for f,v in edits.items():Path(f).write_text(v)
+run(['git','add','--',*edits])
+run(['git','diff','--cached','--check'])
+tree=git('write-tree')
+for t,(head,slug,desc) in parts.items():
+    path=':results/'+slug
+    assert git('rev-parse',head+path)==git('rev-parse',tree+path)
+    print(slug,git('rev-parse',tree+path),flush=True)
+run(['git','commit','-qm','Publish bounds on primitive peaks, bounded prime covers and intersecting graph families (#1735, #1882, #1860)'])
+(d/'batchsha').write_text(git('rev-parse','HEAD')+'\n')
+print('head',git('rev-parse','HEAD'),tree,flush=True)

@@ -15,9 +15,9 @@ eligible moduli $Q$, an anchor base $d$ for the chosen
 phase shape, and $\eta>0$. There is a finite constant
 $C$ such that for all but a set of anchor indices of
 upper natural density at most $\eta$, the interval
-$$
+```math
  [d^n/C,Cd^n]
-$$
+```
 contains witnesses for the full packet difference
 configuration count for **each** supplied modulus.
 In particular it contains $\gg_{D,P}Q^{1-1/l}$ omitted
@@ -28,9 +28,9 @@ enlarging $C$ by a factor $d$.
 
 More generally, let $W(n)\to\infty$ be any prescribed
 nondecreasing window allowance. There exists an
-unbounded nondecreasing $Q_*(n)$, without an explicit
+unbounded nondecreasing $`Q_*(n)`$, without an explicit
 rate, such that outside a single density-zero set of
-anchor indices, **all** eligible moduli $Q\le Q_*(n)$
+anchor indices, **all** eligible moduli $`Q\le Q_*(n)`$
 have the same witnesses in
 $[d^n e^{-W(n)},d^n e^{W(n)}]$.
 This is statistical and does not bound the total number
@@ -65,9 +65,9 @@ good candidate, charge it to all its at least
 $\rho B$ spoiled candidates. Each index is charged
 by at most $B$ windows, so the fraction of failing
 starts among the first $L$ is at most
-$$
+```math
  \#\{\hbox{spoiled indices in }[1,L+B]\}/(\rho L).
-$$
+```
 The factor $B$ cancels. Summing over the fixed finite
 list of charts shows that the upper density of starts
 which miss any chart is $O(J^{-1}\delta^{-r})$ with
@@ -92,10 +92,10 @@ For each integer $j$, apply the fixed-list result
 to the eligible moduli up to $j$, with exceptional
 upper density less than $2^{-j-1}$ and some constant
 $C_j$. Take increasing breakpoints $n_j$ so
-$W(n)\ge\log C_j$ for $n\ge n_j$, and the $j$th
+$W(n)\ge\log C_j$ for $n\ge n_j$, and the $`j`$th
 bad set has count at most $2^{-j}L$ for all
-$L\ge n_j$. Set $Q_*(n)=j$ on $[n_j,n_{j+1})$.
-For $L$ above the $J$th breakpoint, the bad starts
+$L\ge n_j$. Set $`Q_*(n)=j`$ on $[n_j,n_{j+1})$.
+For $L$ above the $`J`$th breakpoint, the bad starts
 past that breakpoint have count at most
 $L\sum_{j\ge J}2^{-j}$. Let $L\to\infty$ and then
 $J\to\infty$. This yields one density-zero exception

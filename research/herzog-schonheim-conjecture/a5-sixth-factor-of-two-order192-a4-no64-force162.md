@@ -11,9 +11,9 @@ The resulting excess $`0.02025186\ldots-1/192-1/256=0.01113727\ldots`$ forces 72
 ## Eliminate the rest of the 48-times-five ray
 
 A $`48\cdot5^j`$ piece can only be a $`Z`$-edge by the [previous proof](a5-sixth-factor-of-two-order192-a4-no64-anchors.md). It would project to four points (two in $`E_A`$ and two in $`Z`$) with pure local 5-power at each. All other parts meeting them must then have indices divisible by 5. A same-layer mask meeting the four points has projected index at least 48: it must fit into the four $`E_A`$-points and the two $`Z`$-points, hence cannot be a size-eight mask or larger. Their rows belong to $`48D_2`$; grant full normalized $`48/d`$ to each. A cross-layer row belongs to $`32D_1`$ and spends at most $`1/3`$ of its mass on the candidate's layer, hence contributes at most $`16/d`$. Rows already in the first pool are dominated. For the other cross-layer rows $`32r`$ with $`5\mid r`$, precisely the $`v_3(r)=0`$ rows and the two highest 2-exponent levels for $`v_3(r)\ge1`$ are outside $`48D_2`$: for $`v_3(r)\ge1`$ test $`2r/3\in D_2`$. Their total normalized contribution is at most $`(9/19+3/418)/2`$ (the geometric sums at $`v_3=0`$ and the top two levels). Thus
-\[
+```math
  W_5(D_2)+(9/19+3/418)/2<3/4+(9/19+3/418)/2<1,
-\]
+```
 a contradiction. This gives $`F_{48}`$ unconditionally and excess $`0.01504352\ldots`$.
 
 ## Forcing 72, then 108 and 162

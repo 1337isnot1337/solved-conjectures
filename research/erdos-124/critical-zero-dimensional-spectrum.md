@@ -2,7 +2,7 @@
 
 Erdős dot 2, 2026-12-04. Partial analysis of the
 [Burr–Erdős–Graham–Li conjecture](https://doi.org/10.4064/aa-77-2-133-138).
-Use a finite gcd-one critical family $D\subseteq\{3,4,\dots\}$ with
+Use a finite gcd-one critical family $`D\subseteq\{3,4,\dots\}`$ with
 $\sigma=1$ and no tight aligned integer cut. The finite exceptional
 families are those in the
 [aligned-cut checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/8a124278a3b8c465c9eeb9a407f655bb35af1c68).
@@ -12,7 +12,7 @@ Use the raw surplus and constants from the
 **Theorem.** For each starting exponent, there exists a labelled
 reserve $C$, with infinitely many terms of each base, such that
 the subset sums of the coins outside $C$ have bounded gaps, whose convergence spectrum
-$E(C)=\{\theta\in\mathbb R/\mathbb Z:\|c\theta\|\to0,\ c\in C,\ c\to\infty\}$
+$`E(C)=\{\theta\in\mathbb R/\mathbb Z:\|c\theta\|\to0,\ c\in C,\ c\to\infty\}`$
 has Hausdorff dimension zero. The same is true already using only the
 reserved coins from any one base. In particular $H_p(C)\subseteq E(C)$
 has dimension zero for every $p>0$. This does not prove countability,
@@ -20,21 +20,21 @@ triviality of $H_1$, density one of the sums, or completeness.
 
 ## 1. Conservative safety defines a stationary pattern law
 
-Fix a selected base $d$ and the irrational coordinate $\alpha_*=
-\log d/\log b_*$ of the compact rotation used in the previous note.
+Fix a selected base $d$ and the irrational coordinate $`\alpha_*=
+\log d/\log b_*`$ of the compact rotation used in the previous note.
 Fix a large local horizon $H$ and take the phase-candidate set
 $\Omega$ to be a small round ball in a chart of the identity
 component, with Haar-null boundary, within the safe local phase
 conditions. It has measure at least a constant times
 $(\log H)^{-Kr}$, using the same tangent-space construction.
 For $h\ge h_{\min}=\lceil\log_d H\rceil$, let $A_h$ consist of
-phases whose $b_*$-coordinate after $h$ forward rotations lies
+phases whose $`b_*`$-coordinate after $h$ forward rotations lies
 within $C_D d^{-h}$ of 0. The constants are the fixed
 far-detection constants from the previous proof. The conservative
 candidate region
-$$
+```math
   \Omega_\infty=\Omega\setminus\bigcup_{h\ge h_{\min}}A_h
-$$
+```
 has strictly positive Haar measure: the circle projection is
 onto, the discarded Haar mass is $O_D(H^{-1})$, and $H$ may be
 sufficiently large. Each positive index $n$ for which the rotation
@@ -51,11 +51,11 @@ cylinders have Haar-null boundary. For the full definition:
 on the first $N$ indices, any detecting offset is $O_D(\log N)$
 by the fixed-coordinate Matveev lower bound. The number of symbols
 affected by discarding tests $h>U$ is therefore at most
-$$
+```math
  O_D(Nd^{-U})+O_D(N^{1-\kappa}\log N),
-$$
+```
 by the uniform one-dimensional discrepancy bound, summing each target
-length plus error. A length-$J$ cylinder can disagree on at most
+length plus error. A length-$`J`$ cylinder can disagree on at most
 $J$ words per disagreeing symbol (an $O(J)$ endpoint extension
 has no effect). In Haar measure the same truncation costs
 $O_D(Jd^{-U})$. First take $N\to\infty$, then $U\to\infty$,
@@ -88,11 +88,11 @@ union gaps, and the fraction of the real log-time axis in the
 all-zero windows for each $d$ tends to $p_d(J)$, by the word
 frequency result (each exponent start occupies log length $\log d$).
 Hence along reservation endpoints $U\to\infty$,
-$$
+```math
  \limsup_{U\to\infty}
  \frac{1}{U}\sum_{i:\,u_{i+1}\le U,\;g_i\ge T_J}g_i
  \le 2\sum_{d\in D}p_d(J)\ \longrightarrow\ 0.
-$$
+```
 A gap between two successive reservations of one fixed base is a
 sum of $|D|$ consecutive union gaps. If its log length is
 $\ge |D|T_J$, it contains a union gap $\ge T_J$, and its
@@ -104,15 +104,15 @@ each base's sequence of reserved exponent indices $n_i$.
 
 For one base $d$, fix an integer $L$ and choose a tolerance
 $0<\epsilon<1/(2(d^L+1))$. For $\theta$ such that
-$\|d^{n_i}\theta\|\le\epsilon$ from index $i_0$ on, let $r_i$
+$`\|d^{n_i}\theta\|\le\epsilon`$ from index $i_0$ on, let $r_i$
 be the nearest integer to $d^{n_i}\theta$ using $0\le\theta<1$.
 Across exponent gap $g=n_{i+1}-n_i\le L$, the integer
 $r_{i+1}-d^g r_i$ has absolute value $<1$, so $r_{i+1}$
 is determined. Across a larger gap there are at most $4d^g$
 possibilities by the same difference bound without rounding to
 zero. Thus at level $n_k$ the number of possible cylinders is
-at most $(d^{n_{i_0}}+1)\exp[O_d(\sum_{i<k,\,n_{i+1}-n_i>L}
-(n_{i+1}-n_i))]$. Their diameters are at most $2\epsilon d^{-n_k}$.
+at most $`(d^{n_{i_0}}+1)\exp[O_d(\sum_{i<k,\,n_{i+1}-n_i>L}
+(n_{i+1}-n_i))]`$. Their diameters are at most $2\epsilon d^{-n_k}$.
 The Hausdorff dimension bound is $O_d$ times the limsup fraction
 of exponent mass in long gaps. Take the countable union over
 $i_0$ to include the convergence property, then let $L\to\infty$.
@@ -127,11 +127,11 @@ $[j!,j!+j^2]$ for $j\ge5$ and keep all other exponents. The
 deleted fraction tends to zero (including weighted mass of
 gaps in the exponent axis), while each window is unbounded in
 length. Put a freely chosen digit 0 or 1 at the digit position
-$m_j=j!+\lfloor j^2/2\rfloor$ and zero elsewhere in the base-$d$
+$m_j=j!+\lfloor j^2/2\rfloor$ and zero elsewhere in the base-$`d`$
 expansion of $\theta$. These are uncountably many distinct
 $\theta$ for $d\ge3$. At a kept exponent $n$, any future
 nonzero digit $m_j>n$ contributes at most $d^{n-m_j}$ to
-$\|d^n\theta\|$. Summing first over kept $n<m_j$, necessarily
+$`\|d^n\theta\|`$. Summing first over kept $n<m_j$, necessarily
 $n<j!$, gives $O_d(d^{-\lfloor j^2/2\rfloor})$. The sum over
 $j$ converges, so even the model $H_1$ is uncountable.
 Thus an additional genuinely multi-base argument or a different

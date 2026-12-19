@@ -1,5 +1,7 @@
 # Markov uniqueness conjecture
 
+[Power bounds for the maximum and both companions](power-bounds.md) · [Sources and checks](power-audit.md)
+
 **Partial research.** The odd part of any repeated largest Markov coordinate must factor into two coprime members of a set with $`O((\log X)^4)`$ elements up to $`X`$. The factor condition comes from sums and differences of normalized characteristic roots. It gives a positive-density set of cofactors $`e`$ for which uniqueness holds at every $`e p^j`$ with $`p`$ an odd prime coprime to $`e`$. Exact certificates give some of these entire arithmetic families. The unrestricted conjecture remains open. [Issue #400](https://github.com/1337isnot1337/solved-conjectures/issues/400)
 
 ## Target and sources

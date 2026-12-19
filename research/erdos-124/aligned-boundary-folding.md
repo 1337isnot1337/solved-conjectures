@@ -31,12 +31,12 @@ Let $S=\sum_b x_b/(b-1)-C_s$ be the total of the actual labels
 strictly below the cluster. The hypothesis on cluster width and
 the fact that bases are at least 3 ensure no extra ray power can
 lie inside the cluster. Criticality gives
-$$
+```math
  S-y=\sum_b (x_b-y)/(b-1)-C_s.
-$$
+```
 There is an independent pair of rays under gcd one. Their
 cluster powers have difference $\gg_{D,\eta} y^{1-\eta}$ at late
-scales by the [two-term $S$-unit bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
+scales by the [two-term S-unit bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
 (and cannot be equal). Thus $\Delta\to\infty$ and
 $g:=S-y$ is between $c_D\Delta$ and $\Delta$ at late clusters.
 In particular $S/2<y$.
@@ -56,7 +56,7 @@ each mask, its sum $z$ lies in
 $[(k-1)y,(k-1)(y+\Delta)]$; its second option, adding the
 unused least cluster label, gives $z+y$. The transferred sums
 $z$ are distinct and their pairwise gaps are
-$\gg_{D,H,\eta}y^{1-\eta}$ by the same fixed-$H$ S-unit argument
+$\gg_{D,H,\eta}y^{1-\eta}$ by the same fixed-$`H`$ S-unit argument
 as before: a zero subsum mixing independent classes has finitely
 many projective ratios by [ESS](https://annals.math.princeton.edu/2002/155-3/p04),
 so fixes an independent pair's exponents. Within each class the

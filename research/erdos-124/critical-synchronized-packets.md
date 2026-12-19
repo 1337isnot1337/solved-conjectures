@@ -28,7 +28,7 @@ where $y$ is the first reserved power in that packet. For that
 fixed $\delta$, suitable packets recur with at most logarithmic
 gaps of exponent indices in the first ray. The same construction
 permits $\delta\to0$ along different packets, without a
-logarithmic-gap assertion in the varying-$\delta$ case.
+logarithmic-gap assertion in the varying-$`\delta`$ case.
 
 ## Finite family exceptions for any fixed surplus threshold
 
@@ -41,7 +41,7 @@ $n\le p_b(n)\le n+K(b-1)$ for every base.
 
 Let $B=\exp(c_K\sqrt{\log n/\log\log n})$ with $c_K$ sufficiently
 small. The same two-log argument as in the
-[$K=1$ cutoff](https://github.com/1337isnot1337/solved-conjectures/commit/8a124278a3b8c465c9eeb9a407f655bb35af1c68)
+[$`K=1`$ cutoff](https://github.com/1337isnot1337/solved-conjectures/commit/8a124278a3b8c465c9eeb9a407f655bb35af1c68)
 puts all bases $b\le B$ in at most one multiplicative class
 for sufficiently large $n$ (relative differences are $O_K(B/n)$,
 which is below Matveev's separation for independent such bases).
@@ -140,7 +140,7 @@ prefix-gap bound then gives syndetic retained subset sums.
 
 For $K\ge2$ this supplies genuine difference tests at a
 small relative scale. For example, $H_p$ of the reserve
-implies summability of $\|(c-c')\theta\|^p$ along the differences
+implies summability of $`\|(c-c')\theta\|^p`$ along the differences
 of one chosen pair per packet, by the circle triangle
 inequality and disjointness of packets. What is missing is a
 bounded ratio or other sufficiently rigid structure for those

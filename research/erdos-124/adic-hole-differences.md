@@ -15,11 +15,11 @@ both $a$ and $b$. Then there are constants $\nu_p$ for
 $p\in P$ such that, for every $Q=\prod_{p\in P}p^{k_p}$
 and cutoff $L$, the residue difference set of $H\cap[L,\infty)$
 modulo $Q$ contains the full product coset
-$$
+```math
  \prod_{p\in P}
  \left(c_p+p^{\nu_p}\mathbb Z/p^{k_p}\mathbb Z\right),
  \qquad c_p=1_{p\nmid b}-1_{p\nmid a}.
-$$
+```
 In particular the tail omissions occupy at least
 $\prod_p p^{\max(0,k_p-\nu_p)/2}$ residue classes.
 The constants are independent of $Q$ and the cutoff.
@@ -102,10 +102,10 @@ $N\ge3y$ is always available.
 If a residue set has size $m$, its difference set has
 size at most $m^2$, giving the stated lower bound. For
 the accumulation statement, put
-$$
+```math
  E=\bigcap_{L\ge1}\overline{H\cap[L,\infty)}
      \subseteq\prod_{p\in P}\mathbb Z_p .
-$$
+```
 Given a point in the claimed adic product coset, choose
 ever later omission pairs with that difference modulo
 increasing prime powers. Compactness gives a limiting pair

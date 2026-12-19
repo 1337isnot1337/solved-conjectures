@@ -1,0 +1,5 @@
+# Affine hypercube routing: prior-resolution audit
+
+**Withdrawn as a discovery candidate.** The affine, symmetric affine, and cyclic bit-complement cases discussed in the previous revision are already covered in all dimensions by [Boppana and Raghavendra, *Optimal Self-Routing of Linear-Complement Permutations in Hypercubes* (1990)](https://www.cs.utsa.edu/faculty/boppana/papers/Dmcc90.pdf), Section 3.1 and Lemma 8, together with its shortest-path algorithm. Their construction corrects one chosen bit per stage and moves at most one packet per directed physical arc; since each coordinate is corrected once, an arc cannot be reused at a different stage. Section 3.1 explicitly applies this to circuit switching, not merely synchronous link capacity. Cite Boppana and Raghavendra for the result.
+
+No affine result from this checkpoint will be promoted or counted as new. The unrestricted Szymanski conjecture is outside their affine theorem and remains open. The separate counting statement for nonaffine arbitrary permutations under endpoint-switch partial-permutation splits addresses a different issue.
