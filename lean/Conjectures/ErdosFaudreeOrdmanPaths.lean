@@ -34,11 +34,11 @@ theorem subprobability {u : I → ℝ} {v : J → ℝ} {W : I → J → ℝ}
       W i j + W i y + W x j + W x y ≤ 2*(1 + A i x + B j y))
     (au : bilinear u A u ≤ (1-∑ i, u i)*(∑ i, u i))
     (bv : bilinear v B v ≤ (1-∑ j, v j)*(∑ j, v j)) :
-    bilinear u W v ≤ 1/2 := by
+    bilinear u W v ≤ 1/2 ∧ 3 * bilinear u W v ≤ (∑ i, u i) + (∑ j, v j) := by
   by_cases h : u = 0
-  · simp [h,bilinear]
+  · simp [h,bilinear,sum_nonneg (s:=univ) (fun j _ => hv j)]
   by_cases g : v = 0
-  · simp [g,bilinear]
+  · simp [g,bilinear,sum_nonneg (s:=univ) (fun i _ => hu i)]
   let U := ∑ i, u i
   let V := ∑ j, v j
   have hp : 0 < U := sum_positive hu h
@@ -57,7 +57,13 @@ theorem subprobability {u : I → ℝ} {v : J → ℝ} {W : I → J → ℝ}
       (div_le_div_of_nonneg_right bsmall hq.le))
   field_simp at hm
   have pos := mul_nonneg (sub_nonneg.mpr (show U ≤ 1 from su)) (sub_nonneg.mpr (show V ≤ 1 from sv))
-  linarith
+  have prod : bilinear u W v ≤ U*V := by
+    unfold bilinear U V
+    rw [sum_mul]
+    exact sum_le_sum fun i _ => mul_le_mul_of_nonneg_left
+      (sum_le_sum fun j _ => mul_le_of_le_one_right (hv j) (hw' i j)) (hu i)
+  change _ ∧ 3 * bilinear u W v ≤ U + V
+  constructor <;> linarith
 
 def penalty (N : I → I → ℝ) (e : I → ℝ) (i j : I) := max 0 (N i j - (e i + e j)/2)
 
@@ -65,7 +71,7 @@ def mass (N : I → I → ℝ) (x : I → ℝ) (i : I) := ∑ j, N i j * x j
 
 def weight (x n e : I → ℝ) (i : I) := x i * (e i / n i)
 
-private theorem energy {x : I → ℝ} {N : I → I → ℝ}
+theorem energy {x : I → ℝ} {N : I → I → ℝ}
     (hx : ∀ i, 0 ≤ x i) (hn : ∀ i j, 0 ≤ N i j) (sym : ∀ i j, N i j = N j i)
     (f : I → ℝ) :
     bilinear (fun i => x i * f i) N (fun i => x i * f i) ≤
@@ -160,6 +166,28 @@ theorem weight_bound {N : I → I → ℝ} {x n e : I → ℝ} (hx : ∀ i, 0 �
 
 /-- Inequality (2) with endpoint scores e and f. The masses n may
 include contributions from outside the selected covering clique. -/
+theorem path_bounds {N W : I → I → ℝ} {x n e f : I → ℝ}
+    (hx : ∀ i, 0 ≤ x i) (hn : ∀ i j, 0 ≤ N i j) (sym : ∀ i j, N i j = N j i)
+    (major : ∀ i, mass N x i ≤ n i)
+    (he : ∀ i, 0 ≤ e i) (he' : ∀ i, e i ≤ 1)
+    (hf : ∀ i, 0 ≤ f i) (hf' : ∀ i, f i ≤ 1)
+    (hw : ∀ i j, 0 ≤ W i j) (hw' : ∀ i j, W i j ≤ 1)
+    (left : ∀ i j, 0 < e i → 0 < e j → (e i + e j)/2 ≤ N i j)
+    (right : ∀ i j, 0 < f i → 0 < f j → (f i + f j)/2 ≤ N i j)
+    (four : ∀ i a j b, 0 < W i j → 0 < W i b → 0 < W a j → 0 < W a b →
+      W i j + W i b + W a j + W a b ≤ 2*(N i a + N j b - 1)) :
+    bilinear (weight x n e) W (weight x n f) ≤ 1/2 ∧
+      3 * bilinear (weight x n e) W (weight x n f) ≤
+        (∑ i, weight x n e i) + (∑ i, weight x n f i) := by
+  obtain ⟨hu,su,au⟩ := weight_bound hx hn sym major he he' left
+  obtain ⟨hv,sv,bv⟩ := weight_bound hx hn sym major hf hf' right
+  refine subprobability hu hv su sv hw hw' (A:=penalty N e) (B:=penalty N f)
+    (fun _ _ => le_max_left _ _) (fun _ _ => le_max_left _ _) ?_ au bv
+  intro i a j b hij hib haj hab
+  have h1 : N i a - (e i + e a)/2 ≤ penalty N e i a := le_max_right _ _
+  have h2 : N j b - (f j + f b)/2 ≤ penalty N f j b := le_max_right _ _
+  linarith [four i a j b hij hib haj hab,he' i,he' a,hf' j,hf' b]
+
 theorem paths {N W : I → I → ℝ} {x n e f : I → ℝ}
     (hx : ∀ i, 0 ≤ x i) (hn : ∀ i j, 0 ≤ N i j) (sym : ∀ i j, N i j = N j i)
     (major : ∀ i, mass N x i ≤ n i)
@@ -170,15 +198,8 @@ theorem paths {N W : I → I → ℝ} {x n e f : I → ℝ}
     (right : ∀ i j, 0 < f i → 0 < f j → (f i + f j)/2 ≤ N i j)
     (four : ∀ i a j b, 0 < W i j → 0 < W i b → 0 < W a j → 0 < W a b →
       W i j + W i b + W a j + W a b ≤ 2*(N i a + N j b - 1)) :
-    bilinear (weight x n e) W (weight x n f) ≤ 1/2 := by
-  obtain ⟨hu,su,au⟩ := weight_bound hx hn sym major he he' left
-  obtain ⟨hv,sv,bv⟩ := weight_bound hx hn sym major hf hf' right
-  refine subprobability hu hv su sv hw hw' (A:=penalty N e) (B:=penalty N f)
-    (fun _ _ => le_max_left _ _) (fun _ _ => le_max_left _ _) ?_ au bv
-  intro i a j b hij hib haj hab
-  have h1 : N i a - (e i + e a)/2 ≤ penalty N e i a := le_max_right _ _
-  have h2 : N j b - (f j + f b)/2 ≤ penalty N f j b := le_max_right _ _
-  linarith [four i a j b hij hib haj hab,he' i,he' a,hf' j,hf' b]
+    bilinear (weight x n e) W (weight x n f) ≤ 1/2 :=
+  (path_bounds hx hn sym major he he' hf hf' hw hw' left right four).1
 
 end
 end ErdosFaudreeOrdmanRectangle
