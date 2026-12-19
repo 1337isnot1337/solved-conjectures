@@ -697,7 +697,9 @@ def _eval_g1_fin_single_iv(ta, tb, u0_iv, ct_lo, n_bins=56, ct_hi=None):
     i1_par = iv.mpf(0); err_i1 = iv.mpf(0); dir_w2 = iv.mpf(0)
     for i in range(len(pts_iv) - 1):
         ua = pts_iv[i]; ub = pts_iv[i + 1]; du = ub - ua
-        if du.b <= mp.mpf('1e-14'): continue
+        _check(du.a >= 0, "Integration endpoints overlap or are out of order")
+        if du.b == 0:
+            continue
         u_iv = iv.mpf([ua.a, ub.b])
         w1r, w1i = w1_par_mv(tau_lo, tau_hi, ua, ub)
         W1_abs = inv_quad_ub(tau_lo, tau_hi, ua, 1)
@@ -858,7 +860,9 @@ def _prepare_Psi_W1_cache(ta, tb, u0_iv, ct_lo, ct_hi=None, allow_cub=False):
     bins = []
     for i in range(len(pos_pts_iv) - 1):
         ua = pos_pts_iv[i]; ub = pos_pts_iv[i + 1]; du = ub - ua
-        if du.b <= mp.mpf('1e-14'): continue
+        _check(du.a >= 0, "Integration endpoints overlap or are out of order")
+        if du.b == 0:
+            continue
         u_iv = iv.mpf([ua.a, ub.b])
         w2r, w2i = w2_par_mv(tau_lo, tau_hi, ua, ub)
         W1_abs = inv_quad_ub(tau_lo, tau_hi, ua, 1)
@@ -1149,7 +1153,9 @@ def _eval_peak_curv_single_iv(ta, tb, u0_iv, th_iv, ct_lo, ct_hi=None):
     i2_re = iv.mpf(0); eL2 = iv.mpf(0); eW2 = iv.mpf(0); m3_int = iv.mpf(0)
     for i in range(len(pts_iv) - 1):
         ua = pts_iv[i]; ub = pts_iv[i + 1]; du = ub - ua
-        if du.b <= mp.mpf('1e-14'): continue
+        _check(du.a >= 0, "Integration endpoints overlap or are out of order")
+        if du.b == 0:
+            continue
         u_iv = iv.mpf([ua.a, ub.b])
         au_lo = iv.mpf(0) if (ua.a <= 0 <= ub.b) else iv.mpf(min(abs(ua.a), abs(ub.b)))
         au_hi = iv.mpf(max(abs(ua.a), abs(ub.b)))

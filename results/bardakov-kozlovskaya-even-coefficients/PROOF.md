@@ -93,7 +93,7 @@ Define the separation parameter $`\kappa(n, c, j) := 2\pi \frac{\sin\psi_j \sin\
 |---|---|---|---|---|
 | **Finite Base** (Sec. 2) | All even $`n = 2, 4, \dots, 130`$; all admissible $`(a,b,c)`$ ($`33{,}417`$ coeffs) | Exact integer arithmetic (Newton + Kronecker + $`S_3`$ symmetry) | 0 zeros, 0 sign violations | **SIGNED OFF** (`#39`, `#57`) |
 | **Boundaries** (Sec. 3) | All even $`n \ge 2`$; $`c=0`$, $`a=0`$, $`b=0`$, $`c=1`$ | Pure algebraic/analytic proofs (Resultants, Rolle, Maclaurin) | Exact closed form | **SIGNED OFF** (`#42`, `#45`) |
-| **Regime 1** (Sec. 4) | $`n \ge 84`$, $`2 \le c \le \lfloor\frac{n-3}{3}\rfloor`$, $`j \in \mathcal{J}_{n,c}`$, $`\kappa \ge 2.5`$ | Pure closed-form 6-subcase elementary inequalities (0 search) | **`+0.4699`** ($`\kappa \ge 3.0`$), **`+0.0748`** ($`\kappa \ge 2.5`$) | **SIGNED OFF** (`#59`, `#61`) |
+| **Regime 1** (Sec. 4) | $`n \ge 84`$, $`2 \le c \le \lfloor\frac{n-3}{3}\rfloor`$, $`j \in \mathcal{J}_{n,c}`$, $`\kappa \ge 2.5`$ | Pure closed-form 6-subcase elementary inequalities (0 search) | **`+0.4699`** ($`\kappa \ge 3.0`$), **`+0.07479`** ($`\kappa \ge 2.5`$) | **SIGNED OFF** (`#59`, `#61`) |
 | **Lemma R2.1** (Sec. 5.1) | Regime 2 universal perturbation ($`\kappa < 2.5`$, $`n \ge 132`$) | 50-digit `mpmath.iv` (0 loops) | $`R_z/R_y \le e^{-37.8481/\kappa}`$, $`c_{\text{se}} \ge 3.16794`$ | **SIGNED OFF** (`#74`) |
 | **Sub-regime 2A** (Sec. 5.2) | Regime 2, $`c\kappa^2 \ge 42`$ | Exact small/large root pairing, 50-digit `mpmath.iv` | **`+0.220613 > 0`** | **SIGNED OFF** (`#74`) |
 | **Sub-regime 2C-Upgrade** (Sec. 5.3) | Regime 2, $`c q \kappa \le 0.90`$ | Rescaled circle + Pólya–Szegő + KL harmonics, 50-digit `mpmath.iv` | **`+0.441480`** ($`q=1`$), **`+0.266331`** ($`q\ge 2`$) | **SIGNED OFF** (`#77`) |
@@ -437,20 +437,28 @@ Define the separation parameter $`\kappa(n, c, j) := 2\pi \frac{r_1 r_2}{r_3} = 
 > For every even $`n = 2m \ge 84`$ and every strictly interior $`(c, j)`$ ($`2 \le c \le \lfloor(n-3)/3\rfloor`$, $`j \in \mathcal{J}_{n,c}`$) with $`\kappa(n, c, j) \ge 2.5`$, we have $`B_{\text{avg}} - M_1(2 + R_{\text{bdy}}) > 0`$, and hence $`(-1)^j Q_c^{(2m)}(1, u_j) > 0`$.
 
 *Proof.* Partition Regime 1 into 6 mutually exhaustive closed-form subcases and apply Lemmas 4.1–4.5 (all elementary inequalities verified with zero search in [`algebra/verify_regime1_complete.py`](algebra/verify_regime1_complete.py) and independently signed off in `#59`, `#61`):
-1. **Case 1A ($`2 \le c \le 0.15n`$, $`\kappa \ge \kappa_0`$):** If $`R_y > 1/2`$, then $`\cot\psi_j < \frac{2^{1/84}-1}{\sin(2\pi/84)} + \tan(0.075\pi) < 0.3510 \implies \frac{R_z}{R_y} < 0.48114^n \le 2.045\times 10^{-27}`$ while $`|1 - t| > 4/n`$ for both parities of $`c`$, so Rouché holds with $`\rho_x = u_y = 10^{-20}/n`$ and all perturbations are $`< 10^{-19}`$. If $`R_y \le 1/2`$, then $`|1 - t| \ge 1/2`$, $`\frac{R_z}{R_y} \le 0.002411`$, and splitting $`\sin\alpha_1 \ge 0.70`$ vs $`< 0.70`$ (where $`\kappa \ge \kappa_0`$ forces $`j \ge c_j\sqrt{n}`$) together with $`q_{\mathrm{gap}} = 1`$ vs $`q_{\mathrm{gap}} \ge 2`$ yields Margin **`+0.8540`** at $`\kappa_0 = 3.0`$ and **`+0.0748`** at $`\kappa_0 = 2.5`$ ($`S_{\text{off}}^\sim = 0.6306`$, $`M_1 = 0.9329`$).
-2. **Case 1B-I ($`c > 0.15n`$, $`j \ge c + 2`$):** $`\kappa \ge 2\pi\sin(0.30\pi) = 5.0832`$, $`\frac{R_z}{R_y} \le e^{-2\pi/\sqrt{3}} = 0.02660`$, $`R_y^2 \le 0.22125`$ (both parities), $`R_y R_z \le e^{-\frac{\pi}{2\sqrt{3}} d_{\mathrm{deg}}}`$, yielding Margin **`+0.8435`**.
+
+For Cases 1A and 1B-IIb let $`a`$ denote the upper bound on $`c/n`$. Since $`c+1\le j\le n/2`$, replacing $`j`$ by $`c+1`$ can only increase the sine ratio. Apply the midpoint bound of Lemma 4.1 to the resulting interval of length $`\pi/n`$. Since $`n\ge84`$ and cotangent decreases on this interval,
+```math
+\frac{R_z}{R_y}\le\exp\!\left(-\pi\cot\!\left(\pi a+\frac{\pi}{2n}\right)\right)
+\le\exp\!\left(-\pi\cot\!\left(\pi a+\frac{\pi}{168}\right)\right).
+```
+The last expression is below $`0.00277`$ for $`a=0.15`$ and below $`0.1288`$ for $`a=0.31`$. The interval calculation uses the exponential expressions at $`n=84`$ directly throughout the perturbation and boundary estimates. The displayed intermediate values are rounded for readability. The margin lower bounds are rounded down.
+
+1. **Case 1A ($`2 \le c \le 0.15n`$, $`\kappa \ge \kappa_0`$):** If $`R_y > 1/2`$, then $`\cot\psi_j < \frac{2^{1/84}-1}{\sin(2\pi/84)} + \tan(0.075\pi) < 0.3510 \implies \frac{R_z}{R_y} < 0.48114^n \le 2.045\times 10^{-27}`$ while $`|1 - t| > 4/n`$ for both parities of $`c`$, so Rouché holds with $`\rho_x = u_y = 10^{-20}/n`$ and all perturbations are $`< 10^{-19}`$. If $`R_y \le 1/2`$, then $`|1 - t| \ge 1/2`$, $`\frac{R_z}{R_y} \le 0.00277`$, and splitting $`\sin\alpha_1 \ge 0.70`$ vs $`< 0.70`$ (where $`\kappa \ge \kappa_0`$ forces $`j \ge c_j\sqrt{n}`$) together with $`q_{\mathrm{gap}} = 1`$ vs $`q_{\mathrm{gap}} \ge 2`$ yields Margin **`+0.8540`** at $`\kappa_0 = 3.0`$ and **`+0.07479`** at $`\kappa_0 = 2.5`$ ($`S_{\text{off}}^\sim = 0.6306`$, $`M_1 = 0.9329`$).
+2. **Case 1B-I ($`c > 0.15n`$, $`j \ge c + 2`$):** $`\kappa \ge 2\pi\sin(0.30\pi) = 5.0832`$, $`\frac{R_z}{R_y} \le e^{-2\pi/\sqrt{3}} = 0.02660`$, $`R_y^2 \le 0.22125`$ (both parities), $`R_y R_z \le e^{-\frac{\pi}{2\sqrt{3}} d_{\mathrm{deg}}}`$, yielding Margin **`+0.84345`**.
 3. **Case 1B-IIa ($`0.15n < c \le 0.25n`$, $`j = c + 1`$):** $`\kappa \ge 5.0832`$, $`\frac{R_z}{R_y} \le 0.04579`$, $`R_y < 7.5\times 10^{-5}`$, $`\frac{r_2}{r_3} \le 1.073`$, yielding Margin **`+1.3934`**.
-4. **Case 1B-IIb ($`0.25n < c \le 0.31n`$, $`j = c + 1`$):** $`\alpha_1 \in (\frac{\pi}{2}, \frac{2\pi}{3}) \implies \kappa > \pi\sqrt{3} = 5.4414`$ and $`\cos\alpha_1 < 0 \implies g(\theta_c) > 0 \implies L_{\text{sum}} - c < 1.5`$; $`\frac{R_z}{R_y} \le 0.1160`$, $`R_y \le 0.00642`$, yielding Margin **`+0.6359`**.
-5. **Case 1B-III even ($`0.31n < c \le \frac{n-3}{3}`$, $`j = c + 1`$, even $`c`$):** $`\kappa > \pi\sqrt{3}`$, $`L_{\text{sum}} - c \le 1.5 + 2\cos(0.62\pi) = 0.7638`$, $`d_{\mathrm{deg}} \ge 4 \implies R_y \le 0.03542`$, $`R_z < 0.004691`$, $`d_{\mathrm{deg}} R_y R_z < 0.00095`$, yielding Margin **`+0.5017`**.
+4. **Case 1B-IIb ($`0.25n < c \le 0.31n`$, $`j = c + 1`$):** $`\alpha_1 \in (\frac{\pi}{2}, \frac{2\pi}{3}) \implies \kappa > \pi\sqrt{3} = 5.4414`$ and $`\cos\alpha_1 < 0 \implies g(\theta_c) > 0 \implies L_{\text{sum}} - c < 1.5`$; $`\frac{R_z}{R_y} \le 0.1288`$, $`R_y \le 0.00642`$, yielding Margin **`+0.63585`**.
+5. **Case 1B-III even ($`0.31n < c \le \frac{n-3}{3}`$, $`j = c + 1`$, even $`c`$):** $`\kappa > \pi\sqrt{3}`$, $`L_{\text{sum}} - c \le 1.5 + 2\cos(0.62\pi) = 0.7638`$, $`d_{\mathrm{deg}} \ge 4 \implies R_y \le 0.03542`$, $`R_z < 0.004691`$, $`d_{\mathrm{deg}} R_y R_z < 0.00095`$, yielding Margin **`+0.50169`**.
 6. **Case 1B-III odd ($`0.31n < c \le \frac{n-3}{3}`$, $`j = c + 1`$, odd $`c`$):** Same $`\kappa`$ and $`L_{\text{sum}} - c \le 0.7638`$, $`t = -R_y < 0 \implies |1 - t| \ge 1`$ and $`\frac{1 + t^2}{1 - t}, \frac{|1 - 2t^2|}{1 - t} \le 1`$; $`d_{\mathrm{deg}} \ge 3 \implies R_y \le 0.1882`$, $`R_z \le 0.02660`$, $`d_{\mathrm{deg}} R_y R_z < 0.0200`$, yielding Margin **`+0.4699`**.
 
 | Subcase ($`\kappa_0 = 3.0`$, $`n \ge 84`$) | $`S_{\text{off}}^\sim`$ | $`t_1`$ | $`t_2`$ | $`M_1`$ | $`R_{\text{bdy}}`$ | $`B_{\min}`$ | **Closed-Form Margin** |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| **1A** ($`c \le 0.15n`$, $`\kappa \ge 3.0`$) | 0.4125 | 0.0011 | 0.0255 | 0.5513 | 0.0416 | 1.9796 | **`+0.8540`** *(at $`\kappa_0=2.5`$: **`+0.0748`**)* |
-| **1B-I** ($`c > 0.15n`$, $`j \ge c+2`$) | 0.0523 | 0.0545 | 0.2292 | 0.3993 | 0.5785 | 1.8732 | **`+0.8435`** |
+| **1A** ($`c \le 0.15n`$, $`\kappa \ge 3.0`$) | 0.4125 | 0.0011 | 0.0255 | 0.5513 | 0.0416 | 1.9796 | **`+0.8540`** *(at $`\kappa_0=2.5`$: **`+0.07479`**)* |
+| **1B-I** ($`c > 0.15n`$, $`j \ge c+2`$) | 0.0523 | 0.0545 | 0.2292 | 0.3993 | 0.5785 | 1.8732 | **`+0.84345`** |
 | **1B-IIa** ($`0.15n < c \le 0.25n`$, $`j=c+1`$) | 0.0454 | 0.0000 | 0.1467 | 0.2118 | 0.3460 | 1.8903 | **`+1.3934`** |
-| **1B-IIb** ($`0.25n < c \le 0.31n`$, $`j=c+1`$) | 0.0410 | 0.0001 | 0.2617 | 0.3537 | 1.1844 | 1.7623 | **`+0.6359`** |
-| **1B-III even** ($`c > 0.31n`$, $`j=c+1`$, even) | 0.0495 | 0.0010 | 0.2107 | 0.2984 | 1.8726 | 1.6574 | **`+0.5017`** |
+| **1B-IIb** ($`0.25n < c \le 0.31n`$, $`j=c+1`$) | 0.0410 | 0.0001 | 0.2617 | 0.3537 | 1.1844 | 1.7623 | **`+0.63585`** |
+| **1B-III even** ($`c > 0.31n`$, $`j=c+1`$, even) | 0.0495 | 0.0010 | 0.2107 | 0.2984 | 1.8726 | 1.6574 | **`+0.50169`** |
 | **1B-III odd** ($`c > 0.31n`$, $`j=c+1`$, odd) | 0.0492 | 0.0206 | 0.2023 | 0.3126 | 1.8382 | 1.6699 | **`+0.4699`** |
 
 *(All 17 intermediate lemma inequalities were also cross-checked across all $`13{,}006`$ strictly interior points for $`n \in \{84, 86, 88, 90, 100, 160, 320\}`$ with zero failures.)* $`\square`$

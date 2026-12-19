@@ -230,7 +230,7 @@ and the arithmetic invariants $d := \gcd(c, j) \ge 1$, $q := c/d \ge 1$, and $X 
 
 % Level 2: Regime 1 vs Regime 2
 \node[box=pGreen, minimum width=3.9cm] (reg1) at (2.1, 1.45)
-    {\textbf{Regime~1 (\S\ref{sec:regime1})}\\$\kappa \ge 2.5$ ($n \ge 84$)\\Closed form: $+0.0748$};
+    {\textbf{Regime~1 (\S\ref{sec:regime1})}\\$\kappa \ge 2.5$ ($n \ge 84$)\\Closed form: $+0.07479$};
 \node[box=pBlue, minimum width=4.2cm] (reg2) at (6.7, 1.45)
     {\textbf{Regime~2 (\S\ref{sec:regime2}-\ref{sec:G3})}\\$\kappa < 2.5,\; n \ge 132$\\Lemma~R2.1 universal};
 
@@ -298,7 +298,7 @@ Finite Base (\S\ref{sec:base}) & Even $n = 2, 4, \dots, 130$; all $33{,}417$ coe
 \addlinespace[2pt]
 Boundaries (\S\ref{sec:boundaries}) & All even $n \ge 2$; $c=0, a=0, b=0, c=1$ & Resultants, trig differentiation, Rolle, Maclaurin & Exact closed form \\
 \addlinespace[2pt]
-Regime~1 (\S\ref{sec:regime1}) & $n \ge 84$, interior, $\kappa \ge 2.5$ & Closed-form 6-subcase elementary bounds (0 search) & $+0.4699$ ($\kappa \ge 3$), $+0.0748$ ($\kappa \ge 2.5$) \\
+Regime~1 (\S\ref{sec:regime1}) & $n \ge 84$, interior, $\kappa \ge 2.5$ & Closed-form 6-subcase elementary bounds (0 search) & $+0.4699$ ($\kappa \ge 3$), $+0.07479$ ($\kappa \ge 2.5$) \\
 \addlinespace[2pt]
 Lemma~R2.1 (\S\ref{sec:R2-1}) & Regime~2 ($\kappa < 2.5$, $n \ge 132$) & $50$-dps \code{mpmath.iv} (0 loops) & $R_z/R_y \le e^{-37.848/\kappa}$, $c_{\mathrm{se}} \ge 3.1679$ \\
 \addlinespace[2pt]
@@ -753,12 +753,20 @@ For every even $n = 2m \ge 84$ and every strictly interior $(c, j)$ ($2 \le c \l
 
 \begin{proof}
 We divide Regime~1 into six mutually exhaustive subcases and apply Lemmas~\ref{lem:jensen} through~\ref{lem:master-r1} directly (independently checked with zero search in \code{algebra/verify\_regime1\_complete.py} and \code{verify/audit\_bk\_regime1.py}):
+
+For Cases 1A and 1B-IIb let $a$ denote the upper bound on $c/n$. Since $c+1\le j\le n/2$, replacing $j$ by $c+1$ can only increase the sine ratio. Apply the midpoint bound of Lemma~\ref{lem:jensen} to the resulting interval of length $\pi/n$. Since $n\ge84$ and cotangent decreases on this interval,
+\[
+\frac{R_z}{R_y}\le\exp\!\left(-\pi\cot\!\left(\pi a+\frac{\pi}{2n}\right)\right)
+\le\exp\!\left(-\pi\cot\!\left(\pi a+\frac{\pi}{168}\right)\right).
+\]
+The last expression is below $0.00277$ for $a=0.15$ and below $0.1288$ for $a=0.31$. The interval calculation uses the exponential expressions at $n=84$ directly throughout the perturbation and boundary estimates. The displayed intermediate values are rounded for readability. The margin lower bounds are rounded down.
+
 \begin{enumerate}[label=(\arabic*)]
-    \item \emph{Case~1A ($2 \le c \le 0.15n$, $\kappa \ge \kappa_0$):} If $R_y > 1/2$, then $\cot\psi_j < \frac{2^{1/84}-1}{\sin(2\pi/84)} + \tan(0.075\pi) < 0.3510$, forcing $R_z/R_y < 0.48114^n \le 2.045 \times 10^{-27}$ while $|1 - t| > 4/n$ for both parities of $c$; hence Rouch\'e's condition holds with $\rho_x = u_y = 10^{-20}/n$ and every perturbation is below $10^{-19}$. If $R_y \le 1/2$, then $|1 - t| \ge 1/2$ and $R_z/R_y \le 0.002411$; splitting on $\sin\alpha_1 \ge 0.70$ versus $< 0.70$ (together with $q_{\mathrm{gap}} = 1$ versus $\ge 2$) yields Margin $+0.8540$ at $\kappa_0 = 3.0$ and $+0.0748$ at $\kappa_0 = 2.5$ ($S_{\mathrm{off}}^\sim = 0.6306$, $M_1 = 0.9329$).
-    \item \emph{Case~1B-I ($c > 0.15n$, $j \ge c + 2$):} Here $\kappa \ge 2\pi\sin(0.30\pi) = 5.0832$, $R_z/R_y \le 0.02660$, $R_y^2 \le 0.22125$, and $R_y R_z \le e^{-\frac{\pi}{2\sqrt{3}} d_{\mathrm{deg}}}$, yielding Margin $+0.8435$.
+    \item \emph{Case~1A ($2 \le c \le 0.15n$, $\kappa \ge \kappa_0$):} If $R_y > 1/2$, then $\cot\psi_j < \frac{2^{1/84}-1}{\sin(2\pi/84)} + \tan(0.075\pi) < 0.3510$, forcing $R_z/R_y < 0.48114^n \le 2.045 \times 10^{-27}$ while $|1 - t| > 4/n$ for both parities of $c$; hence Rouch\'e's condition holds with $\rho_x = u_y = 10^{-20}/n$ and every perturbation is below $10^{-19}$. If $R_y \le 1/2$, then $|1 - t| \ge 1/2$ and $R_z/R_y \le 0.00277$; splitting on $\sin\alpha_1 \ge 0.70$ versus $< 0.70$ (together with $q_{\mathrm{gap}} = 1$ versus $\ge 2$) yields Margin $+0.8540$ at $\kappa_0 = 3.0$ and $+0.07479$ at $\kappa_0 = 2.5$ ($S_{\mathrm{off}}^\sim = 0.6306$, $M_1 = 0.9329$).
+    \item \emph{Case~1B-I ($c > 0.15n$, $j \ge c + 2$):} Here $\kappa \ge 2\pi\sin(0.30\pi) = 5.0832$, $R_z/R_y \le 0.02660$, $R_y^2 \le 0.22125$, and $R_y R_z \le e^{-\frac{\pi}{2\sqrt{3}} d_{\mathrm{deg}}}$, yielding Margin $+0.84345$.
     \item \emph{Case~1B-IIa ($0.15n < c \le 0.25n$, $j = c + 1$):} Here $\kappa \ge 5.0832$, $R_z/R_y \le 0.04579$, $R_y < 7.5 \times 10^{-5}$, and $r_2/r_3 \le 1.073$, yielding Margin $+1.3934$.
-    \item \emph{Case~1B-IIb ($0.25n < c \le 0.31n$, $j = c + 1$):} Here $\kappa > \pi\sqrt{3} = 5.4414$, $\cos\alpha_1 < 0$ implies $L_{\mathrm{sum}} - c < 1.5$, $R_z/R_y \le 0.1160$, and $R_y \le 0.00642$, yielding Margin $+0.6359$.
-    \item \emph{Case~1B-III even ($0.31n < c \le \frac{n-3}{3}$, $j = c + 1$, even $c$):} Here $\kappa > \pi\sqrt{3}$, $L_{\mathrm{sum}} - c \le 0.7638$, $d_{\mathrm{deg}} \ge 4$ forces $R_y \le 0.03542$, $R_z < 0.004691$, and $d_{\mathrm{deg}} R_y R_z < 0.00095$, yielding Margin $+0.5017$.
+    \item \emph{Case~1B-IIb ($0.25n < c \le 0.31n$, $j = c + 1$):} Here $\kappa > \pi\sqrt{3} = 5.4414$, $\cos\alpha_1 < 0$ implies $L_{\mathrm{sum}} - c < 1.5$, $R_z/R_y \le 0.1288$, and $R_y \le 0.00642$, yielding Margin $+0.63585$.
+    \item \emph{Case~1B-III even ($0.31n < c \le \frac{n-3}{3}$, $j = c + 1$, even $c$):} Here $\kappa > \pi\sqrt{3}$, $L_{\mathrm{sum}} - c \le 0.7638$, $d_{\mathrm{deg}} \ge 4$ forces $R_y \le 0.03542$, $R_z < 0.004691$, and $d_{\mathrm{deg}} R_y R_z < 0.00095$, yielding Margin $+0.50169$.
     \item \emph{Case~1B-III odd ($0.31n < c \le \frac{n-3}{3}$, $j = c + 1$, odd $c$):} With the same $\kappa$ and $L_{\mathrm{sum}} - c \le 0.7638$, $t = -R_y < 0$ gives $|1 - t| \ge 1$, while $d_{\mathrm{deg}} \ge 3$ forces $R_y \le 0.1882$, $R_z \le 0.02660$, and $d_{\mathrm{deg}} R_y R_z < 0.0200$, yielding Margin $+0.4699$.
 \end{enumerate}
 Table~\ref{tab:regime1} collects the resulting closed-form constants. In addition, all $17$ intermediate lemma bounds were cross-checked across all $13{,}006$ strictly interior points for $n \in \{84, 86, 88, 90, 100, 160, 320\}$ with zero failures.
@@ -774,11 +782,11 @@ Table~\ref{tab:regime1} collects the resulting closed-form constants. In additio
 \textbf{Subcase} & $S_{\mathrm{off}}^\sim$ & $t_1$ & $t_2$ & $M_1$ & $R_{\mathrm{bdy}}$ & $B_{\min}$ & \textbf{Margin} \\
 \midrule
 1A ($c \le 0.15n$, $\kappa \ge 3.0$) & $0.4125$ & $0.0011$ & $0.0255$ & $0.5513$ & $0.0416$ & $1.9796$ & $+0.8540$ \\
-1A ($c \le 0.15n$, $\kappa \ge 2.5$) & $0.6306$ & $0.0011$ & $0.0255$ & $0.9329$ & $0.0416$ & $1.9796$ & $+0.0748$ \\
-1B-I ($c > 0.15n$, $j \ge c + 2$) & $0.0523$ & $0.0545$ & $0.2292$ & $0.3993$ & $0.5785$ & $1.8732$ & $+0.8435$ \\
+1A ($c \le 0.15n$, $\kappa \ge 2.5$) & $0.6306$ & $0.0011$ & $0.0255$ & $0.9329$ & $0.0416$ & $1.9796$ & $+0.07479$ \\
+1B-I ($c > 0.15n$, $j \ge c + 2$) & $0.0523$ & $0.0545$ & $0.2292$ & $0.3993$ & $0.5785$ & $1.8732$ & $+0.84345$ \\
 1B-IIa ($0.15n < c \le 0.25n$, $j = c + 1$) & $0.0454$ & $0.0000$ & $0.1467$ & $0.2118$ & $0.3460$ & $1.8903$ & $+1.3934$ \\
-1B-IIb ($0.25n < c \le 0.31n$, $j = c + 1$) & $0.0410$ & $0.0001$ & $0.2617$ & $0.3537$ & $1.1844$ & $1.7623$ & $+0.6359$ \\
-1B-III even ($c > 0.31n$, $j = c + 1$, even) & $0.0495$ & $0.0010$ & $0.2107$ & $0.2984$ & $1.8726$ & $1.6574$ & $+0.5017$ \\
+1B-IIb ($0.25n < c \le 0.31n$, $j = c + 1$) & $0.0410$ & $0.0001$ & $0.2617$ & $0.3537$ & $1.1844$ & $1.7623$ & $+0.63585$ \\
+1B-III even ($c > 0.31n$, $j = c + 1$, even) & $0.0495$ & $0.0010$ & $0.2107$ & $0.2984$ & $1.8726$ & $1.6574$ & $+0.50169$ \\
 1B-III odd ($c > 0.31n$, $j = c + 1$, odd) & $0.0492$ & $0.0206$ & $0.2023$ & $0.3126$ & $1.8382$ & $1.6699$ & $+0.4699$ \\
 \bottomrule
 \end{tabular}
