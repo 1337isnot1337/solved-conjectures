@@ -4,6 +4,7 @@ This table tracks written results without a registered proof in the shared Lean 
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Bardakov–Kozlovskaya’s even-order multivalued-group conjecture | Not formalized | [Computer-assisted argument](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md) by Atharvsinh Jadav. The interval certificates and the written proof still need independent review. |
 | Searles’ Fibonacci conjecture | Not formalized | [Eight-atom counterexample](../results/searles-counterexample/PROOF.md) with an integer certificate for 35 flippable pairs and 35 facets. The [review](../results/searles-counterexample/PUBLICATION-REVIEW.md) covers this witness alone. |
 | Saxton–Yu’s permanent conjecture | Not formalized | [Weighted theorem and essential-cover corollary](../results/saxton-yu/PROOF.md) in characteristic zero. [Finite checks](../results/saxton-yu/check.py) cover coefficients and small covers. |
 | Bencs–Csikvári’s Tutte limit for regular graphs | Not formalized | [Written proof](../results/random-cluster-regular/) for the full positive quadrant and the stated axes. [Exact checks](../results/random-cluster-regular/check.py) cover finite identities only. |

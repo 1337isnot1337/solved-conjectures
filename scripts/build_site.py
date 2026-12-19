@@ -531,6 +531,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Bardakov–Kozlovskaya’s even-order multivalued-group conjecture": "bardakov-kozlovskaya-even-coefficients",
     "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
