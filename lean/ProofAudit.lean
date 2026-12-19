@@ -15188,7 +15188,16 @@ run_cmd do
     `PackingBoundedCodegree.packs_of_pairCodegree_explicit,
     `PackingBoundedCodegree.packs_of_two_mul_lt,
     `YanPengSparsePerfection.yan_peng_sparse_perfection,
-    `YanPengSparsePerfection.yan_peng_conjecture_1_12]
+    `YanPengSparsePerfection.yan_peng_conjecture_1_12,
+    `Erdos789SimultaneousCongruences.HasCertificate.isAdmissible,
+    `Erdos789SimultaneousCongruences.sum_assigned_le,
+    `Erdos789SimultaneousCongruences.threshold_inequality,
+    `Erdos789SimultaneousCongruences.card_comparable_le,
+    `Erdos789SimultaneousCongruences.korsky_finite,
+    `Erdos789SimultaneousCongruences.upper_bound,
+    `Erdos789SimultaneousCongruences.layered_certFails,
+    `Erdos789SimultaneousCongruences.lower_bound,
+    `Erdos789SimultaneousCongruences.maxFailLen_order]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

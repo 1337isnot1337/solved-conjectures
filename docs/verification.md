@@ -1651,7 +1651,7 @@ Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and ar
 
 ## Erdős’s subset-sum cardinality problem
 
-Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
+The Lean module [`Erdos789SimultaneousCongruences.lean`](../lean/Conjectures/Erdos789SimultaneousCongruences.lean) proves the certificate soundness and both bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-789-simultaneous-congruences/FORMALIZATION.md). Run `python3 results/erdos-789-simultaneous-congruences/check_extraction.py` with assertions enabled. It checks simultaneous selection on six valuation profiles and verifies the bounds for three layered examples. The [proof](../results/erdos-789-simultaneous-congruences/PROOF.md) gives the asymptotic estimates and addresses arbitrary composite moduli.
 
 ## Hofstadter’s consecutive-sum sequence
 

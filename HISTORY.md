@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the simultaneous-congruence threshold for Erdős 789
+
+A new Lean module proves the [partial result](results/erdos-789-simultaneous-congruences/FORMALIZATION.md) of the Erdős 789 entry: simultaneous-congruence certificates certify admissibility, and the greatest length at which they can fail has order $`k^2\log k/\log\log k`$. Both directions are proved from Mathlib’s Chebyshev bounds, so the entry’s Lean status is full; the square-root question remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

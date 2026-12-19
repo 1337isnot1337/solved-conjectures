@@ -4342,6 +4342,17 @@ modules=(
   Conjectures.YanPengSparsePerfection.Extraction
   Conjectures.YanPengSparsePerfection.Embedding
   Conjectures.YanPengSparsePerfection
+  Conjectures.Erdos789SimultaneousCongruences.Basic
+  Conjectures.Erdos789SimultaneousCongruences.Korsky
+  Conjectures.Erdos789SimultaneousCongruences.Assign
+  Conjectures.Erdos789SimultaneousCongruences.Thresholds
+  Conjectures.Erdos789SimultaneousCongruences.Layers
+  Conjectures.Erdos789SimultaneousCongruences.Sums
+  Conjectures.Erdos789SimultaneousCongruences.Obstruction
+  Conjectures.Erdos789SimultaneousCongruences.PrimeSums
+  Conjectures.Erdos789SimultaneousCongruences.Lower
+  Conjectures.Erdos789SimultaneousCongruences.Upper
+  Conjectures.Erdos789SimultaneousCongruences
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
