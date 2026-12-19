@@ -1074,7 +1074,7 @@ Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit color
 
 ## Chae–Lee’s vanishing exponent conjecture
 
-Run `python3 -I -B -O results/chae-lee-large-order/check_selection.py` from the repository root. It checks projection, greedy coverage, translation losses, reuse of intervals and padding. The [proof](../results/chae-lee-large-order/PROOF.md) gives the asymptotic bound. The [author’s audit](../results/chae-lee-large-order/AUDIT.md) records the source, scope and test counts. There is no independent review or Lean verification.
+The Lean module [`ChaeLeeLargeOrder.lean`](../lean/Conjectures/ChaeLeeLargeOrder.lean) proves the full theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chae-lee-large-order/FORMALIZATION.md). Run `python3 -I -B -O results/chae-lee-large-order/check_selection.py` from the repository root. It checks projection, greedy coverage, translation losses, reuse of intervals and padding. The [proof](../results/chae-lee-large-order/PROOF.md) gives the asymptotic bound. The [author’s audit](../results/chae-lee-large-order/AUDIT.md) records the source, scope and test counts. There is no independent review or Lean verification.
 
 ## Hutchinson–Richter–Seymour’s uniform width question
 

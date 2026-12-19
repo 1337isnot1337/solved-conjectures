@@ -126,7 +126,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **122.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ⬜ | **266.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
 | **122.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ⬜ | **266.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **122.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ | **266.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
-| **122.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ⬜ | **266.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
+| **122.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **266.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
 | **122.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **266.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
 | **122.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **272.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
 | **122.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **273.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |

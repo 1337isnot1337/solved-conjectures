@@ -15106,7 +15106,12 @@ run_cmd do
     `InverseAPNSwitching.inverse_switch_isAPN_iff,
     `InverseAPNSwitching.inverse_switch_card,
     `InverseAPNSwitching.inverse_switch_finrank,
-    `InverseAPNSwitching.inverse_switch_EA]
+    `InverseAPNSwitching.inverse_switch_EA,
+    `ChaeLeeLargeOrder.selection_lemma,
+    `ChaeLeeLargeOrder.main_theorem,
+    `ChaeLeeLargeOrder.threshold_lt,
+    `ChaeLeeLargeOrder.exponent_tends_to_zero,
+    `ChaeLeeLargeOrder.exponent_quantitative]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

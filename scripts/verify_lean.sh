@@ -4274,6 +4274,7 @@ modules=(
   Conjectures.Erdos1188CoveringSystems.Main
   Conjectures.Erdos1188CoveringSystems
   Conjectures.InverseAPNSwitching
+  Conjectures.ChaeLeeLargeOrder
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

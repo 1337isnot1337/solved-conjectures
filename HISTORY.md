@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of Chae–Lee’s vanishing exponent conjecture
+
+A new Lean module proves the [full theorem](results/chae-lee-large-order/FORMALIZATION.md): the exponent in the number of deletions that always leave a $`k`$-fold sumset tends to zero as $`k`$ grows, uniformly over finite abelian groups. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the classification of APN switches of inversion
 
 A new Lean module proves [Theorem 1](results/inverse-apn-switching/FORMALIZATION.md) for every odd $`n\ge3`$: the narrow APN switches of inversion form a $`2n`$-dimensional space of explicit trace functions, and each is EA equivalent to inversion. The graph-symmetry invariant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
