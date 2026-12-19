@@ -15150,7 +15150,12 @@ run_cmd do
     `Erdos676SquareDensity.erdos676_almost_all_k_hits,
     `Erdos676SquareDensity.erdos676_density_one_k_hits,
     `Erdos676SquareDensity.erdos676_printed_criterion_all_widths,
-    `Erdos676SquareDensity.erdos676_reciprocal_criterion]
+    `Erdos676SquareDensity.erdos676_reciprocal_criterion,
+    `EdgeReconstructionMinDegree.layers_after_stripping,
+    `EdgeReconstructionMinDegree.four_path,
+    `EdgeReconstructionMinDegree.first_layer,
+    `EdgeReconstructionMinDegree.second_layer_edge,
+    `EdgeReconstructionMinDegree.strip_isolates]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

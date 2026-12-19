@@ -2424,3 +2424,4 @@ import Conjectures.JeffriesHypertournaments
 import Conjectures.MarkovUniquenessPowerBounds
 import Conjectures.JohnsonNearlySidonBlocks
 import Conjectures.Erdos676SquareDensity
+import Conjectures.EdgeReconstructionMinDegree

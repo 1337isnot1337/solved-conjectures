@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the minimum-degree conditions in edge reconstruction
+
+A new Lean module proves the [minimum-degree layers and the four-vertex path](results/edge-reconstruction/FORMALIZATION.md) for a hypothetical pair of nonisomorphic graphs with the same edge deck, after stripping isolated vertices. The spectral conditions remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the square-modulus density criterion
 
 A new Lean module proves [Theorem 1](results/erdos-676-square-density/FORMALIZATION.md): the exceptions to $`n=am^2+b`$ with $`0\le b\lt w_m`$ have a natural density, positive exactly when all widths are proper and $`\sum w_m/m^2`$ converges. The concentration estimate remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
