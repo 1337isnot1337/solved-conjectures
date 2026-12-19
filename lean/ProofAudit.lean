@@ -15188,7 +15188,13 @@ run_cmd do
     `PackingBoundedCodegree.packs_of_pairCodegree_explicit,
     `PackingBoundedCodegree.packs_of_two_mul_lt,
     `YanPengSparsePerfection.yan_peng_sparse_perfection,
-    `YanPengSparsePerfection.yan_peng_conjecture_1_12]
+    `YanPengSparsePerfection.yan_peng_conjecture_1_12,
+    `NihoFourValues.parity_test,
+    `NihoFourValues.parity_test_mod_sign,
+    `NihoFourValues.walsh_eq_lineCount,
+    `NihoFourValues.lineCount_mem_Fq,
+    `NihoFourValues.frac_linear_eq_pow,
+    `NihoFourValues.overlap_powers]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

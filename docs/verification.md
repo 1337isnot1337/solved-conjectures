@@ -1476,7 +1476,7 @@ g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/nih
 /tmp/niho-parity
 ```
 
-The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
+The Lean module [`NihoFourValues.lean`](../lean/Conjectures/NihoFourValues.lean) proves the parity test and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/niho-four-values/FORMALIZATION.md). The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
 
 ## Order-three symmetry in quadratic 3-to-1 functions
 
