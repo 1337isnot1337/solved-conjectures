@@ -2460,7 +2460,7 @@ The [exact vertical count](../results/dobbertin-exclude-multiplicities/TRANSFER.
 
 ## Edel–Pott’s APN switching invariant problem
 
-Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switching spaces by binary elimination in the [listed fields](../results/inverse-apn-switching/AUDIT.md). The check compares their dimensions and generators with the [written theorem](../results/inverse-apn-switching/PROOF.md). It requires Python 3.12 or later with assertions enabled.
+The Lean module [`InverseAPNSwitching.lean`](../lean/Conjectures/InverseAPNSwitching.lean) proves Theorem 1 and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/inverse-apn-switching/FORMALIZATION.md). Run `python3 -I -B results/inverse-apn-switching/check.py` to compute the switching spaces by binary elimination in the [listed fields](../results/inverse-apn-switching/AUDIT.md). The check compares their dimensions and generators with the [written theorem](../results/inverse-apn-switching/PROOF.md). It requires Python 3.12 or later with assertions enabled.
 
 ## Mauldin’s circle subgroup problem
 

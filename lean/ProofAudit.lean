@@ -14978,7 +14978,11 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `InverseAPNSwitching.inverse_switch_isAPN_iff,
+    `InverseAPNSwitching.inverse_switch_card,
+    `InverseAPNSwitching.inverse_switch_finrank,
+    `InverseAPNSwitching.inverse_switch_EA]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
