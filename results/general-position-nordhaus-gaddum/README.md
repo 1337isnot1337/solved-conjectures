@@ -8,3 +8,5 @@
 - [Discovery issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851)
 
 This resolves both general-position assertions of Conjecture 9.3. They use shortest paths, not all induced paths. The [separate monophonic product assertion is false](../monophonic-product-nordhaus-gaddum/). The written proof does not depend on the checker or on Lean. No external refereeing is claimed.
+
+**Lean status:** full. [`GeneralPositionNordhausGaddum.lean`](../../lean/Conjectures/GeneralPositionNordhausGaddum.lean) proves the sum and product bounds and the mixed inequality (1) for every finite simple graph, using only the standard axioms. Gallai’s lower bound for critical graphs, which the written proof cites, is proved as well, so no published result enters as a hypothesis. See the [formalization scope](FORMALIZATION.md).

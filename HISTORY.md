@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the general-position Nordhaus–Gaddum bounds
+
+A new Lean module proves both [general-position assertions](results/general-position-nordhaus-gaddum/FORMALIZATION.md) of Chandran, Di Stefano, Haritha, Thomas and Tuite’s Conjecture 9.3 for every finite simple graph, together with the mixed inequality (1). Gallai’s lower bound for critical graphs is proved inside the development rather than assumed. The entry’s Lean status is full. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
