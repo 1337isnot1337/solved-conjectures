@@ -598,7 +598,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | The number of different positive difference sets on an interval of $`m`$ integers is $`\Theta(2^{m/2})`$ with exponentially convergent parity limits after normalization. The two restricted graph families and both weighted boundary questions are settled. The problem for arbitrary graphs remains open. | ⬜ Not formalized | [Differences](results/botsford-cycle-spectra/DIFFERENCES.md) · [Boundaries](results/botsford-cycle-spectra/BOUNDARY.md) · [Review and checks](results/botsford-cycle-spectra/REVIEW.md) · [Sources](results/botsford-cycle-spectra/SOURCES.md) |
+| [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | The number of different positive difference sets on an interval of $`m`$ integers is $`\Theta(2^{m/2})`$ with exponentially convergent parity limits after normalization. The two restricted graph families and both weighted boundary questions are settled. The problem for arbitrary graphs remains open. | Partial | [Differences](results/botsford-cycle-spectra/DIFFERENCES.md) · [Boundaries](results/botsford-cycle-spectra/BOUNDARY.md) · [Review and checks](results/botsford-cycle-spectra/REVIEW.md) · [Sources](results/botsford-cycle-spectra/SOURCES.md) · [Lean scope](results/botsford-cycle-spectra/FORMALIZATION.md) |
 
 ## Spanning hypercubes
 

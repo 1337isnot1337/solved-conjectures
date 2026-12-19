@@ -2405,3 +2405,4 @@ import Conjectures.Erdos1158AffineBoxes
 import Conjectures.GrekosOrderGrowth
 import Conjectures.KlotzLinearEquation
 import Conjectures.GrekosGroupOrders
+import Conjectures.BotsfordCycleSpectra

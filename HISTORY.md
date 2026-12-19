@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the lower half of Botsford’s interval-difference count
+
+A new Lean module proves the [lower half](results/botsford-cycle-spectra/FORMALIZATION.md) $`2^{m/2}=O(d(m))`$, the reduction to fixed endpoints and the parity-case count. The upper half is derived from the stability estimate and the interval-case count, which remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of typical orders in many abelian groups
 
 A new Lean module proves the [upper bound](results/grekos-group-orders/FORMALIZATION.md) $`S_G(h)\le 2h-1`$ in every infinite abelian group and the equality $`S_G(h)=2h-1`$ under the hypotheses of the symmetric construction, including all torsion-free and divisible groups and groups of exponent two. The remaining groups and the semigroup bounds stay written, so the entry’s Lean status is partial. It uses only the standard axioms.
