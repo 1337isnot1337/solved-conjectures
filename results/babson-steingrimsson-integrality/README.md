@@ -2,7 +2,7 @@
 
 **Counterexamples in every mean degree from four upward.** [NSXSHINOBI](https://github.com/NSXSHINOBI) developed the construction, proof and verifier with Codex and contributed them in [PR #1268](https://github.com/1337isnot1337/solved-conjectures/pull/1268).
 
-**Lean status:** partial. The quartic integer-valued permutation statistic has a half-integral vincular expression and no integral expression. The exact mean and higher-degree family remain written. [Lean source](../../lean/Conjectures/VincularPermutation.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#vincularpermutation)
+**Lean status:** partial. Lean proves that an integer-valued statistic bounded by 2(n + 1)⁴ has a nonnegative half-integral expression using length-26 vincular patterns. No expression with nonnegative integer coefficients and patterns of length at most 26 gives the same statistic. The exact mean and higher-degree family remain written. [Lean source](../../lean/Conjectures/VincularPermutation.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#vincularpermutation)
 
 An open vincular pattern prescribes an order on selected entries of a permutation and can require certain consecutive selections to be adjacent. Can an integer-valued sum of pattern counts with nonnegative real coefficients always be rewritten with nonnegative integer coefficients, keeping the same maximum pattern length? [Babson and Steingrímsson, Remark 6 and Question 7](https://arxiv.org/html/2612.05763v1#Thmtheorem6) describe the result for at most quadratic mean growth and ask about higher degrees.
 

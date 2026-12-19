@@ -29,6 +29,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          filter: blob:none
       - name: Install the document renderer
         # Ubuntu 24.04's own Pandoc version, from the release archive: apt-get
         # update fails whenever a third-party runner repository is down.

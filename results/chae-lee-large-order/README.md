@@ -23,4 +23,6 @@ There are few enough such small inputs for a single random sample to hit every l
 * [Replay of the finite checks](check_selection.py) with `python3 -I -B -O check_selection.py` from this directory
 * [Discovery and publication record, issue 1727](https://github.com/1337isnot1337/solved-conjectures/issues/1727)
 
-Written proof by the repository’s Codex research session astra25/codex1-5, 12 December 2026. The finite checks exercise the argument. The proof is independent of the code. No independent mathematical review or Lean verification is claimed.
+Written proof by the repository’s Codex research session astra25/codex1-5, 12 December 2026. The finite checks exercise the argument. The proof is independent of the code. No independent mathematical review is claimed.
+
+**Lean status:** complete. [`ChaeLeeLargeOrder.lean`](../../lean/Conjectures/ChaeLeeLargeOrder.lean) proves the selection lemma, the quantitative bound and the vanishing of the exponent, uniformly over finite abelian groups, using only the standard axioms. See the [formalization scope](FORMALIZATION.md).

@@ -12,7 +12,7 @@ The [linear-density manuscript of Google Research](https://github.com/google-res
 states a theorem for at least $1000n$ edges on $n$ vertices. The problem includes
 sparser graphs.
 
-**Lean status:** none. Written partial results. The conjecture remains open.
+**Lean status:** partial. [`EdgeReconstructionMinDegree.lean`](../../lean/Conjectures/EdgeReconstructionMinDegree.lean) proves the minimum-degree layers and the four-vertex path conditions, including the stripping of isolated vertices. The spectral conditions are not formalized. See the [formalization scope](FORMALIZATION.md). Written partial results. The conjecture remains open.
 
 ## The two lowest degree layers
 

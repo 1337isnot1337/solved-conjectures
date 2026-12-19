@@ -21,4 +21,4 @@ python3 -B check_short_factors.py
 
 The [square checker](check_squares.py) and [mixed checker](check_short_factors.py) compute exact optima for small graphs, including bridge attachments. These are finite checks of a written proof. No independent review is claimed.
 
-**Lean status:** none.
+**Lean status:** partial. [`InducedCyclesShortFactors.lean`](../../lean/Conjectures/InducedCyclesShortFactors.lean) proves the square-factor bound for every finite simple cubic graph and the equality and connectivity of the joined examples on $`12t`$ vertices. The mixed theorem with triangles, its strictness and the necessity half of the equality classification are not formalized. See the [formalization scope](FORMALIZATION.md).

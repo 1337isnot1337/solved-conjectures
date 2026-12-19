@@ -39,8 +39,10 @@ edge when combining local inequalities. Choosing cliques within
 neighborhoods lets one control that overlap.
 
 This is a computer-assisted written proof in Cinna Davis's project.
-No independent review, external refereeing or Lean verification is
-claimed. The result concerns the ratio only. The problem about the
+No independent review or external refereeing is claimed.
+
+**Lean status:** partial. [`ErdosFaudreeOrdmanCliqueRatio.lean`](../../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the lower half: the four-periphery construction, the strict inequality for infinitely many orders and $`\liminf R_n\ge1/56`$, using only the standard axioms. The upper bound is not formalized. See the [formalization scope](FORMALIZATION.md).
+ The result concerns the ratio only. The problem about the
 difference and the exact maximum at each finite order are separate.
 
 <details>

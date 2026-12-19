@@ -27,7 +27,9 @@ The [script](check.py) enumerates all graphs satisfying the routing hypotheses w
 
 For the converse we adapt the [Erdős–Frankl–Rödl line construction](https://www.renyi.hu/~p_erdos/1986-17.pdf) to growing line sizes and independently sample its lines. The [incidence tests](incidence.py) check 240 digit-sphere lines, every nonempty subfamily of a small 12-line example, a three-group cut vertex and a deliberately introduced triangle. The separation proof needs one left vertex per line. Only points are duplicated. All connectors used in the heavy-point argument must lie in the selected family. Discarding the requirement of an internal witness would invalidate that step.
 
-These written proofs have author checks and an [additional project review](review.md). They have no external independent review, Lean verification or peer review. Cinna Davis directed the project. OpenAI Codex developed the proofs and tests.
+These written proofs have author checks and an [additional project review](review.md). They have no external independent review or peer review.
+
+**Lean status:** partial. [`DukeErdosRodlTenCycles.lean`](../../lean/Conjectures/DukeErdosRodlTenCycles.lean) proves the positive direction for $`\beta\le1/2`$ with explicit constants, using only the standard axioms. For the negative direction only the deterministic counting is formalized; the sampled construction is not. See the [formalization scope](FORMALIZATION.md). Cinna Davis directed the project. OpenAI Codex developed the proofs and tests.
 
 ## Credit and citation
 

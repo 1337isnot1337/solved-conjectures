@@ -452,7 +452,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.LassalleComplete --out 
 
 **[Babson–Steingrímsson’s higher-degree integrality question](../../results/babson-steingrimsson-integrality/) · Partial** · [Source](../../lean/Conjectures/VincularPermutation.lean) · [Record #1268](https://github.com/1337isnot1337/solved-conjectures/pull/1268)
 
-The quartic integer-valued permutation statistic has a half-integral vincular expression and no integral expression. The exact mean and higher-degree family remain written.
+Lean proves that an integer-valued statistic bounded by 2(n + 1)⁴ has a nonnegative half-integral expression using length-26 vincular patterns. No expression with nonnegative integer coefficients and patterns of length at most 26 gives the same statistic. The exact mean and higher-degree family remain written.
 
 Port of [NSXSHINOBI’s work with Codex](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af8fd609e0eba57bddfec4482f4bd5/research/babson-steingrimsson-integrality). Six comparisons determine all four offsets. The twenty decreasing entries constrain the possible fillers without enumerating every sublist. The finite checks use kernel reduction.
 
@@ -1054,7 +1054,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.LowerOrientedReduction 
 
 **[The binomial equation conjecture of Deng, Tidor and Zhao](../../results/binomial-sidon/) · Complete** · [Source](../../lean/Conjectures/BinomialSidonWeighted.lean) · [Record #1447](https://github.com/1337isnot1337/solved-conjectures/issues/1447)
 
-The six- and ten-term exponents are exactly three and five, using cancellation at each value. The quantitative single-set construction and counting bound hold for signed forms in every arity under the strict suffix gcd condition. The eight-term conjecture remains open.
+The six- and ten-term exponents are exactly three and five, using cancellation at each value. The quantitative single-set construction and counting bound hold for signed forms of arity at least two under the strict suffix gcd condition. The eight-term conjecture remains open.
 
 This formalizes [the recursive construction](../../results/binomial-sidon/proof.md) by OpenAI Codex and Cinna Davis. Lean uses the whole gcd quotient and swaps the two tuples at negative coefficients. The [binomial equations](../../lean/Conjectures/BinomialSidonEquation.lean) and [sharp exponents](../../lean/Conjectures/BinomialSidonExponents.lean) use the positive parameter of [Deng, Tidor and Zhao, Definition 3.4](https://arxiv.org/pdf/2307.06914v2#page=7). For the error bound, if the set has size 2 raised to n to the power h − 1, the excess of the binary logarithm of N over h times the logarithm of that size is at most a constant times n to the power h − 2.
 

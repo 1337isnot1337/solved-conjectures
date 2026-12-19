@@ -24,7 +24,9 @@ The examples establishing the sharp power of $`t`$ have a dense clique inside th
 
 ## Verification
 
-Written proof with a mathematical self-audit. No independent review, refereeing or Lean verification. The [optional Python checks](sparse_check.py) test identities and finite examples using exact arithmetic. Run from the repository root with Python 3.10 or later.
+Written proof with a mathematical self-audit. No independent review or refereeing. The [optional Python checks](sparse_check.py) test identities and finite examples using exact arithmetic. Run from the repository root with Python 3.10 or later.
+
+**Lean status:** partial. [`YanPengSparsePerfection.lean`](../../lean/Conjectures/YanPengSparsePerfection.lean) proves the main theorem and Yan and Peng’s Conjecture 1.12, using only the standard axioms and no published result as a hypothesis. Optimality of the exponent and the [extension theorem](EXTENSIONS.md) are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ```sh
 python3 results/yan-peng-sparse-perfection/sparse_check.py

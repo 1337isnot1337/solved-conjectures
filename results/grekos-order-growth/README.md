@@ -6,6 +6,8 @@
 2h-2\le S(h)\le 2h-1\qquad(h\ge 3).
 ```
 
+**Lean status:** partial. [`GrekosOrderGrowth.lean`](../../lean/Conjectures/GrekosOrderGrowth.lean) proves the upper bound $`S(h)\le 2h-1`$ for every $`h\ge2`$ and the cyclic group lemma. The lower bound is derived from the written basis construction, which enters as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).
+
 In particular $`S(h)/h\to 2`$. This answers [Plagne's Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9) and the limit question in [Lambert, Lê and Plagne, Section 1.1, p. 2 after (7)](https://home.olemiss.edu/~leth/papers/additive_bases.pdf#page=2) and [Bienvenu, Girard and Lê, Section 1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9). The exact formula for $`S(h)`$ for all $`h`$ remains open here.
 
 ## Definitions and quantitative bounds

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack, contextmanager
 from dataclasses import dataclass, field
 import html
 import functools
@@ -16,10 +17,12 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import posixpath
+from queue import LifoQueue
 import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
 import xml.etree.ElementTree as ET
@@ -908,6 +911,28 @@ def git(*args: str) -> str:
     return result.stdout.strip() if result.returncode == 0 else ""
 
 
+def source_dates(sources):
+    """Batch the unambiguous cases of git log -1 --format=%cI -- PATH.
+
+    A path unchanged from a merge's first parent follows that parent. When
+    the merge changes the path, Git may instead follow another parent. Leave
+    those cases (and any missing or quoted names) for the per-file query.
+    """
+    history = git("-c", "core.quotePath=true", "log", "--first-parent",
+                  "--diff-merges=first-parent", "--name-only", "--no-renames",
+                  "--format=%x00%cI%x20%P", "HEAD", "--")
+    dates = {}
+    date = ""
+    for line in history.split("\n"):
+        if line.startswith("\0"):
+            date, _, parents = line[1:].partition(" ")
+            if " " in parents:
+                date = ""
+        elif line in sources:
+            dates.setdefault(line, date)
+    return dates
+
+
 @functools.cache
 def pandoc_renders_tag() -> bool:
     """Whether this Pandoc's MathML writer accepts ``\\tag``.
@@ -935,17 +960,73 @@ def portable_tags(formula: str) -> str:
 
 def pandoc(arguments, *, text=None) -> str:
     result = subprocess.run(["pandoc", *arguments], input=text, capture_output=True, text=True)
-    if result.returncode:
-        raise RuntimeError(result.stderr.strip() or "Pandoc failed")
-    if result.stderr.strip():
-        if "Could not convert TeX math" in result.stderr:
-            raise RuntimeError("A formula could not be rendered as MathML:\n" + result.stderr.strip())
-        print(result.stderr.strip(), file=sys.stderr)
+    check_pandoc(result.stderr, result.returncode)
     return result.stdout
 
 
+def check_pandoc(stderr, status):
+    if status:
+        raise RuntimeError(stderr.strip() or "Pandoc failed")
+    if "Could not convert TeX math" in stderr:
+        raise RuntimeError("A formula could not be rendered as MathML:\n" + stderr.strip())
+    if stderr.strip():
+        print(stderr.strip(), file=sys.stderr)
+
+
+@contextmanager
+def pandoc_pool(count):
+    """Amortize process startup across documents, keeping separate Pandoc reads."""
+    version = subprocess.check_output(["pandoc", "--version"], text=True)
+    if "+lua" not in version:
+        yield None
+        return
+    available = LifoQueue()
+    with ExitStack() as stack:
+        for _ in range(count):
+            # A file keeps large diagnostics from blocking the output pipe.
+            errors = stack.enter_context(tempfile.TemporaryFile(buffering=0))
+            proc = stack.enter_context(subprocess.Popen(
+                ["pandoc", "lua", str(ROOT / "site/pandoc-worker.lua"), READER],
+                stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=errors))
+            available.put((proc, errors))
+
+        def convert(mode, data):
+            proc, errors = available.get()
+            try:
+                proc.stdin.write(f"{mode} {len(data)}\n".encode() + data)
+                proc.stdin.flush()
+                size = proc.stdout.readline()
+                if not size:
+                    errors.seek(0)
+                    raise RuntimeError(errors.read().decode() or "Pandoc stopped unexpectedly")
+                output = proc.stdout.read(int(size))
+                if len(output) != int(size):
+                    raise RuntimeError("Incomplete Pandoc response")
+                if errors.tell():
+                    errors.seek(0)
+                    diagnostic = errors.read().decode()
+                    errors.seek(0)
+                    errors.truncate()
+                    check_pandoc(diagnostic, 0)
+                return output.decode() + "\n"
+            finally:
+                available.put((proc, errors))
+
+        yield convert
+        while not available.empty():
+            proc, errors = available.get()
+            proc.stdin.close()
+            status = proc.wait()
+            errors.seek(0)
+            check_pandoc(errors.read().decode(), status)
+
+
 def read_markdown(arguments, *, text=None) -> dict:
-    ast = json.loads(pandoc(["--from", READER, "--to", "json", *arguments], text=text))
+    return parse_markdown(pandoc(["--from", READER, "--to", "json", *arguments], text=text))
+
+
+def parse_markdown(data):
+    ast = json.loads(data)
     for node in nodes(ast["blocks"]):
         if node.get("t") == "CodeBlock" and node["c"][0][1] == ["math"]:
             tex = node["c"][1]
@@ -985,7 +1066,9 @@ class Builder:
         self.base_url = base_url.rstrip("/") + "/"
         self.base_path = urlsplit(self.base_url).path
         self.workers = workers
+        self.convert = None
         self.documents: dict[str, Document] = {}
+        self.groups: dict[str, list[Document]] = {}
         self.results: list[Result] = []
         self.result_map: dict[str, Result] = {}
         self.pages: list[dict] = []
@@ -1013,22 +1096,38 @@ class Builder:
             return str(path.parent).lower() + "/"
         return str(path.with_suffix("")).lower() + "/"
 
-    def read_document(self, source: str) -> Document:
-        ast = read_markdown([str(ROOT / source)])
-        title = next((plain(node) for node in ast["blocks"] if node.get("t") == "Header"), PurePosixPath(source).stem)
-        lastmod = git("log", "-1", "--format=%cI", "--", source)
-        return Document(source, self.route_for(source), ast, SOURCE_TITLES.get(source, clean_text(title)), lastmod)
+    def read_document(self, document: Document):
+        if document.ast:
+            return
+        source = document.source
+        if self.convert:
+            document.ast = parse_markdown(self.convert("read", (ROOT / source).read_bytes()))
+        else:
+            document.ast = read_markdown([str(ROOT / source)])
+        title = next((plain(node) for node in document.ast["blocks"] if node.get("t") == "Header"), PurePosixPath(source).stem)
+        document.title = SOURCE_TITLES.get(source, clean_text(title))
+        if not document.lastmod:
+            document.lastmod = git("log", "-1", "--format=%cI", "--", source)
 
     def read_sources(self):
         sources = {"README.md", "CONTENTS.md", "HISTORY.md"}
         sources.update(path.relative_to(ROOT).as_posix() for path in (ROOT / "results").rglob("*.md"))
         sources.update(path.relative_to(ROOT).as_posix() for path in (ROOT / "docs").rglob("*.md"))
-        with ThreadPoolExecutor(max_workers=self.workers) as pool:
-            for document in pool.map(self.read_document, sorted(sources)):
-                self.documents[document.source] = document
+        # Links need every route, but only siblings need one another's titles.
+        # Keep the catalogue inputs and parse the rest one result at a time.
+        dates = source_dates(sources)
+        for source in sorted(sources):
+            document = Document(source, self.route_for(source), {}, "", dates.get(source, ""))
+            self.documents[source] = document
+            parts = source.split("/", 2)
+            if parts[0] == "results" and len(parts) == 3:
+                self.groups.setdefault(parts[1], []).append(document)
         routes = [document.route for document in self.documents.values()]
         if len(routes) != len(set(routes)):
             raise ValueError("Two source documents produce the same public route")
+        for source in ("README.md", "CONTENTS.md", "docs/partial-results.md", *LEAN_STATUS_PAGES):
+            if source in self.documents:
+                self.read_document(self.documents[source])
 
     @staticmethod
     def result_slug(value, source: str = "") -> str | None:
@@ -1133,6 +1232,7 @@ class Builder:
                     landing = self.documents.get(f"results/{slug}/README.md")
                     if not landing:
                         raise ValueError(f"No landing page for {slug}")
+                    self.read_document(landing)
                     source_text = (ROOT / landing.source).read_text()
                     try:
                         status = landing_lean_status(source_text)
@@ -1169,10 +1269,7 @@ class Builder:
             search_parts = [result.title, result.category, result.summary, slug.replace("-", " ")]
             search_parts.extend(aliases.get(slug, []))
             search_parts.append(result.checked_scope)
-            for source, document in self.documents.items():
-                if source.startswith(f"results/{slug}/"):
-                    search_parts.append(clean_text(plain(document.ast["blocks"])))
-            result.search = clean_text(" ".join(search_parts))
+            result.search = " ".join(search_parts)
         self.results = [found[slug] for slug in order]
         self.result_map = found
 
@@ -1255,8 +1352,10 @@ class Builder:
         return f"{REPOSITORY}/{kind}/main/{quote(target)}" + suffix
 
     def render_blocks(self, blocks: list, source: str, *, strip_title=False) -> tuple[str, list]:
-        ast = json.loads(json.dumps(self.documents[source].ast))
-        ast["blocks"] = json.loads(json.dumps(blocks))
+        # A summary shares its blocks with the catalogue table. Copy just that
+        # row's text, never the whole catalogue. Article trees are consumed once.
+        ast = self.documents[source].ast.copy()
+        ast["blocks"] = blocks if strip_title else json.loads(json.dumps(blocks))
         if strip_title and ast["blocks"] and ast["blocks"][0].get("t") == "Header" and ast["blocks"][0]["c"][0] == 1:
             ast["blocks"].pop(0)
         toc = []
@@ -1272,7 +1371,11 @@ class Builder:
                 # source notes also use TeX's equivalent scoped \rm form.
                 node["c"][1] = re.sub(r"\{\\rm\s+([^{}]+)\}", lambda match: "{\\mathrm{" + match.group(1) + "}}", node["c"][1])
                 node["c"][1] = portable_tags(node["c"][1])
-        rendered = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=json.dumps(ast))
+        data = json.dumps(ast, ensure_ascii=False, separators=(",", ":"))
+        if self.convert:
+            rendered = self.convert("render", data.encode())
+        else:
+            rendered = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=data)
         return rendered, toc
 
     def head(self, title: str, description: str, route: str, *, noindex=False) -> str:
@@ -1350,11 +1453,15 @@ class Builder:
 </html>
 '''
 
-    def save_page(self, route: str, rendered: str, title: str, description: str, source=None, *, lastmod="", noindex=False):
+    def save_page(self, route: str, rendered: str | list[str], title: str, description: str, source=None, *, lastmod="", noindex=False):
         relative = route + "index.html" if route.endswith("/") or not route else route
         path = self.output / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(rendered, encoding="utf-8")
+        with path.open("w", encoding="utf-8") as stream:
+            if isinstance(rendered, str):
+                stream.write(rendered)
+            else:
+                stream.writelines(rendered)
         self.pages.append({"route": route, "file": relative, "title": title, "description": description, "canonical": self.canonical(route), "source": source, "lastmod": lastmod, "noindex": noindex})
 
     def build_index(self):
@@ -1397,13 +1504,18 @@ class Builder:
   </form>
   <noscript><style>.catalogue-tools{{display:none}}</style><p class="collection-note">All results are listed below. Search and filters require JavaScript.</p></noscript>
   <div class="catalogue-summary"><p id="results-count" aria-live="polite">{len(self.results)} results</p><a href="{self.url('catalogue/')}">Full catalogue and sources</a></div>
-  <div id="result-list" class="result-list">{''.join(rows)}</div>
+  <div id="result-list" class="result-list"><!-- catalogue rows --></div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
 <aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a> <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
-        self.save_page("", self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page"), title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
-        (self.output / "search.json").write_text(json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n")
+        # Avoid several full-size copies of the inline search text.
+        shell = self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page")
+        head, tail = shell.split("<!-- catalogue rows -->")
+        self.save_page("", [head, *rows, tail], title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
+        with (self.output / "search.json").open("w", encoding="utf-8") as output:
+            json.dump(search_entries, output, ensure_ascii=False, separators=(",", ":"))
+            output.write("\n")
 
     def sidebar(self, document: Document, result: Result | None, toc: list) -> str:
         sections = []
@@ -1416,7 +1528,7 @@ class Builder:
                     current = ' aria-current="page"' if source == document.source else ""
                     items.append(f'<li><a href="{self.url(self.documents[source].route)}"{current}>{label}</a></li>')
             sections.append('<nav class="article-nav" aria-label="Result pages"><h2>Result</h2><ul>' + ''.join(items) + '</ul></nav>')
-            other = [doc for source, doc in self.documents.items() if source.startswith(prefix) and PurePosixPath(source).name not in {"README.md", "PROOF.md", "LEAN.md"}]
+            other = [doc for doc in self.groups[result.slug] if PurePosixPath(doc.source).name not in {"README.md", "PROOF.md", "LEAN.md"}]
             if other:
                 items = ''.join(f'<li><a href="{self.url(doc.route)}"{chr(32) + "aria-current=\"page\"" if doc.source == document.source else ""}>{escape(doc.title)}</a></li>' for doc in other)
                 sections.append('<nav class="article-nav" aria-label="Supporting notes"><h2>Supporting notes</h2><ul>' + items + '</ul></nav>')
@@ -1425,12 +1537,26 @@ class Builder:
             sections.append('<nav class="page-toc" aria-label="On this page"><h2>On this page</h2><ul>' + items + '</ul></nav>')
         return '<aside class="article-sidebar">' + ''.join(sections) + '</aside>'
 
+    def build_group(self, slug: str):
+        documents = self.groups[slug]
+        for document in documents:
+            self.read_document(document)
+        if result := self.result_map.get(slug):
+            text = [clean_text(plain(doc.ast["blocks"])) for doc in documents]
+            result.search = clean_text(" ".join([result.search, *text]))
+        for document in documents:
+            self.build_document(document)
+
     def build_document(self, document: Document):
         if document.source == "README.md":
+            document.ast.clear()
             return
+        self.read_document(document)
         parts = PurePosixPath(document.source).parts
         result = self.result_map.get(parts[1]) if parts[0] == "results" and len(parts) > 1 else None
+        original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
         body, toc = self.render_blocks(document.ast["blocks"], document.source, strip_title=True)
+        document.ast.clear()
         result_landing = result is not None and parts[2:] == ("README.md",)
         display_title = result.title if result_landing else document.title
         role = ""
@@ -1496,7 +1622,6 @@ class Builder:
             description = excerpt(f"{display_title} for the solved-conjectures research collection. Read source statements, reproducible checks, and the precise scope of formalization.")
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><span>{escape(display_title)}</span>'
             status = scope = credit = ""
-        original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
         content = f'''<nav class="breadcrumbs" aria-label="Breadcrumb">{parent}</nav>
 <header class="article-header"><h1 id="{escape(original_heading)}">{escape(display_title)}</h1>{status}{scope}{credit}</header>
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
@@ -1539,11 +1664,15 @@ class Builder:
         elif any(self.output.iterdir()):
             raise ValueError(f"Output must be empty or contain a prior build-manifest.json: {self.output}")
         (self.output / ".site-build-in-progress").write_text("solved-conjectures static site build\n")
-        self.read_sources()
-        self.read_results()
-        self.build_index()
-        with ThreadPoolExecutor(max_workers=self.workers) as pool:
-            list(pool.map(self.build_document, self.documents.values()))
+        with pandoc_pool(self.workers) as self.convert:
+            self.read_sources()
+            self.read_results()
+            with ThreadPoolExecutor(max_workers=self.workers) as pool:
+                list(pool.map(self.build_group, self.groups))
+                self.build_index()
+                remaining = (doc for doc in self.documents.values()
+                             if not re.match(r"results/[^/]+/", doc.source))
+                list(pool.map(self.build_document, remaining))
         self.build_404()
         shutil.copytree(ROOT / "site" / "assets", self.output / "assets", dirs_exist_ok=True)
         for source in sorted(self.copied_files):

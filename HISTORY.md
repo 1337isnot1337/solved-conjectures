@@ -17,6 +17,190 @@ The [status table](docs/lean-status.md) distinguishes formal coverage from
 the scope of the underlying mathematical questions. The ranks and the set
 of catalogue entries are unchanged.
 
+## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
+
+A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the pair-codegree packing bound
+
+A new Lean module proves the [pair-codegree bound](results/packing-bounded-codegree/FORMALIZATION.md) of the bounded-codegree packing entry: two $`n`$-vertex graphs with maximum degrees $`D,d`$ pack when every two vertices of the first share at most $`t`$ neighbours and $`n\ge D+30000\,t\,d^2`$. The logarithmic bound under triple codegrees remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the prime sumset lower bound
+
+A new Lean module proves the [sumset lower bound](results/green-ruzsa-prime-sumsets/FORMALIZATION.md) that disproves Green and Ruzsa’s prediction: for all large primes $`p`$ there are at least $`c\,p^{2+\alpha}(\log p)^{-2}2^{p/3}`$ distinct sumsets in $`\mathbb Z_p`$, with $`\alpha\gt1/3`$. The difference companion remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the finite bound for nearly symmetric two-stamp bases
+
+A new Lean module proves the [finite upper bound](results/kohonen-extremal-symmetry/FORMALIZATION.md) behind the answer to Kohonen’s symmetry question: a basis of size $`K\ge100000`$ with end discrepancy at most $`10^{-6}`$ has range below $`0.402995K^2`$. The asymmetry of extremizers follows with the ordinary lower construction as an explicit hypothesis. The restricted-basis extension remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the lower half of the clique-partition ratio
+
+A new Lean module proves the [lower half](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) of the Erdős–Faudree–Ordman answer: the four-periphery graphs give $`R_{7t}\ge1/56+11/(392t)`$, a strict excess for infinitely many orders and $`\liminf R_n\ge1/56`$. The computer-assisted upper bound remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the positive ten-cycle direction
+
+A new Lean module proves the [positive direction](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) of the ten-cycle threshold: for $`\beta\le1/2`$ one can keep $`\Omega(d^2)`$ edges, every two on a common cycle of length at most ten and incident pairs on one of length at most six. The sampled construction for $`\beta\gt1/2`$ remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the non-jump below one third
+
+New Lean modules prove the [chain theorem](results/liu-mubayi-nonjump/FORMALIZATION.md) for Liu and Mubayi’s conjecture: 3-uniform hypergraph densities have a non-jump strictly between $`0.33025`$ and $`0.331`$. The Frankl–Rödl criterion and the polynomial certificate are proved in Lean. The interval results remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 19 December 2026 — Lean proof of the APN power exclude-multiplicity theorem
+
+A new Lean module proves the [all-powers theorem](results/dobbertin-exclude-multiplicities/FORMALIZATION.md): every APN power graph in dimension at least three is a maximal Sidon set, off-graph multiplicities are at least $`2^n/88-1/3`$ away from the vertical axis, and every other APN map differs in at least $`\max\{2,\lceil 2^n/88+2/3\rceil\}`$ positions. The Dobbertin asymptotic remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the finite disproof of Bukh’s question
+
+New Lean modules formalize the [finite proof](results/bukh-independent-distances/FORMALIZATION.md): in every dimension from three up, no bound depending only on the dimension colours all distance graphs with algebraically independent forbidden distances. The planar argument and the exact rate remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 19 December 2026 — Lean proof of the reversal in Zhu’s coloring game
+
+New Lean modules prove the [reversal theorem](results/zhu-coloring-game/FORMALIZATION.md): for all $`6\le k\lt L`$ a connected graph has chromatic number and game chromatic number $`k`$, yet Bob wins with every palette from $`k+1`$ through $`L`$. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+
+## 19 December 2026 — Lean proof of the minimum-degree conditions in edge reconstruction
+
+A new Lean module proves the [minimum-degree layers and the four-vertex path](results/edge-reconstruction/FORMALIZATION.md) for a hypothetical pair of nonisomorphic graphs with the same edge deck, after stripping isolated vertices. The spectral conditions remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the square-modulus density criterion
+
+A new Lean module proves [Theorem 1](results/erdos-676-square-density/FORMALIZATION.md): the exceptions to $`n=am^2+b`$ with $`0\le b\lt w_m`$ have a natural density, positive exactly when all widths are proper and $`\sum w_m/m^2`$ converges. The concentration estimate remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the slowly growing block construction for nearly Sidon sumsets
+
+New Lean modules prove the [construction](results/johnson-nearly-sidon-blocks/FORMALIZATION.md) answering Johnson’s question: for any $`f\to\infty`$, sets of $`n`$ integers have nearly Sidon signed sumsets with at most $`f(n)`$ blocks, simultaneously for all sign patterns of a fixed order. The divergence theorem remains written, so the entry’s Lean status is partial. They use only the standard axioms.
+
+## 19 December 2026 — Lean proof of the Markov power bounds
+
+A new Lean module proves the [power bounds](results/markov-uniqueness/FORMALIZATION.md) for a repeated Markov maximum: its odd part splits into coprime factors above $`M^{12/41}`$, and every odd prime power dividing $`3M\pm2`$ leaves a large cofactor. The entry’s Lean status becomes complete; unrestricted uniqueness remains open. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of Jeffries’s hypertournament conjecture
+
+A new Lean module proves [Conjecture 6.27](results/jeffries-hypertournaments/FORMALIZATION.md): one set of fair dice with $`g(r)\cdot n!`$ faces realizes any prescribed weak orders of win counts on every group of two to $`r`$ players. The polynomial face bound remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the 36-dimensional cosimple zonotope counterexample
+
+A new Lean module proves the [explicit counterexample](results/cosimple-zonotope-containment/FORMALIZATION.md): the 36-dimensional cosimple lattice zonotope with 38 generators contains no strong lonely runner zonotope of the same dimension, even up to translation. The families for larger generator excess remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the quadratic zero-or-two bound
+
+A new Lean module proves the [finite bound](results/frankl-furedi-zero-two/FORMALIZATION.md): for all $`r\ge2`$ and $`n\ge r+1`$ some $`r`$-graph with at least $`\binom nr/(800r^2)`$ edges has 0 or 2 edges in every $`(r+1)`$-set, with an explicit even-cap extension. The asymptotic constant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the random independent-set counterexample
+
+A new Lean module proves the [construction](results/afkk-random-induced-subgraphs/FORMALIZATION.md): for every $`0\lt p\le1`$, graphs with independence ratio at least $`p/4096`$ keep their independence number under $`p`$-random vertex retention with probability tending to one, which disproves Conjecture 2.9 of Alon, Friedgut, Kalai and Kindler. Conjectures 2.8 and 5.1 remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of Černý’s bound for swaps and directed three-cycles
+
+A new Lean module proves the [partial theorem](results/cerny-two-positions/FORMALIZATION.md): when swaps and directed three-cycles have connected supports, any singular letter yields a reset word of length at most $`(n-1)^2`$. The two-position routing theorem is proved as well. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof that 3/32 is a non-jump for 4-graphs
+
+A new Lean module proves the [full theorem](results/erdos-1075-uniformity-four/FORMALIZATION.md): the explicit 4-graphs beat $`(N/4)^4`$ edges by a fixed factor while every nonempty $`m`$-set spans fewer than $`\gamma m^4`$ edges, so $`3/32`$ is not a jump for 4-uniform hypergraphs. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the augmented pentagon construction
+
+A new Lean module proves the [finite construction](results/turan-augmented-pentagon/FORMALIZATION.md): for all $`n\ge r\ge2`$ an $`r`$-graph on $`n`$ vertices with at least $`\binom nr/(728r)`$ edges has only bipartite links and so avoids every augmented non-bipartite graph. The density limit and the cited upper bound remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the higher-dimensional cube covering bound
+
+A new Lean module proves the [full theorem](results/dallara-dumitrescu-cube-covering/FORMALIZATION.md): in every dimension $`d\ge3`$ some finite family of cubes has disjoint fraction at most $`2^{-d}-\frac1{1088}(2/7)^{d-2}`$, strictly below $`2^{-d}`$. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof that binary Sidon spaces do not exist at half dimension
+
+A new Lean module proves the [nonexistence theorem](results/binary-sidon-spaces/FORMALIZATION.md): for every $`k\ge4`$, no $`k`$-dimensional subspace of $`\mathbb F_{2^{2k}}`$ over $`\mathbb F_2`$ is a Sidon space. The cyclic orbit code consequences remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of Chae–Lee’s vanishing exponent conjecture
+
+A new Lean module proves the [full theorem](results/chae-lee-large-order/FORMALIZATION.md): the exponent in the number of deletions that always leave a $`k`$-fold sumset tends to zero as $`k`$ grows, uniformly over finite abelian groups. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the classification of APN switches of inversion
+
+A new Lean module proves [Theorem 1](results/inverse-apn-switching/FORMALIZATION.md) for every odd $`n\ge3`$: the narrow APN switches of inversion form a $`2n`$-dimensional space of explicit trace functions, and each is EA equivalent to inversion. The graph-symmetry invariant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the lower bounds for minimal covering systems
+
+New Lean modules prove the [new lower bounds](results/erdos-1188-covering-systems/FORMALIZATION.md) $`k(x)\ge(1-\log2-o(1))x`$ and $`\log F(x)\ge(1-\log2-o(1))x\log x`$ for minimal covering systems with distinct moduli, with no hypotheses. Both limits follow from Martins’s published upper bounds, which enter as an explicit hypothesis, so the entry’s Lean status is partial. They use only the standard axioms.
+
+## 18 December 2026 — Lean proof of the negative answer to Ge and Lê
+
+New Lean modules prove the [polynomial theorem](results/ge-le-essential-components/FORMALIZATION.md) over every finite field in Ge and Lê’s truncated form, and hence that the products of powers of $`t`$ and $`t+1`$ do not form an essential component of $`\mathbb F_2[t]`$. The integer and vector-space constructions remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
+## 18 December 2026 — Lean proof of the negative answer to Draganić and Girão’s linear chord question
+
+New Lean modules prove the [full theorem](results/linear-chord-fraction/FORMALIZATION.md): for every minimum degree, girth bound and $`\varepsilon\gt0`$ there are arbitrarily large bipartite graphs in which every cycle of length $`\ell`$ has fewer than $`\varepsilon\ell`$ chords. The entry’s Lean status becomes complete. They use only the standard axioms.
+
+## 18 December 2026 — Lean proof of the Skolem pivot obstruction and the linear Rosa bound
+
+New Lean modules prove the [negative answer to Question 2](results/rosa-skolem-pivots/FORMALIZATION.md), the deterministic core of Question 1, the necessity of both coverage tests and the linear bound for Rosa’s conjecture at a hub. The last uses the published existence half of Simpson’s theorem as an explicit hypothesis. The exponential decay and the counting formula remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
+## 18 December 2026 — Lean proof of the lower half of Botsford’s interval-difference count
+
+A new Lean module proves the [lower half](results/botsford-cycle-spectra/FORMALIZATION.md) $`2^{m/2}=O(d(m))`$, the reduction to fixed endpoints and the parity-case count. The upper half is derived from the stability estimate and the interval-case count, which remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of typical orders in many abelian groups
+
+A new Lean module proves the [upper bound](results/grekos-group-orders/FORMALIZATION.md) $`S_G(h)\le 2h-1`$ in every infinite abelian group and the equality $`S_G(h)=2h-1`$ under the hypotheses of the symmetric construction, including all torsion-free and divisible groups and groups of exponent two. The remaining groups and the semigroup bounds stay written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the limit in Klotz’s linear-equation question
+
+A new Lean module proves, for every homogeneous linear equation, that the [optimal harmonic proportion](results/klotz-linear-equation/FORMALIZATION.md) $`L(N)/\log N`$ converges and bounds both density suprema. It proves the full equality for three special classes of equations. The main mixed-sign case remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the upper bound in Plagne’s typical order problem
+
+New Lean modules prove the [upper bound](results/grekos-order-growth/FORMALIZATION.md) $`S(h)\le 2h-1`$ for every $`h\ge2`$ and the cyclic group lemma behind the lower construction. The rest of the lower construction remains written, so the entry’s Lean status is partial. They use only the standard axioms.
+
+## 18 December 2026 — Lean proof of rank obstructions for the Erdős box problem
+
+A new Lean module proves the [four-part rank obstruction](results/erdos-1158-affine-boxes/FORMALIZATION.md) for $`d\ge8`$ over every finite field and for $`d\ge6`$ over fields of odd order, and the odd-characteristic three-part theorem. Even fields with $`d\in\{6,7\}`$ and the even-characteristic classification remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the square-factor bound for induced cycles
+
+A new Lean module proves the [square-factor case](results/induced-cycles-short-factors/FORMALIZATION.md) of the induced-cycles theorem for every finite simple cubic graph, together with equality and connectivity for the joined examples on $`12t`$ vertices. The mixed theorem with triangles remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the quantum Schrijver counterexample and lower bounds
+
+A new Lean module proves the [order-two counterexample](results/quantum-schrijver/FORMALIZATION.md) to the proposed upper estimate unconditionally. It proves both lower inequalities in every order with the published Anari–Oveis Gharan pairing theorem as an explicit hypothesis, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the misère domination game on paths and cycles
+
+New Lean modules prove the [winner classification](results/misere-domination-game/FORMALIZATION.md) of the misère domination game on every path and every cycle, with the game defined directly on Mathlib’s path and cycle graphs. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.
+
+## 18 December 2026 — Lean proof of the Davies–Kang occupancy theorem
+
+New Lean modules prove the [Davies–Kang occupancy theorem](results/davies-kang-occupancy/FORMALIZATION.md) for every finite simple graph and every positive activity, with the equality case for disjoint unions of cliques and the weighted form. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.
+
+## 18 December 2026 — Lean proof of the upper bound for Grekos’s typical order
+
+A new Lean module proves the [upper bound](results/grekos-typical-order/FORMALIZATION.md) $`S(3)\le 5`$: at most two single deletions destroy order five in any basis of order at most three. The lower construction remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the triangle-free independence ratio bound
+
+A new Lean module proves the [linear bound](results/triangle-free-independence-ratio/FORMALIZATION.md) $`289m\lt n+208a`$ for triangle-free graphs and its four-thirds corollary at independence density at least $`4/35`$. The published Radziszowski–Kreher edge bound is an explicit hypothesis; every other step is proved. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the Caccetta–Häggkvist deficient-vertex theorem
+
+A new Lean module proves the [Caccetta–Häggkvist partial theorem](results/caccetta-haggkvist/FORMALIZATION.md) and its extension to positive minimum outdegree. As in the written proof, Seymour’s second-neighbourhood theorem enters as an explicit hypothesis; its weighted consequence is derived in Lean. It uses only the standard axioms.
+
+## 18 December 2026 — Lean proof of the square-root case of Erdős 263
+
+A new Lean module proves the [smooth square-root example](results/erdos-263-dyadic/FORMALIZATION.md) of the Erdős–Graham dyadic irrationality entry for every real $`c\gt 0`$. It uses only the standard axioms and replaces Ridout’s theorem by a self-contained Liouville bound. The generalizations remain written.
+
+## 18 December 2026 — Lean proof of the plateaued Fourier rank and bent family bounds
+
+New Lean modules prove every theorem of the [plateaued Fourier rank entry](results/plateaued-fourier-rank/FORMALIZATION.md): the sharp inequality between affine rank and the largest scaled Fourier coefficient, the plateaued rank bounds and the maximum dimension $`2^{m+1}-1`$ of affine spaces of bent functions, each with a construction attaining it. They use only the standard axioms. The ranked results are unchanged.
+
+## 18 December 2026 — Lean proof of the last binary extension theorem
+
+A new Lean module proves the [last binary extension theorem](results/ryser-brualdi-stein/FORMALIZATION.md) of the Ryser–Brualdi–Stein entry: the exact count of near-transversals over a connected 2-plex, four disjoint ones and the cyclic example of prime order. It uses only the standard axioms. The transfer and tower theorems remain written.
+
+## 18 December 2026 — Lean proof of Letac’s dice theorem with two representations
+
+A new Lean module proves the [partial theorem on Letac’s dice conjecture](results/letac-unfair-dice/FORMALIZATION.md) for arbitrary finite integer supports and real probabilities. It uses only the standard axioms. The written proof and its review status are unchanged.
+
+## 18 December 2026 — Lean proof of the APN linear-structure theorems
+
+New Lean modules prove all three theorems of the [Carlet linear-structure entry](results/carlet-apn-linear-structures/FORMALIZATION.md) for every dimension: the answer to Carlet’s question, the lower bound on changed entries with its cube-map equality case, and the bent-mask bounds. They use only the standard axioms. The ranked results are unchanged.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
