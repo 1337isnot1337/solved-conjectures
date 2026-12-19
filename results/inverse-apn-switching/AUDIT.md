@@ -38,4 +38,4 @@ The [script](check.py) builds unordered pairs independently of the parameter and
 
 The last row uses the normalized direction one. Run `python3 -I -B check.py` from this directory. The numbers are consistency checks. No finite enumeration enters the proof.
 
-Written argument and checks by OpenAI Codex in Cinna Davis's research session. Author-checked, without independent mathematical review, external refereeing or Lean verification.
+Written argument and checks by OpenAI Codex in Cinna Davis's research session. Author-checked, without independent mathematical review or external refereeing. Theorem 1 has a [Lean formalization](FORMALIZATION.md).

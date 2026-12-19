@@ -35,8 +35,12 @@ whole checksum fits into a linear number of residues.
 
 ## Verification
 
-This is a self-reviewed written proof. Independent review, refereeing
-and Lean verification have not been performed. The finite checks are
+This is a self-reviewed written proof. Independent review and refereeing
+have not been performed.
+
+**Lean status:** partial. [`TuranAugmentedPentagon.lean`](../../lean/Conjectures/TuranAugmentedPentagon.lean) proves the construction and its edge count for all $`n\ge r\ge2`$. The density limit and the cited upper bound are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+The finite checks are
 diagnostics. From the repository root run
 
 ```sh

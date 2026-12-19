@@ -2,7 +2,7 @@
 
 [Research thread #1472](https://github.com/1337isnot1337/solved-conjectures/issues/1472) · [Sources and scope](sources.md) · [Author checks](REVIEW.md) · [Finite examples](verify.py)
 
-**Lean status.** Written proofs, no Lean formalization. The finite checks are by the author. There has been no independent review.
+**Lean status:** partial. [`Erdos1158AffineBoxes.lean`](../../lean/Conjectures/Erdos1158AffineBoxes.lean) proves the four-part rank obstruction for $`d\ge8`$ over every finite field and for $`d\ge6`$ over fields of odd order, the odd-characteristic case of the three-part theorem and the rectangle test. Even $`q`$ with $`d\in\{6,7\}`$, the even-characteristic structure and classification and the finite-difference line theorem remain written. See the [formalization scope](FORMALIZATION.md). The finite checks are by the author. There has been no independent mathematical review.
 
 What prevents a sharp three-dimensional construction from giving the conjectured exponent in four dimensions? The finite-difference lines extend to every odd extension degree. A rank obstruction appears when two arrays are paired.
 

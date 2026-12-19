@@ -34,4 +34,6 @@ to the proposed lower bound, where $N[i]$ is the closed neighborhood. This formu
 
 The key quantity is the probability that no member of a closed neighborhood is selected. First, at a hypothetical minimum of the ratio of the mean to the proposed bound, these vacancy probabilities alternate between strict local maxima and strict local minima. Thus the graph must be bipartite. Second, on such a bipartite graph, a conditional entropy inequality gives a comparison of the sums of squared probabilities against the squared benchmarks. Finally a variance estimate contradicts minimality under common scaling.
 
-This is an author-checked argument without independent review or Lean verification.
+This is an author-checked argument without independent mathematical review.
+
+**Lean status:** full. [`DaviesKangOccupancy.lean`](../../lean/Conjectures/DaviesKangOccupancy.lean) proves the inequality, its equality characterization and the weighted form for every finite simple graph, using only the standard axioms. See the [formalization scope](FORMALIZATION.md).

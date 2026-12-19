@@ -29,4 +29,4 @@ Run `python3 -I -B -O check_selection.py` here. The [program](check_selection.py
 
 The run passed on 1,357 inputs, 27,140 greedy levels and 81,420 intervals. On 26,655 intervals some translation lost a point. In 392 cases there was an actual loss, at least two blocks and a strictly positive lower bound after charging all the greedy deficits. The checks cover projection, the greedy deficit, exits, reuse and padding. They do not establish the asymptotic theorem, which follows from the written proof.
 
-All checks are by the authoring session. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without independent review. There is no claim of independent review, external refereeing or Lean verification.
+All checks are by the authoring session. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without independent review. There is no claim of independent review or external refereeing. The [Lean formalization](FORMALIZATION.md) is complete.

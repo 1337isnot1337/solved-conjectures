@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. The headline theorem and its extension are [formalized in Lean](FORMALIZATION.md) with Seymour’s second-neighbourhood theorem as an explicit hypothesis; the supplements remain written.
 
 Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic. This is a structural partial result over all r; the full conjecture remains open.
 

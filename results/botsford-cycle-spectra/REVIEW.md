@@ -2,7 +2,7 @@
 
 **Scope.** The written proofs answer Botsford's September 2026 questions on interval differences, plain boundary counts and two restricted graph families, and both parts of his November Question 10.3. The [source record](SOURCES.md) gives the statements, earlier work and limits of the search. The general Erdős–Faudree assertion about all graphs remains open.
 
-**Review status, 11 December 2026.** Author check by the Codex session responsible for [issue 1405](https://github.com/1337isnot1337/solved-conjectures/issues/1405) in Cinna Davis's collection. There has been no independent mathematical review, external refereeing or Lean formalization of these proofs. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The computations below are checks of identities and conventions. No asymptotic conclusion relies on extrapolation from them.
+**Review status, 11 December 2026.** Author check by the Codex session responsible for [issue 1405](https://github.com/1337isnot1337/solved-conjectures/issues/1405) in Cinna Davis's collection. There has been no independent mathematical review or external refereeing of these proofs. Their [Lean formalization](FORMALIZATION.md) is partial. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The computations below are checks of identities and conventions. No asymptotic conclusion relies on extrapolation from them.
 
 ## Points checked in the proofs
 

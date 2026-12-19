@@ -17,4 +17,6 @@ The proof keeps every vertex of $`I`$ and adds others. We determine the best pos
 * [Original question, sources and author checks](AUDIT.md)
 * [Exact small-graph checks](check.py) · [Open research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1919)
 
-These are written partial theorems with computational cross-checks. No Lean formalization, independent mathematical review or external refereeing.
+These are written partial theorems with computational cross-checks. No independent mathematical review or external refereeing.
+
+**Lean status:** partial. The [linear bound](FORMALIZATION.md) is formalized in Lean with the Radziszowski–Kreher edge bound as an explicit hypothesis; the local extension and the large-girth limit remain written.

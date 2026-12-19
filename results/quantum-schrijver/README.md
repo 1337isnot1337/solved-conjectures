@@ -34,4 +34,8 @@ with the continuous convention at zero. The [questions on page 19](https://airr.
 * **Lower bound.** $`\exp M(A)\le D(A)`$. The proof shows more. Maximize $`M`$ after a common congruence of determinant one. The optimum is exactly the minimum over such congruences of the sum of the separate maxima obtained by dropping $`\sum_i Q_i=I`$. This value still lower bounds $`\log D`$, with a dimension-only bound on the gap.
 * **Upper bound.** Problem 8.3 asks whether $`D(A)\le2^{n/2}\exp M(A)`$. Take two matrices with eigenvalues $`1,1/256`$ and top eigenspaces at angle $`\pi/6`$. The proposed upper bound is $`1/8`$, yet $`D(A)=67073/262144`$. The ratio is unbounded in every fixed dimension at least two. The example addresses the positive definite inputs of the question. It does not settle a restriction to balanced tuples.
 
-This is a written proof with an author audit. There has been no independent review or Lean formalization. Run `python3 -I -B check_bounds.py`, `python3 -I -B check_sharp_three.py` and `python3 -I -B check_cycle.py` in this directory to reproduce the finite checks. They are supplementary to the proof.
+This is a written proof with an author audit. There has been no independent review.
+
+**Lean status:** partial. [`QuantumSchrijver.lean`](../../lean/Conjectures/QuantumSchrijver.lean) proves the order-two counterexample with no extra hypothesis, and both lower inequalities in every order assuming the published Anari–Oveis Gharan pairing theorem as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).
+
+Run `python3 -I -B check_bounds.py`, `python3 -I -B check_sharp_three.py` and `python3 -I -B check_cycle.py` in this directory to reproduce the finite checks. They are supplementary to the proof.

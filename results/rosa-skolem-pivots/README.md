@@ -1,8 +1,8 @@
 # Skolem pivots and Rosa's triangular cacti
 
 **Written answers to three questions, with a partial theorem on
-Rosa's conjecture.** Self-checked, without independent review or
-Lean verification. [Source and proof audit](audit.md) ·
+Rosa's conjecture.** Self-checked, without independent review. [Lean
+formalization](FORMALIZATION.md) is partial. [Source and proof audit](audit.md) ·
 [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1558)
 
 A triangular cactus is built by attaching triangles one vertex at

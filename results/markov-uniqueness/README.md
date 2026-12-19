@@ -2,7 +2,7 @@
 
 [Proof](power-bounds.md) · [Sources and checks](power-audit.md) · [Tracking issue #400](https://github.com/1337isnot1337/solved-conjectures/issues/400)
 
-**Lean status:** none.
+**Lean status:** full. [`MarkovUniquenessPowerBounds.lean`](../../lean/Conjectures/MarkovUniquenessPowerBounds.lean) proves both power bounds and the stated uniqueness consequences, with the written constants and only the standard axioms. See the [formalization scope](FORMALIZATION.md).
 
 **Partial result.** Frobenius asked whether a largest entry $`M`$
 determines the other two entries of a positive integer Markoff triple

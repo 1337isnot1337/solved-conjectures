@@ -25,7 +25,7 @@ The two group constructions are by OpenAI Codex for Cinna Davis, developed in [i
 3. **Sizes.** The one-variable argument handles noninjective multiplication maps. The iteration needs no regularity of the cardinal. Marks are bounded in number by the square of the set size. A fixed deletion meets at most one disjoint representation per removed element of a fixed target.
 4. **Upper bound.** I checked the linked array argument at its pinned revision. For a group, avoiding the finite set of sums of variable elements ensures at most $`h-2`$ of the variable marks in a chosen representation of length $`h-1`$. The reflections place the array outside that finite set. Fixing inputs and adjoining the finite set of shifts gives the grid. Counting incidences at grid points works with coincidences of group values. The line free of its mark repairs every sufficiently generic sum, excluding a finite translate of the original holes and the single all-mark case. Only the finite-exception conclusion is used.
 
-This is a self-reviewed written proof without external refereeing, independent review or Lean verification.
+This is a self-reviewed written proof without external refereeing or independent review. Its [Lean formalization](FORMALIZATION.md) is partial.
 
 ## Finite checks
 

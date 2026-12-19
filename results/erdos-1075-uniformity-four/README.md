@@ -22,6 +22,8 @@ The construction on $`2n+5`$ vertices gives explicit two-sided bounds.
 
 For completeness, the lower side of the threshold is classical. Any positive density forces a complete 4-partite 4-graph with any prescribed fixed class size. Indeed, for a positive-density $`r`$-graph, a positive fraction of the $`(r-1)`$-sets have linearly many extensions. Counting fixed-size subsets of these extensions gives one common class whose link has positive density. Induct on $`r`$, starting with singletons. The balanced complete 4-partite examples have density at least $`3/32`$ and averaging gives a subset of any requested smaller size at least as dense. Thus every smaller threshold is a jump.
 
-The proof is by hand. Two optional Python scripts check examples, arithmetic and a second derivation of the last inequality. There is no Lean verification, independent mathematical review or external refereeing.
+The proof is by hand. Two optional Python scripts check examples, arithmetic and a second derivation of the last inequality. There is no independent mathematical review or external refereeing.
+
+**Lean status:** complete. [`Erdos1075UniformityFour.lean`](../../lean/Conjectures/Erdos1075UniformityFour.lean) proves the construction and that $`3/32`$ is a non-jump for 4-graphs, using only the standard axioms. See the [formalization scope](FORMALIZATION.md).
 
 If you use the construction, please cite [Cinna Davis](https://itsdavis.com/) and [the four-uniform proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1075-uniformity-four/PROOF.md), with credit to Gu for the earlier cyclic method. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

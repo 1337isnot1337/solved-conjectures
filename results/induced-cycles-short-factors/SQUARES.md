@@ -75,4 +75,4 @@ The run on 12 December 2026 counted 1, 8, 101 and 1,712 connected patterns for o
 
 The checker includes an obstruction to one proposed stronger approach. On the 10-cycle with matching $`\{49,57,02,68,31\}`$ (labels 0 through 9), no two induced unions of cycles together cover the vertices. Enumerating all vertex subsets gives optimum six for one union. This graph satisfies the conjecture.
 
-This is a written partial proof. The unrestricted case remains open. No Lean verification is claimed.
+This is a written partial proof. The unrestricted case remains open. The square-factor bound and the tight family are Lean-verified; see the [formalization scope](FORMALIZATION.md).

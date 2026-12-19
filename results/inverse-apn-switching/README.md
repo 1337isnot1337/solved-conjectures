@@ -14,6 +14,8 @@ Switching changes one Boolean component of an almost perfect nonlinear (APN) map
 
 The switch space has dimension $`2n`$. The proof groups quadruples into pairs and extracts a sequence of power sums by isolating one coefficient at a time.
 
-**Verification.** Written proof with an author audit. There is no Lean formalization or independent review. The finite check computes the actual switching spaces in small fields. The [general degree and one-point questions](https://github.com/1337isnot1337/solved-conjectures/issues/1613) remain open.
+**Lean status:** partial. [`InverseAPNSwitching.lean`](../../lean/Conjectures/InverseAPNSwitching.lean) proves the classification of narrow switches of inversion (Theorem 1), the dimension $`2n`$ and EA equivalence, for every odd $`n\ge3`$. The graph-symmetry invariant is not formalized. See the [formalization scope](FORMALIZATION.md).
+
+**Verification.** Written proof with an author audit. There is no independent review. The finite check computes the actual switching spaces in small fields. The [general degree and one-point questions](https://github.com/1337isnot1337/solved-conjectures/issues/1613) remain open.
 
 Run `python3 -I -B check.py` in this directory with Python 3.12 or later. It needs only the standard library.
