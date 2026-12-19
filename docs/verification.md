@@ -3730,15 +3730,20 @@ a proof of the exhaustive five-speed classification.
 
 ## Selecting accepted-package checks
 
-The full Lean workflow derives the transitive source closure of both
-accepted roots and `ProofAudit`. Any change to that closure, the pinned
-configuration, or the verification scripts runs the complete build, axiom
-audit, and unchanged independent kernel checker. Missing roots, missing
-imports, unknown change information, manual runs and the nightly run of
-`main` also select the full gate. Only candidate-only or documentation-only
-changes can skip it. A newer push or pull-request commit cancels a superseded
-run on the same branch, so the nightly run is the complete check of `main`
-that always finishes.
+For a pull request that only adds accepted Conjectures modules and
+appends their imports, required declarations and replay entries, CI checks
+the complete registration graph first. It builds the new modules and their
+local dependencies from source, audits every declaration in that closure,
+checks the new required names and runs the stock kernel checker. This
+does not certify the combined package. After merge the push runs the full
+build, axiom audit and kernel replay on the combined roots.
+
+Edits to existing accepted proofs, pinned configuration changes, unrecognized
+proof edits, missing diffs, manual runs and nightly runs use the full gate.
+Changes confined to the scoped workflow controls get a smoke test using
+Liang’s slice-period proof. A malformed registration fails before the build.
+A newer push or pull-request commit cancels a superseded run on the same
+branch. The nightly run checks all of `main`.
 
 A skipped job is not a new proof receipt. Modules outside the accepted
 closure have no hosted check; their focused verifiers in `scripts/` run
