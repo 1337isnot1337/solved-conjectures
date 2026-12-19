@@ -15144,7 +15144,8 @@ run_cmd do
     `MarkovUniquenessPowerBounds.collision_factors_exceed,
     `MarkovUniquenessPowerBounds.uniqueness_of_no_split,
     `MarkovUniquenessPowerBounds.uniqueness_of_companion_test,
-    `MarkovUniquenessPowerBounds.uniqueness_of_large_prime_power]
+    `MarkovUniquenessPowerBounds.uniqueness_of_large_prime_power,
+    `JohnsonNearlySidonBlocks.nearly_sidon_long_blocks]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the slowly growing block construction for nearly Sidon sumsets
+
+New Lean modules prove the [construction](results/johnson-nearly-sidon-blocks/FORMALIZATION.md) answering Johnson’s question: for any $`f\to\infty`$, sets of $`n`$ integers have nearly Sidon signed sumsets with at most $`f(n)`$ blocks, simultaneously for all sign patterns of a fixed order. The divergence theorem remains written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the Markov power bounds
 
 A new Lean module proves the [power bounds](results/markov-uniqueness/FORMALIZATION.md) for a repeated Markov maximum: its odd part splits into coprime factors above $`M^{12/41}`$, and every odd prime power dividing $`3M\pm2`$ leaves a large cofactor. The entry’s Lean status becomes complete; unrestricted uniqueness remains open. The module uses only the standard axioms.

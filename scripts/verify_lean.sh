@@ -4285,6 +4285,17 @@ modules=(
   Conjectures.CosimpleZonotopeContainment
   Conjectures.JeffriesHypertournaments
   Conjectures.MarkovUniquenessPowerBounds
+  Conjectures.JohnsonNearlySidonBlocks.Arith
+  Conjectures.JohnsonNearlySidonBlocks.Basic
+  Conjectures.JohnsonNearlySidonBlocks.Cover
+  Conjectures.JohnsonNearlySidonBlocks.Special
+  Conjectures.JohnsonNearlySidonBlocks.Identity
+  Conjectures.JohnsonNearlySidonBlocks.Params
+  Conjectures.JohnsonNearlySidonBlocks.Count
+  Conjectures.JohnsonNearlySidonBlocks.Size
+  Conjectures.JohnsonNearlySidonBlocks.Construct
+  Conjectures.JohnsonNearlySidonBlocks.Main
+  Conjectures.JohnsonNearlySidonBlocks
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

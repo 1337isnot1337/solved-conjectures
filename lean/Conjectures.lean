@@ -2422,3 +2422,4 @@ import Conjectures.FranklFurediZeroTwo
 import Conjectures.CosimpleZonotopeContainment
 import Conjectures.JeffriesHypertournaments
 import Conjectures.MarkovUniquenessPowerBounds
+import Conjectures.JohnsonNearlySidonBlocks
