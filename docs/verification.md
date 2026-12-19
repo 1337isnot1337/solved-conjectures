@@ -1030,7 +1030,7 @@ Run `python3 -B results/fourier-sparsity-dimension/check.py` with assertions ena
 
 ## Sharp Fourier rank for plateaued spectra and the dimension of bent families
 
-Run `python3 -B results/plateaued-fourier-rank/check.py` with assertions enabled. The script checks the sharp inequality on all Boolean signs through dimension four up to global sign, the period graph, recursive supports, signed convolution and all members of the constructed bent families through six variables. The [general proof](../results/plateaued-fourier-rank/PROOF.md) needs no computation. See [sources and scope](../results/plateaued-fourier-rank/REVIEW.md).
+The Lean module [`PlateauedFourierRank.lean`](../lean/Conjectures/PlateauedFourierRank.lean) proves the sharp inequality, the plateaued and bent bounds and both sharpness constructions, and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/plateaued-fourier-rank/FORMALIZATION.md). For an independent finite cross-check, run `python3 -B results/plateaued-fourier-rank/check.py` with assertions enabled. The script checks the sharp inequality on all Boolean signs through dimension four up to global sign, the period graph, recursive supports, signed convolution and all members of the constructed bent families through six variables. The [general proof](../results/plateaued-fourier-rank/PROOF.md) needs no computation. See [sources and scope](../results/plateaued-fourier-rank/REVIEW.md).
 
 ## Eriksson’s high-dimensional sparse-ruler conjecture
 

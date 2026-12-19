@@ -4191,6 +4191,19 @@ modules=(
   Conjectures.LetacUnfairDice.CaseBSecond
   Conjectures.LetacUnfairDice
   Conjectures.RyserBrualdiSteinPartial
+  Conjectures.PlateauedFourierRank.Basic
+  Conjectures.PlateauedFourierRank.Graph
+  Conjectures.PlateauedFourierRank.Fibres
+  Conjectures.PlateauedFourierRank.Coset
+  Conjectures.PlateauedFourierRank.Tensor
+  Conjectures.PlateauedFourierRank.Assembly
+  Conjectures.PlateauedFourierRank.Selector
+  Conjectures.PlateauedFourierRank.HalfDenominator
+  Conjectures.PlateauedFourierRank.Main
+  Conjectures.PlateauedFourierRank.Concrete
+  Conjectures.PlateauedFourierRank.Plateaued
+  Conjectures.PlateauedFourierRank.Bent
+  Conjectures.PlateauedFourierRank
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

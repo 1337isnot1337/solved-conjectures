@@ -14996,7 +14996,15 @@ run_cmd do
     `RyserBrualdiSteinPartial.card_blockNearTransversals_all,
     `RyserBrualdiSteinPartial.le_card_nearTransversals,
     `RyserBrualdiSteinPartial.twoDiagonals_connected_twoPlex,
-    `RyserBrualdiSteinPartial.binaryExtension_cyclic_prime]
+    `RyserBrualdiSteinPartial.binaryExtension_cyclic_prime,
+    `PlateauedFourierRank.mainStmt,
+    `PlateauedFourierRank.affine_rank_add_le,
+    `PlateauedFourierRank.linear_rank_le,
+    `PlateauedFourierRank.plateaued_affine_rank_le,
+    `PlateauedFourierRank.plateaued_linear_rank_le,
+    `PlateauedFourierRank.plateaued_sharp,
+    `PlateauedFourierRank.bent_affine_dim_le,
+    `PlateauedFourierRank.bent_affine_dim_sharp]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

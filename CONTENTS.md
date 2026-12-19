@@ -568,7 +568,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | For plateaued spectra of size $`4^m`$ the maximum affine rank is $`2^{m+1}-2`$. On $`2m`$ bits the maximum dimension of an affine space of bent functions is $`2^{m+1}-1`$. | ⬜ Not formalized | [Proof](results/plateaued-fourier-rank/PROOF.md) · [Review](results/plateaued-fourier-rank/REVIEW.md) · [Checks](results/plateaued-fourier-rank/check.py) |
+| [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | For plateaued spectra of size $`4^m`$ the maximum affine rank is $`2^{m+1}-2`$. On $`2m`$ bits the maximum dimension of an affine space of bent functions is $`2^{m+1}-1`$. | Complete | [Proof](results/plateaued-fourier-rank/PROOF.md) · [Review](results/plateaued-fourier-rank/REVIEW.md) · [Checks](results/plateaued-fourier-rank/check.py) · [Lean](lean/Conjectures/PlateauedFourierRank.lean) |
 
 ## High-dimensional difference bases
 

@@ -2392,3 +2392,4 @@ import Conjectures.CarletAPNLinearStructures
 import Conjectures.CarletAPNLinearStructuresBounds
 import Conjectures.LetacUnfairDice
 import Conjectures.RyserBrualdiSteinPartial
+import Conjectures.PlateauedFourierRank

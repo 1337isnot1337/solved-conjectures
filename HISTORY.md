@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the plateaued Fourier rank and bent family bounds
+
+New Lean modules prove every theorem of the [plateaued Fourier rank entry](results/plateaued-fourier-rank/FORMALIZATION.md): the sharp inequality between affine rank and the largest scaled Fourier coefficient, the plateaued rank bounds and the maximum dimension $`2^{m+1}-1`$ of affine spaces of bent functions, each with a construction attaining it. They use only the standard axioms. The ranked results are unchanged.
+
 ## 18 December 2026 — Lean proof of the last binary extension theorem
 
 A new Lean module proves the [last binary extension theorem](results/ryser-brualdi-stein/FORMALIZATION.md) of the Ryser–Brualdi–Stein entry: the exact count of near-transversals over a connected 2-plex, four disjoint ones and the cyclic example of prime order. It uses only the standard axioms. The transfer and tower theorems remain written.
