@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the 36-dimensional cosimple zonotope counterexample
+
+A new Lean module proves the [explicit counterexample](results/cosimple-zonotope-containment/FORMALIZATION.md): the 36-dimensional cosimple lattice zonotope with 38 generators contains no strong lonely runner zonotope of the same dimension, even up to translation. The families for larger generator excess remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
