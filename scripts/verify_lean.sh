@@ -4178,6 +4178,15 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.LetacUnfairDice.Basic
+  Conjectures.LetacUnfairDice.Partners
+  Conjectures.LetacUnfairDice.Rect
+  Conjectures.LetacUnfairDice.Common
+  Conjectures.LetacUnfairDice.Mahler
+  Conjectures.LetacUnfairDice.CaseA
+  Conjectures.LetacUnfairDice.CaseB
+  Conjectures.LetacUnfairDice.CaseBExact
+  Conjectures.LetacUnfairDice.CaseBSecond
   Conjectures.LetacUnfairDice
 )
 # Build proof modules one at a time so independent certificate reductions do
