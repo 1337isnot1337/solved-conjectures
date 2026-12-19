@@ -39,8 +39,9 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertTrue(always_full(".github/workflows/lean-prebuild.yml"))
 
     def test_planner_and_final_check_fail_closed(self):
-        condition = "if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}"
-        self.assertIn(condition, self.jobs["prebuild-0"])
+        condition = "if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false' || needs.plan.outputs.mode == 'smoke') }}"
+        self.assertIn("success() && needs.plan.outputs.run != 'false'", self.jobs["prebuild-0"])
+        self.assertIn('test "$PLAN_RESULT" = success', self.jobs["lean"])
         final = self.jobs["lean"]
         self.assertIn(condition, final)
         self.assertIn("needs: [plan, prebuild-3]", final)
