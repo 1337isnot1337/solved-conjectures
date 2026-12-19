@@ -15145,7 +15145,12 @@ run_cmd do
     `MarkovUniquenessPowerBounds.uniqueness_of_no_split,
     `MarkovUniquenessPowerBounds.uniqueness_of_companion_test,
     `MarkovUniquenessPowerBounds.uniqueness_of_large_prime_power,
-    `JohnsonNearlySidonBlocks.nearly_sidon_long_blocks]
+    `JohnsonNearlySidonBlocks.nearly_sidon_long_blocks,
+    `Erdos676SquareDensity.erdos676_density_criterion,
+    `Erdos676SquareDensity.erdos676_almost_all_k_hits,
+    `Erdos676SquareDensity.erdos676_density_one_k_hits,
+    `Erdos676SquareDensity.erdos676_printed_criterion_all_widths,
+    `Erdos676SquareDensity.erdos676_reciprocal_criterion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

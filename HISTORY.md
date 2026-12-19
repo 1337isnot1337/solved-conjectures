@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the square-modulus density criterion
+
+A new Lean module proves [Theorem 1](results/erdos-676-square-density/FORMALIZATION.md): the exceptions to $`n=am^2+b`$ with $`0\le b\lt w_m`$ have a natural density, positive exactly when all widths are proper and $`\sum w_m/m^2`$ converges. The concentration estimate remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the slowly growing block construction for nearly Sidon sumsets
 
 New Lean modules prove the [construction](results/johnson-nearly-sidon-blocks/FORMALIZATION.md) answering Johnson’s question: for any $`f\to\infty`$, sets of $`n`$ integers have nearly Sidon signed sumsets with at most $`f(n)`$ blocks, simultaneously for all sign patterns of a fixed order. The divergence theorem remains written, so the entry’s Lean status is partial. They use only the standard axioms.
