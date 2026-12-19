@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the EFX completion theorems for additive goods
+
+A new Lean module proves the [completion theorems](results/efx-additive-goods/FORMALIZATION.md) of the EFX entry in normalized line form: without a crossing obstruction, every partial EFX allocation extends to a complete EFX allocation that weakly improves every agent. The ordered-preference theorem and the main layered results are proved too. The reduction from rank two to the line form is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
