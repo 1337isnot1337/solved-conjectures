@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the misère domination game on paths and cycles
+
+New Lean modules prove the [winner classification](results/misere-domination-game/FORMALIZATION.md) of the misère domination game on every path and every cycle, with the game defined directly on Mathlib’s path and cycle graphs. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.
+
 ## 18 December 2026 — Lean proof of the Davies–Kang occupancy theorem
 
 New Lean modules prove the [Davies–Kang occupancy theorem](results/davies-kang-occupancy/FORMALIZATION.md) for every finite simple graph and every positive activity, with the equality case for disjoint unions of cliques and the weighted form. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.

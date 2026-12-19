@@ -15021,7 +15021,13 @@ run_cmd do
     `GrekosTypicalOrder.typicalOrder_eq_five_of_lowerBoundBasis,
     `GrekosTypicalOrder.S_three_eq_five_of_lowerBoundBasis,
     `DaviesKangOccupancy.davies_kang_occupancy,
-    `DaviesKangOccupancy.davies_kang_weighted]
+    `DaviesKangOccupancy.davies_kang_weighted,
+    `MisereDominationGame.misere_domination_paths_and_cycles,
+    `MisereDominationGame.path_secondPlayerWins_iff,
+    `MisereDominationGame.cycle_firstPlayerWins_iff',
+    `MisereDominationGame.path_state,
+    `MisereDominationGame.HA,
+    `MisereDominationGame.HB]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
