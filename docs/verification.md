@@ -955,7 +955,7 @@ Run `python3 results/plagne-exact-order/verify.py` with the Python standard libr
 
 ## Draganić and Girão’s linear chord question
 
-Run `python3 -I -B results/linear-chord-fraction/checks.py` from the repository root. It enumerates matchings between two paths and path covers in a graph with shared attachment sites. The [audit](../results/linear-chord-fraction/REVIEW.md) gives the counts and scope. The [existence proof](../results/linear-chord-fraction/PROOF.md) is independent of these computations.
+The Lean modules [`LinearChordFraction`](../lean/Conjectures/LinearChordFraction.lean) prove the full theorem and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/linear-chord-fraction/FORMALIZATION.md). Run `python3 -I -B results/linear-chord-fraction/checks.py` from the repository root. It enumerates matchings between two paths and path covers in a graph with shared attachment sites. The [audit](../results/linear-chord-fraction/REVIEW.md) gives the counts and scope. The [existence proof](../results/linear-chord-fraction/PROOF.md) is independent of these computations.
 
 ## Biggs and Ito’s even-girth question and fixed-radius Moore bounds
 

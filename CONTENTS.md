@@ -538,7 +538,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | ⬜ Not formalized | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) |
+| [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | Arbitrarily high minimum degree and girth allow every cycle to have fewer chords than any prescribed positive fraction of its length, even in bipartite graphs. | Complete | [Proof](results/linear-chord-fraction/PROOF.md) · [Sources and author audit](results/linear-chord-fraction/REVIEW.md) · [Finite checks](results/linear-chord-fraction/checks.py) · [Lean scope](results/linear-chord-fraction/FORMALIZATION.md) |
 
 ## Random induced subgraphs
 

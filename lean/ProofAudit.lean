@@ -15088,7 +15088,11 @@ run_cmd do
     `RosaSkolemPivots.disjoint_heavy_card_le,
     `RosaSkolemPivots.path_criterion_necessary,
     `RosaSkolemPivots.private_corner_necessary,
-    `RosaSkolemPivots.rosa_linear_hub]
+    `RosaSkolemPivots.rosa_linear_hub,
+    `LinearChordFraction.linear_chord_fraction,
+    `LinearChordFraction.matching_lemma,
+    `LinearChordFraction.claim,
+    `LinearChordFraction.ind_all]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

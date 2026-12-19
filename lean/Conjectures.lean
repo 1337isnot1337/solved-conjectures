@@ -2407,3 +2407,4 @@ import Conjectures.KlotzLinearEquation
 import Conjectures.GrekosGroupOrders
 import Conjectures.BotsfordCycleSpectra
 import Conjectures.RosaSkolemPivots
+import Conjectures.LinearChordFraction

@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the negative answer to Draganić and Girão’s linear chord question
+
+New Lean modules prove the [full theorem](results/linear-chord-fraction/FORMALIZATION.md): for every minimum degree, girth bound and $`\varepsilon\gt0`$ there are arbitrarily large bipartite graphs in which every cycle of length $`\ell`$ has fewer than $`\varepsilon\ell`$ chords. The entry’s Lean status becomes complete. They use only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the Skolem pivot obstruction and the linear Rosa bound
 
 New Lean modules prove the [negative answer to Question 2](results/rosa-skolem-pivots/FORMALIZATION.md), the deterministic core of Question 1, the necessity of both coverage tests and the linear bound for Rosa’s conjecture at a hub. The last uses the published existence half of Simpson’s theorem as an explicit hypothesis. The exponential decay and the counting formula remain written, so the entry’s Lean status is partial. They use only the standard axioms.
