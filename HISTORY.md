@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the lower bounds for minimal covering systems
+
+New Lean modules prove the [new lower bounds](results/erdos-1188-covering-systems/FORMALIZATION.md) $`k(x)\ge(1-\log2-o(1))x`$ and $`\log F(x)\ge(1-\log2-o(1))x\log x`$ for minimal covering systems with distinct moduli, with no hypotheses. Both limits follow from Martins’s published upper bounds, which enter as an explicit hypothesis, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the negative answer to Ge and Lê
 
 New Lean modules prove the [polynomial theorem](results/ge-le-essential-components/FORMALIZATION.md) over every finite field in Ge and Lê’s truncated form, and hence that the products of powers of $`t`$ and $`t+1`$ do not form an essential component of $`\mathbb F_2[t]`$. The integer and vector-space constructions remain written, so the entry’s Lean status is partial. They use only the standard axioms.

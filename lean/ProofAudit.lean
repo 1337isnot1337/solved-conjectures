@@ -15097,7 +15097,12 @@ run_cmd do
     `GeLeEssentialComponents.not_isEssentialComponent_of_fg,
     `GeLeEssentialComponents.geLeSet_not_isEssentialComponent,
     `GeLeEssentialComponents.geLe_F2_not_isEssentialComponent,
-    `GeLeEssentialComponents.geLe_F2_positive_not_isEssentialComponent]
+    `GeLeEssentialComponents.geLe_F2_positive_not_isEssentialComponent,
+    `Erdos1188CoveringSystems.lower_bound,
+    `Erdos1188CoveringSystems.main_theorem,
+    `Erdos1188CoveringSystems.smoothPartBound,
+    `Erdos1188CoveringSystems.mertens_tail_proved,
+    `Erdos1188CoveringSystems.isMinimal_iff_deletion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
