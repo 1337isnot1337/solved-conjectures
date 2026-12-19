@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
+
+A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the pair-codegree packing bound
 
 A new Lean module proves the [pair-codegree bound](results/packing-bounded-codegree/FORMALIZATION.md) of the bounded-codegree packing entry: two $`n`$-vertex graphs with maximum degrees $`D,d`$ pack when every two vertices of the first share at most $`t`$ neighbours and $`n\ge D+30000\,t\,d^2`$. The logarithmic bound under triple codegrees remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.

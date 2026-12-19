@@ -4332,6 +4332,16 @@ modules=(
   Conjectures.KohonenExtremalSymmetry
   Conjectures.GreenRuzsaPrimeSumsets
   Conjectures.PackingBoundedCodegree
+  Conjectures.YanPengSparsePerfection.Basic
+  Conjectures.YanPengSparsePerfection.Greedy
+  Conjectures.YanPengSparsePerfection.Injection
+  Conjectures.YanPengSparsePerfection.LLL
+  Conjectures.YanPengSparsePerfection.Lagrange
+  Conjectures.YanPengSparsePerfection.Sampling
+  Conjectures.YanPengSparsePerfection.Finish
+  Conjectures.YanPengSparsePerfection.Extraction
+  Conjectures.YanPengSparsePerfection.Embedding
+  Conjectures.YanPengSparsePerfection
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

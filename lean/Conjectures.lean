@@ -2434,3 +2434,4 @@ import Conjectures.ErdosFaudreeOrdmanCliqueRatio
 import Conjectures.KohonenExtremalSymmetry
 import Conjectures.GreenRuzsaPrimeSumsets
 import Conjectures.PackingBoundedCodegree
+import Conjectures.YanPengSparsePerfection
