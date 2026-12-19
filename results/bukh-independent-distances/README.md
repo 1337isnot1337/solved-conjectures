@@ -19,4 +19,6 @@ There is even a single countable algebraically independent set with countably in
 
 ## Verification and credit
 
-These are written proofs with author checks. No independent review or Lean verification of the new arguments is claimed. See the [scope, sources and review](REVIEW.md) and [issue 1540](https://github.com/1337isnot1337/solved-conjectures/issues/1540). Run `python3 -I -O -B verify.py` from this directory for exact checks of selected identities in the sign constructions.
+**Lean status:** partial. [`BukhIndependentDistances.lean`](../../lean/Conjectures/BukhIndependentDistances.lean) formalizes the [finite proof](finite.md) and the negative answer in every dimension from three up, with no external theorem as a hypothesis. The planar argument, transfer and the exact rate are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+These are written proofs with author checks. No independent review of the new arguments is claimed. See the [scope, sources and review](REVIEW.md) and [issue 1540](https://github.com/1337isnot1337/solved-conjectures/issues/1540). Run `python3 -I -O -B verify.py` from this directory for exact checks of selected identities in the sign constructions.

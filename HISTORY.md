@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the finite disproof of Bukh’s question
+
+New Lean modules formalize the [finite proof](results/bukh-independent-distances/FORMALIZATION.md): in every dimension from three up, no bound depending only on the dimension colours all distance graphs with algebraically independent forbidden distances. The planar argument and the exact rate remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the reversal in Zhu’s coloring game
 
 New Lean modules prove the [reversal theorem](results/zhu-coloring-game/FORMALIZATION.md): for all $`6\le k\lt L`$ a connected graph has chromatic number and game chromatic number $`k`$, yet Bob wins with every palette from $`k+1`$ through $`L`$. The entry’s Lean status becomes complete. The modules use only the standard axioms.

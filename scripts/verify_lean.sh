@@ -4313,6 +4313,17 @@ modules=(
   Conjectures.ZhuColoringGame.BobCtrl
   Conjectures.ZhuColoringGame.BobMain
   Conjectures.ZhuColoringGame
+  Conjectures.BukhIndependentDistances.Fourier
+  Conjectures.BukhIndependentDistances.Scale
+  Conjectures.BukhIndependentDistances.Pairing
+  Conjectures.BukhIndependentDistances.Averages
+  Conjectures.BukhIndependentDistances.Signs
+  Conjectures.BukhIndependentDistances.Field
+  Conjectures.BukhIndependentDistances.Construct
+  Conjectures.BukhIndependentDistances.Geometry
+  Conjectures.BukhIndependentDistances.Indep
+  Conjectures.BukhIndependentDistances.Main
+  Conjectures.BukhIndependentDistances
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

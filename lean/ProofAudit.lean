@@ -15158,7 +15158,11 @@ run_cmd do
     `EdgeReconstructionMinDegree.strip_isolates,
     `ZhuColoringGame.zhu_reversal,
     `ZhuColoringGame.gr_reversal,
-    `ZhuColoringGame.bobWins_iff_not_aliceWins]
+    `ZhuColoringGame.bobWins_iff_not_aliceWins,
+    `BukhIndependentDistances.exists_finite_not_colorable,
+    `BukhIndependentDistances.bukh_question_false_finite,
+    `BukhIndependentDistances.bukh_question_false,
+    `BukhIndependentDistances.bukh_question_false_dim]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
