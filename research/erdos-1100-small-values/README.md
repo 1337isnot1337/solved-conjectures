@@ -35,7 +35,7 @@ The same direct integer replay establishes the following lower bounds.
 | 12 | 405 | `97 967 9631 299017 2200661 3646231 5225401 14278247 18314719 24367229 40831657 91422283` |
 | 13 | 597 | `233 3583 55147 3298117 35476163 64754497 99537439 328434787 442297489 620648549 1146657251 1668510637 2994370909` |
 
-For eight primes, the witness is **1,412,518,179,470,060,536,937**. For nine primes, it is **870,067,212,747,783,021,760,938,107**. The verifier checks each factor by trial division and each count by sorting every divisor and computing gcds. The eight-, nine-, and twelve-prime examples improve the earlier search counts of 60, 96, and 398 respectively. The unrestricted maxima at those sizes remain open here.
+For eight primes, the witness is **1,412,518,179,470,060,536,937**. For nine primes, it is **870,067,212,747,783,021,760,938,107**. The verifier checks each factor by trial division and each count by sorting every divisor and computing gcds. The eight-, nine-, and twelve-prime examples improve the earlier search counts of 60, 96, and 398 respectively. The eight-prime witness here gives 61. A [later proof](../erdos-1095-1100-sharper-bounds/chambers.md) gives a witness with 62 and rules out 63, so the eight-prime maximum is 62. This note gives only lower bounds for nine and twelve primes.
 
 ### Integer-weight certificates at fourteen through sixteen primes
 
