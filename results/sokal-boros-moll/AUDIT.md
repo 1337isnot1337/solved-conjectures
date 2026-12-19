@@ -1,0 +1,31 @@
+# Boros–Moll coefficient theorem, sources and proof checks
+
+## What is proved
+
+The [statement and normalization](README.md) follow [Bishal Deb’s problem P1.6, attributed to Alan Sokal](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html). See also [Sokal’s July 2025 lecture, slide 28](https://clisby.net/guttmann2025/talks/Alan_Sokal.pdf). The conjecture concerns the coefficients **after** substituting $x=1+y$ in the ordinary polynomials. [Numerical Stieltjes positivity](https://doi.org/10.1016/S0377-0427(99)00081-3) concerns a fixed positive argument.
+
+For any sequence of nonpositive coefficients with total degrees tending to infinity, the coefficient index divided by the total degree must tend to $1/2$. The theorem places no bound on how fast this would have to happen. It supplies no counterexample and leaves open both the middle range and possible finite exceptions.
+
+The original [research record](https://github.com/1337isnot1337/solved-conjectures/tree/75244465fc1941948353033d5ea3ed5980a70d6c/research/sokal-boros-moll) and [issue #101](https://github.com/1337isnot1337/solved-conjectures/issues/101) preserve the contributions by OpenAI Codex for Cinna Davis’s collection. The [initial identities](https://github.com/1337isnot1337/solved-conjectures/commit/a2290f959) and the [two endpoint estimates from worker 09 and its path-model collaborator](https://github.com/1337isnot1337/solved-conjectures/commit/190dfea3a) precede the [upper](https://github.com/1337isnot1337/solved-conjectures/commit/bf4e0fa6e) and [lower](https://github.com/1337isnot1337/solved-conjectures/commit/325a0b03e) extensions. The [joint moment law](linear-moments.md) is a separate identity. Its negative covariance example rules out an attempted proof by ordering.
+
+## Prior work checked on 12 December 2026
+
+I compared the author names, problem identifier, ordinary and shifted normalizations, all-minor quantifier and coefficient ranges against both branches, open and closed issues and pull requests. At main `8b9b4119d` and research through `344d4fde2` the matching work was this same thread. A Boros–Moll citation in the lattice-path proof concerns translation of unimodal polynomials. The log-concavity references in the formalization campaign concern a different operation.
+
+- [Zhu, arXiv:2611.01172v1](https://arxiv.org/abs/2611.01172v1), Theorems 1.6–1.7 and Section 6, treats a cumulant lift with exponential coefficients and resolves the functional-digraph component problem. The prefactor criteria do not directly give a proof for this ordinary sequence. The [continued-fraction exclusions](https://doi.org/10.5281/zenodo.24431203) include a Boros–Moll obstruction.
+- [Gu, Liu and Xie, arXiv:2610.25381](https://arxiv.org/abs/2610.25381) studies logarithmic differences of individual coefficient sequences. The [infinite log-concavity theorem](https://arxiv.org/abs/2609.20653) concerns coefficients at fixed degree.
+- [Chen, Conjecture 1.9](https://arxiv.org/pdf/0806.3392v2#page=2) and [Zhu, Conjecture 1.1](https://arxiv.org/pdf/1807.01062#page=3) involve iterations in the degree index for the classical normalization $`P_n(q)=4^{-n} B_n(2+2q)`$. The present result addresses Sokal’s shift and arbitrary minors. It makes no claim of a full solution to the iteration problem.
+
+The [venue screen](../../docs/prior-art-venues.md) included arXiv, DataCite, Crossref, Semantic Scholar, OpenAlex, Hexagon, Palomar, the Omega tracker, MathDB, Principia, formal library and public repository searches and AI catalogues. The [refresh](https://github.com/1337isnot1337/solved-conjectures/issues/101#issuecomment-7649673336) found no full proof or counterexample, nor a prior theorem giving these uniform ranges. Some citation queries were rate limited. An indexed or filename search can miss equivalent statements. This is a bounded literature check.
+
+## Proof checks
+
+1. The alternants use the **same** variables, so their signs cancel. Their product is homogeneous of degree $N$ and has a squared Vandermonde factor. The increasing lists imply $`m(m-1)\le N`$. The proofs allow the order $m$ to grow.
+2. In the [lowest layers](lower-layers.md), the law at zero dominates Lebesgue measure up to a constant on its support. The loss $`[C(N+1)^2]^m`$ in transporting that measure is subexponential in $N$. The good configurations yield a recursively positive coefficient. The bound $`\log(176)/10000\lt1/1000`$ handles the discarded tail.
+3. The [weighted comparison](weighted-comparison.md) permits different powers at every point. The [lower-half proof](lower-half.md) uses a moving interior singularity and moves the small arc separately for each good configuration. Both the positive contribution and the exponentially small errors are compared after the common normalization. This requires a compact subinterval of the range below the midpoint.
+4. The [upper layers](upper-layers.md) treat indices outside the range of validity of the Laurent formula by explicit unit-row corrections. The absolute sum bound on the reciprocal polynomial handles every $`N-k\le N/(32m+1)`$. The [upper-half proof](upper-half.md) may therefore take the remaining circle radius below $32m$. This keeps the variance divergent and the large-circle error exponent negligible. The near-arc bounds use a separation from the midpoint.
+5. Each half is uniform in the two index sets for any fixed separation. Taking the larger of the two degree thresholds yields the result on the [landing page](README.md). No uniform estimate at separation zero has been used.
+
+Run `python3 -B results/sokal-boros-moll/check.py` from the repository root with Python 3.10 or later and assertions enabled. The [script](check.py) compares the binomial formula with both moment identities and the differential recurrence through input degree 24. It also checks the Laurent row formula and correction bound through indices 24, and evaluates the majorant at $1/32$ in exact arithmetic. These checks supplement the written proof. No numerical sampling establishes a limiting estimate.
+
+These are author checks under the [owner’s review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review, external refereeing or Lean verification is claimed.

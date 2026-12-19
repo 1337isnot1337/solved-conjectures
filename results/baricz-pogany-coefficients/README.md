@@ -13,7 +13,7 @@ contains an unlinked submitted follow-up on the four-parameter
 Kaiser–Bessel distribution; its contents were not available for review.
 The proof is complete, but exclusive priority is not guaranteed.
 
-**Lean status:** complete. [`Conjectures.BariczPogany`](../../lean/Conjectures/BariczPogany.lean) proves the full coefficient inequality, explicit lower bound, and uniqueness and positivity of the sequence defined by the source recurrence. Strict compilation, an all-owned audit of 65 declarations and seven required theorem endpoints, and independent stock-kernel replay passed. [Local validation receipt](../../docs/verification/lean-named-20261121/baricz-receipt.json). The combined repository gate remains pending.
+**Lean status:** complete. [`Conjectures.BariczPogany`](../../lean/Conjectures/BariczPogany.lean) proves the full coefficient inequality, explicit lower bound, and uniqueness and positivity of the sequence defined by the source recurrence. Strict compilation, an all-owned audit of 65 declarations and seven required theorem endpoints, and independent stock-kernel replay passed. [Local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/baricz-receipt.json). The combined repository gate remains pending.
 
 ## The statement
 

@@ -24,7 +24,7 @@ The audit includes 294 owned declarations, 250 theorems, no private
 declarations, and all 53 required endpoints; the only allowed transitive
 axioms are `propext`, `Classical.choice`, and `Quot.sound`. Exact 24-module
 stock replay passed in 539.473 seconds. The independent artifact check is
-[the independent artifact validation](verification/independent-verification.json), SHA-256
+[the independent artifact validation](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/independent-verification.json), SHA-256
 `3651c569434c7724fe51d84bc0405b7f560e1bf4c0be6aa98fdbf793b843bb08`.
 
 ## Sources and frozen scope
@@ -49,7 +49,7 @@ search is not a proof of worldwide priority, and the Lean headers preserve
 that qualification.
 
 The reviewed source manifest is
-[the frozen source manifest](verification/frozen-sources.json), SHA-256
+[the frozen source manifest](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/frozen-sources.json), SHA-256
 `28fae8b3f12950ecdca6268cd67c4a9fd67cdbe6c01f78428e21543a41df0384`.
 I independently rehashed all 24 files. The 11 earlier shifted-power modules
 are byte-identical to the previously reviewed and checked perturbation
@@ -148,8 +148,8 @@ result, or research priority.
 
 ## Publication integration note
 
-The following metadata note is separate from the independent mathematical review above. The publication uses the same twenty-four frozen proof sources. Its full source/audit/stock-kernel evidence is [verification/receipt.json](verification/receipt.json); publication registration/hash binding is reported separately in [verification/publication-binding.json](verification/publication-binding.json). No metadata-only preflight is represented as a new proof rebuild.
+The following metadata note is separate from the independent mathematical review above. The publication uses the same twenty-four frozen proof sources. Its full source/audit/stock-kernel evidence is [verification/receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/receipt.json); publication registration/hash binding is reported separately in [verification/publication-binding.json](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json). No metadata-only preflight is represented as a new proof rebuild.
 
-The separate [publication-control review](verification/publication-control-review.json) independently checked the portable runner, workflow, all twenty-four source hashes, exact closure, all fifty-three required endpoints, ten publication controls and six original proof controls. It ran no additional Lean process and records the [initial binding](verification/publication-binding-initial.json) and [initial preflight](verification/publication-preflight-initial.json), which are retained unchanged. The subsequent main refresh has its own [current-tree binding](verification/publication-binding.json); it preserves every proof source and original proof control while checking the updated registrations.
+The separate [publication-control review](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-control-review.json) independently checked the portable runner, workflow, all twenty-four source hashes, exact closure, all fifty-three required endpoints, ten publication controls and six original proof controls. It ran no additional Lean process and records the [initial binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding-initial.json) and [initial preflight](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-preflight-initial.json), which are retained unchanged. The subsequent main refresh has its own [current-tree binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding.json); it preserves every proof source and original proof control while checking the updated registrations.
 
-The [second independent publication-control review](verification/publication-control-review-cee778.json) revalidated the additive refresh onto main `cee778057fd74a681f14c49a9af90aac677d4b6b`, with its [binding](verification/publication-binding-cee778.json) and [preflight](verification/publication-preflight-cee778.json) retained. Main subsequently added the separate Thue–Morse sign-density formalization. The current binding checks the combined registrations and unchanged proof sources again; it does not claim another independent mathematical review or a new Lean build.
+The [second independent publication-control review](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-control-review-cee778.json) revalidated the additive refresh onto main `cee778057fd74a681f14c49a9af90aac677d4b6b`, with its [binding](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-binding-cee778.json) and [preflight](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/hajdu-sarkozy-shifted-products/verification/publication-preflight-cee778.json) retained. Main subsequently added the separate Thue–Morse sign-density formalization. The current binding checks the combined registrations and unchanged proof sources again; it does not claim another independent mathematical review or a new Lean build.

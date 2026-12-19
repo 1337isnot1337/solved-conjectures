@@ -21,7 +21,7 @@ retain their monic triangular eigenfunction characterizations; their stable
 Hall identification is not established by this checkpoint. The result's
 README badge remains partial.
 
-See the [stable-Hall receipt](../../docs/verification/lean-cks-hall-20261121/receipt.json).
+See the [stable-Hall receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-cks-hall-20261121/receipt.json).
 
 ## Statement and result
 

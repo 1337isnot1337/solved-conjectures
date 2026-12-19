@@ -1,0 +1,70 @@
+# Repairing exceptional columns in BEC island prepacking
+
+**Status:** An exact-product BEC theorem for connected oversized islands with a smaller matching reserve. The source is arbitrary within its degree cap. Direct written self-audit only; no independent mathematical review, Lean verification, refereeing or priority claim. Unrestricted BEC remains open.
+
+Retain the full core, upper discrepancy, and core–island interface conditions of the [attached-island transfer](ATTACHED-DENSE-ISLANDS.md), except for the restrictions used solely to prepack the islands. Assume every original island has order $`b+1+t_i`$, with $`\beta b\le t_i\le(b+1)/16`$ for a fixed $`\beta>0`$. Let r be their number, with $`64r\le a`$. Inter-island degree into any one other island is at most k, with $`k\ge1`$ and $`kr^2=o(b)`$. Suppose each internal complement has matching number at least $`t_i+s`$, where $`kr=o(s)`$. Then H and F pack at the exact BEC product. In particular the excess can be smaller than order $`kr^2`$, the scale in the [uniform trimming proof](ADAPTIVE-MATCHING-RESERVES.md).
+
+The key is to bound the **total** number of illegal entries instead of insisting that every target position in an island has a small forbidden degree. We assign the few positions with large forbidden degree before using the matching reserve.
+
+## Base source blocks
+
+Augment H within cap a, use Hajnal–Szemerédi equitable classes, and apply the earlier light-pair selection to r disjoint pairs of full classes. Write A for the union of their specified b+1-subsets and note $`|A|=2r(b+1)=o(n)`$, because the target islands have total order $`o(\gamma^2n)`$ and all have size at least b. All selected classes are light in the sample of 64r classes: each has at most $`O(rb)`$ edges to the other sampled classes. Each selected pair has at most $`3(b+1)/2`$ red edges between its two specified subsets.
+
+Choose $`u=\min\{\lfloor s/2\rfloor,\lfloor(b+1)/32\rfloor\}`$ and trim each light class by at most u vertices as before. Then every retained label has degree into A at most $`D_*=O(rb/u)`$ (using the same bound into the entire sampled union). For the current island, use the two trimmed classes to select the earlier **base** source block of size $`b+1+t_i`$, with induced structure a matching of at most $`t_i+u`$ edges and isolates. These base blocks are chosen before the chronological prepacking, have no labels in common, and together are contained in A. The relations $`kr=o(u)`$, $`t_i\ge\beta b`$ and $`u\le(b+1)/32`$ hold uniformly for large n.
+
+## Controlling bad target columns
+
+Process the islands in order. In addition to base labels, at most a few helper labels outside A will have been used in prior islands. Maintain that all helpers are independent in H and have at most $`C r`$ neighbors in A, for a fixed sufficiently large C. We will add at most $`C_1kr`$ helpers per island with a fixed $`C_1`$. Also cap the number of helper neighbors of every reserved label in A at $`M=\max\{1,\lceil C_3kr^3/b\rceil\}`$, where $`C_3`$ is a sufficiently large fixed constant.
+
+For the current base source block, count entries of its placement board forbidden by all the earlier assignments. Among base labels, the total number of source edges from the current pair of classes to earlier base classes is $`O(rb)`$ by lightness. Earlier helpers contribute at most $`Cr`$ edges each into A. Each such red edge creates at most k forbidden entries, since its earlier image has at most k target neighbors into the current island. Consequently the total forbidden entries are
+
+~~~math
+O(krb)+O(k r\,j_{\mathrm{past}}),
+~~~
+
+where $`j_{\mathrm{past}}`$ is the number of earlier helpers. Also every base row has at most $`k(D_*+M)`$ forbidden entries, by the selected-degree and helper-neighbor bounds. Call a column bad if it forbids more than $`t_i/16`$ base entries. The number d of bad columns is at most the total forbidden-entry bound divided by $`t_i/16`$. If $`j_{\mathrm{past}}\le C_1 k r^2`$, then
+
+~~~math
+d\le C_2kr + O(C_1 k^2 r^3/b)\le C_1kr
+~~~
+
+for large n, by $`t_i\ge\beta b`$, $`kr^2=o(b)`$, and choosing $`C_1`$ above twice the fixed constant $`C_2`$. This closes the size induction. The individual base row bound is $`o(b)`$: $`kD_*=O(krb/u)=o(b)`$ and $`kM=O(k+k^2r^3/b)=o(b)`$, since $`kr^2=o(b)`$ and $`kr=o(b)`$.
+
+## Give the bad columns helper labels
+
+For each bad target column v choose a previously unused source helper x outside A. Require that x is legal at v relative to all earlier island assignments, has no neighbor among previously chosen helpers, has at most one neighbor in the current base block and no neighbor among its red matching endpoints, has at most $`Cr`$ neighbors in A, and does not neighbor a reserved label already adjacent to M helpers. Such a helper exists at each step.
+
+Indeed the current base block has order at most $`17(b+1)/16`$, so the number of vertices with two or more neighbors in it is at most $`17a(b+1)/32\le(17/32+o(1))n`$. Red matching endpoints number at most $`2(t_i+u)\le3(b+1)/16`$, so their red neighborhoods exclude at most $`(3/16+o(1))n`$ vertices. The bound on neighbors in A excludes at most $`2a(b+1)/C\le(2/C+o(1))n`$ vertices by averaging. Take C at least 100. The remaining exclusions have total size $`o(n)`$: the set A itself, the earlier helpers and their red neighborhoods (total number of helpers $`O(kr^2)=o(b)`$), and the red neighbors of earlier preimages of target neighbors of v, whose count is at most $`akr=o(n)`$. There are at most $`CC_1kr^3/M\le b/100`$ labels in A already adjacent to M helpers, by counting helper incidences into A and choosing $`C_3\ge100CC_1`$. Their neighborhoods exclude at most $`ab/100\le n/100`$ additional labels. Thus a positive fraction of all source vertices remain eligible, and the cap M is preserved.
+
+Assign the d new helpers to the d bad columns. Each helper has at most one neighbor in the base block, and that neighbor, if present, is a base isolate because no matching endpoint was adjacent to the helper. Remove from the base block the union of these at most d neighbors, and remove further isolates to make exactly d deletions. There are enough isolates because the base matching has only $`t_i+u`$ edges, and $`d=O(kr)=o(b)`$. After these deletions the entire chosen red block still has just its original matching and isolates: the helpers are mutually independent and all their potential base neighbors were removed.
+
+Delete the occupied bad columns from an internal complement matching of order at least $`t_i+s`$. This loses at most d edges, so at least $`t_i+u`$ remain for large orders by $`d=O(kr)=o(s)`$ and $`u\le s/2`$. Match the original base red edges into these target nonedges, forbidding a pair if some orientation would use an illegal source entry relative to the past. As in the previous prepacking lemma, the row defect is at most twice the individual base row bound $`o(b)`$, and the column defect at most twice the good column cap $`t_i/16`$. Pad the source edge side with dummies; Hall applies. Assign endpoints, and then assign the remaining isolates by Hall using the same bounds on the remaining square vertex board. The latter has order at least $`b+1-t_i-2u-O(kr)`$, bounded below by a fixed positive fraction of b. The helper rows already meet all earlier inter-island constraints and are isolates in the chosen red block. This completes induction.
+
+The [attached-island transfer](ATTACHED-DENSE-ISLANDS.md) now completes exact packing. Its argument after prepacking needs only a legal assignment, not that all prepacked vertices came from specified color classes. The source augmentation still gives the same high fraction in the core since only $`o(\gamma^2n)`$ vertices were placed.
+
+## Equality witnesses below the quadratic reserve scale
+
+Take even $`a=b`$, $`n=b^2+2b`$, $`r=\lfloor b^{1/5}\rfloor`$, k=1, $`t_i=t=\lfloor b/20\rfloor`$ and $`s=\lfloor b^{3/10}\rfloor`$. Give each island the internal disjoint union of cliques of sizes $`t+s`$ and $`b+1-s`$. Its internal complement has matching number exactly $`t+s`$. Use a perfect matching across each pair of original islands, and attach each island vertex by $`h=s-r+1`$ edges to a strongly spectral core of regular degree b-h rounded down to even, using shifted injections as in the adaptive-reserve example. The larger clique side reaches degree b and no vertex exceeds b. The upper-cut and local core conditions hold since $`L=O(b^{6/5})=o(\gamma^6 n)`$, the core norm is small and at most $`O(bL)`$ incidences involve islands. The actual excess s is much larger than $`kr`$ but much smaller than $`kr^2`$. Thus the linear-reserve theorem applies where the preceding quadratic trimming condition does not. An a-regular source attains equality.
+
+## Mixed long, short and exactly tight islands
+
+The same proof permits short islands of any order at most $`b+1-u`$, and exactly tight oversized islands of order $`b+1+t_i`$ with $`0\le t_i\le(b+1)/16`$ and internal complement matching number exactly $`t_i`$. Only oversized islands not declared tight need the fixed lower bound $`t_i\ge\beta b`$ and the positive reserve $`s`$ with $`kr=o(s)`$. Use the same trim u. If there are no such positive-reserve islands, one may choose any integer $`u\le(b+1)/32`$ with $`kr=o(u)`$ and use no matching stage for long islands.
+
+Split each tight island into a saturated isolated $`(b+1)`$-clique and a tail of order $`t_i`$ by the [Tutte–Berge tight classification](ISLAND-PREPACKING.md#tight-complement-matchings-reveal-saturated-cliques). Reserve a separate unused full color class for each saturated clique and pack it independently. This consumes at most r extra classes beyond the 2r classes already selected. Its labels and their target positions create no cross-island constraint, and its source labels are excluded from later helper choices. The nonempty tails are short islands. Across all active pieces the per-other-island cap k persists, because each active part of a split island is just its one tail.
+
+For a short piece use its retained primary color class as a pool of at least $`b+1-u`$ labels, leaving the exact source subset unspecified until the placement. Count bad columns whose forbidden degree in that pool exceeds $`b/16`$. The same total forbidden-entry bound gives $`O(kr)`$ such columns uniformly even on a very small island. Choose one distinct helper for each of them, avoiding edges among helpers and allowing at most one red neighbor into the entire primary pool for this island. Here no forbidden matching endpoints need be excluded, since the pool is independent. The additional exclusions from reserved saturated-clique classes and the pair pools have size at most $`3r(b+1)\le 3n/64`$, so the same helper counting still leaves a positive fraction available. Use the same caps on degree into A and on helper incidence at each label of A.
+
+Assign these helpers to the bad columns. Remove any of their red neighbors from the primary pool, costing at most one pool label per helper. The remaining pool is independent and has no red edges to the new helpers. If d helpers were used and the island has order m, there are $`m-d`$ remaining target slots and a retained pool of size P at least $`b+1-u-d\ge m-d`$. If $`m-d\le P-b/16`$, fill the good columns greedily, because each forbids at most $`b/16`$ pool labels relative to earlier islands. Otherwise $`m-d>P-b/16`$ is of order b, and any equal-size subset of the pool yields a square board with row defect $`o(b)`$ and column defect at most b/16. Use Hall. Thus no lower bound on the short order, including the tight tail order, is needed.
+
+For the remaining oversized islands retain the base matching construction and helper procedure proved above. The inductive total helper bound and row saturation bound are unchanged; prepacked saturated cliques have no edge to any other island. This completes the mixed version. It still leaves the genuinely intermediate positive-reserve regime $`s=O(kr)`$ outside the theorem.
+## A limitation of arbitrary-board arguments at the linear scale
+
+The loss of a number of columns comparable to $`kr`$ is not a formal artifact if the only information about a board is a row bound and a total bound. Consider an island of order $`b+1+t`$ with complement $`K_{t+s,b+1-s}`$, and an already chosen red block consisting of t matching edges and isolates. Forbid all 2t red matching endpoints at a set of $`s+1`$ target positions in the smaller part of the complement. The forbidden row degree is at most $`s+1`$, and the total number of forbidden entries is only $`2t(s+1)`$. For $`t=\Theta(b)`$ and $`s=\Theta(kr)`$ these are of the scales admitted by the aggregate board bounds. But no placement of this red block respecting the board is possible: every red matching edge needs a distinct nonedge using the smaller part, and only $`t-1`$ such positions are allowed for any endpoint. Substituting only isolated helper labels for the forbidden columns cannot restore that capacity.
+
+This example concerns an abstract board and a chosen red block; it is not asserted to arise from the actual earlier-island constraints in every graph, and it is not a counterexample to BEC. It identifies what a sharper proof needs to use: the provenance of the forbidden entries, a different red block selection, or helper labels capable of replacing a matching endpoint rather than only an isolate.
+
+## Audit
+
+The new argument uses helper labels for the few bad columns rather than a uniform column cap on the provisional base board. Checked the size induction, the global count of forbidden helper labels, removing the helpers’ only base neighbors, both subsequent Hall applications, and the absence of red helper conflicts after the number of assigned labels is reconciled. This is a conditional host theorem, not a solution of BEC or a priority claim.
+
+[Research provenance](https://github.com/1337isnot1337/solved-conjectures/blob/7f20f09da43af9df27d32bb35b3ced51b722d891/research/bec-island-helper-repair.md). See the [scope and audit](AUDIT.md).

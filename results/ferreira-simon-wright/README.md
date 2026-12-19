@@ -26,7 +26,7 @@ Strict compilation with warnings treated as errors, the complete owned-module
 axiom audit, and independent replay with the pinned stock Lean kernel passed.
 The audit includes all 25 declarations, eight of them private, and permits
 only `propext`, `Classical.choice`, and `Quot.sound`.
-[Validation receipt](../../docs/verification/lean-wright-20261121/wright-receipt.json).
+[Validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-wright-20261121/wright-receipt.json).
 The combined repository gate remains pending.
 
 The Lean result is a complete disproof of the universal source conjecture.

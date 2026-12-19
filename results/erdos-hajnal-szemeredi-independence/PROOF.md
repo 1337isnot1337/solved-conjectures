@@ -1,6 +1,6 @@
 # Erdős–Hajnal–Szemerédi independence-ratio problem
 
-Erdős, Hajnal and Szemerédi asked for a graph of cardinality and chromatic number $`\aleph_1`$ in which every finite subset $`S`$ has an independent subset of size at least $`c|S|`$, with the same $`c>0`$ for all $`S`$. Their 1982 Theorem 2 excludes a particular Specker graph. The near-linear version mentioned in the modern problem entry admits a positive Specker-graph argument in the discussion. The original linear question remains open here. [Original Problem 2, p. 120](https://users.renyi.hu/~p_erdos/1982-11.pdf) · [Problem 75](https://www.erdosproblems.com/75) · [Tracking issue #836](https://github.com/1337isnot1337/solved-conjectures/issues/836).
+Erdős, Hajnal and Szemerédi asked for a graph of cardinality and chromatic number $`\aleph_1`$ in which every finite subset $`S`$ has an independent subset of size at least $`c|S|`$, with the same $`c>0`$ for all $`S`$. Their 1982 Theorem 2 excludes a particular Specker graph. The near-linear version mentioned in the modern problem entry admits a positive Specker-graph argument in the discussion. The [relative independence proof](iteration.md) addresses the original linear question. [Original Problem 2, p. 120](https://users.renyi.hu/~p_erdos/1982-11.pdf) · [Problem 75](https://www.erdosproblems.com/75) · [Tracking issue #836](https://github.com/1337isnot1337/solved-conjectures/issues/836).
 
 ## An obstruction at the continuum
 

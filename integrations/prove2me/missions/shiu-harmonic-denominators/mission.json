@@ -1,0 +1,59 @@
+{
+  "name": "Shiu’s harmonic-denominator counting estimate and multiplicative gaps",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShiuDenominators.no_two_sided_estimate",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShiuDenominators",
+      "title": "Full harmonic denominators and their counting function",
+      "file": "Definitions/Def_Prove2MeShiuDenominators.lean",
+      "natural_language_statement": "The reduced denominator of the nth harmonic number is full when it equals the least common multiple of the integers 1 through n. Count positive full indices up to a real bound. [Original question](https://arxiv.org/pdf/1607.02863#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/REVIEW.md)",
+      "source": "Peter Shiu, The denominators of harmonic numbers, conjecture on p. 2, https://arxiv.org/pdf/1607.02863#page=2",
+      "tags": [
+        "number-theory",
+        "harmonic-numbers",
+        "denominators"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ddbcb0dc5d9ecc03287d21b70448d7fb6e71921a195398ceb5ba197ba524310f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiuDenominators.multiplicative_gaps",
+      "title": "Multiplicative intervals without full denominators",
+      "file": "missions/shiu-harmonic-denominators/gap.lean",
+      "natural_language_statement": "For every integer K of at least three, arbitrarily large real scales R have the property that every integer in the closed interval from 2R to KR has a denominator smaller than its least common multiple. [Original question](https://arxiv.org/pdf/1607.02863#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/REVIEW.md)",
+      "source": "Peter Shiu, The denominators of harmonic numbers, conjecture on p. 2, https://arxiv.org/pdf/1607.02863#page=2",
+      "tags": [
+        "number-theory",
+        "harmonic-numbers",
+        "denominators"
+      ],
+      "readback": "gap-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "66f43787c378b10fec76ba1358b30aed6e0f81751ccb4cd08dc24c3657992bc0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiuDenominators.no_two_sided_estimate",
+      "title": "Failure of the eventual two-sided estimate",
+      "file": "missions/shiu-harmonic-denominators/goal.lean",
+      "natural_language_statement": "There are no positive constants c and C for which the counting function at every sufficiently large real x is strictly between c x/log x and C x/log x. [Original question](https://arxiv.org/pdf/1607.02863#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/REVIEW.md)",
+      "source": "Peter Shiu, The denominators of harmonic numbers, conjecture on p. 2, https://arxiv.org/pdf/1607.02863#page=2",
+      "tags": [
+        "number-theory",
+        "harmonic-numbers",
+        "denominators"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c912675de02d028b48728a3498db536c4b3b09f5fe3a91ff2b4eb2f2423ff8c6"
+    }
+  ]
+}

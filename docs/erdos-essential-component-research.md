@@ -2,6 +2,8 @@
 
 Let $`A=\{2^m3^n:m,n\ge0\}\cup\{0\}`$ and write $\sigma(B)=\inf_{N\ge1}|B\cap[1,N]|/N$. The question is whether $`\sigma(A+(B\cup\{0\}))\gt\sigma(B)`$ for every $B\subseteq\mathbb N$ with $0\lt\sigma(B)\lt1$. Ruzsa records it on p. 147 of his 1999 survey. The zero-adjoined convention is the one used there for Schnirelmann density. The 1999 Budapest booklet, Ge and Lê's later discussion, the problem wiki and searches by the set and the expansion formulation revealed no full answer. [Ruzsa, pp. 146–147](https://doi.org/10.1006/jnth.1999.2395) · [Budapest booklet, Problem 1.19](https://raw.githubusercontent.com/plby/lean-proofs/fbde2f6e550546e6779cb184582463fff7d86e60/favorite/favorite.pdf) · [Ge–Lê](https://home.olemiss.edu/~leth/papers/essential_components.pdf) · [Erdős Problems wiki](https://erdosproblems.ai/wiki/problems/integer_sequences/E1146) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/73)
 
+**Update, 11 December 2026.** The [digit-change bounds](../results/erdos-1146-expansion/) strengthen the quantitative estimates below to $`g_k\gg_\epsilon k^{-\epsilon}`$ and a prefix gain of at least $`c_\epsilon\alpha(1-\alpha)(\log N)^{-\epsilon}`$ for every fixed $\epsilon\gt0$. Uniform positive expansion remains open.
+
 ## Equivalent expansion at half density
 
 Write $S_q$ for the image of $A\cap[0,q]$ in $\mathbb Z/q\mathbb Z$ and let

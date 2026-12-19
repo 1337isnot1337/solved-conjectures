@@ -14,7 +14,7 @@ The stronger theorem `JohnsonPfaffian.CircularData.matching_bound` proves the sa
 
 ## Recorded argument and attribution
 
-This formalizes the existing [complete argument](PROOF.md), first published in this repository at commit [`c631b2e9530ee7313249282dd6815919ef53f709`](https://github.com/1337isnot1337/solved-conjectures/commit/c631b2e9530ee7313249282dd6815919ef53f709). The repository's proof credit remains **Cinna Davis and GPT-6.2 Astra**, in its stated order. The original conjecture and the imported mathematical endpoint inequality are due to **William Johnson**.
+This formalizes the existing [complete argument](PROOF.md), first published in this repository at commit [`c631b2e9530ee7313249282dd6815919ef53f709`](https://github.com/1337isnot1337/solved-conjectures/commit/c631b2e9530ee7313249282dd6815919ef53f709). The repository's proof credit remains **OpenAI Codex and Cinna Davis**, in its stated order. The original conjecture and the imported mathematical endpoint inequality are due to **William Johnson**.
 
 Johnson's Proposition 4.2 on printed pages 8–9 is not assumed as an axiom: the existing project development proves its additive-interval endpoint inequality in every even order, and the complete closure is rebuilt and replayed with this result. Johnson's kernel uncrossing argument immediately after Conjecture 7.1 is also credited. The source's rainbow bound and its Albouy–Moeckel nonvanishing result are prior results, not additional conjectures solved by this entry.
 
@@ -45,8 +45,8 @@ The full conjecture has no remaining project-specific hypothesis. The entry does
 
 ## Verification
 
-The [complete target receipt](../../docs/verification/johnson-20261124/receipt.json) finished on 24 November 2026 at 17:06:28 UTC. It records fresh compilation of the exact thirty-module project import closure with warnings as errors, an audit of all 1,195 owned declarations (1,006 theorems, including 28 private declarations), and unchanged stock Lean kernel replay of the whole closure. All eight required endpoints are present. These counts describe the entire closure, including reused lemmas, not newly proved conjectures.
+The [complete target receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json) finished on 24 November 2026 at 17:06:28 UTC. It records fresh compilation of the exact thirty-module project import closure with warnings as errors, an audit of all 1,195 owned declarations (1,006 theorems, including 28 private declarations), and unchanged stock Lean kernel replay of the whole closure. All eight required endpoints are present. These counts describe the entire closure, including reused lemmas, not newly proved conjectures.
 
 Lean is pinned to `4.35.0`; mathlib is pinned to `56a005855ea17e0b0958f73ec801ae140b0a1679`. The only permitted transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. No `sorry`, `admit`, unproved project-specific axiom, or native decision oracle is used. The receipt verifies that project source, toolchain, manifest, build configuration and verification-script hashes did not change during the check.
 
-The dedicated `lean-johnson.yml` workflow reproduces the check with `scripts/verify_lean_target.py`. This complete target receipt does not claim that the repository-wide gate for unrelated entries has passed; local publication checks and hosted aggregate results are recorded separately. The existing Python checker is supplementary only and is not a premise of the Lean proof.
+The dedicated `lean-johnson.yml` workflow, now retired, reproduced the check with `scripts/verify_lean_target.py`. This complete target receipt does not claim that the repository-wide gate for unrelated entries has passed; local publication checks and hosted aggregate results are recorded separately. The existing Python checker is supplementary only and is not a premise of the Lean proof.

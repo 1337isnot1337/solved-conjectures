@@ -35,7 +35,7 @@ _last_request = [0.0]
 
 
 def github_markdown(source):
-    payload = json.dumps({'mode': 'gfm', 'text': source})
+    payload = json.dumps({'mode': 'gfm', 'text': source}, ensure_ascii=False)
     for wait in (*RATE_LIMIT_WAITS, None):
         delay = _last_request[0] + MIN_INTERVAL - time.monotonic()
         if delay > 0:
@@ -51,21 +51,80 @@ def github_markdown(source):
         time.sleep(wait)
 
 
-def check_document(source):
+# The Markdown API has an approximately 400 KB render limit. Measure the
+# actual serialized request in UTF-8, with headroom for API limit differences.
+MARKDOWN_REQUEST_BUDGET = 350_000
+
+
+def render_chunks(source, budget=None):
+    if budget is None:
+        budget = MARKDOWN_REQUEST_BUDGET
+
+    def fits(piece):
+        return len(json.dumps({'mode': 'gfm', 'text': piece},
+                              ensure_ascii=False).encode('utf-8')) <= budget
+
+    if fits(source):
+        return [source]
+    from markdown_it import MarkdownIt
+
+    lines = source.splitlines(keepends=True)
+    # Top-level token starts never fall inside a fence, list, quote, or table.
+    parser = MarkdownIt('commonmark').enable('table')
+    starts = {0, len(lines)}
+    starts.update(t.map[0] for t in parser.parse(source)
+                  if t.level == 0 and t.map)
+    starts = sorted(starts)
+    chunks = []
+    current = ''
+    for start, end in zip(starts, starts[1:]):
+        block = ''.join(lines[start:end])
+        if not fits(block):
+            raise ValueError('A top-level Markdown block exceeds the GitHub render budget.')
+        if current and not fits(current + block):
+            chunks.append(current)
+            current = ''
+        current += block
+    if current:
+        chunks.append(current)
+    if ''.join(chunks) != source:
+        raise ValueError('Markdown split did not reproduce the source exactly.')
+    return chunks
+
+
+def source_formulas(source):
     expected = []
     for node in nodes(read_markdown([], text=source)['blocks']):
         if node.get('t') != 'Math':
             continue
         kind, tex = node['c']
         if MATH_ERROR.search(tex):
-            return f'GitHub rejects this formula. Use mathop with mathrm for named operators and place tags outside aligned: {tex}'
+            return [], f'GitHub rejects this formula. Use mathop with mathrm for named operators and place tags outside aligned: {tex}'
         if kind['t'] == 'DisplayMath' and re.search(r'<[A-Za-z]', tex):
-            return rf'Use \lt before a letter in display math. GitHub reads it as an HTML tag: {tex}'
+            return [], rf'Use \lt before a letter in display math. GitHub reads it as an HTML tag: {tex}'
         expected.append(('display' if kind['t'] == 'DisplayMath' else 'inline', ' '.join(tex.split())))
-    if not expected:
-        return None
+    return expected, None
 
-    actual = list(rendered_formulas(github_markdown(source)))
+
+def check_document(source):
+    expected, error = source_formulas(source)
+    if error or not expected:
+        return error
+    try:
+        chunks = render_chunks(source)
+    except ValueError as exc:
+        return str(exc)
+    if len(chunks) > 1:
+        split_expected = []
+        for chunk in chunks:
+            formulas, error = source_formulas(chunk)
+            if error:
+                return error
+            split_expected.extend(formulas)
+        if split_expected != expected:
+            return 'Markdown split changes the source formula sequence.'
+    actual = [formula for chunk in chunks
+              for formula in rendered_formulas(github_markdown(chunk))]
     if actual != expected:
         for op, i, j, k, end in SequenceMatcher(None, expected, actual, autojunk=False).get_opcodes():
             if op != 'equal':

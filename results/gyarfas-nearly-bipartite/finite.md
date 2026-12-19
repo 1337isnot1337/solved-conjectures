@@ -2,7 +2,7 @@
 
 **Theorem.** Let $`k\ge6`$. Suppose a finite simple graph $`G`$ has no two vertex-disjoint odd cycles and needs at least $`k`$ vertices deleted to become bipartite. Then a subgraph of $`G`$ can be shortened along internally disjoint degree-two paths, preserving each path’s parity, to give a simple graph $`J`$ with at most $`5(2k^2-k)`$ vertices that still needs at least $`k`$ deletions. Every totally odd $`K_4`$ subdivision in $`J`$ lifts to one in $`G`$.
 
-In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. The theorem does not decide whether a counterexample exists. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
+In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. This reduction by itself gives a size bound. The [five-vertex proof](PROOF.md) excludes such a counterexample. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
 
 ## Face-width and hitting sets
 

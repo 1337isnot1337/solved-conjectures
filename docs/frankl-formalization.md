@@ -26,7 +26,7 @@ The exact 16-module closure passed strict source checks, all 231 theorem
 declarations' transitive axiom audit, and independent pinned-kernel replay at
 `663f72751f7cfb13e533050985072e59204cbd26`.
 The source hashes and job link are recorded in
-[the receipt](frankl-large-hosted-receipt.json).
+[the receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/frankl-large-hosted-receipt.json).
 All modules in that closure are registered; the full merged-package run is a
 separate gate.
 
@@ -37,7 +37,7 @@ The six initial modules passed their exact hosted gates at
 They prove distinct-union semantics, exact local boundary fibers, the
 weighted local-certificate implication, the incidence-graph bijection,
 finite lopsided conditioning, and the numerical estimates.
-[Initial receipt](frankl-foundations-hosted-receipt.json).
+[Initial receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/frankl-foundations-hosted-receipt.json).
 
 ## Complete Frankl high-girth frequency theorem
 

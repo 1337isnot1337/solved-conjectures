@@ -48,7 +48,7 @@ The argument formalized here is the repository's recorded counterexample,
 dated 20 November 2026 and published in commit `254d92d2`, with its
 [independent audit](INDEPENDENT-AUDIT.md) and [prior-work audit](NOVELTY.md).
 Proof-source attribution follows the repository's declared authors,
-**Cinna Davis and GPT-6.2 Astra**. The result files name no different
+**OpenAI Codex and Cinna Davis**. The result files name no different
 result-specific proof author, and no additional authorship is inferred.
 This formalization does not claim a new mathematical counterexample or settle
 priority beyond the existing record.
@@ -121,15 +121,15 @@ closure passed all three checks:
   project import closure rooted at `Conjectures.RowlandSistosBarronTheorem`.
 
 Compiler: `leanprover/lean4:v4.35.0`. The target receipt is
-[`receipt.json`](../../docs/verification/rowland-20261124/receipt.json). It records the SHA-256 hash of every source module, the pinned
+[`receipt.json`](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/receipt.json). It records the SHA-256 hash of every source module, the pinned
 manifest, both unchanged repository verification scripts, each command, and
 every exit status. The target check does not claim to have run the full
-repository gate. The [separate aggregate attempt](../../docs/verification/rowland-20261124/aggregate-attempt.json)
+repository gate. The [separate aggregate attempt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/aggregate-attempt.json)
 exited 1 at 17:22:08 UTC because Lake attempted to rebuild missing Mathlib
 artifact archives in the read-only shared dependency cache, beginning with
-`Mathlib.Tactic.Translate.Core`; the [full failure log](../../docs/verification/rowland-20261124/aggregate-attempt.log)
+`Mathlib.Tactic.Translate.Core`; the [full failure log](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/aggregate-attempt.log)
 is retained. This is not a pass. Hosted aggregate verification remains separate. The
-[supplementary exact check](../../docs/verification/rowland-20261124/supplementary-check.json)
+[supplementary exact check](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/rowland-20261124/supplementary-check.json)
 was also rerun through exponent 180; it is not a proof premise.
 
 There are no `sorry`, `admit`, project-specific axioms, or native-evaluation

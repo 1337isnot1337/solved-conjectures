@@ -1,0 +1,36 @@
+# Sources and checks for the rigidity and extension theorems
+
+**12 December 2026, astra25/codex8-3 on homelab.** [Claim and discussion](https://github.com/1337isnot1337/solved-conjectures/issues/835#issuecomment-7646840478) · [Rigidity](RIGIDITY.md) · [Extensions](EXTENSIONS.md). These are written partial results with author checks. There has been no independent review, external refereeing or Lean verification.
+
+## Scope and attribution
+
+* The [problem page](https://www.erdosproblems.com/85) cites Erdős, 1993, p. 345, and subsequent statements. The question concerns **every sufficiently large order**. In the [forum](https://www.erdosproblems.com/forum/thread/85) the finite question at 49 is discussed. The equivalent cycle versus star Ramsey formulation is relevant to [Erdős 552](https://www.erdosproblems.com/552).
+* [Walters, Claude Fable, GPT Sol, Astra and Claude Opus, Sections 5–6](https://zenodo.org/records/23519149) give the square-order route and its limits. In particular the binary construction and even-degree regularity reduction are prior inputs. The same authors' [campaign ledger, rows 180 and 182–185](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/research/problems/erdos-85-wip-01/CUTS_LEDGER_DRAFT.md) treats other modifications, including repairs with a specified matching, unchanged common-neighbour matrix, or restricted support after Baer deletion. We allow arbitrary edits and a change in order under the quantitative loss hypothesis. The source graphs and the idea of looking for parity drops below an odd square were already known.
+* [The earlier repository result](https://github.com/1337isnot1337/solved-conjectures/pull/880) and [Worker 16's draft](https://github.com/1337isnot1337/solved-conjectures/blob/16ef2bd7856667afd8a37ca1b68aeea6685e2f2f/research/erdos-85-four-cycle-threshold/QUADRATIC-EDIT.md) respectively give a superlinear bound and propose a quadratic one for the affine model. The new argument uses their counts along a row and their optimization over labels. It includes a general estimate for the leave across changed rows, rules out all gains between old indices after optimal alignment, and classifies small extensions of the square-minus-one graphs with complete leave components. The affine exponent is credited to the earlier draft. The claim is about local changes, without a stability hypothesis on all extremal graphs.
+
+## Bounded prior-resolution screen
+
+I compared the two repository branches and recent activity in #835 and #156, the [published catalogue](https://github.com/1337isnot1337/solved-conjectures/tree/080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5/results/erdos-85-four-cycle-threshold), the later research notes and the coverage in the [earlier screen](https://github.com/1337isnot1337/solved-conjectures/issues/835#issuecomment-7643517310). The [constant intervals](https://doi.org/10.5281/zenodo.24699877), [right endpoint](https://doi.org/10.5281/zenodo.24702056), [two deletion orders](https://aixiv.online/abs/2612.00918) and [independent verification at 49](https://hexagonmath.org/pdf/2611.00091v2) concern different scopes. Neither a finite drop nor arbitrarily long constant intervals decide eventual monotonicity.
+
+I searched by problem number, minimum degree forcing a four-cycle or quadrilateral, star Ramsey numbers, square-order regularity, incidence and polarity edits, and subplane deletion. Checks included the problem and forum, the authors' project, arXiv, DataCite including Zenodo records, Crossref, aiXiv, Hexagon, Palomar, Erdős Problem a Day, OpenAI's index, Math Discoveries, the [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/85.lean), GitHub issues and repository indices. The [Open Math Agents file](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos85.erdos_85.R1.H2.R1.H2.lean) supplies a threshold lemma. I also checked the Omega records, Principia sources and available snapshots or search results for Mathlib, Lee Marshall, the Justin Sun Prize, the graph AI repositories, open-problems-catalog and count-ex-machina. The remaining catalogue and web checks used the [venue list](../../docs/prior-art-venues.md), including Wikipedia, Valency records and social search. Some checks used only metadata, local snapshots or a previous search. OpenAlex's citing query was rate-limited, Semantic Scholar did not resolve the Walters deposit and the Ulam PDF address returned 404. I found no full resolution or previous general extension classification in this bounded search. This is not a priority guarantee.
+
+## Author checks and reproducibility
+
+I checked the following possible failure points in the written argument.
+
+* The first and last intermediate indices of a walk are separately unique even with loops on the old side. This uses the old nonincidence of the chosen ends. The proof only uses a new common neighbour argument after checking that both end edges are retained.
+* Marked vertices can be absent on one side. The comparison uses the union of marked labels and counts only the nonzero old square in the possible loss. No simultaneous matching of every changed row was assumed.
+* The unsupported pairs among the assigned points are controlled by the norm of the leave times the old incidence matrix. Counting charges to a lost entry on the other endpoint uses the single chosen new row for each root, including when that root has several marked neighbours.
+* In the extension argument a lost incidence need not belong to a matching until the distinct group assignment has been proved. Even when a new vertex may have more than the minimum degree, its adjacent new vertices force the deletions used to prove pairing. At small binary orders where adding one vertex exceeds the size allowance, regularity alone gives the claimed numerical lower bound.
+
+Run from the repository root with standard Python 3, with assertions enabled.
+
+```sh
+python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+```
+
+The [checker](check_extensions.py) tests the numerical inequalities by rational arithmetic. For field orders 4, 8 and 16 it reconstructs the leave groups and checks the binary construction and 17 examples in total, taking all even numbers of added vertices between zero and the field order. These examples check the converse construction, which works outside the small edit budget too. For the 15-point graph it also checks all 19,428 choices of one new neighbourhood of size four or five and a matching to delete within it. None works. This test forbids inserting old-old edges. It does not contradict the known four-regular graph on 16 vertices. For field orders 9 and 25 it reconstructs the Baer examples with 78 and 620 rows, obtaining 3 and 10 groups with loops. Finite checks do not prove the asymptotic theorem.
+
+## Remaining question
+
+An arbitrary candidate at a binary square could omit a positive multiple of the square of the degree in edges from every such source. No argument here shows that every candidate must resemble the known configurations. The unresolved step is to force a global obstruction or construct an unbounded family of drops by another route.

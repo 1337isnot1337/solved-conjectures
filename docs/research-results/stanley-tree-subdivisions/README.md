@@ -69,6 +69,14 @@ For two other families, form a tree by attaching the roots of identical branches
 
 Codex derived these partial results in the WadeDavis research session. Separate project reviewers checked the balanced-edge and leaf-centroid arguments, the earlier subdivision theorem, the repeated-branch comparison and the two-branch parity and moment arguments. The proofs use Stanley's spanning-forest expansion and build on rooted forest-polynomial factorization. The results have written proofs and exact finite checks. They have no Lean formalization. Stanley's isomorphism question for arbitrary trees remains open. [Stanley, §2](https://sites.math.washington.edu/~billey/classes/Hopf.algebra/bulletins/stanley.1995.pdf) · [Rooted forest polynomials](https://arxiv.org/abs/2002.08186) · [Research issue #315](https://github.com/1337isnot1337/solved-conjectures/issues/315)
 
+## Centroid layers and rejoining an edge
+
+Three further recognition criteria use the centroid degree, the multiplicity of the largest cut size, or a gap between the two largest cut sizes. The largest branches may have different shapes. [Statements and proofs](CENTROID-LAYERS.md)
+
+A pair of trees with equal chromatic symmetric functions and a common two-component edge-deletion forest must be isomorphic if the component orders have greatest common divisor at most three. A divisor test restricts larger common divisors. [Edge-rejoining theorem](EDGE-REJOINING.md)
+
+These additions have an [author audit and finite checks](CENTROID-AUDIT.md), without independent review or Lean verification. Stanley's question remains open.
+
 ## Reproduction
 
 Run these commands from the repository root with standard Python.
@@ -89,6 +97,8 @@ python3 docs/research-results/stanley-tree-subdivisions/verify_leaf_hub.py
 python3 docs/research-results/stanley-tree-subdivisions/verify_long_subdivision.py
 python3 docs/research-results/stanley-tree-subdivisions/verify_centroid_edge.py
 python3 docs/research-results/stanley-tree-subdivisions/verify_two_branches.py
+python3 docs/research-results/stanley-tree-subdivisions/check_centroid_layers.py
+python3 docs/research-results/stanley-tree-subdivisions/check_edge_rejoining.py
 ```
 
 The [path-distance checker](verify_path_distance_certificate.py) checks the defect identity on all 2,287 nontrivial unlabelled trees through order 13 and recovers all 108 reduced topologies through that order under a generic weighting. It also tests 816 literal subdivisions.

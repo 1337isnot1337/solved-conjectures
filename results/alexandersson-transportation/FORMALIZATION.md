@@ -34,7 +34,7 @@ Eleven rational cuts exhibit ten distinct negative real roots. A degree-twelve p
 
 The original checker computed 25 dilation counts and obtained the same root count by a rational Sturm chain. A separate checker enumerated 351,163 integral tables across 30 small dilations and checked all ten sign intervals. [Original margin checker](check.py) · [Independent enumeration](check_dilations.py).
 
-For the finite counterexample, two independent runs compiled all 19 modules with warnings treated as errors and audited 319 declarations, including 258 theorems, 5 private declarations and all 94 named endpoints. Both replayed the pinned stock Lean kernel. The axiom audit found only propositional extensionality, classical choice and quotient soundness. [Verification receipt](verification/lean-receipt.json).
+For the finite counterexample, two independent runs compiled all 19 modules with warnings treated as errors and audited 319 declarations, including 258 theorems, 5 private declarations and all 94 named endpoints. Both replayed the pinned stock Lean kernel. The axiom audit found only propositional extensionality, classical choice and quotient soundness. [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-transportation/verification/lean-receipt.json).
 
 ## Nonreal roots throughout the family
 
@@ -52,6 +52,6 @@ Sturm comparison with a sine wave produces disjoint closed intervals containing 
 
 An independent rational checker reconstructed 33 polynomial differential equations, 198 exact coordinate substitutions and 660 energy identities. Rational Sturm chains found 2, 2, 2, 4, 6 and 6 nonreal roots at degrees 12, 16, 24, 32, 48 and 64. [Independent checker](check_growth.py).
 
-Two independent runs strictly compiled all 33 modules and audited all 487 declarations, including 407 theorems, 5 private declarations and all 181 registered endpoints. Both completed stock Lean kernel replay. Only propositional extensionality, classical choice and quotient soundness occurred in the axiom audit. [Complete verification receipt](verification/growth-receipt.json).
+Two independent runs strictly compiled all 33 modules and audited all 487 declarations, including 407 theorems, 5 private declarations and all 181 registered endpoints. Both completed stock Lean kernel replay. Only propositional extensionality, classical choice and quotient soundness occurred in the axiom audit. [Complete verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/alexandersson-transportation/verification/growth-receipt.json).
 
-If you use this disproof, please credit Cinna Davis and GPT-6.2 Astra for the proof, Per Alexandersson for the question, and Xiaxia Guan and Xian’an Jin for the earlier numerator formula. Please cite the site and the specific proof you used. [Cinna Davis](https://itsdavis.com/) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/87cab4199ab82b132c844ef6d52fee65b082a6be/results/alexandersson-transportation/proof.md).
+If you use this disproof, please credit OpenAI Codex and Cinna Davis for the proof, Per Alexandersson for the question, and Xiaxia Guan and Xian’an Jin for the earlier numerator formula. Please cite the site and the specific proof you used. [Cinna Davis](https://itsdavis.com/) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/87cab4199ab82b132c844ef6d52fee65b082a6be/results/alexandersson-transportation/proof.md).

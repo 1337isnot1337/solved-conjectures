@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack, contextmanager
 from dataclasses import dataclass, field
 import html
 import functools
@@ -16,10 +17,12 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import posixpath
+from queue import LifoQueue
 import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
 import xml.etree.ElementTree as ET
@@ -45,10 +48,57 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "searles-counterexample": ExternalCredit(
+        "@farilyaz",
+        f"{REPOSITORY}/pull/1312",
+        "The contributor supplied the counterexample, proof and integer certificate.",
+    ),
+    "babson-steingrimsson-integrality": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{REPOSITORY}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
+    "jin-nebel-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the proof was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with the Lean formalization, review, numerical recomputation and drafting.",
+    ),
+    "bressoud-goulden-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
+    ),
+    "lsy-figure-17-arithmetic-additive": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
         "NHLOCAL developed the construction and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "imark-grundy-three-gap": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and its certificates with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "cyclic-additive-steiner-511": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the construction with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "signed-three-stamp-exceptional-class": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the theorem and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
+    "bevan-two-coin-asymptotic": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/992",
+        "NHLOCAL developed the proof and its Lean formalization with OpenAI ChatGPT (GPT-6.2).",
     ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
@@ -62,6 +112,12 @@ EXTERNAL_CREDIT = {
         "Adam Benazouz contributed the full proof. Cinna Davis developed the earlier secant and incidence arguments.",
     ),
     "brown-cameron-stability": ExternalCredit("@adamben04", "https://github.com/adamben04"),
+    "fu-tang-han-zeng-gamma": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the proof was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
+    ),
     "frankl-geher-sagdeev-toth-strict-convexity": ExternalCredit("@adamben04", f"{REPOSITORY}/pull/961"),
     "currie-conjecture-19": ExternalCredit(
         "@aadrianvv",
@@ -74,7 +130,11 @@ EXTERNAL_CREDIT = {
     ),
 }
 UNRANKED_SUPPLEMENTS = {
+    "borg-signed-set-strictness",
     "chow-conjecture",
+    "erdos-primitive-sequence",
+    "quadratic-apn-mask-bound",
+    "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -82,6 +142,7 @@ UNRANKED_SUPPLEMENTS = {
     "byrne-tait-odd-sidon",
     "cut-family-b",
     "erdos-hajnal-ordinal-square-chromatic",
+    "fishburn-polygon-rigidity",
     "han-sabag-kostina-hassibi",
     "heim-neuhauser-ordinary-darcais-root",
     "hkm-ehrhart",
@@ -99,15 +160,144 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "conforti-cornuejols-rank-three": "Combinatorics",
+    "bermond-thomassen-digons": "Graph theory and discrete geometry",
+    "erdos-nesetril": "Graph theory and discrete geometry",
+    "edge-reconstruction": "Graph theory and discrete geometry",
+    "gnrs-edge-sums": "Graph theory and discrete geometry",
+    "meyniel-cop-number": "Graph theory and discrete geometry",
+    "erdos-177-discrepancy": "Combinatorics",
+    "erdos-turan-additive-basis": "Number theory, packing and partitions",
+    "arithmetic-kakeya": "Number theory, packing and partitions",
+    "klotz-logarithmic-density": "Number theory, packing and partitions",
+    "erdos-404-factorial-sums": "Number theory, packing and partitions",
+    "tyomkyn-uzzell-tradeoff": "Graph theory and discrete geometry",
+    "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "koiran-real-tau": "Algebraic complexity",
+    "holroyd-talbot": "Graph theory and discrete geometry",
+    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
+    "erdos-1075-triples": "Combinatorics",
+    "erdos-934-line-diameter": "Graph theory and discrete geometry",
+    "transitive-expander-cutoff": "Graph theory and discrete geometry",
+    "erdos-77-ramsey-limit": "Graph theory and discrete geometry",
+    "shannon-capacity": "Information theory",
+    "relay-initial-slope": "Information theory",
+    "letac-unfair-dice": "Combinatorics",
+    "bsc-reliability": "Information theory",
+    "trifference": "Information theory",
+    "efx-additive-goods": "Combinatorics",
+    "ulam-multiple-decompositions": "Graph theory and discrete geometry",
+    "generalized-stars": "Graph theory and discrete geometry",
+    "erdos-616-local-transversals": "Combinatorics",
+    "sylver-coinage-16": "Solitaire and combinatorial games",
+    "triangle-free-independence-ratio": "Graph theory and discrete geometry",
+    "strong-colorability": "Graph theory and discrete geometry",
+    "erdos-288-harmonic-intervals": "Number theory, packing and partitions",
+    "erdos-124-powers": "Number theory, packing and partitions",
+    "blitvic-kammoun-steingrimsson-overlap-one": "Combinatorics",
+    "erdos-1109-squarefree-sumsets": "Number theory, packing and partitions",
+    "erdos-951-shapiro": "Number theory, packing and partitions",
+    "erdos-312-unit-fractions": "Number theory, packing and partitions",
+    "erdos-301-density": "Number theory, packing and partitions",
+    "erdos-153-sidon-gaps": "Number theory, packing and partitions",
+    "erdos-357-distinct-consecutive-sums": "Number theory, packing and partitions",
+    "erdos-425-even-products": "Number theory, packing and partitions",
+    "erdos-1146-expansion": "Number theory, packing and partitions",
+    "erdos-866-pairwise-sums": "Number theory, packing and partitions",
+    "erdos-349-geometric-completeness": "Number theory, packing and partitions",
+    "bulinski-rectangular-density": "Number theory, packing and partitions",
+    "komornik-upper-gaps": "Number theory, packing and partitions",
+    "ryser-brualdi-stein": "Combinatorics",
+    "erdos-810-typical-latin": "Graph theory and discrete geometry",
+    "erdos-467-two-prime-covers": "Number theory, packing and partitions",
+    "ma-zalcman": "Complex analysis",
+    "apn-inverse-distance": "Combinatorics",
+    "real-van-der-waerden-radius": "Permanent minima",
+    "erdos-761-orientations": "Graph theory and discrete geometry",
+    "audenaert-norm-compression": "Matrix norm inequalities",
+    "szymanski-almost-all": "Graph theory and discrete geometry",
+    "erdos-544-ramsey-gaps": "Graph theory and discrete geometry",
+    "sudakov-degenerate-ramsey": "Graph theory and discrete geometry",
+    "quadratic-triplicate-functions": "Combinatorics",
+    "erdos-757-sidon-subsets": "Number theory, packing and partitions",
+    "sylver-coinage-grundy-four": "Solitaire and combinatorial games",
+    "erdos-509-disk-covering": "Analysis and geometry",
+    "erdos-436-power-residue-triples": "Number theory, packing and partitions",
+    "erdos-854-primorial-gaps": "Number theory, packing and partitions",
+    "erdos-purdy-simplex-volumes": "Graph theory and discrete geometry",
+    "turan-growing-facets": "Graph theory and discrete geometry",
+    "mubayi-initial-interval": "Graph theory and discrete geometry",
+    "hhp-restricted-sumset-gaps": "Number theory, packing and partitions",
+    "erdos-263-dyadic": "Number theory, packing and partitions",
+    "erdos-400-factorial-excess": "Number theory, packing and partitions",
+    "erdos-barrier-heights": "Number theory, packing and partitions",
+    "erdos-36-minimum-overlap": "Number theory, packing and partitions",
+    "erdos-187-cohen": "Combinatorics",
+    "erdos-158-two-representations": "Number theory, packing and partitions",
+    "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
+    "erdos-963-dissociated-subsets": "Number theory, packing and partitions",
+    "frankl-furedi-zero-two": "Graph theory and discrete geometry",
+    "erdos-1192-quadratic-energy": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
+    "binomial-sidon": "Number theory, packing and partitions",
+    "random-order-online-matching": "Graph theory and discrete geometry",
+    "modular-linear-hashing": "Number theory, packing and partitions",
+    "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
+    "erdos-554-odd-cycle-ratios": "Graph theory and discrete geometry",
+    "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
+    "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
+    "erdos-423-hofstadter": "Number theory, packing and partitions",
+    "hutchinson-richter-seymour": "Graph theory and discrete geometry",
+    "ryser-latin-square": "Combinatorics",
+    "erdos-120-similarity": "Analysis and geometry",
+    "erdos-1194-perfect-differences": "Number theory, packing and partitions",
+    "grunbaum-even-double-torus": "Graph theory and discrete geometry",
+    "erdos-727-governor-pairs": "Number theory, packing and partitions",
+    "planar-path-pairable-degree": "Graph theory and discrete geometry",
+    "gtz-real-submatrices": "Matrix norm inequalities",
+    "erdos-86-ternary": "Graph theory and discrete geometry",
+    "plateaued-apn-exclude-multiplicities": "Combinatorics",
+    "ruzsa-periodic-attainment": "Number theory, packing and partitions",
+    "kusner-l1": "Graph theory and discrete geometry",
+    "switching-main-eigenvalues": "Graph theory and discrete geometry",
+    "niho-four-values": "Combinatorics",
+    "conway-99-transport": "Graph theory and discrete geometry",
+    "shallit-divisibility": "Number theory, packing and partitions",
+    "cerny-two-positions": "Combinatorics",
+    "terwilliger-graph-finiteness": "Graph theory and discrete geometry",
+    "erdos-609-short-odd-cycles": "Graph theory and discrete geometry",
+    "erdos-1158-affine-boxes": "Graph theory and discrete geometry",
+    "green-27-no-unique-sums": "Number theory, packing and partitions",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
+    "three-space-chromatic": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
+    "erdos-hajnal-lifts": "Graph theory and discrete geometry",
+    "erdos-813-local-triangle": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
+    "erdos-132-rare-distances": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
+    "bollobas-erdos-tuza-maximum-sets": "Graph theory and discrete geometry",
+    "off-diagonal-ramsey-order": "Graph theory and discrete geometry",
+    "sample-compression-votes": "Information complexity of learning",
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
+    "sokal-boros-moll": "Combinatorics",
+    "xie-xu-matroid-quotients": "Combinatorics",
+    "erdos-901-property-b": "Combinatorics",
+    "sokal-domb": "Combinatorics",
+    "random-cayley-independence": "Graph theory and discrete geometry",
+    "erdos-local-transversals": "Combinatorics",
     "frankl-generator-families": "Combinatorics",
+    "erdos-1045-even": "Graph theory and discrete geometry",
     "lonely-runner-two-insertions": "Lonely runners",
+    "erdos-711-distinct-multiples": "Number theory, packing and partitions",
+    "rainbow-seven-cycle": "Graph theory and discrete geometry",
+    "induced-cycles-short-factors": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "markov-uniqueness": "Number theory, packing and partitions",
+    "gdn-primitivity": "Nonnegative matrices",
+    "gyires-rank-two": "Permanent minima",
+    "balan-jiang-factorization": "Matrix analysis",
+    "erdos-789-simultaneous-congruences": "Number theory, packing and partitions",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -115,20 +305,224 @@ SOURCE_TITLES = {
     "HISTORY.md": "Research history",
     "docs/verification.md": "Verification and reproducible checks",
     "docs/lean-status.md": "Lean formalization status",
+    "docs/lean-status-written.md": "Written results without Lean formalization",
     "docs/formalization.md": "Lean formalization guide",
 }
+# Rows with Lean work live in the first page; `Not formalized` rows live in the second.
+LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
+LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
 STATUS_LABEL_SLUGS = {
+    "Searles’ Fibonacci conjecture": "searles-counterexample",
+    "Saxton–Yu’s permanent conjecture": "saxton-yu",
+    "Signed sets with heterogeneous and biased labels": "borg-signed-set-strictness",
+    "Chvátal’s toughness conjecture (partial)": "chvatal-toughness",
+    "Conforti–Cornuéjols replication conjecture (partial)": "conforti-cornuejols-rank-three",
+    "Stanley’s pure O-sequence conjecture (partial)": "stanley-pure-o-sequence",
+    "Bermond–Thomassen conjecture": "bermond-thomassen-digons",
+    "Erdős–Nešetřil conjecture (partial)": "erdos-nesetril",
+    "Harary’s edge reconstruction conjecture (partial)": "edge-reconstruction",
+    "GNRS conjecture (partial)": "gnrs-edge-sums",
+    "Caccetta–Häggkvist conjecture (partial)": "caccetta-haggkvist",
+    "Square-lattice connective constant": "square-lattice-saw",
+    "Meyniel’s conjecture": "meyniel-cop-number",
+    "Erdős’s common-difference discrepancy problem": "erdos-177-discrepancy",
+    "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
+    "Koiran’s real τ-conjecture for two products": "koiran-real-tau",
+    "The arithmetic Kakeya conjecture": "arithmetic-kakeya",
+    "Local stability of the Gaussian tetrahedron": "standard-simplex",
+    "Klotz’s logarithmic densities": "klotz-logarithmic-density",
+    "Erdős and Graham’s factorial-sum divisibility problem": "erdos-404-factorial-sums",
+    "Tyomkyn–Uzzell’s question on the number of vertices with twins": "tyomkyn-uzzell-tradeoff",
+    "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Square-lattice hard-core model (partial)": "hard-core-square",
+    "Periodic De Gregorio regularity": "de-gregorio-circle",
+    "Binary symmetric channel reliability": "bsc-reliability",
+    "Trifference and the weighted fourth moment (partial)": "trifference",
+    "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
+    "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
+    "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
+    "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
+    "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
+    "Rota’s basis conjecture (flag-block transfer)": "rota-flag-block-tilings",
+    "Letac’s dice conjecture with at most two representations per sum": "letac-unfair-dice",
+    "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
+    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
+    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
+    "Kitaev’s half-order bound": "kitaev-word-representation",
+    "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
+    "Erdős–Graham on two harmonic intervals": "erdos-288-harmonic-intervals",
+    "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
+    "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
+    "Erdős–Sárközy squarefree sumsets": "erdos-1109-squarefree-sumsets",
+    "Volkmann’s small Davenport conjecture": "extraspecial-davenport",
+    "Kneser’s theorem for rectangular lower density": "rectangular-kneser",
+    "Erdős–Hajnal–Tuza local transversal problem": "erdos-616-local-transversals",
+    "Square-free cubes with three endpoint labels": "erdos-86-ternary",
+    "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
+    "Four-valued binary Niho decimations": "niho-four-values",
+    "Shapiro’s separated generators": "erdos-951-shapiro",
+    "Erdős–Graham on approximation by unit fractions": "erdos-312-unit-fractions",
+    "Local transversals of uniform hypergraphs": "erdos-local-transversals",
+    "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
+    "Erdős–Harzheim distinct consecutive sums": "erdos-357-distinct-consecutive-sums",
+    "Erdős essential-component conjecture": "erdos-1146-expansion",
+    "Erdős’s seven-summand problem": "erdos-866-pairwise-sums",
+    "Audenaert’s two-row norm-compression conjecture": "audenaert-norm-compression",
+    "Strict growth for rectangular density": "bulinski-rectangular-density",
+    "Szymanski’s hypercube routing conjecture": "szymanski-almost-all",
+    "Erdős–Sós on gaps between triangle Ramsey numbers": "erdos-544-ramsey-gaps",
+    "Sudakov’s conjecture on degenerate Ramsey numbers": "sudakov-degenerate-ramsey",
+    "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
+    "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
+    "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
+    "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
+    "Berge–Fulkerson conjecture (partial)": "berge-fulkerson",
+    "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
+    "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
+    "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
+    "Komornik’s upper gap conjecture": "komornik-upper-gaps",
+    "Ryser–Brualdi–Stein near-transversals": "ryser-brualdi-stein",
+    "Rainbow four-cycles in typical Latin squares": "erdos-810-typical-latin",
+    "Ma’s generalized Zalcman conjecture": "ma-zalcman",
+    "The real van der Waerden radius under an entry bound": "real-van-der-waerden-radius",
+    "Orientations of high-chromatic graphs": "erdos-761-orientations",
+    "Grinshpan’s coefficient conjecture": "goodman-multivalent",
+    "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
+    "Guy’s Sylver Coinage Question 11": "sylver-coinage-grundy-four",
+    "Erdős–Herzog–Piranian disk-covering conjecture": "erdos-509-disk-covering",
+    "Erdős–Turán additive basis conjecture (partial)": "erdos-turan-additive-basis",
+    "Erdős’s primorial gap problem": "erdos-854-primorial-gaps",
+    "Erdős–Purdy equal-volume simplices": "erdos-purdy-simplex-volumes",
+    "Turán density on one more vertex than the uniformity": "turan-growing-facets",
+    "Ryser’s Latin square conjecture": "ryser-latin-square",
+    "Erdős similarity for two summands": "erdos-120-similarity",
+    "Abelian planar difference sets": "abelian-planar-difference-sets",
+    "Erdős’s problem on perfect difference sets": "erdos-1194-perfect-differences",
+    "Hegyvári–Hennecart–Plagne bounded-gap threshold": "hhp-restricted-sumset-gaps",
+    "Erdős–Graham dyadic irrationality problem": "erdos-263-dyadic",
+    "Erdős and Graham’s factorial excess": "erdos-400-factorial-excess",
+    "Erdős’s barrier heights": "erdos-barrier-heights",
+    "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
+    "Erdős’s Sidon subset problem": "erdos-757-sidon-subsets",
+    "Dukes’s step-two inversion conjecture": "dukes-involution-inversions",
+    "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
+    "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
+    "Dukes’s parity conjectures for signed involutions": "dukes-signed-involutions",
+    "Lehmer and Lehmer’s problem on consecutive power residues": "erdos-436-power-residue-triples",
+    "Erdős’s minimum-length unit-fraction conjecture": "erdos-295-unit-fraction-length",
+    "Sokal’s Boros–Moll conjecture": "sokal-boros-moll",
+    "Erdős’s dissociated-subset problem": "erdos-963-dissociated-subsets",
+    "Frankl–Füredi's zero-or-two problem": "frankl-furedi-zero-two",
+    "Erdős’s square-mean basis problem": "erdos-1192-quadratic-energy",
+    "Jin–Nebel’s unimodality conjecture": "jin-nebel-unimodality",
+    "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
+    "Hart–Rowley’s involution length profile conjectures": "hart-rowley-involution-lengths",
+    "Hofstadter’s consecutive-sum sequence": "erdos-423-hofstadter",
+    "Erdős’s problem on Sidon subsets of cubes": "erdos-1206-sidon-cubes",
+    "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
+    "Cohen’s logarithmic question on monochromatic progressions": "erdos-187-cohen",
+    "Consecutive governors and Erdős’s binomial divisibility problems": "erdos-727-governor-pairs",
+    "Hàn–Rödl–Szabó density Folkman conjecture": "bollobas-erdos-tuza-maximum-sets",
+    "Erlbacher’s five-positive-summand conjecture": "erdos-866-positive-five",
+    "Chung–Erdős–Graham’s covering product problem": "ceg-covering-extrema",
+    "Plagne’s exact-order bound for additive bases": "plagne-exact-order",
+    "Draganić and Girão’s linear chord question": "linear-chord-fraction",
+    "Biggs and Ito’s even-girth question and fixed-radius Moore bounds": "moore-fixed-radius",
+    "Green–Ruzsa’s prime sumset prediction": "green-ruzsa-prime-sumsets",
+    "Asymptotic degree conjecture for path-pairable graphs": "path-pairable-degree",
+    "Malen’s five-colour sphere question": "malen-five-sphere",
+    "Regular-simplex sphere covering conjecture": "simplex-sphere-cover",
+    "Liu–Mubayi’s conjecture on jumps below 4/9": "liu-mubayi-nonjump",
+    "Zhu–Lin’s spectral Turán problem with two extra colors": "chromatic-turan-second-layer",
+    "Green’s Problem 12 on the Möbius ladder": "green-12-abelian-mobius-ladder",
+    "Hutchinson–Richter–Seymour’s uniform width question": "hutchinson-richter-seymour",
+    "Bollobás–Erdős–Tuza conjecture": "erdos-611-clique-transversals",
+    "Kotrbčík et al.’s double-torus coloring question": "grunbaum-even-double-torus",
+    "The logarithmic gap in Fourier dimension": "fourier-sparsity-dimension",
+    "Sharp Fourier rank for plateaued spectra and the dimension of bent families": "plateaued-fourier-rank",
+    "Eriksson’s high-dimensional sparse-ruler conjecture": "eriksson-high-dimensional-rulers",
+    "Eze–Jajcay’s cage questions and the fixed-degree Moore bounds": "bermond-bollobas-cages",
+    "Binary Sidon spaces and cyclic orbit codes at half dimension": "binary-sidon-spaces",
+    "Carlet’s linear structure question for APN maps": "carlet-apn-linear-structures",
+    "Botsford’s interval-difference and cycle-spectrum conjectures": "botsford-cycle-spectra",
+    "Erdős’s minimum-degree problem for four-critical graphs": "erdos-1032-order",
+    "Tyomkyn–Uzzell’s twin threshold in strong Turán stability": "tyomkyn-uzzell-twins",
+    "Erdős’s spanning hypercube problem": "erdos-1035-spanning-hypercube",
+    "Ruzsa’s question on progressions in uniform sets": "ruzsa-uniform-progressions",
+    "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
+    "Mixing profiles from a prescribed vertex of a regular expander": "transitive-expander-cutoff",
+    "Ramsey growth, balanced colourings and stability": "erdos-77-ramsey-limit",
+    "Shannon capacity and the limits of finite product tests": "shannon-capacity",
+    "Relay channels, initial slope and exponential converse": "relay-initial-slope",
+    "Erdős–Tuza’s rainbow disjoint-triangles problem": "erdos-tuza-rainbow-triangles",
+    "Proper h-conflict-free coloring conjectures": "proper-conflict-free-coloring",
+    "Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations": "poisson-correlations-bounded-gaps",
+    "Ruzsa’s finite attainment problem": "ruzsa-periodic-attainment",
+    "Zhu’s vertex coloring game questions": "zhu-coloring-game",
+    "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
+    "Faust–Tait’s fixed-order postage stamp limit": "faust-tait-postage-limit",
+    "Rohrbach’s two-stamp problem (Erdős 791)": "rohrbach-finite-bases",
+    "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
+    "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
+    "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős–Szekeres convex polygon conjecture (partial)": "erdos-szekeres-ordered-cluster-profiles",
+    "Erdős’s jump problem for triples": "erdos-1075-triples",
+    "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
+    "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
+    "Bukh’s algebraically independent distance conjecture": "bukh-independent-distances",
+    "Pikhurko–Yang–Zhu’s augmented pentagon problem": "turan-augmented-pentagon",
+    "Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions": "rosa-skolem-pivots",
+    "Yan–Peng’s sparse hypergraph conjecture": "yan-peng-sparse-perfection",
+    "Hall–Tenenbaum’s mean minimum conjecture": "hall-tenenbaum-minimum",
+    "Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question": "gyarfas-one-intersection",
+    "Unrestricted fast Johnson–Lindenstrauss embeddings": "fast-johnson-lindenstrauss",
+    "Unavoidable hypergraphs in the dense range": "unavoidable-hypergraphs",
+    "Erdős’s triangle degree-sum problem": "erdos-1033-triangle-degree-sums",
+    "Mihaila–Thornburgh’s APN inverse-distance question": "apn-inverse-distance",
+    "Unavoidable hypergraphs near complete density": "unavoidable-near-complete",
+    "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
+    "Erdős’s unit-circle problem": "erdos-104-unit-circles",
+    "Ulam decompositions of two odd-uniform hypergraphs": "ulam-odd-decompositions",
+    "Keszegh–Pálvölgyi’s Property S conjecture": "keszegh-palvolgyi-property-s",
+    "Erdős–Faudree–Ordman’s clique-partition ratio": "erdos-faudree-ordman-clique-ratio",
+    "Chae–Lee’s vanishing exponent conjecture": "chae-lee-large-order",
+    "Matijasevick’s odd-target conjecture": "erdos-361",
+    "Ackelsberg–Richter’s Freiman theorem for density": "ackelsberg-richter-density-freiman",
+    "Erdős’s additive irreducibility conjecture for perturbed squares": "erdos-perturbed-squares",
+    "Erdős’s square-modulus density question": "erdos-676-square-density",
+    "Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question": "abss-triangle-free-packing",
+    "Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds": "rainbow-seven-cycle",
+    "Duke–Erdős–Rödl’s ten-cycle threshold": "duke-erdos-rodl-ten-cycles",
+    "Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture": "tengely-ulas-zygadlo",
+    "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
+    "Online bipartite matching in random vertex order": "random-order-online-matching",
+    "Zamir’s modular linear hashing problem": "modular-linear-hashing",
+    "Green 27 and sets without unique sums": "green-27-no-unique-sums",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
+    "Unit-distance colourings in three and four dimensions": "three-space-chromatic",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
+    "Xie–Xu for two successive matroid quotients": "xie-xu-matroid-quotients",
+    "Erdős–Lovász Property B problem": "erdos-901-property-b",
+    "Fixed off-diagonal Ramsey numbers": "off-diagonal-ramsey-order",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
+    "Balan–Jiang factorization constant": "balan-jiang-factorization",
+    "Sharp GTZ bound for six equal-norm rows": "gtz-real-submatrices",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
+    "Erdős’s edge-distance problem": "erdos-934-line-diameter",
+    "EFX allocations for additive goods (partial)": "efx-additive-goods",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
+    "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
+    "Erdős–Hajnal conjecture (partial)": "erdos-hajnal-lifts",
+    "Erdős–Hajnal local triangles and global cliques": "erdos-813-local-triangle",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
     "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
     "Steinerberger’s closed-geodesic compactness problem": "steinerberger-closed-geodesic-compactness",
+    "Erdős’s all-length unit-fraction problem": "erdos-301-density",
     "Erdős–Galvin–Hajnal’s repeated-pair partition problem": "erdos-galvin-hajnal-repeated-pair-partition",
     "Erdős–Galvin–Hajnal’s four-configuration avoidance problem": "erdos-galvin-hajnal-four-configuration-avoidance",
     "Erdős–Galvin–Hajnal’s link-path partition problem": "erdos-galvin-hajnal-link-path-partition",
@@ -138,8 +532,13 @@ STATUS_LABEL_SLUGS = {
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
     "Bardakov–Kozlovskaya’s even-order multivalued-group conjecture": "bardakov-kozlovskaya-even-coefficients",
+    "Larsson–Saha–Yokoo’s Figure 17 question": "lsy-figure-17-arithmetic-additive",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
+    "Friman–Nivasch’s Grundy-value-three gap question for i-Mark": "imark-grundy-three-gap",
+    "Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question": "cyclic-additive-steiner-511",
+    "Bevan’s two-coin asymptotic (OEIS A165885)": "bevan-two-coin-asymptotic",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
+    "Cameron–Clow path-perfectness with a forbidden path and three isolates": "cameron-clow-path-perfect-cut",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",
     "Cameron–Clow’s co-diamond path-perfect conjecture": "cameron-clow-co-diamond-path-perfect",
     "Gajser–Mohar’s polynomial normal-cover conjecture": "gajser-mohar-polynomial-normal-cover",
@@ -150,6 +549,8 @@ STATUS_LABEL_SLUGS = {
     "de Joannis de Verclos’s projective rigidity conjecture": "de-verclos-projective-rigidity",
     "Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem": "erdos-galvin-hajnal-shelah-graph-avoidance",
     "Erdős–Hajnal’s ordinal-square chromatic problem": "erdos-hajnal-ordinal-square-chromatic",
+    "Fallat–Xing rank-two spread conjecture": "fallat-xing-spread",
+    "Kostrykin–Makarov–Motovilov subspace perturbation conjectures": "kmm-subspace-perturbation",
     "Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture": "abreu-brondani-adjacency-nordhaus-gaddum",
     "Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture": "normalized-nordhaus-gaddum",
     "Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture": "barrett-evans-hall-kempton-se",
@@ -166,6 +567,8 @@ STATUS_LABEL_SLUGS = {
     "Fractional general position conjecture for square grids": "fractional-general-position-square-grids",
     "Erdős’s one-third pinned-distance conjecture": "erdos-general-position-pinned-distances",
     "Cioba–Savvas shutout number conjecture": "cioba-savvas-shutout-number",
+    "Davies–Jenssen–Perkins–Roberts independence ratio": "triangle-free-independence-ratio",
+    "Strong colorability at fixed partition width": "strong-colorability",
     "Alexandersson’s graphical dist conjecture": "alexandersson-graphical-dist",
     "The lower oriented general position NP-hardness conjecture": "lower-oriented-general-position-np-hardness",
     "Oriented general position spectrum nonconstancy conjecture": "oriented-general-position-spectrum-nonconstancy",
@@ -178,12 +581,17 @@ STATUS_LABEL_SLUGS = {
     "Nathanson’s linear-form Sidon systems conjecture": "nathanson-sidon-systems",
     "Fiscus–Hurlbert–Myzelev–Pence grid conjecture": "fiscus-grid-game",
     "En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem": "constant-weight-strong-wom",
+    "Mihaila–Thornburgh’s APN power exclude-multiplicity problem": "dobbertin-exclude-multiplicities",
+    "Edel–Pott’s APN switching invariant problem": "inverse-apn-switching",
+    "Degree and girth in Terwilliger’s finiteness conjecture": "terwilliger-graph-finiteness",
     "The Steiner triple system sail problem": "steiner-triple-system-sail",
     "Asgarli–Ghioca–Yip blocking-pencil problem": "asgarli-ghioca-yip-blocking-pencil",
     "Erdős–Gyárfás point-degree spectrum conjecture": "erdos-gyarfas-point-degree-spectrum",
+    "Gyárfás’s nearly bipartite graph conjecture": "gyarfas-nearly-bipartite",
     "Gyárfás’s planar degree-repetition problem": "gyarfas-planar-degree-repetition",
     "Shumyatsky’s conjugate prime-spectrum conjecture": "shumyatsky-conjugate-prime-spectrum",
     "McNamara–Steingrímsson’s interval rank-unimodality conjecture": "mcnamara-steingrimsson-rank-unimodality",
+    "Opposite edges in Conway’s 99-graph problem": "conway-99-transport",
     "Seven upper-half circular chromatic index certificates": "circular-index-upper-half-remaining-deltas",
     "Pantone–Bóna’s third-largest-terminal asymptotic conjecture": "pantone-bona-third-largest-terminal",
     "Pantone–Bóna’s second-smallest-terminal asymptotic conjecture": "pantone-bona-second-smallest-terminal",
@@ -191,20 +599,66 @@ STATUS_LABEL_SLUGS = {
     "Pantone–Bóna’s asymptotic conjecture": "pantone-bona-asymptotic",
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture": "chappelon-ramirez-stamate-leaf-type",
+    "Prescribed dice tournaments and recurring ties": "jeffries-dice-tournaments",
+    "Arista–Rivero's uniqueness conjecture": "arista-rivero-uniqueness",
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
+    "Alon–Pham’s all-density question for random sumsets": "random-sumset-progressions",
+    "Johnson’s question on blocks in nearly Sidon sumsets": "johnson-nearly-sidon-blocks",
+    "Hegarty’s conjecture on essential subsets in integer bases": "hegarty-essential-subsets",
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
+    "Jeffries’s hypertournament conjecture": "jeffries-hypertournaments",
+    "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
+    "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
+    "Bienvenu–Girard–Lê’s typical order problem for translatable semigroups": "grekos-group-orders",
+    "Micheli–Papikian’s Drinfeld isogeny stabilization conjecture": "micheli-papikian-drinfeld-isogeny-stabilization",
+    "Chae–Lee’s dense sumset conjecture": "chae-lee-threefold-sumsets",
+    "Weetman’s finiteness conjecture": "weetman-locally-strongly-regular",
+    "Kusner’s conjecture in Manhattan space": "kusner-l1",
+    "Switching for main eigenvalues": "switching-main-eigenvalues",
+    "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
+    "Billey–Konvalinka–Swanson’s tableau log-concavity conjecture": "bks-tableau-log-concavity",
+    "Billey–Konvalinka–Swanson’s tableau local limit conjecture": "bks-tableau-local-limit",
+    "Billey–Konvalinka–Swanson on rectangular tableaux": "bks-rectangular-tableaux",
+    "Bogo–Li’s partial Hasse self-reciprocity conjecture": "bogo-li-pi17-partial-hasse",
+    "Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture": "djellout-yang-hayashi-yoshida-ldp",
+    "Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture": "filipin-fujita-jurasic-triangular-dn-quadruples",
+    "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
+    "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
+    "Erdős’s reciprocal growth question for consecutive sums": "erdos-consecutive-reciprocal-growth",
+    "Lê–Qiu’s order ratio for cyclic groups": "le-qiu-order-ratio",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
+    "Erdős–Graham’s two-colour prime covering problem": "erdos-467-two-prime-covers",
+    "Erdős–Hajnal–Szemerédi independence-ratio problem": "erdos-hajnal-szemeredi-independence",
+    "Erdős–Graham’s integer cutoffs for forbidden subset sums": "erdos-361-critical",
+    "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
+    "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
+    "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
+    "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
+    "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
+    "Grekos’s typical order problem": "grekos-typical-order",
+    "Plagne’s asymptotic typical order problem": "grekos-order-growth",
+    "Van Doorn–Liu–Tang’s eventual uniqueness question": "eventual-additive-complements",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
+    "Cilleruelo’s infinite quasi-sum-Sidon question": "cilleruelo-infinite-quasi-sidon",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
+    "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
+    "Friedgut–Kalai Fourier entropy–influence conjecture": "fei-gated-phase-extensions",
+    "Bencs–Csikvári’s Tutte limit for regular graphs": "random-cluster-regular",
+    "Realizable limit shapes in planar first-passage percolation": "fpp-limit-shapes",
+    "Féray’s cycle limits for positive non-power words": "feray-nonpower-words",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
+    "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",
     "Steinerberger’s small-average eigenfunction norm question": "steinerberger-small-average-eigenfunction-norms",
+    "Klotz’s logarithmic density question for one linear equation": "klotz-linear-equation",
     "Pomerance–Sárközy’s fluctuation conjecture": "pomerance-sarkozy-fluctuations",
     "Ulas’s disjoint-block square-product conjecture": "ulas-disjoint-square-blocks",
     "Kovalev’s linear Lipschitz clustering questions": "kovalev-lipschitz-clustering",
     "Revised Tan–Zhou conjecture": "revised-tan-zhou-luroth",
+    "Mauldin’s circle subgroup problem": "mauldin-circle-origami",
     "Simmons–Weiss’s Hausdorff-measure question": "simmons-weiss-hausdorff",
     "Gravgaard–Lee’s mixed Lüroth sumset conjecture": "gravgaard-lee-mixed-luroth",
     "Gravgaard–Lee’s large-digit Lüroth sumset conjecture": "gravgaard-lee-large-luroth",
@@ -231,6 +685,7 @@ STATUS_LABEL_SLUGS = {
     "Chern–Fu–Lin’s three-statistic equidistribution conjecture": "chern-fu-lin-three-statistic",
     "Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture": "gawron-miska-ulas-thue-morse-sign-density",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
+    "Sokal’s little Domb and Domb conjectures": "sokal-domb",
     "Sokal’s Apéry moment threshold": "sokal-apery-moment-threshold",
     "Burstein’s descent-top shape-Wilf conjecture": "burstein-descent-top-shape-wilf",
     "Burstein’s A218225 enumeration conjecture": "burstein-a218225-enumeration",
@@ -241,7 +696,9 @@ STATUS_LABEL_SLUGS = {
     "Heim–Neuhauser’s plane-partition polynomization conjecture": "heim-neuhauser-plane-partition-polynomization",
     "Heim–Neuhauser’s ordinary D’Arcais root conjecture": "heim-neuhauser-ordinary-darcais-root",
     "Charlton et al.’s distinct D’Arcais zeros question": "darcais-distinct-right-half-plane-zeros",
+    "Bonfioli’s double-angle tiling conjecture": "erdos-634-double-angle",
     "Lángi–Wang’s disk-average question for convex tilings": "langi-wang-convex-tiling",
+    "Blanco–Criado–Santos on cosimple zonotope containment": "cosimple-zonotope-containment",
     "Bétermin’s FCC/BCC cold-spot conjecture": "betermin-fcc-bcc-cold-spots",
     "Meylender–Thalmaier’s truncated-square conjecture": "meylender-thalmaier-truncated-square",
     "Rossi’s permutohedron characteristic-polynomial conjecture": "rossi-permutohedron-roots",
@@ -264,16 +721,22 @@ STATUS_LABEL_SLUGS = {
     "Csordas–Vishnyakova conjecture": "csordas-vishnyakova",
     "Cardon–Forgács–Piotrowski–Sorensen–White conjecture": "cardon-zero-sector",
     "Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture": "ferroni-pagaria-vecchi-type-b",
+    "Bell–Skandera conjecture": "bell-skandera",
+    "Alexandersson’s border-strip conjecture": "alexandersson-border-strip",
     "Caiolo–Ferroni–Hoster conjecture": "caiolo-ferroni-hoster",
     "Higashitani–Kummer–Michałek conjecture": "hkm-ehrhart",
+    "Sample compression and fractional Helly order": "sample-compression-votes",
     "Steinke–Zakynthinou’s agnostic VC learning conjecture": "steinke-zakynthinou-agnostic-vc",
     "Steinke–Zakynthinou agnostic threshold problem": "steinke-zakynthinou-thresholds",
+    "Eriksson’s quantum Schrijver and Bethe conjectures": "quantum-schrijver",
     "Johnson's conjecture": "johnson-pfaffian",
     "Brown–Mol's conjecture": "brown-mol",
     "Ekhad–Zeilberger’s most unfair bet conjecture": "ekhad-zeilberger-unfair-bet",
     "Kauers–Koutschan recurrence conjecture": "kauers-koutschan-recurrence",
     "Kovalev's conjecture": "kovalev-hardy-duality",
+    "Rivero's tail-equivalence conjecture": "rivero-tail-equivalence",
     "Roos–Seiringer's conjecture": "roos-seiringer-kernel",
+    "Pereira–Plosker's trumping conjecture at a boundary zero": "pereira-plosker-trumping",
     "Dospolova–Germanskov–Zaporozhets's conjecture": "dospolova-germanskov-zaporozhets",
     "Chen–Khare–Sahi's conjecture": "chen-khare-sahi-macdonald",
     "Chen–Khare–Sahi’s Jack semiring conjecture": "chen-khare-sahi-jack",
@@ -284,6 +747,7 @@ STATUS_LABEL_SLUGS = {
     "Vishnyakova's conjecture": "vishnyakova-root-radius",
     "Novelli–Thibon's conjecture": "novelli-thibon",
     "Simon's stable-infimum conjecture": "simon-stable-infimum",
+    "Simon's Tricomi determinant conjecture": "simon-tricomi-wronskian",
     "López Pouso–Segura's conjectures": "lopez-pouso-segura-bessel",
     "Ferreira–Simon's stochastic-order conjecture": "ferreira-simon-stochastic",
     "Ferreira–Simon's diagonal Mittag–Leffler conjecture": "ferreira-simon-diagonal",
@@ -291,16 +755,22 @@ STATUS_LABEL_SLUGS = {
     "Chen–Kitaev–Zhang's record conjectures": "chen-kitaev-zhang-records",
     "Zhu's generalized Jacobi–Stirling conjecture": "zhu-jacobi-stirling",
     "Baricz–Pogány's asymptotic-coefficient positivity conjecture": "baricz-pogany-coefficients",
+    "Gyires’s inequality under rank, moment or spectral bounds": "gyires-rank-two",
     "Malek's conjecture": "malek-subpermanent",
     "Pula–Song–Wanless conjecture": "pula-song-wanless",
+    "Jalan–Moshkovitz’s constant-bias problem": "jalan-moshkovitz-abelian-bias",
+    "Expanding generators for arbitrary permutation groups": "permutation-group-expanders",
+    "Eriksson’s dimension-free Bapat–Gurvits stability question": "bapat-gurvits-stability",
     "Perron root of permanental compounds": "perron-root-permanental-compounds",
     "Ferreira–Simon's Wright log-concavity conjecture": "ferreira-simon-wright",
     "Karp–Vishnyakova–Zhang's gamma-quotient conjecture": "kvz-gamma-quotient",
     "Alexandersson's Fuss–Catalan conjecture": "alexandersson-fuss-catalan",
+    "Billey–Konvalinka–Swanson’s skew-tableau normality conjecture": "bks-skew-normality",
     "Sagan–Swanson conjecture": "sagan-swanson-normality",
     "Bernardi–Morales's delta-process conjecture": "bernardi-morales-delta",
     "Gilmore's crossing–nesting conjecture": "gilmore-crossing-nesting",
     "Strict consecutive interlacing of type-D Eulerian polynomials": "chow-conjecture",
+    "Non-bent components of quadratic APN maps": "quadratic-apn-mask-bound",
     "Currie's conjecture on complexity 2n+1 and critical exponent": "currie-conjecture-19",
     "Németh–Seberry–Shu conjecture": "nemeth-seberry-shu",
     "Sonntag–Teichert conjecture": "sonntag-teichert",
@@ -308,6 +778,7 @@ STATUS_LABEL_SLUGS = {
     "Circulants with circular chromatic index in the upper half": "circular-index-upper-half-circulants",
     "Graphs with circular chromatic index in the upper half for Δ ≡ 2 mod 4": "circular-index-upper-half-delta-2-mod-4",
     "Graphs with circular chromatic index in the upper half for Δ ≡ 3 mod 4": "circular-index-upper-half-delta-3-mod-4",
+    "Sylver Coinage after 16": "sylver-coinage-16",
     "L-solitaire": "l-solitaire-limit-shapes",
     "Three-player War": "spivey-multiplayer-war",
     "Pham denominator degree": "pham-denominator-degree",
@@ -317,13 +788,24 @@ STATUS_LABEL_SLUGS = {
     "Loneliness on a fixed hyperplane": "loneliness-on-a-hyperplane",
     "Graffiti.pc Conjecture 318": "graffiti-pc-318",
     "Li coefficient sign": "li-coefficient-sign",
+    "Markov uniqueness conjecture": "markov-uniqueness",
+    "Primitivity of generalized doubly nonnegative matrices": "gdn-primitivity",
+    "Sparse random Cayley graphs and forbidden sums": "random-cayley-independence",
+    "Erdős–Graham odd-cycle Ramsey ratios": "erdos-554-odd-cycle-ratios",
     "Frankl generating families": "frankl-generator-families",
     "Hadamard order-2396 automorphism obstruction": "hadamard-2396",
+    "Erdős–Graham short monochromatic odd cycles": "erdos-609-short-odd-cycles",
     "Hadamard order-2396 partial results": "hadamard-2396",
+    "Even orders in the Erdős–Herzog–Piranian distance product problem": "erdos-1045-even",
     "Lonely-runner two insertions": "lonely-runner-two-insertions",
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
-    "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
+    "Shifted lonely runner minimizers and strict covers": "shifted-lonely-runner-counterexamples",
+    "Distinct products at even orders": "erdos-425-even-products",
+    "Induced cycles with short factors": "induced-cycles-short-factors",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
+    "Erdős–Pach on rare distances": "erdos-132-rare-distances",
+    "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
+    "van Doorn–Monticone–Nathanson’s signed three-stamp problem": "signed-three-stamp-exceptional-class",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
@@ -344,7 +826,12 @@ STATUS_LABEL_SLUGS = {
     "Eleven-through-fourteen-runner equality": "tight-eleven-to-fourteen",
     "Mazák–Zrubák conjecture on complete graphs minus an edge": "circular-index-complete-minus-edge",
     "Circular chromatic index of complete graphs minus a few edges": "circular-index-complete-minus-edges",
-    "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture for n ≥ 155": "wild-number-complete-graphs",
+    "The binomial equation conjecture of Deng, Tidor and Zhao": "binomial-sidon",
+    "Rank and affine obstructions for the Erdős box problem": "erdos-1158-affine-boxes",
+    "Fishburn’s regular-polygon threshold": "fishburn-polygon-rigidity",
+    "Shallit’s divisibility problem for finite automata": "shallit-divisibility",
+    "Černý’s conjecture for swaps and directed three-cycles (partial)": "cerny-two-positions",
+    "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture with seven orders remaining": "wild-number-complete-graphs",
 }
 
 
@@ -420,6 +907,28 @@ def git(*args: str) -> str:
     return result.stdout.strip() if result.returncode == 0 else ""
 
 
+def source_dates(sources):
+    """Batch the unambiguous cases of git log -1 --format=%cI -- PATH.
+
+    A path unchanged from a merge's first parent follows that parent. When
+    the merge changes the path, Git may instead follow another parent. Leave
+    those cases (and any missing or quoted names) for the per-file query.
+    """
+    history = git("-c", "core.quotePath=true", "log", "--first-parent",
+                  "--diff-merges=first-parent", "--name-only", "--no-renames",
+                  "--format=%x00%cI%x20%P", "HEAD", "--")
+    dates = {}
+    date = ""
+    for line in history.split("\n"):
+        if line.startswith("\0"):
+            date, _, parents = line[1:].partition(" ")
+            if " " in parents:
+                date = ""
+        elif line in sources:
+            dates.setdefault(line, date)
+    return dates
+
+
 @functools.cache
 def pandoc_renders_tag() -> bool:
     """Whether this Pandoc's MathML writer accepts ``\\tag``.
@@ -447,17 +956,73 @@ def portable_tags(formula: str) -> str:
 
 def pandoc(arguments, *, text=None) -> str:
     result = subprocess.run(["pandoc", *arguments], input=text, capture_output=True, text=True)
-    if result.returncode:
-        raise RuntimeError(result.stderr.strip() or "Pandoc failed")
-    if result.stderr.strip():
-        if "Could not convert TeX math" in result.stderr:
-            raise RuntimeError("A formula could not be rendered as MathML:\n" + result.stderr.strip())
-        print(result.stderr.strip(), file=sys.stderr)
+    check_pandoc(result.stderr, result.returncode)
     return result.stdout
 
 
+def check_pandoc(stderr, status):
+    if status:
+        raise RuntimeError(stderr.strip() or "Pandoc failed")
+    if "Could not convert TeX math" in stderr:
+        raise RuntimeError("A formula could not be rendered as MathML:\n" + stderr.strip())
+    if stderr.strip():
+        print(stderr.strip(), file=sys.stderr)
+
+
+@contextmanager
+def pandoc_pool(count):
+    """Amortize process startup across documents, keeping separate Pandoc reads."""
+    version = subprocess.check_output(["pandoc", "--version"], text=True)
+    if "+lua" not in version:
+        yield None
+        return
+    available = LifoQueue()
+    with ExitStack() as stack:
+        for _ in range(count):
+            # A file keeps large diagnostics from blocking the output pipe.
+            errors = stack.enter_context(tempfile.TemporaryFile(buffering=0))
+            proc = stack.enter_context(subprocess.Popen(
+                ["pandoc", "lua", str(ROOT / "site/pandoc-worker.lua"), READER],
+                stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=errors))
+            available.put((proc, errors))
+
+        def convert(mode, data):
+            proc, errors = available.get()
+            try:
+                proc.stdin.write(f"{mode} {len(data)}\n".encode() + data)
+                proc.stdin.flush()
+                size = proc.stdout.readline()
+                if not size:
+                    errors.seek(0)
+                    raise RuntimeError(errors.read().decode() or "Pandoc stopped unexpectedly")
+                output = proc.stdout.read(int(size))
+                if len(output) != int(size):
+                    raise RuntimeError("Incomplete Pandoc response")
+                if errors.tell():
+                    errors.seek(0)
+                    diagnostic = errors.read().decode()
+                    errors.seek(0)
+                    errors.truncate()
+                    check_pandoc(diagnostic, 0)
+                return output.decode() + "\n"
+            finally:
+                available.put((proc, errors))
+
+        yield convert
+        while not available.empty():
+            proc, errors = available.get()
+            proc.stdin.close()
+            status = proc.wait()
+            errors.seek(0)
+            check_pandoc(errors.read().decode(), status)
+
+
 def read_markdown(arguments, *, text=None) -> dict:
-    ast = json.loads(pandoc(["--from", READER, "--to", "json", *arguments], text=text))
+    return parse_markdown(pandoc(["--from", READER, "--to", "json", *arguments], text=text))
+
+
+def parse_markdown(data):
+    ast = json.loads(data)
     for node in nodes(ast["blocks"]):
         if node.get("t") == "CodeBlock" and node["c"][0][1] == ["math"]:
             tex = node["c"][1]
@@ -497,7 +1062,9 @@ class Builder:
         self.base_url = base_url.rstrip("/") + "/"
         self.base_path = urlsplit(self.base_url).path
         self.workers = workers
+        self.convert = None
         self.documents: dict[str, Document] = {}
+        self.groups: dict[str, list[Document]] = {}
         self.results: list[Result] = []
         self.result_map: dict[str, Result] = {}
         self.pages: list[dict] = []
@@ -525,34 +1092,53 @@ class Builder:
             return str(path.parent).lower() + "/"
         return str(path.with_suffix("")).lower() + "/"
 
-    def read_document(self, source: str) -> Document:
-        ast = read_markdown([str(ROOT / source)])
-        title = next((plain(node) for node in ast["blocks"] if node.get("t") == "Header"), PurePosixPath(source).stem)
-        lastmod = git("log", "-1", "--format=%cI", "--", source)
-        return Document(source, self.route_for(source), ast, SOURCE_TITLES.get(source, clean_text(title)), lastmod)
+    def read_document(self, document: Document):
+        if document.ast:
+            return
+        source = document.source
+        if self.convert:
+            document.ast = parse_markdown(self.convert("read", (ROOT / source).read_bytes()))
+        else:
+            document.ast = read_markdown([str(ROOT / source)])
+        title = next((plain(node) for node in document.ast["blocks"] if node.get("t") == "Header"), PurePosixPath(source).stem)
+        document.title = SOURCE_TITLES.get(source, clean_text(title))
+        if not document.lastmod:
+            document.lastmod = git("log", "-1", "--format=%cI", "--", source)
 
     def read_sources(self):
         sources = {"README.md", "CONTENTS.md", "HISTORY.md"}
         sources.update(path.relative_to(ROOT).as_posix() for path in (ROOT / "results").rglob("*.md"))
         sources.update(path.relative_to(ROOT).as_posix() for path in (ROOT / "docs").rglob("*.md"))
-        with ThreadPoolExecutor(max_workers=self.workers) as pool:
-            for document in pool.map(self.read_document, sorted(sources)):
-                self.documents[document.source] = document
+        # Links need every route, but only siblings need one another's titles.
+        # Keep the catalogue inputs and parse the rest one result at a time.
+        dates = source_dates(sources)
+        for source in sorted(sources):
+            document = Document(source, self.route_for(source), {}, "", dates.get(source, ""))
+            self.documents[source] = document
+            parts = source.split("/", 2)
+            if parts[0] == "results" and len(parts) == 3:
+                self.groups.setdefault(parts[1], []).append(document)
         routes = [document.route for document in self.documents.values()]
         if len(routes) != len(set(routes)):
             raise ValueError("Two source documents produce the same public route")
+        for source in ("README.md", "CONTENTS.md", "docs/partial-results.md", *LEAN_STATUS_PAGES):
+            if source in self.documents:
+                self.read_document(self.documents[source])
 
     @staticmethod
-    def result_slug(value) -> str | None:
+    def result_slug(value, source: str = "") -> str | None:
         for node in nodes(value):
             if node.get("t") == "Link":
-                match = re.match(r"results/([^/]+)(?:/|$)", node["c"][2][0])
+                href = node["c"][2][0]
+                if source:
+                    href = posixpath.normpath(posixpath.join(posixpath.dirname(source), href))
+                match = re.match(r"results/([^/]+)(?:/|$)", href)
                 if match:
                     return match.group(1)
         return None
 
     def readme_result_entries(self) -> list[tuple[int, str, str]]:
-        """Read the compact index down the left half, then down the right."""
+        """Read the visible table, then the dropdown table; each down its left half, then its right."""
         expected = ["Problem", "Lean verification status"] * 2
         tables = []
         for block in self.documents["README.md"].ast["blocks"]:
@@ -561,32 +1147,47 @@ class Builder:
             head = block["c"][3][1]
             if head and [clean_text(plain(cell[-1])) for cell in head[0][1]] == expected:
                 tables.append(block)
-        if len(tables) != 1:
-            raise ValueError("README needs exactly one ranked four-column result table")
-        rows = [row[1] for body in tables[0]["c"][4] for row in body[3]]
-        if not rows or any(len(row) != 4 for row in rows):
-            raise ValueError("README result rows need four columns")
+        if not 1 <= len(tables) <= 2:
+            raise ValueError("README needs a ranked four-column result table, optionally followed by one dropdown table")
         entries = []
         seen = set()
-        for offset in (0, 2):
-            for index, row in enumerate(rows):
-                problem, verification = row[offset][-1], row[offset + 1][-1]
-                text = clean_text(plain(verification))
-                if not clean_text(plain(problem)) and not text and offset == 2 and index == len(rows) - 1:
-                    continue
-                slug = self.result_slug(problem)
-                rank_text = clean_text(plain(problem, skip_links=True))
-                match = re.fullmatch(r"([1-9][0-9]*)\.", rank_text)
-                if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
-                    raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
-                rank = int(match[1])
-                if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
-                    raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
-                if slug in seen:
-                    raise ValueError(f"Duplicate README result row: {slug}")
-                seen.add(slug)
-                entries.append((rank, slug, text))
+        for table in tables:
+            rows = [row[1] for body in table["c"][4] for row in body[3]]
+            if not rows or any(len(row) != 4 for row in rows):
+                raise ValueError("README result rows need four columns")
+            before = len(entries)
+            for offset in (0, 2):
+                for index, row in enumerate(rows):
+                    problem, verification = row[offset][-1], row[offset + 1][-1]
+                    text = clean_text(plain(verification))
+                    if not clean_text(plain(problem)) and not text and offset == 2 and index == len(rows) - 1:
+                        continue
+                    slug = self.result_slug(problem)
+                    rank_text = clean_text(plain(problem, skip_links=True))
+                    match = re.fullmatch(r"([1-9][0-9]*)\.", rank_text)
+                    if not slug or not match or text not in {"✅", "🟢", "🟡", "⬜"}:
+                        raise ValueError(f"Invalid README result pair: {slug}, {rank_text!r}, {text!r}")
+                    rank = int(match[1])
+                    if rank != len(entries) + 1 and (not entries or rank != entries[-1][0]):
+                        raise ValueError(f"Invalid README competition rank for {slug}: {rank}")
+                    if before and len(entries) == before and rank == entries[-1][0]:
+                        raise ValueError(f"README tied rank {rank} is split between tables")
+                    if slug in seen:
+                        raise ValueError(f"Duplicate README result row: {slug}")
+                    seen.add(slug)
+                    entries.append((rank, slug, text))
         return entries
+
+    def catalogue_order(self, results):
+        """Ranked pairs first, then unranked results in the order listed in the guide."""
+        order = [slug for _, slug, _ in self.readme_result_entries()]
+        for source in ("docs/partial-results.md", "README.md"):
+            for link in nodes(self.documents[source].ast["blocks"]):
+                if link.get("t") == "Link":
+                    slug = self.result_slug(link, source)
+                    if slug in results and slug not in order:
+                        order.append(slug)
+        return order + [slug for slug in results if slug not in order]
 
     def read_results(self):
         category = "Mathematics"
@@ -627,6 +1228,7 @@ class Builder:
                     landing = self.documents.get(f"results/{slug}/README.md")
                     if not landing:
                         raise ValueError(f"No landing page for {slug}")
+                    self.read_document(landing)
                     source_text = (ROOT / landing.source).read_text()
                     try:
                         status = landing_lean_status(source_text)
@@ -657,50 +1259,44 @@ class Builder:
         unknown_aliases = set(aliases) - set(found)
         if unknown_aliases:
             raise ValueError(f"Search aliases reference unknown results: {sorted(unknown_aliases)}")
-        order = [slug for _, slug, _ in self.readme_result_entries()]
-        for node in self.documents["README.md"].ast["blocks"]:
-            for link in nodes(node):
-                if link.get("t") == "Link":
-                    slug = self.result_slug(link)
-                    if slug in found and slug not in order:
-                        order.append(slug)
-        for slug in found:
-            if slug not in order:
-                order.append(slug)
+        order = self.catalogue_order(found)
         for slug in order:
             result = found[slug]
             search_parts = [result.title, result.category, result.summary, slug.replace("-", " ")]
             search_parts.extend(aliases.get(slug, []))
             search_parts.append(result.checked_scope)
-            for source, document in self.documents.items():
-                if source.startswith(f"results/{slug}/"):
-                    search_parts.append(clean_text(plain(document.ast["blocks"])))
-            result.search = clean_text(" ".join(search_parts))
+            result.search = " ".join(search_parts)
         self.results = [found[slug] for slug in order]
         self.result_map = found
 
     def check_authoritative_statuses(self, results: dict[str, Result]):
-        table = next((block for block in self.documents["docs/lean-status.md"].ast["blocks"] if block.get("t") == "Table"), None)
-        if table is None:
-            raise ValueError("The Lean status report has no summary table")
         checked = set()
-        for body in table["c"][4]:
-            for row in body[3]:
-                cells = row[1]
-                label = clean_text(plain(cells[0][-1]))
-                slug = next((slug for name, slug in STATUS_LABEL_SLUGS.items() if label == name or label.startswith(name + " (")), None)
-                if slug is None or slug not in results:
-                    raise ValueError(f"Map the Lean summary label to its result slug: {label!r}")
-                if slug in checked:
-                    raise ValueError(f"Duplicate authoritative Lean summary row for {slug}")
-                text = clean_text(plain(cells[1][-1]))
-                status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
-                if status is None:
-                    raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
-                if results[slug].status != status:
-                    raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; docs/lean-status.md says {status}. Reconcile the source indexes before publishing.")
-                results[slug].checked_scope = clean_text(plain(cells[2][-1]))
-                checked.add(slug)
+        for page in LEAN_STATUS_PAGES:
+            if page not in self.documents:
+                raise ValueError(f"Missing Lean status page: {page}")
+            table = next((block for block in self.documents[page].ast["blocks"] if block.get("t") == "Table"), None)
+            if table is None:
+                raise ValueError(f"The Lean status page {page} has no summary table")
+            for body in table["c"][4]:
+                for row in body[3]:
+                    cells = row[1]
+                    label = clean_text(plain(cells[0][-1]))
+                    slug = next((slug for name, slug in STATUS_LABEL_SLUGS.items() if label == name or label.startswith(name + " (")), None)
+                    if slug is None or slug not in results:
+                        raise ValueError(f"Map the Lean summary label to its result slug: {label!r}")
+                    if slug in checked:
+                        raise ValueError(f"Duplicate authoritative Lean summary row for {slug}")
+                    text = clean_text(plain(cells[1][-1]))
+                    status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
+                    if status is None:
+                        raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
+                    expected_page = LEAN_STATUS_WRITTEN if status == "none" else LEAN_STATUS_PAGES[0]
+                    if page != expected_page:
+                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {expected_page}")
+                    if results[slug].status != status:
+                        raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; {page} says {status}. Reconcile the source indexes before publishing.")
+                    results[slug].checked_scope = clean_text(plain(cells[2][-1]))
+                    checked.add(slug)
         ranked = {slug for slug, result in results.items() if result.scope == "result"}
         # Unranked work with a Lean claim also needs an authoritative status.
         summary_required = ranked | {slug for slug, result in results.items() if result.status != "none"}
@@ -752,8 +1348,10 @@ class Builder:
         return f"{REPOSITORY}/{kind}/main/{quote(target)}" + suffix
 
     def render_blocks(self, blocks: list, source: str, *, strip_title=False) -> tuple[str, list]:
-        ast = json.loads(json.dumps(self.documents[source].ast))
-        ast["blocks"] = json.loads(json.dumps(blocks))
+        # A summary shares its blocks with the catalogue table. Copy just that
+        # row's text, never the whole catalogue. Article trees are consumed once.
+        ast = self.documents[source].ast.copy()
+        ast["blocks"] = blocks if strip_title else json.loads(json.dumps(blocks))
         if strip_title and ast["blocks"] and ast["blocks"][0].get("t") == "Header" and ast["blocks"][0]["c"][0] == 1:
             ast["blocks"].pop(0)
         toc = []
@@ -769,7 +1367,11 @@ class Builder:
                 # source notes also use TeX's equivalent scoped \rm form.
                 node["c"][1] = re.sub(r"\{\\rm\s+([^{}]+)\}", lambda match: "{\\mathrm{" + match.group(1) + "}}", node["c"][1])
                 node["c"][1] = portable_tags(node["c"][1])
-        rendered = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=json.dumps(ast))
+        data = json.dumps(ast, ensure_ascii=False, separators=(",", ":"))
+        if self.convert:
+            rendered = self.convert("render", data.encode())
+        else:
+            rendered = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=data)
         return rendered, toc
 
     def head(self, title: str, description: str, route: str, *, noindex=False) -> str:
@@ -839,7 +1441,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Maintained by <a href="https://itsdavis.com/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
+    <p>Curated by OpenAI Codex and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>
@@ -847,11 +1449,15 @@ class Builder:
 </html>
 '''
 
-    def save_page(self, route: str, rendered: str, title: str, description: str, source=None, *, lastmod="", noindex=False):
+    def save_page(self, route: str, rendered: str | list[str], title: str, description: str, source=None, *, lastmod="", noindex=False):
         relative = route + "index.html" if route.endswith("/") or not route else route
         path = self.output / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(rendered, encoding="utf-8")
+        with path.open("w", encoding="utf-8") as stream:
+            if isinstance(rendered, str):
+                stream.write(rendered)
+            else:
+                stream.writelines(rendered)
         self.pages.append({"route": route, "file": relative, "title": title, "description": description, "canonical": self.canonical(route), "source": source, "lastmod": lastmod, "noindex": noindex})
 
     def build_index(self):
@@ -894,13 +1500,18 @@ class Builder:
   </form>
   <noscript><style>.catalogue-tools{{display:none}}</style><p class="collection-note">All results are listed below. Search and filters require JavaScript.</p></noscript>
   <div class="catalogue-summary"><p id="results-count" aria-live="polite">{len(self.results)} results</p><a href="{self.url('catalogue/')}">Full catalogue and sources</a></div>
-  <div id="result-list" class="result-list">{''.join(rows)}</div>
+  <div id="result-list" class="result-list"><!-- catalogue rows --></div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
-<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a></p></aside>'''
+<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a> <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
-        self.save_page("", self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page"), title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
-        (self.output / "search.json").write_text(json.dumps(search_entries, ensure_ascii=False, separators=(",", ":")) + "\n")
+        # Avoid several full-size copies of the inline search text.
+        shell = self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page")
+        head, tail = shell.split("<!-- catalogue rows -->")
+        self.save_page("", [head, *rows, tail], title, intro, "README.md", lastmod=self.documents["README.md"].lastmod)
+        with (self.output / "search.json").open("w", encoding="utf-8") as output:
+            json.dump(search_entries, output, ensure_ascii=False, separators=(",", ":"))
+            output.write("\n")
 
     def sidebar(self, document: Document, result: Result | None, toc: list) -> str:
         sections = []
@@ -913,7 +1524,7 @@ class Builder:
                     current = ' aria-current="page"' if source == document.source else ""
                     items.append(f'<li><a href="{self.url(self.documents[source].route)}"{current}>{label}</a></li>')
             sections.append('<nav class="article-nav" aria-label="Result pages"><h2>Result</h2><ul>' + ''.join(items) + '</ul></nav>')
-            other = [doc for source, doc in self.documents.items() if source.startswith(prefix) and PurePosixPath(source).name not in {"README.md", "PROOF.md", "LEAN.md"}]
+            other = [doc for doc in self.groups[result.slug] if PurePosixPath(doc.source).name not in {"README.md", "PROOF.md", "LEAN.md"}]
             if other:
                 items = ''.join(f'<li><a href="{self.url(doc.route)}"{chr(32) + "aria-current=\"page\"" if doc.source == document.source else ""}>{escape(doc.title)}</a></li>' for doc in other)
                 sections.append('<nav class="article-nav" aria-label="Supporting notes"><h2>Supporting notes</h2><ul>' + items + '</ul></nav>')
@@ -922,12 +1533,26 @@ class Builder:
             sections.append('<nav class="page-toc" aria-label="On this page"><h2>On this page</h2><ul>' + items + '</ul></nav>')
         return '<aside class="article-sidebar">' + ''.join(sections) + '</aside>'
 
+    def build_group(self, slug: str):
+        documents = self.groups[slug]
+        for document in documents:
+            self.read_document(document)
+        if result := self.result_map.get(slug):
+            text = [clean_text(plain(doc.ast["blocks"])) for doc in documents]
+            result.search = clean_text(" ".join([result.search, *text]))
+        for document in documents:
+            self.build_document(document)
+
     def build_document(self, document: Document):
         if document.source == "README.md":
+            document.ast.clear()
             return
+        self.read_document(document)
         parts = PurePosixPath(document.source).parts
         result = self.result_map.get(parts[1]) if parts[0] == "results" and len(parts) > 1 else None
+        original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
         body, toc = self.render_blocks(document.ast["blocks"], document.source, strip_title=True)
+        document.ast.clear()
         result_landing = result is not None and parts[2:] == ("README.md",)
         display_title = result.title if result_landing else document.title
         role = ""
@@ -951,7 +1576,16 @@ class Builder:
                 snippet = re.sub(r"\s*Credited to @JesterInABarrel\.?\s*$", "", snippet)
             description = excerpt(credit_prefix + scope_prefix + role_prefix + snippet)
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><a href="{self.url(f"results/{result.slug}/")}">{escape(result.title)}</a>'
-            status = f'<p class="article-meta"><span class="status" data-status="{result.status}">{STATUS_LABELS[result.status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
+            # These written supplements fall outside the parent entry’s formalization.
+            page_status = result.status
+            if document.source in {
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+                "results/lonely-runner-two-insertions/RESIDUE-STABILITY.md",
+                "results/lonely-runner-two-insertions/RESIDUE-AUDIT.md",
+            }:
+                page_status = "none"
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""
@@ -966,7 +1600,6 @@ class Builder:
             description = excerpt(f"{display_title} for the solved-conjectures research collection. Read source statements, reproducible checks, and the precise scope of formalization.")
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><span>{escape(display_title)}</span>'
             status = scope = credit = ""
-        original_heading = next((node["c"][1][0] for node in document.ast["blocks"] if node.get("t") == "Header" and node["c"][0] == 1), "page-title")
         content = f'''<nav class="breadcrumbs" aria-label="Breadcrumb">{parent}</nav>
 <header class="article-header"><h1 id="{escape(original_heading)}">{escape(display_title)}</h1>{status}{scope}{credit}</header>
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
@@ -1009,11 +1642,15 @@ class Builder:
         elif any(self.output.iterdir()):
             raise ValueError(f"Output must be empty or contain a prior build-manifest.json: {self.output}")
         (self.output / ".site-build-in-progress").write_text("solved-conjectures static site build\n")
-        self.read_sources()
-        self.read_results()
-        self.build_index()
-        with ThreadPoolExecutor(max_workers=self.workers) as pool:
-            list(pool.map(self.build_document, self.documents.values()))
+        with pandoc_pool(self.workers) as self.convert:
+            self.read_sources()
+            self.read_results()
+            with ThreadPoolExecutor(max_workers=self.workers) as pool:
+                list(pool.map(self.build_group, self.groups))
+                self.build_index()
+                remaining = (doc for doc in self.documents.values()
+                             if not re.match(r"results/[^/]+/", doc.source))
+                list(pool.map(self.build_document, remaining))
         self.build_404()
         shutil.copytree(ROOT / "site" / "assets", self.output / "assets", dirs_exist_ok=True)
         for source in sorted(self.copied_files):

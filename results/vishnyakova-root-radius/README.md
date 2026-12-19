@@ -41,7 +41,7 @@ All 17 modules passed strict source checks, the complete declaration and axiom
 audit, and independent stock-kernel replay. The audit covers 439 declarations,
 including 387 theorem declarations and 172 private declarations.
 All 66 required endpoints passed. See the
-[verification receipt](../../docs/verification/lean-vishnyakova-20261121/complete-receipt.json),
+[verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-vishnyakova-20261121/complete-receipt.json),
 [original theorem](../../lean/Conjectures/VishnyakovaOriginal.lean), and
 [weighted theorem](../../lean/Conjectures/VishnyakovaTransform.lean).
 The combined repository gate remains a separate pending check.

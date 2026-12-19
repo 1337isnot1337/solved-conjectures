@@ -40,7 +40,7 @@ Production builds use the default public URL. Do not publish a preview build.
 ## Source data and scope
 
 - `CONTENTS.md` supplies result names, mathematical findings, categories, and displayed Lean status.
-- The first table in `docs/lean-status.md` supplies the accepted formalization status and checked scope. The build rejects discrepancies in either catalogue or README.
+- The first tables in `docs/lean-status.md` and `docs/lean-status-written.md` supply the accepted formalization status and checked scope. `Not formalized` rows belong in the second page and all other rows in the first. The build rejects a row on the wrong page, a result listed on both pages, and discrepancies in either catalogue or README.
 - Each result must have `results/<stable-slug>/README.md` and a catalogue entry. The generator rejects missing entries and duplicate public routes.
 - Partial results on open problems have a separate mathematical scope label. This is independent of their Lean status.
 - Published supplements can keep their existing result and proof URLs. `UNRANKED_SUPPLEMENTS` marks their catalogue scope and excludes them from the ranked README table. A supplement with a Lean claim still requires an authoritative status row.
@@ -48,7 +48,7 @@ Production builds use the default public URL. Do not publish a preview build.
 - Graffiti.pc 318 pages preserve the result and proof credit to `@JesterInABarrel`. Collection maintenance is credited separately.
 - Root developer instructions and design documents are excluded from the published content.
 
-When the Lean status report adds a new result, add its label-to-directory mapping in `STATUS_LABEL_SLUGS` in `scripts/build_site.py`. The build fails on an unknown label rather than guessing its status.
+When either Lean status page adds a new result, add its label-to-directory mapping in `STATUS_LABEL_SLUGS` in `scripts/build_site.py`. The build fails on an unknown label rather than guessing its status.
 
 ## Rendering and metadata
 

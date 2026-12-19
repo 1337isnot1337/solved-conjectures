@@ -1,8 +1,42 @@
 name: Lean proofs and certificates
 on:
   push:
+    branches: [main, research]
+    paths: &lean_inputs
+      - 'lean/**'
+      - 'lean-toolchain'
+      - 'lakefile.*'
+      - 'lake-manifest.json'
+      - '.gitattributes'
+      - '.gitmodules'
+      - 'scripts/**'
+      - '!scripts/build_site.py'
+      - '!scripts/test_build_site.py'
+      - '!scripts/check_site.py'
+      - '!scripts/check_readme_verification.py'
+      - '!scripts/check_lean_docs.py'
+      - '!scripts/test_check_lean_docs.py'
+      - '!scripts/check_github_math.py'
+      - '!scripts/test_check_github_math.py'
+      - '!scripts/select_verify_steps.py'
+      - '!scripts/test_select_verify_steps.py'
+      - '.github/actions/**'
+      - '.github/workflows/**'
+      - '!.github/workflows/verify.yml'
+      - '!.github/workflows/site.yml'
+      - '!.github/workflows/lean-docs.yml'
   pull_request:
+    paths: *lean_inputs
+  # A complete nightly run of main, which the planner never narrows.
+  schedule:
+    - cron: '41 3 * * *'
   workflow_dispatch:
+# Serialize the complete artifact chain, not just its final audit. A newer push
+# or pull request commit cancels the superseded run; scheduled and manual runs
+# queue instead, so each one finishes.
+concurrency:
+  group: accepted-lean-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 jobs:
   plan:
     name: Select accepted-source verification
@@ -10,35 +44,87 @@ jobs:
     timeout-minutes: 5
     outputs:
       run: ${{ steps.plan.outputs.run }}
+      mode: ${{ steps.scope.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: ${{ github.event_name != 'push' && 2 || 0 }}
       - name: Check accepted-source selection controls
         run: |
           python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
           python3 scripts/test_verify_lean_config.py
+          python3 scripts/test_lean_workflow.py
+          python3 scripts/test_lean_delta.py
       - name: Check conservative diff and layout controls
         run: python3 scripts/plan_accepted_lean.py --self-test
       - id: plan
         run: python3 scripts/plan_accepted_lean.py
-  lean:
+      - id: scope
+        run: python3 scripts/lean_delta.py
+  prebuild-0:
     needs: plan
-    concurrency:
-      group: accepted-lean-${{ github.ref }}
-      cancel-in-progress: false
-    # Planner failure or missing output must never skip proof verification.
-    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}
+    # Reject invalid registrations before provisioning any Lean runner.
+    if: ${{ success() && needs.plan.outputs.run != 'false' && needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke' }}
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 0
+  prebuild-1:
+    needs: prebuild-0
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 1
+  prebuild-2:
+    needs: prebuild-1
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 2
+  prebuild-3:
+    needs: prebuild-2
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 3
+  lean:
+    needs: [plan, prebuild-3]
+    # Run even after a failed prebuild so the required check fails, not skips.
+    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false' || needs.plan.outputs.mode == 'smoke') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     env:
       LEAN_NUM_THREADS: "1"
     steps:
+      - name: Require a valid verification plan
+        env:
+          PLAN_RESULT: ${{ needs.plan.result }}
+        run: test "$PLAN_RESULT" = success
+      - name: Require successful prebuild chain
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
+        env:
+          PREBUILD_RESULT: ${{ needs.prebuild-3.result }}
+        run: test "$PREBUILD_RESULT" = success
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ github.event_name != 'push' && 2 || 0 }}
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: lean
+          use-mathlib-cache: ${{ (needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke') && 'false' || 'true' }}
+          use-github-cache: false
           build: false
           test: false
           lint: false
+      - name: Build, audit and replay the selected closure
+        if: needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke'
+        env:
+          MODE: ${{ needs.plan.outputs.mode }}
+        run: python3 scripts/lean_delta.py "$MODE"
+      - uses: actions/download-artifact@v4
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
+        with:
+          name: lean-prebuild-${{ github.run_id }}-3
+          path: ${{ runner.temp }}/lean-prebuild
+      - name: Restore project build
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
+        run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
       - name: Audit all project axioms and recheck compiled proofs
-        run: scripts/verify_lean.sh
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
+        run: scripts/verify_lean.sh --finalize

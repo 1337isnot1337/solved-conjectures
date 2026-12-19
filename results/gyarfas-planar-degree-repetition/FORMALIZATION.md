@@ -6,7 +6,7 @@ Write $n=2k+e$, with $k\ge8$ and $`e\in\{0,1\}`$. The $k$ off-axis points are $\
 
 The degrees form the entire integer interval from $k+1-\lfloor k/2\rfloor$ through $2k+e-3$. Its size is $s=k+\lfloor k/2\rfloor-3+e$. The uniform bound $11\le3n-4s\le14$ proves the claimed $(3/4)n+O(1)$ estimate. [Spectrum and error bound](../../lean/Conjectures/GyarfasPlanarSpectrum.lean) · [Multiplicity argument](../../lean/Conjectures/GyarfasPlanarMultiplicity.lean).
 
-Two independent runs strictly compiled all 13 project modules, audited all 369 declarations, and replayed each module with the pinned stock Lean kernel. Each audit covered 340 theorems, 121 private declarations and all 58 required endpoints. [All-order verification receipt](verification/uniform-receipt.json).
+Two independent runs strictly compiled all 13 project modules, audited all 369 declarations, and replayed each module with the pinned stock Lean kernel. Each audit covered 340 theorems, 121 private declarations and all 58 required endpoints. [All-order verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gyarfas-planar-degree-repetition/verification/uniform-receipt.json).
 
 ## The sixteen-point witness
 
@@ -18,6 +18,6 @@ For each pair of distinct points, the formalization identifies its affine span w
 
 The independent checker computes the actual real-line incidences using primitive integer equations at 116 sample orders. [All-order proof](PROOF.md) · [Exact line counter](verify.py).
 
-Independent research and publication runs each rebuilt three Lean modules from source, checked all 45 declarations and replayed every project module with the pinned stock kernel. The audit covered 31 theorems, nine private declarations and 13 required endpoints. [Verification receipt](verification/sixteen-receipt.json).
+Independent research and publication runs each rebuilt three Lean modules from source, checked all 45 declarations and replayed every project module with the pinned stock kernel. The audit covered 31 theorems, nine private declarations and 13 required endpoints. [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/gyarfas-planar-degree-repetition/verification/sixteen-receipt.json).
 
 If you use the configuration or its Lean proof, please credit Cinna Davis, cite Gyárfás’s question and its attribution to Paul Erdős, and link both the author’s site and the proof record used. [Cinna Davis](https://itsdavis.com/) · [Specific proof record](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyarfas-planar-degree-repetition).

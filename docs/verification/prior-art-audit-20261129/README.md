@@ -52,7 +52,13 @@ The same venues were checked for the 32 entries in the README list of partial re
 - **Resolved later:** Komjáth's property B problem was answered affirmatively by a Lean proof merged on 28 November 2026, after our partial results.
 - **Earlier partial work now credited:** shifted Lonely Runner (Callens), Erdős's four-cycle threshold (Walters et al.), Hadamard 2396 (Kumar; Blackthorn), Erdős–Hammer (Savova), wild number (AFTD), two-speed insertion (Allikvere), and Stanley tree reconstruction (Carptopus; Atwell).
 
-Not resolved by this pass: the screen suggested that the Erdős–Sauer asymptotic statement can be derived from Basit et al., arXiv:2110.10095, Theorem 1.10, together with Rödl, Schacht, Siggers and Tokushige. That derivation has not been checked independently, so the page is unchanged.
+**6 December follow-up.** The [source comparison](../../erdos-sauer-research.md#leading-asymptotic-from-earlier-work) confirms that Basit et al., Theorem 1.10, and Rödl, Schacht, Siggers and Tokushige, Theorem 1.1, already imply the leading Erdős–Sauer asymptotic. The page records the stronger large-uniformity overlap with Guruswami and Sandeep and retains its explicit packing savings and bounded-overlap result. The exact unrestricted question remains open.
+
+### Erdős 624 correction
+
+**12 December 2026.** The screen missed [the disproof of Erdős 624](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb), certified on 19 November before the repository’s work. Its bounded gap transfers to the original exterior formulation. We removed the set-mapping entry and corrected the partial verdict.
+
+The [certified source](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb/solution/download) gives an unrestricted coloring on $`2^d`$ points for each multiple $`d\ge 200000`$ of 100. Every set of at least $`h=d+1217`$ points sees every color on its subsets. For any sufficiently large $`n`$, take the least such $`d\ge\log_2 n`$, restrict to $`n`$ points and map the palette onto them. To meet the [original exterior rule](https://www.renyi.hu/~p_erdos/1968-01.pdf), change the value of each proper subset naming one of its members to any point outside it. For each desired color $`c`$, any $`(h+1)`$-set contains an $`h`$-set avoiding $`c`$. A subset of that smaller set naming $`c`$ keeps its value. Thus $`H(n)\le d+1218\lt\log_2 n+1318`$, contradicting the conjectured divergence and superseding our upper bound.
 
 ## Limits
 

@@ -19,11 +19,375 @@ if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
 source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
 source = source.replace(audit, audit +
-                        'moreLeanArgs = ["-j1", "-M8192", "-DmaxRecDepth=65536"]\n')
+                        'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)
 PY
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.RuzsaUniformColoringDigits
+  Conjectures.RuzsaBlocksHamming
+  Conjectures.RuzsaBlocksNorm
+  Conjectures.RuzsaBlocksColor
+  Conjectures.RuzsaBlocksDigits
+  Conjectures.RuzsaUniformColoringStatement
+  Conjectures.RuzsaBlocksFinite
+  Conjectures.RuzsaBlocksCost
+  Conjectures.RuzsaBlocksAssembly
+  Conjectures.RuzsaUniformColoringSelection
+  Conjectures.RuzsaUniformDensityRare
+  Conjectures.RuzsaUniformDensityCube
+  Conjectures.RuzsaUniformDensityFourier
+  Conjectures.RuzsaUniformDensityWeyl
+  Conjectures.RuzsaUniformDensityMoments
+  Conjectures.RuzsaHeights
+  Conjectures.RuzsaUniformDensityWeights
+  Conjectures.RuzsaUniformDensityCharts
+  Conjectures.RuzsaUniformDensityLabels
+  Conjectures.RuzsaUniformDensityPatterns
+  Conjectures.RuzsaUniformDensityCount
+  Conjectures.RuzsaUniformDensitySample
+  Conjectures.RuzsaUniformDensityAdjust
+  Conjectures.RuzsaUniformDensityTransfer
+  Conjectures.RuzsaUniformDensityBudget
+  Conjectures.RuzsaUniformDensityColor
+  Conjectures.RuzsaUniformDensity
+  Conjectures.RuzsaUniformDensityFourTerm
+  Conjectures.RuzsaUniform
+  Conjectures.FerayConjugatePowerWordFibers
+  Conjectures.FerayConjugatePowerWordCounting
+  Conjectures.FerayWordCycleFixedSubsets
+  Conjectures.FerayWordSubsetOrbits
+  Conjectures.FerayWordCycleTail
+  Conjectures.FerayWordFactorCycles
+  Conjectures.FerayWordInputTail
+  Conjectures.FerayWordClassMixture
+  Conjectures.FerayWordParityMixture
+  Conjectures.FerayWordMixtureVariation
+  Conjectures.FerayWordMixingReduction
+  Conjectures.FerayWordMixingLimit
+  Conjectures.FerayWordCharacterClass
+  Conjectures.FerayWordCharacterMoment
+  Conjectures.FerayWordSpectralEstimate
+  Conjectures.FerayWordParityCharacter
+  Conjectures.FerayWordCharacterTransfer
+  Conjectures.FerayWordCharacterBasis
+  Conjectures.FerayWordParityEnergy
+  Conjectures.FerayWordMarkedCycle
+  Conjectures.FerayWordMarkedLimit
+  Conjectures.FerayWordCycleProfile
+  Conjectures.FerayWordRankedTransfer
+  Conjectures.FerayWordRankedSticks
+  Conjectures.FerayWordGridLimit
+  Conjectures.FerayWordDiscreteCuts
+  Conjectures.FerayWordSampleLaw
+  Conjectures.FerayWordHistogram
+  Conjectures.FerayWordRankedCycles
+  Conjectures.FerayWordProfileMoments
+  Conjectures.FerayWordStandardCharacter
+  Conjectures.FerayWordDerangementTerm
+  Conjectures.FerayWordSignedMoments
+  Conjectures.FerayWordSharpLeading
+  Conjectures.FerayWordShortMoments
+  Conjectures.FerayWordQuadraticModes
+  Conjectures.FerayWordTruncatedLaw
+  Conjectures.FerayWordTruncatedSpectrum
+  Conjectures.FerayWordLowModes
+  Conjectures.FerayWordHigherModes
+  Conjectures.FerayWordResidualBound
+  Conjectures.FerayWordSharpEstimates
+  Conjectures.FerayWordPairMoments
+  Conjectures.FerayWordPairStabilizers
+  Conjectures.FerayWordSignedCharacters
+  Conjectures.FerayWordQuadraticCharacters
+  Conjectures.FerayWordPairMultiplicity
+  Conjectures.FerayWordCharacterReality
+  Conjectures.FerayWordColumnEnergy
+  Conjectures.FerayWordLargeDegrees
+  Conjectures.FerayWordMiddleDegrees
+  Conjectures.FerayWordMarkedSupport
+  Conjectures.FerayWordStabilizerCoefficient
+  Conjectures.FerayWordMarkedTrace
+  Conjectures.FerayWordMarkedExchange
+  Conjectures.FerayWordMarkedOverlap
+  Conjectures.FerayWordOverlapBound
+  Conjectures.FerayWordSupportBounds
+  Conjectures.FerayWordSupportOrbit
+  Conjectures.FerayWordSupportSwaps
+  Conjectures.FerayWordSwapSplitting
+  Conjectures.FerayWordSupportRestriction
+  Conjectures.FerayWordSupportCount
+  Conjectures.FerayWordMiddleSupport
+  Conjectures.FerayWordSupportWeight
+  Conjectures.FerayWordMiddleSum
+  Conjectures.FerayWordSupportUpper
+  Conjectures.FerayWordConjugateOverlap
+  Conjectures.FerayWordMarkedRuns
+  Conjectures.FerayWordRunCount
+  Conjectures.FerayWordExitWeights
+  Conjectures.FerayWordSupportCharacter
+  Conjectures.FerayWordSupportSixth
+  Conjectures.FerayWordConclusions
+  Conjectures.NonpowerWordPhases
+  Conjectures.NonpowerWordEntropy
+  Conjectures.NonpowerWordStability
+  Conjectures.NonpowerWordArrays
+  Conjectures.NonpowerWordCounting
+  Conjectures.NonpowerWordErrors
+  Conjectures.NonpowerWordTypes
+  Conjectures.NonpowerWordTests
+  Conjectures.NonpowerWordUnion
+  Conjectures.NonpowerWordPhaseLimit
+  Conjectures.NonpowerWordSwitch
+  Conjectures.NonpowerWordAverages
+  Conjectures.NonpowerWordCollisions
+  Conjectures.NonpowerWordComparison
+  Conjectures.NonpowerWordDrift
+  Conjectures.NonpowerWordCycleSwap
+  Conjectures.NonpowerWordRegions
+  Conjectures.NonpowerWordBlocks
+  Conjectures.NonpowerWordPacking
+  Conjectures.NonpowerWordColors
+  Conjectures.NonpowerWordStep
+  Conjectures.NonpowerWordIteration
+  Conjectures.NonpowerWordSquareMass
+  Conjectures.NonpowerWordProbes
+  Conjectures.NonpowerWordSamples
+  Conjectures.NonpowerWordPartition
+  Conjectures.NonpowerWordVariance
+  Conjectures.NonpowerWordRanks
+  Conjectures.NonpowerWordContinuity
+  Conjectures.NonpowerWordRankedStationarity
+  Conjectures.NonpowerWordRankedCycles
+  Conjectures.NonpowerWordMark
+  Conjectures.NonpowerWordSizeBias
+  Conjectures.NonpowerWordCutoff
+  Conjectures.NonpowerWordMarkedComparison
+  Conjectures.NonpowerWordMarkedLimit
+  Conjectures.NonpowerWordMergedMass
+  Conjectures.NonpowerWordAdditive
+  Conjectures.NonpowerWordShortArc
+  Conjectures.NonpowerWordSurplus
+  Conjectures.NonpowerWordFloorMass
+  Conjectures.NonpowerWordFloorDrift
+  Conjectures.NonpowerWordSmallCycles
+  Conjectures.NonpowerWordTightness
+  Conjectures.NonpowerWordRankLaw
+  Conjectures.NonpowerWordUnitMass
+  Conjectures.NonpowerWordCompactness
+  Conjectures.NonpowerWordSubsequences
+  Conjectures.NonpowerWordDistances
+  Conjectures.NonpowerWordProfileStep
+  Conjectures.NonpowerWordFiniteKernel
+  Conjectures.NonpowerWordRankEdits
+  Conjectures.NonpowerWordRankMoves
+  Conjectures.NonpowerWordPairWeights
+  Conjectures.NonpowerWordDiscreteRanks
+  Conjectures.NonpowerWordEditBounds
+  Conjectures.NonpowerWordMoveContinuity
+  Conjectures.NonpowerWordUniformMove
+  Conjectures.NonpowerWordPairEstimates
+  Conjectures.NonpowerWordSplitMerge
+  Conjectures.NonpowerWordOffsetCoupling
+  Conjectures.NonpowerWordKernelApproximation
+  Conjectures.NonpowerWordKernelPowers
+  Conjectures.NonpowerWordCommonPeriod
+  Conjectures.NonpowerWordEditSums
+  Conjectures.NonpowerWordUnitMoves
+  Conjectures.NonpowerWordMoveLaw
+  Conjectures.NonpowerWordPairIntegrals
+  Conjectures.NonpowerWordLawAction
+  Conjectures.NonpowerWordPhaseLaw
+  Conjectures.NonpowerWordPhaseDensity
+  Conjectures.NonpowerWordMoveCoupling
+  Conjectures.NonpowerWordDensityLoss
+  Conjectures.NonpowerWordPhaseTransport
+  Conjectures.NonpowerWordMergerCriterion
+  Conjectures.NonpowerWordTailEvents
+  Conjectures.NonpowerWordStickSplice
+  Conjectures.NonpowerWordJoinedFraction
+  Conjectures.NonpowerWordJoinLaw
+  Conjectures.NonpowerWordInfiniteRanks
+  Conjectures.NonpowerWordRankPositions
+  Conjectures.NonpowerWordAdjacentMerge
+  Conjectures.NonpowerWordStickPieces
+  Conjectures.NonpowerWordSortedJoin
+  Conjectures.NonpowerWordStickRigidity
+  Conjectures.NonpowerWordStationaryReference
+  Conjectures.NonpowerWordStationaryComparison
+  Conjectures.NonpowerWordComparisonTail
+  Conjectures.NonpowerWordComparisonLimit
+  Conjectures.NonpowerWordFiniteParts
+  Conjectures.NonpowerWordFiniteDensity
+  Conjectures.NonpowerWordPartsEdits
+  Conjectures.NonpowerWordPartsCuts
+  Conjectures.NonpowerWordPartsHits
+  Conjectures.NonpowerWordPartsKernel
+  Conjectures.NonpowerWordPartsBlocks
+  Conjectures.NonpowerWordTruncatedCount
+  Conjectures.NonpowerWordCountTail
+  Conjectures.NonpowerWordMatched
+  Conjectures.NonpowerWordMatchedDistance
+  Conjectures.NonpowerWordCutBounds
+  Conjectures.NonpowerWordMatchedCuts
+  Conjectures.NonpowerWordCutSaving
+  Conjectures.NonpowerWordStrictCuts
+  Conjectures.NonpowerWordCommonHits
+  Conjectures.NonpowerWordMixedHits
+  Conjectures.NonpowerWordResidualHits
+  Conjectures.NonpowerWordMatchedStep
+  Conjectures.NonpowerWordConclusions
+  Conjectures.NonpowerWordUnitRankLaw
+  Conjectures.NonpowerWordNormLimit
+  Conjectures.ErdosPinnedDistances
+  Conjectures.ErdosPinnedDistanceQuadruples
+  Conjectures.ErdosPinnedDistanceConcentration
+  Conjectures.ErdosPinnedDistanceWeakCounts
+  Conjectures.ErdosPinnedDistanceDisks
+  Conjectures.ErdosPinnedDistanceWeakNormalize
+  Conjectures.ErdosPinnedDistanceWeakEmpirical
+  Conjectures.ErdosPinnedDistanceWeakLaws
+  Conjectures.ErdosPinnedDistanceDiameter
+  Conjectures.ErdosPinnedDistanceGeometry
+  Conjectures.ErdosPinnedDistanceLimit
+  Conjectures.ErdosPinnedDistanceWeakCompact
+  Conjectures.ErdosPinnedDistanceCritical
+  Conjectures.ErdosPinnedDistanceParaboloid
+  Conjectures.ErdosPinnedDistanceSupport
+  Conjectures.ErdosPinnedDistanceLiftSpan
+  Conjectures.ErdosPinnedDistanceMoments
+  Conjectures.ErdosPinnedDistanceCovariance
+  Conjectures.ErdosPinnedDistanceRigidity
+  Conjectures.ErdosPinnedDistanceWeakConclusion
+  Conjectures.ErdosPinnedDistanceSequence
+  Conjectures.ErdosPinnedDistance
+  Conjectures.ErdosPinnedDistanceHullSampling
+  Conjectures.ErdosPinnedDistanceHullMoments
+  Conjectures.ErdosPinnedDistanceHullGeometry
+  Conjectures.ErdosPinnedDistanceHullSlabs
+  Conjectures.ErdosPinnedDistanceHullPieces
+  Conjectures.ErdosPinnedDistanceHullNeighbors
+  Conjectures.ErdosPinnedDistanceHullOverlay
+  Conjectures.ErdosPinnedDistanceHullActive
+  Conjectures.ErdosPinnedDistanceHullComplexity
+  Conjectures.ErdosPinnedDistanceHullEstimate
+  Conjectures.ErdosPinnedDistanceHullHolder
+  Conjectures.ErdosPinnedDistanceHullTriangles
+  Conjectures.ErdosPinnedDistanceHullLocal
+  Conjectures.ErdosPinnedDistanceHullRanks
+  Conjectures.ErdosPinnedDistanceHullRegular
+  Conjectures.ErdosPinnedDistanceHullAverages
+  Conjectures.ErdosPinnedDistanceHullIndependent
+  Conjectures.ErdosPinnedDistanceHullProportion
+  Conjectures.ErdosPinnedDistanceHullFrames
+  Conjectures.ErdosPinnedDistanceIncidenceCrossing
+  Conjectures.ErdosPinnedDistanceIncidenceLineDrawing
+  Conjectures.ErdosPinnedDistanceIncidenceMultiplicity
+  Conjectures.ErdosPinnedDistanceIncidenceWeighted
+  Conjectures.ErdosPinnedDistanceIncidenceBands
+  Conjectures.ErdosPinnedDistanceIncidenceST
+  Conjectures.ErdosPinnedDistanceIncidenceTriangles
+  Conjectures.ErdosPinnedDistanceIncidenceRichLines
+  Conjectures.ErdosPinnedDistanceIncidenceDyadic
+  Conjectures.ErdosPinnedDistanceIncidenceLocal
+  Conjectures.ErdosPinnedDistanceHullUniform
+  Conjectures.ErdosPinnedDistanceHullSectors
+  Conjectures.ErdosPinnedDistanceHullChains
+  Conjectures.ErdosPinnedDistanceHullProduct
+  Conjectures.ErdosPinnedDistanceHullPortmanteau
+  Conjectures.ErdosPinnedDistanceHullProductWeak
+  Conjectures.ErdosPinnedDistanceHullRankBridge
+  Conjectures.ErdosPinnedDistanceHullRankInterval
+  Conjectures.ErdosPinnedDistanceHullRankGrid
+  Conjectures.ErdosPinnedDistanceHullSiteRank
+  Conjectures.ErdosPinnedDistanceHullDomination
+  Conjectures.ErdosPinnedDistanceHullDirections
+  Conjectures.ErdosPinnedDistanceHullFiber
+  Conjectures.ErdosPinnedDistanceHullDirectionLaw
+  Conjectures.ErdosPinnedDistanceHullRootRanks
+  Conjectures.ErdosPinnedDistanceHullNodeFiber
+  Conjectures.ErdosPinnedDistanceHullRoot
+  Conjectures.ErdosPinnedDistanceIncidence
+  Conjectures.ErdosPinnedDistanceIncidenceCurves
+  Conjectures.ErdosPinnedDistanceIncidenceIntersections
+  Conjectures.ErdosPinnedDistanceIncidenceGrid
+  Conjectures.ErdosPinnedDistanceIncidenceBlocks
+  Conjectures.ErdosPinnedDistanceIncidenceMoment
+  Conjectures.ErdosPinnedDistanceIncidencePlane
+  Conjectures.ErdosPinnedDistanceNoFourSequence
+  Conjectures.ErdosPinnedDistanceRankEmpirical
+  Conjectures.ErdosPinnedDistanceRankLimit
+  Conjectures.ErdosPinnedDistanceRankSelection
+  Conjectures.ErdosPinnedDistanceRankSplit
+  Conjectures.ErdosPinnedDistanceLongChain
+  Conjectures.ErdosPinnedDistanceHullMarkedRoot
+  Conjectures.ErdosPinnedDistanceChainPayoff
+  Conjectures.ErdosPinnedDistanceCarrierChains
+  Conjectures.ErdosPinnedDistanceHullSpatialGraph
+  Conjectures.ErdosPinnedDistanceEscape
+  Conjectures.ErdosPinnedDistanceTail
+  Conjectures.ErdosPinnedDistanceNormalizeNode
+  Conjectures.ErdosPinnedDistanceHullOrder
+  Conjectures.ErdosPinnedDistanceNodeCompact
+  Conjectures.ErdosPinnedDistanceCarrierMidpoints
+  Conjectures.ErdosPinnedDistanceCarrierRays
+  Conjectures.ErdosPinnedDistanceCarrierFrames
+  Conjectures.ErdosPinnedDistanceIncidenceOverlap
+  Conjectures.ErdosPinnedDistanceCarrierAssignment
+  Conjectures.ErdosPinnedDistanceCarrierRetention
+  Conjectures.ErdosPinnedDistanceCarrierWeights
+  Conjectures.ErdosPinnedDistanceCarrierMarks
+  Conjectures.ErdosPinnedDistanceCarrierFlags
+  Conjectures.ErdosPinnedDistanceIncidenceCoincidences
+  Conjectures.ErdosPinnedDistanceCarrierExceptions
+  Conjectures.ErdosPinnedDistanceCarrierSideTests
+  Conjectures.ErdosPinnedDistanceIncidenceLowLimit
+  Conjectures.ErdosPinnedDistanceCarrierPinLimit
+  Conjectures.ErdosPinnedDistanceDescentNode
+  Conjectures.ErdosPinnedDistanceHullCoupling
+  Conjectures.ErdosPinnedDistanceHullNodeOrders
+  Conjectures.ErdosPinnedDistanceDescentIntervals
+  Conjectures.ErdosPinnedDistanceAtomChildren
+  Conjectures.ErdosPinnedDistanceAtomMass
+  Conjectures.ErdosPinnedDistanceZoomDisks
+  Conjectures.ErdosPinnedDistanceCarrierRecords
+  Conjectures.ErdosPinnedDistanceIncidenceLocalization
+  Conjectures.ErdosPinnedDistanceIncidenceLocalizationTail
+  Conjectures.ErdosPinnedDistanceIncidenceLocalizationDensity
+  Conjectures.ErdosPinnedDistanceIncidenceWeightExtension
+  Conjectures.ErdosPinnedDistanceIncidenceCompactCircles
+  Conjectures.ErdosPinnedDistanceIncidenceCompactLaw
+  Conjectures.ErdosPinnedDistanceZoomAttributes
+  Conjectures.ErdosPinnedDistanceZoom
+  Conjectures.ErdosPinnedDistanceHullMarkedGraph
+  Conjectures.ErdosPinnedDistanceZoomPayoff
+  Conjectures.ErdosPinnedDistanceCarrierAssigned
+  Conjectures.ErdosPinnedDistanceCarrierBalance
+  Conjectures.ErdosPinnedDistanceCarrierComparable
+  Conjectures.ErdosPinnedDistanceCarrierGroups
+  Conjectures.ErdosPinnedDistanceCarrierBlocks
+  Conjectures.ErdosPinnedDistanceCarrierDoubling
+  Conjectures.ErdosPinnedDistanceCarrierPieces
+  Conjectures.ErdosPinnedDistanceCarrierProjections
+  Conjectures.ErdosPinnedDistanceCarrierAssembly
+  Conjectures.ErdosPinnedDistanceCarrierEstimate
+  Conjectures.ErdosPinnedDistanceCarrierScale
+  Conjectures.ErdosPinnedDistanceCarrierFamily
+  Conjectures.ErdosPinnedDistanceCarrierGroupGeometry
+  Conjectures.ErdosPinnedDistanceCarrierObstruction
+  Conjectures.ErdosPinnedDistanceCarrierTerminalScale
+  Conjectures.ErdosPinnedDistanceCarrierCollisionLimit
+  Conjectures.ErdosPinnedDistanceCarrierRankFlags
+  Conjectures.ErdosPinnedDistanceCarrierRankTerminal
+  Conjectures.ErdosPinnedDistanceIncidenceCompactWeight
+  Conjectures.ErdosPinnedDistanceIncidenceEmpiricalLocalization
+  Conjectures.ErdosPinnedDistanceIncidenceRadialWeights
+  Conjectures.ErdosPinnedDistanceCarrierSpatialTerminal
+  Conjectures.ErdosPinnedDistanceCarrierTerminals
+  Conjectures.ErdosPinnedDistanceHullAtomicMarks
+  Conjectures.ErdosPinnedDistanceDescentStep
+  Conjectures.ErdosPinnedDistanceDescentEnd
+  Conjectures.ErdosPinnedDistanceDescentStop
+  Conjectures.ErdosPinnedDistanceTheorem
   Conjectures.ByrneTaitOddSidon
   Conjectures.SaganWilsonPlacticMode
   Conjectures.SaganWilsonPlacticModeAlphabet
@@ -1001,6 +1365,25 @@ modules=(
   Conjectures.NemethSeberryShuRookCoefficientMagnitude
   Conjectures.NemethSeberryShuWeightedCoefficient
   Conjectures.NemethSeberryShuRookPath
+  Conjectures.NemethSeberryShuMiddleWeights
+  Conjectures.NemethSeberryShuCoreSum
+  Conjectures.NemethSeberryShuMiddlePairing
+  Conjectures.NemethSeberryShuGaussianTail
+  Conjectures.NemethSeberryShuCoreDecomposition
+  Conjectures.NemethSeberryShuCoreCountBounds
+  Conjectures.NemethSeberryShuCoreCycleWords
+  Conjectures.NemethSeberryShuMiddleRookBounds
+  Conjectures.NemethSeberryShuCoreComparison
+  Conjectures.NemethSeberryShuCoreEncoding
+  Conjectures.NemethSeberryShuCoreInjection
+  Conjectures.NemethSeberryShuCoreMajorant
+  Conjectures.NemethSeberryShuCoreNumbering
+  Conjectures.NemethSeberryShuCorePathContraction
+  Conjectures.NemethSeberryShuCorePathWords
+  Conjectures.NemethSeberryShuCorePaths
+  Conjectures.NemethSeberryShuCoreReconstruction
+  Conjectures.NemethSeberryShuMiddleReduction
+  Conjectures.NemethSeberryShuMiddleTailRate
   Conjectures.NemethSeberryShuAlternativePairCounting
   Conjectures.NemethSeberryShuAlternativePairing
   Conjectures.NemethSeberryShuAlternativePairCoefficient
@@ -1508,30 +1891,6 @@ modules=(
   Conjectures.RevisedTanZhouCoding
   Conjectures.RevisedTanZhouPacking
   Conjectures.RevisedTanZhou
-  Conjectures.GesselZhuangBlockOperations
-  Conjectures.GesselZhuangBlocks
-  Conjectures.GesselZhuangChoices
-  Conjectures.GesselZhuangCone
-  Conjectures.GesselZhuangGamma
-  Conjectures.GesselZhuangGammaBasic
-  Conjectures.GesselZhuangGammaRoots
-  Conjectures.GesselZhuangHistories
-  Conjectures.GesselZhuangHistoryBlocks
-  Conjectures.GesselZhuangHistoryGamma
-  Conjectures.GesselZhuangHistoryInjective
-  Conjectures.GesselZhuangHistoryPolynomial
-  Conjectures.GesselZhuangHistorySurjective
-  Conjectures.GesselZhuangPathGamma
-  Conjectures.GesselZhuangPathPolynomial
-  Conjectures.GesselZhuangPaths
-  Conjectures.GesselZhuangPermutations
-  Conjectures.GesselZhuangPolynomial
-  Conjectures.GesselZhuangRoots
-  Conjectures.GesselZhuangStatistics
-  Conjectures.GesselZhuangStatisticsHistory
-  Conjectures.GesselZhuangStatisticsInverse
-  Conjectures.GesselZhuangSymmetry
-  Conjectures.GesselZhuangTheorem
   Conjectures.HajduSarkozyArithmetic
   Conjectures.HajduSarkozyIncidence
   Conjectures.HajduSarkozyAsymptotics
@@ -3736,13 +4095,118 @@ modules=(
   Conjectures.CiobaSavvasShutoutRiskRegion
   Conjectures.CiobaSavvasShutoutStrategy
   Conjectures.CiobaSavvasShutout
+  Conjectures.BressoudGoulden.Statement
+  Conjectures.BressoudGoulden.Lemmas
+  Conjectures.JinNebel.Statement
+  Conjectures.JinNebel.Gauss
+  Conjectures.JinNebel.Centered
+  Conjectures.JinNebel.Reduction
+  Conjectures.JinNebel.Sylvester
+  Conjectures.JinNebel.Criterion
+  Conjectures.JinNebel.Product
+  Conjectures.JinNebel.SmallHeights
+  Conjectures.JinNebel.Height4
+  Conjectures.JinNebel.CertCore
+  Conjectures.JinNebel.CertRun.Chunk1a
+  Conjectures.JinNebel.CertRun.Chunk1b
+  Conjectures.JinNebel.CertRun.Chunk1c
+  Conjectures.JinNebel.CertRun.Chunk2a
+  Conjectures.JinNebel.CertRun.Chunk2b
+  Conjectures.JinNebel.CertRun.Chunk3a
+  Conjectures.JinNebel.CertRun.Chunk3b
+  Conjectures.JinNebel.CertRun.Chunk4
+  Conjectures.JinNebel.CertRun.Chunk5
+  Conjectures.JinNebel.CertRun
+  Conjectures.JinNebel.Main
+  Conjectures.JinNebel.Kernel
+  Conjectures.JinNebel.KernelRec
+  Conjectures.JinNebel.KernelBound
+  Conjectures.JinNebel.KernelCert.K5to8
+  Conjectures.JinNebel.KernelCert.K9Header
+  Conjectures.JinNebel.KernelCert.K9s0
+  Conjectures.JinNebel.KernelCert.K9s1
+  Conjectures.JinNebel.KernelCert.K9s2
+  Conjectures.JinNebel.KernelCert.K9s3
+  Conjectures.JinNebel.KernelCert.K9s4
+  Conjectures.JinNebel.KernelCert.K9s5
+  Conjectures.JinNebel.KernelCert.K10Header
+  Conjectures.JinNebel.KernelCert.K10s0
+  Conjectures.JinNebel.KernelCert.K10s1
+  Conjectures.JinNebel.KernelCert.K10s2
+  Conjectures.JinNebel.KernelCert.K10s3
+  Conjectures.JinNebel.KernelCert.K10s4
+  Conjectures.JinNebel.KernelCert.K10s5
+  Conjectures.JinNebel.KernelCert.K10s6
+  Conjectures.JinNebel.KernelCert.K10s7
+  Conjectures.JinNebel.KernelCert
+  Conjectures.JinNebel.Concave
+  Conjectures.JinNebel.Analytic.Sinc
+  Conjectures.JinNebel.Analytic.Fourier
+  Conjectures.JinNebel.Analytic.SincProduct
+  Conjectures.JinNebel.Analytic.ProductReal
+  Conjectures.JinNebel.Analytic.Diff
+  Conjectures.JinNebel.Analytic.Phi
+  Conjectures.JinNebel.Analytic.Extract
+  Conjectures.JinNebel.Analytic.Binom
+  Conjectures.JinNebel.Analytic.Tails
+  Conjectures.JinNebel.Analytic.GaussTail
+  Conjectures.JinNebel.Analytic.SecondTail
+  Conjectures.JinNebel.Analytic.FarTail
+  Conjectures.JinNebel.Analytic.Slices
+  Conjectures.JinNebel.Analytic.Numerics
+  Conjectures.JinNebel.Analytic.Regime
+  Conjectures.JinNebel.Mid.Tools
+  Conjectures.JinNebel.Mid.GridCert
+  Conjectures.JinNebel.Mid.Assembly
+  Conjectures.JinNebel.Mid.Regime
+  Conjectures.JinNebel.Final
+  Conjectures.JinNebel
+  Conjectures.BressoudGoulden.Counterexample
+  Conjectures.BressoudGoulden.Family
+  Conjectures.BressoudGoulden
+  Conjectures.FuTangHanZengGamma.Statement
+  Conjectures.FuTangHanZengGamma.Cone
+  Conjectures.FuTangHanZengGamma.Ballot
+  Conjectures.FuTangHanZengGamma.Weights
+  Conjectures.FuTangHanZengGamma.Words
+  Conjectures.FuTangHanZengGamma.Encoding
+  Conjectures.FuTangHanZengGamma.Groups
+  Conjectures.FuTangHanZengGamma.GroupSum
+  Conjectures.FuTangHanZengGamma.Main
+  Conjectures.FuTangHanZengGamma
+  Conjectures.FernandesTwoTokenChromatic
+  Conjectures.LiangSlicePeriod
+  Conjectures.BevanTwoCoin
+  Conjectures.LSYFigure17
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
-# Optional arguments select only the sequential prebuilds. The root build,
-# full axiom audit and full kernel replay below are always performed.
+# CI prebuild shards are checkpoints, not verification. Finalization always
+# checks the complete roots, axiom audit and kernel replay.
 prebuilds=("${modules[@]}")
-if (( $# > 0 )); then
+prebuild_only=false
+if [[ "${1:-}" == --prebuild-shard ]]; then
+  if (( $# != 3 )) || [[ ! "$2" =~ ^[0-9]{1,6}$ || ! "$3" =~ ^[0-9]{1,6}$ ]]; then
+    echo 'Usage: --prebuild-shard INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  index=$((10#$2))
+  count=$((10#$3))
+  if (( count < 1 || count > ${#modules[@]} || index >= count )); then
+    echo 'Invalid prebuild shard range' >&2
+    exit 2
+  fi
+  start=$(( ${#modules[@]} * index / count ))
+  end=$(( ${#modules[@]} * (index + 1) / count ))
+  prebuilds=("${modules[@]:start:end-start}")
+  prebuild_only=true
+elif [[ "${1:-}" == --finalize ]]; then
+  if (( $# != 1 )); then
+    echo '--finalize takes no arguments' >&2
+    exit 2
+  fi
+  prebuilds=()
+elif (( $# > 0 )); then
   prebuilds=("$@")
   for requested in "${prebuilds[@]}"; do
     found=false
@@ -3758,8 +4222,12 @@ fi
 for module in "${prebuilds[@]}"; do
   lake build "$module"
 done
+if [[ "$prebuild_only" == true ]]; then
+  echo 'Prebuild checkpoint complete; full verification is still required.'
+  exit 0
+fi
 lake build
-lake env lean -j1 -M8192 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
+lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
 # Stage exactly the accepted objects, then use the unchanged pinned checker
 # on the two project namespaces. This avoids one full path scan per module.
 lake env python3 ../scripts/replay_lean.py "${modules[@]}"
