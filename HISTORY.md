@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the lower half of the clique-partition ratio
+
+A new Lean module proves the [lower half](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) of the Erdős–Faudree–Ordman answer: the four-periphery graphs give $`R_{7t}\ge1/56+11/(392t)`$, a strict excess for infinitely many orders and $`\liminf R_n\ge1/56`$. The computer-assisted upper bound remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
