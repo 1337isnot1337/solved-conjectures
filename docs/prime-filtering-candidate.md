@@ -55,5 +55,5 @@ record the exact source and process bindings. The complete merged-package
 gate remains a separate obligation.
 
 The source manifest is `docs/prime-filtering-exact-sources.json`; the verifier
-is `scripts/verify_prime_filtering_exact.py`; the workflow is
-`.github/workflows/lean-prime-filtering-exact.yml`.
+is `scripts/verify_prime_filtering_exact.py`; the workflow, now retired, was
+[`.github/workflows/lean-prime-filtering-exact.yml`](https://github.com/1337isnot1337/solved-conjectures/blob/858e21895be44fa5efaaf506d905574270da9eee/.github/workflows/lean-prime-filtering-exact.yml).

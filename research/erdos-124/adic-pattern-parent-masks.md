@@ -13,9 +13,9 @@ of them as $b_1,\ldots,b_l$. If a fixed tail has infinitely
 many omissions, then for any fixed finite prime set $P$
 such that each $p\in P$ divides at most one of the $b_i$,
 the omissions after **any** finite cutoff occupy
-$$
+```math
  \gg_{D,P} Q^{1-1/l}
- $$
+```
 distinct residues modulo $Q=\prod_{p\in P}p^{k_p}$.
 The constant is independent of the exponents $k_p$ and
 the cutoff. In particular the square-root lower bound
@@ -63,7 +63,7 @@ $l$, so the same frequency argument applies.
 For any omitted $N\ge3y$ choose a common retained high
 mask $z$ with $r=N-u_1-z$ in $[7y/8,17y/8]$. As before,
 start at $x=r$ if $r\le7y/4$ and $x=r-w$ otherwise.
-Choose $q\in\{x,x-y\}$ whose endpoint distance in $[0,S]$
+Choose $`q\in\{x,x-y\}`$ whose endpoint distance in $[0,S]$
 is at least $g/2$. The low remainders for the $l$ packet
 choices are exactly $q-(u_i-u_1)$ and all stay in $[0,S]$.
 If their interval crosses the midpoint $S/2$, it can
@@ -74,9 +74,9 @@ the fold margin of the exact two-shift argument.
 Thus with one common choice of frame the folded
 parents stay on one side and are all genuine omissions.
 They are distinct, with
-$$
+```math
  h_i-h_1=\pm(u_i-u_1)\quad (i=2,\ldots,l),
-$$
+```
 with **the same** sign throughout.
 
 ## 2. Count residue configurations up to translation and reversal
@@ -106,10 +106,10 @@ $i_p$ back to 1 is an invertible linear coordinate
 change on difference vectors. Thus the number of
 distinct forced vectors before the common sign choice
 is at least
-$$
+```math
  \prod_p p^{\sum_{i\ne i_p}\max(0,k_p-\nu_{i,p})}
  \ \gg_{D,P}\ Q^{l-1}.
-$$
+```
 If the tail omission residue set has $m$ elements, its
 ordered $l$-tuples produce at most $m^l$ difference
 vectors, or at most $2m^l$ after allowing reflection.
@@ -140,7 +140,7 @@ terminates. Varying the first allowed denominator
 gives infinitely many completions. By the
 [finite low-surplus theorem](https://github.com/1337isnot1337/solved-conjectures/commit/09f0957),
 only finitely many fail the fixed $F_0(n)\ge l+2$ test.
-All primes outside $\{2,3\}$ can be used in these examples.
+All primes outside $`\{2,3\}`$ can be used in these examples.
 
 The size of $l$ is fixed for a fixed family in this result.
 Even the residue exponent $1-1/l$ does not imply positive

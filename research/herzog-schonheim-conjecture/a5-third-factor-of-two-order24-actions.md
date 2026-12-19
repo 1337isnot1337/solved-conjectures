@@ -23,7 +23,7 @@ These are finite facts about $`B`$; we do not enumerate extensions, index bounds
 
 ## The mass forces a contradiction in the residual set
 
-Write $`D_0=\operatorname{sat}_3(M)`$, $`D_2=D_0\cdot\{1,2,4\}`$, where powers of 5 are absorbed by $`M`$. Every relative index in a $`K`$-fiber belongs to $`D_0`$, since $`K/N=T`$ is odd with no primes outside $`\{3,5\}`$. Only even projected $`B`$-indices are possible (by coprimality with the universal index 4), and every part except the three anchors must project inside the residual set. By the finite check it can have $`B`$-index only 6, 8, 12, or 24. The three anchors are covered by the same pools, apart from index 4 itself. Therefore the global index pool is contained in $`\{4\}\cup6D_2\cup8D_0`$, with $`6D_2\cap8D_0=24D_0`$ as in the [order-eight checkpoint](a5-third-factor-of-two-2group-actions.md). Its reciprocal mass is
+Write $`D_0=\mathop{\mathrm{sat}}_3(M)`$, $`D_2=D_0\cdot\{1,2,4\}`$, where powers of 5 are absorbed by $`M`$. Every relative index in a $`K`$-fiber belongs to $`D_0`$, since $`K/N=T`$ is odd with no primes outside $`\{3,5\}`$. Only even projected $`B`$-indices are possible (by coprimality with the universal index 4), and every part except the three anchors must project inside the residual set. By the finite check it can have $`B`$-index only 6, 8, 12, or 24. The three anchors are covered by the same pools, apart from index 4 itself. Therefore the global index pool is contained in $`\{4\}\cup6D_2\cup8D_0`$, with $`6D_2\cap8D_0=24D_0`$ as in the [order-eight checkpoint](a5-third-factor-of-two-2group-actions.md). Its reciprocal mass is
 ```math
 \frac14+\frac{2895/836}{6}+\left(\frac18-\frac1{24}\right)\frac{2175}{836}=\frac{3491}{3344}.
 ```

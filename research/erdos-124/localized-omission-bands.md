@@ -9,7 +9,7 @@ $X^\epsilon$ genuine omissions in **every** sufficiently large
 window $[X/C,X]$, at mutual distances $>X^{1-\delta}$, for
 some fixed $C,\epsilon>0$. In the critical branching regimes
 using the close-alignment far test or the explicit nonaligned
-$\{3,4,7\}$ chart, the same statement holds in
+$`\{3,4,7\}`$ chart, the same statement holds in
 $[X/(\log X)^C,X]$. This improves the earlier location
 $[X^\rho,X]$. It is a lower bound on omissions if they are
 infinite, not a completeness theorem.
@@ -53,7 +53,7 @@ exponent interval.
 
 ## 2. The witnessed nonaligned chart has the same block bound
 
-For [the $\{3,4,7\}$ chart](https://github.com/1337isnot1337/solved-conjectures/commit/c4c5407),
+For [the $`\{3,4,7\}`$ chart](https://github.com/1337isnot1337/solved-conjectures/commit/c4c5407),
 the box contains a relative open ball of orbit Haar measure
 at least $10^{-8}$. Its return lower bound holds uniformly
 over starting indices as the block length $M\to\infty$:
@@ -64,7 +64,7 @@ starting-index error.
 
 The far detector says a spoiled index $k$ has some
 $h$ with $3^h>10^{12}$ and
-$\|(k+h)\log_4 3\|<13\,3^{-h}$. The two-log bound
+$`\|(k+h)\log_4 3\|<13\,3^{-h}`$. The two-log bound
 gives $h\le H=B_0\log(N+M+2)$ on a block.
 For $h\le B_1\log(M+2)$ sum the discrepancy estimate
 from the nonaligned proof, which is uniform over starting

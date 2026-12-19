@@ -1,0 +1,13 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'geometry';w.mkdir(exist_ok=True)
+for term in ['"equal-volume" AND simplices','"Erdős" AND "Purdy" AND volume','"Erdos 1086"','"Lenz" AND "simplices"','"unit volume" AND simplices','"Oppenheim" AND simplices']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':50}))
+for i,term in enumerate(['Erdős 1086','equal volume','unit-volume','Purdy simplices','Oppenheim Lenz']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/1086','https://www.erdosproblems.com/forum/thread/1086','https://www.ulam.ai/research/erdos1086.pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/1086.lean','https://www.erdosproblemaday.com/report/1086','https://users.renyi.hu/~p_erdos/1971-20.pdf','https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0097-3165(71)90028-8/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','https://export.arxiv.org/api/query?search_query=all:%22simplex%22%20AND%20all:%22volume%22&sortBy=submittedDate&sortOrder=descending&max_results=75','https://api.openalex.org/works/https://doi.org/10.1016/0097-3165(71)90028-8']):add(f'src{i}',url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 1086" OR "equal-volume" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 1086" OR "equal volume simplices"','repo:FlareZ123/sniper "Erdős 1086" OR "equal-volume"','repo:1337isnot1337/solved-conjectures "Oppenheim" OR "equal volume" in:comments']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'120'").replace("timeout=50","timeout=150").replace("max_workers=4","max_workers=2"))

@@ -1,0 +1,68 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import difflib, os, re, sys, subprocess
+sys.path.insert(0,'.')
+from scripts.check_readme_verification import cells,parse_results
+G=lambda *a:subprocess.check_output(['git',*a],text=True)
+P=lambda commit,f:G('show',commit+':'+f)
+base=os.environ['MERGE_BASE']
+keys=[('f81182f2a9079c92188ec3bf7376ca96563a17fa','yan-peng-linear-perfection','erdos-917-critical-graphs'),('b171aa363cdbb8ea307b58275bf207317746a8bc','yan-peng-disjoint-unions','erdos-361-critical')]
+start='c568ea65d55750500c3a29a1f12802b3fe9d41e6'
+indices='.github/workflows/verify.yml CONTENTS.md HISTORY.md README.md docs/lean-status.md docs/verification.md scripts/build_site.py site/search-aliases.json'.split()
+def table(s):return s.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+def pairs(s):
+    r=[cells(row)for row in table(s).splitlines()[2:]]
+    return [x[j:j+2] for j in (0,2) for x in r if x[j]]
+def nr(x):return int(x[0].split('.')[0][2:])
+def striprank(a):return [(x[0].split(' ',1)[1],x[1])for x in a]
+new={}
+for fn in indices:
+    t=P(base,fn)
+    if fn=='README.md':
+        old=parse_results(t)
+        tt=t
+        rows=pairs(tt)
+        for key,slug,anchor in keys:
+            row,=[x for x in pairs(P(key,fn))if f'(results/{slug}/)'in x[0]]
+            assert row[1]=='⬜' and f'(results/{slug}/)'not in t
+            idx,=[k for k,x in enumerate(rows)if f'(results/{anchor}/)'in x[0]]
+            rr=nr(rows[idx])
+            row[0]=f'**{rr}.** '+row[0].split(' ',1)[1]
+            for x in rows[idx:]:
+                r=nr(x)
+                if r>rr:x[0]=f'**{r+1}.** '+x[0].split(' ',1)[1]
+            rows.insert(idx,row)
+            print([x[0]for x in rows[idx-1:idx+2]])
+        assert striprank([x for x in rows if not any(k[1]in x[0]for k in keys)])==striprank(pairs(t))
+        mid=(len(rows)+1)//2
+        t=t.replace(table(t),'\n'.join(table(t).splitlines()[:2]+['| '+' | '.join(a+b)+' |'for a,b in zip(rows[:mid],rows[mid:]+[['','']])]))
+        assert len(parse_results(t))==len(old)+2
+        print('Verified all',len(old),'old rows + 2')
+    else:
+        initial=P(start,fn).splitlines(True)
+        for key,slug,_ in keys:
+            b=P(key,fn).splitlines(True)
+            diff=[x for x in difflib.SequenceMatcher(None,initial,b,autojunk=False).get_opcodes()if x[0]!='equal']
+            assert len(diff)==1 and diff[0][0]=='insert',(fn,diff)
+            _,i,_,j,k=diff[0]
+            added=''.join(b[j:k]); assert added not in t
+            if fn=='HISTORY.md': i=t.index('\n\n')+2
+            elif fn=='scripts/build_site.py':i=t.index('STATUS_LABEL_SLUGS = {\n')+len('STATUS_LABEL_SLUGS = {\n')
+            elif fn=='site/search-aliases.json':i=t.index('\n')+1
+            elif fn=='docs/verification.md':
+                i=t.index('## ',t.index('## Erdős essential-component conjecture')+3)
+                added=added.strip()+'\n\n'
+                assert added.startswith('## Yan') and added not in t
+            else:
+                anchor=initial[i]
+                if not anchor.strip() or t.count(anchor)!=1:
+                    # retain insertion after the preceding named material
+                    lookback=next(a for a in range(i-1,-1,-1)if initial[a].strip() and t.count(initial[a])==1)
+                    anchor=''.join(initial[lookback:i])
+                    assert t.count(anchor)==1,(fn,i,anchor)
+                    i=t.index(anchor)+len(anchor)
+                else:i=t.index(anchor)
+            t=t[:i]+added+t[i:]
+            print(fn,slug,len(added))
+    new[fn]=t
+for path,t in new.items():Path(path).write_text(t)

@@ -1,0 +1,38 @@
+# Composing connector banks with directly linked BEC pieces
+
+**Scope:** Exact-product partial theorem with arbitrary capped source and the attached-island core, cut and interface hypotheses. Direct written self-audit only; no independent mathematical review, formal verification or priority claim. Unrestricted BEC remains open.
+
+## Mixed connector and direct links
+
+Use the [connector-bank model](bec-connector-bank-prepacking.md) on exceptional target I, except that distinct nonconnector pieces Vᵢ may now have direct edges. There are q banks of order at most b+1, with arbitrary internal edges but no edges across banks. Let mᵢ be the number of bank vertices with a neighbor in Vᵢ. For earlier nonconnector piece j<i, let wⱼᵢ bound the forward maximum degree from Vⱼ into Vᵢ. As in the [oriented model](bec-oriented-star-links.md), let Dᵢ=sum over j<i of wⱼᵢ, D=max Dᵢ, qⱼ be the number of later linked nonconnector pieces, Qᵢ=max over earlier positive weights of wⱼᵢqⱼ, and Rᵢ be the maximum degree of a vertex in Vᵢ back to all earlier nonconnector pieces. Assume
+~~~math
+ p+q\le a/4,\quad D\le b/4096,\quad
+ m_i+R_i\le b/64,\quad
+ \max_{i:D_i>0}(Q_i/D_i)\log(2p)=o(b),\quad
+ |V_i|\le b+1-4m_i-48D_i.
+~~~
+The maximum over no positive Dᵢ is zero. Then I can be prepacked into F by source labels with no edge conflict. In particular the bank vertices may have degree b, including degree b concentrated entirely within the exceptional set.
+
+## Simultaneous reservation and helper repair
+
+Take a full equitable source subsets of size b+1. Reserve q subsets and prepack the banks from them. Let Xᵢ be the preimages of the mᵢ bank vertices incident with Vᵢ. Before filling the nonconnector pieces, reserve all of their source subsets in order, choosing Cᵢ from at least 3a/4 available subsets. The sum of e_H(Xᵢ,C) over available C is at most a mᵢ. The sum, over available C, of the weighted edges from C into previously reserved Cⱼ with weights wⱼᵢ is at most a(b+1)Dᵢ. Thus at most a/4 subsets can violate each respective threshold 4mᵢ or 4(b+1)Dᵢ. If a threshold is zero its sum is zero. Some Cᵢ meets both thresholds. Permanently trim all Cᵢ labels with an H-neighbor in Xᵢ, losing at most 4mᵢ labels. Every surviving label is legal at every column of Vᵢ relative to the banks. Keep both the trimmed and untrimmed sets reserved, so no helper can steal a future label.
+
+Run the [stopped random-helper construction](bec-randomized-local-helper-selection.md) for edges among the nonconnector pieces. At Vᵢ, abort if its helper load exceeds bDᵢ. Otherwise the board on trimmed labels has at most 4(b+1)Dᵢ+bDᵢ≤6bDᵢ entries forbidden by earlier nonconnector pieces, so defect above b/8 marks at most 48Dᵢ bad rows and at most 48Dᵢ bad columns. For each bad column choose a uniformly random eligible helper. Require legality against both the prepacked banks and the earlier nonconnector pieces. As before, require each helper to be unused, outside all reserved subsets, nonadjacent to current-piece helpers, to have at most one neighbor in its current untrimmed Cᵢ, and at most 100qᵢ neighbors in each future untrimmed linked subset.
+
+The extra ban from a column's earlier neighbors is at most a(mᵢ+Rᵢ). With 48Dᵢ current helpers and at most 48pD earlier helpers, omissions because of already chosen helpers and current helper neighborhoods cost at most 48(a+1)D+48pD. Since n≥(a+1)b, these combined losses are at most n/64+(60/4096)n. The reserved union costs at most n/4; the current-class-degree and the future-class-degree conditions cost at most n/2 and n/100, respectively. Their sum is below 4n/5, so the conditional mean contribution into a future board is again at most 5wⱼᵢ per draw and the maximum is at most 100Qᵢ.
+
+Padding to 48Dⱼ slots per earlier piece, the previous chord-bound proof gives an exponential moment with 240(e−1) in place of 160(e−1), divided by 100Qᵢ and multiplied by the weighted sum of wⱼᵢDⱼ. That sum is at most DDᵢ; by D≤b/4096 the numerator is below bDᵢ/2. Thus the first-abort probability at i is at most exp(−bDᵢ/(200Qᵢ)) when Dᵢ>0, while there is no abort for Dᵢ=0. Their sum is o(1) by the stated logarithmic condition.
+
+If d helpers are used, removing the bad rows and the neighbors of the helpers from the trimmed pool leaves at least b+1−4mᵢ−48Dᵢ−d labels, enough for the remaining columns. When greedy filling is unavailable, the number of remaining columns exceeds the surviving pool size minus b/8, hence exceeds b/4 by the given bounds on mᵢ and D. Both defects are at most b/8 on an equal-sized subboard, so Hall applies. All labels are independent within the piece, legal against the banks, and legal against earlier nonconnector pieces. This proves prepacking; use it after maximal source augmentation in the [attached-island transfer](https://github.com/1337isnot1337/solved-conjectures/blob/08adbaf56cba3cd8a2dd39be1e813eb679cfc16e/results/bec-matched-triangle-factors/ATTACHED-DENSE-ISLANDS.md).
+
+## Equality witness requiring both types of links
+
+Take even a=b, n=b²+2b, r=floor(b^(1/3)), s=256r and t=floor(b/20). Original island j is a disjoint union of three cliques of orders b+1−s, s and t. Call the first Lⱼ and make the second and third together bank j. For each j<i put a distinct hub in the s-clique of bank i and join it to all of Lⱼ. Between every pair of large L pieces also put a perfect matching. There are no edges between banks. Each hub attains total degree (s−1)+(b+1−s)=b.
+
+Place the banks first and process the L pieces in any order using the composed theorem. There are r banks and r pieces, mᵢ≤r−1, Dᵢ,Rᵢ≤r−1, and Qᵢ/Dᵢ≤r for nonzero Dᵢ. The large pieces have slack s, more than enough to pay both costs. The earlier pure bank theorem does not cover this specified decomposition because of the perfect matchings between large pieces. The earlier [near-saturated oriented theorem](bec-near-saturated-reverse-stars.md) fails for every order of the original clique pieces: reversing any nonempty hub interface makes a forward weight b+1−s, incompatible with its size bounds. Otherwise a hub's reverse degree b+1−s imposes εb≤s−1, while the last large piece sees r−1 earlier direct matches, so D is not o(ε b). This comparison is for the designated pieces, not an exclusion of all possible decompositions.
+
+Attach each nonsaturated island vertex to h=s−2(r−1) core vertices by shifted injections, and do not attach saturated hub vertices. The large vertices in L₁ have total degree (b−s)+(r−1)+(r−1)+h=b; all other large vertices have no higher degree. Nonhubs in the banks obey b. The core is the circulant of the earlier witness with degree the largest even number at most b−h. Therefore degree cap, interface max h=o(b), high core degree and sparse neighborhoods hold. The island union has order L=r(b+1+t)=O(b^(4/3)), and the centered discrepancy estimate is unchanged: O(bL) for noncore terms, and spectral norm O(sqrt(b log n)) for the centered core, yielding o(log⁻² n) normalized error on the eligible cuts. A regular source exhibits actual degree product n+1; the theorem works against every capped source.
+
+## Audit
+
+The choice of complete classes meets both budgets before any trimming. Trimming cannot increase the weighted source edge count, and the bookkeeping for helper access and drift uses the untrimmed reserved subsets, so later classes cannot be inadvertently reused. Helper legality sees the bank neighbors directly, which is distinct from counting bank degrees for class trimming. The constants and exact equality witness were checked directly. The result retains both the target decomposition and all hypotheses of the post-prepacking transfer, and makes no unrestricted or priority claim.

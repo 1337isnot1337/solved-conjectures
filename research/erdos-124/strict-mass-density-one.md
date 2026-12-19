@@ -8,7 +8,7 @@ every pair is needed.
 
 **Theorem.** Let $D$ be a finite set of integer bases $d>1$ with gcd 1
 and $\sigma=\sum_{b\in D}1/(b-1)>1$. For every $s\ge1$, the complement
-of $\operatorname{FS}(M_s(D))$ has zero upper Banach density. More
+of $`\mathop{\mathrm{FS}}(M_s(D))`$ has zero upper Banach density. More
 precisely its proportion in any interval of $L$ consecutive nonnegative
 integers is $O_{D,s}((\log L)^{-c_D})$ for some $c_D>0$.
 
@@ -82,7 +82,7 @@ small points with that coordinate strictly positive in centered
 coordinates: recurrence gives nonzero points near zero, and inversion
 changes the sign if needed. At such a point, the corresponding power
 has normalized value
-$\beta_b=\exp(-\log b\,[j\alpha_b]_{\rm centered})<1$.
+$`\beta_b=\exp(-\log b\,[j\alpha_b]_{\rm centered})<1`$.
 Taking the point sufficiently close to zero yields an open phase
 neighborhood in which every $\beta_b$ is within $\delta$ of 1.
 The forward orbit returns to this neighborhood with bounded gaps in
@@ -107,8 +107,8 @@ from the reserve Fourier estimate above.
 ## What remains
 
 At $\sigma=1$, the aligned argument gives only $F_0(z)\ge1$;
-equality can occur (e.g. $D=\{3,4,7\}$ at $z=3$). The
-finite-horizon proof also loses its uniform large-$z$ lower bound.
+equality can occur (e.g. $`D=\{3,4,7\}`$ at $z=3$). The
+finite-horizon proof also loses its uniform large-$`z`$ lower bound.
 Moreover the density conclusion for strict mass still permits isolated
 omissions, even one per geometric scale. Thus neither the equality
 case nor the strict-mass cofinite conclusion follows.

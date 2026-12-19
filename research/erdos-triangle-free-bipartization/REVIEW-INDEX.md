@@ -1,12 +1,14 @@
 # Erdős's triangle-free bipartization conjecture
 
-This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The remaining notes are research material, not an entry under solved conjectures.
+This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The [three-colourable case](THREE-COLOURS.md) now has a proof with an exact six-draw certificate. Both results are partial for the unrestricted conjecture.
+
+The [diagonal multiplier tests](HYPERPLANE-MARK.md) couple scalar optimum cuts and the walk spectrum. The same note gives additional necessary conditions for abelian Cayley graphs. These reductions leave the general case open.
 
 ## Prior-resolution check
 
 - [Erdős–Faudree–Pach–Spencer](https://combinatorica.hu/~p_erdos/1988-12.pdf) explicitly set out the sharp open statement and the classical density cuts.
 - [Balogh–Clemen–Lidický](https://arxiv.org/abs/2103.14179) prove the two density tails and the 2N²/47 general upper bound. For unit total vertex mass, the unresolved ordered density band is .2486 to .3197.
-- [Ferudun](https://arxiv.org/abs/2606.28041) gives the near-sharp bound in this band with an explicit positive error and an integrality argument for multiples of five through order 200. Neither conclusion is the all-order theorem.
+- [Ferudun v2, 5 December 2026](https://arxiv.org/abs/2606.28041v2) withdraws the earlier order-ten certificate. Earlier references here to a finite-order consequence of v1 should be read with that withdrawal. A separate [test of the August proof candidate](../erdos-23-bipartization/HORN-WITNESS.md) finds a negative implemented Horn row inside the band.
 - The [2026 Caro–Wei localization paper](https://arxiv.org/html/2609.00210v1) still states this exact case as open. The [Brandt spectral bound](https://arxiv.org/abs/2204.00093) is established, but bounds a spectral relaxation and does not imply a sharp integral cut without an additional rounding argument.
 - Related [Erdős Problems wiki proof notes](https://erdosproblems.ai/wiki/research/triangle_free_bipartization/proof_sketch) are leads and certificate targets, not an accepted all-order resolution. Checks distinguished the sparse-half conjecture (a balance-constrained induced-subgraph problem) and the solved maximum-pentagon-count problem from the bipartization conjecture.
 
@@ -16,6 +18,8 @@ The product-weighted formulation is equivalent to the full finite statement by r
 
 | Scope | Proof | What to check |
 | --- | --- | --- |
+| Every triangle-free graph with a dominating set of size at most three and every homomorphic preimage | [DOMINATION-THREE.md](DOMINATION-THREE.md) | Exterior switching costs on singleton profiles, disjoint neighbourhoods and the weighted sum of (3). This completes the degree-three-root case and also covers four-chromatic examples. |
+| Every three-colourable triangle-free graph with arbitrary product weights | [THREE-COLOURS.md](THREE-COLOURS.md), [moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) | [Exact checker](check_three_colours.py) over all 307 six-draw orbits, [audit](THREE-COLOUR-AUDIT.md). This subsumes the three-colour hypotheses below. |
 | All circular chromatic number below three, including unbounded Andrásfai templates and preimages | [CIRCULAR-THREE.md](CIRCULAR-THREE.md) | Median split of an acyclic cyclic orientation, the sign rotation, and the density normalization. |
 | All four Vega families and their arbitrary edge-deleted preimages, even with an acyclic three-colour core more general than the classical templates | [VEGA-TEMPLATES.md](VEGA-TEMPLATES.md) | Edge-weight capacity bounds, the two mirrored crown cuts, and the strict .0399 middle-band margin. |
 | All triangle-free induced-six-path-free graphs and their homomorphic preimages | [INDUCED-PATH-FREE.md](INDUCED-PATH-FREE.md) | The published structural theorem, homogeneous-pair folding, and the weight-stationarity reduction uniform in the size of the climbable template. |
@@ -23,6 +27,9 @@ The product-weighted formulation is equivalent to the full finite statement by r
 | Normal Cayley graphs of exponent dividing four with near-uniform weights, and arbitrary product weights for dense additive template preimages | [FLAT-SPECTRAL-CUTS.md](FLAT-SPECTRAL-CUTS.md), [DENSE-ADDITIVE-TEMPLATES.md](DENSE-ADDITIVE-TEMPLATES.md) | Flat signs from monomial representations, quadratic weight error, the binary cap quotient, and the explicit affine-sign laws. These use established spectral or additive structure theorems. |
 
 ## What is known about a hypothetical counterexample
+
+- The [independent mass cap](INDEPENDENCE.md) puts every independent set strictly below 47 percent at every weight maximum above the target. It follows from the expected loss on the complement and an exact [five-draw certificate](check_independence.py). This strengthens the half-mass exclusions below.
+- The [large independent set theorem](LARGE-INDEPENDENT-SET.md) proves the deletion bound at the original weights whenever some independent set carries at least half the mass. The [interpolation checker](check_large.py) covers the full first-variation parameter interval.
 
 - The [graphon maximizer](SATURATED-GRAPHON-EXTREMIZER.md) can be chosen saturated almost everywhere and has a common optimal-cut law that is stationary and passes every independent-neighbourhood attachment test. The local flip defect is linear in the optimality gap. The [finite attachment argument](INDEPENDENT-ATTACHMENT-LAW.md) gives a quantitative near-maximizer version and a second-order layer condition.
 - [Pentagon scarcity](TWO-HOP-PENTAGON-CUT.md) and their [root profiles](PENTAGON-PROFILE-CUT.md) constrain both the total pentagon density and the fraction of two-root attachment profiles. [Signed four-path rows](SIGNED-FOUR-PATH.md) incorporate true optimal-cut constraints and are tight at the balanced pentagon. An exploratory signed relaxation did not close the band.
@@ -57,6 +64,8 @@ The product-weighted formulation is equivalent to the full finite statement by r
 - [Near-floor stability](NEAR-DEGREE-FLOOR-STABILITY.md) carries the marked degree-floor obstruction through cut-distance limits. It permits a small triangle density and an approximately optimal cut, and a targeted reweighting supplies the needed cut at near-maximizers without stationarity. A fixed positive degree gap above `4B` contains at least `461/1000−o(1)` of their mass; the gap size is not explicit.
 
 - [Strict extremal expansion](STRICT-EXTREMAL-EXPANSION.md) rules out a cut attaining the elementary crossing lower bound at the maximum-density maximizer and gives a uniform strict gap for balanced splits. Maximizing `B+lambda e` makes the expansion gap explicit at all scales, also increasing the minimum degree and replacing stationarity by the exact affine missed-degree law.
+
+- [Two-colour switching moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) control the directional degree imbalance in any proper three-colouring using the three separate colour-cut excesses. Both moment tests admit equality on the balanced five-cycle. They complement the rooted bound for row-balanced links.
 
 ## Remaining gap
 

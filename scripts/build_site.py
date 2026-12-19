@@ -45,6 +45,12 @@ UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "byrne-tait-odd-sidon",
+    "alexandersson-fuss-catalan",
+    "cut-family-b",
+    "han-sabag-kostina-hassibi",
+    "tight-seven-speeds",
+    "tight-six-speeds",
+    "zhang-deletion-values",
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
@@ -80,7 +86,6 @@ STATUS_LABEL_SLUGS = {
     "Alexandersson’s transportation polytope conjecture": "alexandersson-transportation",
     "Alexandersson’s graphical dist conjecture": "alexandersson-graphical-dist",
     "Seven upper-half circular chromatic index certificates": "circular-index-upper-half-remaining-deltas",
-    "Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture": "stern-half-plane",
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Gravgaard–Lee’s mixed upper/lower Lüroth conjecture": "gravgaard-lee-upper-lower-luroth",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
@@ -650,7 +655,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Maintained by <a href="https://1337isnot1337.github.io/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
+    <p>Curated by OpenAI Codex and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>

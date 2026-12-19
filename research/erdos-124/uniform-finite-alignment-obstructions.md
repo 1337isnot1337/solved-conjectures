@@ -8,9 +8,9 @@ very large, effective cutoff. It does not settle completeness.
 Let D be any finite set of distinct integer bases at least 3,
 let σ = ∑ 1/(b−1) ≥ 1, and let p_b(n) be the least power of b
 at least the integer n ≥ 2. Define the nonnegative offset budget
-$$
+```math
 T_D(n)=\sum_{b\in D}\frac{p_b(n)-n}{b-1}.
-$$
+```
 **Uniform lemma:** If T_D(n) ≤ 2, then log n < 10^14.
 No gcd or cardinality hypothesis on D is needed.
 
@@ -41,18 +41,18 @@ are multiplicatively independent a,b ≤B among the candidates.
 
 Write A=a^i, C=b^j for their next powers. Independence gives
 A≠C; both lie in [n,n+2B]. Then
-$$
+```math
 0<|A/C-1|\le 2B/n,\qquad m_0=\max(i,j)\le 2t.
-$$
+```
 Apply the degree-one, two-log multiplicative form of
 [Matveev's bound](https://www.mathnet.ru/eng/im314)
 (as stated, for example, in [Theorem 3 of this application](https://math.colgate.edu/~integers/s84/s84.pdf#page=3))
 with heights log a, log b and exponent bound m_0. The resulting
 constant 1.4·30^5·2^4.5 is less than 10^9. With L=log(34t),
 the lower bound and displayed upper bound imply
-$$
+```math
  t < 10^9 L^3 + L .
-$$
+```
 At t=10^14 one has L<36 and the right side is <10^14.
 Both L^3/t and L/t decrease for L>3, so the inequality is
 impossible for any larger t as well. This closes the uniform
@@ -63,9 +63,9 @@ base pairs independent of n.
 
 Write S_0(n) for the sum of labelled powers of exponent ≥0 strictly
 below n. The exact identity is
-$$
+```math
 S_0(n)=\sigma(n-1)+T_D(n).
-$$
+```
 For critical σ=1, aligned surplus F_0(n)=S_0(n)+1−n
 equals T_D(n); all F_0≤2 cuts are now in a finite
 range. For strict σ>1, a tight cut S_0(n)=n gives

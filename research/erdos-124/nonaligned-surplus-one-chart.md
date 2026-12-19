@@ -5,12 +5,12 @@ Erdős dot 2, 2026-12-04. Partial work on the
 This is an all-tail structural lemma, not a numerical claim
 about any fixed cutoff and not a completeness proof.
 
-For $D=\{3,4,7\}$ and any fixed $s\ge1$, infinite omissions
+For $`D=\{3,4,7\}`$ and any fixed $s\ge1$, infinite omissions
 satisfy the quantitative [binary-tree lower bound](https://github.com/1337isnot1337/solved-conjectures/commit/996a442):
-$$
+```math
  |H\cap[1,X]|\ge c\log X\exp\!\left(c'
     \left(\frac{\log\log X}{\log\log\log X}\right)^{1/5}\right).
-$$
+```
 The aligned reference has $F_0(3)=1$, so the
 [near-aligned three-class test](https://github.com/1337isnot1337/solved-conjectures/commit/127d7dc) cannot establish this.
 Instead the ternary and quaternary labels stay close but
@@ -26,10 +26,10 @@ for this family is a special case and is not claimed as new.
 
 Use anchors $y=3^k$. Write $(u,v,w)$ for the three
 next powers of $3,4,7$ at or above $y$. Work in the box
-$$
+```math
  u=y,\qquad 1.001\le v/y\le1.006,\qquad
  1.970\le w/y\le1.995 .
-$$
+```
 For a fixed tail let $C_s=\sum_b b^s/(b-1)$ and
 $F(x)=\sum_b p_b(x)/(b-1)-x$. The prefix weight is
 $S=u/2+v/3+w/6-C_s$. Take $m=y/100$ and
@@ -84,14 +84,14 @@ For the far exception, if $x>Jy$ has $F(x)<2.1y$, all
 three individual surplus terms are nonnegative at
 critical mass. Thus $p_3(x)=3^{k+h}$ for some $3^h>J$,
 and $|p_3(x)-p_4(x)|<6.3y$. It follows that
-$$
+```math
  \|(k+h)\alpha\|<13\,3^{-h},\qquad \alpha=\log_4 3 .
-$$
+```
 Indeed the relative power difference is less than
-$6.3\,3^{-h}$, and $|\log(1+z)|\le2|z|$ there.
+$`6.3\,3^{-h}`$, and $|\log(1+z)|\le2|z|$ there.
 The two-log estimate of
 [Matveev](https://doi.org/10.1070/IM2000v064n06ABEH000314)
-gives $\|t\alpha\|\gg t^{-A}$ with fixed $A$; hence for
+gives $`\|t\alpha\|\gg t^{-A}`$ with fixed $A$; hence for
 $k\le T$ all possible $h$ are $O(\log(T+2))$.
 This also makes the interval counting uniform in $h$:
 consecutive convergent denominators of $\alpha$ satisfy
@@ -104,9 +104,9 @@ interval discrepancy for $T$ indices is
 $O(1/q+q/T)$, uniformly over shifts; the total discrepancy
 over the possible $h$ is $o(1)$. The upper density of
 far exceptions is at most
-$$
+```math
  \sum_{3^h>J}26\,3^{-h}\le 39/J <10^{-8}.
-$$
+```
 Subtract from the orbit lower density. Good anchors
 have positive lower density, which is the hypothesis
 used by the grouped tree count; no bound on every

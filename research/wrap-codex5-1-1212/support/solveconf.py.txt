@@ -1,0 +1,73 @@
+"""Integrate only the three existing review packages into the clean catalogue."""
+from pathlib import Path
+from subprocess import check_output as co, check_call as run
+import json, collections, os, re, sys
+d=Path(os.environ["d"])
+def git(*a):return co(['git',*a],text=True).strip()
+base=git('rev-parse','origin/main')
+assert git('rev-parse','MERGE_HEAD')==base
+fixes=git('diff','--name-only','--diff-filter=U').splitlines()
+assert set(fixes) <= {'.github/workflows/verify.yml','README.md','scripts/build_site.py'}
+run(['git','restore','--staged','--worktree','--source',base,'--','.github/workflows/verify.yml','README.md','scripts/build_site.py'])
+parts={'ep':('48b20d9c4','erdos-primitive-sequence','Counting and frequency theorems'),
+       'er':('4d1039940','erdos-ruzsa-prime-covers','Missing primes and sparse gaps'),
+       'ht':('413d5c2d1','holroyd-talbot','Strict weighted star theorem')}
+add={};rem={}
+for t,(head,slug,desc) in parts.items():
+    assert not git('ls-tree',base,'results/'+slug)
+    for s in (d/('update-'+t)).read_text().splitlines(True):
+        if s.startswith('+++ b/'):
+            name=s[6:].strip();add[t,name]=[];rem[t,name]=[]
+        elif s.startswith('+'):add[t,name].append(s[1:])
+        elif s.startswith('-') and not s.startswith('--- '):rem[t,name].append(s[1:])
+edits={}
+def now(f):
+    if f not in edits:edits[f]=Path(f).read_text()
+    return edits[f]
+def aset(t,f):
+    return ''.join(add[t,f]).strip('\n')+'\n'
+def insert(f,before,v):
+    data=now(f)
+    i=data.index(before)
+    assert i==0 or data[i-1]=='\n',(f,before)
+    edits[f]=data[:i]+v+data[i:]
+def select(f,t,prefix):
+    a=next(line for line in now(f).splitlines(True) if line.startswith(prefix))
+    insert(f,a,aset(t,f))
+f='README.md'
+select(f,'er','- [Bollobás–Eldridge')
+select(f,'ht','- [Erdős’s triangle-free bipartization')
+select(f,'ep','- [Strict interlacing of type-D Eulerian')
+assert now(f).split('## Major theorem')[0]==Path(f).read_text().split('## Major theorem')[0]
+f='.github/workflows/verify.yml'
+insert(f,'      - name: Check Plagne', ''.join(aset(t,f) for t in parts))
+f='scripts/build_site.py'
+for t in parts:
+    a,b=add[t,f]
+    for u,line in [(('UNRANKED_SUPPLEMENTS' if t=='ep' else 'PARTIAL_CATEGORIES'),a),('STATUS_LABEL_SLUGS',b)]:
+        pre=u+' = {\n'
+        assert now(f).count(pre)==1
+        anchor={'UNRANKED_SUPPLEMENTS':'    "chow-conjecture",', 'PARTIAL_CATEGORIES':'    "cameron-clow-path-perfect-cut":', 'STATUS_LABEL_SLUGS':'    "Triangle-free correspondence packing conjecture":'}[u]
+        i=now(f).index(anchor,now(f).index(pre))
+        j=now(f).index(chr(10),i)+1
+        edits[f]=now(f)[:j]+line+now(f)[j:]
+compile(now(f),f,'exec')
+for f,v in edits.items():Path(f).write_text(v)
+run(['git','add','--',*edits])
+run(['git','diff','--cached','--check'])
+tree=git('write-tree')
+for t,(head,slug,desc) in parts.items():
+    path=':results/'+slug
+    assert git('rev-parse',head+path)==git('rev-parse',tree+path)
+    print(slug,git('rev-parse',tree+path),flush=True)
+expected=git('diff','--name-only','ff106c752','020bd0f91').splitlines()
+assert git('diff','--name-only',base,tree).splitlines()==expected
+for path in expected:
+    old=co(['git','diff','--numstat','ff106c752','020bd0f91','--',path],text=True)
+    new=co(['git','diff','--numstat',base,tree,'--',path],text=True)
+    assert old==new,(old,new)
+assert Path('docs/lean-status.md').stat().st_size < 204800
+run(['git','diff','--check',base,tree])
+run(['git','commit','-qm','Reconcile three partial results with the current catalogue through '+base[:9]])
+(d/(sys.argv[1]+'sha')).write_text(git('rev-parse','HEAD')+chr(10))
+print('head',git('rev-parse','HEAD'),tree,flush=True)

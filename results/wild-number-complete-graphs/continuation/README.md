@@ -18,7 +18,7 @@ Main note: [`attempt3/REPORT.md`](attempt3/REPORT.md); work log: [`attempt3/LOG.
 | `n = 9` and `n = 11` re-proved by CaDiCaL via PySAT; no proof certificate checked | computer |
 | Lemmas 13.0–13.2: every near-1-factorization of `K_13` has a suitable rainbow 4-set, and the bad triples of the remaining 9-point end-game are listed explicitly (13.2 also validated by `val13.py`) | proved |
 | Theorem 13: A13(0) and A13(1) imply the conjecture for `n = 13` and `n = 14` | proved (conditional on A13) |
-| A13(0), A13(1): DIMACS encodings [`abs13_k0.cnf`](attempt3/abs13_k0.cnf) and [`abs13_k1.cnf`](attempt3/abs13_k1.cnf), written by `abs13.py` | open; undecided after about 10 minutes per solver |
+| A13(0), A13(1): DIMACS encodings [`abs13_k0.cnf`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt3/abs13_k0.cnf) and [`abs13_k1.cnf`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt3/abs13_k1.cnf), written by `abs13.py` | open; undecided after about 10 minutes per solver |
 | Every rainbow 4-set with `k <= 1` leaves at least 49 good splits in 6 factorizations (`good13.py`) | heuristic |
 | Routes 2 (delete and repair) and 4 (induction) and a superblock model: why each stalls | analysis, no claim |
 
@@ -31,17 +31,17 @@ Main note: [`attempt4/NOTES.md`](attempt4/NOTES.md); work log: [`attempt4/LOG.md
 | Re-implementation of A13 (`gen13.py`), validated against attempt 3 on 1480 rainbow 4-sets (`val4.py`) | computer |
 | Symmetry group of A13 and soundness of the isomorph-free cubes and of lex-leader symmetry breaking inside a cube | proved |
 | Cube enumeration (`orbits.py`) and symmetry-breaking clauses, checked by brute force (`orbcheck.py`, `orbtest2.py`, `lextest.py`) | computer |
-| A13(0): cubes 0–363 of 773 UNSAT by Kissat 4.0.4 ([`cubes/res_k0_N.txt`](attempt4/cubes/res_k0_N.txt), [`cubes/STATUS.txt`](attempt4/cubes/STATUS.txt)) | computer; DRAT proofs unchecked and not included |
+| A13(0): cubes 0–363 of 773 UNSAT by Kissat 4.0.4 ([`cubes/res_k0_N.txt`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/cubes/res_k0_N.txt), [`cubes/STATUS.txt`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/cubes/STATUS.txt)) | computer; DRAT proofs unchecked and not included |
 | A13(0): cubes 364–772 | not run |
 | A13(1): 1153 + 1400 cubes | not started (8 sample cubes UNSAT in `k1test.py`) |
-| Whole-instance runs with Kissat and CP-SAT; a relaxed colouring with only 44 good splits ([`best_k0.json`](attempt4/best_k0.json)) | computer, undecided |
+| Whole-instance runs with Kissat and CP-SAT; a relaxed colouring with only 44 good splits ([`best_k0.json`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/best_k0.json)) | computer, undecided |
 | Lemma X: a per-vertex decrease bound for a weighted potential `L`, and a conditional contraction theorem | proved |
 | Invariant bounding the number of illegal triples through a vertex along a path, which Lemma X needs | missing |
 | Why this route would not move the threshold much below 155 even with that invariant (`phiW.py`, `phiW2.py`, `phiX.py`, `start_eff.py`) | heuristic |
 
 ## Resuming the cube-and-conquer
 
-[`attempt4/cubes/README_RESUME.txt`](attempt4/cubes/README_RESUME.txt) records the exact solver command and the CNF variant used for each range of cubes; [`attempt4/resume.sh`](attempt4/resume.sh) runs [`attempt4/cuberun.py`](attempt4/cuberun.py) for the remaining cubes of A13(0) and then for A13(1), skipping cubes already listed as UNSAT. The note estimates about 1 hour of CPU for the rest of A13(0) and 4–5 hours for A13(1). Settling `n = 13` and `n = 14` this way also requires checking the UNSAT proofs with an independent DRAT checker, which was not done for any cube.
+[`attempt4/cubes/README_RESUME.txt`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/cubes/README_RESUME.txt) records the exact solver command and the CNF variant used for each range of cubes; [`attempt4/resume.sh`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/resume.sh) runs [`attempt4/cuberun.py`](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/wild-number-complete-graphs/continuation/attempt4/cuberun.py) for the remaining cubes of A13(0) and then for A13(1), skipping cubes already listed as UNSAT. The note estimates about 1 hour of CPU for the rest of A13(0) and 4–5 hours for A13(1). Settling `n = 13` and `n = 14` this way also requires checking the UNSAT proofs with an independent DRAT checker, which was not done for any cube.
 
 ## Running these scripts
 

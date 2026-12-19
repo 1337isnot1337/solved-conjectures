@@ -20,8 +20,8 @@ Index 36 has projected index $`h=4`$, $`t=9,\ell=1`$, and a 16-point mask in the
 For **$`F_{54}`$**, consider 108 first. Its mask is in $`E`$ and, by its size, wholly in the reference arm. If $`h=2`$ then it covers all $`E`$ with $`t=9,\ell=6`$: $`t=3`$ cannot fit beside 18, and $`t=27,\ell=2`$ is forbidden. At a point of $`V`$, the full second-layer arm is forbidden and the other contains 54, which is coprime in both normalized factors to $`(t/9,\ell)=(1,6)`$. Thus $`h=2`$ is impossible and 108 has $`h=4,t=27,\ell=1`$. Its 16-point mask meets $`V`$. Fix a point in the intersection. There, 54 and 108 are universal in two distinct third-layer arms in the remaining second-layer arm. Index 162 is wholly in the reference first arm with $`t=81,\ell=1`$, hence lies in the third-layer arm not filled by 54 and 108 at this point. A $`54\cdot5^j`$ part projects to every point of $`E`$ in the reference first arm. At the fixed point it would have to use the same remaining third-layer arm as 162, and avoiding 54 requires $`27\mid t`$. Its normalized factors then have odd part a power of 5, coprime to the normalized 162 factors $`(3,1)`$. This is impossible, establishing $`F_{54}`$.
 
 The final global excess is exactly
-\[
+```math
  31/64+w(D_5)/6-1-\sum_{d\in\{6,12,24,36,18,48,54\}}\frac1{4d}
  =-35/180576<0.
-\]
+```
 This closes the sole-exterior regular order-64 branch, not Erdős #274 as a whole.

@@ -1,0 +1,17 @@
+import os,json,pathlib,subprocess
+def ghpath(q):
+ for i in range(5):
+  c=subprocess.run(['gh','api',q],text=True,capture_output=True)
+  if c.returncode==0:return json.loads(c.stdout)
+  print(c.stderr[:95],flush=True)
+ raise RuntimeError
+repo='1337isnot1337/solved-conjectures'
+s=ghpath('search/issues?q=repo:'+repo+'+is%3Aopen+is%3Aissue+in%3Atitle+website+OR+deployment+OR+site+OR+Pages&per_page=100')
+print(s['total_count'],[(k['number'],k['title'][:83]) for k in s['items'][:14]],flush=True)
+pathlib.Path('sites1642').write_text(json.dumps(s['items']))
+for n in [879,1784,1836,1747]:
+ x=ghpath('repos/'+repo+'/issues/'+str(n))
+ if x['comments']>0:
+  y=ghpath('repos/'+repo+'/issues/'+str(n)+'/comments?per_page=100')
+  pathlib.Path('entry1642-'+str(n)).write_text(json.dumps(y)); y=y[-1];print(n,x['state'],x['comments'],y['id'],y['body'][:180],flush=True)
+ else: print(n,x['state'],'0',flush=True)

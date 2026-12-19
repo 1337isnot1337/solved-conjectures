@@ -8,10 +8,10 @@ multiplicative classes has $F_0(n)\ge3$ at all aligned
 integer cuts $n>1$. Moreover, for any fixed positive cutoff,
 if omissions are infinite they obey the
 [quantitative binary-tree bound](https://github.com/1337isnot1337/solved-conjectures/commit/996a442):
-$$
+```math
  |H\cap[1,X]|\ge c\log X\exp\!\left(c'
    \left(\frac{\log\log X}{\log\log\log X}\right)^{1/5}\right)
-$$
+```
 for all sufficiently large $X$. This is a structural restriction
 for the full two-class critical regime; it does not assert that
 such families exist, or that their sums are cofinite.
@@ -24,10 +24,10 @@ The two roots must be coprime. A critical gcd-one family does not
 contain the base 2 itself because it would contribute all the mass.
 For $a\ge2$ and $m\ge1$ the full mass on exponents at least $m$
 satisfies
-$$
+```math
  \sum_{k\ge m}\frac1{a^k-1}<
    \frac{a}{(a-1)(a^m-1)} .
-$$
+```
 This is the strict geometric majorant using
 $1/(1-a^{-k})\le1/(1-a^{-m})$.
 The root 2 contributes less than $2/3$, root 3 less than

@@ -1,5 +1,7 @@
 # Han–Sabag–Kostina–Hassibi's conjecture
 
+**Earlier result (28 November 2026 audit).** The majorization construction by Jin, Li, Hara and Chen implies failure of the exact matrix conjecture. The [derivation](https://github.com/1337isnot1337/solved-conjectures/blob/fdcadba9e2d3bb31449c6b0f34ab299ad7bcf964/results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md) applies their distinct-eigenvalue construction to three modes and two equal-gain channels. The proof below gives a separate direct rational two-mode counterexample and an interval of unequal channel gains. [Earlier construction](https://arxiv.org/html/2608.29511v1#S4.SS3).
+
 ## Statement and scope
 
 Han, Sabag, Kostina and Hassibi, *Coded Kalman Filtering over MIMO Gaussian Channels with Feedback*, [arXiv:2406.17196v2](https://arxiv.org/pdf/2406.17196v2), Conjecture 1, equations (23)–(24), asks whether the following optimization problem always has an optimal encoder with exactly one nonzero entry in each column:
@@ -233,4 +235,4 @@ Every gain in (13) therefore gives a counterexample with the same exact positive
 
 ## Verification status
 
-This is a written algebraic disproof. The accompanying script checks the displayed rational identities and symbolic determinant factorization; it is not an optimization search. Two independent internal mathematical reviews are recorded separately. No Lean verification or peer review is claimed. The prior-art assessment is in `SOURCES.md`.
+This is a written algebraic disproof. The accompanying script checks the displayed rational identities and symbolic determinant factorization; it is not an optimization search. Two independent internal mathematical reviews are recorded separately. The later [Lean verification record](../../lean/Conjectures/HanSabagCounterexample.lean) gives the exact checked scope. The prior-art assessment is in `SOURCES.md`.

@@ -2,7 +2,7 @@
 
 Research audit dated 21 November 2026. The comparison target is the all-cell, all-ambient-dimension, low-positive-correlation theorem in [SMALL_CORRELATION.md](SMALL_CORRELATION.md). This note records the mathematical scope of potentially relevant archive claims. It does not verify every unrelated manuscript, establish global priority, or resolve the full Standard Simplex conjecture.
 
-The pinned repositories, exact scan patterns, paths, and decoding limits are recorded in [LOW_CORRELATION_SCAN.json](LOW_CORRELATION_SCAN.json) and [LOW_CORRELATION_PRIOR_AUDIT.md](LOW_CORRELATION_PRIOR_AUDIT.md). Matching contexts were used to locate statements; the close statements below were read in their source bodies. Full copyrighted source bodies remain outside the repository deliverable.
+The pinned repositories, exact scan patterns, paths, and decoding limits are recorded in [LOW_CORRELATION_SCAN.json](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/standard-simplex/LOW_CORRELATION_SCAN.json) and [LOW_CORRELATION_PRIOR_AUDIT.md](LOW_CORRELATION_PRIOR_AUDIT.md). Matching contexts were used to locate statements; the close statements below were read in their source bodies. Full copyrighted source bodies remain outside the repository deliverable.
 
 ## `mxym/math`
 

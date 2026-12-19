@@ -1,5 +1,9 @@
 # Hadamard order 2396 — partial results
 
+## Status update (2026-12-11)
+
+A later public release claims an explicit Hadamard matrix of order 2396: Robert Hanson’s repository (DOI 10.5281/zenodo.24761030, 2 December 2026) supplies the full matrix, a compact certificate, and two exact Python verifiers. This is evidence that 2396 is no longer a reliable “smallest unresolved order” label, although this Dot has not independently run the verifiers in this checkpoint. The construction is external to the arguments below; those arguments should now be read as historical necessary-condition and conditional-construction results, not as current progress toward the first unresolved order. The general Hadamard conjecture remains open. The current frontier should be re-audited against post-3-November sources before selecting a new order-specific target.
+
 **Open.** The Hadamard conjecture asks whether a sign matrix with mutually orthogonal rows exists at every order divisible by four. Both the November survey and the subsequent construction table list 2396 as the smallest unresolved order. [Egan, Kotsireas, London and Ó Catháin, Table 5](https://arxiv.org/html/2610.27175v2) · [Kumar, updated table](https://github.com/vatskishan03/Hadamard/blob/d885022/FRONTIER.md)
 
 **Automorphism obstruction for the whole order.** Any real Hadamard matrix of order 2396 must have an automorphism group of order coprime to 479, allowing signed row and column permutations. The proof rules out a cyclotomic norm in two ways. [Proof and arithmetic certificate](AUTOMORPHISMS.md)
@@ -94,14 +98,14 @@ The C++ program lists all 32 ordered pairs that pass the 133-point quotient. The
 The literal finite-border certificate is now checked. All sign, Gram,
 balanced-column, and cross identities of the displayed matrices are proved,
 and actual matrices are transported to every quotient of cardinality four.
-[Literal-border receipt](../../docs/verification/hadamard-fixed-border-literal-ee6a8b03.json).
+[Literal-border receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-fixed-border-literal-ee6a8b03.json).
 
 The length-598 obstruction is also checked from the original four sign rows
 and their nonzero-shift correlation equation. An actual multiplier of order
 eleven cannot fix all four rows, including after independent choices of
 origins. Its eight-module closure passed strict source checks, a 141-theorem
 axiom audit, and independent pinned-kernel replay.
-[Length-598 receipt](../../docs/verification/hadamard598-multiplier-daa7d2c5.json).
+[Length-598 receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard598-multiplier-daa7d2c5.json).
 The complete conditional border construction is now checked from the original
 sign rows and raw correlations on an arbitrary finite abelian group with an
 actual index-four subgroup. The proof derives the compression shapes and all

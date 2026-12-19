@@ -12,11 +12,11 @@ with $l=2$). Impose the following additional quantitative
 type condition on the **whole-family** anchor rotation.
 Writing $\alpha_b=\log d/\log b$ for the anchor base $d$,
 assume some fixed $c,A>0$ satisfy
-$$
+```math
  |h\cdot\alpha-k|\ge c(2+\|h\|_\infty+|k|)^{-A}
  \quad\hbox{whenever }h\cdot\alpha\ne k
  \quad(h\in\mathbb Z^D,\ k\in\mathbb Z).
-$$
+```
 The condition holds if the rational span of **all**
 $\log b$ has dimension two, not merely when the chosen
 packet bases have that property. It is not asserted in
@@ -27,10 +27,10 @@ large $X$, every eligible prime-supported modulus
 $Q\le c_{D,P}\log\log X$ already has
 $\gg_{D,P}Q^{1-1/l}$ distinct omitted residues witnessed in
 the finite interval
-$$
+```math
  \left[X/(\log\log X)^{C_D},
         \ X\exp\bigl(C_D(\log\log X)^{C_D}\bigr)\right].
-$$
+```
 This bounds where to find the witnesses on a growing range
 of moduli. It is not a positive-density assertion.
 
@@ -39,7 +39,7 @@ of moduli. It is not a positive-density assertion.
 For a fixed relevant exponent modulus $M$ the anchor
 sequence modulo $M$ becomes $n\alpha/M$ on the unit
 torus. If a nontrivial character of its orbit closure
-has ambient frequency $h$ with $\|h\|_\infty\le R$,
+has ambient frequency $h$ with $`\|h\|_\infty\le R`$,
 the distance of $h\cdot\alpha/M$ from the nearest integer
 is at least $c'(R+M+2)^{-A-1}$. Apply the type
 condition to $h\cdot\alpha-Mk$ with the nearest $k$,
@@ -83,9 +83,9 @@ near-alignment comparison now works up to $J$.
 For the far test use the
 [explicit offset-count bound](https://github.com/1337isnot1337/solved-conjectures/commit/bf8f5be69ba673368a80cf990ea4152afa3f9b04).
 In a block of length $T\gg_D\log(n+T+2)$ it removes at most
-$$
+```math
  O_D\bigl(T/J + T^{1-\kappa}\log(T+2)+\log(n+T+2)\bigr)
-$$
+```
 indices, with fixed $\kappa>0$. The first term is
 $o(T(\delta/M)^m)$ by the choice of $B$. Both
 remaining terms are of that order as well for
@@ -119,7 +119,7 @@ of fixed linear polynomials in $t$. Clearing fixed
 denominators writes a nonzero $h\cdot\alpha-k$
 as $P(t)$ divided by a fixed nonzero number, with
 integer polynomial $P$ of bounded degree and height
-$O_D(1+\|h\|_\infty+|k|)$.
+$`O_D(1+\|h\|_\infty+|k|)`$.
 
 For integer polynomials of bounded degree, each root
 $\eta$ has bounded algebraic degree and naive height

@@ -1,0 +1,1 @@
+All rooted families pack 7 69120 CacheInfo(hits=599417, misses=302280, maxsize=None, currsize=302280)

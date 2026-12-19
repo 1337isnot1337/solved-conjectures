@@ -1,0 +1,73 @@
+## 3. How an omitted prime improves the denominator
+
+Let
+
+```math
+ M_0=\sum_{\substack{q\lt w\\q\notin\mathcal P}}\frac{\log q}{q}.
+```
+
+With independent indicators of probabilities $1/q$ on $Q$, the probability that the selected product is strictly below $Y$ equals $H_Q$. We prove the uniform bound
+
+```math
+ H_Q\ \ge\ V_p\log Y + c_1\,M_0/L - O(1/L)
+ \tag{7}
+```
+
+with an absolute $c_1>0$. First use indicators at **all** primes $`q\lt p`$. Since $Y\le p$, the probability is
+
+```math
+ H_{\rm all}=V_p\sum_{d\lt Y}\frac{\mu^2(d)}{\varphi(d)}
+             =V_p\big(\log Y+O(1)\big).
+ \tag{8}
+```
+
+For the sum, convolve $n\mapsto1/n$ with the multiplicative function $b$ given by $`b(q)=1/(q(q-1))`$, $`b(q^2)=-b(q)`$ and $`b(q^j)=0`$ for $j>2$. This gives $`\mu^2(n)/\varphi(n)`$, while $`\sum b(n)=1`$ and $`\sum |b(n)|\log(2n)\lt\infty`$ by absolute convergence. The harmonic sum proves (8).
+
+For each omitted prime below $p$, decrease its probability from $1/q$ to zero. To measure just part of the increase in (8), take probabilities $v/q$ for **all** these omitted primes with a common $`1/2\le v\le1`$, leaving the other probabilities at $1/q$. Write $s_q=(\log q)/L$ and $T$ for the sum of $s_q$ over the successes. Let $T^{(q)}$ omit the $q$ coordinate. By conditioning on each coordinate and differentiating the finite multilinear expression,
+
+```math
+ -\frac{d}{dv}\Pr_v(T\lt x)
+   =\sum_{\substack{q\lt p\\ q\notin Q}}
+     \frac1q\Pr_v\big(x-s_q\le T^{(q)}\lt x\big).
+ \tag{9}
+```
+
+Every probability in the sum is at least $`c_2s_q`$ for an absolute $c_2>0$. To verify this, take $\beta=1/100$. The contribution $U$ to $T^{(q)}$ from primes at most $N^\beta$ has expectation at most $`\beta+O(1/L)`$ by Mertens' estimate for the logarithmically weighted prime sum. With probability at least $1/2$ it satisfies $U\le1/20$. Condition on any such outcome. Set $h=\min(s_q,1/20)$ and require exactly one success among the remaining primes, at a prime $\ell$ with
+
+```math
+ x-U-h\le \frac{\log\ell}{L}\lt x-U.
+```
+
+These exponents lie between $3/20$ and $t$, and the strict upper inequality excludes $p$. The product of the failure probabilities over the remaining primes is bounded below by a positive absolute constant by Mertens' product theorem. The sum of the odds over eligible $\ell\ne q$ is at least half their reciprocal sum. That sum is $`\gg h`$ uniformly, even at the shortest possible length. Indeed $`hL\ge\log2`$, so the interval of possible primes contains $`\lfloor hL/\log 2\rfloor`$ disjoint half-open dyadic intervals, each contributing $`\gg1/L`$ by the prime number theorem. Removing $q$ if it lies there costs at most $`N^{-3/20}`$. Finally $`s_q\le1/2`$, so $`h\ge s_q/10`$. This proves the probability bound.
+
+Integrate (9) from $1/2$ to 1 and use monotonicity for the remaining decrease to zero. Keeping only $`q\lt w`$ yields (7). The extra independent classes in section 1 serve a separate purpose from the random product here. The latter is an exact expression for the Selberg denominator.
+
+## 4. Summation
+
+Since $`V_p\asymp1/L`$ and $`x\in[1/4,1/3]`$, the term $V_p\log Y$ is bounded above and below by positive constants. The quantity $M_0/L$ is bounded. Taking reciprocals in (7), or using $`1/a-1/b=(b-a)/(ab)`$ and $H_Q\le1$, gives from (5)
+
+```math
+ D_p\le\frac{N}{pL}
+  \left(\frac{2}{1-t}-c_3\,\frac{M_0}{L}+O(1/L)\right)
+```
+
+for each selected $p$. For each missing $p$ in this range (4) saves at least one in the main coefficient since $`2/(1-t)\ge3`$. Shrinking the absolute constant, both bounds imply
+
+```math
+ D_p\le\frac{N}{pL}
+  \left(\frac{2}{1-t}
+  -c_4\left(\frac{M_0}{L}+\mathbf1_{p\notin\mathcal P}\right)
+  +O(1/L)\right).
+ \tag{10}
+```
+
+By partial summation of Mertens' prime reciprocal estimate,
+
+```math
+ \sum_{w\le p\le\sqrt N}\frac{2}{(1-t)p}
+   =\int_{1/3}^{1/2}\frac{2\,du}{u(1-u)}
+       +O(1/L)
+   =2\log2+O(1/L).
+```
+
+The reciprocal sum on the same range tends to $\log(3/2)>0$. The sum over just the missing primes there is at least $`2(M-M_0)/L`$. Thus (3) minus the sum of (10) gives $`B_{\rm end}\ge (N/L^2)(c_5M-C_5)`$. Substitution in (2), with separate absolute constants for the positive and negative terms, proves (1).

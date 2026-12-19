@@ -9,7 +9,7 @@ $a$. This note rules out arbitrarily long chains of that particular
 construction in the actual labelled mixed powers. It does not rule
 out general omission propagation.
 
-Let $D\subseteq\{3,4,\ldots\}$ be finite with at least two multiplicative
+Let $`D\subseteq\{3,4,\ldots\}`$ be finite with at least two multiplicative
 dependence classes (in particular if the family has gcd 1 and is
 admissible). Two bases are in the same class when they are positive
 powers of the same primitive integer. Write $a_j$ for the ordered
@@ -30,9 +30,9 @@ coin $a$ and smallest coin $v$. For each fixed $\eta\in(0,1)$:
 For each participating base $b$, its indices in the batch are
 consecutive, say $p_b$ through $q_b$. Therefore the tested difference
 is
-$$
+```math
  \sum_{b\ \mathrm{present}}\frac{b^{q_b+1}-b^{p_b}}{b-1}-2a .
-$$
+```
 This has at most $2|D|+1$ terms, *irrespective of the width of the
 batch*. This formula works for partial tied groups at either boundary.
 
@@ -59,7 +59,7 @@ subcollections until the remaining sum has no nonempty vanishing
 subsum. Its value is unchanged and each remaining integer
 $S$-unit has absolute value at least $v$. By
 [Evertse 1984, Theorem 2, (13)–(14)](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=4),
-specialized to $\mathbb Q$ and $T=\{\infty\}$, a nondegenerate sum
+specialized to $\mathbb Q$ and $`T=\{\infty\}`$, a nondegenerate sum
 of this fixed number of integer $S$-units has absolute value at least
 a positive constant times their maximal absolute value to exponent
 $1-\eta$. Indeed in (14) the product over places in $S$ of each
@@ -103,9 +103,9 @@ batch can contain one of the isolated labels.
 Suppose successive stages have endpoint indices $j_i<j_{i+1}$,
 tracked holes $h_i,h_{i+1}$, and $h_{i+1}-h_i=a_{j_{i+1}}$.
 Write $e_i=S_{j_i}-2h_i$. Then the intervening batch has
-$$
+```math
   \sum B_i-2a_{j_{i+1}}=e_{i+1}-e_i.
-$$
+```
 If for some fixed $\theta<1$ the absolute right side is
 $O((\min B_i)^\theta)$, Section 1 forces it to be zero at high
 indices (choose $1-\eta>\theta$). In particular this holds for

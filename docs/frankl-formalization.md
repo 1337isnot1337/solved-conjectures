@@ -26,7 +26,7 @@ The exact 16-module closure passed strict source checks, all 231 theorem
 declarations' transitive axiom audit, and independent pinned-kernel replay at
 `663f72751f7cfb13e533050985072e59204cbd26`.
 The source hashes and job link are recorded in
-[the receipt](frankl-large-hosted-receipt.json).
+[the receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-large-hosted-receipt.json).
 All modules in that closure are registered; the full merged-package run is a
 separate gate.
 
@@ -37,7 +37,7 @@ The six initial modules passed their exact hosted gates at
 They prove distinct-union semantics, exact local boundary fibers, the
 weighted local-certificate implication, the incidence-graph bijection,
 finite lopsided conditioning, and the numerical estimates.
-[Initial receipt](frankl-foundations-hosted-receipt.json).
+[Initial receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-foundations-hosted-receipt.json).
 
 ## Complete Frankl high-girth frequency theorem
 
@@ -65,7 +65,7 @@ endpoints. Exact replay with the pinned, unchanged stock checker passed in
 72.750 seconds, with peak RSS 12,834,268 KiB. Every recorded source, object
 facet, compiler, checker, and gate hash was unchanged after checking.
 
-[Original receipt](verification/frankl-components-44516856625/high-girth-theorem.json) ·
+[Original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-components-44516856625/high-girth-theorem.json) ·
 [Hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44516856625).
 The original receipt SHA-256 is
 `e872e48c8199c0c713d6a9cbc50e3d9ef42d8e32ed62e418ddcd282e104f65cf`.

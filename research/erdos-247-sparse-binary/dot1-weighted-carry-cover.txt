@@ -1,0 +1,108 @@
+Weighted carry covering: positive density of dA at the critical scale
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Partial, not a solution.
+
+For x algebraic irrational of degree d, let A be its binary 1-support
+and B(N)=|A intersect [0,N]|. This checkpoint replaces logarithmic
+buffers depending on the largest representation count with a total
+logarithmic charge over the occupied coefficient support. It implies:
+
+    |dA intersect [0,N]| >= c_x N / log_2(2+B(N)^d/N)
+
+for all sufficiently large N, for some c_x>0. In particular, along
+any subsequence with B(N)=O(N^(1/d)), dA has positive lower
+density along that subsequence. For d=2 on a zero-lower-density
+sequence the lower-degree charge is separately O(B(N)) and the
+positive carries have density tending to one (as in the earlier note).
+
+We use base-2 logarithms. Translating A by -min(A) preserves the
+algebraic degree and changes the counts at the scale used here only
+by fixed errors. Assume 0 in A. Put F(z)=sum_{n in A}z^n, and
+let P be the integer minimal polynomial of F(1/2), with leading
+coefficient a>0. For t>=1 write b_t=[z^t]P(F(z)), and let ell_t
+be the absolute value of its contribution from degrees 1 through d-1.
+Then b_t is supported in dA, and ell_t in (d-1)A. The carries are
+T_n=sum_{t>n}b_t 2^(n-t), and are integers satisfying
+T_(n-1)=(T_n+b_n)/2.
+
+1. Weighted covering lemma
+
+For any nonnegative finitely supported w_t with D nonzero entries,
+for lambda>0 put W_n=sum_{t>n}w_t 2^(n-t). Then the number of n
+with W_n>=lambda is at most
+    sum_{t:w_t>0} [1+max(0,ceil(log_2(w_t/lambda)))]
+    <= D [2 + log_2(1+(sum_t w_t)/(lambda D))].
+If D=0 both counts are zero. To prove it, for each t mark the
+K_t=max(0,ceil(log_2(w_t/lambda))) closest positions before t.
+Their union has size <=sum K_t. At unmarked indices the total
+mass contributed by this t is at most
+    w_t sum_{j>K_t}2^(-j) = w_t 2^(-K_t) <= lambda.
+Summing over t, at most D unmarked indices reach lambda. Finally
+K_t<=1+log_2(1+w_t/lambda) and Jensen's inequality gives the
+displayed upper bound. This is a counting bound, not an estimate
+on binary digits of a polynomial by itself.
+
+2. Positivity with a lower-degree log charge
+
+Order the points of (d-1)A through N and append the sentinel N+1.
+On each u<=n<v between adjacent such points, the positive lower
+tail E_n=sum_{t>n}ell_t 2^(n-t) doubles at successive positions
+unless the increment hits v. Thus positions where E_n<a/2 are
+an initial segment of that gap; let g be its length. Fix eta>0.
+Ridout implies for all sufficiently large g a t in A with
+(1-eta)g<=t<=g and t>0. Then s=u+t lies in dA, and at s-1
+the contribution of the leading coefficient is at least a/2,
+while the total lower-degree contribution has magnitude <a/2.
+The carry T_(s-1) is positive. Backward recurrence gives positivity
+at all positions u through s-1 because all b in the interior
+before s are nonnegative. In short segments the error is bounded
+by a constant C_eta per gap. Sum over the gaps to get
+    #positive T >= (1-eta)(N - #bad E) - C_eta(U(N)+1),
+where U(N)=|(d-1)A intersect [0,N]| and #bad E counts E_n>=a/2
+in [0,N-1]. Use the weighted covering lemma to bound #bad E.
+
+3. Carry budget and consequence
+
+Take J=ceil((2d+10)log_2(N+2)) and truncate the coefficients at
+N+J. The omitted weighted tails are o(1), uniformly for n<=N,
+using the elementary polynomial coefficient bound. Thus apply the
+lemma to |b_t| with threshold 1/2 (a positive T_n is an integer
+>=1), and to ell_t with threshold a/4. Write D^+ for the number
+of dA positions through N+J, U^+ for the (d-1)A count there, and
+M^+, M^- for the sums of the truncated |b_t| and ell_t. If
+D^+ or U^+ is used instead of the actual support count, the bound
+only increases: D[2+log(1+M/D)] is increasing in D. The result is
+    (1-eta)N
+      <= D^+[2+log_2(1+2M^+/D^+)]
+       + (1-eta) U^+[2+log_2(1+4M^-/(a U^+))]
+       + C_eta(U(N)+1).
+All these quantities are real counts or explicit polynomial
+coefficient sums of a finite prefix. In particular U^+<=D^+,
+M^+<=C (B(N)+J)^d, M^-<=C (B(N)+J)^(d-1), and
+D^+<=D(N)+J. The standard BBPC bound B(N)>>N^(1/d) lets us absorb
+J in B(N). Fix eta=1/2, and put s=D^+/N and K=2+C' B(N)^d/N.
+The inequality implies 1/2 <= s(C''+2 log_2(1+C'B(N)^d/D^+)),
+with constants independent of N after absorbing the final additive
+constant. When s<=1 and K>=2, its logarithm is at most
+log_2 K+log_2(1/s) (enlarge K harmlessly). The expression
+s(C''+2 log_2 K+2 log_2(1/s)) is increasing on (0,1] once C'' is
+enlarged. At s=c/log_2 K its value is <1/2 uniformly in K>=2
+for a sufficiently small fixed c>0: the ratios
+log_2(log_2 K)/log_2 K and 1/log_2 K are bounded, and
+c log_2(1/c)->0. Thus s>=c/log_2 K. The O(log N) difference
+between D and D^+ is negligible against N/log_2 K, since
+B(N)=O(N). This proves the asserted bound on D(N).
+
+Source boundary: signed normalized tails and propagation are adapted
+from Bailey-Borwein-Crandall-Pomerance (doi:10.5802/jtnb.457);
+Ridout rather than Roth is discussed by Rivoal
+(doi:10.1017/S1446788708000591). The weighted site charge is the
+new ingredient in this checkpoint; a deeper priority search is not
+complete. It strengthens a unit-support restriction, not the
+degree exponent on B(N) and not the conjecture's required linear
+lower bound. In particular it is compatible with dA cofinite and
+B(N) on the order of N/log N.
+
+Finite verification: check_weighted_cover.js checked all coefficient
+strings of lengths 1..7 with entries 0..5 at integer thresholds
+1,2,3,5, computing exact dyadic tails with BigInt. It checked
+1,343,688 cases and counted 3,821,556 positions meeting a threshold.

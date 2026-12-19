@@ -4,9 +4,8 @@ import Conjectures.HegyvariFloorDoublingTransport
 # Hegyvári's conjecture: distinct values and finite deletions
 
 Section 4 of the existing proof, `results/hegyvari-floor-doubling/PROOF.md`.
-This module is a candidate for the indexed-to-distinct-values bridge. The
-tower-derived indexed completeness and eventual cross-ray separation must
-still be established for the actual real floor-doubling rays.
+This module gives the indexed-to-distinct-values bridge. The real-floor
+module verifies eventual separation for the actual real floor-doubling rays.
 -/
 namespace HegyvariFloorDoubling
 

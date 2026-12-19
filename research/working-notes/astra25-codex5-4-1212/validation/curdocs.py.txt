@@ -1,0 +1,30 @@
+import sys,os,subprocess,hashlib,pathlib
+from pathlib import Path
+root=Path.cwd();w=Path(os.environ['W'])
+sys.path.insert(0,str(root/'scripts'))
+from check_lean_docs import ROOT,check_document
+def git(*args):return subprocess.check_output(['git',*args]).decode().strip()
+head=git('rev-parse','HEAD')
+prev='7b61e62525b9f7ce9f44193702a928f204736462'
+receipts=w/('check-'+prev)
+assert (receipts/'docs.status').read_text().startswith('PASS')
+assert git('rev-parse',prev+'^{tree}')=='421591262294c7e738febc875cd4af1c70c51393'
+assert not git('status','--porcelain')
+assert not git('diff','--name-only',prev,head,'--','scripts/check_lean_docs.py')
+files=git('diff','--no-renames','--name-only','--diff-filter=AM',prev,head,'--','*.md','*.markdown','*.mdx').splitlines()
+removed=git('diff','--name-only','--no-renames','--diff-filter=D',prev,head,'--','*.lean').splitlines()
+if removed:
+ names=[Path(f).name for f in removed]
+ candidates=git('grep','-Il','-F',*sum((['-e',name] for name in names+['%']),[]),'--','*.md','*.markdown','*.mdx').splitlines()
+ files=sorted(set(files+candidates))
+ print('Recheck possible removed source links',names,len(candidates))
+print('Validating changes from',prev,'to',head,'files',len(files),flush=True)
+failed=False
+for f in files:
+ p=Path(f)
+ z=list(check_document(ROOT,p,p.read_text()))
+ if z:
+  failed=True;print(f,z[:4],flush=True)
+assert not failed
+assert head==git('rev-parse','HEAD')
+print('PASS incremental documents, full validation of prior tree and updated Markdown. Rechecked possible references to deleted Lean files with the same script.')

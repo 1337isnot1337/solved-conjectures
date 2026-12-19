@@ -9,11 +9,11 @@ critical family admit the near-safe calendars of the
 Use a greedy reserve $C$ cycling through **just these two** bases,
 using each as the other's far-cut detector. There is a finite
 $K_0=K_0(D,C)$ such that the group
-$$
+```math
  \left\{\theta\in\mathbb R/\mathbb Z:
     \|c\theta\|=O_\theta((\log\log c)^{-K_0-1})
                  \quad(c\in C,\ c\to\infty)\right\}
-$$
+```
 is countable. This is a two-base rigidity statement with a rate
 assumption. It applies to pairs in the nonexceptional case and to
 eligible pairs from the [phase-cone test](https://github.com/1337isnot1337/solved-conjectures/commit/5b7de995c6b9b16f06a3935abdb7673d622c4a81).
@@ -35,9 +35,9 @@ candidate inside the gap after the spacing buffer. Take a wholly
 unsafe window of exponent length $\gg L$ within it.
 The deep-return argument of the gap-tail checkpoint gives a
 pair of powers $d^m,b^k$ satisfying
-$$
+```math
  |m\log d-k\log b| \le A e^{-aL}.
-$$
+```
 This witness is at log distance $O(\log T)$ from the gap, by the
 finite-horizon bound of the
 [previous checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/bb69df9a430d8c472ba9ff8f00430adde65dd78).
@@ -50,7 +50,7 @@ If two different such pair events lie in that window, their $m$
 indices are distinct for large $L$ (a fixed $d^m$ cannot be
 within $Ae^{-aL}$ in log time of two different $b$-powers).
 Subtracting gives
-$\|(m-m')\log d/\log b\|\le A'e^{-aL}$.
+$`\|(m-m')\log d/\log b\|\le A'e^{-aL}`$.
 The two-log lower bound therefore separates the pair events
 by $\gg \exp(a' L)$ in log time, for a fixed $a'>0$.
 Crucially the separation works even for witnesses from different
@@ -61,9 +61,9 @@ rays, since both use the *same* pair of bases.
 Take $K$ sufficiently large, fixed from $D$ and the reserve.
 Start the reserve above $e^e$, discarding an initial finite segment
 if needed, and suppose
-$$
+```math
  \|c\theta\|\le(\log\log c)^{-K}\quad(c\in C).
-$$
+```
 We show there is no such nonzero $\theta$ sufficiently close to zero.
 By symmetry take $0<\theta<1/2$ and put $T=\log(1/\theta)$.
 At log times
@@ -96,10 +96,10 @@ $T+A_0\log T$ in log time; they lie at $T+O(\log T)$.
 Their nearest numerators $u,v$ are positive and at most $T^{O(1)}$.
 By taking the last chosen power of each ray before
 $T+(\log T)^3$ and using the constant quotients, we obtain
-$$
+```math
  \max\{|\theta-u/d^j|,|\theta-v/b^i|\}
        \le \exp[-T-\tfrac12(\log T)^3]
-$$
+```
 for large $T$.
 
 These two quotients must be equal: if different, the nonzero
@@ -125,12 +125,12 @@ $0<u\le T^{O(1)}$. This contradiction proves isolation.
 ## 3. Countability and the exact boundary
 
 Take $K_0=K$ from isolation and restrict first to the group where
-$(\log\log c)^K\|c\theta\|\to0$. The metric
-$$
- \operatorname{dist}(\theta,\theta')
+$`(\log\log c)^K\|c\theta\|\to0`$. The metric
+```math
+ \mathop{\mathrm{dist}}(\theta,\theta')
  =\|\theta-\theta'\|+\sup_{c\in C}(\log\log c)^K
                                       \|c(\theta-\theta')\|
-$$
+```
 on this group is separable: embed it into the product of the
 circle and the sequences of circle coordinates converging to
 zero in their weighted norm. The latter sequence space is
@@ -138,7 +138,7 @@ separable by truncation and finite rational grids. Isolation
 shows this separable metric group is discrete, hence countable.
 The group in the theorem is contained in it.
 
-Summability of $\|c\theta\|$ alone does not give the pointwise
+Summability of $`\|c\theta\|`$ alone does not give the pointwise
 logarithmic rate used here. It allows sporadic exceptions near
 a synchronized reset, precisely where the proof needs both rays
 to stay locked until $T+(\log T)^3$. This is not yet a proof

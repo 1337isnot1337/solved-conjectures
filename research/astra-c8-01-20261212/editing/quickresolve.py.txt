@@ -1,0 +1,37 @@
+import subprocess as s, re, json, collections
+from pathlib import Path
+def git(*args):return s.check_output(['git',*args],text=True)
+base=git('rev-parse','MERGE_HEAD').strip()
+unstaged=git('diff','--name-only','--diff-filter=U').splitlines()
+for f in unstaged:
+ p=Path(f)
+ def repl(m):
+  a,b=m.groups()
+  if f in ['README.md','CONTENTS.md']:
+   if "Local transversals of uniform hypergraphs" in a and "Erdős–Hajnal–Tuza local transversal problem" not in a:return a+b
+   label='Erdős–Hajnal–Tuza local transversal problem'
+   ins,=[l for l in a.splitlines() if label in l]
+   prev,=[l for l in b.splitlines() if label in l]
+   assert prev in git('show','761702a37:'+f)
+   return b.replace(prev,ins)
+  if f=='docs/verification.md':return b+a
+  if f.startswith('docs/history-'):return a+'\n'+b
+  if f in ['docs/lean-status.md','scripts/build_site.py']:return a+b
+  raise ValueError(f)
+ new=re.sub(r'^<<<<<<< HEAD\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]+\n',repl,p.read_text(),flags=re.M|re.S)
+ assert '<<<<<<<' not in new
+ p.write_text(new)
+if unstaged:s.check_call(['git','add','--',*unstaged])
+files=git('diff','--name-only','761702a37','5d8a37d21').splitlines()
+assert files==git('diff','--cached','--name-only',base).splitlines()
+def lines(ref,f):return collections.Counter(git('show',ref+':'+f).splitlines())
+for f in files:
+ if f.startswith('results/'):
+  assert git('rev-parse',':'+f)==git('rev-parse','5d8a37d21:'+f)
+ else:
+  a=lines('5d8a37d21',f);a.subtract(lines('761702a37',f))
+  b=lines('',f);b.subtract(lines(base,f))
+  if a!=b:print(f,[(x[:85],v,b[x]) for x,v in a.items() if b[x]!=v][:5],[(x[:85],v,a[x]) for x,v in b.items() if a[x]!=v][:5]); raise ValueError(f)
+print('Identical line changes against',base,'on all',len(files),'paths. Result files byte identical.')
+json.loads(Path('site/search-aliases.json').read_text())
+compile(Path('scripts/build_site.py').read_text(),'scripts/build_site.py','exec')

@@ -20,13 +20,13 @@ There is a unique index-2 coset $`E`$ in $`B`$ avoiding $`A`$ and $`y`$ (existen
 
 ## Exceptional fiber and three local arms
 
-Use $`D_0=\operatorname{sat}_3(M)`$, with powers of 5 already absorbed. For any part meeting $`E`$, in that common fiber its projected index in $`T`$ is divisible by 3 by disjointness from the full projected index-3 coset of the index-6 part. This also holds for the index-6 part itself. The part's global index therefore belongs to $`6D_2`$, with $`D_2=D_0\cdot\{1,2,4\}`$: its local index in $`K`$ lies in $`3D_0`$, and $`h_B\in\{2,4,8\}`$. Parts missing $`E`$, other than the universal anchors, project to $`\{x\}`$ and have global index in $`8D_0`$. The intersection of the two pools is exactly $`24D_0`$. To see this, in $`D_2`$ a number of 2-exponent $`u\ge2`$ belongs precisely when dividing by 4 gives a member of $`D_0`$, by its condition $`v\ge\max(0,\lceil(u-2)/2\rceil-w)`$. Apply this to $`8r/6`$ when $`8r\in6D_2`$.
+Use $`D_0=\mathop{\mathrm{sat}}_3(M)`$, with powers of 5 already absorbed. For any part meeting $`E`$, in that common fiber its projected index in $`T`$ is divisible by 3 by disjointness from the full projected index-3 coset of the index-6 part. This also holds for the index-6 part itself. The part's global index therefore belongs to $`6D_2`$, with $`D_2=D_0\cdot\{1,2,4\}`$: its local index in $`K`$ lies in $`3D_0`$, and $`h_B\in\{2,4,8\}`$. Parts missing $`E`$, other than the universal anchors, project to $`\{x\}`$ and have global index in $`8D_0`$. The intersection of the two pools is exactly $`24D_0`$. To see this, in $`D_2`$ a number of 2-exponent $`u\ge2`$ belongs precisely when dividing by 4 gives a member of $`D_0`$, by its condition $`v\ge\max(0,\lceil(u-2)/2\rceil-w)`$. Apply this to $`8r/6`$ when $`8r\in6D_2`$.
 
 From the previous checks $`w(D_2)=2895/836`$ and $`w(D_0)=2175/836`$. Counting the index-8 anchor within $`8D_0`$, the total reciprocal mass of candidates is at most
-~~~math
+```math
 \frac14+\frac{w(D_2)}6+\frac{w(D_0)}8-\frac{w(D_0)}{24}
 =\frac{3491}{3344}.
-~~~
+```
 A part covering $`x`$ is either singleton in projection or projects to two points, the other point in $`E`$; the latter type has relative index divisible by 3. The [fifth-fiber bound](a5-fifth-fiber-index-budget.md) applies word for word to these two local pools: if one part covering $`x`$ had a pure 5-power relative index, the whole fiber could cover at most $`196/209`$. Therefore the global $`8\cdot5^j`$ family for $`j\ge1`$ is absent (these indices cannot meet $`E`$), costing $`1/32`$. The budget is at most $`6773/6688`$, forcing indices 12, 18 and 30.
 
 The index-12 part must project to two points. It cannot project to a singleton because 8 does not divide 12, nor can it project to $`E`$: relative index 6 in $`K`$ and a projected index divisible by 3 in odd $`T`$ would force $`N`$-index 2. Thus it has relative index 3. If it met $`x`$, every part over $`x`$ would have relative index divisible by 3, so all $`8r`$ with $`r\in D_0`$, $`r>1`$ and $`3\nmid r`$ would be absent. Their mass is $`17/304`$, using the 3-free mass $`55/38`$ of $`D_0`$. Subtract from the budget $`3491/3344`$ before the pure-5 exclusion to get $`413/418<1`$. Consequently both of the index-12 part's projected points lie in $`E`$.

@@ -1,6 +1,8 @@
 # Prior-work audit
 
-Audit date: 20 November 2026. Status: no explicit earlier resolution of the stated Fuss–Catalan conjecture found in the inspected sources; priority is not established exhaustively. One relevant recent full text could not be retrieved. The proof is a short deduction from classical enumeration and a known binomial real-rooted family, not a new general method.
+**Prior work.** [Ryan Halper’s proof on Alexandersson’s site, 19 November 2026](https://github.com/PerAlexandersson/symmetricfunctions.com/commit/3d056f2a6f5e68d69ca614a7a310e4dbc1d6d96f) already proved the all-parameter formula, scalar reduction and real-rootedness before this repository recorded its proof on 20 November. This page records the later derivation and its explicit simple-root counts. It is unranked.
+
+The observations below record the scope of the original 20 November search.
 
 ## Exact target
 
@@ -10,7 +12,7 @@ The source is Alexandersson's named 2023 conjecture at:
 - https://www.symmetricfunctions.com/realRootedCatalan.htm
 - public source: https://github.com/PerAlexandersson/symmetricfunctions.com/blob/master/tex-source/realRootedCatalan.tex
 
-The open-problems page specifies $n$ north steps and $mn$ east steps above the diagonal, fixes the number of $NE$ factors, and marks the number of $NNE$ factors. Its $m=2,n=5$ table is $t$, $10t+10t^2$, $45t+45t^2$, $120t$, $42$. These match the proof's formula and distinguish the conjecture from a statistic that expands each north step into $m$ unit up-steps before counting factors.
+The open-problems page specifies $n$ north steps and $mn$ east steps above the diagonal, fixes the number of $`NE`$ factors, and marks the number of $`NNE`$ factors. Its $m=2,n=5$ table is $t$, $10t+10t^2$, $45t+45t^2$, $120t$, $42$. These match the proof's formula and distinguish the conjecture from a statistic that expands each north step into $m$ unit up-steps before counting factors.
 
 A current conjecture label alone is not sufficient evidence of novelty. The searches below were performed because other entries in the same catalog have earlier public proofs.
 
@@ -94,7 +96,7 @@ Web searches also included combinations of Fuss–Catalan or $m$-Dyck with long 
 
 The complete mathematical conclusion is a **short uniform resolution of the named conjecture by a positive scalar reduction to the known ordinary-Dyck polynomial**. Its substantive observation is that, after fixing $n$ and the number of north runs, changing the Fuss parameter changes only the scalar prefactor.
 
-The enumeration and real-zero ingredients are established. An explicit prior publication of their combination for this named conjecture was not found in the inspected sources. Until the remaining source-access and priority questions are resolved, use the qualification “proof complete; prior-resolution audit qualified” rather than an unconditional novelty claim.
+Credit Halper for the earlier resolution. The later Lean derivation verifies the formula and real-rootedness and gives an explicit count of the simple negative roots.
 
 ## Independent review
 

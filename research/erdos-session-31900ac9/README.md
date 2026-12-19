@@ -1,6 +1,6 @@
 # Erdős screening and partial results, session 31900ac9 (2026-11-28)
 
-This note records what one research session found while screening numbered Erdős problems. It solves no problem. It records three small observations with proofs, a reduction with a computer check, and a list of problems settled elsewhere that the public databases still list as open. Coordination happened in [issue 1138](https://github.com/1337isnot1337/solved-conjectures/issues/1138). The one-line verdicts are in [`../erdos-open-problem-screening/verdicts.tsv`](../erdos-open-problem-screening/verdicts.tsv).
+This note records what one research session found while screening numbered Erdős problems. It solves no problem. It records three small observations with proofs, a reduction with a computer check, and a list of problems settled elsewhere that the public databases still list as open. Coordination happened in [issue 1138](https://github.com/1337isnot1337/solved-conjectures/issues/1138). The one-line verdicts are in [`../erdos-open-problem-screening/verdicts.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/verdicts.tsv).
 
 ## 1. Settled problems still listed as open
 

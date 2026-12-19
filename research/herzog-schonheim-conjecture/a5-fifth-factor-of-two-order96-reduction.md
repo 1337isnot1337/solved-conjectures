@@ -2,7 +2,7 @@
 
 **Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-minimal reduction for a finite group $`G`$ with normal $`N=A_5^k`$ and smooth quotient $`Q=G/N`$ of 2-part 32, the remaining pure-two degree-four images $`A_4,S_4`$ force indices 6, 8 and 16. Their action kernel in $`Q`$ has a characteristic odd Hall subgroup, refining the action to an order-96 quotient. This works for arbitrary odd parts, and does not yet eliminate those two images.
 
-Take the universal index-4 anchor $`A`$ from the [first actions](a5-fifth-factor-of-two-first-actions.md). Write $`B=G/K`$ for its action image and $`T=K/N`$; $`T`$ has 2-part 8 for $`A_4`$ and 4 for $`S_4`$. As in the [small 3-part theorem](a5-fifth-factor-of-two-three-part-at-most-9.md), no index-2 projection avoids $`A`$, so the global $`2\cdot5^j`$ family is absent. Index 2 is excluded by quotient minimality. Let $`D_j=\operatorname{sat}_3(M)\{2^i:0\le i\le j\}`$ and $`w_j=w(D_j)`$. The unrestricted excess $`W=w_4/2-1/2-1/8-1=0.2141148325\ldots`$ comes from $`2D_4`$ after those exclusions.
+Take the universal index-4 anchor $`A`$ from the [first actions](a5-fifth-factor-of-two-first-actions.md). Write $`B=G/K`$ for its action image and $`T=K/N`$; $`T`$ has 2-part 8 for $`A_4`$ and 4 for $`S_4`$. As in the [small 3-part theorem](a5-fifth-factor-of-two-three-part-at-most-9.md), no index-2 projection avoids $`A`$, so the global $`2\cdot5^j`$ family is absent. Index 2 is excluded by quotient minimality. Let $`D_j=\mathop{\mathrm{sat}}_3(M)\{2^i:0\le i\le j\}`$ and $`w_j=w(D_j)`$. The unrestricted excess $`W=w_4/2-1/2-1/8-1=0.2141148325\ldots`$ comes from $`2D_4`$ after those exclusions.
 
 ## Force 6 and shrink the index envelope
 

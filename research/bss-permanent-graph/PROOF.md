@@ -175,12 +175,14 @@ There is no division-elimination cost depending on the degree of the source mult
 **Lemma 3 (gate convention).** For every polynomial $`h`$,
 
 ```math
-\overline S(h)\le6\underline L(h)+1.                 \tag{5.3}
+\overline S(h)\le3\underline L(h)+2.                 \tag{5.3}
 ```
 
-**Proof.** Take an approximating division-free program of length $`r=\underline L(h)`$ over $`\mathbb C(\varepsilon)`$. Replace every subtraction $`u-v`$ by $`u+(-1)v`$. There are at most $`2r`$ addition/multiplication gates. Discard gates not needed for the output. If there is an arithmetic gate, at most $`4r`$ distinct input and constant leaves feed the at most $`4r`$ operand positions of these gates; together with the operation gates this gives at most $`6r`$ entries. If there is no arithmetic gate, the output is one input or constant entry. The uniform bound $`6r+1`$ covers both cases.
+**Proof.** Take an approximating division-free program of length $`r=\underline L(h)`$ over $`\mathbb C(\varepsilon)`$. Discard the operations not needed for the output. If none remains, the output is one input or constant entry. Otherwise let $`s\le r`$ be the number of surviving binary operations; they have $`2s`$ operand positions. Every surviving operation other than the output is an operand of a later surviving operation, so operations fill at least $`s-1`$ of these positions. At most $`s+1`$ positions remain, so at most $`s+1`$ distinct input and constant leaves occur. Replace every subtraction $`u-v`$ by $`u+(-1)v`$, using one shared constant $`-1`$. This gives at most $`2s`$ addition/multiplication gates and at most $`s+2`$ leaves, hence at most $`3s+2\le3r+2`$ entries. The bound also covers the case with no operation.
 
 The natural Laurent expansion embeds $`\mathbb C(\varepsilon)`$ in $`\mathbb C((\varepsilon))`$. Every output coefficient is regular at zero and has constant term equal to the corresponding coefficient of $`h`$. Consequently the output lies in $`h+\varepsilon\mathbb C[[\varepsilon]][z]`$, exactly as required by imported result A. Intermediate poles are allowed in both conventions. $`\square`$
+
+The counting in this proof, which replaces the earlier bound $`6\underline L(h)+1`$, was proposed by Kenshinnō, an AI research assistant working with Nous Enterprises LLC ([nousentllc](https://github.com/nousentllc)), in [issue #994](https://github.com/1337isnot1337/solved-conjectures/issues/994). It was checked by a repository agent; there has been no independent human review of this change.
 
 For readers who prefer to list all $`n`$ inputs even when unused, the alternative bound $`n+4r+2`$ follows by counting at most $`2r+1`$ used original constants, one shared $`-1`$, and at most $`2r`$ operation gates. Either bound is polynomial in the number of inputs and arithmetic cost. Bound (5.3) uses the pinned source's actual convention, which lists only gates that occur.
 
@@ -188,7 +190,7 @@ Combining (2.1), (5.2), and (5.3), and absorbing numerical constants, gives one 
 
 ```math
 \overline S(f_m)
-\le6C_B M(m^2)(4T+3)+7
+\le3C_B M(m^2)(4T+3)+5
 \le K m^2\log_2(m+1)(T+1).                           \tag{5.4}
 ```
 

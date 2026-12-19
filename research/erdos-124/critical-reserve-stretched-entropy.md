@@ -11,26 +11,26 @@ argument controls thresholds growing with the observation length.
 ## 1. Finite-horizon gap count
 
 For each eligible base $d$, write $Z_d(N,J)$ for the number of
-length-$J$ windows starting in $[1,N]$ with no conservatively
+length-$`J`$ windows starting in $[1,N]$ with no conservatively
 safe exponent. There exist constants $c,C,J_0>0$ with
-$$
+```math
  Z_d(N,J)\le C\log(2N)(1+Ne^{-cJ})\qquad (J\ge J_0).
-$$
+```
 Also $Z_d(N,J)=0$ for $J>C\log(2N)$ after increasing $C$.
 
 Indeed a wholly unsafe window forces indices $j$ within it and
-$h\ge c_0J$ with $\|m\alpha\|\le B d^{-h}$, $m=j+h$,
-for $\alpha=\log d/\log b_*$ and the fixed independent base
-$b_*$ from the conservative test. This is the deep-return
+$h\ge c_0J$ with $`\|m\alpha\|\le B d^{-h}`$, $m=j+h$,
+for $`\alpha=\log d/\log b_*`$ and the fixed independent base
+$`b_*`$ from the conservative test. This is the deep-return
 argument of the gap-tail checkpoint, not an asymptotic assertion
 about how often such windows occur. Matveev's bound
-$\|m\alpha\|\ge a(1+m)^{-A}$ forces $h=O(\log(2+j))$.
+$`\|m\alpha\|\ge a(1+m)^{-A}`$ forces $h=O(\log(2+j))$.
 Even when $J$ has no prior upper bound, $j\le N+J$ implies
 $J\ll\log(2+N+J)$ and hence $J=O(\log(2N))$ for any witnessed
 window. The witness index is therefore $m\le N+C\log(2N)$.
 
 Any two distinct witnesses (even from different windows in this base)
-satisfy $\|(m-m')\alpha\|\le 2B\exp(-c_0 J\log d)$.
+satisfy $`\|(m-m')\alpha\|\le 2B\exp(-c_0 J\log d)`$.
 The same lower bound applied to $|m-m'|$ puts them at least
 $c_1\exp(c_2J)$ apart. There are at most $O(1+Ne^{-c_2J})$
 possible witness indices in the indicated range. One witness
@@ -45,11 +45,11 @@ Use the greedy cycle through eligible bases with fixed
 multiplicative spacing as before. Fix one selected base $d$
 and write its chosen exponent indices as $j_1<j_2<\cdots$.
 Then
-$$
+```math
  \sum_{i:\,j_{i+1}\le N,\ j_{i+1}-j_i>L}(j_{i+1}-j_i)
  \ \ll_D\ \log(2N)(1+N e^{-c_D L})
  \qquad(L\ge L_0).
-$$
+```
 For the union of reserved coins, use logarithmic time. In each
 gap above the previous coin's log value plus the fixed spacing
 buffer and below the next selected coin's log value, no
@@ -72,15 +72,15 @@ Each individual exponent gap is still $O_D(\log(2N))$ up to $N$.
 
 Define $P_N(\theta)=\prod_{j_i\le N}|\cos(\pi d^{j_i}\theta)|$.
 Fix any $0<\eta<1$ and set
-$$
+```math
  E_N(\eta)=\{\theta:P_N(\theta)\ge\exp(-N^{1-\eta})\}.
-$$
+```
 For some $\delta>0$ depending on $D,\eta$, this set is covered
 by $\exp[O_D(N^{1-\delta})]$ intervals of length
 $d^{-N+O_D(\log N)}$. To see this, take
 $L=\lfloor\eta\log N/(4\log d)\rfloor$ and
 $\tau=[4(d^L+1)]^{-1}$. Since the Fourier-product logarithm
-bounds $-2\sum\|d^{j_i}\theta\|^2$ from above, the number of
+bounds $`-2\sum\|d^{j_i}\theta\|^2`$ from above, the number of
 indices exceeding tolerance $\tau$ is $O(N^{1-\eta/2})$.
 Identifying those indices costs $O(N^{1-\eta/2}\log N)$ bits
 up to an absolute factor, and only short edges incident with
@@ -97,10 +97,10 @@ nearest integer gives an interval of the claimed length.
 For every $t$ with $1-\delta<t<1$, the limsup of $E_N(\eta)$ has
 zero Hausdorff measure with gauge $g_t(u)=\exp[-(\log(1/u))^t]$:
 the sum of the cover costs over $N$ converges. In particular each
-$H_p=\{\theta:\sum_i\|d^{j_i}\theta\|^p<\infty\}$, $p>0$, has
+$`H_p=\{\theta:\sum_i\|d^{j_i}\theta\|^p<\infty\}`$, $p>0$, has
 zero measure for some such gauge. To include a possible zero
 Fourier factor, discard a finite initial segment so that
-$\|d^{j_i}\theta\|<1/4$ and use a countable union over all
+$`\|d^{j_i}\theta\|<1/4`$ and use a countable union over all
 starting indices. Then $-\log P_N$ on the tail is bounded by
 a constant times the sum of squared errors, hence $O(1)$
 for $p\le2$ and $O(N^{1-2/p})$ for $p>2$ by Hölder.

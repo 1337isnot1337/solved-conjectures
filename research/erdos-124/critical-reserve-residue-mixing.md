@@ -14,10 +14,10 @@ been constructed.
 There exist α,β,c>0, with β>α, such that for sufficiently large log
 scale T, the Bernoulli subset sum Z_T of these reserve labels with
 log c in [T,2T] satisfies, uniformly in 2≤q≤exp(T^α),
-$$
+```math
  \max_{a\bmod q}\bigl|q\,\Pr(Z_T=a\bmod q)-1\bigr|
  \le \exp(-cT^\beta).
-$$
+```
 Only the **reserve**, not the entire block of original exponent rays, is
 used. The reserved sequence need not have bounded ratios. This covers
 growing composite moduli without a base coprime to the full modulus.

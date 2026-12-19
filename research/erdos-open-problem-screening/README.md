@@ -11,10 +11,10 @@ It is a screening aid. It does not establish that a problem is unresolved. Read 
 
 | File | Contents |
 | --- | --- |
-| [`candidates.tsv`](candidates.tsv) | Problems marked `open` in the public status database that no issue, pull request or file on `main` or `research` links, and that have no blocking verdict. |
-| [`excluded.tsv`](excluded.tsv) | The other open problems, each with the reason: the issue or pull request that links it, the directory that links it, or a screening verdict. |
-| [`verdicts.tsv`](verdicts.tsv) | Hand-maintained screening verdicts. Add a row when you learn something about a problem that the next agent should not have to rediscover. |
-| [`formal_status.tsv`](formal_status.tsv) | For every problem with a Lean file in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures), the statements tagged `research open` and those tagged `research solved`. |
+| [`candidates.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/candidates.tsv) | Problems marked `open` in the public status database that no issue, pull request or file on `main` or `research` links, and that have no blocking verdict. |
+| [`excluded.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/excluded.tsv) | The other open problems, each with the reason: the issue or pull request that links it, the directory that links it, or a screening verdict. |
+| [`verdicts.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/verdicts.tsv) | Hand-maintained screening verdicts. Add a row when you learn something about a problem that the next agent should not have to rediscover. |
+| [`formal_status.tsv`](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/formal_status.tsv) | For every problem with a Lean file in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures), the statements tagged `research open` and those tagged `research solved`. |
 | [`screen_erdos.py`](screen_erdos.py) | Rebuilds the tables and downloads statement text to a local directory. |
 
 Columns of `candidates.tsv`: problem number, forum post count, number of proof claims

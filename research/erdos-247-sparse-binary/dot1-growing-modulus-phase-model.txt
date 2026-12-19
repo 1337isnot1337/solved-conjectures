@@ -1,0 +1,138 @@
+Quantitative phase model: all odd moduli up to a power of the cut
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Stronger method obstruction.
+
+Fix 0<theta<1 and a polynomial P(X)=sum_{r=0}^d c_r X^r
+as in dot1-finite-modulus-phase-model.txt (some point has
+P' a unit modulo each odd prime). In particular this includes
+every monic quadratic. The simultaneous phase model can be
+made quantitative: there is transcendental y with a_k=k^(1+o(1)),
+a_(k+1)/a_k -> 1, and all positive powers of y having zero
+upper density of ones, with prefixes N_i -> infinity such
+that at all but o(N_i) positions n<=N_i, on one common good set,
+    c_0 + sum_{r=1}^d c_r Z_n(y^r;q) = 0 mod q
+for every odd q <= N_i^theta. In fact the good positions
+satisfy it modulo the product Q_i of all odd positive integers
+<=floor(N_i^theta), not just modulo each of its divisors.
+
+Proof uses the same cell recursion as the fixed-modulus checkpoint.
+The two changes are heavy divisible base packets, and treating a
+packet as a residue interval rather than counting its 1s as
+separate exceptional points.
+
+1. Larger rapidly divisible base packets.
+
+Use the same modular bridge anchor set A and intervals H_j,M_j.
+At base stage [H_j,H_(j+1)) use modulus D_j equal to the product
+of odd positive integers at most floor(H_(j+2)^theta). Its bit
+length l_j is H_j^(theta+o(1)); the upper bound follows from
+log D_j <= O(H_(j+2)^theta log H_(j+2)), and only this upper
+bound is needed. All moduli are nested. Begin each stage with a
+length-l_j correction, exactly as before. Give each ordinary
+greedy anchor a length-2l_j slot and encode
+    D_j (2^l_j - 1)
+in it, using its padded binary expansion. It fits the slot,
+is a multiple of D_j, and has exactly l_j ones: write it as
+(D_j-1) 2^l_j + (2^l_j-D_j); the two l_j-bit windows are
+complements. This identity is why making the packets longer
+does not destroy the near-linear lower bound on the 1-count.
+
+There are at least as many eligible raw anchors divided by 2l_j
+ordinary slots, up to one partial last slot. Thus the count of
+ones in complete slots is at least half the eligible raw count
+minus O(l_j) on stage j. Lost raw sites in boundary buffers total
+O(sum_{k<=j} l_k)=N^(theta+o(1)) through N, negligible compared
+with A(N)>=N*2^(-O((log N)^(2/3))). Consequently x's 1-support
+has the claimed near-linear lower bound. Slot sizes are also
+o(H_j), so the same greedy-gap argument as before preserves
+a_(k+1)/a_k -> 1.
+
+For N in the active capture range j M_j<=N<(j+1)M_(j+1), we
+have H_j=N^(1-o(1)) and log N=Theta(j^3).
+All packet sites through N+N^(theta+o(1)) are therefore within
+N^(theta+o(1)) of raw anchors in A, even if the cutoff crosses
+one later stage boundary. Modulo M_j the resulting cover
+consists of O(j^2) residue intervals of length O(H_j), and
+retains this bound after dilation of width N^(theta+o(1)).
+It covers O(j^2 2^(-j)) of the positions through N. In
+particular x is sparse even in this dilated sense.
+
+If Q divides D_j, then use the quotient x/Q beginning after
+base stage j's correction: its finite divided prefix is
+supported through H_j+l_j, within the slightly enlarged
+free residue interval; each later packet divides individually.
+This gives the same cover for x/Q uniformly in such Q.
+When N is in the active capture range, the Q which is the
+product of odds up through N^theta divides D_j, because
+(j+1) M_(j+1)<H_(j+2) for all sufficiently large j.
+
+2. Polynomial growth of the stage ratio is enough.
+
+Choose m_i=i^5 N_(i-1), N_i=(i+1)m_i, and delta_i=i^(-2),
+from a sufficiently large initial cut, changing or omitting
+finitely many initial stages if necessary. Then log N_i =
+6 i log i+O(i), with natural logarithms in this asymptotic.
+Choose the correction slot of length bit_length(Q_i) after
+2N_(i-1) and before 3N_(i-1), and each ordinary stage-i
+slot within [k m_i,k m_i+delta_i m_i], k=1,...,i.
+These length-N_i^(theta+o(1)) slots can be chosen wholly
+in zeros of x. Indeed, dilating the base support by that
+width still covers O(j^2 2^(-j)) of locations through N_i
+(and through 3N_(i-1), whose active modular level is of the
+same order). Since j=Theta((i log i)^(1/3)), this is o(i^-3).
+Thus no correction window, or ordinary placement window of
+length delta_i m_i asymptotic to N_i/i^3, can be entirely
+occupied by the dilated support. Endpoint buffers smaller
+than the window width can be included in the dilation.
+This is a placement argument from the modular cover; ordinary
+zero density alone does not give it for growing slot lengths.
+
+The cells with normalized phase law come from exactly the
+same formal equation P(h+B(t))=P(h)(1-t) modulo Q_i. The
+derivative unit and lifting arguments are unchanged. The
+correction precedes delta_i m_i, all packet widths are
+o(delta_i m_i), and the margins dominate the logarithmic
+carry cutoff. Thus the interior floor identity for S^r, r<=d,
+holds in all cells modulo Q_i. The extra S part adds only
+O((log N)^2) packet slots through any N, each of width at
+most N^(theta+o(1)) (the next stage cutoff is only polynomially
+larger than its first slot position). Treat each entire slot
+modulo M_j as one extra residue interval, not one exception
+per digit. The resulting cover has polynomially many
+intervals in j, still length O(H_j), even for any fixed
+order of sumset and after any dilation of width
+N^(theta+o(1)). Since S slots were chosen on zeros of x, y=x+S
+keeps the lower count and small relative gaps without carrying.
+
+3. No loss from the large division in the phase transfer.
+
+At N_i use the uniform packet cover of x/Q_i from section 1.
+For each fixed r<=d, expand (y^r-S^r)/Q_i using x/Q_i as one
+factor in each monomial. This is a nonnegative bounded-degree
+raw binary series with coefficients polynomially bounded
+uniformly in i: its digit inputs are 0 or 1 and its constants
+are the fixed binomial coefficients. Its bit support is
+therefore in the logarithmic dilation of its raw support.
+Demanding the next K_i=ceil(log_2(16 Q_i)) binary digits be
+zero excludes no more than an additional backward K_i
+dilation of that support, NOT K_i times the number of occupied
+sites. Here K_i=N_i^(theta+o(1)), so the combined dilation
+still covers only O_r(poly(j) 2^(-j)) of [1,N_i].
+At the other positions, scaling by Q_i makes the floor a
+multiple of Q_i and the fractional tail less than 1/8.
+The same floor-carry argument as before transfers the
+phase law from S^r to y^r on one common good set modulo Q_i,
+hence modulo every odd q up to N_i^theta there.
+
+Finally the packet residue cover gives zero-density one-sets
+for all powers and o(N/log N) sites for every iterated sumset
+of A_y. The prior support criterion and nonperiodicity imply
+that this y is transcendental. Thus the model evades even a
+polynomial-in-cut range of odd-modulus affine tests. This
+does not address moduli of necessary bit length comparable
+to N, tests at the prime 2, or a real polynomial equality.
+
+Sanity check for the heavy packet: for l=1 through 14 every
+integer D in [1,2^l) satisfies popcount(D*(2^l-1))=l.
+All 32,752 such integer/length pairs passed the exact check.
+The construction and the modular interval argument, not this
+finite check, are what provide the growing-modulus claim.

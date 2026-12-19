@@ -1,0 +1,569 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "started_at": "2026-12-13T17:27:02.492439+00:00",
+  "finished_at": "2026-12-13T17:30:39.914666+00:00",
+  "root": "Conjectures.RuzsaUniform",
+  "project_modules": [
+    "Conjectures.RuzsaBlocksAssembly",
+    "Conjectures.RuzsaBlocksColor",
+    "Conjectures.RuzsaBlocksCost",
+    "Conjectures.RuzsaBlocksDigits",
+    "Conjectures.RuzsaBlocksFinite",
+    "Conjectures.RuzsaBlocksHamming",
+    "Conjectures.RuzsaBlocksNorm",
+    "Conjectures.RuzsaHeights",
+    "Conjectures.RuzsaUniform",
+    "Conjectures.RuzsaUniformColoringDigits",
+    "Conjectures.RuzsaUniformColoringSelection",
+    "Conjectures.RuzsaUniformColoringStatement",
+    "Conjectures.RuzsaUniformDensity",
+    "Conjectures.RuzsaUniformDensityAdjust",
+    "Conjectures.RuzsaUniformDensityBudget",
+    "Conjectures.RuzsaUniformDensityCharts",
+    "Conjectures.RuzsaUniformDensityColor",
+    "Conjectures.RuzsaUniformDensityCount",
+    "Conjectures.RuzsaUniformDensityCube",
+    "Conjectures.RuzsaUniformDensityFourTerm",
+    "Conjectures.RuzsaUniformDensityFourier",
+    "Conjectures.RuzsaUniformDensityLabels",
+    "Conjectures.RuzsaUniformDensityMoments",
+    "Conjectures.RuzsaUniformDensityPatterns",
+    "Conjectures.RuzsaUniformDensityRare",
+    "Conjectures.RuzsaUniformDensitySample",
+    "Conjectures.RuzsaUniformDensityTransfer",
+    "Conjectures.RuzsaUniformDensityWeights",
+    "Conjectures.RuzsaUniformDensityWeyl"
+  ],
+  "required_endpoints": [
+    "Conjectures.Ruzsa.coloring",
+    "Conjectures.Ruzsa.uniformProgressions",
+    "Conjectures.Ruzsa.ruzsa",
+    "Conjectures.Ruzsa.fourth_moment",
+    "Conjectures.Ruzsa.transfer",
+    "Conjectures.Ruzsa.sampleUniform",
+    "Conjectures.Ruzsa.smallStep",
+    "Conjectures.Ruzsa.centeredMoments",
+    "Conjectures.Ruzsa.selector",
+    "RuzsaUniform.Coloring.selection",
+    "RuzsaUniform.Blocks.finiteColoring",
+    "RuzsaUniform.Blocks.cost_interpolate"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/RuzsaBlocksAssembly.lean": "6e17617892282175ab07597fb90363535a87ec4cb2e29f1a863ec1ab44a9126f",
+    "lean/Conjectures/RuzsaBlocksColor.lean": "26f43b7c7feec93e8c306e1d2df4b22fb3e026349b69d6472d8db9d316039b0f",
+    "lean/Conjectures/RuzsaBlocksCost.lean": "24d4067cc0b6ab9816f3095a3f9a0a27b54e5601c8f55ec34b7c5e7d39168367",
+    "lean/Conjectures/RuzsaBlocksDigits.lean": "4382a015df2840da79fd30de109fbb9f89c81677c9eb2361e6ebb4b50004e955",
+    "lean/Conjectures/RuzsaBlocksFinite.lean": "24f109baaa7c683d6439a987a93435af820924483fe676a39a17c937c829fc61",
+    "lean/Conjectures/RuzsaBlocksHamming.lean": "09f5f15d932bc39fa10f11349ae38d5e2ed934c193f4af8b09386d4f706b1a6a",
+    "lean/Conjectures/RuzsaBlocksNorm.lean": "47e9374a3db056f1d20fdda7fda2e1cec322ad28b08ed57fb70f38ab70d3aefe",
+    "lean/Conjectures/RuzsaHeights.lean": "5080e87ceb955be08b803dcb434f375a065f5be4840a1ac875685945f4606283",
+    "lean/Conjectures/RuzsaUniform.lean": "363dacd8b75fe30b508029ca8f4607617180a45c80bf8a82023e0c6f531c17fc",
+    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "7bdbb03c56bad5bf282a6959b43a2b481c2bd108189adceb5cd811d50efc5598",
+    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "05e4eb5c83217c83aa6f2ed3813222c6a40d72f4edbee0eeb0f4e134cbc33640",
+    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "d8fe4471faba6a12ad4e0c2c749f27f55601d596c708ae56fcd69382271e75dc",
+    "lean/Conjectures/RuzsaUniformDensity.lean": "9d5e8148455c6e7e58b6adb4f60fc92e6b9fc1a020c75a976ec6d2572f230125",
+    "lean/Conjectures/RuzsaUniformDensityAdjust.lean": "31ae2570bb781e83e9b64e0f90cf9b590c827e7c644c13d382188165480b7ddb",
+    "lean/Conjectures/RuzsaUniformDensityBudget.lean": "19c1420a10b56dd9ec86ca4367921c06e3222850f099759dce3fe193333b3470",
+    "lean/Conjectures/RuzsaUniformDensityCharts.lean": "27a1933e377bc0152e3375060029b0436d10a414c4daee929523d66df5576110",
+    "lean/Conjectures/RuzsaUniformDensityColor.lean": "977e220bf0d2aea50a8a0d089b40bc41bebbc284f0738ea7e1ef6f9bc70f548a",
+    "lean/Conjectures/RuzsaUniformDensityCount.lean": "1eb493938c9ebc25f44f4fb7eeb4ce5cb698d26d631b057abaec52e10a0b3988",
+    "lean/Conjectures/RuzsaUniformDensityCube.lean": "22c20651f1c6ca67750f5bc406f315c1d197a5aa1ec0cb1a2fdd83e0497445e3",
+    "lean/Conjectures/RuzsaUniformDensityFourTerm.lean": "3b24b16fec1b0e26a6082268c8c67600bed40da03c56e0b7cb30d022f354cf45",
+    "lean/Conjectures/RuzsaUniformDensityFourier.lean": "dcc61e641013ae3b0eca4342d9e9912b5cdde32e64edeb93d86f1a7de14a494e",
+    "lean/Conjectures/RuzsaUniformDensityLabels.lean": "84894890c6d9c8e17219cf19ebdfe94219986cf13b9e7726a87ad669b14e5e1d",
+    "lean/Conjectures/RuzsaUniformDensityMoments.lean": "ae2e4b5d586ce57e0fc3490dcb1a673c3b1c6982cf9ba791d3dd34b6528eb110",
+    "lean/Conjectures/RuzsaUniformDensityPatterns.lean": "ca1c45b1451b9bff4063d3b2364897de252d68767fc660d8ee6cb16347744a52",
+    "lean/Conjectures/RuzsaUniformDensityRare.lean": "38bc2604fcec00860d7d82f43e9c3de9f24e95b8d2dc2fadf3f8995190c9d501",
+    "lean/Conjectures/RuzsaUniformDensitySample.lean": "385e5006f6efd5f47d86ce2fef54f164b7449711f2985028f383f4b79e24c75e",
+    "lean/Conjectures/RuzsaUniformDensityTransfer.lean": "18777d9ffd2de2321a392890e6ac23c98947bc3dbf8559b6097ba194d9603f72",
+    "lean/Conjectures/RuzsaUniformDensityWeights.lean": "36b5fe2184ba8303466a2f62008c8fb6309b79718b9f8df62217eb7da788b35b",
+    "lean/Conjectures/RuzsaUniformDensityWeyl.lean": "885e7f9ee0b3168da0b5a81a9d80c12f4fca6a7737607f94e7b8b74e53338246"
+  },
+  "input_sha256": {
+    "lean/Conjectures/RuzsaBlocksAssembly.lean": "6e17617892282175ab07597fb90363535a87ec4cb2e29f1a863ec1ab44a9126f",
+    "lean/Conjectures/RuzsaBlocksColor.lean": "26f43b7c7feec93e8c306e1d2df4b22fb3e026349b69d6472d8db9d316039b0f",
+    "lean/Conjectures/RuzsaBlocksCost.lean": "24d4067cc0b6ab9816f3095a3f9a0a27b54e5601c8f55ec34b7c5e7d39168367",
+    "lean/Conjectures/RuzsaBlocksDigits.lean": "4382a015df2840da79fd30de109fbb9f89c81677c9eb2361e6ebb4b50004e955",
+    "lean/Conjectures/RuzsaBlocksFinite.lean": "24f109baaa7c683d6439a987a93435af820924483fe676a39a17c937c829fc61",
+    "lean/Conjectures/RuzsaBlocksHamming.lean": "09f5f15d932bc39fa10f11349ae38d5e2ed934c193f4af8b09386d4f706b1a6a",
+    "lean/Conjectures/RuzsaBlocksNorm.lean": "47e9374a3db056f1d20fdda7fda2e1cec322ad28b08ed57fb70f38ab70d3aefe",
+    "lean/Conjectures/RuzsaHeights.lean": "5080e87ceb955be08b803dcb434f375a065f5be4840a1ac875685945f4606283",
+    "lean/Conjectures/RuzsaUniform.lean": "363dacd8b75fe30b508029ca8f4607617180a45c80bf8a82023e0c6f531c17fc",
+    "lean/Conjectures/RuzsaUniformColoringDigits.lean": "7bdbb03c56bad5bf282a6959b43a2b481c2bd108189adceb5cd811d50efc5598",
+    "lean/Conjectures/RuzsaUniformColoringSelection.lean": "05e4eb5c83217c83aa6f2ed3813222c6a40d72f4edbee0eeb0f4e134cbc33640",
+    "lean/Conjectures/RuzsaUniformColoringStatement.lean": "d8fe4471faba6a12ad4e0c2c749f27f55601d596c708ae56fcd69382271e75dc",
+    "lean/Conjectures/RuzsaUniformDensity.lean": "9d5e8148455c6e7e58b6adb4f60fc92e6b9fc1a020c75a976ec6d2572f230125",
+    "lean/Conjectures/RuzsaUniformDensityAdjust.lean": "31ae2570bb781e83e9b64e0f90cf9b590c827e7c644c13d382188165480b7ddb",
+    "lean/Conjectures/RuzsaUniformDensityBudget.lean": "19c1420a10b56dd9ec86ca4367921c06e3222850f099759dce3fe193333b3470",
+    "lean/Conjectures/RuzsaUniformDensityCharts.lean": "27a1933e377bc0152e3375060029b0436d10a414c4daee929523d66df5576110",
+    "lean/Conjectures/RuzsaUniformDensityColor.lean": "977e220bf0d2aea50a8a0d089b40bc41bebbc284f0738ea7e1ef6f9bc70f548a",
+    "lean/Conjectures/RuzsaUniformDensityCount.lean": "1eb493938c9ebc25f44f4fb7eeb4ce5cb698d26d631b057abaec52e10a0b3988",
+    "lean/Conjectures/RuzsaUniformDensityCube.lean": "22c20651f1c6ca67750f5bc406f315c1d197a5aa1ec0cb1a2fdd83e0497445e3",
+    "lean/Conjectures/RuzsaUniformDensityFourTerm.lean": "3b24b16fec1b0e26a6082268c8c67600bed40da03c56e0b7cb30d022f354cf45",
+    "lean/Conjectures/RuzsaUniformDensityFourier.lean": "dcc61e641013ae3b0eca4342d9e9912b5cdde32e64edeb93d86f1a7de14a494e",
+    "lean/Conjectures/RuzsaUniformDensityLabels.lean": "84894890c6d9c8e17219cf19ebdfe94219986cf13b9e7726a87ad669b14e5e1d",
+    "lean/Conjectures/RuzsaUniformDensityMoments.lean": "ae2e4b5d586ce57e0fc3490dcb1a673c3b1c6982cf9ba791d3dd34b6528eb110",
+    "lean/Conjectures/RuzsaUniformDensityPatterns.lean": "ca1c45b1451b9bff4063d3b2364897de252d68767fc660d8ee6cb16347744a52",
+    "lean/Conjectures/RuzsaUniformDensityRare.lean": "38bc2604fcec00860d7d82f43e9c3de9f24e95b8d2dc2fadf3f8995190c9d501",
+    "lean/Conjectures/RuzsaUniformDensitySample.lean": "385e5006f6efd5f47d86ce2fef54f164b7449711f2985028f383f4b79e24c75e",
+    "lean/Conjectures/RuzsaUniformDensityTransfer.lean": "18777d9ffd2de2321a392890e6ac23c98947bc3dbf8559b6097ba194d9603f72",
+    "lean/Conjectures/RuzsaUniformDensityWeights.lean": "36b5fe2184ba8303466a2f62008c8fb6309b79718b9f8df62217eb7da788b35b",
+    "lean/Conjectures/RuzsaUniformDensityWeyl.lean": "885e7f9ee0b3168da0b5a81a9d80c12f4fca6a7737607f94e7b8b74e53338246",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85",
+    "scripts/verify_lean_target.py": "78f83c010458a176183863d3273b0ce7bd547f8000c13cf220e5c02cb96ae065"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformColoringDigits.olean",
+        "Conjectures/RuzsaUniformColoringDigits.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformColoringDigits.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksHamming.olean",
+        "Conjectures/RuzsaBlocksHamming.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksHamming.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksNorm.olean",
+        "Conjectures/RuzsaBlocksNorm.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksNorm.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksColor.olean",
+        "Conjectures/RuzsaBlocksColor.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksColor.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksDigits.olean",
+        "Conjectures/RuzsaBlocksDigits.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksDigits.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformColoringStatement.olean",
+        "Conjectures/RuzsaUniformColoringStatement.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformColoringStatement.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksFinite.olean",
+        "Conjectures/RuzsaBlocksFinite.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksFinite.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksCost.olean",
+        "Conjectures/RuzsaBlocksCost.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksCost.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaBlocksAssembly.olean",
+        "Conjectures/RuzsaBlocksAssembly.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaBlocksAssembly.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformColoringSelection.olean",
+        "Conjectures/RuzsaUniformColoringSelection.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformColoringSelection.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityRare.olean",
+        "Conjectures/RuzsaUniformDensityRare.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityRare.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityCube.olean",
+        "Conjectures/RuzsaUniformDensityCube.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityCube.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityFourier.olean",
+        "Conjectures/RuzsaUniformDensityFourier.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityFourier.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityWeyl.olean",
+        "Conjectures/RuzsaUniformDensityWeyl.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityWeyl.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityMoments.olean",
+        "Conjectures/RuzsaUniformDensityMoments.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityMoments.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaHeights.olean",
+        "Conjectures/RuzsaHeights.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaHeights.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityWeights.olean",
+        "Conjectures/RuzsaUniformDensityWeights.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityWeights.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityCharts.olean",
+        "Conjectures/RuzsaUniformDensityCharts.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityCharts.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityLabels.olean",
+        "Conjectures/RuzsaUniformDensityLabels.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityLabels.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityPatterns.olean",
+        "Conjectures/RuzsaUniformDensityPatterns.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityPatterns.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityCount.olean",
+        "Conjectures/RuzsaUniformDensityCount.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityCount.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensitySample.olean",
+        "Conjectures/RuzsaUniformDensitySample.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensitySample.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityAdjust.olean",
+        "Conjectures/RuzsaUniformDensityAdjust.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityAdjust.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityTransfer.olean",
+        "Conjectures/RuzsaUniformDensityTransfer.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityTransfer.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityBudget.olean",
+        "Conjectures/RuzsaUniformDensityBudget.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityBudget.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityColor.olean",
+        "Conjectures/RuzsaUniformDensityColor.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityColor.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensity.olean",
+        "Conjectures/RuzsaUniformDensity.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensity.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniformDensityFourTerm.olean",
+        "Conjectures/RuzsaUniformDensityFourTerm.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniformDensityFourTerm.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-ruzsa-pub-1129/lean/.lake/build/lib/lean/Conjectures/RuzsaUniform.olean",
+        "Conjectures/RuzsaUniform.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.RuzsaUniform.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/ruzsa1129/audit8/TargetAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "python3",
+        "/home/cinna/sc-ruzsa-pub-1129/scripts/replay_lean.py",
+        "--root",
+        "Conjectures.RuzsaUniform"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 488,
+    "modules": 29,
+    "private_declarations": 58,
+    "raw_declarations": 488,
+    "required": 12,
+    "tag": "passed",
+    "theorems": 415
+  },
+  "full_repository_gate": "not run by this target-scoped helper",
+  "status": "PASS"
+}

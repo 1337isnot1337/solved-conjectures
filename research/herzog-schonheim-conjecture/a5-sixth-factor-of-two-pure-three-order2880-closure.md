@@ -23,7 +23,7 @@ A mask through $`p`$ is either a singleton of projected index 48 or a two-point 
 That term forces every visitor at $`p`$ to have $`3\mid t`$. Consequently the global $`48\cdot2^u5^w`$ with $`w\ge1`$, $`1\le u\le2w`$, are absent. They can neither meet $`X`$ (no extra factor of 3) nor visit $`p`$. Also absent are $`48\cdot2^u3^v5^w`$ with $`v\ge1,w\ge0`$ and $`u\in\{2(v+w)-1,2(v+w)\}`$: their relative 2-valuation under any projection is at least $`u`$, so taking any odd factor into $`t`$ violates the monoid bound for $`m`$. Thus $`t=1`$, and these indices cannot visit anywhere. Their two disjoint reciprocal debits are exactly twice those in the order-96 calculation, totaling $`135/13376`$.
 
 Because $`h`$ has 2-part at most 16 and $`t`$ is odd, the starting global envelope is $`3D_4`$, not $`3D_6`$. After the index-3 times-five ray, its excess is $`E_4=1/6-(5/4-725/836)/16`$. Debit the rays at 6,12,24,9,18,48,27 and the two new disjoint exterior families. The remaining excess is
-\[
+```math
  E_4-1/24-1/48-1/96-1/36-1/72-1/192-1/108-135/13376=325/90288 .
-\]
+```
 Both 72 and 180 belong to the surviving envelope and have reciprocals larger than this excess, so they are mandatory. Index 180 must project at 12: a smaller projected index would require $`9\mid t`$ by the opposite-arm obstruction, incompatible with its 3-valuation two. Its relative odd index is $`3`$ or $`15`$, and its simple factor is $`5`$ or $`1`$. Its mask occupies all four remaining opposite-arm points in $`X`$ after 18 and 36. But 72 must project at 24 with relative $`(3,1)`$, since smaller projections inside $`X`$ would leave a nontrivial pure relative kernel power of 2. Its size-two mask necessarily touches $`X`$ and fills the opposite arm there, which cannot meet the 180 part by normalized coprimality. No point is available. This contradiction closes the order-2880 branch.

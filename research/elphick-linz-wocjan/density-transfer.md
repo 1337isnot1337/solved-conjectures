@@ -2,6 +2,8 @@
 
 Date: 2026-11-24. Continuation of [issue #314](https://github.com/1337isnot1337/solved-conjectures/issues/314) and the [weighted obstruction](weighted-obstruction.md). This is a reduction and a limitation of the displayed certificate, **not a resolution of the Elphick–Linz–Wocjan conjecture**. Priority of the elementary reductions is not asserted.
 
+**12 December 2026 update.** See the [subsequent disproof for simple graphs by Fu-Tao Hu](weighted-obstruction.md#subsequent-disproof-for-simple-graphs). The restriction on transferring this particular weighted example still applies.
+
 ## Equivalent fractional-density formulation
 
 Write $`F_k(M)=\sum_{i=1}^k \max(\lambda_i(M),0)^2`$ for a real symmetric matrix $`M`$, padding by zero if necessary. The original conjecture is $`F_{\omega(G)}(A_G)\le (1-1/\omega(G))\|A_G\|_F^2`$ for simple graphs. See Elphick, Linz and Wocjan, [Two conjectured strengthenings of Turán's theorem](https://arxiv.org/abs/2101.05229), LAA 684 (2024), 23–36, doi:10.1016/j.laa.2023.12.010. The $`K_{r+1}`$-free formulation also appears in the literature (e.g. [A Brualdi–Hoffman–Turán problem on cycles](https://www.sciencedirect.com/science/article/pii/S0195669824000519)).

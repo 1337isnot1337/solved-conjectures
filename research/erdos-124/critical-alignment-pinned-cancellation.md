@@ -74,13 +74,12 @@ be the absolute value of a nonzero sum of powers in at most
 two multiplicative classes. Discard all exactly vanishing
 subsets first; let $P$ be the largest parent remaining.
 Then
-$$
+```math
  n \ge P\exp\!\left[-C\big(1+\log\log(e^e+P)\big)^s\right].
-$$
+```
 Here the parent list is the *reduced* one, which suffices to
 represent the same value. To prove the inequality, sort the
-remaining terms by decreasing parent values $a_1=P\ge\cdots
-\ge a_\ell$ and put $t_i=\log(P/a_i)$.
+remaining terms by decreasing parent values $`a_1=P\ge\cdots \ge a_\ell`$ and put $t_i=\log(P/a_i)$.
 In the first $i$ terms, group the powers within each class
 using its primitive base and factor out the smallest power in
 that class. The resulting integer coefficients are at most
@@ -123,11 +122,11 @@ normalized integer power. Then
 $\log P_0=O((1+\log\log x)^s)$.
 Apply section 2 **again**, now to the reduced reference
 expression. Its integer value $V_0$ satisfies
-$$
- |V_0|/P_0\ \ge\
- \exp[-O((1+\log\log\log x)^s)]
+```math
+ |V_0|/P_0\ \ge
+ \ \exp[-O((1+\log\log\log x)^s)]
  \ \gg\ \delta .
-$$
+```
 More precisely $\delta P_0=o(|V_0|)$ along these Dirichlet
 cuts. This lets us compare the true and reference sums
 *relatively*, even though the crude error $\delta P_0$

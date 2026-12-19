@@ -15,9 +15,9 @@ and sufficiently small $\delta>0$ with $\delta H<1/8$,
 use any sufficiently late scale $y$ at which the cluster
 contains one power from each ray in $[(1-\delta)y,(1+\delta)y]$.
 Consider integers $N$ with
-$$
+```math
  ky+y/4\le N\le ky+3y/4,\qquad 1\le k\le H .
-$$
+```
 If $N$ is an omission, then it forces $\gg_D (k+1)^{c_D}$
 distinct genuine earlier omissions within distance $\delta ky$
 of $N-ky$, all below the first cluster coin. For every
@@ -64,7 +64,7 @@ subset; for all larger $k$, $v\le k/3$ suffices.)
 Adding back the first chosen 1 label gives a reference
 mask for $k$. Adding the other instead gives a companion
 mask. The first masks have pairwise distinct class totals:
-in the singleton class, uniqueness of the base-$d$ expansion
+in the singleton class, uniqueness of the base-$`d`$ expansion
 with digits 0 and 1 recovers exactly which reserved
 labels were used, even if the other choices in the mask
 vary. This yields at least $2^{|R_k|}$ class-total vectors.
@@ -97,7 +97,7 @@ the finitely many projective ratios fix the exponents of
 an independent pair. This cannot occur at a sufficiently
 late cluster. The same excludes every zero subsum of a
 nonzero class-total difference there. The
-[$S$-unit lower bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
+[$`S`$-unit lower bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
 for a nondegenerate signed sum then gives separation
 $\gg_{D,H,\eta} y^{1-\eta}$. This proves the claimed count
 and common window for the earlier parents.

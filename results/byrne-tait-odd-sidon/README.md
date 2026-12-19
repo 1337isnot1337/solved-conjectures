@@ -22,7 +22,7 @@ The [Lean 4 proof](../../lean/Conjectures/ByrneTaitOddSidon.lean) uses the names
 | `bounded_index_gap` | A single positive gap and size threshold work for every group with an abelian subgroup of index at most the prescribed bound, at any fixed word length at least two. |
 | `bounded_multiplicity_density`, `abelian_intersection_bound` | The weighted estimate for bounded word multiplicities and the factorial criterion for the intersection with an abelian subgroup. |
 
-The [verification receipt](verification/receipt.json) records a strict Lean 4.35.0 build and [stock-kernel replay](verification/replay.log). The [axiom audit](verification/audit.log) checked all 58 declarations in the module, including 35 private declarations. Only `propext`, `Classical.choice`, and `Quot.sound` occurred.
+The [verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/byrne-tait-odd-sidon/verification/receipt.json) records a strict Lean 4.35.0 build and [stock-kernel replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/byrne-tait-odd-sidon/verification/replay.log). The [axiom audit](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/byrne-tait-odd-sidon/verification/audit.log) checked all 58 declarations in the module, including 35 private declarations. Only `propext`, `Classical.choice`, and `Quot.sound` occurred.
 
 With the pinned Mathlib dependencies installed, run these commands from the repository root. The first repeats the proof checks. The second independently enumerates the two finite examples.
 

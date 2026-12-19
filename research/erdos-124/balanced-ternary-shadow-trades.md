@@ -39,10 +39,10 @@ which holds in particular for any admissible D containing 3 but no
 other power of 3. For the latter assertion, any first-power equality
 P_b=P_3 would force b to belong to the primitive-3 class.
 Define
-$$
+```math
  A=\sum_{w_b>0}\frac{w_b}{b-1},\qquad G=2A,\qquad
  w_*=\min_{w_b>0}w_b .
-$$
+```
 For every real t≥0 there is an exact zero-shadow trade of value v in
 [t−G,t]. It can be realized using only physical labels of value
 O_D(Y(t+G)/w_*).

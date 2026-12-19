@@ -33,7 +33,7 @@ The exact 11-module closure passed fresh strict compilation, an audit of all
 392 owned declarations including 30 private declarations, and independent
 stock-kernel replay of all 11 modules. All 15 required endpoints are theorems.
 [Exact scope](../../docs/lean-status.md#six-speed-spectrum-complete-realization) ·
-[Raw receipt](../../docs/verification/six-spectrum-realization-44527134869/receipt.json).
+[Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-realization-44527134869/receipt.json).
 
 The general pair-sum maximum theorem and displayed finite examples also have
 checked global values. Universal classification of the three families and
