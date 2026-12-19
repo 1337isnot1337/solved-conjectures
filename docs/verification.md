@@ -529,7 +529,7 @@ Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing 
 
 ## Pikhurko–Yang–Zhu’s augmented pentagon problem
 
-Run `python3 -I -B results/turan-augmented-pentagon/verify_checksum.py` with Python 3.12 and its standard library. This checks the effect of inserting a vertex, separation between bins, exact averages for small uniformities and bipartiteness of links in finite examples. The [written proof](../results/turan-augmented-pentagon/PROOF.md) is independent of these checks. See the [source comparison and self-audit](../results/turan-augmented-pentagon/REVIEW.md).
+The Lean module [`TuranAugmentedPentagon.lean`](../lean/Conjectures/TuranAugmentedPentagon.lean) proves the finite construction for all $`n\ge r\ge2`$ and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/turan-augmented-pentagon/FORMALIZATION.md). Run `python3 -I -B results/turan-augmented-pentagon/verify_checksum.py` with Python 3.12 and its standard library. This checks the effect of inserting a vertex, separation between bins, exact averages for small uniformities and bipartiteness of links in finite examples. The [written proof](../results/turan-augmented-pentagon/PROOF.md) is independent of these checks. See the [source comparison and self-audit](../results/turan-augmented-pentagon/REVIEW.md).
 
 ## Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions
 
