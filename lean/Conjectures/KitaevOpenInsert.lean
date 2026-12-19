@@ -96,6 +96,51 @@ private theorem pair_bound (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 
     rw [charge,charge,List.length_cons]
     omega
 
+/-- The incoming cost of a vertex across the old list. Differences of
+these potentials telescope when the cuts run around an inserted tour. -/
+def potential (G : SimpleGraph V) (S : Finset V) (F : Costs V) (a : V) : List V → ℕ
+  | [] => 0
+  | x :: xs => step G S F x a + potential G S F a xs
+
+private theorem charge_le (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 ↔ G.Adj x y))
+    (hb : b ∉ S) (a : V) (xs : List V) :
+    charge G S F a b xs + potential G S F b xs ≤ 2*xs.length + potential G S F a xs := by
+  induction xs with
+  | nil => simp [potential,charge]
+  | cons x xs ih =>
+    have h := opposite (S:=S) graph b x
+    rw [ite_eq_right hb] at h
+    rw [charge,potential,potential,List.length_cons]
+    omega
+
+private theorem inside_cost (G : SimpleGraph V) (S : Finset V) (F : Costs V)
+    (a b : V) (vs : List V) (out : ∀ x ∈ a :: vs, x ∉ S) (ys : List V) :
+    cost G S F a ((vs ++ [b]) ++ ys) = F.cost a b vs + cost G S F b ys := by
+  induction vs generalizing a with
+  | nil => simp [cost,step,out a List.mem_cons_self,Costs.cost]
+  | cons v vs ih =>
+    have h := ih v (fun x hx => out x (List.mem_cons_of_mem _ hx))
+    simp only [List.cons_append,cost,step,ite_eq_right (show ¬(a ∈ S ∧ G.Adj a v) from
+      fun e => out a List.mem_cons_self e.1),add_zero,h,Costs.cost,add_assoc]
+
+theorem slot_bound (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 ↔ G.Adj x y))
+    (a b : V) (vs : List V) (out : ∀ x ∈ (a :: vs) ++ [b], x ∉ S)
+    (k : ℕ) (bad : ∀ ys, ys.Perm (((a :: vs) ++ [b]) ++ xs) →
+      price G S F xs + k < price G S F ys) :
+    (xs.length+1)*(k+1) + price G S F xs + potential G S F b xs ≤
+      (xs.length+1)*F.cost a b vs + 2*xs.length + potential G S F a xs := by
+  have inside (p : Option V) (ys : List V) :
+      segment G S F p (((a :: vs) ++ [b]) ++ ys) =
+        incoming G S F p a + F.cost a b vs + cost G S F b ys := by
+    rw [List.cons_append,List.cons_append,start,inside_cost G S F a b vs
+      (fun x hx => out x (List.mem_append_left _ hx)),add_assoc]
+  have h : (xs.length+1)*(k+1) + price G S F xs ≤
+      0 + (xs.length+1)*F.cost a b vs + charge G S F a b xs :=
+    all_slots (G:=G) (S:=S) (F:=F) (a:=a) (b:=b) (xs:=xs)
+      ((a :: vs) ++ [b]) (F.cost a b vs) k inside none bad
+  have := charge_le graph (out b (by simp)) a xs
+  omega
+
 theorem insert_vertex (graph : ∀ x y, x ≠ y → (F.c x y + F.c y x = 1 ↔ G.Adj x y))
     (a : V) {r : ℕ} (hr : 1 ≤ r) (h : price G S F xs + 2 ≤ r + countIn S xs) :
     ∃ ys, List.Perm ys (a :: xs) ∧ price G S F ys + 2 ≤ r + countIn S xs + 1 := by
