@@ -4,10 +4,15 @@ Run with python3 scripts/test_build_site.py. Requires the builder's Pandoc 3.x.
 """
 import json
 from pathlib import Path
+import subprocess
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
+from build_site import pandoc_pool, parse_markdown, source_dates
 from check_readme_verification import parse_results
+from check_site import Page, search_metadata
 
 
 def doc(name, markdown):
@@ -234,6 +239,92 @@ class LinkResolution(unittest.TestCase):
                     builder.resolve_link(href + '?view=all#results', source),
                     '/collection/?view=all#results',
                 )
+
+
+class PageValidation(unittest.TestCase):
+    def test_only_plain_formulas_skip_the_normal_parser(self):
+        def formula(body):
+            return ('<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML">'
+                    f'<semantics>{body}</semantics></math>')
+
+        plain = formula('<mrow><mi>A</mi><mo>+</mo><mn>1</mn></mrow>'
+                        '<annotation encoding="application/x-tex">A+1</annotation>')
+        content = (plain + formula('<mi id="term">T</mi>') +
+                   formula('<mi href="#term">T</mi>') +
+                   formula('<a id="eq" href="missing.html">source</a>') +
+                   '<script type="application/ld+json">{"name":"Equation"}</script>'
+                   '<a href="#eq">Equation</a>')
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "index.html"
+            path.write_text(content, encoding="utf-8")
+            page = Page(path)
+        self.assertEqual(page.math_count, 4)
+        self.assertEqual(page.ids, ["term", "eq"])
+        self.assertEqual(page.links, ["#term", "missing.html", "#eq"])
+        self.assertEqual(page.json_ld, [{"name": "Equation"}])
+
+    def test_search_metadata_handles_escapes_and_other_json_layouts(self):
+        fields = {"slug": "first", "scope": "partial", "status": "none"}
+        second = dict(fields, slug="second", status="full")
+        rows = [dict(fields, search='},{"slug":"second"} π'), dict(second, search="x")]
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "search.json"
+            for data in (json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n",
+                         json.dumps(rows, indent=2)):
+                path.write_text(data, encoding="utf-8")
+                self.assertEqual(search_metadata(path), [fields, second])
+            path.write_text('[{"slug":"oops",}]\n')
+            with self.assertRaises(json.JSONDecodeError):
+                search_metadata(path)
+
+
+class BatchConversion(unittest.TestCase):
+    def test_each_document_keeps_cli_defaults_and_independent_identifiers(self):
+        # The 76-column body needs explicit column widths at the CLI default.
+        table = "| Left | Right |\n| --- | --- |\n| " + "a" * 36 + " | " + "b" * 33 + " |\n"
+        with pandoc_pool(1) as convert:
+            if convert is None:
+                self.skipTest("Pandoc built without Lua")
+            for text in ("# Égalité\n\n" + table, "# Égalité\n\n$1+2$", "", "# Égalité"):
+                expected = read_markdown([], text=text)
+                actual = parse_markdown(convert("read", text.encode()))
+                self.assertEqual(actual, expected)
+                data = json.dumps(actual)
+                html = pandoc(["--from", "json", "--to", "html5", "--mathml", "--wrap=none"], text=data)
+                self.assertEqual(convert("render", data.encode()), html)
+
+    def test_worker_fails_on_unrenderable_math(self):
+        with pandoc_pool(1) as convert:
+            if convert is None:
+                self.skipTest("Pandoc built without Lua")
+            ast = read_markdown([], text=r"$\unsupportedtestcommand{x}$")
+            with self.assertRaisesRegex(RuntimeError, "could not be rendered as MathML"):
+                convert("render", json.dumps(ast).encode())
+
+
+class SourceDates(unittest.TestCase):
+    def test_merge_changes_need_per_file_history(self):
+        with TemporaryDirectory() as folder, patch("build_site.ROOT", Path(folder)):
+            def git(*args):
+                return subprocess.check_output(
+                    ["git", "-c", "user.name=Test", "-c", "user.email=test@example.org", *args],
+                    cwd=folder, text=True).strip()
+
+            git("init", "-q", "-b", "main")
+            for name in ("stable.md", "feature.md"):
+                (Path(folder) / name).write_text("original")
+            git("add", ".")
+            git("commit", "-qm", "initial")
+            first = git("show", "-s", "--format=%cI")
+            git("checkout", "-qb", "other")
+            (Path(folder) / "feature.md").write_text("branch")
+            git("commit", "-qam", "feature")
+            git("checkout", "-q", "main")
+            git("merge", "--no-ff", "-qm", "merge", "other")
+            dates = source_dates({"stable.md", "feature.md", "untracked.md"})
+            self.assertEqual(dates["stable.md"], first)
+            self.assertFalse(dates.get("feature.md"))
+            self.assertNotIn("untracked.md", dates)
 
 
 class MathRendering(unittest.TestCase):
