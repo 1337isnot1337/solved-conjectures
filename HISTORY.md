@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
+
+A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
