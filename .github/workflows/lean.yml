@@ -44,6 +44,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       run: ${{ steps.plan.outputs.run }}
+      mode: ${{ steps.scope.outputs.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -53,14 +54,17 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
           python3 scripts/test_verify_lean_config.py
           python3 scripts/test_lean_workflow.py
+          python3 scripts/test_lean_delta.py
       - name: Check conservative diff and layout controls
         run: python3 scripts/plan_accepted_lean.py --self-test
       - id: plan
         run: python3 scripts/plan_accepted_lean.py
+      - id: scope
+        run: python3 scripts/lean_delta.py
   prebuild-0:
     needs: plan
-    # Planner failure or missing output must never skip proof verification.
-    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}
+    # Reject invalid registrations before provisioning any Lean runner.
+    if: ${{ success() && needs.plan.outputs.run != 'false' && needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke' }}
     uses: ./.github/workflows/lean-prebuild.yml
     with:
       shard: 0
@@ -82,29 +86,45 @@ jobs:
   lean:
     needs: [plan, prebuild-3]
     # Run even after a failed prebuild so the required check fails, not skips.
-    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}
+    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false' || needs.plan.outputs.mode == 'smoke') }}
     runs-on: ubuntu-latest
     timeout-minutes: 360
     env:
       LEAN_NUM_THREADS: "1"
     steps:
+      - name: Require a valid verification plan
+        env:
+          PLAN_RESULT: ${{ needs.plan.result }}
+        run: test "$PLAN_RESULT" = success
       - name: Require successful prebuild chain
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         env:
           PREBUILD_RESULT: ${{ needs.prebuild-3.result }}
         run: test "$PREBUILD_RESULT" = success
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ github.event_name != 'push' && 2 || 0 }}
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: lean
+          use-mathlib-cache: ${{ (needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke') && 'false' || 'true' }}
           use-github-cache: false
           build: false
           test: false
           lint: false
+      - name: Build, audit and replay the selected closure
+        if: needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke'
+        env:
+          MODE: ${{ needs.plan.outputs.mode }}
+        run: python3 scripts/lean_delta.py "$MODE"
       - uses: actions/download-artifact@v4
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         with:
           name: lean-prebuild-${{ github.run_id }}-3
           path: ${{ runner.temp }}/lean-prebuild
       - name: Restore project build
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
       - name: Audit all project axioms and recheck compiled proofs
+        if: needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'
         run: scripts/verify_lean.sh --finalize

@@ -15,22 +15,29 @@ class VerificationConfigTests(unittest.TestCase):
             root = Path(directory)
             (root / "scripts").mkdir()
             (root / "lean").mkdir()
-            (root / "bin").mkdir()
-            script = root / "scripts/verify_lean.sh"
-            script.write_bytes((ROOT / "scripts/verify_lean.sh").read_bytes())
             config = root / "lean/lakefile.toml"
             config.write_text(source)
-            lake = root / "bin/lake"
-            lake.write_text('#!/bin/sh\n[ "$1" = -f ] || exit 72\n'
-                            'cp "$2" captured.toml\nshift 2\n'
-                            'printf "%s\\n" "$*" >> commands.txt\n' +
-                            ('exit 73\n' if fail_build else
-                             ('[ \"$*\" != \"$FAIL_COMMAND\" ] || exit 74\nexit 0\n'
-                              if fail_command else 'exit 0\n')))
-            lake.chmod(0o755)
+            # Keep every real module and every argument. Forking a shell and cp
+            # per fake Lake call used to dominate this test on hosted runners.
+            script = root / "scripts/verify_lean.sh"
+            driver = (ROOT / "scripts/verify_lean.sh").read_text()
+            self.assertEqual(driver.count("command lake "), 1)
+            stub = r"""
+mock_lake() {
+    [[ "$1" == -f && -f "$2" ]] || return 72
+    if [[ ! -f captured.toml ]]; then cp "$2" captured.toml; fi
+    shift 2
+    printf '%s\n' "$*" >> commands.txt
+    if [[ "$FAIL_BUILD" == yes ]]; then return 73; fi
+    if [[ "$*" == "$FAIL_COMMAND" ]]; then return 74; fi
+    return 0
+}
+"""
+            script.write_text(stub + driver.replace("command lake ", "mock_lake "))
             result = subprocess.run(
                 ["bash", str(script), *args], capture_output=True, text=True,
-                env={**os.environ, "FAIL_COMMAND": fail_command or "", "PATH": str(root / "bin") + os.pathsep + os.environ["PATH"]})
+                env={**os.environ, "FAIL_COMMAND": fail_command or "",
+                     "FAIL_BUILD": "yes" if fail_build else "no"})
             self.assertEqual(config.read_text(), source)
             self.assertEqual(list((root / "lean").glob("lakefile.verification.*.toml")), [])
             captured = root / "lean/captured.toml"
