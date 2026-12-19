@@ -1044,7 +1044,7 @@ Run `python3 -B results/bermond-bollobas-cages/check.py` for exact prime and exp
 
 ## Binary Sidon spaces and cyclic orbit codes at half dimension
 
-Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. The standard-library script expands the ten-row determinant over the binary field with independent coefficients. It checks the extreme terms, the power-sum and translation supports for dimensions 4 through 14, and the positive examples in dimensions two and three. The [proof](../results/binary-sidon-spaces/PROOF.md) handles arbitrary dimensions without a computer search. See the [source and review record](../results/binary-sidon-spaces/REVIEW.md).
+The Lean module [`BinarySidonSpaces.lean`](../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence theorem for every $`k\ge4`$ and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/binary-sidon-spaces/FORMALIZATION.md). Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. The standard-library script expands the ten-row determinant over the binary field with independent coefficients. It checks the extreme terms, the power-sum and translation supports for dimensions 4 through 14, and the positive examples in dimensions two and three. The [proof](../results/binary-sidon-spaces/PROOF.md) handles arbitrary dimensions without a computer search. See the [source and review record](../results/binary-sidon-spaces/REVIEW.md).
 
 ## Carlet’s linear structure question for APN maps
 

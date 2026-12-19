@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof that binary Sidon spaces do not exist at half dimension
+
+A new Lean module proves the [nonexistence theorem](results/binary-sidon-spaces/FORMALIZATION.md): for every $`k\ge4`$, no $`k`$-dimensional subspace of $`\mathbb F_{2^{2k}}`$ over $`\mathbb F_2`$ is a Sidon space. The cyclic orbit code consequences remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Chae–Lee’s vanishing exponent conjecture
 
 A new Lean module proves the [full theorem](results/chae-lee-large-order/FORMALIZATION.md): the exponent in the number of deletions that always leave a $`k`$-fold sumset tends to zero as $`k`$ grows, uniformly over finite abelian groups. The entry’s Lean status becomes complete. The module uses only the standard axioms.
