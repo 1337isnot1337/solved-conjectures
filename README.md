@@ -81,7 +81,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **66.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **216.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
 | **66.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **216.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **66.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | ⬜ | **216.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
-| **66.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | ⬜ | **216.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
+| **66.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **216.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **66.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **216.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
 | **66.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **216.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **66.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | ⬜ | **228.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |

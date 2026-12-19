@@ -2431,3 +2431,4 @@ import Conjectures.DobbertinExcludeMultiplicities
 import Conjectures.LiuMubayiNonjump
 import Conjectures.DukeErdosRodlTenCycles
 import Conjectures.ErdosFaudreeOrdmanCliqueRatio
+import Conjectures.KohonenExtremalSymmetry

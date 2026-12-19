@@ -15176,7 +15176,11 @@ run_cmd do
     `ErdosFaudreeOrdmanCliqueRatio.lower_half,
     `ErdosFaudreeOrdmanCliqueRatio.R_seven_mul_ge,
     `ErdosFaudreeOrdmanCliqueRatio.strict_infinitely_many,
-    `ErdosFaudreeOrdmanCliqueRatio.R_eventually_ge]
+    `ErdosFaudreeOrdmanCliqueRatio.R_eventually_ge,
+    `KohonenExtremalSymmetry.finite_upper_bound,
+    `KohonenExtremalSymmetry.symmetric_upper_bound,
+    `KohonenExtremalSymmetry.extremizer_discrepancy,
+    `KohonenExtremalSymmetry.extremizer_not_symmetric]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
