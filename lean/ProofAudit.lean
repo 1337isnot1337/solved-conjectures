@@ -15081,7 +15081,14 @@ run_cmd do
     `BotsfordCycleSpectra.avoid_card_mul,
     `BotsfordCycleSpectra.card_parityImg_le,
     `BotsfordCycleSpectra.spanBound_of_stability_of_intervalCount,
-    `BotsfordCycleSpectra.d_isTheta_of_stability_of_intervalCount]
+    `BotsfordCycleSpectra.d_isTheta_of_stability_of_intervalCount,
+    `RosaSkolemPivots.windmill_not_pivot_labelable,
+    `RosaSkolemPivots.hub_label_zero,
+    `RosaSkolemPivots.heavy_meets,
+    `RosaSkolemPivots.disjoint_heavy_card_le,
+    `RosaSkolemPivots.path_criterion_necessary,
+    `RosaSkolemPivots.private_corner_necessary,
+    `RosaSkolemPivots.rosa_linear_hub]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

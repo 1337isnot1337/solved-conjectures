@@ -3,7 +3,7 @@
 **11 December 2026.** This is a written, AI-assisted result of the
 solved-conjectures project. The source check and proof audit were
 performed in the same research thread as the proofs. No independent
-review, external refereeing or Lean verification has taken place.
+review or external refereeing has taken place. The [Lean formalization](FORMALIZATION.md) is partial.
 
 ## Source match
 

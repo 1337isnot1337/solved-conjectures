@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the Skolem pivot obstruction and the linear Rosa bound
+
+New Lean modules prove the [negative answer to Question 2](results/rosa-skolem-pivots/FORMALIZATION.md), the deterministic core of Question 1, the necessity of both coverage tests and the linear bound for Rosa’s conjecture at a hub. The last uses the published existence half of Simpson’s theorem as an explicit hypothesis. The exponential decay and the counting formula remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the lower half of Botsford’s interval-difference count
 
 A new Lean module proves the [lower half](results/botsford-cycle-spectra/FORMALIZATION.md) $`2^{m/2}=O(d(m))`$, the reduction to fixed endpoints and the parity-case count. The upper half is derived from the stability estimate and the interval-case count, which remain written, so the entry’s Lean status is partial. It uses only the standard axioms.
