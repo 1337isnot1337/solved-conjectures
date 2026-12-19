@@ -1,0 +1,6 @@
+set -eu
+stamp=$1;previous=$2
+bash "$d/checkpoint.sh" "$stamp" > "$d/r$stamp" 2>&1 || { tail -n10 "$d/r$stamp"; exit 1; }
+export start=$d/run$stamp prev=$d/run$previous/refs
+python3 "$d/reviewdelta.py" > "$start/delta"
+head -n1 "$start/rec";head -n1 "$start/delta";tail -n4 "$start/delta" |cut -c1-165

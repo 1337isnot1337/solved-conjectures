@@ -47,7 +47,7 @@ The concurrent proof-only `HaralambisFaces` lint repair has its own fresh
 source, 62-theorem axiom audit, and kernel receipt. Its public statements and
 definitions are unchanged; the earlier closure audit retains its checked snapshot.
 
-The [integration receipt](../../docs/four-speed-integration-receipt.json)
+The [integration receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/four-speed-integration-receipt.json)
 records the exact modules, source hashes, and validation scopes. Registration
 adds 36 modules to the previous accepted package. Its larger combined hosted
 run remains separate from these completed component checks.

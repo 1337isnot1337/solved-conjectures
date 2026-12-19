@@ -23,7 +23,7 @@ The proposed lower comparison is
 \tag{1}
 ```
 
-Together with the established upper bound $`S\le nP^2`$, this would prove
+Together with the proposed upper bound $`S\le nP^2`$, this would prove
 the self-conjugate form of Chollet's conjecture in every order. Ordinary
 Cauchy-Schwarz on permutation monomials then gives its arbitrary-pair
 form. No inequality in this paragraph assumes the false assertion that
@@ -34,9 +34,9 @@ $`\Gamma\mathbf1=P\mathbf1`$. Those abstract facts alone have not been
 shown to imply (1). The dependence of the cofactor matrix on the same
 input $`A`$ must be retained.
 
-## 2. Primary-source verification of the upper bound
+## 2. Conditional reduction of the upper bound
 
-Pate's published indicator theorem concerns
+Pate's published indicator claim concerns
 
 ```math
 \mathcal C_k(H)_{U,V}
@@ -59,8 +59,7 @@ and defines the complementary-permanent matrix. The full 2008 PDF was
 not retrieved. Section 5 of Aouichaoui and Zhang's
 [2026 preprint](https://www.preprints.org/manuscript/202609.2464) was
 read in full; it reproduces (2) and distinguishes it from the disproved
-spectral conjecture. The older result is used as a published theorem,
-not as a theorem proved by this checkpoint.
+spectral conjecture. **Correction, 11 December 2026.** The [updated source check](../../inequalities/pate_packet_correction.md) records counterexamples to the general assertion. The next calculation is conditional.
 
 Apply (2) to
 
@@ -77,8 +76,8 @@ and let $`x`$ indicate the $`n`$ subsets $`U_i`$. Block diagonality gives
 =|\Gamma_{ij}|^2.
 ```
 
-Since $`\|x\|^2=n`$ and $`\mathop{\mathrm{per}}H=P^2`$, equation (2)
-gives $`S\le nP^2`$. This is the previously recorded
+Since $`\|x\|^2=n`$ and $`\mathop{\mathrm{per}}H=P^2`$, the required special case of (2)
+would give $`S\le nP^2`$. This is the previously recorded
 [Pate deduction](../../inequalities/pate_packet_correction.md).
 
 ## 3. Why principal-minor induction does not prove the lower bound

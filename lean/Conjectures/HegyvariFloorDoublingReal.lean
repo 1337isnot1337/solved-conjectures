@@ -1,5 +1,5 @@
 import Conjectures.HegyvariFloorDoublingDistinct
-import Mathlib.Data.Real.Archimedean
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

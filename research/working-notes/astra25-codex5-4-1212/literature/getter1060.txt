@@ -1,0 +1,11 @@
+import json,sys,subprocess as sp,pathlib,concurrent.futures as cf
+urls=json.load(open('urls.json'))
+f=urls['src2'].split('%3F')[0]
+r=urls['src2'].split('/')[-1].split('%')[0]
+l=[f,f+'?sq=1','https://www.lehmanns.de/annot/'+r,'https://link.springer.com/chapter/10.1007/978-0-387-26677-0_2','https://www.hugendubel.info/annot/'+r+'%3Fsq%3D1']
+def tryurl(p):
+ name='b11-'+str(p)
+ result=sp.run(['curl','--silent','--show-error','--max-time','68','-L','-o',name,l[p]],capture_output=True,text=True)
+ q=pathlib.Path(name)
+ print(name,result.returncode,result.stderr[:75],(q.stat().st_size,q.open('rb').read(8)) if q.exists() else '',flush=True)
+with cf.ThreadPoolExecutor(max_workers=2) as t: list(t.map(tryurl,range(len(l))))

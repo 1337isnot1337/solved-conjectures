@@ -1,6 +1,6 @@
 """Exact checks of the Pate indicator reduction and two-copy expansion.
 
-The cited theorem proves the inequality in general. This fixed Gram example
+The arbitrary-indicator premise has counterexamples. This fixed Gram example
 checks indexing, conjugation-free integer specialization, and polynomial factors.
 No search, numerical optimization, or finite-order conjecture claim is made.
 """

@@ -1,0 +1,24 @@
+Working archive only. Cinna Davis project, Codex, 12 December 2026.
+No new solved-conjecture entries. No Lean work. Do not merge wholesale.
+
+sra/ preserves the unfinished auxiliary root experiment on Sra 4.1
+(issue 207), including the failed approach, a patch for the floating
+point calculation and loose notes. See sra/notes.txt for instructions.
+ajt/ records the additional fibre argument for issue 303.
+
+The authoritative checked mathematical versions are already on research.
+See 8aae412c5 for the primitive-sequence results (821), 6d4b312f2 and
+d902950eb for the Holroyd-Talbot results (348), 8c96567df for the
+missing-prime estimate (63), aad3107a9 for Alon-Jaeger-Tarsi (303)
+and 7a30a31c8 for the prior-resolution correction to issue 314.
+The three proposed unranked packages are tracked by PR 1916.
+
+drafts/ keeps earlier fragments, intermediate versions and assembly
+scripts. These are superseded, may have gaps and may expect historical
+input paths. Use the checked versions above for mathematical statements.
+prior-art/ keeps the original source-search helpers and query generators.
+They use public services and historical repository paths, including
+scratch paths relative to the environment variable d. They are archival.
+Check settings before any reuse and use a separate scratch directory.
+No downloads or logs are included. Only the mathematical scripts in
+the respective result directories serve as reproducible verifiers.

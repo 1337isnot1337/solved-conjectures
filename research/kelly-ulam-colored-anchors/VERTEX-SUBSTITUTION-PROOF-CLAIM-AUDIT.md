@@ -1,0 +1,21 @@
+# Kelly–Ulam: audit of a claimed vertex-substitution proof
+
+**2026-12-18, #1643. Prior-art audit, not a counterexample to Kelly–Ulam.** [O’Shea and Wilkins, Information Sciences 654 (2024), 119858](https://www.sciencedirect.com/science/article/pii/S0020025523014433) claim a general proof via padded vertex-deletion matrices. The publisher-indexed statement and proof of Theorem 4.2 are available; the direct article-body open did not succeed in this pass. Its claimed inference for a specified card-matching permutation fails even on a cycle. Nothing below asserts that the paper has been retracted or officially corrected. Searches for a corrigendum did not surface one.
+
+## The distinction between matching cards and matching vertices
+
+For adjacency matrix A, denote by A*ₖ its matrix with row and column k replaced by a marker of −1. The padded isomorphism type is exactly the ordinary card type: the marker identifies the missing vertex and an ordinary card isomorphism extends by sending that marked vertex to its counterpart. Theorem 4.2 uses a permutation π matching the padded cards of two matrices A and B and one relabeling φₖ for each matched card. Its conclusion identifies A and B by that π itself. This is stronger than existence of *some* isomorphism.
+
+Let A=B be the adjacency matrix of the cycle on 1,2,3,4 in cyclic order. Let π swap 1 and 2 and fix 3 and 4. With R=(1 2 3 4) the rotation, choose φ₁=R, φ₂=R⁻¹, and φ₃=φ₄=id. Each φₖ preserves the unpadded matrix and sends k to π(k); it therefore gives the required equality on all padded entries, including the marked row and column. But A₁₄=1 whereas B_(π(1),π(4))=B₂₄=0. The hypotheses hold for these witnesses and the displayed conclusion fails.
+
+There is also a uniform characterization of the strength of this inference on self-pairs. Partition V(G) by equality of ordinary deletion-card type. The possible self-matchings are exactly the product of symmetric groups on these classes: all choices within each class lift to padded isomorphisms independently. Every such permutation is a parent automorphism if and only if all vertices in each class are pairwise twins, in the sense of identical neighbors outside the pair. Necessity follows by considering the transposition of a pair in one class; sufficiency follows because these transpositions generate each class symmetric group. Thus the issue is not special to one small graph. The cycle witness is simply the smallest useful check of the displayed inference, not a finite search for a counterexample to reconstruction.
+
+## The proof step that fails
+
+For a fixed pair of indices i,j, the proof names a pair x,y using an adjacency-value equality in a particular matched card, and then applies an equality involving that pair over every k outside {i,j}. Matching a value 0 or 1 does not give a common location in the parent that works across all independent relabelings φₖ. In the witness take {i,j}={1,4}. In the k=2 matched card, φ₂ sends this edge to {3,4}, so x=3,y=4 is a possible witness for its value. But in the k=3 matched card, that edge is marked, while φ₃ sends {1,4} to the unmarked edge {1,4}. The value-equality in one matched card does not survive that change of k. Thus the contradiction argument based on a single pair x,y across cards does not follow from the hypotheses.
+
+If the displayed conclusion is instead read as existential, allowing a different π from the fixed matching used in its proof, the cycle example does not disprove that weaker statement: its parents plainly are isomorphic. The challenged step still gives no way to find a common relabeling. In particular this audit neither disproves ordinary Kelly–Ulam nor claims that all possible repairs to the published approach fail.
+
+## Source and status
+
+The 2024 article and its publisher-indexed Theorem 4.2 are the primary source for the claim audited here. [Dufresne et al.](https://arxiv.org/abs/2604.16567) and [Zinchenko](https://arxiv.org/abs/2611.13728) are later primary treatments of the reconstruction problem and do not establish a general resolution. The separate 2026 Wang manuscript access gap remains as recorded in the [prior-art screen](ORDERED-FEATURE-PRIOR-ART-SCREEN.md). No priority claim is made for identifying the 2024 inference gap, and no outreach or independent review occurred. The correct campaign status remains open.

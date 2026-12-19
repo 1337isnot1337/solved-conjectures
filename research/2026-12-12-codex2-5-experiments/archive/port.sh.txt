@@ -1,0 +1,49 @@
+: "${WK:?set WK to the historical temporary root}";export WK;export PATH="$WK/tools/bin:$PATH";export GOMAXPROCS=1;export MAIN="$WK/main-1648" PP=results/yan-peng-linear-perfection SMAIN="$WK/main-161" SS=results/blitvic-kammoun-steingrimsson-overlap-one D=research/2026-11-21-blitvic-kammoun-steingrimsson;
+set -eu
+git fetch -q --no-tags origin main
+export MERGE_BASE=$(git rev-parse origin/main)
+echo "$MERGE_BASE"; git log -n4 --oneline "$MERGE_BASE"
+git diff --stat bd07b9b4f "$MERGE_BASE" -- scripts/check_readme_verification.py |head -4
+git show "$MERGE_BASE":README.md|rg 'hegyvari-floor|erdos-917-critical-|erdos-361-critical/|Overlap-one permutation packings' |cut -c1-132|head -6
+git show "$MERGE_BASE":scripts/build_site.py|grep -E 'base-url|BASE_URL'|tail -6
+git show "$MERGE_BASE":.github/workflows/site.yml|tail -18
+cat > "$WK/port-catalogue.py" <<'PY'
+from pathlib import Path
+import os,subprocess
+g=lambda *a:subprocess.check_output(['git',*a],text=True)
+get=lambda r,n:g("show",r+":"+n)
+base=os.environ['MERGE_BASE']
+wk=Path(os.environ["WK"])
+role=os.environ['ROLE']
+r0="bd07b9b4f"
+prior={'s':'bae11022635','y':'ca64069d8c6'}[role]
+h=get(base,"HISTORY.md")
+start=get(r0,"HISTORY.md")
+old=get(prior,"HISTORY.md")
+header='# History\n\n'
+assert old.startswith(header) and old.endswith(start[len(header):])
+added=old[len(header):len(old)-len(start)+len(header)].strip()
+assert added and added[:90] not in h
+where="Hankel minors of packing counts" if role=="s" else "A uniform gap of four between triangle Ramsey numbers"
+index=h.index('## 12 December 2026 — '+where)
+Path('HISTORY.md').write_text(h[:index]+added+'\n\n'+h[index:])
+if role=="y":
+ code=(wk/"join.py").read_text().replace("for fn in indices:", "for fn in ['README.md']:")
+ exec(code)
+PY
+for role in y s;do
+export ROLE=$role; if [ "$role" = y ];then p="$MAIN"; head=ca64069d8c6c14264958cad3c410ef8fc0c66389;else p="$SMAIN";head=bae11022635137823a4e4e22400d72c7f41095eb;fi
+cd "$p"; git diff --exit-code HEAD; test "$(git rev-parse HEAD)" = "$head"
+if git merge-base --is-ancestor "$MERGE_BASE" HEAD;then echo already-current;continue;fi
+git -c rerere.enabled=false merge --no-commit --no-ff "$MERGE_BASE" >"$WK/port-$role.log" 2>&1 || { test -f "$(git rev-parse --git-path MERGE_HEAD)"; }
+if git diff --name-only --diff-filter=U|grep -vE '^(HISTORY.md|README.md)$'|grep .;then exit 23;fi
+if [ "$role" = s ] && git diff --name-only --diff-filter=U|grep -Fxq README.md;then exit 21;fi
+python3 "$WK/port-catalogue.py"
+git add HISTORY.md README.md
+git diff --cached --check "$MERGE_BASE"
+git diff --cached --stat "$MERGE_BASE" |tail -3
+if [ "$role" = y ];then git diff --cached --exit-code HEAD -- "$PP" results/yan-peng-disjoint-unions;else git diff --cached --exit-code HEAD -- "$SS";fi
+if git diff --cached --name-only "$MERGE_BASE" |grep -vE '^([.]github/workflows/verify.yml|CONTENTS.md|HISTORY.md|README.md|docs/lean-status.md|docs/verification.md|scripts/build_site.py|site/search-aliases.json|results/yan-peng-(linear-perfection|disjoint-unions)/.*|results/blitvic-kammoun-steingrimsson-overlap-one/.*)$'|grep .;then exit 22;fi
+git commit -q -m "Keep the current December catalogue and apply the verified additions"
+git log -1 --format='%H %T %P' |tee "$WK/receipt-$role"; git status -sb|head -4
+done

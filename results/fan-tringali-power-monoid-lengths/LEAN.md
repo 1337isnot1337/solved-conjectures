@@ -56,7 +56,7 @@ The finite nine-point gadget uses ordinary kernel-checked `decide`, with a prove
 
 All 18 frozen modules passed fresh Lean 4.35.0 compilation with warnings as errors, the repository all-owned/private transitive axiom audit, and stock `leanchecker` replay. The combined source checkpoint audited 432 declarations, including 350 theorems and three private declarations, and required 28 named endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` are allowed. No `sorry`, `admit`, project-specific axiom, or native-computation axiom is accepted.
 
-The [complete receipt](../../docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json) records exact source and control hashes, compiler/checker hashes, logs, declaration inventory, and the exact replayed module set. The [original combined checkpoint](../../docs/verification/lean-fan-tringali-complete-20261124-162051/checkpoint-004/receipt.json) is retained. The [statement and argument review](LEAN_REVIEW.md) separates author audits from the independent review of the monoid transfer.
+The [complete receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fan-tringali-complete-20261124-162051/receipt.json) records exact source and control hashes, compiler/checker hashes, logs, declaration inventory, and the exact replayed module set. The [original combined checkpoint](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-fan-tringali-complete-20261124-162051/checkpoint-004/receipt.json) is retained. The [statement and argument review](LEAN_REVIEW.md) separates author audits from the independent review of the monoid transfer.
 
 From a complete pinned dependency installation, run:
 
@@ -65,7 +65,7 @@ cd lean
 lake env python3 ../scripts/verify_fan_tringali.py
 ```
 
-The [dedicated workflow](../../.github/workflows/lean-fan-tringali.yml) performs this same scoped gate. The modules and endpoints are also registered in the aggregate `scripts/verify_lean.sh` gate. Scoped success does not assert an aggregate repository pass: the local full-script attempt encounters missing dependency archive artifacts in the read-only shared Mathlib cache, tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). Hosted verification and live deployment are reported separately in [#414](https://github.com/1337isnot1337/solved-conjectures/issues/414) and the publication PR.
+The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/blob/858e21895be44fa5efaaf506d905574270da9eee/.github/workflows/lean-fan-tringali.yml), now retired, performed this same scoped gate. The modules and endpoints are also registered in the aggregate `scripts/verify_lean.sh` gate. Scoped success does not assert an aggregate repository pass: the local full-script attempt encounters missing dependency archive artifacts in the read-only shared Mathlib cache, tracked in [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563). Hosted verification and live deployment are reported separately in [#414](https://github.com/1337isnot1337/solved-conjectures/issues/414) and the publication PR.
 
 ## Scope limits and attribution
 

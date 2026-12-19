@@ -1,0 +1,13 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d177';w.mkdir(exist_ok=True)
+for term in ['"arithmetic progressions" AND "discrepancy"','"Erdős 177"','"arithmetic progression discrepancy"','"discrepancy" AND "common difference"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':75}))
+for i,term in enumerate(['Erdős 177','arithmetic progression discrepancy','progression discrepancy','common difference']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/177','https://www.erdosproblems.com/forum/thread/177','https://www.ulam.ai/research/erdos177.pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/177.lean','https://erdosproblemaday.com/report/177','https://users.renyi.hu/~p_erdos/1973-21.pdf','https://hexagonmath.org/pdf/2612.00414v1','https://export.arxiv.org/api/query?search_query=all:%22discrepancy%22%20AND%20all:%22arithmetic%20progressions%22&sortBy=submittedDate&sortOrder=descending&max_results=70','https://raw.githubusercontent.com/openai/math/main/overview.tex']):add(f'src{i}',url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 177" OR "Erdős #177" OR "common difference" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 177" OR "progression discrepancy"','repo:FlareZ123/sniper "Erdős 177" OR "arithmetic progression discrepancy"','repo:1337isnot1337/solved-conjectures "square-root discrepancy" OR "2612.00414" in:comments']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'120'").replace("timeout=50","timeout=150").replace("max_workers=4","max_workers=2"))

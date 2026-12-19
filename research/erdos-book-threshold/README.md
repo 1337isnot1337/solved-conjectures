@@ -2,6 +2,8 @@
 
 **Status: partial.** At every fixed book threshold, the successive gap is $`n^{1-o(1)}`$ or larger infinitely often. At the first threshold it is $`n^{2-o(1)}`$ or larger infinitely often even among powers of two. The original two limits are not implied.
 
+[A codegree obstruction at near-quadratic density](CODEGREE.md) rules out a proposed route by single-edge insertions. For every fixed $`r\ge2`$ and all large orders there are connected, almost regular examples at the Behrend density scale with booksize exactly $`r-1`$ throughout and with every positive nonedge codegree at least $`\tfrac12\sqrt{\log n}`$. They are not claimed to be extremizers. The construction permits some two-edge additions.
+
 ## Exact question and prior work
 
 Let $`e(n,r)`$ be the least edge count which forces an edge with at least $`r`$ common neighbors in an $`n`$-vertex simple graph all of whose edges lie in triangles. For fixed $`r\ge2`$, [Erdős, *Some problems on finite and infinite graphs*, pp. 226–227](https://www.renyi.hu/~p_erdos/1987-28.pdf) asks whether $`e(n,r+1)-e(n,r)\to\infty`$ and whether $`e(n,r+1)/e(n,r)\to1`$. This is [Erdős #600](https://www.erdosproblems.com/600), not the fixed-density problem studied by [Fox and Loh](https://arxiv.org/abs/1106.0290).

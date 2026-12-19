@@ -14,4 +14,4 @@ Run `python3 results/zeng-unscaled-interlacing/check.py` from the repository roo
 
 ## Citation
 
-If you use this proof or its exact check, please credit Cinna Davis and GPT-6.2 Astra, cite this proof and the project, and cite Jiang Zeng for the kernel and original question. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/01123eea5516ad43f09d92173d8cefed0e9ae190/results/zeng-unscaled-interlacing/proof.md) · [Zeng’s paper](https://arxiv.org/abs/2610.28691v2)
+If you use this proof or its exact check, please credit OpenAI Codex and Cinna Davis, cite this proof and the project, and cite Jiang Zeng for the kernel and original question. [Cinna Davis](https://itsdavis.com/) · [Proof record](https://github.com/1337isnot1337/solved-conjectures/blob/01123eea5516ad43f09d92173d8cefed0e9ae190/results/zeng-unscaled-interlacing/proof.md) · [Zeng’s paper](https://arxiv.org/abs/2610.28691v2)

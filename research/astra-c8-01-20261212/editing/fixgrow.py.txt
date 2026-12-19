@@ -1,0 +1,17 @@
+from pathlib import Path
+import os
+d=Path(os.environ['d'])
+p=d/'GROWING.md'
+s=p.read_text()
+s=s.replace('We will use arbitrarily little compared with $`q^2`$ batches.','We will make the number of batches arbitrarily small relative to $`q^2`$.')
+s=s.replace("Partition $`U_P`$ into groups of size $`b`$, apart from a possible last smaller group. For each such group create a node whose strict predecessors are exactly $`P`$.", """**Process the whole level before creating any of its nodes.** Once $`W_P,U_P`$ are known for every ideal of size $`j`$, thin each $`U_P`$ to a set $`U'_P`$ by Section 3.1. Partition $`U'_P`$ into groups of size $`b`$, apart from a possible last smaller group. For each such group create a node whose strict predecessors are exactly $`P`$. Its group is permanent. No deleted occurrence is ever assigned to a node.""")
+s=s.replace('Take a small constant $`\\delta>0`$. For each $`Q`$ of size less than $`r`$, let $`Z_Q`$ be the set of vertices outside $`W_Q`$ which, for some $`1\\le d\\le r-1-|Q|`$, belong to $`U_P`$ for at least $`\\delta q^d`$ different ideals $`P\\supset Q`$ extending $`Q`$ by $`d`$ nodes.',"""Take a small constant $`\\delta>0`$. At level $`j`$, for each ideal $`Q`$ of size less than $`j`$ set $`d=j-|Q|`$. Let $`Z_{Q,j}`$ consist of vertices outside $`W_Q`$ belonging to $`U_P`$ for at least $`\\delta q^d`$ different ideals $`P\\supset Q`$ of size $`j`$. This uses only information already available at level $`j`$. For the eventual application of the lemma set $`Z_Q=\\bigcup_{|Q|\\lt j\\lt r} Z_{Q,j}`$, including the empty union when appropriate.""")
+s=s.replace('Retain in the groups with prerequisite set $`P`$ only the vertices in','For $`|P|=j`$ use')
+s=s.replace('U_P\\setminus\\bigcup_{Q\\subsetneq P} Z_Q.', 'U_P\\setminus\\bigcup_{Q\\subsetneq P} Z_{Q,j}.')
+s=s.replace('Call the retained groups $`G\'_v`$. Keep the order, all node identities, and the original groups in the definition of $`Y_P`$. ', 'In particular $`U\'_\\varnothing=W_\\varnothing`$. The groups defining $`Y_P`$ throughout are the actual groups created after thinning at their respective levels. ')
+s=s.replace('the **original** groups of the nodes in $`S`$, and','the groups of the nodes in $`S`$, and')
+pos=s.index('where here and below only ideals')
+print(s[pos:pos+780])
+print(s[s.index('For $`|P|=j`$ use'):s.index('### 3.2.')])
+assert 'G\'_v' not in s and 'Z_{Q,j}.' in s
+p.write_text(s)

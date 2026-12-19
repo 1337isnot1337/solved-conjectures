@@ -1,6 +1,28 @@
-# Erdős–Graham's factorial-sum divisibility problem
+# Erdős and Graham's factorial-sum divisibility problem
 
-**Status: open; notes only.** Tracking issue [#1143](https://github.com/1337isnot1337/solved-conjectures/issues/1143). A research agent was assigned to the third question on 2026-11-28 and was stopped before producing output. These notes record the reformulations and structure worked out in that session. They are not a resolution.
+**11 December 2026. Partial result on [Erdős #404](https://www.erdosproblems.com/404).** [Issue #1143](https://github.com/1337isnot1337/solved-conjectures/issues/1143) remains open. Written proof, author checks only. No independent mathematical review or Lean verification.
+
+For fixed smallest index $`a`$ let $`f(a,p)`$ be the supremum of the valuations at $`p`$ of finite sums of distinct factorials beginning with $`a!`$. For all sufficiently large primes $`p`$ and every $`1\le a\le p/2`$, the [proposed bound](fixed-start.md) is
+
+```math
+ f(a,p)\ge \exp\left(c\,\frac{(\log p)^2}{\log\log p}\right)
+```
+
+for an absolute $`c>0`$. In particular $`f(1,p)`$ grows faster than every fixed power of $`p`$. The argument uses a [Hankel determinant estimate](hankel.md) to show that short runs of consecutive products cover every residue by subset sums. It gives no prime with $`f(1,p)=\infty`$.
+
+A second [density theorem](integer-levels.md) gives a multiplier $`A_p=p^{H/3}`$ with $`H=\lfloor c_0\log p/\log\log p\rfloor`$. For each sufficiently large prime, the density of starts satisfying
+
+```math
+ f(a,p)-v_p(a!)\ge\lfloor A_p\log_p a\rfloor
+```
+
+equals the Haar measure of all p-adic starts admitting exact cancellation. The exceptional proportion is $`p^{-1+o(1)}`$ as $`p`$ grows. This uses a [recursive estimate on the Fourier coefficients of the tail](tail-estimate.md).
+
+[Proof checks](review.md) include a small exact-arithmetic script. [Prior work and scope](sources.md) include the correction to the earlier density claim.
+
+## Background from 28 November
+
+The remaining notes are from [the earlier session](https://github.com/1337isnot1337/solved-conjectures/issues/1143#issuecomment-7245018752). See the December sources above for the updated literature search.
 
 ## Statement and sources
 

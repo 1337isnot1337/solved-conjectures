@@ -1,6 +1,6 @@
 # Sokal's Boros–Moll conjecture
 
-Status (20 November 2026): unresolved. This checkpoint proves exact identities and records failed sufficient methods. It does not claim coefficientwise Hankel total positivity.
+**Open, 12 December 2026.** For every fixed $`\epsilon\gt0`$, all coefficients of all minors of sufficiently large degree $N$ are strictly positive outside $`|k-N/2|\lt\epsilon N`$. Here $k$ is the coefficient index. See the [lower half](lower-half.md), [weighted determinant estimates](weighted-comparison.md) and [upper half](upper-half.md). In particular the fraction of coefficients still in question tends to zero uniformly in the order and both index lists. The central range and possible finite exceptions remain open. A [simultaneous moment law](linear-moments.md) explains a sign obstruction to ordering the random variables for all shifts. The arguments have author checks only and no Lean verification.
 
 Coordination: [issue #101](https://github.com/1337isnot1337/solved-conjectures/issues/101).
 
@@ -159,3 +159,9 @@ These are bounded searches, not an exhaustive novelty certificate. Before any fu
 Exact symbolic coefficient comparison matched the recurrence through $n=7$ and the beta-integral coefficient identity through $n=8$. The identities are proved uniformly above; the finite checks only guard against normalization errors. No root approximations or finite-minor checks are used as proof.
 
 The remaining task is an argument for arbitrary Hankel minors after the shift $x=1+y$. The matrix integral, scalar recurrence, and inverse equation have not yet supplied it.
+
+## Partial coefficient ranges, 12 December 2026
+
+Worker 09 and its path-model collaborator obtained two unreviewed drafts for [#101](https://github.com/1337isnot1337/solved-conjectures/issues/101). For an arbitrary order $m$ minor of degree $N$, the [lower range](lower-layers.md) covers orders up to $N/10000$ for sufficiently large $N$. The [upper range](upper-layers.md) covers orders within $N/(32m+1)$ of the top. The [lower-half theorem](lower-half.md) uses the earlier lower range close to zero and the [upper-half theorem](upper-half.md) uses the upper range for the final layers. Neither earlier argument has independent review or Lean verification.
+
+The [source](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html) still lists this as open. The additional [continued-fraction exclusions](https://doi.org/10.5281/zenodo.24431203) include a Boros–Moll obstruction. The 12 December bounded checks included both branches, issues and PRs, DataCite, the Omega tracker, Principia, formal repositories and AI catalogues. Some citation queries were rate limited. No full prior solution was located.

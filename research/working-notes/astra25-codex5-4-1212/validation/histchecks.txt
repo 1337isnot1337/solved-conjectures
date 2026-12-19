@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -eu
+source "$W/pc/use"
+cd "$W/pubfresh"
+sha=$(git rev-parse HEAD)
+out="$W/check-$sha"
+mkdir -p "$out"
+echo "$sha $(git rev-parse HEAD^{tree}) $(git rev-parse origin/main)" | tee "$out/tree"
+date -u | tee "$out/begin"
+test -z "$(git status --porcelain)"
+python3 -c 'import sys,markdown_it; print(sys.version,markdown_it.__version__);assert sys.version_info>=(3,12) and markdown_it.__version__=="4.2.0"'
+pandoc --version | head -1
+git diff origin/main HEAD --check
+check() {
+    name=$1
+    shift
+    echo "$(date -u +%T) start $name"
+    if "$@" >"$out/$name.log" 2>&1; then
+        echo "PASS $(date -u +%T)" >"$out/$name.status"
+        echo "$(date -u +%T) PASS $name"
+        tail -3 "$out/$name.log" | cut -c1-200
+    else
+        code=$?
+        echo "FAIL $code" >"$out/$name.status"
+        echo "$(date -u +%T) FAIL $name ($code)"
+        tail -12 "$out/$name.log" | cut -c1-180
+        return "$code"
+    fi
+}
+check readme python3 scripts/check_readme_verification.py
+check github python3 scripts/check_github_math.py --changed-since origin/main & mathpid=$!
+check docs python3 scripts/check_lean_docs.py & docpid=$!
+check math python3 results/babson-steingrimsson-integrality/verify.py & verifier=$!
+check sitetest python3 scripts/test_build_site.py
+check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+check site python3 scripts/check_site.py _site
+wait $mathpid; wait $docpid; wait $verifier
+test "$sha" = "$(git rev-parse HEAD)"
+test -z "$(git status --porcelain)"
+date -u | tee "$out/finish"

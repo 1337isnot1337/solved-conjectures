@@ -58,6 +58,8 @@ The first polynomial loss uses the graph-specific result; the second uses only t
 
 The product of path restrictions appears only in an existence argument. It is not computed by the extracted circuit, and neither the entire tree nor the coefficients of its large-degree numerator are expanded. The source multiple's degree and multiplicity never enter the factor-to-border cost.
 
+**Later revision, 13 December 2026.** Lemma 3 of [PROOF.md](PROOF.md) now states the bound $`\overline S(h)\le3\underline L(h)+2`$, which is smaller whenever $`\underline L(h)\ge1`$, with the constant in (5.4) adjusted to match, following [issue #994](https://github.com/1337isnot1337/solved-conjectures/issues/994). The bound $`6\underline L(h)+1`$ checked above remains valid. A repository agent checked the new count; there has been no independent human review of this change. The PROOF.md hash recorded above refers to the earlier text.
+
 ## Local validation and imported CI
 
 Local checks for this documentation change:

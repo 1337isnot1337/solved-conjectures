@@ -70,4 +70,4 @@ Given a fixed supersample, the first empirical minimizer of any selected sample 
 ```math
  \log 2+\Pr(\mathrm{fallback})\,d\log(2en/d)=O(d).
 ```
-This proves the result. It bypasses the previously recorded [sensitivity obstruction for hard cell minima](../bounty-continuation-2026-11-21/learning-information/full-vc-continuation-obligations.md) by differentiating a soft minimum and measuring disagreement against its pre-observation law. The remaining dependence on the feature marginal enters in choosing the tree.
+This proves the result. It bypasses the previously recorded [sensitivity obstruction for hard cell minima](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/bounty-continuation-2026-11-21/learning-information/full-vc-continuation-obligations.md) by differentiating a soft minimum and measuring disagreement against its pre-observation law. The remaining dependence on the feature marginal enters in choosing the tree.

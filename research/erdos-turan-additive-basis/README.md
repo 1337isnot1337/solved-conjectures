@@ -1,5 +1,9 @@
 # Erdős–Turán additive basis conjecture
 
+The [finite matching theorem](TARGET-MATCHING.md) permits a full-target decoder after enlarging each of two finite bases within boundedly many translates. It gives bijections of operands and of targets, with a compatible representation for every target. The construction does not bound sums between stages.
+
+The [mixed digit obstruction](MIXED-CARRIES.md) shows that bounded integer representation counts force exponentially many carry choices for a projected sum in a field-based construction. The codes may mix both coordinates. The finite matching theorem uses the entire field sum. [ProofAtlas rank 374](https://www.proofatlas.ai/open-problems/#problem-erdos-turan-conjecture-on-additive-bases)
+
 **Partial research.** In any fixed integer base, a set with a multiple context-free language of canonical numerals is either polylogarithmically sparse or has two-term representation counts with power-law spikes. In particular, the conjecture holds for every asymptotic additive basis of order two in this grammar class. The proof allows arbitrary finite fanout and arbitrary language ambiguity. General asymptotic additive bases remain open. [Issue #379](https://github.com/1337isnot1337/solved-conjectures/issues/379)
 
 ## Target and sources

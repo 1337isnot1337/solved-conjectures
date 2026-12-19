@@ -28,3 +28,17 @@ Using Lewko's 2026 incidence theorem, the same [prime-plane analysis](prime-plan
 The [field-representability obstruction](field-obstruction.md) gives an absolute power gap $M\gg v^{1/2+\epsilon}$ over **all fields**, even when the characteristic and extension degree vary. Its [inverse lemma](small-projections.md) recovers a dense finite subplane from many small coordinate projections. External points contribute at most one incidence each to the extensions of that subplane's lines. The general abstract-design question is still open.
 
 The [arithmetic regularity obstruction](regularity.md) gives a $v^{3/4-o(1)}$ lower bound for every point-transitive design and quantifies the replication irregularity required of a general square-root construction.
+
+## Restricted constructions, 12 December 2026
+
+The [chain inequality](chains.md) forces linear multiplicity for clipped integer translates on strips of comparable height and width covering a positive fraction of pairs. The [equivariant support bound](translate-obstruction.md) forces at least three-quarter power multiplicity for the specified dense homogeneous row model, even with arbitrary admissible labels. The same note gives a separate quotient constraint for regular actions. These are unreviewed written partial results from Worker 17 and its GPT-6.3 Astra team on [issue 780](https://github.com/1337isnot1337/solved-conjectures/issues/780). No Lean verification. The general Erdős–Purdy conjecture remains open.
+
+## Polynomial graphs, 12 December 2026
+
+The [transversal stability theorem](template-rigidity.md) shows that even a positive fraction of points with few blocks outside a prescribed line system can force all but a linear number of its lines to survive intact. It requires bounded intersections of outside blocks with the lines and a quadratic bound on the number of blocks in terms of the row length.
+
+For [a bounded number of polynomial layers](polynomial-layers.md) on a dense set of full rows, this gives a size of linear multiplicity in the number of points. The proof covers arbitrary fragments in sufficiently large characteristic, and vertically invariant quadratic constructions in every characteristic. These are partial results. [Proof audit and examples](polynomial-audit.md) · [Exact checks](check_polynomial_layers.py)
+
+## Quadratic graphs on incomplete rows
+
+The [dense-subset theorem](quadratic-subsets.md) allows arbitrary missing points at positive density. For a bounded number of quadratic layers in sufficiently large characteristic and a linear number of blocks, one layer recovers all but $`O(q)`$ of its curve intersections as whole blocks. Some size has multiplicity $`\Omega(v^{3/4})`$. The [joint projection estimate](quadratic-projections.md) uses the difference distribution of a parabola and the separation of quadratic phases from different layers. [Scope and audit](quadratic-audit.md) · [Finite checks](check_quadratic_subsets.py)

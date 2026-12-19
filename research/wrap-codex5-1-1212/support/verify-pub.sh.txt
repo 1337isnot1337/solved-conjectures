@@ -1,0 +1,26 @@
+#!/bin/bash
+set -ue
+. "$d/env.sh"
+cd "$d/pub"
+log="$d/val-$(git rev-parse --short HEAD)"
+export log
+mkdir -p "$log"
+git rev-parse HEAD origin/main > "$log/refs"
+printf 'checking %s\n' "$log"
+check(){
+    name="$1"
+    shift
+    local rc=0
+    { date -u; time "$@"; } > "$log/$name" 2>&1 || rc=$?
+    printf '%s %d\n' "$name" "$rc" | tee -a "$log/status"
+    return "$rc"
+}
+check readme python3 scripts/check_readme_verification.py &
+check math python3 scripts/check_github_math.py --changed-since origin/main &
+check docs python3 scripts/check_lean_docs.py &
+check tests python3 scripts/test_build_site.py &
+(check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && check site python3 scripts/check_site.py _site) &
+check transport python3 results/erdos-primitive-sequence/check_transport.py &
+check divisors python3 results/erdos-primitive-sequence/check_divisors.py &
+wait
+sort "$log/status"

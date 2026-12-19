@@ -1,5 +1,17 @@
 # History
 
+## 14 December 2026 — Repository maintenance: copied CI receipts removed
+
+[Index of removed receipts](docs/verification/removed-receipts.md). Copied CI-run receipts in `docs/verification/` (logs, declaration inventories, coverage receipts, evidence tarballs and source snapshots), loose data files in `docs/` that no check read and one-off receipt scripts left `research`; links now point to permalinks at the last commit that held them. No verification step changed.
+
+## 13 December 2026 — Collection credit
+
+The collection credit now lists OpenAI Codex and Cinna Davis, in that order.
+
+## 12 December 2026 — Collection credit
+
+Citations now list GPT Astra first and Cinna Davis second.
+
 ## 6 December 2026 — Earlier resolutions in the research catalogue
 
 The research catalogue now credits the earlier answers to Zhang’s deletion-values question, the CUT Family B threshold conjecture, Han–Sabag–Kostina–Hassibi’s matrix conjecture, the six- and seven-speed equality classifications, and Alexandersson’s Fuss–Catalan real-rootedness conjecture. All six packages remain as unranked supplements with their existing verification evidence. They include the exact deletion-value formula, the CUT converse and the two-mode matrix witness. The publication branch records the source comparisons and priority findings. [Han–Sabag–Kostina–Hassibi](https://github.com/1337isnot1337/solved-conjectures/pull/1158) · [Alexandersson](https://github.com/1337isnot1337/solved-conjectures/pull/1159) · [Six- and seven-speed classifications](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) · [Zhang and CUT](https://github.com/1337isnot1337/solved-conjectures/pull/1178).
@@ -30,7 +42,7 @@ The working catalogue now indexes ten reviewed results already published on main
 
 ## 2026-11-27 — Classify Chow’s strict interlacing as an unranked strengthening
 
-Chow’s weak question follows from Savage and Visontai’s published refinement. The research catalogue retains Cinna Davis and GPT-6.2 Astra’s strict unweighted result and its full Lean verification. The positive-parameter weighted note remains a separate written extension. [Review and sources](results/chow-conjecture/NOVELTY.md) · [Weighted research note](https://github.com/1337isnot1337/solved-conjectures/blob/46a5bf1913dc3f2b44fbb1f78583f3eb0e157b30/research/chow-type-d-weighted/weighted-extension.md)
+Chow’s weak question follows from Savage and Visontai’s published refinement. The research catalogue retains GPT Astra and Cinna Davis’s strict unweighted result and its full Lean verification. The positive-parameter weighted note remains a separate written extension. [Review and sources](results/chow-conjecture/NOVELTY.md) · [Weighted research note](https://github.com/1337isnot1337/solved-conjectures/blob/46a5bf1913dc3f2b44fbb1f78583f3eb0e157b30/research/chow-type-d-weighted/weighted-extension.md)
 
 ## 2026-11-26 — Estrugo–Pastine priority correction
 
@@ -42,11 +54,11 @@ Lean proves Zhang’s strict bound for 18 through 57 runners using aadrianvv’s
 
 ## 2026-11-24 — Mazák–Zrubák conjecture on complete graphs minus an edge
 
-The actual real circular coloring reduction and Hall construction of a spanning order of every actual edge are checked in sixteen modules (ten new, six reused). Strict builds, the complete audit of 526 declarations (417 theorems, zero private declarations, twelve required endpoints), and exact stock-kernel replay passed. Only `propext`, `Classical.choice`, and `Quot.sound` occur. Steps 4–8 and the final index equality remain outside this checkpoint; the result is incomplete and its complete-result count is zero. The Hall argument is a proved reformulation of the recorded endpoint-expansion argument, with its source/sink deficits explicit. The original written proof, proposer/proof-author attribution and bounded priority statement are preserved. This research checkpoint changes only the existing entry’s Lean status; no new conjecture or completion is counted. [Scope](results/circular-index-complete-minus-edge/FORMALIZATION.md) and [receipt](docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json).
+The actual real circular coloring reduction and Hall construction of a spanning order of every actual edge are checked in sixteen modules (ten new, six reused). Strict builds, the complete audit of 526 declarations (417 theorems, zero private declarations, twelve required endpoints), and exact stock-kernel replay passed. Only `propext`, `Classical.choice`, and `Quot.sound` occur. Steps 4–8 and the final index equality remain outside this checkpoint; the result is incomplete and its complete-result count is zero. The Hall argument is a proved reformulation of the recorded endpoint-expansion argument, with its source/sink deficits explicit. The original written proof, proposer/proof-author attribution and bounded priority statement are preserved. This research checkpoint changes only the existing entry’s Lean status; no new conjecture or completion is counted. [Scope](results/circular-index-complete-minus-edge/FORMALIZATION.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json).
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
+Completed the full Lean formalization of the existing entry, including actual graph witnesses for every input, the universal edge bound, attained all-order extremal constants, Hetyei extension and eventual stabilization, and the tail-minimum divergence with the recorded quantitative bound. The 22-module frozen closure passed strict sources, the complete owned/private audit and exact stock replay; independent mathematical and primary-statement reviews passed. The original proof, proposer and proof-author credits, priority qualifications, ranked position and unrelated catalogue rows are preserved. This is one complete existing result, not separate counts for constructions or bounds. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md), [review](results/hartke-stolee-west-yancey-matching-excess/LEAN_REVIEW.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) keep proof verification separate from aggregate/hosted/deployment obligations.
 
 ## 2026-11-24 — Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture
 
@@ -54,7 +66,7 @@ Saved a reviewed four-module Lean checkpoint for the existing conjecture. The ac
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 
-Saved the first checked Lean checkpoint for the existing entry: eight general modules covering binary arithmetic and actual graph-count foundations. Fresh strict builds, the complete owned/private axiom audit and exact stock replay passed. The extremal-constant and tail-minimum conclusions remain unformalized, so the completion count stays zero. The source argument and original authors are preserved. The existing main entry is mirrored into research between Malek and Fan–Tringali, following their established relative order on main; all unaffected research rows, statuses and relative positions are preserved, and the ranked four-column table is rebalanced. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) and [receipt](docs/verification/lean-hartke-matching-excess-partial-20261124-162051/receipt.json) record the exact remaining obligations and separate the scoped proof pass from aggregate dependency, hosted and deployment status.
+Saved the first checked Lean checkpoint for the existing entry: eight general modules covering binary arithmetic and actual graph-count foundations. Fresh strict builds, the complete owned/private axiom audit and exact stock replay passed. The extremal-constant and tail-minimum conclusions remain unformalized, so the completion count stays zero. The source argument and original authors are preserved. The existing main entry is mirrored into research between Malek and Fan–Tringali, following their established relative order on main; all unaffected research rows, statuses and relative positions are preserved, and the ranked four-column table is rebalanced. The [scope](results/hartke-stolee-west-yancey-matching-excess/FORMALIZATION.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-partial-20261124-162051/receipt.json) record the exact remaining obligations and separate the scoped proof pass from aggregate dependency, hosted and deployment status.
 
 ## 2026-11-24 — Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
@@ -327,7 +339,7 @@ target, with the proper and improper offers treated as alternatives.
 
 ## 2026-11-21 — Gröchenig result withdrawn after checked prior resolution
 
-The upper-density assertion in Gröchenig’s Problem 4.12 was already refuted by Alexanja Senke’s public September 2026 manuscript. The [correction record](research/bounty-continuation-2026-11-21/grochenig-prior-resolution/) contains two independent mathematical reconstructions, root’s check, the exact hypothesis comparison, signed-source chronology, and the separate direct-payment eligibility audit. The earlier proof gives coefficient sign-change densities 1/Q and infinite upper zero density for every positive integer Q; Q=2 strictly covers the repository’s upper-density counterexample. The separate lower-density and central-dominance sections of the prior manuscript were not certified by this review.
+The upper-density assertion in Gröchenig’s Problem 4.12 was already refuted by Alexanja Senke’s public September 2026 manuscript. The [correction record](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/bounty-continuation-2026-11-21/grochenig-prior-resolution) contains two independent mathematical reconstructions, root’s check, the exact hypothesis comparison, signed-source chronology, and the separate direct-payment eligibility audit. The earlier proof gives coefficient sign-change densities 1/Q and infinite upper zero density for every positive integer Q; Q=2 strictly covers the repository’s upper-density counterexample. The separate lower-density and central-dominance sections of the prior manuscript were not certified by this review.
 
 Under the collection-exclusion rule, removed the duplicate result directory and independent writeups, fourteen dedicated Lean modules, their root imports and required endpoints, replay entries, the Python verification step, catalogue and site references, and the dedicated historical verification packet. All six reused KVZ modules and their canonical verification evidence remain. The valid independent construction and completed Lean verification remain available at [commit 628270dc](https://github.com/1337isnot1337/solved-conjectures/commit/628270dc5e07d7924de265d2ac1beee4b5634b80).
 
@@ -598,7 +610,7 @@ Checked the r=200 polynomial factor has a nonzero root inside the forbidden disk
 
 Added the [complete proposed proof](results/johnson-pfaffian/) of Conjecture 7.1 for all positive nonincreasing log-convex kernels, all finite even ordered real configurations, and all perfect matchings. The argument proves a stronger matrix theorem for products of circular interval factors. Replacing a wrapped interval by its complement changes only positive vertex factors, so Johnson's existing additive-interval endpoint inequality applies after any cyclic cut. Adjacent-pair deletion proves all noncrossing matching bounds, and the credited uncrossing reduction gives all matchings. The source's endpoint theorem, rainbow bound, and earlier nonvanishing resolution are not claimed as new.
 
-Separate combinatorics, analysis, and root mathematical reviews passed. The supplementary exact checker passed its gauge, cyclic-sign, adjacent-pair, and logarithmic-reconstruction checks; no finite computation is a premise of the universal proof. The primary-source and seven-archive priority audit found no earlier exact resolution within its explicit limits. The additional [AIM/OpenAI audit](research/2026-11-21-aim-openai-priority/AUDIT.md), committed separately, covers 178,246 native UTF-8 bodies, 933 PDF extractions, and 2,029 embedded text records, including a complete normalized native residual pass. Binary exclusions and semantic-search limits remain explicit.
+Separate combinatorics, analysis, and root mathematical reviews passed. The supplementary exact checker passed its gauge, cyclic-sign, adjacent-pair, and logarithmic-reconstruction checks; no finite computation is a premise of the universal proof. The primary-source and seven-archive priority audit found no earlier exact resolution within its explicit limits. The additional [AIM/OpenAI audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-aim-openai-priority/AUDIT.md), committed separately, covers 178,246 native UTF-8 bodies, 933 PDF extractions, and 2,029 embedded text records, including a complete normalized native residual pass. Binary exclusions and semantic-search limits remain explicit.
 
 This subgroup's reviewed proposed-resolution tally is now thirteen: seven proofs and six disproofs. The earlier withdrawn families remain excluded. These are unrefereed claims with internal reviews. No Lean work was performed for this result.
 
@@ -700,9 +712,9 @@ Two independent mathematical derivations passed, as did 18 supplementary exact s
 
 ## 2026-11-21 — Joint eleven-family checkpoint
 
-Admitted Han–Sabag–Kostina–Hassibi's exact matrix disproof to the [joint ledger](research/2026-11-21-joint-results/) after additional independent mathematical, source, priority and provenance reviews. The selected reviewed set now contains thirteen packages: seven from the current four-worker group and six from the parallel campaign. Removing corrected-source Novelli–Thibon from the strict count and merging the two López Pouso–Segura packages gives eleven named families. Other newer parallel packages remain outside this selected review until separately admitted.
+Admitted Han–Sabag–Kostina–Hassibi's exact matrix disproof to the [joint ledger](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/2026-11-21-joint-results) after additional independent mathematical, source, priority and provenance reviews. The selected reviewed set now contains thirteen packages: seven from the current four-worker group and six from the parallel campaign. Removing corrected-source Novelli–Thibon from the strict count and merging the two López Pouso–Segura packages gives eleven named families. Other newer parallel packages remain outside this selected review until separately admitted.
 
-The [mathematical audit](research/2026-11-21-han-sabag-independent-review/AUDIT.md) reconstructs the exact feasible point, all sparse assignments and the open family, using a separate rational Gaussian-elimination checker. The [priority audit](research/2026-11-21-han-sabag-independent-review/PRIORITY.md) compares both source versions and records bounded search coverage and access gaps. The strict gap between infima avoids relying on optimizer nonattainment. The result remains confined to the displayed matrix conjecture, with no new general communication-code claim. Sun–Zhao's additional exact ratio counterexample passed independent mathematical review but remains outside this strict tally pending the full 2020 journal version and the author's Maple archive. No Lean work was performed.
+The [mathematical audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-han-sabag-independent-review/AUDIT.md) reconstructs the exact feasible point, all sparse assignments and the open family, using a separate rational Gaussian-elimination checker. The [priority audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-han-sabag-independent-review/PRIORITY.md) compares both source versions and records bounded search coverage and access gaps. The strict gap between infima avoids relying on optimizer nonattainment. The result remains confined to the displayed matrix conjecture, with no new general communication-code claim. Sun–Zhao's additional exact ratio counterexample passed independent mathematical review but remains outside this strict tally pending the full 2020 journal version and the author's Maple archive. No Lean work was performed.
 
 ## 2026-11-21 — Lyon's conjecture
 
@@ -712,7 +724,7 @@ Two independent mathematical/code reviews and complete exact replays passed. The
 
 ## 2026-11-21 — Strict joint ten-family checkpoint
 
-Updated the [joint ledger](research/2026-11-21-joint-results/) after the complete Gröchenig mathematical and priority cross-review. This selected review contains twelve proposed result packages: seven developed by the current four-worker group and five by the parallel issue-156 group. Excluding the corrected-source Novelli–Thibon package leaves eleven direct-source packages; grouping the two López Pouso–Segura packages leaves ten named conjecture/problem families. Novelli–Thibon remains an additional documented result. Later packages in the parallel group's live checkpoint, including Han–Sabag–Kostina–Hassibi, remain outside this selected review.
+Updated the [joint ledger](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/2026-11-21-joint-results) after the complete Gröchenig mathematical and priority cross-review. This selected review contains twelve proposed result packages: seven developed by the current four-worker group and five by the parallel issue-156 group. Excluding the corrected-source Novelli–Thibon package leaves eleven direct-source packages; grouping the two López Pouso–Segura packages leaves ten named conjecture/problem families. Novelli–Thibon remains an additional documented result. Later packages in the parallel group's live checkpoint, including Han–Sabag–Kostina–Hassibi, remain outside this selected review.
 
 The ledger now states McCrea's exact density interval, the positive-degree range of Vishnyakova's theorem, and the unresolved lower-density clause of Gröchenig's problem. It distinguishes the completed all-profile Coulter–Do–Moskovsky asymptotic theorem from the initial reversal already implicit in the authors' 2022 data; that qualified research remains uncounted. Rivero, Cavey–Lee and Simon subroof work also remain uncounted. Prior-resolution withdrawals and access limits are retained. All packages remain unrefereed; no Lean work was performed.
 
@@ -736,9 +748,9 @@ Proved Conjecture 19 of Currie's *Words with factor complexity 2n+1 and minimal 
 
 ## 2026-11-21 — Joint ten-family research checkpoint
 
-Recorded an [attributed joint ledger](research/2026-11-21-joint-results/) covering eleven complete proposed result packages, conservatively grouped into ten named conjecture families. Seven packages were developed by the current four-worker group and four by the parallel issue-156 group, with separate cross-reviews before inclusion. The two López Pouso–Segura packages count as one family. Full assertions, source scope, proof mechanisms, review records and priority limits are linked individually.
+Recorded an [attributed joint ledger](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/2026-11-21-joint-results) covering eleven complete proposed result packages, conservatively grouped into ten named conjecture families. Seven packages were developed by the current four-worker group and four by the parallel issue-156 group, with separate cross-reviews before inclusion. The two López Pouso–Segura packages count as one family. Full assertions, source scope, proof mechanisms, review records and priority limits are linked individually.
 
-The [final global issue-history audit](research/2026-11-21-joint-results/PRIORITY_REFRESH.md) records the earlier Sturm proof that required withdrawal, the confirmed CKZ preregistration without a proof, and the retained targets' bounded search results. Previously resolved KVZ targets, the Boudabsa–Simon and Heim–Neuhauser reproofs, and partial or interpretation-dependent work contribute zero. All retained notes remain unrefereed. The later Gröchenig package is outside this checkpoint pending an additional cross-review. No Lean work was performed.
+The [final global issue-history audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-joint-results/PRIORITY_REFRESH.md) records the earlier Sturm proof that required withdrawal, the confirmed CKZ preregistration without a proof, and the retained targets' bounded search results. Previously resolved KVZ targets, the Boudabsa–Simon and Heim–Neuhauser reproofs, and partial or interpretation-dependent work contribute zero. All retained notes remain unrefereed. The later Gröchenig package is outside this checkpoint pending an additional cross-review. No Lean work was performed.
 
 ## 2026-11-21 — Gröchenig's problem
 
@@ -758,7 +770,7 @@ The two linked assertions count together. Existing general node/weight expansion
 
 Removed the Sturm package from the result catalogue and active status/verifier registrations after locating the full earlier proof in [TT issue 18758](https://github.com/the-omega-institute/trureturing/issues/18758), posted on 18 October 2026. Its all-real-base, all-Hoggatt-parameter theorem and six-step Jackson/Hadamard proof already settle the exact conjecture. The later incomplete Lean formalization does not affect this ordinary mathematical priority determination.
 
-The independent reproof is retained as [credited research](research/fang-zhang-zhao-sturm/), with the [detailed prior comparison](research/2026-11-21-special-functions-fzz-priority/AUDIT.md). It counts as zero new resolutions. The separate issue-156 subgroup checkpoint is corrected from five to four; the universal infinite-log-convexity disproof is a different assertion and is audited separately. Earlier addition entries below are historical and superseded by this correction.
+The independent reproof is retained as [credited research](research/fang-zhang-zhao-sturm/), with the [detailed prior comparison](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-special-functions-fzz-priority/AUDIT.md). It counts as zero new resolutions. The separate issue-156 subgroup checkpoint is corrected from five to four; the universal infinite-log-convexity disproof is a different assertion and is audited separately. Earlier addition entries below are historical and superseded by this correction.
 
 ## 2026-11-21 — Vishnyakova's conjecture
 
@@ -830,7 +842,7 @@ Added a complete proposed proof of Malek's all-degree negative-transform subperm
 
 ## 2026-11-20 — Independent outside confirmation of Németh–Seberry–Shu
 
-[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by Cinna Davis and GPT-6.2 Astra, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
+[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by GPT Astra and Cinna Davis, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
 
 ## 2026-11-20 — Sagan–Swanson formula rendering
 
@@ -1109,7 +1121,7 @@ strict sources, the audit of all 392 owned declarations including 30 private
 declarations, and every exact stock-kernel target. All 15 required endpoints
 are theorems. Universal classification remains incomplete.
 [Scope](docs/lean-status.md#six-speed-spectrum-complete-realization) ·
-[Receipt](docs/verification/six-spectrum-realization-44527134869/receipt.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/six-spectrum-realization-44527134869/receipt.json).
 
 
 ## 2026-11-19 — Complete unrestricted two-speed insertion theorem
@@ -1123,7 +1135,7 @@ strict source checks, an audit of all 563 owned declarations including
 All 49 required endpoints are theorems. The registration adds 18 proof
 modules and preserves the checked source hashes.
 [Scope](docs/lean-status.md#complete-unrestricted-two-speed-insertion-theorem) ·
-[Raw receipt](docs/verification/two-insertions-exact-44524198858/receipt.json).
+[Raw receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/two-insertions-exact-44524198858/receipt.json).
 The merged-package gate remains separate.
 
 
@@ -1231,7 +1243,7 @@ preserving subgroup leaves at least 151 actual sign orbits. Product coordinates
 and all transports are proved; no split-domain or normalized-pattern premise
 is added. The proof uses raw compressed correlations and does not require
 the fourteen-pattern enumeration.
-[Receipt](docs/verification/hadamard-border-transfer-682d0917.json) ·
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-border-transfer-682d0917.json) ·
 [Checked statement](docs/lean-status.md#complete-fixed-border-multiplier-and-orbit-bounds).
 
 Issue 22 is complete. The separate sequence restrictions and fixed-border
@@ -1245,7 +1257,7 @@ gate passed at `a632fc82`. The gate checked 163 project theorems, 38 required
 endpoints, and every module with the stock kernel checker. The checker counts
 actual compatible sets and proves its finite domains. Full window data and
 the complete span-four theorem remain separate obligations.
-[Receipt](docs/verification/frankl-mask-domains-a632fc82.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-mask-domains-a632fc82.json).
 
 ## 2026-11-19 — Checked Vaughan theorem and small cyclic components
 
@@ -1255,7 +1267,7 @@ results retain an explicit residual-graph hypothesis. The exact 53-module
 closure passed strict sources, a 2,057-theorem axiom audit, checks of all 534
 private certificate nodes, and stock kernel replay at `6544adcc`. Its 50 new
 proof sources are unchanged. The full span-four theorem remains incomplete.
-[Receipt](docs/verification/frankl-fc-packet-6544adcc.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-fc-packet-6544adcc.json).
 
 ## 2026-11-19 — Checked Frankl local certificate semantics
 
@@ -1264,7 +1276,7 @@ Their exact five-module closure passed strict source checks, a 66-theorem axiom
 audit, and independent kernel replay at `ad07e385`. Both checkers count actual
 distinct inside patterns. No finite window weight table is asserted by this
 registration. The full merged-package check remains separate.
-[Receipt](docs/verification/frankl-maximal-cover-ad07e385.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/frankl-maximal-cover-ad07e385.json).
 
 ## 2026-11-19 — Complete Hadamard automorphism obstruction
 
@@ -1275,13 +1287,13 @@ have cardinalities not divisible by 479. The independent relative-ideal-norm
 proof also passed its 15-module, 164-theorem gate. Sixteen additional proof
 source files are registered, bringing this lane to 37; their closures include
 the earlier 12-module, 128-theorem cyclotomic descent check at `7098a0e8`.
-[Assembly receipt](docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) ·
-[Independent proof receipt](docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) ·
-[Descent receipt](docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
+[Assembly receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-assembly-fb6b6e06.json) ·
+[Independent proof receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-alternative-fb6b6e06.json) ·
+[Descent receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-cyclotomic-7098a0e8.json).
 The expanded quadratic-model closure also passed all three gates at `0a1deef7`,
 with 16 modules and 157 audited theorems, proving uniqueness of the quadratic
 subfield and the exact equal-parity integer-coordinate equivalence.
-[Quadratic-model receipt](docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
+[Quadratic-model receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-quadratic-model-0a1deef7.json).
 
 The separate sequence and border results remain pending. Issue 22 claims the
 later fixed-border common multiplier and 151-orbit tail. The status inventory
@@ -1295,7 +1307,7 @@ quadratic fixed field and a prime above 599 of norm 599 and exact ideal-class
 order five. The nine-module closure passed strict sources, a 111-theorem axiom
 audit, and independent pinned-kernel replay at `ae7871fc`. The universal
 prime-pair alternative and full automorphism assembly remain candidates.
-[Receipt](docs/verification/hadamard-automorphism-class-order-ae7871fc.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-class-order-ae7871fc.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism permutation component
 
@@ -1304,7 +1316,7 @@ cycle counts, cyclic reindexing, integer transport, and the signed automorphism
 subgroup. Their seven-module closure passed strict source checks, a 100-theorem
 axiom audit, and independent pinned-kernel replay at `e9a9bb45`. The full
 obstruction still awaits cyclotomic descent and final assembly.
-[Receipt](docs/verification/hadamard-automorphism-permutation-e9a9bb45.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-permutation-e9a9bb45.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism Fourier component
 
@@ -1312,7 +1324,7 @@ Registered the explicit Fourier, binary overlap, indicator, and determinant
 components after strict source checks, a 32-theorem transitive axiom audit,
 and independent pinned-kernel replay of their six-module closure at `ee1be6e0`.
 The full automorphism and ideal-class statements remain candidates.
-[Receipt](docs/verification/hadamard-automorphism-fourier-ee1be6e0.json).
+[Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-fourier-ee1be6e0.json).
 
 ## 2026-11-19 — Checked Hadamard automorphism arithmetic
 
@@ -1321,7 +1333,7 @@ order-479 automorphism obstruction. The five-module candidate closure passed
 strict source checks, a 38-theorem transitive axiom audit, and independent
 pinned-kernel replay at `56cb125e`, with unchanged sources. The full matrix
 and cyclotomic assembly, and the separate ideal-class argument, remain
-candidates. [Receipt](docs/verification/hadamard-automorphism-arithmetic-56cb125e.json).
+candidates. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-automorphism-arithmetic-56cb125e.json).
 
 ## 2026-11-19 — Complete Frankl large-generator frequency bound
 
@@ -1330,7 +1342,7 @@ actual distinct-union counting and the original size, regularity, and linear
 intersection hypotheses. Its 16-module closure passed strict sources, a
 231-theorem transitive axiom audit, and pinned-kernel replay at `663f7275`.
 The high-girth cases `3 ≤ k ≤ 14` and cyclic span-four theorem remain in
-progress. [Receipt](docs/frankl-large-hosted-receipt.json).
+progress. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-large-hosted-receipt.json).
 
 ## 2026-11-19 — Checked Frankl counting foundations
 
@@ -1338,7 +1350,7 @@ Registered six proof modules after their exact hosted source, transitive axiom,
 and pinned-kernel gates passed at `57d699c7`. The packet proves the general
 weighted local-certificate implication, the incidence-graph bijection, finite
 lopsided conditioning, and the all-parameter numerical criterion. Both full
-Frankl results remain incomplete. [Receipt](docs/frankl-foundations-hosted-receipt.json).
+Frankl results remain incomplete. [Receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/frankl-foundations-hosted-receipt.json).
 
 ## 2026-11-19 — Searchable collection website
 

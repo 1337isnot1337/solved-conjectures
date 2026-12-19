@@ -1,0 +1,17 @@
+# Excluding the all-higher mixed planar cap
+
+Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)). Exact scope: the planar minimal tight-leaf cap with three genuine degree-four true roots in the six-short singleton branch, with two true roots of one color and the other of the opposite color. This does not resolve the conjecture. Direct self-audit and exact replay only; no independent review or priority claim.
+
+Start from [the necessary-profile analysis](SIX-SINGLETONS-SIX-SHORT-MIXED-ALL-HIGHER.md). Label the true degree-four roots A,B,C and the artificial degree-four cap K, with colors 0,0,1,1. All real roots interleave. The only possible cap switch counts are two or four. The three cap rotation classes across those counts are represented by binary necklaces with the smaller color class of size 1 or 2 (quotient rotation/reflection; with size 2, adjacent and separated representatives are considered where compatible). Root slots alternate, and the [coupled fan implementation](three_short_mixed_shared_fan.cpp) uses a fixed interface and common rotations across all tested centers. The new driver tests 1,775 interface assignments in the three compatible sign-profile blocks. There is no survivor with two switches at K. All eight local survivors with four cap switches prescribe no true root adjacent to K and exactly one true root adjacency, A–C or B–C. The eight assignments are just the two possible edges times four possible physical leaf choices. They are not realized caps.
+
+For any of these local survivors, q=1 in the cap fan: the global excess is Q=3, so C, interleaving and nonadjacent to K, needs an outside long face and q<=2. With s=4 and no true radial, the physical cap rim length is 8+4q, excluding q=0 and q=2. There is therefore one virtual decagon in the cap fan. Every switched short face through K already uses its single switch at K, so cannot count as a bad sector for any of the three interleavers. Each real root must see at least two long faces. Since each real root meets at most one cap face and the two remaining excess units are outside, there must be two outside virtual decagons (rather than a single virtual fourteen-face): otherwise each real root must be on that one outside face and on the cap decagon. But the cap decagon can contain **at most one** true root. In fact it switches at K; if it contains two true roots its compressed length is at most four, and one of those two roots would be opposite-colored to K but nonadjacent to it, impossible in that square.
+
+There are thus exactly three long faces. Their cap member cannot contain zero true roots, since then all three true roots would need both outside faces, violating proper face intersection for nonadjacent A and B. It contains precisely one true root. The other two roots therefore appear on both outside faces, so must be the adjacent pair, say A,C. The cap root B needs one outside decagon. That decagon would contain all three real roots and switch at each, so it would be a compressed square. With A and B in the same bipartition color, C must neighbor both in that square. This contradicts the absence of B–C in the interface. The case of B,C as the unique real adjacent pair is symmetric.
+
+To reproduce:
+```sh
+g++ -std=c++17 -O3 three_short_mixed_shared_fan.cpp -o fan
+python3 verify_three_short_mixed_all_higher.py 111
+```
+
+The one-higher-root mixed cap and the full conjecture remain open in this route.

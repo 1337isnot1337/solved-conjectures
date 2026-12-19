@@ -1,0 +1,27 @@
+from pathlib import Path
+import sys,re,json,os,subprocess as sp
+d=Path(os.environ['d'])
+a=d/sys.argv[1];b=d/sys.argv[2]
+start=(a/'refs').read_text().splitlines()[1];main,stop=(b/'refs').read_text().splitlines()
+def git(*args):return sp.check_output(['git',*args],text=True,errors='replace').splitlines()
+delta=set(git('diff','--name-only',start,stop,'--','research/*.md'));print('changed',len(delta),flush=True)
+paths=set(p for p in git('ls-tree','-r','--name-only',stop,'--','research/') if p.endswith('.md'))
+rows={f:[f,l,t,hs] for p,v in json.load(open(a/'docs.json')).items() for f,l,t,hs in v if f in paths and f not in delta}
+with sp.Popen(['git','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE) as proc:
+ for path in sorted(paths-rows.keys()):
+  proc.stdin.write((stop+':'+path+'\n').encode());proc.stdin.flush()
+  line=proc.stdout.readline().decode()
+  length=int(line.split()[-1]);data=proc.stdout.read(length)
+  assert len(data)==length and proc.stdout.read(1)==b'\n'
+  t=data.decode(errors='replace')
+  hits=[l[:190] for l in t.splitlines() if re.search(r'(?i)\b(full (?:proof|solution|resolution)|complete (?:proof|resolution|solution)|independent (?:audit|review)|resolves |settles |prior resolution|already (?:proved|settled|resolved)|publish(?:ed|able)|withdrawn|unconditional disproof)\b',l)]
+  rows[path]=[path,len(t),t[:140],hits[:5]]
+ proc.stdin.close()
+ assert proc.wait()==0
+assert set(rows)==paths
+rs={}
+for p,v in sorted(rows.items()):rs.setdefault(p.split('/')[1],[]).append(v)
+(b/'docs.json').write_text(json.dumps(rs,ensure_ascii=False))
+print('exact files',len(rows),'subdirs',len(rs),'audit/review',sum(any(re.search('audit|review',x[0],re.I) for x in v) for v in rs.values()),'catalogue',len(git('ls-tree','-d','--name-only',main+':results')),flush=True)
+for p in sorted(delta&paths):
+ if rows[p][-1]:print(p,rows[p][-1][0][:92])

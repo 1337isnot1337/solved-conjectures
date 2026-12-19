@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+export GOMAXPROCS=1
+if [[ "$1" != api || " $* " != *" markdown "* && " $* " != *" /markdown "* ]]; then exec "$GH_REAL" "$@";fi
+tmp=$(mktemp -d)
+trap 'rm -f "$tmp"/{in,out,err}; rmdir "$tmp"' EXIT
+cat > "$tmp/in"
+for n in {1..8};do
+ if "$GH_REAL" "$@" <"$tmp/in" >"$tmp/out" 2>"$tmp/err"; then
+ cat "$tmp/out"; cat "$tmp/err" >&2;exit 0
+ fi
+ if ! grep -Eqi 'timeout|temporar|TLS handshake|HTTP (499|50[0234])|reset by peer|unexpected EOF' "$tmp/err";then break;fi
+done
+cat "$tmp/out";cat "$tmp/err" >&2;exit 1

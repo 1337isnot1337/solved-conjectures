@@ -1,0 +1,41 @@
+# Archival source only. Requires the original snapshot and working files.
+import os,json,re,subprocess,collections
+from pathlib import Path
+base=Path(os.environ["WK"])/os.environ["RC"]
+def git(*a):return subprocess.check_output(['git',*a]).decode()
+fall=os.environ.get("DELTA_REF","554849a04")
+first=git('diff','--name-only','--diff-filter=AM',fall,'origin/research','--','research','results').splitlines()
+reviews={p for p in first if p.endswith(".md") and re.search('proof|review|readme|audit|claim|resolution|theorem|solution|final|status|prior',p,re.I)}
+tc=git('ls-tree','-r','origin/research','--','research','results').splitlines()
+blobs={p.split('\t')[1]:p.split('\t')[0].split()[-1] for p in tc if 'blob' in p.split('\t')[0]}
+folders={s.split('/')[1] for s in first if s.startswith("research/")}
+extra={p for p in blobs if p.endswith(('/PROOF.md','/REVIEW.md','/AUDIT.md','/README.md')) and p.split('/')[1] in folders and p.startswith('research/')}
+items=sorted(reviews|extra)
+cmd=''.join(blobs[k]+'\n' for k in items)
+out=subprocess.check_output(['git','cat-file','--batch'],input=cmd.encode())
+pos=0
+pr=json.load(open(base/'prs.json'))
+cc=json.load(open(base/'complete.json'))
+openRows={str(p['number']):p for p in json.load(open(base/'all.json')) if not 'pull_request' in p}
+links=collections.defaultdict(list)
+for p in pr:
+ for n in set(re.findall(r'(?:#|issues/)(\d+)',p['body']or'')):links[n].append(p['number'])
+main=git('show','origin/main:README.md')+git('show','origin/main:CONTENTS.md')
+byfolder=collections.defaultdict(list)
+dest=(base/'texts');dest.mkdir(exist_ok=True)
+for p in items:
+ e=out.index(b'\n',pos);l=int(out[pos:e].decode().split()[-1]);text=out[e+1:e+1+l].decode(errors='replace');pos=e+l+2
+ byfolder[p.split('/')[1]].append((p,text))
+ write=dest/p;write.parent.mkdir(parents=True,exist_ok=True);write.write_text(text)
+with open(base/'compare','w') as f:
+ for name,arr in byfolder.items():
+  tx='\n'.join(txt for p,txt in arr);ids=sorted(set(n for n in re.findall(r'(?:#|issues/)(\d+)',tx) if n in openRows))
+  closes=set(i for n in ids for i in links[n])
+  src=set(re.findall(r'\b\d{4}\.\d{4,5}\b',tx))
+  phrases=re.findall(r'(?im)^.{0,95}\b(?:complete (?:answer|resolution|proof|case)|solves? (?:the|this|it)|settles? (?:the|this)|full (?:resolution|proof|theorem|conjecture)|unrestricted (?:statement|question)|prior resolution|withdrawn|proves? (?:the )?(?:conjecture|question|problem)|disproves? (?:the|this)|affirmative answer|negative answer|publication handoff|published on main)\b.{0,120}',tx[:1000000])
+  match='main' if name+'/' in main or any(a in main for a in src) else '-'
+  if phrases or ids:
+   print(name,','.join(ids[:8]),','.join(map(str,sorted(closes)[-5:])),match,' '.join(phrases[:2])[:230],sep='\t',file=f)
+print('docs',len(items),'dirs',len(byfolder),'branch-side',sum(p.startswith('results/') for p in items))
+for n in ('809','1122','1721','1790','1648','1010','223'):
+ if n in cc: print(n,cc[n][-1]['body'][:235].replace('\n',' '))

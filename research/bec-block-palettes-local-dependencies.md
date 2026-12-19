@@ -1,0 +1,26 @@
+# Cap-ratio-free BEC block palettes via local probability
+
+**Status.** Completed written extension of the residue-free red block-palette packing theorem; directly self-audited. No independent mathematical review, formalization, priority claim, or unrestricted Bollobás–Eldridge–Catlin resolution.
+
+Fix red block bounds r,D. There is a δ>0 such that, for sufficiently large caps A,B with **no cap-ratio restriction**, the following graphs of order AB−1 pack. Red has maximum degree at most B−1 and a partition into blocks of order at most rB and exterior degree at most D. Blue has maximum degree at most A−1 and B parts, all of order A except for one of order A−1, with exterior degree at most δ(A−1). There is no condition on red block residues or on the blue quotient. In fact the proof only needs B sufficiently large and A≥2; the theorem may be read with both caps growing.
+
+The [residue-free proof](https://github.com/1337isnot1337/solved-conjectures/blob/5ed3456bfd9f790e3669885b85ccd652ecc18bf8/research/bec-residue-free-block-palettes.md) used comparability only to take a union bound in the random palette split underlying [signed palettes](https://github.com/1337isnot1337/solved-conjectures/blob/1774383d72b6977b7eace2edb07b42a94ed38f85/research/bec-signed-small-palettes.md#assign-small-symbols-while-controlling-every-incoming-load). Replace this with a local lemma on the independent group partitions. Every later argument is already independent of the number of red blocks and of the cap ratio.
+
+## Localize the two bad events
+
+Keep the strong-colouring auxiliary graph, with degree O(B), and its partition into groups of order B. Each group independently assigns its vertices to fixed-size slices indexed by a fixed number t of palettes. Each identified symbol contains at most two original red colour symbols and each original red block meets at most rBD crossing edges. As in the original estimates, fix θ and then choose t sufficiently large in terms of r,D,θ. There is a constant c>0 such that either of the following bad events has probability at most exp(−cB) at large B:
+
+- For a fixed auxiliary vertex and palette l, the vertex belongs to l and has at least floor(k_l/4) neighbors there, where k_l is the palette slice size in each group.
+- For a fixed red block and palette l, the crossing-edge load into that block from fixed symbols allotted to l exceeds θB.
+
+These bounds in the previous proof used only the without-replacement tail for specified vertices in one palette, and the degree or support bound O(B); they did not need a restriction on the number of possible groups.
+
+The first event reads only the group of its vertex and the groups of its auxiliary neighbors, at most O(B) group variables. A fixed group variable is read by such an event only if it contains the distinguished vertex or one of its neighbors. It has B vertices, each with O(B) auxiliary neighbors, so it is read by at most O(tB²) events of this type.
+
+The second event reads only the groups of identified symbols containing a red crossing neighbor of the distinguished block. There are O(B) such symbols because the distinguished block has at most rBD crossing incidences. Conversely, one group has B identified symbols, each consisting of at most two original symbols with at most rD crossing incidences apiece. Thus a group variable is read by second-type events for at most 2trDB choices of block and palette. Dummies contribute no incidences. These are actual reads of independent random variables; the original red graph, the identification, and all group assignments before the split are fixed.
+
+Join two bad events if they read a common group variable. An event is independent of the entire subcollection outside its closed neighborhood. Its maximum dependency degree is O(B³) for fixed r,D,t. For large B, the symmetric Lovász local lemma applies since the event probability is exponentially small while this degree is polynomial in B. This removes the global union bound, including when the number of groups is superpolynomial in B.
+
+Haxell strong colouring in each resulting palette, exact signed cancellation and medium-slice alignment, then the two canonical injection arguments of the residue-free theorem finish the packing exactly as before. The bounded-signed-stock case uses the first [balanced block-palette theorem](https://github.com/1337isnot1337/solved-conjectures/blob/4a8604fa3ffc7cbf5a621cbb65aa62c5e85c225f/research/bec-balanced-block-palettes.md), which already has no cap-ratio assumption. The result still requires the prescribed blue part sizes and bounded red block size/exterior parameters.
+
+Attribution: [Hajnal–Szemerédi](https://doi.org/10.1017/S0963548307008619), [Haxell](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/on-the-strong-chromatic-number/943BC5E191E2E3ED8624880CA2962604), and [Lu–Székely](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r63) are the colouring and injection inputs. The conjecture is due to [Bollobás–Eldridge](https://doi.org/10.1016/0095-8956(78)90030-8) and Catlin. [Kim–Liu v1](https://arxiv.org/abs/2612.10346v1) gives a broader asymptotic conclusion and the exact bounded-smaller-cap regime, not an unrestricted exact proof. No priority claim is made.

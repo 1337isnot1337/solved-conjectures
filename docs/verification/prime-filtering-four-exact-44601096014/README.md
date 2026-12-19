@@ -3,15 +3,15 @@
 This directory preserves the original evidence from
 [run 44601096014](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44601096014),
 job `135832394504`, source `8d1933b7b568515fe5bf7e8b474fe22e284521e8`.
-The unchanged receipt is [receipt.json](receipt.json); the artifact checks
-and independent review are [authentication.json](authentication.json) and
-[independent-hosted-authentication-review.json](independent-hosted-authentication-review.json).
+The unchanged receipt is [receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/prime-filtering-four-exact-44601096014/receipt.json); the artifact checks
+and independent review are [authentication.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/prime-filtering-four-exact-44601096014/authentication.json) and
+[independent-hosted-authentication-review.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/prime-filtering-four-exact-44601096014/independent-hosted-authentication-review.json).
 
 Artifact `14570031426` has ZIP SHA-256
 `35b10512afd9074fba2bb8d32e05f64e4219ed29d5169cf07aa7e54fd0508492`.
 The original receipt SHA-256 is
 `b1a3227b6ae4ebdad68c24553133ff781082593126f7b25ff86a4051700ceb10`.
-All 128 archive members are recorded in [archive-members.json](archive-members.json).
+All 128 archive members are recorded in [archive-members.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/prime-filtering-four-exact-44601096014/archive-members.json).
 Every textual source, control, literal contract, generated audit, inventory,
 log and process profile keeps its original bytes. Compiled objects are
 recorded by digest; they are not committed as binaries.
@@ -47,7 +47,7 @@ The 17 differing serialized theorem families indexed among all imports
 are outside that reached graph; no reachable alternate body was omitted.
 Each project module then passed as the sole stock-kernel replay target.
 
-[registration.json](registration.json) lists the exact additions: 20
+[registration.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/prime-filtering-four-exact-44601096014/registration.json) lists the exact additions: 20
 imports and replay/prebuild targets, plus seven theorem requirements.
 Previous entries and their order, the verification bodies and the axiom
 whitelist remain intact. The independent source/controller review preserves

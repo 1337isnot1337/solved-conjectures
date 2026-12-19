@@ -4,6 +4,16 @@
 
 The exact target is [Erdős #810](https://www.erdosproblems.com/810), from [Burr–Erdős–Graham–Sós, pp. 273 and 277](https://www.renyi.hu/~p_erdos/1989-10.pdf). In their notation they expect that for no fixed $\epsilon>0$ can $\chi_S(n,\epsilon n^2,C_4)\le n$ hold for all sufficiently large $n$. The following results are separate from both the odd-cycle question and the question about six balanced colors in complete graphs.
 
+## A matrix obstruction for arbitrary colorings
+
+The [commutation bounds](COMMUTATION.md) give an additional necessary condition for a dense proper construction. For every identification of the two parts, the total number of disagreements between the two products of each color matrix with the transpose of the adjacency matrix must grow faster than the square of the order. Exact commutation also gives the sharp fifth-power inequality on its class of finite templates, including all abelian difference templates. [Checks and limitations](COMMUTATION.md#scope-and-checks).
+
+## Uniformly random Latin squares
+
+The [exponent theorem](LATIN-EXPONENT.md) proves that the logarithm of the largest rainbow selection divided by the logarithm of the order converges in probability to a constant between $`7/4`$ and $`9/5`$. It gives an exact formula for that constant in terms of a finite-pattern inequality. Evaluating the exponent numerically is open here. The [finite optimization and threshold test](LATIN-PROFILE.md) determine the typical size up to absolute constant factors at each order. They also give a necessary and sufficient condition for the original problem in terms of triple sets with bounded pair densities.
+
+The [counting argument](RANDOM-LATIN.md) proves that, with high probability, any selection of cells of an order-$`n`$ square in which every selected rectangle is rainbow has size $`O(n^{9/5})`$. It gives a simultaneous lower bound on the number of bad rectangles in larger selections. A selection can depend on the whole square. A [block construction and exceptional-set count](LATIN-DEVIATIONS.md) give a lower bound of $`n^{7/4-o(1)}`$ for typical squares and a sharper upper tail for dense examples. The worst-case coloring problem remains open. [Audit and checks](RANDOM-LATIN-AUDIT.md).
+
 ## Prior finite group-table theorem
 
 [József Solymosi, Theorem 5 (2013 preprint, 2015 journal)](https://arxiv.org/pdf/1309.0133#page=4) already proves that every fixed-density subset of a sufficiently large finite group table contains a rectangle with two equal opposite products. This is precisely the finite group-table case described in earlier checkpoints here, and it is **prior work**, not a repository discovery. The source is titled for the Brown–Erdős–Sós problem, but the theorem proves the actual repeated-product rectangle, not merely an unspecified four-edge configuration. Bounded splitting follows immediately by retaining one common split index.

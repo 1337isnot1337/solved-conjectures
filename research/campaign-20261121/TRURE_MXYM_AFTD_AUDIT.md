@@ -1,12 +1,12 @@
 # Trure, mxym, and AFTD retrospective priority audit
 
-Later correction, 21 November 2026: Gröchenig’s upper-density package was withdrawn after [a checked earlier public proof](../bounty-continuation-2026-11-21/grochenig-prior-resolution/) was found outside this bounded search. The observations below remain a historical record of the sources inspected; their no-match result does not support a current novelty claim for that package.
+Later correction, 21 November 2026: Gröchenig’s upper-density package was withdrawn after [a checked earlier public proof](https://github.com/1337isnot1337/solved-conjectures/tree/2a072e9972af/research/bounty-continuation-2026-11-21/grochenig-prior-resolution) was found outside this bounded search. The observations below remain a historical record of the sources inspected; their no-match result does not support a current novelty claim for that package.
 
 Date: 21 November 2026. Reviewer: campaign analysis lane.
 
 This audit covers the exact fourteen campaign families listed below. It replaces filename-only checks of the two large source archives with complete text-content searches, PDF extraction, compressed-source searches, and inspection of plausible matching claims. It also checks the public AFTD knowledgebase and all-state Trure issue searches.
 
-No additional prior resolution of these fourteen targets was identified in these three sources. This finding does **not** reverse the two decisive Principia collisions: Fang–Zhang–Zhao's infinite-log-convexity conjecture and Sun–Zhao's iterated-ratio conjecture were already resolved and have been withdrawn. The [Principia full-text audit](../2026-11-21-principia-fulltext-audit/PRINCIPIA_FULL_TEXT_AUDIT.md) records those independent findings.
+No additional prior resolution of these fourteen targets was identified in these three sources. This finding does **not** reverse the two decisive Principia collisions: Fang–Zhang–Zhao's infinite-log-convexity conjecture and Sun–Zhao's iterated-ratio conjecture were already resolved and have been withdrawn. The [Principia full-text audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/2026-11-21-principia-fulltext-audit/PRINCIPIA_FULL_TEXT_AUDIT.md) records those independent findings.
 
 A separate issue-history check found a complete earlier proof of the repository's older Karp–Vishnyakova–Zhang Bessel-ratio unimodality entry. That entry is outside this fourteen-target campaign. Its exact overlap is documented below and requires a separate withdrawal.
 
@@ -57,7 +57,7 @@ The Karp–Vishnyakova–Zhang log-concavity files concern a different paper and
 
 ## Trure: issue bodies and comments
 
-The current source tree does not contain every mathematical argument posted in an issue. All-state GitHub issue searches were therefore performed separately, using grouped exact paper identifiers and then author and statement terms. The successful result sets reported `incomplete_results: false`; failed initial queries returning HTTP 422 were discarded. The saved [issue-search summary](archive-screen/issue-search-summary.json) records the returned counts and issue URLs. This is an indexed search of issue bodies and comments, not a claim to have downloaded and manually reviewed every issue in that repository.
+The current source tree does not contain every mathematical argument posted in an issue. All-state GitHub issue searches were therefore performed separately, using grouped exact paper identifiers and then author and statement terms. The successful result sets reported `incomplete_results: false`; failed initial queries returning HTTP 422 were discarded. The saved [issue-search summary](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/campaign-20261121/archive-screen/issue-search-summary.json) records the returned counts and issue URLs. This is an indexed search of issue bodies and comments, not a claim to have downloaded and manually reviewed every issue in that repository.
 
 The exact-identifier query groups returned one, zero, four, and two issues, respectively. Their source-matching bodies were read. Narrow additional queries for `Muirhead`, `Brown` with `Mol`, `Han` with `Sabag`, and beta-prime-convolution terms were also examined. Broad incidental hits were checked in context rather than accepted from their titles.
 

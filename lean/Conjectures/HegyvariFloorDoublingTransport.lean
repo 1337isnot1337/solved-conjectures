@@ -4,8 +4,8 @@ import Init
 # Hegyvári's conjecture: binary-mark transport
 
 Combinatorial reductions in Sections 2–3 of the existing proof
-(results/hegyvari-floor-doubling/PROOF.md). This module does not assert
-the conjecture itself: the tower, floor-digit, and sumset bridges remain open.
+(results/hegyvari-floor-doubling/PROOF.md). This module reduces
+the binary-mark part. Later files handle the real floors and finite deletions.
 -/
 namespace HegyvariFloorDoubling
 

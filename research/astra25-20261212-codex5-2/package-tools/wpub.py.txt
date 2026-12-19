@@ -1,0 +1,96 @@
+import os,re,sys,json,subprocess as sp,tempfile,shutil
+from pathlib import Path
+D=Path(os.environ['D']); x=sys.argv[1]
+src,slug,pr,branch={'1045':('36db4914e','erdos-1045-even',1922,'erdos-1045-even-cycle'),'854':('refs/local/w854','erdos-854-primorial-gaps',1432,'erdos-854-density-one'),'1373':('83b28a2e6','erdos-purdy-simplex-volumes',1509,'erdos-purdy-simplex-volumes')}[x]
+folder='results/'+slug
+out=D/('close'+x);out.mkdir(exist_ok=True)
+os.environ['GIT_INDEX_FILE']=str(out/'index')
+def git(*args,inp=None):
+ return sp.check_output(['git',*args],input=inp,text=True)
+def get(b,p):return git('show',b+':'+p)
+def write(path,s):
+ file=out/path;file.parent.mkdir(exist_ok=True,parents=True); file.write_text(s)
+def put(path,s):
+ write(path,s)
+ blob=git('hash-object','-w','--stdin',inp=s).strip()
+ git('update-index','--add','--cacheinfo','100644',blob,path)
+base=git('rev-parse','origin/main').strip()
+previous=git('merge-base',base,src).strip() if x=='1373' else git('rev-parse',src+'^1').strip()
+prior=git('rev-parse',src if x=='1373' else src+'^2').strip()
+if (out/'pushed').exists():prior=(out/'pushed').read_text().strip()
+assert not git('ls-tree',base,folder)
+print('preparing',x,base,prior,flush=True)
+readme=get(base,'README.md')
+assert slug not in readme
+for p in ['scripts/check_readme_verification.py','scripts/check_lean_docs.py']:
+ write(p,get(base,p))
+git('read-tree',base)
+package='61b35ace3:research/'+slug if x=='1373' else src+':'+folder
+if x=='1373':
+ for p in git('ls-tree','-r','--name-only',package).splitlines():
+  s=git('cat-file','blob',package+'/'+p)
+  if p=='REVIEW.md':s+='\n## Further comparison on 12 December\n\nThe [later search record](https://github.com/1337isnot1337/solved-conjectures/issues/1373#issuecomment-7653785903) notes a [separate account](https://github.com/MendozaLab/erdos-purdy-simplex-counts) for unpinned triangles and tetrahedra. No priority claim is made. The two formulations on p. 248 and the separate planar question have different scopes. The similarly named block-size conjecture is a question about designs.\n\nThe [exchange](exchange.md), [two-factor](pairs.md) and [common-background](background.md) arguments give restrictions at all orders. In the last proof the minimizing edge is chosen separately for each common coefficient. The argument does not assume simultaneous minima. [Rational examples](check_exchange.py) check the sharpness constructions. The general leading constant remains open.\n'
+  put(folder+'/'+p,s)
+else:
+ git('read-tree','--prefix='+folder+'/',package)
+ assert git('rev-parse',package).strip()==git('rev-parse','61b35ace3:research/'+slug).strip() or x in ['854','1045']
+ for p in git('ls-tree','-r','--name-only',package).splitlines():write(folder+'/'+p,git('cat-file','blob',package+'/'+p))
+changed=git('diff','--name-only',previous,src).splitlines()
+for path in changed:
+ if path.startswith('results/'):continue
+ prev=get(previous,path).splitlines(keepends=True)
+ cur=get(base,path).splitlines(keepends=True)
+ diff=git('diff','--unified=0',previous,src,'--',path).splitlines()
+ assert not any(l.startswith('-') and not l.startswith('--- ') for l in diff),path
+ parts=[];a=None
+ for l in diff:
+  if l.startswith('@@ '):
+   a=int(re.search('@@ -([0-9]+),0',l)[1]);parts.append((a,[]))
+  elif a is not None and l.startswith('+'):parts[-1][1].append(l[1:]+'\n')
+ for a,ins in reversed(parts):
+  marker=prev[a]
+  if path=='HISTORY.md':
+   marker='## 11–12 December 2026 — Catalogue additions'
+  if x=='1373':
+   ins=[l.replace('through simplex dimension five','through simplex dimension seven').replace('through dimension five','through dimension seven') for l in ins]
+   if path=='HISTORY.md':
+    ins=['## 12 December 2026 — [Simplex volumes](results/erdos-purdy-simplex-volumes/)\n','\n','Sharp through dimension seven.\n','\n']
+   elif path=='README.md':marker='- [Maximum degree in path-pairable planar graphs]'
+   elif path=='CONTENTS.md':marker='- **Erdős’s minimum overlap problem.'
+   elif path=='docs/lean-status.md':marker='| Erdős’s minimum overlap problem |'
+   elif path=='docs/verification.md':
+    marker='## Erdős’s minimum overlap problem'
+    ins.insert(-1,'Also run '+chr(96)+'python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py'+chr(96)+' for the two-edge examples.\n')
+    ins.insert(-2,'\n')
+   elif path=='.github/workflows/verify.yml':
+    marker='      - name: Check the minimum-overlap window'
+    ins+=['      - name: Check the equal-volume exchange examples\n','        run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py\n']
+   elif path=='site/search-aliases.json':marker='  "erdos-36-minimum-overlap":'
+   elif path=='scripts/build_site.py':marker='    "erdos-36-minimum-overlap":' if 'Graph theory' in ins[0] else '    "Erdős’s minimum overlap problem":'
+  ind=[j for j,l in enumerate(cur) if l.startswith(marker)]
+  if len(ind)!=1 and marker.startswith(('- [','- **','| ')):
+   m=marker.split('](')[0].split('.**')[0].split(' | ')[0]; ind=[j for j,l in enumerate(cur) if l.startswith(m)]
+  assert len(ind)==1,(x,path,marker[:70],len(ind))
+  assert ''.join(ins) not in ''.join(cur)
+  cur[ind[0]:ind[0]]=ins
+ s=''.join(cur)
+ if path=='README.md':assert s.split('## Partial results')[0]==readme.split('## Partial results')[0]
+ if path=='HISTORY.md':print('history bytes',len(s.encode()),flush=True)
+ if path.endswith('.json'):json.loads(s)
+ if path.endswith('.py'):compile(s,path,'exec')
+ put(path,s)
+tree=git('write-tree').strip()
+git('diff','--check',base,tree)
+assert not any(int(l.split()[1]) for l in git('diff','--numstat',base,tree).splitlines())
+if x!='1373':assert git('rev-parse',tree+':'+folder)==git('rev-parse',package)
+msg={'1373':'Update equal-volume thresholds through dimension seven and include the exchange and common-background lemmas','1045':'Publish the order 1600 odd-cycle and positive-multiplier bound for Erdős 1045 (partial)','854':'Publish the density-one primorial-gap theorem and the shorter transfer (partial)'}[x]
+sha=git('commit-tree',tree,'-p',base,'-p',prior,'-m',msg).strip()
+print(sha,git('diff','--shortstat',base,sha),flush=True)
+sp.run(['python3','scripts/check_readme_verification.py'],cwd=out,check=True)
+sys.path.insert(0,str(out/'scripts'))
+from check_lean_docs import check_document
+for p in (out/folder).glob('*.md'):
+ errors=list(check_document(out,p.relative_to(out),p.read_text()))
+ assert not errors,(p,errors[:3])
+print('package Markdown pass',flush=True)
+write('pin',sha+'\n');write('prior',prior+'\n');write('base',base+'\n');write('br','review/'+branch+'\n');write('num',str(pr)+'\n')

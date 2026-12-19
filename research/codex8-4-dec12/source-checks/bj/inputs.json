@@ -1,0 +1,30 @@
+{
+  "problem": "Balan-Jiang",
+  "terms": [
+    "\"Balan-Jiang\"",
+    "\"Balan\" \"factorization\" \"positive\"",
+    "\"Balan\" \"Jiang\" \"matrix\"",
+    "\"2409.20372\"",
+    "\"2405.06154\"",
+    "\"positive-semidefinite operators\" \"absolutely summable\"",
+    "\"Balan\" \"projector\" \"factorization\"",
+    "creators.name:Vaseghi \"factorization\"",
+    "\"Bandeira\" \"Steinerberger\" \"Mixon\" \"Balan\"",
+    "\"optimal\" \"l1\" \"positive\" \"matrix\""
+  ],
+  "ids": [
+    "10.48550/arXiv.2409.20372",
+    "10.48550/arXiv.2405.06154",
+    "10.5281/zenodo.25090762"
+  ],
+  "urls": {
+    "report": "https://ems.press/content/serial-article-files/49476",
+    "bj": "https://arxiv.org/pdf/2409.20372",
+    "bms": "https://arxiv.org/pdf/2405.06154",
+    "arxiv": "https://export.arxiv.org/api/query?search_query=all:%22Balan-Jiang%22",
+    "mfo": "https://publications.mfo.de/bitstream/handle/mfo/4216/OWR_2024_21.pdf?sequence=1",
+    "balan": "https://math.umd.edu/~rvbalan/",
+    "vaseghi": "https://api.datacite.org/dois/10.5281/zenodo.25090762",
+    "nla": "https://raw.githubusercontent.com/ajt60gaibb/OpenProblemsInNLA/main/nonnegative-and-positive-factorizations/PF-01/README.md"
+  }
+}

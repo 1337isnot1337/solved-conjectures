@@ -1,0 +1,26 @@
+from pathlib import Path
+import subprocess
+def read(ref,path):
+ return subprocess.check_output(['git','show',ref+':'+path]).decode()
+before=read('89e791d63','HISTORY.md')
+file=Path('HISTORY.md')
+current=file.read_text()
+sections=[]
+for suffix in ['Two regimes for local transversals','Linear error bounds for Erdős 616']:
+ label='## 12 December 2026 — '+suffix
+ assert current.count(label)==1
+ i=current.index(label);j=current.index('\n## ',i)+1
+ block=current[i:j];current=current[:i]+current[j:]
+ sections.append(block.replace('](results/','](../results/'))
+assert current.split()==before.split()
+current=before
+sections=[z.rstrip()+"\n\n" for z in sections]
+anchor='## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers'
+assert current.count(anchor)==1
+current=current.replace(anchor,'## 12 December 2026 — Local transversals\n\nThe [December record](docs/history-2026-12-12.md) also covers the three local transversal estimates.\n\n'+anchor)
+assert len(current.encode()) < 400000
+file.write_text(current)
+p=Path('docs/history-2026-12-12.md');s=p.read_text()
+i=s.index('## 12 December 2026 — Restricted sharp bounds for Erdős')
+s=s[:i]+''.join(sections)+s[i:]
+p.write_text(s)

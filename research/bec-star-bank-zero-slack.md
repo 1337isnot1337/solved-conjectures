@@ -1,0 +1,35 @@
+# Zero-slack BEC packing with growing star banks
+
+**Scope:** Exact-product packing for the attached-island host class subject to the stated matching-star hypotheses. Arbitrary capped source. Direct written self-audit only; no independent mathematical review, formal verification or priority claim. Unrestricted BEC remains open.
+
+## Bank interfaces may be star forests
+
+In the [logarithmic footprint theorem](bec-logarithmic-bank-deficit.md), replace bank-to-piece matchings by disjoint star forests centered on the bank side: each column has at most one neighbor in each particular bank, and each bank vertex sends at most k edges to the piece. Each bank's target footprint must miss at least s of the b+1 columns, where 1≤s≤b and s/(k log n) tends to infinity. Retain the other assumptions, including at most s/32 columns meeting earlier later pieces, Hᵢ≤s/32, the incoming total λᵢb, the reverse degree b/64, and the class contamination budget. Then the same zero-slack conclusion holds.
+
+The uniform random bank permutations from the earlier proof still give exactly the same expected legal-column probabilities: at a fixed column there is at most one incident slot per bank, and the bank permutations are independent. To retain the logarithmic threshold after increasing the number of columns one slot can block, use weighted hits in the dominant case and a variance bound in the nondominant case.
+
+## Dominant bank: a weighted hypergeometric tail
+
+Fix an eligible source row x and a later piece V. Put pⱼ equal to the fraction of the full bank class Cⱼ adjacent in H to x, with sum at most one. If pⱼ>1/2 for some bank, take the u≥s columns it misses. For each other bank and each of its padded slots v, let t_v be that slot's number of target neighbors in the missed set. Then 0≤t_v≤k and the sum over that bank's slots is at most u, since a column has at most one neighbor per bank. Count forbidden incidences by summing t_v over the slots marked by the random neighbors of x.
+
+For t>0, expand the exponential moment at scale k as a product of 1+(exp(t t_v/k)−1) times the marking indicator, with 1 separate from the marked increment. A specified set of ℓ slots in bank j is fully marked with probability at most pⱼ^ℓ. All coefficients of the expansion are nonnegative. The chord inequality exp(t t_v/k)−1≤(t_v/k)(exp(t)−1) then bounds that bank's moment by exp((exp(t)−1)pⱼ u/k). Combining independent banks and using sum pⱼ≤1/2 outside the dominant bank, the chance of at least 3u/4 weighted hits is at most exp(−u/(20k)) by taking t=log(3/2). Thus at least u/4 columns are legal except for that probability.
+
+## Nondominant banks: bound the conditional variance, not just the increment
+
+When every pⱼ≤1/2, the expected legal count is at least exp(−2)(b+1). As before, expose only the sampled marked slots in each bank. For this exposure let t_v count the neighbors of a bank slot v in the full piece. Then sum t_v≤b+1 and sum t_v²≤k(b+1) in each bank, including dummy slots of weight zero. Given the history, let g(v) be the conditional expected legal count when v is the next marked slot in the current bank. Couple the completions for possible next slots v,w by interchanging those two slots in that bank. This can change the final legal count by at most t_v+t_w, so |g(v)−g(w)|≤t_v+t_w.
+
+The conditional increment is g(v) minus its conditional mean, and its magnitude is at most 2k. Its conditional variance is half the mean squared difference of g(v),g(w) for two independent uniform draws from the remaining slots. This is at most twice the average of t_v² over those slots. At least half of a bank's b+1 slots remain at every one of its marked exposures, because pⱼ≤1/2. The conditional variance of each increment is therefore at most 4k. There are at most b exposures over all banks, so the predictable quadratic variation is at most 4kb. [Freedman's martingale tail bound](https://gwern.net/doc/statistics/probability/1975-freedman.pdf#page=5) (applied to the lower tail via the negative of the martingale) gives probability at most exp(−c b/k), for an absolute c>0, of falling below b/16 legal columns.
+
+Thus in both cases every x,V pair has at least s/16 bank-legal positions with a failure probability exp(−Ω(s/k)). The union bound fixes a common history under the stated s/(k log n) hypothesis. Previous later pieces can forbid only among their s/32 touched columns, so every hard row still has at least Hᵢ choices. The earlier online class choice and column-helper repair now apply with their unchanged reverse-degree and aggregate edge bounds. Use this prepack in the [attached-island transfer](https://github.com/1337isnot1337/solved-conjectures/blob/08adbaf56cba3cd8a2dd39be1e813eb679cfc16e/results/bec-matched-triangle-factors/ATTACHED-DENSE-ISLANDS.md) under its full host conditions.
+
+## Exact equality family with growing stars and no clean columns
+
+Let even a=b, n=b²+2b, r=k=floor(b^(1/10)), q=p=r, s=ceil(k log² b). Give each bank a clique of order b+1−rk. Each later piece has full size b+1 and internal graph K_(b+1) minus a 4r-regular circulant. For every bank-piece pair choose a footprint of b+1−s positions; odd and even banks omit two disjoint sets of s positions so the two footprints cover the piece. Partition each footprint into parts of size k except possibly the last part and connect each part to one bank vertex. Use the same active bank vertices, same full-star counts and same possible short star across all pieces. There are enough bank vertices, since ceil((b+1−s)/k)<b+1−rk for large b. Every full-star center has total degree (b−rk)+rk=b. In every later piece choose a designated vertex common to all bank footprints and link all designated vertices across pieces in a complete graph.
+
+Every current column has at most 2r−1 earlier neighbors; only one column meets direct edges. Total incoming edges are at most (r+1)b for large b, so take λᵢ=r+1. Then q+p+sum Jᵢ=O(r²)=o(b) and Hᵢ≤s/32 for large b. The scale s/(k log n) tends to infinity. The matching-bank hypothesis from the preceding proof fails on this partition because k grows rather than staying at one.
+
+Attach each later-piece vertex to h=2r+1 distinct core vertices by shifted injections, and attach no banks. The designated vertex in each piece attains degree (b−4r)+r+(r−1)+h=b. Other vertices respect b. Use the usual centered circulant core of degree the largest even integer at most b−h. Since h=o(b) and the exceptional set has order O(rb), the core is high-degree with sparse neighborhoods and the normalized upper-cut error is o(log⁻² n), as in the earlier witnesses. An a-regular source realizes degree product n+1, and the theorem packs every capped source.
+
+## Audit
+
+The martingale step uses conditional variance, not an independence assumption or a k² per-slot estimate. The factor k comes from weighting a bank's slots by footprint contributions whose sum is at most the piece order. In both regimes the one-neighbor-per-column-per-bank requirement is essential to the analysis as given. Direct later links are still restricted to touching a small target subset. No priority claim is made.
