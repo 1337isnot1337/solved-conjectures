@@ -12,7 +12,7 @@
 For each positive integer $`n`$, the defining polynomial of the $`n`$-valued Buchstaber–Novikov group $`\mathbb{G}_n`$ on $`\mathbb{C}`$ is the symmetric homogeneous degree-$`n`$ integer polynomial
 
 ```math
-p_n(x, y, z) := \prod_{k=0}^{n-1}\Bigl(z - (-1)^n(\alpha + \zeta^k \beta)^n\Bigr) = \sum_{\substack{a, b, c \ge 0 \\ a + 2b + 3c = n}} c_{a,b,c}^{(n)}\, e_1^a e_2^b e_3^c,
+p_n(x, y, z) := \prod_{k=0}^{n-1}\left(z - (-1)^n(\alpha + \zeta^k \beta)^n\right) = \sum_{\substack{a, b, c \ge 0 \\ a + 2b + 3c = n}} c_{a,b,c}^{(n)}\, e_1^a e_2^b e_3^c,
 ```
 
 where $`\alpha^n = x`$, $`\beta^n = y`$, $`\zeta = e^{2\pi i/n}`$, and $`e_1 = x+y+z`$, $`e_2 = xy+yz+zx`$, $`e_3 = xyz`$ are the elementary symmetric polynomials. In 2023, Bardakov and Kozlovskaya conjectured (Conjecture 3.3(2)) that for every **even** integer $`n = 2m \ge 2`$, every admissible coefficient $`c_{a,b,c}^{(2m)}`$ is nonzero.
@@ -36,7 +36,7 @@ The proof combines: (i) an exact integer certification of all $`33{,}417`$ coeff
 Throughout this paper, let $`n = 2m \ge 2`$ be an even integer, $`\zeta = e^{2\pi i/n}`$, and let $`e_1 = x+y+z`$, $`e_2 = xy+yz+zx`$, $`e_3 = xyz`$. Since $`(-1)^{2m} = +1`$,
 
 ```math
-p_{2m}(x, y, z) = \prod_{k=0}^{2m-1}\Bigl(z - (\alpha + \zeta^k \beta)^{2m}\Bigr) = \prod_{r=0}^{2m-1}\prod_{s=0}^{2m-1}(\gamma + \zeta^r \alpha + \zeta^s \beta),
+p_{2m}(x, y, z) = \prod_{k=0}^{2m-1}\left(z - (\alpha + \zeta^k \beta)^{2m}\right) = \prod_{r=0}^{2m-1}\prod_{s=0}^{2m-1}(\gamma + \zeta^r \alpha + \zeta^s \beta),
 ```
 
 where $`\alpha^{2m} = x`$, $`\beta^{2m} = y`$, $`\gamma^{2m} = z`$. By the fundamental theorem of symmetric polynomials, there exists a unique polynomial $`P_{2m}(e_1, e_2, e_3) \in \mathbb{Z}[e_1, e_2, e_3]`$ such that $`p_{2m}(x, y, z) = P_{2m}(e_1, e_2, e_3)`$, written in two bijectively equivalent indexings:
@@ -56,7 +56,7 @@ Q_c^{(2m)}(e_1, e_2) := \sum_{b=0}^{D_c} c_{2m-3c-2b,\, b,\, c}^{(2m)}\, e_1^{2m
 so that
 
 ```math
-P_{2m}(e_1, e_2, e_3) = \sum_{c=0}^{\lfloor 2m/3 \rfloor} Q_c^{(2m)}(e_1, e_2)\, e_3^c = \sum_{c=0}^{\lfloor 2m/3 \rfloor} e_1^{2m-3c}\, Q_c^{(2m)}\!\Bigl(1, \frac{e_2}{e_1^2}\Bigr)\, e_3^c.
+P_{2m}(e_1, e_2, e_3) = \sum_{c=0}^{\lfloor 2m/3 \rfloor} Q_c^{(2m)}(e_1, e_2)\, e_3^c = \sum_{c=0}^{\lfloor 2m/3 \rfloor} e_1^{2m-3c}\, Q_c^{(2m)}\!\left(1, \frac{e_2}{e_1^2}\right)\, e_3^c.
 ```
 
 ### 1.2 Statement of the Main Theorem
@@ -165,7 +165,7 @@ For $`n \in \{86, 88, \dots, 130\}`$, `verify/fast_certify_140.py` exploits $`S_
 > which satisfies the algebraic identity $`L_n(t(1 - t)) = t^n + (1 - t)^n`$. Then for every even integer $`n = 2m \ge 2`$ and all $`p, q \in \mathbb{C}`$,
 >
 > ```math
-> P_{2m}(1 + q - p,\, q,\, p) \;=\; \mathop{\mathrm{Res}}_u\!\bigl(L_{2m}(u) + u^{2m} - q,\; u^{2m} - p\bigr) \;=\; \prod_{k=0}^{2m-1}\Bigl(L_{2m}(\zeta^k p^{1/2m}) + p - q\Bigr).
+> P_{2m}(1 + q - p,\, q,\, p) \;=\; \mathop{\mathrm{Res}}_u\!\bigl(L_{2m}(u) + u^{2m} - q,\; u^{2m} - p\bigr) \;=\; \prod_{k=0}^{2m-1}\left(L_{2m}(\zeta^k p^{1/2m}) + p - q\right).
 > ```
 
 *Proof.* First verify $`L_n(t(1 - t)) = t^n + (1 - t)^n`$: setting $`x_1 = t`$, $`x_2 = 1 - t`$ gives $`x_1 + x_2 = 1`$ and $`x_1 x_2 = t(1 - t) = u`$, so Waring's formula yields $`x_1^n + x_2^n = \sum_{r=0}^{\lfloor n/2 \rfloor} (-1)^r \frac{n}{n-r}\binom{n-r}{r} (x_1 + x_2)^{n-2r}(x_1 x_2)^r = L_n(u)`$.
@@ -192,13 +192,13 @@ For every $`0 < |p| < \delta`$, both sides are monic degree-$`2m`$ polynomials i
 *Proof.* Parameterize $`u \in [1/4, +\infty)`$ by $`u = \frac{1}{4\cos^2\theta}`$ for $`\theta \in [0, \pi/2)`$. Since $`t = \frac{1 + i\tan\theta}{2} = \frac{e^{i\theta}}{2\cos\theta}`$ satisfies $`1 - t = \frac{e^{-i\theta}}{2\cos\theta}`$ and $`t(1 - t) = \frac{1}{4\cos^2\theta} = u`$, the defining identity $`L_{2m}(t(1 - t)) = t^{2m} + (1 - t)^{2m}`$ gives
 
 ```math
-L_{2m}\!\Bigl(\frac{1}{4\cos^2\theta}\Bigr) = \frac{2\cos(2m\theta)}{(2\cos\theta)^{2m}}.
+L_{2m}\!\left(\frac{1}{4\cos^2\theta}\right) = \frac{2\cos(2m\theta)}{(2\cos\theta)^{2m}}.
 ```
 
 Differentiating directly yields the two exact trigonometric derivative identities:
 
 ```math
-\frac{d}{d\theta}\!\left[\frac{2\cos(2m\theta)}{(2\cos\theta)^{2m}}\right] = \frac{-8m\sin((2m - 1)\theta)}{(2\cos\theta)^{2m+1}}, \qquad \frac{d}{d\theta}\!\Bigl[2(2\cos\theta)^{2m}\cos(2m\theta) + 1\Bigr] = -8m(2\cos\theta)^{2m-1}\sin((2m + 1)\theta).
+\frac{d}{d\theta}\!\left[\frac{2\cos(2m\theta)}{(2\cos\theta)^{2m}}\right] = \frac{-8m\sin((2m - 1)\theta)}{(2\cos\theta)^{2m+1}}, \qquad \frac{d}{d\theta}\!\left[2(2\cos\theta)^{2m}\cos(2m\theta) + 1\right] = -8m(2\cos\theta)^{2m-1}\sin((2m + 1)\theta).
 ```
 
 **Part 1 ($`a = 0`$, i.e. $`e_1 = 0`$):** Setting $`q = p - 1`$ in Theorem 3.2 gives $`P_{2m}(0, p - 1, p) = \mathop{\mathrm{Res}}_u(L_{2m}(u) + 1,\, u^{2m} - p)`$. On the other hand, $`P_{2m}(0, p - 1, p) = (p - 1)^m f_a^{(2m)}\bigl(\frac{p^2}{(p - 1)^3}\bigr)`$. Thus every root $`u_* \in (1, +\infty)`$ of $`L_{2m}(u) + 1 = 0`$ produces a root $`p_* = u_*^{2m} \in (1, +\infty)`$ of $`P_{2m}(0, p - 1, p)`$, hence a strictly positive real root $`w_* = \frac{p_*^2}{(p_* - 1)^3} \in (0, +\infty)`$ of $`f_a^{(2m)}(w) = 0`$. Since $`\frac{d}{dp}\frac{p^2}{(p - 1)^3} = -\frac{p(p + 2)}{(p - 1)^4} < 0`$ on $`(1, +\infty)`$, distinct roots $`u_* \in (1, +\infty)`$ map injectively to distinct roots $`w_* \in (0, +\infty)`$.
@@ -229,7 +229,7 @@ Since $`h_b(0) = 2^{2m+1} + 1 > 0`$, this yields $`\lfloor 2m/3 \rfloor`$ distin
 - **From $`p_n(1, u, z) = \prod_{k=0}^{n-1}(z - (1 + \zeta^k u^{1/n})^n)`$:**
 
 ```math
-\Bigl[\frac{\partial p_n}{\partial z}\Bigr]_{z=0} = -(1 - u)^n \sum_{k=0}^{n-1} \frac{1}{(1 + \zeta^k u^{1/n})^n} = -2m\, A_{2m - 1}^{(2m)}(u),
+\left[\frac{\partial p_n}{\partial z}\right]_{z=0} = -(1 - u)^n \sum_{k=0}^{n-1} \frac{1}{(1 + \zeta^k u^{1/n})^n} = -2m\, A_{2m - 1}^{(2m)}(u),
 ```
 
 where for each $`1 \le r \le n`$ we define $`S_r(u) := \frac{1}{n}\sum_{k=0}^{n-1} (1 + \zeta^k u^{1/n})^{-r}`$, $`F_r(u) := (1 - u)^r S_r(u)`$, and $`A_{2m - 1}^{(2m)}(u) := F_{2m}(u)`$.
@@ -251,13 +251,13 @@ By induction on $`r \in \{1, \dots, n\}`$, $`F_r(u)`$ is a polynomial of exact d
 Since $`(1 - u)^{2m - 2} = ((1 + u)^2 - 4u)^{m - 1} = \sum_{r=0}^{m-1} (-4)^r \binom{m - 1}{r} (1 + u)^{2m - 2 - 2r} u^r`$, the $`r = 0`$ terms cancel identically in $`u\, Q_1^{(2m)}(1 + u, u) = 2m\bigl((1 + u)(1 - u)^{2m - 2} - A_{2m - 1}^{(2m)}(u)\bigr)`$, yielding
 
 ```math
-Q_1^{(2m)}(1 + u, u) = 2m \sum_{b=0}^{m-2} \Bigl((-4)^{b+1}\binom{m - 1}{b + 1} - \gamma_{b+1}\Bigr)(1 + u)^{2m - 3 - 2b} u^b,
+Q_1^{(2m)}(1 + u, u) = 2m \sum_{b=0}^{m-2} \left((-4)^{b+1}\binom{m - 1}{b + 1} - \gamma_{b+1}\right)(1 + u)^{2m - 3 - 2b} u^b,
 ```
 
 and therefore the exact closed-form coefficient identity
 
 ```math
-c_{2m - 3 - 2b,\, b,\, 1}^{(2m)} \;=\; 2m\Bigl((-4)^{b+1}\binom{m - 1}{b + 1} - \gamma_{b+1}\Bigr) \qquad (0 \le b \le m - 2).
+c_{2m - 3 - 2b,\, b,\, 1}^{(2m)} \;=\; 2m\left((-4)^{b+1}\binom{m - 1}{b + 1} - \gamma_{b+1}\right) \qquad (0 \le b \le m - 2).
 ```
 
 **Step 3 (Maclaurin's Inequality & Alternating Trigonometric Sum):** Since $`c_1, \dots, c_{m-1} > 0`$, Maclaurin's inequality gives $`\bigl(\gamma_r / \binom{m-1}{r}\bigr)^{1/r} \ge \gamma_{m-1}^{1/(m-1)}`$ for every $`1 \le r \le m - 1`$. Thus $`\gamma_r > 4^r \binom{m-1}{r}`$ for all $`1 \le r \le m - 1`$ — and hence $`c_{2m-3-2b, b, 1}^{(2m)} < 0`$ for all $`b`$ — follows from the single inequality $`\gamma_{m-1} > 4^{m-1}`$. Evaluating $`\frac{A_{2m-1}^{(2m)}(u)}{1 + u}`$ at $`u = -1`$ via L'Hôpital's rule gives $`\gamma_{m-1} = (-1)^{m-1} (A_{2m-1}^{(2m)})'(-1)`$. Using $`u^{1/2m}\big|_{u=-1} = e^{i\pi/(2m)}`$ and $`1 + e^{i(2k+1)\pi/(2m)} = 2\cos\frac{(2k+1)\pi}{4m}\, e^{i(2k+1)\pi/(4m)}`$, differentiating $`A_{2m-1}^{(2m)}(u)`$ at $`u = -1`$ and pairing $`k`$ with $`2m - 1 - k`$ yields the exact alternating trigonometric sum (cross-checked in [`algebra/verify_c1_and_probe_c2.py`](algebra/verify_c1_and_probe_c2.py)):
@@ -269,7 +269,7 @@ c_{2m - 3 - 2b,\, b,\, 1}^{(2m)} \;=\; 2m\Bigl((-4)^{b+1}\binom{m - 1}{b + 1} - 
 Because $`\theta \mapsto \frac{\cos\theta}{\sin^{2m+1}\theta}`$ is strictly decreasing on $`(0, \pi/2)`$ and $`\frac{\sin\theta_1}{\sin\theta_0} = 3 - 4\sin^2\frac{\pi}{4m} \ge 3 - 4\sin^2\frac{\pi}{8} = 1 + \sqrt{2} > 2`$ for all $`m \ge 2`$, the alternating sum exceeds its first two terms:
 
 ```math
-\gamma_{m - 1} \;>\; \frac{\cos(\pi/8)}{2m}\Bigl(\frac{4m}{\pi}\Bigr)^{2m + 1}\Bigl(1 - \frac{1}{2^{2m + 1}}\Bigr) \;>\; 4^{m - 1} \qquad \text{for all } m \ge 2.
+\gamma_{m - 1} \;>\; \frac{\cos(\pi/8)}{2m}\left(\frac{4m}{\pi}\right)^{2m + 1}\left(1 - \frac{1}{2^{2m + 1}}\right) \;>\; 4^{m - 1} \qquad \text{for all } m \ge 2.
 ```
 
 (Explicitly: at $`m = 2`$, $`\gamma_1 = 28 > 4`$; for $`m \ge 3`$, $`\frac{4m}{\pi} > 3.81`$, so $`(\frac{4m}{\pi})^{2m} > 14.5^m \gg 4^{m-1}`$.) This proves $`c_{2m-3-2b, b, 1}^{(2m)} < 0`$ for all $`m \ge 2`$ and all $`0 \le b \le m - 2`$. $`\square`$
@@ -294,7 +294,7 @@ Because $`\theta \mapsto \frac{\cos\theta}{\sin^{2m+1}\theta}`$ is strictly decr
 > ```
 >
 > ```math
-> s_j := \frac{r_2}{r_1} \in (0, 1), \quad R_y := s_j^n, \quad R_z := \Bigl(\frac{r_3}{r_1}\Bigr)^n, \quad t_j := (-1)^c R_y, \quad u_j := \frac{t_j}{(1 + t_j)^2}.
+> s_j := \frac{r_2}{r_1} \in (0, 1), \quad R_y := s_j^n, \quad R_z := \left(\frac{r_3}{r_1}\right)^n, \quad t_j := (-1)^c R_y, \quad u_j := \frac{t_j}{(1 + t_j)^2}.
 > ```
 >
 > **If $`(-1)^j Q_c^{(2m)}(1, u_j) > 0`$ for every $`j \in \mathcal{J}_{n, c}`$, then $`Q_c^{(2m)}(1, u)`$ has $`D_c`$ simple real roots — all in $`(0, +\infty)`$ (with at least $`D_c - 1`$ in $`(0, 1/4)`$) when $`c`$ is even, and all in $`(-\infty, 0)`$ when $`c`$ is odd — and hence every coefficient $`c_{n-3c-2b, b, c}^{(2m)}`$ ($`0 \le b \le D_c`$) is nonzero with exact sign $`(-1)^{b(c+1)+c}`$.**
@@ -329,7 +329,7 @@ In both parities, Vieta's formulas and the sign of $`Q_c^{(2m)}(1, 0)`$ force $`
 > where $`1 + \Delta_{\text{mult}}(w) := F_1(w)\, F_2(w)\, F_3(w)`$ and
 >
 > ```math
-> F_1(w) := (1 + \delta_x)^{n - 3c}, \qquad F_2(w) := \frac{\prod_{\text{large}}(1 + a_k^{\mathrm{alg}} \varepsilon_s)^n}{(1 + \delta_y)^c}, \qquad F_3(w) := \prod_{\text{small}}\!\Bigl(1 - \frac{\tilde{w}_k}{z/x}\Bigr)\prod_{\text{large}}\!\Bigl(1 - \frac{z/x}{\tilde{w}_k}\Bigr),
+> F_1(w) := (1 + \delta_x)^{n - 3c}, \qquad F_2(w) := \frac{\prod_{\text{large}}(1 + a_k^{\mathrm{alg}} \varepsilon_s)^n}{(1 + \delta_y)^c}, \qquad F_3(w) := \prod_{\text{small}}\!\left(1 - \frac{\tilde{w}_k}{z/x}\right)\prod_{\text{large}}\!\left(1 - \frac{z/x}{\tilde{w}_k}\right),
 > ```
 >
 > ```math
@@ -337,7 +337,7 @@ In both parities, Vieta's formulas and the sign of $`Q_c^{(2m)}(1, 0)`$ force $`
 > ```
 >
 > ```math
-> = (2 - Z - Z^{-1}) - Z^{-1}\delta_z + (\varepsilon_+ + \varepsilon_-) - Z\Bigl((1 + \varepsilon_+)(1 + \varepsilon_-)(1 + \delta_x)^3(1 + \delta_y) - 1\Bigr).
+> = (2 - Z - Z^{-1}) - Z^{-1}\delta_z + (\varepsilon_+ + \varepsilon_-) - Z\left((1 + \varepsilon_+)(1 + \varepsilon_-)(1 + \delta_x)^3(1 + \delta_y) - 1\right).
 > ```
 
 *Proof.* On the circle $`e_1 = 1 + t`$, $`e_2 = t`$, $`e_3 = t R_z w`$ ($`|w| = \lambda`$), Cauchy's integral formula gives
@@ -366,13 +366,13 @@ Define the separation parameter $`\kappa(n, c, j) := 2\pi \frac{r_1 r_2}{r_3} = 
 > 2. By convexity of $`\cot x`$ on $`(0, \pi/2)`$, for any $`0 < u < v \le \pi/2`$,
 >
 > ```math
-> \Bigl(\frac{\sin u}{\sin v}\Bigr)^n = \exp\!\Bigl(-n\int_u^v \cot x\,dx\Bigr) \;\le\; \exp\!\Bigl(-n(v - u)\cot\!\Bigl(\frac{u + v}{2}\Bigr)\Bigr).
+> \left(\frac{\sin u}{\sin v}\right)^n = \exp\!\left(-n\int_u^v \cot x\,dx\right) \;\le\; \exp\!\left(-n(v - u)\cot\!\left(\frac{u + v}{2}\right)\right).
 > ```
 >
 > 3. Because $`3(c + j) = 2(2j + c) - (j - c) \le 2(n - 1) - q_{\mathrm{gap}} < 2n`$, we have $`\frac{c + j}{2n}\pi < \frac{\pi}{3}`$, hence
 >
 > ```math
-> \frac{R_z}{R_y} = \Bigl(\frac{\sin(c\pi/n)}{\sin(j\pi/n)}\Bigr)^n \;<\; \exp\!\Bigl(-\frac{(j - c)\pi}{\sqrt{3}}\Bigr) \qquad \text{universally.}
+> \frac{R_z}{R_y} = \left(\frac{\sin(c\pi/n)}{\sin(j\pi/n)}\right)^n \;<\; \exp\!\left(-\frac{(j - c)\pi}{\sqrt{3}}\right) \qquad \text{universally.}
 > ```
 >
 > 4. For odd $`c`$, $`R_z \le e^{-2\pi/\sqrt{3}} < 0.02660`$; for even $`c`$ and $`n \ge 84`$, $`3c \le n - 4`$ gives $`R_z \le \exp\bigl(-3\pi\cot((\frac{1}{3} + \frac{1}{504})\pi)\bigr) < 0.004691`$.
@@ -397,7 +397,7 @@ Define the separation parameter $`\kappa(n, c, j) := 2\pi \frac{r_1 r_2}{r_3} = 
 > Moreover, $`|a_k^{\mathrm{alg}}| \le \min\bigl(\frac{r_2}{r_3},\; \frac{1}{2\sin(|\eta_k|/2)}\bigr)`$ for every large root, and right-Riemann comparison with zero endpoint correction gives
 >
 > ```math
-> \frac{1}{n}\sum_{\text{large}} |a_k^{\mathrm{alg}}| \;\le\; \frac{1}{\pi}\log\cot\!\Bigl(\frac{\theta_c}{4}\Bigr), \qquad \frac{1}{n}\sum_{\text{large}} |a_k^{\mathrm{alg}}|^2 \;\le\; \frac{1}{2\pi}\cot\!\Bigl(\frac{\theta_c}{2}\Bigr). \qquad \square
+> \frac{1}{n}\sum_{\text{large}} |a_k^{\mathrm{alg}}| \;\le\; \frac{1}{\pi}\log\cot\!\left(\frac{\theta_c}{4}\right), \qquad \frac{1}{n}\sum_{\text{large}} |a_k^{\mathrm{alg}}|^2 \;\le\; \frac{1}{2\pi}\cot\!\left(\frac{\theta_c}{2}\right). \qquad \square
 > ```
 
 > **Lemma 4.4 (Off-Boundary Factor Bounds on $`|w| = 1`$).**  
@@ -405,13 +405,13 @@ Define the separation parameter $`\kappa(n, c, j) := 2\pi \frac{r_1 r_2}{r_3} = 
 > 1. **Large roots** ($`|\eta_k| = \theta_c + \frac{2r\pi}{n}`$, $`r \ge 1`$): $`\sin\bigl(\frac{|\eta_k|+\theta_c}{2}\bigr) \ge \sin\theta_c`$ and monotonicity of $`(1 + A/n)^{-n/2}`$ in $`n \ge N_0`$ yield $`\sum_{\text{large}} \bigl|\frac{z/x}{\tilde{w}_k}\bigr| \le S_{\text{lg}}^\sim := S_{\text{lg}}(1 + \bar{\delta}_z)(1 - \frac{\eta_{\text{pert}}}{N_0})^{-N_0}`$, where
 >
 > ```math
-> S_{\text{lg}} := 2\sum_{r=1}^{2}\!\Bigl(1 + \frac{2\kappa_{\min} r(1 - \frac{r^2\pi^2}{6 N_0^2})}{N_0}\Bigr)^{-N_0/2} + 2\sum_{r=3}^{20}\!\Bigl(1 + \frac{c_J r}{N_0}\Bigr)^{-N_0/2} + \frac{2 N_0}{c_J(N_0/2 - 1)}\!\Bigl(1 + \frac{20 c_J}{N_0}\Bigr)^{-(N_0/2 - 1)}.
+> S_{\text{lg}} := 2\sum_{r=1}^{2}\!\left(1 + \frac{2\kappa_{\min} r(1 - \frac{r^2\pi^2}{6 N_0^2})}{N_0}\right)^{-N_0/2} + 2\sum_{r=3}^{20}\!\left(1 + \frac{c_J r}{N_0}\right)^{-N_0/2} + \frac{2 N_0}{c_J(N_0/2 - 1)}\!\left(1 + \frac{20 c_J}{N_0}\right)^{-(N_0/2 - 1)}.
 > ```
 >
 > 2. **Small roots** ($`|\eta_k| = \theta_c - \frac{2r\pi}{n}`$, $`1 \le r \le \lfloor c/2 \rfloor`$): for $`\theta_c \le \theta_{\max}`$ and $`\lambda_s := \mathop{\mathrm{sinc}}(\theta_{\max}/2)\kappa_{\min}`$, $`|w_k|/R_z \le \exp(-\lambda_s r(1 - r/c))`$, giving a closed-form upper bound $`S_{\text{sm}}`$ (explicitly maximized over $`c \in \{2,3,4,5\}`$ and $`c \ge 6`$ via $`r(1-r/c) \ge r/2`$ for $`r \ge 3`$). Splitting $`\rho_k = |w_k/R_z|^{1/n}`$ at $`1/2`$ yields
 >
 > ```math
-> \sum_{\text{small}}\Bigl|\frac{\tilde{w}_k}{z/x}\Bigr| \;\le\; S_{\text{sm}}^\sim := \Bigl(S_{\text{sm}}\, e^{2\eta_{\text{pert}}} + \frac{N_0}{3}\Bigl(\frac{1}{2} + \frac{\eta_{\text{pert}}}{N_0}\Bigr)^{N_0}\Bigr)(1 + \rho_x)^3(1 + \bar{\delta}_y). \qquad \square
+> \sum_{\text{small}}\left|\frac{\tilde{w}_k}{z/x}\right| \;\le\; S_{\text{sm}}^\sim := \left(S_{\text{sm}}\, e^{2\eta_{\text{pert}}} + \frac{N_0}{3}\left(\frac{1}{2} + \frac{\eta_{\text{pert}}}{N_0}\right)^{N_0}\right)(1 + \rho_x)^3(1 + \bar{\delta}_y). \qquad \square
 > ```
 
 > **Lemma 4.5 (Exact Cauchy Integral of $`B(w)`$ & Master Lower Bound).**  
@@ -486,7 +486,7 @@ where $`u_k := (-1)^j R_z^{-1}(1 - s_j e^{i\eta_k})^n`$ and $`a_k := u_k^{-1}`$ 
 > ```
 >
 > ```math
-> \frac{R_z}{R_y} \le \exp\!\Bigl(-\frac{C_{\exp}}{\kappa}\Bigr) \quad (C_{\exp} \ge 37.8481), \qquad \frac{1}{\theta_c}\frac{R_z}{R_y} \le 2.025\times 10^{-4}.
+> \frac{R_z}{R_y} \le \exp\!\left(-\frac{C_{\exp}}{\kappa}\right) \quad (C_{\exp} \ge 37.8481), \qquad \frac{1}{\theta_c}\frac{R_z}{R_y} \le 2.025\times 10^{-4}.
 > ```
 >
 > 2. **Holomorphic perturbation on $`|w| = 1`$:** Lemma 4.2 holds with $`\rho_x = 10^{-40}`$ and $`u_y = 1.001\, R_z/R_y`$, certifying $`t_1 \le 4.017\times 10^{-43}`$, $`t_2 \le 1.000\times 10^{-6}`$, $`\eta_{\text{pert}} \le 2.998\times 10^{-7}`$, $`R_{\text{bdy}} \le 1.733\times 10^{-6}`$, $`C_{\text{exp,pert}} := \frac{131}{132} C_{\exp} \ge 37.5614`$, $`R_{\text{bdy}} \le 6.0061\, (R_z/R_y)^{131/132}`$, and uniform off-boundary coefficient $`\eta_{3,\text{coeff}} \le 2.0996`$.
@@ -541,20 +541,20 @@ uniformly on $`|w| = 1`$. Bounding $`|\Delta_{123}| := |F_1 F_2 (F_3 / F_3^{\tex
 Index the $`n`$ roots by $`x_k = k + \text{shift} \in (-n/2, n/2]`$ ($`\text{shift} = 0`$ for even $`c`$, $`\frac{1}{2}`$ for odd $`c`$, so $`x_k - c/2 \in \mathbb{Z}`$ for both parities), with $`\eta(x) = \frac{2\pi x}{n}`$ and $`a_k = b(x_k)\, e^{2\pi i p_0(x_k - c/2)/q}`$, where
 
 ```math
-b(x) := \Bigl(\frac{r_3/r_1}{1 - s_j e^{i\eta(x)}}\Bigr)^n e^{-2\pi i\frac{j}{c}(x - c/2)}(-1)^j = \exp\bigl(\log|b(x)| + i\,\delta\psi(x)\bigr), \qquad b(\pm c/2) = 1.
+b(x) := \left(\frac{r_3/r_1}{1 - s_j e^{i\eta(x)}}\right)^n e^{-2\pi i\frac{j}{c}(x - c/2)}(-1)^j = \exp\bigl(\log|b(x)| + i\,\delta\psi(x)\bigr), \qquad b(\pm c/2) = 1.
 ```
 
 > **Proposition 5.4 (Universal $`D = 0`$ Contour Identity — All Parities of $`(d, q, p_0)`$).**  
 > Set $`z_{\text{var}} := Z^{-1} = (-1)^j w`$ along $`|z_{\text{var}}| = \lambda`$, partitioned into $`q`$ equal sectors centered at the roots of $`z_{\text{var}}^q = -\lambda^q`$:
 >
 > ```math
-> z_{\text{var}} = \lambda \exp\!\Bigl(i\,\frac{(2m + 1)\pi + \psi}{q}\Bigr) \qquad (m = 0, 1, \dots, q - 1,\quad \psi \in [-\pi, \pi]).
+> z_{\text{var}} = \lambda \exp\!\left(i\,\frac{(2m + 1)\pi + \psi}{q}\right) \qquad (m = 0, 1, \dots, q - 1,\quad \psi \in [-\pi, \pi]).
 > ```
 >
 > Then for **every** even $`n`$, every $`c = d q`$, and every $`j = d p_0`$ with $`\gcd(p_0, q) = 1`$ (all parities of $`d, q, p_0`$):
 >
 > ```math
-> F_{\text{pure}}(w) \;=\; \Bigl(\prod_{\text{small}} |u_k|\Bigr)\,\lambda^{-c}\, e^{-i d\psi}\,\prod_{k=0}^{n-1}\bigl(1 - a_k z_{\text{var}}\bigr).
+> F_{\text{pure}}(w) \;=\; \left(\prod_{\text{small}} |u_k|\right)\,\lambda^{-c}\, e^{-i d\psi}\,\prod_{k=0}^{n-1}\bigl(1 - a_k z_{\text{var}}\bigr).
 > ```
 >
 > Within each sector $`m`$, the $`q`$ residue classes of $`x_k - c/2 \pmod q`$ permute bijectively onto the $`q`$ rays $`\theta_t(\psi) \equiv \frac{(2t+1)\pi + \psi}{q} \pmod{2\pi}`$ ($`t = 0, \dots, q-1`$), satisfying $`\prod_{t=0}^{q-1}(1 - b\lambda e^{i\theta_t(\psi)}) = 1 + (b\lambda)^q e^{i\psi}`$.
@@ -599,7 +599,7 @@ Hence shifting to $`H_\pi`$ ($`-V = \pi`$) on Case 1 rays ($`\theta_t \le 5\pi/6
   Combining all $`n`$ roots into the purely multiplicative ratio $`\frac{F_{\text{full}}(w)}{F_{\text{pure}}(w)} = F_1(w) F_2(w) F_{\text{pref}}(w) \prod_{k=0}^{n-1}\frac{1 - \tilde{a}_k z_{\text{var}}}{1 - a_k z_{\text{var}}}`$ removes additive $`\Delta_B`$ and $`\max/\min`$ oscillation ratios completely. Since $`d \ge 2`$ forces $`j - c \ge 2`$, Lemma 4.1(2) improves stretched-exponential decay inside Box G2 to $`R_z/R_y \le \exp(-c_{\text{se,G2}}\, n^{1/3})`$ with $`c_{\text{se,G2}} \ge 6.5902`$. By the Pigeonhole Principle, $`[\lambda_*(1 - \varepsilon_{\text{rad}}/n), \lambda_*(1 + \varepsilon_{\text{rad}}/n)]`$ ($`\varepsilon_{\text{rad}} = 10^{-4}`$) contains a radius $`\tilde{\lambda}`$ separated from all $`n`$ root moduli $`\{|a_k|^{-1}\}`$ by at least $`\frac{\varepsilon_{\text{rad}}\lambda_*}{n(n+1)}`$, certifying
 
 ```math
-\max_{|w| = \tilde{\lambda}}\Bigl|\frac{F_{\text{full}}(w)}{F_{\text{pure}}(w)} - 1\Bigr| \;\le\; E_{\text{cubic}} := \begin{cases} 1.8182\times 10^{-12} & (q = 1), \\ 1.6158\times 10^{-31} & (q \ge 2), \end{cases}
+\max_{|w| = \tilde{\lambda}}\left|\frac{F_{\text{full}}(w)}{F_{\text{pure}}(w)} - 1\right| \;\le\; E_{\text{cubic}} := \begin{cases} 1.8182\times 10^{-12} & (q = 1), \\ 1.6158\times 10^{-31} & (q \ge 2), \end{cases}
 ```
 
 and universal linear saddle-shift phase drift $`\varepsilon_{\text{shift}} \le -\frac{\pi N_0}{4}\log(1 - \varepsilon_{\text{rad}}/N_0) \le 7.854\times 10^{-5}`$.

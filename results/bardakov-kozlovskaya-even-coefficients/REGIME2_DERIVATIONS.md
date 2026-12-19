@@ -9,7 +9,7 @@ Throughout this document, fix even $`n = 2m \ge 132`$, an interior slice $`2 \le
 ```
 
 ```math
-s_j := \frac{r_2}{r_1} \in (0, 1), \quad R_y := s_j^n, \quad R_z := \Bigl(\frac{r_3}{r_1}\Bigr)^n, \quad \kappa := 2\pi\frac{r_1 r_2}{r_3} < 2.5.
+s_j := \frac{r_2}{r_1} \in (0, 1), \quad R_y := s_j^n, \quad R_z := \left(\frac{r_3}{r_1}\right)^n, \quad \kappa := 2\pi\frac{r_1 r_2}{r_3} < 2.5.
 ```
 
 Set $`d := \gcd(c, j) \ge 1`$, $`q := c/d \ge 1`$, $`X := q^2 \kappa`$, and denote the unperturbed Theorem 4.2 integrand by
@@ -39,13 +39,13 @@ Setting $`\alpha_{\max} := 0.409284`$, concavity of $`\sin x`$ on $`[0, \pi/2]`$
 2. **Bounds on $`R_y`$ and $`R_z/R_y`$ (`certify_R2_1_and_2A_iv.py:39-51`):** By Lemma 4.1(2) (convexity of $`\cot x`$) with $`a_1 - j = c \ge 2`$ and $`\frac{\psi_j + \alpha_1}{2} < \alpha_1 < \alpha_{\max}`$, $`R_y \le \exp(-2\pi \cot\alpha_{\max})`$. Similarly, since $`j - c \ge 1`$ and $`\frac{\theta_c + \psi_j}{2} = \frac{\alpha_1}{2}`$,
 
 ```math
-\frac{R_z}{R_y} \le \exp\Bigl(-(j - c)\pi\cot\frac{\alpha_1}{2}\Bigr) \le \exp\Bigl(-\pi\cot\frac{\alpha_1}{2}\Bigr).
+\frac{R_z}{R_y} \le \exp\left(-(j - c)\pi\cot\frac{\alpha_1}{2}\right) \le \exp\left(-\pi\cot\frac{\alpha_1}{2}\right).
 ```
 
 Because $`x \cot x`$ is strictly decreasing on $`(0, \pi/2)`$ and $`\alpha_1 < \frac{\kappa}{2\pi S_\alpha}`$,
 
 ```math
-\pi\cot\frac{\alpha_1}{2} = \frac{2\pi}{\alpha_1}\Bigl(\frac{\alpha_1}{2}\cot\frac{\alpha_1}{2}\Bigr) \ge \frac{4\pi^2 S_\alpha}{\kappa}\Bigl(\frac{\alpha_{\max}}{2}\cot\frac{\alpha_{\max}}{2}\Bigr) =: \frac{C_{\exp}}{\kappa} \qquad (C_{\exp} \ge 37.8481).
+\pi\cot\frac{\alpha_1}{2} = \frac{2\pi}{\alpha_1}\left(\frac{\alpha_1}{2}\cot\frac{\alpha_1}{2}\right) \ge \frac{4\pi^2 S_\alpha}{\kappa}\left(\frac{\alpha_{\max}}{2}\cot\frac{\alpha_{\max}}{2}\right) =: \frac{C_{\exp}}{\kappa} \qquad (C_{\exp} \ge 37.8481).
 ```
 
 3. **Uniform bound on $`\theta_c^{-1}(R_z/R_y)`$ (`certify_R2_1_and_2A_iv.py:55-66`):** Split $`\psi_j \le 2\theta_c`$ vs. $`\psi_j > 2\theta_c`$:
@@ -63,7 +63,7 @@ where $`K_{jc} := \bigl(\frac{42}{2\pi^4 S_\alpha^4}\bigr)^{1/3}`$. Using $`\pi\
 On $`|w| = 1`$, write $`Z = e^{-i\psi}`$ so $`B^{\mathrm{pure}}(e^{i\phi}) = 4\sin^2(\psi/2) \ge 0`$. Pairing small roots $`\eta_m^- = \pm(\theta_c - \frac{2m\pi}{n})`$ with mirror large roots $`\eta_m^+ = \pm(\theta_c + \frac{2m\pi}{n})`$ ($`1 \le m \le \lfloor c/2 \rfloor`$) cancels the linear-in-$`m`$ phase drift: because
 
 ```math
-\Bigl|\frac{1 - s_j e^{i\eta_m^\pm}}{r_3/r_1}\Bigr|^2 = 1 \pm \frac{2\kappa}{\pi\sin\theta_c}\sin\Bigl(\theta_c \pm \frac{m\pi}{n}\Bigr)\sin\frac{m\pi}{n},
+\left|\frac{1 - s_j e^{i\eta_m^\pm}}{r_3/r_1}\right|^2 = 1 \pm \frac{2\kappa}{\pi\sin\theta_c}\sin\left(\theta_c \pm \frac{m\pi}{n}\right)\sin\frac{m\pi}{n},
 ```
 
 splitting at $`m \le f c`$ ($`f = 0.26`$) gives $`|u_m| \le e^{-a_1 \kappa m}`$ ($`a_1 = \gamma_{\mathrm{ext}}(1-f)`$) on $`m \le f c`$, exponential tail $`S_2 + S_{\mathrm{mid}}`$ on $`m \in (f c, c/2]`$, and $`(1 + c_{\mathrm{int}} L / N_0)^{-N_0/2}`$ monotonicity in $`n \ge N_0`$ on $`m > c/2`$ (`S_int`), certifying $`|\arg F_3^{\mathrm{pure}}| \le B_{2A} \le 1.332945 < \pi/2`$.
@@ -71,7 +71,7 @@ splitting at $`m \le f c`$ ($`f = 0.26`$) gives $`|u_m| \le e^{-a_1 \kappa m}`$ 
 For the boundary perturbation $`\Delta_B = B - B^{\mathrm{pure}}`$, the key monotonicity is $`\frac{\max_{|w|=1}|F_3^{\mathrm{pure}}|}{\min_{|w|=1}|F_3^{\mathrm{pure}}|} \le \exp(C_{\mathrm{osc,tot}}/\kappa + c_{\mathrm{osc}})`$. Using the elementary inequality $`\coth(x/2) \le 1 + 2/x`$ and observing that $`\frac{d}{dx}[x\log(1 + 2/x)] = \log(1 + 2/x) - \frac{2}{x + 2} > 0`$ for all $`x > 0`$, every decreasing-integrand sum satisfies
 
 ```math
-\sum_{m=1}^{\infty} \log\coth\Bigl(\frac{a m}{2}\Bigr) \le \log\coth\Bigl(\frac{a}{2}\Bigr) + \frac{1}{a}\int_0^\infty \log\coth\Bigl(\frac{t}{2}\Bigr)\,dt \le \frac{a_{\max}\log(1 + 2/a_{\max}) + \pi^2/4}{a}.
+\sum_{m=1}^{\infty} \log\coth\left(\frac{a m}{2}\right) \le \log\coth\left(\frac{a}{2}\right) + \frac{1}{a}\int_0^\infty \log\coth\left(\frac{t}{2}\right)\,dt \le \frac{a_{\max}\log(1 + 2/a_{\max}) + \pi^2/4}{a}.
 ```
 
 Applying this to small roots $`m \le f c`$ ($`a = a_1 \kappa`$) and large roots $`m \le n/6`$ ($`a = a_{\mathrm{lg}1}\kappa`$, with $`m > n/6`$ bounded by the constant $`\mathrm{osc\_const\_lg2}`$) gives $`C_{\mathrm{osc,tot}} \le 21.175 < 37.561 \le C_{\mathrm{exp,pert}}`$. Thus $`\exp(-(C_{\mathrm{exp,pert}} - C_{\mathrm{osc,tot}})/\kappa)`$ is strictly increasing in $`\kappa \in (0, 2.5]`$ and takes its worst case at $`\kappa = 2.5`$, certifying $`\mathrm{margin}_{2A} \ge +0.220613`$.
@@ -98,7 +98,7 @@ H_q := \frac{1}{q}\sum_{k=0}^{n-1} \frac{x_k}{(1 + x_k)^2} \ge \frac{1}{1 + W_0}
 - **Positive-root envelope (`certify_R2_3_iv.py:90-144`):** Since every factor $`1 + x_k e^{i\theta}`$ of $`F_{\mathrm{main}}(e^{i\theta})`$ has $`x_k > 0`$, elementary differentiation of $`\log|1 + x e^{i\theta}| - \log(1 + x)`$ and $`\arg(1 + x e^{i\theta}) - \frac{x}{1+x}\theta`$ shows that the ratios by $`\frac{x}{(1+x)^2}`$ achieve their universal extrema at $`x = 1`$:
 
 ```math
-4 H_q \log\cos\frac{\theta}{2} \le \mathop{\mathrm{Re}}\log\frac{F_{\mathrm{main}}(e^{i\theta})}{F_{\mathrm{main}}(1)} \le -2 H_q \sin^2\frac{\theta}{2}, \qquad \bigl|\mathop{\mathrm{Im}}\log F_{\mathrm{main}}(e^{i\theta})\bigr| \le 2 H_q\Bigl(2\tan\frac{\theta}{2} - \theta\Bigr).
+4 H_q \log\cos\frac{\theta}{2} \le \mathop{\mathrm{Re}}\log\frac{F_{\mathrm{main}}(e^{i\theta})}{F_{\mathrm{main}}(1)} \le -2 H_q \sin^2\frac{\theta}{2}, \qquad \bigl|\mathop{\mathrm{Im}}\log F_{\mathrm{main}}(e^{i\theta})\bigr| \le 2 H_q\left(2\tan\frac{\theta}{2} - \theta\right).
 ```
 
 For $`H \ge 5.0`$, setting $`\theta_0 = (2.5/H)^{1/3}`$ gives a closed-form Gaussian lower bound $`\ge 0.53777`$; on $`[0.544, 5.0]`$, a 150-box Riemann enclosure certifies $`\mathrm{rat}_{\mathrm{main}}(H) \ge 0.473803`$.
@@ -119,7 +119,7 @@ In Box G2, $`d = \gcd(c, j) \ge 2`$, $`q = c/d \ge 1`$, $`p_0 = j/d`$ with $`\gc
 With $`x_k \in (-n/2, n/2]`$ ($`x_k - c/2 \in \mathbb{Z}`$), $`\eta(x) = \frac{2\pi x}{n}`$, and $`b(x) = \bigl(\frac{r_3/r_1}{1 - s_j e^{i\eta(x)}}\bigr)^n e^{-2\pi i \frac{j}{c}(x - c/2)} (-1)^j`$, the exact trigonometric identity
 
 ```math
-Q(x) := \frac{|1 - s_j e^{i\eta(x)}|^2}{(r_3/r_1)^2} - 1 = \frac{4 r_1 r_2}{r_3^2}\sin\Bigl(\frac{\eta(x) + \theta_c}{2}\Bigr)\sin\Bigl(\frac{\eta(x) - \theta_c}{2}\Bigr)
+Q(x) := \frac{|1 - s_j e^{i\eta(x)}|^2}{(r_3/r_1)^2} - 1 = \frac{4 r_1 r_2}{r_3^2}\sin\left(\frac{\eta(x) + \theta_c}{2}\right)\sin\left(\frac{\eta(x) - \theta_c}{2}\right)
 ```
 
 yields:
@@ -143,14 +143,14 @@ In particular, for $`u(x) := q\log(\lambda |b(x)|)`$, $`|u''(x)| = q |\mathop{\m
 Let $`g \in \{\sigma, h\}`$ where $`\sigma(u) = (1 + e^{-u})^{-1}`$ and $`h(u) = \sigma'(u) = \frac{e^u}{(1+e^u)^2}`$. For any $`C^2`$ even function $`F(x) = g(u(x))`$ sampled at integer or half-integer grid points $`x_k`$ on $`[-L, L]`$ ($`L = \rho n`$), the second-order Euler–Maclaurin summation formula with periodic Bernoulli kernel $`P_2(x) = \frac{1}{2} B_2(\{x - x_0\})`$ ($`|P_2(x)| \le \frac{1}{12}`$ for integer grid; $`|P_2(x)| \le \frac{1}{12}`$ for half-integer grid as well via the midpoint rule) gives, since $`F'(0) = 0`$ by symmetry and $`F'(\pm L)`$ is absorbed into the $`Q \ge 0.20`$ boundary tail:
 
 ```math
-\Bigl|\frac{1}{q}\sum_{|x_k| \le L} g(u(x_k)) - \frac{1}{q}\int_{-L}^{L} g(u(x))\,dx\Bigr| \le \frac{1}{6q}\int_0^{L} \Bigl|g''(u(x))\, u'(x)^2 + g'(u(x))\, u''(x)\Bigr|\,dx.
+\left|\frac{1}{q}\sum_{|x_k| \le L} g(u(x_k)) - \frac{1}{q}\int_{-L}^{L} g(u(x))\,dx\right| \le \frac{1}{6q}\int_0^{L} \left|g''(u(x))\, u'(x)^2 + g'(u(x))\, u''(x)\right|\,dx.
 ```
 
 Substitute $`s = u(0) - u(x)`$ on $`[0, L]`$ where $`u(x)`$ is strictly decreasing and $`0 \le -u'(x) \le C_{u''}\frac{2q\kappa}{c} x`$ (since $`u'(0) = 0`$ and $`|u''| \le C_{u''}\frac{2q\kappa}{c}`$):
 - **Term 1 ($`|g''(u)| u'(x)^2`$):** Write $`|u'(x)|\,dx = -du`$. For the second factor $`|u'(x)|`$, on $`x \le c/2`$ we have $`|u'(x)| \le C_{u''} q\kappa`$; on $`x \ge c/2`$, $`x^2 = \frac{c^2}{4} + \frac{c}{q\kappa c_{\mathrm{out,lo}}}(l_\Lambda - u)`$ gives $`|u'(x)| \le C_{u''} q\kappa \bigl(1 + \sqrt{\frac{2}{c_{\mathrm{out,lo}} T}}\sqrt{\max(0, l_\Lambda - u)}\bigr)`$ ($`l_\Lambda := \log\Lambda`$). Integrating against $`|g''(u)|\,|du|`$ gives
 
 ```math
-\frac{1}{6q}\int_0^L |g''(u)|\, u'(x)^2\,dx \le \frac{C_{u''}}{6}\kappa\Bigl(\int_{-\infty}^{\infty} |g''(u)|\,du + \sqrt{\frac{2}{c_{\mathrm{out,lo}} T}}\, J_{\sqrt{}}(g; l_\Lambda)\Bigr),
+\frac{1}{6q}\int_0^L |g''(u)|\, u'(x)^2\,dx \le \frac{C_{u''}}{6}\kappa\left(\int_{-\infty}^{\infty} |g''(u)|\,du + \sqrt{\frac{2}{c_{\mathrm{out,lo}} T}}\, J_{\sqrt{}}(g; l_\Lambda)\right),
 ```
 
 where $`\int_{\mathbb{R}} |\sigma''(u)|\,du = 2\sigma'(0) = \frac{1}{2}`$, $`\int_{\mathbb{R}} |h''(u)|\,du = \frac{2}{3\sqrt{3}}`$, and $`J_{\sqrt{}}(g; l_\Lambda) := \int_0^\infty \sqrt{s}\,|g''(l_\Lambda - s)|\,ds`$ is enclosed in 50-digit `iv` over $`l_\Lambda \in [-0.75, 0.90]`$ by `cert_J_sqrt_iv` (`certify_G2_D0.py:188-225`).
@@ -175,7 +175,7 @@ Dividing by $`d`$ gives $`\mathrm{disc}_{M}/d`$ (using $`\kappa/d \le \min(\kapp
 Set $`\log b(x + i y) = U(x, y) + i V(x, y)`$. Because $`U_x(x, y) = \mathop{\mathrm{Re}}\beta(x + i y) < 0`$ strictly on $`(0, n/2) \times [0, \infty)`$, the implicit function theorem defines a smooth level curve $`x_*(y)`$ along $`U(x_*(y), y) = -\log\tilde{\lambda}`$ with $`x_*'(y) = -U_y/U_x`$. By the Cauchy–Riemann equations ($`V_x = -U_y`$, $`V_y = U_x`$),
 
 ```math
-\frac{d}{dy}\, V(x_*(y), y) = V_x x_*'(y) + V_y = (-U_y)\Bigl(-\frac{U_y}{U_x}\Bigr) + U_x = \frac{U_x^2 + U_y^2}{U_x} < 0 \qquad (\forall y \ge 0).
+\frac{d}{dy}\, V(x_*(y), y) = V_x x_*'(y) + V_y = (-U_y)\left(-\frac{U_y}{U_x}\right) + U_x = \frac{U_x^2 + U_y^2}{U_x} < 0 \qquad (\forall y \ge 0).
 ```
 
 Since $`1 - \tilde{\lambda} b(z) e^{i\theta_t} = 0`$ holds iff $`U = -\log\tilde{\lambda}`$ and $`V \equiv -\theta_t \pmod{2\pi}`$, strict monotonicity of $`V(x_*(y), y)`$ certifies **exact pole counts** in the upper half-plane strip:
@@ -231,7 +231,7 @@ In Box G3, $`r_0 j = c p_0 + D`$ ($`\gcd(p_0, r_0) = 1`$, $`D \ne 0`$), $`\tilde
 On $`u \in [-L_n, L_n]`$ ($`L_n := \frac{n}{2c}`$), recall
 
 ```math
-\zeta(u) := r_0 n \log\Bigl(\frac{r_3/r_1}{1 - s_j e^{2 i u \theta_c}}\Bigr) + i\pi r_0 j - 2\pi i c p_0\Bigl(u + \frac{1}{2}\Bigr), \qquad w(u) := s_j e^{2 i u \theta_c}.
+\zeta(u) := r_0 n \log\left(\frac{r_3/r_1}{1 - s_j e^{2 i u \theta_c}}\right) + i\pi r_0 j - 2\pi i c p_0\left(u + \frac{1}{2}\right), \qquad w(u) := s_j e^{2 i u \theta_c}.
 ```
 
 Differentiating directly using $`w'(u) = 2 i \theta_c w(u)`$ and $`2\theta_c n = 2\pi c`$ gives
@@ -263,7 +263,7 @@ W_{1,\mathrm{fin}}(u) := -\frac{\zeta''(u)}{\zeta'(u)^2} = -\frac{-B w / (1 - w)
 2. **Second kernel $`W_{2,\mathrm{fin}}`$:** Since $`\frac{\zeta''}{\zeta'^3} = -\frac{W_{1,\mathrm{fin}}}{\zeta'} = -\frac{B w(1 - w)}{A^3}`$, differentiating with the quotient rule and substituting $`A'(1 - w) = -B w - A w'`$ gives
 
 ```math
-W_{2,\mathrm{fin}}(u) := -\frac{d}{du}\Bigl(\frac{\zeta''}{\zeta'^3}\Bigr) = \frac{d}{du}\Bigl(\frac{B w(1 - w)}{A^3}\Bigr) = \frac{B w'(1 - 2w) A - 3 B w(1 - w) A'}{A^4}
+W_{2,\mathrm{fin}}(u) := -\frac{d}{du}\left(\frac{\zeta''}{\zeta'^3}\right) = \frac{d}{du}\left(\frac{B w(1 - w)}{A^3}\right) = \frac{B w'(1 - 2w) A - 3 B w(1 - w) A'}{A^4}
 ```
 
 ```math
@@ -273,7 +273,7 @@ W_{2,\mathrm{fin}}(u) := -\frac{d}{du}\Bigl(\frac{\zeta''}{\zeta'^3}\Bigr) = \fr
 3. **Third kernel $`W_{3,\mathrm{fin}}`$:** Writing $`\frac{W_{2,\mathrm{fin}}}{\zeta'} = \frac{3 B^2 w^2(1 - w) + (2i\theta_c) A B w(1 - w^2)}{A^5}`$, applying $`\frac{d}{du}`$ and again substituting $`A'(1 - w) = -B w - A w'`$ (and $`A'(1 - w^2) = (1 + w)(-B w - A w')`$) cancels $`(1 - w)`$ identically:
 
 ```math
-W_{3,\mathrm{fin}}(u) := \frac{d}{du}\Bigl(\frac{W_{2,\mathrm{fin}}}{\zeta'}\Bigr) = \frac{15 B^3 w^3 + 10(2i\theta_c) A B^2 w^2(1 + w) - 4\theta_c^2 A^2 B w(1 + 4w + w^2)}{A^6}.
+W_{3,\mathrm{fin}}(u) := \frac{d}{du}\left(\frac{W_{2,\mathrm{fin}}}{\zeta'}\right) = \frac{15 B^3 w^3 + 10(2i\theta_c) A B^2 w^2(1 + w) - 4\theta_c^2 A^2 B w(1 + 4w + w^2)}{A^6}.
 ```
 
 These exact rational formulas match `W1_free`, `W2_free`, and `CW3_free_*` in `certify_G3_ABC_full_iv.py` and `certify_G3_D_full_iv.py`.
@@ -307,7 +307,7 @@ At the jump points $`u = \pm u_0`$, let $`\Delta_{u_0} F := F(u_0^+) - F(u_0^-)`
 2. **$`M_E`$ jump:** Using $`\mathop{\mathrm{Li}}_2(-e^{i\alpha}) + \mathop{\mathrm{Li}}_2(-e^{-i\alpha}) = 2\sum_{m=1}^{\infty}\frac{(-1)^m\cos(m\alpha)}{m^2} = \frac{\alpha^2}{2} - \frac{\pi^2}{6}`$ on $`[-\pi, \pi]`$,
 
 ```math
-\Delta_{u_0} M_E = -\mathop{\mathrm{Li}}_2(-e^{i\alpha_+}) - \mathop{\mathrm{Li}}_2(-e^{-i\alpha_+}) = \frac{\pi^2}{6} - \frac{\alpha_+^2}{2}, \qquad \Delta_{-u_0} M_E = -\Bigl(\frac{\pi^2}{6} - \frac{\alpha_-^2}{2}\Bigr).
+\Delta_{u_0} M_E = -\mathop{\mathrm{Li}}_2(-e^{i\alpha_+}) - \mathop{\mathrm{Li}}_2(-e^{-i\alpha_+}) = \frac{\pi^2}{6} - \frac{\alpha_+^2}{2}, \qquad \Delta_{-u_0} M_E = -\left(\frac{\pi^2}{6} - \frac{\alpha_-^2}{2}\right).
 ```
 
 3. **$`N_E`$ jump:** Using $`\mathop{\mathrm{Li}}_3(-e^{i\alpha}) - \mathop{\mathrm{Li}}_3(-e^{-i\alpha}) = 2i\sum_{m=1}^{\infty}\frac{(-1)^m\sin(m\alpha)}{m^3} = \frac{i}{6}\alpha(\alpha^2 - \pi^2)`$ on $`[-\pi, \pi]`$,
@@ -336,7 +336,7 @@ Applying piecewise IBP with $`f = L_1`$ and $`g = 1/\zeta'`$ (where $`g' = -\zet
 Integrating $`\Psi_{\mathrm{fin}}'(t) = i(\cdots)`$ from $`t = 0`$ to $`\theta`$ and using $`\int_0^\theta i L_1(u, t)\,dt = M_E(u, \theta) - M_E(u, 0)`$ yields **Sub-Lemma G3.2(1)** identically:
 
 ```math
-\Psi_{\mathrm{fin}}(\theta) - \Psi_{\mathrm{fin}}(0) = i(2u_0 - 1)\theta + \int_0^\theta\Bigl(\frac{\alpha_+(t)}{\zeta'(u_0)} - \frac{\alpha_-(t)}{\zeta'(-u_0)}\Bigr)\,dt - \int_{-L_n}^{L_n}\bigl(M_E(u, \theta) - M_E(u, 0)\bigr)\,W_{1,\mathrm{fin}}(u)\,du.
+\Psi_{\mathrm{fin}}(\theta) - \Psi_{\mathrm{fin}}(0) = i(2u_0 - 1)\theta + \int_0^\theta\left(\frac{\alpha_+(t)}{\zeta'(u_0)} - \frac{\alpha_-(t)}{\zeta'(-u_0)}\right)\,dt - \int_{-L_n}^{L_n}\bigl(M_E(u, \theta) - M_E(u, 0)\bigr)\,W_{1,\mathrm{fin}}(u)\,du.
 ```
 
 - **Identity 2 (2-step `W_2` identity for $`g_{1,\mathrm{fin}}(u_0)`$):**
@@ -345,13 +345,13 @@ Integrating $`\Psi_{\mathrm{fin}}'(t) = i(\cdots)`$ from $`t = 0`$ to $`\theta`$
   Differentiating Identity 1 with respect to $`\theta`$ (using $`\alpha_\pm'(\theta) = 1`$ and $`\frac{\partial L_1}{\partial\theta} = \frac{i}{\zeta'}\frac{\partial L_1}{\partial u}`$) gives
 
 ```math
-\Psi_{\mathrm{fin}}''(\theta) = \Bigl(\frac{1}{\zeta'(u_0)} - \frac{1}{\zeta'(-u_0)}\Bigr) + \int_{-L_n}^{L_n} \frac{\partial L_1}{\partial u}\Bigl(\frac{W_{1,\mathrm{fin}}}{\zeta'}\Bigr)\,du.
+\Psi_{\mathrm{fin}}''(\theta) = \left(\frac{1}{\zeta'(u_0)} - \frac{1}{\zeta'(-u_0)}\right) + \int_{-L_n}^{L_n} \frac{\partial L_1}{\partial u}\left(\frac{W_{1,\mathrm{fin}}}{\zeta'}\right)\,du.
 ```
 
 Applying piecewise IBP with $`f = L_1`$ and $`g = \frac{W_{1,\mathrm{fin}}}{\zeta'} = -\frac{\zeta''}{\zeta'^3}`$ ($`-g' = -W_{2,\mathrm{fin}}`$) gives **Sub-Lemma G3.2(2b)**:
 
 ```math
-\Psi_{\mathrm{fin}}''(\theta) = \Bigl(\frac{1}{\zeta'(u_0)} - \frac{1}{\zeta'(-u_0)}\Bigr) + i\Bigl(\frac{\alpha_+(\theta)\zeta''(u_0)}{\zeta'(u_0)^3} - \frac{\alpha_-(\theta)\zeta''(-u_0)}{\zeta'(-u_0)^3}\Bigr) - \int_{-L_n}^{L_n} L_1(u, \theta)\,W_{2,\mathrm{fin}}(u)\,du.
+\Psi_{\mathrm{fin}}''(\theta) = \left(\frac{1}{\zeta'(u_0)} - \frac{1}{\zeta'(-u_0)}\right) + i\left(\frac{\alpha_+(\theta)\zeta''(u_0)}{\zeta'(u_0)^3} - \frac{\alpha_-(\theta)\zeta''(-u_0)}{\zeta'(-u_0)^3}\right) - \int_{-L_n}^{L_n} L_1(u, \theta)\,W_{2,\mathrm{fin}}(u)\,du.
 ```
 
 Integrating $`-\int \frac{\partial M_E}{\partial u}\bigl(\frac{W_{2,\mathrm{fin}}}{\zeta'}\bigr)\,du`$ by parts one more time (using $`\frac{d}{du}(W_{2,\mathrm{fin}}/\zeta') = W_{3,\mathrm{fin}}`$) immediately gives **Sub-Lemma G3.2(3)**:
@@ -367,7 +367,7 @@ Integrating $`-\int \frac{\partial M_E}{\partial u}\bigl(\frac{W_{2,\mathrm{fin}
 -\int (M_E(u,\theta) - M_E(u,0))\, W_{1,\mathrm{par}}(u)\,du = \bigl(b_N(\theta) - b_N(0)\bigr) - \int (N_E(u,\theta) - N_E(u,0))\, W_{2,\mathrm{par}}(u)\,du,
 ```
 
-where $`b_N(\theta) = \frac{-i\tau}{24}\Bigl(\frac{\alpha_+(\theta)(\pi^2 - \alpha_+(\theta)^2)}{(\tau u_0 - i\pi)^3} - \frac{\alpha_-(\theta)(\pi^2 - \alpha_-(\theta)^2)}{(-\tau u_0 - i\pi)^3}\Bigr)`$. This proves the exact identity algebraically (and Part 0 of `certify_G3_D_full_iv.py` independently sanity-checks code transcription to $`< 10^{-8}`$).
+where $`b_N(\theta) = \frac{-i\tau}{24}\left(\frac{\alpha_+(\theta)(\pi^2 - \alpha_+(\theta)^2)}{(\tau u_0 - i\pi)^3} - \frac{\alpha_-(\theta)(\pi^2 - \alpha_-(\theta)^2)}{(-\tau u_0 - i\pi)^3}\right)`$. This proves the exact identity algebraically (and Part 0 of `certify_G3_D_full_iv.py` independently sanity-checks code transcription to $`< 10^{-8}`$).
 - **Identity 5 (Exact harmonicity):** Because $`\Psi_{\mathrm{fin}}(\log\Lambda + i\theta)`$ is holomorphic in $`s = \log\Lambda + i\theta`$, $`\frac{\partial}{\partial(\log\Lambda)}(\frac{1}{i}\frac{\partial\Psi_{\mathrm{fin}}}{\partial\theta}) = -\frac{\partial^2\Psi_{\mathrm{fin}}}{\partial\theta^2}`$. By the chain rule with $`\log\Lambda(u_0) = -\mathop{\mathrm{Re}}\zeta(u_0)`$, taking real parts at $`\theta = 0`$ gives
 
 ```math
@@ -384,7 +384,7 @@ Partitioning $`|w| = \lambda`$ into $`r_0`$ sectors $`\phi = \psi_\nu + \theta/r
    - For the perturbation parameter $`r_0 c \kappa^2`$, $`r_0 = 1 \implies r_0 c\kappa^2 = c\kappa^2 < 42`$ while $`r_0 \ge 2 \implies r_0 c\kappa^2 = (r_0^3 c\kappa^2)/r_0^2 \le 60/4 = 15 < 42`$, and $`r_0 c\kappa^2 = \tau(r_0\kappa) = \tau^2/(\tilde{c} r_0^2) = \tilde{c}(r_0\kappa)^2`$, yielding the exact uniform box ceiling
 
 ```math
-r_0 c \kappa^2 \le \min\Bigl(42,\; 0.45\,\tau_b,\; \frac{\tau_b^2}{\tilde{c}_{\mathrm{lo}} r_{0,\min}^2},\; 0.2025\,\tilde{c}_{\mathrm{hi}}\Bigr).
+r_0 c \kappa^2 \le \min\left(42,\; 0.45\,\tau_b,\; \frac{\tau_b^2}{\tilde{c}_{\mathrm{lo}} r_{0,\min}^2},\; 0.2025\,\tilde{c}_{\mathrm{hi}}\right).
 ```
 
    - Together with Pigeonhole-Annulus Lemma R2.1(5) (`certify_G3_D_full_iv.py:206-227`, certifying $`E_{\mathrm{cubic,G3}} \le 2.80 \times 10^{-6}`$ for every $`\lambda_* \in [0.05, 3.00]`$, verified on every box), the five sub-cases A1, A2, B, C, and D (37 seamless $`\tau`$-slices across `[1.05, 40.0]`) partition Box G3 without crevices and certify $`I_{\mathrm{full}}(\tilde{\lambda})/L^1(\tilde{\lambda}) \ge +0.0545 > 0`$.
