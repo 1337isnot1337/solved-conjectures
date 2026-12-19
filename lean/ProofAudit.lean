@@ -15027,7 +15027,12 @@ run_cmd do
     `MisereDominationGame.cycle_firstPlayerWins_iff',
     `MisereDominationGame.path_state,
     `MisereDominationGame.HA,
-    `MisereDominationGame.HB]
+    `MisereDominationGame.HB,
+    `QuantumSchrijver.quantum_schrijver_bounds_of_AOG,
+    `QuantumSchrijver.frame_lemma,
+    `QuantumSchrijver.problem83_counterexample,
+    `QuantumSchrijver.problem83_unbounded,
+    `QuantumSchrijver.mixedDisc_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

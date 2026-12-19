@@ -2399,3 +2399,4 @@ import Conjectures.TriangleFreeIndependenceRatio
 import Conjectures.GrekosTypicalOrder
 import Conjectures.DaviesKangOccupancy
 import Conjectures.MisereDominationGame
+import Conjectures.QuantumSchrijver
