@@ -26,7 +26,9 @@ This answers the request to improve the degree-product terms on pp. 738–739 of
 - [Source statement, mathematical credits and search limits](SOURCES.md)
 - [Self-audit and verification receipt](REVIEW.md) and [exact checks](check.py)
 
-**Verification.** Written proof and author self-audit, with finite cross-checks. No independent review or Lean verification. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1791).
+**Verification.** Written proof and author self-audit, with finite cross-checks. No independent review. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1791).
+
+**Lean status:** partial. [`PackingBoundedCodegree.lean`](../../lean/Conjectures/PackingBoundedCodegree.lean) proves the pair-codegree bound $`n\ge D+C_t d^2`$ with $`C_t=30000\,t`$, using only the standard axioms. The logarithmic bound under triple codegrees is not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Credit and citation
 

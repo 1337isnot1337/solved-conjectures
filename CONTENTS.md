@@ -616,7 +616,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | For maximum degrees $`D,d`$ a fixed bound on triple common neighborhoods in the first graph gives packing at $`n\ge D+1+C_t Dd/\log(D+2)`$. With bounded pair codegrees it also suffices that $`n\ge D+C_t d^2`$. | ⬜ Not formalized | [Proof](results/packing-bounded-codegree/PROOF.md) · [Random bijection](results/packing-bounded-codegree/BIJECTION.md) · [Larger orders](results/packing-bounded-codegree/GROUPS.md) · [Sources](results/packing-bounded-codegree/SOURCES.md) · [Self-audit](results/packing-bounded-codegree/REVIEW.md) |
+| [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | For maximum degrees $`D,d`$ a fixed bound on triple common neighborhoods in the first graph gives packing at $`n\ge D+1+C_t Dd/\log(D+2)`$. With bounded pair codegrees it also suffices that $`n\ge D+C_t d^2`$. | Partial | [Proof](results/packing-bounded-codegree/PROOF.md) · [Random bijection](results/packing-bounded-codegree/BIJECTION.md) · [Larger orders](results/packing-bounded-codegree/GROUPS.md) · [Sources](results/packing-bounded-codegree/SOURCES.md) · [Self-audit](results/packing-bounded-codegree/REVIEW.md) · [Lean scope](results/packing-bounded-codegree/FORMALIZATION.md) |
 
 ## Poissonian correlations and spectral gaps
 
