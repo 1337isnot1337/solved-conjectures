@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the APN linear-structure theorems
+
+New Lean modules prove all three theorems of the [Carlet linear-structure entry](results/carlet-apn-linear-structures/FORMALIZATION.md) for every dimension: the answer to Carlet’s question, the lower bound on changed entries with its cube-map equality case, and the bent-mask bounds. They use only the standard axioms. The ranked results are unchanged.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

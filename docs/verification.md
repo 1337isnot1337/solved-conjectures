@@ -1048,7 +1048,7 @@ Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. T
 
 ## Carlet’s linear structure question for APN maps
 
-Run `python3 -B results/carlet-apn-linear-structures/check.py` with assertions enabled. The script enumerates normalized functions through dimension three, tests the cube maps in dimensions three through six, verifies the pair counts and Walsh identities, and checks a Sidon set in nine dimensions with nonzero vector sum. The [general proof](../results/carlet-apn-linear-structures/PROOF.md) needs no computation. See [sources and scope](../results/carlet-apn-linear-structures/REVIEW.md).
+The Lean modules [`CarletAPNLinearStructures.lean`](../lean/Conjectures/CarletAPNLinearStructures.lean) and [`CarletAPNLinearStructuresBounds.lean`](../lean/Conjectures/CarletAPNLinearStructuresBounds.lean) prove all three theorems and are part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/carlet-apn-linear-structures/FORMALIZATION.md). For an independent finite cross-check, run `python3 -B results/carlet-apn-linear-structures/check.py` with assertions enabled. The script enumerates normalized functions through dimension three, tests the cube maps in dimensions three through six, verifies the pair counts and Walsh identities, and checks a Sidon set in nine dimensions with nonzero vector sum. The [general proof](../results/carlet-apn-linear-structures/PROOF.md) needs no computation. See [sources and scope](../results/carlet-apn-linear-structures/REVIEW.md).
 
 ## Botsford’s interval-difference and cycle-spectrum conjectures
 
