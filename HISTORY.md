@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the minimum-degree conditions in edge reconstruction
+
+A new Lean module proves the [minimum-degree layers and the four-vertex path](results/edge-reconstruction/FORMALIZATION.md) for a hypothetical pair of nonisomorphic graphs with the same edge deck, after stripping isolated vertices. The spectral conditions remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

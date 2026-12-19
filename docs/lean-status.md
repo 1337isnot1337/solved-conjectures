@@ -102,7 +102,7 @@ The [component and extension theorems](../results/erdos-nesetril/) have written 
 
 ## Harary’s edge reconstruction conjecture
 
-The [path and spectral conditions](../results/edge-reconstruction/) have written proofs only. The [written status table](lean-status-written.md) records their scope. No Lean verification.
+The [Lean formalization](../results/edge-reconstruction/FORMALIZATION.md) proves the minimum-degree layers and the four-vertex path conditions, including the stripping of isolated vertices. The [spectral conditions](../results/edge-reconstruction/RESOLVENT.md) have written proofs only.
 
 ## GNRS conjecture for edge sums
 
@@ -715,6 +715,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Seven-speed spectrum | Partial | Realization, the 27 displayed exceptional values, and sharp candidate bounds are checked. The critical-plane classification and large-norm family bridge are registered under explicit `LonelyRunnerBound 5` and primitive tight-six classification hypotheses. Unconditional tuple exhaustiveness remains open. |
 | Eight-speed spectrum | Partial | All three displayed product families are classified and evaluated within those families, including both exceptional `s=1` values. All 17 displayed sporadic values are checked. The norm bound and exhaustive classification outside the families remain open. |
 | Eleven-through-fourteen-runner equality | Partial | The displayed equality directions have their exact global values. Norm cutoffs and prime selection are checked under explicit smaller-dimensional runner bounds. Those bounds, modular exhaustiveness and uniqueness remain open. |
+| Harary’s edge reconstruction conjecture (partial) | Partial | `EdgeReconstructionMinDegree.layers_after_stripping` proves parts 1–3 of the written result for a hypothetical pair of nonisomorphic graphs with the same edge deck and at least four edges, after stripping isolated vertices: both graphs have the same minimum degree $`d`$, no two degree-$`d`$ vertices are adjacent, and two adjacent vertices of remaining degree $`d`$ force the induced four-vertex path with the stated external neighbourhoods (`four_path`). The Laplacian eigenvalue conditions and the five-position cancellation are not formalized. [Scope](../results/edge-reconstruction/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
