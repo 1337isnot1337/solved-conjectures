@@ -15135,7 +15135,11 @@ run_cmd do
     `CosimpleZonotopeContainment.question_1_17_negative,
     `CosimpleZonotopeContainment.contained_cosimple_eq_up_to_signs,
     `CosimpleZonotopeContainment.no_37_generator_cosimple_inside,
-    `CosimpleZonotopeContainment.U_dependence_iff]
+    `CosimpleZonotopeContainment.U_dependence_iff,
+    `JeffriesHypertournaments.jeffries_conjecture_6_27,
+    `JeffriesHypertournaments.exists_dice_rank,
+    `JeffriesHypertournaments.exists_dice_exact,
+    `JeffriesHypertournaments.core_exact]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

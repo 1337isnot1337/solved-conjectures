@@ -2420,3 +2420,4 @@ import Conjectures.CernyTwoPositions
 import Conjectures.AFKKRandomInducedSubgraphs
 import Conjectures.FranklFurediZeroTwo
 import Conjectures.CosimpleZonotopeContainment
+import Conjectures.JeffriesHypertournaments

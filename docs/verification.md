@@ -2118,7 +2118,7 @@ Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The 
 
 ## Jeffries’s hypertournament conjecture
 
-Run `python3 results/jeffries-hypertournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-hypertournaments/verify.py) counts all pair and triple wins on four dice and checks isolated transfers in groups through size five. The [general proof](../results/jeffries-hypertournaments/proof.md) is independent of the code. See the [verification record](../results/jeffries-hypertournaments/review.md) for the exact instances and limitations.
+The Lean module [`JeffriesHypertournaments.lean`](../lean/Conjectures/JeffriesHypertournaments.lean) proves Conjecture 6.27 and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-hypertournaments/FORMALIZATION.md). Run `python3 results/jeffries-hypertournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-hypertournaments/verify.py) counts all pair and triple wins on four dice and checks isolated transfers in groups through size five. The [general proof](../results/jeffries-hypertournaments/proof.md) is independent of the code. See the [verification record](../results/jeffries-hypertournaments/review.md) for the exact instances and limitations.
 
 ## Finite planar subtraction games
 

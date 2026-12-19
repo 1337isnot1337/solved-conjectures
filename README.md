@@ -116,7 +116,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **105.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ⬜ | **250.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
 | **105.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ⬜ | **258.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
 | **105.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | ⬜ | **258.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ⬜ |
-| **105.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ⬜ | **258.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
+| **105.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | 🟡 | **258.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
 | **105.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ | **258.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
 | **122.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ⬜ | **262.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **122.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | ⬜ | **262.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
