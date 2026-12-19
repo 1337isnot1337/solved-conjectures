@@ -55,7 +55,7 @@ theorem voting_upper (hnet : EpsNetTheorem.{u}) (d s : ℕ) (hs : 1 ≤ s) :
 
 ## Hypothesis and scope
 
-`EpsNetTheorem` is the weak form of the [Haussler–Welzl $\varepsilon$-net theorem](https://doi.org/10.1007/BF02187876) used by the proof. For each $d$ and $\eta>0$ there is $m$ such that every finite set system of VC dimension at most $d$ with any probability law has a set of at most $m$ points meeting every member of mass at least $\eta$. The quantitative size $O((d/\eta)\log(2/\eta))$ is not needed and is not assumed.
+`EpsNetTheorem` is the weak form of the [Haussler–Welzl](https://doi.org/10.1007/BF02187876) $\varepsilon$-net theorem used by the proof. For each $d$ and $\eta>0$ there is $m$ such that every finite set system of VC dimension at most $d$ with any probability law has a set of at most $m$ points meeting every member of mass at least $\eta$. The quantitative size $O((d/\eta)\log(2/\eta))$ is not needed and is not assumed.
 
 The following parts are not formalized: the $\varepsilon$-net theorem itself, the message-size remark after the upper bound, and the proper one-point compression scheme in the Scope section. Neither of the last two is part of the main theorems. The open linear compression conjecture is not addressed.
 
