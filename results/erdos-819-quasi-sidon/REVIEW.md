@@ -1,6 +1,6 @@
 # Sources and checks for the Erdős–Freud constructions
 
-These arguments were developed with OpenAI Codex under Cinna Davis's direction. The checks below are a self-audit dated 11 December 2026. There has been no independent mathematical review or Lean verification. The Python programs check finite identities used in the proofs. Neither limiting argument depends on the programs.
+These arguments were developed with OpenAI Codex under Cinna Davis's direction. The checks below are a self-audit dated 11 December 2026. There has been no independent mathematical review. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#erdos819final) covers the limit in Problem 819. The Python programs check finite identities used in the proofs. Neither limiting argument depends on the programs.
 
 ## Sources and scope
 

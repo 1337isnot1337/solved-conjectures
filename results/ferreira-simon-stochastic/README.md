@@ -21,4 +21,4 @@ The proof is analytic and probabilistic. No numerical or finite-case inference i
 
 Status: complete proposed proof, independently reviewed internally; unrefereed. No earlier full resolution was found in the documented search. The classical Poisson series and sequence-norm inequality are credited as prior mathematics. Inaccessible older papers and search limitations are recorded in the source audit.
 
-**Lean status:** none.
+**Lean status:** full. For arbitrary positive stable laws given by their Laplace transforms, all real tail probabilities of the normalized inverse variables are nonincreasing on the open unit interval. The stronger simultaneous coupling and endpoint limits remain written. [Lean source](../../lean/Conjectures/FerreiraSimonOrder.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#ferreirasimonorder)

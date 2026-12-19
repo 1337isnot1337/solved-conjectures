@@ -21,7 +21,7 @@ The [proof](polynomial.md) first replaces each vertex of a high-girth graph by v
 
 The [sparse proof](sparse.md) converts families of paths into subgraphs with internal witness cycles. It gives a lower bound of order $`1+\min\{d,d^4/n\}`$ for $`d=m/n`$. The matching upper bound through degree of order $`n^{1/3}`$ uses a random graph and, at degree of order $`n^{1/4}`$, an adaptation of [Conlon’s random algebraic method](https://arxiv.org/abs/1411.0856).
 
-See the [sources and self-audit](audit.md) and the finite checks for [cycles](check.py), [polynomials](polynomial.py), [center labels](center.py) and [incident-edge routing](strong.py). These are written proofs with author checks only. No independent review or Lean verification is claimed.
+See the [sources and self-audit](audit.md) and the finite checks for [cycles](check.py), [polynomials](polynomial.py), [center labels](center.py) and [incident-edge routing](strong.py). [Lean](../../docs/verification/shared-lean-20261218.md#eightcycleguarantee) verifies the finite incident-edge bound and both positive directions through β = 1/3. The converse and the sparse estimates remain written. There has been no independent review.
 
 ## Credit and citation
 

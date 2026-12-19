@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+[46 full proofs and 20 partial checks](verification/shared-lean-20261218.md).
+
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
 ## Ruzsa’s question on progressions in uniform sets
@@ -84,7 +86,7 @@ Lean proves the pointwise transfer inequality, the dimension threshold, the four
 
 ## Dukes’s revstack interlacing conjecture
 
-Lean proves the literal Eulerian enumeration for every order at least three and the first strict root interlacing transition. The uniform root estimates remain in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
+Lean proves the enumeration for all orders from three on and the 125 consecutive strict interlacings from 3→4 through 127→128. The uniform analytic estimate for larger orders remains in the written proof. [Theorems and receipt](../results/dukes-revstack/FORMALIZATION.md).
 
 ## Nathanson’s linear-form Sidon systems
 
@@ -158,7 +160,7 @@ automorphism and generation inputs.
 quarter-root law and its exact Gaussian variance. The corollary
 `PomeranceSarkozy.source_sqrt_converges_in_probability` gives a vanishing
 counting proportion at every fixed positive error tolerance. Both
-statements use the original arithmetic count and center at log log n.
+statements use the original count and center at log log n. The [density-one theorem](../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean) gives little-o error on one set.
 [Lean scope](../results/pomerance-sarkozy-fluctuations/FORMALIZATION.md#headline-arithmetic-limits).
 
 
@@ -180,10 +182,8 @@ real-zero count. Schur-log-concavity is outside the stated result.
 
 ## Defant–Engen–Miller’s Lassalle refinement conjecture
 
-Partial. Lean checks the exact 205-box coverage, the 53 base rows,
-the Bessel root bracket, and the approximation estimate. The exact
-conjecture remains conditional on the original permutation-count bridge
-and classical Bessel product data.
+Lean proves Conjecture 7.1 by identifying permutation counts with quotient
+rows and combining the inverse-series bound with 53 rows and 205 boxes.
 [Lean scope and receipt](../results/defant-engen-miller-lassalle/FORMALIZATION.md).
 
 ## Sobolewski–Ulas’s binary-partition exception regularity conjecture

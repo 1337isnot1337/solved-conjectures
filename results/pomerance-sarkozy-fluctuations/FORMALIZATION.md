@@ -1,8 +1,16 @@
 # Lean scope for Pomerance–Sárközy's fluctuation conjecture
 
-The Lean formalization covers the two headline arithmetic limits for
+The Lean formalization covers the density-one conjecture and the two headline arithmetic limits for
 the counting function introduced in §3 of the original paper.
 [Written proof](PROOF.md) · [Erdős, Pomerance and Sárközy’s paper](https://combinatorica.hu/~p_erdos/1987-15.pdf)
+
+## Density-one conjecture
+
+The [single-set theorem](../../lean/Conjectures/PomeranceSarkozyDensityOneSet.lean)
+proves the error is little-o of the square root of the iterated logarithm
+on the set defined by the three-eighths power bound. Its complement has
+density zero by [tightness with a growing cutoff](../../lean/Conjectures/PomeranceSarkozyMovingTail.lean)
+and the quarter-power convergence below. [Compilation and kernel replay](../../docs/verification/shared-lean-20261218.md#pomerancesarkozydensityoneset).
 
 ## Headline arithmetic limits
 
@@ -26,7 +34,7 @@ uses a diagonal argument to obtain a single set of natural density one.
 The written proof also gives the second-moment asymptotic. The later
 sections record the Lean scope for the process and rare-deviation limits.
 
-All 99 modules in the import closure passed strict compilation and
+All 99 modules in the original two-limit check passed strict compilation and
 stock-kernel replay. The axiom audit checked 837 declarations, including
 701 theorems and 321 private declarations. It allows only `propext`,
 `Classical.choice`, and `Quot.sound`.

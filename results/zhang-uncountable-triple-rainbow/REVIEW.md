@@ -14,4 +14,4 @@ The arity-r colour records the top r − 3 points together with f of the bottom 
 
 **Prior resolution** (searched 28 November 2026). The search covered OpenAlex and Semantic Scholar citations, which list only Garti–Zhang (2020), and Jakob–Zhang (May 2026). It also covered Todorčević–Zhang (June 2026), the 2025 abstract *Stepping up to Higher Dimensions*, Zhang's paper list, arXiv, the web, hexagonmath.org, DataCite and GitHub. No earlier answer was found.
 
-**Not checked.** The final PAMS text, the unpublished Todorčević–Zhang manuscript, the internal proof of Todorčević's theorem, and compilation of note.tex. No Lean verification or external peer review.
+**Not checked.** The final PAMS text, the unpublished Todorčević–Zhang manuscript, the internal proof of Todorčević's theorem, and compilation of note.tex. No external peer review. See the later [Lean verification](../../docs/verification/shared-lean-20261218.md#zhangrainbowarities) for the prescribed-pair disproof.

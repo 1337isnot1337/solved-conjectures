@@ -2,6 +2,8 @@
 
 [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1382) · [Erdős problem 66](https://www.erdosproblems.com/66)
 
+**Lean status:** full. For every prescribed positive constant, a single positive-integer set realizes that logarithmic limit along all integers, with the ordered and unordered conventions checked. The ordered ratio can approach from either prescribed side, using a separate infinite set for each direction. [Lean source](../../lean/Conjectures/LogBasisOneSided.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#logbasisonesided)
+
 **Theorem.** For every real $`c>0`$ there is a single set $`A`$ of positive integers such that
 
 ```math
@@ -12,7 +14,7 @@ as $`n`$ tends to infinity through **all integers**. The set can be chosen to sa
 
 With ordered counting, taking $`c=1`$ gives the limit in [Erdős (1980), printed p. 98, (4)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=10). The assertion also answers [Ruzsa (1989), Problem 2.7, printed pp. 77–78](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76). The constant and the set can be adjusted for a different logarithm base.
 
-**Verification.** Written proof with a [direct author audit and source comparison](audit.md) and [finite arithmetic checks](check.py). The written argument and its stronger one-sided conclusions still await independent review and local Lean verification.
+**Verification.** Written proof with a [direct author audit and source comparison](audit.md) and [finite arithmetic checks](check.py). Independent review of the written argument is pending.
 
 **External Lean proof.** [JenW1N](https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee) has a verification record for existence of a nonzero limit on 11 December, the day of [our full candidate](https://github.com/1337isnot1337/solved-conjectures/issues/1382#issuecomment-7638780567). I could not establish the order within that day. [Chengyi Fang’s MathLab proof](https://github.com/F1Justin/MathLab/blob/ca827f257368c80c404b1eeae616ad51a79a193f/papers/editions/erdos-66-limit/lean/Erdos66.lean#L19-L35) verifies every prescribed positive limit. The eventual one-sided bounds are additional conclusions here. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 

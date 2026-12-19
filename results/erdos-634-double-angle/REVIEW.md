@@ -1,6 +1,6 @@
 # Source and proof checks for the double-angle construction
 
-**11 December 2026.** This is an author check of the [written proof](README.md). There has been no independent review or Lean verification of this result. Publication uses the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The checker is optional for the proof.
+**11 December 2026.** This is an author check of the [written proof](README.md). This self-audit predates the [Lean proof](../../lean/Conjectures/DoubleAngleDisproof.lean). No independent review. Publication uses the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The checker is optional for the proof.
 
 ## Exact statement and credit
 

@@ -32,7 +32,7 @@ The journal versions of the two papers were not read; their arXiv versions were.
 
 [`imark_windows.json`](imark_windows.json) is the contributor’s file `DiscreteProofs/checks/imark_windows.json` from that archive, unchanged (SHA-256 `f9d0a5dc69d0a8ec5ae763d40a1f223658eea2972f3b9a8705d1694e05183159`). Each entry is `[left endpoint, equations, candidates]`, with progressions written as `[s, j]`. The checker treats it as data only: it validates every entry against the rules in [PROOF.md](PROOF.md) and re-encodes the constraints itself. No contributed program was run.
 
-The contributor’s Lean 4.19.0 development (`IMarkRules`, `IMarkPrefix`, `IMarkWitness`, `IMarkWindow00`–`IMarkWindow12` and `IMark`, Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`) reports `IMark.grundy_spec`, `IMark.gap_240_witness` and `IMark.sharp_gap` with only standard axioms. The Lean sources contain no `#eval`, `run_cmd`, `initialize`, `@[extern]`, `IO`, `unsafe`, `implemented_by`, `native_decide` or `sorry`. They were not compiled for this publication, so the repository claims no Lean verification.
+The contributor’s Lean 4.19.0 development (`IMarkRules`, `IMarkPrefix`, `IMarkWitness`, `IMarkWindow00`–`IMarkWindow12` and `IMark`, Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`) reports `IMark.grundy_spec`, `IMark.gap_240_witness` and `IMark.sharp_gap` with only standard axioms. The Lean sources contain no `#eval`, `run_cmd`, `initialize`, `@[extern]`, `IO`, `unsafe`, `implemented_by`, `native_decide` or `sorry`. They were not compiled for the original publication. The later [Lean verification](../../docs/verification/shared-lean-20261218.md#nhlocalimark) covers the Lean 4.35 port and kernel replay.
 
 ## Review and checks
 

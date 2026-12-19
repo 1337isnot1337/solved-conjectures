@@ -1,9 +1,20 @@
 # Lean scope for Defant–Engen–Miller’s Lassalle refinement conjecture
 
-**Partial.** Lean verifies the eventual interval certificate in the
-[written proof](PROOF.md), and the implication from that certificate to
-strict log-concavity once the written analytic estimate holds. It does
-not yet prove the full assertion about uniquely sorted permutations.
+**Complete.** The [combined proof](../../lean/Conjectures/LassalleComplete.lean)
+proves Conjecture 7.1 for West stack sorting and the strict inequality
+for every interior index of each nontrivial row.
+
+The [word correspondence](../../lean/Conjectures/LassalleWordBridge.lean)
+relates finite permutations to the list recurrence.
+The [count argument](../../lean/Conjectures/LassalleLonelyCount.lean)
+then identifies the first-entry counts with the quotient coefficients.
+For the tail, the [inverse-series estimate](../../lean/Conjectures/LassalleInverseEstimate.lean)
+and [uniform bound](../../lean/Conjectures/LassalleUniform.lean)
+give the needed estimate directly. These steps adapt [pmaster’s proof](https://github.com/lefttosolve2/open-math-agents/pull/143556)
+and use the original Bernstein certificates and base rows.
+See [credit and reproduction instructions](../../docs/verification/shared-lean-20261218.md#lassallecomplete).
+
+## Existing certificates used by the proof
 
 - [Literal formulation](../../lean/Conjectures/LassalleStackSorting.lean):
   West stack sorting on finite permutations, exactly one preimage,
@@ -68,8 +79,8 @@ the bridge from the permutation count to the Catalan quotient and the
 classical Bessel product data. No project-specific axiom is added.
 The [composition receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/defant-engen-miller-lassalle/verification/literal-composition/receipt.json)
 records the owned-declaration audit and independent stock replay of the two new
-modules over four independently checked source closures. The full result
-remains partial because the two source bridges are not formalized. See
+modules over four independently checked source closures. This earlier route was conditional. The combined proof above uses a direct
+estimate and needs no assumption on the Bessel product. See
 [Singhal, Conjecture 4.1](https://arxiv.org/abs/2008.08222) for earlier
 unimodality and finite log-concavity work. The source proof and prior
 attribution remain unchanged.

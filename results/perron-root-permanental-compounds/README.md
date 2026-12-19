@@ -52,7 +52,11 @@ python3 results/perron-root-permanental-compounds/verify.py
 
 The standard-library verifier checks 126 exact cyclic trace identities, 81 Newton inequalities and 2,048 exact support/degree cases. The checks test the finite reductions. The general theorem depends on the written proof and its cited theorems. The Jerrum–Sinclair–Vigoda sampler is not implemented here; no practical runtime claim is made.
 
-No Lean formalization is included.
+## Lean verification
+
+The [Lean proof of the trace bounds](../../lean/Conjectures/CompoundTraceEstimate.lean) uses weighted matchings. It applies to all nonnegative real matrices and all positive powers. Lean also checks [log-concavity in the degree](../../lean/Conjectures/CompoundTraceConcavity.lean), the [assignment test for a zero root](../../lean/Conjectures/CompoundTraceAssignment.lean) and the [rational matrices used for the permanent calls](../../lean/Conjectures/CompoundTraceQuery.lean).
+
+The [probability bound](../../lean/Conjectures/CompoundTraceGuarantee.lean) assumes that each call has the specified accuracy and that the assignment has maximum weight. The implementation of those subroutines and the polynomial running time are outside the formalization. See the [verification record](../../docs/verification/shared-lean-20261218.md#compoundtracemain).
 
 ## Files
 

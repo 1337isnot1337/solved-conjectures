@@ -59,10 +59,16 @@ of earlier claims and the exact arithmetic in the
 [deletion](check_deletion.py) and [large-degree](check_degree.py) checks.
 [Open problem and research history](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
-The [verification record](all-degrees-audit.md#correction-of-18-december-2026)
-describes the partial Lean checks on the research branch. The analytic
-theorem has a written argument and author review. No independent
-review or external refereeing.
+## Partial Lean verification
+
+Lean checks the [sharp weights](../../lean/Conjectures/GrinshpanPolynomial.lean)
+and the [corrected estimate](../../lean/Conjectures/GrinshpanRemoval.lean).
+The [coefficient bound](../../lean/Conjectures/GrinshpanMain.lean)
+still assumes the analytic representation, the coefficient majorizations
+and the estimates outside the central range. The
+[verification record](../../docs/verification/shared-lean-20261218.md#grinshpanmain)
+lists the checked steps and remaining hypotheses. The written proof has
+author review only. No independent review or external refereeing.
 
 <details>
 <summary>Citing this result</summary>

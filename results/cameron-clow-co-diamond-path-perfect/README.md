@@ -6,6 +6,8 @@ chromatic number. Color criticality forces enough connectivity
 to apply the Chvátal–Erdős theorem. An alternative proof uses
 a matching of connector labels to gaps between paths.
 
+**Lean status:** full. Every induced subgraph of a finite co-diamond-free graph has path span equal to its chromatic number. The Hamiltonian strengthening remains written. [Lean source](../../lean/Conjectures/CoDiamondPathPerfect.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#codiamondpathperfect)
+
 This is the entire co-diamond-free assertion raised by
 Cameron and Clow. It does not settle their separate
 two-disjoint-edges assertion or the unrestricted

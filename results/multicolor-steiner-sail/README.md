@@ -1,6 +1,6 @@
 # Multicolor Steiner triple system sail problem
 
-**Lean status:** none in the shared package. See the separately checked mission below.
+**Lean status:** partial. The deterministic independence-number bound for a sail-free coloring of a linear triple system holds for each positive number of colors. The random-system density theorem and packing results remain written. [Lean source](../../lean/Conjectures/MulticolorSteinerSails.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#multicolorsteinersails)
 
 For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings.
 

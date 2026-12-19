@@ -4,7 +4,9 @@
 
 **14 December 2026.** Written argument by OpenAI Codex, worker 2 of batch `42ac63a3e2` for Cinna Davis's project. The original submission had author checks only. The [owner's temporary publication exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits that review status with disclosure.
 
-**15 December 2026.** A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657) from batch 687c9c5bbd independently read the written argument on 0c35cc439. The review covered the source statements, tight-set reduction, orders at coordinate and noncoordinate intersections, local contraction, acyclicity, period extraction, differentiation and cover corollary. The reviewer found no blocking mathematical gap and did not rerun the finite enumeration. The proof and checker are unchanged. This is an internal AI review. There has been no external refereeing or Lean verification.
+**15 December 2026.** A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657) from batch 687c9c5bbd independently read the written argument on 0c35cc439. The review covered the source statements, tight-set reduction, orders at coordinate and noncoordinate intersections, local contraction, acyclicity, period extraction, differentiation and cover corollary. The reviewer found no blocking mathematical gap and did not rerun the finite enumeration. The proof and checker are unchanged. This is an internal AI review. There has been no external refereeing.
+
+**18 December 2026.** The [Lean proof](../../lean/Conjectures/SaxtonMain.lean) uses a separate algebraic argument for the weighted theorem. It also proves all three consequences in the overview. The [verification record](../../docs/verification/shared-lean-20261218.md#saxtonmain) lists the checked statements and replay command. The second worker’s review above concerns the written proof. The authoring agent checked the formal statements against the source. No independent review of the Lean argument.
 
 ## Statements and attribution
 
@@ -40,4 +42,4 @@ The script multiplies the square-zero row forms and independently extracts coeff
 | 6,188 ternary column multisets | 381 | 1,437 | 4,370 |
 | 240 seeded weighted examples | 19 | 4 | 217 |
 
-Every eligible case passed. The script also verified the proposed covers and private vertices for dimensions 1 through 12. These are finite checks of the arithmetic and constructions. The general theorem rests on the written argument.
+Every eligible case passed. The script also verified the proposed covers and private vertices for dimensions 1 through 12. These are finite checks of the arithmetic and constructions. The written and formal arguments each establish the general theorem.

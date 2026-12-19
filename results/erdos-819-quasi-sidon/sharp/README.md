@@ -1,6 +1,6 @@
 # Sharp asymptotics for the Erdős–Freud sumset problems
 
-**Written proof candidate, 11 December 2026.** The argument below concerns finite sets with an asymptotically negligible loss of sums. Independent mathematical review and formal verification are outstanding. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Sources and checks](REVIEW.md) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
+The argument below concerns finite sets with an asymptotically negligible loss of sums. Lean verifies [the maximum in 819](../../../lean/Conjectures/Erdos819Final.lean) and [the sharp coefficient in 840 and the whole sumset curve](../../../lean/Conjectures/SumCurveMain.lean). Independent mathematical review remains outstanding. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Sources and checks](REVIEW.md) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
 
 ## The results
 

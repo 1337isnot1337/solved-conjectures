@@ -2,6 +2,8 @@
 
 The [sharp asymptotic results](sharp/README.md) concern finite sets. We count distinct integer sums of two elements, allowing repeated summands.
 
+**Lean verification.** [Erdős 819](../../lean/Conjectures/Erdos819Final.lean) and [Erdős 840 and Pikhurko’s Problem 11](../../lean/Conjectures/SumCurveMain.lean) are all checked. See the [scope, credit and checks](../../docs/verification/shared-lean-20261218.md#sumcurvemain).
+
 **External Lean proof.** [Discovery Lab’s Lean proof](https://github.com/yukari-C-byte/erdos-problem-819/blob/df4fa1527bdb4d3989f414476bf090aad1dd6de7/Check.lean#L3-L16) verifies the leading constant for Erdős 819. [Their chronology](https://github.com/yukari-C-byte/erdos-problem-819/blob/df4fa1527bdb4d3989f414476bf090aad1dd6de7/README.md) credits Davis’s [11 December announcement](https://github.com/1337isnot1337/solved-conjectures/issues/1366#issuecomment-7639013117), preceding their release. The other two results have separate scope. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 * For [Erdős 819](https://www.erdosproblems.com/819) we obtain $`(1/2+o(1))N`$ sums at most $`N`$ from exactly $`\lfloor\sqrt N\rfloor`$ elements of $`[1,N]`$. This attains the counting upper bound to leading order.

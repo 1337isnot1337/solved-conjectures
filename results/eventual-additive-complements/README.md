@@ -6,7 +6,7 @@ This proves [Question 5.1 of van Doorn, Liu and Tang](https://arxiv.org/pdf/2610
 
 [Written proof](PROOF.md) · [Author audit and sources](REVIEW.md) · [Finite checks](checks.py)
 
-**Lean status:** None. The proof is elementary. It has not had independent review.
+**Lean status:** full. For any two infinite sets of nonnegative integers with unique representations on a tail, the liminf of the excess of the product of their counts over the argument is finite. Both infinite endpoints are excluded. There is no independent review of the written or formal proof. [Lean source](../../lean/Conjectures/EventualComplementLimit.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#eventualcomplementlimit)
 
 <details>
 <summary>Citation and credit</summary>
