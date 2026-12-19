@@ -2,7 +2,7 @@
 
 [Proof](PROOF.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1383) · [Edge and arithmetic checks](four_check.py) · [Bernstein check](bernstein.py)
 
-**11 December 2026.** Written proof, with a self-audit and optional exact checks. No independent mathematical review, refereeing or Lean verification is claimed. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to publication.
+**11 December 2026.** Written proof, with a self-audit and optional exact checks. No independent mathematical review or refereeing is claimed. The [Lean formalization](FORMALIZATION.md) is complete. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to publication.
 
 ## Question and attribution
 

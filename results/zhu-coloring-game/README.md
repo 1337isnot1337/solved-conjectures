@@ -16,6 +16,6 @@ Bob spends turns repeating colors with the larger palette. At least one color es
 
 This gives negative answers to [Xuding Zhu's two questions on pp. 255–256](https://doi.org/10.1006/jctb.1998.1878) and [Lawrence Hollom's Questions 1.1 and 1.2](https://doi.org/10.1016/j.dam.2024.01.007). The theorem concerns the unrestricted vertex game on general graphs. It does not assert that six is the first possible reversal or settle the small palettes individually.
 
-There is no Lean formalization. The argument is a written proof with optional finite cross-checks and has received no independent mathematical review. See [the source record](audit.md) for the earlier contributors and list constructions.
+**Lean status:** full. [`ZhuColoringGame.lean`](../../lean/Conjectures/ZhuColoringGame.lean) proves the theorem for every $`6\le k\lt L`$, including both players’ strategies, using only the standard axioms. See the [formalization scope](FORMALIZATION.md). The written argument has optional finite cross-checks and has received no independent mathematical review. See [the source record](audit.md) for the earlier contributors and list constructions.
 
 If you use this result, please credit its authors and cite [Cinna Davis's project](https://itsdavis.com/) and [the proof record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zhu-coloring-game/reversal.md). When author context helps, see Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

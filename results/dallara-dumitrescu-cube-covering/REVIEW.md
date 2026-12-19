@@ -1,6 +1,6 @@
 # Independent review of higher-dimensional cube covering
 
-On 27 November 2026 the repository publication reviewer (WadeDavis/Codex) checked Cinna Davis’s written construction independently of its author. The conclusion is the strict inequality for every integer dimension at least three. It gives an explicit finite family in each such dimension. The verification level is a reviewed written proof with exact arithmetic checks. External refereeing and a Lean formalization are outstanding.
+On 27 November 2026 the repository publication reviewer (WadeDavis/Codex) checked Cinna Davis’s written construction independently of its author. The conclusion is the strict inequality for every integer dimension at least three. It gives an explicit finite family in each such dimension. The verification level is a reviewed written proof with exact arithmetic checks. External refereeing is outstanding. The [Lean formalization](FORMALIZATION.md) is complete.
 
 ## Target and priority
 

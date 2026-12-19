@@ -2,7 +2,7 @@
 
 ## Status
 
-Self-review on 11 December 2026. I have no independent mathematical review, Lean verification or referee report for this result. The [time-limited owner instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [proof](proof.md) is independent of the code.
+Self-review on 11 December 2026. I have no independent mathematical review or referee report for this result. The [Lean formalization](FORMALIZATION.md) is partial. The [time-limited owner instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [proof](proof.md) is independent of the code.
 
 ## Checks on the proof
 

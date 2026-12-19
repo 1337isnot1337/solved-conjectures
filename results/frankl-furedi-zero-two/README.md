@@ -28,6 +28,6 @@ asked about in [Jain, Luo and Mubayi, §4](https://arxiv.org/pdf/2606.20367v1#pa
 for the smallest positive even allowance. The separate Turán problem
 that permits a single edge in a parent has different bounds.
 
-**Lean status:** none. Written proof and supplementary finite checks.
+**Lean status:** partial. [`FranklFurediZeroTwo.lean`](../../lean/Conjectures/FranklFurediZeroTwo.lean) proves the explicit bound $`\binom nr/(800r^2)`$ for all $`n\ge r+1`$ and an explicit even-cap bound of order $`r^{-1-1/k}`$. The asymptotic constant $`3/(2e)`$ is not formalized. See the [formalization scope](FORMALIZATION.md). Written proof and supplementary finite checks.
 No independent mathematical review is claimed. Run
 `python3 -I -B verify.py` in this directory with Python 3.12 or later.
