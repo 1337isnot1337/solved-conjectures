@@ -511,7 +511,7 @@ This is a written proof. For two systems compare the [labelled embedding](../res
 
 ## Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture
 
-Run `python3 results/afkk-random-induced-subgraphs/verify.py` to check the slot constraints, small independence numbers, thinning distribution and constant estimates. The [proof](../results/afkk-random-induced-subgraphs/proof.md) supplies the probabilistic induction.
+The Lean module [`AFKKRandomInducedSubgraphs.lean`](../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and disproves Conjecture 2.9; it is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/afkk-random-induced-subgraphs/FORMALIZATION.md). Run `python3 results/afkk-random-induced-subgraphs/verify.py` to check the slot constraints, small independence numbers, thinning distribution and constant estimates. The [proof](../results/afkk-random-induced-subgraphs/proof.md) supplies the probabilistic induction.
 
 ## Rainbow seven-cycle densities and exact odd-cycle thresholds
 

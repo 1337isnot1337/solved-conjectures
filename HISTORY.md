@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the random independent-set counterexample
+
+A new Lean module proves the [construction](results/afkk-random-induced-subgraphs/FORMALIZATION.md): for every $`0\lt p\le1`$, graphs with independence ratio at least $`p/4096`$ keep their independence number under $`p`$-random vertex retention with probability tending to one, which disproves Conjecture 2.9 of Alon, Friedgut, Kalai and Kindler. Conjectures 2.8 and 5.1 remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
