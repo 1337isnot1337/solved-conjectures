@@ -762,7 +762,7 @@ Lean proves the enumeration for all orders from three on and the 125 consecutive
 
 The [original finite proof](https://github.com/1337isnot1337/solved-conjectures/commit/a9899dfa9a3cdfdcfaeac0a5d0aa33dd5a193218) was available on research. We checked it in the current package. The theorem `DukesRevstack.finite_interlacing` concludes `literalInterlaces n` for each starting order from 3 to 127. The kernel checks all the rational sign certificates.
 
-Checked 38 project modules with source digest `beaf7571b95722d6761ca8f2a6c010b7c3f154c26dafd0155633fcd991e36314`.
+Checked 47 project modules with source digest `beaf7571b95722d6761ca8f2a6c010b7c3f154c26dafd0155633fcd991e36314`.
 
 ```bash
 python3 scripts/verify_lean_target.py --root Conjectures.DukesRevstackFiniteInterlacing --out "$out/DukesRevstackFiniteInterlacing" --require DukesRevstack.finite_interlacing

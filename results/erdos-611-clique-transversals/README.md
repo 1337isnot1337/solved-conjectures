@@ -14,7 +14,7 @@ The proofs work in the complement, where maximal cliques become maximal independ
 1. [The counterexample](LINEAR-TRANSVERSALS.md) uses a grid to place many graphs on the same vertices. Each placement still induces exactly the intended blocks. This allows a simultaneous choice of permutations that defeats every small proposed transversal.
 2. [The probability lemma](PIN-PROBABILITY.md) supplies the blocks. The [forest construction](PHASE-SEED.md) already makes a random transversal unlikely. One use of the grid improves that probability enough to make the final union bound work.
 3. [The threshold argument](THRESHOLD.md) uses just the first theorem, including its bounded number of independent parts. It arranges copies on a fixed hypergraph so that every dense vertex set contains a maximal independent set.
-4. [Sources, review and finite checks](LINEAR-REVIEW.md) give the dependencies on [21ybv](https://doi.org/10.5281/zenodo.24820859) and [Fischer et al.](https://people.csail.mit.edu/ronitt/papers/genmon.pdf#page=6), the literature search and the [checker](check_linear_transversals.py). The proofs have received author-side review. They have no independent mathematical review or Lean verification.
+4. [Sources, review and finite checks](LINEAR-REVIEW.md) give the dependencies on [21ybv](https://doi.org/10.5281/zenodo.24820859) and [Fischer et al.](https://people.csail.mit.edu/ronitt/papers/genmon.pdf#page=6), the literature search and the [checker](check_linear_transversals.py). The proofs have received author-side review. They have no independent mathematical review.
 
 ## Intermediate bound
 
