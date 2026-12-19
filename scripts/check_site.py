@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from functools import lru_cache
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -14,11 +15,22 @@ from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 
 
+# Only the outer math element contributes to the checks below. Skip the
+# presentation tags for plain Pandoc formulas. Any link, ID, unknown tag or
+# extra attribute keeps the entire formula in the normal HTML parser.
+PLAIN_MATHML = re.compile(
+    r'<math display="(?:inline|block)" xmlns="http://www\.w3\.org/1998/Math/MathML"><semantics>'
+    r'(?:[^<]++|</?(?:mi|mn|mo|mrow|mfrac|msub|msup|msubsup|msqrt|mroot|mtext|mspace|'
+    r'mover|munder|munderover|mtable|mtr|mtd|mstyle|annotation)'
+    r'(?: (?:mathvariant|stretchy|form|accent|encoding|width|columnalign|displaystyle)="[^"<>]*")*+ ?/?>)++'
+    r'</semantics></math>'
+)
+
+
 class Page(HTMLParser):
     def __init__(self, path: Path):
         super().__init__(convert_charrefs=True)
         self.path = path
-        self.html = path.read_text(encoding="utf-8")
         self.ids = []
         self.links = []
         self.titles = []
@@ -32,7 +44,26 @@ class Page(HTMLParser):
         self._title = False
         self._json_ld = False
         self._json_buffer = []
-        self.feed(self.html)
+        # The catalogue index carries all the inline search text. Read
+        # complete lines in batches to bound UTF-8 decoding and parser copies.
+        credit = contributor = self.has_scope = False
+        with path.open(encoding="utf-8") as source:
+            while lines := source.readlines(256 * 1024):
+                html = "".join(lines)
+                credit |= "Result and proof credited to" in html
+                contributor |= "@JesterInABarrel" in html
+                self.has_scope |= "does not claim a solution of the general conjecture" in html
+                self.feed(html)
+        self.has_credit = credit and contributor
+
+    def parse_starttag(self, i):
+        # Match only at a real start tag, never inside attributes or JSON.
+        if not self._title and self.rawdata.startswith("<math ", i):
+            formula = PLAIN_MATHML.match(self.rawdata, i)
+            if formula:
+                self.math_count += 1
+                return formula.end()
+        return super().parse_starttag(i)
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
@@ -59,7 +90,7 @@ class Page(HTMLParser):
             self._json_buffer = []
         if attrs.get("data-result"):
             self.result_order.append(attrs["data-result"])
-            self.rows[attrs["data-result"]] = attrs
+            self.rows[attrs["data-result"]] = {key: attrs.get(key) for key in ("data-status", "data-scope")}
 
     def handle_endtag(self, tag):
         if tag == "title":
@@ -75,12 +106,39 @@ class Page(HTMLParser):
             self._json_buffer.append(data)
 
 
+def search_metadata(path):
+    """Validate each JSON record but retain only the fields checked below."""
+    def metadata(row):
+        return {key: row[key] for key in ("slug", "scope", "status")}
+
+    data = path.read_bytes()
+    # The builder emits a compact array of flat objects starting with slug.
+    # Unescaped quotes distinguish these boundaries from text in a JSON string.
+    # Decode other layouts normally, including nested objects.
+    if data.startswith(b'[{"slug":') and data.endswith(b'}]\n'):
+        rows, start = [], 1
+        try:
+            for match in re.finditer(rb'(?<=}),(?=\{"slug":)', data):
+                rows.append(metadata(json.loads(data[start:match.start()].decode())))
+                start = match.end()
+            rows.append(metadata(json.loads(data[start:-2].decode())))
+            return rows
+        except json.JSONDecodeError:
+            pass
+    return [metadata(row) for row in json.loads(data.decode())]
+
+
 def validate(root: Path) -> list[str]:
     errors = []
     manifest = json.loads((root / "build-manifest.json").read_text())
     base_url = manifest["base_url"]
     base = urlsplit(base_url)
     base_path = base.path
+
+    @lru_cache(maxsize=4096)
+    def site_link(link):
+        return urlsplit(urljoin(base_url, link))
+
     pages = {item["file"]: Page(root / item["file"]) for item in manifest["pages"]}
     listed_files = {item["file"] for item in manifest["pages"]}
     actual_files = {path.relative_to(root).as_posix() for path in root.rglob("*.html")}
@@ -112,7 +170,7 @@ def validate(root: Path) -> list[str]:
         if "graffiti-pc-318/" in name:
             if "@JesterInABarrel" not in page.json_ld[0].get("creditText", ""):
                 errors.append(f"{name}: external result credit missing from structured data")
-            if "Result and proof credited to" not in page.html or "@JesterInABarrel" not in page.html:
+            if not page.has_credit:
                 errors.append(f"{name}: external result credit missing from page")
             if page.json_ld[0].get("author"):
                 errors.append(f"{name}: unexpected inherited article author")
@@ -122,15 +180,17 @@ def validate(root: Path) -> list[str]:
         descriptions.append(item["description"])
         canonicals.append(item["canonical"])
         for link in page.links:
-            parsed = urlsplit(urljoin(item["canonical"], link))
+            if link.startswith(("/", "https://", "http://")) and item["canonical"].startswith(base_url):
+                parsed = site_link(link)
+            else:
+                parsed = urlsplit(urljoin(item["canonical"], link))
             if parsed.scheme not in {"http", "https"} or parsed.netloc != base.netloc:
                 continue
             if not parsed.path.startswith(base_path):
                 continue  # The maintainer's parent site is a separate build.
             relative = unquote(parsed.path[len(base_path):])
             relative = relative + "index.html" if not relative or relative.endswith("/") else relative
-            target = root / relative
-            if not target.exists():
+            if relative not in actual_files and not (root / relative).exists():
                 errors.append(f"{name}: missing internal target {link}")
             elif parsed.fragment and relative in pages and unquote(parsed.fragment) not in pages[relative].ids:
                 errors.append(f"{name}: missing anchor {link}")
@@ -156,11 +216,11 @@ def validate(root: Path) -> list[str]:
         path = f"results/{slug}/index.html"
         if path not in pages:
             errors.append(f"{slug}: missing result landing page")
-        elif result["scope"] == "partial" and "does not claim a solution of the general conjecture" not in pages[path].html:
+        elif result["scope"] == "partial" and not pages[path].has_scope:
             errors.append(f"{slug}: mathematical partial scope is not visible")
         elif result["status"] not in {"full", "partial", "none"}:
             errors.append(f"{slug}: invalid formalization status")
-    search = json.loads((root / "search.json").read_text())
+    search = search_metadata(root / "search.json")
     if [entry["slug"] for entry in search] != expected_order:
         errors.append("Search result order or coverage differs from the source manifest")
     for entry in search:
