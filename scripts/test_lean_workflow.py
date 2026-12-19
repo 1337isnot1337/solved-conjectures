@@ -39,8 +39,9 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertTrue(always_full(".github/workflows/lean-prebuild.yml"))
 
     def test_planner_and_final_check_fail_closed(self):
-        condition = "if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}"
-        self.assertIn(condition, self.jobs["prebuild-0"])
+        condition = "if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false' || needs.plan.outputs.mode == 'smoke') }}"
+        self.assertIn("success() && needs.plan.outputs.run != 'false'", self.jobs["prebuild-0"])
+        self.assertIn('test "$PLAN_RESULT" = success', self.jobs["lean"])
         final = self.jobs["lean"]
         self.assertIn(condition, final)
         self.assertIn("needs: [plan, prebuild-3]", final)
@@ -50,6 +51,18 @@ class LeanWorkflowTests(unittest.TestCase):
         self.assertIn("run: scripts/verify_lean.sh --finalize", final)
         for source in (self.workflow, self.stage):
             self.assertNotIn("continue-on-error:", source)
+
+    def test_scoped_jobs_bypass_only_the_full_chain(self):
+        scoped = "needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke'"
+        full = "needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'"
+        self.assertIn(full, self.jobs["prebuild-0"])
+        self.assertIn('run: python3 scripts/lean_delta.py', self.jobs["plan"])
+        final = self.jobs["lean"]
+        self.assertIn('run: python3 scripts/lean_delta.py "$MODE"', final)
+        self.assertIn("if: " + scoped, final)
+        for step in ("Require successful prebuild chain", "actions/download-artifact@v4",
+                     "Restore project build", "Audit all project axioms and recheck compiled proofs"):
+            self.assertIn(step + "\n        if: " + full, final)
 
     def test_artifacts_are_current_run_only_and_support_failed_job_reruns(self):
         prefix = "lean-prebuild-${{ github.run_id }}-"
