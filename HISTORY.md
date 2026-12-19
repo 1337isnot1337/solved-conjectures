@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the augmented pentagon construction
+
+A new Lean module proves the [finite construction](results/turan-augmented-pentagon/FORMALIZATION.md): for all $`n\ge r\ge2`$ an $`r`$-graph on $`n`$ vertices with at least $`\binom nr/(728r)`$ edges has only bipartite links and so avoids every augmented non-bipartite graph. The density limit and the cited upper bound remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the higher-dimensional cube covering bound
 
 A new Lean module proves the [full theorem](results/dallara-dumitrescu-cube-covering/FORMALIZATION.md): in every dimension $`d\ge3`$ some finite family of cubes has disjoint fraction at most $`2^{-d}-\frac1{1088}(2/7)^{d-2}`$, strictly below $`2^{-d}`$. The entry’s Lean status becomes complete. The module uses only the standard axioms.

@@ -15115,7 +15115,9 @@ run_cmd do
     `BinarySidonSpaces.no_binary_sidon_space,
     `BinarySidonSpaces.exists_large_intersection,
     `DallaraDumitrescuCubeCovering.F_le,
-    `DallaraDumitrescuCubeCovering.F_lt]
+    `DallaraDumitrescuCubeCovering.F_lt,
+    `TuranAugmentedPentagon.exists_bipartite_links,
+    `TuranAugmentedPentagon.main_theorem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
