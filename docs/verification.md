@@ -2208,7 +2208,7 @@ Run `python3 -I -O -B results/erdos-634-double-angle/verify.py` at the repositor
 
 ## Cosimple zonotope containment
 
-Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
+The Lean module [`CosimpleZonotopeContainment.lean`](../lean/Conjectures/CosimpleZonotopeContainment.lean) proves the 36-dimensional counterexample and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cosimple-zonotope-containment/FORMALIZATION.md). Read the [width and grouping proof](../results/cosimple-zonotope-containment/PROOF.md). Run `python3 -I -O -B results/cosimple-zonotope-containment/check.py` with standard Python to cross-check the grid of half-sides 3 and 5. The [audit](../results/cosimple-zonotope-containment/AUDIT.md) explains the 530 triples, the coverage of all 76 signed points and the exclusion of primitive differences with at most two ordered representations. The proof for arbitrary generator excess is independent of computation.
 
 ## Circular windows in convex tilings
 

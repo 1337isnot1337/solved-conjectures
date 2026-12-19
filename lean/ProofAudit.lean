@@ -15131,7 +15131,11 @@ run_cmd do
     `AFKKRandomInducedSubgraphs.padded_graphs,
     `FranklFurediZeroTwo.frankl_furedi_zero_two_lower_bound,
     `FranklFurediZeroTwo.frankl_furedi_even_cap_lower_bound,
-    `FranklFurediZeroTwo.parent_zero_or_two]
+    `FranklFurediZeroTwo.parent_zero_or_two,
+    `CosimpleZonotopeContainment.question_1_17_negative,
+    `CosimpleZonotopeContainment.contained_cosimple_eq_up_to_signs,
+    `CosimpleZonotopeContainment.no_37_generator_cosimple_inside,
+    `CosimpleZonotopeContainment.U_dependence_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

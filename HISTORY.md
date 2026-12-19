@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the 36-dimensional cosimple zonotope counterexample
+
+A new Lean module proves the [explicit counterexample](results/cosimple-zonotope-containment/FORMALIZATION.md): the 36-dimensional cosimple lattice zonotope with 38 generators contains no strong lonely runner zonotope of the same dimension, even up to translation. The families for larger generator excess remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the quadratic zero-or-two bound
 
 A new Lean module proves the [finite bound](results/frankl-furedi-zero-two/FORMALIZATION.md): for all $`r\ge2`$ and $`n\ge r+1`$ some $`r`$-graph with at least $`\binom nr/(800r^2)`$ edges has 0 or 2 edges in every $`(r+1)`$-set, with an explicit even-cap extension. The asymptotic constant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
