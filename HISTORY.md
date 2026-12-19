@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the sharp voter count and fractional Helly order
+
+A new Lean module proves the [two theorems](results/sample-compression-votes/FORMALIZATION.md) of the sample compression entry: the sharp fractional Helly order $`2^d`$ and the voter bounds. The upper voter bounds take the Haussler–Welzl ε-net theorem as an explicit hypothesis, so the entry’s Lean status is partial. The linear sample compression conjecture remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
