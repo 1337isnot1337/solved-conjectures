@@ -1,0 +1,37 @@
+# Exponentially sparse realized tree rows at four-edge connectivity
+
+For every $`b\ge1`$ there is a simple four-edge-connected exterior on $`12b+8`$ distinct socket owners, and a quintic tree with $`4b+2`$ internal vertices on those sockets, for which the following hold.
+
+1. The exterior's physical rows span the **entire** balanced boundary space. No physical row has just one negative socket or just one positive socket.
+2. The fraction of the tree's $`5^{4b+2}`$ projective restoring rows that the exterior actually realizes is positive and at most $`(1-2/625)^b`$.
+3. The assembled graph has a constructive nowhere-zero ternary flow. The exterior has cyclic four-cuts.
+
+Thus the proportion of restoring rows in the linear span can equal one while the physically realized fraction tends exponentially to zero even at four-edge connectivity. This rules out a positive lower bound on that fraction independent of tree size under these hypotheses. The assertion concerns distinct boundary rows, with each counted once. [The span bound for a hypothetical minimum](NEARLY-FULL-BOUNDARY-SPAN-AFTER-DELETING-ANY-QUINTIC-TREE.md).
+
+## A doubled cycle of four-cliques
+
+Arrange $`N=3b+2`$ copies of $`K_4`$ around a cycle. Connect each consecutive pair of cliques by two edges, using each clique vertex exactly once on these connecting edges. Attach one socket to every vertex. The construction extends the three-clique example of Jaeger, Linial, Payan and Tarsi for nonhomogeneous ternary flows. [Original paper](https://doi.org/10.1016/0095-8956(92)90016-Q). [Description of their three-clique example](https://dwest.web.illinois.edu/regs/groupconn.html).
+
+The ordinary exterior is simple and four-regular. A cut splitting two cliques uses at least six clique edges. A cut splitting one clique into two pairs uses four. If it splits one clique at a singleton it already uses three, and at least one connecting edge crosses: without any crossing connector all the other cliques, linked in a path, would be on the same side and so would all four vertices of the split clique. A cut respecting each clique is a cut of a doubled cycle and has width at least four. An individual clique gives a cyclic cut of width four.
+
+A ternary boundary on $`K_4`$ with total zero is realizable precisely when it is not identically zero. For a cubic vertex the boundary with outgoing-minus-incoming convention is the negative of the outdegree modulo three. Zero at every vertex would require every vertex of the tournament to be a source or sink. The three nonzero charge profiles, up to reversal and permutation, have orientations of outdegree lists $`(2,1,0,3)`$, $`(2,2,2,0)`$ and $`(2,2,1,1)`$. They are given respectively by a transitive tournament, a directed triangle sending three edges to a sink, and a directed four-cycle with its diagonals directed out of the two vertices needing an extra outgoing edge.
+
+Orient each pair of connecting edges clockwise as reference. Write $`t_i\in\mathbb F_3`$ for the sum of the two signed currents from clique $`i`$ to $`i+1`$, and $`S_i`$ for the outward socket sum at clique $`i`$. Balance requires $`t_i=t_{i-1}-S_i`$. Every pair sum is attainable with two nonzero currents. When the sum is nonzero the two signs are forced and equal.
+
+Suppose three consecutive cliques have all twelve sockets positive. Each of their three steps decreases $`t`$ by one. One step must go from minus one to plus one. Both previous clockwise currents at that clique are positive and both following clockwise currents are negative. Its four connector signs, measured out of the clique, are therefore all negative. They cancel its four positive sockets individually, which would require a zero-boundary flow on $`K_4`$. This is impossible. The same holds with all signs reversed. A row with a single negative socket leaves at least four consecutive entirely positive cliques, and therefore cannot occur.
+
+## The full linear span
+
+Prescribe arbitrary clique sums $`S_i`$ with $`\sum_i S_i=0`$. Solve the recurrence for the pair sums and choose actual nonzero connector signs realizing each. At each clique one can choose four socket signs of the required sum independently. There are six possibilities for residue zero and five for each other residue. Only the single choice canceling all four connector signs is forbidden. The characterization of $`K_4`$ above gives a physical extension. Thus all globally balanced lists of clique sums occur.
+
+To recover the kernel of these block sums within the span, fix all $`t_i=0`$ and choose opposite signs on each connector pair. Each clique can choose any two positive and two negative sockets except for one forbidden row. For any two chosen positions in a clique, there are two disjoint pairs of rows that differ just by exchanging opposite signs there, according to the signs at the two remaining positions. Removing one row leaves at least one complete exchange. Keeping all other cliques fixed shows that the boundary span contains every socket difference within each clique. These differences span the kernel of the clique sums and prove full span.
+
+## A tree with exponentially small overlap
+
+Take a path of $`b`$ center vertices, allowing a single center. Attach three quintic vertices to each center, each with four terminal sockets. Add two more quintic four-socket vertices, one at each end of the center path; both attach to its single center when $`b=1`$. This makes every center quintic. Assign each group of four sockets to the vertices of one clique. The three branches at each center are assigned to a consecutive triple of cliques. The $`b`$ triples are disjoint, leaving the last two cliques for the two end branches.
+
+Choose a uniformly random projective restoring tree row by choosing the single minority incidence independently at each quintic vertex. With probability $`2/5`$ a given center's minority is outside its three designated branches. Independently, each of those three branch vertices puts its minority on the edge to the center with probability $`1/5`$. When all four choices occur, all twelve socket signs at those three cliques agree. The exterior cannot realize the row. These events depend on disjoint sets of four vertex choices at the different centers and are independent. This proves the stated exponential upper bound.
+
+For positivity, each four-socket branch vertex together with the clique at its sockets forms a $`K_5`$ with one external incidence per vertex. Any balanced assignment at its five external incidences extends. Up to reversal it has four positives and one negative. Make one positive-boundary vertex an internal sink. The negative-boundary vertex sends an edge to this sink and receives from the three remaining vertices. Direct a cycle on those three. They have internal outdegrees three, the sink zero and the negative-boundary vertex one, as required.
+
+Contract each such $`K_5`$ temporarily. Orient the quintic center tree with its dangling spokes by choosing its minority incidences and propagating signs. The spoke currents sum to zero. On the doubled cycle of contracted vertices solve for pair sums canceling these spoke currents, and realize each sum with two nonzero edges. Extend at all the $`K_5`$ pieces. This gives a nowhere-zero three-flow on the assembled graph, which is four-edge-connected because its exterior is four-edge-connected and every nonempty shore in the added tree has quintic boundary at least five.

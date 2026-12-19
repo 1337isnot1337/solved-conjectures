@@ -1,0 +1,231 @@
+{
+  "checked_utc": "2026-11-30T01:46:28.336789+00:00",
+  "target": "Every finite 4-edge-connected graph admits a nowhere-zero 3-flow (full Tutte conjecture; loops/parallel edges permitted by conventional equivalence).",
+  "purpose": "Bounded eligibility refresh required by updated AGENTS and main docs/prior-art-venues.md before incremental supporting lemma. No priority or exhaustive-negative claim.",
+  "refs": {
+    "HEAD": "0de4a766a0d8f2d585483acdcc9976ffd050a180",
+    "origin/main": "bd3edc30a2fd955d88d34f2732efa49d30d74b70",
+    "origin/research": "c06b1ab5bdaab0bdd6490d6070c4a7adced89698"
+  },
+  "conclusion": "No exact full resolution identified in the bounded checks; continue original open target with explicit partial scope.",
+  "venues": [
+    {
+      "venue": "DataCite: Zenodo, figshare, ResearchGate, Valency Hub",
+      "coverage": "Direct API: Tutte AND flow, both pages, all 143 records; additional quoted three-flow and 3-flow first pages. Relevant titles/abstracts inspected.",
+      "result": "No exact full resolution identified. New planar flow-certificate record is an electrical-flow threshold theorem, not Tutte 3-flow. Other matches are restricted flow results or different conjectures.",
+      "limits": [
+        "Broad quoted queries tokenize into fluid-flow results; only first 100 of 2044/1331 inspected. No claim of full-text coverage of every deposit."
+      ],
+      "urls": [
+        "https://api.datacite.org/dois?query=Tutte%20AND%20flow&page%5Bsize%5D=100"
+      ]
+    },
+    {
+      "venue": "Omega Institute tracker and research pages",
+      "coverage": "GitHub issues+PR search Tutte: all 36 results screened; dev tree and complete separate Problems subtree (2421 paths) inspected; indexed trureturing.org search.",
+      "result": "No exact 3-flow resolution identified. Hits concern Tutte polynomials/linking or unrelated problems.",
+      "limits": [
+        "Full dev tree is truncated, but separate Problems subtree is complete. Problems coverage was path-name screening, not exhaustive full-text/comments."
+      ],
+      "urls": [
+        "https://api.github.com/search/issues?q=repo%3Athe-omega-institute%2Ftrureturing%20Tutte&per_page=100"
+      ]
+    },
+    {
+      "venue": "Principia Math",
+      "coverage": "Downloaded current main archive; searched 623 mathdb/site-backup Markdown, Lean and TeX files for Tutte, 3-flow, three-flow and current relevant arXiv identifiers.",
+      "result": "No matching exact resolution or relevant claim found.",
+      "limits": [],
+      "urls": [
+        "https://github.com/PrincipiaMathOrg/math-solutions"
+      ]
+    },
+    {
+      "venue": "Lee Marshall ai-math-results",
+      "coverage": "Current complete tree (970 paths), README and all 7 returned releases; indexed venue query.",
+      "result": "No relevant Tutte-flow result in checked index/releases.",
+      "limits": [
+        "Result PDFs were not all individually read."
+      ],
+      "urls": [
+        "https://github.com/LeeMarshall1113/ai-math-results"
+      ]
+    },
+    {
+      "venue": "google-deepmind/formal-conjectures and formal libraries",
+      "coverage": "Current complete archive: 2223 Lean/Markdown/TeX files searched; GitHub Tutte flow PR search.",
+      "result": "No 3-flow resolution. Only flow PR match #5444 is 5-flow definitions/statement, independently confirmed by five-flow agent. Tutte-Zykov and Berge-Fulkerson textual matches are different statements.",
+      "limits": [
+        "No independent replay of Lean builds; not required to classify absent proof or unrelated theorem."
+      ],
+      "urls": [
+        "https://github.com/google-deepmind/formal-conjectures/pull/5444"
+      ]
+    },
+    {
+      "venue": "Personal Lean/proof repositories",
+      "coverage": "GitHub repository search Tutte flow plus indexed Lean/proof searches.",
+      "result": "No exact 3-flow proof found; unrelated embedding, 4/5-flow candidate and classical theorem repositories appeared.",
+      "limits": [
+        "Bounded repository/title and indexed search, not exhaustive code search."
+      ],
+      "urls": []
+    },
+    {
+      "venue": "Authors and maintained problem pages",
+      "coverage": "Douglas West original-target page freshly read; Jiaao Li primary paper pages used in prior source audits, reused.",
+      "result": "Exact target remains every finite 4-edge-connected graph admitting a nowhere-zero integer/F3 3-flow. Checked later results retain extra hypotheses.",
+      "limits": [
+        "Tutte is deceased; no claim of exhaustive descendant-author bibliography."
+      ],
+      "urls": [
+        "https://dwest.web.illinois.edu/openp/tut3flow.html"
+      ]
+    },
+    {
+      "venue": "Forward citations and later papers",
+      "coverage": "Semantic Scholar DOI:10.1006/jctb.2001.2054 citations: all 89 returned titles and available abstracts screened, no next page. OpenAlex first 50 best matches for Tutte 3-flow also screened.",
+      "result": "No exact resolution identified. 2026 Flow-critical graphs and Li-Li forbidden-cuts theorem are partial.",
+      "limits": [
+        "Many citation records lack abstracts. OpenAlex broad search has 13882 results; only 50 best matches screened. Previously audited partial proofs were reused, not re-proved."
+      ],
+      "urls": [
+        "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1006/jctb.2001.2054/citations?fields=title,externalIds,publicationDate,abstract&limit=1000"
+      ]
+    },
+    {
+      "venue": "Hexagon Math",
+      "coverage": "Direct API q=Tutte returned six works, all titles/abstracts inspected.",
+      "result": "No full 3-flow resolution; Tutte-polynomial and counting-engine works are different targets.",
+      "limits": [],
+      "urls": [
+        "https://hexagonmath.org/api/v1/works?q=Tutte&per_page=100"
+      ]
+    },
+    {
+      "venue": "Palomar",
+      "coverage": "Direct API q=Tutte returned 15 entries, titles and relevant abstracts inspected.",
+      "result": "The 3-flow entry is explicitly six-edge-connected; flow-reconfiguration entry concerns larger flow groups. Neither resolves the original target.",
+      "limits": [],
+      "urls": [
+        "https://data.palomar-registry.org/api/v1/results?q=Tutte"
+      ]
+    },
+    {
+      "venue": "Justin Sun Prize",
+      "coverage": "GitHub issues/PR search Tutte returned #453.",
+      "result": "Tutte-Zykov/Erdos627, not 3-flow.",
+      "limits": [],
+      "urls": [
+        "https://github.com/TheJustinSunPrize/awards/pull/453"
+      ]
+    },
+    {
+      "venue": "Erdos problems, Ulam, ErdosProblems",
+      "coverage": "Indexed Tutte 3-flow query; complete formal-conjectures ErdosProblems source search.",
+      "result": "No exact target match. Tutte 3-flow has no assigned Erdos number in this campaign, so no specific numbered Ulam PDF applies.",
+      "limits": [
+        "erdosproblems.com blocked web-tool robots access; indexed search only. No exhaustive forum/PDF scan."
+      ],
+      "urls": []
+    },
+    {
+      "venue": "OpenAI manuscripts",
+      "coverage": "Current full CONTENTS.md fetched; 7885-line index searched for Tutte, 3-flow and three-flow.",
+      "result": "No exact target entry. Cycle double cover is a distinct theorem.",
+      "limits": [
+        "No claim of reading every manuscript full text."
+      ],
+      "urls": [
+        "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md"
+      ]
+    },
+    {
+      "venue": "Left to Solve / open-math-agents",
+      "coverage": "Contributor page and actual GitHub PR1006 metadata, changed file and comments read.",
+      "result": "PR1006 only formalizes the statement; theorem main ends by sorry. Bot explicitly says statement compiled, not proof. Created 2026-11-27T00:33:11Z, merged 2026-11-27T12:22:45Z. Thus no resolution.",
+      "limits": [
+        "A merged label alone was not treated as proof."
+      ],
+      "urls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/1006"
+      ]
+    },
+    {
+      "venue": "mathdiscoveries.org",
+      "coverage": "Homepage fetched and indexed Tutte/3-flow search.",
+      "result": "No exact target resolution identified.",
+      "limits": [
+        "Bounded landing-page/indexed coverage, not a full data dump."
+      ],
+      "urls": [
+        "https://mathdiscoveries.org"
+      ]
+    },
+    {
+      "venue": "graph-theory-AI graph-conjectures and Graph-Theory-LLM-Proofs",
+      "coverage": "Current exact data/reviews/3_flow_conjecture.json read; repository README and verification summary inspected via search.",
+      "result": "Exact target explicitly partial/open; known six-edge-connected theorem and restricted classes listed.",
+      "limits": [
+        "Registry review dated May7 2026; later primary papers checked separately."
+      ],
+      "urls": [
+        "https://raw.githubusercontent.com/graph-theory-AI/graph-conjectures/main/data/reviews/3_flow_conjecture.json"
+      ]
+    },
+    {
+      "venue": "10m-u/open-problems-catalog; suvrit/count-ex-machina",
+      "coverage": "Current READMEs fetched and searched; indexed targeted search.",
+      "result": "No exact 3-flow proof identified.",
+      "limits": [
+        "Bounded README/indexed coverage, no recursive full-text archive search."
+      ],
+      "urls": []
+    },
+    {
+      "venue": "Current source versions and journal sources",
+      "coverage": "Reused prior actual-source audits; root freshly checked Jafari arXiv2610.07034v4 this turn.",
+      "result": "Li-Li2609.08377v1 forbids nontrivial cuts6..40; Jafari v4 requires fractional tree connectivity at least3 and does not cover quintic core (~2.5); Flow-critical graphs2502.01451v3 retains a finite-census conjecture and tame hypotheses fail zero-boundary quintics. Kochol equivalences remain dependencies.",
+      "limits": [
+        "No repeated audit of already checked published partial proofs."
+      ],
+      "urls": [
+        "https://arxiv.org/html/2610.07034v4",
+        "https://arxiv.org/html/2502.01451v3",
+        "https://arxiv.org/abs/2609.08377"
+      ]
+    },
+    {
+      "venue": "Wikipedia named-conjecture / solved-since2015 check",
+      "coverage": "Current list of unsolved problems page fetched and searched; indexed named-conjecture/AI-discovery searches.",
+      "result": "No 3-flow resolution identified.",
+      "limits": [
+        "Secondary navigation only, not used as proof of open status."
+      ],
+      "urls": [
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics"
+      ]
+    },
+    {
+      "venue": "Social media",
+      "coverage": "Indexed X query Tutte 3-flow; inspected relevant public search results.",
+      "result": "No exact proof claim identified.",
+      "limits": [
+        "No authenticated or exhaustive X search."
+      ],
+      "urls": []
+    },
+    {
+      "venue": "Repository duplicate / issue gate",
+      "coverage": "Fresh local origin/main, origin/research and HEAD hashes recorded; authoritative catalogue files searched; continuing existing issue375 and same research folder. Parent owns fresh issue/PR reconciliation.",
+      "result": "No competing full resolution in inspected catalogue; this remains partial research under original target.",
+      "limits": [
+        "No new discovery issue or result count; supporting lemma is not a full solution."
+      ],
+      "urls": []
+    }
+  ],
+  "source_cache": "/private/tmp/threeflow-venue-refresh-20261130",
+  "network_notes": "Python urllib DNS requests and some web API opens failed; direct curl requests subsequently succeeded. No bot protection was bypassed.",
+  "mathematical_note_separate": "/private/tmp/threeflow-uniform-absent-six-shore.md"
+}
