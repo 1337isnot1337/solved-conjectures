@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the non-jump below one third
+
+New Lean modules prove the [chain theorem](results/liu-mubayi-nonjump/FORMALIZATION.md) for Liu and Mubayi’s conjecture: 3-uniform hypergraph densities have a non-jump strictly between $`0.33025`$ and $`0.331`$. The Frankl–Rödl criterion and the polynomial certificate are proved in Lean. The interval results remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
