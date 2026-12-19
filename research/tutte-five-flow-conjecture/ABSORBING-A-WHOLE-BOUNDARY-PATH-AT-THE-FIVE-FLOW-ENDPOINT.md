@@ -1,0 +1,61 @@
+# Absorbing a whole boundary path at the five-flow endpoint
+
+Fix a source $`s`$ in a connected simple cubic graph $`K`$. In the [rooted five-flow test](ONE-CONNECTED-REGION-DETERMINES-ALL-ROOTED-EDGES-FOR-A-SIGNING.md), a successful mark is an edge that can be subdivided to take one outward port of value three while all three outward currents at $`s`$ equal one. The following exchange retains every successful mark of a given signing and can add arbitrarily many sites to its reachable region at once.
+
+Use the slot description on $`L=K-s`$. A bisection $`\chi`$ with $`\chi_s=+`$ gives site $`v`$ capacity $`(9-5\chi_v)/2-2\mathbf1[v\sim s]`$. A viable assignment places three copies of each edge into its endpoint slots with one vacant slot. Direct each copy toward its assigned owner. The set $`W`$ reachable from the vacancy consists exactly of the possible vacancy locations. A mark succeeds for this signing if and only if all its ends other than $`s`$ are in $`W`$. Write $`B=V(L)\setminus W`$. Every physical edge of the cut between $`B`$ and $`W`$ has all three copies directed into $`W`$.
+
+**Boundary-path exchange.** Let $`P`$ be any nonempty simple path of these cut edges, of any length. Name its ends $`x,y`$, taking $`x\in B`$ when they lie on opposite sides. When $`y\in W`$, put the vacancy at $`y`$. If two copy-disjoint directed paths from $`x`$ to $`y`$ survive deletion of all the physical edges of $`P`$, there is a viable new signing with reachable region containing $`W\cup V(P)`$. For ends on the same side, either order of $`x,y`$ is available with its indicated vacancy placement. A boundary cycle can always be absorbed without an extra route.
+
+Consequently, for a signing with largest possible $`|W|`$, the **whole boundary is a linear forest**. For every one of its subpaths and every allowed ordering, an empty set or a single directed copy separates the ends in $`L-E(P)`$. A single-copy cut must use an edge allocated one copy in that direction and two in the other. In particular every individual physical boundary edge has this obstruction after its three own copies are removed. The certificate applies to remote ends of arbitrarily long boundary paths as well.
+
+## The exchange on physical slots
+
+All boundary tails are positive and heads negative. A negative tail would have seven slots at an ordinary site, or five at a neighbor of $`s`$. With one edge completely allocated away it can fill at most six or three slots respectively. The vacancy lies in $`W`$. A positive head has at most two slots and already owns three copies. The boundary degree is at most two. At a degree-three tail all three edges cannot be allocated away since its two slots must be filled. Three incoming boundary edges at a head exceed seven slots.
+
+Sending a copy along its directed arc means reassigning it to its tail. A net outflow of five at a positive site fills the five extra slots obtained by making it negative. A net inflow of five at a negative site frees the five slots removed by making it positive. Keep the vacancy fixed. In the order along $`P`$ use these numbers of copies, always in the original direction from $`B`$ to $`W`$:
+
+| Ends in order | First edge | Alternating loads | Effect of the two additional routes |
+|---|---:|---|---|
+| $`B,W`$ | 3 | $`3,2,\ldots,3`$ | The tail sends five and the head receives five |
+| $`B,B`$ | 3 | $`3,2,\ldots,2`$ | The first tail sends five and the last has net zero |
+| $`W,W`$ | 2 | $`2,3,\ldots,3`$ | The first head has net zero and the last receives five |
+
+Every internal site sends or receives five, and the net changes elsewhere vanish. There are equally many changes of each sign. The paths use distinct copies, so each assignment respects the new capacities. If $`y\in W`$, after reassignment the reversed suffix of each additional route is reachable from $`y`$. Every formerly usable internal arc of $`W`$ whose copies were reversed on a route therefore has its head still reachable. Following old paths from $`y`$ shows that all of $`W`$ remains reachable. For ends in $`B`$ the two routes never enter $`W`$, which originally has no outgoing arc to $`B`$. Every $`B`$ site of $`P`$ now has a reversed boundary arc from a reachable site. For a boundary cycle just use alternating loads three and two and reverse them. Every cycle site changes sign and all internal arcs of $`W`$ stay in place. Maximality and integral unit-capacity max-flow/min-cut give the stated forest and separator assertions. The argument works from any viable signing, including at circular flow number five.
+
+## Exactly when one exchange transports the vacancy
+
+Let $`u\in B`$ be positive and $`v\in W`$ negative. Place the vacancy at $`v`$. Write $`\lambda`$ for the maximum integral flow from $`u`$ to $`v`$ in the full directed graph of copies. The following trichotomy holds even when $`u,v`$ are far apart.
+
+| Directed capacity | Result of reversing the two signs |
+|---|---|
+| $`\lambda\le3`$ | The new signing is infeasible. |
+| $`\lambda=4`$ | The vacancy can move to $`u`$. The new region is the smallest source side of a minimum directed $`u,v`$ cut and excludes $`v`$. |
+| $`\lambda\ge5`$ | The new signing retains all of $`W`$ and adds $`u`$. |
+
+For a set $`X`$ containing $`v`$ and excluding $`u`$, the old slack equals one plus the number of copies entering $`X`$. Reversing the signs decreases it by five. All other slacks stay fixed or increase. This proves the feasibility threshold by max-flow/min-cut. If $`\lambda\ge5`$, every changed slack that decreased is still positive. Every new zero set must then be an old zero set missing $`u`$, proving the last row.
+
+For $`\lambda=4`$, send four units along directed paths from $`u`$ to $`v`$ by reversing the assigned copies. This raises the occupancy at $`u`$ by four and lowers it at $`v`$ by four. The capacities have changed by five at both, leaving exactly one unoccupied slot at $`u`$. Its reachable region is the reach from $`u`$ in the residual graph of that maximum flow. This is the smallest source side among all minimum cuts: no residual path leaves any such source side, and the reachable set itself has zero residual outflow. In particular the new region is independent of the path choices. Reversing the same two signs recovers the old signing, so the exchange at capacity four exchanges which of the two sites can host the vacancy.
+
+For a physical boundary edge $`uv`$, its three copies contribute three to $`\lambda`$ in addition to the capacity after its deletion. A single alternate directed path therefore suffices to make the old outside endpoint $`u`$ a possible vacancy in a new signing. If a site is unavailable as a vacancy in *every* signing for this source, every edge connecting it to any viable region has **no alternate directed path** toward its inside endpoint after deleting that edge and placing the vacancy at that endpoint. Covering both ends of a required mark still demands that they lie in one region together.
+
+This one-route distinction extends along a boundary path. With ends $`x\in B`$ and $`y\in W`$, start with the vacancy at $`y`$, use alternating loads three and two starting and ending with three, and send one additional unit from $`x`$ to $`y`$ off the path. The endpoint changes in occupancy are four in absolute value, so the new vacancy is at $`x`$. For two ends $`x,y\in B`$, start with the vacancy at the penultimate site, in $`W`$. Use the same alternating loads starting with three, except use one on the last edge in place of two. One directed route from $`x`$ to $`y`$ inside $`B`$ then changes occupancy by four at $`x`$, by minus four at the old vacancy, and by zero at $`y`$. The internal changes elsewhere are five in absolute value. In particular, on one boundary component the sites in $`B`$ that are unavailable as vacancies in every signing are pairwise incomparable under directed reachability inside $`B`$.
+
+For two ends $`x,y\in W`$ put the vacancy at $`y`$ and start with two on the first path edge, alternating to three on the last. An additional route from $`x`$ to $`y`$ off the path changes occupancy by minus one at $`x`$ and minus four at $`y`$. Keep the sign at $`x`$, change it at $`y`$ and at each internal site, and move the vacancy to $`x`$. The first boundary edge now has copies from $`x`$ to its former outside neighbor. The new region contains both its ends, so **that physical edge succeeds as a rooted mark**. All these exchanges use the original cubic graph.
+
+## What four scalar multiples can certify
+
+An ordinary nowhere-zero modular flow gives a viable signing at every source. Normalize its repeated outward current at $`s`$ to one. Its odd representatives there are $`(1,1,3)`$, and the odd divergence elsewhere is $`5\chi_v`$. A current $`a\in\{-3,-1,1,3\}`$ from $`u`$ to $`v`$ allocates $`(3+a)/2`$ copies to $`v`$. Deleting $`s`$ removes two copies at each repeated neighbor and three at the exceptional neighbor. The capacities decrease by two at each, so the unique vacancy is at the exceptional neighbor. Magnitude-one edges allow travel both ways and magnitude-three edges allow it in the direction of positive three. Thus this particular signing and its rooted marks are obtained directly from the ordinary row.
+
+Even after allowing every scalar multiple of a single ordinary row, these regions can miss **all four reciprocal rooted tests between remote edges**. The obstruction persists for arbitrary bisections agreeing just on a four-site pattern. Suppose $`\chi_s=+`$ and one neighbor $`r`$ and its other two neighbors form a three-vertex path of negative sites. Suppose the four sites with $`s`$ induce that tree, as at girth at least five. For their complement $`X`$ the width in $`K`$ is six, $`\chi(X)=2`$, and two source arms enter $`X`$. Its slot slack is
+
+```math
+                 g(X)=(3\cdot6-5\cdot2)/2-2\cdot2=0.
+```
+
+Every mark with an end in $`X`$ therefore fails for this signing. Two such disjoint three-site paths at different neighbors leave no possible vacancy and reject all marks.
+
+An actual simple cubic graph realizes this pattern for every scalar. Use the [bipartite 120-site base and its large-girth expanding covers](TWO-CHARGE-QUOTIENTS-CAN-BLOCK-EVERY-MARKED-PAIR.md#the-finite-bipartite-base) **before subdividing any edges**. Take a central edge between the two opposite $`P`$ sites. At either end $`s`$, normalize its outward star to $`(1,1,-2)`$ in residues. The other end $`r`$ has the negative star, and the two $`Q`$ neighbors of $`r`$ have outward stars $`(2,2,1)`$. In odd representatives all three sites have negative sign. The only other scalar giving positive sign at $`s`$ multiplies this normalized flow by three. Each of the two $`Q`$ neighbors of $`s`$ then has a negative sign, as do both $`P`$ leaves on its two other arms. These give two disjoint negative paths. Thus the first signing can succeed only inside the opposite three-site path and the second signing is nonviable.
+
+Choose central edges in disjoint radius-two neighborhoods at the prescribed separation in a cover. The construction permits any prescribed girth and cyclic edge connectivity, and linearly many such edges at any fixed separation. All four rooted tests between two chosen edges fail for the positive-source signings supplied by the planted scalar orbit. If a bisection, normalized by global reversal at each source when needed, succeeds at a remote mark from one specified end of every chosen edge, then it differs from **each** planted scalar signing at least once in every chosen radius-two neighborhood. The underlying graphs are bipartite and have all rooted flows by the [bipartite construction](A-ROOTED-DIPOLE-OBSTRUCTION-DESCENDS-THROUGH-TWO-AND-THREE-EDGE-CUTS.md#bipartite-blocks-and-cofacial-ports). The restriction is on extracting signs from one row. Whether a different signing always reaches the required opposite wire in a smallest counterexample remains open.
+
+The exact replay compares the reachable regions to integral odd-current lifts. It realizes all three path exchanges and a cycle exchange. For a fixed source of the Petersen graph it finds 24 maximum-region ordered tests with exactly one remaining directed unit, so the upper bound of one is attained. [Exact slot exchanges and planted scalar checks](verify_rooted_frontier_exchanges.py).

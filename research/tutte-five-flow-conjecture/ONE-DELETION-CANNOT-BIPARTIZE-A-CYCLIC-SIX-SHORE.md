@@ -1,0 +1,66 @@
+# Deleting one vertex cannot make a cyclic six-shore bipartite
+
+In a smallest bridgeless cubic graph without a nowhere-zero five-flow, **each shore of every cyclic six-edge cut remains nonbipartite after deleting any one vertex**. In particular, deleting any one edge still leaves an odd cycle in that shore. We use the cyclic six-edge connectivity of a smallest counterexample and the six-terminal counting identities in the [bipartite six-cut theorem](BOTH-SHORES-OF-A-MINIMUM-CYCLIC-SIX-CUT-CONTAIN-ODD-CYCLES.md). The proof has no hypothesis on the oddness of the full graph.
+
+It suffices to exclude a shore made bipartite by deleting one edge. Indeed a vertex of a subcubic graph can be put back into either bipartition class so that at most one incident edge has its ends in the same class. Suppose such a shore exists, and choose one, $`H`$, of minimum order. Write $`J`$ for its opposite. Both shores are connected, bridgeless and of minimum internal degree two, so their six port owners are distinct. The preceding theorem shows $`H`$ is nonbipartite. Its order is even and at least eight, since a cyclic shore of order six with six distinct port owners is a six-cycle. Thus its cycle rank is at least two.
+
+The six port owners in $`H`$ are independent. Two adjacent owners lie in a path through the two degree-two vertices. Their other neighbors are distinct, since otherwise a triangle would be attached to the rest by a bridge. Deleting the two owners leaves $`H`$ connected by bridgelessness and lowers its cycle rank by one. The opposite shore gains the two owners and stays connected and cyclic. Two new cut edges replace two old ones. This gives a smaller cyclic six-shore still made bipartite by at most one edge deletion, contrary to the choice of $`H`$.
+
+## Opening the exceptional edge
+
+Choose $`e=\alpha\beta`$ so that $`H-e`$ is bipartite. This graph is connected and both ends of $`e`$ are in one class $`A`$. Write $`l`$ for the number of the original six ports at $`A`$ and $`B`$ for the other class. Opening $`e`$ adds two ports at $`A`$. The degree equation $`3(|A|-|B|)=2l-4`$ gives $`l=2`$ or $`5`$. If $`l=5`$ and an end of $`e`$ owns an original port, move this end to the other class. Its other ordinary edge is now the sole exceptional edge. Renaming the classes gives $`l=2`$. Thus we may assume that at $`l=5`$ neither end of $`e`$ owns an original port.
+
+A matching of the opened graph covers each vertex by an ordinary edge or a selected port. Take one matching $`F`$ using both halves of $`e`$, and one $`L`$ using exactly one. The table gives the original ports either matching can select. Each entry means *every* choice of the stated numbers of owners. Choices in the two columns are independent.
+
+| Original ports at $`A`$ | $`(A,B)`$ counts for $`F`$ | $`(A,B)`$ counts for $`L`$ |
+| --- | --- | --- |
+| 2 | $`(0,2)`$ | $`(0,1)`$ or $`(1,2)`$ |
+| 5 | $`(0,0)`$ or $`(1,1)`$ | $`(1,0)`$ or $`(2,1)`$ |
+
+Here are the Hall checks. In each test $`S`$ is a nonempty set of surviving rows, $`N`$ its neighborhood before deleting the reserved columns, and $`d=|N|-|S|`$. The numbers of surviving rows and columns agree by the degree equation. In the original cubic graph every forest of width $`w`$ and $`c`$ nonempty components has $`w-2c`$ vertices. Every tested subset of $`H`$ has the cyclic shore $`J`$ in its complement, so width less than six forces a forest.
+
+* For $`F`$ at $`l=2`$ take rows in $`A`$ other than $`\alpha,\beta`$. Set $`X=S\cup N`$. If $`u`$ original port owners lie in $`S`$, the physical width of $`X`$ is $`3d+2u`$. When $`d\le0`$, its rows have at least two incident ordinary edges each, making $`X`$ cyclic at width at most four. A failure at $`d=1`$ needs both selected $`B`$ owners in $`N`$. For $`u\le1`$, the forest $`X`$ has at most three vertices, so it consists of one port owner and its two neighbors, both selected $`B`$ ports. This contradicts independence. For $`u=2`$, let $`b'`$ count original $`B`$ ports in $`N`$. Then $`2\le b'\le4`$ and $`H-X`$ has width $`9-2b'`$, hence at most $`7-2b'`$ vertices. It contains $`\alpha,\beta`$ and all the $`4-b'`$ remaining $`B`$ owners, a contradiction.
+* For $`F`$ at $`l=5`$ test $`B`$ rows, with $`u\le1`$ original ports there. The width is $`3d+2u-2\mathbf1_{\{\alpha,\beta\}\subseteq N}`$. For $`d\le0`$, $`X`$ is cyclic of width at most two. If no original port is selected, a failure at $`d=1`$ requires both ends of $`e`$ in $`N`$, giving width at most three for a set of at least three vertices. If one port on each side is selected, the surviving $`B`$ rows have three ordinary neighbors each, and $`u=0`$. Width at $`d\le1`$ is at most three. Failure at $`d=2`$ requires all three deleted columns in $`N`$, including both ends of $`e`$. Width four cannot contain a row and three neighbors.
+* For $`L`$ replace $`e`$ by the path $`\alpha s\beta`$ with $`s`$ in $`B`$. Count a virtual port at $`s`$ and leave it unselected. A matching covers $`s`$ on exactly one of the two new edges. Test surviving $`B`$ rows. Let $`u`$ count original ports in $`S`$ together with the virtual port if $`s\in S`$. The physical set $`X=(S\cup N)-\{s\}`$ has width at most $`3d+2u-\mathbf1_{s\in S}`$. Indeed the augmented width is $`3d+2u`$. If $`s`$ is inside, both neighbors are inside and the virtual port disappears. Outside, suppression can only decrease the width. When $`d\le0`$, the augmented set contains a cycle by the two-neighbor count, and its physical image is cyclic. At $`l=2`$, a failure for $`(0,1)`$ has $`d\le-1`$, $`u\le3+\mathbf1_{s\in S}`$; for $`(1,2)`$ it has $`d\le0`$, $`u\le2+\mathbf1_{s\in S}`$. Both widths are below six. At $`l=5`$, a failure for $`(1,0)`$ has $`d\le0`$, $`u\le1+\mathbf1_{s\in S}`$. For $`(2,1)`$ one has $`u\le\mathbf1_{s\in S}`$ and $`d\le1`$. At $`d=1`$ the physical width is at most four. Every old surviving row has three physical neighbors, and the lone row $`s`$ has neither selected column as neighbor, since neither end of $`e`$ owns an original port. This proves the table.
+
+With all edges of the opened graph oriented from $`A`$ to $`B`$, give a matching value $`-2`$ on its selected edges and ports and $`1`$ elsewhere. Adding the flows for $`F,L`$ and dividing by two gives $`1+\mathbf1_F+\mathbf1_L`$ modulo five. The two new ports have values $`2,3`$, which close across $`e`$. Negating at original $`B`$ ports gives the outward trace of a flow on $`H`$.
+
+## What the matching traces force on the other shore
+
+Let $`D_\pi`$ indicate that each block sum of a partition $`\pi`$ vanishes. The 41 partitions of six labels without singletons span the 40-dimensional space containing all six-port flow-count functions. The 15 functions $`D_P`$ indexed by perfect matchings of the six labels are independent. These facts, the inclusion–exclusion proof and the convention of normalizing the first nonzero coordinate to one are in the [bipartite six-cut theorem](BOTH-SHORES-OF-A-MINIMUM-CYCLIC-SIX-CUT-CONTAIN-ODD-CYCLES.md). If gluing fails, the nonnegative count $`T_J`$ vanishes at every trace from $`H`$.
+
+At $`l=2`$ the table gives 54 distinct normalized traces. Their rows $`(D_\pi(x))_\pi`$ have rank 36. Adding every row where the two $`A`$ ports and any fixed one of the four $`B`$ ports sum to zero leaves rank 36. Thus $`T_J`$ vanishes on all states of the closure obtained by putting those three ports on a tripod and the other three on a second tripod. That closure of $`J`$ is smaller and bridgeless and therefore has a flow, a contradiction. At $`l=5`$ the table gives 50 traces, of rank 25, on which all 15 pair functions vanish. Hence
+```math
+                               T_J=\sum_P c_P D_P .
+```
+The ranks are exact integer eliminations on the indicated zero-one rows. To reproduce them and the six transfers below run [the standard-library checker](verify_one_edge_bipartite_six_cut.py).
+
+## Six transfers when five original ports lie on one side
+
+Write $`b`$ for the only original $`B`$ port. Call a partition into three pairs *realized* if it is the boundary color partition of a proper three-edge-coloring of $`H`$, with $`e`$ in the color of $`b`$. For any $`A`$ port $`a`$, take the first matching in the table on $`a,b`$ and close its two seam ports to give a green edge $`e`$. The remaining ordinary cycles are bipartite. Its remaining paths end at the four other $`A`$ ports, so alternating red and blue on each gives different colors at its ends. Swapping one path gives a second realized partition containing $`ab`$. Thus **each pair through $`b`$ occurs in at least two realized partitions**.
+
+For every realized $`P`$ and each of its three pairs, there is a trace of $`H`$ accepted by exactly $`P`$ and another matching $`Q`$ sharing that pair. At the pair through $`b`$, $`Q`$ itself can be taken realized. Here is the complete finite check. Number the red ports 0,1, the blue ports 2,3, the green ports 4,5 with $`b=5`$, and the opened ends of the green edge 6,7. Start with oriented values $`1,1,3`$ on red, blue, green. Alternating paths joining owners of the same bipartition color have distinct port colors. Those joining opposite bipartition colors have the same port color. Thus the ordered path families are
+```math
+ RB:(0,b_0),(1,b_1),\qquad BG:(5,g_0),(2,g_1),(3,g_2),\qquad
+ GR:(5,h_0),(0,h_1),(1,h_2),
+```
+where $`b`$ subscripts permute $`2,3`$ and the $`g,h`$ subscripts each permute $`4,6,7`$. For each family subtract the indicated digit from the first color and add it to the second along that entire path. The six choices $`(RB,BG,GR)`$ are
+
+| $`RB`$ | $`BG`$ | $`GR`$ |
+| --- | --- | --- |
+| 02 | 004 | 000 |
+| 02 | 040 | 000 |
+| 03 | 000 | 010 |
+| 02 | 404 | 000 |
+| 02 | 440 | 000 |
+| 03 | 000 | 110 |
+
+Each transfer preserves conservation. For each color, its initial value plus any digit from its preceding family and minus any digit from its following family is nonzero modulo five, also allowing zero in each family for cycles. This checks all overlaps of the paths. Retain a transfer if its two seam values sum to zero. Negate the value at 5 to get physical outward currents. In each of the $`2\cdot6\cdot6=72`$ configurations the six choices give the claimed witnesses for all three pairs. For the pair through 5, the checker requires $`Q=\{0b_1,1b_0,45\}`$, the partition obtained by actually swapping the colors on a red–blue path. The other two witnesses only require the stated two accepted matchings.
+
+## The forced pair coefficients
+
+Two different matchings $`P,Q`$ sharing a pair satisfy $`c_P+c_Q\ge0`$. Give the shared pair opposite values of magnitude two and alternate $`1,-1`$ on their other four labels. Only $`P,Q`$ accept that state. For each witness from the preceding paragraph $`c_P+c_Q=0`$, since it is a trace of $`H`$. By minimality $`H`$ meets every pair function $`D_P`$ (close $`H`$ by the three wires of $`P`$), and $`T_J`$ is nonzero (close $`J`$ by a cubic six-leaf tree). These closures are smaller and bridgeless because both shores are connected and bridgeless and each new edge belongs to a cycle. Some coefficient must therefore be negative.
+
+Negative matchings are edge-disjoint in $`K_6`$. Call the union of their edges covered. The edge through $`b`$ of any negative belongs to at least two realized matchings. One of these is positive, by the pair-sum inequality. Each of the positive matching's three pairs has a distinct negative neighbor by the transfers. Thus the number $`k`$ of negatives is at least three and at most five. A realized matching that uses any covered edge uses only covered edges, since either it is negative itself or the three witnesses give a negative through each edge. If $`k=3`$ or 4 there is an uncovered edge through $`b`$. It belongs to two realized matchings, both wholly in the uncovered graph. But that graph is regular of degree two or one on six vertices. In a six-cycle, two triangles, or a perfect matching, no edge belongs to two perfect matchings. Therefore the negatives form a one-factorization $`\mathcal N`$.
+
+Each negative is realized. At its edge through $`b`$, take another realized matching, necessarily positive. Its realized switch fixing that edge must give the unique negative matching there. Join every realized positive to its three certified negative neighbors by the equal-magnitude relations above. Every negative has a neighbor by the same argument at $`b`$. Each component contains at least three negatives. With five negatives the graph has just one such component, so their coefficients all equal $`-a<0`$. Every other coefficient is at least $`a`$. Now apply the [factorization and four-vertex replacement](BOTH-SHORES-OF-A-MINIMUM-CYCLIC-SIX-CUT-CONTAIN-ODD-CYCLES.md#the-forced-tensor-and-a-four-vertex-replacement): the signed sum with coefficient $`-1`$ on $`\mathcal N`$ and $`+1`$ elsewhere is nonnegative. Since $`H`$ meets every $`D_P`$, all excesses $`c_P-a`$ outside $`\mathcal N`$ vanish. The resulting $`T_J`$ is disjoint from the tree grouping the three pairs of any matching in $`\mathcal N`$ as cherries at a central vertex. Closing $`J`$ with those four vertices gives a smaller bridgeless graph without a five-flow. This final contradiction excludes $`l=5`$ and proves the theorem.

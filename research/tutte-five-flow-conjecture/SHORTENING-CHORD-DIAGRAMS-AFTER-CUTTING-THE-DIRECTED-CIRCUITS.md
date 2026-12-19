@@ -1,0 +1,35 @@
+# Shortening a five-flow chord diagram after cutting the directed circuits
+
+Choose a perfect matching of a connected bridgeless cubic graph $`G`$ of order $`n`$. Orient its $`t`$ complementary circuits cyclically. Contract each matching wire to a switch with two incoming and two outgoing arcs. The straight continuation at each incidence follows the original factor circuit through the same physical vertex. Let $`k`$ be the size of any set of factor arcs whose deletion leaves this switch digraph acyclic.
+
+In a five-flow counterexample of least order, every such choice satisfies
+
+```math
+       \frac n2\le\frac14\left(\frac{16^k+4}{5}-2\cdot4^k\right).
+```
+
+The reduction tests the actual zero-divergence closure. More generally, at fixed $`k`$ one can shorten an arbitrary input while preserving its full relation on the $`k`$ cut arcs and retaining bridgelessness. Compared with a general carving decomposition, the directed order allows a single exponential bound and uses the same matching wires for the physical deletions. [General carving-width bound](FINITE-FIVE-FLOW-CORES-AT-BOUNDED-CARVING-WIDTH.md). [The analogous growth test for a maximal ternary support](A-FINITE-FIVE-FLOW-CORE-FOR-A-FIXED-NUMBER-OF-TERNARY-SOURCES.md).
+
+## Every neutral switch can be removed
+
+Open the $`k`$ cut arcs into inputs at their heads and outputs at their tails. Sweep through the switches in a topological order. Start a strand at each input and continue straight at every switch until it reaches an output. The two incoming arcs at the next switch occupy distinct live positions. Indeed an individual strand can revisit a switch only by following a directed cycle between visits. Registers reaching an output keep their final value. The open inputs and outputs are thus paired by straight strands; closing the cut arcs instead uses their specified physical permutation. Every nonzero word on the inputs has exactly one closing output word.
+
+Tag each state by the full input word. Initially there are $`4^k`$ reachable pairs of input and live state. At a switch with input registers $`a,b`$ the output on these two positions has the form $`a+h,b-h`$, where $`h`$ is the nonzero current on the matching wire in a suitable orientation. Both outputs must also be nonzero. For a given sum, the allowed ordered pairs constitute a fiber of size four for sum zero and three otherwise. The physical switch relates every pair in a fiber to every other pair there except itself. With the input tag and other registers fixed, the empty set and the full fiber are unchanged by the update. A singleton reaches every other state in its fiber, and a set of at least two reaches the full fiber. Therefore cardinality increases strictly or the reachable relation is unchanged. In the second case deleting the matching wire and suppressing its two sites, continuing the strands straight, gives exactly the same input-output relation. This is an equality in both directions, so survives every subsequent switch and the final closure. If two cut half-edges now lie on one suppressed path keep them as marked positions on that path.
+
+In a smallest counterexample deleting one matching wire preserves connectedness and bridgelessness by three-edge-connectivity. The resulting smaller bridgeless cubic graph admits a five-flow. Thus no step can leave the relation unchanged. Each strict increase is at least four by simultaneous nonzero scalar multiplication on the tagged input and current state. The sum of the $`k`$ current registers always equals the sum of the input registers. There are $`(16^k+4)/5`$ ordered pairs of nonzero words with equal sums. Equivalently count the zero-sum words of length $`2k`$, negating the second word; the zero-sum count at length $`j`$ is $`(4^j+4(-1)^j)/5`$ by the elementary recurrence. The final relation omits the $`4^k`$ physical closing pairs since $`G`$ has no five-flow. Subtract those pairs and the initial count, and divide by four to get the bound.
+
+For a general bridgeless input protect at most $`2(t-1)`$ switches. The quotient contracting the factor circuits is bridgeless. Take a spanning tree and for each tree edge keep one more edge across its fundamental cut. These kept matching wires, with the intact factor circuits, form a connected bridgeless spanning graph. In the sweep retain all protected switches and all switches giving strict growth. Delete and suppress all other switches. The same transitions produce the same final relation, preserving the zero-divergence decision, and the protected subgraph guarantees bridgelessness. The retained number of switches is at most
+
+```math
+       2(t-1)+\frac14\left(\frac{16^k+4}{5}-4^k\right).
+```
+
+A component with no surviving cubic site is kept as a circuit with its cut positions. All deletions apply to original matching wires. [Deleting matching wires and lifting through suppressed paths](EVERY-MINIMUM-HAS-A-PUNCTURED-SPACE-OF-MATCHING-DIVERGENCES.md).
+
+## Directed circuits that survive one cut per factor
+
+Fix any one cut arc on each of the $`t`$ circuits. Let $`h(s)`$ be a directed Erdős–Pósa bound: absence of $`s`$ vertex-disjoint directed circuits guarantees a set of at most $`h(s)`$ vertices hitting all directed circuits. In this switch digraph every vertex has at most two outgoing arcs. Deleting its outgoing arcs for each vertex of a hitting set makes the partially opened digraph acyclic. Consequently, if the partially opened diagram has fewer than $`s`$ disjoint directed circuits, the preceding bound applies with $`k=t+2h(s)`$ as an upper bound. [Reed, Robertson, Seymour and Thomas, *Packing directed circuits*](https://doi.org/10.1007/BF01271272).
+
+Thus sufficiently large irreducible diagrams at fixed $`t`$ would have to contain $`s`$ vertex-disjoint directed circuits **after every choice of the $`t`$ openings and factor directions**, for any prescribed $`s`$. Each such circuit turns at least once because the straight factor circuits have been cut. Lift a turn by traversing the physical matching wire, and go straight through its original vertex at each straight step. The disjoint switch circuits give vertex-disjoint physical circuits. Start with current one on all directed factor arcs and zero on the matching. Add an independently chosen $`h_i\in\{0,1,2,3\}`$ around each lifted circuit. All factor currents stay nonzero; each used matching wire is nonzero precisely when its chosen coefficient is nonzero. This supplies independent partial repairs on the original graph. A complete repair would have to cover the remaining wires.
+
+The number of factor circuits alone does not control acyclicity of the switch order. Indeed every connected two-in/two-out digraph admits an Euler tour, and taking successive incidences of this tour as its straight continuations gives a single factor circuit on splitting the switches. Directed circuits that turn can still survive an opening. The shortening bound therefore leaves open an order bound depending only on $`t`$ for an actual minimum.

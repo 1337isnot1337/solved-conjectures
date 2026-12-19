@@ -1,0 +1,418 @@
+{
+  "target": "Tutte five-flow conjecture: every finite bridgeless graph admits a nowhere-zero integer 5-flow (equivalently an F5 flow).",
+  "checked_at_utc": "2026-11-30T03:30:04Z",
+  "scope": "Bounded addendum for venues newly listed by main f4dc8bea / PR1185. Earlier LTS2, arXiv and other-venue checks were not repeated. No external writes.",
+  "outcome": "No exact full resolution identified in this bounded addendum; this is not proof of absence. Continue the open target, retaining earlier source-audit qualifications.",
+  "repository_checks": [
+    {
+      "repo": "AnctyEnly453/tree-csf-research",
+      "sha": "10594c6942ceac9dd95c1ae29ecf67719c67505f",
+      "files": 721,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/AnctyEnly453/tree-csf-research",
+      "tree_api": "https://api.github.com/repos/AnctyEnly453/tree-csf-research/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3AAnctyEnly453/tree-csf-research%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "Kyf-eng/diameter-six-chromatic-trees",
+      "sha": "2f6dc0b04f3ce33c1e4c7e4ee3843f832499426a",
+      "files": 127,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/Kyf-eng/diameter-six-chromatic-trees",
+      "tree_api": "https://api.github.com/repos/Kyf-eng/diameter-six-chromatic-trees/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3AKyf-eng/diameter-six-chromatic-trees%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "NOELOO6/wild-number",
+      "sha": "fa2ec9b3bf7a3ed44a3b7354635ec0641883b89d",
+      "files": 954,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/NOELOO6/wild-number",
+      "tree_api": "https://api.github.com/repos/NOELOO6/wild-number/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3ANOELOO6/wild-number%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "NikolSavova/erdos-838-convex-subsets",
+      "sha": "52159227983814f01cddb6478234eba2b8d3af15",
+      "files": 31,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/NikolSavova/erdos-838-convex-subsets",
+      "tree_api": "https://api.github.com/repos/NikolSavova/erdos-838-convex-subsets/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3ANikolSavova/erdos-838-convex-subsets%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "munimtechnologies/shifted-lonely-runner",
+      "sha": "b3fea731e072011db89f9860d3ca3fb9a6855659",
+      "files": 199,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/munimtechnologies/shifted-lonely-runner",
+      "tree_api": "https://api.github.com/repos/munimtechnologies/shifted-lonely-runner/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3Amunimtechnologies/shifted-lonely-runner%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "rainwangphy/aftd-platform",
+      "sha": "2247c32ec0976f03787412479da2fcd4aea76a4f",
+      "files": 29175,
+      "truncated": false,
+      "target_paths": [
+        "lean/AFTD/Kb/Tcs/MatroidTutteEval.lean",
+        "lean/AFTD/Kb/Tcs/NowhereZeroAffineIsConstant.lean",
+        "lean/AFTD/Kb/Tcs/StochasticMstIsTutte.lean",
+        "lean/AFTD/Kb/Tcs/StochasticMstIsTutteAux.lean",
+        "lean/AFTD/Kb/Tcs/TutteStrategySolvesStochasticMst.lean",
+        "lean/AFTD/Kb/Tcs/TutteThreeCommonNeighborsComponentSizes.lean",
+        "web/data/traces/nowhere_zero_affine_is_constant.json",
+        "web/data/traces/tutte_strategy_solves_stochastic_mst.json"
+      ],
+      "url": "https://github.com/rainwangphy/aftd-platform",
+      "tree_api": "https://api.github.com/repos/rainwangphy/aftd-platform/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3Arainwangphy/aftd-platform%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "rjwalters/lean-genius",
+      "sha": "d8540c5a48f69a9f57b87c549c6e09dad63a0670",
+      "files": 30588,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/rjwalters/lean-genius",
+      "tree_api": "https://api.github.com/repos/rjwalters/lean-genius/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3Arjwalters/lean-genius%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 26,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    },
+    {
+      "repo": "vatskishan03/Hadamard",
+      "sha": "d885022144ba6bf4efa8315e14871a3736947527",
+      "files": 2761,
+      "truncated": false,
+      "target_paths": [],
+      "url": "https://github.com/vatskishan03/Hadamard",
+      "tree_api": "https://api.github.com/repos/vatskishan03/Hadamard/git/trees/main?recursive=1",
+      "issue_query": "https://api.github.com/search/issues?q=repo%3Avatskishan03/Hadamard%20Tutte&per_page=100",
+      "tutte_issue_pr_count": 0,
+      "issue_search_incomplete": false,
+      "finding": "No exact full Tutte five-flow resolution identified in the searched paths, README and issue/PR records."
+    }
+  ],
+  "repository_content_coverage": {
+    "all_eight": "Complete current recursive trees (all untruncated), root README, and GitHub issue+PR query Tutte. LeanGenius also proofs/README; all26 returned Tutte issue/PR titles and bodies inspected for 5-flow scope.",
+    "lean_genius": "Read the flow-related SixFlow.lean and FlowCount.lean: attributed CDC port, Seymour six-flow input, and group-order count invariance; no five-flow existence theorem. Other flow filenames are Sperner/Tucker incidence helpers.",
+    "aftd": "Read all six Tutte/nowhere-zero named Lean hits. Also scanned the complete current compressed knowledgebase after decompression and full news JSON for Tutte/five-flow/5-flow/nowhere-zero-flow terms.",
+    "aftd_kb_generated": "2026-11-29T21:11:16Z",
+    "aftd_kb_totals": {
+      "declarations": 19513,
+      "definitions": 7443,
+      "theorems": 12070,
+      "topics": 53,
+      "domains": 7,
+      "open": 7539,
+      "rejected": 610,
+      "spend": 2481.45,
+      "funded": 0,
+      "currency": "USD",
+      "tokens": {
+        "input": 1736354033,
+        "output": 634165194,
+        "cache_read": 12778884086
+      },
+      "models": [
+        "deepseek-flash",
+        "gemini-3.1-pro-preview",
+        "gemini-3.8-flash"
+      ],
+      "first": 1788760462,
+      "last": 1795986561
+    },
+    "aftd_news_entries": 90,
+    "aftd_scope_hits": "Antisymmetric Z5-flows with high edge-connectivity are recorded as an open problem; signed-graph9-flow / Bouchet6-flow context is not the ordinary5-flow theorem. Other hits are Tutte polynomial, MST and matching lemmas.",
+    "six_targeted_repos": "Read current root README scope: diameter-six CSF reconstruction, tree-CSF research, Hadamard constructions, Erdős838 convex subsets, shifted lonely runner, wild-number edge colorings. No target-named tree path or Tutte issue/PR hit. No full source/PDF scan of these repositories."
+  },
+  "aixiv": {
+    "urls": [
+      "https://aixiv.online/about/api",
+      "https://aixiv.online/api/v1/frontier?q=Tutte&format=json",
+      "https://aixiv.online/api/v1/frontier?q=five-flow&format=json",
+      "https://aixiv.online/api/v1/frontier?q=Every%20bridgeless%20graph%20has%20a%20nowhere-zero%205-flow&format=json",
+      "https://aixiv.online/api/v1/papers?q=Tutte&limit=100",
+      "https://aixiv.online/api/v1/papers?q=5-flow&limit=100",
+      "https://aixiv.online/api/v1/papers?q=five-flow&limit=100"
+    ],
+    "paper_counts": {
+      "Tutte": 21,
+      "5-flow": 1,
+      "five-flow": 0
+    },
+    "finding": "No full Tutte5 resolution among the returned exact/related metadata. Relevant results are reconfiguration or distinct partial flow statements.",
+    "relevant_unverified_lead": {
+      "url": "https://aixiv.online/abs/2610.02382",
+      "primary": "https://zenodo.org/records/23605839",
+      "title": "The Cranston–Li–Su–Wang–Xu (2026) conjecture is true, with extensions to graphs with few vertices of odd degree",
+      "scope": "Claims reconfiguration for Eulerian graphs and bounded odd-degree-vertex classes; not existence of5-flows in all bridgeless graphs. Metadata marked unverified. No complete proof audit here."
+    },
+    "limits": "Frontier responses are ranked/related result lists, not exhaustive corpus search; papers responses have total=null and some PDF bodies are not indexed. No full corpus download or audit of unrelated results."
+  },
+  "erdosproblemaday": {
+    "urls": [
+      "https://erdosproblemaday.com/",
+      "https://erdosproblemaday.com/problems",
+      "https://erdosproblemaday.com/progress",
+      "https://erdosproblemaday.com/submissions"
+    ],
+    "coverage": "Complete fetched board, attempt-log and submissions HTML searched for Tutte, five-flow,5-flow and nowhere-zero. Indexed site-specific searches separately inspected.",
+    "finding": "No target hit in the three fetched lists. Indexed Tutte hits concern Tutte–Zykov high-chromatic triangle-free graphs (#627) or Tutte–Berge Ramsey matching arguments (#567), not Tutte5.",
+    "limits": "Did not download every individual Erdős report; index absence is not an exhaustive full-text proof."
+  },
+  "access_notes": [
+    "Public direct curl requests succeeded. A first attempt spawning curl inside Python failed DNS; retried using the approved direct curl command and recorded only the successful current snapshots.",
+    "No claim of a full source scan of LeanGenius or the six targeted repositories.",
+    "AFTD kb download was polled to exit0 and successfully gzip-decompressed before the full scan and this final manifest. Earlier sibling receipts may have hashed its in-progress file; the final frozen gzip SHA256 is3e87c66717c4ebd50c84f42740166faee70b8a5f8d514fa19de7661619b2a3aa."
+  ],
+  "cache_directory": "/private/tmp/fiveflow-venue-addendum-20261130",
+  "evidence_files": {
+    "AnctyEnly453--tree-csf-research-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "AnctyEnly453--tree-csf-research-meta.json": {
+      "bytes": 6201,
+      "sha256": "15b8ba35fe0df8f32c3a862c0527283219cf2eee566236578f1a952e257c626a"
+    },
+    "AnctyEnly453--tree-csf-research-tree.json": {
+      "bytes": 235749,
+      "sha256": "3a68fa669257d11a8f111efd38f0ae9c28553c9de52acfebd93bcf13813aa4c4"
+    },
+    "Kyf-eng--diameter-six-chromatic-trees-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "Kyf-eng--diameter-six-chromatic-trees-meta.json": {
+      "bytes": 6528,
+      "sha256": "5314ffdb05a8ffb6d3eb6efba57e9941425773aa534a0317758b917b1cc9df3f"
+    },
+    "Kyf-eng--diameter-six-chromatic-trees-tree.json": {
+      "bytes": 43408,
+      "sha256": "80dcdf5d792a50f7fb62b981b4eb4623491cd145eb63bb3c22a19d861e0588e7"
+    },
+    "NOELOO6--wild-number-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "NOELOO6--wild-number-meta.json": {
+      "bytes": 5596,
+      "sha256": "5a27f3235912d2ad9298dcd14c5b1e26c452b5fbc565a432f477360f2981eb04"
+    },
+    "NOELOO6--wild-number-tree.json": {
+      "bytes": 311671,
+      "sha256": "e54c5e1704d5c066d22c36c988cb005e635144778d9c7cbb81f240fc243188d5"
+    },
+    "NikolSavova--erdos-838-convex-subsets-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "NikolSavova--erdos-838-convex-subsets-meta.json": {
+      "bytes": 6417,
+      "sha256": "52e619bb8b401053247f6ff7b75e8e5cb1b9797b98395d6838febdeb77ba0afe"
+    },
+    "NikolSavova--erdos-838-convex-subsets-tree.json": {
+      "bytes": 12039,
+      "sha256": "dd0d5e320d9717ad30ae5fff047d305660d2d17ce3931ef204561d70d9748cb2"
+    },
+    "aftd-MatroidTutteEval.txt": {
+      "bytes": 882,
+      "sha256": "51cbd791b68683d7a1a4bab29ba2a1e8d86336e6d8010f9547507b65e04a3bd3"
+    },
+    "aftd-NowhereZeroAffineIsConstant.txt": {
+      "bytes": 1072,
+      "sha256": "0cf7517b9b33fb45d64fbaa321fc2bffcbaacc8824976b95784de7a7a4369162"
+    },
+    "aftd-StochasticMstIsTutte.txt": {
+      "bytes": 690,
+      "sha256": "043ae6efeb86b4b2bafa5734d54fdd6d150ad13d0fc84f16ccfb1a8de10ea8b0"
+    },
+    "aftd-StochasticMstIsTutteAux.txt": {
+      "bytes": 1190,
+      "sha256": "01839784d75f2c20a54ae7b0270f06d65661403d725edae98f21c7e63d177cdc"
+    },
+    "aftd-TutteStrategySolvesStochasticMst.txt": {
+      "bytes": 1613,
+      "sha256": "91621e85f4bf88f73700ac3c8a150266c1bbd6d83fd5de5a6ad67c4ec4b2709e"
+    },
+    "aftd-TutteThreeCommonNeighborsComponentSizes.txt": {
+      "bytes": 1413,
+      "sha256": "44443f5c0cdb5cb85addb9f53bd2604ae5b930d857fcb4d82d113a234f58c34f"
+    },
+    "aftd-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "aftd-kb.json.gz": {
+      "bytes": 33015342,
+      "sha256": "3e87c66717c4ebd50c84f42740166faee70b8a5f8d514fa19de7661619b2a3aa"
+    },
+    "aftd-kb.json.gz.scan.json": {
+      "bytes": 4635,
+      "sha256": "23e0b5302e9473511fa4c3889e084ee405e0bca3b6ec5f02ef1528bee48c1079"
+    },
+    "aftd-news.json": {
+      "bytes": 899658,
+      "sha256": "597e32784f2a41f98aa08d161127750ef187fe8db6b1ac26fe4b0c64089d7ea2"
+    },
+    "aftd-news.json.scan.json": {
+      "bytes": 612,
+      "sha256": "d0dc1e0ece1190d4d5ae176ff2760e211ccb85ec24f5f02b5831f96bd77e0e22"
+    },
+    "aftd-readme.txt": {
+      "bytes": 2489,
+      "sha256": "a62bcbb28082ff6b4f2a4d4573cb02b37445981674e14047e33ab76d335bc88b"
+    },
+    "aixiv-frontier-exact.json": {
+      "bytes": 33104,
+      "sha256": "48a733afc0f4e6554586becc14945eaccd7a03af23fe4967d37d59ffd937ddc9"
+    },
+    "aixiv-frontier-five-flow.txt": {
+      "bytes": 19009,
+      "sha256": "599bdc9c07313c9e2e1656f471187a7842c47f59ed76e66c6d77de0b2f225c67"
+    },
+    "aixiv-frontier-tutte.txt": {
+      "bytes": 27676,
+      "sha256": "981e124d6d9549e24a0675bd6d54be17be4b330a17c715eff4770221c3c9ff24"
+    },
+    "aixiv-papers-5flow.txt": {
+      "bytes": 4746,
+      "sha256": "6f5fb793a1bb3f649310dd4ca3657ef9358cc6441f834325d27772fadb2d96ec"
+    },
+    "aixiv-papers-five-flow.json": {
+      "bytes": 73,
+      "sha256": "01ccc64666b9fc62eb8e00eee09be1831795d797f9538f31f729fb1776ede89c"
+    },
+    "aixiv-papers-tutte.json": {
+      "bytes": 71175,
+      "sha256": "0968c187cd06cb0510c0b39c6b6e3187691a783d724befa1cceb5bdc876cb7f0"
+    },
+    "diameter-readme.txt": {
+      "bytes": 4695,
+      "sha256": "9e546cd7e7c6abd4e52dd3724cd078f0695875bafdee5e01b2860bed7581763b"
+    },
+    "erdos-board.txt": {
+      "bytes": 157268,
+      "sha256": "be4aa959e6b4de37ac08e243bb65f0753555f8fd8d59040a1735303b52533601"
+    },
+    "erdos-progress.txt": {
+      "bytes": 595289,
+      "sha256": "9c55bd5c95f41f37ed437d3f87cc623c54ce5dd9cb146da0ccc7fc1f493b50f6"
+    },
+    "erdos-submissions.txt": {
+      "bytes": 55625,
+      "sha256": "2124b1fd61bd59dce735f771b95b6e68a1ba1616a52192a83ffa87284dcda74d"
+    },
+    "erdos838-readme.txt": {
+      "bytes": 16591,
+      "sha256": "9b34013cdc1824ba4de19e95da1784f00ebf5d5d7a640dedef0a6a344607ce2b"
+    },
+    "hadamard-readme.txt": {
+      "bytes": 31796,
+      "sha256": "53912ac2317de1975b49129c3edd2af448b2c748ef1c5ed7e5b2e7f007f49963"
+    },
+    "lean-flowcount.txt": {
+      "bytes": 35691,
+      "sha256": "90995867a5e6a14fb3c0fc9818d56fccce0eadc5d7248cb2cd49efed64c446ec"
+    },
+    "lean-genius-meta.json": {
+      "bytes": 5665,
+      "sha256": "2bf4cd72e8dd5591719138265375ac80fd2de735de5185e1ace394e9736c80cb"
+    },
+    "lean-issues-tutte.json": {
+      "bytes": 168085,
+      "sha256": "9a38f4cc8e1750d077ca9460a1e64bd0500e8508ae4e53d258766c607c4cc45d"
+    },
+    "lean-proofs-readme.txt": {
+      "bytes": 4351,
+      "sha256": "678b934c7fdb74c484394f908245793f407b079fd3b37f6c76beebec0658272e"
+    },
+    "lean-readme.txt": {
+      "bytes": 6183,
+      "sha256": "dac3f79e79f90ca84e68cf4e5d665bcf17d7943b13ff4dd262810f8038831362"
+    },
+    "lean-sixflow.txt": {
+      "bytes": 6480,
+      "sha256": "dc7d4601c40d6d19725dd18ef1963ba10bb967e756f68de0a930af369656349c"
+    },
+    "munimtechnologies--shifted-lonely-runner-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "munimtechnologies--shifted-lonely-runner-meta.json": {
+      "bytes": 8049,
+      "sha256": "2d1ce64dbce760523c4a5141184665a458060b94b885c2cb9bd0dafc52e91a01"
+    },
+    "munimtechnologies--shifted-lonely-runner-tree.json": {
+      "bytes": 62379,
+      "sha256": "bf3178078e7ef264cc3e3c499d52176cf35a08d26b088edb656c26b57a86d24b"
+    },
+    "rainwangphy--aftd-platform-meta.json": {
+      "bytes": 5817,
+      "sha256": "5578c6f1068a8a2db51f0d00ec3786b3e1ff1c1a82fdc47e1f8147972a06b412"
+    },
+    "rainwangphy--aftd-platform-tree.json": {
+      "bytes": 9690932,
+      "sha256": "0aeb36aa3fbfe50c2599f7871b51d60f61022f824aab348150070e6f8279682b"
+    },
+    "rjwalters--lean-genius-meta.json": {
+      "bytes": 5665,
+      "sha256": "2bf4cd72e8dd5591719138265375ac80fd2de735de5185e1ace394e9736c80cb"
+    },
+    "rjwalters--lean-genius-tree.json": {
+      "bytes": 12586022,
+      "sha256": "6dd0f6c7cb7036dce6a198d092793870c22a7fe56ba36f0ac6402701ef091da4"
+    },
+    "runner-readme.txt": {
+      "bytes": 17395,
+      "sha256": "c219da90bc5c91302d4f2f9b7b56a70bb08319053499007d55191ec8e52f645d"
+    },
+    "tree-csf-readme.txt": {
+      "bytes": 2402,
+      "sha256": "a084f1b1584e86031a8e89da42ffe53c85d1136d2cf585fe76cf0845667d6285"
+    },
+    "vatskishan03--Hadamard-issues-tutte.json": {
+      "bytes": 101,
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    "vatskishan03--Hadamard-meta.json": {
+      "bytes": 5825,
+      "sha256": "d43b688d68119885fa349766288d2514b8649bba4b1b9f2fd7d264144cdf9af2"
+    },
+    "vatskishan03--Hadamard-tree.json": {
+      "bytes": 974678,
+      "sha256": "2f0f59a6351aea649506b09c87aa9b3aba2ba8aac223dd8d865c09a020bacb54"
+    },
+    "wild-readme.txt": {
+      "bytes": 14858,
+      "sha256": "58c1c21e77f44688643c7231b5982d5a754a4702812a10b2649f1652ab5b83cb"
+    }
+  },
+  "source_freeze_utc": "2026-11-30T03:30:04Z"
+}
