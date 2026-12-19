@@ -4178,6 +4178,7 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.DallaraDumitrescuCubeCovering
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

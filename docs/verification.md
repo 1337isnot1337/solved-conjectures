@@ -1989,7 +1989,7 @@ The [exact checks](../results/balan-jiang-factorization/REVIEW.md) cover coeffic
 
 ## Higher-dimensional cube covering
 
-From the repository root run the two commands below. They compute the planar area and its loss when bottom tiles are excluded, check the closed-fiber weights, and replay the three-dimensional witness. The proof treats every dimension. [Proof](../results/dallara-dumitrescu-cube-covering/PROOF.md) · [Review](../results/dallara-dumitrescu-cube-covering/REVIEW.md)
+The Lean module [`DallaraDumitrescuCubeCovering.lean`](../lean/Conjectures/DallaraDumitrescuCubeCovering.lean) proves the bound in every dimension $`d\ge3`$ and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/dallara-dumitrescu-cube-covering/FORMALIZATION.md). From the repository root run the two commands below. They compute the planar area and its loss when bottom tiles are excluded, check the closed-fiber weights, and replay the three-dimensional witness. The proof treats every dimension. [Proof](../results/dallara-dumitrescu-cube-covering/PROOF.md) · [Review](../results/dallara-dumitrescu-cube-covering/REVIEW.md)
 
 ```sh
 python3 results/dallara-dumitrescu-cube-covering/verify-planar-gadget.py
