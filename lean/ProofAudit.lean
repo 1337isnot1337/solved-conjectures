@@ -15113,7 +15113,9 @@ run_cmd do
     `ChaeLeeLargeOrder.exponent_tends_to_zero,
     `ChaeLeeLargeOrder.exponent_quantitative,
     `BinarySidonSpaces.no_binary_sidon_space,
-    `BinarySidonSpaces.exists_large_intersection]
+    `BinarySidonSpaces.exists_large_intersection,
+    `DallaraDumitrescuCubeCovering.F_le,
+    `DallaraDumitrescuCubeCovering.F_lt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

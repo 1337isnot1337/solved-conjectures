@@ -2413,3 +2413,4 @@ import Conjectures.Erdos1188CoveringSystems
 import Conjectures.InverseAPNSwitching
 import Conjectures.ChaeLeeLargeOrder
 import Conjectures.BinarySidonSpaces
+import Conjectures.DallaraDumitrescuCubeCovering

@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the higher-dimensional cube covering bound
+
+A new Lean module proves the [full theorem](results/dallara-dumitrescu-cube-covering/FORMALIZATION.md): in every dimension $`d\ge3`$ some finite family of cubes has disjoint fraction at most $`2^{-d}-\frac1{1088}(2/7)^{d-2}`$, strictly below $`2^{-d}`$. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof that binary Sidon spaces do not exist at half dimension
 
 A new Lean module proves the [nonexistence theorem](results/binary-sidon-spaces/FORMALIZATION.md): for every $`k\ge4`$, no $`k`$-dimensional subspace of $`\mathbb F_{2^{2k}}`$ over $`\mathbb F_2`$ is a Sidon space. The cyclic orbit code consequences remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
