@@ -15019,7 +15019,9 @@ run_cmd do
     `GrekosTypicalOrder.typicalOrder_le_five,
     `GrekosTypicalOrder.S_three_le_five,
     `GrekosTypicalOrder.typicalOrder_eq_five_of_lowerBoundBasis,
-    `GrekosTypicalOrder.S_three_eq_five_of_lowerBoundBasis]
+    `GrekosTypicalOrder.S_three_eq_five_of_lowerBoundBasis,
+    `DaviesKangOccupancy.davies_kang_occupancy,
+    `DaviesKangOccupancy.davies_kang_weighted]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

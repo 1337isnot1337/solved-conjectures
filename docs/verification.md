@@ -550,7 +550,7 @@ Run `python3 -I -B results/hall-tenenbaum-minimum/check.py` with Python 3.12 and
 
 ## Davies–Kang occupancy conjecture
 
-Run `python3 -I -B results/davies-kang-occupancy/check.py` from the repository root. The exact checks cover the mean, equality and variance correction in small graphs, and the weighted counting identities for the [bipartite comparison](../results/davies-kang-occupancy/SQUARES.md). The [proof](../results/davies-kang-occupancy/PROOF.md) and [scalar estimate](../results/davies-kang-occupancy/SCALAR.md) are analytic. See the [author audit](../results/davies-kang-occupancy/AUDIT.md).
+The Lean module [`DaviesKangOccupancy.lean`](../lean/Conjectures/DaviesKangOccupancy.lean) proves the full theorem, including the equality case and the weighted form, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/davies-kang-occupancy/FORMALIZATION.md). Run `python3 -I -B results/davies-kang-occupancy/check.py` from the repository root. The exact checks cover the mean, equality and variance correction in small graphs, and the weighted counting identities for the [bipartite comparison](../results/davies-kang-occupancy/SQUARES.md). The [proof](../results/davies-kang-occupancy/PROOF.md) and [scalar estimate](../results/davies-kang-occupancy/SCALAR.md) are analytic. See the [author audit](../results/davies-kang-occupancy/AUDIT.md).
 
 ## Triangle-free correspondence packing
 

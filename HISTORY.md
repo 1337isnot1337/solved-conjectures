@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the Davies–Kang occupancy theorem
+
+New Lean modules prove the [Davies–Kang occupancy theorem](results/davies-kang-occupancy/FORMALIZATION.md) for every finite simple graph and every positive activity, with the equality case for disjoint unions of cliques and the weighted form. They use only the standard axioms. The entry’s Lean status becomes full; its rank is unchanged.
+
 ## 18 December 2026 — Lean proof of the upper bound for Grekos’s typical order
 
 A new Lean module proves the [upper bound](results/grekos-typical-order/FORMALIZATION.md) $`S(3)\le 5`$: at most two single deletions destroy order five in any basis of order at most three. The lower construction remains written, so the entry’s Lean status is partial. It uses only the standard axioms.

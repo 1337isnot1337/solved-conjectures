@@ -338,7 +338,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the individual degrees. Equality characterizes disjoint unions of cliques. | ⬜ Not formalized | [Proof](results/davies-kang-occupancy/PROOF.md) · [Comparison of squares](results/davies-kang-occupancy/SQUARES.md) · [Scalar estimate](results/davies-kang-occupancy/SCALAR.md) · [Sources and audit](results/davies-kang-occupancy/AUDIT.md) · [Checks](results/davies-kang-occupancy/check.py) |
+| [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the individual degrees. Equality characterizes disjoint unions of cliques. | Complete | [Proof](results/davies-kang-occupancy/PROOF.md) · [Comparison of squares](results/davies-kang-occupancy/SQUARES.md) · [Scalar estimate](results/davies-kang-occupancy/SCALAR.md) · [Sources and audit](results/davies-kang-occupancy/AUDIT.md) · [Checks](results/davies-kang-occupancy/check.py) · [Lean scope](results/davies-kang-occupancy/FORMALIZATION.md) |
 
 ## Correspondence packing
 
