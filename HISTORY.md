@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the non-jump below one third
+
+New Lean modules prove the [chain theorem](results/liu-mubayi-nonjump/FORMALIZATION.md) for Liu and Mubayi’s conjecture: 3-uniform hypergraph densities have a non-jump strictly between $`0.33025`$ and $`0.331`$. The Frankl–Rödl criterion and the polynomial certificate are proved in Lean. The interval results remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the APN power exclude-multiplicity theorem
 
 A new Lean module proves the [all-powers theorem](results/dobbertin-exclude-multiplicities/FORMALIZATION.md): every APN power graph in dimension at least three is a maximal Sidon set, off-graph multiplicities are at least $`2^n/88-1/3`$ away from the vertical axis, and every other APN map differs in at least $`\max\{2,\lceil 2^n/88+2/3\rceil\}`$ positions. The Dobbertin asymptotic remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
