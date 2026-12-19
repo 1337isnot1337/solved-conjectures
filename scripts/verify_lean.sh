@@ -4178,6 +4178,16 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.Erdos1188CoveringSystems.Basic
+  Conjectures.Erdos1188CoveringSystems.Toolkit
+  Conjectures.Erdos1188CoveringSystems.Construction
+  Conjectures.Erdos1188CoveringSystems.Combinatorics
+  Conjectures.Erdos1188CoveringSystems.Build
+  Conjectures.Erdos1188CoveringSystems.Count
+  Conjectures.Erdos1188CoveringSystems.Analytic
+  Conjectures.Erdos1188CoveringSystems.Mertens
+  Conjectures.Erdos1188CoveringSystems.Main
+  Conjectures.Erdos1188CoveringSystems
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1,6 +1,6 @@
 # Audit of the sharp counting argument
 
-**Scope.** This is the author's self-audit of the [proof](proof.md), December 11, 2026. No independent mathematical review or Lean verification has taken place. The [owner's December 11 publication instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits this review status. The [source note](sources.md) records the scope of the open question and earlier results.
+**Scope.** This is the author's self-audit of the [proof](proof.md), December 11, 2026. No independent mathematical review has taken place. The [Lean formalization](FORMALIZATION.md) is partial. The [owner's December 11 publication instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits this review status. The [source note](sources.md) records the scope of the open question and earlier results.
 
 ## Checks on the argument
 
