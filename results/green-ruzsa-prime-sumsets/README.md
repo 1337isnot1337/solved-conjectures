@@ -14,4 +14,6 @@ The [companion theorem for differences](DIFFERENCES.md) gives the asymptotic cou
 
 [Sources and scope](SOURCES.md) · [Checks and review status](REVIEW.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1480)
 
-These are written proofs with finite checks. Independent mathematical review, external refereeing and Lean verification are outstanding.
+These are written proofs with finite checks. Independent mathematical review and external refereeing are outstanding.
+
+**Lean status:** partial. [`GreenRuzsaPrimeSumsets.lean`](../../lean/Conjectures/GreenRuzsaPrimeSumsets.lean) proves the sumset lower bound with explicit quantifiers and the disproof of the prediction, using only the standard axioms. The difference companion is not formalized. See the [formalization scope](FORMALIZATION.md).

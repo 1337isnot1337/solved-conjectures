@@ -10,4 +10,6 @@ The graph contains many copies of a smaller graph. Extra cliques specify a quadr
 
 For each fixed retention probability $`0\lt p\le1`$ the independence ratio can be at least $`p/4096`$. The same construction contradicts Conjectures 2.8 and 5.1 of the [source paper](https://arxiv.org/abs/2208.06858v2). A regular version follows using an existing switching construction. These consequences count as one result. Levine’s unrestricted hat conjecture and the deterministic hitting-set problems remain separate.
 
-This is a written proof without independent review or Lean verification. The checks are supplementary.
+This is a written proof without independent review. The checks are supplementary.
+
+**Lean status:** partial. [`AFKKRandomInducedSubgraphs.lean`](../../lean/Conjectures/AFKKRandomInducedSubgraphs.lean) proves the construction and the probability bound for every $`0\lt p\le1`$, and disproves Conjecture 2.9. Conjectures 2.8 and 5.1 and the regular version are not formalized. See the [formalization scope](FORMALIZATION.md).

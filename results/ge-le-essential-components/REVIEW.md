@@ -2,7 +2,7 @@
 
 [Original problem and comparison with earlier work](sources.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1563)
 
-These are author checks dated 11 December 2026. No independent review or Lean verification has occurred. The proofs are mathematical. The programs check finite instances and are not assumptions of the proofs.
+These are author checks dated 11 December 2026. No independent review has occurred. The [Lean formalization](FORMALIZATION.md) is partial. The proofs are mathematical. The programs check finite instances and are not assumptions of the proofs.
 
 ## Polynomial obstruction
 

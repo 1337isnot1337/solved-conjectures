@@ -19,6 +19,8 @@ Joining an extra vertex to selected positions of a path gives one cycle length f
 
 ## Evidence
 
-These are written proofs with an author check and finite cross-checks. They have no independent mathematical review, external refereeing or Lean formalization. The finite computations do not enter the proofs.
+These are written proofs with an author check and finite cross-checks. They have no independent mathematical review or external refereeing. The finite computations do not enter the proofs.
+
+**Lean status:** partial. [`BotsfordCycleSpectra.lean`](../../lean/Conjectures/BotsfordCycleSpectra.lean) proves the lower half $`2^{m/2}=O(d(m))`$, the reduction to fixed endpoints, the matching estimate and the parity-case count. The upper half is derived from the stability estimate and the interval-case count, which enter as explicit hypotheses. See the [formalization scope](FORMALIZATION.md).
 
 [Review and reproducible checks](REVIEW.md) · [Sources and credit](SOURCES.md) · [Counting script](verify_counts.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1405)

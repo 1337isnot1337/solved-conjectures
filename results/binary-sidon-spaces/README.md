@@ -15,4 +15,6 @@ The proof studies the field elements missing from the ratios of the nonzero vect
 
 This also rules out an unbounded family of binary spaces at the critical dimension as a route to [Erdős 44](https://www.erdosproblems.com/44). That integer extension problem remains open.
 
-**Verification.** Written proof with exact algebraic and small-field cross-checks. No independent referee or Lean verification. The proof of nonexistence does not depend on the script.
+**Verification.** Written proof with exact algebraic and small-field cross-checks. No independent referee. The proof of nonexistence does not depend on the script.
+
+**Lean status:** partial. [`BinarySidonSpaces.lean`](../../lean/Conjectures/BinarySidonSpaces.lean) proves the nonexistence of binary Sidon spaces of dimension $`k`$ in dimension $`2k`$ for every $`k\ge4`$. The cyclic orbit code consequences are not formalized. See the [formalization scope](FORMALIZATION.md).

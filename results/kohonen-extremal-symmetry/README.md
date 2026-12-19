@@ -130,4 +130,6 @@ This contradiction proves the finite upper bound and the conclusion about extrem
 
 ## Status
 
-Cinna Davis directed this written proof with OpenAI Codex. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1667) records the claim and calculation. The [audit](REVIEW.md) discusses the source, prior work, exact checks and scope. No independent mathematical review or formal verification has taken place.
+Cinna Davis directed this written proof with OpenAI Codex. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1667) records the claim and calculation. The [audit](REVIEW.md) discusses the source, prior work, exact checks and scope. No independent mathematical review has taken place.
+
+**Lean status:** partial. [`KohonenExtremalSymmetry.lean`](../../lean/Conjectures/KohonenExtremalSymmetry.lean) proves the finite upper bound and its symmetric case, using only the standard axioms. The consequence for extremizers is proved with the ordinary lower construction as an explicit hypothesis. The extension to [restricted bases](restricted.md) is not formalized. See the [formalization scope](FORMALIZATION.md).

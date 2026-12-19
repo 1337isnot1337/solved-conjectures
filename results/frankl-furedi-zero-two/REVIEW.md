@@ -2,7 +2,8 @@
 
 This is an author audit dated 11 December 2026. It records the scope,
 the checks and the limits of the literature search. There was no
-independent review, external refereeing or Lean verification.
+independent review or external refereeing. The finite bound has a partial
+[Lean formalization](FORMALIZATION.md).
 
 ## Which problem is this?
 

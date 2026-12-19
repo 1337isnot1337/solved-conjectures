@@ -18,7 +18,9 @@ For the bent problem, adjoining affine functions preserves bentness and makes po
 
 ## Verification and scope
 
-**Self-checked written proof.** No independent review or Lean verification has been performed. See the [audit](REVIEW.md) and [issue 1644](https://github.com/1337isnot1337/solved-conjectures/issues/1644). The exact rank bound in terms of support size alone for unequal Fourier magnitudes and the problem about bent components of APN functions are outside the conclusion.
+**Self-checked written proof.** No independent review has been performed. See the [audit](REVIEW.md) and [issue 1644](https://github.com/1337isnot1337/solved-conjectures/issues/1644). The exact rank bound in terms of support size alone for unequal Fourier magnitudes and the problem about bent components of APN functions are outside the conclusion.
+
+**Lean status:** full. The [Lean modules](../../lean/Conjectures/PlateauedFourierRank.lean) prove the sharp inequality, the plateaued and bent dimension bounds and both sharpness constructions. [Formalization scope](FORMALIZATION.md).
 
 Run [the finite checks](check.py) with Python 3.12 and assertions enabled.
 

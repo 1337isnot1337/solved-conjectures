@@ -13,4 +13,6 @@ The proof first uses small congruences to make the remaining integers carry labe
 
 Minimality here concerns deleting the given classes. A smaller set of moduli may cover after the residues are changed. The result does not address [irreducible sets of moduli](https://www.erdosproblems.com/1189) or the packing problem suggested by the wording of the 1980 survey.
 
-**Verification.** Written proof, self-audit and exact finite example. No independent mathematical review or Lean verification has occurred.
+**Verification.** Written proof, self-audit and exact finite example. No independent mathematical review has occurred.
+
+**Lean status:** partial. [`Erdos1188CoveringSystems.lean`](../../lean/Conjectures/Erdos1188CoveringSystems.lean) proves the new lower bounds for $`F(x)`$ and $`k(x)`$ with no hypotheses, and derives both limits from Martins’s published upper bounds, which enter as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).

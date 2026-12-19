@@ -34,4 +34,4 @@ Checks on 12 December included the author names, both paper identifiers, Conject
 
 Run `python3 -I -B check.py` in this directory. The [standard-library script](check.py) passed on homelab for 3,309 weighted instances. These include every labeled graph through five vertices at three assignments of activities and twelve complete bipartite examples. It checks the mean, the equality cases and the variance correction. On 515 nonempty instances satisfying the strict bipartite ordering it also checks the squared comparison, the weighted masses in Jensen's inequality and the estimate for each incident edge in the events with multiple selections. Small rational constants are checked exactly.
 
-The estimates for arbitrary real parameters come from the written argument. There was no independent mathematical review, external refereeing or Lean verification.
+The estimates for arbitrary real parameters come from the written argument. There was no independent mathematical review or external refereeing. The full theorem was later Lean-verified; see the [formalization scope](FORMALIZATION.md).

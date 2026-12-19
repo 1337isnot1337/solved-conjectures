@@ -19,7 +19,7 @@
 
 - Run `python3 verify.py`. The default checks every heap partition of weight at most 29 by independent minimax (23,025 states), computes the two graph outcomes by direct closed-neighborhood minimax at 48 orders, and checks 450 parameter-family examples. These are independent implementations of the actual game rules, not the virtual proof recurrence.
 - The extended C++ check independently compares all 2,984,865 heap partitions (including the empty one) through total weight 55. Run `c++ -O3 -std=c++17 verify_extended.cpp -o /tmp/verify-misere && /tmp/verify-misere 55`.
-- The written induction proves the result for all lengths and arbitrary numbers of bordered runs. The finite checks are diagnostics. No Lean proof or external referee review is claimed.
+- The written induction proves the result for all lengths and arbitrary numbers of bordered runs. The finite checks are diagnostics. The path and cycle classification is Lean-verified; see the [formalization scope](FORMALIZATION.md). No external referee review is claimed.
 
 ## Supplemental checks
 
