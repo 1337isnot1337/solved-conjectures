@@ -665,7 +665,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups. The proof selects a small common set of summands. It leaves the sharp exponent at fixed k open. | ⬜ Not formalized | [Proof](results/chae-lee-large-order/PROOF.md) · [Sources and audit](results/chae-lee-large-order/AUDIT.md) · [Finite checks](results/chae-lee-large-order/check_selection.py) |
+| [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups. The proof selects a small common set of summands. It leaves the sharp exponent at fixed k open. | Complete | [Proof](results/chae-lee-large-order/PROOF.md) · [Sources and audit](results/chae-lee-large-order/AUDIT.md) · [Finite checks](results/chae-lee-large-order/check_selection.py) · [Lean scope](results/chae-lee-large-order/FORMALIZATION.md) |
 
 ## Forbidden subset sums
 

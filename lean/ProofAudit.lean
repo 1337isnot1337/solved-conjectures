@@ -14978,7 +14978,12 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `ChaeLeeLargeOrder.selection_lemma,
+    `ChaeLeeLargeOrder.main_theorem,
+    `ChaeLeeLargeOrder.threshold_lt,
+    `ChaeLeeLargeOrder.exponent_tends_to_zero,
+    `ChaeLeeLargeOrder.exponent_quantitative]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
