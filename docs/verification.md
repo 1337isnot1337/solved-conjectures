@@ -980,7 +980,7 @@ python3 -I -B results/erdos-1075-triples/diffuse.py
 
 ## Erdős’s jump conjecture for 4-graphs
 
-Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source comparison and self-audit](../results/erdos-1075-uniformity-four/REVIEW.md). Run `python3 results/erdos-1075-uniformity-four/four_check.py` for the rational margins and finite edge tests, and `python3 results/erdos-1075-uniformity-four/bernstein.py` for a second proof of the last scalar inequality by nonnegative coefficients. Both use only the standard library. Neither checks the entire argument.
+The Lean module [`Erdos1075UniformityFour.lean`](../lean/Conjectures/Erdos1075UniformityFour.lean) proves that $`3/32`$ is a non-jump for 4-graphs and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1075-uniformity-four/FORMALIZATION.md). Read the [proof](../results/erdos-1075-uniformity-four/PROOF.md) and [source comparison and self-audit](../results/erdos-1075-uniformity-four/REVIEW.md). Run `python3 results/erdos-1075-uniformity-four/four_check.py` for the rational margins and finite edge tests, and `python3 results/erdos-1075-uniformity-four/bernstein.py` for a second proof of the last scalar inequality by nonnegative coefficients. Both use only the standard library. Neither checks the entire argument.
 
 ## Green–Ruzsa’s prime sumset prediction
 

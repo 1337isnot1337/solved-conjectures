@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof that 3/32 is a non-jump for 4-graphs
+
+A new Lean module proves the [full theorem](results/erdos-1075-uniformity-four/FORMALIZATION.md): the explicit 4-graphs beat $`(N/4)^4`$ edges by a fixed factor while every nonempty $`m`$-set spans fewer than $`\gamma m^4`$ edges, so $`3/32`$ is not a jump for 4-uniform hypergraphs. The entry’s Lean status becomes complete. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the augmented pentagon construction
 
 A new Lean module proves the [finite construction](results/turan-augmented-pentagon/FORMALIZATION.md): for all $`n\ge r\ge2`$ an $`r`$-graph on $`n`$ vertices with at least $`\binom nr/(728r)`$ edges has only bipartite links and so avoids every augmented non-bipartite graph. The density limit and the cited upper bound remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

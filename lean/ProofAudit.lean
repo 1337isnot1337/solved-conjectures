@@ -15117,7 +15117,12 @@ run_cmd do
     `DallaraDumitrescuCubeCovering.F_le,
     `DallaraDumitrescuCubeCovering.F_lt,
     `TuranAugmentedPentagon.exists_bipartite_links,
-    `TuranAugmentedPentagon.main_theorem]
+    `TuranAugmentedPentagon.main_theorem,
+    `Erdos1075UniformityFour.main_theorem,
+    `Erdos1075UniformityFour.not_isJump_three_thirtyseconds,
+    `Erdos1075UniformityFour.ordered_le_one,
+    `Erdos1075UniformityFour.cycle_bound,
+    `Erdos1075UniformityFour.cycle_gain]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
