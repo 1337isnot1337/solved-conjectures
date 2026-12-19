@@ -4342,6 +4342,18 @@ modules=(
   Conjectures.YanPengSparsePerfection.Extraction
   Conjectures.YanPengSparsePerfection.Embedding
   Conjectures.YanPengSparsePerfection
+  Conjectures.APNInverseDistance.Basic
+  Conjectures.APNInverseDistance.Counting
+  Conjectures.APNInverseDistance.Thm63
+  Conjectures.APNInverseDistance.Large
+  Conjectures.APNInverseDistance.SmallCase
+  Conjectures.APNInverseDistance.Model
+  Conjectures.APNInverseDistance.Certificate
+  Conjectures.APNInverseDistance.Dim3
+  Conjectures.APNInverseDistance.Dim5
+  Conjectures.APNInverseDistance.Dim7
+  Conjectures.APNInverseDistance.Dim9
+  Conjectures.APNInverseDistance
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

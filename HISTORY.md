@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the APN inverse-distance bound
+
+A new Lean module proves the [explicit bounds](results/apn-inverse-distance/FORMALIZATION.md) of the APN inverse-distance entry in every odd dimension $`n\ge3`$: an APN map other than the inverse differs from it in at least $`\ell+2`$ inputs, so Mihaila and Thornburgh’s Theorem 1.3 is never attained. Two special cases of Weil’s bound enter as explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

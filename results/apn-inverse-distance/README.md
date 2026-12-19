@@ -2,7 +2,7 @@
 
 **Written proof with a finite check.** This answers the inverse-function part of [Mihaila and Thornburgh, Open Problem 8.5](https://arxiv.org/pdf/2509.02280v3#page=27). No independent mathematical review has been performed.
 
-**Lean status:** none.
+**Lean status:** partial. [`APNInverseDistance.lean`](../../lean/Conjectures/APNInverseDistance.lean) proves every explicit bound of the written proof for all odd $`n\ge3`$, including that Theorem 1.3 is never attained, using only the standard axioms. Two special cases of Weil’s character-sum bound enter as explicit hypotheses and are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 Let $`Q=2^n`$ with $`n\ge3`$ odd. Let $`I`$ be inversion on $`\mathbb F_Q`$, with $`I(0)=0`$. How few output values can one change and still have an almost perfect nonlinear (APN) map?
 
