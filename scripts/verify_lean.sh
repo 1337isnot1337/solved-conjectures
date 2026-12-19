@@ -4178,6 +4178,21 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.ZhuColoringGame.Game
+  Conjectures.ZhuColoringGame.Graph
+  Conjectures.ZhuColoringGame.Board
+  Conjectures.ZhuColoringGame.Alice21
+  Conjectures.ZhuColoringGame.Alice22
+  Conjectures.ZhuColoringGame.AliceOpen
+  Conjectures.ZhuColoringGame.AliceMain
+  Conjectures.ZhuColoringGame.BobLeaf
+  Conjectures.ZhuColoringGame.BobDesc
+  Conjectures.ZhuColoringGame.BobCount
+  Conjectures.ZhuColoringGame.BobEnd
+  Conjectures.ZhuColoringGame.BobND
+  Conjectures.ZhuColoringGame.BobCtrl
+  Conjectures.ZhuColoringGame.BobMain
+  Conjectures.ZhuColoringGame
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

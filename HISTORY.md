@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the reversal in Zhu’s coloring game
+
+New Lean modules prove the [reversal theorem](results/zhu-coloring-game/FORMALIZATION.md): for all $`6\le k\lt L`$ a connected graph has chromatic number and game chromatic number $`k`$, yet Bob wins with every palette from $`k+1`$ through $`L`$. The entry’s Lean status becomes complete. The modules use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
