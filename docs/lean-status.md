@@ -18,7 +18,7 @@ The [weighted estimate](../results/trifference/) has a [written review](../resul
 
 ## Černý’s conjecture for swaps and directed three-cycles
 
-The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. No Lean formalization.
+The [written proof](../results/cerny-two-positions/) uses a sharp bound for reaching two target states. The [review and finite checks](../results/cerny-two-positions/ROUTING-AUDIT.md) cover the routing argument. The [Lean formalization](../results/cerny-two-positions/FORMALIZATION.md) is complete.
 
 ## Sample compression and fractional Helly order
 
@@ -715,6 +715,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Seven-speed spectrum | Partial | Realization, the 27 displayed exceptional values, and sharp candidate bounds are checked. The critical-plane classification and large-norm family bridge are registered under explicit `LonelyRunnerBound 5` and primitive tight-six classification hypotheses. Unconditional tuple exhaustiveness remains open. |
 | Eight-speed spectrum | Partial | All three displayed product families are classified and evaluated within those families, including both exceptional `s=1` values. All 17 displayed sporadic values are checked. The norm bound and exhaustive classification outside the families remain open. |
 | Eleven-through-fourteen-runner equality | Partial | The displayed equality directions have their exact global values. Norm cutoffs and prime selection are checked under explicit smaller-dimensional runner bounds. Those bounds, modular exhaustiveness and uniqueness remain open. |
+| Černý’s conjecture for swaps and directed three-cycles (partial) | Complete | `CernyTwoPositions.cerny_swaps_three_cycles` proves that if a set of letters on $`n`$ states contains swaps and directed three-cycles with connected supports and also a singular letter, then some reset word has length at most $`(n-1)^2`$. `two_positions` proves the routing theorem: with at least two occupied positions and $`r`$ holes, any two positions can be filled in at most $`2r`$ moves, and `path_two_positions_sharp_iff` shows this is sharp on the path. [Scope](../results/cerny-two-positions/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
