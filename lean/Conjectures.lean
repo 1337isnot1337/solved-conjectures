@@ -2400,3 +2400,4 @@ import Conjectures.GrekosTypicalOrder
 import Conjectures.DaviesKangOccupancy
 import Conjectures.MisereDominationGame
 import Conjectures.QuantumSchrijver
+import Conjectures.InducedCyclesShortFactors

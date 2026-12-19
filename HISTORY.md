@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the square-factor bound for induced cycles
+
+A new Lean module proves the [square-factor case](results/induced-cycles-short-factors/FORMALIZATION.md) of the induced-cycles theorem for every finite simple cubic graph, together with equality and connectivity for the joined examples on $`12t`$ vertices. The mixed theorem with triangles remains written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the quantum Schrijver counterexample and lower bounds
 
 A new Lean module proves the [order-two counterexample](results/quantum-schrijver/FORMALIZATION.md) to the proposed upper estimate unconditionally. It proves both lower inequalities in every order with the published Anari–Oveis Gharan pairing theorem as an explicit hypothesis, so the entry’s Lean status is partial. It uses only the standard axioms.

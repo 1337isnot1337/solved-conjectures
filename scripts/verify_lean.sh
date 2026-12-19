@@ -4231,6 +4231,7 @@ modules=(
   Conjectures.MisereDominationGame.Cycle
   Conjectures.MisereDominationGame
   Conjectures.QuantumSchrijver
+  Conjectures.InducedCyclesShortFactors
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

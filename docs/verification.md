@@ -1624,7 +1624,7 @@ The Lean module [`LetacUnfairDice.lean`](../lean/Conjectures/LetacUnfairDice.lea
 
 ## Induced cycles with short factors
 
-Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run
+The Lean module [`InducedCyclesShortFactors.lean`](../lean/Conjectures/InducedCyclesShortFactors.lean) proves the square-factor bound and the tight family and is part of the `scripts/verify_lean.sh` package gate; the mixed theorem remains written. See the [formalization scope](../results/induced-cycles-short-factors/FORMALIZATION.md). Read the [short-factor theorem](../results/induced-cycles-short-factors/SHORT-FACTORS.md), [square classification](../results/induced-cycles-short-factors/SQUARES.md) and [audit](../results/induced-cycles-short-factors/AUDIT.md). From the repository root run
 
 ```sh
 python3 -B results/induced-cycles-short-factors/check_squares.py

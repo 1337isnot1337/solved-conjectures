@@ -15032,7 +15032,13 @@ run_cmd do
     `QuantumSchrijver.frame_lemma,
     `QuantumSchrijver.problem83_counterexample,
     `QuantumSchrijver.problem83_unbounded,
-    `QuantumSchrijver.mixedDisc_eq]
+    `QuantumSchrijver.mixedDisc_eq,
+    `InducedCyclesShortFactors.square_factor_bound,
+    `InducedCyclesShortFactors.square_factor_induced_cycles_half,
+    `InducedCyclesShortFactors.ring_tight,
+    `InducedCyclesShortFactors.joined_tight,
+    `InducedCyclesShortFactors.joined_connected,
+    `InducedCyclesShortFactors.inducesTwoRegular_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
