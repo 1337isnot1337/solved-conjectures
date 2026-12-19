@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of typical orders in many abelian groups
+
+A new Lean module proves the [upper bound](results/grekos-group-orders/FORMALIZATION.md) $`S_G(h)\le 2h-1`$ in every infinite abelian group and the equality $`S_G(h)=2h-1`$ under the hypotheses of the symmetric construction, including all torsion-free and divisible groups and groups of exponent two. The remaining groups and the semigroup bounds stay written, so the entry’s Lean status is partial. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the limit in Klotz’s linear-equation question
 
 A new Lean module proves, for every homogeneous linear equation, that the [optimal harmonic proportion](results/klotz-linear-equation/FORMALIZATION.md) $`L(N)/\log N`$ converges and bounds both density suprema. It proves the full equality for three special classes of equations. The main mixed-sign case remains written, so the entry’s Lean status is partial. It uses only the standard axioms.

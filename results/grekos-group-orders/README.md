@@ -42,6 +42,8 @@ The [boundary construction](boundary.md) gives a sharp distinction when the grou
 
 ## Scope and verification
 
-The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py), [prime-field construction](check_sharp.py), [finite-set estimates](check_sets.py) and [face bounds](check_faces.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
+The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py), [prime-field construction](check_sharp.py), [finite-set estimates](check_sets.py) and [face bounds](check_faces.py). There is no independent review. The proofs do not depend on the computations.
+
+**Lean status:** partial. [`GrekosGroupOrders.lean`](../../lean/Conjectures/GrekosGroupOrders.lean) proves the upper bound $`S_G(h)\le 2h-1`$ in every infinite abelian group and the equality $`S_G(h)=2h-1`$ under either hypothesis of the symmetric construction, which includes all torsion-free and all divisible groups. The prime-field construction, the quotient lifting and the semigroup bounds are not formalized. See the [formalization scope](FORMALIZATION.md). [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
 
 The exact group theorem concerns the typical order. Attainment after every deletion is asserted only under the hypotheses of the symmetric construction above. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713) and the [one-sided exact formula at higher orders](https://github.com/1337isnot1337/solved-conjectures/issues/1620) are separate questions.

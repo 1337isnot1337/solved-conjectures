@@ -15061,7 +15061,16 @@ run_cmd do
     `KlotzLinearEquation.klotzStatement_of_sum_eq_zero,
     `KlotzLinearEquation.klotzStatement_of_signDefinite,
     `KlotzLinearEquation.klotzStatement_of_two_opposite,
-    `KlotzLinearEquation.klotzStatement_of_card_nonzero_le_two]
+    `KlotzLinearEquation.klotzStatement_of_card_nonzero_le_two,
+    `GrekosGroupOrders.S_le,
+    `GrekosGroupOrders.le_S_of_basis,
+    `GrekosGroupOrders.symmetric_construction,
+    `GrekosGroupOrders.S_eq_of_dilFull,
+    `GrekosGroupOrders.S_eq_of_torsionFree,
+    `GrekosGroupOrders.S_eq_of_divisible,
+    `GrekosGroupOrders.S_int,
+    `GrekosGroupOrders.S_eq_of_exponent_two,
+    `GrekosGroupOrders.main]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
