@@ -1142,7 +1142,7 @@ It tests decoding with carries, signed and simultaneous differences, all targets
 
 ## Kohonen’s symmetry question for extremal two-stamp bases
 
-Run `python3 -I -B results/kohonen-extremal-symmetry/verify.py` from the repository root for the [finite estimates](../results/kohonen-extremal-symmetry/bounds.md) and the [kernel bounds](../results/kohonen-extremal-symmetry/kernels.md) for [all restricted bases](../results/kohonen-extremal-symmetry/restricted.md). The [proof](../results/kohonen-extremal-symmetry/README.md) also uses the [ordinary lower construction](../results/rohrbach-finite-bases/README.md). See the [scope and audit](../results/kohonen-extremal-symmetry/REVIEW.md).
+The Lean module [`KohonenExtremalSymmetry.lean`](../lean/Conjectures/KohonenExtremalSymmetry.lean) proves the finite upper bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kohonen-extremal-symmetry/FORMALIZATION.md). Run `python3 -I -B results/kohonen-extremal-symmetry/verify.py` from the repository root for the [finite estimates](../results/kohonen-extremal-symmetry/bounds.md) and the [kernel bounds](../results/kohonen-extremal-symmetry/kernels.md) for [all restricted bases](../results/kohonen-extremal-symmetry/restricted.md). The [proof](../results/kohonen-extremal-symmetry/README.md) also uses the [ordinary lower construction](../results/rohrbach-finite-bases/README.md). See the [scope and audit](../results/kohonen-extremal-symmetry/REVIEW.md).
 
 ## Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture
 
