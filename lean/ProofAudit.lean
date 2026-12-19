@@ -14978,7 +14978,12 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `GeLeEssentialComponents.exists_set_density_unchanged_by_fg_semigroup_sums,
+    `GeLeEssentialComponents.not_isEssentialComponent_of_fg,
+    `GeLeEssentialComponents.geLeSet_not_isEssentialComponent,
+    `GeLeEssentialComponents.geLe_F2_not_isEssentialComponent,
+    `GeLeEssentialComponents.geLe_F2_positive_not_isEssentialComponent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

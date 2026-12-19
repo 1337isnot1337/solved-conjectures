@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the negative answer to Ge and Lê
+
+New Lean modules prove the [polynomial theorem](results/ge-le-essential-components/FORMALIZATION.md) over every finite field in Ge and Lê’s truncated form, and hence that the products of powers of $`t`$ and $`t+1`$ do not form an essential component of $`\mathbb F_2[t]`$. The integer and vector-space constructions remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
