@@ -7,4 +7,6 @@
 - [Why the fixed-rank rotations alone do not suffice](FIXED-ROTATIONS.md)
 - [Tracking issue #1099](https://github.com/1337isnot1337/solved-conjectures/issues/1099)
 
+**Lean status:** partial. [`HeinigAndrasfaiBipartification.lean`](../../lean/Conjectures/HeinigAndrasfaiBipartification.lean) proves the unweighted and weighted theorems for every template rank, using only the standard axioms. The published dense-tail theorem of Balogh, Clemen and Lidický, which the written proof also imports, enters as an explicit hypothesis and is not formalized. See the [formalization scope](FORMALIZATION.md).
+
 This is the mathematical assertion of Heinig’s 2009 Conjecture 6, not his Conjecture 5 about the optimum in each unweighted template, and not the unrestricted Erdős #23.

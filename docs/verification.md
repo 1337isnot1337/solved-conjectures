@@ -1864,7 +1864,7 @@ Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source compar
 Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two independent samples in 2,555 colored cases, short forests on 32,768 rooted graphs and redundant coordinates for 940 minimal sets containing zero. Run `python3 -I -B results/green-27-no-unique-sums/sampling_check.py` as well. The second script checks 3,858 sample moment examples, 729 tables, 4,094 signed paths, 743 parameter and coordinate tests and 1,392 classifications. The [asymptotic proof](../results/green-27-no-unique-sums/proof.md) is written and has no independent review.
 ## Heinig’s Andrásfai bipartification conjecture
 
-Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
+The Lean module [`HeinigAndrasfaiBipartification.lean`](../lean/Conjectures/HeinigAndrasfaiBipartification.lean) proves the theorem from the published dense-tail theorem as an explicit hypothesis and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/heinig-andrasfai-bipartification/FORMALIZATION.md). Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
 
 ## Markov uniqueness conjecture
 
