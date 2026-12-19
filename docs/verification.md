@@ -614,7 +614,7 @@ Run `python3 -I -B results/quadratic-apn-mask-bound/check.py` from the repositor
 
 ## Davies–Jenssen–Perkins–Roberts independence ratio
 
-Run `python3 -I -B results/triangle-free-independence-ratio/check.py` from the repository root. It checks the [residual graph identities and linear bound](../results/triangle-free-independence-ratio/PROOF.md) through six vertices and compares the joint random graph counts in the [large-girth argument](../results/triangle-free-independence-ratio/LIMIT.md) with direct enumeration at order five. The asymptotic proof uses Frieze's theorem. See the [scope notes](../results/triangle-free-independence-ratio/AUDIT.md).
+Run `python3 -I -B results/triangle-free-independence-ratio/check.py` from the repository root. It checks the [residual graph identities and linear bound](../results/triangle-free-independence-ratio/PROOF.md) through six vertices and compares the joint random graph counts in the [large-girth argument](../results/triangle-free-independence-ratio/LIMIT.md) with direct enumeration at order five. The asymptotic proof uses Frieze's theorem. See the [scope notes](../results/triangle-free-independence-ratio/AUDIT.md). The Lean module [`TriangleFreeIndependenceRatio.lean`](../lean/Conjectures/TriangleFreeIndependenceRatio.lean) proves the linear bound from the Radziszowski–Kreher edge bound as an explicit hypothesis and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/triangle-free-independence-ratio/FORMALIZATION.md).
 
 ## Strong colorability at fixed partition width
 

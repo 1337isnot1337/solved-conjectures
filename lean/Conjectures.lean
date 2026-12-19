@@ -2395,3 +2395,4 @@ import Conjectures.RyserBrualdiSteinPartial
 import Conjectures.PlateauedFourierRank
 import Conjectures.Erdos263Dyadic
 import Conjectures.CaccettaHaggkvistPartial
+import Conjectures.TriangleFreeIndependenceRatio

@@ -15010,7 +15010,10 @@ run_cmd do
     `CaccettaHaggkvistPartial.triangle_of_reverseWeighted,
     `CaccettaHaggkvistPartial.reverseWeighted_of_SNC,
     `CaccettaHaggkvistPartial.caccetta_haggkvist_deficient_acyclic,
-    `CaccettaHaggkvistPartial.caccetta_haggkvist_minOutdeg_extension]
+    `CaccettaHaggkvistPartial.caccetta_haggkvist_minOutdeg_extension,
+    `TriangleFreeIndependenceRatio.linear_bound_of_radziszowskiKreher,
+    `TriangleFreeIndependenceRatio.linear_bound_nat_of_radziszowskiKreher,
+    `TriangleFreeIndependenceRatio.four_thirds_of_density_of_radziszowskiKreher]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

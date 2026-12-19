@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the triangle-free independence ratio bound
+
+A new Lean module proves the [linear bound](results/triangle-free-independence-ratio/FORMALIZATION.md) $`289m\lt n+208a`$ for triangle-free graphs and its four-thirds corollary at independence density at least $`4/35`$. The published Radziszowski–Kreher edge bound is an explicit hypothesis; every other step is proved. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the Caccetta–Häggkvist deficient-vertex theorem
 
 A new Lean module proves the [Caccetta–Häggkvist partial theorem](results/caccetta-haggkvist/FORMALIZATION.md) and its extension to positive minimum outdegree. As in the written proof, Seymour’s second-neighbourhood theorem enters as an explicit hypothesis; its weighted consequence is derived in Lean. It uses only the standard axioms.
