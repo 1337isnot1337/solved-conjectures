@@ -2421,3 +2421,4 @@ import Conjectures.AFKKRandomInducedSubgraphs
 import Conjectures.FranklFurediZeroTwo
 import Conjectures.CosimpleZonotopeContainment
 import Conjectures.JeffriesHypertournaments
+import Conjectures.MarkovUniquenessPowerBounds

@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the Markov power bounds
+
+A new Lean module proves the [power bounds](results/markov-uniqueness/FORMALIZATION.md) for a repeated Markov maximum: its odd part splits into coprime factors above $`M^{12/41}`$, and every odd prime power dividing $`3M\pm2`$ leaves a large cofactor. The entry’s Lean status becomes complete; unrestricted uniqueness remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Jeffries’s hypertournament conjecture
 
 A new Lean module proves [Conjecture 6.27](results/jeffries-hypertournaments/FORMALIZATION.md): one set of fair dice with $`g(r)\cdot n!`$ faces realizes any prescribed weak orders of win counts on every group of two to $`r`$ players. The polynomial face bound remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.

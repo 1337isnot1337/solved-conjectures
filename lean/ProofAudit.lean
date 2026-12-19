@@ -15139,7 +15139,12 @@ run_cmd do
     `JeffriesHypertournaments.jeffries_conjecture_6_27,
     `JeffriesHypertournaments.exists_dice_rank,
     `JeffriesHypertournaments.exists_dice_exact,
-    `JeffriesHypertournaments.core_exact]
+    `JeffriesHypertournaments.core_exact,
+    `MarkovUniquenessPowerBounds.markoff_collision_power_bounds,
+    `MarkovUniquenessPowerBounds.collision_factors_exceed,
+    `MarkovUniquenessPowerBounds.uniqueness_of_no_split,
+    `MarkovUniquenessPowerBounds.uniqueness_of_companion_test,
+    `MarkovUniquenessPowerBounds.uniqueness_of_large_prime_power]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

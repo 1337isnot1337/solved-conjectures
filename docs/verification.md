@@ -1868,7 +1868,7 @@ Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) f
 
 ## Markov uniqueness conjecture
 
-Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
+The Lean module [`MarkovUniquenessPowerBounds.lean`](../lean/Conjectures/MarkovUniquenessPowerBounds.lean) proves both power bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/markov-uniqueness/FORMALIZATION.md). Read the [proof](../results/markov-uniqueness/power-bounds.md) and [scope](../results/markov-uniqueness/power-audit.md). With Python 3.12, run
 
 ```sh
 python3 results/markov-uniqueness/check_power.py
