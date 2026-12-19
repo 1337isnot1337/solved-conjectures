@@ -14985,7 +14985,10 @@ run_cmd do
     `CarletAPNLinearStructures.theorem2_cube_sharp,
     `CarletAPNLinearStructures.theorem3,
     `CarletAPNLinearStructures.theorem3_vertical_six,
-    `CarletAPNLinearStructures.theorem3_cube_sharp]
+    `CarletAPNLinearStructures.theorem3_cube_sharp,
+    `LetacUnfairDice.letac_unfair_dice_two_representations,
+    `LetacUnfairDice.Setup.not_hasFrac,
+    `LetacUnfairDice.Setup.reps_card_le_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

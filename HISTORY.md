@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of Letac’s dice theorem with two representations
+
+A new Lean module proves the [partial theorem on Letac’s dice conjecture](results/letac-unfair-dice/FORMALIZATION.md) for arbitrary finite integer supports and real probabilities. It uses only the standard axioms. The written proof and its review status are unchanged.
+
 ## 18 December 2026 — Lean proof of the APN linear-structure theorems
 
 New Lean modules prove all three theorems of the [Carlet linear-structure entry](results/carlet-apn-linear-structures/FORMALIZATION.md) for every dimension: the answer to Carlet’s question, the lower bound on changed entries with its cube-map equality case, and the bent-mask bounds. They use only the standard axioms. The ranked results are unchanged.
