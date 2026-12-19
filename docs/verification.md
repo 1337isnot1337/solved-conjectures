@@ -1602,7 +1602,7 @@ Run `python3 -I -O -B results/erdos-187-cohen/verify.py` to exercise the grid, b
 
 ## Frankl–Füredi's zero-or-two problem
 
-Run `python3 -I -B results/frankl-furedi-zero-two/verify.py` to enumerate all bit-test outputs on the small parents in the [audit](../results/frankl-furedi-zero-two/REVIEW.md) and compare two singleton counts. The [proof](../results/frankl-furedi-zero-two/PROOF.md) establishes the density lower bounds.
+The Lean module [`FranklFurediZeroTwo.lean`](../lean/Conjectures/FranklFurediZeroTwo.lean) proves the finite quadratic bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frankl-furedi-zero-two/FORMALIZATION.md). Run `python3 -I -B results/frankl-furedi-zero-two/verify.py` to enumerate all bit-test outputs on the small parents in the [audit](../results/frankl-furedi-zero-two/REVIEW.md) and compare two singleton counts. The [proof](../results/frankl-furedi-zero-two/PROOF.md) establishes the density lower bounds.
 
 ## Erdős’s square-mean basis problem
 

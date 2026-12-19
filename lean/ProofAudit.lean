@@ -14978,7 +14978,10 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `FranklFurediZeroTwo.frankl_furedi_zero_two_lower_bound,
+    `FranklFurediZeroTwo.frankl_furedi_even_cap_lower_bound,
+    `FranklFurediZeroTwo.parent_zero_or_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
