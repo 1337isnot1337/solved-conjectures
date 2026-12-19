@@ -1,6 +1,6 @@
 # Caccetta–Häggkvist: the deficient-vertex equality case
 
-**Scope:** a structural triangle theorem, not a resolution of the unrestricted triangle case or the full conjecture. Direct written self-audit only; no independent review, formal verification, or priority claim. The proof uses the second-neighborhood theorem.
+**Scope:** a structural triangle theorem, not a resolution of the unrestricted triangle case or the full conjecture. Direct written self-audit only; no independent review or priority claim. The theorem is [formalized in Lean](FORMALIZATION.md) conditional on the second-neighborhood theorem. The proof uses the second-neighborhood theorem.
 
 ## Theorem
 

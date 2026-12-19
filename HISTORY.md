@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the Caccetta–Häggkvist deficient-vertex theorem
+
+A new Lean module proves the [Caccetta–Häggkvist partial theorem](results/caccetta-haggkvist/FORMALIZATION.md) and its extension to positive minimum outdegree. As in the written proof, Seymour’s second-neighbourhood theorem enters as an explicit hypothesis; its weighted consequence is derived in Lean. It uses only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the square-root case of Erdős 263
 
 A new Lean module proves the [smooth square-root example](results/erdos-263-dyadic/FORMALIZATION.md) of the Erdős–Graham dyadic irrationality entry for every real $`c\gt 0`$. It uses only the standard axioms and replaces Ridout’s theorem by a self-contained Liouville bound. The generalizations remain written.

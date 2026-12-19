@@ -15006,7 +15006,11 @@ run_cmd do
     `PlateauedFourierRank.bent_affine_dim_le,
     `PlateauedFourierRank.bent_affine_dim_sharp,
     `Erdos263Dyadic.irrational_sum_floor,
-    `Erdos263Dyadic.summable_inv_b]
+    `Erdos263Dyadic.summable_inv_b,
+    `CaccettaHaggkvistPartial.triangle_of_reverseWeighted,
+    `CaccettaHaggkvistPartial.reverseWeighted_of_SNC,
+    `CaccettaHaggkvistPartial.caccetta_haggkvist_deficient_acyclic,
+    `CaccettaHaggkvistPartial.caccetta_haggkvist_minOutdeg_extension]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
