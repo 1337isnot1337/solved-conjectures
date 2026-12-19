@@ -63,7 +63,8 @@ def audit_source(modules, required, legacy_prefixes, *, allowed=ALLOWED):
     """The allowed override exists only for negative hosted fixtures."""
     if len(modules) != len(set(modules)) or len(required) != len(set(required)):
         raise ValueError("Duplicate audit obligation")
-    if any(not MODULE.fullmatch(name) for name in (*modules, *required, *allowed)):
+    if (any(not MODULE.fullmatch(name) for name in (*modules, *allowed))
+            or any(not MODULE.fullmatch(name.rstrip("'")) for name in required)):
         raise ValueError("Unsupported audited name")
     imports = "\n".join("import " + name for name in sorted(modules))
     names = lambda values: ", ".join(chr(96) + name for name in values)
