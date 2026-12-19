@@ -4342,6 +4342,18 @@ modules=(
   Conjectures.YanPengSparsePerfection.Extraction
   Conjectures.YanPengSparsePerfection.Embedding
   Conjectures.YanPengSparsePerfection
+  Conjectures.Erdos609ShortOddCycles.Tensor
+  Conjectures.Erdos609ShortOddCycles.Dimension
+  Conjectures.Erdos609ShortOddCycles.Clifford
+  Conjectures.Erdos609ShortOddCycles.Blocks
+  Conjectures.Erdos609ShortOddCycles.Graph
+  Conjectures.Erdos609ShortOddCycles.Labels
+  Conjectures.Erdos609ShortOddCycles.Construction
+  Conjectures.Erdos609ShortOddCycles.Prob
+  Conjectures.Erdos609ShortOddCycles.Cauchy
+  Conjectures.Erdos609ShortOddCycles.Consts
+  Conjectures.Erdos609ShortOddCycles.Main
+  Conjectures.Erdos609ShortOddCycles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

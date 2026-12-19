@@ -1643,7 +1643,7 @@ Run `python3 -I -O -B results/erdos-1206-sidon-cubes/check.py` to compare two ex
 
 ## Erdős–Graham short monochromatic odd cycles
 
-Run `python3 -I -O -B results/erdos-609-short-odd-cycles/verify.py`. The script checks the Clifford relations and 51,200 instances of the signed distance identity across every labelled five-vertex graph. The [quadratic upper bound](../results/erdos-609-short-odd-cycles/PROOF.md) is proved for all numbers of colours without computation.
+The Lean module [`Erdos609ShortOddCycles.lean`](../lean/Conjectures/Erdos609ShortOddCycles.lean) proves the quadratic bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-609-short-odd-cycles/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-609-short-odd-cycles/verify.py`. The script checks the Clifford relations and 51,200 instances of the signed distance identity across every labelled five-vertex graph. The [quadratic upper bound](../results/erdos-609-short-odd-cycles/PROOF.md) is proved for all numbers of colours without computation.
 
 ## Erdős’s distinct products problem at even orders
 

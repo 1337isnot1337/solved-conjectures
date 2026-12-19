@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the quadratic bound for short monochromatic odd cycles
+
+A new Lean module proves the [quadratic bound](results/erdos-609-short-odd-cycles/FORMALIZATION.md) of the Erdős 609 entry: every $`k`$-colouring of the edges of the complete graph on $`2^k+1`$ vertices has a monochromatic odd cycle of length at most $`16384k^2`$. The entry’s Lean status is full; the growth order itself remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
