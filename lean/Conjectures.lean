@@ -2408,3 +2408,4 @@ import Conjectures.GrekosGroupOrders
 import Conjectures.BotsfordCycleSpectra
 import Conjectures.RosaSkolemPivots
 import Conjectures.LinearChordFraction
+import Conjectures.GeLeEssentialComponents

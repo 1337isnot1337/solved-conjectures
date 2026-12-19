@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the negative answer to Ge and Lê
+
+New Lean modules prove the [polynomial theorem](results/ge-le-essential-components/FORMALIZATION.md) over every finite field in Ge and Lê’s truncated form, and hence that the products of powers of $`t`$ and $`t+1`$ do not form an essential component of $`\mathbb F_2[t]`$. The integer and vector-space constructions remain written, so the entry’s Lean status is partial. They use only the standard axioms.
+
 ## 18 December 2026 — Lean proof of the negative answer to Draganić and Girão’s linear chord question
 
 New Lean modules prove the [full theorem](results/linear-chord-fraction/FORMALIZATION.md): for every minimum degree, girth bound and $`\varepsilon\gt0`$ there are arbitrarily large bipartite graphs in which every cycle of length $`\ell`$ has fewer than $`\varepsilon\ell`$ chords. The entry’s Lean status becomes complete. They use only the standard axioms.

@@ -15092,7 +15092,12 @@ run_cmd do
     `LinearChordFraction.linear_chord_fraction,
     `LinearChordFraction.matching_lemma,
     `LinearChordFraction.claim,
-    `LinearChordFraction.ind_all]
+    `LinearChordFraction.ind_all,
+    `GeLeEssentialComponents.exists_set_density_unchanged_by_fg_semigroup_sums,
+    `GeLeEssentialComponents.not_isEssentialComponent_of_fg,
+    `GeLeEssentialComponents.geLeSet_not_isEssentialComponent,
+    `GeLeEssentialComponents.geLe_F2_not_isEssentialComponent,
+    `GeLeEssentialComponents.geLe_F2_positive_not_isEssentialComponent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -2599,7 +2599,7 @@ The Lean module [`KlotzLinearEquation.lean`](../lean/Conjectures/KlotzLinearEqua
 
 ## Ge–Lê’s polynomial essential-component problem
 
-Run `python3 -I -O -B results/ge-le-essential-components/check_polynomial.py` for forced zeros in binary and extension fields and for the transformed weight distributions. Run `python3 -I -O -B results/ge-le-essential-components/components.py` for the explicit integer and vector lists, interval covers and finite density gains. See the [proof](../results/ge-le-essential-components/polynomial.md), [constructions](../results/ge-le-essential-components/) and [coverage](../results/ge-le-essential-components/REVIEW.md). The mathematical argument is independent of these tests.
+The Lean module [`GeLeEssentialComponents.lean`](../lean/Conjectures/GeLeEssentialComponents.lean) proves the negative answer to Ge and Lê over every finite field and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ge-le-essential-components/FORMALIZATION.md). Run `python3 -I -O -B results/ge-le-essential-components/check_polynomial.py` for forced zeros in binary and extension fields and for the transformed weight distributions. Run `python3 -I -O -B results/ge-le-essential-components/components.py` for the explicit integer and vector lists, interval covers and finite density gains. See the [proof](../results/ge-le-essential-components/polynomial.md), [constructions](../results/ge-le-essential-components/) and [coverage](../results/ge-le-essential-components/REVIEW.md). The mathematical argument is independent of these tests.
 
 ## Johansen–Helleseth–Kholosha exponential-sum conjectures
 
