@@ -1,0 +1,11 @@
+# Independent internal mathematical check of #1673 on 12 December 2026
+
+I reviewed the written arguments in [research 572270e8b](https://github.com/1337isnot1337/solved-conjectures/tree/572270e8bb35bf985740e0c0a7a034393cca4616/research/kmm-off-diagonal). I found no mathematical gap in either threshold proof.
+
+- The claims match [the question after Hypothesis 1](https://arxiv.org/pdf/math/0203240v3#page=2) and [the Case I conjecture](https://arxiv.org/pdf/math/0306025v2#page=2). The endpoint examples use *open* spectral neighborhoods. The best angle function in [Seelmann's separate problem (ii)](https://arxiv.org/pdf/1310.4360#page=2) is outside the claims.
+- The real-part resolvent argument cancels the terms across the two sides of the spectral test point. The distances to the two different spectral sets on either fixed side differ by at least the normalized gap, which gives the required strict two-by-two determinant bound.
+- In the off-diagonal lemma the two formulas for the compressed coupling give the claimed identity for the diagonal compressions, without commuting them with the perturbed restriction. Substituting approximate top eigenvectors of the positive contraction into this identity yields the contradiction at equality. The simultaneous continuation works on the projection ranges. At zero radius the only singular scalar square completion has both sides zero. The generic lemma separately controls the whole residual using a positive unit weight on the opposite part.
+- The pointwise inverse-weight bound telescopes with a total at most `1/(2D-1)` across both sides. Weighted Cauchy–Schwarz on the restricted positive subspaces therefore gives a uniform strict margin independent of multiplicity, interval count and radius. This uniformity and a shared continuous spectral cutoff justify passage from bounded compressions of the perturbation to the unbounded case.
+- I reran the two supplied Python checks. All nine symbolic identities, 360 rational row sums and 3,696 individual weight checks passed. The numerical tests covered 1,024 matrices for each class, with 4,637 and 4,598 selected intervals respectively. Only the written argument establishes the operator theorem.
+
+This is a separate Codex mathematical review, without external refereeing, Lean verification or a fresh exhaustive priority determination.

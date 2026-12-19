@@ -30,27 +30,27 @@ replay of the exact four-module closure:
 
 Artifact `14529746143` was authenticated against ZIP SHA256
 `4ed12c2a33f8351eef05c3367beed818f92145fbc8541fa3c6ef7ece27704af0`.
-The unchanged [hosted receipt](hosted-receipt.json) has SHA256
+The unchanged [hosted receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/hosted-receipt.json) has SHA256
 `361761f88eefa9d8b5131eb2377bf9cb647445aa5408e7a3846bc7eaaacd76d5`.
-The [original job log](hosted-job.log) records each of the four stock replay
+The [original job log](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/hosted-job.log) records each of the four stock replay
 targets exactly once. Every source and pinned package configuration matches
 the current publication tree. Every original gate hash was also checked
 against the original Git commit.
 
 A fresh local check compiled all four sources with warnings treated as
-errors. The subsequent [complete declaration audit](all-owned-audit.log)
+errors. The subsequent [complete declaration audit](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/all-owned-audit.log)
 checked all 68 owned and raw declarations: 64 theorems, nine private
 declarations, and all 13 required endpoints. Its exact serialized inventory
-is in [declaration-inventory.json](declaration-inventory.json). The only
+is in [declaration-inventory.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/declaration-inventory.json). The only
 permitted transitive axioms were `propext`, `Classical.choice`, and `Quot.sound`.
 
 The local repeat of stock replay reached the driver's wall-time limit after
 624.63 seconds, with exit code 124 and no diagnostics. This outcome is kept
-unchanged in [local-receipt.json](local-receipt.json). The passing kernel
+unchanged in [local-receipt.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/local-receipt.json). The passing kernel
 evidence for this checkpoint is the authenticated hosted run. The local
 source and complete declaration-audit results are additional checks.
 
-[preservation.json](preservation.json) binds the source, gate, runtime,
+[preservation.json](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/hadamard-order-nine-orbits-44523474204/preservation.json) binds the source, gate, runtime,
 compiled-object, and evidence hashes and records both outcomes. Verification
 of the complete merged accepted package remains a separate gate.
 

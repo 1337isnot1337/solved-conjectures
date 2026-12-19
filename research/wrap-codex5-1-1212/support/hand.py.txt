@@ -1,0 +1,33 @@
+import json,re,pathlib,os,subprocess as sp,sys
+r=pathlib.Path(os.environ['d']);D=r/sys.argv[1]
+prev=r/sys.argv[2]
+get=lambda f,d=D:json.load(open(d/(f+'.json')))
+cs=get('com')
+old={z['number']:z for z in get('open',prev)}
+openissues={z['number']:z for z in get('open')}
+closed={z['number']:z for z in get('closed')}
+present={z['number']:z for z in get('prs')};state={z['number']:z for z in get('states')}
+diff={n:j for n,j in present.items() if n not in old or j['updated_at']>old[n]['updated_at']}
+def title(n):
+ z=openissues.get(n) or closed[n]
+ return str(n)+' '+str(z['title'])
+def short(s,n=155):return re.sub(r'\s+',' ',s or '')[:n]
+def comments(n):
+ return sorted(cs.get(str(n),[]),key=lambda x:x['created_at'])
+rx=r'(?im)(?:unranked|full (?:proof|resolution|solution|theorem)|rank(?:ing|ed|[* ]+|\s+)[\s*#]*\d|Closes [^/]{0,10}#\d+|complete (?:proof|resolution)|withdrawn|prior resolution|settles |closed as |not planned|already (?:published|solved)|ready for (?:publication|promotion))'
+with (D/'pr-milestones').open('w') as out:
+ for n,x in sorted(diff.items()):
+  t=x['body'] or ''
+  results=[line for line in t.splitlines() if re.search(rx,line)][:2]
+  print(n,x['base']['ref'],x['head']['sha'][:9],state.get(n,{}).get('mergeStateStatus'),short(x['title'],59),short(' '.join(results) or t,230),file=out)
+with (D/'issue-milestones').open('w') as out:
+ for n,x in sorted(openissues.items()):
+  if x.get('pull_request') or n in old and x['updated_at']<=old[n]['updated_at']:continue
+  items=[i['body'] for i in comments(n) if n not in old or i['updated_at']>=old[n]['updated_at']]
+  if n not in old:items.insert(0,x['body'])
+  for c in items:
+   if not re.search(rx,c or ''):continue
+   hit=re.search(rx,c).start();print(short(title(n),61),short(c[max(0,hit-95):],280),file=out)
+for n in sorted(set(old)&set(closed)):
+ z=closed[n];print(title(n),z['state_reason'],(z.get('pull_request') or {}).get('merged_at'),short((comments(n) or [{}])[-1].get('body'),345))
+print('open PR total',len(present),'changed',len(diff),'closed count',len(closed))

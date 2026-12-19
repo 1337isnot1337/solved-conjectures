@@ -33,7 +33,7 @@ The learner orders equal feature values by label (positive first) and then by tr
 
 | Statement | Evidence |
 | --- | --- |
-| Proper randomized learner, 300 nats and empirical excess at most `512 / √n` | Lean theorem `properThresholdTheorem_source`. Its fixed learner works for every iid law and every sample. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-steinke-zakynthinou.yml) strictly elaborates, audits and kernel-replays the import closure. |
+| Proper randomized learner, 300 nats and empirical excess at most `512 / √n` | Lean theorem `properThresholdTheorem_source`. Its fixed learner works for every iid law and every sample. The [dedicated workflow](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-steinke-zakynthinou.yml), now retired, strictly elaborated, audited and kernel-replayed the import closure. |
 | Private-tag construction, less than 21 nats and excess at most `2056 / √n` | The [written proof](PROOF.md) analyzes a different learner. The 300-nat Lean theorem uses the rational branch rule and label-first rounding. |
 | Polynomial-time finite-coin algorithm, less than 23 nats | [Written proof and exact computation model](EFFICIENCY.md), with an implementation on rational inputs and a finite diagnostic. |
 | Deterministic polynomial-time algorithm, less than 7,000 nats | [Written proof](DETERMINISTIC.md) and [priority estimate](PRIORITY.md), with an implementation on rational inputs and a finite diagnostic. |

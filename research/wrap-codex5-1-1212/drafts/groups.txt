@@ -1,0 +1,99 @@
+### Avoiding all divisors from an earlier group
+
+Here is the interval estimate used to separate the groups. It is a weak form of [Ford's divisor-in-an-interval estimates](https://arxiv.org/abs/math/0401223). We include the short argument to specify all uniformity.
+
+Put $`Z=2^{H+L}`$, $`y=2^L`$. For any $`X\ge Z^2`$, the proportion of integers $`b\le X`$ having **any** divisor in $`(2^{H-1},Z]`$ is
+
+```math
+ O(T^{-2}). \tag{11}
+```
+
+For the proof put $`\mathcal P=\{p:y\lt p\le Z\}`$ and $`\omega(b)=\sum_{p\in\mathcal P}v_p(b)`$, counting multiplicities. Then
+
+```math
+ \Delta=\sum_{p\in\mathcal P}1/p=\log((H+L)/L)+O(1)=\sqrt T+O(1).
+```
+
+Uniformly for $`V\ge Z`$ and $`z=1/2`$ or $`5/4`$,
+
+```math
+ \sum_{b\le V} z^{\omega(b)}\ll V e^{(z-1)\Delta}.
+ \tag{12}
+```
+
+In fact for $`z>1`$ expanding over divisors gives the upper factor $`\prod_{p\in\mathcal P}(1+(z-1)/(p-z))`$ by summing the positive differences $`z^k-z^{k-1}`$ on prime powers. For $`z<1`$, put $`g(b)=z^{\omega(b)}`$. Complete multiplicativity and Chebyshev's bound give
+
+```math
+ \sum_{b\le V}g(b)\log b
+ =\sum_{e\le V}g(e)\sum_{p^k\le V/e}g(p)^k\log p
+ \ll V\sum_{e\le V}g(e)/e.
+```
+
+The final harmonic sum is at most $`\prod_{p\le V}(1-g(p)/p)^{-1}\ll(\log V)e^{(z-1)\Delta}`$ by Mertens' theorem. Add $`\sum_{b\le V}g(b)\log(V/b)\ll V`$ and divide by $`\log V`$ to prove (12).
+
+By (12) with $`z=5/4`$, the proportion with $`\omega(b)>(5/4)\Delta`$ is exponentially small in $`\Delta`$, since $`1/4-(5/4)\log(5/4)\lt0`$. The expected base-two logarithm of the full factor of $`b`$ on primes at most $`y`$ is $`O(L)`$ by summing $`(\log_2 p)/(p-1)`$. Thus outside a further $`O(T^{-2})`$ proportion that logarithm is at most $`T^2L`$.
+
+For a remaining $`b`$ with a divisor as in (11), removing the small primes from that divisor produces some $`d\mid b`$ supported on $`\mathcal P`$ and satisfying
+
+```math
+ 2^{H-U}\lt d\le Z,\qquad U=1+T^2 L=o(H).
+```
+
+Let $`\mathcal D`$ be all such candidate $`d`$. With $`z=1/2`$ we claim
+
+```math
+ \sum_{d\in\mathcal D}\frac{z^{\omega(d)}}{d}\ll \frac U H e^{z\Delta}.
+ \tag{13}
+```
+
+Insert the weight $`\log_2 d\ge H/2`$ on the left and expand it as $`\sum_{p^k\mid d}\log_2 p`$, $`k\ge1`$. Write $`d=e p^k`$. For fixed $`e`$, the sum over $`k=1`$ of $`(\log_2 p)/p`$ lies in a multiplicative interval of ratio at most $`2^{U+L}`$ and is $`O(U)`$ by Chebyshev's bound on each factor-two interval. For $`k\ge2`$ the sum of $`(\log_2 p)/p^k`$ is absolutely bounded. The sum over all $`e`$ supported on $`\mathcal P`$ is at most $`\prod_{p\in\mathcal P}(1-z/p)^{-1}\ll e^{z\Delta}`$ with the weights $`z^{\omega(e)}/e`$. This proves (13).
+
+Finally, for $`b=dq`$ with $`\omega(b)\le(5/4)\Delta`$, insert the majorant $`2^{5\Delta/4}z^{\omega(d)}z^{\omega(q)}`$. Since $`X/d\ge Z`$, (12) and (13) bound the proportion by
+
+```math
+ \ll 2^{5\Delta/4}e^{(z-1)\Delta}\frac U H e^{z\Delta}
+ \ll T^2\exp\left(-\left(1-\tfrac54\log2\right)\sqrt T\right).
+```
+
+This is $`o(T^{-2})`$, completing the proof of (11).
+
+### Choosing the exponents and integers
+
+Take all sufficiently large powers $`H=8^j`$. In the interval $`(H,H+L]`$ use the exponents
+
+```math
+ H+l D_H,\qquad
+ D_H=\lceil\exp(a f(H))\rceil,\qquad
+ 1\le l\le \lfloor L/D_H\rfloor .
+ \tag{14}
+```
+
+Let $`E`$ be the union of these groups. For every such $`n`$ take a set $`S_n`$ of at least $`\alpha 2^n`$ integers of (10). From each $`S_n`$ remove all multiples of members of $`S_m`$ for earlier $`m\in E`$. For earlier groups of parameters $`H'`$ we have $`n\ge 2(H'+L')`$. Thus (11) bounds the loss divided by $`2^n`$ from the **entire** earlier group by $`O((\log H')^{-2})`$. This is summable over the powers of eight.
+
+Within the same group suppose $`m\lt n`$ and $`b=xq`$ with $`x\in S_m`$, $`b\in S_n`$. Put $`d=n-m`$. Then $`q\le 2^{d+1}`$ and by (10) at $`d\le L`$, $`\Omega(q;2^d)\le 2\eta\sqrt T`$. Taking $`z=1/\sqrt T`$ in the [uniform moment bound (2)](counting-test.md#sufficiency), the loss divided by $`2^n`$ to this $`m`$ is
+
+```math
+ \ll d^{-1}\exp(\sqrt T+\eta\sqrt T\log T).
+```
+
+Indeed $`d^{1/\sqrt T}\le e^{\sqrt T}`$ and there are at most $`2^m`$ choices for $`x`$. Summing $`1/d`$ costs at most $`(1+\log H)/D_H`$. The total tends to zero since $`\eta<a`$.
+
+Start sufficiently late that all losses together are at most $`\alpha/2`$ at every exponent. The union $`A`$ of the surviving sets is primitive by the removals and the lack of proper divisibility within any one half-open dyadic interval. Its density at every prescribed cutoff is at least $`\alpha/2`$.
+
+### Counting in arbitrary windows
+
+For any large integer $`V`$, take the largest power of eight $`H\le V/2`$, so $`H>V/16`$. Then
+
+```math
+ |E\cap[1,V]|\ge\lfloor L/D_H\rfloor
+ = V\exp(-(a+o(1))f(V)).
+```
+
+Here $`\sqrt{\log H}=o(f(H))`$ and $`f(V)-f(H)=o(1)`$. Conversely all groups with parameter $`H\le V`$ together contain at most
+
+```math
+ \sum_{H\le V,\ H=8^j} H e^{-a f(H)}
+ \ll V e^{-a f(V)}
+```
+
+points since $`f(8H)-f(H)\to0`$. An interval of length $`V`$ meets at most one group with parameter greater than $`V`$, by the separation of the starting positions. Its count from such a group is at most $`1+V e^{-a f(V)}`$. This gives the matching upper estimate on $`P_E(V)`$, proving (2).

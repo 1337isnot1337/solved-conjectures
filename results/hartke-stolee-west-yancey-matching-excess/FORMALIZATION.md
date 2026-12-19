@@ -128,15 +128,15 @@ the full limit theorem.
 
 ## Verification and review
 
-All 22 frozen modules passed fresh strict Lean 4.35.0 builds. The complete all-owned/private audit checked 505 declarations, including 435 theorems and 32 private declarations, and all 42 required endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` were permitted. Stock `leanchecker -v` replayed exactly the 22-module closure successfully. No `sorry`, `admit`, unproved project axiom or native-computation axiom is used. The [receipt](../../docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) binds the sources, tools, controls, declaration inventory and exact replay set.
+All 22 frozen modules passed fresh strict Lean 4.35.0 builds. The complete all-owned/private audit checked 505 declarations, including 435 theorems and 32 private declarations, and all 42 required endpoints. Only `propext`, `Classical.choice`, and `Quot.sound` were permitted. Stock `leanchecker -v` replayed exactly the 22-module closure successfully. No `sorry`, `admit`, unproved project axiom or native-computation axiom is used. The [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/receipt.json) binds the sources, tools, controls, declaration inventory and exact replay set.
 
-The [frozen manifest](../../docs/verification/lean-hartke-matching-excess-complete-20261124-162051/frozen-sources.json)
+The [frozen manifest](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/frozen-sources.json)
 binds all 22 sources and 42 required endpoints. The
 [independent mathematical review](LEAN_REVIEW.md) covers the full graph,
 arithmetic and extremal chain; the [independent statement review](STATEMENT_REVIEW.md)
 checks the original conjecture, actual matching predicate, maximum,
 eventual formula and tail quantifiers. These are independent automated
-reviews, not claims of external peer review. The [final independent evidence validation](../../docs/verification/lean-hartke-matching-excess-complete-20261124-162051/FINAL_INDEPENDENT_VALIDATION.json) rehashes the sources, objects, tools and logs, independently reparses the audit and replay set, and binds both separate reviews to the frozen proof receipt.
+reviews, not claims of external peer review. The [final independent evidence validation](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/FINAL_INDEPENDENT_VALIDATION.json) rehashes the sources, objects, tools and logs, independently reparses the audit and replay set, and binds both separate reviews to the frozen proof receipt.
 
 The portable scoped check is:
 
@@ -158,4 +158,4 @@ blocker and hosting follow-up are tracked in
 [#563](https://github.com/1337isnot1337/solved-conjectures/issues/563).
 The preserved startup failures occurred before any Lean source build;
 the successful proof gate uses an isolated writable evidence directory and
-read-only shared packages. Exact-tree site checks are recorded with the publication package. The [aggregate blocker reuse record](../../docs/verification/lean-hartke-matching-excess-complete-20261124-162051/aggregate-blocker-reuse.json) preserves the prior protected failure in the unchanged dependency-artifact phase; it does not claim a fresh aggregate run or pass for this candidate.
+read-only shared packages. Exact-tree site checks are recorded with the publication package. The [aggregate blocker reuse record](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-hartke-matching-excess-complete-20261124-162051/aggregate-blocker-reuse.json) preserves the prior protected failure in the unchanged dependency-artifact phase; it does not claim a fresh aggregate run or pass for this candidate.

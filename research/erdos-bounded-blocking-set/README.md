@@ -2,6 +2,8 @@
 
 Erdős asked whether there is an absolute constant $C$ such that every finite projective plane has a set $B$ with $1\le |B\cap L|\le C$ for every line $L$. The unrestricted problem remains open. The result below supplies a bound for all translation planes of bounded dimension over a kernel field of bounded characteristic, uniformly in the choice of spread and the field extension degree. [Erdős Problems 1159](https://www.erdosproblems.com/1159) · [Tracking issue #803](https://github.com/1337isnot1337/solved-conjectures/issues/803).
 
+The [semilinear extension](TWISTS.md) allows a bounded number of Frobenius exponents, even when the dimension over the kernel grows. The [André note](ANDRE.md) characterizes when boundedly many translated Frobenius graphs can support such sets in the given coordinates. [Heinz1729, Appendix D](https://github.com/Heinz1729/erdos1159-shallow-blocking/blob/136907eb62ee5a6459ef9aad180c9b623e67cde0/archive/milestones/cross/Cross-repair.html) already covers every fixed André base of size $q\ge 3$ with bound $q+1$.
+
 ## Theorem
 
 Let $K=\mathbb F_{p^d}$ and let $V=K^{2e}$. A spread is a family of $e$-dimensional $K$-subspaces of $V$ partitioning its nonzero vectors. Its affine plane has point set $V$ and lines all cosets of spread members. Adjoining one point at infinity per direction and a line containing these points gives its projective completion. This is the vector-space construction of translation planes over a subfield of their kernel. [André/Bruck–Bose representation](https://www.sciencedirect.com/science/article/pii/S1071579715000507).
@@ -51,3 +53,15 @@ An existing Hall-plane construction of a small minimal blocking set permits seca
 The [exact verifier](check_spread.py) takes $K=\mathbb F_8$ and represents $K^2$ by $E=\mathbb F_{64}$. For slopes $a\in E$ with $a^9=1$ it uses $x\mapsto ax^8$, and otherwise $x\mapsto ax$. These maps are $K$-linear. A collision of two different slopes with the same twist at $x\ne0$ is impossible. A collision between opposite twists would give $a/b=x^7$ or its inverse, hence $(a/b)^9=1$, so the two slopes would have the same relative norm and twist. Together with the vertical direction the graphs form a spread.
 
 The verifier checks a failure of Pappus’s theorem on six explicit points, certifying that the plane is non-Desarguesian since every finite division ring is a field. It also enumerates all 4,161 projective lines. The 443-point blocking set has smallest intersection one and largest intersection 22. Run `python3 research/erdos-bounded-blocking-set/check_spread.py` from the repository root.
+
+## Checks for the semilinear and André notes
+
+Run [the finite checker](check_twists.py) from the repository root with Python 3.12 and assertions enabled.
+
+```sh
+python3 research/erdos-bounded-blocking-set/check_twists.py
+```
+
+For $(p,n,d)$ equal to $(2,4,2)$, $(2,6,2)$, $(2,6,3)$ and $(3,4,2)$, this enumerates all 419 twist assignments. It compares 140,990 graph maxima predicted by the norm formula with explicit counts of roots. For each assignment it builds a blocking set from a minimizing graph and counts intersections on every projective line, 2,347,747 lines in total. The counts include repetitions of isomorphic planes. In the distinct-prime binary cases it also checks both branches of the formula for $\gamma$ and the bound six when a twist is missing.
+
+Separately, the checker represents $\mathbb F_{64}$ as a two-dimensional space over $\mathbb F_8$. For the two twists $0,2$, both dilation families give the same seven graphs. The checker counts the 4,161 projective lines of this example once. These finite checks accompany partial written arguments. No Lean verification, independent review or global priority is claimed for these notes.

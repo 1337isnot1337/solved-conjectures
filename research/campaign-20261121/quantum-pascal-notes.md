@@ -1,6 +1,6 @@
 # Gutiérrez–Krattenthaler’s conjecture
 
-Research status: unresolved. Repository discussion: [issue 187](https://github.com/1337isnot1337/solved-conjectures/issues/187). This note does not add a resolved conjecture.
+**Archived after an external resolution.** [Fei and Shan, Theorem 1.1](https://doi.org/10.5281/zenodo.24681495), deposited on November 30, 2026, proves the full strong Schur log-concavity conjecture, including all prescribed directions. The proof uses Euclidean descent on the two side increments of a rectangle. See the [source comparison in issue 187](https://github.com/1337isnot1337/solved-conjectures/issues/187#issuecomment-7650824926). The November 21 notes below record the earlier finite tests only.
 
 ## Source and scope
 
@@ -37,7 +37,7 @@ python quantum_pascal_screen.py --max-n 40 --max-step 5 --max-gap 3
 
 This checked 40,204 admissible differences and found no negative character coefficient. The known row and column directions were skipped. This is bounded exploratory evidence and does not establish any new general case. The second bounded screen is recorded below.
 
-## Priority audit so far
+## Priority audit on November 21, 2026
 
 The author's [current publication list](https://www.mat.univie.ac.at/~kratt/papers.html) still lists the original 14-page preprint. Searches for the arXiv identifier, title, both authors, and phrases `quantum Pascal triangle conjecture proof`, `strong Schur log-concavity diagonals`, and `quantum Pascal counterexample` found no full resolution. Searches of the working repository found no older issue on this exact statement. The discovery record is [MathDB 370593](https://mathdb.com/p/370593/strong-schur-log-concavity-conjecture-for-diagonals-of-the-q); its open label is not treated as decisive evidence.
 

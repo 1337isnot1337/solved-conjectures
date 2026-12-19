@@ -75,7 +75,7 @@ The [complement-average checkpoint](combinatorial/c6_complement_average_checkpoi
 
 ### Marcus's block-permanent inequality
 
-C9 remains open. The [Gaussian route audit](inequalities/marcus_gaussian_routes.md) rules out several stronger proposed comparisons. A negative test for an enlarged operator or arbitrary holomorphic function is not a counterexample unless it has the product structure required by the original conjecture. The [Pate correction](inequalities/pate_packet_correction.md) establishes the Gaussian replacement endpoint derivative, all two-part Chollet occupation bounds, and the standard-representation quadratic-dominance case from the earlier indicator theorem. It does not control the interior replacement derivative or all occupations. The [many-copy lift audit](inequalities/pate_partition_lift_obstruction.md) shows why the direct complement-factor removal and a nonlinear repair fail; an all-singleton repair would already imply Chollet. The complete block inequality is still the target.
+C9 remains open. The [Gaussian route audit](inequalities/marcus_gaussian_routes.md) rules out several stronger proposed comparisons. A negative test for an enlarged operator or arbitrary holomorphic function is not a counterexample unless it has the product structure required by the original conjecture. The [Pate correction](inequalities/pate_packet_correction.md) now records a failed premise. The Gaussian replacement endpoint sign and the paired compound bounds need independent proofs. The [many-copy lift audit](inequalities/pate_partition_lift_obstruction.md) shows why the direct complement-factor removal and a nonlinear repair fail; an all-singleton repair would already imply Chollet. The complete block inequality is still the target.
 
 ### Hwang and Lih–Wang
 
@@ -258,7 +258,7 @@ supersede the earlier missing-lemma descriptions where indicated.
   counterexample. A full proof still needs more matching structure.
 - **C30:** the [averaged cofactor lower bound](nov20-independent/sign/chollet_cofactor_bridge.md)
   ||Gamma(A)||_F squared at least n per(|A| squared) remains unproved.
-  Pate's published theorem gives the required upper bound n(per A) squared.
+  The [indicator argument](inequalities/pate_packet_correction.md) for the upper bound has a gap.
   The [Fischer Gram-order argument](nov20-independent/inequalities/chollet_gram_order.md)
   proves conditional diagonal monotonicity and reduces a least-order
   counterexample to singular correlation matrices; it does not bound

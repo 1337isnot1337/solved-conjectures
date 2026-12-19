@@ -45,7 +45,7 @@ and audited 666 theorems. The tangent closure passed 12 modules and audited
 completed stock-kernel replay with unchanged sources in
 [run 44468683714](https://github.com/1337isnot1337/solved-conjectures/actions/runs/44468683714).
 The exact job identifiers and checks are stored in
-[the component receipt](loneliness-3f6-component-receipts.json).
+[the component receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/loneliness-3f6-component-receipts.json).
 
 The related large-norm reduction and its complete-list product-family
 consequence have separate candidate gates described in

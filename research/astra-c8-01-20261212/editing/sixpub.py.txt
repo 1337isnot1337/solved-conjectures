@@ -1,0 +1,68 @@
+from pathlib import Path
+import os
+D=Path(os.environ['dir'])
+R=Path("README.md")
+def rep(p,a,b):
+    p=Path(p)
+    s=p.read_text()
+    assert s.count(a)==1,(p,a)
+    p.write_text(s.replace(a,b))
+def many(p,*args):
+    for a,b in args:rep(p,a,b)
+ptr='https://github.com/1337isnot1337/solved-conjectures/blob/823b6e61ab83bca6b924a80e2e5fb7e247b28204/research/erdos-hajnal-tuza-local-transversals/'
+proof = D/'LINEAR-ERRORS.md'
+audit = D/'LINEAR-AUDIT.md'
+for p in [proof,audit]:
+    rep(p,'(EXPLICIT-GAP.md)','(PROOF.md)')
+    rep(p,'(NEAR-THRESHOLD-PETALS.md)','(PROOF.md#normalization)')
+for name in ('MINIMUM-RANK-RIGIDITY.md','GAP-AUDIT.md','MULTIPLICITY.md','COVER.md'):
+    rep(audit,'('+name+')','('+ptr+name+')')
+rep(proof,'We may take a finite\nfamily by the [branching argument](MULTIPLICITY.md). Use cardinalities',
+    '''A finite
+subfamily suffices. Start with one edge. For each point chosen on
+it take an edge missing that point. Continue branching on the
+points of each new edge, taking a new edge disjoint from the whole
+sequence after each choice up to length $@t@$. Any transversal of
+size at most $@t@$ would have to yield a branch of that length and
+then supply one further point, which is impossible. Use cardinalities'''.replace('@',chr(96)))
+rep(proof,'By the [minimum-pair bound](PROOF.md#normalization), every three',
+          'The [minimum-pair argument](PROOF.md#normalization) uses only\n$@2r\\le11t+1@$ for the preliminary reduction. Thus every three'.replace('@',chr(96)))
+rep(audit,'The earlier publication\ncandidate is','The earlier work is recorded in')
+rep(audit,'The work on [Erdős 644]', 'On checking main 670953ae7 and research 47563f70c, the only\n  overlapping submission was PR 1778 for this same entry.\n  The work on [Erdős 644]')
+many(D/R,('[proof](PROOF.md)','[linear error proof](LINEAR-ERRORS.md)'),('10^{-28}','10^{-8}'),('''The proof finds three sets of vertices that are nearly contained in
+many edges. A [finite lemma](FINITE-ROWS.md) controls how those sets can
+be split and recombined. The final four edges would have empty
+intersection and too small a union.
+
+**Lean status:** none. Written proof with [author checks](AUDIT.md)
+and [finite diagnostics](check.py). No independent mathematical review.''','''The proof finds three sets of vertices that are nearly contained in
+many edges. Two tests with representative edges keep the error linear
+when comparing these sets. A [symmetry of the possible splits](SPLIT-SYMMETRY.md)
+then gives four edges with empty intersection and too small a union.
+
+The [first explicit bound](PROOF.md) used $@10^{-28}@$ and a
+[different finite lemma](FINITE-ROWS.md). Its [source audit](AUDIT.md)
+and [numerical checks](check.py) remain available.
+
+**Lean status** is none. The [author checks](LINEAR-AUDIT.md) include
+[finite diagnostics](check_linear_errors.py). Neither written proof
+has had independent mathematical review.'''.replace('@',chr(96))),('616-local-transversals/PROOF.md)','616-local-transversals/LINEAR-ERRORS.md)'))
+rep('README.md','For all ranks, an explicit bound gives a leading coefficient strictly below $1/5$.','For every $r\\ge3$, the transversal number is at most $@\\lceil(r+2)/(5+10^{-8})\\rceil@$.'.replace('@',chr(96)))
+for path in ['CONTENTS.md','docs/lean-status.md']:
+    rep(path,'616-local-transversals/PROOF.md)','616-local-transversals/LINEAR-ERRORS.md)')
+    rep(path,'616-local-transversals/AUDIT.md)','616-local-transversals/LINEAR-AUDIT.md)')
+rep('CONTENTS.md','(r+2)/(5+10^{-28})','(r+2)/(5+10^{-8})')
+rep('docs/verification.md','Run '+chr(96)+'python3 -I -B results/erdos-616-local-transversals/check.py',
+'''Run @python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py@ for the rational bounds, complementary split comparisons and padding in the [stronger estimate](../results/erdos-616-local-transversals/LINEAR-ERRORS.md). See the [proof of the split lemma](../results/erdos-616-local-transversals/SPLIT-SYMMETRY.md) and [author checks](../results/erdos-616-local-transversals/LINEAR-AUDIT.md).
+
+For the first explicit bound run @python3 -I -B results/erdos-616-local-transversals/check.py'''.replace('@',chr(96)))
+rep('.github/workflows/verify.yml','        run: python3 -I -B results/erdos-616-local-transversals/check.py','''        run: |
+          python3 -I -B results/erdos-616-local-transversals/check.py
+          python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py''')
+rep('HISTORY.md','# History\n\n','''# History
+
+## 12 December 2026 — Linear error bounds for Erdős 616
+
+The [sharper proof](results/erdos-616-local-transversals/LINEAR-ERRORS.md) replaces $@10^{-28}@$ by $@10^{-8}@$ in the denominator of the upper bound. It controls every edge using two representatives and exploits a symmetry between three ways of splitting the same sets. The [checks](results/erdos-616-local-transversals/LINEAR-AUDIT.md) cover the constants and finite comparisons. The exact extremal function remains open.
+
+'''.replace('@',chr(96)))

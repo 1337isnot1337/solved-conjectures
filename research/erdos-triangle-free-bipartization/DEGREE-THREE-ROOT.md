@@ -1,5 +1,7 @@
 # A degree-three root and a three-part residual graph
 
+**Update, 12 December 2026.** The [domination theorem](DOMINATION-THREE.md) proves the sharp weighted bound throughout this class. The original reduction and its remaining obstacle follow for context.
+
 Partial research for [Erdős Problem 23](https://www.erdosproblems.com/23). This applies to arbitrary weighted orders. A root is assumed to have ordinary degree at most three and to have every vertex at distance at most two. This second condition is automatic in a saturated triangle-free graph. The degree refers to the template, not to a blow-up.
 
 For a degree-three root u, write a,b,c for its neighbors. Let S_i consist of the vertices outside {u,a,b,c} whose set of neighbors among a,b,c is exactly {i}; put S=S_a union S_b union S_c. If e is whole unordered weighted edge mass and beta(S) is the minimum monochromatic mass of the original induced graph on S, with its unnormalized masses, then

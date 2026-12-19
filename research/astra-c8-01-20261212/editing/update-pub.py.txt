@@ -1,0 +1,63 @@
+from pathlib import Path
+import os, sys, json, subprocess, shutil
+d=Path(os.environ['d'])
+P=Path('results/erdos-local-transversals')
+src='research/erdos-fon-der-flaass-kostochka-tuza'
+for name in ('GROWING.md','GROWING-CHECKS.md','check_growing.py'):
+    (P/name).write_bytes((d/name).read_bytes())
+for name in ('THREE-POINT.md','THREE-POINT-CHECKS.md','check_three_point.py'):
+    (P/name).unlink()
+def change(path, a, b):
+    p=Path(path);s=p.read_text()
+    assert s.count(a)==1, (path,a)
+    p.write_text(s.replace(a,b))
+def subline(path,start,new):
+    p=Path(path)
+    line,=[x for x in p.read_text().splitlines() if x.startswith(start)]
+    change(path,line,new)
+(P/'README.md').write_text(r"""# Sharp large-sample bounds for local transversals
+
+**Partial answer to the [Erdős–Hajnal–Tuza problem](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf).** Consider families of $`k`$-element sets in which every subfamily of at most $`p`$ members can be met by at most $`r`$ points. How many points might be needed to meet the whole family?
+
+For every **fixed** positive integer $`r`$, the [general theorem](GROWING.md) determines the sharp leading term of the maximum transversal number,
+
+```math
+ f(k,p,r)=(1+o(1))\frac{k}{p^{1/r}}
+ \qquad\text{as}\quad p\to\infty,\qquad k/p^{1/r}\to\infty.
+```
+
+There is no further growth restriction and no bound on the ground set. Complete families attain the leading term. Section 7 also treats tests on exactly $`p`$ members.
+
+## How many members witness failure?
+
+If no $`T`$ vertices meet every member, some subfamily of at most $`(1+o(1))(k/T)^r`$ members already needs more than $`r`$ points, provided $`T`$ and $`k/T`$ grow. Each selection can avoid $`T`$ specified vertices. The proof finds groups of vertices that become almost unavoidable after earlier groups have been excluded. It combines many such choices in one selection using polynomial interpolation and bounds the cost of repeated vertices and oversized selections.
+
+* [General proof](GROWING.md) · [Sources, attribution and audit](GROWING-CHECKS.md) · [Finite checks](check_growing.py)
+* [Quantitative two-point bound](PROOF.md) · [Two-point audit](AUDIT.md) · [Finite checks](check_large_sample.py)
+
+## Remaining questions
+
+Neither the proposed coefficient $`3/4`$ for seven members nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
+
+**Lean status:** none. Both arguments are written proofs with author checks. There has been no independent mathematical review or external refereeing.
+""")
+p=Path('README.md')
+s=p.read_text().splitlines(keepends=True)
+ls=[v for v in s if '](results/erdos-local-transversals/)' in v]
+assert len(ls)==1
+s.remove(ls[0])
+i=next(i for i,v in enumerate(s) if v.startswith('- [') and '](results/erdos-23-vega/)' in v)
+s.insert(i,'- [Local transversals of uniform hypergraphs](results/erdos-local-transversals/). For every fixed $`r\\ge1`$, the maximum transversal number of a family of $`k`$-sets in which any subfamily of at most $`p`$ members can be met by $`r`$ points is asymptotic to $`k/p^{1/r}`$ when both $`p`$ and $`k/p^{1/r}`$ grow. The fixed-sample questions of Erdős 644 remain open.\n')
+p.write_text(''.join(s))
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results
+assert parse_results(p.read_text())==parse_results(subprocess.check_output(['git','show','origin/main:README.md']).decode())
+subline('CONTENTS.md','- **Local transversals of uniform hypergraphs',r"""- **Local transversals of uniform hypergraphs (partial).** For each fixed $`r\ge1`$ the sharp asymptotic is $`(1+o(1))k/p^{1/r}`$ when both $`p`$ and $`k/p^{1/r}`$ tend to infinity. Complete families attain the leading term. The fixed-sample questions of Erdős 644 remain open. [Overview](results/erdos-local-transversals/) · [General proof](results/erdos-local-transversals/GROWING.md) · [Audit](results/erdos-local-transversals/GROWING-CHECKS.md) · [Quantitative two-point bound](results/erdos-local-transversals/PROOF.md) · [Two-point checks](results/erdos-local-transversals/AUDIT.md)""")
+change('HISTORY.md','Two- and three-point transversals for growing samples','Local transversals of every fixed size for growing samples')
+subline('HISTORY.md','The [local-transversal theorems]',r"""The [general theorem](results/erdos-local-transversals/GROWING.md) gives the sharp leading constant one for every fixed local transversal size when the sample size and predicted transversal number both grow. A [two-point bound](results/erdos-local-transversals/PROOF.md) also gives an explicit error estimate. These results extend the [earlier restricted models](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [General audit](results/erdos-local-transversals/GROWING-CHECKS.md) · [Two-point audit](results/erdos-local-transversals/AUDIT.md)""")
+change('docs/lean-status.md','Written large-sample bounds for two- and three-point transversals with finite checks.','Written large-sample bound for every fixed local transversal size and a quantitative two-point bound, with finite checks.')
+subline('docs/verification.md','Read the [two-point proof](../results/erdos-local-transversals',"""Read the [general proof](../results/erdos-local-transversals/GROWING.md) and [quantitative two-point proof](../results/erdos-local-transversals/PROOF.md) with the [general](../results/erdos-local-transversals/GROWING-CHECKS.md) and [two-point](../results/erdos-local-transversals/AUDIT.md) audits. The programs check finite examples of the group construction, interpolation and estimates. The asymptotic claims rely on the written proofs.""")
+for f in ['docs/verification.md','.github/workflows/verify.yml']:
+    change(f,'erdos-local-transversals/check_three_point.py','erdos-local-transversals/check_growing.py')
+change('site/search-aliases.json','"three-point cover", "local transversal number"', '"three-point cover", "local transversal number", "fixed local cover size", "property (p,t)"')
+print('ranked list unchanged',len(parse_results(p.read_text())))

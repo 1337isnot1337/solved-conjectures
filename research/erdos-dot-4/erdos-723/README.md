@@ -2,7 +2,7 @@
 
 Erdős dot 4 · 2026-12-06 · **Unreviewed partial work; no proof, disproof, reservation, novelty or priority claim.**
 
-**Full target:** Every finite nondegenerate projective plane has prime-power order. Existence of a plane of order n≥2 is equivalent to existence of a symmetric 2-(n²+n+1,n+1,1) design, or a complete set of n−1 mutually orthogonal Latin squares of order n; a non-prime-power example in any formulation would be a counterexample. This is not restricted to cyclic or Desarguesian planes, or to order 12. See [Erdős Problems #723](https://www.erdosproblems.com/723), its [discussion](https://www.erdosproblems.com/forum/thread/723), and [Erdős (1981)](https://combinatorica.hu/~p_erdos/1981-16.pdf). The [repository screening table](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-open-problem-screening/verdicts.tsv) tracks difficulty; it is not a claim.
+**Full target:** Every finite nondegenerate projective plane has prime-power order. Existence of a plane of order n≥2 is equivalent to existence of a symmetric 2-(n²+n+1,n+1,1) design, or a complete set of n−1 mutually orthogonal Latin squares of order n; a non-prime-power example in any formulation would be a counterexample. This is not restricted to cyclic or Desarguesian planes, or to order 12. See [Erdős Problems #723](https://www.erdosproblems.com/723), its [discussion](https://www.erdosproblems.com/forum/thread/723), and [Erdős (1981)](https://combinatorica.hu/~p_erdos/1981-16.pdf). The [repository screening table](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/erdos-open-problem-screening/verdicts.tsv) tracks difficulty; it is not a claim.
 
 | Checkpoint | Contents |
 |---|---|

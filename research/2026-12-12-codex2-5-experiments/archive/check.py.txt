@@ -1,0 +1,16 @@
+# Archival source only. Requires the original snapshot and working files.
+import json,pathlib,collections,re
+p=pathlib.Path
+a={int(k):{c['id']:c for c in v} for k,v in json.load(open('queue_comments.json')).items()}
+for x in json.load(open('delta.json')): a.setdefault(x['number'],{})[x['id']]=x
+records=json.load(open('open.json'))
+prs=json.load(open('pr.json'))
+print('PRs',len(prs),collections.Counter(x['base']['ref'] for x in prs), 'issues',len(records)-len(prs))
+bad=[(x['number'],x['comments'],len(a.get(x['number'],{}))) for x in records if len(a.get(x['number'],{})) != x['comments']]
+print('Comment counts',sum(x['comments'] for x in records),len(bad),'mismatches',bad[:25]);ix={x['number']:sorted(a.get(x['number'],{}).values(),key=lambda y:y['createdAt'])for x in records}
+json.dump(ix,open('cc.json','w'))
+open('miss','w').write(' '.join(str(n)for n,c,d in bad if d<c))
+with open('scan','w')as f:
+ for x in records:
+  n=x['number'];cs=ix[n];b=' '.join(c['body'] or '' for c in cs);z=' '.join((c['body']or'') for c in cs[-2:]);m=re.findall('(?i)(?:solved|clos(?:ed|es)|resolution|proof complete|published|prior[- ]resolution|merged|confirmed|claimed|promote|blocked|pending|released|remaining|open|resolved|wait(?:s|ing)?)',z)
+  if not 'pull_request' in x:print(n,','.join(set(i.lower()for i in m)),x['title'],(cs[-1]['body'][:165] if cs else '').replace('\n',' '),sep='\t',file=f)

@@ -1,0 +1,40 @@
+from pathlib import Path
+import signal,os,sys,subprocess
+w=Path(os.environ['W'])
+def git(*args):return subprocess.check_output(['git',*args]).decode().strip()
+h='9cd717e3bbdc4851f517d1ef0157ac15ad0a3040'
+os.chdir(w/'pubcurrent')
+assert git('rev-parse','HEAD')==h and not git('status','--porcelain')
+assert git('rev-parse','HEAD^2')=='7fc643ae83df6a6791d98012f5c6bfd6e8fe7787'
+src=Path('HISTORY.md').read_text()
+anchor='## 12 December 2026 — Quotient bounds for plateaued APN maps'
+assert len(src.encode())==400011 and src.count(anchor)==1
+text='''# History
+
+## 12 December 2026 — Integrality of permutation statistics
+
+[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted fixed-cutoff extension of Babson and Steingrímsson’s Remark 6 in every mean degree at least four. The [audit](results/babson-steingrimsson-integrality/AUDIT.md) records the scope and later work.
+
+'''+src[src.index(anchor):]
+assert len(text.encode())<399800
+for p in Path('/proc').iterdir():
+ if not p.name.isdecimal():continue
+ try:
+  if os.readlink(p/'cwd')!=os.getcwd():continue
+  cmd=(p/'cmdline').read_bytes().split(b'\0')
+  if len(cmd)>1 and cmd[:2]==[b'python3',b'scripts/build_site.py']:
+   print('Retiring superseded site build for',h,p.name,flush=True)
+   os.kill(int(p.name),signal.SIGTERM)
+ except (ProcessLookupError,FileNotFoundError,PermissionError):pass
+Path('HISTORY.md').write_text(text)
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document,ROOT
+errors=list(check_document(ROOT,Path('HISTORY.md'),text))
+assert not errors,errors[:2]
+print(len(text.encode()),'bytes. History clean.',flush=True)
+subprocess.run(['git','diff','--check'],check=True)
+subprocess.run(['git','commit','--only','-qm','Fit the Babson and Steingrímsson entry within the GitHub Markdown rendering limit','--','HISTORY.md'],check=True)
+new=git('rev-parse','HEAD')
+assert git('diff','--name-only',h,new)=='HISTORY.md'
+print(new,git('rev-parse',new+'^{tree}'),flush=True)
+(w/'hfixed').write_text(new+'\n')

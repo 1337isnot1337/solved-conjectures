@@ -1,5 +1,7 @@
 # The Erdős–Surányi coefficient for almost every shift
 
+**Archived partial result, December 12, 2026.** The November 28 argument below allows exceptional shifts. On November 29 [begcdn](https://github.com/begcdn/erdos-708/tree/bb2a4ae9851a5fb7dca7388cc872395f7dbbe42f) supplied the uniform asymptotic bound for **all** shifts. See the [quantified theorem](https://github.com/begcdn/erdos-708/blob/bb2a4ae9851a5fb7dca7388cc872395f7dbbe42f/PrizeStatement.lean), [written account](https://github.com/begcdn/erdos-708/blob/bb2a4ae9851a5fb7dca7388cc872395f7dbbe42f/Proof.pdf) and [external check receipt](https://isitsolved.com/lean/receipts/a120fef1655b). This settles the asymptotic target of [issue #233](https://github.com/1337isnot1337/solved-conjectures/issues/233) under the at-most convention. The stronger all-size bound $`g(n)\le2n`$ in [Erdős, pp. 34–35](https://hrj.episciences.org/125/pdf#page=2) remains separate. No new solution or independent kernel check is claimed here.
+
 For $n$ distinct integers $A\subseteq[2,M]$ with largest element $M$, write $g(A,x)$ for the least number of elements of $[x+1,x+M]$ whose product is divisible by $\prod_{a\in A}a$. There exist absolute sequences $\epsilon_n,\eta_n\to0$ such that, for **every** such $A$, the shifts $x\ge0$ satisfying
 
 ```math

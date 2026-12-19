@@ -1,0 +1,25 @@
+from pathlib import Path
+import os,json,re,collections
+p=Path(os.environ['WK'])/os.environ.get('RC','r18')
+load=lambda x:json.load(open(p/(x+'.json')))
+meta=load('meta'); since=meta['since']
+items={i['number']:i for i in load('all')}
+prs={i['number']:i for i in load('prs')}
+cc={int(k):v for k,v in load('complete').items()}
+issues={n:x for n,x in items.items() if n not in prs}
+roll={i['number']:i for i in load('rollup')}
+def nice(x):return ' '.join(re.sub(r'\[(.*?)\]\(https?://[^)]+\)',r'\1',x).replace('**','').replace('###','').split())
+def prbody(n):return prs.get(n,{}).get('body') or ''
+def body(n):return items.get(n,{}).get('body') or ''
+def msgs(n,cut=since):return [nice(c['body'])for c in cc.get(n,[])if c['updatedAt']>=cut]
+def title(n):return (items.get(n,{}).get('title') or '')[:55]
+def summary(n,j=1,k=150,cut=None):return ([nice(body(n))]+msgs(n,cut or ''))[-j:][-1][:k]
+def numbers(tx):return [int(x) for x in re.findall(r'(?:#|/issues/|/pull/)(\d{1,4})(?=\D|$)',tx)]
+links=collections.defaultdict(set)
+for n in prs:
+ for j in numbers(prbody(n)):
+  if j in issues and j!=156:links[j].add(n)
+for j in issues:
+ for n in numbers('\n'.join([body(j)]+[c['body'] for c in cc.get(j,[])])):
+  if n in prs and n!=1695:links[j].add(n)
+def nums(ns,k=4):return ','.join(str(n)for n in sorted(ns)[-k:])

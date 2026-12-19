@@ -85,7 +85,7 @@ complete-minus-edge specialization as an implicit assumption.
 
 ## Verification
 
-The [original receipt](../../docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json)
+The [original receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/receipt.json)
 finished at **2026-11-24 20:06:40 UTC**. Its SHA-256 is
 `274987ac5b90724de1be2ff3a401efa84cf533143c05d5af319759662faa307e`.
 All sixteen exact project modules were rebuilt using the pinned Lean 4.35.0,
@@ -104,7 +104,7 @@ checker executables, verification controls, every command log, generated audit
 source, and declaration inventory. Source/audit compilation used two threads;
 stock replay used one thread.
 
-The [preserved evidence directory](../../docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051/)
+The [preserved evidence directory](https://github.com/1337isnot1337/solved-conjectures/tree/ed4c4c2d653e/docs/verification/lean-circular-complete-minus-edge-partial-20261124-162051)
 contains the unchanged receipt and logs, declaration inventory, generated audit,
 original verification driver, its six control snapshots, and independent
 review. Publication reuses that exact checked proof evidence after comparing

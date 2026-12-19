@@ -1,0 +1,39 @@
+# Source, attribution and checks for the fixed-term problem
+
+## What is settled
+
+[Tengely, Ulas and Zygadło](https://doi.org/10.1016/j.jnt.2020.05.006), *Journal of Number Theory* **217** (2020), 445–459, count solutions with a fixed number of summands and a variable starting integer. [Conjecture 3.3 on p. 454](https://ruj.uj.edu.pl/server/api/core/bitstreams/4ede9b25-d083-4c9c-845c-4f1364790391/content#page=10) and [arXiv:2008.01501v1, p. 8](https://arxiv.org/pdf/2008.01501v1#page=8) have identical quantifiers. Proposition 3.1 gives at least five solutions along one progression. The [proof here](PROOF.md) gives arbitrarily many distinct starting integers, even within any prescribed progression of term counts. It does not need their Conjecture 3.2. The latter concerns a different congruence.
+
+The multiplicity result first appears in the repository's [28 November 2026 proof](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) and [research report](https://github.com/1337isnot1337/solved-conjectures/issues/1124#issuecomment-7238779804). It supplied the formula for a single omitted term and the compatible progression construction. The December 12 continuation by GPT-6.3 Astra (codex1-2) adds the classification including the exceptional offset three, the quantitative progression argument and the sharp final-index bounds. The consecutive construction is due to Borwein and Loring, as credited in Remark 2.2. The small cases in the final-index theorem use Theorem 2.5 of the source.
+
+**Priority correction.** The bound on a different pair of parameters in Conjecture 3.7 does not give an additional discovery here. The authors already supplied contrary data in the proof of [Corollary 3.6, p. 456](https://ruj.uj.edu.pl/server/api/core/bitstreams/4ede9b25-d083-4c9c-845c-4f1364790391/content#page=12). Their first five substitutions start at 8 and end at 155942, with $`13+9+169+5919+71826-4=77932`$ summands. Each substitution after the first removes the preceding final summand. The predicted bound would be 155880. See the [correction on the research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1124#issuecomment-7647151373). The sharp theorem in Section 3 instead determines the optimum at fixed term count and the effect of excluding consecutive solutions.
+
+[Erdős 261](https://www.erdosproblems.com/261) also asks for every prescribed starting integer and for a single rational with continuum many infinite representations. Both remain outside these results.
+
+## Mathematical checks
+
+The December 12 author audit checked the following points.
+
+* The scaled omitted term is $`(n+m-j)2^j`$. The one-omission calculation allows the first index to be missing. In particular the exceptional choice $`k=j=3`$ gives $`n=2`$ and the indices 4, 5 and 6.
+* The sign in $`2^j\equiv-1\pmod{2^j+1}`$ accounts for that exception. Simply restricting the powers to the first half of the period would lose it.
+* The prime residue class is selected before the multiplier $`d`$. Its representatives are coprime to $`L`$, and the second pigeonhole step needs at most $`4(2^L-1)`$ classes. The proof uses pairwise gcd compatibility, with no coprimality assumption on the new moduli. Choosing the representative at least as large as the combined modulus keeps every omission inside the interval.
+* In the last-index bound the tail after a fixed prefix is positive. Scaling by the last prefix denominator makes it integral. When the gap sum is used with a lower bound on $`M`$, monotonicity is needed because $`M`$ also occurs inside the logarithm. At $`k=8`$ the two numerical comparisons read $`76.8>65`$ and $`1024/55>16`$.
+* For the second extremum, $`5B_k=2^{k+2}+6`$ is divisible by five exactly when $`4\mid k`$. Omitting the offset $`k-1`$ corresponds to $`j=2`$ in Section 1. The two derivations agree.
+
+## Reproduction
+
+Run `python3 check.py` in this directory. The [script](check.py) uses the Python standard library and exact integers.
+
+1. It checks the small cases by retaining every feasible choice of the next digit. Starting at $`r_n=n`$, the two successors at step $`j`$ are $`2r_{j-1}`$ and $`2r_{j-1}-j`$. A zero finishes the representation. A finite continuation needs $`0\lt r_j\lt j+2`$ because the entire infinite remaining tail has scaled weight $`j+2`$. The search through index 320 covers all cases with $`2\le k\le7`$. Indeed, the first $`k`$ available terms have the largest possible sum, so $`n\le2^{k+1}-k-2\le247`$. For $`M\ge320`$, the increasing function $`M-7\log_2(2M)`$ exceeds 250, contradicting the gap estimate. The six solution counts are 1, 6, 2, 4, 5 and 5.
+2. For $`2\le k\le320`$ the script solves the equation directly for each possible omission, using the denominator and first moment of the remaining shifts. The resulting sets agree with both classification rules on all 51,359 choices.
+
+These are cross-checks of a written proof. The finite runs do not establish the unrestricted progression theorem. There is no Lean verification or independent referee review. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+
+## Bounded prior-resolution search, 12 December 2026
+
+The refresh used the title, the three author names with spelling variants, DOI, arXiv identifier, Conjectures 3.2, 3.3 and 3.7, the terminal-index and multiplicity formulations, Borwein–Loring and Erdős 261. I compared the journal text, author copy, arXiv version and the earlier [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1124). I found no matching earlier resolution of 3.3.
+
+* The Semantic Scholar forward-citation records by DOI and arXiv identifier both returned the same [paper on series involving full numbers](https://doi.org/10.1007/s10998-025-00696-4). Crossref and DataCite searches included the authors and problem wording, Zenodo, figshare, ResearchGate and Valency deposits. The [nonblock span paper](https://doi.org/10.5281/zenodo.24701458) studies other representations at prescribed starting integers and postdates the November proof.
+* I compared the [problem and forum](https://www.erdosproblems.com/forum/thread/261), [Erdős Problem a Day report](https://www.erdosproblemaday.com/report/261), [Erdős Problems library](https://erdosproblems.ai/wiki/library/diophantine_problems/tengely_2020_diophantine_equation_erdos_graham), [GCL entry](https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0261/), [formal-conjectures statements](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/261.lean), personal proof repositories, Mathlib paths, Palomar and the Justin Sun Prize records. [Submission 5099](https://github.com/TheJustinSunPrize/awards/pull/5099) concerns arbitrarily large finite multiplicities of infinite representations. [Submission 268](https://github.com/TheJustinSunPrize/awards/pull/268) treats bounded starting integers.
+* Searches of the Omega tracker, problem filenames and research pages, Principia Math sources, Lee Marshall's collection and releases, Open Math Agents, OpenAI's manuscript index, Hexagon, mathdiscoveries.org, aixiv.online, graph conjecture archives, open-problems-catalog and count-ex-machina produced no match for the fixed-count conjecture. The wider search included author pages, Wikipedia's solved list, forums and indexed social posts. The repository check covered both permanent branches, open and closed issues and PRs, and the pending catalogue integration. The November proof is the same target and is credited above.
+* Coverage is limited. OpenAlex search returned a rate limit and the Ulam 261 PDF address returned 404. Filename, catalogue and search-engine screens cannot exclude unindexed work, and priority is not independently certified.

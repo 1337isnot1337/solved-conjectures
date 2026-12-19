@@ -1,0 +1,85 @@
+"""Prepare a narrow publication from the verified research tree and a fresh main."""
+from pathlib import Path
+import subprocess as sp, os, sys, re, json
+w=Path(os.environ['W'])
+slug='erdos-810-typical-latin'
+p=Path('results')/slug
+title='Rainbow four-cycles in typical Latin squares'
+d='research/erdos-burr-graham-sos-rainbow-four-cycle'
+sha=(w/'psha').read_text().strip()
+assert len(sha)==40
+repo='https://github.com/1337isnot1337/solved-conjectures'
+hist=f'{repo}/blob/0d7668e53f4f0f101c911a96b9a11aa3daaea7be/{d}'
+def git(*a):return sp.check_output(['git',*a]).decode()
+assert git('rev-parse',sha+':'+d).strip()==(w/'ptree').read_text().strip()
+assert not git('status','--porcelain')
+assert git('rev-parse','HEAD')==git('rev-parse','origin/main')
+assert not p.exists()
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results
+import check_lean_docs as docs
+def insert(file,key,new,after=False):
+ f=Path(file);s=f.read_text()
+ assert s.count(key)==1, (file,key,s.count(key))
+ f.write_text(s.replace(key,(key+new) if after else (new+key)))
+original=Path('README.md').read_text()
+ranked=parse_results(original)
+assert slug not in original
+p.mkdir()
+(p/'README.md').write_text((w/'lat-main-readme').read_text())
+for n in ['RANDOM-LATIN.md','RANDOM-LATIN-AUDIT.md','LATIN-DEVIATIONS.md','LATIN-EXPONENT.md','LATIN-PROFILE.md','check_block_labels.py','check_random_latin.py','check_latin_exponent.py']:
+ s=git('show',sha+':'+d+'/'+n)
+ for other in ['ARBITRARY-GROUPS.md','ORDERED-CORNERS.md']:
+  s=s.replace(']('+other+')',f']({hist}/{other})')
+ s=s.replace('](README.md#further-group-classes-and-the-exact-matching-reduction)','](LATIN-PROFILE.md#2-a-threshold-for-the-unrestricted-problem)')
+ s=s.replace('The [existing reduction]', 'The [proper coloring reduction]')
+ if n=='RANDOM-LATIN-AUDIT.md':
+  s=s.replace('I checked the [primary article]','The search covered the [primary article]').replace('I found no matching earlier estimate in those searches.', 'Those searches found no matching earlier estimate.')
+  s+='''
+
+## Publication scope
+
+This package is a partial result on [Erdős 810](https://www.erdosproblems.com/810). The finite optimization and exponent concern selections from a typical Latin square. The bounded-pair criterion for arbitrary colorings is an equivalence. The separation between those statements is essential. The [research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/879) records the proof history and checks. Other occurrences of the authors in the collection include the seven-cycle problem, which has a different excluded graph.
+
+The author audit above does not constitute independent mathematical review. Publication follows the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No Lean verification is claimed.
+'''
+ (p/n).write_text(s.rstrip()+'\n')
+intro=f'- [{title}]({p}/). The maximum size of a selection with every rectangle rainbow has a limiting exponent between $`7/4`$ and $`9/5`$ in probability. A finite optimization gives its order up to constant factors. Erdős 810 remains open for arbitrary colorings.\n'
+insert('README.md','- [Erdős’s four-cycle threshold conjecture]',intro)
+current=Path('README.md').read_text()
+assert parse_results(current)==ranked and current.replace(intro,'')==original
+insert('CONTENTS.md','- **Erdős’s four-cycle threshold conjecture.',f'- **{title} (Erdős 810).** In a uniformly random Latin square the largest selection with all rectangles rainbow has a [limiting exponent]({p}/LATIN-EXPONENT.md) in probability and a [constant-factor formula]({p}/LATIN-PROFILE.md) from a finite optimization. A selection can depend on the entire square. The arbitrary-coloring case is open. [Overview]({p}/) · [Author audit and checks]({p}/RANDOM-LATIN-AUDIT.md) · No Lean verification.\n')
+insert('docs/lean-status.md','| Erdős’s minimum overlap problem |',f'| {title} | Not formalized | [Written partial theorem](../{p}/) for Erdős 810, with finite counting checks and an author audit. Arbitrary colorings remain open. |\n')
+insert('docs/verification.md','## Erdős’s minimum overlap problem',f'''## {title}
+
+From the repository root run the following checks with Python assertions enabled.
+
+```sh
+python3 -I -B {p}/check_random_latin.py
+python3 -I -B {p}/check_block_labels.py
+python3 -I -B {p}/check_latin_exponent.py
+```
+
+The [checks](../{p}/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [proofs](../{p}/) give the asymptotic statements. There is no Lean verification.
+
+''')
+insert('.github/workflows/verify.yml','      - name: Check the minimum-overlap window and prefix estimates',f'''      - name: Check the rainbow rectangle counts for typical Latin squares
+        run: |
+          python3 -I -B {p}/check_random_latin.py
+          python3 -I -B {p}/check_block_labels.py
+          python3 -I -B {p}/check_latin_exponent.py
+''')
+insert('site/search-aliases.json','  "erdos-36-minimum-overlap":',f'  "{slug}": ["Erdős problem 810", "Erdos 810", "Burr Erdős Graham Sós", "rainbow C4", "random Latin squares", "nearly induced matchings", "intercalates", "Sidorenko exponent"],\n')
+json.loads(Path('site/search-aliases.json').read_text())
+insert('scripts/build_site.py','    "erdos-36-minimum-overlap": "Number theory, packing and partitions",',f'    "{slug}": "Graph theory and discrete geometry",\n')
+insert('scripts/build_site.py','    "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",',f'    "{title}": "{slug}",\n')
+insert('HISTORY.md','## 11 December 2026 — Exact forbidden subset sums',f'''## 12 December 2026 — Rainbow selections in Latin squares
+
+The [partial result on Erdős 810]({p}/) gives a constant-factor formula and a growth exponent for the largest rainbow selection in a typical Latin square. It also gives a bounded-pair criterion for the original question. The unrestricted problem remains open.
+
+''')
+for f in p.glob('*.md'):
+ s=f.read_text()
+ errors=list(docs.check_document(docs.ROOT,f,s))
+ assert not errors,(str(f),errors[:5])
+print('Preserved all',len(ranked),'ranked entries and added a single partial entry.')

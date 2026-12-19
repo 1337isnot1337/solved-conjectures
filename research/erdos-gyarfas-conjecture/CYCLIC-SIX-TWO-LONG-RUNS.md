@@ -1,0 +1,31 @@
+# Cyclic six-connectivity forces the two long port runs
+
+**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Conditional written partial. Direct audit only; no independent review or priority claim.
+
+Assume the [fully supported two-nonplanar-block residual](TWO-NONPLANAR-ROUTING-MISMATCH.md). Impose the additional hypothesis that the cubic completion has no cyclic cut of size at most five (a cut is cyclic if both shores contain a cycle). Then in **each block** the six degree-two ports induce exactly two disjoint three-vertex paths with opposite-color middle vertices. Each block has exactly one missing double-deletion choice: retain the two middle vertices and remove the other four ports. The claim is structural, not a proof of a power-of-two cycle.
+
+## Hall cuts determine the missing choices
+
+The routing mismatch theorem gives a missing double-deletion choice in each block. Consider one, retaining ports $a$ on the outgoing side and $b$ on the incoming side of block $K$. The balanced graph after deleting the other four ports has no perfect matching. Apply Hall with $X$ in the first color, its surviving neighbor set $Y$, and $d=|X|-|Y|\ge1$. Let $W=X\cup Y$ in the original cubic completion, let $t$ count edges out of $X$ to second-color vertices outside $Y$, and let $r$ count edges from first-color vertices outside $X$ into $Y$. Thus $t-r=3d$. There are at most five edges counted by $t$: up to two internal edges into each of the two deleted second-color ports, plus at most the original seam edge from the only retained first-color port $a$. In particular $d=1$.
+
+If $t=4$, the cut has size four and $|W|\ge3$ because no vertex has four outgoing incidences. A forest of $n$ vertices and $c$ components in a cubic graph has boundary $n+2c$, so $W$ contains a cycle; its complement contains the entire opposite block and hence a cycle. This contradicts cyclic six-connectivity. If $t=5$, then each deleted second-color port has both its internal neighbors in $X$ and its sole exterior neighbor in the opposite block. Add both to $W$ to lower the seven-edge boundary by two. The resulting five-edge shore has at least five vertices ($|W|\ge3$ before those additions), so again the forest count shows it contains a cycle; the opposite block stays outside. This, too, is forbidden.
+
+The remaining value $t=3$ gives a three-edge cut. Unless $W$ is a singleton, the same forest count shows it has a cycle, whereas its complement always contains the opposite block. Thus $W$ is a single first-color vertex. To attain $t=3$ there must be its one possible seam edge and edges to both deleted second-color ports. Its vertex is therefore $a$, adjacent inside $K$ to both of those deleted ports. Apply Hall in the other color of the same balanced deficient graph to conclude symmetrically that $b$ is adjacent inside $K$ to both deleted first-color ports. This gives two disjoint three-vertex port paths, with middle vertices $a,b$. A direct edge between $a,b$ is impossible already from their two internal incidences (and would also match the retained pair after a full deletion matching).
+
+## No further edges among the ports
+
+Each of the four leaves of these induced port stars has one remaining internal incidence. Any extra port edge must join a leaf of one path to a leaf of the other. A single such edge would give one maximal run of six degree-two vertices between degree-three endpoints. Two such edges would close a literal $C_6$, the whole connected block, contrary to nonplanarity. A run with six internal vertices leaves all runs even, and the [even-run theorem](ODD-RUNS-IN-UNMARKED-COMPONENTS.md) would make the matching-covered block a planar $C_6$ or the planar length-three theta: all its conformal cycles have length two modulo four, and it has no 4- or 8-cycle. This excludes the single extra edge. The endpoints of the run are distinct; otherwise their common cubic vertex is a cut vertex in the connected matching-covered block (whose nontrivial blocks are 2-connected).
+
+The only ports having two port neighbors are thus $a$ and $b$. The Hall argument for any absent double-deletion choice requires precisely those middle vertices as retained ports. Since at least one missing choice exists, this proves its uniqueness in each block.
+
+The additional cyclic-cut premise is not known for all surviving completions. The following argument eliminates the two-long-run case without an additional bicontraction.
+
+## The two long runs yield incompatible routing variation
+
+In fact the cyclic-six branch just described cannot survive the routing mismatch theorem. In one block denote the opposite-color middle ports by $a_0,b_0$, the two first-color leaves adjacent to $b_0$ by $a_1,a_2$, and the two second-color leaves adjacent to $a_0$ by $b_1,b_2$. Fix a perfect matching $G$ after deleting all six ports.
+
+For any $`u,v\in\{1,2\}`$ the retained pair $a_u,b_v$ admits a matching after deletion of the other four ports, since the unique missing choice is $a_0,b_0$. Let $N$ be that retained-pair matching. Write $u',v'$ for the other leaf indices on their respective sides. Add the two literal edges $a_0b_{v'}$ and $a_{u'}b_0$ to $N$, giving a perfect matching $F$ of the whole block. Their endpoints are absent from $G$, so in $F\cup G$ these two single edges are entire alternating paths. The one remaining open path must connect $a_u$ to $b_v$. The resulting routing therefore consists exactly of
+```math
+(a_0,b_{v'}),\quad (a_{u'},b_0),\quad (a_u,b_v).
+```
+The four routings so obtained have **no common pair**: the partner of each port varies among the four choices, including the both-leaf path. But the opposite block also has exactly one missing double-deletion choice, and the [routing mismatch theorem](TWO-NONPLANAR-ROUTING-MISMATCH.md) requires every routing to contain that same missing interface pair. This is impossible. Thus the fully supported odd two-block case with two nonplanar blocks is **excluded if the completion is cyclically six-edge-connected**. Any surviving two-nonplanar-block realization needs a cyclic cut with at most five edges. No assertion is made that an arbitrary physical counterexample is cyclically six-edge-connected, or that this closes any of the remaining small-cut or one-block routes.

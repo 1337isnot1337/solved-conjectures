@@ -1,0 +1,11 @@
+import os
+exec(open(os.environ["W"]+"/scan.py").read().split("for term in")[0])
+w=w.parent/'rainbow';w.mkdir(exist_ok=True)
+for term in ['"rainbow four-cycle"','"Erdős 810"','"rainbow" AND "Burr" AND "cycles"','"cross-free matchings"','"rainbow C4"','"rainbow quadrilaterals" AND "colors"','"fooling sets" AND "matchings"','"totally multicolored" AND "cycle"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':50}))
+for i,term in enumerate(['Erdős 810','rainbow four','rainbow C4','rainbow cycles','cross-free matchings','fooling sets']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/810','https://www.erdosproblems.com/forum/thread/810','https://www.ulam.ai/research/erdos810.pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/810.lean','https://users.renyi.hu/~p_erdos/1989-10.pdf','https://erdosproblemaday.com/report/810','https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml','https://arxiv.org/pdf/2404.13481','https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=rainbow%20cycles%20burr%20erdos&fields=title,year,citationCount','https://api.openalex.org/works?search=rainbow%20cycles%20burr%20erdos&per_page=10','https://export.arxiv.org/api/query?search_query=all:%22rainbow%20cycles%22&sortBy=submittedDate&sortOrder=descending&max_results=100']):add('src'+str(i),url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "rainbow four"','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "rainbow four"','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 810"','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "rainbow C4"']):add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+exec(open(os.environ['W']+'/scan.py').read().split('def go(k):')[0][-0:] if False else 'def go(k):'+open(os.environ['W']+'/scan.py').read().split('def go(k):')[1])

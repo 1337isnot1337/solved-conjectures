@@ -1,0 +1,127 @@
+
+const R=[0,1,2,3,4,5], raw=process.argv[2]||'1', z=+raw, I=new Set((process.argv[5]||'').split('').map(Number).filter(u=>u>=0)), pairs=process.argv[2]==='3'?[[0,3],[1,4],[2,5]]:process.argv[2]==='2'?[[1,4],[2,5]]:[[2,5]], cubic=new Set(pairs.flat()), mate=u=>u<3?u+3:u-3;
+const C=(A,k)=>k===0?[[]]:A.flatMap((u,i)=>C(A.slice(i+1),k-1).map(p=>[u,...p]));
+const P=A=>A.length?A.flatMap((u,i)=>P(A.filter((v,j)=>j!==i)).map(p=>[u,...p])):[[]];
+const es=f=>f.map((u,i)=>[u,f[(i+1)%f.length]]), ek=(u,v)=>u<v?u*1024+v:v*1024+u;
+const co=u=>u<6?+(u>=3):u%2;
+const counts={};const bump=k=>counts[k]=(counts[k]??0)+1;
+const subsets=[...C(R,6),...C(R,5),...C(R,4),...C(R,3),...C(R,2),...C(R,1)];
+const VF=process.argv[4].split(',').map(Number);
+const keyf=f=>f.map((_,i)=>f.slice(i).concat(f.slice(0,i)).join(',')).sort()[0];
+const cfg=process.argv[3]||'33';
+let samples=[];let nDone=0;
+function run(T){
+ const target=R.map(u=>T.filter(t=>t.includes(u)).length);
+ const F=[];
+ function interfaceInfo(complete){
+  const E=[...new Set([...F.flatMap(es).map(([u,v])=>ek(u,v)),...pairs.map(([u,v])=>ek(u,v))])],D={};
+  for(let e of E){let u=e>>10,v=e%1024;(D[u]??=[]).push(v);(D[v]??=[]).push(u);}
+  if(Object.keys(D).some(u=>D[u].length>(u<6&&!cubic.has(+u)?4:3)))return null;
+  const OP=[];
+  for(const u of R){
+   if(!D[u]){OP.push([{}]);continue;}
+   const turns=[];
+   for(let j=0;j<F.length;j++){let f=F[j],k=f.indexOf(u);if(k!==-1)turns.push([f[(k+f.length-1)%f.length],f[(k+1)%f.length],+T[j].includes(u)]);}
+   if(I.has(u)&&target[u]===2&&turns.length===2&&!turns[0].slice(0,2).some(x=>turns[1].slice(0,2).includes(x)))return null;
+   const N=D[u],d=cubic.has(u)?3:4,rot0=[...N,...Array.from({length:d-N.length},(_,i)=>-1-i)],M=new Map();
+   for(const rot of P(rot0.slice(1)).map(x=>[rot0[0],...x])){
+    if(turns.some(([u,v])=>rot[(rot.indexOf(u)+1)%d]!==v))continue;
+    let b=cubic.has(u)?[0,0,1]:I.has(u)?[0,1,0,1]:[0,0,1,1];
+    for(let h=0;h<d;h++){
+     if(!cubic.has(u)&&b[h]!==0)continue;
+     const T=Object.fromEntries(rot.map((v,j)=>[v,b[(h+j)%d]]));
+     if(cubic.has(u)&&T[mate(u)]!==0)continue;
+     if(turns.some(([u,v,s])=>(T[u]^T[v])!==s))continue;
+     M.set(JSON.stringify(N.map(v=>T[v])),T);
+     if(!complete)break;
+    }
+    if(!complete&&M.size)break;
+   }
+   if(!M.size)return null;OP.push([...M.values()]);
+  }
+  return {E,D,OP};
+ }
+ function done(S){
+  const {E,D,OP}=S;
+  for(const [a,b] of pairs){
+   const e=ek(a,b);
+   if(!F.some(f=>es(f).some(([u,v])=>ek(u,v)===e))&&!(T.some(t=>t.includes(a))&&T.some(t=>t.includes(b))))return;
+  }
+  // Only count excess that remains after directing all moveable tokens away.
+  for(const u of R)if(!cubic.has(u)){
+    let stable=0;for(let i=0;i<T.length;i++)if(T[i].includes(u)){
+      const give=pairs.filter(([a,b])=>T[i].includes(a)&&T[i].includes(b)&&es(F[i]).some(([x,y])=>ek(x,y)===ek(a,b))).length;
+      if((VF[i]-6)/4>give)++stable;
+    }
+    if(stable<(I.has(u)?2:1))return;
+  }
+  bump('layouts');
+  for(let e of E){
+   let u=e>>10,v=e%1024;if(I.has(u)&&I.has(v)&&F.filter(f=>es(f).some(([a,b])=>ek(a,b)===e)).length===1){bump('unpaired');return;}
+  }
+  let M=[];
+  function expand(r){
+   if(r<6){for(let m of OP[r]){M.push(m);expand(r+1);M.pop();}return;}
+   const a={};function edge(u,v){(a[u]??=[]).push(v);(a[v]??=[]).push(u);}
+   for(let u=0;u<6;u++){edge(500+3*u,501+3*u);edge(501+3*u,502+3*u);}
+   for(let e of E){let u=e>>10,v=e%1024;edge(u<6?500+3*u+2*M[u][v]:u,v<6?500+3*v+2*M[v][u]:v);}
+   function go(p){for(let w of a[p.at(-1)]){if(w===p[0]&&[4,8,16].includes(p.length))return true;if(w>p[0]&&!p.includes(w)&&p.length<16&&go([...p,w]))return true;}return false;}
+   for(const [u,v] of pairs)edge(502+3*u,502+3*v);
+   bump('physical');
+   if(Object.keys(a).some(u=>go([+u]))){bump('cycle');return;}
+   bump('residual');if(process.argv[6]==='--stream')console.log(JSON.stringify({F,T,M,pairs,I:[...I]}));else if(samples.length<2)samples.push({F:F.map(f=>f.slice()),T,M:M.slice()});
+  }expand(0);
+ }
+ function visit(k,old){
+  if(k===cfg.length){const S=interfaceInfo(true);if(S)done(S);return;}
+  const t=T[k],L=VF[k]-2*t.length;
+  // Anchor first switched root; then traverse the face, using switched or silent vertices and anonymous ordinary slots.
+  let f=[t[0]];
+  function fill(j,more){
+   if(j===L){
+    if(!t.every(x=>f.includes(x)))return;
+    // Two faces may meet in one vertex, or one oppositely oriented common edge.
+    for(let g of F){const p=f.filter(u=>g.includes(u));if(p.length>2||(p.length===1&&p[0]>=6))return;
+      if(p.length===2&&!es(f).some(([u,v])=>p.includes(u)&&p.includes(v)&&es(g).some(([a,b])=>u===b&&v===a)))return;}
+    if(k&&VF[k]===VF[k-1]&&JSON.stringify(T[k])===JSON.stringify(T[k-1])&&keyf(f)<keyf(F[k-1]))return;
+    if(pairs.some(([u,v])=>f.includes(u)&&f.includes(v)&&!es(f).some(([a,b])=>ek(a,b)===ek(u,v))))return;
+    F.push(f.slice());if(interfaceInfo(false))visit(k+1,more);F.pop();return;
+   }
+   const cl=co(t[0])^(j%2);
+   const lack=t.filter(v=>!f.includes(v));const availColor=lack.filter(v=>co(v)===cl);
+   const need=availColor.length, avail=Math.ceil((L-j)/2);if(need>avail)return;
+   const u=20+2*more.length+cl;
+   const opts=[...availColor,...(need<avail?[...R.filter(v=>!I.has(v)&&!t.includes(v)&&co(v)===cl),...more.filter(x=>co(x)===cl),u]:[])];
+   for(const v of opts){
+    if(f.includes(v))continue;
+    if(F.some(g=>g.includes(v)&&f.filter(x=>g.includes(x)).length>=2))continue;
+    f.push(v);fill(j+1,v===u?[...more,v]:more);f.pop();
+   }
+  }fill(1,old);
+ }
+ visit(0,[]);
+}
+function choose(k,T,lo){
+ if(k===cfg.length){
+  if(!R.every(u=>{let n=T.filter(t=>t.includes(u)).length;return cubic.has(u)?n<=2:I.has(u)?n>=2&&n<=4:n>=1&&n<=2;}))return;
+  if(R.some(u=>R.some(v=>u<v&&T.filter(t=>t.includes(u)&&t.includes(v)).length>(co(u)===co(v)?1:2))))return;
+  if(pairs.some(([a,b])=>!T.some(t=>t.includes(a)||t.includes(b))))return;
+  bump('signatures');
+  if(pairs.length===3){
+   const word=U=>U.map((r,i)=>[VF[i],r.length,r.join(',')]).sort((a,b)=>b[0]-a[0]||b[1]-a[1]||a[2].localeCompare(b[2])).map(q=>q[2]).join(';');
+   const key=word(T);
+   for(const p of P([0,1,2]))for(const m of [p.concat(p.map(x=>x+3)),p.map(x=>x+3).concat(p)])if(word(T.map(v=>v.map(u=>m[u]).sort((a,b)=>a-b)))<key)return;
+  }
+  bump('orbits');nDone++;
+  const chunk=+process.env.CHUNK||0, chunks=+process.env.CHUNKS||1;
+  if(nDone%chunks===chunk)run(T);return;
+ }
+ let n=+cfg[k];
+ for(let i=lo;i<subsets.length;i++){
+  const t=subsets[i];if(t.length!==n)continue;
+  if(T.some(s=>s.filter(v=>t.includes(v)).length>2))continue;
+  choose(k+1,[...T,t],VF[k+1]===VF[k]&&cfg[k+1]===cfg[k]?i:0);
+ }
+}
+choose(0,[],0);
+console.log(JSON.stringify({z,cfg,counts,samples}));

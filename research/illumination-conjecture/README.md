@@ -2,6 +2,8 @@
 
 **Partial research.** A convex body $K$ with downward-closed fibers in a fixed positive orthant satisfies $I(K)\le 2^q I(P)$, where $P$ is its projection and $q$ is the fiber dimension. If $P$ is a parallelotope, this proves the conjectured bound for $K$, with strict inequality unless $K$ is a product of $P$ and a box. The result covers fibers that collapse along parts of the boundary of $P$. Unrestricted illumination remains open. [Issue #363](https://github.com/1337isnot1337/solved-conjectures/issues/363)
 
+The [14 December continuation](endpoint-lifting.md) treats arbitrary interval fibers over a parallelotope, including equality and a qualitative stability result for the projection. It credits the earlier ordinary upper bound and prior strict cases.
+
 ## Target and current sources
 
 Hadwiger’s 1957 Problem 20 asks for the worst-case number of translates of a convex body $K$ whose union contains $K$ in its interior. If $`0\in\mathop{\mathrm{int}}K`$, that union then contains $(1+\eta)K$ for some $\eta>0$. Dilation by $1/(1+\eta)$ gives a cover of $K$ by smaller positive homothets. Conversely, each smaller positive homothet lies in a translate of $`\mathop{\mathrm{int}}K`$. Boltyanski’s equivalent formulation asks for directions $v$ such that every $x\in\partial K$ has $`x+tv\in\mathop{\mathrm{int}}K`$ for some $t>0$ and a chosen $v$. The conjecture bounds the least number $I(K)$ by $2^{\dim K}$, attained by parallelotopes. [Hadwiger, *Ungelöste Probleme*, no. 20](https://www.e-periodica.ch/cntmng?pid=edm-001%3A1957%3A12%3A%3A246#page=2) · [Boltyanski attribution and equivalence](https://arxiv.org/abs/2510.25968)

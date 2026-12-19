@@ -1,0 +1,34 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import os,subprocess,re,json
+def oldfile(ref,name):
+    return subprocess.check_output(['git','show',ref+':'+name],text=True)
+role=os.environ['ROLE'];base=os.environ['MERGE_BASE']
+f="HISTORY.md";dart="docs/history-2026-12-12.md"
+h=oldfile(base,f)
+a=oldfile(base,dart)
+initial=oldfile('bd07b9b4f',f)
+early=oldfile({'s':'bae11022635','y':'ca64069d8c6'}[role],f)
+header='# History\n\n'
+assert early.startswith(header) and early.endswith(initial[len(header):])
+added=early[len(header):len(early)-len(initial)+len(header)].strip().replace('](results/','](../results/')
+assert added[:100] not in a
+if role=="s":
+    pos=a.index("## 12 December 2026 — Ulam decompositions")
+    start=h.index('The [overlap-one partial results]')
+    end=h.index('\n\n',start)
+    h=h[:start]+('The [overlap-one results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments through length six and for all sufficiently long patterns at fixed endpoint gap. They give quantitative log-convexity, Hankel positivity at late shifts and Stieltjes tails under a gap condition. The [general question](docs/history-2026-12-12.md#12-december-2026--overlap-one-through-length-six) remains open.')+h[end:]
+    h=h.replace('The [general question](docs/history-2026-12-12.md#12-december-2026--overlap-one-through-length-six) remains open.', 'The general question remains open.')
+else:
+    pos=a.index('## 12 December 2026 — Restricted sharp bounds')
+    start=h.index('The [December 12 research record]')
+    end=h.index('\n\n',start)
+    p=h[start:end]
+    print('Baseline record',p[:600])
+    p=p.replace('links the written arguments and checks. It includes','covers both Yan–Peng conjectures,')
+    p=p.replace('The [partial results]','[Partial results]')
+    assert 'Yan–Peng' in p
+    h=h[:start]+p+h[end:]
+a=a[:pos]+added+'\n\n'+a[pos:]
+Path(f).write_text(h);Path(dart).write_text(a)
+print('Bytes',len(h.encode()),len(json.dumps({'mode':'gfm','text':h}).encode()),'dated addition',len(added.encode()))

@@ -1,0 +1,55 @@
+import os,subprocess as sp,sys,re,collections,json
+from pathlib import Path
+d=Path(os.environ['d'])
+b='c568ea65d'
+m='830dca49c'
+def git(*args):
+ return sp.check_output(['git',*args],text=True)
+topic=sys.argv[1]
+old=(d/('pre830-'+topic)).read_text().strip()
+assert git('rev-parse','HEAD').strip()==old
+assert git('rev-parse','MERGE_HEAD').startswith(m)
+files=git('diff','--name-only',b,old).splitlines()
+conflicts=(d/('830conf-'+topic)).read_text().splitlines()
+assert set(conflicts)<=set(files)
+def lines(s):return collections.Counter(s.splitlines())
+for f in conflicts:
+ p=Path(f);s=p.read_text()
+ if '<<<<<<< HEAD' not in s:continue
+ def both(hit):
+  a,c=hit.groups()
+  return a+('\n' if f in ['HISTORY.md','docs/verification.md'] and not a.endswith('\n\n') and not c.startswith('\n') else '')+c
+ x,n=re.subn(r'(?ms)^<<<<<<< HEAD\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]+\n',both,s)
+ assert n>=1,f
+ p.write_text(x)
+def blobs(rev,paths):
+ q=sp.check_output(['git','cat-file','--batch'],input=''.join(rev+':'+f+'\n' for f in paths).encode())
+ out={}
+ for f in paths:
+  line,q=q.split(b'\n',1)
+  if line.endswith(b' missing'):out[f]='';continue
+  n=int(line.split()[2]);out[f]=q[:n].decode();q=q[n+1:]
+ assert not q
+ return out
+base=blobs(b,files);prev=blobs(old,files);main=blobs(m,files)
+for f in files:
+ cand=Path(f).read_text()
+ assert '<<<<<<< HEAD' not in cand
+ before=lines(base[f]); before.subtract(lines(prev[f]));before.subtract(lines(main[f]));before.update(lines(cand))
+ if any(before.values()):
+  print('diff',f,[(k[:65],v)for k,v in before.items() if v][:6],flush=True)
+  assert all(k=='' or not v for k,v in before.items()),f
+ if f=='README.md':
+  assert cand[:cand.index('## Major theorem')]==main[f][:main[f].index('## Major theorem')]
+ if f.endswith('json'):json.loads(cand)
+ if f in ['docs/verification.md','HISTORY.md']:
+  rx=r"[^\n]\n## [^\n]*"
+  assert set(re.findall(rx,cand)) <= set(re.findall(rx,main[f]))|set(re.findall(rx,prev[f])),f
+git('add','--',*conflicts)
+assert not git('diff','--name-only','--diff-filter=U').strip()
+git('diff','--cached','--check',m)
+assert set(git('diff','--cached','--name-only',m).splitlines())==set(files)
+print(git('commit','-m','Reconcile '+dict(ep='primitive density peaks',er='bounded-cost prime covers',ht='double partitions')[topic]+' with the expanded catalogue (#1695)').splitlines()[0])
+head=git('rev-parse','HEAD').strip()
+print(head,git('diff','--stat',m,'HEAD').splitlines()[-1],flush=True)
+(d/('830head-'+topic)).write_text(head+'\n')

@@ -1,19 +1,6 @@
 name: Research site
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'README.md'
-      - 'CONTENTS.md'
-      - 'HISTORY.md'
-      - 'results/**'
-      - 'docs/**'
-      - 'site/**'
-      - 'scripts/build_site.py'
-      - 'scripts/check_site.py'
-      - 'scripts/test_build_site.py'
-      - '.github/workflows/site.yml'
   pull_request:
     paths:
       - 'README.md'
@@ -32,8 +19,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: research-site-${{ github.ref }}
-  cancel-in-progress: true
+  group: research-site-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -43,9 +30,16 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install the document renderer
+        # Ubuntu 24.04's own Pandoc version, from the release archive: apt-get
+        # update fails whenever a third-party runner repository is down.
+        env:
+          PANDOC_SHA256: 74bc434908e4d858b3edbfd6271d2e9e499477837e5df1d630df4e62f113803d
         run: |
-          sudo apt-get update
-          sudo apt-get install --no-install-recommends -y pandoc
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/pandoc.tar.gz" \
+            https://github.com/jgm/pandoc/releases/download/3.1.3/pandoc-3.1.3-linux-amd64.tar.gz
+          echo "$PANDOC_SHA256  $RUNNER_TEMP/pandoc.tar.gz" | sha256sum -c -
+          sudo tar -xzf "$RUNNER_TEMP/pandoc.tar.gz" -C /usr/local --strip-components=1
+          pandoc --version | head -n 1
       - name: Test mathematical scope and Lean-status validation
         run: python3 scripts/test_build_site.py
       - name: Build the complete research site
@@ -53,11 +47,12 @@ jobs:
       - name: Check content, links, mathematics, and metadata
         run: python3 scripts/check_site.py _site
       - name: Upload the static site
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
 # The maintainer's existing 1337isnot1337.github.io Pages workflow builds
 # this source into its /solved-conjectures/ subdirectory and publishes it.
-# This workflow checks every source change without requiring Pages admin
+# This workflow checks proposed changes without requiring Pages admin
 # permissions or a cross-repository write credential.

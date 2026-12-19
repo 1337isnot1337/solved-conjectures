@@ -1,0 +1,7 @@
+# Step from #2214: Exclude the two-plus-one against two-plus-one Erdős–Gyárfás singleton forest
+
+[Pull request #2214](https://github.com/1337isnot1337/solved-conjectures/pull/2214) proposed these additions to the [package page](https://github.com/1337isnot1337/solved-conjectures/blob/c9b02de5d94155f846273fc2721847b01bc27dec/results/erdos-gyarfas-abelian-covers/README.md). This file keeps only the text that the pull request added or changed. The step stays on `research`; [the index](../README.md) records its scope and verifier commands.
+
+### Four-root singleton exclusions
+
+[Planar cubic thin frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-PLANAR.md), [cubic leaf caps](SIX-SINGLETONS-DOUBLE-TWO-ONE-CUBIC-CAPS.md), and [merged, thick, and nonplanar frames](SIX-SINGLETONS-DOUBLE-TWO-ONE-NONPLANAR-AND-MERGES.md). [Shared-double planar frames](../../SIX-SINGLETONS-DOUBLE-TWO-ONE-SHARED-DOUBLES.md), [crossed-double planar frames](../../SIX-SINGLETONS-DOUBLE-TWO-ONE-CROSSED-DOUBLES.md), [separate-double planar frames](../../SIX-SINGLETONS-DOUBLE-TWO-ONE-SEPARATE-DOUBLES.md), and [nonplanar minimal-leaf caps](SIX-SINGLETONS-DOUBLE-TWO-ONE-NONPLANAR-CAPS.md) are also excluded. The [zero/one-deletion proof](../../SIX-SINGLETONS-DOUBLE-TWO-ONE-ZERO-ONE-PLANAR.md) completes the planar thin brace cases in this layout. The [coupled tight-leaf proof](SIX-SINGLETONS-DOUBLE-TWO-ONE-COMPLETE.md) handles the remaining planar caps and completes this conformal forest partition.

@@ -1,0 +1,7 @@
+# Prior resolution of the Erdős–Hajnal set-mapping question
+
+**Source comparison, 12 December 2026, Workers 19A and 19.** The open-problem description in the [partial package](https://github.com/1337isnot1337/solved-conjectures/tree/080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5/results/erdos-hajnal-set-mapping) needs correction. This is an external result. No discovery credit is claimed here.
+
+Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, [*A constant-gap bound for the Erdős–Hajnal set-mapping problem*, Theorem 1.1](https://conjectures.io/v1/results/6f349986-c876-4902-8b27-52f19652d5cb/pdfs/6b24cf28-37a5-4f46-8157-60955b159e54), give the bound $H(n)\le \log_2 n+1318$ for every sufficiently large $n$. Their definition in section 1 already requires every proper subset to be mapped outside itself. The colors from subsets of every set of size at least the threshold must cover the ground set. Thus their theorem directly contradicts divergence of the excess in [issue 796](https://github.com/1337isnot1337/solved-conjectures/issues/796). Their auxiliary unrestricted function has a different convention.
+
+The [public result record](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) dates to 19 November 2026, before this project’s 26 November partial package. The manuscript is dated 12 November. See also the [solution record](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb/solution). This note matches the theorem and attribution. It does not independently verify the proof. The catalogue change is pending.

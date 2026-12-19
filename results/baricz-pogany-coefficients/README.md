@@ -13,7 +13,7 @@ contains an unlinked submitted follow-up on the four-parameter
 Kaiser–Bessel distribution; its contents were not available for review.
 The proof is complete, but exclusive priority is not guaranteed.
 
-**Lean status:** complete. [`Conjectures.BariczPogany`](../../lean/Conjectures/BariczPogany.lean) proves the full coefficient inequality, explicit lower bound, and uniqueness and positivity of the sequence defined by the source recurrence. Strict compilation, an all-owned audit of 65 declarations and seven required theorem endpoints, and independent stock-kernel replay passed. [Local validation receipt](../../docs/verification/lean-named-20261121/baricz-receipt.json). The combined repository gate remains pending.
+**Lean status:** complete. [`Conjectures.BariczPogany`](../../lean/Conjectures/BariczPogany.lean) proves the full coefficient inequality, explicit lower bound, and uniqueness and positivity of the sequence defined by the source recurrence. Strict compilation, an all-owned audit of 65 declarations and seven required theorem endpoints, and independent stock-kernel replay passed. [Local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/ed4c4c2d653e/docs/verification/lean-named-20261121/baricz-receipt.json). The combined repository gate remains pending.
 
 ## The statement
 
@@ -76,9 +76,9 @@ asymptotic error term.
 - [Complete proof](PROOF.md).
 - [Source, prior-resolution audit, and access limits](NOVELTY.md).
 - [Exact diagnostic](verify.py).
-- [Independent analysis audit](../../research/baricz-pogany-coefficients/AUDIT-ANALYSIS.md),
+- [Independent analysis audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/baricz-pogany-coefficients/AUDIT-ANALYSIS.md),
   commit f42fe35c0ffaec2661ea0bf5a448c5f29bcf8c9e.
-- [Independent root audit](../../research/baricz-pogany-coefficients/AUDIT-ROOT.md),
+- [Independent root audit](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af/research/baricz-pogany-coefficients/AUDIT-ROOT.md),
   commit 7501a1b919fcb9ad20a47401bdef123c4c3ff252.
 - [Research and review thread](https://github.com/1337isnot1337/solved-conjectures/issues/112).
 
