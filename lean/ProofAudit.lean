@@ -15004,7 +15004,9 @@ run_cmd do
     `PlateauedFourierRank.plateaued_linear_rank_le,
     `PlateauedFourierRank.plateaued_sharp,
     `PlateauedFourierRank.bent_affine_dim_le,
-    `PlateauedFourierRank.bent_affine_dim_sharp]
+    `PlateauedFourierRank.bent_affine_dim_sharp,
+    `Erdos263Dyadic.irrational_sum_floor,
+    `Erdos263Dyadic.summable_inv_b]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

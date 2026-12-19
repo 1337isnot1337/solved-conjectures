@@ -1578,7 +1578,7 @@ Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` to check the
 
 ## Erdős–Graham dyadic irrationality problem
 
-Run `python3 -I -O -B results/erdos-263-dyadic/verify.py` for the rational tail product and completed-square identities on 630 seeds. These checks use Python's standard library. The [written proofs](../results/erdos-263-dyadic/) do not depend on this calculation. See the [scope and proof checks](../results/erdos-263-dyadic/review.md).
+The Lean module [`Erdos263Dyadic.lean`](../lean/Conjectures/Erdos263Dyadic.lean) proves the smooth square-root example for every $`c\gt 0`$ and is part of the `scripts/verify_lean.sh` package gate; see the [formalization scope](../results/erdos-263-dyadic/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-263-dyadic/verify.py` for the rational tail product and completed-square identities on 630 seeds. These checks use Python's standard library. The [written proofs](../results/erdos-263-dyadic/) do not depend on this calculation. See the [scope and proof checks](../results/erdos-263-dyadic/review.md).
 
 ## Erdős and Graham’s factorial excess
 

@@ -1,5 +1,9 @@
 # History
 
+## 18 December 2026 — Lean proof of the square-root case of Erdős 263
+
+A new Lean module proves the [smooth square-root example](results/erdos-263-dyadic/FORMALIZATION.md) of the Erdős–Graham dyadic irrationality entry for every real $`c\gt 0`$. It uses only the standard axioms and replaces Ridout’s theorem by a self-contained Liouville bound. The generalizations remain written.
+
 ## 18 December 2026 — Lean proof of the plateaued Fourier rank and bent family bounds
 
 New Lean modules prove every theorem of the [plateaued Fourier rank entry](results/plateaued-fourier-rank/FORMALIZATION.md): the sharp inequality between affine rank and the largest scaled Fourier coefficient, the plateaued rank bounds and the maximum dimension $`2^{m+1}-1`$ of affine spaces of bent functions, each with a construction attaining it. They use only the standard axioms. The ranked results are unchanged.

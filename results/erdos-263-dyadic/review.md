@@ -2,7 +2,7 @@
 
 11 December 2026 · [Statement](README.md) · [Sources](sources.md) · [Original work on the research branch](https://github.com/1337isnot1337/solved-conjectures/tree/734945a95ab4e6595afb7a172b0f3d309f714f33/research/erdos-263-dyadic)
 
-**Status.** These are written partial theorems for Erdős–Graham 263(i). They settle the [specified square-root example](https://github.com/dionyziuz/erdos263-palomar/blob/46ac8be49a7cc7075a37444ebf0c9c1d41db3e64/paper/main.tex#L559). They do not settle 263(i), the different growth question 263(ii), or the general rigidity problem 243. This is the author's own check of the arguments. There has been no independent mathematical review, external refereeing or Lean verification.
+**Status.** These are written partial theorems for Erdős–Graham 263(i). They settle the [specified square-root example](https://github.com/dionyziuz/erdos263-palomar/blob/46ac8be49a7cc7075a37444ebf0c9c1d41db3e64/paper/main.tex#L559). They do not settle 263(i), the different growth question 263(ii), or the general rigidity problem 243. This is the author's own check of the arguments. There has been no independent mathematical review or external refereeing. The square-root example is [verified in Lean](FORMALIZATION.md); the other theorems have no Lean verification.
 
 ## Main points checked
 
