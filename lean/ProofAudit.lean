@@ -15128,7 +15128,10 @@ run_cmd do
     `CernyTwoPositions.path_two_positions_sharp_iff,
     `AFKKRandomInducedSubgraphs.main_theorem,
     `AFKKRandomInducedSubgraphs.not_AFKKConjecture29,
-    `AFKKRandomInducedSubgraphs.padded_graphs]
+    `AFKKRandomInducedSubgraphs.padded_graphs,
+    `FranklFurediZeroTwo.frankl_furedi_zero_two_lower_bound,
+    `FranklFurediZeroTwo.frankl_furedi_even_cap_lower_bound,
+    `FranklFurediZeroTwo.parent_zero_or_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

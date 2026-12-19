@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the quadratic zero-or-two bound
+
+A new Lean module proves the [finite bound](results/frankl-furedi-zero-two/FORMALIZATION.md): for all $`r\ge2`$ and $`n\ge r+1`$ some $`r`$-graph with at least $`\binom nr/(800r^2)`$ edges has 0 or 2 edges in every $`(r+1)`$-set, with an explicit even-cap extension. The asymptotic constant remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the random independent-set counterexample
 
 A new Lean module proves the [construction](results/afkk-random-induced-subgraphs/FORMALIZATION.md): for every $`0\lt p\le1`$, graphs with independence ratio at least $`p/4096`$ keep their independence number under $`p`$-random vertex retention with probability tending to one, which disproves Conjecture 2.9 of Alon, Friedgut, Kalai and Kindler. Conjectures 2.8 and 5.1 remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
