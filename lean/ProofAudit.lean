@@ -14978,7 +14978,12 @@ run_cmd do
     `LSYFigure17.figure_17,
     `LSYFigure17Grundy.mex_recurrence,
     `LSYFigure17Grundy.mex3_spec,
-    `LSYFigure17Grundy.complete_value]
+    `LSYFigure17Grundy.complete_value,
+    `MarkovUniquenessPowerBounds.markoff_collision_power_bounds,
+    `MarkovUniquenessPowerBounds.collision_factors_exceed,
+    `MarkovUniquenessPowerBounds.uniqueness_of_no_split,
+    `MarkovUniquenessPowerBounds.uniqueness_of_companion_test,
+    `MarkovUniquenessPowerBounds.uniqueness_of_large_prime_power]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

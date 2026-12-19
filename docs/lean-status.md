@@ -86,7 +86,7 @@ The [slope classification](../results/relay-initial-slope/) and [finite-length c
 
 ## Markov uniqueness and large prime powers
 
-The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. There is no Lean formalization. Unrestricted uniqueness remains open.
+The [power bounds](../results/markov-uniqueness/power-bounds.md) have a written proof and [internal review](../results/markov-uniqueness/power-audit.md). The arithmetic checks cover identities and constants. The [Lean formalization](../results/markov-uniqueness/FORMALIZATION.md) proves both power bounds. Unrestricted uniqueness remains open.
 
 ## Ryser–Brualdi–Stein near-transversals
 
@@ -715,6 +715,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 | Seven-speed spectrum | Partial | Realization, the 27 displayed exceptional values, and sharp candidate bounds are checked. The critical-plane classification and large-norm family bridge are registered under explicit `LonelyRunnerBound 5` and primitive tight-six classification hypotheses. Unconditional tuple exhaustiveness remains open. |
 | Eight-speed spectrum | Partial | All three displayed product families are classified and evaluated within those families, including both exceptional `s=1` values. All 17 displayed sporadic values are checked. The norm bound and exhaustive classification outside the families remain open. |
 | Eleven-through-fourteen-runner equality | Partial | The displayed equality directions have their exact global values. Norm cutoffs and prime selection are checked under explicit smaller-dimensional runner bounds. Those bounds, modular exhaustiveness and uniqueness remain open. |
+| Markov uniqueness conjecture (partial) | Complete | `MarkovUniquenessPowerBounds.markoff_collision_power_bounds` proves that if $`M`$ is the largest entry of two distinct sorted positive Markoff triples, the odd part of $`M`$ splits as $`EF`$ with coprime factors satisfying $`(3M)^{12}\lt256T^{41}`$ for $`T=E,F`$, and that $`M\le10^{12}(D/P)^{11}`$ for $`D=3M\pm2`$ and every odd prime power $`P`$ dividing $`D`$. The stated uniqueness consequences are proved as well. No external theorem enters as a hypothesis. [Scope](../results/markov-uniqueness/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

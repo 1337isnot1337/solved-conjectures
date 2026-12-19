@@ -71,7 +71,7 @@ including a prime power that is not coprime to its cofactor. The reviewer
 also compared the power bounds against Webster Heffern, Doan and the
 Math Discoveries entry. The reviewer did not rerun the script or obtain
 the complete Chen and Chen paper. Priority remains provisional.
-There has been no Lean verification or external refereeing.
+There has been no external refereeing. The [Lean formalization](FORMALIZATION.md) is complete.
 
 The author checked the following points.
 

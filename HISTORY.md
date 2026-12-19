@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the Markov power bounds
+
+A new Lean module proves the [power bounds](results/markov-uniqueness/FORMALIZATION.md) for a repeated Markov maximum: its odd part splits into coprime factors above $`M^{12/41}`$, and every odd prime power dividing $`3M\pm2`$ leaves a large cofactor. The entry’s Lean status becomes complete; unrestricted uniqueness remains open. The module uses only the standard axioms.
+
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.

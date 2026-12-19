@@ -2388,3 +2388,4 @@ import Conjectures.FernandesTwoTokenChromatic
 import Conjectures.LiangSlicePeriod
 import Conjectures.BevanTwoCoin
 import Conjectures.LSYFigure17
+import Conjectures.MarkovUniquenessPowerBounds
