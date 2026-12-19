@@ -701,7 +701,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s square-modulus density question](results/erdos-676-square-density/) | At any set of bases with proper initial intervals, the exceptions have positive density exactly when the sum of width divided by the square of the base converges. Includes quantitative concentration. Eventual coverage is a separate question. | ⬜ Not formalized | [Proof](results/erdos-676-square-density/proof.md) · [Sources and checks](results/erdos-676-square-density/audit.md) |
+| [Erdős’s square-modulus density question](results/erdos-676-square-density/) | At any set of bases with proper initial intervals, the exceptions have positive density exactly when the sum of width divided by the square of the base converges. Includes quantitative concentration. Eventual coverage is a separate question. | Partial | [Proof](results/erdos-676-square-density/proof.md) · [Sources and checks](results/erdos-676-square-density/audit.md) · [Lean scope](results/erdos-676-square-density/FORMALIZATION.md) |
 
 ## Path-pairable graphs
 
