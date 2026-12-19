@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the positive ten-cycle direction
+
+A new Lean module proves the [positive direction](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) of the ten-cycle threshold: for $`\beta\le1/2`$ one can keep $`\Omega(d^2)`$ edges, every two on a common cycle of length at most ten and incident pairs on one of length at most six. The sampled construction for $`\beta\gt1/2`$ remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the non-jump below one third
 
 New Lean modules prove the [chain theorem](results/liu-mubayi-nonjump/FORMALIZATION.md) for Liu and Mubayi’s conjecture: 3-uniform hypergraph densities have a non-jump strictly between $`0.33025`$ and $`0.331`$. The Frankl–Rödl criterion and the polynomial certificate are proved in Lean. The interval results remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.

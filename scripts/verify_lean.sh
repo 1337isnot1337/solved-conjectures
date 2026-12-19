@@ -4327,6 +4327,7 @@ modules=(
   Conjectures.DobbertinExcludeMultiplicities
   Conjectures.LiuMubayiNonjump.Certificate
   Conjectures.LiuMubayiNonjump
+  Conjectures.DukeErdosRodlTenCycles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

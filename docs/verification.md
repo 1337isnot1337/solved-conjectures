@@ -525,7 +525,7 @@ Read the independent [interval argument](../results/liu-mubayi-nonjump/PROOF.md)
 
 ## Duke–Erdős–Rödl’s ten-cycle threshold
 
-Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
+The Lean module [`DukeErdosRodlTenCycles.lean`](../lean/Conjectures/DukeErdosRodlTenCycles.lean) proves the positive direction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md). Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
 
 ## Pikhurko–Yang–Zhu’s augmented pentagon problem
 

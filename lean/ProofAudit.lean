@@ -15168,7 +15168,11 @@ run_cmd do
     `DobbertinExcludeMultiplicities.apn_power_distance,
     `LiuMubayiNonjump.liu_mubayi_nonjump_below_one_third,
     `LiuMubayiNonjump.liu_mubayi_conjecture_lower_false,
-    `LiuMubayiNonjump.not_jump_of_seq]
+    `LiuMubayiNonjump.not_jump_of_seq,
+    `DukeErdosRodlTenCycles.positive_theorem,
+    `DukeErdosRodlTenCycles.positive_threshold_ceil,
+    `DukeErdosRodlTenCycles.positive_threshold_floor,
+    `DukeErdosRodlTenCycles.negative_core_tenCycle]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
