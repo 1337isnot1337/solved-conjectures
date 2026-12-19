@@ -15162,7 +15162,10 @@ run_cmd do
     `BukhIndependentDistances.exists_finite_not_colorable,
     `BukhIndependentDistances.bukh_question_false_finite,
     `BukhIndependentDistances.bukh_question_false,
-    `BukhIndependentDistances.bukh_question_false_dim]
+    `BukhIndependentDistances.bukh_question_false_dim,
+    `DobbertinExcludeMultiplicities.apn_power_exclude_multiplicity,
+    `DobbertinExcludeMultiplicities.apn_power_vertical,
+    `DobbertinExcludeMultiplicities.apn_power_distance]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

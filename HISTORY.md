@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the APN power exclude-multiplicity theorem
+
+A new Lean module proves the [all-powers theorem](results/dobbertin-exclude-multiplicities/FORMALIZATION.md): every APN power graph in dimension at least three is a maximal Sidon set, off-graph multiplicities are at least $`2^n/88-1/3`$ away from the vertical axis, and every other APN map differs in at least $`\max\{2,\lceil 2^n/88+2/3\rceil\}`$ positions. The Dobbertin asymptotic remains written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the finite disproof of Bukh’s question
 
 New Lean modules formalize the [finite proof](results/bukh-independent-distances/FORMALIZATION.md): in every dimension from three up, no bound depending only on the dimension colours all distance graphs with algebraically independent forbidden distances. The planar argument and the exact rate remain written, so the entry’s Lean status is partial. The modules use only the standard axioms.
