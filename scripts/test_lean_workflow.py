@@ -52,6 +52,18 @@ class LeanWorkflowTests(unittest.TestCase):
         for source in (self.workflow, self.stage):
             self.assertNotIn("continue-on-error:", source)
 
+    def test_scoped_jobs_bypass_only_the_full_chain(self):
+        scoped = "needs.plan.outputs.mode == 'delta' || needs.plan.outputs.mode == 'smoke'"
+        full = "needs.plan.outputs.mode != 'delta' && needs.plan.outputs.mode != 'smoke'"
+        self.assertIn(full, self.jobs["prebuild-0"])
+        self.assertIn('run: python3 scripts/lean_delta.py', self.jobs["plan"])
+        final = self.jobs["lean"]
+        self.assertIn('run: python3 scripts/lean_delta.py "$MODE"', final)
+        self.assertIn("if: " + scoped, final)
+        for step in ("Require successful prebuild chain", "actions/download-artifact@v4",
+                     "Restore project build", "Audit all project axioms and recheck compiled proofs"):
+            self.assertIn(step + "\n        if: " + full, final)
+
     def test_artifacts_are_current_run_only_and_support_failed_job_reruns(self):
         prefix = "lean-prebuild-${{ github.run_id }}-"
         self.assertIn("name: " + prefix + "3", self.jobs["lean"])

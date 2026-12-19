@@ -15,7 +15,8 @@ IMPORTS = "lean/Conjectures.lean"
 AUDIT = "lean/ProofAudit.lean"
 VERIFY = "scripts/verify_lean.sh"
 CONTROLS = {"scripts/audit_lean_all_owned.py", ".github/workflows/lean.yml", "scripts/lean_delta.py",
-            "scripts/test_lean_delta.py", "scripts/test_lean_workflow.py"}
+            "scripts/test_lean_delta.py", "scripts/test_lean_workflow.py",
+            "scripts/test_verify_lean_config.py"}
 SMOKE = (["Conjectures.LiangSlicePeriod"], ["LiangSlicePeriod.exact_periods"])
 
 
