@@ -4178,6 +4178,18 @@ modules=(
   Conjectures.LiangSlicePeriod
   Conjectures.BevanTwoCoin
   Conjectures.LSYFigure17
+  Conjectures.PlateauedFourierRank.Basic
+  Conjectures.PlateauedFourierRank.Graph
+  Conjectures.PlateauedFourierRank.Fibres
+  Conjectures.PlateauedFourierRank.Coset
+  Conjectures.PlateauedFourierRank.Tensor
+  Conjectures.PlateauedFourierRank.Assembly
+  Conjectures.PlateauedFourierRank.Selector
+  Conjectures.PlateauedFourierRank.HalfDenominator
+  Conjectures.PlateauedFourierRank.Main
+  Conjectures.PlateauedFourierRank.Concrete
+  Conjectures.PlateauedFourierRank.Plateaued
+  Conjectures.PlateauedFourierRank.Bent
   Conjectures.PlateauedFourierRank
 )
 # Build proof modules one at a time so independent certificate reductions do
