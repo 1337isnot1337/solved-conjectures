@@ -2,7 +2,7 @@
 
 Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
-[Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/c6c29f28c10939ccad963765f6635467f3caadbf/research/meyniel-capacitated-two-move-staging.md), blob 79f7d54dc4b29070ac17f68e5d8d41ba7a1acc3a. Direct written self-audit only; no independent mathematical review, Lean formalization or priority claim.
+[Immutable research proof](https://github.com/1337isnot1337/solved-conjectures/blob/c6c29f28c10939ccad963765f6635467f3caadbf/research/meyniel-capacitated-two-move-staging.md), blob 79f7d54dc4b29070ac17f68e5d8d41ba7a1acc3a. The original self-audit makes no claim of independent review or priority. The [Lean proof](FORMALIZATION.md) covers the two-turn bounds.
 
 1. The static placements are picked before the response starts. The initial cops can reach them through the ambient graph while the fixed boundary guards retain control; entering a deleted vertex is punished on the following cop turn.
 2. The strict trigger in the integer case deletes at least the old capacity plus one, and in the weighted case the strict mass inequality decreases the ceiling. Each deletion pays for its own stationary domination team; there is no charge for a setup move.

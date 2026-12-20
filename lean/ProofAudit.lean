@@ -15862,7 +15862,27 @@ run_cmd do
     `Erdos866PairwiseSums.T_le_F_add,
     `Erdos866PairwiseSums.seven_dichotomy,
     `Erdos866PairwiseSums.T7_le_F5_add_log_of_lower,
-    `Erdos866PairwiseSums.erdos866_seven_reduction]
+    `Erdos866PairwiseSums.erdos866_seven_reduction,
+    `RotaFlagBlockTilings.exists_prescribed_factor,
+    `RotaFlagBlockTilings.not_exists_prescribed_factor,
+    `RotaFlagBlockTilings.prescribed_factor_threshold_iff,
+    `RotaFlagBlockTilings.exists_prescribed_factor_of_budgets,
+    `RotaFlagBlockTilings.not_exists_prescribed_factor_of_budgets,
+    `RotaFlagBlockTilings.prescribed_factor_budgets_iff,
+    `RotaFlagBlockTilings.flag_grid_schedule,
+    `RotaFlagBlockTilings.flag_transfer,
+    `MeynielGuardedTerritory.capture_two_turns,
+    `MeynielGuardedTerritory.capture_two_turns_of_partition,
+    `MeynielGuardedTerritory.capture_two_turns_radius_two,
+    `MeynielGuardedTerritory.capture_two_turns_fractional,
+    `Erdos934LimitSup.m_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.h_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.m_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.example_le_sSup,
+    `Erdos934LimitSup.marked_example_le_sSup,
+    `Erdos934LimitSup.one_le_sSup]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
