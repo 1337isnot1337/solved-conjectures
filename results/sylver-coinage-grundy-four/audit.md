@@ -18,7 +18,7 @@ On 12 December 2026 I checked the exact problem, author, source identifier, ordi
 
 I checked both repository branches and open and closed issues and pull requests, as well as DataCite, Crossref, Semantic Scholar, arXiv and searches covering the venues in the [repository guide](../../docs/prior-art-venues.md). This includes repository indexes and local snapshots for the Omega tracker, Principia, Lee Marshall, Mathlib and formal-conjectures, the other AI proof and problem registries, the author's game pages, OEIS and indexed public forums. Some sources could only be searched by indexed text, several repository trees were truncated, some requests were rate limited and OpenAlex did not return its citation list. I found no prior resolution or earlier finite coverage proof in the material checked. These searches cannot establish priority.
 
-These are author checks. There was no independent mathematical review, external refereeing or Lean verification.
+These are author checks. There was no independent mathematical review or external refereeing. The coverage theorem has since been [proved in Lean](FORMALIZATION.md).
 
 ## Checking the linear cutoff
 

@@ -2460,3 +2460,11 @@ import Conjectures.GrekosUniformBound
 import Conjectures.KitaevSharp
 import Conjectures.CliqueFreePackingGeneral
 import Conjectures.ErdosFaudreeOrdmanFinal
+import Conjectures.EGHLinkPathPartition
+import Conjectures.EGHShelahGraphAvoidance
+import Conjectures.SylverCoinageGrundyFour
+import Conjectures.Erdos423Hofstadter
+import Conjectures.EGHRepeatedPairPartition
+import Conjectures.MobileGPComplexity
+import Conjectures.Erdos711DistinctMultiples
+import Conjectures.Erdos1109SquarefreeSumsets

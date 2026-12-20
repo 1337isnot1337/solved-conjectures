@@ -18,7 +18,9 @@ is the reduction and its application to the original, broader
 avoidance question, not either of the forcing constructions used
 in the proof.
 
-Cinna Davis supplied the club decomposition and applied it to the 1975 problem. An independent internal reviewer checked the argument. There is no Lean formalization or external referee report.
+Cinna Davis supplied the club decomposition and applied it to the 1975 problem. An independent internal reviewer checked the argument. There is no external referee report.
+
+**Lean status:** partial. [`EGHShelahGraphAvoidance.lean`](../../lean/Conjectures/EGHShelahGraphAvoidance.lean) proves the ZFC reduction, both directions, with no hypotheses and only the standard axioms. The model theorems and the independence conclusion are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 - [Proof](PROOF.md)
 - [Independent review and reproducible checks](REVIEW.md)

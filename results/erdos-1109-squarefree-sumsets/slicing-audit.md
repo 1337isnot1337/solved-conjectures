@@ -1,6 +1,6 @@
 # Source, dependency and validation notes for the slicing bound
 
-**12 December 2026.** This is an author check for [the partial result](slicing.md) in [issue #1226](https://github.com/1337isnot1337/solved-conjectures/issues/1226#issuecomment-7648979569). No independent mathematical review or Lean verification is claimed.
+**12 December 2026.** This is an author check for [the partial result](slicing.md) in [issue #1226](https://github.com/1337isnot1337/solved-conjectures/issues/1226#issuecomment-7648979569). No independent mathematical review is claimed. A [partial Lean formalization](FORMALIZATION.md) proves the energy bound.
 
 ## Identity and previous work
 
