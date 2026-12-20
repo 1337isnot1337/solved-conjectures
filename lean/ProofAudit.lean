@@ -15288,7 +15288,12 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `Erdos711DistinctMultiples.H_upper_of_P_upper,
+    `Erdos711DistinctMultiples.nearLinear_P_iff_nearLinear_H,
+    `Erdos711DistinctMultiples.nearLinear_H_iff_subpower_f,
+    `Erdos711DistinctMultiples.main_bounds,
+    `Erdos711DistinctMultiples.equivalence]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

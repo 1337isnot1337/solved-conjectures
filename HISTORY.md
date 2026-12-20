@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the distinct-multiples prime reduction
+
+A new Lean module proves the [prime reduction](results/erdos-711-distinct-multiples/FORMALIZATION.md) of the Erdős–Pomerance distinct-multiples entry with no hypotheses: both bounds and the equivalence of the three subpower statements. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
