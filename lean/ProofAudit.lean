@@ -15302,7 +15302,9 @@ run_cmd do
     `EGHShelahGraphAvoidance.exists_shelahFree_aleph1Chromatic_iff,
     `SylverCoinageGrundyFour.every_nat_is_option_value_of_four,
     `SylverCoinageGrundyFour.every_nat_is_grundy_of_option_of_four,
-    `SylverCoinageGrundyFour.omega_add_one_le_grundy_four]
+    `SylverCoinageGrundyFour.omega_add_one_le_grundy_four,
+    `Erdos423Hofstadter.omission_lower_bound_of_shortIntervalPrimes,
+    `Erdos423Hofstadter.hofstadter_sub_self_lower_bound_of_shortIntervalPrimes]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

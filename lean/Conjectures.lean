@@ -2456,3 +2456,4 @@ import Conjectures.Erdos425EvenProducts
 import Conjectures.EGHLinkPathPartition
 import Conjectures.EGHShelahGraphAvoidance
 import Conjectures.SylverCoinageGrundyFour
+import Conjectures.Erdos423Hofstadter

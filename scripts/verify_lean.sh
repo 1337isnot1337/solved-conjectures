@@ -4412,6 +4412,12 @@ modules=(
   Conjectures.EGHLinkPathPartition
   Conjectures.EGHShelahGraphAvoidance
   Conjectures.SylverCoinageGrundyFour
+  Conjectures.Erdos423Hofstadter.Arith
+  Conjectures.Erdos423Hofstadter.Setup
+  Conjectures.Erdos423Hofstadter.Count
+  Conjectures.Erdos423Hofstadter.Main
+  Conjectures.Erdos423Hofstadter.Hofstadter
+  Conjectures.Erdos423Hofstadter
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

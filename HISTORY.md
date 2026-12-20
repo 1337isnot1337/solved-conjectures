@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Hofstadter omission bound
+
+New Lean modules prove the [omission theorem](results/erdos-423-hofstadter/FORMALIZATION.md) of the Erdős 423 entry and the bound $`a_n-n\gg\log n/\log\log n`$ for Hofstadter’s sequence. A short-interval prime count is an explicit hypothesis and the growth theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 21 December 2026 — Lean proof of Sylver Coinage coverage after 4
 
 A new Lean module proves the [coverage theorem](results/sylver-coinage-grundy-four/FORMALIZATION.md) of the Sylver Coinage entry with no hypotheses: every finite ordinal is the Grundy value of a position one move after 4. The finite-state certificates are not part of the theorem and stay in Python. The module uses only the standard axioms.
