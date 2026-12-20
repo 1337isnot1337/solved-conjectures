@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Sylver Coinage coverage after 4
+
+A new Lean module proves the [coverage theorem](results/sylver-coinage-grundy-four/FORMALIZATION.md) of the Sylver Coinage entry with no hypotheses: every finite ordinal is the Grundy value of a position one move after 4. The finite-state certificates are not part of the theorem and stay in Python. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Shelah-graph club decomposition
 
 A new Lean module proves the [ZFC reduction](results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md) of the Erdős–Galvin–Hajnal Shelah-graph entry with no hypotheses. The model theorems behind the independence conclusion are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

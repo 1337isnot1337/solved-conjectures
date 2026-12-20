@@ -15299,7 +15299,10 @@ run_cmd do
     `EGHShelahGraphAvoidance.isHajnalMateType_iff_finiteBelow,
     `EGHShelahGraphAvoidance.no_shelahFree_aleph1Chromatic_of_hajnalMate_colorable,
     `EGHShelahGraphAvoidance.shelahFree_aleph1Chromatic_of_hajnalMate,
-    `EGHShelahGraphAvoidance.exists_shelahFree_aleph1Chromatic_iff]
+    `EGHShelahGraphAvoidance.exists_shelahFree_aleph1Chromatic_iff,
+    `SylverCoinageGrundyFour.every_nat_is_option_value_of_four,
+    `SylverCoinageGrundyFour.every_nat_is_grundy_of_option_of_four,
+    `SylverCoinageGrundyFour.omega_add_one_le_grundy_four]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
