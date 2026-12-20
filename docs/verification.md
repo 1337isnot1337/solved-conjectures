@@ -195,7 +195,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Erdős–Turán additive basis conjecture
 
-The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
+The Lean module [`ErdosTuranReflectedPatterns.lean`](../lean/Conjectures/ErdosTuranReflectedPatterns.lean) proves the reflected-patterns theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-additive-basis/FORMALIZATION.md). The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
 
 ```sh
 python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
@@ -341,7 +341,7 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 ## Berge–Fulkerson parity-switch forests
 
-[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
+The Lean module [`BergeFulkersonForest.lean`](../lean/Conjectures/BergeFulkersonForest.lean) proves the forest criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-fulkerson/FORMALIZATION.md). [Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
@@ -594,7 +594,7 @@ For [random quartic graphs](../results/proper-conflict-free-coloring/random/READ
 
 ## Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations
 
-Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
+The Lean module [`PoissonCorrelationsBoundedGaps.lean`](../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/poisson-correlations-bounded-gaps/FORMALIZATION.md). Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
 
 ## Babson–Steingrímsson’s higher-degree integrality question
 
@@ -682,7 +682,7 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 ## Kusner’s conjecture in Manhattan space
 
-Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
+The Lean module [`KusnerL1Symmetry.lean`](../lean/Conjectures/KusnerL1Symmetry.lean) proves the commuting-symmetry theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kusner-l1/FORMALIZATION.md). Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
 
 ## Switching for main eigenvalues
 
@@ -1056,7 +1056,7 @@ The Lean module [`PlateauedFourierRank.lean`](../lean/Conjectures/PlateauedFouri
 
 ## Eriksson’s high-dimensional sparse-ruler conjecture
 
-Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
+The Lean module [`ErikssonHighDimensionalRulers.lean`](../lean/Conjectures/ErikssonHighDimensionalRulers.lean) proves the main lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/eriksson-high-dimensional-rulers/FORMALIZATION.md). Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
 
 ## Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
 
@@ -1553,7 +1553,7 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 ## Erdős’s seven-summand problem
 
-Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
+The Lean module [`Erdos866PairwiseSums.lean`](../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction from the published lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-866-pairwise-sums/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
 
 ## Turán density on one more vertex than the uniformity
 
@@ -1902,7 +1902,7 @@ The script checks polynomial identities, both signs in the division argument and
 
 ## Primitivity of generalized doubly nonnegative matrices
 
-The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
+The Lean module [`GdnPrimitivityWalks.lean`](../lean/Conjectures/GdnPrimitivityWalks.lean) proves the walk theorem and the support-class bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gdn-primitivity/FORMALIZATION.md). The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
 
 ```sh
 python3 -I -B results/gdn-primitivity/check_walks.py
@@ -2427,7 +2427,7 @@ The Lean module [`GeneralPositionNordhausGaddum.lean`](../lean/Conjectures/Gener
 
 ## Brown–Cameron’s independence-root sector and stability problems
 
-Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
+The Lean module [`BrownCameronStability.lean`](../lean/Conjectures/BrownCameronStability.lean) proves both lower bounds without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/brown-cameron-stability/FORMALIZATION.md). Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
 
 ## Gawron–Ulas’s partition-sign nonperiodicity conjecture
 
@@ -4203,7 +4203,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Bermond–Thomassen: near-minimum-order bounds
 
-[Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review or formalization.
+The Lean module [`BermondThomassenDigons.lean`](../lean/Conjectures/BermondThomassenDigons.lean) proves the near-minimum-order theorem, its sharpness and the triangle-rescue range, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bermond-thomassen-digons/FORMALIZATION.md). [Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review.
 
 ### Meyniel’s conjecture: stage-mass density and its obstruction
 

@@ -15,7 +15,9 @@ Kusner asks whether $`e(\ell_1^d)=2d`$ for every positive integer $`d`$. Here $`
 - [Commuting symmetries](symmetry.md) give the sharp bound and characterize equality for transitive abelian actions by signed coordinate permutations and for ambient signed permutations interchanging every pair.
 - [Symmetry of coordinate pairs](axis-pairs.md) gives the sharp bound and equality case when the signed coordinate permutations preserving the set act transitively on unordered pairs of coordinate indices. The points can form multiple orbits. The bound is elementary. The uniqueness argument uses the classification of self-complementary arc-transitive graphs.
 
-These are written proofs with [author checks](#proof-checks-and-attribution), no independent review and no Lean formalization.
+These are written proofs with [author checks](#proof-checks-and-attribution) and no independent review.
+
+**Lean status:** partial. [`KusnerL1Symmetry.lean`](../../lean/Conjectures/KusnerL1Symmetry.lean) proves the commuting-symmetry theorem with no hypotheses and only the standard axioms. The general upper bound and the axis-pairs theorem are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Source and scope audit, 11 December 2026
 

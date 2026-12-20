@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range with no hypotheses and only the standard axioms. The companion notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle. The unrestricted conjecture remains open.
 
@@ -63,4 +63,4 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
-Direct written self-audit only; no independent mathematical review, Lean formalization, or priority claim.
+Direct written self-audit only; no independent mathematical review or priority claim. The main theorem is [proved in Lean](FORMALIZATION.md); the other notes are not formalized.

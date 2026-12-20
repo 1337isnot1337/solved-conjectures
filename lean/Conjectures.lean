@@ -2490,3 +2490,12 @@ import Conjectures.FourierFixedResult
 import Conjectures.FourierFixedDimension
 import Conjectures.UlamUniversal
 import Conjectures.UlamOddResult
+import Conjectures.BergeFulkersonForest
+import Conjectures.ErdosTuranReflectedPatterns
+import Conjectures.KusnerL1Symmetry
+import Conjectures.BermondThomassenDigons
+import Conjectures.GdnPrimitivityWalks
+import Conjectures.PoissonCorrelationsBoundedGaps
+import Conjectures.BrownCameronStability
+import Conjectures.ErikssonHighDimensionalRulers
+import Conjectures.Erdos866PairwiseSums
