@@ -4342,6 +4342,17 @@ modules=(
   Conjectures.YanPengSparsePerfection.Extraction
   Conjectures.YanPengSparsePerfection.Embedding
   Conjectures.YanPengSparsePerfection
+  Conjectures.NormalizedNordhausGaddum.Spectral
+  Conjectures.NormalizedNordhausGaddum.Basic
+  Conjectures.NormalizedNordhausGaddum.Cut
+  Conjectures.NormalizedNordhausGaddum.Rows
+  Conjectures.NormalizedNordhausGaddum.Parallel
+  Conjectures.NormalizedNordhausGaddum.Setting
+  Conjectures.NormalizedNordhausGaddum.Sparse
+  Conjectures.NormalizedNordhausGaddum.DenseAux
+  Conjectures.NormalizedNordhausGaddum.Dense
+  Conjectures.NormalizedNordhausGaddum.Transport
+  Conjectures.NormalizedNordhausGaddum
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

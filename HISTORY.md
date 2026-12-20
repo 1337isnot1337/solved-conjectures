@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the normalized Nordhaus–Gaddum gap
+
+New Lean modules prove the [normalized Nordhaus–Gaddum theorem](results/normalized-nordhaus-gaddum/FORMALIZATION.md) for every simple graph on at least three vertices, with no hypotheses. The entry’s Lean status is now full. The modules use only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

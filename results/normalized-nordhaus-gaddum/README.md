@@ -4,7 +4,9 @@ For every simple graph on at least three vertices, the sum of the second-smalles
 
 The argument estimates all neighborhood indicators using the degree vector in both graphs at once. A hypothetical smaller deficit would force an almost disconnected cut in at least one graph. The proof treats both positive-density and vanishing-density limits and gives no optimal numerical constant or characterization of extremizers.
 
-Cinna Davis recorded the result and proof strategy in the original discovery issue. WadeDavis and Codex reconstructed the missing manuscript from that record. A separate internal reviewer checked the full reconstructed proof, including the finite-order cases and both density arguments. No Lean formalization or external refereeing is recorded. [Original research issue](https://github.com/1337isnot1337/solved-conjectures/issues/495) · [Source and priority audit](AUDIT.md) · [Independent review](REVIEW.md)
+Cinna Davis recorded the result and proof strategy in the original discovery issue. WadeDavis and Codex reconstructed the missing manuscript from that record. A separate internal reviewer checked the full reconstructed proof, including the finite-order cases and both density arguments. No external refereeing is recorded. [Original research issue](https://github.com/1337isnot1337/solved-conjectures/issues/495) · [Source and priority audit](AUDIT.md) · [Independent review](REVIEW.md)
+
+**Lean status:** full. [`NormalizedNordhausGaddum.lean`](../../lean/Conjectures/NormalizedNordhausGaddum.lean) and its supporting modules prove the theorem for every graph order at least three, using only the standard axioms. The sharpness examples are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 From this directory, run the finite rational checks with Python 3.
 ```sh
