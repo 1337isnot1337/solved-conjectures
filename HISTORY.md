@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of strict growth for rectangular density
+
+A new Lean module proves the [growth bound](results/bulinski-rectangular-density/FORMALIZATION.md) of the rectangular density entry for finite and growing boxes, from Bulinski’s truncated Plünnecke inequality, an explicit hypothesis, and the density comparison with no hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the mean matching upper bound
 
 A new Lean module proves the [upper bound](results/erdos-pomerance-mean-matching/FORMALIZATION.md) of the Erdős–Pomerance mean matching entry and its tail estimate, from a Banks–Ford–Tao sieve consequence and a Mertens product bound, explicit hypotheses. The lower bound and the prime asymptotic are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

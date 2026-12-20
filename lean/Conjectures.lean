@@ -2460,3 +2460,4 @@ import Conjectures.GrekosUniformBound
 import Conjectures.GrunbaumEvenDoubleTorus
 import Conjectures.JeffriesDiceTournaments
 import Conjectures.ErdosPomeranceMeanMatching
+import Conjectures.BulinskiRectangularDensity

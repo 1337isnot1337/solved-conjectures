@@ -15399,7 +15399,11 @@ run_cmd do
     `JeffriesDiceTournaments.exists_dice_sign_pattern,
     `ErdosPomeranceMeanMatching.mean_upper_bound_of_BFT_Mertens,
     `ErdosPomeranceMeanMatching.upper_tail_of_BFT_Mertens,
-    `ErdosPomeranceMeanMatching.f_le_iff]
+    `ErdosPomeranceMeanMatching.f_le_iff,
+    `BulinskiRectangularDensity.finite_growth,
+    `BulinskiRectangularDensity.infinite_growth,
+    `BulinskiRectangularDensity.finite_comparison,
+    `BulinskiRectangularDensity.infinite_comparison]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
