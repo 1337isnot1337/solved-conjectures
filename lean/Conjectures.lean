@@ -2455,3 +2455,6 @@ import Conjectures.XieXuMatroidQuotients
 import Conjectures.Erdos425EvenProducts
 import Conjectures.UnavoidableDense
 import Conjectures.StrongSixAsymptotic
+import Conjectures.KitaevSharp
+import Conjectures.CliqueFreePackingGeneral
+import Conjectures.ErdosFaudreeOrdmanFinal
