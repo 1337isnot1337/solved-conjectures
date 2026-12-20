@@ -21,6 +21,8 @@ Uniformly in m, for n sufficiently large,
 ```
 The constants may depend on d. Exact finite values, leading constants and the problem with three or more inputs of these uniformities are outside these claims. [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/HypergraphDecomposition.html) asks the broader question for general parameters.
 
+**Lean proof.** [`Ulam.Odd.decompositions`](../../lean/Conjectures/UlamOddResult.lean) proves the partition order for every fixed d ≥ 2. In the same file, `Ulam.Odd.common_pieces` proves the estimate for all feasible positive edge counts simultaneously. `Ulam.Odd.five_uniform` gives the stated special case for r = 5. See the [Lean checks](sources.md#lean-checks).
+
 ## Lower bounds on the guaranteed common piece
 
 One edge always works. A random bijection gives expected overlap $`m^2/\binom nr`$. Also each system has a sunflower with d-point kernel and $`\gg t`$ petals, by [Bradač, Bucić and Sudakov, Theorem 2](https://arxiv.org/pdf/2110.11319v2#page=3) and the single-edge bound for small t. Matching two such sunflowers after trimming gives $`g(n,m)\gg t`$. This suffices for the middle term when $`t\le n^{1/r-\epsilon}`$ for any fixed positive $`\epsilon\lt1/r`$, since then $`D\ge r\epsilon L`$. For $`t\ge(nL)^{1/r}`$ the random bound suffices, as

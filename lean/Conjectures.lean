@@ -2488,3 +2488,5 @@ import Conjectures.FourierSignDepth
 import Conjectures.FourierSignSharp
 import Conjectures.FourierFixedResult
 import Conjectures.FourierFixedDimension
+import Conjectures.UlamUniversal
+import Conjectures.UlamOddResult

@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
+
+The [triple-system proof](results/ulam-triple-decompositions/README.md) gives both bounds for every fixed multiplicity at least two and a common-piece estimate for two systems.
+
+The [odd-uniform proof](results/ulam-odd-decompositions/README.md) covers two systems of each fixed odd uniformity at least five, including the common-piece estimate at every feasible positive edge count.
+
 ## 20 December 2026 — Verify the sharp Fourier dimension bound and adaptive parity saving in Lean
 
 The [Fourier proof](results/fourier-sparsity-dimension/README.md#lean-verification) removes the logarithm from the dimension bound and proves the adaptive parity bound. The proof includes matching address examples and the exact fixed query and deterministic one-way costs.

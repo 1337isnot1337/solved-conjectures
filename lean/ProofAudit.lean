@@ -15814,7 +15814,12 @@ run_cmd do
     `FourierDim.Project.inversion,
     `FourierDim.Project.recover,
     `FourierDim.Fixed.optimal,
-    `FourierDim.Fixed.one_way]
+    `FourierDim.Fixed.one_way,
+    `Ulam.triple_decompositions,
+    `Ulam.two_common,
+    `Ulam.Odd.decompositions,
+    `Ulam.Odd.common_pieces,
+    `Ulam.Odd.five_uniform]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
