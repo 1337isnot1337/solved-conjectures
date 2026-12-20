@@ -26,6 +26,8 @@ The difficulty is to control the elements that disappear in a density estimate. 
 
 ## Scope and credit
 
-This is a written proof without independent review, external refereeing or Lean verification. The finite checks illustrate the argument. [Erdős problem 361](https://www.erdosproblems.com/361) asks more generally about arbitrary cutoff ratios. The irregularity question has prior solutions. The result here settles the specified conjecture and ranges, leaving other cutoffs outside the theorem.
+**Lean status:** partial. [`Erdos361OddTarget.lean`](../../lean/Conjectures/Erdos361OddTarget.lean) proves Conjecture 9.4 and the size formula, using only the standard axioms. The sparse case of Freiman’s published $`3k-3`$ lemma enters as an explicit hypothesis and is not formalized. See the [formalization scope](FORMALIZATION.md).
+
+This is a written proof without independent review or external refereeing. The finite checks illustrate the argument. [Erdős problem 361](https://www.erdosproblems.com/361) asks more generally about arbitrary cutoff ratios. The irregularity question has prior solutions. The result here settles the specified conjecture and ranges, leaving other cutoffs outside the theorem.
 
 The proof was developed by OpenAI Codex in Cinna Davis’s project. Erdős and Graham posed the original question, Matijasevick formulated the exact odd-target conjecture, and the [source record](REVIEW.md) identifies the earlier constructions, asymptotics and tools. If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361/PROOF.md). Where author context helps, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
