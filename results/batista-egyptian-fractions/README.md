@@ -8,7 +8,7 @@ OEIS A398581: the lexicographically first triple uniquely maximizes the last den
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

@@ -1,6 +1,6 @@
 # Simultaneous congruences for Erdős 789
 
-[Erdős and Straus’s problem](https://www.erdosproblems.com/789) asks how large a subset one can always select from $n$ integers if equal sums of subsets must have equal numbers of terms. The desired lower bound is a constant times $`\sqrt n`$.
+[Erdős and Straus’s problem](https://www.erdosproblems.com/789) asks how large a subset one can always select from $n$ integers if equal sums of subsets must have equal numbers of terms. [Erdős Ledger](https://erdosledger.com/problems/789) reports approval of [Elias’s disproof](https://conjectures.io/results/32552def-0230-4397-b8ad-a0ea6a0fa66c) of the proposed square-root lower bound. The guaranteed size is $`o(\sqrt n)`$. Its exact order remains open.
 
 **Partial result.** Consider a method of choosing several groups. Each has a common residue of additive order greater than its size, for a modulus dividing every selected integer outside the group. Arbitrary composite moduli are allowed. The method certifies admissibility. Randomizing the valuation thresholds gives a sufficient condition for square-root extraction even when each prime sees only a small part of the list at any one level.
 
@@ -12,9 +12,11 @@ For a fixed list of nonzero integers of absolute value at most $`k^{2k}`$, the g
 
 The height comes from [Samuel Korsky's reduction](https://drive.google.com/file/d/1w7arDZ57UIkNRGcTG1eTGdhVPeYkob3k/view). His argument gives one inequality. A construction with nested divisibility gives the matching obstruction, even on distinct positive integers.
 
-**The full problem remains open.** The very same examples contain large admissible subsets by a separate argument using their different sizes. The obstruction also leaves room to change the integer model.
+**Scope of the obstruction.** The very same examples contain large admissible subsets by a separate argument using their different sizes. The obstruction also leaves room to change the integer model.
 
-**Lean status:** none. There has been author self-review and no independent review.
+**Lean status:** full. [`Erdos789SimultaneousCongruences.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences.lean) proves the soundness of the certificate method and both directions of the order $`k^2\log k/\log\log k`$, using only the standard axioms and no analytic hypothesis. See the [formalization scope](FORMALIZATION.md).
+
+There has been author self-review and no independent review.
 
 [Proof](PROOF.md) · [Sources and checks](REVIEW.md) · [Finite verifier](check_extraction.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/223)
 

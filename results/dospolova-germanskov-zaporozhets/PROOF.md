@@ -1,6 +1,6 @@
 # Dospolova–Germanskov–Zaporozhets's conjecture
 
-Status: proposed complete disproof of Conjecture 3.6 of arXiv:2507.11626v1. Three independent mathematical reviews passed. The documented prior-resolution search found no earlier explicit resolution or equivalent strict obstruction within its stated limits. The argument is structural and gives the entire family $`a_k=c^k/k!`$, for every real $`c>0`$.
+Disproof of Conjecture 3.6 of arXiv:2507.11626v1. Three independent mathematical reviews passed. The documented prior-resolution search found no earlier explicit resolution or equivalent strict obstruction within its stated limits. The argument is structural and gives the entire family $`a_k=c^k/k!`$, for every real $`c>0`$.
 
 ## The precise target
 

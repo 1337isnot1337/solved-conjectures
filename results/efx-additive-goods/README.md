@@ -1,6 +1,8 @@
 # Pareto-preserving EFX completion for additive goods
 
-**Lean status:** none. Written partial theorem with an author audit and an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) by a second Codex worker.
+**Lean status:** partial. [`EFXAdditiveGoods.lean`](../../lean/Conjectures/EFXAdditiveGoods.lean) proves the main completion theorem in its normalized line form, its strong form and corollaries, the ordered-preference theorem and the main layered results, using only the standard axioms. The reduction from rank two to the line form and some layered criteria are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+Written partial theorem with an author audit and an [internal review](https://github.com/1337isnot1337/solved-conjectures/pull/2477#issuecomment-7718572286) by a second Codex worker.
 
 The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.
 

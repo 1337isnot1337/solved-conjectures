@@ -4,6 +4,8 @@
 
 The dates below distinguish a public mathematical argument from a Lean proof. GitHub comments, public releases, recorded pushes and dated Prove2Me submissions give evidence about publication. A commit date alone is weaker. Silence about an earlier proof cannot establish independent discovery or copying. I found explicit reuse with credit, common sources and overlapping results. I found no evidence of unattributed copying in the material compared here.
 
+[20 December follow-up](../erdos-ledger-20261220.md) adds the earlier submission for Erdős 197, new evidence on Erdős 66 and further Lean proofs.
+
 ## Direct use of earlier work
 
 * **Lassalle refinement.** The [24 November discussion](https://github.com/1337isnot1337/solved-conjectures/issues/466#issuecomment-7133026942) predates [pmaster’s submission](https://github.com/lefttosolve2/open-math-agents/pull/143556) of 30 November. The Lean file credits Davis for the Bernstein stencil, box cover and finite rows. The contributor supplies a Bessel-free argument for the Catalan inverse and a bridge to permutation counts. Compare the [strict all-row inequality](https://github.com/lefttosolve2/open-math-agents/blob/478eaed788e763b68b7b458400aeed5a8ade59d1/proofs/arxiv-1809.01340.lean#L7171-L7178) with the [final theorem](https://github.com/lefttosolve2/open-math-agents/blob/478eaed788e763b68b7b458400aeed5a8ade59d1/proofs/arxiv-1809.01340.lean#L7960-L8000), which concludes the weak form of Conjecture 7.1. This is a completion using the earlier framework. The local conditional theorem retains its own verification scope.

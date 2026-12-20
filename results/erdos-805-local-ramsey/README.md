@@ -6,6 +6,8 @@ Let $`r=\lceil\log_2 n\rceil`$. How large must $`m`$ be for some graph on $`n`$ 
 
 **It grows faster than every fixed power of the logarithm.** This proves the assertion in the [concluding remarks of Alon, Bucić and Sudakov](https://arxiv.org/pdf/2004.04718#page=10). It also answers the [power-100 question of Alon and Sudakov](https://arxiv.org/pdf/0706.4099#page=7) negatively. The cubic case of [Erdős 805](https://www.erdosproblems.com/805) had already been settled by [Balogh, Bucić, Luo and Methuku](https://github.com/methuku-git-hub/locally-ramsey-lean).
 
+**External Lean proof.** The December revision by Balogh, Bucić, Luo and Methuku proves a stronger lower bound. [Methuku’s formalization](https://github.com/methuku-git-hub/locally-ramsey-lean/blob/8b73c26e8647dc9347a6f5165e4deb59e7c8128d/Consequences.lean#L38-L54) includes the fixed-power conclusion. [Palomar version 2](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000030&version=2) records the December estimates. The upper coefficient $`65/24`$ below belongs to the written argument here.
+
 ## The bounds
 
 With natural logarithms in the first inequality, we obtain
@@ -28,4 +30,4 @@ the smallest possible maximum of the two global orders is $`\Theta_\varepsilon(r
 
 ## Verification
 
-These are written proofs with self-review. They have no independent review, peer review or Lean verification. Run `python3 check.py` here for supplementary finite checks on the entropy argument, the minimax estimates and the upper-bound calculations.
+These are written proofs with self-review. They have no independent review, peer review or local Lean verification. Run `python3 check.py` here for supplementary finite checks on the entropy argument, the minimax estimates and the upper-bound calculations.

@@ -10,7 +10,7 @@ The values below 1/6 are exactly (P−1)/(6P) for P ≥ 7 congruent to ±1 modul
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

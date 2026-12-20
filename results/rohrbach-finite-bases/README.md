@@ -18,7 +18,7 @@ The inequality is domination of measures, so atoms are allowed. The maximum exis
  \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.40316 .
 ```
 
-The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. There has been no independent mathematical review or formal verification.
+The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. The written argument has had no independent mathematical review. The [Lean work in PR #2580](https://github.com/1337isnot1337/solved-conjectures/issues/1625#issuecomment-7840161456) covers both limits, the variational formula and the strict comparison with $`\pi/8`$.
 
 For a simpler preliminary bound take density $`1/(2\sqrt{x})`$ on $`(0,1)`$. Its convolution with itself at $`0\lt y\le1`$ equals
 

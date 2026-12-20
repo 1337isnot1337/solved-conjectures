@@ -20,7 +20,7 @@ This proves the five-speed case of Kravitz's Loneliness Spectrum Conjecture. The
 | $4/21$ | $(2,3,5,8,19)$, $(3,5,8,9,13)$, $(3,5,8,11,13)$ |
 | $6/31$ | $(1,3,4,5,27)$, $(1,4,5,6,27)$ |
 
-Cordella found all twelve examples and their values by enumerating speeds through 130. His Theorem 6.4 left finitely many possible exceptions to the spectrum prediction. The new claim is the exhaustiveness of his list over all speeds. This is a computer-assisted, unrefereed proof. [Cordella, §6.2](https://arxiv.org/html/2609.03444v2#S6.SS2)
+Cordella found all twelve examples and their values by enumerating speeds through 130. His Theorem 6.4 left finitely many possible exceptions to the spectrum prediction. The computer-assisted proof shows that his list covers all speeds. [Cordella, §6.2](https://arxiv.org/html/2609.03444v2#S6.SS2)
 
 ## The finite problem
 

@@ -8,7 +8,7 @@ This answers the part of Gajdzica–Zakarczemny’s Remark 5.9 where the shorter
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

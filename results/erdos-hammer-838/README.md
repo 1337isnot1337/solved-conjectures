@@ -6,7 +6,7 @@
 
 The binary Erdős–Szekeres order-type limit has convex-subset probability $`2^{-k^2/4+O(k\log k)}`$. Balanced substitutions give a quadratic exponent of at least one half for the minimum limiting density.
 
-The density estimate first lets the number of planar points tend to infinity at fixed subset size. The existence of the total-count limit asked for by Erdős and J. Hammer remains open. The finite upper coefficient of one half and its size profile were already in the repository on 24 November. [Earlier proof and attribution](https://github.com/1337isnot1337/solved-conjectures/tree/9d2f8f10/research/erdos-hammer-838) [Erdős problem 838 and its original reference](https://www.erdosproblems.com/838)
+The density estimate first lets the number of planar points tend to infinity at fixed subset size. [Howe, Huffman, Kohlmeyer and Kruer](https://github.com/Ghuffy1/erdos-838) proved that the total-count limit asked for by Erdős and J. Hammer exists and is positive. [Qin Zhao’s formalization](https://github.com/Drag0ndddd1118/jsp-000694-formalization/blob/1c3a5374356c07bbdb8499d75fa7e12dd324e2fb/JSP694/Main.lean#L622-L650) has a [passing build](https://github.com/Drag0ndddd1118/jsp-000694-formalization/actions/runs/49285846091). The lower bound below improves on the coefficient in that formalization. The finite upper coefficient of one half and its size profile were already in the repository on 24 November. [Earlier proof and attribution](https://github.com/1337isnot1337/solved-conjectures/tree/9d2f8f10/research/erdos-hammer-838) [Erdős problem 838 and its original reference](https://www.erdosproblems.com/838)
 
 **Lower bound for the total count.** With $`f(N)`$ the minimum number of nonempty convex subsets, we obtain
 

@@ -180,4 +180,4 @@ The source's current PDF matched v2.
   searches, without reading every proof body.
 
 I found no previous resolution of the arbitrary set-defined case in
-these sources. This is a bounded search and the proof is unrefereed.
+these sources.

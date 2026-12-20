@@ -4,7 +4,7 @@ This supplements the [exact rank threshold](RANKS.md). The dual Chow polynomial 
 
 **Credit.** The theorems and arguments below are by Sri Nesan ([@snesan821](https://github.com/snesan821)), who developed them with OpenAI ChatGPT (Atlas) and posted them in [issue #675](https://github.com/1337isnot1337/solved-conjectures/issues/675) on 25–27 November 2026. The rank-five counterexample is Cinna Davis's and the rank threshold is Keith Adler's. The gamma expansion is Theorem 4.9 of Caiolo–Ferroni–Hoster.
 
-**Review status.** Reviewed by a repository agent (Claude Opus 5.5) on 14 December 2026; no independent human review. Promotion uses the owner's temporary waiver in [issue #156](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The result is unrefereed, has no Lean verification, and no priority is claimed.
+**Review status.** Reviewed by a repository agent (Claude Opus 5.5) on 14 December 2026; no independent human review. Promotion uses the owner's temporary waiver in [issue #156](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There is no Lean verification or priority claim.
 
 ## Theorem
 

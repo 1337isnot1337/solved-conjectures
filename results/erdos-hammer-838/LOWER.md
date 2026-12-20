@@ -34,7 +34,7 @@ exists if and only if $`m(N)/L^2`$ converges, and the values would agree.
 In particular a universal bound $`S(P)\ge (1/2-o(1))L^2`$ would suffice
 for the conjectural coefficient $`1/2`$, in view of
 [Savova's upper bound](https://github.com/NikolSavova/erdos-838-convex-subsets/blob/main/paper/main.pdf).
-Convergence and the exact coefficient remain open.
+[Later work](README.md) proves convergence. The exact value of the limit remains open.
 
 The comparison is between **minima**. The upper and lower chains of a
 convex set determine it, so $`F(P)\le C(P)U(P)`$ pointwise. In the reverse

@@ -18,7 +18,7 @@ survives this operation. The [nonuniform substitution theorem](modules.md) answe
 
 The proof also gives a stability result. For fixed $q$, start with a large substitution of cliques on at most $q$ vertices. One may [edit a small fraction of all vertex pairs](exceptional.md) if the clique number drops by at most a sufficiently small fraction of the order. In particular the theorem allows an arbitrary exceptional set of sufficiently small relative size.
 
-The central step is the [characterization of equality in the fractional bound](equality.md). For a connected graph equality holds exactly when the lower bound given by order divided by independence number attains the same value. Swaps between maximum stable sets give the [hitting-set and integer coloring lemmas](blockers.md) that recover the last few colors. The [audit](SUBSTITUTION-AUDIT.md) records sources, internal review and finite cross-checks. This is a written, unrefereed partial result.
+The central step is the [characterization of equality in the fractional bound](equality.md). For a connected graph equality holds exactly when the lower bound given by order divided by independence number attains the same value. Swaps between maximum stable sets give the [hitting-set and integer coloring lemmas](blockers.md) that recover the last few colors. The [audit](SUBSTITUTION-AUDIT.md) records sources, internal review and finite cross-checks. This is a written partial result.
 
 ## Earlier substitution results
 

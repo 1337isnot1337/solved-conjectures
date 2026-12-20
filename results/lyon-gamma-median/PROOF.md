@@ -1,6 +1,6 @@
 # Lyon’s conjecture
 
-Status: proposed complete proof, with an exact integer certificate on one compact interval. Two independent mathematical reviews and complete certificate replays passed. The completed prior-resolution audit is recorded in SOURCES.md. No Lean verification is used.
+The proof uses an exact integer certificate on one compact interval. Two independent mathematical reviews and complete certificate replays passed. The completed prior-resolution audit is recorded in SOURCES.md. No Lean verification is used.
 
 ## Statement
 

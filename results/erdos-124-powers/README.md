@@ -26,9 +26,11 @@ two partial results for the [positive-cutoff question](https://www.erdosproblems
   in [Fan's Theorem 1.6](https://arxiv.org/html/2607.14071v7).
   [Proof](two-parts.md).
 
-**What remains open.** The density theorem allows an infinite, sparse
+**Scope of these proofs.** The density theorem allows an infinite, sparse
 set of exceptions. The second theorem does not apply to a family of
 reciprocal sum below two. We do not claim the conjecture in full.
+
+**Later result.** [Erdős Ledger](https://erdosledger.com/problems/124) reports approval of [Elias’s proof](https://conjectures.io/results/1d135701-6935-4607-853d-8f4d1301e859) of cofiniteness at every fixed positive cutoff for finite families of bases $`d_i\ge3`$ with gcd one and $`\sum_i 1/(d_i-1)\ge1`$. The denominator uses the base indexed by the summation variable. The split count above and the general sequence problem below are separate questions.
 
 ## Density for general sequences
 
