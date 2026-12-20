@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+[Lean proofs for dense unavoidable hypergraphs and strong six-cycles](../HISTORY.md).
+
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 
 ## Ruzsa’s question on progressions in uniform sets

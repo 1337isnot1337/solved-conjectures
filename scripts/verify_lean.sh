@@ -4409,6 +4409,38 @@ modules=(
   Conjectures.NormalizedNordhausGaddum
   Conjectures.XieXuMatroidQuotients
   Conjectures.Erdos425EvenProducts
+  Conjectures.UnavoidablePruning
+  Conjectures.UnavoidableGreedy
+  Conjectures.UnavoidablePrefixes
+  Conjectures.UnavoidableConditional
+  Conjectures.UnavoidableOrdering
+  Conjectures.UnavoidableDensity
+  Conjectures.UnavoidableTrimmed
+  Conjectures.UnavoidableSampling
+  Conjectures.UnavoidableBranching
+  Conjectures.UnavoidablePartite
+  Conjectures.UnavoidableScale
+  Conjectures.UnavoidableUpper
+  Conjectures.UnavoidableEstimates
+  Conjectures.UnavoidableHosts
+  Conjectures.UnavoidableDense
+  Conjectures.StrongSixShift
+  Conjectures.StrongSixIncidence
+  Conjectures.StrongSixShifts
+  Conjectures.StrongSixSeparation
+  Conjectures.StrongSixSlopeCount
+  Conjectures.StrongSixQuadratic
+  Conjectures.StrongSixCarry
+  Conjectures.StrongSixRandom
+  Conjectures.StrongSixFibers
+  Conjectures.StrongSixImages
+  Conjectures.StrongSixParameters
+  Conjectures.StrongSixRigidity
+  Conjectures.StrongSixFrames
+  Conjectures.StrongSixThreshold
+  Conjectures.StrongSixLift
+  Conjectures.StrongSixScale
+  Conjectures.StrongSixAsymptotic
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
