@@ -2436,3 +2436,4 @@ import Conjectures.GreenRuzsaPrimeSumsets
 import Conjectures.PackingBoundedCodegree
 import Conjectures.YanPengSparsePerfection
 import Conjectures.GeneralPositionNordhausGaddum
+import Conjectures.HeinigAndrasfaiBipartification

@@ -15193,7 +15193,10 @@ run_cmd do
     `GeneralPositionNordhausGaddum.igp_mul_igp_compl_le,
     `GeneralPositionNordhausGaddum.igp_add_chiOn_compl_le,
     `GeneralPositionNordhausGaddum.igp_add_chromaticNumber_compl_le,
-    `GeneralPositionNordhausGaddum.gallai]
+    `GeneralPositionNordhausGaddum.gallai,
+    `HeinigAndrasfaiBipartification.heinig_conjecture6_of_BCL,
+    `HeinigAndrasfaiBipartification.heinig_conjecture6_weighted_of_BCL,
+    `HeinigAndrasfaiBipartification.heinig_three_cut_alternative]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of Heinig’s Andrásfai bipartification theorem
+
+A new Lean module proves the [main theorem](results/heinig-andrasfai-bipartification/FORMALIZATION.md) of the Heinig entry, unweighted and with arbitrary vertex weights, for every Andrásfai template. Balogh, Clemen and Lidický’s published dense-tail theorem enters as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the general-position Nordhaus–Gaddum bounds
 
 A new Lean module proves both [general-position assertions](results/general-position-nordhaus-gaddum/FORMALIZATION.md) of Chandran, Di Stefano, Haritha, Thomas and Tuite’s Conjecture 9.3 for every finite simple graph, together with the mixed inequality (1). Gallai’s lower bound for critical graphs is proved inside the development rather than assumed. The entry’s Lean status is full. The module uses only the standard axioms.
