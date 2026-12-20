@@ -15386,7 +15386,9 @@ run_cmd do
     `GrekosOrderGrowth.S_limit,
     `GrekosOrderGrowth.Uniform.bound,
     `GrekosOrderGrowth.Uniform.uniform_bound,
-    `GrekosOrderGrowth.Uniform.semigroup_bound]
+    `GrekosOrderGrowth.Uniform.semigroup_bound,
+    `JeffriesDiceTournaments.exists_dice_exact_margins,
+    `JeffriesDiceTournaments.exists_dice_sign_pattern]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

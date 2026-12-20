@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the prescribed dice tournaments
+
+A new Lean module proves the [finite construction](results/jeffries-dice-tournaments/FORMALIZATION.md) of the prescribed dice tournament entry with no hypotheses, including exact realization of small rational margins. The recurrence theorem is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Complete Plagne’s typical order theorem in Lean
 
 The [typical order proof](results/grekos-order-growth/FORMALIZATION.md) constructs one basis for each prescribed sequence of deletion orders. It proves that S(h)/h tends to 2 and gives a uniform bound on the number of exceptional deletions.

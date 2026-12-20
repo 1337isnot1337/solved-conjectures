@@ -2457,3 +2457,4 @@ import Conjectures.UnavoidableDense
 import Conjectures.StrongSixAsymptotic
 import Conjectures.GrekosGrowthEstimate
 import Conjectures.GrekosUniformBound
+import Conjectures.JeffriesDiceTournaments
