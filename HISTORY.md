@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Gyárfás–Sumner for set-defined classes
+
+A new Lean module proves the [theorem for arbitrary set-defined classes](results/gyarfas-sumner-set-defined/FORMALIZATION.md) of the Gyárfás–Sumner entry with no hypotheses: graphs on distinct $`d`$-tuples whose adjacency depends only on the cross-equality pattern satisfy $`\chi\le C\,\omega^{2^d-1}`$ when an induced forest is excluded. The other results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Erdős–Szekeres cluster gluing formulas
 
 A new Lean module proves the [exact gluing formulas](results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md) of the ordered-cluster entry with no hypotheses: the maximum convex-position, cap and cup sizes of an ordered cluster are determined by its quotient and block profiles. The threshold corollary takes the Baek–Balko bound as an explicit hypothesis. The later notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

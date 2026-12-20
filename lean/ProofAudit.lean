@@ -15899,7 +15899,10 @@ run_cmd do
     `ErdosSzekeresClusterProfiles.OrderedCluster.threshold_of_profile_bound,
     `ErdosSzekeresClusterProfiles.sum_two_pow_pred_le,
     `ErdosSzekeresClusterProfiles.F_superadditive,
-    `ErdosSzekeresClusterProfiles.sum_F_le_two_pow]
+    `ErdosSzekeresClusterProfiles.sum_F_le_two_pow,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined_chromaticNumber,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined_directed]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

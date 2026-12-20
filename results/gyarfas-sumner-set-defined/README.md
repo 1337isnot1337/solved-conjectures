@@ -1,6 +1,6 @@
 # Gyárfás–Sumner for edge-stable graphs and shift subgraphs
 
-**Lean status:** none
+**Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) with no hypotheses and only the standard axioms. The edge-stable, algebraic, comb-or-ladder and caterpillar results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 **Polynomial bound for every edge-stable class.** Fix a finite forest
 $`F`$ and an upper bound $`D`$ on neighborhood Littlestone dimension.
@@ -97,7 +97,7 @@ earlier leaf when a later vertex would spoil the induced tree.
 * [Scope, sources and checks](combs/README.md) · [Finite diagnostics](combs/check.py)
 * Earlier [comb or ladder proof](hasse/PROOF.md), [audit](hasse/AUDIT.md) and [tests](hasse/check.py)
 
-The caterpillar supplement has an internal review by a second AI worker. The earlier arguments have author checks only. None of these results has Lean verification.
+The caterpillar supplement has an internal review by a second AI worker. The earlier arguments have author checks only. Only the set-defined theorem has Lean verification.
 The shift-witness Conjecture 1.11 and the [unrestricted Gyárfás–Sumner
 conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320)
 remain outside the conclusions.
