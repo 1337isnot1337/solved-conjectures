@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of bounded gaps with Poissonian correlations
+
+A new Lean module proves the [main theorem](results/poisson-correlations-bounded-gaps/FORMALIZATION.md) of the bounded-gaps entry with no hypotheses: the explicit sequence has gaps less than 3 with limsup 3 and Poissonian pair and triple correlations. The finite-order bounds are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
 
 The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.

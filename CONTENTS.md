@@ -627,7 +627,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | An explicit mean-spacing-one sequence has Poissonian pair and triple correlations and every gap below three. With correlations through order $`k`$, the optimal limsup gap is asymptotic to $`k/2`$. | ⬜ Not formalized | [Construction](results/poisson-correlations-bounded-gaps/PROOF.md) · [Finite orders](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Sources and checks](results/poisson-correlations-bounded-gaps/REVIEW.md) |
+| [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | An explicit mean-spacing-one sequence has Poissonian pair and triple correlations and every gap below three. With correlations through order $`k`$, the optimal limsup gap is asymptotic to $`k/2`$. | Partial | [Construction](results/poisson-correlations-bounded-gaps/PROOF.md) · [Finite orders](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Sources and checks](results/poisson-correlations-bounded-gaps/REVIEW.md) · [Lean scope](results/poisson-correlations-bounded-gaps/FORMALIZATION.md) |
 
 ## Graph coloring games
 
