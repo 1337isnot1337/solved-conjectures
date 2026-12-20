@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the mobile general position reduction
+
+A new Lean module proves that the [reduction](results/mobile-general-position-complexity/FORMALIZATION.md) of the mobile general position entry is correct in both directions, for all four variants, with no hypotheses. The PSPACE statements are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the repeated-pair partition cores
 
 A new Lean module proves the [positive direction](results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal repeated-pair entry from the pair-rainbow relation, an explicit hypothesis, and the combinatorics of its new forcing as theorems about the poset. Forcing metatheory is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

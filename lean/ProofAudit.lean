@@ -15313,7 +15313,13 @@ run_cmd do
     `EGHRepeatedPairPartition.omega1_knaster,
     `EGHRepeatedPairPartition.omega1_ccc,
     `EGHRepeatedPairPartition.omega1_density,
-    `EGHRepeatedPairPartition.exists_extends_mem]
+    `EGHRepeatedPairPartition.exists_extends_mem,
+    `MobileGPComplexity.mobile_iff_mobileSeq,
+    `MobileGPComplexity.host_structure,
+    `MobileGPComplexity.mobAtLeast_iff_reconf,
+    `MobileGPComplexity.startSet_mobile_iff_reconf,
+    `MobileGPComplexity.compMobAtLeast_iff_reconf,
+    `MobileGPComplexity.startSet_completelyMobile_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

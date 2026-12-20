@@ -2244,7 +2244,7 @@ Run `python3 results/general-position-oriented-trees/verify.py` to compare the f
 
 ## Mobile general position complexity
 
-Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
+The Lean module [`MobileGPComplexity.lean`](../lean/Conjectures/MobileGPComplexity.lean) proves the correctness of the reduction for all four variants and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mobile-general-position-complexity/FORMALIZATION.md). Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
 
 ## Second adjacency eigenvalues and Seidel spread
 

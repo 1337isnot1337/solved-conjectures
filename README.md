@@ -85,7 +85,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **65.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **215.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **65.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | 🟡 | **227.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
 | **65.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | ⬜ | **228.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
-| **65.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | ⬜ |
+| **65.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **229.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
 | **65.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **230.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
 | **65.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **231.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
 | **65.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **232.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
