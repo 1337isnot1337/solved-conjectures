@@ -4342,6 +4342,73 @@ modules=(
   Conjectures.YanPengSparsePerfection.Extraction
   Conjectures.YanPengSparsePerfection.Embedding
   Conjectures.YanPengSparsePerfection
+  Conjectures.GeneralPositionNordhausGaddum.Basic
+  Conjectures.GeneralPositionNordhausGaddum.TutteBerge
+  Conjectures.GeneralPositionNordhausGaddum.Coloring
+  Conjectures.GeneralPositionNordhausGaddum.Matching
+  Conjectures.GeneralPositionNordhausGaddum.GallaiPrelim
+  Conjectures.GeneralPositionNordhausGaddum.Gallai
+  Conjectures.GeneralPositionNordhausGaddum.Orientation
+  Conjectures.GeneralPositionNordhausGaddum
+  Conjectures.HeinigAndrasfaiBipartification
+  Conjectures.APNInverseDistance.Basic
+  Conjectures.APNInverseDistance.Counting
+  Conjectures.APNInverseDistance.Thm63
+  Conjectures.APNInverseDistance.Large
+  Conjectures.APNInverseDistance.SmallCase
+  Conjectures.APNInverseDistance.Model
+  Conjectures.APNInverseDistance.Certificate
+  Conjectures.APNInverseDistance.Dim3
+  Conjectures.APNInverseDistance.Dim5
+  Conjectures.APNInverseDistance.Dim7
+  Conjectures.APNInverseDistance.Dim9
+  Conjectures.APNInverseDistance
+  Conjectures.ErdosConsecutiveReciprocalGrowth
+  Conjectures.SampleCompressionVotes
+  Conjectures.EFXAdditiveGoods
+  Conjectures.Erdos609ShortOddCycles.Tensor
+  Conjectures.Erdos609ShortOddCycles.Dimension
+  Conjectures.Erdos609ShortOddCycles.Clifford
+  Conjectures.Erdos609ShortOddCycles.Blocks
+  Conjectures.Erdos609ShortOddCycles.Graph
+  Conjectures.Erdos609ShortOddCycles.Labels
+  Conjectures.Erdos609ShortOddCycles.Construction
+  Conjectures.Erdos609ShortOddCycles.Prob
+  Conjectures.Erdos609ShortOddCycles.Cauchy
+  Conjectures.Erdos609ShortOddCycles.Consts
+  Conjectures.Erdos609ShortOddCycles.Main
+  Conjectures.Erdos609ShortOddCycles
+  Conjectures.HHPRestrictedSumsetGaps
+  Conjectures.Erdos789SimultaneousCongruences.Basic
+  Conjectures.Erdos789SimultaneousCongruences.Korsky
+  Conjectures.Erdos789SimultaneousCongruences.Assign
+  Conjectures.Erdos789SimultaneousCongruences.Thresholds
+  Conjectures.Erdos789SimultaneousCongruences.Layers
+  Conjectures.Erdos789SimultaneousCongruences.Sums
+  Conjectures.Erdos789SimultaneousCongruences.Obstruction
+  Conjectures.Erdos789SimultaneousCongruences.PrimeSums
+  Conjectures.Erdos789SimultaneousCongruences.Lower
+  Conjectures.Erdos789SimultaneousCongruences.Upper
+  Conjectures.Erdos789SimultaneousCongruences
+  Conjectures.NihoFourValues
+  Conjectures.ShiuHarmonicDenominators
+  Conjectures.LeQiuOrderRatio
+  Conjectures.Erdos361OddTarget
+  Conjectures.AbreuBrondaniAdjacencyNG
+  Conjectures.PlagneExactOrder
+  Conjectures.NormalizedNordhausGaddum.Spectral
+  Conjectures.NormalizedNordhausGaddum.Basic
+  Conjectures.NormalizedNordhausGaddum.Cut
+  Conjectures.NormalizedNordhausGaddum.Rows
+  Conjectures.NormalizedNordhausGaddum.Parallel
+  Conjectures.NormalizedNordhausGaddum.Setting
+  Conjectures.NormalizedNordhausGaddum.Sparse
+  Conjectures.NormalizedNordhausGaddum.DenseAux
+  Conjectures.NormalizedNordhausGaddum.Dense
+  Conjectures.NormalizedNordhausGaddum.Transport
+  Conjectures.NormalizedNordhausGaddum
+  Conjectures.XieXuMatroidQuotients
+  Conjectures.Erdos425EvenProducts
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
