@@ -15288,7 +15288,13 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `EGHLinkPathPartition.threeBounded_iff_encard,
+    `EGHLinkPathPartition.pair_coloring_lemma,
+    `EGHLinkPathPartition.countablyColorable_of_rainbowR3,
+    `EGHLinkPathPartition.aleph1_arrow_T4_of_rainbowR3,
+    `EGHLinkPathPartition.aleph1_arrow_T4_of_rainbowR,
+    `EGHLinkPathPartition.omega1_countablyColorable_of_rainbowR]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
