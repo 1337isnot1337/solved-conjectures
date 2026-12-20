@@ -17,7 +17,7 @@ structure Stationary (Y : I → I → ℝ) (x : I → ℝ) : Prop where
   row : ∀ i, mass Y x i ≤ bilinear x Y x
   active : ∀ i, 0 < x i → mass Y x i = bilinear x Y x
 
-private theorem maximizing_row (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1)
+private theorem maximizing_row (symm : ∀ i j, Y i j = Y j i) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1)
     (best : ∀ y : I → ℝ, (∀ i, 0 ≤ y i) → ∑ i, y i = 1 → bilinear y Y y ≤ bilinear x Y x)
     (i : I) : mass Y x i ≤ bilinear x Y x := by
   by_contra! hu
@@ -37,14 +37,14 @@ private theorem maximizing_row (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ 
   have first : bilinear e Y x = mass Y x i := by simp [bmass,e]
   have second : bilinear e Y e = Y i i := by simp [bmass,e,mass]
   have val : bilinear y Y y = bilinear x Y x + t * (2*a+t*b) := by
-    simp only [y,bleft,bright,bscale,bscale',transpose h.sym x e,first,second]
+    simp only [y,bleft,bright,bscale,bscale',transpose symm x e,first,second]
     unfold a b
     ring
   have hi : 0 < 2*a+t*b := by
     linarith only [hs,ha,ht,mul_le_mul_of_nonneg_left (neg_abs_le b) ht.le]
   linarith only [val,mul_pos ht hi,best y hn sy]
 
-theorem Dual.stationary (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
+theorem Stationary.of_symm (symm : ∀ i j, Y i j = Y j i) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
     ∃ y, Stationary Y y ∧ bilinear x Y x ≤ bilinear y Y y := by
   let U := {y : I → ℝ | (∀ i, 0 ≤ y i) ∧ ∑ i, y i = 1}
   have closed : IsClosed U := by
@@ -61,7 +61,7 @@ theorem Dual.stationary (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i 
   have cont : Continuous (fun z : I → ℝ => bilinear z Y z) := by unfold bilinear; fun_prop
   obtain ⟨y,hy,best⟩ := (IsCompact.of_isClosed_subset isCompact_Icc closed sub).exists_isMaxOn
     ⟨x,mem⟩ cont.continuousOn
-  have bound := maximizing_row h hy.1 hy.2 (fun _ hn hs => best ⟨hn,hs⟩)
+  have bound := maximizing_row symm hy.1 hy.2 (fun _ hn hs => best ⟨hn,hs⟩)
   refine ⟨y,⟨hy.1,hy.2,bound,?_⟩,best mem⟩
   intro i hi
   have he : ∑ j, y j * (bilinear y Y y - mass Y y j) = 0 := by
@@ -71,6 +71,10 @@ theorem Dual.stationary (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i 
   have hz := (sum_eq_zero_iff_of_nonneg
     (fun j _ => mul_nonneg (hy.1 j) (sub_nonneg.mpr (bound j)))).mp he i (mem_univ i)
   exact (sub_eq_zero.mp ((mul_eq_zero.mp hz).resolve_left hi.ne')).symm
+
+theorem Dual.stationary (h : Dual S Y) (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
+    ∃ y, Stationary Y y ∧ bilinear x Y x ≤ bilinear y Y y :=
+  Stationary.of_symm h.sym hx sx
 
 end
 end ErdosFaudreeOrdmanRectangle
