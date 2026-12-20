@@ -4,6 +4,8 @@
 
 Let $`m_t(d)`$ be the largest number of edges of a finite simple graph of maximum degree at most $`d`$ whose line graph has diameter at most $`t`$. In the notation of [Cambie et al.](https://arxiv.org/abs/2103.11898v2), $`h_t(d)=m_t(d)+1`$. In the more general version, $`M_t(d)`$ is the largest number of edges that can be marked so that their pairwise line graph distances, measured in the ambient graph, are at most $`t`$. Equivalently it is the maximum clique number of $`L(G)^t`$ under the degree constraint.
 
+**Lean status:** partial. [`Erdos934LimitSup.lean`](../../lean/Conjectures/Erdos934LimitSup.lean) proves the [limit theorem](LIMIT.md) for $`m_t`$ and $`M_t`$ with only the standard axioms. It assumes the cited degree–diameter construction of Cames van Batenburg and Korsky for diameter $`t-1`$; the case $`t=2`$ is unconditional. The saving bound and the distance-regular results are not formalized. See the [formalization scope](FORMALIZATION.md).
+
 ## Results
 
 For fixed $`t=k+1\ge2`$, both $`f=m_t`$ and $`f=M_t`$ satisfy
@@ -58,4 +60,4 @@ For fixed $`t\ge4`$ and girth at least $`2t`$, the [walk theorem](WALKS.md) give
 - [Marked-edge counts](check_marked.py)
 - [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1357)
 
-The two distance-regular proofs use exact finite computations. The other checks illustrate the arguments and test identities. No Lean formalization, independent review or external refereeing is claimed.
+The two distance-regular proofs use exact finite computations. The other checks illustrate the arguments and test identities. No independent review or external refereeing is claimed. Only the limit theorem is formalized in Lean.

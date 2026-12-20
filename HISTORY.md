@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős 934 limit theorem
+
+A new Lean module proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) of the edge-distance entry for both $`m_t`$ and $`M_t`$: the normalized count converges to the supremum over finite examples. The cited degree–diameter construction of Cames van Batenburg and Korsky enters as an explicit hypothesis for diameter $`t-1`$, and the case $`t=2`$ is unconditional. The saving bound is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
 
 The [triple-system proof](results/ulam-triple-decompositions/README.md) gives both bounds for every fixed multiplicity at least two and a common-piece estimate for two systems.

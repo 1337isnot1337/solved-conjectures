@@ -15819,7 +15819,15 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `Erdos934LimitSup.m_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.h_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.m_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.example_le_sSup,
+    `Erdos934LimitSup.marked_example_le_sSup,
+    `Erdos934LimitSup.one_le_sSup]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
