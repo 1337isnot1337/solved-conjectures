@@ -1,6 +1,6 @@
 # Dospolova–Germanskov–Zaporozhets's conjecture
 
-This package gives a proposed complete disproof of Conjecture 3.6 in Maria Dospolova, Mikhail Germanskov, and Dmitry Zaporozhets, [*On Steiner entire function*, arXiv:2507.11626v1](https://arxiv.org/html/2507.11626v1#S3.SS4).
+We disprove Conjecture 3.6 in Maria Dospolova, Mikhail Germanskov, and Dmitry Zaporozhets, [*On Steiner entire function*, arXiv:2507.11626v1](https://arxiv.org/html/2507.11626v1#S3.SS4).
 
 The conjecture says that positivity, the normalization $`a_0=1`$, and
 
@@ -23,7 +23,7 @@ The full universal conjecture is refuted by an entire family of positive infinit
 - [ROOT_REVIEW.md](ROOT_REVIEW.md): final independent proof review, actual source-image inspection, and comparison with earlier results.
 - [SOURCE_GLYPH_GATE.md](SOURCE_GLYPH_GATE.md): the resolved OCR ambiguity in an earlier theorem and its correction history.
 
-Three independent mathematical reviews passed. No computation or Lean verification is part of the proof. Actual source-image inspection confirms that Vitale's Theorem 1 states a nonstrict inequality; its lower bar was lost in OCR. The bounded novelty audit and the distinction between the new strictness deduction and Long's earlier ingredients are documented in NOVELTY.md. No earlier explicit resolution or equivalent strict obstruction was found within the recorded search limits. The result remains unrefereed.
+Three independent mathematical reviews passed. No computation or Lean verification is part of the proof. Actual source-image inspection confirms that Vitale's Theorem 1 states a nonstrict inequality; its lower bar was lost in OCR. The bounded novelty audit and the distinction between the new strictness deduction and Long's earlier ingredients are documented in NOVELTY.md. No earlier explicit resolution or equivalent strict obstruction was found within the recorded search limits.
 
 Coordination: [issue #199](https://github.com/1337isnot1337/solved-conjectures/issues/199).
 

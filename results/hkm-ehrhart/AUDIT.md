@@ -2,7 +2,7 @@
 
 **Correction (28 November 2026).** The priority search recorded below missed an earlier public disproof with the same graph: Aran S. Ziegler, Zenodo, registered 8 October 2026, [doi:10.5281/zenodo.23236860](https://doi.org/10.5281/zenodo.23236860). The statement below that no earlier matching counterexample was found is superseded. See the prior-work note in the [proof](PROOF.md). The mathematical checks in this audit are unchanged.
 
-**Disposition:** pass for both clauses of the original conjecture. Publication as an unrefereed, non-Lean-verified result is appropriate; external referee review and exclusive priority remain unestablished.
+**Disposition:** pass for both clauses of the original conjecture. This internal review did not check a Lean proof or establish priority.
 
 - Checked the [original Conjecture 4.10](https://arxiv.org/html/1612.07538v1): the larger part is decremented in clause (ii), and the original check was for at most ten vertices. The 12-vertex graph with six parts of size two and its 11-vertex comparison meet the exact hypotheses. The original example deleting a singleton does not settle this claim.
 - Membership lemma: convexity of positive mass and partwise L1 norm proves necessity. The token graph's Hall deficiency is exactly the maximum of zero and the single-part deficiencies; a subset meeting two parts sees every negative token. Routing unmatched pairs through a different part costs at most two edge vectors and gives the correct signed difference. Zero-padding proves sufficiency in the dilate. A spanning tree gives dimension N-1, so N integer evaluations determine the Ehrhart polynomial.

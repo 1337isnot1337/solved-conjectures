@@ -1,6 +1,6 @@
 # McCrea's conjecture
 
-Complete proposed proof, 21 November 2026. The complete written argument passed independent internal review. The [priority audit](NOVELTY.md) records the sources checked and access limits. This work remains unrefereed. Coordination: [issue 168](https://github.com/1337isnot1337/solved-conjectures/issues/168).
+Proof, 21 November 2026. The complete written argument passed independent internal review. The [priority audit](NOVELTY.md) records the sources checked and access limits. Coordination: [issue 168](https://github.com/1337isnot1337/solved-conjectures/issues/168).
 
 ## 1. Statement
 

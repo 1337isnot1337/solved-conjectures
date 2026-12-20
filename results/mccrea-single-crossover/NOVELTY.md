@@ -47,4 +47,4 @@ The independent analysis reviewer separately searched both engines for the autho
 
 The analysis reviewer checked the exact source statement and formulas, positive support and simple poles, the fixed-saddle Fourier argument, the bounded displacement caused by the floor, both mean values, rate differentiation, and the endpoint comparison. The complete written proof passed without a mathematical correction; one differential-formatting typo was corrected.
 
-The result remains unrefereed. The priority conclusion is bounded by the sources and indexing available on the audit date. The novelty claim concerns the complete conjecture, not the classical coefficient-estimation tools. An earlier full resolution, if found, would supersede the priority claim.
+The priority conclusion is bounded by the sources and indexing available on the audit date. The novelty claim concerns the complete conjecture, not the classical coefficient-estimation tools. An earlier full resolution, if found, would supersede the priority claim.

@@ -139,5 +139,5 @@ Self-review covered the following potential gaps.
    integrates the cost, then tests integer rounding and halving.
    The asymptotic estimates are proved in the text.
 
-This is an unrefereed written argument. No independent review or Lean
+No independent review or Lean
 verification of this work has taken place.

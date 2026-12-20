@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Certificates](certificates.json) · [Issue #152](https://github.com/1337isnot1337/solved-conjectures/issues/152)
 
-**Status:** Written proof of Theorem A, and computer-certified Proposition B. The note has been through one independent referee pass by a second model instance, which re-derived every hand claim, found no mathematical error and accepted the note; its minor points m1–m9 are applied. The note is otherwise unrefereed. Proposition B rests on stored certificates checked from the definition.
+**Status:** Written proof of Theorem A, and computer-certified Proposition B. The note has been through one independent referee pass by a second model instance, which re-derived every hand claim, found no mathematical error and accepted the note; its minor points m1–m9 are applied. Proposition B rests on stored certificates checked from the definition.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv).
 

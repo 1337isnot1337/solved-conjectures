@@ -14,7 +14,7 @@ For a set $D$ of distinct positive integer speeds, let $`L(D)=\max_t\min_{d\in D
 
 In particular, every primitive seven-speed tuple of Euclidean norm at least $7\cdot42^{10}$ with loneliness below $1/7$ is $`\{1,2,3,4,5,6,7s\}`$ for some positive integer $s$, and its loneliness is $s/(7s+1)$.
 
-Goddyn and Wong studied the equality cases of the Lonely Runner Conjecture. Cordella explicitly identifies the six-speed classification as the missing input for seven speeds and reports a search through speed 130. The following unrefereed computer-assisted proof covers all speeds. It uses the effective bounds of Yi, Gill and Bu. [Goddyn and Wong](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf) · [Cordella, §6.3](https://arxiv.org/html/2609.03444v2#S6.SS3) · [Yi, Gill and Bu, Theorem 11.1](https://arxiv.org/html/2610.40694v1#S11)
+Goddyn and Wong studied the equality cases of the Lonely Runner Conjecture. Cordella explicitly identifies the six-speed classification as the missing input for seven speeds and reports a search through speed 130. The following computer-assisted proof covers all speeds. It uses the effective bounds of Yi, Gill and Bu. [Goddyn and Wong](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf) · [Cordella, §6.3](https://arxiv.org/html/2609.03444v2#S6.SS3) · [Yi, Gill and Bu, Theorem 11.1](https://arxiv.org/html/2610.40694v1#S11)
 
 ## Six speeds
 

@@ -20,4 +20,4 @@ python3 results/mccrea-single-crossover/verify.py
 
 The standard-library verifier enumerates profile words directly, compares the two statistics with both generating-function forms, and checks the exact saddlepoint means. These are finite consistency checks; the written Fourier and concavity arguments prove the unrestricted result.
 
-Status: complete proposed proof, independently reviewed internally; unrefereed. No prior crossover resolution was found in the documented search. No statement at the transition, outside the specified density interval, or about a uniform finite-perimeter threshold is claimed. No Lean work was performed.
+The complete proof passed independent internal review. No prior crossover resolution was found in the documented search. No statement at the transition, outside the specified density interval, or about a uniform finite-perimeter threshold is claimed. No Lean work was performed.

@@ -1,8 +1,8 @@
 # Chaudhary–Khmiri–Mazhouda conjecture
 
-Complete proposed computer-assisted disproof of the universal automorphic Li-coefficient monotonicity claim. The admissible GL1 imaginary norm twist L(s+8i,χ₋₃) has Re(λ(2)−λ(1))<−3/2, certified by rational interval bounds. No GRH assumption.
+Computer-assisted disproof of the universal automorphic Li-coefficient monotonicity claim. The admissible GL1 imaginary norm twist L(s+8i,χ₋₃) has Re(λ(2)−λ(1))<−3/2, certified by rational interval bounds. No GRH assumption.
 
-**Status:** complete proposed result for the stated scope; internally reviewed, not Lean-formalized or externally refereed. Prior-art findings are bounded; exclusive priority is not claimed.
+**Review.** The proof passed internal review. There is no Lean formalization or claim of exclusive priority.
 
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)

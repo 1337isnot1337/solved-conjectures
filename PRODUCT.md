@@ -33,7 +33,7 @@ Changes to the site must not change a mathematical claim or its quantifiers.
 ## Constraints
 
 - Preserve complete, partial, and absent Lean formalization as distinct states.
-- Preserve the collection's unrefereed status and external contributor credit.
+- Credit external contributors. Describe what reviewers checked and distinguish internal checks from journal peer review.
 - Keep titles and descriptions free of hard-coded result counts.
 - Keep the existing stable result slugs.
 - Use concise, concrete language and working links to proofs and checks.

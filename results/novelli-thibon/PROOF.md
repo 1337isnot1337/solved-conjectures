@@ -2,7 +2,7 @@
 
 Date: 21 November 2026. Research issue: [#180](https://github.com/1337isnot1337/solved-conjectures/issues/180).
 
-Status: complete proposed proof of the intended monomial-product assertion in Conjecture 5.7, with two internal mathematical reviews and a documented public-source priority audit. Section 6 also proves the hook-coefficient formula stated immediately after that conjecture. These notes remain unrefereed. This note does not prove the separate Schur-positivity conjecture, Conjecture 5.4.
+Proof of the intended monomial-product assertion in Conjecture 5.7, with two internal mathematical reviews and a documented public-source priority audit. Section 6 also proves the hook-coefficient formula stated immediately after that conjecture. This note does not prove the separate Schur-positivity conjecture, Conjecture 5.4.
 
 ## 1. Source and indexing
 

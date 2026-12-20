@@ -8,7 +8,7 @@ Let $c_n$ count nearest-neighbor self-avoiding walks of length $n$ from zero in 
 
 The [locality theorem](LOCALITY.md) compares these rates with two further models. One allows a return when the intervening walk cannot fit in any translate of the test box. The other only requires that every large neighborhood of an infinite graph agree with the lattice. The same bounds work uniformly over all starting vertices.
 
-This is an unrefereed written proof with small exact checks. No Lean formalization or external review.
+This is a written proof with small exact checks. No Lean formalization or external review.
 
 ## Theorem
 

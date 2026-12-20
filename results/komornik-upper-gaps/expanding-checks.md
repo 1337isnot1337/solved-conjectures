@@ -29,4 +29,4 @@ Run `python3 -I -B -O check-expanding.py` in this directory. The checker uses in
 * For $`q=\sqrt b`$ the odd and even digits split the series into $`qV+U`$ with independent uniforms on $`[0,1]`$. In the plateau $`[1,q]`$ the density is $`1/q`$. At depths 16 and 10 the counts differed from the reference by at most eight in 843 binary and 1,488 ternary windows, respectively.
 * At depths 8, 12 and 16 for $`q^3=q+2`$ the normalized spacings were at least $`2^{-n}/100`$ and those meeting $`[1/2,1]`$ at most $`40\cdot 2^{-n}`$. For $`q^3=q^2+2`$ the unnormalized distance from $`q^n/(q^2-1)`$ to $`P_n`$ exceeded $`1/20`$ at the same depths.
 
-These finite checks illustrate the estimates. The proof is written, author-checked and unrefereed. No independent review or Lean verification was performed.
+These finite checks illustrate the estimates. The authors checked the written proof. No independent review or Lean verification was performed.
