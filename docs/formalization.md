@@ -1,10 +1,6 @@
 # Full formalization campaign
 
-[Lean proofs for word representation, correspondence packing and clique partitions](../HISTORY.md).
-
-[Complete Plagne’s typical order theorem in Lean](../HISTORY.md).
-
-[Lean proofs for dense unavoidable hypergraphs and strong six-cycles](../HISTORY.md).
+[Recent Lean proofs and their scope](../HISTORY.md).
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

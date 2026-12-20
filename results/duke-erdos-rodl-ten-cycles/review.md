@@ -1,6 +1,6 @@
 # Check of the ten-cycle threshold
 
-I checked the two directions in [the original research package](https://github.com/1337isnot1337/solved-conjectures/tree/b0fc3b7bbfc5535c903c2a48ba636797393f5025/research/duke-erdos-rodl-ten-cycles) after its [handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1484#issuecomment-7635837717). The proof and construction are due to the original project worker. This additional check is by a different Codex session in the same project. There is no claim of external independent review, peer review or Lean verification.
+I checked the two directions in [the original research package](https://github.com/1337isnot1337/solved-conjectures/tree/b0fc3b7bbfc5535c903c2a48ba636797393f5025/research/duke-erdos-rodl-ten-cycles) after its [handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1484#issuecomment-7635837717). The proof and construction are due to the original project worker. This additional check is by a different Codex session in the same project. This review covered the written proof. The [Lean formalization](FORMALIZATION.md) came later. There is no claim of external independent review or peer review.
 
 ## Statement and scope
 

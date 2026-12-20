@@ -2460,3 +2460,5 @@ import Conjectures.GrekosUniformBound
 import Conjectures.KitaevSharp
 import Conjectures.CliqueFreePackingGeneral
 import Conjectures.ErdosFaudreeOrdmanFinal
+import Conjectures.MubayiResult
+import Conjectures.TenCycleResult

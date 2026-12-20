@@ -15660,7 +15660,25 @@ run_cmd do
     `ErdosFaudreeOrdmanCliqueRatio.upper_five,
     `ErdosFaudreeOrdmanCliqueRatio.ratio_limit,
     `ErdosFaudreeOrdmanCliqueRatio.strict_threshold,
-    `ErdosFaudreeOrdmanCliqueRatio.clique_partition_ratio]
+    `ErdosFaudreeOrdmanCliqueRatio.clique_partition_ratio,
+    `LiuMubayiNonjump.nonjump_intervals,
+    `LiuMubayiNonjump.Canopy.below_405,
+    `LiuMubayiNonjump.Canopy.below_three_sevenths,
+    `LiuMubayiNonjump.Canopy.infinitely_many,
+    `LiuMubayiNonjump.Canopy.left_neighborhood,
+    `LiuMubayiNonjump.Canopy.flexibility,
+    `LiuMubayiNonjump.Canopy.no_jump,
+    `DukeErdosRodlTenCycles.Sharp.sharp,
+    `DukeErdosRodlTenCycles.Sharp.optimal,
+    `DukeErdosRodlTenCycles.diam5_twoConn_of_tenCycle,
+    `DukeErdosRodlTenCycles.Sample.supply,
+    `DukeErdosRodlTenCycles.Sample.keep,
+    `DukeErdosRodlTenCycles.Sample.witness,
+    `DukeErdosRodlTenCycles.Sample.construct,
+    `DukeErdosRodlTenCycles.Sample.parameters,
+    `DukeErdosRodlTenCycles.Sample.control,
+    `DukeErdosRodlTenCycles.negative_threshold,
+    `DukeErdosRodlTenCycles.negative_density]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

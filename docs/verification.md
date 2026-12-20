@@ -523,13 +523,13 @@ Run `python3 results/rainbow-seven-cycle/check.py` to check the five-clique form
 
 ## Liu–Mubayi’s conjecture on jumps below 4/9
 
-The Lean modules [`LiuMubayiNonjump`](../lean/Conjectures/LiuMubayiNonjump.lean) prove the chain theorem with its certificate and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/liu-mubayi-nonjump/FORMALIZATION.md). The [chain proof](../results/liu-mubayi-nonjump/CHAIN.md) uses an exact polynomial certificate. Run `python3 results/liu-mubayi-nonjump/chain_check.py` to reproduce the seven inequalities and nine graph expansions.
+The [interval theorem](../lean/Conjectures/MubayiResult.lean) adds two closed intervals of positive length and a left neighborhood of 4/9 to the chain certificate below one third. The first non-jump for triples is still unknown. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/liu-mubayi-nonjump/FORMALIZATION.md). The [chain proof](../results/liu-mubayi-nonjump/CHAIN.md) uses an exact polynomial certificate. Run `python3 results/liu-mubayi-nonjump/chain_check.py` to reproduce the seven inequalities and nine graph expansions.
 
 Read the independent [interval argument](../results/liu-mubayi-nonjump/PROOF.md), [tree estimates](../results/liu-mubayi-nonjump/TREE.md), [cut construction](../results/liu-mubayi-nonjump/CUTS.md) and [audit](../results/liu-mubayi-nonjump/REVIEW.md). Run `python3 results/liu-mubayi-nonjump/check.py` to verify the polynomial identities, rational margins, subtree replacements, a finite overlap estimate and cut examples. The infinite construction and interval arguments are proved in the text.
 
 ## Duke–Erdős–Rödl’s ten-cycle threshold
 
-The Lean module [`DukeErdosRodlTenCycles.lean`](../lean/Conjectures/DukeErdosRodlTenCycles.lean) proves the positive direction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md). Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
+The [ten-cycle proof](../lean/Conjectures/TenCycleResult.lean) gives the quadratic guarantee through β = 1/2, matching clique examples and a power loss for 1/2 &lt; β &lt; 1. It handles both rounding conventions. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md). Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
 
 ## Pikhurko–Yang–Zhu’s augmented pentagon problem
 

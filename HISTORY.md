@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify non-jump intervals and the ten-cycle threshold in Lean
+
+The [proof for triples](results/liu-mubayi-nonjump/FORMALIZATION.md) gives non-jumps throughout a left neighborhood of 4/9 and two further intervals. Inside (5/12, 3/7) this strengthens the earlier construction of infinitely many examples.
+
+The [ten-cycle proof](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) establishes both sides of the threshold. The power loss applies even to 2-connected subgraphs of diameter at most five.
+
 ## 20 December 2026 — Lean proofs for word representation, correspondence packing and clique partitions
 
 The [half-order theorem](results/kitaev-word-representation/README.md#lean-verification) gives a uniform word with exactly ⌊n/2⌋ copies per vertex for every word-representable graph of order at least four.
