@@ -1,6 +1,6 @@
 # Independent mathematical review
 
-On 27 November 2026 an internal reviewer working with WadeDavis independently checked Cinna Davis’s reduction against the primary sources. The original question and the two consistency theorems apply to the graph classes used in the argument. Both answers are relative to the consistency of ZFC. The argument is a reviewed written proof. There is no Lean formalization or external referee report. [Review on the author’s PR](https://github.com/1337isnot1337/solved-conjectures/pull/1039#issuecomment-7222248640) · [Written proof](PROOF.md)
+On 27 November 2026 an internal reviewer working with WadeDavis independently checked Cinna Davis’s reduction against the primary sources. The original question and the two consistency theorems apply to the graph classes used in the argument. Both answers are relative to the consistency of ZFC. The argument is a reviewed written proof. There is no external referee report. A [partial Lean formalization](FORMALIZATION.md) of the ZFC reduction was added later. [Review on the author’s PR](https://github.com/1337isnot1337/solved-conjectures/pull/1039#issuecomment-7222248640) · [Written proof](PROOF.md)
 
 ## The reduction in ZFC
 

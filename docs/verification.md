@@ -2154,7 +2154,7 @@ It reconstructs three witnesses, checks all induced four-sets and palette choice
 
 ## Shelah-graph avoidance on the first uncountable ordinal
 
-The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
+The Lean module [`EGHShelahGraphAvoidance.lean`](../lean/Conjectures/EGHShelahGraphAvoidance.lean) proves the ZFC reduction without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md). The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
 
 ## Erdős–Hajnal’s ordinal-square chromatic problem
 

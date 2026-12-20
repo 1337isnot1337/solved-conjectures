@@ -15288,7 +15288,12 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `EGHShelahGraphAvoidance.shelahFree_iff,
+    `EGHShelahGraphAvoidance.isHajnalMateType_iff_finiteBelow,
+    `EGHShelahGraphAvoidance.no_shelahFree_aleph1Chromatic_of_hajnalMate_colorable,
+    `EGHShelahGraphAvoidance.shelahFree_aleph1Chromatic_of_hajnalMate,
+    `EGHShelahGraphAvoidance.exists_shelahFree_aleph1Chromatic_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
