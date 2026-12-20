@@ -58,12 +58,12 @@ theorem system_clique (i j : Face) (k : Axis 4)
   rcases hi with h1|h1|h1 <;> rcases hj with h2|h2|h2 <;>
     first | exact ⟨x,by tauto,by tauto⟩ | exact ⟨y,by tauto,by tauto⟩ | exact ⟨z,by tauto,by tauto⟩
 
-def dot (a b d : ℕ) : ℝ :=
+def starDot (a b d : ℕ) : ℝ :=
   d * (labelSize s a * labelSize s b) +
     (commonTriples 4 a b d : ℝ) * (Real.sqrt (residual s a) * Real.sqrt (residual s b))
 
 theorem system_gram (i j : Face) :
-    gram (system s) i j = dot s i.card j.card (i ∩ j).card := by
+    gram (system s) i j = starDot s i.card j.card (i ∩ j).card := by
   have eql (x : Fin 4) : system s i (.inl x) * system s j (.inl x) =
       if x ∈ i ∩ j then labelSize s i.card * labelSize s j.card else 0 := by
     simp only [system, mem_inter]
@@ -78,14 +78,14 @@ theorem system_gram (i j : Face) :
     eqt, ← sum_mul]
   have hc := triple_count i j
   unfold count3 at hc
-  rw [hc, dot]
+  rw [hc, starDot]
 
 private theorem residual_nn (a : ℕ) (ha : a ≤ 4) : 0 ≤ residual s a := by
   interval_cases a <;> cases s <;> norm_num [residual,commonTriples,labelSize]
 
 theorem system_coordinates : Coordinates (masks 4) (system s) := by
   refine ⟨system_nn s, system_clique s, fun i => ?_⟩
-  rw [system_gram,inter_self,dot,Real.mul_self_sqrt (residual_nn s i.card
+  rw [system_gram,inter_self,starDot,Real.mul_self_sqrt (residual_nn s i.card
     (card_le_univ i |>.trans (by simp)))]
   have le : i.card ≤ 4 := card_le_univ i |>.trans (by simp)
   generalize i.card = a at *
@@ -102,10 +102,10 @@ private theorem pay {u x y z : ℝ} (hy : 0 ≤ y)
 set_option maxHeartbeats 800000 in
 private theorem pair (a b d : ℕ) (hd : 1 ≤ d) (hda : d ≤ a) (hab : a ≤ b)
     (hb : b ≤ 4) (hu : a+b ≤ 4+d) (hn : d ≠ a ∨ d ≠ b) :
-    (starGram s a b d : ℝ) ≤ 100000 * dot s a b d := by
+    (starGram s a b d : ℝ) ≤ 100000 * starDot s a b d := by
   have ha : 1 ≤ a := by omega
   have hm : a ≤ 3 := by omega
-  rw [dot, ← Real.sqrt_mul (residual_nn s a (by omega))]
+  rw [starDot, ← Real.sqrt_mul (residual_nn s a (by omega))]
   interval_cases a <;> interval_cases b <;> interval_cases d <;> try omega
   all_goals cases s <;> apply pay <;> norm_num [starGram,labelSize,residual,commonTriples]
 
