@@ -1,6 +1,6 @@
 # Berge–Fulkerson: parity repair by alternating switch forests
 
-**Scope:** a constructive sufficient criterion, not a proof of unrestricted Berge–Fulkerson. Direct written self-audit only. No independent review, formal proof, or priority claim.
+**Scope:** a constructive sufficient criterion, not a proof of unrestricted Berge–Fulkerson. Direct written self-audit only. There is no independent review or priority claim. The [Lean proof](FORMALIZATION.md) covers the forest criterion.
 
 ## Setup
 

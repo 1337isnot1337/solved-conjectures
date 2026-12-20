@@ -15843,7 +15843,26 @@ run_cmd do
     `GdnPrimitivityWalks.theorem2_index,
     `GdnPrimitivityWalks.Hyp.of_complex,
     `GdnPrimitivityWalks.theorem2_index_of_covers,
-    `GdnPrimitivityWalks.theorem2_index_of_minors]
+    `GdnPrimitivityWalks.theorem2_index_of_minors,
+    `PoissonCorrelationsBoundedGaps.main_theorem,
+    `PoissonCorrelationsBoundedGaps.exists_bounded_gaps_poisson_pair_triple,
+    `BrownCameronStability.brown_cameron_stability,
+    `BrownCameronStability.limsup_prob_hasRootRePos_ge,
+    `BrownCameronStability.limsup_prob_notLogConcave_ge,
+    `BrownCameronStability.coeff_ineq_of_closedLeftRoots,
+    `BrownCameronStability.exists_root_re_pos_of_coeff_lt,
+    `ErikssonHighDimensionalRulers.card_sq_lower_bound,
+    `ErikssonHighDimensionalRulers.card_sq_lower_bound_int,
+    `ErikssonHighDimensionalRulers.triangle_bound,
+    `ErikssonHighDimensionalRulers.F_upper,
+    `ErikssonHighDimensionalRulers.F_lower_normalised,
+    `ErikssonHighDimensionalRulers.F_lower_normalised_sharp,
+    `ErikssonHighDimensionalRulers.eriksson_conjecture_4_3_of_limits_exist,
+    `Erdos866PairwiseSums.F_add_one_le_T,
+    `Erdos866PairwiseSums.T_le_F_add,
+    `Erdos866PairwiseSums.seven_dichotomy,
+    `Erdos866PairwiseSums.T7_le_F5_add_log_of_lower,
+    `Erdos866PairwiseSums.erdos866_seven_reduction]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

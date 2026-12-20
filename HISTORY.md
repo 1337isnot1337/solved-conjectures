@@ -1,24 +1,40 @@
 # History
 
-## 21 December 2026 — Lean proof of the GDN walk theorem
+## 20 December 2026 — Lean proof of the seven-summand reduction
 
-A new Lean module proves the [walk theorem and the support-class bound](results/gdn-primitivity/FORMALIZATION.md) of the generalized doubly nonnegative primitivity entry: a walk of length $`d`$ through $`s`$ vertices forces positivity of every power from $`d+2(n-s)`$ on, and the support-defined class has index at most $`\lfloor3(n-1)/2\rfloor`$. The spectral coefficient bound is proved in the module, and diagonalizability is not assumed. The arbitrary-order bound and the computer-assisted maxima are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+Lean proves the general comparisons for both summand conventions. The seven-summand [reduction](results/erdos-866-pairwise-sums/FORMALIZATION.md) assumes the published lower bound for seven summands. The rigidity results remain outside Lean.
 
-## 21 December 2026 — Lean proof of the Bermond–Thomassen near-minimum-order theorem
+## 20 December 2026 — Lean proof of the high-dimensional ruler bound
 
-A new Lean module proves the [near-minimum-order theorem](results/bermond-thomassen-digons/FORMALIZATION.md) of the Bermond–Thomassen entry with no hypotheses: minimum out-degree $`2k-1`$ and order $`d+r`$ with $`r(r-1)\lt2d`$ give $`k`$ disjoint digons, the range is sharp, and a larger range gives $`k`$ disjoint cycles with at most one triangle. The Tutte–Berge barrier is derived from Mathlib's Tutte theorem. The companion notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+Lean proves the [main lower bound](results/eriksson-high-dimensional-rulers/FORMALIZATION.md) for boxes of radius $`N\ge1`$. It also proves the explicit rate in Eriksson’s Conjecture 4.3 assuming the fixed-dimensional limits exist. Existence of the limits remains outside Lean.
 
-## 21 December 2026 — Lean proof of the symmetric Kusner bound
+## 20 December 2026 — Lean proof of the Brown–Cameron stability counterexamples
 
-A new Lean module proves the [commuting-symmetry theorem](results/kusner-l1/FORMALIZATION.md) of the Manhattan-space Kusner entry with no hypotheses: a transitive equilateral set with commuting invariant matrices has at most $`2d`$ points, with equality only for the cross-polytope. The general bound is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+For each fixed $`0\lt p\lt1`$, the Lean proof of the Brown–Cameron [theorem](results/brown-cameron-stability/FORMALIZATION.md) gives both limsup lower bounds, for roots in the right half-plane and for failures of log-concavity. This completes the Lean verification of the stated result.
 
-## 21 December 2026 — Lean proof of the reflected-patterns theorem
+## 20 December 2026 — Lean proof of bounded gaps with Poissonian correlations
 
-A new Lean module proves the [reflected-patterns theorem](results/erdos-turan-additive-basis/FORMALIZATION.md) of the Erdős–Turán additive basis entry with no hypotheses, with both the self-cap-four and the self-cap-six sets. The grammar and branching-program theorems are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+The [main theorem](results/poisson-correlations-bounded-gaps/FORMALIZATION.md) now has a Lean proof. The explicit sequence has gaps strictly below 3 with limsup 3, and Poissonian pair and triple correlations. The finite-order bounds remain outside Lean.
 
-## 21 December 2026 — Lean proof of the Berge–Fulkerson forest criterion
+## 20 December 2026 — Lean proof of the GDN walk theorem
 
-A new Lean module proves the [forest criterion](results/berge-fulkerson/FORMALIZATION.md) of the Berge–Fulkerson entry with no hypotheses: a copy-disjoint, parity-balanced forest of switches completes four packed matchings of the doubled graph to a Berge–Fulkerson cover. The other results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+Lean proves the [walk theorem and the support-class bound](results/gdn-primitivity/FORMALIZATION.md) for irreducible entrywise nonnegative matrices of order $`n\ge2`$ with nonnegative real spectrum. A walk from $`u`$ to $`v`$ of length $`d`$ visiting $`s`$ vertices forces $`(A^m)_{uv}\gt0`$ for every $`m\ge d+2(n-s)`$. The arbitrary-order bound and the computer-assisted maxima remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Bermond–Thomassen near-minimum-order theorem
+
+Lean proves the [near-minimum-order theorem](results/bermond-thomassen-digons/FORMALIZATION.md) for digraphs of order $`d+r`$ and minimum out-degree at least $`d=2k-1`$. The sharp condition $`r(r-1)\lt 2d`$ gives $`k`$ disjoint digons. For $`d\ge9`$ and $`r(r-1)\lt 4d-6`$, one of the cycles may instead be a triangle. The companion notes remain outside Lean.
+
+## 20 December 2026 — Lean proof of the symmetric Kusner bound
+
+The [commuting-symmetry theorem](results/kusner-l1/FORMALIZATION.md) now has a Lean proof. For a transitive group of signed coordinate permutations with commuting invariant matrices, an equilateral set has at most $`2d`$ points, with equality only for the cross-polytope up to translation and scaling. The general upper bound remains outside Lean.
+
+## 20 December 2026 — Lean proof of the reflected-patterns theorem
+
+Lean proves the [reflected-patterns theorem](results/erdos-turan-additive-basis/FORMALIZATION.md) for the self-cap-four and self-cap-six sets. The grammar and branching-program theorems remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Berge–Fulkerson forest criterion
+
+The new Lean proof of the [forest criterion](results/berge-fulkerson/FORMALIZATION.md) completes four packed matchings of the doubled graph to a Berge–Fulkerson cover given a copy-disjoint, parity-balanced forest of switches. The other results remain outside Lean.
 
 ## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
 

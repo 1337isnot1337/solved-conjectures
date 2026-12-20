@@ -81,7 +81,7 @@ theorem theorem2_index {A : Matrix ι ι ℝ} (hyp : Hyp A) (hmark : Markable A 
 ```
 
 The witness invariant (7) is `Wit`, and `witness_of_markable` proves it by induction over the
-marking order. Each pair of vertices in the current induced subgraph gets a walk inside it that
+marking order. Each reachable ordered pair in the current induced subgraph gets a walk inside it that
 visits an initially marked vertex and satisfies $`d-3r\ge\mathrm{dist}`$. Distances in the
 induced subgraphs are `distIn`. The cases with a new endpoint, two old endpoints that were
 previously disconnected, and the pair $`(z,z)`$ through the marking cycle are handled as in the
@@ -114,13 +114,3 @@ permutation of rows and columns.
   is the same as the note's procedure.
 - `Markable A Finset.univ` says that some marking order marks every vertex. The
   [walks note](walks.md) shows that the final marked set does not depend on the order.
-
-## Integration status
-
-The module is not yet imported by `lean/Conjectures.lean` and not yet listed in
-`scripts/verify_lean.sh`, the axiom-audit requirements or `docs/lean-status.md`. Before
-publication on `main` these must be registered, the result's row moved from
-`docs/lean-status-written.md` to `docs/lean-status.md`, and the landing page's statement that
-the proofs are not formalized replaced by a link to this page. The appropriate README status
-is partial Lean verification (🟡), because the general bound and the finite certificates are
-not covered.

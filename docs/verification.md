@@ -594,7 +594,7 @@ For [random quartic graphs](../results/proper-conflict-free-coloring/random/READ
 
 ## Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations
 
-Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
+The Lean module [`PoissonCorrelationsBoundedGaps.lean`](../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/poisson-correlations-bounded-gaps/FORMALIZATION.md). Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
 
 ## Babson–Steingrímsson’s higher-degree integrality question
 
@@ -1056,7 +1056,7 @@ The Lean module [`PlateauedFourierRank.lean`](../lean/Conjectures/PlateauedFouri
 
 ## Eriksson’s high-dimensional sparse-ruler conjecture
 
-Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
+The Lean module [`ErikssonHighDimensionalRulers.lean`](../lean/Conjectures/ErikssonHighDimensionalRulers.lean) proves the main lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/eriksson-high-dimensional-rulers/FORMALIZATION.md). Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
 
 ## Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
 
@@ -1553,7 +1553,7 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 ## Erdős’s seven-summand problem
 
-Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
+The Lean module [`Erdos866PairwiseSums.lean`](../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction from the published lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-866-pairwise-sums/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
 
 ## Turán density on one more vertex than the uniformity
 
@@ -2427,7 +2427,7 @@ The Lean module [`GeneralPositionNordhausGaddum.lean`](../lean/Conjectures/Gener
 
 ## Brown–Cameron’s independence-root sector and stability problems
 
-Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
+The Lean module [`BrownCameronStability.lean`](../lean/Conjectures/BrownCameronStability.lean) proves both lower bounds without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/brown-cameron-stability/FORMALIZATION.md). Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
 
 ## Gawron–Ulas’s partition-sign nonperiodicity conjecture
 

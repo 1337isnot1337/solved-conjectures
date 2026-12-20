@@ -1292,4 +1292,3 @@ theorem example_conclusion :
 end Example
 
 end KusnerL1Symmetry
-

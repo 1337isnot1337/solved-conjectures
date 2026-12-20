@@ -34,6 +34,4 @@ The theorems cover exactly the two numbered statements and the sharpness claim i
 
 ## Build
 
-The module imports only `Mathlib.Combinatorics.SimpleGraph.Tutte` and `Mathlib.Tactic`, not all of Mathlib, so `lake build Conjectures.BermondThomassenDigons` succeeds under the lakefile's default `-M4500` memory limit in about 45 seconds. The module still has to be imported from `lean/Conjectures.lean` and added to the audit and kernel-recheck lists in `scripts/verify_lean.sh`.
-
-[Lean source](../../lean/Conjectures/BermondThomassenDigons.lean)
+The module imports only `Mathlib.Combinatorics.SimpleGraph.Tutte` and `Mathlib.Tactic`, not all of Mathlib, so `lake build Conjectures.BermondThomassenDigons` succeeds under the lakefile's default `-M4500` memory limit in about 45 seconds.

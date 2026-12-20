@@ -1112,4 +1112,3 @@ theorem reflected_patterns_self_cap_six :
     fun _ hA hC t E hE => not_basis_of_contains_translate_D6 hA hC t E hE⟩
 
 end ErdosTuranReflectedPatterns
-

@@ -6492,6 +6492,22 @@ modules=(
   Conjectures.KusnerL1Symmetry
   Conjectures.BermondThomassenDigons
   Conjectures.GdnPrimitivityWalks
+  Conjectures.PoissonCorrelationsBoundedGaps
+  Conjectures.BrownCameronStability.RootObstruction
+  Conjectures.BrownCameronStability.Model
+  Conjectures.BrownCameronStability.Bounds
+  Conjectures.BrownCameronStability.Threshold
+  Conjectures.BrownCameronStability.Asymptotics
+  Conjectures.BrownCameronStability.Assembly
+  Conjectures.BrownCameronStability
+  Conjectures.ErikssonHighDimensionalRulers
+  Conjectures.Erdos866PairwiseSums.Basic
+  Conjectures.Erdos866PairwiseSums.Incidence
+  Conjectures.Erdos866PairwiseSums.Partition
+  Conjectures.Erdos866PairwiseSums.Extension
+  Conjectures.Erdos866PairwiseSums.Seven
+  Conjectures.Erdos866PairwiseSums.Dichotomy
+  Conjectures.Erdos866PairwiseSums
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
