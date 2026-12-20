@@ -4203,7 +4203,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Bermond–Thomassen: near-minimum-order bounds
 
-[Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review or formalization.
+The Lean module [`BermondThomassenDigons.lean`](../lean/Conjectures/BermondThomassenDigons.lean) proves the near-minimum-order theorem, its sharpness and the triangle-rescue range, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bermond-thomassen-digons/FORMALIZATION.md). [Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review.
 
 ### Meyniel’s conjecture: stage-mass density and its obstruction
 
