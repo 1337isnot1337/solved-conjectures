@@ -507,6 +507,8 @@ Run `python3 results/unavoidable-near-complete/check.py` to test the [pair trans
 
 ## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)
 
+The [all-orders theorem](../lean/Conjectures/ABSSResult.lean) gives packing at n ≥ C Dd/log(2 + min(D,d)) with the first graph triangle-free, the explicit large-order estimate and the [balanced bound](../lean/Conjectures/ABSSOuterEstimate.lean). The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/abss-triangle-free-packing/README.md).
+
 Run `python3 results/abss-triangle-free-packing/check_all_orders.py` to check 1,296 products across an edge, 1,458 in the same row, 21 return identities and six rotations. The [all-orders audit](../results/abss-triangle-free-packing/ALL-ORDERS-AUDIT.md) describes the examples and the scope of these checks.
 
 Run `python3 results/abss-triangle-free-packing/check.py` to verify the power margins and enumerate the proposal laws on two copies of a square and two copies of a triangle. The [self-audit](../results/abss-triangle-free-packing/AUDIT.md) gives the expected counts and limitations. The [written proof](../results/abss-triangle-free-packing/PROOF.md) is independent of these finite checks.
@@ -582,7 +584,7 @@ For the original finite examples, run `python3 -I -B results/ruzsa-uniform-progr
 
 ## Cames van Batenburg–Kang’s bounded-codegree graph packing problem
 
-The Lean module [`PackingBoundedCodegree.lean`](../lean/Conjectures/PackingBoundedCodegree.lean) proves the pair-codegree bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/packing-bounded-codegree/FORMALIZATION.md). Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion probabilities, conflict rotations on four vertices and exponent comparisons. The [proof](../results/packing-bounded-codegree/PROOF.md) is analytic. See the [self-audit](../results/packing-bounded-codegree/REVIEW.md) for the test scope and the separate checks on the large-order dependency.
+The [triple-codegree theorem](../lean/Conjectures/TripleResult.lean) covers all orders with no degree ratio restriction. The [pair-codegree theorem](../lean/Conjectures/PackingBoundedCodegree.lean) gives the constant 30000t. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/packing-bounded-codegree/FORMALIZATION.md). Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion probabilities, conflict rotations on four vertices and exponent comparisons. The [proof](../results/packing-bounded-codegree/PROOF.md) is analytic. See the [self-audit](../results/packing-bounded-codegree/REVIEW.md) for the test scope and the separate checks on the large-order dependency.
 
 For [random quartic graphs](../results/proper-conflict-free-coloring/random/README.md) run `python3 -I -B results/proper-conflict-free-coloring/random/check.py` to check the rational Bernstein bounds, entropy constants, legal words and cycle traces. The [proof audit](../results/proper-conflict-free-coloring/random/AUDIT.md) distinguishes the finite checks from the limiting argument.
 
