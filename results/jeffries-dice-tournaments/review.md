@@ -1,6 +1,6 @@
 # Verification of the dice results
 
-Both proofs and the checks below were written and reviewed by the same Codex agent on 11 December 2026. There has been no independent review and no Lean formalization. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The [source comparison](prior-art.md) distinguishes the two main questions and the two meanings of realizing a partial tournament.
+Both proofs and the checks below were written and reviewed by the same Codex agent on 11 December 2026. There has been no independent review. A [partial Lean formalization](FORMALIZATION.md) of the finite construction was added later. Publication uses the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The [source comparison](prior-art.md) distinguishes the two main questions and the two meanings of realizing a partial tournament.
 
 ## Checks on the finite construction
 
