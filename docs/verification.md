@@ -436,6 +436,8 @@ Run `python3 -I -O -B results/fast-johnson-lindenstrauss/check.py` for exact che
 
 ## Unavoidable hypergraphs in the dense range
 
+The [Lean proof](../lean/Conjectures/UnavoidableDense.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/unavoidable-hypergraphs/README.md#lean-verification).
+
 Run `python3 results/unavoidable-hypergraphs/check.py` to test the [ordering inequality](../results/unavoidable-hypergraphs/ordering.md) on small integer tables and mixtures in larger dimensions. The [embedding](../results/unavoidable-hypergraphs/embedding.md) and [source audit](../results/unavoidable-hypergraphs/sources.md) give the proof and its scope. Run `python3 results/unavoidable-hypergraphs/sparse_check.py` to test the [one-centre ordering](../results/unavoidable-hypergraphs/sparse.md) in part of the adjacent interval. Run `python3 results/unavoidable-hypergraphs/interval_check.py` for the [two transitions](../results/unavoidable-hypergraphs/interval.md) over the whole interval in large uniformity. Use `python3 results/unavoidable-hypergraphs/middle_check.py` to test the [shorter blocks](../results/unavoidable-hypergraphs/middle.md). For the [seven-position lemmas](../results/unavoidable-hypergraphs/seven.md) in the cases of uniformities nine and ten, each solver must also return `210 unsat` for each of four cases.
 
 For the [seven-uniform estimate](../results/unavoidable-hypergraphs/uniform-seven.md) and the [remaining phases in eight](../results/unavoidable-hypergraphs/eight-finish.md), `branch_check.py` directly tests all interval inequalities on samples. Both solvers must report `unsat` in each of two [initial cases](../results/unavoidable-hypergraphs/seven-start.md) with 21 trial pairs each, four [terminal cases](../results/unavoidable-hypergraphs/seven-finish.md) with 198, 690, 60 and 180 orders, and the [pair case in eight](../results/unavoidable-hypergraphs/eight-pair.md) with 180 orders.
@@ -603,6 +605,8 @@ Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint
 The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) prove the theorem for all stated parameters and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zhu-coloring-game/FORMALIZATION.md). Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
+
+The [Lean proof](../lean/Conjectures/StrongSixAsymptotic.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/erdos-584-strong-c6/README.md#lean-verification).
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
 
