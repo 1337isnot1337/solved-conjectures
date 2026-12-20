@@ -568,6 +568,7 @@ Results without Lean formalization are listed in [Written results without Lean f
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| The logarithmic gap in Fourier dimension | Complete | The [dimension bound](../lean/Conjectures/FourierSignDimension.lean) holds for all Boolean signs, and the [address examples](../lean/Conjectures/FourierSignSharp.lean) attain its order. The [adaptive tree](../lean/Conjectures/FourierSignDepth.lean) has depth exponent 0.49975. [Scope](../results/fourier-sparsity-dimension/README.md) |
 | Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders) | Complete | The [all-orders theorem](../lean/Conjectures/ABSSResult.lean) gives packing at n ≥ C Dd/log(2 + min(D,d)) with the first graph triangle-free, the explicit large-order estimate and the [balanced bound](../lean/Conjectures/ABSSOuterEstimate.lean). [Scope](../results/abss-triangle-free-packing/README.md) |
 | Asymptotic degree conjecture for path-pairable graphs | Complete | The [two limits](../lean/Conjectures/PathPairResult.lean) give minimum maximum degree asymptotic to log n / log log n for even n and log f(k) asymptotic to k log k. [Scope](../results/path-pairable-degree/README.md) |
 | Proper h-conflict-free coloring conjectures | Complete | The [list bounds](../lean/Conjectures/PCFResult.lean) prove both conjectures by taking equal lists. The separate random quartic result has a written proof. [Scope](../results/proper-conflict-free-coloring/README.md) |

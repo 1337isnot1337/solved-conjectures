@@ -567,7 +567,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | A Boolean function of Fourier sparsity $`s`$ has Fourier dimension $`O(\sqrt s)`$, optimal in order, and adaptive parity decision tree depth $`O(s^{1/2-1/4000})`$. | ⬜ Not formalized | [Proof](results/fourier-sparsity-dimension/PROOF.md) · [Review](results/fourier-sparsity-dimension/REVIEW.md) · [Checks](results/fourier-sparsity-dimension/check.py) |
+| [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | A Boolean function of Fourier sparsity $`s`$ has Fourier dimension $`O(\sqrt s)`$, optimal in order, and adaptive parity decision tree depth $`O(s^{1/2-1/4000})`$. | Complete | [Lean proof](lean/Conjectures/FourierSignDimension.lean) · [Proof](results/fourier-sparsity-dimension/PROOF.md) · [Review](results/fourier-sparsity-dimension/REVIEW.md) · [Checks](results/fourier-sparsity-dimension/check.py) |
 
 ## Plateaued spectra and bent families
 

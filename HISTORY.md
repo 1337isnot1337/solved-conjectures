@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Verify the sharp Fourier dimension bound and adaptive parity saving in Lean
+
+The [Fourier proof](results/fourier-sparsity-dimension/README.md#lean-verification) removes the logarithm from the dimension bound and proves the adaptive parity bound. The proof includes matching address examples and the exact fixed query and deterministic one-way costs.
+
 ## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
 
 The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.

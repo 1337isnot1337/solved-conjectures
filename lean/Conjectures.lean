@@ -2483,3 +2483,8 @@ import Conjectures.YanPengGapLimit
 import Conjectures.YanPengStableResult
 import Conjectures.ABSSOuterEstimate
 import Conjectures.TripleResult
+import Conjectures.FourierSignDimension
+import Conjectures.FourierSignDepth
+import Conjectures.FourierSignSharp
+import Conjectures.FourierFixedResult
+import Conjectures.FourierFixedDimension
