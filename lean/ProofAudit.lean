@@ -15796,7 +15796,13 @@ run_cmd do
     `YanPengSparsePerfection.yan_peng_sparse_optimal,
     `YanPengSparsePerfection.second_value,
     `YanPengSparsePerfection.deleted_ratio,
-    `YanPengSparsePerfection.Turan.extension_theorem]
+    `YanPengSparsePerfection.Turan.extension_theorem,
+    `ABSS.packing,
+    `ABSS.explicit_packing,
+    `ABSS.embedding,
+    `ABSS.balanced,
+    `ABSS.nibble,
+    `PackingBoundedCodegree.theorem1]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

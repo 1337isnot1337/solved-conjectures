@@ -24,7 +24,9 @@ Assign vertices in small random batches. Even a rejected assignment tells us whi
 
 [Main argument](PROOF.md) · [Simultaneous estimates](CONCENTRATION.md) · [Matching and completion](COMPLETION.md) · [Self-audit and checks](AUDIT.md) · [Source and prior work](SOURCES.md)
 
-**Verification.** Written argument and author self-audit with [finite checks](check.py). No independent review, journal refereeing or Lean verification is claimed. The [research record](https://github.com/1337isnot1337/solved-conjectures/issues/1455) tracks the original result. The [all-orders extension](https://github.com/1337isnot1337/solved-conjectures/issues/1812) has separate [exact finite checks](check_all_orders.py) and a written self-audit. The separate [spanning hypercube problem](https://www.erdosproblems.com/1035) asks for a constant missing fraction and remains open.
+**Lean verification.** The [Lean theorems](../../lean/Conjectures/ABSSResult.lean) cover the all-orders bound and the explicit large-order result, including the host minimum-degree formulation. The [balanced case](../../lean/Conjectures/ABSSOuterEstimate.lean) gives the square-root bound above. Lean uses one grouping argument for both results. See the [audit](AUDIT.md#lean-proof) for the differences from the written proofs and the checks performed.
+
+The [original result](https://github.com/1337isnot1337/solved-conjectures/issues/1455) and the [all-orders extension](https://github.com/1337isnot1337/solved-conjectures/issues/1812) have separate finite checks for the [large-order argument](check.py) and [all-orders argument](check_all_orders.py). The [spanning hypercube problem](https://www.erdosproblems.com/1035) asks for a constant missing fraction and remains open.
 
 ## Credit and citation
 

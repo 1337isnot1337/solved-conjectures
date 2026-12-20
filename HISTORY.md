@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
+
+The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.
+
+The [bounded-codegree proof](results/packing-bounded-codegree/FORMALIZATION.md) adds the all-orders estimate under bounded triple codegree to the existing bound under bounded pair codegree.
+
 ## 20 December 2026 — Verify the path-pairable degree and sparse hypergraph bounds in Lean
 
 The [path-pairable degree theorem](results/path-pairable-degree/REVIEW.md#lean-proof) gives the leading constant one at every sufficiently large even order. It also gives the leading term in the logarithm of the maximum order at degree k.

@@ -1,6 +1,8 @@
 # Verification and limitations
 
-**12 December 2026.** Author self-audit of a written proof. No independent review, journal refereeing or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) was in effect. The mathematical argument does not depend on a computer search.
+**12 December 2026.** The author audited the written proof under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The mathematical argument does not depend on a computer search.
+
+The later [Lean formalization](FORMALIZATION.md) proves both packing bounds. For Theorem 1 the grouped argument reaches down to $`n\ge D^{1.45}`$ and the separated centers argument covers the smaller orders once the first maximum degree is large enough. This avoids the separate middle-range argument audited below. The [verification report](https://github.com/1337isnot1337/solved-conjectures/issues/1791#issuecomment-7882897652) records strict Lean checks of both theorems. No journal refereeing is claimed.
 
 ## Source and interpretation
 

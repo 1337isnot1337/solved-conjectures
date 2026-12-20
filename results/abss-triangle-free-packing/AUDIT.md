@@ -1,6 +1,16 @@
 # Verification and self-audit
 
-**Scope.** The proof is analytic and probabilistic. Verification so far is an author self-audit and small exact checks. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication without an independent review during this period. No outside referee or Lean kernel has verified the theorem.
+The original author audit and finite checks below concern the [large-order proof](PROOF.md). The [all-orders argument](ALL-ORDERS.md) has its own [audit](ALL-ORDERS-AUDIT.md). The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) allowed publication without an independent review at the time. No external refereeing is claimed.
+
+## Lean proof
+
+[`ABSS.packing`](../../lean/Conjectures/ABSSResult.lean) uses a common finite vertex set. It supplies a permutation taking every edge of the triangle-free graph to a nonedge of the second graph. The positive degree bounds $`D,d`$ may be in either order. One absolute constant works for every graph order. [`ABSS.balanced`](../../lean/Conjectures/ABSSOuterEstimate.lean) deduces the bound $`c\sqrt{n\log n}`$ on both maximum degrees for all sufficiently large $`n`$.
+
+For all sufficiently large $`d`$ and $`n\ge 2d^5`$, `ABSS.explicit_packing` allows forbidden degree at most $`10^{-13}n\log(d)/d`$. Here $`d`$ bounds the degree of the triangle-free graph. The host version, `ABSS.embedding`, assumes minimum degree at least $`(1-10^{-13}\log(d)/d)n`$.
+
+Both proofs in Lean use `ABSS.nibble`. This argument tracks a weighted conflict count with either graph on the row side. It uses linearized weight updates and random cuts to bound the number of rejected proposals. A random permutation distributes the remaining labels among small blocks for the final matching step. This gives a different completion from the [directed rotations](ROTATIONS.md) in the written all-orders proof.
+
+The [first verification report](https://github.com/1337isnot1337/solved-conjectures/issues/1812#issuecomment-7882739361) records strict Lean elaboration of 222 modules with warnings as errors. The [subsequent check](https://github.com/1337isnot1337/solved-conjectures/issues/1791#issuecomment-7882897652) covers the version shared with the bounded-codegree proof. Lean reported only `propext`, `Classical.choice` and `Quot.sound` for `ABSS.nibble` and the four conclusions above. The optimal packing constant remains unknown.
 
 ## Reproduce the finite checks
 
