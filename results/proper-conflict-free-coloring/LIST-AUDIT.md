@@ -35,4 +35,12 @@ Run `python3 -I -B check_lists.py` here. The [script](check_lists.py) uses only 
 * 25,772 ideal injection outcomes for partitions of up to four test vertices, with each block palette using four or five of five symbols. Expected singleton counts agree with direct enumeration. The least expected singleton fraction in these instances is $`27/64`$.
 * 1,360 minimum expectations for up to four future proposals on five symbols, minimizing over adaptive available sets of prescribed minimum sizes. The product bound holds in all instances and is exact for one starting color.
 
-These are finite diagnostics of individual steps. The [written proof](LIST.md), including the [process](PROCESS.md) and [injection comparison](BLOCKS.md), supplies the asymptotic estimates. Author checks only. No independent mathematical review, external refereeing or Lean verification.
+These are finite diagnostics of individual steps. The [written proof](LIST.md), including the [process](PROCESS.md) and [injection comparison](BLOCKS.md), supplies the asymptotic estimates. It has had no independent mathematical review or external refereeing.
+
+## Lean verification
+
+[`PCF.partial_lists`](../../lean/Conjectures/PCFResult.lean) proves the partial coloring lemma, including the existence of its constants. In [`Good`](../../lean/Conjectures/PCFDefs.lean), at most two colored vertices in a small set have a repeated color there. In each large test, the number of singleton colors exceeds the number of uncolored vertices by at least a fixed positive fraction of the test size.
+
+`PCF.sharp_lists` then gives both conclusions of [the list theorem](LIST.md). [`AnyLists`](../../lean/Conjectures/PCFList.lean) allows arbitrary finite lists of at least the stated sizes. The ambient color set can be infinite because the union of the lists is finite.
+
+The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/1832#issuecomment-7880471302) covers the 194 coloring modules at [`d2a78e77fc`](https://github.com/1337isnot1337/solved-conjectures/commit/d2a78e77fc7158cd5ae874ae38fb7713c5145a70). Lean 4.35.0 checked them directly with warnings treated as errors.

@@ -495,6 +495,8 @@ For the [Cayley supplement](research-results/erdos-tuza-rainbow-triangles/all-ca
 
 ## Proper h-conflict-free coloring
 
+The [list bounds](../lean/Conjectures/PCFResult.lean) prove both conjectures by taking equal lists. The separate random quartic result has a written proof. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/proper-conflict-free-coloring/README.md).
+
 Run `python3 -I -B results/proper-conflict-free-coloring/check.py` for exact small priority distributions, erasures of double collisions and checks of the two greedy completion rules. The mathematical proofs are the [partial coloring lemma](../results/proper-conflict-free-coloring/PROOF.md) and the [two deductions](../results/proper-conflict-free-coloring/APPLICATIONS.md). See the [source comparison and author audit](../results/proper-conflict-free-coloring/AUDIT.md).
 
 For the [list extension](../results/proper-conflict-free-coloring/LIST.md) run `python3 -I -B results/proper-conflict-free-coloring/check_lists.py` to check savings in the first trial, singleton counts in disjoint blocks and survival under adaptive proposals. See the [list audit](../results/proper-conflict-free-coloring/LIST-AUDIT.md).
@@ -557,6 +559,8 @@ Run `python3 -I -B results/hall-tenenbaum-minimum/check.py` with Python 3.12 and
 The Lean module [`DaviesKangOccupancy.lean`](../lean/Conjectures/DaviesKangOccupancy.lean) proves the full theorem, including the equality case and the weighted form, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/davies-kang-occupancy/FORMALIZATION.md). Run `python3 -I -B results/davies-kang-occupancy/check.py` from the repository root. The exact checks cover the mean, equality and variance correction in small graphs, and the weighted counting identities for the [bipartite comparison](../results/davies-kang-occupancy/SQUARES.md). The [proof](../results/davies-kang-occupancy/PROOF.md) and [scalar estimate](../results/davies-kang-occupancy/SCALAR.md) are analytic. See the [author audit](../results/davies-kang-occupancy/AUDIT.md).
 
 ## Triangle-free correspondence packing
+
+For every C > 1 the [cover theorem](../lean/Conjectures/CliqueFreePackingSharpTriangle.lean) gives independent transversals partitioning a triangle-free cover of maximum degree at most d with part size ⌈Cd/log d⌉ for large d. The [specializations](../lean/Conjectures/CliqueFreePackingSharpResult.lean) give correspondence and list packings. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/triangle-free-correspondence-packing/README.md).
 
 Run `python3 results/triangle-free-correspondence-packing/check.py` to check the joint proposal probabilities in a four-board example and the truncated multiplier bounds at rational thresholds. The [written argument](../results/triangle-free-correspondence-packing/PROOF.md) proves the asymptotic theorem independently of the script. See the [scope and author audit](../results/triangle-free-correspondence-packing/REVIEW.md).
 

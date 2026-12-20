@@ -36,4 +36,10 @@ Run `python3 -I -B check.py` here with Python 3.10 or newer. The [standard-libra
 * 4,338 colorings with maximal erasure choices on six vertices in three colors, including intersecting pairs.
 * 4,050 completions of small sets and 1,312 completions at exceptional neighborhoods with designated neighbors. The program enumerates equality patterns for the tested ranges.
 
-These checks are diagnostics. They do not establish the asymptotic estimates. The mathematical verification is the [written lemma](PROOF.md) and [its applications](APPLICATIONS.md). No independent mathematical review, external refereeing or Lean verification.
+These finite checks test steps of the [common-palette proof](PROOF.md) and [its applications](APPLICATIONS.md). The written proof has had no independent mathematical review or external refereeing.
+
+## Lean proof of the ordinary bounds
+
+Lean derives the ordinary bounds from the [list theorem](LIST.md) by assigning the same list to each vertex. [`Ordinary`](../../lean/Conjectures/PCFApplyOrdinary.lean) specifies a palette of size $`h\Delta+1`$ for the first bound and $`\Delta+1`$ for the second. A [witness](../../lean/Conjectures/PCFCompleteTotals.lean) is a vertex of the neighborhood whose color occurs nowhere else in that neighborhood. Counting these vertices counts singleton colors.
+
+[`PCF.conjecture7` and `PCF.conjecture11`](../../lean/Conjectures/PCFResult.lean) give the conclusions for fixed $`h`$ and for the minimum-degree range respectively. The [check record](https://github.com/1337isnot1337/solved-conjectures/issues/1832#issuecomment-7880471302) covers the proof through lists. The lower examples remain those of Dai, Ouyang and Pirot cited in [Proposition 6](https://arxiv.org/pdf/2505.04543v2#page=3).

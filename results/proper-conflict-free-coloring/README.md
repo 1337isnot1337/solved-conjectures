@@ -1,6 +1,6 @@
 # Sharp bounds for proper h-conflict-free coloring
 
-**Written solutions of Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot and the list extension proposed by Cranston.** For a positive integer $`h`$, a proper $`h`$-conflict-free coloring assigns distinct colors to adjacent vertices and gives every vertex $`v`$ at least $`\min\{h,d(v)\}`$ colors appearing exactly once among its neighbors.
+We prove Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot and the list extension proposed by Cranston. For a positive integer $`h`$, a proper $`h`$-conflict-free coloring assigns distinct colors to adjacent vertices and gives every vertex $`v`$ at least $`\min\{h,d(v)\}`$ colors appearing exactly once among its neighbors.
 
 For finite simple graphs of maximum degree $`\Delta`$, we prove both of the following with absolute constants $`b,\gamma,C>0`$ and $`\Delta`$ sufficiently large.
 
@@ -21,4 +21,6 @@ The first result with $`h=1`$ settles the sufficiently large degree range of [Ca
 
 [Original questions, v2, p. 3](https://arxiv.org/pdf/2505.04543v2#page=3) · [Journal article](https://doi.org/10.1002/rsa.70054) · [Source comparison and audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1823](https://github.com/1337isnot1337/solved-conjectures/issues/1823)
 
-**Verification.** Written argument with author checks. No independent mathematical review, external refereeing or Lean verification. The finite checks are optional diagnostics.
+## Lean verification
+
+[`PCF.sharp_lists`](../../lean/Conjectures/PCFResult.lean) proves both bounds for arbitrary lists and for ordinary colors. The Lean proof takes equal lists to obtain the ordinary bounds. The same module states the two conjectures as `PCF.conjecture7` and `PCF.conjecture11`. The [Lean 4.35.0 check record](https://github.com/1337isnot1337/solved-conjectures/issues/1832#issuecomment-7880471302) covers these coloring bounds. The [random quartic graph result](random/README.md) has a separate written proof.

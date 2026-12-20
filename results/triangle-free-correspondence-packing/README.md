@@ -20,7 +20,13 @@ Each vertex has a square board whose rows index the colorings and whose columns 
 2. [Track the effect of each change](estimates.md) at both ends of a conflict. Use [concentration](concentration.md) to retain the estimates on all boards simultaneously.
 3. [Recover fractional matchings](flow.md) from upper bounds on rectangles. At the final scale [sample a sparse set of cells](completion.md) and discard both ends of every sampled conflict. Hall's theorem then completes the packing.
 
-**Lean status:** None. This is a written proof with supplementary checks, without independent mathematical review or refereeing.
+## Lean verification
+
+The [cover theorem](../../lean/Conjectures/CliqueFreePackingSharpTriangle.lean) applies for every fixed $C>1$ and all sufficiently large $d$. With $k=\lceil Cd/\log d\rceil$ vertices per part, maximum degree at most $d$ and matchings between parts, it partitions the cover into $k$ independent sets, each meeting every part exactly once. The degree bound and the triangle restriction apply to the graph of forbidden pairs. The graph of parts may contain triangles.
+
+The [coloring theorems](../../lean/Conjectures/CliqueFreePackingSharpResult.lean) give correspondence and list packings on triangle-free base graphs of maximum degree at most $d$. In both cases the colorings use every color once at each vertex. The same module gives a single sequence of part sizes $k(d)$ for all eligible covers at each sufficiently large integer $d$, with $k(d)\log d/d$ tending to one.
+
+The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/1508#issuecomment-7883193910) covers strict Lean compilation and the axiom audit for all declarations across 178 project modules. Only the standard axioms were allowed. The written argument has had no independent mathematical review or refereeing.
 
 ## Credit
 

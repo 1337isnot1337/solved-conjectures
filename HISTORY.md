@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify sharp correspondence packing and proper conflict-free list coloring in Lean
+
+The [packing theorem](results/triangle-free-correspondence-packing/README.md#lean-verification) achieves the asymptotic constant one. The triangle restriction is on the graph of forbidden pairs. The graph of parts may contain triangles.
+
+The [proper conflict-free coloring proof](results/proper-conflict-free-coloring/README.md#lean-verification) gives the list extension and both ordinary bounds in Conjectures 7 and 11.
+
 ## 20 December 2026 — Verify non-jump intervals and the ten-cycle threshold in Lean
 
 The [proof for triples](results/liu-mubayi-nonjump/FORMALIZATION.md) gives non-jumps throughout a left neighborhood of 4/9 and two further intervals. Inside (5/12, 3/7) this strengthens the earlier construction of infinitely many examples.
