@@ -15802,7 +15802,19 @@ run_cmd do
     `ABSS.embedding,
     `ABSS.balanced,
     `ABSS.nibble,
-    `PackingBoundedCodegree.theorem1]
+    `PackingBoundedCodegree.theorem1,
+    `FourierDim.gain,
+    `FourierDim.sign_gain,
+    `FourierDim.dimension,
+    `FourierDim.adaptive,
+    `FourierDim.address,
+    `FourierDim.sign_dimension,
+    `FourierDim.sign_depth,
+    `FourierDim.sign_sharp,
+    `FourierDim.Project.inversion,
+    `FourierDim.Project.recover,
+    `FourierDim.Fixed.optimal,
+    `FourierDim.Fixed.one_way]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

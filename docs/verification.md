@@ -1042,6 +1042,8 @@ The [construction](../lean/Conjectures/GrekosGrowthEstimate.lean) prescribes the
 
 ## The logarithmic gap in Fourier dimension
 
+The [dimension bound](../lean/Conjectures/FourierSignDimension.lean) holds for all Boolean signs, and the [address examples](../lean/Conjectures/FourierSignSharp.lean) attain its order. The [adaptive tree](../lean/Conjectures/FourierSignDepth.lean) has depth exponent 0.49975. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/fourier-sparsity-dimension/README.md).
+
 Run `python3 -B results/fourier-sparsity-dimension/check.py` with assertions enabled. The script checks the exponent comparisons, signed trace identities, all Boolean signs through dimension four up to global sign, finite quotient examples and conditional probability identities. The [general proof](../results/fourier-sparsity-dimension/PROOF.md) needs no computation. See [sources and scope](../results/fourier-sparsity-dimension/REVIEW.md).
 
 ## Sharp Fourier rank for plateaued spectra and the dimension of bent families
