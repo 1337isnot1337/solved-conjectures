@@ -155,12 +155,12 @@ private theorem list_sum_range (xs : List ℝ) :
 theorem abs_log_probability_sub_le (t : Tree) (c d : ℕ → ℝ) {n : ℕ}
     (hn : 0 < n) (p : t.Path) (active : Tree → Prop)
     (h : ∀ j (hj : j < (t.spans p).length),
-      |((t.spans p)[j]).gap c - ((t.spans p)[j]).gap d| ≤ 8)
+      |((t.spans p)[j]).gap c - ((t.spans p)[j]).gap d| ≤ 6)
     (hzero : ∀ j (hj : j < (t.spans p).length), ¬ active ((t.spans p)[j]) →
       ((t.spans p)[j]).gap c = ((t.spans p)[j]).gap d) :
     |Real.log (t.probability c (noiseScale n) 0 p) -
       Real.log (t.probability d (noiseScale n) 0 p)| ≤
-      (∑ j ∈ t.activeDepths p active, (4 / 3 : ℝ)^j) / (32 * Real.sqrt n) := by
+      (∑ j ∈ t.activeDepths p active, (4 / 3 : ℝ)^j) / (128 * Real.sqrt n / 3) := by
   classical
   let L := t.logCharges c d (noiseScale n) 0 p
   have hl : L.length = (t.spans p).length := length_logCharges _ _ _ _ _ _
@@ -180,7 +180,7 @@ theorem abs_log_probability_sub_le (t : Tree) (c d : ℕ → ℝ) {n : ℕ}
   by_cases ha : active (t.spans p)[j]
   · have hex : ∃ h : j < (t.spans p).length, active (t.spans p)[j] := ⟨hj', ha⟩
     rw [ite_eq_left hex]
-    have hsc (j : ℕ) : (8 : ℝ) / noiseScale n j = (4 / 3 : ℝ)^j / (32 * Real.sqrt n) := by
+    have hsc (j : ℕ) : (6 : ℝ) / noiseScale n j = (4 / 3 : ℝ)^j / (128 * Real.sqrt n / 3) := by
       unfold noiseScale
       have h : (4 / 3 : ℝ)^j = 1 / (3 / 4 : ℝ)^j := by
         rw [← one_div_pow]

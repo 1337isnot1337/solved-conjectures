@@ -75,7 +75,7 @@ noncomputable def properRank {n : ℕ} (T : Pool n) (s : Selector n) (a : AuxCod
     List.findIdx_le_length.trans_lt (Nat.lt_succ_of_le (querySlots_length T a.1.1))⟩
 
 theorem properRank_moment {n : ℕ} (T : Pool n) (a : AuxCode n) :
-    (Learner.selectorMean (fun s => (3 / 2 : ℝ)^(properRank T s a).val)) ≤ 4 :=
+    (Learner.selectorMean (fun s => (3 / 2 : ℝ)^(properRank T s a).val)) ≤ 2 :=
   first_rank_exp_moment (querySlots T a.1.1) (querySlots_nodup T a.1.1)
     (Nat.lt_succ_of_le (querySlots_length T a.1.1))
 
