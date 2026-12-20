@@ -72,7 +72,7 @@ This is the README's special case. An ordinary matroid `G` has two specified ind
 
 ## Proof structure in Lean
 
-* `quotExt` builds, from an elementary quotient $P\to Q$, a Mathlib matroid on `Option E` whose deletion of the extra point is $P$ and whose contraction is $Q$. Its augmentation axiom is proved from the rank conditions in `extIndep_aug`.
+* `quotExt` builds, from an elementary quotient $P\to Q$, a Mathlib matroid on `Option E` whose deletion and contraction of the extra point recover $P$ and $Q$, respectively, up to relabelling and the addition of loops outside the ground set. Its augmentation axiom is proved from the rank conditions in `extIndep_aug`.
 * `spec_indep` and `spec_compl` identify the coefficients of polynomial (4) and of its complementary version. In the complementary version the reciprocal weights and the factor `(∏ w)⁻¹` handle the reversal $`(a_j,b_j)\mapsto(b_{n-j},a_{n-j})`$.
 * `det_ineq_of_atMostOnePositive` and `comparison_of_hessian` derive (2), multiplied by $k\ell$, from the Hessian with zero corner entry. `comp_indep` and `comp_compl` give (2) and (3) for an extension.
 * `ext_main` adds the comparisons with the common ratio from $H$, proves positivity of the middle levels and applies the arithmetic–geometric mean step `ulc_of_comp`. `binomial_form` converts to binomial coefficients.

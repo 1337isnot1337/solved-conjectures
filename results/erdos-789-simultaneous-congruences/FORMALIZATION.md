@@ -2,7 +2,7 @@
 
 This page covers the Lean formalization of the [written proof](PROOF.md). The main module is [`Erdos789SimultaneousCongruences.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences.lean). It imports the supporting files in [`Erdos789SimultaneousCongruences/`](../../lean/Conjectures/Erdos789SimultaneousCongruences/). Everything is in the namespace `Erdos789SimultaneousCongruences`.
 
-The main theorems of all four sections of the proof are formalized unconditionally; see [Scope](#scope) for the remarks that are not covered. Both directions of the order $k^2\log k/\log\log k$ are proved, and so is the soundness of the certificate method. No analytic fact enters as a hypothesis. The prime-sum estimates are derived from Mathlib's Chebyshev bounds (`Chebyshev.theta_le_log4_mul_x`, `Chebyshev.theta_ge` and `Nat.lcmUpto`) by partial summation, in [`PrimeSums.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences/PrimeSums.lean). Mertens' theorems are not used. Every listed theorem depends only on `propext`, `Classical.choice` and `Quot.sound`.
+The main theorems of all four sections of the proof are formalized unconditionally; see [Scope](#scope) for the remarks that are not covered. Both directions of the order $k^2\log k/\log\log k$ are proved, and so is the soundness of the certificate method. No analytic fact enters as a hypothesis. The prime-sum estimates are derived from Mathlib's Chebyshev bounds (`Chebyshev.theta_le_log4_mul_x` and `Chebyshev.theta_ge`) by partial summation, in [`PrimeSums.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences/PrimeSums.lean). [`Lower.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences/Lower.lean) bounds the logarithm of `Nat.lcmUpto` using `Chebyshev.psi_le_const_mul_self`. Mertens' theorems are not used. Every listed theorem depends only on `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
 
@@ -127,10 +127,10 @@ It does not cover:
 - the remark about preserving zero relations;
 - the finite verifier [`check_extraction.py`](check_extraction.py) and its table.
 
-Erdős Problem 789 itself is still open. This development formalizes only the partial result about the certificate method.
+[Elias disproved the general square-root lower bound](README.md). The exact order remains open. This development formalizes the partial result about the certificate method.
 
 ## Checks
 
-The main module and every supporting file compile with `lake env lean -DwarningAsError=true`. `lake build Conjectures.Erdos789SimultaneousCongruences` succeeds with the default lakefile. The module ends with `#print axioms` for `HasCertificate.isAdmissible`, `sum_assigned_le`, `threshold_inequality`, `card_comparable_le`, `korsky_finite`, `upper_bound`, `layered_certFails`, `lower_bound` and `maxFailLen_order`. Each one reports `[propext, Classical.choice, Quot.sound]`.
+The main module and every supporting file compile with `lake env lean -DwarningAsError=true`. `lake build Conjectures.Erdos789SimultaneousCongruences` succeeds with the default lakefile. [ProofAudit](../../lean/ProofAudit.lean) checks `HasCertificate.isAdmissible`, `sum_assigned_le`, `threshold_inequality`, `card_comparable_le`, `korsky_finite`, `upper_bound`, `layered_certFails`, `lower_bound` and `maxFailLen_order`. The allowed axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 The module is imported by `lean/Conjectures.lean`, and its main theorems are registered in the axiom audit of `scripts/verify_lean.sh`. This page has not been independently reviewed.

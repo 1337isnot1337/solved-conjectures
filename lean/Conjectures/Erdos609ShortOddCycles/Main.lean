@@ -9,7 +9,7 @@ import Mathlib.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
 
 Assembly of `results/erdos-609-short-odd-cycles/PROOF.md`.
 
-* `card_le_of_no_short_odd_cycle`: if `k ≥ 1` graphs on `2^k + 1` vertices cover all pairs,
+* `exists_short_odd_cycle_of_cover`: if `k ≥ 1` graphs on `2^k + 1` vertices cover all pairs,
   then one of them has an odd cycle of length at most `16384 k²`.
 * `erdos609_short_odd_cycle`: every `k`-colouring of the edges of the complete graph on
   `2^k + 1` vertices has a monochromatic odd cycle of length at most `16384 k²`.

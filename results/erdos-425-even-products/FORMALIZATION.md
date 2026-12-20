@@ -51,7 +51,7 @@ def NVProp (r : ℕ) (K : ℝ) : Prop :=
 def NaorVerstraeteBound (r : ℕ) : Prop := ∃ K : ℝ, NVProp r K
 ```
 
-Both hypotheses quantify only over finite types in the lowest universe, which makes them weaker than the published theorems.
+The vertex types in both hypotheses belong to the lowest universe. This includes every finite graph up to relabelling. Janzer’s bound allows an arbitrary colour type in that universe.
 
 ## What the module proves
 
@@ -71,6 +71,6 @@ Lean status: partial (conditional). The Lean proof covers every step of the writ
 
 ## Checks
 
-`lake build Conjectures.Erdos425EvenProducts` succeeds under the repository lakefile. `lake env lean -DwarningAsError=true Conjectures/Erdos425EvenProducts.lean` also succeeds. The module contains no `sorry`, no custom axiom and no `native_decide`. Its final `#print axioms erdos425_even_products` reports only `propext`, `Classical.choice` and `Quot.sound`.
+`lake build Conjectures.Erdos425EvenProducts` succeeds under the repository lakefile. `lake env lean -DwarningAsError=true Conjectures/Erdos425EvenProducts.lean` also succeeds. The module contains no `sorry`, no custom axiom and no `native_decide`. [`ProofAudit.lean`](../../lean/ProofAudit.lean) lists `erdos425_even_products` for the axiom check.
 
 [Lean source](../../lean/Conjectures/Erdos425EvenProducts.lean)

@@ -102,4 +102,4 @@ The Lean statements do not include:
 
 ## Build
 
-`lake build Conjectures.EFXAdditiveGoods` succeeds under the default lakefile (`-M4500`, `-j1`) in about 20 seconds. The file also compiles with `lake env lean -DwarningAsError=true`. The trailing `#print axioms` lines report `[propext, Classical.choice, Quot.sound]` for all ten main theorems.
+`lake build Conjectures.EFXAdditiveGoods` succeeds under the default lakefile (`-M4500`, `-j1`) in about 20 seconds. The file also compiles with `lake env lean -DwarningAsError=true`. [ProofAudit](../../lean/ProofAudit.lean) lists all ten main theorems for the axiom check.

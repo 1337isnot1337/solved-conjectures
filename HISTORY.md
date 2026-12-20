@@ -38,7 +38,7 @@ A new Lean module proves the [necessary parity test](results/niho-four-values/FO
 
 ## 19 December 2026 — Lean proof of the simultaneous-congruence threshold for Erdős 789
 
-A new Lean module proves the [partial result](results/erdos-789-simultaneous-congruences/FORMALIZATION.md) of the Erdős 789 entry: simultaneous-congruence certificates certify admissibility, and the greatest length at which they can fail has order $`k^2\log k/\log\log k`$. Both directions are proved from Mathlib’s Chebyshev bounds, so the entry’s Lean status is full; the square-root question remains open. The module uses only the standard axioms.
+A new Lean module proves the [partial result](results/erdos-789-simultaneous-congruences/FORMALIZATION.md) of the Erdős 789 entry: simultaneous-congruence certificates certify admissibility, and the greatest length at which they can fail has order $`k^2\log k/\log\log k`$. The Lean proof uses Mathlib’s Chebyshev bounds for both directions. It covers the certificate method in full. Elias disproved the general square-root lower bound.
 
 ## 19 December 2026 — Lean proof of the bounded-gap threshold construction
 

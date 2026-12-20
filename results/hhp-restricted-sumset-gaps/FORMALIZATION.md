@@ -82,4 +82,4 @@ Under the two hypotheses, these are the explicit bounds of the written theorem f
 - The HHP density theorem and Gao's robust progression theorem. They are hypotheses, not proofs.
 - The alternative finiteness route through Chen, Yang and Zhao, Lemma 4. It is not needed.
 
-Check the module with `lake build Conjectures.HHPRestrictedSumsetGaps`. Its `#print axioms` lines for `exists_basis_unbounded_gaps`, `exists_basis_exact_order_unbounded_gaps`, `kHHP_bounds` and `kHHP_tendsto` report only `propext`, `Classical.choice` and `Quot.sound`.
+Check the module with `lake build Conjectures.HHPRestrictedSumsetGaps`. [ProofAudit](../../lean/ProofAudit.lean) checks that `exists_basis_unbounded_gaps`, `exists_basis_exact_order_unbounded_gaps`, `kHHP_bounds` and `kHHP_tendsto` use only `propext`, `Classical.choice` and `Quot.sound`.

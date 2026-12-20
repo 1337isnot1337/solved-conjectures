@@ -31,7 +31,7 @@ The formalization covers the complete theorem as stated in [PROOF.md](PROOF.md),
 
 ## Lean source
 
-- [Top-level module](../../lean/Conjectures/Erdos609ShortOddCycles.lean), which imports every file below and prints the axioms
+- [Top-level module](../../lean/Conjectures/Erdos609ShortOddCycles.lean), which imports every file below
 - [Main theorem and assembly](../../lean/Conjectures/Erdos609ShortOddCycles/Main.lean)
 - [Construction of the factorization](../../lean/Conjectures/Erdos609ShortOddCycles/Construction.lean)
 - [Dimension bound](../../lean/Conjectures/Erdos609ShortOddCycles/Dimension.lean) and [Kronecker products](../../lean/Conjectures/Erdos609ShortOddCycles/Tensor.lean)

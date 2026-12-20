@@ -23,7 +23,7 @@ theorem lambda2_add_lambda2_compl_le (G : SimpleGraph V) [DecidableRel G.Adj]
       -1 + Real.sqrt ((Fintype.card V : ℝ) ^ 2 / 2 - Fintype.card V + 1)
 ```
 
-This is Conjecture 17 in full generality. For every simple graph on $`n\ge2`$ vertices,
+This proves the inequality in Conjecture 17. For every simple graph on $`n\ge2`$ vertices,
 
 ```math
 \lambda_2(G)+\lambda_2(\overline G)\le -1+\sqrt{n^2/2-n+1}.
@@ -40,7 +40,7 @@ theorem seidel_spread_sq_le {S : Matrix V V ℝ} (hS : IsSeidel S) (hH : S.IsHer
       ((Fintype.card V : ℝ) - 2) ^ 2 + 4 * ((Fintype.card V ^ 2 / 4 : ℕ) : ℝ)
 ```
 
-For every Seidel matrix of order $`n\ge2`$, the squared difference of any two eigenvalues, and so the squared spread, is at most $`M_n`$. The corollary `seidel_spread_le` gives the weaker bound $`\sqrt{2n^2-4n+4}`$. The theorem `seidel_spread_attained` shows that for every $`n\ge2`$ the two-block matrix `blockSeidel (n/2) (n - n/2)`, of order $`n`$, has largest and smallest eigenvalues that differ by exactly $`\sqrt{M_n}`$. So $`M_n`$ is the exact maximum squared Seidel spread at every order.
+For every Seidel matrix of order $`n\ge2`$, the squared difference of any two eigenvalues, and so the squared spread, is at most $`M_n`$. The corollary `seidel_spread_le` gives the weaker bound $`\sqrt{2n^2-4n+4}`$. The proof of `seidel_spread_attained` shows that for every $`n\ge2`$ the two-block matrix `blockSeidel (n/2) (n - n/2)`, of order $`n`$, has largest and smallest eigenvalues that differ by exactly $`\sqrt{M_n}`$. So $`M_n`$ is the exact maximum squared Seidel spread at every order.
 
 **Lean excerpt**
 
