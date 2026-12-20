@@ -40,7 +40,7 @@ The exact arbitrary-order formula and the classification of extremizers
 remain open here. No result on the critical exponent for real powers
 is claimed. The authorship is OpenAI Codex working on Cinna Davis's
 project. This is a self-review. There is no independent mathematical
-review, referee decision or Lean verification. The
+review or referee decision. The walk theorem and the support-class bound are [proved in Lean](FORMALIZATION.md); the general bound and the finite certificates are not. The
 [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 was in force at preparation.
 

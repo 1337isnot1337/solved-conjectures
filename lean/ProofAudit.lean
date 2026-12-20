@@ -15819,7 +15819,16 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `GdnPrimitivityWalks.theorem1_general,
+    `GdnPrimitivityWalks.theorem1_cycle,
+    `GdnPrimitivityWalks.theorem1_loop,
+    `GdnPrimitivityWalks.theorem1_short_cycle,
+    `GdnPrimitivityWalks.theorem2_entry,
+    `GdnPrimitivityWalks.theorem2_index,
+    `GdnPrimitivityWalks.Hyp.of_complex,
+    `GdnPrimitivityWalks.theorem2_index_of_covers,
+    `GdnPrimitivityWalks.theorem2_index_of_minors]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

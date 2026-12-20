@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the GDN walk theorem
+
+A new Lean module proves the [walk theorem and the support-class bound](results/gdn-primitivity/FORMALIZATION.md) of the generalized doubly nonnegative primitivity entry: a walk of length $`d`$ through $`s`$ vertices forces positivity of every power from $`d+2(n-s)`$ on, and the support-defined class has index at most $`\lfloor3(n-1)/2\rfloor`$. The spectral coefficient bound is proved in the module, and diagonalizability is not assumed. The arbitrary-order bound and the computer-assisted maxima are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
 
 The [triple-system proof](results/ulam-triple-decompositions/README.md) gives both bounds for every fixed multiplicity at least two and a common-piece estimate for two systems.
