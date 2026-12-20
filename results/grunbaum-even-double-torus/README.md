@@ -2,6 +2,8 @@
 
 [Issue #1598](https://github.com/1337isnot1337/solved-conjectures/issues/1598) · Written proof with finite enumeration · 11 December 2026
 
+**Lean status:** partial. [`GrunbaumEvenDoubleTorus.lean`](../../lean/Conjectures/GrunbaumEvenDoubleTorus.lean) proves that the 18-triangle example is an even, loopless double-torus map with a nonseparating digon and no Grünbaum coloring, using only the standard axioms. Minimality and uniqueness are not formalized. See the [formalization scope](FORMALIZATION.md).
+
 A Grünbaum coloring assigns three colors to the edges of a triangulation, using all three on every triangle. An even triangulation has even degree at every vertex. Its **representativity** is the minimum number of points in which an essential simple closed curve meets its graph. On a triangulation this equals the length of a shortest essential cycle. We consider closed connected surfaces and require representativity at least two. **Parallel edges are allowed.**
 
 [Kotrbčík, Matsumoto, Mohar, Nakamoto, Noguchi, Ozeki and Vodopivec, Table 1](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3) ask whether every such triangulation of the orientable double torus admits a Grünbaum coloring. [Journal record](https://doi.org/10.1002/jgt.22169).

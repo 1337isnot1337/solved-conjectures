@@ -2472,3 +2472,7 @@ import Conjectures.MubayiResult
 import Conjectures.TenCycleResult
 import Conjectures.CliqueFreePackingSharpResult
 import Conjectures.PCFResult
+import Conjectures.GrunbaumEvenDoubleTorus
+import Conjectures.JeffriesDiceTournaments
+import Conjectures.ErdosPomeranceMeanMatching
+import Conjectures.BulinskiRectangularDensity

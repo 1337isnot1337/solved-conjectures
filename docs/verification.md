@@ -1099,7 +1099,7 @@ python3 -I -B results/grunbaum-even-double-torus/check_even.py
 python3 -B results/grunbaum-even-double-torus/check_minima.py
 ```
 
-The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
+The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEvenDoubleTorus.lean) proves the properties of the double-torus example, including non-colorability, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/grunbaum-even-double-torus/FORMALIZATION.md). The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
 
 ## Matijasevick’s odd-target conjecture
 
@@ -1117,7 +1117,7 @@ Run from the repository root.
 python3 results/erdos-pomerance-mean-matching/check.py
 ```
 
-The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
+The Lean module [`ErdosPomeranceMeanMatching.lean`](../lean/Conjectures/ErdosPomeranceMeanMatching.lean) proves the upper bound from two explicit analytic hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-pomerance-mean-matching/FORMALIZATION.md). The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
 
 ## Erdős–Freud sumsets and quasi-Sidon sets
 
@@ -1558,7 +1558,7 @@ python3 results/bulinski-rectangular-density/check.py
 python3 results/bulinski-rectangular-density/check_rows.py
 ```
 
-The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
+The Lean module [`BulinskiRectangularDensity.lean`](../lean/Conjectures/BulinskiRectangularDensity.lean) proves the growth bound from Bulinski’s truncated Plünnecke inequality and the density comparison, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bulinski-rectangular-density/FORMALIZATION.md). The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
 
 ## Tyomkyn–Uzzell’s question on the number of vertices with twins
 
@@ -2128,7 +2128,7 @@ The seeded replay tests the residual-flow step, not the entire theorem. No Lean 
 
 ## Prescribed dice tournaments and recurring ties
 
-Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
+The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-dice-tournaments/FORMALIZATION.md). Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
 
 ## Jeffries’s hypertournament conjecture
 

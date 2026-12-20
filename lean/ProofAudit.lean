@@ -15767,7 +15767,24 @@ run_cmd do
     `PCF.partial_lists,
     `PCF.sharp_lists,
     `PCF.conjecture7,
-    `PCF.conjecture11]
+    `PCF.conjecture11,
+    `GrunbaumEvenDoubleTorus.exists_even_double_torus_triangulation_without_grunbaum_coloring,
+    `GrunbaumEvenDoubleTorus.T_counts,
+    `GrunbaumEvenDoubleTorus.T_eulerChar,
+    `GrunbaumEvenDoubleTorus.T_isEven,
+    `GrunbaumEvenDoubleTorus.T_loopless,
+    `GrunbaumEvenDoubleTorus.T_hasNonseparatingDigon,
+    `GrunbaumEvenDoubleTorus.T_no_grunbaum_coloring,
+    `GrunbaumEvenDoubleTorus.T_triangle_corners_distinct,
+    `JeffriesDiceTournaments.exists_dice_exact_margins,
+    `JeffriesDiceTournaments.exists_dice_sign_pattern,
+    `ErdosPomeranceMeanMatching.mean_upper_bound_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.upper_tail_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.f_le_iff,
+    `BulinskiRectangularDensity.finite_growth,
+    `BulinskiRectangularDensity.infinite_growth,
+    `BulinskiRectangularDensity.finite_comparison,
+    `BulinskiRectangularDensity.infinite_comparison]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
