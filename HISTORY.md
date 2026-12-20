@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the symmetric Kusner bound
+
+A new Lean module proves the [commuting-symmetry theorem](results/kusner-l1/FORMALIZATION.md) of the Manhattan-space Kusner entry with no hypotheses: a transitive equilateral set with commuting invariant matrices has at most $`2d`$ points, with equality only for the cross-polytope. The general bound is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the reflected-patterns theorem
 
 A new Lean module proves the [reflected-patterns theorem](results/erdos-turan-additive-basis/FORMALIZATION.md) of the Erdős–Turán additive basis entry with no hypotheses, with both the self-cap-four and the self-cap-six sets. The grammar and branching-program theorems are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
