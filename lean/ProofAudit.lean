@@ -15819,7 +15819,14 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `KusnerL1Symmetry.kusner_l1_commuting_symmetry,
+    `KusnerL1Symmetry.kusner_l1_commuting_symmetry_unsigned,
+    `KusnerL1Symmetry.kusner_l1_transitive_abelian,
+    `KusnerL1Symmetry.kusner_l1_pair_swaps,
+    `KusnerL1Symmetry.kusner_l1_transitive_abelian_unsigned,
+    `KusnerL1Symmetry.kusner_l1_commuting_symmetry_group,
+    `KusnerL1Symmetry.example_conclusion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
