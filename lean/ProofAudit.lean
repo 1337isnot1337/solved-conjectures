@@ -15267,7 +15267,11 @@ run_cmd do
     `AbreuBrondaniAdjacencyNG.lambda2_add_lambda2_compl_le_sharp,
     `AbreuBrondaniAdjacencyNG.lambda2_add_lambda2_compl_le,
     `AbreuBrondaniAdjacencyNG.even_of_equality,
-    `AbreuBrondaniAdjacencyNG.pathBlowup_equality]
+    `AbreuBrondaniAdjacencyNG.pathBlowup_equality,
+    `PlagneExactOrder.kneser_general,
+    `PlagneExactOrder.kneserHypothesis_holds,
+    `PlagneExactOrder.conjecture28_of_ge_48_of_kneser,
+    `PlagneExactOrder.conjecture28_of_ge_48]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

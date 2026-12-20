@@ -2449,3 +2449,4 @@ import Conjectures.ShiuHarmonicDenominators
 import Conjectures.LeQiuOrderRatio
 import Conjectures.Erdos361OddTarget
 import Conjectures.AbreuBrondaniAdjacencyNG
+import Conjectures.PlagneExactOrder
