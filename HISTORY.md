@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Sylver Coinage coverage after 4
+
+A new Lean module proves the [coverage theorem](results/sylver-coinage-grundy-four/FORMALIZATION.md) of the Sylver Coinage entry with no hypotheses: every finite ordinal is the Grundy value of a position one move after 4. The finite-state certificates are not part of the theorem and stay in Python. The module uses only the standard axioms.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.

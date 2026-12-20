@@ -15288,7 +15288,10 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `SylverCoinageGrundyFour.every_nat_is_option_value_of_four,
+    `SylverCoinageGrundyFour.every_nat_is_grundy_of_option_of_four,
+    `SylverCoinageGrundyFour.omega_add_one_le_grundy_four]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
