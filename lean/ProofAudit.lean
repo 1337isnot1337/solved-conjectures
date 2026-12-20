@@ -15288,7 +15288,9 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `Erdos1109SquarefreeSumsets.energy_bound,
+    `Erdos1109SquarefreeSumsets.size_bound_of_supEstimate_of_yuLemma4]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
