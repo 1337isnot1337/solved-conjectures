@@ -31,7 +31,7 @@ structure Valid (Q : I → I → ℚ) (s : State I) : Prop where
 def rank (s : State I) : ℤ := s.S.card + ∑ i, (s.u i + s.v i)
 
 omit [LinearOrder I] in
-private theorem ceiling (h : Valid Q s) :
+theorem ceiling (h : Valid Q s) :
     rank s ≤ (s.S.card : ℤ) + Fintype.card I := by
   unfold rank
   apply add_le_add_right
@@ -74,7 +74,7 @@ private theorem complete (h : Valid Q s) (full : ∀ i, i ∈ s.S) : Optimal Q s
   have hb := total Q f
   omega
 
-private def bump (s : State I) (A : Finset I) : State I :=
+def bump (s : State I) (A : Finset I) : State I :=
   {s with
     u := fun i => s.u i + if i ∈ A then 1 else 0
     v := fun j => s.v j - if s.e.symm j ∈ A ∩ s.S then 1 else 0}
@@ -122,7 +122,7 @@ private theorem bump_progress (s : State I) {A : Finset I} {r : I}
 
 /-- A reached row x has a witness matching leaving x free instead of r.
 Rows outside the search are unchanged. -/
-private structure Frontier (Q : I → I → ℚ) (s : State I) (r : I)
+structure Frontier (Q : I → I → ℚ) (s : State I) (r : I)
     (A : Finset I) (p : I → Equiv.Perm I) : Prop where
   root : r ∈ A
   sub : A ⊆ insert r s.S
@@ -130,7 +130,7 @@ private structure Frontier (Q : I → I → ℚ) (s : State I) (r : I)
   outside : ∀ x ∈ A, ∀ j ∉ A, p x j = s.e j
   matched : ∀ x ∈ A, ∀ i ∈ insert r s.S, i ≠ x → tight Q s i (p x i)
 
-private def advance (s : State I) (r : I) (f : Equiv.Perm I) : State I :=
+def advance (s : State I) (r : I) (f : Equiv.Perm I) : State I :=
   {s with S := insert r s.S, e := f}
 
 private theorem advance_ok (h : Valid Q s) {r : I} (hr : r ∉ s.S) (f : Equiv.Perm I)
@@ -184,10 +184,10 @@ private theorem extend (hf : Frontier Q s r A p) (hx : x ∈ A) (hj : j ∉ A)
   rw [Function.update_of_ne h]
   exact hf.matched y ((mem_insert.mp hy).resolve_left h)
 
-private def options (Q : I → I → ℚ) (s : State I) (A : Finset I) (x : I) :=
+def options (Q : I → I → ℚ) (s : State I) (A : Finset I) (x : I) :=
   univ.filter fun j => j ∉ A ∩ s.S ∧ tight Q s x (s.e j)
 
-private structure Progress (Q : I → I → ℚ) (s : State I) (fuel : ℕ) where
+structure Progress (Q : I → I → ℚ) (s : State I) (fuel : ℕ) where
   state : State I
   good : Valid Q state ∧ rank s < rank state
   scans : ℕ
@@ -195,7 +195,7 @@ private structure Progress (Q : I → I → ℚ) (s : State I) (fuel : ℕ) wher
 
 /-- One alternating search scans at most n frontiers. A frontier scan
 uses the tightness test on at most n by n pairs. No subset search is used. -/
-private def search (h : Valid Q s) (hu : r ∉ s.S) (A : Finset I) (p : I → Equiv.Perm I)
+def search (h : Valid Q s) (hu : r ∉ s.S) (A : Finset I) (p : I → Equiv.Perm I)
     (hf : Frontier Q s r A p) (fuel : ℕ) (enough : Fintype.card I < A.card + fuel) :
     Progress Q s fuel := by
   cases fuel with
@@ -233,7 +233,7 @@ private def search (h : Valid Q s) (hu : r ∉ s.S) (A : Finset I) (p : I → Eq
     exact hR ⟨x,mem_filter.mpr ⟨hx,j,mem_filter.mpr ⟨mem_univ _,hbad,ht⟩⟩⟩
 termination_by fuel
 
-private def step (h : Valid Q s) (hu : r ∉ s.S) : Progress Q s (Fintype.card I) := by
+def step (h : Valid Q s) (hu : r ∉ s.S) : Progress Q s (Fintype.card I) := by
   refine search h hu {r} (fun _ => s.e) ?_ (Fintype.card I) (by simp)
   refine ⟨mem_singleton_self _,singleton_subset_iff.mpr (mem_insert_self _ _),?_,?_,?_⟩
   · intro x hx
@@ -253,7 +253,7 @@ structure Solution (Q : I → I → ℚ) (fuel : ℕ) where
   updates_le : updates ≤ fuel
   scans_le : scans ≤ updates * Fintype.card I
 
-private def run {s : State I} (h : Valid Q s) (fuel : ℕ)
+def run {s : State I} (h : Valid Q s) (fuel : ℕ)
     (enough : 2 * (Fintype.card I:ℤ) ≤ rank s + fuel) : Solution Q fuel := by
   let U := univ \ s.S
   by_cases hU : U.Nonempty
