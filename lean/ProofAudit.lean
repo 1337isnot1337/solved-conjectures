@@ -15228,7 +15228,16 @@ run_cmd do
     `HHPRestrictedSumsetGaps.exists_basis_unbounded_gaps,
     `HHPRestrictedSumsetGaps.exists_basis_exact_order_unbounded_gaps,
     `HHPRestrictedSumsetGaps.kHHP_bounds,
-    `HHPRestrictedSumsetGaps.kHHP_tendsto]
+    `HHPRestrictedSumsetGaps.kHHP_tendsto,
+    `Erdos789SimultaneousCongruences.HasCertificate.isAdmissible,
+    `Erdos789SimultaneousCongruences.sum_assigned_le,
+    `Erdos789SimultaneousCongruences.threshold_inequality,
+    `Erdos789SimultaneousCongruences.card_comparable_le,
+    `Erdos789SimultaneousCongruences.korsky_finite,
+    `Erdos789SimultaneousCongruences.upper_bound,
+    `Erdos789SimultaneousCongruences.layered_certFails,
+    `Erdos789SimultaneousCongruences.lower_bound,
+    `Erdos789SimultaneousCongruences.maxFailLen_order]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

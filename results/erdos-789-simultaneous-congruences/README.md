@@ -14,7 +14,9 @@ The height comes from [Samuel Korsky's reduction](https://drive.google.com/file/
 
 **The full problem remains open.** The very same examples contain large admissible subsets by a separate argument using their different sizes. The obstruction also leaves room to change the integer model.
 
-**Lean status:** none. There has been author self-review and no independent review.
+**Lean status:** full. [`Erdos789SimultaneousCongruences.lean`](../../lean/Conjectures/Erdos789SimultaneousCongruences.lean) proves the soundness of the certificate method and both directions of the order $`k^2\log k/\log\log k`$, using only the standard axioms and no analytic hypothesis. See the [formalization scope](FORMALIZATION.md).
+
+There has been author self-review and no independent review.
 
 [Proof](PROOF.md) · [Sources and checks](REVIEW.md) · [Finite verifier](check_extraction.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/223)
 
