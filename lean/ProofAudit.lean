@@ -15816,7 +15816,12 @@ run_cmd do
     `ErikssonHighDimensionalRulers.F_upper,
     `ErikssonHighDimensionalRulers.F_lower_normalised,
     `ErikssonHighDimensionalRulers.F_lower_normalised_sharp,
-    `ErikssonHighDimensionalRulers.eriksson_conjecture_4_3_of_limits_exist]
+    `ErikssonHighDimensionalRulers.eriksson_conjecture_4_3_of_limits_exist,
+    `Erdos866PairwiseSums.F_add_one_le_T,
+    `Erdos866PairwiseSums.T_le_F_add,
+    `Erdos866PairwiseSums.seven_dichotomy,
+    `Erdos866PairwiseSums.T7_le_F5_add_log_of_lower,
+    `Erdos866PairwiseSums.erdos866_seven_reduction]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

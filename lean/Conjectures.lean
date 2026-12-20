@@ -2486,3 +2486,4 @@ import Conjectures.TripleResult
 import Conjectures.PoissonCorrelationsBoundedGaps
 import Conjectures.BrownCameronStability
 import Conjectures.ErikssonHighDimensionalRulers
+import Conjectures.Erdos866PairwiseSums

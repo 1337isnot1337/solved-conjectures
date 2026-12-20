@@ -4,7 +4,9 @@
 
 For seven distinct integer summands, all sufficiently large extremal sets contain even numbers from only one class modulo four. This still holds within $N^\theta$ elements of maximum size for any fixed $0\lt\theta\lt1/48$. At the maximum, only a bounded number of odd numbers can be absent. The proof reduces the problem to five pairwise averages. The sharp growth order is unknown.
 
-[Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof, no Lean formalization.
+[Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof.
+
+**Lean status:** partial. [`Erdos866PairwiseSums.lean`](../../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction for both summand conventions from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. It uses only the standard axioms. The rigidity results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Definitions and results
 

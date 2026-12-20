@@ -1547,7 +1547,7 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 ## Erdős’s seven-summand problem
 
-Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
+The Lean module [`Erdos866PairwiseSums.lean`](../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction from the published lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-866-pairwise-sums/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
 
 ## Turán density on one more vertex than the uniformity
 

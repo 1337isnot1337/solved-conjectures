@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the seven-summand reduction
+
+A new Lean module proves the [reduction](results/erdos-866-pairwise-sums/FORMALIZATION.md) of the seven-summand entry for both summand conventions, from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. The rigidity results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the high-dimensional ruler bound
 
 A new Lean module proves the [main lower bound](results/eriksson-high-dimensional-rulers/FORMALIZATION.md) of the high-dimensional sparse-ruler entry with no hypotheses, and Eriksson’s Conjecture 4.3 with the explicit rate from the existence of the limits. That existence is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
