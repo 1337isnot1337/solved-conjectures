@@ -15251,7 +15251,12 @@ run_cmd do
     `ShiuHarmonicDenominators.gap_theorem,
     `ShiuHarmonicDenominators.harmonic_den_gap,
     `ShiuHarmonicDenominators.not_shiuConjecture,
-    `ShiuHarmonicDenominators.not_shiuConjectureEventually]
+    `ShiuHarmonicDenominators.not_shiuConjectureEventually,
+    `LeQiuOrderRatio.wong_coppersmith,
+    `LeQiuOrderRatio.le_g,
+    `LeQiuOrderRatio.g_le,
+    `LeQiuOrderRatio.g_asymptotic,
+    `LeQiuOrderRatio.g_isBigO]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

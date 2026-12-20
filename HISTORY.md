@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the Lê–Qiu order-ratio asymptotic
+
+A new Lean module proves the [asymptotic](results/le-qiu-order-ratio/FORMALIZATION.md) $`g(\mathbb{Z}/n\mathbb{Z})=\sqrt{n/3}+O(n^{1/4})`$ of the Lê–Qiu entry. The lower bound is unconditional; the upper bound uses Kneser’s addition theorem as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the harmonic-denominator gap theorem
 
 A new Lean module proves the [gap theorem](results/shiu-harmonic-denominators/FORMALIZATION.md) of Shiu’s harmonic-denominator entry and the refutation of the two-sided estimate. Kronecker’s theorem is proved in the module; Emsalem’s published hyperplane bound is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
