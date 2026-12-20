@@ -15375,7 +15375,18 @@ run_cmd do
     `StrongSixShift.lift_controlled,
     `StrongSixShift.finite_graph,
     `StrongSixShift.scaled_graph,
-    `StrongSixShift.polynomial_gap]
+    `StrongSixShift.polynomial_gap,
+    `GrekosOrderGrowth.new_block,
+    `GrekosOrderGrowth.make_gap,
+    `GrekosOrderGrowth.prescribed_nat,
+    `GrekosOrderGrowth.prescribed_order,
+    `GrekosOrderGrowth.lower_construction,
+    `GrekosOrderGrowth.S_bounds,
+    `GrekosOrderGrowth.S_attained,
+    `GrekosOrderGrowth.S_limit,
+    `GrekosOrderGrowth.Uniform.bound,
+    `GrekosOrderGrowth.Uniform.uniform_bound,
+    `GrekosOrderGrowth.Uniform.semigroup_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

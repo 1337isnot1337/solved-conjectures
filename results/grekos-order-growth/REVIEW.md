@@ -33,7 +33,7 @@ The repeated check for the upper bound included Plagne's Problem 4, exact formul
 
 ## Self-review
 
-This is a self-reviewed written proof. There has been no independent review, refereeing or formal verification of these arguments.
+The following checks concern the written proof. It has had no independent review or refereeing. The [Lean formalization](FORMALIZATION.md) covers the strengthened bounds, simultaneous deletions and the uniform extension.
 
 1. **Signed forms.** Projecting can cancel labels but cannot increase either coefficient total. When support size is preserved, no two supported inputs coalesce. The extra coordinate therefore annihilates the sum even when the different inputs have different new coordinates. Both signs are needed in applying the separation to rows.
 2. **Period transition.** The cutoff and the previous period are fixed before the new scale is chosen. Near the transition, all terms are nonnegative and at most the target, so at most two new positions above the imposed digits can be nonzero. The separation argument discards the union of the exceptional positions across the entire signed sum. Its carry bound allows negative lower remainders. The other marks obey the one block needed.
