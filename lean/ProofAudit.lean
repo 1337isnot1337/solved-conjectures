@@ -15819,7 +15819,9 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `ErdosTuranReflectedPatterns.reflected_patterns_self_cap_four,
+    `ErdosTuranReflectedPatterns.reflected_patterns_self_cap_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

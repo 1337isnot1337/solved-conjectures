@@ -195,7 +195,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Erdős–Turán additive basis conjecture
 
-The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
+The Lean module [`ErdosTuranReflectedPatterns.lean`](../lean/Conjectures/ErdosTuranReflectedPatterns.lean) proves the reflected-patterns theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-additive-basis/FORMALIZATION.md). The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
 
 ```sh
 python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
