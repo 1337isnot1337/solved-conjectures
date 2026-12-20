@@ -15882,7 +15882,10 @@ run_cmd do
     `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
     `Erdos934LimitSup.example_le_sSup,
     `Erdos934LimitSup.marked_example_le_sSup,
-    `Erdos934LimitSup.one_le_sSup]
+    `Erdos934LimitSup.one_le_sSup,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined_chromaticNumber,
+    `GyarfasSumnerSetDefined.gyarfas_sumner_set_defined_directed]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

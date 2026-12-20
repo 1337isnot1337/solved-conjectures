@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Gyárfás–Sumner for set-defined classes
+
+A new Lean module proves the [theorem for arbitrary set-defined classes](results/gyarfas-sumner-set-defined/FORMALIZATION.md) of the Gyárfás–Sumner entry with no hypotheses: graphs on distinct $`d`$-tuples whose adjacency depends only on the cross-equality pattern satisfy $`\chi\le C\,\omega^{2^d-1}`$ when an induced forest is excluded. The other results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
 
 Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.
