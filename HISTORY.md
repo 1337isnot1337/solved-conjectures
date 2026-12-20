@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the even-order distinct-products bound
+
+A new Lean module proves the [Erdős 425 even-order bound](results/erdos-425-even-products/FORMALIZATION.md). Janzer’s rainbow cycle theorem and the Naor–Verstraëte bound are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the Xie–Xu quotient-chain inequality
 
 A new Lean module proves the [weighted quotient-chain inequality](results/xie-xu-matroid-quotients/FORMALIZATION.md) of the Xie–Xu entry without the extra matroid constraint, including the grouped-pair case. Two published Lorentzian-polynomial facts are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.

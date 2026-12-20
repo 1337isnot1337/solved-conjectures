@@ -15283,7 +15283,12 @@ run_cmd do
     `XieXuMatroidQuotients.xie_xu_quotient_chain_conj17_binomial,
     `XieXuMatroidQuotients.xie_xu_grouped_pair,
     `XieXuMatroidQuotients.xie_xu_grouped_pair_binomial,
-    `XieXuMatroidQuotients.feasible_isAdditive2Matroid]
+    `XieXuMatroidQuotients.feasible_isAdditive2Matroid,
+    `Erdos425EvenProducts.crossed_bound,
+    `Erdos425EvenProducts.split_bound,
+    `Erdos425EvenProducts.L_bound,
+    `Erdos425EvenProducts.T_bound,
+    `Erdos425EvenProducts.erdos425_even_products]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
