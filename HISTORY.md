@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the adjacency Nordhaus–Gaddum bound
+
+A new Lean module proves the [conjectured bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of the Abreu–Brondani–de Lima–Oliveira entry for every simple graph, together with the sharp Seidel spread bound, with no hypothesis. Only part of the converse of the equality case is formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

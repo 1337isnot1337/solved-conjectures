@@ -2246,7 +2246,7 @@ Run `python3 results/mobile-general-position-complexity/verify.py` to compare so
 
 ## Second adjacency eigenvalues and Seidel spread
 
-Run `python3 results/abreu-brondani-adjacency-nordhaus-gaddum/verify.py`. It checks all 1,098 labeled graphs of orders two through five, all 1,022 threshold creation words through order ten and the 256 switching sign choices of the order-eight extremal Seidel matrix. Characteristic polynomials and rational root counts certify the comparisons. [Proof](../results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Independent review](../results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)
+The Lean module [`AbreuBrondaniAdjacencyNG.lean`](../lean/Conjectures/AbreuBrondaniAdjacencyNG.lean) proves the conjectured bound and the sharp Seidel spread bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md). Run `python3 results/abreu-brondani-adjacency-nordhaus-gaddum/verify.py`. It checks all 1,098 labeled graphs of orders two through five, all 1,022 threshold creation words through order ten and the 256 switching sign choices of the order-eight extremal Seidel matrix. Characteristic polynomials and rational root counts certify the comparisons. [Proof](../results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Independent review](../results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)
 
 ## Normalized Nordhaus–Gaddum upper gap
 
