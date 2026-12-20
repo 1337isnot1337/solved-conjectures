@@ -1,4 +1,5 @@
 import Conjectures.ErdosFaudreeOrdmanLabels
+import Conjectures.ErdosFaudreeOrdmanExtend
 
 /-! Obtain a finite plan on the positive support, then restore the
 original types. No profile uses a type of mass zero. -/
@@ -43,11 +44,18 @@ private theorem absent (q : Profile (restrictTypes S s)) {i j : I} (h : ¬(i ∈
 
 variable [Fintype I] [Fintype C] {x : I → ℝ}
 
-theorem nonnegative_nine (S : C → Finset I) (hq : 9 ≤ Fintype.card C)
-    (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
+omit [Fintype C] in
+private theorem on_support (S : C → Finset I) (z : ℝ)
+    (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1)
+    (plans : ∀ L : Finset I, (∀ i : ↥L, 0 < x i.val) → (∑ i : ↥L, x i.val) = 1 →
+      ∃ (A : Type) (_ : Fintype A) (p : A → Profile (restrictTypes S L)) (b : A → ℝ),
+        (∀ a, 0 < b a ∧ 2 ≤ Fintype.card (p a).V) ∧
+        (∑ a, b a) < z ∧
+        ∀ i j, (∑ a, b a * ((p a).pairs i j).card) =
+          if meet (restrictTypes S L) i j then x i.val*x j.val else 0) :
     ∃ (A : Type) (_ : Fintype A) (p : A → Profile S) (b : A → ℝ),
       (∀ a, 0 < b a ∧ 2 ≤ Fintype.card (p a).V) ∧
-      (∑ a, b a) < (Fintype.card C:ℝ)/56 ∧
+      (∑ a, b a) < z ∧
       ∀ i j, (∑ a, b a * ((p a).pairs i j).card) = if meet S i j then x i*x j else 0 := by
   let L := univ.filter fun i => 0 < x i
   have hz (i : I) (h : i ∉ L) : x i = 0 :=
@@ -56,7 +64,7 @@ theorem nonnegative_nine (S : C → Finset I) (hq : 9 ≤ Fintype.card C)
   have total : ∑ i : ↥L, x i.val = 1 := by
     refine (sum_attach L x).trans ?_
     exact (sum_subset (subset_univ L) fun i _ hi => hz i hi).trans sx
-  obtain ⟨A,fa,p,b,hb,hs,he⟩ := finite_nine (restrictTypes S L) hq pos total
+  obtain ⟨A,fa,p,b,hb,hs,he⟩ := plans L pos total
   refine ⟨A,fa,fun a => restore (p a),b,hb,hs,?_⟩
   intro i j
   by_cases h : i ∈ L ∧ j ∈ L
@@ -68,6 +76,38 @@ theorem nonnegative_nine (S : C → Finset I) (hq : 9 ≤ Fintype.card C)
     · rw [hz j (fun hj => h ⟨hi,hj⟩),mul_zero]
     rw [hz i hi,zero_mul]
   simp [absent _ h,hzero]
+
+omit [Fintype C] in
+theorem nonnegative_bound (S : C → Finset I) {F z : ℝ} (hp : 0 < F) (lt : F < z)
+    (bound : ∀ Y, Dual S Y → bilinear x Y x / 2 ≤ F)
+    (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
+    ∃ (A : Type) (_ : Fintype A) (p : A → Profile S) (b : A → ℝ),
+      (∀ a, 0 < b a ∧ 2 ≤ Fintype.card (p a).V) ∧
+      (∑ a, b a) < z ∧
+      ∀ i j, (∑ a, b a * ((p a).pairs i j).card) = if meet S i j then x i*x j else 0 := by
+  apply on_support S z hx sx
+  intro L pos total
+  have bd (Z : ↥L → ↥L → ℝ) (h : Dual (restrictTypes S L) Z) :
+      bilinear (fun i => x i.val) Z (fun i => x i.val) / 2 ≤ F := by
+    rw [← Dual.extend_value Z x]
+    exact bound _ (h.extend_dual restrict_meet)
+  let ε := (z-F)/2
+  have eps : 0 < ε := by unfold ε; linarith
+  obtain ⟨A,fa,p,b,hb,hs',exact'⟩ := (exact_budget pos total hp bd eps).plan
+  have hs : ∑ a, b a < z := hs'.trans_lt (by unfold ε; linarith)
+  have he (i j : ↥L) : (∑ a, b a * ((p a).pairs i j).card) =
+      if meet (restrictTypes S L) i j then x i.val*x j.val else 0 := by
+    simpa only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,Profile.count,demand_apply]
+      using congrFun (congrFun exact' i) j
+  exact ⟨A,fa,p,b,hb,hs,he⟩
+
+theorem nonnegative_nine (S : C → Finset I) (hq : 9 ≤ Fintype.card C)
+    (hx : ∀ i, 0 ≤ x i) (sx : ∑ i, x i = 1) :
+    ∃ (A : Type) (_ : Fintype A) (p : A → Profile S) (b : A → ℝ),
+      (∀ a, 0 < b a ∧ 2 ≤ Fintype.card (p a).V) ∧
+      (∑ a, b a) < (Fintype.card C:ℝ)/56 ∧
+      ∀ i j, (∑ a, b a * ((p a).pairs i j).card) = if meet S i j then x i*x j else 0 := by
+  exact on_support S _ hx sx (fun L pos total => finite_nine (restrictTypes S L) hq pos total)
 
 end
 end ErdosFaudreeOrdmanRectangle.Profiles
