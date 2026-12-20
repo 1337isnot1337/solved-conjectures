@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the EFX completion theorems for additive goods
+
+A new Lean module proves the [completion theorems](results/efx-additive-goods/FORMALIZATION.md) of the EFX entry in normalized line form: without a crossing obstruction, every partial EFX allocation extends to a complete EFX allocation that weakly improves every agent. The ordered-preference theorem and the main layered results are proved too. The reduction from rank two to the line form is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the sharp voter count and fractional Helly order
 
 A new Lean module proves the [two theorems](results/sample-compression-votes/FORMALIZATION.md) of the sample compression entry: the sharp fractional Helly order $`2^d`$ and the voter bounds. The upper voter bounds take the Haussler–Welzl ε-net theorem as an explicit hypothesis, so the entry’s Lean status is partial. The linear sample compression conjecture remains open. The module uses only the standard axioms.

@@ -2440,3 +2440,4 @@ import Conjectures.HeinigAndrasfaiBipartification
 import Conjectures.APNInverseDistance
 import Conjectures.ErdosConsecutiveReciprocalGrowth
 import Conjectures.SampleCompressionVotes
+import Conjectures.EFXAdditiveGoods

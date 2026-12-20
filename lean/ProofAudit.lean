@@ -15212,7 +15212,17 @@ run_cmd do
     `SampleCompressionVotes.voting_upper,
     `SampleCompressionVotes.voting_lower,
     `SampleCompressionVotes.majority_upper,
-    `SampleCompressionVotes.majority_lower]
+    `SampleCompressionVotes.majority_lower,
+    `EFXAdditiveGoods.exists_complete_efx_weaklyImproving_of_no_obstruction,
+    `EFXAdditiveGoods.exists_weaklyImproving_efx_missing_obstructed,
+    `EFXAdditiveGoods.twoRays_exists_complete_efx_weaklyImproving,
+    `EFXAdditiveGoods.lowerBoundary_exists_complete_efx_weaklyImproving,
+    `EFXAdditiveGoods.order_exists_complete_efx_weaklyImproving,
+    `EFXAdditiveGoods.order_exists_complete_efx_weaklyImproving_of_least,
+    `EFXAdditiveGoods.layer_exists_complete_efx_weaklyImproving,
+    `EFXAdditiveGoods.layers_exists_complete_efx_of_base,
+    `EFXAdditiveGoods.layers_exists_complete_efx,
+    `EFXAdditiveGoods.threeTypes_dominant_exists_complete_efx]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
