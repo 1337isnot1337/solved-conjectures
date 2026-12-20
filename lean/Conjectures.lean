@@ -2484,3 +2484,4 @@ import Conjectures.YanPengStableResult
 import Conjectures.ABSSOuterEstimate
 import Conjectures.TripleResult
 import Conjectures.PoissonCorrelationsBoundedGaps
+import Conjectures.BrownCameronStability

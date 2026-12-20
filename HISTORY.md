@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Brown–Cameron stability counterexamples
+
+A new Lean module proves the [theorem](results/brown-cameron-stability/FORMALIZATION.md) of the Brown–Cameron entry with no hypotheses: for every fixed edge probability, roots in the right half-plane and failures of log-concavity occur with the stated limsup probabilities. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of bounded gaps with Poissonian correlations
 
 A new Lean module proves the [main theorem](results/poisson-correlations-bounded-gaps/FORMALIZATION.md) of the bounded-gaps entry with no hypotheses: the explicit sequence has gaps less than 3 with limsup 3 and Poissonian pair and triple correlations. The finite-order bounds are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

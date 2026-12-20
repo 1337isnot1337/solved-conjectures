@@ -5823,6 +5823,13 @@ modules=(
   Conjectures.TriplePack
   Conjectures.TripleResult
   Conjectures.PoissonCorrelationsBoundedGaps
+  Conjectures.BrownCameronStability.RootObstruction
+  Conjectures.BrownCameronStability.Model
+  Conjectures.BrownCameronStability.Bounds
+  Conjectures.BrownCameronStability.Threshold
+  Conjectures.BrownCameronStability.Asymptotics
+  Conjectures.BrownCameronStability.Assembly
+  Conjectures.BrownCameronStability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
