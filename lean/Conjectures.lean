@@ -2442,3 +2442,4 @@ import Conjectures.ErdosConsecutiveReciprocalGrowth
 import Conjectures.SampleCompressionVotes
 import Conjectures.EFXAdditiveGoods
 import Conjectures.Erdos609ShortOddCycles
+import Conjectures.HHPRestrictedSumsetGaps

@@ -1574,7 +1574,7 @@ Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the t
 
 ## Hegyvári–Hennecart–Plagne bounded-gap threshold
 
-Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` to check the mixed-radix costs for orders five to eight and the first-block sumsets for orders five to seven. The [written proof](../results/hhp-restricted-sumset-gaps/PROOF.md) gives the bounds at all scales.
+The Lean module [`HHPRestrictedSumsetGaps.lean`](../lean/Conjectures/HHPRestrictedSumsetGaps.lean) proves the lower bound unconditionally and the upper bound from two explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hhp-restricted-sumset-gaps/FORMALIZATION.md). Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` to check the mixed-radix costs for orders five to eight and the first-block sumsets for orders five to seven. The [written proof](../results/hhp-restricted-sumset-gaps/PROOF.md) gives the bounds at all scales.
 
 ## Erdős–Graham dyadic irrationality problem
 

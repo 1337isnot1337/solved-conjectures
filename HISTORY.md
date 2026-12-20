@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the bounded-gap threshold construction
+
+A new Lean module proves the [lower-bound construction](results/hhp-restricted-sumset-gaps/FORMALIZATION.md) of the Hegyvári–Hennecart–Plagne threshold entry unconditionally. It derives the upper bound and the limit $`\log\log k(h)/h\to\log2`$ from the published density theorem of Hegyvári, Hennecart and Plagne and from Gao’s unrefereed progression theorem, both explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the quadratic bound for short monochromatic odd cycles
 
 A new Lean module proves the [quadratic bound](results/erdos-609-short-odd-cycles/FORMALIZATION.md) of the Erdős 609 entry: every $`k`$-colouring of the edges of the complete graph on $`2^k+1`$ vertices has a monochromatic odd cycle of length at most $`16384k^2`$. The entry’s Lean status is full; the growth order itself remains open. The module uses only the standard axioms.
