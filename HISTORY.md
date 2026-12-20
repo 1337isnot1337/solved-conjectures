@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify the path-pairable degree and sparse hypergraph bounds in Lean
+
+The [path-pairable degree theorem](results/path-pairable-degree/REVIEW.md#lean-proof) gives the leading constant one at every sufficiently large even order. It also gives the leading term in the logarithm of the maximum order at degree k.
+
+The [Yan–Peng extension](results/yan-peng-sparse-perfection/FORMALIZATION.md) proves optimality of the sparse exponent, computes the second value and its asymptotic gap, and gives the exact Turán theorem. Uniqueness here concerns the extremal graph.
+
 ## 20 December 2026 — Lean proof of strict growth for rectangular density
 
 A new Lean module proves the [growth bound](results/bulinski-rectangular-density/FORMALIZATION.md) of the rectangular density entry for finite and growing boxes, from Bulinski’s truncated Plünnecke inequality, an explicit hypothesis, and the density comparison with no hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.

@@ -548,7 +548,7 @@ The Lean modules [`RosaSkolemPivots`](../lean/Conjectures/RosaSkolemPivots.lean)
 
 ## Yan–Peng’s sparse hypergraph conjecture
 
-The Lean module [`YanPengSparsePerfection.lean`](../lean/Conjectures/YanPengSparsePerfection.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/yan-peng-sparse-perfection/FORMALIZATION.md). Read the [proof](../results/yan-peng-sparse-perfection/PROOF.md), [embedding lemma](../results/yan-peng-sparse-perfection/PACKING.md), [exact extension theorem](../results/yan-peng-sparse-perfection/EXTENSIONS.md) and [self-audit](../results/yan-peng-sparse-perfection/AUDIT.md). Run `python3 results/yan-peng-sparse-perfection/sparse_check.py` to check examples of the collision bounds, vertex sampling, partial injections, switching and parameter inequalities in exact arithmetic. The general results follow from the written argument.
+Lean proves the [sparse bound](../lean/Conjectures/YanPengSparsePerfection.lean), [optimal exponent](../lean/Conjectures/YanPengSharpOptimal.lean), [second value](../lean/Conjectures/YanPengSecondExact.lean), [asymptotic gap](../lean/Conjectures/YanPengGapLimit.lean) and [exact Turán theorem](../lean/Conjectures/YanPengStableResult.lean). The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/yan-peng-sparse-perfection/FORMALIZATION.md). Read the [proof](../results/yan-peng-sparse-perfection/PROOF.md), [embedding lemma](../results/yan-peng-sparse-perfection/PACKING.md), [exact extension theorem](../results/yan-peng-sparse-perfection/EXTENSIONS.md) and [self-audit](../results/yan-peng-sparse-perfection/AUDIT.md). Run `python3 results/yan-peng-sparse-perfection/sparse_check.py` to check examples of the collision bounds, vertex sampling, partial injections, switching and parameter inequalities in exact arithmetic. The general results follow from the written argument.
 
 ## Hall–Tenenbaum’s mean minimum conjecture
 
@@ -661,6 +661,8 @@ The Lean module [`APNInverseDistance.lean`](../lean/Conjectures/APNInverseDistan
 Run `python3 results/ackelsberg-richter-density-stability/check.py` from the repository root. It enumerates two-fibre gap unions on cyclic grids of orders three through eight and truncated deficit vectors in two through five classes with denominators up to twelve. The [proof](../results/ackelsberg-richter-density-stability/PROOF.md) and [linear estimate](../results/ackelsberg-richter-density-stability/LINEAR.md) treat the limiting arguments, including the order of the extractions and the exclusion of rational frequencies. [Sources and self-check](../results/ackelsberg-richter-density-stability/REVIEW.md)
 
 ## Asymptotic degree conjecture for path-pairable graphs
+
+The [two limits](../lean/Conjectures/PathPairResult.lean) give minimum maximum degree asymptotic to log n / log log n for even n and log f(k) asymptotic to k log k. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/path-pairable-degree/README.md).
 
 Run `python3 -I -B results/path-pairable-degree/verify.py` for the finite routing checks in the [audit](../results/path-pairable-degree/REVIEW.md). The script checks endpoint assignments and individual edges of both simple networks. The [proof](../results/path-pairable-degree/PROOF.md) gives the probabilistic and asymptotic estimates.
 

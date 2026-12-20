@@ -2,7 +2,13 @@
 
 [Result](README.md) · [Proof](PROOF.md) · [Packing](PACKING.md) · [Extensions](EXTENSIONS.md) · [Finite checks](sparse_check.py)
 
-**12 December 2026 UTC.** Complete written argument, self-audited under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review, refereeing or Lean verification. The first public statement of the strengthened bound and argument is in [issue 1633](https://github.com/1337isnot1337/solved-conjectures/issues/1633#issuecomment-7639775112).
+**12 December 2026 UTC.** The original written argument was self-audited under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). The first public statement of the strengthened bound and argument is in [issue 1633](https://github.com/1337isnot1337/solved-conjectures/issues/1633#issuecomment-7639775112).
+
+## Lean verification
+
+The [checks for Sections 4 and 5](https://github.com/1337isnot1337/solved-conjectures/issues/1633#issuecomment-7880573940) cover the second value, its limiting gap and the connected examples showing sharpness. The [combined record](https://github.com/1337isnot1337/solved-conjectures/issues/1633#issuecomment-7880825453) also covers the exact extension theorem. It matches all 136 source files at [`a5fd2d8898`](https://github.com/1337isnot1337/solved-conjectures/commit/a5fd2d8898554631c2ddefff9e4c00c319bcb238), including the ten original modules, to strict Lean 4.35.0 checks with warnings treated as errors. The new modules received direct elaboration and kernel checking only.
+
+The [formalization notes](FORMALIZATION.md) distinguish uniqueness of the extremal graph for the extension from the equality case for vertex weights in Section 3 of the [proof](PROOF.md). The written argument has had no independent mathematical review or external refereeing.
 
 ## Target and attribution
 
