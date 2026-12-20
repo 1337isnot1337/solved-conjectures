@@ -1647,7 +1647,7 @@ Run `python3 -I -O -B results/erdos-609-short-odd-cycles/verify.py`. The script 
 
 ## Erdős’s distinct products problem at even orders
 
-Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
+The Lean module [`Erdos425EvenProducts.lean`](../lean/Conjectures/Erdos425EvenProducts.lean) proves the bound from Janzer’s and Naor–Verstraëte’s theorems, explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-425-even-products/FORMALIZATION.md). Read the [proof](../results/erdos-425-even-products/PROOF.md) and [source and argument checks](../results/erdos-425-even-products/AUDIT.md). Run `python3 -B results/erdos-425-even-products/check_rainbow.py` with assertions enabled. It checks the maximal-factor argument at three cutoffs and verifies 11,372 rooted directed rainbow cycles by exact integer products. The asymptotic estimate has a written proof and uses no computational premise.
 
 ## Erdős’s subset-sum cardinality problem
 
