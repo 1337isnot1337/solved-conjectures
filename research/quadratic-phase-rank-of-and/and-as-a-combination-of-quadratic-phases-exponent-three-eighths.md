@@ -55,7 +55,7 @@ Lemmas 1–4 hold for $`\tau_K`$ with any ring $`K`$ in which 2 is invertible; t
 
 (3) Let $`b_1,\dots,b_m`$ be a basis of $`F_0`$ and $`\pi(u)=(\langle u,b_k\rangle)_{k\le m}\in\mathbb F_2^m`$. Then $`\widehat{1_F}(u)=2^m(-1)^{\langle u,p\rangle}\delta_0(\pi(u))`$. Take an identity for $`\delta_0`$ on $`\mathbb F_2^m`$ with $`\tau(m)`$ phases, one of them constant (Lemma 3). Substituting $`\pi(u)`$ and multiplying by $`(-1)^{\langle u,p\rangle}`$ gives phases of degree at most 2, and the constant phase becomes $`(-1)^{\langle u,p\rangle}`$. ∎
 
-**Consequence.** Suppose $`1=\sum_k c_k f_k`$ on $`\mathbb F_2^n`$. Applying the transform gives $`2^n\delta_0=\sum_k c_k\hat f_k`$. Hence $`\tau(n)`$ is at most the number of *distinct* phases that occur in the expansions of the $`\hat f_k`$ given by Lemma 4. A phase shared by several terms is counted once.
+**Consequence.** Suppose $`1=\sum_k c_k f_k`$ with $`c_k\in\mathbb Z[1/2]`$ on $`\mathbb F_2^n`$. Applying the transform gives $`2^n\delta_0=\sum_k c_k\hat f_k`$. Hence $`\tau(n)`$ is at most the number of *distinct* phases that occur in the expansions of the $`\hat f_k`$ given by Lemma 4. A phase shared by several terms is counted once.
 
 ## 3. The pencil and its zero set
 
@@ -145,7 +145,7 @@ So there are $`2^j+1`$ nonempty patches, each of dimension $`e+j`$. Any two of t
 \tau(8j)\le 2^{3j}+(2^j+1)(2^{2j}-1)+2^{j-1}+1=2\cdot2^{3j}+2^{2j}-2^{j-1}\le 3\cdot2^{3j}.
 ```
 
-For other $`n`$ use $`\tau(n)\le\tau(8\lceil n/8\rceil)`$ (Lemma 1). The pencil contributes $`2^e=2^{3n/8}`$ phases, and the $`2^j+1`$ patches contribute about $`2^{n/8}\cdot\tau(n/2)\le2^{3n/8}`$; both terms have the same order. ∎
+For other $`n`$ use $`\tau(n)\le\tau(8\lceil n/8\rceil)`$ (Lemma 1). ∎
 
 ## 5. Circuits: proof of Corollary B and the equivalence
 
@@ -185,20 +185,20 @@ Every file in [`data/`](data/) lists integer weights $`w_k`$, a denominator $`N`
 
 For $`j=1`$, call $`t`$ *elliptic* if $`t(z)=1`$ for all $`z\ne0`$. It exists for every $`e\ge2`$: choose distinct $`u_1,u_2\in\mathbb F`$ of trace 1, which needs $`e\ge2`$, and $`w\in\mathbb F`$ with $`\mathrm{Tr}(wu_1)=0`$ and $`\mathrm{Tr}(wu_2)=1`$, which exists because $`u_1,u_2`$ are linearly independent. Put $`\rho(e_1)=1`$, $`\sigma(e_1)=u_1`$, $`\rho(e_2)=w`$ and $`\sigma(e_2)=u_2`$; then $`t(e_1)=t(e_2)=t(e_1+e_2)=1`$. With elliptic $`t`$, $`Z_0=\{0\}`$, so by Lemma 6 exactly two sets $`A_\lambda`$ are nonempty, both equal to $`\{0\}`$, and $`b=1`$.
 
-The counts use $`\tau(4)\le4`$ (Lemma 2), $`\tau(5)\le\tau(6)\le7`$, $`\tau(8)\le\tau(2)\tau(6)=14`$, $`\tau(9)\le\tau(10)\le23`$ and $`\tau(12)\le45`$ (files and Lemma 1).
+The table uses explicit construction sizes. These give upper bounds on the minima. The counts use $`\tau(4)\le4`$ (Lemma 2), $`\tau(5)\le\tau(6)\le7`$, $`\tau(8)\le\tau(2)\tau(6)\le14`$, $`\tau(9)\le\tau(10)\le23`$ and $`\tau(12)\le45`$ (files and Lemma 1).
 
 | $`n`$ | phases | $`2^{n/2}`$ | $`\log_2(\text{phases})/n`$ | file | construction |
 | :---: | :---: | :---: | :---: | :--- | :--- |
-| 6 | 7 | 8 | 0.4679 | `identity_n06.json` | found earlier by another construction; Theorem 7 with $`(e,j)=(2,1)`$, elliptic $`t`$, also gives $`2^2+2(\tau(2)-1)+1=7`$ |
-| 10 | 23 | 32 | 0.4524 | `identity_n10.json` | Theorem 7, $`(e,j)=(4,1)`$, elliptic $`t`$: $`2^4+2(\tau(4)-1)+1=23`$ |
-| 12 | 45 | 64 | 0.4577 | `identity_n12.json` | Theorem 7, $`(e,j)=(5,1)`$, elliptic $`t`$: $`2^5+2(\tau(5)-1)+1=45`$ |
-| 14 | 71 | 128 | 0.4393 | `identity_n14.json` | Theorem 7, $`(e,j)=(5,2)`$, six patches with $`a_\lambda=1`$, $`b=3`$: $`2^5+6(\tau(6)-1)+3=71`$; $`(\rho,\sigma)`$ found by search |
-| 16 | 132 | 256 | 0.4403 | `identity_n16.json` | Corollary 8, $`(e,j)=(6,2)`$: $`2^6+5(\tau(8)-1)+3=132`$ |
-| 18 | 209 | 512 | 0.4282 | `identity_n18.json` | Theorem 7, $`(e,j)=(7,2)`$, six patches with $`a_\lambda=1`$, $`b=3`$: $`2^7+6(\tau(8)-1)+3=209`$; $`(\rho,\sigma)`$ found by search |
+| 6 | 7 | 8 | 0.4679 | `identity_n06.json` | found earlier by another construction; Theorem 7 with $`(e,j)=(2,1)`$, elliptic $`t`$, also gives $`2^2+2(2-1)+1=7`$ |
+| 10 | 23 | 32 | 0.4524 | `identity_n10.json` | Theorem 7, $`(e,j)=(4,1)`$, elliptic $`t`$: $`2^4+2(4-1)+1=23`$ |
+| 12 | 45 | 64 | 0.4577 | `identity_n12.json` | Theorem 7, $`(e,j)=(5,1)`$, elliptic $`t`$: $`2^5+2(7-1)+1=45`$ |
+| 14 | 71 | 128 | 0.4393 | `identity_n14.json` | Theorem 7, $`(e,j)=(5,2)`$, six patches with $`a_\lambda=1`$, $`b=3`$: $`2^5+6(7-1)+3=71`$; $`(\rho,\sigma)`$ found by search |
+| 16 | 132 | 256 | 0.4403 | `identity_n16.json` | Corollary 8, $`(e,j)=(6,2)`$: $`2^6+5(14-1)+3=132`$ |
+| 18 | 209 | 512 | 0.4282 | `identity_n18.json` | Theorem 7, $`(e,j)=(7,2)`$, six patches with $`a_\lambda=1`$, $`b=3`$: $`2^7+6(14-1)+3=209`$; $`(\rho,\sigma)`$ found by search |
 | 20 | 393 | 1024 | 0.4309 | `identity_n20.json` | Theorem 7, $`(e,j)=(8,2)`$, five patches with $`a_\lambda=1`$, two with $`a_\lambda=0`$, $`b=4`$, gives 396. The file has 393 because, with the sub-identities used, three phases coincide; the file is the certificate for 393 |
-| 24 | 904 | 4096 | 0.4092 | `identity_n24.json` | Corollary 8, $`(e,j)=(9,3)`$, gives $`2^9+9(\tau(12)-1)+5=913`$. The file has 904 by a refinement, not proved here, in which a patch shares up to three linear phases with its neighbours; the file is the certificate for 904 |
+| 24 | 904 | 4096 | 0.4092 | `identity_n24.json` | Corollary 8, $`(e,j)=(9,3)`$, gives $`2^9+9(45-1)+5=913`$. The file has 904 by a refinement, not proved here, in which a patch shares up to three linear phases with its neighbours; the file is the certificate for 904 |
 
-Identities with no constant phase ($`n=6,14,18,24`$) should be shifted by Lemma 3 before Lemma 9 is applied, to reach the gate count $`(q-1)(\tau-1)`$.
+Identities with no constant phase ($`n=6,14,18,24`$) should be shifted by Lemma 3 before Lemma 9 is applied. For a file with $`s`$ phases this gives at most $`(q-1)(s-1)`$ gates.
 
 Parameters for the searched cases. Field elements are written as integers in the polynomial basis, and $`\rho,\sigma`$ are given on the standard basis of $`Z`$:
 - $`n=14`$: $`\mathbb F_{32}`$ with $`x^5+x^2+1`$, $`\rho=(1,2,9,10)`$, $`\sigma=(0,3,17,28)`$.
@@ -214,7 +214,7 @@ Parameters for the searched cases. Field elements are written as integers in the
   for f in data/*.json; do /tmp/verify_identities "$f"; done   # a few seconds
   python3 verify_identities.py                                 # about one minute, numpy >= 2.0
   ```
-- **Proofs.** Theorem 7, Corollary 8, Theorem A and Lemma 9 were first written in a working journal in Polish. Separate AI instances, which did not see the working process, reviewed that journal. Errors they found concerned side remarks and summaries, not the theorems, and they have been corrected. This English text was then reviewed by another independent AI instance. It checked every proof line by line and found no mathematical errors. Its comments on definitions and wording are incorporated here. It also rebuilt Theorem 7 and Corollary 8 with its own program for $`(e,j)=(2,1),(3,1),(4,1),(5,1)`$ with elliptic $`t`$, for Corollary 8 with $`(2,2),(3,1),(3,3),(5,1),(6,2),(9,3)`$, and for 12 random nondegenerate $`(\rho,\sigma)`$. In every case the identity held at all points and the phase count equalled the formula. It also checked the Lemma 9 circuits for $`q=3,5,7`$ and $`n\le24`$. The review reports are not included. **No human has read these proofs.** The core, Lemma 6 to Theorem A, is about two pages.
+- **Proofs.** Theorem 7, Corollary 8, Theorem A and Lemma 9 were first written in a working journal in Polish. Separate AI instances, which did not see the working process, reviewed that journal. Errors they found concerned side remarks and summaries, not the theorems, and they have been corrected. This English text was then reviewed by another independent AI instance. It checked every proof line by line and found no mathematical errors. Its comments on definitions and wording are incorporated here. It also rebuilt Theorem 7 with its own program for $`(e,j)=(2,1),(3,1),(4,1),(5,1)`$ with elliptic $`t`$, checked Corollary 8 for $`(2,2),(3,1),(3,3),(5,1),(6,2),(9,3)`$, and tested 12 random nondegenerate $`(\rho,\sigma)`$. In every case the identity held at all points and the phase count equalled the formula. It also checked the Lemma 9 circuits for $`q=3,5,7`$ and $`n\le24`$. The review reports are not included. **No human has read these proofs.** The core, Lemma 6 to Theorem A, is about two pages.
 
 ## 8. Literature and context
 

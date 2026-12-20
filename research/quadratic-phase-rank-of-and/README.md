@@ -19,7 +19,7 @@ The package contains two results of different kinds. Section 1 is an asymptotic 
 
 and, for $`n`$ not divisible by 8, $`\tau(n)\le\tau(8\lceil n/8\rceil)`$. Hence $`\tau(n)\le2^{3n/8+O(1)}`$ for all $`n`$ and $`\lim_{n\to\infty}\log_2\tau(n)/n\le3/8`$.
 
-- **Range of $`j`$.** The bound holds for every $`j\ge1`$, with $`n=8j`$. The exact count behind it is $`2\cdot2^{3j}+2^{2j}-2^{j-1}`$. It is below the block construction $`2^{4j}`$ only for $`j\ge2`$: for $`j=1`$ it gives 19 phases on $`n=8`$, against 16.
+- **Range of $`j`$.** The bound holds for every $`j\ge1`$, with $`n=8j`$. Before coincident phases are combined, the construction uses $`2\cdot2^{3j}+2^{2j}-2^{j-1}`$. It is below the block construction $`2^{4j}`$ only for $`j\ge2`$: for $`j=1`$ it gives 19 phases on $`n=8`$, against 16.
 - **Construction.** A pencil of quadratic forms over $`\mathbb F_{2^e}`$ has a zero set that splits into affine subspaces indexed by slopes. Patches that share a point share a linear phase. The general step (Corollary 8 of the note) needs $`j\mid e`$ with $`e/j`$ odd and gives $`\tau(2e+2j)\le2^e+(2^j+1)(\tau(e+j)-1)+2^{j-1}+1`$. Theorem A is the case $`e=3j`$ with the block construction for $`\tau(4j)`$.
 - **Status of the proof.** Complete proofs are in Sections 3 and 4 of the note, about two pages. They were reviewed by independent AI instances only, which also rebuilt the construction by program for $`j\le3`$. The checkers in this folder do not verify Theorem A for general $`j`$.
 
@@ -62,7 +62,7 @@ The parameters give the construction in Section 6 of the note that yields this c
 - [`data/`](data/): the eight identities as integer weights, a denominator and monomial lists.
 - [`verify_identities.c`](verify_identities.c) and [`verify_identities.py`](verify_identities.py): two independent exhaustive checkers.
 
-Run both from this folder. The C checker takes a few seconds. OpenMP is optional: drop `-fopenmp` if your compiler rejects it (for example Apple clang). It it prints one line ending in `HOLDS` or `FAILS` for each file:
+Run both from this folder. The C checker takes a few seconds. OpenMP is optional: drop `-fopenmp` if your compiler rejects it (for example Apple clang). It prints one line ending in `HOLDS` or `FAILS` for each file:
 
 ```
 cc -O2 -fopenmp -o /tmp/verify_identities verify_identities.c
