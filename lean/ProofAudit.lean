@@ -15882,7 +15882,14 @@ run_cmd do
     `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
     `Erdos934LimitSup.example_le_sSup,
     `Erdos934LimitSup.marked_example_le_sSup,
-    `Erdos934LimitSup.one_le_sSup]
+    `Erdos934LimitSup.one_le_sSup,
+    `BuysOccupancyLambert.conjecture12_redux,
+    `BuysOccupancyLambert.conjecture12_redux_lambertW,
+    `BuysOccupancyLambert.occupancy_lambert_bound,
+    `BuysOccupancyLambert.isLambertW_lambertW,
+    `BuysOccupancyLambert.mem_indepSets_iff_isIndepSet,
+    `BuysOccupancyLambert.expectedSize_eq_logDeriv,
+    `BuysOccupancyLambert.variance_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
