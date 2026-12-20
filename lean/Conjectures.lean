@@ -2453,3 +2453,7 @@ import Conjectures.PlagneExactOrder
 import Conjectures.NormalizedNordhausGaddum
 import Conjectures.XieXuMatroidQuotients
 import Conjectures.Erdos425EvenProducts
+import Conjectures.UnavoidableDense
+import Conjectures.StrongSixAsymptotic
+import Conjectures.GrekosGrowthEstimate
+import Conjectures.GrekosUniformBound

@@ -1,5 +1,15 @@
 # History
 
+## 20 December 2026 — Complete Plagne’s typical order theorem in Lean
+
+The [typical order proof](results/grekos-order-growth/FORMALIZATION.md) constructs one basis for each prescribed sequence of deletion orders. It proves that S(h)/h tends to 2 and gives a uniform bound on the number of exceptional deletions.
+
+## 20 December 2026 — Lean proofs for dense unavoidable hypergraphs and strong six-cycles
+
+The [dense unavoidable hypergraph theorem](results/unavoidable-hypergraphs/README.md#lean-verification) gives upper and lower bounds throughout the stated range of edge counts in every fixed uniformity at least two.
+
+The [strong six-cycle construction](results/erdos-584-strong-c6/README.md#lean-verification) gives a power saving for each fixed 0 &lt; β &lt; 1/2.
+
 ## 20 December 2026 — Sharper threshold information bound
 
 The [Steinke–Zakynthinou threshold theorem](results/steinke-zakynthinou-thresholds/) now certifies original conditional mutual information at most 3.83 nats or 6 bits for the existing measurable proper learner, retaining the samplewise accuracy bound. The original Lean endpoints remain available as corollaries.

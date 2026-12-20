@@ -14,6 +14,14 @@ For every fixed integer $`r\ge2`$ and fixed $`\epsilon>0`$, in the range $`n^{r-
 ```
 More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-\epsilon}`$ with fixed positive $`c_0,C_0`$, with constants allowed to depend on these and on $`r,\epsilon`$. This settles the stated conjecture. The other ranges of the more general Question 6.1, exact values and leading constants are outside this claim.
 
+## Lean verification
+
+[`UnavoidableDense.dense`](../../lean/Conjectures/UnavoidableDense.lean) proves both bounds in Conjecture 6.2. It fixes the two comparison constants before quantifying over all sufficiently large orders and every edge count in the stated range.
+
+The [lower bound](../../lean/Conjectures/UnavoidablePartite.lean) constructs one pattern for each order and edge count. The embedding may depend on the host. For the upper bound, removing isolated vertices preserves the edge count. The [three test hosts](../../lean/Conjectures/UnavoidableHosts.lean) bound the number of remaining vertices. [Counting hosts that contain a fixed copy](../../lean/Conjectures/UnavoidableUpper.lean) then bounds the number of edges.
+
+The [local verification](https://github.com/1337isnot1337/solved-conjectures/issues/1731#issuecomment-7876345830) rebuilt all 15 modules, audited their declarations and replayed them with the pinned Lean kernel. The results below on Question 6.1 and other density ranges have separate written proofs.
+
 ## Growth exponent for arbitrary uniformity and density
 
 The [entropy formula](entropy.md) determines $`\log_n\mathrm{un}_r(n,e)`$ up to $`o(1)`$ uniformly in the edge count, for every fixed $`r\ge3`$. For $`e\le\binom nr/2`$, one tree attains the lower bound $`c_r n^{B_r(\log_n e)}`$. The exponent is characterized by an optimization on entropy vectors of r variables. See the [exact type-class checks](entropy_check.py). An exponent formula alone leaves the order up to constants open in general.
