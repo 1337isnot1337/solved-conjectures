@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the Niho parity test
+
+A new Lean module proves the [necessary parity test](results/niho-four-values/FORMALIZATION.md) of the four-valued Niho entry from the four-valued Walsh hypothesis. The two infinite classification statements remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the simultaneous-congruence threshold for Erdős 789
 
 A new Lean module proves the [partial result](results/erdos-789-simultaneous-congruences/FORMALIZATION.md) of the Erdős 789 entry: simultaneous-congruence certificates certify admissibility, and the greatest length at which they can fail has order $`k^2\log k/\log\log k`$. Both directions are proved from Mathlib’s Chebyshev bounds, so the entry’s Lean status is full; the square-root question remains open. The module uses only the standard axioms.

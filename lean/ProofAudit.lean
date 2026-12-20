@@ -15237,7 +15237,13 @@ run_cmd do
     `Erdos789SimultaneousCongruences.upper_bound,
     `Erdos789SimultaneousCongruences.layered_certFails,
     `Erdos789SimultaneousCongruences.lower_bound,
-    `Erdos789SimultaneousCongruences.maxFailLen_order]
+    `Erdos789SimultaneousCongruences.maxFailLen_order,
+    `NihoFourValues.parity_test,
+    `NihoFourValues.parity_test_mod_sign,
+    `NihoFourValues.walsh_eq_lineCount,
+    `NihoFourValues.lineCount_mem_Fq,
+    `NihoFourValues.frac_linear_eq_pow,
+    `NihoFourValues.overlap_powers]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

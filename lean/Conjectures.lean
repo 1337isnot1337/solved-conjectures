@@ -2444,3 +2444,4 @@ import Conjectures.EFXAdditiveGoods
 import Conjectures.Erdos609ShortOddCycles
 import Conjectures.HHPRestrictedSumsetGaps
 import Conjectures.Erdos789SimultaneousCongruences
+import Conjectures.NihoFourValues
