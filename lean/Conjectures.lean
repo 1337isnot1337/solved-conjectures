@@ -2502,3 +2502,6 @@ import Conjectures.Erdos866PairwiseSums
 import Conjectures.RotaFlagBlockTilings
 import Conjectures.MeynielGuardedTerritory
 import Conjectures.Erdos934LimitSup
+import Conjectures.BuysOccupancyLambert
+import Conjectures.ErdosSzekeresClusterProfiles
+import Conjectures.GyarfasSumnerSetDefined

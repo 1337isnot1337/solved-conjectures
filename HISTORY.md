@@ -1,5 +1,17 @@
 # History
 
+## 20 December 2026 — Lean proof of Gyárfás–Sumner for set-defined classes
+
+Lean proves the [theorem for arbitrary set-defined classes](results/gyarfas-sumner-set-defined/FORMALIZATION.md), including the directed-test variant. For graphs on distinct $`d`$-tuples whose adjacency depends only on the cross-equality pattern, excluding a fixed induced forest gives $`\chi\le C\,\omega^{2^d-1}`$. The other cases remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Erdős–Szekeres cluster gluing formulas
+
+The Lean proof of the [exact gluing formulas](results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md) determines the maximum convex-position, cap and cup sizes using the representative quotient, block profiles and mixed-orientation neighbour tests. The threshold corollary assumes the Baek–Balko profile bound. The recursive profiles, quotas and arbitrary slopes remain outside Lean.
+
+## 20 December 2026 — Lean proof of Conjecture 12 redux
+
+The new [pointwise occupancy theorem](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) applies to finite nonempty triangle-free graphs of average degree $`d`$ at fugacity $`0\lt t\le1`$. The occupancy fraction is at least $`(W(td)-W(2t))/(d-2)`$ when $`d\ne 2`$. For $`d=2`$ the bound is $`t e^{-W(2t)}/(1+W(2t))`$. The asymptotic deduction remains outside Lean.
+
 ## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
 
 Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.
