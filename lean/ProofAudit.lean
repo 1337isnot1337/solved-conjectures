@@ -15831,7 +15831,15 @@ run_cmd do
     `MeynielGuardedTerritory.capture_two_turns,
     `MeynielGuardedTerritory.capture_two_turns_of_partition,
     `MeynielGuardedTerritory.capture_two_turns_radius_two,
-    `MeynielGuardedTerritory.capture_two_turns_fractional]
+    `MeynielGuardedTerritory.capture_two_turns_fractional,
+    `Erdos934LimitSup.m_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.h_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.m_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
+    `Erdos934LimitSup.example_le_sSup,
+    `Erdos934LimitSup.marked_example_le_sSup,
+    `Erdos934LimitSup.one_le_sSup]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős 934 limit theorem
+
+A new Lean module proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) of the edge-distance entry for both $`m_t`$ and $`M_t`$: the normalized count converges to the supremum over finite examples. The cited degree–diameter construction of Cames van Batenburg and Korsky enters as an explicit hypothesis for diameter $`t-1`$, and the case $`t=2`$ is unconditional. The saving bound is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the two-turn staging bound for Meyniel’s conjecture
 
 A new Lean module proves the [integral and fractional two-turn staging bounds](results/meyniel-cop-number/FORMALIZATION.md) of the Meyniel entry with no hypotheses: territories whose parts lie within distance two of their stages need $`\sum_i\lfloor\sqrt{2\lvert R_i\rvert}\rfloor`$ cops for capture within two cop turns. The horizon extension and the other notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
