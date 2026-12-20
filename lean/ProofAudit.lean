@@ -15834,7 +15834,16 @@ run_cmd do
     `KusnerL1Symmetry.example_conclusion,
     `BermondThomassenDigons.digon_packing,
     `BermondThomassenDigons.digon_range_sharp,
-    `BermondThomassenDigons.triangle_rescue]
+    `BermondThomassenDigons.triangle_rescue,
+    `GdnPrimitivityWalks.theorem1_general,
+    `GdnPrimitivityWalks.theorem1_cycle,
+    `GdnPrimitivityWalks.theorem1_loop,
+    `GdnPrimitivityWalks.theorem1_short_cycle,
+    `GdnPrimitivityWalks.theorem2_entry,
+    `GdnPrimitivityWalks.theorem2_index,
+    `GdnPrimitivityWalks.Hyp.of_complex,
+    `GdnPrimitivityWalks.theorem2_index_of_covers,
+    `GdnPrimitivityWalks.theorem2_index_of_minors]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

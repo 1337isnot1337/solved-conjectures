@@ -1902,7 +1902,7 @@ The script checks polynomial identities, both signs in the division argument and
 
 ## Primitivity of generalized doubly nonnegative matrices
 
-The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
+The Lean module [`GdnPrimitivityWalks.lean`](../lean/Conjectures/GdnPrimitivityWalks.lean) proves the walk theorem and the support-class bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gdn-primitivity/FORMALIZATION.md). The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
 
 ```sh
 python3 -I -B results/gdn-primitivity/check_walks.py

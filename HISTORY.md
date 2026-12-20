@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the GDN walk theorem
+
+A new Lean module proves the [walk theorem and the support-class bound](results/gdn-primitivity/FORMALIZATION.md) of the generalized doubly nonnegative primitivity entry: a walk of length $`d`$ through $`s`$ vertices forces positivity of every power from $`d+2(n-s)`$ on, and the support-defined class has index at most $`\lfloor3(n-1)/2\rfloor`$. The spectral coefficient bound is proved in the module, and diagonalizability is not assumed. The arbitrary-order bound and the computer-assisted maxima are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Bermond–Thomassen near-minimum-order theorem
 
 A new Lean module proves the [near-minimum-order theorem](results/bermond-thomassen-digons/FORMALIZATION.md) of the Bermond–Thomassen entry with no hypotheses: minimum out-degree $`2k-1`$ and order $`d+r`$ with $`r(r-1)\lt2d`$ give $`k`$ disjoint digons, the range is sharp, and a larger range gives $`k`$ disjoint cycles with at most one triangle. The Tutte–Berge barrier is derived from Mathlib's Tutte theorem. The companion notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

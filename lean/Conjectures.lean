@@ -2494,3 +2494,4 @@ import Conjectures.BergeFulkersonForest
 import Conjectures.ErdosTuranReflectedPatterns
 import Conjectures.KusnerL1Symmetry
 import Conjectures.BermondThomassenDigons
+import Conjectures.GdnPrimitivityWalks
