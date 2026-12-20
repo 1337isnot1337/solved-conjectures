@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Bermond–Thomassen near-minimum-order theorem
+
+A new Lean module proves the [near-minimum-order theorem](results/bermond-thomassen-digons/FORMALIZATION.md) of the Bermond–Thomassen entry with no hypotheses: minimum out-degree $`2k-1`$ and order $`d+r`$ with $`r(r-1)\lt2d`$ give $`k`$ disjoint digons, the range is sharp, and a larger range gives $`k`$ disjoint cycles with at most one triangle. The Tutte–Berge barrier is derived from Mathlib's Tutte theorem. The companion notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the symmetric Kusner bound
 
 A new Lean module proves the [commuting-symmetry theorem](results/kusner-l1/FORMALIZATION.md) of the Manhattan-space Kusner entry with no hypotheses: a transitive equilateral set with commuting invariant matrices has at most $`2d`$ points, with equality only for the cross-polytope. The general bound is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

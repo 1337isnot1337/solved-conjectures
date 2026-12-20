@@ -15831,7 +15831,10 @@ run_cmd do
     `KusnerL1Symmetry.kusner_l1_pair_swaps,
     `KusnerL1Symmetry.kusner_l1_transitive_abelian_unsigned,
     `KusnerL1Symmetry.kusner_l1_commuting_symmetry_group,
-    `KusnerL1Symmetry.example_conclusion]
+    `KusnerL1Symmetry.example_conclusion,
+    `BermondThomassenDigons.digon_packing,
+    `BermondThomassenDigons.digon_range_sharp,
+    `BermondThomassenDigons.triangle_rescue]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
