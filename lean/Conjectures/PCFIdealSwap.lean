@@ -36,7 +36,7 @@ theorem System.Law.swap_exposed (h : M.Law F) {S : Finset V} {ω ν : Ω}
         hx ((h.valid ν).inj x i m d hd (eh.symm.trans (ha.trans (congrArg some u))))
       rw [ite_eq_left m,← eh,ha,Option.map_some,Equiv.swap_apply_of_ne_of_ne ac ad]
     rw [ite_eq_right m,eh]
-  have perm (ρ : Ω) : ρ ∈ fiber F (Insert.insert x S) ω ↔ e ρ ∈ fiber F (Insert.insert x S) ν := by
+  have perm (ρ : Ω) : ρ ∈ viewFiber F (Insert.insert x S) ω ↔ e ρ ∈ viewFiber F (Insert.insert x S) ν := by
     rw [← extn.fiber_eq,mem_fiber,mem_fiber]
     refine forall_congr' fun i => forall_congr' fun _ => ?_
     obtain ⟨a,ha⟩ := h.full ω i

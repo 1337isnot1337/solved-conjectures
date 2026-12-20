@@ -18,9 +18,9 @@ theorem exposed_tower (sub : S ⊆ T) (F : Ω → V → Option D) (f : Ω → �
     simp only [w,eq]
   rw [exposed,exposed]
   congr 1
-  simpa only [w,ite_mul,one_mul,zero_mul,← sum_filter,fiber] using exposed_sum f w hw
+  simpa only [w,ite_mul,one_mul,zero_mul,← sum_filter,viewFiber] using exposed_sum f w hw
 
-theorem exposed_diff {f g : Ω → ℝ} {d : ℝ} (h : ∀ ν ∈ fiber F S ω, |f ν - g ν| ≤ d) :
+theorem exposed_diff {f g : Ω → ℝ} {d : ℝ} (h : ∀ ν ∈ viewFiber F S ω, |f ν - g ν| ≤ d) :
     |exposed F S f ω - exposed F S g ω| ≤ d := by
   have pos := fiber_pos F S ω
   rw [exposed,exposed,← mul_sub,abs_mul,abs_of_pos (inv_pos.mpr pos),
