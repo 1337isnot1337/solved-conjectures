@@ -24,9 +24,9 @@ The examples establishing the sharp power of $`t`$ have a dense clique inside th
 
 ## Verification
 
-Written proof with a mathematical self-audit. No independent review or refereeing. The [optional Python checks](sparse_check.py) test identities and finite examples using exact arithmetic. Run from the repository root with Python 3.10 or later.
+The [Lean proof](../../lean/Conjectures/YanPengSparsePerfection.lean) gives the sparse bound and Yan and Peng’s Conjecture 1.12. Lean also proves optimality of the exponent, the second value and its asymptotic gap, and the [exact Turán theorem](../../lean/Conjectures/YanPengStableResult.lean) including uniqueness up to isomorphism. See the [formalization scope](FORMALIZATION.md) and [Lean 4.35.0 check record](https://github.com/1337isnot1337/solved-conjectures/issues/1633#issuecomment-7880825453).
 
-**Lean status:** partial. [`YanPengSparsePerfection.lean`](../../lean/Conjectures/YanPengSparsePerfection.lean) proves the main theorem and Yan and Peng’s Conjecture 1.12, using only the standard axioms and no published result as a hypothesis. Optimality of the exponent and the [extension theorem](EXTENSIONS.md) are not formalized. See the [formalization scope](FORMALIZATION.md).
+The [self-audit](AUDIT.md) records the mathematical checks. The [optional Python checks](sparse_check.py) test identities and finite examples using exact arithmetic. Run from the repository root with Python 3.10 or later.
 
 ```sh
 python3 results/yan-peng-sparse-perfection/sparse_check.py

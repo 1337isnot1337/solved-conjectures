@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify sharp correspondence packing and proper conflict-free list coloring in Lean.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify the path-pairable degree and sparse hypergraph bounds in Lean.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

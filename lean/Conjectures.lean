@@ -2476,3 +2476,8 @@ import Conjectures.GrunbaumEvenDoubleTorus
 import Conjectures.JeffriesDiceTournaments
 import Conjectures.ErdosPomeranceMeanMatching
 import Conjectures.BulinskiRectangularDensity
+import Conjectures.PathPairResult
+import Conjectures.YanPengSharpOptimal
+import Conjectures.YanPengSecondExact
+import Conjectures.YanPengGapLimit
+import Conjectures.YanPengStableResult

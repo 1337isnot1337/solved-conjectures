@@ -48,8 +48,26 @@ The Lean proof follows the written argument. It chooses its own constants, which
 
 The Lean embedding lemma normalizes missing-set weights by $`N^{r-|S|}`$ rather than by binomial coefficients. It therefore uses the potential base $`8r`$ in place of $`8`$, with $`\varepsilon=1/(8r\cdot r^r2^r)`$. The local lemma is proved in a counting form for events whose neighbour weights sum to at most $`1/4`$.
 
-## What is not covered
+## Link threshold and equality
 
-The formalized link criterion requires every link to be at least $`d_{t-1}`$. The written criterion allows a slack of $`t^{-2}`$. The theorem does not need the slack. Sections 4 and 5 of [PROOF.md](PROOF.md) are not formalized: the second value $`\Lambda(K_{t-1}-e)`$ and the optimality of the exponent. Neither are the uniqueness of the extremal weighting or the results of [EXTENSIONS.md](EXTENSIONS.md).
+[`shifted_criterion`](../../lean/Conjectures/YanPengSecondEmbed.lean) allows the link probabilities on the positive support to be as low as $`d_{t-2}`$ when at least $`t`$ weights are positive. For large $`t`$, [`dval_slack`](../../lean/Conjectures/YanPengSecondGap.lean) gives $`d_{t-2}\le d_{t-1}-t^{-2}`$, so this covers the threshold in the written proof.
 
-The main theorem and Conjecture 1.12 are fully verified. The claims that the exponent is optimal and the value for the second-best host are not. The catalogue entry should therefore carry the partial Lean verification label (🟡), unless it is scoped to the main theorem and Conjecture 1.12 alone.
+[`ShiftedCriterion.support_small`](../../lean/Conjectures/YanPengSecondValue.lean) bounds the support of each maximizing weighting that reaches the shifted threshold in an $`F`$-free host. [`Gap.average`](../../lean/Conjectures/YanPengGapAverage.lean) quantifies the loss from unequal coordinates in a complete graph. The development does not state the full equality case of Section 3 as a separate theorem classifying every extremal weighting.
+
+## Second value and optimal exponent
+
+Put $`q=t-1`$. [`second_value`](../../lean/Conjectures/YanPengSecondExact.lean) proves that among $`F`$-free hosts containing no $`K_q`$, the largest Lagrangian is $`\Lambda(K_q-e)`$ for any edge $`e`$. [`deleted_ratio`](../../lean/Conjectures/YanPengGapLimit.lean) proves that for fixed $`r\ge3`$ and any choice of the deleted edge as $`q\to\infty`$,
+
+```math
+\frac{d_q-\Lambda(K_q-e)}{r!/q^r}\longrightarrow 1.
+```
+
+[`yan_peng_sparse_optimal`](../../lean/Conjectures/YanPengSharpOptimal.lean) constructs, for every sufficiently large $`t`$, a connected $`r`$-graph on $`t`$ vertices with at most $`C_r t^{r/(r-1)}`$ edges and Lagrangian density strictly larger than $`d_{t-1}`$.
+
+## Exact Turán numbers
+
+[`Turan.Extended`](../../lean/Conjectures/YanPengCoreDefs.lean) requires an injective copy of the core and one new edge for each uncovered pair. The new vertices lie outside the core and are disjoint across pairs.
+
+[`Turan.extension_theorem`](../../lean/Conjectures/YanPengStableResult.lean) proves both assertions of [EXTENSIONS.md](EXTENSIONS.md). For each sufficiently large sparse pattern, every sufficiently large host avoiding its extension and satisfying the minimum-degree condition is $`q`$-partite. For every sufficiently large host order, [`Turan.ExactAt`](../../lean/Conjectures/YanPengStableExact.lean) gives the complete balanced $`q`$-partite graph as a maximizer and a vertex permutation preserving edge membership in both directions from each maximizer to that graph.
+
+The [audit](AUDIT.md) links the source revision and the strict Lean checks.

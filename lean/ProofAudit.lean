@@ -15784,7 +15784,19 @@ run_cmd do
     `BulinskiRectangularDensity.finite_growth,
     `BulinskiRectangularDensity.infinite_growth,
     `BulinskiRectangularDensity.finite_comparison,
-    `BulinskiRectangularDensity.infinite_comparison]
+    `BulinskiRectangularDensity.infinite_comparison,
+    `PathPair.degree_asymptotic,
+    `PathPair.order_asymptotic,
+    `PathPair.realizes_degree,
+    `PathPair.complete_iff,
+    `PathPair.minimum_attained,
+    `PathPair.minimum_le,
+    `PathPair.le_maximum,
+    `PathPair.upper_all,
+    `YanPengSparsePerfection.yan_peng_sparse_optimal,
+    `YanPengSparsePerfection.second_value,
+    `YanPengSparsePerfection.deleted_ratio,
+    `YanPengSparsePerfection.Turan.extension_theorem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
