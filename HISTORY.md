@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the Xie–Xu quotient-chain inequality
+
+A new Lean module proves the [weighted quotient-chain inequality](results/xie-xu-matroid-quotients/FORMALIZATION.md) of the Xie–Xu entry without the extra matroid constraint, including the grouped-pair case. Two published Lorentzian-polynomial facts are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the normalized Nordhaus–Gaddum gap
 
 New Lean modules prove the [normalized Nordhaus–Gaddum theorem](results/normalized-nordhaus-gaddum/FORMALIZATION.md) for every simple graph on at least three vertices, with no hypotheses. The entry’s Lean status is now full. The modules use only the standard axioms.

@@ -15274,7 +15274,16 @@ run_cmd do
     `PlagneExactOrder.conjecture28_of_ge_48,
     `NormalizedNordhausGaddum.gap_pos,
     `NormalizedNordhausGaddum.gap_large,
-    `NormalizedNordhausGaddum.normalized_nordhaus_gaddum]
+    `NormalizedNordhausGaddum.normalized_nordhaus_gaddum,
+    `XieXuMatroidQuotients.atMostOnePositive_of_eig,
+    `XieXuMatroidQuotients.ext_main,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_binomial,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_conj17,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_conj17_binomial,
+    `XieXuMatroidQuotients.xie_xu_grouped_pair,
+    `XieXuMatroidQuotients.xie_xu_grouped_pair_binomial,
+    `XieXuMatroidQuotients.feasible_isAdditive2Matroid]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
