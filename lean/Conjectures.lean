@@ -2468,3 +2468,5 @@ import Conjectures.EGHRepeatedPairPartition
 import Conjectures.MobileGPComplexity
 import Conjectures.Erdos711DistinctMultiples
 import Conjectures.Erdos1109SquarefreeSumsets
+import Conjectures.MubayiResult
+import Conjectures.TenCycleResult

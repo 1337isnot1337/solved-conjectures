@@ -15698,7 +15698,25 @@ run_cmd do
     `Erdos711DistinctMultiples.main_bounds,
     `Erdos711DistinctMultiples.equivalence,
     `Erdos1109SquarefreeSumsets.energy_bound,
-    `Erdos1109SquarefreeSumsets.size_bound_of_supEstimate_of_yuLemma4]
+    `Erdos1109SquarefreeSumsets.size_bound_of_supEstimate_of_yuLemma4,
+    `LiuMubayiNonjump.nonjump_intervals,
+    `LiuMubayiNonjump.Canopy.below_405,
+    `LiuMubayiNonjump.Canopy.below_three_sevenths,
+    `LiuMubayiNonjump.Canopy.infinitely_many,
+    `LiuMubayiNonjump.Canopy.left_neighborhood,
+    `LiuMubayiNonjump.Canopy.flexibility,
+    `LiuMubayiNonjump.Canopy.no_jump,
+    `DukeErdosRodlTenCycles.Sharp.sharp,
+    `DukeErdosRodlTenCycles.Sharp.optimal,
+    `DukeErdosRodlTenCycles.diam5_twoConn_of_tenCycle,
+    `DukeErdosRodlTenCycles.Sample.supply,
+    `DukeErdosRodlTenCycles.Sample.keep,
+    `DukeErdosRodlTenCycles.Sample.witness,
+    `DukeErdosRodlTenCycles.Sample.construct,
+    `DukeErdosRodlTenCycles.Sample.parameters,
+    `DukeErdosRodlTenCycles.Sample.control,
+    `DukeErdosRodlTenCycles.negative_threshold,
+    `DukeErdosRodlTenCycles.negative_density]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

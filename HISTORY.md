@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify non-jump intervals and the ten-cycle threshold in Lean
+
+The [proof for triples](results/liu-mubayi-nonjump/FORMALIZATION.md) gives non-jumps throughout a left neighborhood of 4/9 and two further intervals. Inside (5/12, 3/7) this strengthens the earlier construction of infinitely many examples.
+
+The [ten-cycle proof](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) establishes both sides of the threshold. The power loss applies even to 2-connected subgraphs of diameter at most five.
+
 ## 20 December 2026 — Lean proof of the squarefree-sumset energy bound
 
 A new Lean module proves the [energy bound](results/erdos-1109-squarefree-sumsets/FORMALIZATION.md) of the Erdős–Sárközy squarefree-sumset entry with no hypotheses, and the size bound from a large-sieve estimate and Yu’s four-fraction count, explicit hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.

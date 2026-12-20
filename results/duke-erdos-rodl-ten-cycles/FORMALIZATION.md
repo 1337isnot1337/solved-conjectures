@@ -1,8 +1,8 @@
 # Lean formalization of the ten-cycle threshold
 
-The module is [`DukeErdosRodlTenCycles`](../../lean/Conjectures/DukeErdosRodlTenCycles.lean). It uses Mathlib's `SimpleGraph`, `Walk.IsCycle` and `edgeSet.ncard`. `TenCycleProperty H` says that every two distinct edges of $`H`$ lie on a common simple cycle of $`H`$ of length at most ten. `IncidentSixProperty H` says the same for distinct incident edges with length at most six. Every theorem below depends only on `propext`, `Classical.choice` and `Quot.sound`.
+[`TenCycleResult`](../../lean/Conjectures/TenCycleResult.lean) imports the proofs for both sides of the threshold. The declarations are in the `DukeErdosRodlTenCycles` namespace. They cover both $`m=\lceil n^{2-\beta}\rceil`$ and $`m=\lfloor n^{2-\beta}\rfloor`$.
 
-**The lower bound of the positive direction is complete, but its sharpness remark is only partly formalized. The negative direction is partial:** the deterministic counting argument is proved, but the sampled line construction is not.
+The [cycle definitions](../../lean/Conjectures/DukeErdosRodlTenCycles.lean) use Mathlib's `SimpleGraph` and `Walk.IsCycle`. In `TenCycleProperty H`, every two distinct edges of $`H`$ lie on a common simple cycle of $`H`$ of length at most ten. `IncidentSixProperty H` requires a cycle of length at most six for each distinct incident pair. The witnesses use only edges of $`H`$. The number of edges is `H.edgeSet.ncard`.
 
 ## Positive direction
 
@@ -21,34 +21,42 @@ theorem positive_theorem : ∃ N₀ : ℕ, ∀ (V : Type u) [Fintype V] (G : Sim
 
 `positive_threshold_ceil β` and `positive_threshold_floor β` hold for every real $`0\lt\beta\le1/2`$. For $`e(G)=\lceil n^{2-\beta}\rceil`$ they give at least $`n^{2-2\beta}/50`$ retained edges. For $`e(G)=\lfloor n^{2-\beta}\rfloor`$ they give at least $`n^{2-2\beta}/100`$, for all $`n`$ beyond a threshold that depends on $`\beta`$.
 
-The proof follows the written argument. It counts paths of length three with Jensen's inequality, discards paths without an alternative common neighbor, and deletes low-degree vertices to reach a core of minimum degree at least $`d/100`$ (`exists_core`, which takes a set $`S`$ maximizing $`2e(S)-2c\lvert S\rvert`$ with $`c=d/100`$; no vertex of such a maximizer has degree below $`c`$ in $`S`$). It then averages exactly over all $`2^n`$ two-colourings, selects the two-center routing structure, and checks the case analysis of the routing lemma (`Routing.cycles`).
+To obtain a core of minimum degree at least $`d/100`$, `exists_core` maximizes $`2e(S)-2c\lvert S\rvert`$ with $`c=d/100`$. Removing a vertex of degree less than $`c`$ would increase that expression. The proof counts paths of length three in the core and discards paths without an alternative common neighbor. Averaging over first edges selects the two centers. A second average, over all $`2^n`$ two-colorings, produces the bipartition for the routing lemma `Routing.cycles`.
 
-**Sharpness (Section 4) is partial.** `tenCycle_edges_le_of_components` formalizes only its structural step. If every connected component of $`G`$ has at most $`s`$ vertices, every subgraph with the ten-cycle property has at most $`s^2`$ edges. The explicit disjoint-clique host graph and its edge count are not formalized.
+For sharpness, [`Sharp.sharp`](../../lean/Conjectures/TenCycleSharp.lean) starts with disjoint cliques of order $`\lceil4d\rceil`$ and isolated vertices, where $`d=m/n`$. If $`1\le d\le n/10`$, there are enough edges to keep exactly $`m`$. Every subgraph satisfying `TenCycleProperty` has at most $`25d^2`$ edges, since all its edges must lie in a single component. [`Sharp.optimal`](../../lean/Conjectures/TenCycleOptimal.lean) gives the bound $`100n^{2-2\beta}`$ for either rounding and all sufficiently large $`n`$.
 
 ## Negative direction
 
-`diam5_twoConn_of_tenCycle` proves the reduction used in [the construction](negative.md). If $`H`$ has the ten-cycle property and at least two edges, any two non-isolated vertices are joined by a walk of length at most five. No single vertex separates two other non-isolated vertices.
-
-`negative_core` formalizes Sections 3 and 4 for an abstract line system `pts : Λ → Finset P`. The lines have $`r`$ points, two lines share at most one point, and there is no triangle of lines. `incGraph pts c` is the incidence graph with $`c`$ copies of each point. Sampling properties 1–4 of Section 2 enter as the hypotheses `hP1`–`hP4`, with heavy threshold $`\theta`$ and $`rB\le\theta`$. Like the written properties 3 and 4, `hP3` and `hP4` are stated for retained lines; `hP4` can only hold when $`K_4\ge2`$, which is the case for the intended $`K_4=r^3`$ with $`r\ge2`$, so the theorem is vacuous for $`K_4\le1`$. Every subgraph $`H`$ with `Diam5 H` and `TwoConn H` then satisfies
+For each fixed $`1/2\lt\beta\lt1`$, [`negative_density`](../../lean/Conjectures/TenCycleResult.lean) gives a single $`\eta>0`$ that works for all sufficiently large $`n`$. For either rounding there is a bipartite graph $`G`$ with exactly $`n`$ vertices and $`m`$ edges in which
 
 ```math
-e(H)\le c\,(C D_2+2r\cdot K_4 r\theta).
+e(H)\le 4(m/n)^2 n^{-\eta}
 ```
 
-`negative_core_tenCycle` gives the same bound for subgraphs with the ten-cycle property. With the paper's choices $`c=D/r`$, $`D_2=2D`$, $`C=10k^2`$, $`K_4=r^3`$ and $`\theta=D/r^7`$, the bound is the written estimate $`(2CD+2D/r^2)D/r`$. The proof formalizes Claims 1–3, the bound on active lines without heavy points, the uniqueness of heavy-point lines at nonheavy points, the second-neighbour argument and the final incidence count.
+for every subgraph $`H`$ satisfying `TenCycleProperty H` or both `Diam5 H` and `TwoConn H`. The latter conditions mean that any two non-isolated vertices are at distance at most five and no single vertex separates two other non-isolated vertices. They impose no minimum vertex count. The lemma `diam5_twoConn_of_tenCycle` gives both conditions from `TenCycleProperty` when there are at least two edges.
 
-**Not formalized:**
+### Constructing the example
 
-- the digit-sphere line family and its linear, triangle-free properties (Section 1);
-- the probabilistic sampling that establishes properties 1–4 (Section 2);
-- the choice of parameters and the extension to all graph orders and exponents $`1/2\lt\beta\lt1`$ (Section 5).
+The [written proof](negative.md) encodes line coordinates as digits. [`Sample.supply`](../../lean/Conjectures/TenCycleSupply.lean) uses vectors directly and varies the side length of the box of intercepts. Each line contains $`r`$ points. Two distinct lines share at most one point, and three lines cannot meet pairwise at three different points.
 
-The power-loss theorem for $`\beta\gt1/2`$ is therefore **not** kernel-checked. Only its deterministic core is checked, conditional on the stated sampling properties.
+[`Sample.keep`](../../lean/Conjectures/TenCycleUnion.lean) proves that one sample has enough lines and satisfies all four [sparsity conditions](../../lean/Conjectures/TenCycleSubfamily.lean) at once. Call a retained line meeting two disjoint lines a connector for that pair. With $`D=r^{k(k-2)-21}`$ and the connector bound $`C`$ from the [parameter choice](../../lean/Conjectures/TenCycleParameters.lean), the retained lines satisfy the following bounds.
 
-## Checking
+1. Each point belongs to at most $`2D`$ lines.
+2. For distinct points $`a,b`$, fewer than $`D/r^{12}`$ other points $`z`$ join them by two distinct lines through $`a,z`$ and $`z,b`$.
+3. Two disjoint lines have at most $`C`$ connectors.
+4. Among any $`r^3`$ pairwise disjoint lines, some pair has no connector.
 
-```text
+The deterministic bounds `negative_core` and `negative_core_tenCycle` take these properties as hypotheses. [`Sample.control`](../../lean/Conjectures/TenCycleCost.lean) applies them with $`c=D/r`$ copies of each point and heavy-point threshold $`D/r^5`$. This gives $`e(H)\le c(2C+2)D`$. The written proof uses $`D/r^7`$ instead.
+
+[`Sample.witness`](../../lean/Conjectures/TenCycleWitness.lean) removes at most $`c`$ lines to fix the vertex count modulo $`c`$, then adds unused points. [`Sample.construct`](../../lean/Conjectures/TenCycleConclude.lean) trims the incidence graph to the required edge count. The [parameter estimates](../../lean/Conjectures/TenCycleParameters.lean) ensure that this works at every sufficiently large order. [`negative_threshold`](../../lean/Conjectures/TenCycleNegative.lean) bounds the retained edge count by $`n^{2-2\beta-\eta}`$ before `negative_density` expresses it in terms of $`m/n`$.
+
+## Verification
+
+The [issue record](https://github.com/1337isnot1337/solved-conjectures/issues/1484#issuecomment-7879980249) reports strict Lean elaboration of the sharpness and power-loss theorems at [`7b533f424`](https://github.com/1337isnot1337/solved-conjectures/commit/7b533f42482761db14936d778110f51b326e7a9c). The separate eight-cycle obstruction cited in the [overview](README.md) lies outside this formalization. The optimal order for $`1/2\lt\beta\lt1`$ remains open.
+
+To build the proofs from the repository root, run
+
+```sh
 cd lean
-lake env lean -DwarningAsError=true Conjectures/DukeErdosRodlTenCycles.lean
-lake build Conjectures.DukeErdosRodlTenCycles
+lake build Conjectures.TenCycleResult
 ```
