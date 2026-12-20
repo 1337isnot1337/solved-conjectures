@@ -1,3 +1,4 @@
+import Conjectures.YanPengBalanceProportions
 import Conjectures.YanPengSymCounts
 
 /-! Normalizing the class sizes converts edge counts to the
@@ -11,15 +12,9 @@ noncomputable section
 variable {V : Type} {r t q : ℕ} {G : Graph V} {F : Graph (Fin t)} {W : Finset V}
   {c : V → Fin q} {H : Graph (Fin q)}
 
-def proportions (c : V → Fin q) (W : Finset V) (i : Fin q) : ℝ :=
-  (part c W i).card / (W.card:ℝ)
-
 theorem proportions_simplex (c : V → Fin q) (ne : W.Nonempty) :
-    proportions c W ∈ simplex (Fin q) := by
-  have pos : 0 < (W.card:ℝ) := by exact_mod_cast card_pos.mpr ne
-  refine ⟨fun i => by unfold proportions; positivity,?_⟩
-  unfold proportions
-  rw [← sum_div,← Nat.cast_sum,sum_parts,div_self pos.ne']
+    proportions c W ∈ simplex (Fin q) :=
+  proportions_mem c (card_pos.mpr ne)
 
 theorem QuotientData.positive (h : QuotientData r F G W c H) (ne : W.Nonempty) (i : Fin q) :
     0 < proportions c W i := by
