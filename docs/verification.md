@@ -1657,7 +1657,7 @@ The Lean module [`Erdos789SimultaneousCongruences.lean`](../lean/Conjectures/Erd
 
 ## Hofstadter’s consecutive-sum sequence
 
-Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
+The Lean modules under [`Erdos423Hofstadter.lean`](../lean/Conjectures/Erdos423Hofstadter.lean) prove the omission theorem from a short-interval prime count, an explicit hypothesis, and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-423-hofstadter/FORMALIZATION.md). Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 

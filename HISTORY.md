@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Hofstadter omission bound
+
+New Lean modules prove the [omission theorem](results/erdos-423-hofstadter/FORMALIZATION.md) of the Erdős 423 entry and the bound $`a_n-n\gg\log n/\log\log n`$ for Hofstadter’s sequence. A short-interval prime count is an explicit hypothesis and the growth theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.

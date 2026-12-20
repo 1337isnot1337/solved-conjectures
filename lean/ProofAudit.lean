@@ -15288,7 +15288,9 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `Erdos423Hofstadter.omission_lower_bound_of_shortIntervalPrimes,
+    `Erdos423Hofstadter.hofstadter_sub_self_lower_bound_of_shortIntervalPrimes]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
