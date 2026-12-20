@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of Matijasevick’s odd-target conjecture
+
+A new Lean module proves [Conjecture 9.4](results/erdos-361/FORMALIZATION.md) of the Erdős 361 entry: for fixed $`0\lt c\lt 1`$ and all large odd targets, the evens are the unique largest avoiding set. The sparse case of Freiman’s $`3k-3`$ lemma is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the Lê–Qiu order-ratio asymptotic
 
 A new Lean module proves the [asymptotic](results/le-qiu-order-ratio/FORMALIZATION.md) $`g(\mathbb{Z}/n\mathbb{Z})=\sqrt{n/3}+O(n^{1/4})`$ of the Lê–Qiu entry. The lower bound is unconditional; the upper bound uses Kneser’s addition theorem as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.

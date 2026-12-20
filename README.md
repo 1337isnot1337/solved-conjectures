@@ -124,7 +124,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **122.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **262.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
 | **122.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **266.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
 | **122.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ⬜ | **266.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
-| **122.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ⬜ | **266.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
+| **122.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | 🟡 | **266.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **122.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ | **266.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
 | **122.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ | **266.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
 | **122.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **266.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |

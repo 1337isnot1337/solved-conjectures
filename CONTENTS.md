@@ -671,7 +671,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
+| [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | Partial | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) · [Lean scope](results/erdos-361/FORMALIZATION.md) |
 
 ## Essential subsets of additive bases
 
