@@ -15802,7 +15802,12 @@ run_cmd do
     `ABSS.embedding,
     `ABSS.balanced,
     `ABSS.nibble,
-    `PackingBoundedCodegree.theorem1]
+    `PackingBoundedCodegree.theorem1,
+    `BrownCameronStability.brown_cameron_stability,
+    `BrownCameronStability.limsup_prob_hasRootRePos_ge,
+    `BrownCameronStability.limsup_prob_notLogConcave_ge,
+    `BrownCameronStability.coeff_ineq_of_closedLeftRoots,
+    `BrownCameronStability.exists_root_re_pos_of_coeff_lt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

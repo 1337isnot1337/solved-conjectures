@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Brown–Cameron stability counterexamples
+
+A new Lean module proves the [theorem](results/brown-cameron-stability/FORMALIZATION.md) of the Brown–Cameron entry with no hypotheses: for every fixed edge probability, roots in the right half-plane and failures of log-concavity occur with the stated limsup probabilities. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
 
 The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.
