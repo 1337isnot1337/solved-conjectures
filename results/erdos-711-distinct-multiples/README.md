@@ -8,6 +8,8 @@ The prime case allows arbitrary first residues by the Chinese remainder theorem.
 
 ## Checks
 
-The written proof has an author-side check and has not had an independent review. It is not formalized in Lean. [The exact arithmetic script](check_transfer.py) checks the two changes of step, rounding and CRT endpoints on small examples. It includes repeated incidences, rational scales, exact separation at the cutoff and large common factors. Run `python3 -I -B check_transfer.py` from this directory. The run gave 288 rotation trials and 308 prime rows, along with the translation checks. These checks do not establish the asymptotic assertions.
+**Lean status:** full. [`Erdos711DistinctMultiples.lean`](../../lean/Conjectures/Erdos711DistinctMultiples.lean) proves both bounds and the equivalence of the three subpower statements, with no hypotheses and only the standard axioms. See the [formalization scope](FORMALIZATION.md).
+
+The written proof has an author-side check and has not had an independent review. [The exact arithmetic script](check_transfer.py) checks the two changes of step, rounding and CRT endpoints on small examples. It includes repeated incidences, rational scales, exact separation at the cutoff and large common factors. Run `python3 -I -B check_transfer.py` from this directory. The run gave 288 rotation trials and 308 prime rows, along with the translation checks. These checks do not establish the asymptotic assertions.
 
 The remaining task in [Erdős #711(i)](https://www.erdosproblems.com/711) is to control all simultaneous choices of prime residues. [Erdős #709](https://www.erdosproblems.com/709) also asks about the sharp order of its multiplier.

@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the distinct-multiples prime reduction
+
+A new Lean module proves the [prime reduction](results/erdos-711-distinct-multiples/FORMALIZATION.md) of the Erdős–Pomerance distinct-multiples entry with no hypotheses: both bounds and the equivalence of the three subpower statements. The entry’s Lean status is now full. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the mobile general position reduction
 
 A new Lean module proves that the [reduction](results/mobile-general-position-complexity/FORMALIZATION.md) of the mobile general position entry is correct in both directions, for all four variants, with no hypotheses. The PSPACE statements are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

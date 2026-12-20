@@ -2459,3 +2459,4 @@ import Conjectures.SylverCoinageGrundyFour
 import Conjectures.Erdos423Hofstadter
 import Conjectures.EGHRepeatedPairPartition
 import Conjectures.MobileGPComplexity
+import Conjectures.Erdos711DistinctMultiples

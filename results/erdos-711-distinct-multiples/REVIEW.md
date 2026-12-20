@@ -2,7 +2,7 @@
 
 **Scope.** Written partial theorem, 11 December 2026. The mathematical argument was developed with OpenAI Codex in Cinna Davis's research campaign. [Research version](https://github.com/1337isnot1337/solved-conjectures/commit/b702ff9e56617de849103fcf6f596eb56e7eb03f) · [Source and priority audit](PRIOR.md) · [Proof](transfer.md)
 
-This is an author-side audit. It has no independent mathematical review, external refereeing or Lean verification. The finite checks do not enter the proof.
+This is an author-side audit. It has no independent mathematical review or external refereeing. The theorem has since been [proved in Lean](FORMALIZATION.md). The finite checks do not enter the proof.
 
 ## Quantifiers and endpoints
 
