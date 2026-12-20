@@ -40,7 +40,7 @@ theorem Large.absorb {c a b : ℝ} (hc : c ≤ 10^12) (e : 0.001+a ≤ b) :
 
 theorem Large.one {a : ℝ} (e : 0 ≤ a) : 1 ≤ d^a := one_le_rpow h.d1 e
 
-theorem Large.half : d^(-0.125:ℝ) ≤ 1/2 := by
+theorem Large.half : d^(-0.09:ℝ) ≤ 1/2 := by
   rw [rpow_neg h.pos.le,← one_div]
   exact one_div_le_one_div_of_le (by norm_num) (h.constant (by norm_num) (by norm_num))
 

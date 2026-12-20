@@ -1,4 +1,5 @@
 import Conjectures.CliqueFreePackingLocal
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace ABSS
@@ -33,6 +34,14 @@ theorem cell_eta (b : Bool) (a : Cell V) : cell b (side b a) (side (!b) a) = a :
 theorem cell_inj (b : Bool) (x : V) : Injective (cell b x) := fun _ _ eq => by
   simpa only [side_other] using congrArg (side (!b)) eq
 
+/-- The sum of common-neighbor counts over the neighbors of each
+vertex admits a power saving. This controls joint strikes in the
+bounded triple-codegree version of the packing argument. -/
+def SparseRows [Fintype V] [DecidableEq V] (R : V → V → Prop) :=
+  ∀ d : ℝ, 1 ≤ d → (∀ x, ((univ.filter (R x)).card:ℝ) ≤ d) →
+    ∀ x, (∑ y ∈ univ.filter (R x),
+      (((univ.filter (R x)) ∩ (univ.filter (R y))).card:ℝ)) ≤ d^(1.75:ℝ)
+
 structure Board (V : Type) [Fintype V] [DecidableEq V] where
   g : V → V
   R : V → V → Prop
@@ -41,8 +50,8 @@ structure Board (V : Type) [Fintype V] [DecidableEq V] where
   ls : ∀ {i j}, L i j → L j i
   ri : ∀ x, ¬ R x x
   li : ∀ i, ¬ L i i
-  tri : (∀ {x y z}, R x y → R x z → R y z → False) ∨
-    (∀ {i j k}, L i j → L i k → L j k → False)
+  tri : ((∀ {x y z}, R x y → R x z → R y z → False) ∨
+    (∀ {i j k}, L i j → L i k → L j k → False)) ∨ SparseRows R
 
 namespace Board
 variable [Fintype V] [DecidableEq V]
@@ -53,8 +62,8 @@ def edge (a c : Cell V) := G.R a.1 c.1 ∧ G.L a.2 c.2
 
 theorem symm {a c : Cell V} (e : G.edge a c) : G.edge c a := ⟨G.rs e.1,G.ls e.2⟩
 
-theorem triangle {a c u : Cell V} (e : G.edge a c) (h : G.edge a u)
-    (k : G.edge c u) : False := G.tri.elim (fun f => f e.1 h.1 k.1) (fun f => f e.2 h.2 k.2)
+theorem triangle (h : ¬SparseRows G.R) {a c u : Cell V} (e : G.edge a c) (g : G.edge a u)
+    (k : G.edge c u) : False := (G.tri.resolve_right h).elim (fun f => f e.1 g.1 k.1) (fun f => f e.2 g.2 k.2)
 
 def group (A : V) := univ.filter fun x => G.g x = A
 

@@ -30,7 +30,7 @@ theorem pack_relabel (G : Board V) (σ : Perm V)
 
 theorem shaped (done : Nibble) : ∀ᶠ d : ℝ in atTop,
     ∀ {V : Type} [Fintype V] [DecidableEq V] (G : Board V) {B : ℝ},
-    d^(1.8:ℝ) ≤ B → B ≤ d^6 → 5 ≤ Fintype.card V →
+    d^(1.45:ℝ) ≤ B → B ≤ d^6 → 5 ≤ Fintype.card V →
     (∀ x, ((univ.filter (G.R x)).card:ℝ) ≤ d) →
     (∀ A, ((G.group A).card:ℝ) ≤ 2*B) →
     (∀ x, B ≤ ((G.group (G.g x)).card:ℝ)) →

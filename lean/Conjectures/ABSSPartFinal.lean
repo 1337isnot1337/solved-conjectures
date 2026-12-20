@@ -18,7 +18,7 @@ def Board.relabel (G : Board V) (σ : Perm V) : Board V where
   ls := fun h => G.ls h
   ri := G.ri
   li := fun x => G.li (σ x)
-  tri := G.tri.imp_right fun h {_ _ _} a b c => h a b c
+  tri := G.tri.imp_left fun e => e.imp_right fun h {_ _ _} a b c => h a b c
 
 theorem initial_shape (G : Board V) {B d q : ℝ} (hn : 5 ≤ Fintype.card V)
     (hb : 0 ≤ B) (hd : 0 ≤ d) (hq : 0 ≤ q) (hq' : q ≤ 1)

@@ -15,7 +15,7 @@ def Board.initialState {V : Type} [Fintype V] [DecidableEq V] (G : Board V) : St
 
 def Nibble : Prop :=
   ∀ᶠ d : ℝ in atTop, ∀ {V : Type} [Fintype V] [DecidableEq V] (G : Board V) (B : ℝ),
-    d^(1.8:ℝ) ≤ B → B ≤ d^6 →
+    d^(1.45:ℝ) ≤ B → B ≤ d^6 →
     Shape G B d (2*(((10:ℝ)^12)⁻¹*log d/d)*B) → G.initialState.solved
 
 end

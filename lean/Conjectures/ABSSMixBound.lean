@@ -33,11 +33,10 @@ theorem mix_err {a c : Cell V} (va : S.allowed a) (vc : S.allowed c)
 theorem edge_mix {a c : Cell V} (va : S.allowed a) (vc : S.allowed c)
     (e : G.edge a c) (b : Bool) :
     A.clip a*A.clip c*clear A.P A.θ (edgeTest G b a c) ≤
-      (1-3*A.θ)*(S.w a*S.w c) + 35*A.delta^2*A.K^2 := by
+      (1-3*A.θ)*(S.w a*S.w c) + 35*A.delta^2*A.K^2 + A.θ*A.K^2*A.both a c := by
   have h := A.edge_test va vc e b
-  simpa only [mul_zero,add_zero] using A.mix_err (k:=3) (l:=0) (E:=edgeTest G b a c)
-    va vc (by simpa only [add_zero] using h.1)
-    (by linarith [h.2,A.hz_le va,A.hz_le vc,A.h1]) le_rfl
+  exact A.mix_err (k:=3) (l:=A.both a c) (E:=edgeTest G b a c)
+    va vc h.1 (by linarith [h.2,A.hz_le va,A.hz_le vc,A.h1]) (A.M.risk_nonneg _)
 
 theorem same_mix {a c : Cell V} (va : S.allowed a) (vc : S.allowed c) :
     A.clip a*A.clip c*clear A.P A.θ (sameTest G a c) ≤

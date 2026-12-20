@@ -30,7 +30,7 @@ theorem risk_flags {a c : Cell V} (va : S.allowed a) (vc : S.allowed c)
 
 theorem edge_test {a c : Cell V} (va : S.allowed a) (vc : S.allowed c)
     (e : G.edge a c) (b : Bool) :
-    A.hz a + A.hz c + 3 - 9*A.θ ≤ risk A.P (edgeTest G b a c) ∧
+    A.hz a + A.hz c + 3 - (9*A.θ+A.both a c) ≤ risk A.P (edgeTest G b a c) ∧
       risk A.P (edgeTest G b a c) ≤ A.hz a + A.hz c + 3 := by
   have ha : side (!b) a ∈ S.live (!b) := by cases b; exact va.2.1; exact va.1
   have diff (t : Bool) : (!b) = t → side (!b) a ≠ side t c := by
@@ -38,7 +38,7 @@ theorem edge_test {a c : Cell V} (va : S.allowed a) (vc : S.allowed c)
     have i : a.2 ≠ c.2 := fun eq => G.li _ (eq ▸ e.2)
     have x : a.1 ≠ c.1 := fun eq => G.ri _ (eq ▸ e.1)
     cases b; exact i; exact x
-  have h1 := A.add_index (And.intro (A.disjoint_risk e).ge (A.disjoint_risk e).le)
+  have h1 := A.add_index (A.joint_risk a c)
     ha (A.risk_flags va vc _ _)
   have h2 := A.add_index (b:=false) h1 (show c.1 ∈ S.live false from vc.1)
     ((A.M.risk_overlap _ _ _).trans (add_le_add (A.risk_flags va vc _ _) (A.index_joint _ _ _ _ (diff false))))

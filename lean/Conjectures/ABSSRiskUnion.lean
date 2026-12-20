@@ -32,15 +32,13 @@ theorem joined {E F : Cell V → Prop} {x y l : ℝ}
   rw [← a,← b]
   exact ⟨by linarith [risk_pair A.P E F],A.M.risk_union E F⟩
 
-theorem disjoint_risk {a c : Cell V} (e : G.edge a c) :
-    risk A.P (fun z => G.edge a z ∨ G.edge c z) = A.hz a + A.hz c := by
-  have p := risk_pair A.P (G.edge a) (G.edge c)
-  have h : risk A.P (fun z => G.edge a z ∧ G.edge c z) = 0 :=
-    risk_empty _ (fun _ t => G.triangle e t.1 t.2)
-  rw [h,add_zero] at p
-  exact p
+def both (a c : Cell V) := risk A.P fun z => G.edge a z ∧ G.edge c z
+
+theorem joint_risk (a c : Cell V) :
+    A.hz a + A.hz c - A.both a c ≤ risk A.P (fun z => G.edge a z ∨ G.edge c z) ∧
+    risk A.P (fun z => G.edge a z ∨ G.edge c z) ≤ A.hz a + A.hz c :=
+  A.joined (E:=G.edge a) (F:=G.edge c) rfl rfl le_rfl
 
 end Round
-
 end
 end ABSS

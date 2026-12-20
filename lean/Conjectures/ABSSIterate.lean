@@ -52,7 +52,7 @@ theorem rounds {ρ : ℝ} {T : ℕ} (rho : 0 < ρ) (high : ρ ≤ 1)
     let A := w.makeRound u law
     obtain ⟨ω,h⟩ := w.select u law
     rw [pow_succ',Nat.cast_succ,add_mul,one_mul]
-    exact ⟨A.update ω,A.advance w room rfl u.slack h u.square,back ∘ A.step_back ω⟩
+    exact ⟨A.update ω,A.advance w room rfl u.slack h u.square u.d1 u.overlap,back ∘ A.step_back ω⟩
 
 end
 end ABSS

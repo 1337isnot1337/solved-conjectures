@@ -16,7 +16,8 @@ theorem oriented (done : Nibble) : ∀ᶠ d : ℝ in atTop,
     Packs F.Adj H.Adj := by
   filter_upwards [shaped done,eventually_ge_atTop (5:ℝ)] with d solve large
   intro V _ _ F H free order a c
-  obtain ⟨n,B,lo,hi,g,p,q⟩ := size large order
+  obtain ⟨n,B,lo,hi,g,p,q⟩ := size (V:=V) large
+    ((rpow_le_rpow_of_exponent_le (show 1 ≤ d by linarith) (by norm_num : (1.45:ℝ) ≤ 1.8)).trans order)
   exact solve (setup g F H free) lo hi n
     (fun x => (Nat.cast_le.mpr (degree F x)).trans a) p q
     (fun i => (Nat.cast_le.mpr (degree H i)).trans c)

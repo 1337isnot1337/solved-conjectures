@@ -31,7 +31,7 @@ theorem size_range (hd : 0 < d) (big : 2 ≤ d^(0.005:ℝ)) :
   have h := Nat.lt_floor_add_one (d^(0.005:ℝ))
   exact ⟨by linarith,Nat.floor_le (by positivity),by linarith⟩
 
-theorem short_size (hd : 360 ≤ d) (big : d^(1.8:ℝ) ≤ B)
+theorem short_size (hd : 360 ≤ d) (big : d^(1.45:ℝ) ≤ B)
     (lo : d^(-0.01:ℝ)/2 ≤ p) (cap : b ≤ d^(0.005:ℝ)) :
     8*b ≤ p*B := by
   have one : 1 ≤ d := by linarith
@@ -40,7 +40,7 @@ theorem short_size (hd : 360 ≤ d) (big : d^(1.8:ℝ) ≤ B)
     _ ≤ 8*d^(0.005:ℝ) := by linarith
     _ ≤ d*d^(0.005:ℝ)/2 := by
       linarith [mul_le_mul_of_nonneg_right (show 16 ≤ d by linarith) (show 0 ≤ d^(0.005:ℝ) by positivity)]
-    _ ≤ d^(-0.01:ℝ)/2*d^(1.8:ℝ) := by
+    _ ≤ d^(-0.01:ℝ)/2*d^(1.45:ℝ) := by
       rw [div_mul_eq_mul_div,← rpow_add dp,mul_comm d,← rpow_add_one dp.ne']
       exact div_le_div_of_nonneg_right (rpow_le_rpow_of_exponent_le one (by norm_num))
         (by norm_num)

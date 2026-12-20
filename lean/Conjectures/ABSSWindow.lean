@@ -35,7 +35,9 @@ theorem step_max {D p ε γ : ℝ} (n : 0 ≤ ε) (nd : 0 ≤ D) {x y : ℝ}
 
 theorem update_score {γ p ε : ℝ} {ω : V → Option V}
     (w : Window S A.B A.d A.Q p A.K ε) (room : Room A.B p A.K ε)
-    (h : A.Good γ ω) (small : A.delta^2 ≤ γ) {b : Bool} {x : V} (hx : x ∈ S.live b) :
+    (h : A.Good γ ω) (small : A.delta^2 ≤ γ)
+    (d1 : 1 ≤ A.d) (o : 2*A.θ*A.H ≤ γ*A.d^(0.25:ℝ))
+    {b : Bool} {x : V} (hx : x ∈ S.live b) :
     (A.update ω).score b x ≤
       (2*((1-A.θ)*p)^3+(ε+A.err γ))*(A.B*A.d*A.Q) := by
   have up := mul_le_mul_of_nonneg_left (w.score b x hx) A.third
@@ -43,7 +45,7 @@ theorem update_score {γ p ε : ℝ} {ω : V → Option V}
   have pos := mul_nonneg (sq_nonneg A.θ) (sub_nonneg.mpr
     (le_trans A.small (by norm_num : (1:ℝ) ≤ 3)))
   have xtra := mul_nonneg pos (mul_nonneg (pow_nonneg room.pp.le 3) f)
-  linarith only [A.drift_pair h small hx,up,xtra,mul_nonneg A.ht.le (mul_nonneg room.ne f)]
+  linarith only [A.drift_pair h small room.pb d1 o hx,up,xtra,mul_nonneg A.ht.le (mul_nonneg room.ne f)]
 
 end Round
 

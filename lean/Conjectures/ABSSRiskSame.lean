@@ -17,8 +17,6 @@ namespace Round
 
 variable {S : State G} (A : Round S)
 
-def both (a c : Cell V) := risk A.P fun z => G.edge a z ∧ G.edge c z
-
 theorem same_test {a c : Cell V} (va : S.allowed a) (vc : S.allowed c) :
     A.hz a + A.hz c + 1 - (2*A.θ + A.both a c) ≤ risk A.P (sameTest G a c) ∧
     risk A.P (sameTest G a c) ≤ A.hz a + A.hz c + 1 := by

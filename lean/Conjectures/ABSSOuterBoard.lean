@@ -28,7 +28,7 @@ def setup (g : V → V) (F H : SimpleGraph V) (free : F.CliqueFree 3 ∨ H.Cliqu
   ls := fun h => h.symm
   ri := fun _ h => h.ne rfl
   li := fun _ h => h.ne rfl
-  tri := free.imp (fun a {_ _ _} => third a) (fun a {_ _ _} => third a)
+  tri := Or.inl <| free.imp (fun a {_ _ _} => third a) (fun a {_ _ _} => third a)
 
 omit [DecidableEq V] in
 theorem degree (F : SimpleGraph V) (x : V) : (univ.filter (F.Adj x)).card ≤ F.maxDegree := by

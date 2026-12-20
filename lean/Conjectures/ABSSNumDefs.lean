@@ -43,6 +43,7 @@ structure Regime (B d Q p K H θ τ γ t r : ℝ) : Prop where
   sq : 8 ≤ τ*Q
   square : (θ*H)^2 ≤ γ
   slack : 256*d*Q ≤ B*log K/1000
+  overlap : 2*θ*H ≤ γ*d^(0.25:ℝ)
 
 end
 end ABSS

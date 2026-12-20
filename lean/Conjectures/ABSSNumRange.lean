@@ -21,7 +21,7 @@ theorem Large.column (bp : 0 < B) :
     linarith only [h.log_hi,h.log_lo]
   exact ⟨le_mul_of_one_le_left bp.le l,mul_le_mul_of_nonneg_right u bp.le⟩
 
-theorem Large.minimum (lo : d^(1.8:ℝ) ≤ B) : d^(0.8:ℝ) ≤ limit d B := by
+theorem Large.minimum (lo : d^(1.45:ℝ) ≤ B) : d^(0.45:ℝ) ≤ limit d B := by
   have dp := h.pos
   have bp : 0 < B := lt_of_lt_of_le (by positivity) lo
   apply le_of_mul_le_mul_left _ dp
@@ -29,20 +29,20 @@ theorem Large.minimum (lo : d^(1.8:ℝ) ≤ B) : d^(0.8:ℝ) ≤ limit d B := by
   rw [mul_comm,← rpow_add_one dp.ne']
   norm_num
 
-theorem Large.wide (lo : d^(1.8:ℝ) ≤ B) :
-    4*(d+limit d B+1) ≤ d^(-0.65:ℝ)*B := by
+theorem Large.wide (lo : d^(1.45:ℝ) ≤ B) :
+    4*(d+limit d B+1) ≤ d^(-0.4:ℝ)*B := by
   have dp := h.pos
   have bp : 0 < B := lt_of_lt_of_le (by positivity) lo
-  have dl : d ≤ d^(-0.8:ℝ)*B := by
+  have dl : d ≤ d^(-0.45:ℝ)*B := by
     refine le_trans ?_ (mul_le_mul_of_nonneg_left lo (by positivity))
     rw [← rpow_add dp]
     norm_num
-  have ql : limit d B ≤ d^(-0.8:ℝ)*B := by
+  have ql : limit d B ≤ d^(-0.45:ℝ)*B := by
     apply le_of_mul_le_mul_left _ dp
     refine (h.column bp).2.trans ?_
     rw [← mul_assoc,mul_comm d,← rpow_add_one dp.ne']
     exact mul_le_mul_of_nonneg_right (h.power (by norm_num)) bp.le
-  have growth : 12*d^(-0.8:ℝ) ≤ d^(-0.65:ℝ) := h.absorb (by norm_num) (by norm_num)
+  have growth : 12*d^(-0.45:ℝ) ≤ d^(-0.4:ℝ) := h.absorb (by norm_num) (by norm_num)
   linarith only [dl,ql,h.d1,mul_le_mul_of_nonneg_right growth bp.le]
 
 theorem Large.slack (bp : 0 < B) :
@@ -56,7 +56,7 @@ theorem Large.slack (bp : 0 < B) :
   rw [id]
   linarith only [mul_nonneg bp.le (log_nonneg h.d1)]
 
-theorem Large.enough {u : ℝ} (low : d^(0.8:ℝ) ≤ u) : 8 ≤ d^(-0.65:ℝ)*u := by
+theorem Large.enough {u : ℝ} (low : d^(0.45:ℝ) ≤ u) : 8 ≤ d^(-0.4:ℝ)*u := by
   have dp := h.pos
   refine le_trans ?_ (mul_le_mul_of_nonneg_left low (by positivity))
   rw [← rpow_add dp]
