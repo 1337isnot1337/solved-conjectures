@@ -15827,7 +15827,11 @@ run_cmd do
     `RotaFlagBlockTilings.not_exists_prescribed_factor_of_budgets,
     `RotaFlagBlockTilings.prescribed_factor_budgets_iff,
     `RotaFlagBlockTilings.flag_grid_schedule,
-    `RotaFlagBlockTilings.flag_transfer]
+    `RotaFlagBlockTilings.flag_transfer,
+    `MeynielGuardedTerritory.capture_two_turns,
+    `MeynielGuardedTerritory.capture_two_turns_of_partition,
+    `MeynielGuardedTerritory.capture_two_turns_radius_two,
+    `MeynielGuardedTerritory.capture_two_turns_fractional]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

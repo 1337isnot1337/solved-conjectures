@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the two-turn staging bound for Meyniel’s conjecture
+
+A new Lean module proves the [integral and fractional two-turn staging bounds](results/meyniel-cop-number/FORMALIZATION.md) of the Meyniel entry with no hypotheses: territories whose parts lie within distance two of their stages need $`\sum_i\lfloor\sqrt{2\lvert R_i\rvert}\rfloor`$ cops for capture within two cop turns. The horizon extension and the other notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the prescribed-block criterion for Rota’s basis conjecture
 
 A new Lean module proves the [prescribed-block criterion](results/rota-flag-block-tilings/FORMALIZATION.md) of the flag-block transfer entry: the sharp threshold $`n\ge2sK`$, the sharp separate-budget criterion and the flag transfer, which takes the square Rota statement for each quotient layer as an explicit hypothesis as in the written proof. Formalizing the sharpness half found that it needs $`n\gt0`$. The other notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

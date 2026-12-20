@@ -2491,3 +2491,4 @@ import Conjectures.FourierFixedDimension
 import Conjectures.UlamUniversal
 import Conjectures.UlamOddResult
 import Conjectures.RotaFlagBlockTilings
+import Conjectures.MeynielGuardedTerritory
