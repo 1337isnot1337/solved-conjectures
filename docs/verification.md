@@ -1093,7 +1093,7 @@ python3 -I -B results/grunbaum-even-double-torus/check_even.py
 python3 -B results/grunbaum-even-double-torus/check_minima.py
 ```
 
-The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
+The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEvenDoubleTorus.lean) proves the properties of the double-torus example, including non-colorability, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/grunbaum-even-double-torus/FORMALIZATION.md). The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
 
 ## Matijasevick’s odd-target conjecture
 

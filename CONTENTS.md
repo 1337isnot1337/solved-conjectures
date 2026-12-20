@@ -658,7 +658,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | At representativity two the smallest uncolorable even double torus has 18 triangles and is unique. The minimum sizes are determined on every closed surface. Parallel edges are allowed. | ⬜ Not formalized | [Example](results/grunbaum-even-double-torus/README.md) · [Minimum proof](results/grunbaum-even-double-torus/MINIMA.md) · [Computer-assisted classification](results/grunbaum-even-double-torus/MAPS.md) · [Review](results/grunbaum-even-double-torus/EVEN-AUDIT.md) |
+| [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | At representativity two the smallest uncolorable even double torus has 18 triangles and is unique. The minimum sizes are determined on every closed surface. Parallel edges are allowed. | Partial | [Example](results/grunbaum-even-double-torus/README.md) · [Minimum proof](results/grunbaum-even-double-torus/MINIMA.md) · [Computer-assisted classification](results/grunbaum-even-double-torus/MAPS.md) · [Review](results/grunbaum-even-double-torus/EVEN-AUDIT.md) · [Lean scope](results/grunbaum-even-double-torus/FORMALIZATION.md) |
 
 ## Walsh spectra of quadratic APN maps
 
