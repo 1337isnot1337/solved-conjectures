@@ -15188,7 +15188,15 @@ run_cmd do
     `PackingBoundedCodegree.packs_of_pairCodegree_explicit,
     `PackingBoundedCodegree.packs_of_two_mul_lt,
     `YanPengSparsePerfection.yan_peng_sparse_perfection,
-    `YanPengSparsePerfection.yan_peng_conjecture_1_12]
+    `YanPengSparsePerfection.yan_peng_conjecture_1_12,
+    `ShiuHarmonicDenominators.den_lt_lcmUpTo_of_witness,
+    `ShiuHarmonicDenominators.kronecker,
+    `ShiuHarmonicDenominators.fresh_of_emsalem,
+    `ShiuHarmonicDenominators.gap_of_kronecker_fresh,
+    `ShiuHarmonicDenominators.gap_theorem,
+    `ShiuHarmonicDenominators.harmonic_den_gap,
+    `ShiuHarmonicDenominators.not_shiuConjecture,
+    `ShiuHarmonicDenominators.not_shiuConjectureEventually]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

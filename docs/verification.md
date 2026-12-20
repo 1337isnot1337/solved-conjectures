@@ -1173,7 +1173,7 @@ Run `python3 results/le-qiu-order-ratio/verify.py` using only the standard libra
 
 ## Shiu’s harmonic denominator counting conjecture
 
-Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
+The Lean module [`ShiuHarmonicDenominators.lean`](../lean/Conjectures/ShiuHarmonicDenominators.lean) proves the gap theorem from Emsalem’s hyperplane bound, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/shiu-harmonic-denominators/FORMALIZATION.md). Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
 ## Erdős’s common-difference discrepancy problem
 
