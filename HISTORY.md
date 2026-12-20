@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős–Szekeres cluster gluing formulas
+
+A new Lean module proves the [exact gluing formulas](results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md) of the ordered-cluster entry with no hypotheses: the maximum convex-position, cap and cup sizes of an ordered cluster are determined by its quotient and block profiles. The threshold corollary takes the Baek–Balko bound as an explicit hypothesis. The later notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
 
 Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.

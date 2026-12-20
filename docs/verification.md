@@ -203,7 +203,7 @@ python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
 
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
-[Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
+The Lean module [`ErdosSzekeresClusterProfiles.lean`](../lean/Conjectures/ErdosSzekeresClusterProfiles.lean) proves the exact gluing formulas and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md). [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
 
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
 

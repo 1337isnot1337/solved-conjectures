@@ -15882,7 +15882,17 @@ run_cmd do
     `Erdos934LimitSup.M_two_div_pow_tendsto_sSup,
     `Erdos934LimitSup.example_le_sSup,
     `Erdos934LimitSup.marked_example_le_sSup,
-    `Erdos934LimitSup.one_le_sSup]
+    `Erdos934LimitSup.one_le_sSup,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxConv_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.conv_exact,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxCap_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxCup_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.chain_exact,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.threshold_of_convex_quotient,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.threshold_of_profile_bound,
+    `ErdosSzekeresClusterProfiles.sum_two_pow_pred_le,
+    `ErdosSzekeresClusterProfiles.F_superadditive,
+    `ErdosSzekeresClusterProfiles.sum_F_le_two_pow]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
