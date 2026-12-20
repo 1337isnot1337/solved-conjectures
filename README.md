@@ -45,7 +45,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | 🟡 |
 | **10.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **10.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ |
 | **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ⬜ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ |
-| **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | 🟡 |
+| **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ |
 | **10.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ⬜ | **10.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | 🟡 |
 | **10.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **10.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ |
 | **10.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ⬜ | **10.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |

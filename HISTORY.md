@@ -8,6 +8,10 @@ The [clique-free packing proof](results/clique-free-correspondence-packing/READM
 
 The [clique-partition ratio proof](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) establishes the matching upper bound and the strict threshold at 1/56.
 
+## 20 December 2026 — Complete Plagne’s typical order theorem in Lean
+
+The [typical order proof](results/grekos-order-growth/FORMALIZATION.md) constructs one basis for each prescribed sequence of deletion orders. It proves that S(h)/h tends to 2 and gives a uniform bound on the number of exceptional deletions.
+
 ## 20 December 2026 — Lean proofs for dense unavoidable hypergraphs and strong six-cycles
 
 The [dense unavoidable hypergraph theorem](results/unavoidable-hypergraphs/README.md#lean-verification) gives upper and lower bounds throughout the stated range of edge counts in every fixed uniformity at least two.

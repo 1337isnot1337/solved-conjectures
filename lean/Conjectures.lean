@@ -2455,6 +2455,8 @@ import Conjectures.XieXuMatroidQuotients
 import Conjectures.Erdos425EvenProducts
 import Conjectures.UnavoidableDense
 import Conjectures.StrongSixAsymptotic
+import Conjectures.GrekosGrowthEstimate
+import Conjectures.GrekosUniformBound
 import Conjectures.KitaevSharp
 import Conjectures.CliqueFreePackingGeneral
 import Conjectures.ErdosFaudreeOrdmanFinal
