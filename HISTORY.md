@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the seven-summand reduction
+
+A new Lean module proves the [reduction](results/erdos-866-pairwise-sums/FORMALIZATION.md) of the seven-summand entry for both summand conventions, from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. The rigidity results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
 
 The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.

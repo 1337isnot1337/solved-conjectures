@@ -15802,7 +15802,12 @@ run_cmd do
     `ABSS.embedding,
     `ABSS.balanced,
     `ABSS.nibble,
-    `PackingBoundedCodegree.theorem1]
+    `PackingBoundedCodegree.theorem1,
+    `Erdos866PairwiseSums.F_add_one_le_T,
+    `Erdos866PairwiseSums.T_le_F_add,
+    `Erdos866PairwiseSums.seven_dichotomy,
+    `Erdos866PairwiseSums.T7_le_F5_add_log_of_lower,
+    `Erdos866PairwiseSums.erdos866_seven_reduction]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
