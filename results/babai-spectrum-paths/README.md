@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Brute-force checks](verify.py) · [Issue #146](https://github.com/1337isnot1337/solved-conjectures/issues/146)
 
-**Status:** Elementary written proof, checked by brute force for $`n\le 14`$. It settles Conjecture 2.1 of Johnson, Kaya and Matzke for every $`n`$. The note is unrefereed.
+**Status:** Elementary written proof, checked by brute force for $`n\le 14`$. It settles Conjecture 2.1 of Johnson, Kaya and Matzke for every $`n`$.
 
 **Lean status:** complete for every `n ≥ 2` and `1 ≤ k < n`. [`BabaiPathSpectrum.spectrum_eq_interval`](../../lean/Conjectures/BabaiPathSpectrum.lean) proves both inclusions using the actual finite graph chromatic number. The construction of every allowed value is formalized without assuming the published realization theorem. Strict source compilation, an all-owned declaration/axiom audit, and independent stock-kernel replay passed. [Local validation receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-named-20261121/babai-receipt.json). The combined repository gate and hosted validation are separate checks.
 

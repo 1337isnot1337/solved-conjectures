@@ -1,11 +1,8 @@
 # Steinke–Zakynthinou's agnostic threshold problem
 
-Complete proposed proof of the separately rewarded proper-threshold
-problem in Section 3 of Steinke and Zakynthinou's COLT 2020 open-problem
-paper. The proof passed two independent internal mathematical reviews;
-the fresh primary-source audit found no earlier exact resolution. It is
-externally unrefereed. Lean proves the full proper threshold prize statement.
-No prize has been submitted, accepted, or paid.
+Lean verifies the proper-threshold case of Conjecture 6 in Section 3 of
+Steinke and Zakynthinou's COLT 2020 paper. Two independent internal reviews
+checked the written proof. The [source audit](PRIOR_AUDIT.md) found no earlier solution to this case.
 
 ## Result
 
@@ -57,9 +54,8 @@ The third checker independently enumerates every shifted-tree leaf on 125 sample
 
 The [primary offer](https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf)
 states US$20 for the proper real-threshold problem and US$15 for an
-improper learner, with optional bonuses. No expiry or withdrawal was
-found in the checked sources. Current sponsor acceptance is not known;
-no bonus, award, or payment is claimed.
+improper learner, with optional bonuses. The sources checked list no expiry or withdrawal.
+No prize claim has been submitted or paid.
 
 [The Lean theorem](../../lean/Conjectures/SteinkeZakynthinou.lean) proves the source statement for the actual measurable proper learner, with original CMI at most 300 nats or 600 bits and expected empirical excess at most $`512/\sqrt n`$ on every labeled sample. One constant, 1024, satisfies both source inequalities. The Lean learner uses the rational child rule and label-first rounding. The stronger information constant and the efficiency and determinism extensions have their own written proofs.
 

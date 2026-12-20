@@ -22,7 +22,7 @@ for the argument when no selector is present.
 [The deposit](https://doi.org/10.5281/zenodo.24820859) was created on
 4 December 2026. I checked the PDF, the version endpoint and the
 [associated ledger](https://github.com/21ybv/erdos-clique-transversals/blob/50f9ec5c3e6e93190800a8d1a999897003d31e40/LEDGER.md).
-The source describes the results as unrefereed and developed with AI systems.
+The authors report using AI systems and say the work has not undergone peer review.
 Its Theorem 5.11 gives the lower bound $\Omega_c(n/\log n)$, and Theorem 7.1
 gives that order as an upper bound for the strong problem with an induced
 biclique forbidden. The graphs in our result have no such exclusion.

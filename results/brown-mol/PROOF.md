@@ -1,6 +1,6 @@
 # Brown–Mol's conjecture
 
-Status: complete proposed counterfamily; independent mathematical, root, and documented priority reviews passed. The proof remains unrefereed. Date: 21 November 2026.
+21 November 2026. The family of counterexamples passed the mathematical and priority reviews.
 
 ## The conjecture
 

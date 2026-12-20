@@ -205,4 +205,4 @@ a contradiction. For $`m=1`$ the positive density already implies $`A_0`$ is the
 
 ## Scope and checks
 
-A second Codex worker [checked this written argument](RESIDUE-AUDIT.md). It is unrefereed and unformalized. It uses no computer enumeration. The only external mathematical input to the finite consequence beyond elementary facts is the cited local theorem. The conclusion for arbitrary speed sets remains open. In particular there is no argument here forcing subtraction closure at a suitable modulus, even for a counterexample with every speed of order at most $`N`$ times a fixed constant.
+A second Codex worker [checked this written argument](RESIDUE-AUDIT.md). There is no formalization. It uses no computer enumeration. The only external mathematical input to the finite consequence beyond elementary facts is the cited local theorem. The conclusion for arbitrary speed sets remains open. In particular there is no argument here forcing subtraction closure at a suitable modulus, even for a counterexample with every speed of order at most $`N`$ times a fixed constant.

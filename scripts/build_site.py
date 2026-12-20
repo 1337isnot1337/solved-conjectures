@@ -1524,7 +1524,7 @@ class Builder:
   <div id="result-list" class="result-list"><!-- catalogue rows --></div>
   <div id="empty-state" class="empty-state" hidden><h2>No matching results</h2><p>Try a shorter search or clear the filters.</p></div>
 </section>
-<aside class="collection-note"><p>These notes are unrefereed. A Lean status describes the stated result and its documented scope. <a href="{self.url('docs/lean-status/')}">Read the exact formalized statements and remaining dependencies.</a> <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
+<aside class="collection-note"><p><a href="{self.url('docs/lean-status/')}">What Lean verifies</a> · <a href="{self.url('docs/partial-results/')}">Partial results and supplements</a></p></aside>'''
         title = "Solved mathematical conjectures: proofs and Lean 4 formalizations"
         # Avoid several full-size copies of the inline search text.
         shell = self.shell(content, title=title, description=intro, route="", source="README.md", page_class="index-page")

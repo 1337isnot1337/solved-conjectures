@@ -4,7 +4,7 @@
 
 We also obtain a quantitative bound under a different hypothesis. If every generator has the same size $k\ge3$, each point is in exactly three generators, and the incidence graph has girth at least 16, then **every** point occurs in at least 51.8208% of the unions. For $k\ge15$, pairwise intersections of size at most one suffice for a 65.7% bound. [Proof](HIGH-GIRTH.md)
 
-Run `python3 tree_messages.py` and `python3 message_audit.py` for the frequency bound. Run `python3 span_four.py` here with NumPy, SciPy and a C++20 compiler. It constructs the overlap graph and checks every claimed weight vector by explicitly enumerating the compatible unions. The proof is unrefereed; no priority claim is made.
+Run `python3 tree_messages.py` and `python3 message_audit.py` for the frequency bound. Run `python3 span_four.py` here with NumPy, SciPy and a C++20 compiler. It constructs the overlap graph and checks every claimed weight vector by explicitly enumerating the compatible unions. No priority is claimed.
 
 **Lean status:** Partial. Both frequency bounds are fully formalized: `518208/1000000` under incidence girth at least sixteen for every `k ≥ 3`, and `657/1000` under linearity for `k ≥ 15`. The full cyclic span-four formalization remains incomplete. The [high-girth receipt](../../docs/verification/frankl-components-44516856625/high-girth-theorem.json) records its exact 64-module strict-source, all-owned-axiom, and stock-kernel checks. See the [authoritative scope and remaining gaps](../../docs/lean-status.md#complete-frankl-high-girth-frequency-theorem).
 

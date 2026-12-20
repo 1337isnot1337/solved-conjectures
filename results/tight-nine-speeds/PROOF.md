@@ -64,7 +64,7 @@ For the prime not dividing $D$, put $m=6p$. There is a signed permutation $w$ of
 
 because every listed prime satisfies $m>405$. This contradiction forces parallelism. Primitivity and positivity give the claimed set. Its value at $t=1/10$ is $1/10$; the circular gap bound among $0,t,\ldots,9t$ gives the matching upper bound.
 
-The proof uses published lower-dimensional lonely runner inequalities. Its equality classification is an unrefereed computer-assisted result without a Lean formalization. Reproduce all finite checks from the repository root with Python 3.10 or later and a C++20 compiler.
+The proof uses published lower-dimensional lonely runner inequalities. Its equality classification is a computer-assisted result without a Lean formalization. Reproduce all finite checks from the repository root with Python 3.10 or later and a C++20 compiler.
 
 ```sh
 python3 results/tight-nine-speeds/verify.py

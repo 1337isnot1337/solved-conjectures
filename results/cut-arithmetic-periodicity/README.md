@@ -8,7 +8,7 @@ For the finite-cut-set case of Dailly et al.’s Open Problem 4, the test decide
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

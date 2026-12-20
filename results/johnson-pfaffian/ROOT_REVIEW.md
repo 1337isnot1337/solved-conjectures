@@ -1,6 +1,6 @@
 # Root mathematical review
 
-Date: 21 November 2026. The complete mathematical argument passes this review. This is an internal review of an unrefereed proposed proof. The current prior-resolution audit is a separate requirement and is not established by this document.
+Date: 21 November 2026. The full argument passed internal review. The current prior-resolution audit is a separate requirement and is not established by this document.
 
 ## Exact statement and imported theorem
 

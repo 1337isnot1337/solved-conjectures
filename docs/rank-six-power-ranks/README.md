@@ -11,4 +11,4 @@ Principia Math in Progress refuted the particular-rank clause of Conjecture 5.3 
 - [Exact verifier](verify.py) · [Independent expansion](verify_expansion.py) · [Recorded checks](verification.json)
 - [Discovery and review thread](https://github.com/1337isnot1337/solved-conjectures/issues/115)
 
-Lean status: complete for the documented particular-rank counterexample under the explicit quasipolynomial interpretation. All 17 source modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. The proof remains unrefereed; the source terminology and priority qualifications are preserved in the [statement audit](LEAN_STATUS.md).
+Lean status: complete for the documented particular-rank counterexample under the explicit quasipolynomial interpretation. All 17 source modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. For the terminology and priority questions, see the [statement audit](LEAN_STATUS.md).

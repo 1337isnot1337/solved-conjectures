@@ -2,7 +2,7 @@
 
 [**Search the collection**](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Partial results](docs/partial-results.md#partial-results-on-open-problems) · [History](HISTORY.md)
 
-Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). These unrefereed notes include author credits and verification details.
+Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/).
 
 ## Selected results
 
@@ -17,9 +17,9 @@ Ranks reflect mathematical significance, breadth and consequences. Tied entries 
 
 ✅ Fully Lean-verified · 🟡 Partially Lean-verified · 🟢 Partial Lean verification plus a computer-assisted proof · ⬜ No Lean verification
 
-The badges track this repository’s shared Lean package. [External proofs and mission checks](docs/verification/prior-art-audit-20261214/lean-credit.md) have their own record. See also the [Erdős priority and Lean updates](docs/verification/erdos-ledger-20261220.md).
+The badges cover the Lean proofs in this repository. [External proofs and mission checks](docs/verification/prior-art-audit-20261214/lean-credit.md) · [Erdős priority and Lean updates](docs/verification/erdos-ledger-20261220.md)
 
-★ marks independent external confirmation, separate from peer review. [Verification notes](docs/partial-results.md#verification-notes) explain the scope and review limits.
+★ marks independent confirmation from outside the project. [Verification notes](docs/partial-results.md#verification-notes)
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
@@ -210,7 +210,7 @@ Follow the [setup guide](docs/setup.md) to run the [checks for each result](docs
 
 [Scope notes](CONTENTS.md#precise-scope) · [Primary sources](CONTENTS.md#primary-sources) · [Supplements](docs/partial-results.md#supplements-and-corrections) · [Research in progress](https://github.com/1337isnot1337/solved-conjectures/tree/research/research)
 
-The [joint cycle law for free-group words](results/feray-nonpower-words/JOINT-CYCLES.md) extends the Féray entry to inverse letters and powers. Its proof is written. The check mark covers the two original positive-word limits.
+For Féray’s conjecture, Lean verifies the two original positive-word limits. The [written proof of the joint cycle law](results/feray-nonpower-words/JOINT-CYCLES.md) also covers inverse letters and powers.
 
 <details>
 <summary><strong>How to cite and credit contributors</strong></summary>
@@ -228,7 +228,7 @@ For a specific result, include its title, directory and the commit or release yo
   year         = {2026},
   howpublished = {GitHub repository},
   url          = {https://github.com/1337isnot1337/solved-conjectures},
-  note         = {Unrefereed mathematical notes and reproducible verification code}
+  note         = {Proofs, counterexamples and reproducible checks}
 }
 ```
 
