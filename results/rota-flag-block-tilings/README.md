@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [`RotaFlagBlockTilings.lean`](../../lean/Conjectures/RotaFlagBlockTilings.lean) proves the prescribed-block criterion, its sharpness, the separate-budget criterion and the flag transfer with only the standard axioms. The transfer takes the square Rota statement for each quotient layer as an explicit hypothesis, as the written proof does. The other notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 An elementary Hall criterion tiles a bipartite grid by square blocks respecting specified row groups. The criterion is sharp under separate bounds on missing row and column adjacencies. It converts local square rearrangements of quotient bases into a full transversal decomposition for bases adapted to a common flag, subject to stated resource conditions. Neither an arbitrary flag instance nor the full conjecture is resolved.
 
