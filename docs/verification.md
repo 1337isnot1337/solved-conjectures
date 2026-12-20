@@ -203,7 +203,7 @@ python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
 
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
-[Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
+The Lean module [`ErdosSzekeresClusterProfiles.lean`](../lean/Conjectures/ErdosSzekeresClusterProfiles.lean) proves the exact gluing formulas and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md). [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
 
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
 
@@ -951,7 +951,7 @@ For the [edge-stable theorem](../results/gyarfas-sumner-set-defined/edge-stable/
 
 For the [line and sphere applications](../results/gyarfas-sumner-set-defined/algebraic/PROOF.md), run `python3 results/gyarfas-sumner-set-defined/algebraic/check.py` to cross-check the geometric tests on 61,425 pairs of line descriptions and 69,825 sphere inputs. See the [scope and checks](../results/gyarfas-sumner-set-defined/algebraic/README.md).
 
-Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs.
+The Lean module [`GyarfasSumnerSetDefined.lean`](../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the set-defined theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sumner-set-defined/FORMALIZATION.md). Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs.
 
 For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PROOF.md), see the [path audit](../results/gyarfas-sumner-set-defined/hasse/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/hasse/check.py` to check 2,233 incidence patterns and 167 possible step patterns. These five scripts use the standard library with assertions enabled.
 
@@ -1995,7 +1995,7 @@ Run `python3 results/komjath-property-b/verify_core_repair.py` to check each leg
 
 ## Mean independent-set size at given average degree
 
-Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
+The Lean module [`BuysOccupancyLambert.lean`](../lean/Conjectures/BuysOccupancyLambert.lean) proves the pointwise theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md). Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
 
 ## Balan–Jiang factorization constant
 

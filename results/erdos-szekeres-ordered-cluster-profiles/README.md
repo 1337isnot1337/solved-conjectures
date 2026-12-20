@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. The original proofs have author checks. The two additions below have an [internal mathematical review](SLOPE-AUDIT.md). No external refereeing or priority claim.
+**Lean status:** partial. [`ErdosSzekeresClusterProfiles.lean`](../../lean/Conjectures/ErdosSzekeresClusterProfiles.lean) proves the exact gluing formulas for caps, cups and convex position with only the standard axioms. The threshold corollary takes the Baek–Balko bound as an explicit hypothesis. The later notes are not formalized. See the [formalization scope](FORMALIZATION.md). The original proofs have author checks. The two additions below have an [internal mathematical review](SLOPE-AUDIT.md). No external refereeing or priority claim.
 
 Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open.
 
