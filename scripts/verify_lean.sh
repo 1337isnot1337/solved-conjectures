@@ -4441,6 +4441,51 @@ modules=(
   Conjectures.StrongSixLift
   Conjectures.StrongSixScale
   Conjectures.StrongSixAsymptotic
+  Conjectures.GrekosGrowthDefs
+  Conjectures.GrekosGrowthRows
+  Conjectures.GrekosGrowthRep
+  Conjectures.GrekosGrowthOptions
+  Conjectures.GrekosGrowthExtraction
+  Conjectures.GrekosGrowthOrder
+  Conjectures.GrekosGrowthLower
+  Conjectures.GrekosGrowthReal
+  Conjectures.GrekosGrowthState
+  Conjectures.GrekosGrowthAdd
+  Conjectures.GrekosGrowthOmission
+  Conjectures.GrekosGrowthStage
+  Conjectures.GrekosGrowthSchedule
+  Conjectures.GrekosGrowthLimit
+  Conjectures.GrekosGrowthBlock
+  Conjectures.GrekosGrowthDigits
+  Conjectures.GrekosGrowthLift
+  Conjectures.GrekosGrowthMark
+  Conjectures.GrekosGrowthCarry
+  Conjectures.GrekosGrowthSeparation
+  Conjectures.GrekosGrowthGroups
+  Conjectures.GrekosGrowthModular
+  Conjectures.GrekosGrowthTarget
+  Conjectures.GrekosGrowthRemove
+  Conjectures.GrekosGrowthChoices
+  Conjectures.GrekosGrowthQuotient
+  Conjectures.GrekosGrowthForce
+  Conjectures.GrekosGrowthSplit
+  Conjectures.GrekosGrowthFill
+  Conjectures.GrekosGrowthConstruction
+  Conjectures.GrekosGrowthInfinite
+  Conjectures.GrekosGrowthEstimate
+  Conjectures.GrekosGrowthUniform
+  Conjectures.GrekosUniformArray
+  Conjectures.GrekosUniformRamsey
+  Conjectures.GrekosUniformUnused
+  Conjectures.GrekosGrowthReflect
+  Conjectures.GrekosGrowthNegative
+  Conjectures.GrekosUniformStep
+  Conjectures.GrekosUniformSides
+  Conjectures.GrekosUniformInduction
+  Conjectures.GrekosGrowthGrid
+  Conjectures.GrekosUniformPlan
+  Conjectures.GrekosGrowthTranslatable
+  Conjectures.GrekosUniformBound
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
