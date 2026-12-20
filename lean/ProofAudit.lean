@@ -15889,7 +15889,17 @@ run_cmd do
     `BuysOccupancyLambert.isLambertW_lambertW,
     `BuysOccupancyLambert.mem_indepSets_iff_isIndepSet,
     `BuysOccupancyLambert.expectedSize_eq_logDeriv,
-    `BuysOccupancyLambert.variance_bound]
+    `BuysOccupancyLambert.variance_bound,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxConv_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.conv_exact,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxCap_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.maxCup_eq,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.chain_exact,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.threshold_of_convex_quotient,
+    `ErdosSzekeresClusterProfiles.OrderedCluster.threshold_of_profile_bound,
+    `ErdosSzekeresClusterProfiles.sum_two_pow_pred_le,
+    `ErdosSzekeresClusterProfiles.F_superadditive,
+    `ErdosSzekeresClusterProfiles.sum_F_le_two_pow]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

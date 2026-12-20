@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős–Szekeres cluster gluing formulas
+
+A new Lean module proves the [exact gluing formulas](results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md) of the ordered-cluster entry with no hypotheses: the maximum convex-position, cap and cup sizes of an ordered cluster are determined by its quotient and block profiles. The threshold corollary takes the Baek–Balko bound as an explicit hypothesis. The later notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of Conjecture 12 redux
 
 A new Lean module proves the [pointwise occupancy theorem](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) of the Buys–van den Heuvel–Kang entry: in every finite nonempty triangle-free graph of average degree $`d`$, the hard-core occupancy fraction at fugacity $`0\lt t\le1`$ is at least $`(W(td)-W(2t))/(d-2)`$. The covariance identity, the neighbourhood conditioning, the variance bound and the first-contact comparison are all proved. The asymptotic deduction of Conjecture 12 is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
