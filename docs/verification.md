@@ -1169,7 +1169,7 @@ Run `python3 results/erdos-consecutive-reciprocal-growth/check_reciprocal_growth
 
 ## Lê–Qiu’s order ratio for cyclic groups
 
-Run `python3 results/le-qiu-order-ratio/verify.py` using only the standard library. The [asymptotic proof](../results/le-qiu-order-ratio/PROOF.md) is analytic. The stronger all-orders result uses a separate finite check below 4,096, including 2,980 triples for possible ties. See the [source and verification record](../results/le-qiu-order-ratio/REVIEW.md).
+The Lean module [`LeQiuOrderRatio.lean`](../lean/Conjectures/LeQiuOrderRatio.lean) proves the lower bound unconditionally and the asymptotic from Kneser’s theorem, an explicit hypothesis, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/le-qiu-order-ratio/FORMALIZATION.md). Run `python3 results/le-qiu-order-ratio/verify.py` using only the standard library. The [asymptotic proof](../results/le-qiu-order-ratio/PROOF.md) is analytic. The stronger all-orders result uses a separate finite check below 4,096, including 2,980 triples for possible ties. See the [source and verification record](../results/le-qiu-order-ratio/REVIEW.md).
 
 ## Shiu’s harmonic denominator counting conjecture
 
