@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the reflected-patterns theorem
+
+A new Lean module proves the [reflected-patterns theorem](results/erdos-turan-additive-basis/FORMALIZATION.md) of the Erdős–Turán additive basis entry with no hypotheses, with both the self-cap-four and the self-cap-six sets. The grammar and branching-program theorems are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Berge–Fulkerson forest criterion
 
 A new Lean module proves the [forest criterion](results/berge-fulkerson/FORMALIZATION.md) of the Berge–Fulkerson entry with no hypotheses: a copy-disjoint, parity-balanced forest of switches completes four packed matchings of the doubled graph to a Berge–Fulkerson cover. The other results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

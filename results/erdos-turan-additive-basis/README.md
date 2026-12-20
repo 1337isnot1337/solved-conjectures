@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Written proofs with [source and proof checks](AUDIT.md) and [small examples](verify_finite_complexity.py).
+**Lean status:** partial. [`ErdosTuranReflectedPatterns.lean`](../../lean/Conjectures/ErdosTuranReflectedPatterns.lean) proves the reflected-patterns theorem and its self-cap-six variant with no hypotheses and only the standard axioms. The grammar and branching-program theorems are not formalized. See the [formalization scope](FORMALIZATION.md). Written proofs with [source and proof checks](AUDIT.md) and [small examples](verify_finite_complexity.py).
 
 Suppose every sufficiently large integer is a sum of two elements of a fixed set of nonnegative integers. Must some integers have arbitrarily many such representations? This is [Erdős and Turán’s question (2), p. 215](https://old.renyi.hu/~p_erdos/1944-02.pdf#page=5). Repeated summands are allowed. Counting ordered pairs changes the count by at most a factor of two.
 

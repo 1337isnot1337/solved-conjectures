@@ -15822,7 +15822,9 @@ run_cmd do
     `Ulam.Odd.five_uniform,
     `BergeFulkersonForest.berge_fulkerson_of_switch_forest,
     `BergeFulkersonForest.berge_fulkerson_of_switch_forest_simpleGraph,
-    `BergeFulkersonForest.Switch.circuit_simple]
+    `BergeFulkersonForest.Switch.circuit_simple,
+    `ErdosTuranReflectedPatterns.reflected_patterns_self_cap_four,
+    `ErdosTuranReflectedPatterns.reflected_patterns_self_cap_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
