@@ -2439,3 +2439,4 @@ import Conjectures.GeneralPositionNordhausGaddum
 import Conjectures.HeinigAndrasfaiBipartification
 import Conjectures.APNInverseDistance
 import Conjectures.ErdosConsecutiveReciprocalGrowth
+import Conjectures.SampleCompressionVotes

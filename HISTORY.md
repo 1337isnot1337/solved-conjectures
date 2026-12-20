@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the sharp voter count and fractional Helly order
+
+A new Lean module proves the [two theorems](results/sample-compression-votes/FORMALIZATION.md) of the sample compression entry: the sharp fractional Helly order $`2^d`$ and the voter bounds. The upper voter bounds take the Haussler–Welzl ε-net theorem as an explicit hypothesis, so the entry’s Lean status is partial. The linear sample compression conjecture remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the consecutive-sum reciprocal growth theorem
 
 A new Lean module constructs the [sequence](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) of the Erdős reciprocal growth entry: no term is a sum of two or more consecutive terms, and the reciprocal sum has exact order $`(\log\log x)^2`$. A weakened form of Ford’s divisor estimate enters as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.

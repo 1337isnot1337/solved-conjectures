@@ -15204,7 +15204,15 @@ run_cmd do
     `APNInverseDistance.ell_add_two_le_dist_of_small,
     `APNInverseDistance.ell_le_card_T,
     `ErdosConsecutiveReciprocalGrowth.erdos_consecutive_reciprocal_growth,
-    `ErdosConsecutiveReciprocalGrowth.erdos_consecutive_reciprocal_growth_unbounded]
+    `ErdosConsecutiveReciprocalGrowth.erdos_consecutive_reciprocal_growth_unbounded,
+    `SampleCompressionVotes.intersection_inequality,
+    `SampleCompressionVotes.fracHelly_order_sharp,
+    `SampleCompressionVotes.fracHellyGen_order_sharp,
+    `SampleCompressionVotes.memb_vcDim_eq,
+    `SampleCompressionVotes.voting_upper,
+    `SampleCompressionVotes.voting_lower,
+    `SampleCompressionVotes.majority_upper,
+    `SampleCompressionVotes.majority_lower]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
