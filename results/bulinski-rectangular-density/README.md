@@ -10,6 +10,8 @@ The full geometric-mean bound remains open here. Our interpolation gives that bo
 
 [Scope, sources and self-audit](REVIEW.md) · [Exact checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1411)
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. There is no Lean formalization, independent review or external refereeing.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. There is no independent review or external refereeing.
+
+**Lean status:** partial. [`BulinskiRectangularDensity.lean`](../../lean/Conjectures/BulinskiRectangularDensity.lean) proves the growth bound of Theorem 1 for finite and growing boxes from Bulinski’s truncated Plünnecke inequality, an explicit hypothesis, and the comparison $`d_R\le H(d_T)`$ of Theorem 2 with no hypotheses. It uses only the standard axioms. See the [formalization scope](FORMALIZATION.md).
 
 If you use this result, please credit the original author of the questions and cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bulinski-rectangular-density/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
