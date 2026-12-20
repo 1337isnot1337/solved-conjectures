@@ -2499,3 +2499,6 @@ import Conjectures.PoissonCorrelationsBoundedGaps
 import Conjectures.BrownCameronStability
 import Conjectures.ErikssonHighDimensionalRulers
 import Conjectures.Erdos866PairwiseSums
+import Conjectures.RotaFlagBlockTilings
+import Conjectures.MeynielGuardedTerritory
+import Conjectures.Erdos934LimitSup

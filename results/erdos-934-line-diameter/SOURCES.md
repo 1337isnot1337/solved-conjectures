@@ -35,7 +35,7 @@ This was a bounded search. Some follow-up API calls were rate-limited, the SIAM 
 
 ## Proof audit
 
-I rechecked the following steps while preparing this package. This is a self-check under the [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review or Lean verification.
+I rechecked the following steps while preparing this package. This is a self-check under the [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review. A later [Lean proof](FORMALIZATION.md) covers the limit theorem with its stated hypothesis.
 
 1. **Product.** Repeated projected edges require a length-exact walk. When the initial length difference is odd, the first-edge traversal consumes one step and leaves an even nonnegative difference. Equality steps in the second factor never form a loop in the product. The breadth-first bound applies at every starting vertex. Taking a lower limit before a supremum uses no uniformity over seeds.
 2. **Walk.** The two orientations of a uniform edge give the same law even at irregular degrees. In the failure version the expected conditional deficit is at most the probability of a bad pair. In (2) the two deviations have equal integrals on the zero set by symmetry. The residual in (3) is paired against itself after iterating, giving the order $`\eta`$ error in (4). The kernel product defining the Gram kernel and the pointwise tensor square play different roles.
@@ -73,4 +73,4 @@ do
 done
 ```
 
-The two arithmetic checks use integers and exact fractions. The four-eigenvalue theorem invokes the diameter-three classification. The remaining scripts check examples, inequalities and counting identities. The scripts do not replace the written arguments. These are author checks under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), without independent review or Lean verification.
+The two arithmetic checks use integers and exact fractions. The four-eigenvalue theorem invokes the diameter-three classification. The remaining scripts check examples, inequalities and counting identities. The scripts do not replace the written arguments. These are author checks under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), without independent review. The [Lean verification](FORMALIZATION.md) is separate.

@@ -1,5 +1,17 @@
 # History
 
+## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
+
+Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.
+
+## 20 December 2026 — Lean proof of the two-turn staging bound for Meyniel’s conjecture
+
+Lean proves the [integral and fractional two-turn staging bounds](results/meyniel-cop-number/FORMALIZATION.md). Once the stages cover their parts within distance two and the robber is confined to the territory, the stated number of additional cops suffices for capture within two cop turns. The construction of the guards and the longer horizon remain outside Lean.
+
+## 20 December 2026 — Lean proof of the prescribed-block criterion for Rota’s basis conjecture
+
+The Lean proof gives the sharp [prescribed-block criterion](results/rota-flag-block-tilings/FORMALIZATION.md) for positive order and the separate-budget variant. It also proves the flag transfer for bases already split into layers, assuming the square Rota statement on each nonunit quotient layer. The other tiling notes remain outside Lean.
+
 ## 20 December 2026 — Lean proof of the seven-summand reduction
 
 Lean proves the general comparisons for both summand conventions. The seven-summand [reduction](results/erdos-866-pairwise-sums/FORMALIZATION.md) assumes the published lower bound for seven summands. The rigidity results remain outside Lean.
