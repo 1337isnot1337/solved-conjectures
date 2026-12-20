@@ -4,7 +4,7 @@
 
 ## Target
 
-The square-root lower bound on arbitrary hosts is still open in this note. There is no prize submission, Lean claim or independent review. This is a limitation of one proof strategy and a sufficient criterion for positive results. It does not give a new unconditional bound on the original threshold.
+This note concerns the method. The [result page](README.md) records the later disproof for arbitrary hosts. There is no prize submission, Lean claim or independent review. This is a limitation of one proof strategy and a sufficient criterion for positive results. It does not give a new unconditional bound on the original threshold.
 
 - [Erdős 1965, pp. 187–188 and the addendum](https://users.renyi.hu/~p_erdos/1965-02.pdf#page=8) and [Erdős 1973, p. 130](https://users.renyi.hu/~p_erdos/1973-21.pdf#page=14) discuss this $h(n)$. The different $h(n)$ on p. 125 of the latter paper is unrelated.
 - I used the distinct-element convention in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/789.lean) and [Korsky's 12 September 2026 manuscript](https://drive.google.com/file/d/1w7arDZ57UIkNRGcTG1eTGdhVPeYkob3k/view). A label indexes one position, even if another position has the same value. An original zero relation with support at most $k$ is preserved in his model, on a retained sublist of at least half the host. This implication goes in just the one direction needed here.

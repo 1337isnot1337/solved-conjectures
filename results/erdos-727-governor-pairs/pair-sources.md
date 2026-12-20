@@ -2,7 +2,7 @@
 
 11 December 2026 · [Density theorem](pair-density.md) · [Affine powers](affine-powers.md) · [Proof audit](pair-checks.md)
 
-The claim is a **positive lower density** result in the original integer variable. There are arbitrarily many fixed powers allowed, but only two distinct affine factors in the divisor. The all-length problems remain open here.
+The claim is a **positive lower density** result in the original integer variable. There are arbitrarily many fixed powers allowed, but only two distinct affine factors in the divisor. See [later work on the two general existence questions](README.md).
 
 ## Source statements
 

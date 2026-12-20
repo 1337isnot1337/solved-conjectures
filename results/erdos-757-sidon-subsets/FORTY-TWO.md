@@ -16,7 +16,7 @@ Write $n,m$ for the point and edge counts and $\tau$ for the minimum number of p
  s=10n+9m+7-42\tau\ge0.
 ```
 
-As a consequence, in a finite $(4,5)$-set of $N$ real numbers where each point lies in at most three progressions of length three, there is a Sidon subset of size at least $23N/42$. Indeed the [progression reduction](PROOF.md#sidon-subsets) gives our hypotheses and every family of edges uses at least two points more than its size. Remove redundant edges until all edges are critical. Each remaining nontrivial component has $m\le n-2$ and hence a point of degree less than three. The theorem gives $42\tau\le19n-11$ on each. Keep the remaining points outside the transversal, including all isolates. The [transfer argument](TRANSFER.md) gives a smaller improvement in unrestricted degree. The exact Sidon density remains open.
+As a consequence, in a finite $(4,5)$-set of $N$ real numbers where each point lies in at most three progressions of length three, there is a Sidon subset of size at least $23N/42$. Indeed the [progression reduction](PROOF.md#sidon-subsets) gives our hypotheses and every family of edges uses at least two points more than its size. Remove redundant edges until all edges are critical. Each remaining nontrivial component has $m\le n-2$ and hence a point of degree less than three. The theorem gives $42\tau\le19n-11$ on each. Keep the remaining points outside the transversal, including all isolates. The [transfer argument](TRANSFER.md) gives a smaller improvement in unrestricted degree. See the [later claim of the sharp bound](README.md).
 
 ## Bookkeeping
 

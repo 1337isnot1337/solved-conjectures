@@ -9,6 +9,8 @@
 
 The [proof](PROOF.md) answers the estimate question in [Erdős 1033](https://www.erdosproblems.com/1033). The specific larger constant $`2(\sqrt3-1)`$ was disproved earlier. The new lower bound matches the construction of [rickyc and ChatGPT](https://www.erdosproblems.com/forum/thread/1033) as optimized by [Wouter CvB](https://woutercvb.github.io/Erdos1033_smalloptimization.pdf). No uniqueness of the optimizing graph or exact formula for small orders is asserted.
 
+**External Lean proof.** Stephen White’s [finite theorem](https://github.com/stephenwhite-research/math/blob/cd890f1207c62dbd4ef1860ad7663d723419362a/lean/erdos-1033/Erdos1033Proof.lean#L45-L56) gives $`h(n)\lt yn+5`$ for $`n\ge100`$. His [scaled lower bound](https://github.com/stephenwhite-research/math/blob/cd890f1207c62dbd4ef1860ad7663d723419362a/lean/erdos-1033/Erdos1033Proof.lean#L83-L87) gives the strict inequality $`h(n)>yn`$. The [rebuild report](https://www.erdosproblemaday.com/day/1033-triangle-degree-sum-butterfly-constant-lean-rebuilt) describes the graph and real-number definitions used in that formalization.
+
 ## Proof guide
 
 1. [Finite variations](regularization.md) produce two probability measures on a weighted counterexample. [A largest edge sum](top-edge.md) forces one endpoint of maximum degree.
@@ -22,4 +24,4 @@ The earlier [independent-set inequality](cut.md), [structure at equality](extrem
 
 [Verification commands and self-audit](REVIEW.md) · [Sources and prior work](sources.md) · [Research issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361)
 
-Computer-assisted proof by OpenAI Codex in Cinna Davis’s research project. No independent mathematical review, external refereeing or Lean verification. The finite checks use exact integer or rational arithmetic. The result does not rely on any earlier numerical flag-algebra lower bound.
+Computer-assisted proof by OpenAI Codex in Cinna Davis’s research project. The proof here has had no independent mathematical review, external refereeing or local Lean verification. The finite checks use exact integer or rational arithmetic. The result does not rely on any earlier numerical flag-algebra lower bound.

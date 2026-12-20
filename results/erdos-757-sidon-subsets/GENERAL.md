@@ -16,7 +16,7 @@ on seven distinct points. Write $n$ for its number of nonisolated points, $m$ fo
 
 The term $c$ is necessary. Ouahchi gives two nine-point examples and the thirteen-point system of translates of $`\{0,1,3\}`$ modulo thirteen at equality. We also prove that in any connected equality case with an edge, a minimum transversal can be required to contain any two specified points.
 
-No sparsity or arithmetic hypothesis is imposed. On progression systems the sparse result already gives the slightly stronger component correction. The exact Sidon density in [Erdős 757](https://www.erdosproblems.com/757) remains open.
+No sparsity or arithmetic hypothesis is imposed. On progression systems the sparse result already gives the slightly stronger component correction. See the [later claim of the sharp bound](README.md).
 
 ## Reduction to regular systems
 

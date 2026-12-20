@@ -10,6 +10,7 @@ import unittest
 from unittest.mock import patch
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
+from build_site import catalogue_scope, SCOPE_NOTES
 from build_site import pandoc_pool, parse_markdown, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
@@ -132,6 +133,18 @@ class StatusChecks(unittest.TestCase):
         del b.documents['docs/lean-status-written.md']
         with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
             b.check_authoritative_statuses(results)
+
+    def test_priority_and_later_work_are_unranked(self):
+        b, results = self.builder()
+        slug = 'erdos-197-two-set-permutations'
+        results[slug] = Result(slug, 'Two lists', 'Combinatorics', 'none', 'Claim', scope=catalogue_scope(slug))
+        self.assertIn('earlier public proof claim', SCOPE_NOTES[results[slug].scope])
+        partial = results['frankl-generator-families']
+        partial.scope = catalogue_scope(partial.slug, partial_category='Earlier partial results')
+        self.assertNotIn('open problem', SCOPE_NOTES[partial.scope])
+        b.check_authoritative_statuses(results)
+        self.assertEqual(partial.status, 'partial')
+        self.assertEqual(results[slug].status, 'none')
 
     def test_landing_status_is_explicit(self):
         self.assertEqual(landing_lean_status('**Lean status:** partial. See checked scope.'), 'partial')

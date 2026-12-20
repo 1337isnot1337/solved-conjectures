@@ -158,7 +158,28 @@ UNRANKED_SUPPLEMENTS = {
     "welton-khudairi-tuite-lower-gp-product",
     "zhang-deletion-values",
 }
-SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
+SCOPE_LABELS = {
+    "partial": "Partial result on an open problem",
+    "supplement": "Unranked supplement",
+    "priority": "Unranked pending priority review",
+    "earlier": "Earlier partial result",
+}
+SCOPE_NOTES = {
+    "partial": "This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.",
+    "supplement": "Unranked supplement to a theorem established in the literature.",
+    "priority": "Unranked pending review of an earlier public proof claim.",
+    "earlier": "Earlier partial result. See the result page for later work on the general question.",
+}
+
+
+def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
+    if partial_category is not None:
+        return "earlier" if partial_category == "Earlier partial results" else "partial"
+    if slug == "erdos-197-two-set-permutations":
+        return "priority"
+    return "supplement" if slug in UNRANKED_SUPPLEMENTS else "result"
+
+
 PARTIAL_CATEGORIES = {
     "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
@@ -1217,7 +1238,7 @@ class Builder:
                         found[slug] = Result(
                             slug, clean_text(plain(cells[0][-1])), category, status,
                             clean_text(plain(cells[1][-1])), cells[1][-1],
-                            scope="supplement" if slug in UNRANKED_SUPPLEMENTS else "result",
+                            scope=catalogue_scope(slug),
                         )
             elif block.get("t") == "BulletList" and "partial" in category.lower():
                 for item in block["c"]:
@@ -1245,7 +1266,7 @@ class Builder:
                         raise ValueError(f"Duplicate catalogue entry for {slug}")
                     found[slug] = Result(
                         slug, landing.title, PARTIAL_CATEGORIES.get(slug, category), status,
-                        summary, scope="partial",
+                        summary, scope=catalogue_scope(slug, partial_category=category),
                     )
         landing_slugs = {PurePosixPath(source).parts[1] for source in self.documents if re.fullmatch(r"results/[^/]+/README\.md", source)}
         if set(found) != landing_slugs:
@@ -1587,9 +1608,8 @@ class Builder:
             status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
-            scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""
-            if result.scope == "supplement":
-                scope = '<p class="scope-note">Unranked supplement to a theorem established in the literature.</p>'
+            note = SCOPE_NOTES.get(result.scope)
+            scope = f'<p class="scope-note">{escape(note)}</p>' if note else ""
             credit = ""
             if result.slug in EXTERNAL_CREDIT:
                 attribution = EXTERNAL_CREDIT[result.slug]

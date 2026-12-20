@@ -1,6 +1,6 @@
 # A bound in unrestricted degree for the Sidon subset problem
 
-**Written proof for [Erdős 757](https://www.erdosproblems.com/757), 12 December 2026.** This continues the [six-elevenths argument](PROOF.md) and uses the [degree-three theorem](FORTY-TWO.md). We use an additional exclusion due to Open Problems Lab, and transfer the degree-three estimate by describing how a point of degree four can split a near-extremal system. This proof includes finite checks. No independent review or Lean verification. The exact constant remains open.
+**Written proof for [Erdős 757](https://www.erdosproblems.com/757), 12 December 2026.** This continues the [six-elevenths argument](PROOF.md) and uses the [degree-three theorem](FORTY-TWO.md). We use an additional exclusion due to Open Problems Lab, and transfer the degree-three estimate by describing how a point of degree four can split a near-extremal system. This proof includes finite checks. No independent review or Lean verification. See the [later claim of the sharp bound](README.md).
 
 Use the [same class](PROOF.md#the-claim) of finite linear triple systems in which each nonempty family of edges spans at least two points more than its size. Exclude $F$ and $Q_8$, where
 

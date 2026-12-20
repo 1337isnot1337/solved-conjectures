@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
+
+[The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
+
+[The comparison with Erdős Ledger](docs/verification/erdos-ledger-20261220.md) records external proofs of the triangle degree-sum bound, the fixed-power result for locally Ramsey graphs and other results. It also identifies which earlier partial results now have general solutions.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
