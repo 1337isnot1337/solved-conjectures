@@ -16,6 +16,8 @@ Complete for the fixed-heap-two slice, on the definitions of the Prove2Me missio
 
 The [two unconditional theorems](../lean/Conjectures/NonpowerWordConclusions.lean) cover every fixed nonempty positive word on two letters that is not a repetition. The [formal argument](../results/feray-nonpower-words/FORMALIZATION.md) bounds small cycles, identifies the unique stationary law by matching parts and removes the phase average for all letter counts. It also proves [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean).
 
+The [joint theorem](../lean/Conjectures/JointWordFreeGroup.lean) covers fixed finite families of nonidentity free-group words. Its [proof](../results/feray-nonpower-words/JOINT-LEAN.md) handles inverses, powers and shared generators.
+
 ## Féray’s conjugate-power word-measure conjectures
 
 Lean proves total-variation mixing for the exact word, the uniform limit for the marked cycle, the ranked Poisson–Dirichlet limit and the sharp leading term with a quadratic remainder. The proof bounds intermediate characters by counting marked subsets along cycles. The pointwise stabilizer of the fewest letters supporting an invariant vector in either orientation controls both the character values and the sum over degrees. [Theorems and verification](../results/feray-conjugate-power-word/MIXING-REDUCTION.md#unconditional-conclusions) · [Factor counts and cycle bounds](../results/feray-conjugate-power-word/FORMALIZATION.md).

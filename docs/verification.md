@@ -3997,7 +3997,9 @@ Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository ro
 
 Run `python3 scripts/verify_feray_nonpower_candidate.py` with the pinned toolchain. The [scoped checker](../scripts/verify_feray_nonpower_candidate.py) builds the 140-module import closure, requires 658 theorems, audits every declaration and replays the kernel. The [Lean guide](../results/feray-nonpower-words/FORMALIZATION.md) explains the direct uniqueness argument, the [two cycle limits](../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean). The full-library workflow includes these modules through `scripts/verify_lean.sh`.
 
-For the [written joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks. This extension has no Lean verification or independent review.
+For the [joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks.
+
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root. The [joint checker](../scripts/verify_feray_joint_candidate.py) strictly compiles the 331 modules needed for [`joint_cycles`](../lean/Conjectures/JointWordFreeGroup.lean), requires 712 theorems, audits all project declarations in that closure and replays the kernel. See the [verification record](../results/feray-nonpower-words/JOINT-LEAN.md#scope-and-reproduction). There has been no independent mathematical review.
 
 ## Permutation word mixing and small eigenfunction norms
 

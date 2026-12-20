@@ -212,6 +212,7 @@ import Conjectures.NonpowerWordMatchedStep
 import Conjectures.NonpowerWordConclusions
 import Conjectures.NonpowerWordUnitRankLaw
 import Conjectures.NonpowerWordNormLimit
+import Conjectures.JointWordFreeGroup
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet
