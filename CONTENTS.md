@@ -700,7 +700,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | The mean length for all divisors through $`n`$ is at most a constant times $`n(\log n)^2\log\log n/\log\log\log n`$ and at least $`n(\log n)^{1-o(1)}`$. For prime divisors the leading term is $`2n`$, with an explicit second term and a limiting law. | ⬜ Not formalized | [Integer proof](results/erdos-pomerance-mean-matching/PROOF.md) · [Prime proof](results/erdos-pomerance-mean-matching/PRIMES.md) · [Audit](results/erdos-pomerance-mean-matching/REVIEW.md) · [Checks](results/erdos-pomerance-mean-matching/check.py) |
+| [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | The mean length for all divisors through $`n`$ is at most a constant times $`n(\log n)^2\log\log n/\log\log\log n`$ and at least $`n(\log n)^{1-o(1)}`$. For prime divisors the leading term is $`2n`$, with an explicit second term and a limiting law. | Partial | [Integer proof](results/erdos-pomerance-mean-matching/PROOF.md) · [Prime proof](results/erdos-pomerance-mean-matching/PRIMES.md) · [Audit](results/erdos-pomerance-mean-matching/REVIEW.md) · [Checks](results/erdos-pomerance-mean-matching/check.py) · [Lean scope](results/erdos-pomerance-mean-matching/FORMALIZATION.md) |
 
 ## Density of residue intervals at square moduli
 

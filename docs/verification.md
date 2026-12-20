@@ -1111,7 +1111,7 @@ Run from the repository root.
 python3 results/erdos-pomerance-mean-matching/check.py
 ```
 
-The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
+The Lean module [`ErdosPomeranceMeanMatching.lean`](../lean/Conjectures/ErdosPomeranceMeanMatching.lean) proves the upper bound from two explicit analytic hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-pomerance-mean-matching/FORMALIZATION.md). The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
 
 ## Erdős–Freud sumsets and quasi-Sidon sets
 

@@ -15386,7 +15386,10 @@ run_cmd do
     `GrekosOrderGrowth.S_limit,
     `GrekosOrderGrowth.Uniform.bound,
     `GrekosOrderGrowth.Uniform.uniform_bound,
-    `GrekosOrderGrowth.Uniform.semigroup_bound]
+    `GrekosOrderGrowth.Uniform.semigroup_bound,
+    `ErdosPomeranceMeanMatching.mean_upper_bound_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.upper_tail_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.f_le_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
