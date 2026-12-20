@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify the sharp Fourier dimension bound and adaptive parity saving in Lean.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify Ulam decompositions for triples and odd uniformities.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

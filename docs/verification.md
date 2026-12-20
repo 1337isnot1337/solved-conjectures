@@ -420,6 +420,8 @@ The general arguments are written proofs. The checks use only the standard libra
 
 ## Ulam decompositions of two odd-uniform hypergraphs
 
+The [odd-uniform bounds](../lean/Conjectures/UlamOddResult.lean) give the partition and common-piece orders for two systems of each fixed odd uniformity at least five. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/ulam-odd-decompositions/README.md).
+
 Run `python3 results/ulam-odd-decompositions/check.py` to check the switching inequality and the mean over small maps with replacement, and to test polynomial blocks over two prime fields. The [alignment lemma](../results/ulam-odd-decompositions/alignment.md) and [reduction](../results/ulam-odd-decompositions/reduction.md) give the asymptotic argument. [Scope and checks](../results/ulam-odd-decompositions/sources.md)
 
 ## Typical deletion orders in translatable semigroups
@@ -515,7 +517,9 @@ Run `python3 results/abss-triangle-free-packing/check.py` to verify the power ma
 
 ## Ulam decompositions of triple systems
 
-This is a written proof. For two systems compare the [labelled embedding](../results/ulam-triple-decompositions/embedding.md) with the [matching examples](../results/ulam-triple-decompositions/examples.md). For larger families check the [density ranges](../results/ulam-triple-decompositions/many.md), [reduction](../results/ulam-triple-decompositions/simultaneous.md) and [second moments](../results/ulam-triple-decompositions/moments.md). The [source record](../results/ulam-triple-decompositions/sources.md) identifies the published theorem on unavoidable stars used for three or more systems. No computation or Lean proof is required by the argument.
+The [triple-system bounds](../lean/Conjectures/UlamUniversal.lean) give the worst-case order for every fixed number of systems at least two. For two systems the [common-piece estimate](../lean/Conjectures/UlamCommon.lean) is also proved. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/ulam-triple-decompositions/README.md).
+
+For two systems compare the [labelled embedding](../results/ulam-triple-decompositions/embedding.md) with the [matching examples](../results/ulam-triple-decompositions/examples.md). For larger families check the [density ranges](../results/ulam-triple-decompositions/many.md), [reduction](../results/ulam-triple-decompositions/simultaneous.md) and [second moments](../results/ulam-triple-decompositions/moments.md). The [source record](../results/ulam-triple-decompositions/sources.md) identifies the published theorem on unavoidable stars used in the written proof for three or more systems. Lean proves the needed bound in the [partite argument](../lean/Conjectures/UnavoidablePartite.lean).
 
 ## Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture
 
