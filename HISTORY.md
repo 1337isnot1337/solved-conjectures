@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the quadratic bound for short monochromatic odd cycles
+
+A new Lean module proves the [quadratic bound](results/erdos-609-short-odd-cycles/FORMALIZATION.md) of the Erdős 609 entry: every $`k`$-colouring of the edges of the complete graph on $`2^k+1`$ vertices has a monochromatic odd cycle of length at most $`16384k^2`$. The entry’s Lean status is full; the growth order itself remains open. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the EFX completion theorems for additive goods
 
 A new Lean module proves the [completion theorems](results/efx-additive-goods/FORMALIZATION.md) of the EFX entry in normalized line form: without a crossing obstruction, every partial EFX allocation extends to a complete EFX allocation that weakly improves every agent. The ordered-preference theorem and the main layered results are proved too. The reduction from rank two to the line form is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

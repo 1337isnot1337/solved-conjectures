@@ -15222,7 +15222,9 @@ run_cmd do
     `EFXAdditiveGoods.layer_exists_complete_efx_weaklyImproving,
     `EFXAdditiveGoods.layers_exists_complete_efx_of_base,
     `EFXAdditiveGoods.layers_exists_complete_efx,
-    `EFXAdditiveGoods.threeTypes_dominant_exists_complete_efx]
+    `EFXAdditiveGoods.threeTypes_dominant_exists_complete_efx,
+    `Erdos609ShortOddCycles.erdos609_short_odd_cycle,
+    `Erdos609ShortOddCycles.exists_short_odd_cycle_of_cover]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
