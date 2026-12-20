@@ -2250,7 +2250,7 @@ The Lean module [`AbreuBrondaniAdjacencyNG.lean`](../lean/Conjectures/AbreuBrond
 
 ## Normalized Nordhaus–Gaddum upper gap
 
-Run `python3 results/normalized-nordhaus-gaddum/verify.py`. It uses rational arithmetic to bracket normalized adjacency eigenvalues and test projected neighborhood estimates for a graph and its complement. It checks all labelled graph inputs of orders two through five, nine members of the authors’ focus family, and a reproducible sample on larger orders. [Proof](../results/normalized-nordhaus-gaddum/PROOF.md) · [Independent review](../results/normalized-nordhaus-gaddum/REVIEW.md)
+The Lean module [`NormalizedNordhausGaddum.lean`](../lean/Conjectures/NormalizedNordhausGaddum.lean) proves the full theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/normalized-nordhaus-gaddum/FORMALIZATION.md). Run `python3 results/normalized-nordhaus-gaddum/verify.py`. It uses rational arithmetic to bracket normalized adjacency eigenvalues and test projected neighborhood estimates for a graph and its complement. It checks all labelled graph inputs of orders two through five, nine members of the authors’ focus family, and a reproducible sample on larger orders. [Proof](../results/normalized-nordhaus-gaddum/PROOF.md) · [Independent review](../results/normalized-nordhaus-gaddum/REVIEW.md)
 
 ## Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture
 

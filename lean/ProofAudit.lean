@@ -15271,7 +15271,10 @@ run_cmd do
     `PlagneExactOrder.kneser_general,
     `PlagneExactOrder.kneserHypothesis_holds,
     `PlagneExactOrder.conjecture28_of_ge_48_of_kneser,
-    `PlagneExactOrder.conjecture28_of_ge_48]
+    `PlagneExactOrder.conjecture28_of_ge_48,
+    `NormalizedNordhausGaddum.gap_pos,
+    `NormalizedNordhausGaddum.gap_large,
+    `NormalizedNordhausGaddum.normalized_nordhaus_gaddum]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
