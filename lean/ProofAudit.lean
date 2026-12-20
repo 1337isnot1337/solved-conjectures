@@ -15188,7 +15188,16 @@ run_cmd do
     `PackingBoundedCodegree.packs_of_pairCodegree_explicit,
     `PackingBoundedCodegree.packs_of_two_mul_lt,
     `YanPengSparsePerfection.yan_peng_sparse_perfection,
-    `YanPengSparsePerfection.yan_peng_conjecture_1_12]
+    `YanPengSparsePerfection.yan_peng_conjecture_1_12,
+    `XieXuMatroidQuotients.atMostOnePositive_of_eig,
+    `XieXuMatroidQuotients.ext_main,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_binomial,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_conj17,
+    `XieXuMatroidQuotients.xie_xu_quotient_chain_conj17_binomial,
+    `XieXuMatroidQuotients.xie_xu_grouped_pair,
+    `XieXuMatroidQuotients.xie_xu_grouped_pair_binomial,
+    `XieXuMatroidQuotients.feasible_isAdditive2Matroid]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

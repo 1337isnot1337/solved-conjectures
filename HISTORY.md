@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the Xie–Xu quotient-chain inequality
+
+A new Lean module proves the [weighted quotient-chain inequality](results/xie-xu-matroid-quotients/FORMALIZATION.md) of the Xie–Xu entry without the extra matroid constraint, including the grouped-pair case. Two published Lorentzian-polynomial facts are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
