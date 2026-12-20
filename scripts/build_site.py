@@ -1433,7 +1433,8 @@ class Builder:
 <script type="application/ld+json">{json_ld}</script>
 <script src="{escape(self.url('assets/site.js'))}" defer></script>'''
 
-    def shell(self, content: str, *, title: str, description: str, route: str, source: str | None = None, noindex=False, page_class="detail-page") -> str:
+    def shell(self, content: str, *, title: str, description: str, route: str, source: str | None = None, noindex=False, page_class="detail-page", redirect_to: str | None = None) -> str:
+        refresh = f'<meta http-equiv="refresh" content="0; url={escape(redirect_to)}">\n' if redirect_to else ""
         source_link = f'<a href="{REPOSITORY}/blob/main/{quote(source)}">View source</a>' if source else f'<a href="{REPOSITORY}">Source repository</a>'
         revision = f'<a href="{REPOSITORY}/commit/{self.commit}">Source {self.commit[:7]}</a>' if self.commit else ""
         if self.source_dirty:
@@ -1442,7 +1443,7 @@ class Builder:
 <html lang="en">
 <head>
 {self.head(title, description, route, noindex=noindex)}
-</head>
+{refresh}</head>
 <body class="{page_class}">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
@@ -1625,6 +1626,20 @@ class Builder:
         rendered = self.shell(content, title=title, description=description, route=document.route, source=document.source)
         self.save_page(document.route, rendered, title, description, document.source, lastmod=document.lastmod)
 
+    def build_progressions_redirect(self):
+        """Keep the case-sensitive proof link published in Erdős Ledger 1186 working."""
+        source = "results/costello-elvin-interval-limit/PROGRESSIONS.md"
+        route = source.removesuffix(".md") + "/"
+        if (self.output / route / "index.html").exists():
+            return  # Case-insensitive filesystems already serve the proof here.
+        target = self.url(self.route_for(source))
+        title = "Erdős 1186 proof link | Solved conjectures"
+        description = "Continue to the proof about monochromatic progression densities on intervals and cycles."
+        content = f'<h1>Erdős 1186</h1><p><a href="{escape(target)}">{description}</a></p>'
+        rendered = self.shell(content, title=title, description=description, route=route,
+                              source=source, noindex=True, redirect_to=target)
+        self.save_page(route, rendered, title, description, noindex=True)
+
     def build_404(self):
         title = "Page not found | Solved conjectures"
         description = "Find a result, proof, or verification note in the solved-conjectures catalogue."
@@ -1670,6 +1685,7 @@ class Builder:
                 remaining = (doc for doc in self.documents.values()
                              if not re.match(r"results/[^/]+/", doc.source))
                 list(pool.map(self.build_document, remaining))
+        self.build_progressions_redirect()
         self.build_404()
         shutil.copytree(ROOT / "site" / "assets", self.output / "assets", dirs_exist_ok=True)
         for source in sorted(self.copied_files):

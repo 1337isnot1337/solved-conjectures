@@ -146,6 +146,18 @@ class StatusChecks(unittest.TestCase):
         self.assertEqual(partial.status, 'partial')
         self.assertEqual(results[slug].status, 'none')
 
+    def test_ledger_link_to_progressions_keeps_the_site_prefix(self):
+        with TemporaryDirectory() as tmp:
+            b = Builder(Path(tmp), 'https://example.test/custom/', 1)
+            b.build_progressions_redirect()
+            page, = b.pages
+            self.assertTrue(page['noindex'])
+            self.assertEqual(page['route'], 'results/costello-elvin-interval-limit/PROGRESSIONS/')
+            html = (Path(tmp) / page['file']).read_text()
+            target = '/custom/results/costello-elvin-interval-limit/progressions/'
+            self.assertIn(f'<meta http-equiv="refresh" content="0; url={target}">', html)
+            self.assertIn(f'href="{target}"', html)
+
     def test_landing_status_is_explicit(self):
         self.assertEqual(landing_lean_status('**Lean status:** partial. See checked scope.'), 'partial')
         self.assertEqual(landing_lean_status('pending Lean formalization'), 'none')
