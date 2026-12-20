@@ -2120,7 +2120,7 @@ The seeded replay tests the residual-flow step, not the entire theorem. No Lean 
 
 ## Prescribed dice tournaments and recurring ties
 
-Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
+The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-dice-tournaments/FORMALIZATION.md). Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
 
 ## Jeffries’s hypertournament conjecture
 

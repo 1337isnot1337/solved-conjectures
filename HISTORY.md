@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the prescribed dice tournaments
+
+A new Lean module proves the [finite construction](results/jeffries-dice-tournaments/FORMALIZATION.md) of the prescribed dice tournament entry with no hypotheses, including exact realization of small rational margins. The recurrence theorem is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the double-torus example
 
 A new Lean module proves that the [18-triangle example](results/grunbaum-even-double-torus/FORMALIZATION.md) of the double-torus coloring entry is an even, loopless triangulation of Euler characteristic −2 with a nonseparating digon and no Grünbaum coloring. Minimality and uniqueness are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
