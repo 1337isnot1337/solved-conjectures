@@ -15324,7 +15324,9 @@ run_cmd do
     `Erdos711DistinctMultiples.nearLinear_P_iff_nearLinear_H,
     `Erdos711DistinctMultiples.nearLinear_H_iff_subpower_f,
     `Erdos711DistinctMultiples.main_bounds,
-    `Erdos711DistinctMultiples.equivalence]
+    `Erdos711DistinctMultiples.equivalence,
+    `Erdos1109SquarefreeSumsets.energy_bound,
+    `Erdos1109SquarefreeSumsets.size_bound_of_supEstimate_of_yuLemma4]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the squarefree-sumset energy bound
+
+A new Lean module proves the [energy bound](results/erdos-1109-squarefree-sumsets/FORMALIZATION.md) of the Erdős–Sárközy squarefree-sumset entry with no hypotheses, and the size bound from a large-sieve estimate and Yu’s four-fraction count, explicit hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the distinct-multiples prime reduction
 
 A new Lean module proves the [prime reduction](results/erdos-711-distinct-multiples/FORMALIZATION.md) of the Erdős–Pomerance distinct-multiples entry with no hypotheses: both bounds and the equivalence of the three subpower statements. The entry’s Lean status is now full. The module uses only the standard axioms.

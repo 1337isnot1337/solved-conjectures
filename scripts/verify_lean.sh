@@ -4421,6 +4421,7 @@ modules=(
   Conjectures.EGHRepeatedPairPartition
   Conjectures.MobileGPComplexity
   Conjectures.Erdos711DistinctMultiples
+  Conjectures.Erdos1109SquarefreeSumsets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1267,7 +1267,7 @@ Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_ta
 
 ## Erdős–Sárközy squarefree sumsets
 
-Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
+The Lean module [`Erdos1109SquarefreeSumsets.lean`](../lean/Conjectures/Erdos1109SquarefreeSumsets.lean) proves the energy bound unconditionally and the size bound from two explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1109-squarefree-sumsets/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
 
 ## Sidon sumset gaps
 
