@@ -1,6 +1,8 @@
 # Consecutive governors and Erdős’s binomial divisibility problems
 
-**Partial result on [Erdős 727](https://www.erdosproblems.com/727) and [Erdős 396](https://www.erdosproblems.com/396).** Both problems remain open for arbitrary lengths.
+**Partial result on [Erdős 727](https://www.erdosproblems.com/727) and [Erdős 396](https://www.erdosproblems.com/396).** The estimates here concern positive density at length two.
+
+**Arbitrary lengths.** [Erdős Ledger](https://erdosledger.com/problems/396) reports approval of [Elias’s proof of 396](https://conjectures.io/results/ffdec10d-9647-4cb7-a69b-ace4ac5032b5). [Tianyue Dai](https://github.com/Timony2008/erdos-727#result) credits the combination of its governor runs with [the equivalence by OpenAI Codex and Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/35c2ccc4faf94e20c17fa3b8bbf6eacd8435cfba/research/erdos-727-factorial-divisibility/consecutive-runs.md) for 727. Dai’s [Lean statements](https://github.com/Timony2008/erdos-727/blob/a5c2dfbca4469cabffe22538d72760ff7800abdf/lean/Theorem727.lean#L18-L27) include arbitrarily long blocks. The Ledger lists [727 as claimed](https://erdosledger.com/problems/727). Existence alone gives no positive lower density.
 
 Call $`m`$ a *governor* if it divides $`B(m)=\binom{2m}m`$. How often are two consecutive integers both governors?
 

@@ -1,6 +1,6 @@
 # Saving several centres in a transversal
 
-**12 December 2026.** This continues the [transfer argument](TRANSFER.md) and uses the [subcubic theorem](FORTY-TWO.md). We improve the estimate when several points have high degree by choosing the ones to omit from a cover simultaneously. This is a written argument, using the earlier finite checks. No independent review or Lean verification. The optimal density in [Erdős 757](https://www.erdosproblems.com/757) remains open.
+**12 December 2026.** This continues the [transfer argument](TRANSFER.md) and uses the [subcubic theorem](FORTY-TWO.md). We improve the estimate when several points have high degree by choosing the ones to omit from a cover simultaneously. This is a written argument, using the earlier finite checks. No independent review or Lean verification. See the [later claim of the sharp bound](README.md).
 
 Use class Q of [Open Problems Lab](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889fbc6274c1eddd67692e3d750474b152/explorer/erdos757/aprime/README.md) as in the transfer argument. The systems are linear triples, with each nonempty family of edges spanning at least two more points than edges. Both $F$ and $Q_8$ are excluded. Write $n,m,\tau$ for the numbers of points and edges and the minimum transversal size. A critical system has its transversal number reduced by deleting any single edge.
 

@@ -1,6 +1,6 @@
 # Sources and proof checks for the smoothness transfer
 
-**Scope on 2026-12-11.** The [theorem](dilation-transfer.md) is conditional. The claim is the implication from a fixed-order law for **unmarked** large prime factors. The law itself, the two original divisibility statements in general and their density predictions remain open in this work. Written argument and author checks only. No independent review. No Lean formalization.
+**Scope on 2026-12-11.** The [theorem](dilation-transfer.md) is conditional. The claim is the implication from a fixed-order law for **unmarked** large prime factors. The law itself, the two original divisibility statements in general and their density predictions lie outside this argument. See [later work on existence](README.md). Written argument and author checks only. No independent review. No Lean formalization.
 
 For the unconditional two-site result, see the [later proof](pair-density.md) and [follow-up comparison](pair-sources.md).
 

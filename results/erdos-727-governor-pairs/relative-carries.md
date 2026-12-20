@@ -1,6 +1,6 @@
 # Consecutive smooth integers suffice without a joint density formula
 
-**Written partial result, 11 December 2026.** This is a reduction of [Erdős 727](https://www.erdosproblems.com/727) and [Erdős 396](https://www.erdosproblems.com/396), including an unconditional estimate. The two general existence questions remain open. The hypothesis of the earlier [transfer theorem](dilation-transfer.md) is **not** used. See the [checks and scope](group-audit.md).
+**Written partial result, 11 December 2026.** This is a reduction of [Erdős 727](https://www.erdosproblems.com/727) and [Erdős 396](https://www.erdosproblems.com/396), including an unconditional estimate. See [later work on the two general existence questions](README.md). The hypothesis of the earlier [transfer theorem](dilation-transfer.md) is **not** used. See the [checks and scope](group-audit.md).
 
 ## The relative bound
 

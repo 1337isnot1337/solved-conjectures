@@ -18,6 +18,8 @@ Vico Bonfioli conjectured that there is no such tiling for positive integral $`g
 
 The question concerns the specified tile and target. We do not claim that any numerical count here was previously unknown for other shapes. The full classification of counts in [Erdős Problem 634](https://www.erdosproblems.com/634) remains outside the result.
 
+**Later extension.** [Ahraz Arifuddin](https://github.com/Foundation-0/incentre-lattices/pull/136) starts from the seven-triangle dissection here and gives a construction for every $`g\ge v+2\lceil u/(v-u)\rceil`$ in this family.
+
 ## The family
 
 For every such pair with $`b>c`$, set

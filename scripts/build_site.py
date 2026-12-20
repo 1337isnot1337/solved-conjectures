@@ -158,7 +158,28 @@ UNRANKED_SUPPLEMENTS = {
     "welton-khudairi-tuite-lower-gp-product",
     "zhang-deletion-values",
 }
-SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
+SCOPE_LABELS = {
+    "partial": "Partial result on an open problem",
+    "supplement": "Unranked supplement",
+    "priority": "Unranked pending priority review",
+    "earlier": "Earlier partial result",
+}
+SCOPE_NOTES = {
+    "partial": "This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.",
+    "supplement": "Unranked supplement to a theorem established in the literature.",
+    "priority": "Unranked pending review of an earlier public proof claim.",
+    "earlier": "Earlier partial result. See the result page for later work on the general question.",
+}
+
+
+def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
+    if partial_category is not None:
+        return "earlier" if partial_category == "Earlier partial results" else "partial"
+    if slug == "erdos-197-two-set-permutations":
+        return "priority"
+    return "supplement" if slug in UNRANKED_SUPPLEMENTS else "result"
+
+
 PARTIAL_CATEGORIES = {
     "conforti-cornuejols-rank-three": "Combinatorics",
     "bermond-thomassen-digons": "Graph theory and discrete geometry",
@@ -1217,7 +1238,7 @@ class Builder:
                         found[slug] = Result(
                             slug, clean_text(plain(cells[0][-1])), category, status,
                             clean_text(plain(cells[1][-1])), cells[1][-1],
-                            scope="supplement" if slug in UNRANKED_SUPPLEMENTS else "result",
+                            scope=catalogue_scope(slug),
                         )
             elif block.get("t") == "BulletList" and "partial" in category.lower():
                 for item in block["c"]:
@@ -1245,7 +1266,7 @@ class Builder:
                         raise ValueError(f"Duplicate catalogue entry for {slug}")
                     found[slug] = Result(
                         slug, landing.title, PARTIAL_CATEGORIES.get(slug, category), status,
-                        summary, scope="partial",
+                        summary, scope=catalogue_scope(slug, partial_category=category),
                     )
         landing_slugs = {PurePosixPath(source).parts[1] for source in self.documents if re.fullmatch(r"results/[^/]+/README\.md", source)}
         if set(found) != landing_slugs:
@@ -1412,7 +1433,8 @@ class Builder:
 <script type="application/ld+json">{json_ld}</script>
 <script src="{escape(self.url('assets/site.js'))}" defer></script>'''
 
-    def shell(self, content: str, *, title: str, description: str, route: str, source: str | None = None, noindex=False, page_class="detail-page") -> str:
+    def shell(self, content: str, *, title: str, description: str, route: str, source: str | None = None, noindex=False, page_class="detail-page", redirect_to: str | None = None) -> str:
+        refresh = f'<meta http-equiv="refresh" content="0; url={escape(redirect_to)}">\n' if redirect_to else ""
         source_link = f'<a href="{REPOSITORY}/blob/main/{quote(source)}">View source</a>' if source else f'<a href="{REPOSITORY}">Source repository</a>'
         revision = f'<a href="{REPOSITORY}/commit/{self.commit}">Source {self.commit[:7]}</a>' if self.commit else ""
         if self.source_dirty:
@@ -1421,7 +1443,7 @@ class Builder:
 <html lang="en">
 <head>
 {self.head(title, description, route, noindex=noindex)}
-</head>
+{refresh}</head>
 <body class="{page_class}">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
@@ -1587,9 +1609,8 @@ class Builder:
             status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
-            scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""
-            if result.scope == "supplement":
-                scope = '<p class="scope-note">Unranked supplement to a theorem established in the literature.</p>'
+            note = SCOPE_NOTES.get(result.scope)
+            scope = f'<p class="scope-note">{escape(note)}</p>' if note else ""
             credit = ""
             if result.slug in EXTERNAL_CREDIT:
                 attribution = EXTERNAL_CREDIT[result.slug]
@@ -1604,6 +1625,20 @@ class Builder:
 <div class="article-layout">{self.sidebar(document, result, toc)}<article class="prose">{body}</article></div>'''
         rendered = self.shell(content, title=title, description=description, route=document.route, source=document.source)
         self.save_page(document.route, rendered, title, description, document.source, lastmod=document.lastmod)
+
+    def build_progressions_redirect(self):
+        """Keep the case-sensitive proof link published in Erdős Ledger 1186 working."""
+        source = "results/costello-elvin-interval-limit/PROGRESSIONS.md"
+        route = source.removesuffix(".md") + "/"
+        if (self.output / route / "index.html").exists():
+            return  # Case-insensitive filesystems already serve the proof here.
+        target = self.url(self.route_for(source))
+        title = "Erdős 1186 proof link | Solved conjectures"
+        description = "Continue to the proof about monochromatic progression densities on intervals and cycles."
+        content = f'<h1>Erdős 1186</h1><p><a href="{escape(target)}">{description}</a></p>'
+        rendered = self.shell(content, title=title, description=description, route=route,
+                              source=source, noindex=True, redirect_to=target)
+        self.save_page(route, rendered, title, description, noindex=True)
 
     def build_404(self):
         title = "Page not found | Solved conjectures"
@@ -1650,6 +1685,7 @@ class Builder:
                 remaining = (doc for doc in self.documents.values()
                              if not re.match(r"results/[^/]+/", doc.source))
                 list(pool.map(self.build_document, remaining))
+        self.build_progressions_redirect()
         self.build_404()
         shutil.copytree(ROOT / "site" / "assets", self.output / "assets", dirs_exist_ok=True)
         for source in sorted(self.copied_files):

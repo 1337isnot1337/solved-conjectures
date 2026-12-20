@@ -7,7 +7,7 @@ and its [current formulation](https://www.erdosproblems.com/838)
 concern the minimum over **all** point sets. This work settles the
 leading coefficient under a hierarchy hypothesis and gives a necessary
 condition on arbitrary sequences attaining the global lower limit.
-Convergence and the value of the unrestricted coefficient remain open.
+[Later work](README.md) proves convergence. The exact value of the limit remains open.
 Written with OpenAI Codex in Cinna Davis's project. The review and
 finite checks here are by the author. No independent or formal proof
 verification or external acceptance is claimed.
