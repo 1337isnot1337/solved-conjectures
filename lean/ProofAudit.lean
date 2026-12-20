@@ -15196,7 +15196,13 @@ run_cmd do
     `GeneralPositionNordhausGaddum.gallai,
     `HeinigAndrasfaiBipartification.heinig_conjecture6_of_BCL,
     `HeinigAndrasfaiBipartification.heinig_conjecture6_weighted_of_BCL,
-    `HeinigAndrasfaiBipartification.heinig_three_cut_alternative]
+    `HeinigAndrasfaiBipartification.heinig_three_cut_alternative,
+    `APNInverseDistance.apn_inverse_distance,
+    `APNInverseDistance.dist_ne_ell_add_one,
+    `APNInverseDistance.ell_add_two_le_dist,
+    `APNInverseDistance.ell_add_one_le_dist,
+    `APNInverseDistance.ell_add_two_le_dist_of_small,
+    `APNInverseDistance.ell_le_card_T]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

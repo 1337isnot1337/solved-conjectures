@@ -2437,3 +2437,4 @@ import Conjectures.PackingBoundedCodegree
 import Conjectures.YanPengSparsePerfection
 import Conjectures.GeneralPositionNordhausGaddum
 import Conjectures.HeinigAndrasfaiBipartification
+import Conjectures.APNInverseDistance

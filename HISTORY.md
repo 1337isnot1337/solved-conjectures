@@ -1,5 +1,9 @@
 # History
 
+## 19 December 2026 — Lean proof of the APN inverse-distance bound
+
+A new Lean module proves the [explicit bounds](results/apn-inverse-distance/FORMALIZATION.md) of the APN inverse-distance entry in every odd dimension $`n\ge3`$: an APN map other than the inverse differs from it in at least $`\ell+2`$ inputs, so Mihaila and Thornburgh’s Theorem 1.3 is never attained. Two special cases of Weil’s bound enter as explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Heinig’s Andrásfai bipartification theorem
 
 A new Lean module proves the [main theorem](results/heinig-andrasfai-bipartification/FORMALIZATION.md) of the Heinig entry, unweighted and with arbitrary vertex weights, for every Andrásfai template. Balogh, Clemen and Lidický’s published dense-tail theorem enters as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
