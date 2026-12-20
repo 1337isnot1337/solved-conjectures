@@ -2399,7 +2399,7 @@ Run `python3 results/alexandersson-graphical-dist/check.py` and `python3 results
 
 ## Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
-Run `python3 results/general-position-nordhaus-gaddum/verify.py` to check all labelled graphs through order six and 2,000 seeded larger graphs. The [written proof](../results/general-position-nordhaus-gaddum/PROOF.md) is uniform; the [audit](../results/general-position-nordhaus-gaddum/AUDIT.md) separates the geodesic and induced-path targets.
+The Lean module [`GeneralPositionNordhausGaddum.lean`](../lean/Conjectures/GeneralPositionNordhausGaddum.lean) proves both general-position bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/general-position-nordhaus-gaddum/FORMALIZATION.md). Run `python3 results/general-position-nordhaus-gaddum/verify.py` to check all labelled graphs through order six and 2,000 seeded larger graphs. The [written proof](../results/general-position-nordhaus-gaddum/PROOF.md) is uniform; the [audit](../results/general-position-nordhaus-gaddum/AUDIT.md) separates the geodesic and induced-path targets.
 
 ## Brown–Cameron’s independence-root sector and stability problems
 
