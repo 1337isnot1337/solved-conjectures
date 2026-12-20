@@ -15802,7 +15802,9 @@ run_cmd do
     `ABSS.embedding,
     `ABSS.balanced,
     `ABSS.nibble,
-    `PackingBoundedCodegree.theorem1]
+    `PackingBoundedCodegree.theorem1,
+    `PoissonCorrelationsBoundedGaps.main_theorem,
+    `PoissonCorrelationsBoundedGaps.exists_bounded_gaps_poisson_pair_triple]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
