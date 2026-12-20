@@ -15819,7 +15819,10 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `BergeFulkersonForest.berge_fulkerson_of_switch_forest,
+    `BergeFulkersonForest.berge_fulkerson_of_switch_forest_simpleGraph,
+    `BergeFulkersonForest.Switch.circuit_simple]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
