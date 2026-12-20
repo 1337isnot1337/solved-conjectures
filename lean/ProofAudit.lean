@@ -15819,7 +15819,15 @@ run_cmd do
     `Ulam.two_common,
     `Ulam.Odd.decompositions,
     `Ulam.Odd.common_pieces,
-    `Ulam.Odd.five_uniform]
+    `Ulam.Odd.five_uniform,
+    `RotaFlagBlockTilings.exists_prescribed_factor,
+    `RotaFlagBlockTilings.not_exists_prescribed_factor,
+    `RotaFlagBlockTilings.prescribed_factor_threshold_iff,
+    `RotaFlagBlockTilings.exists_prescribed_factor_of_budgets,
+    `RotaFlagBlockTilings.not_exists_prescribed_factor_of_budgets,
+    `RotaFlagBlockTilings.prescribed_factor_budgets_iff,
+    `RotaFlagBlockTilings.flag_grid_schedule,
+    `RotaFlagBlockTilings.flag_transfer]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
