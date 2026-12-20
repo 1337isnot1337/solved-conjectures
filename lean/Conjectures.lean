@@ -2457,3 +2457,4 @@ import Conjectures.EGHLinkPathPartition
 import Conjectures.EGHShelahGraphAvoidance
 import Conjectures.SylverCoinageGrundyFour
 import Conjectures.Erdos423Hofstadter
+import Conjectures.EGHRepeatedPairPartition

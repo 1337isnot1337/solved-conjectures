@@ -2006,7 +2006,7 @@ Run `python3 results/lambie-hanson-uhrik-disjoint-type-guessing/check_tail_flags
 
 ## Erdős–Galvin–Hajnal’s repeated-pair partition problem
 
-Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
+The Lean module [`EGHRepeatedPairPartition.lean`](../lean/Conjectures/EGHRepeatedPairPartition.lean) proves the conditional positive direction and the forcing-poset combinatorics, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md). Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
 
 ## Erdős–Galvin–Hajnal’s four-configuration avoidance problem
 

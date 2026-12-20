@@ -15304,7 +15304,16 @@ run_cmd do
     `SylverCoinageGrundyFour.every_nat_is_grundy_of_option_of_four,
     `SylverCoinageGrundyFour.omega_add_one_le_grundy_four,
     `Erdos423Hofstadter.omission_lower_bound_of_shortIntervalPrimes,
-    `Erdos423Hofstadter.hofstadter_sub_self_lower_bound_of_shortIntervalPrimes]
+    `Erdos423Hofstadter.hofstadter_sub_self_lower_bound_of_shortIntervalPrimes,
+    `EGHRepeatedPairPartition.positive_direction,
+    `EGHRepeatedPairPartition.pairRainbow_implies_arrowT6,
+    `EGHRepeatedPairPartition.Amalgam.union_extends,
+    `EGHRepeatedPairPartition.Amalgam.marked_triple,
+    `EGHRepeatedPairPartition.delta_system,
+    `EGHRepeatedPairPartition.omega1_knaster,
+    `EGHRepeatedPairPartition.omega1_ccc,
+    `EGHRepeatedPairPartition.omega1_density,
+    `EGHRepeatedPairPartition.exists_extends_mem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
