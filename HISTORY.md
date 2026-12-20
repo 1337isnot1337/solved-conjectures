@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Conjecture 12 redux
+
+A new Lean module proves the [pointwise occupancy theorem](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) of the Buys–van den Heuvel–Kang entry: in every finite nonempty triangle-free graph of average degree $`d`$, the hard-core occupancy fraction at fugacity $`0\lt t\le1`$ is at least $`(W(td)-W(2t))/(d-2)`$. The covariance identity, the neighbourhood conditioning, the variance bound and the first-contact comparison are all proved. The asymptotic deduction of Conjecture 12 is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
 
 Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.
