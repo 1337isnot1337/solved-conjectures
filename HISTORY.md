@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the adjacency Nordhaus–Gaddum bound
+
+A new Lean module proves the [conjectured bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of the Abreu–Brondani–de Lima–Oliveira entry for every simple graph, together with the sharp Seidel spread bound, with no hypothesis. Only part of the converse of the equality case is formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proof of Matijasevick’s odd-target conjecture
 
 A new Lean module proves [Conjecture 9.4](results/erdos-361/FORMALIZATION.md) of the Erdős 361 entry: for fixed $`0\lt c\lt 1`$ and all large odd targets, the evens are the unique largest avoiding set. The sparse case of Freiman’s $`3k-3`$ lemma is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.

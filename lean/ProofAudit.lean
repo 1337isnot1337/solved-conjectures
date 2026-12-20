@@ -15260,7 +15260,14 @@ run_cmd do
     `Erdos361OddTarget.F_self_of_odd,
     `Erdos361OddTarget.eventually_eq_evens_of_freimanSparse,
     `Erdos361OddTarget.matijasevick_conjecture_9_4_of_freimanSparse,
-    `Erdos361OddTarget.size_formula_of_freimanSparse]
+    `Erdos361OddTarget.size_formula_of_freimanSparse,
+    `AbreuBrondaniAdjacencyNG.seidel_spread_sq_le,
+    `AbreuBrondaniAdjacencyNG.seidel_spread_le,
+    `AbreuBrondaniAdjacencyNG.seidel_spread_attained,
+    `AbreuBrondaniAdjacencyNG.lambda2_add_lambda2_compl_le_sharp,
+    `AbreuBrondaniAdjacencyNG.lambda2_add_lambda2_compl_le,
+    `AbreuBrondaniAdjacencyNG.even_of_equality,
+    `AbreuBrondaniAdjacencyNG.pathBlowup_equality]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
