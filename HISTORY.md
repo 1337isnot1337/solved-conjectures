@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the high-dimensional ruler bound
+
+A new Lean module proves the [main lower bound](results/eriksson-high-dimensional-rulers/FORMALIZATION.md) of the high-dimensional sparse-ruler entry with no hypotheses, and Eriksson’s Conjecture 4.3 with the explicit rate from the existence of the limits. That existence is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
 
 The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.
