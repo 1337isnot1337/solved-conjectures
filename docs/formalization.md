@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+[Lean proofs for word representation, correspondence packing and clique partitions](../HISTORY.md).
+
 [Complete Plagne’s typical order theorem in Lean](../HISTORY.md).
 
 [Lean proofs for dense unavoidable hypergraphs and strong six-cycles](../HISTORY.md).

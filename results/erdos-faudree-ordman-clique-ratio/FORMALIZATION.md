@@ -1,14 +1,23 @@
-# Lean formalization of the lower half of the clique-partition ratio
+# Lean proof of the clique-partition ratio
 
-The target is the [theorem in PROOF.md](PROOF.md): $`\lim_{n\to\infty}R_n=1/56`$ with $`R_{7t}\ge 1/56+11/(392t)`$. The module [`ErdosFaudreeOrdmanCliqueRatio`](../../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the **lower half** completely: the four-periphery construction, the finite lower bound $`R_{7t}\ge 1/56+11/(392t)`$ at orders $7t$ (an inequality; equality or optimality at each order is not claimed), the strict endpoint for infinitely many orders and the lower limit $`\liminf R_n\ge 1/56`$. The upper half, $`\limsup R_n\le 1/56`$, is **not** formalized. Only its two elementary reduction steps are checked.
+The [final module](../../lean/Conjectures/ErdosFaudreeOrdmanFinal.lean) proves the [ratio theorem](PROOF.md). The maximum normalized ratio tends to 1/56. For a real constant c, infinitely many orders admit a graph with an edge and with cp(G)/cc(G) strictly greater than c times the square of its order if and only if c ≤ 1/56. The [construction](../../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) supplies the endpoint and the finite lower bound below. The optimum at each finite order is a separate question.
+
+**Lean excerpt**
+
+```lean
+theorem ratio_limit : Tendsto R atTop (nhds (1/56))
+theorem strict_threshold (c : ℝ) :
+    {n : ℕ | ∃ H : SimpleGraph (Fin n), H.edgeSet.Nonempty ∧
+      c * (n : ℝ)^2 < (cp H : ℝ) / cc H}.Infinite ↔ c ≤ 1/56
+```
 
 ## Definitions
 
-For a finite vertex type, `IsEdgeCliqueCover G F` says that every member of the finset family `F` is a clique of `G` and every edge of `G` lies in some member. `IsEdgeCliquePartition G F` says that every member is a clique and every edge lies in exactly one member. `cc G` and `cp G` are the least cardinalities of such families, defined by `sInf`; existence is proved from the partition into single edges. `R n` is the supremum, a maximum over a finite set, of $`\mathrm{cp}(H)/(n^2\,\mathrm{cc}(H))`$ over all `H : SimpleGraph (Fin n)` with nonempty edge set. All graphs are Mathlib's `SimpleGraph`.
+For a finite vertex type, `IsEdgeCliqueCover G F` says that every member of the finset family `F` is a clique of `G` and every edge of `G` lies in some member. `IsEdgeCliquePartition G F` says that every member is a clique and every edge lies in exactly one member. `cc G` and `cp G` are the least cardinalities of such families, defined by `sInf`; existence is proved from the partition into single edges. `R n` is the supremum (a maximum for n ≥ 2) of $`\mathrm{cp}(H)/(n^2\,\mathrm{cc}(H))`$ over all `H : SimpleGraph (Fin n)` with nonempty edge set. All graphs are Mathlib's `SimpleGraph`.
 
 The construction `G t r` lives on `Fin (7 * t + r)`. A labeling transported from the model type of $3t$ central vertices, four peripheries of $t$ vertices and $r$ isolated vertices defines adjacency: distinct labeled vertices are adjacent unless they lie in two different peripheries.
 
-## Main statement
+## Lower bound
 
 **Lean excerpt**
 
@@ -39,7 +48,7 @@ ab-\binom a2-2\binom b2\le 1 .
 
 `sum_S_partition` proves by double counting that the clique weights over any edge partition add up to the total weight $`7t^2+11t`$ over ordered pairs. All counting is symbolic in $t$ and $r$; the finite label tables ($6\times 6$ labels) are checked by kernel `decide`. No `native_decide` is used.
 
-## Upper-bound steps that are covered
+## First reductions for the upper bound
 
 **Lean excerpt**
 
@@ -52,10 +61,17 @@ theorem cp_eq_one_of_cc_eq_one {V : Type*} [Fintype V] [DecidableEq V]
 
 These are the steps in PROOF.md showing that an unbounded cover number, or cover number one, gives a vanishing normalized ratio.
 
-## Not covered
+## Upper bound
 
-The upper bound $`\limsup R_n\le 1/56`$ is not formalized. The missing parts are the passage to limiting type proportions, the fixed-cutoff profile program with its rounding via Pippenger–Spencer, the limiting dual, the table of bounds on $F$ for minimum cover sizes $2$ to $8$ and their finite certificates (simplex, star, square, five- and six-label interval checks, packing and slope tables), and the overlap estimate for at least nine covers. Consequently the module does not prove $`\lim R_n=1/56`$ or that $1/56$ is the largest constant in the strict formulation; it proves only that the construction exceeds $1/56$ strictly at every order $7t$ (so $1/56$ is approached from above along these orders) and that $`\liminf R_n\ge 1/56`$.
+The [fixed-cover reduction](../../lean/Conjectures/ErdosFaudreeOrdmanLimit.lean) leaves cover numbers two through eight. The [overlap inequality](../../lean/Conjectures/ErdosFaudreeOrdmanNine.lean) treats nine or more. The formal argument uses [rounding at a large prime](../../lean/Conjectures/ErdosFaudreeOrdmanRound.lean) to build a partition from the fractional data.
 
-## Axioms
+The finite checks in the written proof and the formal proof differ. The counts below refer to Lean.
 
-The axiom check for `lower_half`, `cc_G_eq_four`, `cp_G_ge`, `cp_div_le_inv_two_cc` and `cp_eq_one_of_cc_eq_one` reports only `propext`, `Classical.choice` and `Quot.sound`. The module builds with `lake build Conjectures.ErdosFaudreeOrdmanCliqueRatio` under the default lakefile.
+* With [three covering cliques](../../lean/Conjectures/ErdosFaudreeOrdmanThreeLimit.lean), the proof uses a [direct inequality](../../lean/Conjectures/ErdosFaudreeOrdmanThreeGain.lean) in place of a large subdivision.
+* For [four](../../lean/Conjectures/ErdosFaudreeOrdmanFourLimit.lean), the square case checks integer identities on 38 internal and 330 outside simplices across 14 systems. The two adjacent orientations are checked separately. The [star certificates](../../lean/Conjectures/ErdosFaudreeOrdmanStarCheck.lean) group the pair tests by their coefficients.
+* For [five](../../lean/Conjectures/ErdosFaudreeOrdmanFiveEnd.lean), the two interval checks have 3,856 and 8,388 leaves. They cover real scores and allow zero masses.
+* The [six-cover proof](../../lean/Conjectures/ErdosFaudreeOrdmanSixEnd.lean) uses a quadratic bound. The [packing inequalities](../../lean/Conjectures/ErdosFaudreeOrdmanPackEnd.lean) handle seven and eight.
+
+## Verification
+
+The [targeted check](https://github.com/1337isnot1337/solved-conjectures/issues/990#issuecomment-7879970286) rebuilt 225 project modules with warnings treated as errors, audited their declarations and replayed the proof with Lean’s kernel. The allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. For the full package run `bash scripts/verify_lean.sh` from the repository root. The [Python checks](../../docs/verification.md#clique-partition-ratio) reproduce the separate written certificates.

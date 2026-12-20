@@ -127,4 +127,4 @@ Run the [combined verifier](verify.py) with assertions enabled, using
 
 Self-reviewed under the [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 The theorem uses computer-assisted inequalities. No independent
-mathematical review or external refereeing is claimed. The lower half has a [Lean formalization](FORMALIZATION.md).
+mathematical review or external refereeing is claimed. The [Lean formalization](FORMALIZATION.md) now covers both bounds.

@@ -463,7 +463,7 @@ python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
 
 ## Clique partition ratio
 
-The Lean module [`ErdosFaudreeOrdmanCliqueRatio.lean`](../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the lower half and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md). For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
+The [full Lean proof](../lean/Conjectures/ErdosFaudreeOrdmanFinal.lean) is part of the `scripts/verify_lean.sh` package gate. The Python checks below apply to the written argument. See the [formalization scope](../results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md). For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
 
 ```sh
 python3 -m pip install numpy==2.5.5 scipy==1.18.1 highspy==1.16.1
@@ -561,6 +561,8 @@ The Lean module [`DaviesKangOccupancy.lean`](../lean/Conjectures/DaviesKangOccup
 Run `python3 results/triangle-free-correspondence-packing/check.py` to check the joint proposal probabilities in a four-board example and the truncated multiplier bounds at rational thresholds. The [written argument](../results/triangle-free-correspondence-packing/PROOF.md) proves the asymptotic theorem independently of the script. See the [scope and author audit](../results/triangle-free-correspondence-packing/REVIEW.md).
 
 ## Clique-free correspondence packing
+
+The [Lean proof](../lean/Conjectures/CliqueFreePackingGeneral.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/clique-free-correspondence-packing/README.md#lean-verification).
 
 Run `python3 results/clique-free-correspondence-packing/check.py` to check the effect of a common conflict neighbor and overlapping random adjustments on three boards. The script uses exact rational arithmetic at three scales. The [written argument](../results/clique-free-correspondence-packing/PROOF.md) proves the asymptotic theorem independently of the script. See the [scope and author audit](../results/clique-free-correspondence-packing/REVIEW.md).
 
@@ -1692,6 +1694,8 @@ python3 -I -B results/planar-path-pairable-degree/audit-runs.py
 The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The square-metric checker tests the Hall inequalities, prices and terminal imbalances for the [stronger integral lower bound](../results/planar-path-pairable-degree/square.md). The enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The [integral construction](../results/planar-path-pairable-degree/fullcells.md) requires the cycle prices and two-step checks in `fullcells.py`. The run audit stress-tests the repairs on short cycles. The exact integral extremum remains open.
 
 ## Kitaev’s half-order question
+
+The [Lean proof](../lean/Conjectures/KitaevSharp.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/kitaev-word-representation/README.md#lean-verification).
 
 Read the [proof guide](../results/kitaev-word-representation/), [full argument](../results/kitaev-word-representation/sharp.md), [ceiling reduction](../results/kitaev-word-representation/ceiling.md), [three-color proof](../results/kitaev-word-representation/slots.md) and [self-audit](../results/kitaev-word-representation/AUDIT.md). Run these checks from the repository root with Python 3.12 and assertions enabled.
 

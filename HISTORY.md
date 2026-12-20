@@ -1,5 +1,13 @@
 # History
 
+## 20 December 2026 — Lean proofs for word representation, correspondence packing and clique partitions
+
+The [half-order theorem](results/kitaev-word-representation/README.md#lean-verification) gives a uniform word with exactly ⌊n/2⌋ copies per vertex for every word-representable graph of order at least four.
+
+The [clique-free packing proof](results/clique-free-correspondence-packing/README.md#lean-verification) constructs a partition into independent transversals for every fixed forbidden clique size.
+
+The [clique-partition ratio proof](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) establishes the matching upper bound and the strict threshold at 1/56.
+
 ## 20 December 2026 — Complete Plagne’s typical order theorem in Lean
 
 The [typical order proof](results/grekos-order-growth/FORMALIZATION.md) constructs one basis for each prescribed sequence of deletion orders. It proves that S(h)/h tends to 2 and gives a uniform bound on the number of exceptional deletions.

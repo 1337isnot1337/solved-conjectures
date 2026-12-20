@@ -1,6 +1,6 @@
 # Source and proof audit for the word-representation bounds
 
-**Scope.** The [full argument](sharp.md) proves the half-order bound at every order from four on. It establishes the maximum at every odd order from five on. The earlier partial results below document the development of the proof. This is an author's check on 12 December 2026 under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review, external refereeing or Lean verification.
+**Scope.** The [full argument](sharp.md) proves the half-order bound at every order from four on. It establishes the maximum at every odd order from five on. The earlier partial results below document the development of the proof. This is an author's check on 12 December 2026 under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). At that time the proof had no independent mathematical review, external refereeing or Lean verification. The [subsequent Lean check](README.md#lean-verification) covers the half-order upper bound.
 
 ## Identification
 
