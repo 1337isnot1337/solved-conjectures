@@ -79,7 +79,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **65.** [Bell–Skandera conjecture](results/bell-skandera/) | ⬜ | **215.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ⬜ |
 | **65.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **215.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
 | **65.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **215.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
-| **65.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | ⬜ | **215.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
+| **65.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | 🟡 | **215.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
 | **65.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **215.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **65.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **215.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
 | **65.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | 🟡 | **215.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |

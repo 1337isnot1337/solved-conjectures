@@ -2459,3 +2459,4 @@ import Conjectures.GrekosGrowthEstimate
 import Conjectures.GrekosUniformBound
 import Conjectures.GrunbaumEvenDoubleTorus
 import Conjectures.JeffriesDiceTournaments
+import Conjectures.ErdosPomeranceMeanMatching

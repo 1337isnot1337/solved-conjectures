@@ -15396,7 +15396,10 @@ run_cmd do
     `GrunbaumEvenDoubleTorus.T_no_grunbaum_coloring,
     `GrunbaumEvenDoubleTorus.T_triangle_corners_distinct,
     `JeffriesDiceTournaments.exists_dice_exact_margins,
-    `JeffriesDiceTournaments.exists_dice_sign_pattern]
+    `JeffriesDiceTournaments.exists_dice_sign_pattern,
+    `ErdosPomeranceMeanMatching.mean_upper_bound_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.upper_tail_of_BFT_Mertens,
+    `ErdosPomeranceMeanMatching.f_le_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
