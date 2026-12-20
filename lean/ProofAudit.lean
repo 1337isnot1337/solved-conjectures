@@ -15288,7 +15288,13 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `MobileGPComplexity.mobile_iff_mobileSeq,
+    `MobileGPComplexity.host_structure,
+    `MobileGPComplexity.mobAtLeast_iff_reconf,
+    `MobileGPComplexity.startSet_mobile_iff_reconf,
+    `MobileGPComplexity.compMobAtLeast_iff_reconf,
+    `MobileGPComplexity.startSet_completelyMobile_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the mobile general position reduction
+
+A new Lean module proves that the [reduction](results/mobile-general-position-complexity/FORMALIZATION.md) of the mobile general position entry is correct in both directions, for all four variants, with no hypotheses. The PSPACE statements are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
