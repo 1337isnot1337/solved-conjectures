@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the high-dimensional ruler bound
+
+A new Lean module proves the [main lower bound](results/eriksson-high-dimensional-rulers/FORMALIZATION.md) of the high-dimensional sparse-ruler entry with no hypotheses, and Eriksson’s Conjecture 4.3 with the explicit rate from the existence of the limits. That existence is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the Brown–Cameron stability counterexamples
 
 A new Lean module proves the [theorem](results/brown-cameron-stability/FORMALIZATION.md) of the Brown–Cameron entry with no hypotheses: for every fixed edge probability, roots in the right half-plane and failures of log-concavity occur with the stated limsup probabilities. The entry’s Lean status is now full. The module uses only the standard axioms.

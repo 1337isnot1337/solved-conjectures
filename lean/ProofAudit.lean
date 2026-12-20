@@ -15809,7 +15809,14 @@ run_cmd do
     `BrownCameronStability.limsup_prob_hasRootRePos_ge,
     `BrownCameronStability.limsup_prob_notLogConcave_ge,
     `BrownCameronStability.coeff_ineq_of_closedLeftRoots,
-    `BrownCameronStability.exists_root_re_pos_of_coeff_lt]
+    `BrownCameronStability.exists_root_re_pos_of_coeff_lt,
+    `ErikssonHighDimensionalRulers.card_sq_lower_bound,
+    `ErikssonHighDimensionalRulers.card_sq_lower_bound_int,
+    `ErikssonHighDimensionalRulers.triangle_bound,
+    `ErikssonHighDimensionalRulers.F_upper,
+    `ErikssonHighDimensionalRulers.F_lower_normalised,
+    `ErikssonHighDimensionalRulers.F_lower_normalised_sharp,
+    `ErikssonHighDimensionalRulers.eriksson_conjecture_4_3_of_limits_exist]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

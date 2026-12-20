@@ -17,6 +17,8 @@ The first increase is already strict. In the plane $`c_2^2>4.88`$, while $`2c_1^
 
 The main proof is discrete. The supplementary bound in the opposite direction uses the continuous transfer in Eriksson's preprint. The exact constant at dimension one in [Erdős problem 170](https://www.erdosproblems.com/170) remains outside this result.
 
-**Verification.** Written proof with finite cross-checks. No independent review, external refereeing or Lean verification.
+**Verification.** Written proof with finite cross-checks. No independent review or external refereeing.
+
+**Lean status:** partial. [`ErikssonHighDimensionalRulers.lean`](../../lean/Conjectures/ErikssonHighDimensionalRulers.lean) proves the main lower bound with no hypotheses, and Conjecture 4.3 with the explicit rate from the existence of the limits, an explicit hypothesis. It uses only the standard axioms. See the [formalization scope](FORMALIZATION.md).
 
 If you use this result, please credit the authors and cite [Cinna Davis's project](https://itsdavis.com/) and the [specific proof](PROOF.md). Please cite Eriksson's paper for the question and prior results. Where author context helps, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
