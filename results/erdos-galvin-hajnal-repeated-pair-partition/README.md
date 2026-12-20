@@ -8,4 +8,6 @@ Erdős, Galvin and Hajnal asked in 1975 whether every triple system on the first
 - [Independent internal mathematical review](REVIEW.md)
 - [Reproducible check of the finite amalgamation cases](verify_amalgamation.py)
 
-The proof is written and internally reviewed. It has no Lean formalization. Run `python3 verify_amalgamation.py` in this directory to repeat the finite check.
+**Lean status:** partial. [`EGHRepeatedPairPartition.lean`](../../lean/Conjectures/EGHRepeatedPairPartition.lean) proves the positive direction from the pair-rainbow relation, an explicit hypothesis, and the combinatorial core of the negative model as theorems about the forcing poset, using only the standard axioms. Forcing metatheory and the independence conclusion are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+The proof is written and internally reviewed. Run `python3 verify_amalgamation.py` in this directory to repeat the finite check.

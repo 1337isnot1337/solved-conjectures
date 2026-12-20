@@ -15288,7 +15288,16 @@ run_cmd do
     `Erdos425EvenProducts.split_bound,
     `Erdos425EvenProducts.L_bound,
     `Erdos425EvenProducts.T_bound,
-    `Erdos425EvenProducts.erdos425_even_products]
+    `Erdos425EvenProducts.erdos425_even_products,
+    `EGHRepeatedPairPartition.positive_direction,
+    `EGHRepeatedPairPartition.pairRainbow_implies_arrowT6,
+    `EGHRepeatedPairPartition.Amalgam.union_extends,
+    `EGHRepeatedPairPartition.Amalgam.marked_triple,
+    `EGHRepeatedPairPartition.delta_system,
+    `EGHRepeatedPairPartition.omega1_knaster,
+    `EGHRepeatedPairPartition.omega1_ccc,
+    `EGHRepeatedPairPartition.omega1_density,
+    `EGHRepeatedPairPartition.exists_extends_mem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

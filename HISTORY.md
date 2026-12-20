@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the repeated-pair partition cores
+
+A new Lean module proves the [positive direction](results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal repeated-pair entry from the pair-rainbow relation, an explicit hypothesis, and the combinatorics of its new forcing as theorems about the poset. Forcing metatheory is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
