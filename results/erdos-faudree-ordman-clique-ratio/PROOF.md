@@ -101,5 +101,4 @@ This proves the matching upper limit and hence the theorem.
 Written proof with computer-assisted finite inequalities in
 [Cinna Davis's project](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 The [audit](REVIEW.md) records the attribution, literature
-search and verification limits. No independent review, external
-refereeing or Lean verification is claimed.
+search and verification limits. The [Lean proof](FORMALIZATION.md) uses different finite certificates in several cases. No external refereeing is claimed.

@@ -6,9 +6,47 @@ checked the written proof. The [source audit](PRIOR_AUDIT.md) found no earlier s
 
 ## Result
 
-The Lean theorem gives one proper randomized learner for each positive sample size. Its original CMI is at most **300 nats** for every iid labeled distribution. On every sample its expected empirical excess is at most $`512/\sqrt n`$. The source comparator class includes the always-zero threshold at infinity. The returned finite real threshold has a Borel Markov law. [Lean scope review](LEAN_REVIEW.md) · [Source theorem](../../lean/Conjectures/SteinkeZakynthinou.lean)
+The Lean theorem gives one proper randomized learner for each positive sample size. Its original CMI is at most **3.83 nats** for every iid labeled distribution. On every sample its expected empirical excess is at most $`512/\sqrt n`$. The source comparator class includes the always-zero threshold at infinity. The returned finite real threshold has a Borel Markov law. [Lean scope review](LEAN_REVIEW.md) · [Source theorem](../../lean/Conjectures/SteinkeZakynthinou.lean)
 
 The [private-tag proof](PROOF.md) analyzes a different construction. It obtains less than 21 nats and empirical excess at most $`2056/\sqrt n`$.
+
+### Sharpened constant for the Lean learner
+
+The original 300-nat bound has been tightened for the same measurable rational
+shifted-tree learner. The proof follows the constant improvements proposed in
+[claim #2664](https://github.com/1337isnot1337/solved-conjectures/issues/2664),
+adapted to the Lean construction's noise scale $`256\sqrt n(3/4)^j`$.
+
+- The geometric sum of active-depth weights has squared sum at most seven times
+  the sum of their squares, the factor $`(r+1)/(r-1)`$ at $`r=4/3`$.
+- The aligned leaf costs differ by at most three, giving a child-minimum gap
+  difference of at most six. The shared-draw likelihood ratio is at most $`4/3`$
+  in either direction, using $`\log(4/3)\ge1/4`$.
+- Each internal node at depth $`j`$ contains at most $`4n/2^j`$ leaves.
+  Combined with the geometric depth sum, the sum of weighted row counts is at
+  most $`36n`$. The shared-support charge coefficient is $`147/(32768n)`$.
+- The adaptive rank has exponential moment at most two for base $`3/2`$,
+  by summing increments against the geometric tail. The properization cost
+  is therefore bounded by the auxiliary information plus $`\log 2+\log 3`$.
+
+The kernel-checked averaged charge and final CMI satisfy
+
+```math
+\begin{aligned}
+\int \mathop{\mathrm{poolCharge}}(T)\,dP(T)
+  &\le \log 2+\frac{1323}{4096}\lt\frac{144579}{139264},
+\\ \mathop{\mathrm{CMI}}_D(A_n)
+  &\le 3\log 2+\log 3+\frac{1323}{2048}\lt\frac{383}{100}.
+\end{aligned}
+```
+
+The endpoints are `integral_poolCharge_le_sharp`,
+`integral_poolCharge_le_certified`, `shiftedTreeLearner_cmi_le_sharp`,
+`shiftedTreeLearner_cmi_bits_le_sharp` and `properThresholdTheorem_source_sharp`.
+The former 300-nat and 600-bit theorems remain available as corollaries.
+The proof of the samplewise loss bound is shared with the original Lean result.
+The private-tag exponential-rule construction in the written proof retains its
+own information and accuracy estimates.
 
 A [finite-coin version](EFFICIENCY.md) gives a worst-case polynomial-time proper learner with CMI below 23 nats and expected samplewise empirical excess at most $`2057/\sqrt n`$. It uses $`O(n\log(n+1))`$ fair bits and feature comparisons. The [implementation](efficient.py) accepts exact rational inputs. The efficiency provision adds 20% if the sponsors accept it.
 
@@ -57,7 +95,7 @@ states US$20 for the proper real-threshold problem and US$15 for an
 improper learner, with optional bonuses. The sources checked list no expiry or withdrawal.
 No prize claim has been submitted or paid.
 
-[The Lean theorem](../../lean/Conjectures/SteinkeZakynthinou.lean) proves the source statement for the actual measurable proper learner, with original CMI at most 300 nats or 600 bits and expected empirical excess at most $`512/\sqrt n`$ on every labeled sample. One constant, 1024, satisfies both source inequalities. The Lean learner uses the rational child rule and label-first rounding. The stronger information constant and the efficiency and determinism extensions have their own written proofs.
+[The Lean theorem](../../lean/Conjectures/SteinkeZakynthinou.lean) proves the source statement for the actual measurable proper learner, with original CMI at most 3.83 nats or 6 bits and expected empirical excess at most $`512/\sqrt n`$ on every labeled sample. One constant, 1024, satisfies both source inequalities. The Lean learner uses the rational child rule and label-first rounding. The efficiency and determinism extensions have their own written proofs.
 
 ```sh
 cd lean

@@ -41,8 +41,9 @@ neighborhoods lets one control that overlap.
 This is a computer-assisted written proof in Cinna Davis's project.
 No independent review or external refereeing is claimed.
 
-**Lean status:** partial. [`ErdosFaudreeOrdmanCliqueRatio.lean`](../../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the lower half: the four-periphery construction, the strict inequality for infinitely many orders and $`\liminf R_n\ge1/56`$, using only the standard axioms. The upper bound is not formalized. See the [formalization scope](FORMALIZATION.md).
- The result concerns the ratio only. The problem about the
+The [Lean proof](../../lean/Conjectures/ErdosFaudreeOrdmanFinal.lean) establishes the limit and the strict inequality for infinitely many orders at the endpoint. The [formalization notes](FORMALIZATION.md) describe how the certificates differ from the written proof.
+
+The result concerns the ratio only. The problem about the
 difference and the exact maximum at each finite order are separate.
 
 <details>

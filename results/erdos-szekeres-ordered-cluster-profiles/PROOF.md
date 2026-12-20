@@ -1,6 +1,6 @@
 # Erdős–Szekeres conjecture: exact convex-chain profiles for ordered clusters
 
-14 December 2026. Exact structural decomposition and a conjectured-threshold corollary for compatible convex quotients. No result for arbitrary point sets. Direct written self-audit only; no independent review, formal verification, or priority claim.
+14 December 2026. Exact structural decomposition and a conjectured-threshold corollary for compatible convex quotients. No result for arbitrary point sets. The original written argument received a self-audit. The [Lean formalization](FORMALIZATION.md) covers the gluing formulas and a conditional corollary. There is no independent review or priority claim.
 
 ## Ordered clusters and signs
 

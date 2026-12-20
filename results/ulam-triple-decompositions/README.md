@@ -12,7 +12,9 @@ Given k simple 3-uniform hypergraphs with n vertices and the same number of edge
  \end{aligned}
 ```
 
-This determines the growth orders for triple systems in [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/HypergraphDecomposition.html) and [her survey, problem 101](https://fanchung.ucsd.edu/wp/ep.pdf). The constants can depend on k. There is no claim about the leading constants, exact finite values, higher uniformity or estimates uniform in growing k. See [sources and checks](sources.md) and [issue 1437](https://github.com/1337isnot1337/solved-conjectures/issues/1437). The written proof has not had independent mathematical review, external refereeing or Lean verification.
+This determines the growth orders for triple systems in [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/HypergraphDecomposition.html) and [her survey, problem 101](https://fanchung.ucsd.edu/wp/ep.pdf). The constants can depend on k. There is no claim about the leading constants, exact finite values, higher uniformity or estimates uniform in growing k. See [sources and checks](sources.md) and [issue 1437](https://github.com/1337isnot1337/solved-conjectures/issues/1437).
+
+**Lean proof.** [`Ulam.triple_decompositions`](../../lean/Conjectures/UlamUniversal.lean) proves both bounds for every fixed k ≥ 2. For two systems, [`Ulam.two_common`](../../lean/Conjectures/UlamCommon.lean) also proves the [common-piece estimate](#the-common-piece-estimate) uniformly over all feasible positive edge counts. See the [Lean checks](sources.md#lean-checks).
 
 ## Proof guide
 

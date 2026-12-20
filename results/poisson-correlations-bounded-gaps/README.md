@@ -22,4 +22,6 @@ The bound three is attained as a limsup by the explicit example. The optimal val
 
 ## Evidence
 
-Written proof with [author checks and prior-work review](REVIEW.md) and [exact finite tests](check.py). No independent review or Lean verification. [Tracking issue #1743](https://github.com/1337isnot1337/solved-conjectures/issues/1743).
+**Lean status:** partial. [`PoissonCorrelationsBoundedGaps.lean`](../../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem, with the gap bounds and the pair and triple correlation limits, with no hypotheses and only the standard axioms. The finite-order bounds are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+Written proof with [author checks and prior-work review](REVIEW.md) and [exact finite tests](check.py). No independent review. [Tracking issue #1743](https://github.com/1337isnot1337/solved-conjectures/issues/1743).

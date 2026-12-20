@@ -106,42 +106,46 @@ theorem first_rank_tail {n : ℕ} (l : List (Slot n)) (hl : l.Nodup) (k : ℕ) :
       exact fun h => hk (h.trans List.findIdx_le_length)
     simp [hh, selectorMean_const]
 
+/-- Summing the exponential increments against the tail bound gives a moment of 2. -/
 theorem first_rank_exp_moment {n d : ℕ} (l : List (Slot n)) (hl : l.Nodup) (hd : l.length < d) :
-    selectorMean (fun s => (3 / 2 : ℝ)^l.findIdx (isSelected s)) ≤ 4 := by
+    selectorMean (fun s => (3 / 2 : ℝ)^l.findIdx (isSelected s)) ≤ 2 := by
   classical
-  let k : Selector n → Fin d := fun s => ⟨l.findIdx (isSelected s),
-    List.findIdx_le_length.trans_lt hd⟩
-  have hf (s : Selector n) : (3 / 2 : ℝ)^l.findIdx (isSelected s) =
-      ∑ j : Fin d, if k s = j then (3 / 2 : ℝ)^j.val else 0 := by
-    simp [k]
-  simp only [hf, selectorMean_sum]
-  have hterm (j : Fin d) :
-      selectorMean (fun s => if k s = j then (3 / 2 : ℝ)^j.val else 0) ≤ (3 / 4 : ℝ)^j.val := by
-    have he : (fun s => if k s = j then (3 / 2 : ℝ)^j.val else 0) =
-        (fun s => (if k s = j then (1 : ℝ) else 0) * (3 / 2 : ℝ)^j.val) := by
-      funext s
-      split <;> simp_all
-    rw [he, selectorMean_mul_const, show (3 / 4 : ℝ) = (1 / 2) * (3 / 2) by norm_num, mul_pow]
-    apply mul_le_mul_of_nonneg_right _ (by positivity)
-    apply (selectorMean_mono (g := fun s => if j.val ≤ l.findIdx (isSelected s) then 1 else 0) ?_).trans
-      (first_rank_tail l hl j.val)
-    intro s
-    by_cases h : k s = j
-    · have he := congrArg Fin.val h
-      have hh : j.val ≤ l.findIdx (isSelected s) := le_of_eq he.symm
-      simp [h, hh]
-    · simp [h]
-      split <;> norm_num
-  apply (Finset.sum_le_sum (fun j (_ : j ∈ Finset.univ) => hterm j)).trans
-  rw [Fin.sum_univ_eq_sum_range]
-  have hgeom (m : ℕ) : (∑ j ∈ Finset.range m, (3 / 4 : ℝ)^j) = 4 * (1 - (3 / 4 : ℝ)^m) := by
+  have hgeom (m : ℕ) : (3 / 2 : ℝ)^m =
+      1 + ∑ j ∈ Finset.range m, (3 / 2 : ℝ)^j / 2 := by
     induction m with
     | zero => norm_num
-    | succ m ih =>
-      rw [Finset.sum_range_succ, ih, pow_succ]
-      ring
-  rw [hgeom]
-  have hp : 0 ≤ (3 / 4 : ℝ)^d := by positivity
-  linarith
+    | succ m ih => rw [Finset.sum_range_succ, pow_succ]; linarith
+  have hf (s : Selector n) : (3 / 2 : ℝ)^l.findIdx (isSelected s) =
+      1 + ∑ j ∈ Finset.range d, if j < l.findIdx (isSelected s) then (3 / 2 : ℝ)^j / 2 else 0 := by
+    rw [hgeom, ← Finset.sum_filter]
+    congr 2
+    ext j
+    simp only [Finset.mem_range, Finset.mem_filter]
+    have h := (List.findIdx_le_length (p := isSelected s) (xs := l)).trans_lt hd
+    omega
+  simp only [hf, selectorMean_add, selectorMean_const, selectorMean_sum]
+  have hterm (j : ℕ) :
+      selectorMean (fun s => if j < l.findIdx (isSelected s) then (3 / 2 : ℝ)^j / 2 else 0) ≤
+        (3 / 4 : ℝ)^j / 4 := by
+    have he : (fun s => if j < l.findIdx (isSelected s) then (3 / 2 : ℝ)^j / 2 else 0) =
+        (fun s => (if j + 1 ≤ l.findIdx (isSelected s) then (1 : ℝ) else 0) * ((3 / 2 : ℝ)^j / 2)) := by
+      funext s
+      by_cases h : j < l.findIdx (isSelected s)
+      · have h' : j + 1 ≤ l.findIdx (isSelected s) := by omega
+        simp only [ite_eq_left h, ite_eq_left h', one_mul]
+      · have h' : ¬ j + 1 ≤ l.findIdx (isSelected s) := by omega
+        simp only [ite_eq_right h, ite_eq_right h', zero_mul]
+    rw [he, selectorMean_mul_const]
+    calc
+      _ ≤ (1 / 2 : ℝ)^(j+1) * ((3 / 2 : ℝ)^j / 2) :=
+        mul_le_mul_of_nonneg_right (first_rank_tail l hl (j+1)) (by positivity)
+      _ = _ := by rw [pow_succ, show (3 / 4 : ℝ) = (1 / 2) * (3 / 2) by norm_num, mul_pow]; ring
+  have h := Finset.sum_le_sum (s := Finset.range d) (fun j _ => hterm j)
+  have hdecay (m : ℕ) : (∑ j ∈ Finset.range m, (3 / 4 : ℝ)^j / 4) = 1 - (3 / 4 : ℝ)^m := by
+    induction m with
+    | zero => norm_num
+    | succ m ih => rw [Finset.sum_range_succ, ih, pow_succ]; ring
+  rw [hdecay] at h
+  linarith [pow_nonneg (by norm_num : (0 : ℝ) ≤ 3 / 4) d]
 
 end SteinkeZakynthinou

@@ -18,6 +18,8 @@ The [recurrence obstruction](ties.md) applies to every bounded integer-valued ra
 
 [Sources and priority check](prior-art.md) · [Proof review and checks](review.md) · [Exact examples](verify.py) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1448)
 
-Both proofs are mathematical arguments. The exact examples illustrate the construction. The results are self-reviewed, with no independent review or Lean formalization. They do not determine the minimum number of faces or the minimum order of a tournament with Schütte's property.
+**Lean status:** partial. [`JeffriesDiceTournaments.lean`](../../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction, including exact realization of small rational margins, using only the standard axioms. The recurrence theorem is not formalized. See the [formalization scope](FORMALIZATION.md).
+
+Both proofs are mathematical arguments. The exact examples illustrate the construction. The results are self-reviewed, with no independent review. They do not determine the minimum number of faces or the minimum order of a tournament with Schütte's property.
 
 If you use these proofs, please credit the authors, cite [Cinna Davis](https://itsdavis.com/) and the [particular argument or check](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/jeffries-dice-tournaments) you use, and cite the original questions. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

@@ -2,7 +2,9 @@
 
 [Chain proof](CHAIN.md) · [Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Second construction](CUTS.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
-**11 December 2026.** The interval and cut arguments give a written disproof with optional exact checks. The stronger bound below one third uses a finite rational computation. It has not been independently reviewed or refereed. Its [Lean formalization](FORMALIZATION.md) is complete; the interval and cut arguments are not formalized. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**11 December 2026.** The interval and cut arguments give a written disproof with optional exact checks. The stronger bound below one third uses a finite rational computation. These arguments have had no independent mathematical review or external refereeing. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+
+**Lean verification.** The subsequent [Lean proof](FORMALIZATION.md) covers the chain and interval theorems. A finite tree construction also gives a nondegenerate interval of non-jumps inside $`(5/12,3/7)`$, where the original cut argument gave infinitely many examples. The [verification record](https://github.com/1337isnot1337/solved-conjectures/issues/1546#issuecomment-7880160589) reports strict Lean compilation.
 
 ## Exact question
 

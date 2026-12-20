@@ -1,6 +1,6 @@
 # Kitaev’s half-order question for word-representable graphs
 
-**Lean status:** none.
+**Lean status:** [complete for the half-order theorem](#lean-verification).
 
 **[Half-order theorem](sharp.md).** Every word-representable graph on $`n\ge4`$ vertices satisfies
 
@@ -10,7 +10,11 @@
 
 For $`n=2m+1`$ this proves that the largest possible representation number is $`m`$. The witness is the complete bipartite graph on two parts of size $`m`$ with a perfect matching removed and one universal vertex added. The result makes no claim of uniqueness or of equality at every even order.
 
-**Proof status.** This is a proposed written proof with [finite checks and an author audit](AUDIT.md). It has had no independent mathematical review or Lean verification.
+## Lean verification
+
+[`KitaevTours.Represents.half_order`](../../lean/Conjectures/KitaevSharp.lean) takes any [representing word](../../lean/Conjectures/KitaevOrientation.lean) of a finite simple graph on at least four vertices. Each letter must occur, and two distinct letters must alternate exactly when their vertices are adjacent. They may occur different numbers of times. Lean proves the existence of a representing word with exactly ⌊n/2⌋ copies of every letter.
+
+The [verification run](https://github.com/1337isnot1337/solved-conjectures/issues/1451#issuecomment-7877875353) rebuilt 77 modules, audited their declarations and replayed them with the pinned Lean kernel. The [author audit](AUDIT.md) records separate finite checks of the written proof. The odd-order maximum also uses the published lower bound for the crown graph with a universal vertex, cited in the [written proof](sharp.md). The Lean theorem covers the upper bound.
 
 **Reading guide.** Start with the [full proof](sharp.md). The [ceiling argument](ceiling.md) removes groups of letters until either an order condition applies or a matching covers most of the rest. At odd orders the last copy matters. Reversing those removals preserves an odd cyclic list of letters whose cost is at most half its length rounded down, together with a matching. If a group cannot be restored directly, the proof omits a whole tree from the list. The [final matching argument](fractional.md#an-odd-tour-with-no-cheap-insertion) can then be used whenever the restoration reaches the entire graph.
 

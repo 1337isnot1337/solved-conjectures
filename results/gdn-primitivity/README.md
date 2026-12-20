@@ -3,6 +3,8 @@
 [Tracking issue #1615](https://github.com/1337isnot1337/solved-conjectures/issues/1615)
 · [General bound](general.md) · [Walk theorem](walks.md) · [Finite proof](finite.md) · [Review](REVIEW.md)
 
+**Lean status:** partial. [`GdnPrimitivityWalks.lean`](../../lean/Conjectures/GdnPrimitivityWalks.lean) proves the [walk theorem](walks.md) and the support-class bound with only the standard axioms. The arbitrary-order bound and the finite certificates are not formalized. See the [formalization scope](FORMALIZATION.md).
+
 **Partial result, 12 December 2026 UTC.** For a primitive matrix the
 index is the first positive integer $`m`$ such that $`A^m`$ is strictly
 positive in every entry. Han, Johnson and Paparella ask for its maximum
@@ -88,7 +90,7 @@ of saved clauses. The equality statements use Newton's all-order
 lower bound as a literature input.
 
 The arguments and checks were developed by OpenAI Codex for Cinna
-Davis's research project. The proofs are not formalized in Lean and have had no
-independent mathematical review. The
+Davis's research project. The proofs have had no
+independent mathematical review. Only the walk theorem and the support-class bound are formalized in Lean. The
 [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1615)
 records the bounded prior-work screen and access limitations.

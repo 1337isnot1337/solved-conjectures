@@ -195,7 +195,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Erdős–Turán additive basis conjecture
 
-The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
+The Lean module [`ErdosTuranReflectedPatterns.lean`](../lean/Conjectures/ErdosTuranReflectedPatterns.lean) proves the reflected-patterns theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-additive-basis/FORMALIZATION.md). The [proof audit](../results/erdos-turan-additive-basis/AUDIT.md) checks the recursive contexts, finite description bounds and reflected patterns. The [example script](../results/erdos-turan-additive-basis/verify_finite_complexity.py) checks complementary sums in three grammars and the cut encodings for 32 read-once programs. The proofs are independent of the examples.
 
 ```sh
 python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
@@ -203,7 +203,7 @@ python3 -I -B -O results/erdos-turan-additive-basis/verify_finite_complexity.py
 
 ## Erdős–Szekeres convex polygon conjecture: ordered cluster profiles
 
-[Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
+The Lean module [`ErdosSzekeresClusterProfiles.lean`](../lean/Conjectures/ErdosSzekeresClusterProfiles.lean) proves the exact gluing formulas and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md). [Proof and audit](../results/erdos-szekeres-ordered-cluster-profiles/PROOF.md). Check endpoint side assignment, neighbor tests for whole chains, mixed slope preservation, and the Baek–Balko binomial-tail transfer. Direct written self-audit only.
 
 [Recursive sharp joint profile](../results/erdos-szekeres-ordered-cluster-profiles/RECURSIVE-SHARP-JOINT-PROFILE.md). Check the classical cutoff, superadditivity and two-endpoint correction in the binomial band. Direct written self-audit only.
 
@@ -267,7 +267,7 @@ Run `python3 -I -B results/square-lattice-saw/check.py` to check perpendicular g
 
 ## Rota’s basis conjecture: prescribed blocks
 
-The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. No computational verification or independent review. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
+The Lean module [`RotaFlagBlockTilings.lean`](../lean/Conjectures/RotaFlagBlockTilings.lean) proves the prescribed-block criterion and the flag transfer, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rota-flag-block-tilings/FORMALIZATION.md). The [written proof](../results/rota-flag-block-tilings/PROOF.md) uses capacitated Hall, an exact adverse instance for the degree criterion, and contraction along a common flag. The original written argument received a self-check. [Irregular block factors](../results/rota-flag-block-tilings/IRREGULAR-BLOCKS.md) remove rank divisibility in the stated local setting, and [multiplicity transfer](../results/rota-flag-block-tilings/MULTIPLICITY-TRANSFER.md) combines exact local repeated-copy arrangements. The [last-row cofactor transfer](../results/rota-flag-block-tilings/UNRESTRICTED-LAST-ROW.md) and the [matroid witness transfer](../results/rota-flag-block-tilings/MATROID-WITNESSES.md) cover noncoset schedules with stated local completion data. [Grade switches](../results/rota-flag-block-tilings/GRADE-SWITCH-CYCLES.md), the [two-row cycle coefficient](../results/rota-flag-block-tilings/TWO-LATE-CYCLE-COEFFICIENT.md), the [one-sided sign formula](../results/rota-flag-block-tilings/ONE-SIDED-SIGNED-COEFFICIENT.md), and [paired-factor tests](../results/rota-flag-block-tilings/PAIRED-FACTOR-SIGNS.md) characterize aspects of the frozen alternating certificate. The [small-cut formula](../results/rota-flag-block-tilings/SIGNED-SMALL-CUTS.md) gives odd-shore cancellation, exact two-edge splicing, and connected nonzero masks at the stated already-known block-sum ranks.
 
 The [supplement review](../results/rota-flag-block-tilings/REPAIR-AUDIT.md) checks the cost of exchanges, rounding, completion on prescribed cycles and a Hall repair. Run `python3 -I -B results/rota-flag-block-tilings/check_repair.py` for [2,885 exact budget checks](../results/rota-flag-block-tilings/check_repair.py) on 37 cuts. Run `python3 -B results/rota-flag-block-tilings/check_two_rows.py` for [the Hall example, 96 ternary placements and two sets of 128 Vámos trials](../results/rota-flag-block-tilings/check_two_rows.py). These are finite illustrations of the written proofs.
 
@@ -341,7 +341,7 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 ## Berge–Fulkerson parity-switch forests
 
-[Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
+The Lean module [`BergeFulkersonForest.lean`](../lean/Conjectures/BergeFulkersonForest.lean) proves the forest criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-fulkerson/FORMALIZATION.md). [Written proof and audit](../results/berge-fulkerson/PROOF.md). Check that switches reuse no copies, incidence is acyclic, and each component has even odd-cycle parity. Verify the two-color preprocessing equations and the scope of the rectangle cost reduction. Direct self-audit only. [Port matching](../results/berge-fulkerson/PORT-MATCHING.md) handles alternative rectangles. [Optional multiway switches](../results/berge-fulkerson/SWITCH-FOREST-OPTIMIZATION.md) have an exact parity-aware optimization on a supplied forest. [Pentad projections](../results/berge-fulkerson/PENTAD-DEFECTS.md) give the even-defect invariant and complementary-factor path pairings for a supplied cover. [Symplectic flow](../results/berge-fulkerson/SYMPLECTIC-FLOW.md) gives the prescribed-flow test and a full-span structural criterion. [Cycle completion](../results/berge-fulkerson/CYCLE-COMPLETION.md) gives exact prefix tests and a supplemental exhaustive comparison on 1,024 generated inputs.
 
 [Universal boundary replacement](../results/berge-fulkerson/UNIVERSAL-BOUNDARY.md). An eight-vertex four-port network gives exact parity-preserving cubic replacements at arbitrary arity. Direct written audit only; no independent review or formal verification.
 
@@ -420,6 +420,8 @@ The general arguments are written proofs. The checks use only the standard libra
 
 ## Ulam decompositions of two odd-uniform hypergraphs
 
+The [odd-uniform bounds](../lean/Conjectures/UlamOddResult.lean) give the partition and common-piece orders for two systems of each fixed odd uniformity at least five. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/ulam-odd-decompositions/README.md).
+
 Run `python3 results/ulam-odd-decompositions/check.py` to check the switching inequality and the mean over small maps with replacement, and to test polynomial blocks over two prime fields. The [alignment lemma](../results/ulam-odd-decompositions/alignment.md) and [reduction](../results/ulam-odd-decompositions/reduction.md) give the asymptotic argument. [Scope and checks](../results/ulam-odd-decompositions/sources.md)
 
 ## Typical deletion orders in translatable semigroups
@@ -435,6 +437,8 @@ Run `python3 results/gyarfas-one-intersection/check.py` to construct the 40-vert
 Run `python3 -I -O -B results/fast-johnson-lindenstrauss/check.py` for exact checks of the numerical inequalities, exponent changes and the recombination and energy of two small circuit decompositions. The [audit](../results/fast-johnson-lindenstrauss/audit.md) separates these tests from the [uniform submatrix estimate](../results/fast-johnson-lindenstrauss/power.md) and the [probability proof](../results/fast-johnson-lindenstrauss/embedding.md).
 
 ## Unavoidable hypergraphs in the dense range
+
+The [Lean proof](../lean/Conjectures/UnavoidableDense.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/unavoidable-hypergraphs/README.md#lean-verification).
 
 Run `python3 results/unavoidable-hypergraphs/check.py` to test the [ordering inequality](../results/unavoidable-hypergraphs/ordering.md) on small integer tables and mixtures in larger dimensions. The [embedding](../results/unavoidable-hypergraphs/embedding.md) and [source audit](../results/unavoidable-hypergraphs/sources.md) give the proof and its scope. Run `python3 results/unavoidable-hypergraphs/sparse_check.py` to test the [one-centre ordering](../results/unavoidable-hypergraphs/sparse.md) in part of the adjacent interval. Run `python3 results/unavoidable-hypergraphs/interval_check.py` for the [two transitions](../results/unavoidable-hypergraphs/interval.md) over the whole interval in large uniformity. Use `python3 results/unavoidable-hypergraphs/middle_check.py` to test the [shorter blocks](../results/unavoidable-hypergraphs/middle.md). For the [seven-position lemmas](../results/unavoidable-hypergraphs/seven.md) in the cases of uniformities nine and ten, each solver must also return `210 unsat` for each of four cases.
 
@@ -461,7 +465,7 @@ python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
 
 ## Clique partition ratio
 
-The Lean module [`ErdosFaudreeOrdmanCliqueRatio.lean`](../lean/Conjectures/ErdosFaudreeOrdmanCliqueRatio.lean) proves the lower half and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md). For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
+The [full Lean proof](../lean/Conjectures/ErdosFaudreeOrdmanFinal.lean) is part of the `scripts/verify_lean.sh` package gate. The Python checks below apply to the written argument. See the [formalization scope](../results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md). For the [Erdős–Faudree–Ordman theorem](../results/erdos-faudree-ordman-clique-ratio/PROOF.md) use Python 3.12 with assertions enabled. On Ubuntu 24.04 install `libcdd-tools` for `cddexec_gmp`. The floating-point `cddexec` binary does not give the required rational enumeration.
 
 ```sh
 python3 -m pip install numpy==2.5.5 scipy==1.18.1 highspy==1.16.1
@@ -493,6 +497,8 @@ For the [Cayley supplement](research-results/erdos-tuza-rainbow-triangles/all-ca
 
 ## Proper h-conflict-free coloring
 
+The [list bounds](../lean/Conjectures/PCFResult.lean) prove both conjectures by taking equal lists. The separate random quartic result has a written proof. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/proper-conflict-free-coloring/README.md).
+
 Run `python3 -I -B results/proper-conflict-free-coloring/check.py` for exact small priority distributions, erasures of double collisions and checks of the two greedy completion rules. The mathematical proofs are the [partial coloring lemma](../results/proper-conflict-free-coloring/PROOF.md) and the [two deductions](../results/proper-conflict-free-coloring/APPLICATIONS.md). See the [source comparison and author audit](../results/proper-conflict-free-coloring/AUDIT.md).
 
 For the [list extension](../results/proper-conflict-free-coloring/LIST.md) run `python3 -I -B results/proper-conflict-free-coloring/check_lists.py` to check savings in the first trial, singleton counts in disjoint blocks and survival under adaptive proposals. See the [list audit](../results/proper-conflict-free-coloring/LIST-AUDIT.md).
@@ -503,13 +509,17 @@ Run `python3 results/unavoidable-near-complete/check.py` to test the [pair trans
 
 ## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)
 
+The [all-orders theorem](../lean/Conjectures/ABSSResult.lean) gives packing at n ≥ C Dd/log(2 + min(D,d)) with the first graph triangle-free, the explicit large-order estimate and the [balanced bound](../lean/Conjectures/ABSSOuterEstimate.lean). The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/abss-triangle-free-packing/README.md).
+
 Run `python3 results/abss-triangle-free-packing/check_all_orders.py` to check 1,296 products across an edge, 1,458 in the same row, 21 return identities and six rotations. The [all-orders audit](../results/abss-triangle-free-packing/ALL-ORDERS-AUDIT.md) describes the examples and the scope of these checks.
 
 Run `python3 results/abss-triangle-free-packing/check.py` to verify the power margins and enumerate the proposal laws on two copies of a square and two copies of a triangle. The [self-audit](../results/abss-triangle-free-packing/AUDIT.md) gives the expected counts and limitations. The [written proof](../results/abss-triangle-free-packing/PROOF.md) is independent of these finite checks.
 
 ## Ulam decompositions of triple systems
 
-This is a written proof. For two systems compare the [labelled embedding](../results/ulam-triple-decompositions/embedding.md) with the [matching examples](../results/ulam-triple-decompositions/examples.md). For larger families check the [density ranges](../results/ulam-triple-decompositions/many.md), [reduction](../results/ulam-triple-decompositions/simultaneous.md) and [second moments](../results/ulam-triple-decompositions/moments.md). The [source record](../results/ulam-triple-decompositions/sources.md) identifies the published theorem on unavoidable stars used for three or more systems. No computation or Lean proof is required by the argument.
+The [triple-system bounds](../lean/Conjectures/UlamUniversal.lean) give the worst-case order for every fixed number of systems at least two. For two systems the [common-piece estimate](../lean/Conjectures/UlamCommon.lean) is also proved. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/ulam-triple-decompositions/README.md).
+
+For two systems compare the [labelled embedding](../results/ulam-triple-decompositions/embedding.md) with the [matching examples](../results/ulam-triple-decompositions/examples.md). For larger families check the [density ranges](../results/ulam-triple-decompositions/many.md), [reduction](../results/ulam-triple-decompositions/simultaneous.md) and [second moments](../results/ulam-triple-decompositions/moments.md). The [source record](../results/ulam-triple-decompositions/sources.md) identifies the published theorem on unavoidable stars used in the written proof for three or more systems. Lean proves the needed bound in the [partite argument](../lean/Conjectures/UnavoidablePartite.lean).
 
 ## Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture
 
@@ -521,13 +531,13 @@ Run `python3 results/rainbow-seven-cycle/check.py` to check the five-clique form
 
 ## Liu–Mubayi’s conjecture on jumps below 4/9
 
-The Lean modules [`LiuMubayiNonjump`](../lean/Conjectures/LiuMubayiNonjump.lean) prove the chain theorem with its certificate and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/liu-mubayi-nonjump/FORMALIZATION.md). The [chain proof](../results/liu-mubayi-nonjump/CHAIN.md) uses an exact polynomial certificate. Run `python3 results/liu-mubayi-nonjump/chain_check.py` to reproduce the seven inequalities and nine graph expansions.
+The [interval theorem](../lean/Conjectures/MubayiResult.lean) adds two closed intervals of positive length and a left neighborhood of 4/9 to the chain certificate below one third. The first non-jump for triples is still unknown. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/liu-mubayi-nonjump/FORMALIZATION.md). The [chain proof](../results/liu-mubayi-nonjump/CHAIN.md) uses an exact polynomial certificate. Run `python3 results/liu-mubayi-nonjump/chain_check.py` to reproduce the seven inequalities and nine graph expansions.
 
 Read the independent [interval argument](../results/liu-mubayi-nonjump/PROOF.md), [tree estimates](../results/liu-mubayi-nonjump/TREE.md), [cut construction](../results/liu-mubayi-nonjump/CUTS.md) and [audit](../results/liu-mubayi-nonjump/REVIEW.md). Run `python3 results/liu-mubayi-nonjump/check.py` to verify the polynomial identities, rational margins, subtree replacements, a finite overlap estimate and cut examples. The infinite construction and interval arguments are proved in the text.
 
 ## Duke–Erdős–Rödl’s ten-cycle threshold
 
-The Lean module [`DukeErdosRodlTenCycles.lean`](../lean/Conjectures/DukeErdosRodlTenCycles.lean) proves the positive direction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md). Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
+The [ten-cycle proof](../lean/Conjectures/TenCycleResult.lean) gives the quadratic guarantee through β = 1/2, matching clique examples and a power loss for 1/2 &lt; β &lt; 1. It handles both rounding conventions. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md). Run `python3 results/duke-erdos-rodl-ten-cycles/check.py` for the small routing graphs and conflict cases. Run `python3 results/duke-erdos-rodl-ten-cycles/incidence.py` for the digit-sphere lines and active-family tests. The [proofs](../results/duke-erdos-rodl-ten-cycles/) and [review](../results/duke-erdos-rodl-ten-cycles/review.md) give the asymptotic estimates separately.
 
 ## Pikhurko–Yang–Zhu’s augmented pentagon problem
 
@@ -544,7 +554,7 @@ The Lean modules [`RosaSkolemPivots`](../lean/Conjectures/RosaSkolemPivots.lean)
 
 ## Yan–Peng’s sparse hypergraph conjecture
 
-The Lean module [`YanPengSparsePerfection.lean`](../lean/Conjectures/YanPengSparsePerfection.lean) proves the main theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/yan-peng-sparse-perfection/FORMALIZATION.md). Read the [proof](../results/yan-peng-sparse-perfection/PROOF.md), [embedding lemma](../results/yan-peng-sparse-perfection/PACKING.md), [exact extension theorem](../results/yan-peng-sparse-perfection/EXTENSIONS.md) and [self-audit](../results/yan-peng-sparse-perfection/AUDIT.md). Run `python3 results/yan-peng-sparse-perfection/sparse_check.py` to check examples of the collision bounds, vertex sampling, partial injections, switching and parameter inequalities in exact arithmetic. The general results follow from the written argument.
+Lean proves the [sparse bound](../lean/Conjectures/YanPengSparsePerfection.lean), [optimal exponent](../lean/Conjectures/YanPengSharpOptimal.lean), [second value](../lean/Conjectures/YanPengSecondExact.lean), [asymptotic gap](../lean/Conjectures/YanPengGapLimit.lean) and [exact Turán theorem](../lean/Conjectures/YanPengStableResult.lean). The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/yan-peng-sparse-perfection/FORMALIZATION.md). Read the [proof](../results/yan-peng-sparse-perfection/PROOF.md), [embedding lemma](../results/yan-peng-sparse-perfection/PACKING.md), [exact extension theorem](../results/yan-peng-sparse-perfection/EXTENSIONS.md) and [self-audit](../results/yan-peng-sparse-perfection/AUDIT.md). Run `python3 results/yan-peng-sparse-perfection/sparse_check.py` to check examples of the collision bounds, vertex sampling, partial injections, switching and parameter inequalities in exact arithmetic. The general results follow from the written argument.
 
 ## Hall–Tenenbaum’s mean minimum conjecture
 
@@ -556,9 +566,13 @@ The Lean module [`DaviesKangOccupancy.lean`](../lean/Conjectures/DaviesKangOccup
 
 ## Triangle-free correspondence packing
 
+For every C > 1 the [cover theorem](../lean/Conjectures/CliqueFreePackingSharpTriangle.lean) gives independent transversals partitioning a triangle-free cover of maximum degree at most d with part size ⌈Cd/log d⌉ for large d. The [specializations](../lean/Conjectures/CliqueFreePackingSharpResult.lean) give correspondence and list packings. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/triangle-free-correspondence-packing/README.md).
+
 Run `python3 results/triangle-free-correspondence-packing/check.py` to check the joint proposal probabilities in a four-board example and the truncated multiplier bounds at rational thresholds. The [written argument](../results/triangle-free-correspondence-packing/PROOF.md) proves the asymptotic theorem independently of the script. See the [scope and author audit](../results/triangle-free-correspondence-packing/REVIEW.md).
 
 ## Clique-free correspondence packing
+
+The [Lean proof](../lean/Conjectures/CliqueFreePackingGeneral.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/clique-free-correspondence-packing/README.md#lean-verification).
 
 Run `python3 results/clique-free-correspondence-packing/check.py` to check the effect of a common conflict neighbor and overlapping random adjustments on three boards. The script uses exact rational arithmetic at three scales. The [written argument](../results/clique-free-correspondence-packing/PROOF.md) proves the asymptotic theorem independently of the script. See the [scope and author audit](../results/clique-free-correspondence-packing/REVIEW.md).
 
@@ -574,13 +588,13 @@ For the original finite examples, run `python3 -I -B results/ruzsa-uniform-progr
 
 ## Cames van Batenburg–Kang’s bounded-codegree graph packing problem
 
-The Lean module [`PackingBoundedCodegree.lean`](../lean/Conjectures/PackingBoundedCodegree.lean) proves the pair-codegree bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/packing-bounded-codegree/FORMALIZATION.md). Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion probabilities, conflict rotations on four vertices and exponent comparisons. The [proof](../results/packing-bounded-codegree/PROOF.md) is analytic. See the [self-audit](../results/packing-bounded-codegree/REVIEW.md) for the test scope and the separate checks on the large-order dependency.
+The [triple-codegree theorem](../lean/Conjectures/TripleResult.lean) covers all orders with no degree ratio restriction. The [pair-codegree theorem](../lean/Conjectures/PackingBoundedCodegree.lean) gives the constant 30000t. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/packing-bounded-codegree/FORMALIZATION.md). Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion probabilities, conflict rotations on four vertices and exponent comparisons. The [proof](../results/packing-bounded-codegree/PROOF.md) is analytic. See the [self-audit](../results/packing-bounded-codegree/REVIEW.md) for the test scope and the separate checks on the large-order dependency.
 
 For [random quartic graphs](../results/proper-conflict-free-coloring/random/README.md) run `python3 -I -B results/proper-conflict-free-coloring/random/check.py` to check the rational Bernstein bounds, entropy constants, legal words and cycle traces. The [proof audit](../results/proper-conflict-free-coloring/random/AUDIT.md) distinguishes the finite checks from the limiting argument.
 
 ## Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations
 
-Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
+The Lean module [`PoissonCorrelationsBoundedGaps.lean`](../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/poisson-correlations-bounded-gaps/FORMALIZATION.md). Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
 
 ## Babson–Steingrímsson’s higher-degree integrality question
 
@@ -603,6 +617,8 @@ Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint
 The Lean modules [`ZhuColoringGame`](../lean/Conjectures/ZhuColoringGame.lean) prove the theorem for all stated parameters and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zhu-coloring-game/FORMALIZATION.md). Run `python3 results/zhu-coloring-game/check_reversal.py` for sample graph orders, move counts and minimax in both local endgames. The [proof](../results/zhu-coloring-game/reversal.md) covers all stated parameters without computation. See the [source and check record](../results/zhu-coloring-game/audit.md).
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
+
+The [Lean proof](../lean/Conjectures/StrongSixAsymptotic.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/erdos-584-strong-c6/README.md#lean-verification).
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
 
@@ -652,6 +668,8 @@ Run `python3 results/ackelsberg-richter-density-stability/check.py` from the rep
 
 ## Asymptotic degree conjecture for path-pairable graphs
 
+The [two limits](../lean/Conjectures/PathPairResult.lean) give minimum maximum degree asymptotic to log n / log log n for even n and log f(k) asymptotic to k log k. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/path-pairable-degree/README.md).
+
 Run `python3 -I -B results/path-pairable-degree/verify.py` for the finite routing checks in the [audit](../results/path-pairable-degree/REVIEW.md). The script checks endpoint assignments and individual edges of both simple networks. The [proof](../results/path-pairable-degree/PROOF.md) gives the probabilistic and asymptotic estimates.
 
 ## Johnson’s question on blocks in nearly Sidon sumsets
@@ -664,7 +682,7 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 ## Kusner’s conjecture in Manhattan space
 
-Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
+The Lean module [`KusnerL1Symmetry.lean`](../lean/Conjectures/KusnerL1Symmetry.lean) proves the commuting-symmetry theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kusner-l1/FORMALIZATION.md). Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). For the [general bound](../results/kusner-l1/reflection.md), check the diagonal variance, the subtraction of the other chains and the endpoint estimates in the integral inequality. The proof and the limiting distribution use no computation. Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
 
 ## Switching for main eigenvalues
 
@@ -933,7 +951,7 @@ For the [edge-stable theorem](../results/gyarfas-sumner-set-defined/edge-stable/
 
 For the [line and sphere applications](../results/gyarfas-sumner-set-defined/algebraic/PROOF.md), run `python3 results/gyarfas-sumner-set-defined/algebraic/check.py` to cross-check the geometric tests on 61,425 pairs of line descriptions and 69,825 sphere inputs. See the [scope and checks](../results/gyarfas-sumner-set-defined/algebraic/README.md).
 
-Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs.
+The Lean module [`GyarfasSumnerSetDefined.lean`](../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the set-defined theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-sumner-set-defined/FORMALIZATION.md). Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs.
 
 For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PROOF.md), see the [path audit](../results/gyarfas-sumner-set-defined/hasse/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/hasse/check.py` to check 2,233 incidence patterns and 167 possible step patterns. These five scripts use the standard library with assertions enabled.
 
@@ -1024,9 +1042,11 @@ The Lean module [`GrekosTypicalOrder.lean`](../lean/Conjectures/GrekosTypicalOrd
 
 ## Plagne’s asymptotic typical order problem
 
-The Lean module [`GrekosOrderGrowth.lean`](../lean/Conjectures/GrekosOrderGrowth.lean) proves the upper bound $`S(h)\le 2h-1`$ and the cyclic group lemma and is part of the `scripts/verify_lean.sh` package gate; the lower construction enters only as a hypothesis. See the [formalization scope](../results/grekos-order-growth/FORMALIZATION.md). Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
+The [construction](../lean/Conjectures/GrekosGrowthEstimate.lean) prescribes the order after every subset of the marks is deleted. The two bounds imply that S(h)/h tends to 2. The [uniform bound](../lean/Conjectures/GrekosUniformBound.lean) controls exceptional deletions independently of the basis. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/grekos-order-growth/FORMALIZATION.md). Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
 
 ## The logarithmic gap in Fourier dimension
+
+The [dimension bound](../lean/Conjectures/FourierSignDimension.lean) holds for all Boolean signs, and the [address examples](../lean/Conjectures/FourierSignSharp.lean) attain its order. The [adaptive tree](../lean/Conjectures/FourierSignDepth.lean) has depth exponent 0.49975. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/fourier-sparsity-dimension/README.md).
 
 Run `python3 -B results/fourier-sparsity-dimension/check.py` with assertions enabled. The script checks the exponent comparisons, signed trace identities, all Boolean signs through dimension four up to global sign, finite quotient examples and conditional probability identities. The [general proof](../results/fourier-sparsity-dimension/PROOF.md) needs no computation. See [sources and scope](../results/fourier-sparsity-dimension/REVIEW.md).
 
@@ -1036,7 +1056,7 @@ The Lean module [`PlateauedFourierRank.lean`](../lean/Conjectures/PlateauedFouri
 
 ## Eriksson’s high-dimensional sparse-ruler conjecture
 
-Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
+The Lean module [`ErikssonHighDimensionalRulers.lean`](../lean/Conjectures/ErikssonHighDimensionalRulers.lean) proves the main lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/eriksson-high-dimensional-rulers/FORMALIZATION.md). Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
 
 ## Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
 
@@ -1089,7 +1109,7 @@ python3 -I -B results/grunbaum-even-double-torus/check_even.py
 python3 -B results/grunbaum-even-double-torus/check_minima.py
 ```
 
-The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
+The Lean module [`GrunbaumEvenDoubleTorus.lean`](../lean/Conjectures/GrunbaumEvenDoubleTorus.lean) proves the properties of the double-torus example, including non-colorability, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/grunbaum-even-double-torus/FORMALIZATION.md). The first checker verifies the [double-torus example](../results/grunbaum-even-double-torus/README.md), its two Petersen completions, all perfect matchings and the Petersen rotation calculation. The second checks the weak snarks, enumerates partitions of angles into facial cycles, tests orientability and computes [map isomorphism classes](../results/grunbaum-even-double-torus/MAPS.md). The [minimum proof](../results/grunbaum-even-double-torus/MINIMA.md) also relies on the published count of small weak snarks, as explained in the [audit](../results/grunbaum-even-double-torus/EVEN-AUDIT.md).
 
 ## Matijasevick’s odd-target conjecture
 
@@ -1107,7 +1127,7 @@ Run from the repository root.
 python3 results/erdos-pomerance-mean-matching/check.py
 ```
 
-The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
+The Lean module [`ErdosPomeranceMeanMatching.lean`](../lean/Conjectures/ErdosPomeranceMeanMatching.lean) proves the upper bound from two explicit analytic hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-pomerance-mean-matching/FORMALIZATION.md). The [checker](../results/erdos-pomerance-mean-matching/check.py) compares exact matchings over complete small periods with the constructions and obstructions in the [integer](../results/erdos-pomerance-mean-matching/PROOF.md) and [prime](../results/erdos-pomerance-mean-matching/PRIMES.md) proofs. These are consistency tests. The asymptotics rely on the written arguments. See the [source and proof audit](../results/erdos-pomerance-mean-matching/REVIEW.md) for scope and review status.
 
 ## Erdős–Freud sumsets and quasi-Sidon sets
 
@@ -1267,7 +1287,7 @@ Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_ta
 
 ## Erdős–Sárközy squarefree sumsets
 
-Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
+The Lean module [`Erdos1109SquarefreeSumsets.lean`](../lean/Conjectures/Erdos1109SquarefreeSumsets.lean) proves the energy bound unconditionally and the size bound from two explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1109-squarefree-sumsets/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
 
 ## Sidon sumset gaps
 
@@ -1497,7 +1517,7 @@ For [the degree-three estimate](../results/erdos-757-sidon-subsets/FORTY-TWO.md)
 
 ## Guy’s Sylver Coinage Question 11
 
-The [lower bound](../results/sylver-coinage-grundy-four/coverage.md) is a written proof. Run `python3 -I -B results/sylver-coinage-grundy-four/check.py` for the separate [finite-state certificates](../results/sylver-coinage-grundy-four/strips.md). The [checker](../results/sylver-coinage-grundy-four/check.py) compares the first 28 rows against direct play, verifies recurrence of complete states 1,440 rows apart and computes the values for the even replies from 6 through 50 that are congruent to 2 modulo four. This leaves infinitely many even replies untreated. The [linear cutoff](../results/sylver-coinage-grundy-four/cutoff.md) is proved for all fixed widths.
+The Lean module [`SylverCoinageGrundyFour.lean`](../lean/Conjectures/SylverCoinageGrundyFour.lean) proves the coverage theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sylver-coinage-grundy-four/FORMALIZATION.md). The [lower bound](../results/sylver-coinage-grundy-four/coverage.md) is a written proof. Run `python3 -I -B results/sylver-coinage-grundy-four/check.py` for the separate [finite-state certificates](../results/sylver-coinage-grundy-four/strips.md). The [checker](../results/sylver-coinage-grundy-four/check.py) compares the first 28 rows against direct play, verifies recurrence of complete states 1,440 rows apart and computes the values for the even replies from 6 through 50 that are congruent to 2 modulo four. This leaves infinitely many even replies untreated. The [linear cutoff](../results/sylver-coinage-grundy-four/cutoff.md) is proved for all fixed widths.
 
 ## Erdős–Herzog–Piranian disk-covering conjecture
 
@@ -1533,7 +1553,7 @@ Also run `python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py` f
 
 ## Erdős’s seven-summand problem
 
-Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
+The Lean module [`Erdos866PairwiseSums.lean`](../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction from the published lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-866-pairwise-sums/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-866-pairwise-sums/verify.py` to check both summand conventions for the lower construction and to test the two enlargement criteria by exhaustive small cases. See [ranges and limitations](../results/erdos-866-pairwise-sums/REVIEW.md). The [reduction](../results/erdos-866-pairwise-sums/) and [stability theorem](../results/erdos-866-pairwise-sums/rigidity.md) have written proofs. The growth question remains open.
 
 ## Turán density on one more vertex than the uniformity
 
@@ -1548,7 +1568,7 @@ python3 results/bulinski-rectangular-density/check.py
 python3 results/bulinski-rectangular-density/check_rows.py
 ```
 
-The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
+The Lean module [`BulinskiRectangularDensity.lean`](../lean/Conjectures/BulinskiRectangularDensity.lean) proves the growth bound from Bulinski’s truncated Plünnecke inequality and the density comparison, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bulinski-rectangular-density/FORMALIZATION.md). The [growth tests](../results/bulinski-rectangular-density/check.py) cover the upper-set estimate, density comparison and strict-growth bound on small grids. The [row tests](../results/bulinski-rectangular-density/check_rows.py) verify the last-row product estimate and the minimum-density conclusion. The [growth proof](../results/bulinski-rectangular-density/PROOF.md) and [row proof](../results/bulinski-rectangular-density/ROWS.md) are independent of the enumeration. [Sources and scope](../results/bulinski-rectangular-density/REVIEW.md)
 
 ## Tyomkyn–Uzzell’s question on the number of vertices with twins
 
@@ -1657,7 +1677,7 @@ The Lean module [`Erdos789SimultaneousCongruences.lean`](../lean/Conjectures/Erd
 
 ## Hofstadter’s consecutive-sum sequence
 
-Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
+The Lean modules under [`Erdos423Hofstadter.lean`](../lean/Conjectures/Erdos423Hofstadter.lean) prove the omission theorem from a short-interval prime count, an explicit hypothesis, and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-423-hofstadter/FORMALIZATION.md). Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
@@ -1669,7 +1689,7 @@ Run `python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py` to ch
 
 ## Erdős’s edge-distance problem
 
-Read the [limit theorem](../results/erdos-934-line-diameter/LIMIT.md), [spectral proof](../results/erdos-934-line-diameter/GAP.md) and [marked-edge extension](../results/erdos-934-line-diameter/MARKED.md). The [audit](../results/erdos-934-line-diameter/SOURCES.md) lists the commands for reproducing the full suite. The product, moment, edge-marking, lifting, projection, [girth-six](../results/erdos-934-line-diameter/check_girth_six.py), layer and walk checks supplement the written proofs. The [diameter-three computation](../results/erdos-934-line-diameter/check_regular_three.py) and [higher-diameter computation](../results/erdos-934-line-diameter/check_power.py) form part of the distance-regular proofs. Use Python 3.10 or later with assertions enabled.
+The Lean module [`Erdos934LimitSup.lean`](../lean/Conjectures/Erdos934LimitSup.lean) proves the limit theorem, assuming the cited construction at diameter $`t-1`$ for $`t\ge3`$, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-934-line-diameter/FORMALIZATION.md). Read the [limit theorem](../results/erdos-934-line-diameter/LIMIT.md), [spectral proof](../results/erdos-934-line-diameter/GAP.md) and [marked-edge extension](../results/erdos-934-line-diameter/MARKED.md). The [audit](../results/erdos-934-line-diameter/SOURCES.md) lists the commands for reproducing the full suite. The product, moment, edge-marking, lifting, projection, [girth-six](../results/erdos-934-line-diameter/check_girth_six.py), layer and walk checks supplement the written proofs. The [diameter-three computation](../results/erdos-934-line-diameter/check_regular_three.py) and [higher-diameter computation](../results/erdos-934-line-diameter/check_power.py) form part of the distance-regular proofs. Use Python 3.10 or later with assertions enabled.
 
 ## Maximum degree in path-pairable planar graphs
 
@@ -1688,6 +1708,8 @@ python3 -I -B results/planar-path-pairable-degree/audit-runs.py
 The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The square-metric checker tests the Hall inequalities, prices and terminal imbalances for the [stronger integral lower bound](../results/planar-path-pairable-degree/square.md). The enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The [integral construction](../results/planar-path-pairable-degree/fullcells.md) requires the cycle prices and two-step checks in `fullcells.py`. The run audit stress-tests the repairs on short cycles. The exact integral extremum remains open.
 
 ## Kitaev’s half-order question
+
+The [Lean proof](../lean/Conjectures/KitaevSharp.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/kitaev-word-representation/README.md#lean-verification).
 
 Read the [proof guide](../results/kitaev-word-representation/), [full argument](../results/kitaev-word-representation/sharp.md), [ceiling reduction](../results/kitaev-word-representation/ceiling.md), [three-color proof](../results/kitaev-word-representation/slots.md) and [self-audit](../results/kitaev-word-representation/AUDIT.md). Run these checks from the repository root with Python 3.12 and assertions enabled.
 
@@ -1751,7 +1773,7 @@ Run `python3 results/erdos-295-unit-fraction-length/check_short_intervals.py` wi
 
 ## Erdős–Pomerance distinct multiples
 
-Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
+The Lean module [`Erdos711DistinctMultiples.lean`](../lean/Conjectures/Erdos711DistinctMultiples.lean) proves both bounds and the equivalence without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-711-distinct-multiples/FORMALIZATION.md). Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
@@ -1880,7 +1902,7 @@ The script checks polynomial identities, both signs in the division argument and
 
 ## Primitivity of generalized doubly nonnegative matrices
 
-The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
+The Lean module [`GdnPrimitivityWalks.lean`](../lean/Conjectures/GdnPrimitivityWalks.lean) proves the walk theorem and the support-class bound, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gdn-primitivity/FORMALIZATION.md). The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
 
 ```sh
 python3 -I -B results/gdn-primitivity/check_walks.py
@@ -1973,7 +1995,7 @@ Run `python3 results/komjath-property-b/verify_core_repair.py` to check each leg
 
 ## Mean independent-set size at given average degree
 
-Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
+The Lean module [`BuysOccupancyLambert.lean`](../lean/Conjectures/BuysOccupancyLambert.lean) proves the pointwise theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md). Run `python3 results/buys-van-den-heuvel-kang-occupancy/verify.py` from the repository root. It enumerates 443 triangle-free graphs at four fugacities and checks the score covariances and conditional star probabilities exactly. The variance and free-energy bounds are also checked numerically. For the [pointwise proof](../results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md), run `python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py` to replay the exact rational certificate and the finite-graph checks. The asymptotic conclusion also follows from the [written proof](../results/buys-van-den-heuvel-kang-occupancy/PROOF.md). [Review](../results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)
 
 ## Balan–Jiang factorization constant
 
@@ -2006,7 +2028,7 @@ Run `python3 results/lambie-hanson-uhrik-disjoint-type-guessing/check_tail_flags
 
 ## Erdős–Galvin–Hajnal’s repeated-pair partition problem
 
-Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
+The Lean module [`EGHRepeatedPairPartition.lean`](../lean/Conjectures/EGHRepeatedPairPartition.lean) proves the conditional positive direction and the forcing-poset combinatorics, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md). Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
 
 ## Erdős–Galvin–Hajnal’s four-configuration avoidance problem
 
@@ -2014,7 +2036,7 @@ Read the [CH proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/
 
 ## Erdős–Galvin–Hajnal’s link-path partition problem
 
-Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
+The Lean module [`EGHLinkPathPartition.lean`](../lean/Conjectures/EGHLinkPathPartition.lean) proves the ZFC pair-coloring lemma and the conditional partition relation, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-link-path-partition/FORMALIZATION.md). Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
 
 ## Zhang’s uncountable triple rainbow problem
 
@@ -2116,7 +2138,7 @@ The seeded replay tests the residual-flow step, not the entire theorem. No Lean 
 
 ## Prescribed dice tournaments and recurring ties
 
-Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
+The Lean module [`JeffriesDiceTournaments.lean`](../lean/Conjectures/JeffriesDiceTournaments.lean) proves the finite construction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/jeffries-dice-tournaments/FORMALIZATION.md). Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
 
 ## Jeffries’s hypertournament conjecture
 
@@ -2154,7 +2176,7 @@ It reconstructs three witnesses, checks all induced four-sets and palette choice
 
 ## Shelah-graph avoidance on the first uncountable ordinal
 
-The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
+The Lean module [`EGHShelahGraphAvoidance.lean`](../lean/Conjectures/EGHShelahGraphAvoidance.lean) proves the ZFC reduction without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md). The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
 
 ## Erdős–Hajnal’s ordinal-square chromatic problem
 
@@ -2244,7 +2266,7 @@ Run `python3 results/general-position-oriented-trees/verify.py` to compare the f
 
 ## Mobile general position complexity
 
-Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
+The Lean module [`MobileGPComplexity.lean`](../lean/Conjectures/MobileGPComplexity.lean) proves the correctness of the reduction for all four variants and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mobile-general-position-complexity/FORMALIZATION.md). Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
 
 ## Second adjacency eigenvalues and Seidel spread
 
@@ -2405,7 +2427,7 @@ The Lean module [`GeneralPositionNordhausGaddum.lean`](../lean/Conjectures/Gener
 
 ## Brown–Cameron’s independence-root sector and stability problems
 
-Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
+The Lean module [`BrownCameronStability.lean`](../lean/Conjectures/BrownCameronStability.lean) proves both lower bounds without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/brown-cameron-stability/FORMALIZATION.md). Run `python3 results/brown-cameron-stability/verify.py` for exact moment and avoidance checks on all 1,024 labelled graphs on five vertices at three edge densities, plus six finite rational probability certificates. This is the standard-library check run in CI. For an optional local Z3 check of four algebraic claims, install `z3-solver==4.16.0.0` and run `python3 results/brown-cameron-stability/verify_z3.py`. The [written proof](../results/brown-cameron-stability/PROOF.md) establishes the asymptotic bounds without either script. [Review and local replay output](../results/brown-cameron-stability/REVIEW.md) · [Source audit](../results/brown-cameron-stability/AUDIT.md).
 
 ## Gawron–Ulas’s partition-sign nonperiodicity conjecture
 
@@ -3975,7 +3997,9 @@ Run `python3 -I -B results/feray-nonpower-words/check.py` from the repository ro
 
 Run `python3 scripts/verify_feray_nonpower_candidate.py` with the pinned toolchain. The [scoped checker](../scripts/verify_feray_nonpower_candidate.py) builds the 140-module import closure, requires 658 theorems, audits every declaration and replays the kernel. The [Lean guide](../results/feray-nonpower-words/FORMALIZATION.md) explains the direct uniqueness argument, the [two cycle limits](../lean/Conjectures/NonpowerWordConclusions.lean) and [convergence in the sum norm](../lean/Conjectures/NonpowerWordNormLimit.lean). The full-library workflow includes these modules through `scripts/verify_lean.sh`.
 
-For the [written joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks. This extension has no Lean verification or independent review.
+For the [joint cycle law](../results/feray-nonpower-words/JOINT-CYCLES.md), run `python3 -I -B results/feray-nonpower-words/check_joint.py`. The [finite verifier](../results/feray-nonpower-words/check_joint.py) tests phase refinement, inverse switches, residue counts, cut lengths and powers. The [supplement audit](../results/feray-nonpower-words/JOINT-AUDIT.md) records the limits of those checks.
+
+Run `python3 scripts/verify_feray_joint_candidate.py` from the repository root. The [joint checker](../scripts/verify_feray_joint_candidate.py) strictly compiles the 331 modules needed for [`joint_cycles`](../lean/Conjectures/JointWordFreeGroup.lean), requires 712 theorems, audits all project declarations in that closure and replays the kernel. See the [verification record](../results/feray-nonpower-words/JOINT-LEAN.md#scope-and-reproduction). There has been no independent mathematical review.
 
 ## Permutation word mixing and small eigenfunction norms
 
@@ -4181,7 +4205,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Bermond–Thomassen: near-minimum-order bounds
 
-[Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review or formalization.
+The Lean module [`BermondThomassenDigons.lean`](../lean/Conjectures/BermondThomassenDigons.lean) proves the near-minimum-order theorem, its sharpness and the triangle-rescue range, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bermond-thomassen-digons/FORMALIZATION.md). [Proof](../results/bermond-thomassen-digons/PROOF.md) and [direct written audit](../results/bermond-thomassen-digons/AUDIT.md). The unrestricted degree-only conjecture remains open; no independent review.
 
 ### Meyniel’s conjecture: stage-mass density and its obstruction
 
@@ -4193,7 +4217,7 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Meyniel’s conjecture: capacitated staging
 
-[Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open. The [one-sided saturation theorem](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](../results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](../results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate.
+The Lean module [`MeynielGuardedTerritory.lean`](../lean/Conjectures/MeynielGuardedTerritory.lean) proves the two-turn staging bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/meyniel-cop-number/FORMALIZATION.md). [Direct written audit](../results/meyniel-cop-number/AUDIT.md). Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open. The [one-sided saturation theorem](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md) gives a separate weighted bound and attains factor one when just one factor has fibers at least as large as the other factor’s domination number. The [neighborhood-block theorem](../results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) gives exact factor-one cases via envelope packing, including twofold expansions against unbounded families of toroidal partners. The [multifactor transfer and rook-graph boundary](../results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) extend representative projections and delimit the fixed-width block certificate.
 
 [Four-edge cut](../results/erdos-gyarfas-abelian-covers/MATCHABLE-FOUR-CUT-CONFORMAL.md) and [five-/six-edge cut](../results/erdos-gyarfas-abelian-covers/FIVE-SIX-CUT-CONFORMAL.md) are written proofs with direct audits, not numerical verifiers.
 

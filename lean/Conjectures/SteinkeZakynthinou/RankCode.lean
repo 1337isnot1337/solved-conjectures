@@ -67,11 +67,11 @@ noncomputable def revealRank {n : ℕ} {α : Type*} {d : ℕ}
 
 /-- An adaptive rank has bounded information once its exponential moment
 is controlled for an independent fair selector. -/
-theorem channelInfo_revealRank_le {n d : ℕ} {α : Type*} [Fintype α]
+theorem channelInfo_revealRank_le_of_moment {n d : ℕ} {α : Type*} [Fintype α]
     (p : Selector n → α → ℝ) (hp : ∀ s a, 0 ≤ p s a) (hsum : ∀ s, ∑ a, p s a = 1)
     (k : Selector n → α → Fin d)
-    (hmoment : ∀ a, selectorMean (fun s => (3 / 2 : ℝ) ^ (k s a).val) ≤ 4) :
-    channelInfo (revealRank p k) ≤ 2 * channelInfo p + Real.log 4 + Real.log 3 := by
+    (M : ℝ) (hmoment : ∀ a, selectorMean (fun s => (3 / 2 : ℝ) ^ (k s a).val) ≤ M) :
+    channelInfo (revealRank p k) ≤ 2 * channelInfo p + Real.log M + Real.log 3 := by
   classical
   let w := fun i : Fin d => (3 / 2 : ℝ) ^ i.val
   let q := fun a => selectorMean (fun s => p s a)
@@ -147,7 +147,7 @@ theorem channelInfo_revealRank_le {n d : ℕ} {α : Type*} [Fintype α]
     linarith
   have hmean (a : α) :
       selectorMean (fun s => p s a * Real.log (w (k s a))) ≤
-        entropyGap (fun s => p s a) + q a * Real.log 4 := by
+        entropyGap (fun s => p s a) + q a * Real.log M := by
     have hpw (s : Selector n) : 0 < w (k s a) := hw _
     have hb : 0 < selectorMean (fun s => w (k s a)) := by
       unfold selectorMean
@@ -167,5 +167,13 @@ theorem channelInfo_revealRank_le {n d : ℕ} {α : Type*} [Fintype α]
       have h := Finset.sum_le_sum (fun a (_ : a ∈ Finset.univ) => hmean a)
       rw [Finset.sum_add_distrib, ← Finset.sum_mul, hqsum, one_mul, ← channelInfo] at h
       linarith
+
+/-- The original rank-code estimate, for a moment bound of four. -/
+theorem channelInfo_revealRank_le {n d : ℕ} {α : Type*} [Fintype α]
+    (p : Selector n → α → ℝ) (hp : ∀ s a, 0 ≤ p s a) (hsum : ∀ s, ∑ a, p s a = 1)
+    (k : Selector n → α → Fin d)
+    (hmoment : ∀ a, selectorMean (fun s => (3 / 2 : ℝ) ^ (k s a).val) ≤ 4) :
+    channelInfo (revealRank p k) ≤ 2 * channelInfo p + Real.log 4 + Real.log 3 :=
+  channelInfo_revealRank_le_of_moment p hp hsum k 4 hmoment
 
 end SteinkeZakynthinou

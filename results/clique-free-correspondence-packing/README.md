@@ -16,7 +16,13 @@ Imagine a pair of conflicting choices with a common neighbor. A proposal at that
 
 [OpenAI's local adjustment](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/correspondence-coloring-forbidden-clique.pdf) offsets the correlation. We [derive a bound on the total weight touched by one adjustment](adjustment.md), then [charge losses of available colors](drift.md) against a sum of entropy and conflict terms. The [simultaneous estimates](concentration.md) keep enough weight across every matching cut. A final [sampling argument](https://github.com/1337isnot1337/solved-conjectures/blob/5ef80b8b8d7b16e105a5fbf7598276febd3aa8e4/research/triangle-free-correspondence-packing/completion.md) completes the packing.
 
-**Lean status:** None. This written proof has supplementary finite checks. It has not had independent mathematical review or external refereeing.
+## Lean verification
+
+The [formal theorem](../../lean/Conjectures/CliqueFreePackingGeneral.lean) gives a positive constant for each forbidden clique size r ≥ 3. For all sufficiently large degree bounds, it partitions the cover into independent sets that each meet every part exactly once. Its hypotheses quantify over the cover graph and its partition. No degree assumption on the base graph is needed.
+
+The [verification run](https://github.com/1337isnot1337/solved-conjectures/issues/1738#issuecomment-7879440636) checked 113 modules, audited every declaration in the proof and replayed them with the pinned Lean kernel. The proof includes the [local adjustment estimate](../../lean/Conjectures/CliqueFreePackingTriangleBound.lean), the [iteration](../../lean/Conjectures/CliqueFreePackingIteration.lean) and the [final sampling argument](../../lean/Conjectures/CliqueFreePackingTerminal.lean).
+
+The stronger [triangle-free theorem](../triangle-free-correspondence-packing/) asks for every constant above one. The formal result here gives one constant for each r, including r = 3.
 
 ## Credit
 

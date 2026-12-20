@@ -1,6 +1,6 @@
 # A logarithmic packing gain for triangle-free guests
 
-**Written proof, 11 December 2026.** This addresses the last question in [Allen, Böttcher, Skokan and Sudakov, Section 7, arXiv:2607.17808v2](https://arxiv.org/pdf/2607.17808v2#page=16). See the [self-audit](AUDIT.md) and [source record](SOURCES.md). It has no independent review or Lean verification.
+**Written proof, 11 December 2026.** This addresses the last question in [Allen, Böttcher, Skokan and Sudakov, Section 7, arXiv:2607.17808v2](https://arxiv.org/pdf/2607.17808v2#page=16). See the [self-audit](AUDIT.md) and [source record](SOURCES.md). A [Lean proof](AUDIT.md#lean-proof) establishes this theorem and the all-orders extension by a common argument.
 
 **Theorem.** For every sufficiently large integer $d$ and every integer $n\ge 2d^5$, let $H$ and $F$ be simple graphs of order $n$. If $H$ is triangle-free, $\Delta(H)\le d$, and
 

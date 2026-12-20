@@ -1,6 +1,8 @@
 # Brown–Cameron’s independence-root sector and stability problems
 
-**Contribution and proof:** [@adamben04](https://github.com/adamben04), 26 November 2026. **Verification:** written proof with exact computational cross-checks; no registered Lean formalization or independent human review.
+**Contribution and proof:** [@adamben04](https://github.com/adamben04), 26 November 2026. **Verification:** written proof with exact computational cross-checks; no independent human review.
+
+**Lean status:** full. [`BrownCameronStability.lean`](../../lean/Conjectures/BrownCameronStability.lean) proves both limsup lower bounds for each fixed edge probability $`0\lt p\lt1`$ using only the standard axioms. See the [formalization scope](FORMALIZATION.md).
 
 For every fixed edge probability $`0\lt p<1`$, let $`G\sim G(n,p)`$ and let $`I_G(z)=\sum_j i_j(G)z^j`$ count independent sets by size. Then
 

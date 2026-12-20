@@ -46,7 +46,7 @@ Yes. This is a useful independent route to the qualitative result. Fix $`\lambda
 
 * [Python](verify.py) requires only the standard library. It checks exact first and second moments and the void error bound for every independent-set size on five vertices at three edge densities, then uses exact rational Bonferroni, Chebyshev and Markov bounds at six large orders. The large graphs are **not** enumerated. Their certificates come from exact combinatorial counting, not Monte Carlo or numerical roots. The display rounds down only after all comparisons are complete.
 * The optional local [Z3 check](verify_z3.py) negates four algebra claims in quantifier-free nonlinear real arithmetic. It checks the minor inequality under polynomial multiplication separately from the product expansion in the manuscript.
-* The complete probabilistic derivation is in the [written proof](PROOF.md); neither check is a proof of a limit. No Lean module is registered for this contribution.
+* The complete probabilistic derivation is in the [written proof](PROOF.md); neither check is a proof of a limit. The theorem has since been [proved in Lean](FORMALIZATION.md).
 
 Local replay with Python 3.12.10:
 

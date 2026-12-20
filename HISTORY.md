@@ -1,5 +1,169 @@
 # History
 
+## 20 December 2026 — Lean proof of Gyárfás–Sumner for set-defined classes
+
+Lean proves the [theorem for arbitrary set-defined classes](results/gyarfas-sumner-set-defined/FORMALIZATION.md), including the directed-test variant. For graphs on distinct $`d`$-tuples whose adjacency depends only on the cross-equality pattern, excluding a fixed induced forest gives $`\chi\le C\,\omega^{2^d-1}`$. The other cases remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Erdős–Szekeres cluster gluing formulas
+
+The Lean proof of the [exact gluing formulas](results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md) determines the maximum convex-position, cap and cup sizes using the representative quotient, block profiles and mixed-orientation neighbour tests. The threshold corollary assumes the Baek–Balko profile bound. The recursive profiles, quotas and arbitrary slopes remain outside Lean.
+
+## 20 December 2026 — Lean proof of Conjecture 12 redux
+
+The new [pointwise occupancy theorem](results/buys-van-den-heuvel-kang-occupancy/FORMALIZATION.md) applies to finite nonempty triangle-free graphs of average degree $`d`$ at fugacity $`0\lt t\le1`$. The occupancy fraction is at least $`(W(td)-W(2t))/(d-2)`$ when $`d\ne 2`$. For $`d=2`$ the bound is $`t e^{-W(2t)}/(1+W(2t))`$. The asymptotic deduction remains outside Lean.
+
+## 20 December 2026 — Lean proof of the Erdős 934 limit theorem
+
+Lean proves the [limit theorem](results/erdos-934-line-diameter/FORMALIZATION.md) for both the edge count and the marked-edge count. Each normalized count converges to its own supremum over finite examples. For $`t\ge3`$ the proof assumes the order bound in the Cames van Batenburg–Korsky construction at diameter $`t-1`$. The case $`t=2`$ is unconditional. The strict saving remains outside Lean.
+
+## 20 December 2026 — Lean proof of the two-turn staging bound for Meyniel’s conjecture
+
+Lean proves the [integral and fractional two-turn staging bounds](results/meyniel-cop-number/FORMALIZATION.md). Once the stages cover their parts within distance two and the robber is confined to the territory, the stated number of additional cops suffices for capture within two cop turns. The construction of the guards and the longer horizon remain outside Lean.
+
+## 20 December 2026 — Lean proof of the prescribed-block criterion for Rota’s basis conjecture
+
+The Lean proof gives the sharp [prescribed-block criterion](results/rota-flag-block-tilings/FORMALIZATION.md) for positive order and the separate-budget variant. It also proves the flag transfer for bases already split into layers, assuming the square Rota statement on each nonunit quotient layer. The other tiling notes remain outside Lean.
+
+## 20 December 2026 — Lean proof of the seven-summand reduction
+
+Lean proves the general comparisons for both summand conventions. The seven-summand [reduction](results/erdos-866-pairwise-sums/FORMALIZATION.md) assumes the published lower bound for seven summands. The rigidity results remain outside Lean.
+
+## 20 December 2026 — Lean proof of the high-dimensional ruler bound
+
+Lean proves the [main lower bound](results/eriksson-high-dimensional-rulers/FORMALIZATION.md) for boxes of radius $`N\ge1`$. It also proves the explicit rate in Eriksson’s Conjecture 4.3 assuming the fixed-dimensional limits exist. Existence of the limits remains outside Lean.
+
+## 20 December 2026 — Lean proof of the Brown–Cameron stability counterexamples
+
+For each fixed $`0\lt p\lt1`$, the Lean proof of the Brown–Cameron [theorem](results/brown-cameron-stability/FORMALIZATION.md) gives both limsup lower bounds, for roots in the right half-plane and for failures of log-concavity. This completes the Lean verification of the stated result.
+
+## 20 December 2026 — Lean proof of bounded gaps with Poissonian correlations
+
+The [main theorem](results/poisson-correlations-bounded-gaps/FORMALIZATION.md) now has a Lean proof. The explicit sequence has gaps strictly below 3 with limsup 3, and Poissonian pair and triple correlations. The finite-order bounds remain outside Lean.
+
+## 20 December 2026 — Lean proof of the GDN walk theorem
+
+Lean proves the [walk theorem and the support-class bound](results/gdn-primitivity/FORMALIZATION.md) for irreducible entrywise nonnegative matrices of order $`n\ge2`$ with nonnegative real spectrum. A walk from $`u`$ to $`v`$ of length $`d`$ visiting $`s`$ vertices forces $`(A^m)_{uv}\gt0`$ for every $`m\ge d+2(n-s)`$. The arbitrary-order bound and the computer-assisted maxima remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Bermond–Thomassen near-minimum-order theorem
+
+Lean proves the [near-minimum-order theorem](results/bermond-thomassen-digons/FORMALIZATION.md) for digraphs of order $`d+r`$ and minimum out-degree at least $`d=2k-1`$. The sharp condition $`r(r-1)\lt 2d`$ gives $`k`$ disjoint digons. For $`d\ge9`$ and $`r(r-1)\lt 4d-6`$, one of the cycles may instead be a triangle. The companion notes remain outside Lean.
+
+## 20 December 2026 — Lean proof of the symmetric Kusner bound
+
+The [commuting-symmetry theorem](results/kusner-l1/FORMALIZATION.md) now has a Lean proof. For a transitive group of signed coordinate permutations with commuting invariant matrices, an equilateral set has at most $`2d`$ points, with equality only for the cross-polytope up to translation and scaling. The general upper bound remains outside Lean.
+
+## 20 December 2026 — Lean proof of the reflected-patterns theorem
+
+Lean proves the [reflected-patterns theorem](results/erdos-turan-additive-basis/FORMALIZATION.md) for the self-cap-four and self-cap-six sets. The grammar and branching-program theorems remain outside Lean.
+
+## 20 December 2026 — Lean proof of the Berge–Fulkerson forest criterion
+
+The new Lean proof of the [forest criterion](results/berge-fulkerson/FORMALIZATION.md) completes four packed matchings of the doubled graph to a Berge–Fulkerson cover given a copy-disjoint, parity-balanced forest of switches. The other results remain outside Lean.
+
+## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
+
+The [triple-system proof](results/ulam-triple-decompositions/README.md) gives both bounds for every fixed multiplicity at least two and a common-piece estimate for two systems.
+
+The [odd-uniform proof](results/ulam-odd-decompositions/README.md) covers two systems of each fixed odd uniformity at least five, including the common-piece estimate at every feasible positive edge count.
+
+## 20 December 2026 — Verify the sharp Fourier dimension bound and adaptive parity saving in Lean
+
+The [Fourier proof](results/fourier-sparsity-dimension/README.md#lean-verification) removes the logarithm from the dimension bound and proves the adaptive parity bound. The proof includes matching address examples and the exact fixed query and deterministic one-way costs.
+
+## 20 December 2026 — Verify graph packing at all orders under triangle and codegree conditions
+
+The [triangle-free packing proof](results/abss-triangle-free-packing/AUDIT.md#lean-proof) handles both orders of the degree bounds and includes the explicit large-order estimate and the balanced case.
+
+The [bounded-codegree proof](results/packing-bounded-codegree/FORMALIZATION.md) adds the all-orders estimate under bounded triple codegree to the existing bound under bounded pair codegree.
+
+## 20 December 2026 — Verify the path-pairable degree and sparse hypergraph bounds in Lean
+
+The [path-pairable degree theorem](results/path-pairable-degree/REVIEW.md#lean-proof) gives the leading constant one at every sufficiently large even order. It also gives the leading term in the logarithm of the maximum order at degree k.
+
+The [Yan–Peng extension](results/yan-peng-sparse-perfection/FORMALIZATION.md) proves optimality of the sparse exponent, computes the second value and its asymptotic gap, and gives the exact Turán theorem. Uniqueness here concerns the extremal graph.
+
+## 20 December 2026 — Lean proof of strict growth for rectangular density
+
+A new Lean module proves the [growth bound](results/bulinski-rectangular-density/FORMALIZATION.md) of the rectangular density entry for finite and growing boxes, from Bulinski’s truncated Plünnecke inequality, an explicit hypothesis, and the density comparison with no hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the mean matching upper bound
+
+A new Lean module proves the [upper bound](results/erdos-pomerance-mean-matching/FORMALIZATION.md) of the Erdős–Pomerance mean matching entry and its tail estimate, from a Banks–Ford–Tao sieve consequence and a Mertens product bound, explicit hypotheses. The lower bound and the prime asymptotic are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the prescribed dice tournaments
+
+A new Lean module proves the [finite construction](results/jeffries-dice-tournaments/FORMALIZATION.md) of the prescribed dice tournament entry with no hypotheses, including exact realization of small rational margins. The recurrence theorem is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the double-torus example
+
+A new Lean module proves that the [18-triangle example](results/grunbaum-even-double-torus/FORMALIZATION.md) of the double-torus coloring entry is an even, loopless triangulation of Euler characteristic −2 with a nonseparating digon and no Grünbaum coloring. Minimality and uniqueness are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Verify sharp correspondence packing and proper conflict-free list coloring in Lean
+
+The [packing theorem](results/triangle-free-correspondence-packing/README.md#lean-verification) achieves the asymptotic constant one. The triangle restriction is on the graph of forbidden pairs. The graph of parts may contain triangles.
+
+The [proper conflict-free coloring proof](results/proper-conflict-free-coloring/README.md#lean-verification) gives the list extension and both ordinary bounds in Conjectures 7 and 11.
+
+## 20 December 2026 — Verify non-jump intervals and the ten-cycle threshold in Lean
+
+The [proof for triples](results/liu-mubayi-nonjump/FORMALIZATION.md) gives non-jumps throughout a left neighborhood of 4/9 and two further intervals. Inside (5/12, 3/7) this strengthens the earlier construction of infinitely many examples.
+
+The [ten-cycle proof](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) establishes both sides of the threshold. The power loss applies even to 2-connected subgraphs of diameter at most five.
+
+## 20 December 2026 — Lean proof of the squarefree-sumset energy bound
+
+A new Lean module proves the [energy bound](results/erdos-1109-squarefree-sumsets/FORMALIZATION.md) of the Erdős–Sárközy squarefree-sumset entry with no hypotheses, and the size bound from a large-sieve estimate and Yu’s four-fraction count, explicit hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the distinct-multiples prime reduction
+
+A new Lean module proves the [prime reduction](results/erdos-711-distinct-multiples/FORMALIZATION.md) of the Erdős–Pomerance distinct-multiples entry with no hypotheses: both bounds and the equivalence of the three subpower statements. The entry’s Lean status is now full. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the mobile general position reduction
+
+A new Lean module proves that the [reduction](results/mobile-general-position-complexity/FORMALIZATION.md) of the mobile general position entry is correct in both directions for all four variants on finite graphs with two proper four-colourings. The PSPACE statements are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the repeated-pair partition cores
+
+A new Lean module proves the [positive direction](results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal repeated-pair entry from the pair-rainbow relation, an explicit hypothesis, and the combinatorics of its new forcing as theorems about the poset. Forcing metatheory is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Hofstadter omission bound
+
+New Lean modules prove the [omission theorem](results/erdos-423-hofstadter/FORMALIZATION.md) of the Erdős 423 entry and the bound $`a_n-n\gg\log n/\log\log n`$ for Hofstadter’s sequence. A short-interval prime count is an explicit hypothesis and the growth theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 20 December 2026 — Lean proof of Sylver Coinage coverage after 4
+
+A new Lean module proves the [coverage theorem](results/sylver-coinage-grundy-four/FORMALIZATION.md) of the Sylver Coinage entry with no hypotheses: every finite ordinal is the Grundy value of a position one move after 4. The finite-state certificates are not part of the theorem and stay in Python. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Shelah-graph club decomposition
+
+A new Lean module proves the [ZFC reduction](results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md) of the Erdős–Galvin–Hajnal Shelah-graph entry with no hypotheses. The model theorems behind the independence conclusion are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the link-path pair-coloring lemma
+
+A new Lean module proves the [ZFC pair-coloring lemma](results/erdos-galvin-hajnal-link-path-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal link-path entry and derives the positive partition relation from the rainbow partition statement, an explicit hypothesis. The consistency results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proofs for word representation, correspondence packing and clique partitions
+
+The [half-order theorem](results/kitaev-word-representation/README.md#lean-verification) gives a uniform word with exactly ⌊n/2⌋ copies per vertex for every word-representable graph of order at least four.
+
+The [clique-free packing proof](results/clique-free-correspondence-packing/README.md#lean-verification) constructs a partition into independent transversals for every fixed forbidden clique size.
+
+The [clique-partition ratio proof](results/erdos-faudree-ordman-clique-ratio/FORMALIZATION.md) establishes the matching upper bound and the strict threshold at 1/56.
+
+## 20 December 2026 — Complete Plagne’s typical order theorem in Lean
+
+The [typical order proof](results/grekos-order-growth/FORMALIZATION.md) constructs one basis for each prescribed sequence of deletion orders. It proves that S(h)/h tends to 2 and gives a uniform bound on the number of exceptional deletions.
+
+## 20 December 2026 — Lean proofs for dense unavoidable hypergraphs and strong six-cycles
+
+The [dense unavoidable hypergraph theorem](results/unavoidable-hypergraphs/README.md#lean-verification) gives upper and lower bounds throughout the stated range of edge counts in every fixed uniformity at least two.
+
+The [strong six-cycle construction](results/erdos-584-strong-c6/README.md#lean-verification) gives a power saving for each fixed 0 &lt; β &lt; 1/2.
+
+## 20 December 2026 — Sharper threshold information bound
+
+The [Steinke–Zakynthinou threshold theorem](results/steinke-zakynthinou-thresholds/) now certifies original conditional mutual information at most 3.83 nats or 6 bits for the existing measurable proper learner, retaining the samplewise accuracy bound. The original Lean endpoints remain available as corollaries.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
@@ -265,6 +429,10 @@ New Lean modules prove all three theorems of the [Carlet linear-structure entry]
 ## 18 December 2026 — Correction to the Grinshpan proof
 
 The [first version](https://github.com/1337isnot1337/solved-conjectures/pull/1892) missed a factor in the derivative estimate. The [revised argument](results/goodman-multivalent/all-degrees-audit.md#correction-of-18-december-2026) uses the reciprocal square root and changes how two neighboring indices share a penalty. The statement and sharp weights are unchanged.
+
+## 16 December 2026 — Lean verification of Féray’s joint cycle laws
+
+The [joint theorem](lean/Conjectures/JointWordFreeGroup.lean) treats fixed finite families of nonidentity free-group words on the same random permutations. It proves joint convergence of ranked cycle lengths, separation from fixed short-cycle counts and the prescribed-label limit for each word. The [proof guide](results/feray-nonpower-words/JOINT-LEAN.md) explains how powers share a marked partition and records the scoped verification for [#2433](https://github.com/1337isnot1337/solved-conjectures/issues/2433), coordinated by Wade Davis (@WadeDavis) with Lean development assisted by OpenAI Codex.
 
 ## 16 December 2026 — Andreas Volkmann’s independent disproof and sharper bounds
 
