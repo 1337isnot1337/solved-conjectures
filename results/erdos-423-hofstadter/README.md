@@ -24,6 +24,6 @@ A window of large prefix sums provides many translates of a much smaller initial
 
 [Proof audit](audit.md) · [Finite cross-checks](check.py)
 
-**Lean status:** none. Written proofs with author checks. No independent mathematical review, refereeing or Lean verification of the new claims.
+**Lean status:** partial. [`Erdos423Hofstadter.lean`](../../lean/Conjectures/Erdos423Hofstadter.lean) and its supporting modules prove the omission theorem and the bound on $`a_n-n`$, using only the standard axioms. A count of primes in short intervals, which follows from the prime number theorem with an error term, enters as an explicit hypothesis. The growth theorem is not formalized. See the [formalization scope](FORMALIZATION.md). Written proofs with author checks. No independent mathematical review or refereeing of the new claims.
 
 If you use these results, please credit Cinna Davis with Codex and cite [Cinna Davis’s site](https://itsdavis.com/) and [this package](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-423-hofstadter) or the specific proof you use. Please also cite the relevant original work in the [source list](sources.md). Cinna’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles give author context.

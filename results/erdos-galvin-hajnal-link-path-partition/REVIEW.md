@@ -1,6 +1,6 @@
 # Independent mathematical review
 
-On 27 November 2026 an independent AI reviewer checked Cinna Davis’s manuscript at `ea4f3ba8ec0978640d95267d068ec77d74170d56`. The review found the argument valid. The result has no Lean formalization or external referee report. [Review on the original PR](https://github.com/1337isnot1337/solved-conjectures/pull/1047#issuecomment-7222756457)
+On 27 November 2026 an independent AI reviewer checked Cinna Davis’s manuscript at `ea4f3ba8ec0978640d95267d068ec77d74170d56`. The review found the argument valid. The result has no external referee report. A [partial Lean formalization](FORMALIZATION.md) was added later. [Review on the original PR](https://github.com/1337isnot1337/solved-conjectures/pull/1047#issuecomment-7222756457)
 
 ## Statement and argument
 

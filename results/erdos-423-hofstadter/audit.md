@@ -28,4 +28,4 @@ The [growth theorem](growth.md) uses the reverse property of closure under all c
 
 Run `python3 -I -B check.py` in this directory. On the tested run the script found 7,894 terms up to 8,192 and compared 45,889 repeated pairs over 3,703 choices of high and low windows. It checked 49 ordinary test intervals. Synthetic omissions exercised the small-hole, distant-hole and exactly aligned identities, including lengths with power-of-two part 128. Counts of these cases may overlap.
 
-These finite tests check algebra and counting, without establishing any asymptotic estimate. The written proofs have been checked by their author. There has been no independent mathematical review, refereeing or Lean verification of the new results.
+These finite tests check algebra and counting, without establishing any asymptotic estimate. The written proofs have been checked by their author. There has been no independent mathematical review or refereeing of the new results. A [partial Lean formalization](FORMALIZATION.md) proves the omission theorem from a short-interval prime count.

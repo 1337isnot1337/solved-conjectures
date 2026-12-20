@@ -6,6 +6,38 @@ The [proof for triples](results/liu-mubayi-nonjump/FORMALIZATION.md) gives non-j
 
 The [ten-cycle proof](results/duke-erdos-rodl-ten-cycles/FORMALIZATION.md) establishes both sides of the threshold. The power loss applies even to 2-connected subgraphs of diameter at most five.
 
+## 20 December 2026 — Lean proof of the squarefree-sumset energy bound
+
+A new Lean module proves the [energy bound](results/erdos-1109-squarefree-sumsets/FORMALIZATION.md) of the Erdős–Sárközy squarefree-sumset entry with no hypotheses, and the size bound from a large-sieve estimate and Yu’s four-fraction count, explicit hypotheses. The entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the distinct-multiples prime reduction
+
+A new Lean module proves the [prime reduction](results/erdos-711-distinct-multiples/FORMALIZATION.md) of the Erdős–Pomerance distinct-multiples entry with no hypotheses: both bounds and the equivalence of the three subpower statements. The entry’s Lean status is now full. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the mobile general position reduction
+
+A new Lean module proves that the [reduction](results/mobile-general-position-complexity/FORMALIZATION.md) of the mobile general position entry is correct in both directions for all four variants on finite graphs with two proper four-colourings. The PSPACE statements are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the repeated-pair partition cores
+
+A new Lean module proves the [positive direction](results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal repeated-pair entry from the pair-rainbow relation, an explicit hypothesis, and the combinatorics of its new forcing as theorems about the poset. Forcing metatheory is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Hofstadter omission bound
+
+New Lean modules prove the [omission theorem](results/erdos-423-hofstadter/FORMALIZATION.md) of the Erdős 423 entry and the bound $`a_n-n\gg\log n/\log\log n`$ for Hofstadter’s sequence. A short-interval prime count is an explicit hypothesis and the growth theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 20 December 2026 — Lean proof of Sylver Coinage coverage after 4
+
+A new Lean module proves the [coverage theorem](results/sylver-coinage-grundy-four/FORMALIZATION.md) of the Sylver Coinage entry with no hypotheses: every finite ordinal is the Grundy value of a position one move after 4. The finite-state certificates are not part of the theorem and stay in Python. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Shelah-graph club decomposition
+
+A new Lean module proves the [ZFC reduction](results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md) of the Erdős–Galvin–Hajnal Shelah-graph entry with no hypotheses. The model theorems behind the independence conclusion are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the link-path pair-coloring lemma
+
+A new Lean module proves the [ZFC pair-coloring lemma](results/erdos-galvin-hajnal-link-path-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal link-path entry and derives the positive partition relation from the rainbow partition statement, an explicit hypothesis. The consistency results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Lean proofs for word representation, correspondence packing and clique partitions
 
 The [half-order theorem](results/kitaev-word-representation/README.md#lean-verification) gives a uniform word with exactly ⌊n/2⌋ copies per vertex for every word-representable graph of order at least four.

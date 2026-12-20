@@ -1273,7 +1273,7 @@ Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_ta
 
 ## Erdős–Sárközy squarefree sumsets
 
-Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
+The Lean module [`Erdos1109SquarefreeSumsets.lean`](../lean/Conjectures/Erdos1109SquarefreeSumsets.lean) proves the energy bound unconditionally and the size bound from two explicit hypotheses, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1109-squarefree-sumsets/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
 
 ## Sidon sumset gaps
 
@@ -1503,7 +1503,7 @@ For [the degree-three estimate](../results/erdos-757-sidon-subsets/FORTY-TWO.md)
 
 ## Guy’s Sylver Coinage Question 11
 
-The [lower bound](../results/sylver-coinage-grundy-four/coverage.md) is a written proof. Run `python3 -I -B results/sylver-coinage-grundy-four/check.py` for the separate [finite-state certificates](../results/sylver-coinage-grundy-four/strips.md). The [checker](../results/sylver-coinage-grundy-four/check.py) compares the first 28 rows against direct play, verifies recurrence of complete states 1,440 rows apart and computes the values for the even replies from 6 through 50 that are congruent to 2 modulo four. This leaves infinitely many even replies untreated. The [linear cutoff](../results/sylver-coinage-grundy-four/cutoff.md) is proved for all fixed widths.
+The Lean module [`SylverCoinageGrundyFour.lean`](../lean/Conjectures/SylverCoinageGrundyFour.lean) proves the coverage theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sylver-coinage-grundy-four/FORMALIZATION.md). The [lower bound](../results/sylver-coinage-grundy-four/coverage.md) is a written proof. Run `python3 -I -B results/sylver-coinage-grundy-four/check.py` for the separate [finite-state certificates](../results/sylver-coinage-grundy-four/strips.md). The [checker](../results/sylver-coinage-grundy-four/check.py) compares the first 28 rows against direct play, verifies recurrence of complete states 1,440 rows apart and computes the values for the even replies from 6 through 50 that are congruent to 2 modulo four. This leaves infinitely many even replies untreated. The [linear cutoff](../results/sylver-coinage-grundy-four/cutoff.md) is proved for all fixed widths.
 
 ## Erdős–Herzog–Piranian disk-covering conjecture
 
@@ -1663,7 +1663,7 @@ The Lean module [`Erdos789SimultaneousCongruences.lean`](../lean/Conjectures/Erd
 
 ## Hofstadter’s consecutive-sum sequence
 
-Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
+The Lean modules under [`Erdos423Hofstadter.lean`](../lean/Conjectures/Erdos423Hofstadter.lean) prove the omission theorem from a short-interval prime count, an explicit hypothesis, and are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-423-hofstadter/FORMALIZATION.md). Run `python3 -I -B results/erdos-423-hofstadter/check.py` with assertions enabled. It checks collision counts over prefix-sum windows and the representation identities for prime tests and selected omitted integers. The asymptotic bounds use [written proofs](../results/erdos-423-hofstadter/) with an [author audit](../results/erdos-423-hofstadter/audit.md).
 
 ## Erdős–Sós on gaps between triangle Ramsey numbers
 
@@ -1759,7 +1759,7 @@ Run `python3 results/erdos-295-unit-fraction-length/check_short_intervals.py` wi
 
 ## Erdős–Pomerance distinct multiples
 
-Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
+The Lean module [`Erdos711DistinctMultiples.lean`](../lean/Conjectures/Erdos711DistinctMultiples.lean) proves both bounds and the equivalence without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-711-distinct-multiples/FORMALIZATION.md). Run `python3 -I -B results/erdos-711-distinct-multiples/check_transfer.py` to check translated unions, fractional rotations, rounding and the ends of CRT intervals. The [comparison](../results/erdos-711-distinct-multiples/transfer.md) is a written partial theorem. [Audit and limits](../results/erdos-711-distinct-multiples/REVIEW.md)
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
@@ -2014,7 +2014,7 @@ Run `python3 results/lambie-hanson-uhrik-disjoint-type-guessing/check_tail_flags
 
 ## Erdős–Galvin–Hajnal’s repeated-pair partition problem
 
-Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
+The Lean module [`EGHRepeatedPairPartition.lean`](../lean/Conjectures/EGHRepeatedPairPartition.lean) proves the conditional positive direction and the forcing-poset combinatorics, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md). Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
 
 ## Erdős–Galvin–Hajnal’s four-configuration avoidance problem
 
@@ -2022,7 +2022,7 @@ Read the [CH proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/
 
 ## Erdős–Galvin–Hajnal’s link-path partition problem
 
-Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
+The Lean module [`EGHLinkPathPartition.lean`](../lean/Conjectures/EGHLinkPathPartition.lean) proves the ZFC pair-coloring lemma and the conditional partition relation, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-link-path-partition/FORMALIZATION.md). Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
 
 ## Zhang’s uncountable triple rainbow problem
 
@@ -2162,7 +2162,7 @@ It reconstructs three witnesses, checks all induced four-sets and palette choice
 
 ## Shelah-graph avoidance on the first uncountable ordinal
 
-The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
+The Lean module [`EGHShelahGraphAvoidance.lean`](../lean/Conjectures/EGHShelahGraphAvoidance.lean) proves the ZFC reduction without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md). The [written proof](../results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) and [review](../results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) give the transfinite argument and the precise consistency assumptions. Review the two cited models and check how each slot handles an immediately preceding interval. Run `python3 results/erdos-galvin-hajnal-shelah-graph-avoidance/verify_slots.py` to replay the finite partition and coloring steps. The model existence assertions use the cited set-theoretic results.
 
 ## Erdős–Hajnal’s ordinal-square chromatic problem
 
@@ -2252,7 +2252,7 @@ Run `python3 results/general-position-oriented-trees/verify.py` to compare the f
 
 ## Mobile general position complexity
 
-Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
+The Lean module [`MobileGPComplexity.lean`](../lean/Conjectures/MobileGPComplexity.lean) proves the correctness of the reduction for all four variants and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mobile-general-position-complexity/FORMALIZATION.md). Run `python3 results/mobile-general-position-complexity/verify.py` to compare source recolouring reachability with actual host moves checked by ordinary graph distances. Add `--extended` for more source graphs and endpoint pairs. The [written proof](../results/mobile-general-position-complexity/PROOF.md) applies to every input.
 
 ## Second adjacency eigenvalues and Seidel spread
 
