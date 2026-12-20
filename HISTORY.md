@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the two-turn staging bound for Meyniel’s conjecture
+
+A new Lean module proves the [integral and fractional two-turn staging bounds](results/meyniel-cop-number/FORMALIZATION.md) of the Meyniel entry with no hypotheses: territories whose parts lie within distance two of their stages need $`\sum_i\lfloor\sqrt{2\lvert R_i\rvert}\rfloor`$ cops for capture within two cop turns. The horizon extension and the other notes are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 20 December 2026 — Verify Ulam decompositions for triples and odd uniformities
 
 The [triple-system proof](results/ulam-triple-decompositions/README.md) gives both bounds for every fixed multiplicity at least two and a common-piece estimate for two systems.
