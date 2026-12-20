@@ -2470,3 +2470,5 @@ import Conjectures.Erdos711DistinctMultiples
 import Conjectures.Erdos1109SquarefreeSumsets
 import Conjectures.MubayiResult
 import Conjectures.TenCycleResult
+import Conjectures.CliqueFreePackingSharpResult
+import Conjectures.PCFResult

@@ -44,7 +44,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **10.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
 | **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ |
 | **10.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **10.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ |
-| **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ⬜ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ |
+| **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ |
 | **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ |
 | **10.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ⬜ | **10.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | 🟡 |
 | **10.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **10.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ |
@@ -53,7 +53,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **10.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
 | **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |
 | **10.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **10.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ⬜ |
-| **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ⬜ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ |
+| **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ |
 | **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ |
 
 <details>
