@@ -1,6 +1,6 @@
 # Erdős–Galvin–Hajnal’s link-path partition problem
 
-Cinna Davis’s written proof passed independent mathematical review within the repository. The [source audit](PRIOR-ART.md) records the bounded priority search. The result has no Lean formalization or external referee report.
+Cinna Davis’s written proof passed independent mathematical review within the repository. The [source audit](PRIOR-ART.md) records the bounded priority search. The result has no external referee report. A [partial Lean formalization](FORMALIZATION.md) proves the ZFC pair-coloring lemma and the conditional partition relation.
 
 [Erdős–Galvin–Hajnal (1975), Problem 8/E, p. 473](https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49) asks whether ZFC proves $`\aleph_1\nrightarrow(\aleph_1,\mathcal T_4)^3`$. By their Definition 10.3 and Diagram 4, $`\mathcal T_4`$ consists of the triples $`xab,xbc,xcd`$ on five distinct vertices. Equivalently, the vertices in the order a, b, x, c, d form a three-edge tight path. A copy may have additional edges. Thus the negative relation asserts the existence of a $`\mathcal T_4`$-free 3-graph on $`\omega_1`$ with no uncountable independent set.
 
