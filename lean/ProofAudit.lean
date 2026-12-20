@@ -15386,7 +15386,15 @@ run_cmd do
     `GrekosOrderGrowth.S_limit,
     `GrekosOrderGrowth.Uniform.bound,
     `GrekosOrderGrowth.Uniform.uniform_bound,
-    `GrekosOrderGrowth.Uniform.semigroup_bound]
+    `GrekosOrderGrowth.Uniform.semigroup_bound,
+    `GrunbaumEvenDoubleTorus.exists_even_double_torus_triangulation_without_grunbaum_coloring,
+    `GrunbaumEvenDoubleTorus.T_counts,
+    `GrunbaumEvenDoubleTorus.T_eulerChar,
+    `GrunbaumEvenDoubleTorus.T_isEven,
+    `GrunbaumEvenDoubleTorus.T_loopless,
+    `GrunbaumEvenDoubleTorus.T_hasNonseparatingDigon,
+    `GrunbaumEvenDoubleTorus.T_no_grunbaum_coloring,
+    `GrunbaumEvenDoubleTorus.T_triangle_corners_distinct]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
