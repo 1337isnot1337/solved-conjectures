@@ -83,13 +83,13 @@ private theorem sum_window_indicator_le {n : ℕ} (z : Sample n) (θ : Fin (cycl
   exact h₀.trans ((Finset.card_image_le).trans_eq Finset.card_univ)
 
 private theorem sum_draw_depthCharge_le {n : ℕ} (hn : 0 < n) (z : Sample n) (d : Draw n) :
-    (∑ i : Fin n, ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ)^j)^2) ≤ 72 * n := by
+    (∑ i : Fin n, ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ)^j)^2) ≤ 36 * n := by
   classical
   let len := ((sampleTree n).spans d.2).length
   have hnR : (0 : ℝ) ≤ n := by positivity
   have hDepth (j : Fin len) :
       (∑ i : Fin n, if windowHasRow z d.1 i ((sampleTree n).spans d.2)[j.val]
-        then ((4 / 3 : ℝ)^j.val)^2 else 0) ≤ 8 * n * (((4 / 3 : ℝ)^j.val)^2 * (1 / 2 : ℝ)^j.val) := by
+        then ((4 / 3 : ℝ)^j.val)^2 else 0) ≤ 4 * n * (((4 / 3 : ℝ)^j.val)^2 * (1 / 2 : ℝ)^j.val) := by
     let t := ((sampleTree n).spans d.2)[j.val]
     let E := ((4 / 3 : ℝ)^j.val)^2
     have hc := sum_window_indicator_le z d.1 t
@@ -104,11 +104,30 @@ private theorem sum_draw_depthCharge_le {n : ℕ} (hn : 0 < n) (z : Sample n) (d
       change t = Tree.balanced l k at ht
       rw [ht]
       exact (Fintype.card_congr (Tree.balancedPositionEquiv l k)).trans (Fintype.card_fin _)
-    have hk' : (2 : ℕ)^j.val * (k + 1) ≤ 8*n := by
-      have hh := internal_power_two_le hn d.2 j.val j.isLt
-      rw [Nat.mul_add, Nat.mul_one]
-      omega
-    have hreal : (k + 1 : ℝ) ≤ 8 * n * (1 / 2 : ℝ)^j.val := by
+    have hk' : (2 : ℕ)^j.val * (k + 1) ≤ 4*n := by
+      let s := (2 : ℕ)^j.val
+      have hs : 0 < s := by positivity
+      have hsk : s * k ≤ 2 * n + 1 := hdepth
+      have hsle : s ≤ 2 * n := by
+        have hh := (Nat.le_mul_of_pos_right s hk).trans hsk
+        cases hj : j.val with
+        | zero => simp [s, hj]; omega
+        | succ m =>
+          have he : s = 2^m * 2 := by simp [s, hj, pow_succ]
+          omega
+      change s * (k + 1) ≤ 4*n
+      by_cases he : s = 2*n
+      · have hk1 : k = 1 := by
+          by_contra hne
+          have hk2 : 2 ≤ k := by omega
+          have hh := Nat.mul_le_mul_left s hk2
+          rw [he] at hh hsk
+          omega
+        rw [hk1, he]
+        omega
+      · rw [Nat.mul_add, Nat.mul_one]
+        omega
+    have hreal : (k + 1 : ℝ) ≤ 4 * n * (1 / 2 : ℝ)^j.val := by
       rw [one_div_pow, mul_one_div]
       apply (le_div_iff₀ (by positivity)).mpr
       exact_mod_cast (by simpa [mul_comm] using hk')
@@ -117,7 +136,7 @@ private theorem sum_draw_depthCharge_le {n : ℕ} (hn : 0 < n) (z : Sample n) (d
       exact_mod_cast hc
     calc
       _ ≤ (k + 1 : ℝ) * E := mul_le_mul_of_nonneg_right hcast (by positivity)
-      _ ≤ (8 * n * (1 / 2 : ℝ)^j.val) * E := mul_le_mul_of_nonneg_right hreal (by positivity)
+      _ ≤ (4 * n * (1 / 2 : ℝ)^j.val) * E := mul_le_mul_of_nonneg_right hreal (by positivity)
       _ = _ := by dsimp [E]; ring
   simp only [sum_depths_eq_sum_fin]
   rw [Finset.sum_comm]
@@ -126,41 +145,41 @@ private theorem sum_draw_depthCharge_le {n : ℕ} (hn : 0 < n) (z : Sample n) (d
   rw [← Finset.mul_sum]
   have hdecay := sum_depth_decay_le len
   rw [← Fin.sum_univ_eq_sum_range] at hdecay
-  have hfin := mul_le_mul_of_nonneg_left hdecay (by positivity : 0 ≤ 8 * (n : ℝ))
+  have hfin := mul_le_mul_of_nonneg_left hdecay (by positivity : 0 ≤ 4 * (n : ℝ))
   convert hfin using 1
   ring
 
 private theorem sum_anchor_indicator_le {n : ℕ} (q : Option (Fin n)) :
-    (∑ i : Fin n, if q = some i then Real.log 2 / 2 else 0) ≤ 1 := by
+    (∑ i : Fin n, if q = some i then Real.log 2 / 2 else 0) ≤ Real.log 2 / 2 := by
   cases q with
-  | none => simp
+  | none => simp; positivity
   | some j =>
-    simp only [Option.some.injEq, Finset.sum_ite_eq, Finset.mem_univ, ite_true]
-    linarith [Real.log_le_self (by norm_num : 0 ≤ (2 : ℝ))]
+    simp only [Option.some.injEq, Finset.sum_ite_eq, Finset.mem_univ, ite_true, le_refl]
 
 theorem sum_ownCharge_le {n : ℕ} (hn : 0 < n) (z : Sample n) :
-    (∑ i : Fin n, ownCharge z i) ≤ 73 := by
+    (∑ i : Fin n, ownCharge z i) ≤ Real.log 2 / 2 + 1323 / 8192 := by
   classical
   unfold ownCharge
   rw [Finset.sum_comm]
   calc
-    _ ≤ ∑ d : Draw n, drawWeight z d * 73 := by
+    _ ≤ ∑ d : Draw n, drawWeight z d * (Real.log 2 / 2 + 1323 / 8192) := by
       apply Finset.sum_le_sum
       intro d _
       simp only [drawCharge, ← Finset.mul_sum, Finset.sum_add_distrib]
       apply mul_le_mul_of_nonneg_left _ (drawWeight_nonneg _ _)
       have hd := sum_draw_depthCharge_le hn z d
       have hnR : 0 < (n : ℝ) := by exact_mod_cast hn
-      have hbound : 1 / (n : ℝ) * (∑ i : Fin n, ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ)^j)^2) ≤ 72 := by
+      have hbound : 147 / (32768 * (n : ℝ)) * (∑ i : Fin n, ∑ j ∈ ownDepths z d i, ((4 / 3 : ℝ)^j)^2) ≤ 1323 / 8192 := by
         calc
-          _ ≤ 1 / (n : ℝ) * (72 * n) := mul_le_mul_of_nonneg_left hd (by positivity)
-          _ = _ := by field_simp
+          _ ≤ 147 / (32768 * (n : ℝ)) * (36 * n) := mul_le_mul_of_nonneg_left hd (by positivity)
+          _ = _ := by field_simp; ring
       linarith [sum_anchor_indicator_le (localDrawCode z d).1.1]
     _ = _ := by rw [← Finset.sum_mul, sum_drawWeight, one_mul]
 
 theorem integrable_ownCharge {n : ℕ} (hn : 0 < n) (D : Measure Observation) [IsProbabilityMeasure D]
     (i : Fin n) : Integrable (fun z : Sample n => ownCharge z i) (sampleMeasure n D) := by
-  apply Integrable.of_bound (measurable_ownCharge i).aestronglyMeasurable 73
+  apply Integrable.of_bound (measurable_ownCharge i).aestronglyMeasurable
+    (Real.log 2 / 2 + 1323 / 8192)
   apply Filter.Eventually.of_forall
   intro z
   have hn₀ : ∀ j : Fin n, 0 ≤ ownCharge z j :=

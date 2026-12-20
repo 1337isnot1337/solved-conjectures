@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Sharper threshold information bound
+
+The [Steinke–Zakynthinou threshold theorem](results/steinke-zakynthinou-thresholds/) now certifies original conditional mutual information at most 3.83 nats or 6 bits for the existing measurable proper learner, retaining the samplewise accuracy bound. The original Lean endpoints remain available as corollaries.
+
 ## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
 
 [The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.

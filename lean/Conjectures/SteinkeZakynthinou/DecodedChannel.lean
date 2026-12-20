@@ -104,7 +104,7 @@ private theorem revealRank_auxMass_eq_code {n : ℕ} (T : Pool n) :
 tree draw and the selector's first surviving queried rank. -/
 theorem learner_poolInformation_le_aux {n : ℕ} (hn : 0 < n) (T : Pool n) :
     (shiftedTreeLearner hn).poolInformation T ≤
-      2 * channelInfo (auxMass T) + Real.log 4 + Real.log 3 := by
+      2 * channelInfo (auxMass T) + Real.log 2 + Real.log 3 := by
   classical
   let A := AuxCode n × Fin (2*n+1)
   let g := fun x : A => decodeThreshold T x.1 x.2
@@ -135,7 +135,7 @@ theorem learner_poolInformation_le_aux {n : ℕ} (hn : 0 < n) (T : Pool n) :
     · exact auxMass_nonneg T s x.1
     · exact le_rfl
   exact (channelInfo_push_le enc _ hrn).trans
-    (channelInfo_revealRank_le (auxMass T) (auxMass_nonneg T) (sum_auxMass T) (properRank T)
+    (channelInfo_revealRank_le_of_moment (auxMass T) (auxMass_nonneg T) (sum_auxMass T) (properRank T) 2
       (properRank_moment T))
 
 end SteinkeZakynthinou
