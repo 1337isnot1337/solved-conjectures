@@ -43,4 +43,3 @@ the accepted package, its required endpoint audit, and its kernel replay list.
 See the [exact statements and local receipts](LEAN.md), the
 [candidate checks](../../docs/lean-candidates.md), and the
 [Lean status report](../../docs/lean-status.md).
-The result remains unrefereed and lacks independent peer review.

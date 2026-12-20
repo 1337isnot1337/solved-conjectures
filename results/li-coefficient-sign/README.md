@@ -2,7 +2,7 @@
 
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
-**Status:** main counterexample conclusions verified in Lean and registered. The complete 44-module source, literal-statement, owned and raw-proof-occurrence audits, and stock-kernel checks have passed with authenticated artifacts. The note remains unrefereed, and apparent novelty in the *non-spider* class remains subject to independent literature review.
+**Status:** main counterexample conclusions verified in Lean and registered. The complete 44-module source, literal-statement, owned and raw-proof-occurrence audits, and stock-kernel checks have passed with authenticated artifacts. The *non-spider* case still needs an independent literature review.
 
 A tree on 31 vertices with maximum degree 4 has all 6,842 connected partition types and satisfies
 

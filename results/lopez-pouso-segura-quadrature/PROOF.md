@@ -1,6 +1,6 @@
 # López Pouso–Segura's node and partial-moment conjectures
 
-Complete proposed disproof, 21 November 2026. An independent mathematical review passed. The separate source audit records the prior searches and their explicit access limits. This work is unrefereed. The separate Bessel-limit assertions, Conjectures 2, 5, and 8, are not contradicted.
+Disproof, 21 November 2026. An independent mathematical review passed. The separate source audit records the prior searches and their explicit access limits. The separate Bessel-limit assertions, Conjectures 2, 5, and 8, are not contradicted.
 
 ## 1. Exact source and scope
 

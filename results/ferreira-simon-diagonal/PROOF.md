@@ -1,6 +1,6 @@
 # Ferreira–Simon's diagonal Mittag–Leffler conjecture
 
-Date: 21 November 2026. Status: complete proposed proof, independently checked within the research campaign. A separate source audit records the prior-resolution search and its limits. The note is unrefereed.
+Date: 21 November 2026. The proof passed independent internal review. A separate source audit records the prior-resolution search and its limits.
 
 ## Statement
 

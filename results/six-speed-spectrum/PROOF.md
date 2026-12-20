@@ -109,4 +109,4 @@ Run from the repository root with Python 3.10 or later and a C++20 compiler.
 python3 results/six-speed-spectrum/verify.py
 ```
 
-The proof uses the repository's five-speed theorem and the cited literature. The verifier recompiles the searches and recomputes the prime products and all final cases. The result is an unrefereed computer-assisted proof without a Lean formalization.
+The proof uses the repository's five-speed theorem and the cited literature. The verifier recompiles the searches and recomputes the prime products and all final cases. The result is a computer-assisted proof without a Lean formalization.

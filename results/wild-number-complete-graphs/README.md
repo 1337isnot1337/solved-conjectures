@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
-**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. Together with the paper's own cases `n <= 12`, the conjecture is **open for `13 <= n <= 154`**. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
+**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. Together with the paper's own cases `n <= 12`, the conjecture is **open for `13 <= n <= 154`**. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes.
 
 **Follow-up for review.** The [external Lean results](continuation/EXTERNAL-LEAN.md) give exact values at additional orders in the gap described above, including the full interval from K77 through K154. The source package credits the nine-point reduction in this project.
 

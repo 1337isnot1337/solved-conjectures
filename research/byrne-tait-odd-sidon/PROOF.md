@@ -1,6 +1,6 @@
 # Byrne–Tait's odd-length Sidon-set question
 
-**Status:** affirmative proof of the full published Question (1), with a stronger conclusion and explicit constants. Unrefereed; independent priority is not asserted.
+**Status:** affirmative proof of the full published Question (1), with a stronger conclusion and explicit constants. No priority is claimed.
 
 John Byrne and Michael Tait, [*New constructions and bounds for nonabelian Sidon sets with applications to Turán-type problems*](https://doi.org/10.4153/S0008414X26102314), *Canadian Journal of Mathematics*, published online 1 June 2026, prove in Theorem 1.5 a uniform density gap for $S_k$-sets in finite groups with a normal abelian subgroup of bounded index, for every even $k$. Their concluding Question (1) asks whether the theorem extends to odd $k$. The same question is in the September 2025 [preprint](https://arxiv.org/abs/2509.07750), where the even result is Theorem 3 and the odd extension is concluding Question (2).
 

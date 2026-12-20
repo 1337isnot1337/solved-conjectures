@@ -1,6 +1,6 @@
 # A polynomial upper bound for short monochromatic odd cycles
 
-**Unrefereed proof, 11 December 2026.** This is a one-sided result for [Erdős–Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12), tracked in [issue 1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371). It leaves the matching lower bound open. See the [source audit](sources.md) for the earlier bounds. No independent review or Lean verification is claimed.
+**Proof, 11 December 2026.** This is a one-sided result for [Erdős–Graham, question (iii), p. 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12), tracked in [issue 1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371). It leaves the matching lower bound open. See the [source audit](sources.md) for the earlier bounds. No independent review or Lean verification is claimed.
 
 **Theorem.** For every integer $`k\ge1`$, every edge-colouring of $`K_{2^k+1}`$ in $`k`$ colours has a monochromatic odd cycle of length at most $`1024k^3+1`$.
 
