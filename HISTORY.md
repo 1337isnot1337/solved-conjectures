@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Shelah-graph club decomposition
+
+A new Lean module proves the [ZFC reduction](results/erdos-galvin-hajnal-shelah-graph-avoidance/FORMALIZATION.md) of the Erdős–Galvin–Hajnal Shelah-graph entry with no hypotheses. The model theorems behind the independence conclusion are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proof of the link-path pair-coloring lemma
 
 A new Lean module proves the [ZFC pair-coloring lemma](results/erdos-galvin-hajnal-link-path-partition/FORMALIZATION.md) of the Erdős–Galvin–Hajnal link-path entry and derives the positive partition relation from the rainbow partition statement, an explicit hypothesis. The consistency results are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.

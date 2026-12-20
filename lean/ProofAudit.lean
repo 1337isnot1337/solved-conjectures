@@ -15294,7 +15294,12 @@ run_cmd do
     `EGHLinkPathPartition.countablyColorable_of_rainbowR3,
     `EGHLinkPathPartition.aleph1_arrow_T4_of_rainbowR3,
     `EGHLinkPathPartition.aleph1_arrow_T4_of_rainbowR,
-    `EGHLinkPathPartition.omega1_countablyColorable_of_rainbowR]
+    `EGHLinkPathPartition.omega1_countablyColorable_of_rainbowR,
+    `EGHShelahGraphAvoidance.shelahFree_iff,
+    `EGHShelahGraphAvoidance.isHajnalMateType_iff_finiteBelow,
+    `EGHShelahGraphAvoidance.no_shelahFree_aleph1Chromatic_of_hajnalMate_colorable,
+    `EGHShelahGraphAvoidance.shelahFree_aleph1Chromatic_of_hajnalMate,
+    `EGHShelahGraphAvoidance.exists_shelahFree_aleph1Chromatic_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
