@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of the harmonic-denominator gap theorem
+
+A new Lean module proves the [gap theorem](results/shiu-harmonic-denominators/FORMALIZATION.md) of Shiu’s harmonic-denominator entry and the refutation of the two-sided estimate. Kronecker’s theorem is proved in the module; Emsalem’s published hyperplane bound is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of the Niho parity test
 
 A new Lean module proves the [necessary parity test](results/niho-four-values/FORMALIZATION.md) of the four-valued Niho entry from the four-valued Walsh hypothesis. The two infinite classification statements remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

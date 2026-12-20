@@ -169,7 +169,7 @@ The badges track this repository’s shared Lean package. [External proofs and m
 | **167.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **306.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
 | **167.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **311.** [McCrea's conjecture](results/mccrea-single-crossover/) | ⬜ |
 | **167.** [Ulas’s disjoint-block square-product conjecture](results/ulas-disjoint-square-blocks/) | ✅ | **311.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
-| **167.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | ⬜ | **311.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
+| **167.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 | **311.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
 | **167.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **311.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | 🟡 |
 | **167.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **315.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
 | **167.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ | **315.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
