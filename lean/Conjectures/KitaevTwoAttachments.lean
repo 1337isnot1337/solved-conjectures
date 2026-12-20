@@ -14,7 +14,7 @@ open Finset Exposure
 open scoped Classical
 noncomputable section
 
-variable {V : Type*} {G : SimpleGraph V} {F : Costs V} {D : SemiTransitive G}
+variable {V : Type*} {G H : SimpleGraph V} {F : Costs V} {D : SemiTransitive G}
     {P Q A B C E : Finset V} {a b x y r s w z : V} {d e : ℤ} {t : ℕ}
 
 private theorem append_cost (F : Costs V) (u z v : V) (xs ys : List V) :
@@ -32,10 +32,10 @@ private def Joint (G : SimpleGraph V) (F : Costs V) (P : Finset V) (a b : V) (d 
       ∃ f, MatchingOn G (P \ (a :: xs).toFinset) f
 
 private theorem join (sep : Disjoint P Q)
-    (left : Route G F P a x d) (right : Route G F Q y b e) :
+    (left : CrossRoute G F P a x d) (right : CrossRoute G F Q y b e) :
     Joint G F (P ∪ Q) a b (d + F.c y x + e) := by
-  obtain ⟨xs,k,hn,hp,_,_,lx,_,cx,mp⟩ := left
-  obtain ⟨ys,l,hm,hq,_,_,ly,_,cy,mq⟩ := right
+  obtain ⟨xs,k,hn,hp,_,_,lx,cx,mp⟩ := left
+  obtain ⟨ys,l,hm,hq,_,_,ly,cy,mq⟩ := right
   have eq : (a :: (xs ++ y :: ys)).toFinset =
       (a :: xs).toFinset ∪ (y :: ys).toFinset := by
     change ((a :: xs) ++ y :: ys).toFinset = _
@@ -102,9 +102,9 @@ private theorem failed_step {u v i j : V}
   omega
 
 private theorem failed {i j : V} (u z : V) (vs : List V)
-    (left : Joint G D.costs P a b d) (right : Joint G D.costs P b a e)
+    (left : Joint H D.costs P a b d) (right : Joint H D.costs P b a e)
     (hit : G.Adj i a) (hit' : G.Adj j b) (cheap : d + e ≤ 1)
-    (bad : ¬Splice G D.costs P t u z vs) :
+    (bad : ¬Splice H D.costs P t u z vs) :
     2*D.costs.cost u z vs + 2*t + (vs ++ [z]).count i + (vs ++ [z]).count j +
       D.costs.c a z + D.costs.c b z ≤ vs.length + 1 + D.costs.c a u + D.costs.c b u := by
   induction vs generalizing u with
@@ -130,13 +130,13 @@ variable {T : Tour V} {p : ℕ}
 tour has just one extra vertex beyond twice its allowance. -/
 private theorem restore {i j : V} (good : Tour.Good D.costs T p)
     (sep : Disjoint T.nodes.toFinset P) (hi : i ∈ T.nodes) (hj : j ∈ T.nodes)
-    (left : Joint G D.costs P a b d) (right : Joint G D.costs P b a e)
+    (left : Joint H D.costs P a b d) (right : Joint H D.costs P b a e)
     (hit : G.Adj i a) (hit' : G.Adj j b) (cheap : d + e ≤ 1) :
-    Covered G D.costs (T.nodes.toFinset ∪ P) := by
+    Covered H D.costs (T.nodes.toFinset ∪ P) := by
   let t := p - T.price D.costs
   have size := good.size
   have cost := good.cheap
-  have can : Splice G D.costs P t T.root T.root T.tail := by
+  have can : Splice H D.costs P t T.root T.root T.tail := by
     by_contra bad
     have le := failed T.root T.root T.tail left right hit hit' cheap bad
     have rotate (v) (hv : v ∈ T.nodes) : 0 < (T.tail ++ [T.root]).count v :=
@@ -178,16 +178,16 @@ theorem attached (D : SemiTransitive G)
     (ab : Disjoint A B) (ce : Disjoint C E) (sep : Disjoint (A ∪ B) (C ∪ E))
     (ind : ∀ x ∈ A ∪ C, ∀ y ∈ A ∪ C, ¬G.Adj x y)
     (fail : ¬Admissible D.costs (A ∪ C))
-    (bad : ¬Covered G D.costs (A ∪ B)) (bad' : ¬Covered G D.costs (C ∪ E))
+    (bad : ¬Covered (crossing G (A ∪ C)) D.costs (A ∪ B)) (bad' : ¬Covered (crossing G (A ∪ C)) D.costs (C ∪ E))
     (good : Tour.Good D.costs T p)
     (outside : Disjoint T.nodes.toFinset ((A ∪ B) ∪ (C ∪ E)))
     (hit : ∃ i ∈ T.nodes, ∃ a ∈ A, G.Adj i a)
     (hit' : ∃ j ∈ T.nodes, ∃ b ∈ C, G.Adj j b) :
-    Covered G D.costs (T.nodes.toFinset ∪ ((A ∪ B) ∪ (C ∪ E))) := by
+    Covered (crossing G (A ∪ C)) D.costs (T.nodes.toFinset ∪ ((A ∪ B) ∪ (C ∪ E))) := by
   obtain ⟨i,hi,a,ha,edge⟩ := hit
   obtain ⟨j,hj,b,hb,edge'⟩ := hit'
-  obtain ⟨g,one⟩ := first.routes D ab
-  obtain ⟨h,two⟩ := last.routes D ce
+  obtain ⟨g,one⟩ := first.cross_routes D ab ind (.inl subset_union_left)
+  obtain ⟨h,two⟩ := last.cross_routes D ce ind (.inl subset_union_right)
   obtain ⟨x,hx,y,hy,u,hu,v,hv,cheap⟩ :=
     cross_pair (g := g) (h := h) D one two subset_union_left subset_union_left sep ha hb
       ind fail bad bad'

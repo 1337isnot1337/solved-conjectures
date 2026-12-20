@@ -1,4 +1,5 @@
 import Conjectures.KitaevExposure
+import Conjectures.KitaevCrossMatching
 
 /-!
 # The reversed tree in a three-unit reduction
@@ -31,13 +32,18 @@ def Covered (G : SimpleGraph V) (F : Costs V) (Z : Finset V) : Prop :=
   ∃ (T : Tour V) (k : ℕ), Tour.Good F T k ∧ T.nodes.toFinset ⊆ Z ∧
     ∃ f, MatchingOn G (Z \ T.nodes.toFinset) f
 
+theorem Covered.mono {H : SimpleGraph V} {F : Costs V} {Z : Finset V}
+    (h : Covered G F Z) (sub : G ≤ H) : Covered H F Z := by
+  obtain ⟨T,k,good,inside,m,paired⟩ := h
+  exact ⟨T,k,good,inside,m,matching_mono sub paired⟩
+
 private theorem insert_path {F : Costs V} {g : V → ℤ}
     (unique : [a,b,c,d].Nodup) (key : [a,b,c,d].toFinset = K)
     (hd : Disjoint K B) (sum : F.c b a + F.c c b + F.c d c + F.c a d = 2)
-    (path : Route G F B x y (g x - g y))
+    (path : CrossRoute G F B x y (g x - g y))
     (low : (F.c x a : ℤ) + g x + ((F.c b y : ℤ) - g y) ≤ F.c b a) :
     Covered G F (K ∪ B) := by
-  obtain ⟨xs,k,hn,sub,_,_,len,_,price,rest⟩ := path
+  obtain ⟨xs,k,hn,sub,_,_,len,price,rest⟩ := path
   let T : Tour V := ⟨a,x :: (xs ++ [b,c,d])⟩
   have perm : T.nodes.Perm ([a,b,c,d] ++ (x :: xs)) :=
     (List.perm_append_comm (l₁ := x :: xs) (l₂ := [b,c,d])).cons a
@@ -69,15 +75,15 @@ private theorem insert_path {F : Costs V} {g : V → ℤ}
     tauto
   rwa [rem]
 
-/-- Insert a path from a reversed tree. Its tree vertices need not
-form an independent set. -/
-theorem reversed (D : SemiTransitive G) (tree : Grown G {r} U B)
-    (apart : Disjoint U B) (hd : Disjoint K (U ∪ B))
+private theorem from_routes {H : SimpleGraph V} (D : SemiTransitive G)
+    (routes : ∃ g : V → ℤ, ∀ x ∈ U, ∀ y ∈ U,
+      CrossRoute H D.costs (U ∪ B) x y (g x - g y))
+    (hd : Disjoint K (U ∪ B))
     (unique : [a,b,c,d].Nodup) (key : [a,b,c,d].toFinset = K)
     (sum : D.costs.c b a + D.costs.c c b + D.costs.c d c + D.costs.c a d = 2)
     (touch : ∀ i ∈ K, ∃ v ∈ U, G.Adj i v) :
-    Covered G D.costs (K ∪ (U ∪ B)) := by
-  obtain ⟨g,paths⟩ := tree.routes D apart
+    Covered H D.costs (K ∪ (U ∪ B)) := by
+  obtain ⟨g,paths⟩ := routes
   have ne : U.Nonempty := by
     obtain ⟨v,hv,_⟩ := touch a (by rw [← key]; simp)
     exact ⟨v,hv⟩
@@ -95,7 +101,7 @@ theorem reversed (D : SemiTransitive G) (tree : Grown G {r} U B)
     omega
   have pick (i j l m : V) (perm : [i,j,l,m].Perm [a,b,c,d])
       (total : D.costs.c j i + D.costs.c l j + D.costs.c m l + D.costs.c i m = 2)
-      (le : L i + R j ≤ D.costs.c j i) : Covered G D.costs (K ∪ (U ∪ B)) :=
+      (le : L i + R j ≤ D.costs.c j i) : Covered H D.costs (K ∪ (U ∪ B)) :=
     insert_path (g := g) (perm.nodup_iff.mpr unique)
       ((List.toFinset_eq_of_perm _ _ perm).trans key) hd total
       (paths _ (hp i) _ (hq j)) le
@@ -112,15 +118,28 @@ theorem reversed (D : SemiTransitive G) (tree : Grown G {r} U B)
   have := bound d (by rw [← key]; simp)
   omega
 
+/-- Insert a path from a reversed tree. Its tree vertices need not
+form an independent set. -/
+theorem reversed (D : SemiTransitive G) (tree : Grown G {r} U B)
+    (apart : Disjoint U B) (hd : Disjoint K (U ∪ B))
+    (unique : [a,b,c,d].Nodup) (key : [a,b,c,d].toFinset = K)
+    (sum : D.costs.c b a + D.costs.c c b + D.costs.c d c + D.costs.c a d = 2)
+    (touch : ∀ i ∈ K, ∃ v ∈ U, G.Adj i v) :
+    Covered G D.costs (K ∪ (U ∪ B)) := by
+  obtain ⟨g,paths⟩ := tree.routes D apart
+  exact from_routes D ⟨g,fun x hx y hy => (paths x hx y hy).forget_chain⟩
+    hd unique key sum touch
+
 /-- The full three-unit drop, including coverage of every removed
 vertex and a matching on the retained side. -/
 theorem three_drop (D : SemiTransitive G) (apart : Disjoint X S)
+    (ind : ∀ x ∈ X, ∀ y ∈ X, ¬G.Adj x y)
     (sub : K ⊆ X) (unique : [a,b,c,d].Nodup) (key : [a,b,c,d].toFinset = K)
     (sum : D.costs.c b a + D.costs.c c b + D.costs.c d c + D.costs.c a d = 2)
     (every : ∀ J ⊆ K, J.card = 3 → Exposes G X S J)
     (no : ¬Exposes G X S K) :
     ∃ Y U : Finset V, K ⊆ Y ∧ Removal G X S Y U ∧
-      Y.card = U.card + 3 ∧ Covered G D.costs (Y ∪ U) := by
+      Y.card = U.card + 3 ∧ Covered (crossing G Y) D.costs (Y ∪ U) := by
   have size : K.card = 4 := by rw [← key,List.toFinset_card_of_nodup unique]; rfl
   obtain ⟨Y,U,ky,eq,rem,card,r,tree⟩ := three sub size every no
   have hd : Disjoint U Y := apart.symm.mono rem.labels rem.letters
@@ -132,7 +151,9 @@ theorem three_drop (D : SemiTransitive G) (apart : Disjoint X S)
     rw [eq] at hy
     obtain ⟨_,v,hv,e⟩ := mem_within.mp hy
     exact ⟨v,hv,e.symm⟩
-  have cover := reversed D tree (hd.mono_right sdiff_subset) sep unique key sum touch
+  have routes := tree.cross_routes (X := Y) D (hd.mono_right sdiff_subset)
+    (fun x hx y hy => ind x (rem.letters hx) y (rem.letters hy)) (.inr sdiff_subset)
+  have cover := from_routes D routes sep unique key sum touch
   have union : K ∪ (U ∪ (Y \ K)) = Y ∪ U := by
     rw [union_comm U,← union_assoc,union_sdiff_of_subset ky]
   rw [union] at cover

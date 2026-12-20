@@ -95,7 +95,7 @@ cases keep the original data for restoration in reverse order. -/
 inductive Drop (D : SemiTransitive G) (Y U : Finset V) : Prop
   | two (size : Y.card = U.card + 2) (bad : ¬Admissible D.costs Y)
       (trees : ∃ R, R.card = 2 ∧ Grown G R Y U) (cover : EvenCovered D (Y ∪ U))
-  | three (size : Y.card = U.card + 3) (cover : Covered G D.costs (Y ∪ U))
+  | three (size : Y.card = U.card + 3) (cover : Covered (crossing G Y) D.costs (Y ∪ U))
   | four (empty : U = ∅) (letters : ∃ a b c d, TwoTwo D a b c d ∧ Y = [a,b,c,d].toFinset)
       (balanced : D.Balanced Y)
 
@@ -113,7 +113,7 @@ theorem Drop.cover (h : Drop D Y U) :
     EvenCovered D (Y ∪ U) ∨ Covered G D.costs (Y ∪ U) := by
   cases h with
   | two _ _ _ even => exact .inl even
-  | three _ odd => exact .inr odd
+  | three _ odd => exact .inr (odd.mono crossing_le)
   | four empty _ balanced =>
     rw [empty,union_empty]
     exact .inl ⟨Y,Subset.rfl,balanced,id,by simp [MatchingOn]⟩
@@ -152,7 +152,7 @@ theorem TwoTwo.reduce (h : TwoTwo D a b c d) (sub : [a,b,c,d].toFinset ⊆ X)
     obtain ⟨_,v,hv,_⟩ := mem_within.mp hz
     exact (notMem_empty v hv).elim
   by_cases every : ∀ J ⊆ K, J.card = 3 → Exposes G X S J
-  · obtain ⟨Y,U,_,rem,size,cover⟩ := three_drop D apart sub h.unique rfl h.cost every all
+  · obtain ⟨Y,U,_,rem,size,cover⟩ := three_drop D apart ind sub h.unique rfl h.cost every all
     exact ⟨Y,U,rem,.three size cover⟩
   push Not at every
   obtain ⟨J,hj,size,no⟩ := every

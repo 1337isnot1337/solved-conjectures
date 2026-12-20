@@ -15,7 +15,7 @@ open Finset Exposure
 open scoped Classical
 noncomputable section
 
-variable {V : Type*} [DecidableEq V] {G : SimpleGraph V} {D : SemiTransitive G}
+variable {V : Type*} [DecidableEq V] {G H : SimpleGraph V} {D : SemiTransitive G}
     {A B C E P Q R S X Y : Finset V} {g h : V → ℤ} {r s x y : V}
 
 /-- Two roots give disjoint trees whose labels also partition the old
@@ -54,7 +54,7 @@ def EvenCovered (D : SemiTransitive G) (R : Finset V) : Prop :=
 namespace TwoTrees
 
 def Routes (G : SimpleGraph V) (F : Costs V) (A P : Finset V) (g : V → ℤ) :=
-  ∀ x ∈ A, ∀ y ∈ A, Route G F P x y (g x - g y)
+  ∀ x ∈ A, ∀ y ∈ A, CrossRoute G F P x y (g x - g y)
 
 theorem glue {L W : Finset V} (hd : Disjoint P Q) (lp : L ⊆ P) (wq : W ⊆ Q)
     (first : ∃ f, MatchingOn G (P \ L) f) (last : ∃ f, MatchingOn G (Q \ W) f) :
@@ -68,9 +68,9 @@ theorem glue {L W : Finset V} (hd : Disjoint P Q) (lp : L ⊆ P) (wq : W ⊆ Q)
   rw [eq]
   exact MatchingOn.join (hd.mono sdiff_subset sdiff_subset) first last
 
-theorem singleton_rest (paths : Routes G D.costs A P g) (hx : x ∈ A) :
+theorem singleton_rest {F : Costs V} (paths : Routes G F A P g) (hx : x ∈ A) :
     ∃ f, MatchingOn G (P \ {x}) f := by
-  obtain ⟨vs,_,_,_,_,hx',_,_,_,rest⟩ := paths x hx x hx
+  obtain ⟨vs,_,_,_,_,hx',_,_,rest⟩ := paths x hx x hx
   simpa only [hx' rfl,List.toFinset_cons,List.toFinset_nil,LawfulSingleton.insert_empty_eq] using rest
 
 private theorem with_single (hd : Disjoint P Q) (good : Covered G D.costs P)
@@ -97,13 +97,13 @@ private theorem with_single (hd : Disjoint P Q) (good : Covered G D.costs P)
 
 /-- If no path closes cheaply, these particular route potentials
 satisfy the admissibility identity. -/
-theorem internal (paths : Routes G D.costs A P g)
-    (ind : ∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) (bad : ¬Covered G D.costs P) :
+theorem internal (paths : Routes H D.costs A P g)
+    (ind : ∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) (bad : ¬Covered H D.costs P) :
     ∀ x ∈ A, ∀ y ∈ A, x ≠ y → (D.costs.c y x : ℤ) = 1 + g x - g y := by
   have high (x) (hx : x ∈ A) (y) (hy : y ∈ A) (ne : x ≠ y) :
       g y - g x < (D.costs.c x y : ℤ) := by
     by_contra! low
-    obtain ⟨vs,k,hn,sub,last,_,len,_,price,rest⟩ := paths x hx y hy
+    obtain ⟨vs,k,hn,sub,last,_,len,price,rest⟩ := paths x hx y hy
     have hp : 0 < k := by
       by_contra! hk
       have he := List.length_eq_zero_iff.mp (show vs.length = 0 by omega)
@@ -132,11 +132,11 @@ private theorem concat_cost (F : Costs V) (x y : V) (vs ws : List V) :
   | cons v vs ih => simp only [List.cons_append,Costs.cost,ih,add_assoc]
 
 private theorem join_paths {u v : V} (hd : Disjoint P Q)
-    (left : Route G D.costs P x y (g x - g y)) (right : Route G D.costs Q u v (h u - h v))
+    (left : CrossRoute G D.costs P x y (g x - g y)) (right : CrossRoute G D.costs Q u v (h u - h v))
     (cross : (D.costs.c u y : ℤ) + h u - g y + ((D.costs.c x v : ℤ) + g x - h v) ≤ 1) :
     EvenCovered D (P ∪ Q) := by
-  obtain ⟨vs,k,hn,sub,_,_,len,_,price,rest⟩ := left
-  obtain ⟨ws,l,hn',sub',_,_,len',_,price',rest'⟩ := right
+  obtain ⟨vs,k,hn,sub,_,_,len,price,rest⟩ := left
+  obtain ⟨ws,l,hn',sub',_,_,len',price',rest'⟩ := right
   refine ⟨(x :: vs).toFinset ∪ (u :: ws).toFinset,union_subset_union sub sub',?_,
     glue hd sub sub' rest rest'⟩
   refine ⟨x,vs ++ u :: ws,k+l+1,?_,?_,?_,?_⟩
@@ -156,12 +156,12 @@ private theorem join_paths {u v : V} (hd : Disjoint P Q)
 /-- The two adjusted crossing costs can be made to sum to at most
 one, unless the two components share a potential function. -/
 theorem cross_pair (D : SemiTransitive G)
-    (one : Routes G D.costs A P g) (two : Routes G D.costs C Q h)
+    (one : Routes H D.costs A P g) (two : Routes H D.costs C Q h)
     (ap : A ⊆ P) (cq : C ⊆ Q) (hd : Disjoint P Q)
     (ar : r ∈ A) (cs : s ∈ C)
     (ind : ∀ x ∈ A ∪ C, ∀ y ∈ A ∪ C, ¬G.Adj x y)
     (fail : ¬Admissible D.costs (A ∪ C))
-    (first : ¬Covered G D.costs P) (last : ¬Covered G D.costs Q) :
+    (first : ¬Covered H D.costs P) (last : ¬Covered H D.costs Q) :
     ∃ x ∈ A, ∃ y ∈ C, ∃ u ∈ A, ∃ v ∈ C,
       (D.costs.c v u : ℤ) + h v - g u + ((D.costs.c x y : ℤ) + g x - h y) ≤ 1 := by
   have left := internal one (fun x hx y hy => ind x (mem_union_left _ hx) y (mem_union_left _ hy)) first
@@ -225,6 +225,19 @@ private theorem incompatible (D : SemiTransitive G)
 
 end TwoTrees
 
+/-- Keep the matching incident to the designated independent side even
+when only one of several trees yields the good tour. -/
+theorem Grown.cross_outcomes (D : SemiTransitive G) (tree : Grown G {r} A B)
+    (ab : Disjoint A B) (ax : A ⊆ X)
+    (ind : ∀ x ∈ X, ∀ y ∈ X, ¬G.Adj x y) :
+    Covered (crossing G X) D.costs (A ∪ B) ∨ Admissible D.costs A := by
+  obtain ⟨g,paths⟩ := tree.cross_routes D ab ind (.inl ax)
+  by_cases can : Covered (crossing G X) D.costs (A ∪ B)
+  · exact .inl can
+  exact .inr ⟨g,TwoTrees.internal (g := g) paths
+    (fun x hx y hy => ind _ (ax hx) _ (ax hy)) can⟩
+
+
 /-- If the two components cannot share one system of source potentials,
 the whole forest splits into a balanced even tour and a matching. -/
 theorem Grown.two_trees (D : SemiTransitive G) (tree : Grown G R X S)
@@ -249,7 +262,9 @@ theorem Grown.two_trees (D : SemiTransitive G) (tree : Grown G R X S)
     simp only [mem_union]
     tauto
   rw [eq]
-  exact TwoTrees.incompatible (g := g) (h := h) D paths paths' subset_union_left
+  exact TwoTrees.incompatible (g := g) (h := h) D
+    (fun x hx y hy => (paths x hx y hy).forget_chain)
+    (fun x hx y hy => (paths' x hx y hy).forget_chain) subset_union_left
     subset_union_left disj ar cs ind fail
 
 /-- The two-unit reduction retains a matching outside the region and

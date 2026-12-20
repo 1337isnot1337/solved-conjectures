@@ -163,7 +163,7 @@ inductive Outcome (D : SemiTransitive G) (X : Finset V) : Prop
   | sources (lo : (neighbors G X).card + 1 ≤ X.card)
       (hi : X.card ≤ (neighbors G X).card + 2) (admissible : Admissible D.costs X)
   | odd (size : X.card = (neighbors G X).card + 1)
-      (tour : Covered G D.costs (X ∪ neighbors G X))
+      (tour : Covered (crossing G X) D.costs (X ∪ neighbors G X))
   | even (size : X.card = (neighbors G X).card + 2)
       (trees : Drop D X (neighbors G X))
   | large (size : (neighbors G X).card + 3 ≤ X.card) (order : NoTwoTwo D X)
@@ -197,7 +197,7 @@ theorem Terminal.outcome (final : Terminal D X) : Outcome D X := by
   · obtain ⟨r,hr⟩ := card_eq_one.mp one
     rw [hr] at forest
     apply Outcome.odd (show X.card = S.card + 1 by omega)
-    rcases forest.outcomes D apart final.independent with cover|potential
+    rcases forest.cross_outcomes D apart Subset.rfl final.independent with cover|potential
     · exact cover
     exact (admissible potential).elim
   have two : R.card = 2 := by omega
