@@ -532,7 +532,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | Conjectures 2 and 28. After one deletion preserving the basis property, exact order at most h becomes at most h(h+1)/2 + 1 for every h ≥ 2. The finite theorem gives periodicity and multiple representations. | ⬜ Not formalized | [Computer-assisted proof](results/plagne-exact-order/PROOF.md) · [Exact enumeration](results/plagne-exact-order/verify.py) · [Source and checks](results/plagne-exact-order/REVIEW.md) |
+| [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | Conjectures 2 and 28. After one deletion preserving the basis property, exact order at most h becomes at most h(h+1)/2 + 1 for every h ≥ 2. The finite theorem gives periodicity and multiple representations. | Partial | [Computer-assisted proof](results/plagne-exact-order/PROOF.md) · [Exact enumeration](results/plagne-exact-order/verify.py) · [Source and checks](results/plagne-exact-order/REVIEW.md) · [Lean scope](results/plagne-exact-order/FORMALIZATION.md) |
 
 ## Chords in cycles
 

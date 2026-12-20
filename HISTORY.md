@@ -1,5 +1,9 @@
 # History
 
+## 20 December 2026 — Lean proof of Plagne’s Conjecture 28 for large orders
+
+A new Lean module proves [Plagne’s Conjecture 28](results/plagne-exact-order/FORMALIZATION.md) for every $`h\ge48`$ with no hypotheses, including a proof of Kneser’s addition theorem. The smaller orders and the transfer to Conjecture 2 are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

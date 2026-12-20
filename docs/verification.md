@@ -951,7 +951,7 @@ Run `python3 results/ceg-covering-extrema/verify.py` with assertions enabled. On
 
 ## Plagne’s exact-order bound for additive bases
 
-Run `python3 results/plagne-exact-order/verify.py` with the Python standard library. The [proof](../results/plagne-exact-order/PROOF.md) reduces the orders from 7 through 47 to 14 possible size profiles and 20 cases including the modulus. The verifier tests 5,998 translations of matching sets and finds no cover. This calculation is essential to the proof. The [verification record](../results/plagne-exact-order/REVIEW.md) explains the larger and smaller orders.
+The Lean module [`PlagneExactOrder.lean`](../lean/Conjectures/PlagneExactOrder.lean) proves Conjecture 28 for every $`h\ge48`$ without hypotheses and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/plagne-exact-order/FORMALIZATION.md). Run `python3 results/plagne-exact-order/verify.py` with the Python standard library. The [proof](../results/plagne-exact-order/PROOF.md) reduces the orders from 7 through 47 to 14 possible size profiles and 20 cases including the modulus. The verifier tests 5,998 translations of matching sets and finds no cover. This calculation is essential to the proof. The [verification record](../results/plagne-exact-order/REVIEW.md) explains the larger and smaller orders.
 
 ## Draganić and Girão’s linear chord question
 
