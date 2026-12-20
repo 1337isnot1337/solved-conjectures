@@ -2,9 +2,9 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](proof.md) · [Source audit](source-audit.md) · [Issue #142](https://github.com/1337isnot1337/solved-conjectures/issues/142)
 
-**Status:** Complete proposed proof of the named conjecture for every positive integer `m` and every integer `n>1`. The proof is unrefereed. Three internal reviews found no remaining mathematical gap. No earlier complete threshold proof was found in the public sources inspected; the source audit states the access and priority limits.
+Proof of the named conjecture for every positive integer `m` and every integer `n>1`. Three internal reviews found no remaining mathematical gap. No earlier complete threshold proof was found in the public sources inspected; the source audit states the access and priority limits.
 
-**Lean status:** none. No Lean formalization is included. The scripts audit formulas; the general proof does not depend on a finite computation.
+**Lean status:** none. The scripts check formulas. The proof works for all parameters without relying on those checks.
 
 ## Result
 

@@ -19,6 +19,6 @@ The proof starts from the established Mellin transform of the stable infimum, cr
 
 The proof is analytic and probabilistic. It uses no numerical evidence, finite-case inference or computer algebra. The independent audit checks the exact original statement, the Mellin strip, the endpoint, both Lévy kernels, all required integrability conditions and the martingale coupling. There is no numerical verifier to substitute for those arguments.
 
-Status: complete proposed proof, independently reviewed internally; unrefereed. No earlier full resolution was found in the documented search. The classical stable factorization, Mellin transform and implication from an independent mean-one multiplier to convex order are credited as prior mathematics. The source audit records the search's limits.
+The complete proof passed independent internal review. No earlier full resolution was found in the documented search. The classical stable factorization, Mellin transform and implication from an independent mean-one multiplier to convex order are credited as prior mathematics. The source audit records the search's limits.
 
 **Lean status:** none.

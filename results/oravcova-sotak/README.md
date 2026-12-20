@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
 
-**Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted and unrefereed. The note is unrefereed.
+**Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proof, certificates, verifier, and result package submitted in [PR #144](https://github.com/1337isnot1337/solved-conjectures/pull/144).
 

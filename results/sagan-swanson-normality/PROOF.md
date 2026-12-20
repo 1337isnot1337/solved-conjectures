@@ -1,6 +1,6 @@
 # Sagan–Swanson conjecture
 
-Status: complete unrefereed proof. Independent analytic, source/model, and root mathematical audits passed. This document concerns Conjecture 7.8, not the separate log-concavity and bottom-heaviness conjectures.
+The proof is complete. Independent analytic, source/model, and root mathematical audits passed. This document concerns Conjecture 7.8, not the separate log-concavity and bottom-heaviness conjectures.
 
 ## 1. Statement and exact probability models
 

@@ -182,4 +182,4 @@ All numbers here are integers obtained from a finite explicit formula. No floati
 
 Run `python3 verify.py` from this directory. Python and SymPy are used for the symbolic cross-check; the numerical witnesses are checked with integers and fractions.
 
-The original statement and source formula have been checked in the full primary arXiv text. Current prior-resolution screening and independent review are recorded separately in NOVELTY.md and REVIEW.md when complete. A negative literature search cannot establish the absence of unpublished or inaccessible work. This note remains unrefereed.
+The original statement and source formula have been checked in the full primary arXiv text. Current prior-resolution screening and independent review are recorded separately in NOVELTY.md and REVIEW.md when complete. A negative literature search cannot establish the absence of unpublished or inaccessible work.

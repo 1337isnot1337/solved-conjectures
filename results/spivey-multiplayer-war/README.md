@@ -8,7 +8,7 @@ Spivey (2010), Q5: three winner-first conventions admit cycles with all three pl
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

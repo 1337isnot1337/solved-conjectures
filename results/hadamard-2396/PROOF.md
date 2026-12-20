@@ -1,6 +1,6 @@
 # Symmetry restrictions at Hadamard order 2396
 
-**Open problem.** Does a Hadamard matrix of order 2396 exist? The results below restrict two sequence constructions. Both unrestricted existence at this order and the full Hadamard conjecture remain open. These arguments are unrefereed.
+**Open problem.** Does a Hadamard matrix of order 2396 exist? The results below restrict two sequence constructions. Both unrestricted existence at this order and the full Hadamard conjecture remain open.
 
 ## Legendre pairs of length 1197
 

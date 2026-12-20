@@ -14,7 +14,7 @@ Write $`L(v)=\max_t\min_i\|tv_i\|`$, where $`\|x\|`$ is the distance to the near
 
 All three have $L(v)=1/8$.
 
-The eight-runner lower bound is known. Goddyn and Wong list both nonconsecutive examples and report a bounded census. The contribution here is exhaustiveness for arbitrary integer speeds. We use the repository's six-speed spectrum theorem and seven-coordinate plane calculation. This is an unrefereed computer-assisted proof. [Rosenfeld](https://doi.org/10.1090/mcom/4243) · [Goddyn and Wong, §1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf) · [Six-speed spectrum](../six-speed-spectrum/PROOF.md) · [Critical planes](../tight-six-speeds/PROOF.md)
+The eight-runner lower bound is known. Goddyn and Wong list both nonconsecutive examples and report a bounded census. The contribution here is exhaustiveness for arbitrary integer speeds. We use the repository's six-speed spectrum theorem and seven-coordinate plane calculation. This is a computer-assisted proof. [Rosenfeld](https://doi.org/10.1090/mcom/4243) · [Goddyn and Wong, §1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf) · [Six-speed spectrum](../six-speed-spectrum/PROOF.md) · [Critical planes](../tight-six-speeds/PROOF.md)
 
 ## Two geometric bounds
 

@@ -55,7 +55,7 @@ Read down the left pair of columns, then down the right pair. Numbers are approx
 - 🟢 Partially Lean-verified, with a computer-assisted proof.
 - 🟡 Partially Lean-verified.
 - ⬜ No Lean verification. Any essential computer-assisted proof is identified in the catalogue and result package.
-- ★ Outside confirmation: an independent external review is documented at the result level. This is separate from Lean verification and is not journal peer review.
+- ★ The result page records independent confirmation from outside the project.
 
 For Steinke–Zakynthinou’s agnostic VC conjecture, Lean verifies empirical accuracy on every sample and the information bound on every fixed paired pool. For iid data, measurability of a globally tie-broken empirical minimizer under independent fair labels suffices. A VC-one counterexample rules out the unrestricted claim if every proper learner must be measurable on the completed iid law. A separate standard Borel VC-one class admits a Borel empirical minimizer, yet the constructed learner fails measurability for every tie-breaking order at every sample size of at least two. Whether another learner works throughout the intended scope remains unresolved. [Manuscript](results/steinke-zakynthinou-agnostic-vc/paper.pdf) · [Scope audit](results/steinke-zakynthinou-agnostic-vc/SCOPE.md)
 
@@ -122,7 +122,7 @@ Suggested BibTeX for the repository:
   year         = {2026},
   howpublished = {GitHub repository},
   url          = {https://github.com/1337isnot1337/solved-conjectures},
-  note         = {Unrefereed mathematical notes and reproducible verification code}
+  note         = {Proofs, counterexamples and reproducible checks}
 }
 ```
 

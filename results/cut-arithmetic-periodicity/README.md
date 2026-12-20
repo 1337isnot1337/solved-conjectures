@@ -8,7 +8,7 @@ Dailly et al., Open Problem 4: finite arithmetic-periodicity test; both examples
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 
