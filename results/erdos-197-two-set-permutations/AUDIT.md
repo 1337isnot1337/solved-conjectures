@@ -44,6 +44,14 @@ allows publication with that limitation stated.
   The comparison used at the final anchor is proved explicitly in
   [the last step](BLOCKS.md#4-a-single-blue-anchor-between-the-scales).
 
+## Earlier public submission
+
+**Correction, 20 December 2026.** The search below missed [humanfia’s Lean submission](https://github.com/humanfia/math/blob/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_197/Solution.lean#L8-L12), listed by [Erdős Ledger](https://erdosledger.com/problems/197). The [GitHub event feed](https://api.github.com/repos/humanfia/math/events?per_page=100) recorded the repository becoming public at 12:28:56 UTC on 3 December (event 22150968001) and a push containing that tree at 12:31:25 (event 29082417455). Our [full candidate](https://github.com/1337isnot1337/solved-conjectures/issues/926#issuecomment-7656599251) dates to 12 December.
+
+[The submitted proof](https://github.com/humanfia/math/blob/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_197/Submission/Obl/Root.lean#L20) treats complementary sets with bijective enumerations from the naturals. The [progression definition](https://github.com/humanfia/math/blob/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_197/ChallengeDeps.lean#L18-L27) allows either direction. Translation by one gives the positive-integer convention. If one class is finite, the other contains a tail. Take its first listed member $`x`$ in that tail and the first member $`y>x`$. Then $`2y-x`$ belongs to the tail and must occur later. Thus the finite case needs no additional hypothesis.
+
+A source check traced 321 local files from the solution. The standalone challenge with its unfinished proof lies outside that import chain. The scan found no explicit axioms or proof placeholders in the files it reached. We have not replayed this development. The earlier claim suffices to withhold a discovery rank while its verification remains pending. A [second Lean submission](https://github.com/gggggguannau-ux/erdos-197-lean/blob/5608fffeb193653ebd5d641bfd09c4b4805ed538/Solution.lean#L395-L414) followed on 17 December.
+
 ## Bounded search for earlier resolutions
 
 The initial search and a repeat before publication on 12 December 2026 used the four original authors, Erdős

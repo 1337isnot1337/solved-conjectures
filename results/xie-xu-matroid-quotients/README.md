@@ -16,4 +16,6 @@ The class has unbounded rank and includes systems outside both the two-matroid i
 
 The [common comparison criterion](proof.md#what-would-suffice-for-the-whole-conjecture) works in both directions for arbitrary deletions and links. Finding the comparison from additive augmentation alone is the open step.
 
-Written proof with author checks. The supplementary calculations use integer arithmetic. No Lean formalization, independent mathematical review or external refereeing.
+Written proof with author checks. The supplementary calculations use integer arithmetic. No independent mathematical review or external refereeing.
+
+**Lean status:** partial. [`XieXuMatroidQuotients.lean`](../../lean/Conjectures/XieXuMatroidQuotients.lean) proves the theorem without the extra ordinary matroid constraint, including the grouped-pair case, using only the standard axioms. Two published facts about Lorentzian polynomials enter as explicit hypotheses. See the [formalization scope](FORMALIZATION.md).

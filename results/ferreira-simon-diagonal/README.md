@@ -20,6 +20,6 @@ The classical Pollard integral expresses the diagonal value as an expectation. I
 
 The analytic proof uses no numerical tests or computer algebra. The independent audit reconstructs the integral normalization, quantile Jacobian, parameter derivative and strict integral comparison. The classical quantile is credited to James's *Lamperti-type laws*.
 
-Status: complete proposed proof, independently reviewed internally; unrefereed. No earlier resolution was found in the sources checked. Search limits and a later paper available only through an extracted version are recorded explicitly. The endpoint limits and crossing consequence are not separate resolution claims.
+The complete proof passed independent internal review. No earlier resolution was found in the sources checked. Search limits and a later paper available only through an extracted version are recorded explicitly. The endpoint limits and crossing consequence are not separate resolution claims.
 
 **Lean status:** partial. Lean proves strict monotonicity of the explicit Pollard density integral and checks termwise differentiation of the Mittag–Leffler series. The diagonal inequality follows under the local Pollard representation hypothesis.

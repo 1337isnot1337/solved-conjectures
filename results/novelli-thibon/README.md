@@ -1,6 +1,6 @@
 # Novelli–Thibon's conjecture
 
-**Status:** complete proposed proof of the corrected form of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed; the notes remain unrefereed.
+Proof of the corrected form of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed.
 
 **Lean status:** partial. Lean verifies the finite commutative monomial product, the Jacobi–Trudi and bialternant identities, and the hook coefficients under the stable alphabet premise. [Precise scope and receipts](FORMALIZATION.md).
 

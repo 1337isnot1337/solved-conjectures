@@ -4,7 +4,7 @@ This supplements the rank-five counterexample in [PROOF.md](PROOF.md). It is not
 [Caiolo–Ferroni–Hoster Conjecture 7.3](https://arxiv.org/html/2605.28474v1#S7.SS2). The rank-five counterexample is
 Cinna Davis's. The rank-threshold supplement and its Lean formalization are by [Keith Adler](https://github.com/keithadler), contributed in [PR #597](https://github.com/1337isnot1337/solved-conjectures/pull/597). The coalescence method is due to
 [Bérczi–Coron–Eur–Li](https://arxiv.org/html/2610.17135v1). The gamma expansion is Theorem 4.9 of Caiolo–Ferroni–Hoster.
-No priority is claimed, and the result is unrefereed.
+No priority is claimed.
 
 ## Theorem
 

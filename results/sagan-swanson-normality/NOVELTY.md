@@ -46,7 +46,7 @@ Both available search engines were used, including current-year and exact-statem
 - `"Sagan" "Swanson" "normality" proof counterexample`
 - `"2205.14078" "normal" proof conjecture`
 
-No exact prior proof or disproof appeared in these searches. The proof is an unrefereed result and remains subject to correction if an earlier resolution or a mathematical error is identified.
+No exact prior proof or disproof appeared in these searches.
 
 ## Independent audit record
 

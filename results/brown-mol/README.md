@@ -1,6 +1,6 @@
 # Brown–Mol's conjecture
 
-Proposed full disproof of the translated-annulus conjecture for subtree roots. The construction gives an infinite family of trees of diameter four with roots strictly inside the conjectured forbidden disk.
+An infinite family of trees of diameter four disproves the translated-annulus conjecture. Their subtree polynomials have roots strictly inside the conjectured forbidden disk.
 
 **Sharp threshold in this family.** The [written supplement](THRESHOLD.md)
 shows that a forbidden root occurs exactly for branch counts of 41 or more.
@@ -28,4 +28,4 @@ The assertion disproved is Brown–Mol's Conjecture 4.2 (2018 preprint; 2020 pub
 
 An earlier ArtificialZeng archive result was checked and concerns trees of diameter at most three only. Its full arbitrary-tree problem is explicitly left open. The present counterfamily has diameter four for every parameter at least two. No claim is made about the conjecture's separate outer radius inequality.
 
-Repository coordination: [issue #210](https://github.com/1337isnot1337/solved-conjectures/issues/210). Independent mathematical, root, and documented priority reviews passed. The argument remains unrefereed; internal review is not journal peer review. Lean checks the actual 1001-vertex counterexample and proves that all sufficiently large trees in the construction have diameter four and a nonzero subtree root in the forbidden disk, counting their actual connected induced vertex sets. Standalone strict source, axiom audit and kernel replay passed; the combined gate is pending. The current audit found no earlier full resolution within its documented coverage.
+Repository coordination: [issue #210](https://github.com/1337isnot1337/solved-conjectures/issues/210). Independent mathematical, root, and documented priority reviews passed. Lean checks the actual 1001-vertex counterexample and proves that all sufficiently large trees in the construction have diameter four and a nonzero subtree root in the forbidden disk, counting their actual connected induced vertex sets. Standalone strict source, axiom audit and kernel replay passed; the combined gate is pending. The current audit found no earlier full resolution within its documented coverage.

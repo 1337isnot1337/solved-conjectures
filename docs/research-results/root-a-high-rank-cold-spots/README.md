@@ -29,8 +29,7 @@ The classical triangular case is included. [Self-review](ALL-RANK-REVIEW.md)
 · [Exact checks of constants](check_universal.py)
 
 Codex derived the all-rank proof for Cinna Davis's Solved Conjectures
-project. The proof is unrefereed, with no independent review or Lean
-formalization. The reviews below concern the earlier results.
+project. The proof still lacks independent review and a Lean formalization. The reviews below concern the earlier results.
 
 ## Earlier results in this project
 

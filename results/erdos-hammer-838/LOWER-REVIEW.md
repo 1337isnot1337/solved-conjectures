@@ -6,7 +6,7 @@ The [proof](LOWER.md) compares the minima of the convex-set count and
 the cup–cap product on a logarithmic scale. Its second part gives the lower
 coefficient $`1056250/4215849>0.25054`$ for the original total count.
 This improves the general $`1/4`$ coefficient from double counting.
-Convergence and the leading constant remain open.
+[Later work](README.md) proves convergence. The exact value of the limit remains open.
 Written with OpenAI Codex in Cinna Davis's project. The checks below
 are author checks. No independent review, formal verification or
 external acceptance is claimed.

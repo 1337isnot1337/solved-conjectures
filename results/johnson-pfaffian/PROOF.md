@@ -1,6 +1,6 @@
 # Johnson's conjecture
 
-Status: complete proposed proof, with separate internal mathematical reviews and a completed bounded prior-resolution audit. The argument remains unrefereed. No finite computation is used in the proof.
+The proof passed internal mathematical review and a separate search for prior solutions. No finite computation is used in the proof.
 
 ## Statement and attribution
 

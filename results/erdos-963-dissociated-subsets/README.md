@@ -4,9 +4,11 @@ Let $f(n)$ be the smallest possible size of a largest dissociated subset in a se
 ```math
  \lim_{n\to\infty}\big(f(n)-\log_2 n\big)=+\infty.
 ```
-In particular the floor bound proposed by Erdős holds for all sufficiently large sets. The proof gives no practical cutoff and the question for every size remains open.
+In particular the floor bound proposed by Erdős holds for all sufficiently large sets. The question for every size remains open.
 
-Every set of $n\ge1$ distinct real numbers contains at least $`\lfloor\log_2 n\rfloor-6`$ elements whose subset sums are all different. This estimate applies even below the unknown cutoff.
+Every set of $n\ge1$ distinct real numbers contains at least $`\lfloor\log_2 n\rfloor-6`$ elements whose subset sums are all different. This estimate holds uniformly in the set size.
+
+**External Lean proof.** [Chris Ozols](https://github.com/cozuya/erdos-963-dissociated/tree/008501885acae25b3cad14a35a13ad80fba2820b) proves the divergence above, improves the uniform deficit from six to three and gives an explicit threshold for the floor bound. The [registered theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000061&version=1) also bounds the second-order term. The energy estimate below is separate.
 
 The [uniform proof](PROOF.md) rounds three independent real multiples of each number. A random congruence groups the numbers by powers of two. Choosing a representative with small rounding errors from each group keeps every possible relation intact, and the distinct powers of two then rule out any relation. The resulting error in the size bound is independent of $n$.
 

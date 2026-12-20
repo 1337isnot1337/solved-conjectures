@@ -1,6 +1,6 @@
 # Chen–Khare–Sahi's conjecture
 
-The proposed counterexample to Conjecture 5 of Chen, Khare and Sahi's
+The counterexample to Conjecture 5 of Chen, Khare and Sahi's
 *Majorization via positivity of Jack and Macdonald polynomial differences*
 uses the standard monic Macdonald family. The normalized difference for
 $`(4,2,0)\succeq(4,1,1)`$ at $`q=1/10,t=9/10`$ lies outside the full

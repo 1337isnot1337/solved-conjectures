@@ -36,7 +36,7 @@ The [proof](proof.md) includes stability preservation, the trace estimate, the c
 
 This answers the general randomized approximation formulation of [Minc Problem 18](https://yair-lavi.com/mincs-list/problem-18/index.html). The historical wording asks for an algorithm without specifying a complexity threshold. The theorem does not assert exact polynomial-time computation of an algebraic eigenvalue or of the permanent. It does not solve Minc Problem 17 on characteristic polynomials.
 
-The proof is unrefereed. Two independent internal reviews found no remaining gap after a correction to the positive-support argument. The [source audit](source-audit.md) found no previous full-domain FPRAS under permanental-compound, zeon, transfer-matrix or stable-operator terminology; that search does not certify priority. Known ingredients are credited explicitly.
+Two independent internal reviews found no remaining gap after a correction to the positive-support argument. The [source audit](source-audit.md) found no previous full-domain FPRAS under permanental-compound, zeon, transfer-matrix or stable-operator terminology; that search does not certify priority. Known ingredients are credited explicitly.
 
 - [Independent mathematical review](review-sign-matrices.md)
 - [Independent inequality and complexity review](review-inequalities.md)

@@ -1,5 +1,83 @@
 # History
 
+## 20 December 2026 — Earlier submission for Erdős 197 and external Lean proofs
+
+[The two-set permutation argument](results/erdos-197-two-set-permutations/AUDIT.md#earlier-public-submission) leaves the ranked table. A public Lean claim dated 3 December predates our written answer by nine days. Its verification remains under review.
+
+[The comparison with Erdős Ledger](docs/verification/erdos-ledger-20261220.md) records external proofs of the triangle degree-sum bound, the fixed-power result for locally Ramsey graphs and other results. It also identifies which earlier partial results now have general solutions.
+
+## 20 December 2026 — Lean proof of the even-order distinct-products bound
+
+A new Lean module proves the [Erdős 425 even-order bound](results/erdos-425-even-products/FORMALIZATION.md). Janzer’s rainbow cycle theorem and the Naor–Verstraëte bound are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Xie–Xu quotient-chain inequality
+
+A new Lean module proves the [weighted quotient-chain inequality](results/xie-xu-matroid-quotients/FORMALIZATION.md) of the Xie–Xu entry without the extra matroid constraint, including the grouped-pair case. Two published Lorentzian-polynomial facts are explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the normalized Nordhaus–Gaddum gap
+
+New Lean modules prove the [normalized Nordhaus–Gaddum theorem](results/normalized-nordhaus-gaddum/FORMALIZATION.md) for every simple graph on at least three vertices, with no hypotheses. The entry’s Lean status is now full. The modules use only the standard axioms.
+
+## 20 December 2026 — Lean proof of Plagne’s Conjecture 28 for large orders
+
+A new Lean module proves [Plagne’s Conjecture 28](results/plagne-exact-order/FORMALIZATION.md) for every $`h\ge48`$ with no hypotheses, including a proof of Kneser’s addition theorem. The smaller orders and the transfer to Conjecture 2 are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the adjacency Nordhaus–Gaddum bound
+
+A new Lean module proves the [conjectured bound](results/abreu-brondani-adjacency-nordhaus-gaddum/FORMALIZATION.md) of the Abreu–Brondani–de Lima–Oliveira entry for every simple graph, together with the sharp Seidel spread bound, with no hypothesis. Only part of the converse of the equality case is formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of Matijasevick’s odd-target conjecture
+
+A new Lean module proves [Conjecture 9.4](results/erdos-361/FORMALIZATION.md) of the Erdős 361 entry: for fixed $`0\lt c\lt 1`$ and all large odd targets, the evens are the unique largest avoiding set. The sparse case of Freiman’s $`3k-3`$ lemma is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the Lê–Qiu order-ratio asymptotic
+
+A new Lean module proves the [asymptotic](results/le-qiu-order-ratio/FORMALIZATION.md) $`g(\mathbb{Z}/n\mathbb{Z})=\sqrt{n/3}+O(n^{1/4})`$ of the Lê–Qiu entry. The lower bound is unconditional; the upper bound uses Kneser’s addition theorem as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 20 December 2026 — Lean proof of the harmonic-denominator gap theorem
+
+A new Lean module proves the [gap theorem](results/shiu-harmonic-denominators/FORMALIZATION.md) of Shiu’s harmonic-denominator entry and the refutation of the two-sided estimate. Kronecker’s theorem is proved in the module; Emsalem’s published hyperplane bound is an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the Niho parity test
+
+A new Lean module proves the [necessary parity test](results/niho-four-values/FORMALIZATION.md) of the four-valued Niho entry from the four-valued Walsh hypothesis. The two infinite classification statements remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the simultaneous-congruence threshold for Erdős 789
+
+A new Lean module proves the [partial result](results/erdos-789-simultaneous-congruences/FORMALIZATION.md) of the Erdős 789 entry: simultaneous-congruence certificates certify admissibility, and the greatest length at which they can fail has order $`k^2\log k/\log\log k`$. The Lean proof uses Mathlib’s Chebyshev bounds for both directions. It covers the certificate method in full. Elias disproved the general square-root lower bound.
+
+## 19 December 2026 — Lean proof of the bounded-gap threshold construction
+
+A new Lean module proves the [lower-bound construction](results/hhp-restricted-sumset-gaps/FORMALIZATION.md) of the Hegyvári–Hennecart–Plagne threshold entry unconditionally. It derives the upper bound and the limit $`\log\log k(h)/h\to\log2`$ from the published density theorem of Hegyvári, Hennecart and Plagne and from Gao’s unrefereed progression theorem, both explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the quadratic bound for short monochromatic odd cycles
+
+A new Lean module proves the [quadratic bound](results/erdos-609-short-odd-cycles/FORMALIZATION.md) of the Erdős 609 entry: every $`k`$-colouring of the edges of the complete graph on $`2^k+1`$ vertices has a monochromatic odd cycle of length at most $`16384k^2`$. The entry’s Lean status is full; the growth order itself remains open. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the EFX completion theorems for additive goods
+
+A new Lean module proves the [completion theorems](results/efx-additive-goods/FORMALIZATION.md) of the EFX entry in normalized line form: without a crossing obstruction, every partial EFX allocation extends to a complete EFX allocation that weakly improves every agent. The ordered-preference theorem and the main layered results are proved too. The reduction from rank two to the line form is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the sharp voter count and fractional Helly order
+
+A new Lean module proves the [two theorems](results/sample-compression-votes/FORMALIZATION.md) of the sample compression entry: the sharp fractional Helly order $`2^d`$ and the voter bounds. The upper voter bounds take the Haussler–Welzl ε-net theorem as an explicit hypothesis, so the entry’s Lean status is partial. The linear sample compression conjecture remains open. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the consecutive-sum reciprocal growth theorem
+
+A new Lean module constructs the [sequence](results/erdos-consecutive-reciprocal-growth/FORMALIZATION.md) of the Erdős reciprocal growth entry: no term is a sum of two or more consecutive terms, and the reciprocal sum has exact order $`(\log\log x)^2`$. A weakened form of Ford’s divisor estimate enters as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the APN inverse-distance bound
+
+A new Lean module proves the [explicit bounds](results/apn-inverse-distance/FORMALIZATION.md) of the APN inverse-distance entry in every odd dimension $`n\ge3`$: an APN map other than the inverse differs from it in at least $`\ell+2`$ inputs, so Mihaila and Thornburgh’s Theorem 1.3 is never attained. Two special cases of Weil’s bound enter as explicit hypotheses, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of Heinig’s Andrásfai bipartification theorem
+
+A new Lean module proves the [main theorem](results/heinig-andrasfai-bipartification/FORMALIZATION.md) of the Heinig entry, unweighted and with arbitrary vertex weights, for every Andrásfai template. Balogh, Clemen and Lidický’s published dense-tail theorem enters as an explicit hypothesis, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 19 December 2026 — Lean proof of the general-position Nordhaus–Gaddum bounds
+
+A new Lean module proves both [general-position assertions](results/general-position-nordhaus-gaddum/FORMALIZATION.md) of Chandran, Di Stefano, Haritha, Thomas and Tuite’s Conjecture 9.3 for every finite simple graph, together with the mixed inequality (1). Gallai’s lower bound for critical graphs is proved inside the development rather than assumed. The entry’s Lean status is full. The module uses only the standard axioms.
+
 ## 19 December 2026 — Lean proof of Yan and Peng’s sparse hypergraph conjecture
 
 A new Lean module proves the [main theorem](results/yan-peng-sparse-perfection/FORMALIZATION.md) of the Yan–Peng entry: for fixed $`r\ge3`$, every sufficiently large $`t`$-vertex $`r`$-graph with at most $`c_r t^{r/(r-1)}`$ edges is Lagrangian-perfect. Yan and Peng’s Conjecture 1.12 follows. Optimality of the exponent and the extension theorem remain written, so the entry’s Lean status is partial. The module uses only the standard axioms.

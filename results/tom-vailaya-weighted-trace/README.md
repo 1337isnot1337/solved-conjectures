@@ -1,6 +1,6 @@
 # Tom–Vailaya’s weighted trace conjecture
 
-Complete proposed proof of [Conjecture 74](https://doi.org/10.37236/14403) for every natural unit interval graph on at least two vertices. Gluing its first and last vertices gives a directed multigraph. Its ascent-weighted chromatic quasisymmetric function equals the trace of the published forest-triple matrix, with every arc counted, including both arcs of a digon.
+Proof of [Conjecture 74](https://doi.org/10.37236/14403) for every natural unit interval graph on at least two vertices. Gluing its first and last vertices gives a directed multigraph. Its ascent-weighted chromatic quasisymmetric function equals the trace of the published forest-triple matrix, with every arc counted, including both arcs of a digon.
 
 A single finite color basis identifies these matrices by testing endpoint gluings with cliques and paths. The result extends the existing trace identity from the ordinary chromatic symmetric function to the full ascent parameter. It does not assert that the trace has nonnegative elementary coefficients or resolve Ellzey’s conjecture.
 

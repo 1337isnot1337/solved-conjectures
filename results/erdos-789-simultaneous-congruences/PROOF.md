@@ -4,7 +4,7 @@
 
 For positive integers a set is admissible when any two subsets with the same sum have the same size. The goal is to extract $`\gg\sqrt n`$ elements from every host of size $n$. Positivity gives the same lower-bound problem up to a constant, by removing zero, choosing the larger sign class and negating if needed.
 
-This note gives an extraction criterion involving many primes at once, and determines the exact order of the worst-case guarantee for a class of modular arguments on a **fixed** list of integers. It includes arbitrary composite moduli. The full square-root bound remains open.
+This note gives an extraction criterion involving many primes at once, and determines the exact order of the worst-case guarantee for a class of modular arguments on a **fixed** list of integers. It includes arbitrary composite moduli. See the [later disproof of the general square-root bound](README.md).
 
 ## 1. What the congruences certify
 
