@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify seven results at rank 10 in Lean.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify fixed-radius Moore bounds and the fixed-degree progression in Lean.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

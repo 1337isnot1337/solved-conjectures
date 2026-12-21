@@ -16744,7 +16744,13 @@ run_cmd do
     `Erdos917.lower_bound,
     `Erdos917.nine_colors,
     `Erdos917.nine_disproof,
-    `Erdos917.critical_sequence]
+    `Erdos917.critical_sequence,
+    `MooreGap.all_power_gaps,
+    `MooreGap.even_log_gap,
+    `MooreGap.even_power_gap,
+    `MooreGap.diameter_three,
+    `MooreGap.Cage.progression,
+    `MooreGap.Cage.bb2_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
