@@ -17,6 +17,12 @@ The [proof for all girths](all-girths/PROOF.md) controls the multiplicity of ind
 
 There is also a quantitative result. When $`h`$ is a sufficiently large multiple of 257, the even-girth and bipartite diameter gaps are at least $`z^{h/2048}`$. The [original BB2 proof](PROOF.md) uses a fixed cyclotomic factor and gives this stronger rate on its progression.
 
-**Verification.** Written arguments and reproducible finite checks for [BB3](all-girths/check.py) and [BB2](check.py). The progression proof had a second Codex check. The all-girth proof is self-checked. Neither has external refereeing or Lean formalization.
+**Verification.** Written arguments and reproducible finite checks for [BB3](all-girths/check.py) and [BB2](check.py). The progression proof had a second Codex check. The all-girth proof is self-checked. Neither has external refereeing.
+
+## Lean verification
+
+The [progression theorem](../../lean/Conjectures/CageMassResult.lean) verifies the exponential bound for every fixed degree at least three when h is a sufficiently large multiple of 257. It applies to minimum degree and girth at least 2h, and to maximum degree and diameter at most h in bipartite graphs. The [consequence for BB2](../../lean/Conjectures/CageMassEnd.lean) rules out any proposed additive constant at arbitrarily large even girths.
+
+The Lean proof tests the [spectral mass](../../lean/Conjectures/CageMassCount.lean) near the 256 selected path roots. A [finite polynomial estimate](../../lean/Conjectures/CageLogResult.lean) bounds the logarithm in place of the integral in the written proof. [Paired multiplicities](../../lean/Conjectures/CagePrimeResult.lean) control the exact roots. The bounds for arbitrary girths and diameters, including BB3, still rely on the written proof.
 
 If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/) and the [all-girth proof](all-girths/PROOF.md) or [progression proof](PROOF.md) you used. Please credit [Eze and Jajcay](https://doi.org/10.5614/ejgta.2026.14.1.9) for the questions. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

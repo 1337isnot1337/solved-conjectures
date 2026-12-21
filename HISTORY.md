@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify fixed-radius Moore bounds and the fixed-degree progression in Lean
+
+The [Moore bounds](results/moore-fixed-radius/README.md#lean-verification) include the positive-gap cases at girths eight and twelve, the exclusion of equality at ten, and the power bounds at higher even girths. They also cover bipartite diameter, the uniform odd-girth and diameter estimates, and the four-fifths defect bound at diameter three. The linear defect question remains open.
+
+At fixed degree the [progression proof](results/bermond-bollobas-cages/README.md#lean-verification) verifies the exponential gap for even girth and bipartite diameter and rules out a constant excess at every girth. The arbitrary-girth result in BB3 remains written.
+
 ## 21 December 2026 — Lean proofs for seven results at rank 10
 
 - For [perturbed squares](results/erdos-perturbed-squares/), Lean proves the sharp lower limit 1 and total primitivity.
