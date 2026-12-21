@@ -4,6 +4,18 @@
 
 A new Lean module proves the [local transversal bound](results/erdos-616-local-transversals/FORMALIZATION.md) $`\lceil(r+2)/(5+10^{-8})\rceil`$ for every $`r\ge3`$, with no unproved hypotheses and for families of any size. The optimal bound remains open. The module uses only the standard axioms.
 
+## 21 December 2026 — Lean proofs for seven results at rank 10
+
+- For [perturbed squares](results/erdos-perturbed-squares/), Lean proves the sharp lower limit 1 and total primitivity.
+- The [covering product proof](results/ceg-covering-extrema/) determines both extrema and characterizes equality for all n ≥ r ≥ 3.
+- The [two-stamp proof](results/rohrbach-finite-bases/) gives both limits for Erdős 791 and rules out π/8 for the range ratio.
+- The [sumset proofs](results/erdos-819-quasi-sidon/) cover Erdős 819, Erdős 840 and Pikhurko’s limit for every positive density parameter.
+- For [Erdős 66](results/erdos-66-logarithmic-bases/), one set has the prescribed logarithmic limit along all integers. This extends Chengyi Fang’s proof to one-sided approach.
+- For [Erdős 611](results/erdos-611-clique-transversals/), the shared package now includes dumbjack’s proof of both published questions.
+- The [critical graph proof](results/erdos-917-critical-graphs/) gives the coefficient 2/5 at nine colors.
+
+The [report](docs/verification/shared-lean-20261218.md) lists the theorems, commands and source digests, and credits the ported proofs.
+
 ## 21 December 2026 — Lean proofs for the remaining results at ranks 1 and 5
 
 All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems. These six are new.

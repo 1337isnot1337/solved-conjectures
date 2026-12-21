@@ -2512,4 +2512,12 @@ import Conjectures.CostelloMain
 import Conjectures.OddEquationMain
 import Conjectures.SaxtonMain
 import Conjectures.PostageMain
+import Conjectures.PerturbedSquaresSharp
+import Conjectures.CoverProductMain
+import Conjectures.RohrbachBrackets
+import Conjectures.SumCurveMain
+import Conjectures.Erdos819Final
+import Conjectures.LogBasisOneSided
+import Conjectures.Erdos611AllCliques
+import Conjectures.Erdos917Critical
 import Conjectures.Erdos616LocalTransversals
