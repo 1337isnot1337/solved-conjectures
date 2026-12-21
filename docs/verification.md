@@ -2,6 +2,13 @@
 
 [20 December 2026 comparison](verification/erdos-ledger-20261220.md) covers the priority correction for Erdős 197, external Lean proofs and later results on problems in the partial list.
 
+## Shared Lean proofs of 18 December 2026
+
+Start with the [proofs and reproduction commands](verification/shared-lean-20261218.md).
+Each command checks a theorem and its local imports, audits the axioms and
+replays the compiled declarations. The [repository check](../scripts/verify_lean.sh)
+also tests the combined imports and required declarations.
+
 [External Lean proofs and attribution](verification/prior-art-audit-20261214/lean-credit.md) distinguishes the shared package from isolated checks against mission statements. See the [source review](verification/prior-art-audit-20261214/README.md) for prior work.
 
 ## Binary symmetric channel reliability
@@ -436,6 +443,8 @@ Run `python3 results/gyarfas-one-intersection/check.py` to construct the 40-vert
 
 Run `python3 -I -O -B results/fast-johnson-lindenstrauss/check.py` for exact checks of the numerical inequalities, exponent changes and the recombination and energy of two small circuit decompositions. The [audit](../results/fast-johnson-lindenstrauss/audit.md) separates these tests from the [uniform submatrix estimate](../results/fast-johnson-lindenstrauss/power.md) and the [probability proof](../results/fast-johnson-lindenstrauss/embedding.md).
 
+The [Lean checks](verification/shared-lean-20261218.md#fastjlmain) cover the submatrix estimate, the full embedding and its restricted isometry consequence, including the arithmetic cost per vector.
+
 ## Unavoidable hypergraphs in the dense range
 
 The [Lean proof](../lean/Conjectures/UnavoidableDense.lean) is included in `scripts/verify_lean.sh`. See the [verified statement and checks](../results/unavoidable-hypergraphs/README.md#lean-verification).
@@ -602,15 +611,19 @@ Run `python3 results/babson-steingrimsson-integrality/verify.py` from the reposi
 
 ## Erdős–Graham’s proportional discrepancy question (Erdős 176)
 
-Run `python3 -I -B -O results/erdos-176-proportional/check_scales.py`. It checks the scale decomposition, the modular phase calculation and separation on common-box triples, including rounding on nested grids. The word count and the existence of the signs are [written arguments](../results/erdos-176-proportional/PAIRED-SCALES.md). See also the [simultaneous version](../results/erdos-176-proportional/ONE-COLORING.md) and [audit](../results/erdos-176-proportional/AUDIT.md).
+Run `python3 -I -B -O results/erdos-176-proportional/check_scales.py`. It checks the scale decomposition, the modular phase calculation and separation on common-box triples, including rounding on nested grids. Lean verifies the [paired scales argument](../lean/Conjectures/Erdos176Proportional.lean) and [one signing for all lengths](../lean/Conjectures/Erdos176Simultaneous.lean). See also the [simultaneous version](../results/erdos-176-proportional/ONE-COLORING.md) and [audit](../results/erdos-176-proportional/AUDIT.md).
 
 ## Costello–Elvin’s interval Ramsey multiplicity limit
 
 Run `python3 -I -B -O results/costello-elvin-interval-limit/check_templates.py`. It checks polygon volumes against direct counts, valuation sublattices, right periods in the Heisenberg group and the digit test on circle grids. The [main theorem](../results/costello-elvin-interval-limit/PROOF.md), [transfer](../results/costello-elvin-interval-limit/TRANSFER.md) and [orbit calculation](../results/costello-elvin-interval-limit/ORBITS.md) are written proofs. The [audit](../results/costello-elvin-interval-limit/AUDIT.md) records the analytic inputs and exact scope. A [progression application](../results/costello-elvin-interval-limit/PROGRESSIONS.md) leaves the order in the length open.
 
+The [Lean proof](verification/shared-lean-20261218.md#costellomain) answers the two-color convergence question for every homogeneous integer equation, allowing repeated coordinates, zero coefficients and intervals without solutions.
+
 ## Dong–Mani–Pham–Tidor’s odd-length conjecture
 
 Run `python3 -I -B -O results/odd-linear-equations/check_odd.py`. Exact endpoint convolution checks the signed corner formula on five equations, including the equal-magnitude families of lengths five and seven. The [proof](../results/odd-linear-equations/PROOF.md) handles every odd length and the simultaneous balanced construction. The [audit](../results/odd-linear-equations/AUDIT.md) records the source, previous results and scope.
+
+The [Lean proof](verification/shared-lean-20261218.md#oddequationmain) includes the uniform error bound, the balanced construction and the version with probabilities arbitrarily close to uniform.
 
 ## Zhu’s vertex coloring game questions
 
@@ -1160,7 +1173,7 @@ Run the standard-library [arithmetic check](../results/faust-tait-postage-limit/
 python3 -I -B results/faust-tait-postage-limit/verify.py
 ```
 
-It tests decoding with carries, signed and simultaneous differences, all targets in a sample block, three coupled buckets, and exceptional-block repairs including clipping at the upper endpoint. See the [audit](../results/faust-tait-postage-limit/REVIEW.md) for the counts. The general existence arguments and limits are in the [written proof](../results/faust-tait-postage-limit/README.md).
+It tests decoding with carries, signed and simultaneous differences, all targets in a sample block, three coupled buckets, and exceptional-block repairs including clipping at the upper endpoint. See the [audit](../results/faust-tait-postage-limit/REVIEW.md) for the counts. The [Lean proof of Conjecture 1.5](verification/shared-lean-20261218.md#postagemain) gives convergence for integer and nonnegative denominations. The [written proof](../results/faust-tait-postage-limit/README.md) also identifies the limiting constants and treats restricted bases.
 
 ## Kohonen’s symmetry question for extremal two-stamp bases
 
@@ -3521,7 +3534,7 @@ Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../res
 
 ## Saxton–Yu’s permanent conjecture
 
-Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../results/saxton-yu/AUDIT.md). Run `python3 -I -B results/saxton-yu/check.py` with assertions enabled. The standard-library script checks squarefree coefficients, the logarithmic wedge test in strict cases and sharp covers through dimension 12. The written proof has an [internal review by a second AI worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing or Lean verification.
+Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../results/saxton-yu/AUDIT.md). Run `python3 -I -B results/saxton-yu/check.py` with assertions enabled. The standard-library script checks squarefree coefficients, the logarithmic wedge test in strict cases and sharp covers through dimension 12. The written proof has an [internal review by a second AI worker](https://github.com/1337isnot1337/solved-conjectures/pull/2439#issuecomment-7718608657). No external refereeing. The [Lean proof](verification/shared-lean-20261218.md#saxtonmain) proves the weighted statement and its matrix and cover consequences by a separate algebraic argument.
 
 ## Perron root of permanental compounds
 

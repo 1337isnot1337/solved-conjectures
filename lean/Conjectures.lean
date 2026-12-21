@@ -2506,3 +2506,9 @@ import Conjectures.Erdos934LimitSup
 import Conjectures.BuysOccupancyLambert
 import Conjectures.ErdosSzekeresClusterProfiles
 import Conjectures.GyarfasSumnerSetDefined
+import Conjectures.Erdos176Simultaneous
+import Conjectures.FastJLMain
+import Conjectures.CostelloMain
+import Conjectures.OddEquationMain
+import Conjectures.SaxtonMain
+import Conjectures.PostageMain
