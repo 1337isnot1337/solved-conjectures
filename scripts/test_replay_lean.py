@@ -111,6 +111,22 @@ class ReplayTests(unittest.TestCase):
         self.assertFalse(seen[0].exists())
         self.assertEqual((self.build / "Conjectures/B.olean").read_bytes(), b"fixture")
 
+    def test_hosted_workers_only_for_full_replay(self):
+        for hosted, target, threads in (("true", self.modules, "2"),
+                                        ("false", self.modules, "1"),
+                                        ("true", ["--root", "Conjectures.A"], "1")):
+            env = {"LEAN_PATH": str(self.build), "GITHUB_ACTIONS": hosted}
+            with self.subTest(hosted=hosted, target=target), patch.dict(os.environ, env), \
+                    patch.object(replay.subprocess, "run") as checker:
+                checker.return_value.returncode = 7
+                with self.assertRaises(SystemExit) as failure:
+                    replay.main(["--lean-dir", str(self.lean), *target])
+                self.assertEqual(failure.exception.code, 7)
+                checker.assert_called_once()
+                self.assertEqual(checker.call_args.kwargs["env"]["LEAN_NUM_THREADS"], threads)
+                prefixes = ["Conjectures"] if "--root" in target else ["Solitaire", "Conjectures"]
+                self.assertEqual(checker.call_args.args[0], replay.checker_command(prefixes))
+
     def test_missing_object_fails_before_checker(self):
         (self.build / "Conjectures/B.olean").unlink()
         with patch.dict(os.environ, {"LEAN_PATH": str(self.build)}), \

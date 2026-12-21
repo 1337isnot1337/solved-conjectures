@@ -17,7 +17,7 @@ if source.count(old) != 1:
 audit = 'name = "ProofAudit"\n'
 if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
-source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
+source = source.replace(old, 'moreLeanArgs = ["-j1", "-M12288"]')
 source = source.replace(audit, audit +
                         'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)

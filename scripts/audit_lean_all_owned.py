@@ -21,7 +21,7 @@ MARKER = "ALL-OWNED-JSON "
 
 
 def _names(body):
-    pattern = chr(96) + r"([A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)*)"
+    pattern = chr(96) + r"([A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)*'*)"
     tokens = re.findall(pattern, body)
     remainder = re.sub(pattern, "", body)
     if re.sub(r"[\s,]", "", remainder) or len(tokens) != len(set(tokens)):
