@@ -23,13 +23,13 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **10.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ⬜ |
-| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ⬜ |
-| **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ⬜ |
-| **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ⬜ |
+| **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **10.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ |
+| **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ |
+| **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ |
+| **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
 | **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
 | **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |
-| **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ⬜ |
+| **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ |
 | **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
 | **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
@@ -44,11 +44,11 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **10.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ |
 | **10.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **10.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ |
 | **10.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ⬜ | **10.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ |
-| **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ |
+| **10.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **10.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
 | **10.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **10.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ |
 | **10.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **10.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
 | **10.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **10.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ |
-| **10.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ⬜ | **10.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
+| **10.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ | **10.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ⬜ |
 | **10.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **10.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ⬜ |
 | **10.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **10.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
 | **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |

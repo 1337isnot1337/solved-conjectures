@@ -1,6 +1,10 @@
 # Sources and proof audit for the two-stamp limit
 
-Cinna Davis directed this work with OpenAI Codex. This is my self-audit on 12 December 2026. There has been no independent mathematical review, external refereeing or Lean verification. The [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1625) records the development from the [initial proof](https://github.com/1337isnot1337/solved-conjectures/tree/7df3ba384ddffa33402a8a93581c4fb7e08badc3/research/rohrbach-finite-bases).
+Cinna Davis directed this work with OpenAI Codex. This is my self-audit on 12 December 2026. There has been no independent mathematical review or external refereeing. The [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1625) records the development from the [initial proof](https://github.com/1337isnot1337/solved-conjectures/tree/7df3ba384ddffa33402a8a93581c4fb7e08badc3/research/rohrbach-finite-bases).
+
+## Lean verification, 18 December 2026
+
+In the [formal proof](../../lean/Conjectures/RohrbachMain.lean), I checked that each basis is a subset of the integer interval from zero to the target, that zero counts towards its size, and that a sum may use one element twice. The measure bound holds for all Borel sets. The [proof of the brackets](../../lean/Conjectures/RohrbachBrackets.lean) also constructs maximizing vectors of total mass one on both the real and rational grids. The [Lean argument](../../docs/verification/shared-lean-20261218.md#rohrbachbrackets) uses the fixed-order lift and a separate smoothing argument. The graph construction below and the historical attribution have not been formalized. This was a self-audit.
 
 ## Question and comparison
 
