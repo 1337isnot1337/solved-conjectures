@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Verify the upper bounds for locally Ramsey graphs
+
+The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) establishes the coefficient $`65/24`$ and, above that threshold, the order of the smallest possible global clique and independence numbers. The lower bound that settles the fixed-power question remains a written proof here. Methuku’s external Lean proof covers a stronger one.
+
 ## 21 December 2026 — Verify the subspace perturbation thresholds
 
 The [Lean proof](results/kmm-subspace-perturbation/README.md#verification) establishes the thresholds $`d/2`$ and $`\sqrt3\,d/2`$ of Kostrykin, Makarov and Motovilov for possibly unbounded self-adjoint operators. It constructs the spectral projections, proves that they are unique and gives a two-dimensional example of sharpness for each threshold.

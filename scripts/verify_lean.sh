@@ -8613,6 +8613,22 @@ modules=(
   Conjectures.KMMTransfer
   Conjectures.KMMResult
   Conjectures.KMMSharp
+  Conjectures.LocRamProb
+  Conjectures.LocRamDominate
+  Conjectures.LocRamDetect
+  Conjectures.LocRamJanson
+  Conjectures.LocRamFour
+  Conjectures.LocRamTree
+  Conjectures.LocRamIndex
+  Conjectures.LocRamMerge
+  Conjectures.LocRamPairs
+  Conjectures.LocRamSurvive
+  Conjectures.LocRamRecursion
+  Conjectures.LocRamFail
+  Conjectures.LocRamParam
+  Conjectures.LocRamCost
+  Conjectures.LocRamGlobal
+  Conjectures.LocRamUpper
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

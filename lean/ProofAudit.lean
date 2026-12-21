@@ -16953,7 +16953,9 @@ run_cmd do
     `KMM.off_diagonal_sharp,
     `KMM.SplitSpectrum.existsUnique_projection,
     `KMM.spec_real,
-    `KMM.perturb_selfAdjoint]
+    `KMM.perturb_selfAdjoint,
+    `LocRam.exists_locallyRamsey,
+    `LocRam.homogeneous_order]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
