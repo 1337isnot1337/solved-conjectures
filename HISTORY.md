@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős 554 partial results
+
+New Lean modules prove the [odd-cycle Ramsey results](results/erdos-554-odd-cycle-ratios/FORMALIZATION.md) with no assumed theorem: the triangle lower bound $`(c\sqrt k/(\log k)^3)^k`$, the vanishing ratio for every fixed odd cycle of length at least seven, and the five-cycle bound $`\sqrt{k!}\exp(O(\sqrt k))`$. The five-cycle ratio remains open. The modules use only the standard axioms.
+
 ## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
 
 The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.
