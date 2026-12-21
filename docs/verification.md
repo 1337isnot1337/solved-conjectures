@@ -1629,7 +1629,7 @@ Use Python 3.12 or later with `python-flint==0.9.0`. Run `python3 -I -B results/
 
 ## Erdős’s minimum overlap problem
 
-Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
+The Lean module [`ErdosMinimumOverlapMoments.lean`](../lean/Conjectures/ErdosMinimumOverlapMoments.lean) and its submodules prove the estimates and the profile exclusion. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-36-minimum-overlap/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
 ## The arithmetic Kakeya conjecture
 

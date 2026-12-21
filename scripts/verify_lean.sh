@@ -8255,6 +8255,12 @@ modules=(
   Conjectures.EightCycleBoundaryFinal
   Conjectures.EightCycleBoundarySupply
   Conjectures.EightCycleSparseFinal
+  Conjectures.ErdosMinimumOverlapMoments.MixtureData
+  Conjectures.ErdosMinimumOverlapMoments.MixtureCheck
+  Conjectures.ErdosMinimumOverlapMoments.Mixtures
+  Conjectures.ErdosMinimumOverlapMoments.PublishedMixtureCheck
+  Conjectures.ErdosMinimumOverlapMoments.PublishedMixtures
+  Conjectures.ErdosMinimumOverlapMoments
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

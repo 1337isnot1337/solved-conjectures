@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the minimum-overlap moment theorem
+
+New Lean modules prove the [window-moment theorem](results/erdos-36-minimum-overlap/FORMALIZATION.md) for the continuous minimum-overlap constant with no assumed hypotheses: the two-sided estimate, the $`n^{-2/3}`$ rate, the reconstruction and the two-prefix test. Kernel-checked integer computations exclude every reweighting of the 262 published profiles at cap 0.382. The value of the constant remains open. The modules use only the standard axioms.
+
 ## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
 
 The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.
