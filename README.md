@@ -27,7 +27,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **10.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ |
 | **1.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **10.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ |
 | **1.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **10.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
-| **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
+| **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
 | **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |
 | **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
 | **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ |
@@ -54,7 +54,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |
 | **10.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **10.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ |
 | **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 |
-| **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ |
+| **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>

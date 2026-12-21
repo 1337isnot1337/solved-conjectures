@@ -10,6 +10,6 @@ The new step is a matching construction. Two binary addresses force the endpoint
 2. [Implementation and size bound](ROUTING.md) builds the address choices with graph edges and fits every vertex into the required space. This is part of the proof.
 3. [Sources and verification](REVIEW.md) distinguishes the order question from the earlier yes-or-no results and describes the [finite checks](verify.py).
 
-**Verification.** Written proof with finite checks. No independent review or Lean formalization of the new result. The leading constant remains undetermined.
+The [Lean proof](../../lean/Conjectures/Erdos1032Result.lean) gives both bounds and shows that a four-critical graph attains the maximum for every sufficiently large order. The leading constant remains undetermined. See the [verification record](REVIEW.md#lean-proof) for the formal statement and checks. No independent mathematical review is claimed.
 
 If you use this construction, please credit its authors and cite [Cinna Davis’s project](https://itsdavis.com/) and [the proof record](https://github.com/1337isnot1337/solved-conjectures/issues/1495). Please also credit Erdős for the question and Yang for the upper bound.
