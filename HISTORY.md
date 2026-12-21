@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of the Erdős 616 upper bound
+
+A new Lean module proves the [local transversal bound](results/erdos-616-local-transversals/FORMALIZATION.md) $`\lceil(r+2)/(5+10^{-8})\rceil`$ for every $`r\ge3`$, with no unproved hypotheses and for families of any size. The optimal bound remains open. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proofs for the remaining results at ranks 1 and 5
 
 All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems. These six are new.

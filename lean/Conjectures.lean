@@ -2512,3 +2512,4 @@ import Conjectures.CostelloMain
 import Conjectures.OddEquationMain
 import Conjectures.SaxtonMain
 import Conjectures.PostageMain
+import Conjectures.Erdos616LocalTransversals

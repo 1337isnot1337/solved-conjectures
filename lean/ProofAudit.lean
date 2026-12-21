@@ -16659,7 +16659,9 @@ run_cmd do
     `Postage.Lift.lifting,
     `Postage.Joint.joint,
     `Postage.Place.places,
-    `Postage.primes_in_progressions]
+    `Postage.primes_in_progressions,
+    `Erdos616LocalTransversals.lt_of_lt_transversalNumber,
+    `Erdos616LocalTransversals.transversalNumber_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

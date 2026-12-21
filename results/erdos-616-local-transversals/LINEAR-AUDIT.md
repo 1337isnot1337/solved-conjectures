@@ -110,5 +110,6 @@ The [checker](check_linear_errors.py) verifies the rational constants.
 The lower bound on the final excess above the allowed amount is
 $`2676839/37500000`$. It also checked 5,070 complementary split
 comparisons and 1,956,488 padding configurations. These are diagnostics
-of the argument. No independent mathematical review, external
-refereeing or Lean verification has been performed.
+of the argument. The theorem is [proved in Lean](FORMALIZATION.md).
+No independent mathematical review or external refereeing has been
+performed.
