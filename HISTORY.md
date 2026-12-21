@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of edge transport in Conway’s 99-graph problem
+
+New Lean modules prove that in any strongly regular graph with parameters $`(99,14,1,2)`$ parallel moves across squares [connect all 1,386 ordered edges](results/conway-99-transport/FORMALIZATION.md). They also prove that the real matrices supported on edges and the diagonal and commuting with adjacency are the combinations of adjacency and the identity. The covers, ranks and binary incidence results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
 ## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
 
 The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.

@@ -16781,7 +16781,10 @@ run_cmd do
     `EightCycle.sparse_exponent,
     `EightCycle.middle_order,
     `EightCycle.constant_order,
-    `EightCycle.unbounded_iff]
+    `EightCycle.unbounded_iff,
+    `ConwayNinetyNineTransport.edge_transport,
+    `ConwayNinetyNineTransport.dart_transport,
+    `ConwayNinetyNineTransport.commuting_iff_mem_span]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
