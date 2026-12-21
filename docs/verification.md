@@ -1101,6 +1101,8 @@ The finite checks are supplementary. The asymptotic proofs are written and have 
 
 ## Erdős’s minimum-degree problem for four-critical graphs
 
+The [two bounds](../lean/Conjectures/Erdos1032Result.lean) give order n/log n for the maximum minimum degree of four-critical graphs at all large orders. The upper bound is due to Ethan Yang. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/erdos-1032-order/README.md).
+
 Run `python3 results/erdos-1032-order/verify.py` to check small triangle powers, the address trees, single-conflict colorings and the local conditions on the return edges. The [main proof](../results/erdos-1032-order/PROOF.md) and [implementation](../results/erdos-1032-order/ROUTING.md) give the general argument. [Scope of the checks](../results/erdos-1032-order/REVIEW.md)
 
 ## Tyomkyn–Uzzell’s twin threshold in strong Turán stability
@@ -1401,7 +1403,9 @@ The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifie
 
 ## Fox–Sudakov’s eight-cycle exponent question
 
-Run `python3 results/fox-sudakov-eight-cycles/check.py`, `python3 results/fox-sudakov-eight-cycles/polynomial.py` and `python3 results/fox-sudakov-eight-cycles/center.py`. These check the finite path, cycle, polynomial and common-center implications in the [sparse proof](../results/fox-sudakov-eight-cycles/sparse.md) and [threshold construction](../results/fox-sudakov-eight-cycles/polynomial.md). Run `python3 results/fox-sudakov-eight-cycles/strong.py` to test the [incident-edge routing lemma](../results/fox-sudakov-eight-cycles/strong.md) by enumerating simple cycles and checking a negative control. See the [audit](../results/fox-sudakov-eight-cycles/audit.md) for the limits of these checks.
+Lean proves the [ordinary and incident thresholds](../lean/Conjectures/EightCycleThreshold.lean), including Li’s positive result, and the [sparse order](../lean/Conjectures/EightCycleSparseFinal.lean). The sharp order between 1/3 and 2/3 remains open. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/fox-sudakov-eight-cycles/README.md).
+
+Run `python3 results/fox-sudakov-eight-cycles/check.py`, `python3 results/fox-sudakov-eight-cycles/polynomial.py` and `python3 results/fox-sudakov-eight-cycles/center.py`. These check the finite path, cycle, polynomial and common-center implications in the [sparse proof](../results/fox-sudakov-eight-cycles/sparse.md) and [threshold construction](../results/fox-sudakov-eight-cycles/polynomial.md). Run `python3 results/fox-sudakov-eight-cycles/strong.py` to test the [incident-edge routing lemma](../results/fox-sudakov-eight-cycles/strong.md) by enumerating simple cycles and checking a negative control. The [Lean check](../lean/Conjectures/EightCycleGuarantee.lean) proves the positive bound, including the six-cycle condition. See the [audit](../results/fox-sudakov-eight-cycles/audit.md) for the limits of these checks.
 
 ## Erdős–Graham’s two-set permutation problem
 

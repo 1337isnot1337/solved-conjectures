@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
+
+The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.
+
+The [eight-cycle proof](results/fox-sudakov-eight-cycles/audit.md#lean-checks) verifies both exponent classifications. It includes Li’s ordinary positive theorem and determines the sparse order through the transition at three quarters.
+
 ## 20 December 2026 — Verify fixed-radius Moore bounds and the fixed-degree progression in Lean
 
 The [Moore bounds](results/moore-fixed-radius/README.md#lean-verification) include the positive-gap cases at girths eight and twelve, the exclusion of equality at ten, and the power bounds at higher even girths. They also cover bipartite diameter, the uniform odd-girth and diameter estimates, and the four-fifths defect bound at diameter three. The linear defect question remains open.

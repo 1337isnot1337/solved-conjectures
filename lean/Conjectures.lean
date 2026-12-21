@@ -2525,3 +2525,6 @@ import Conjectures.MooreEvenFinal
 import Conjectures.MooreEvenResult
 import Conjectures.MooreNormResult
 import Conjectures.CageMassEnd
+import Conjectures.EightCycleGuarantee
+import Conjectures.Erdos1032Result
+import Conjectures.EightCycleSparseFinal
