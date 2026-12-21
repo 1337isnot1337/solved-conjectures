@@ -16745,6 +16745,12 @@ run_cmd do
     `Erdos917.nine_colors,
     `Erdos917.nine_disproof,
     `Erdos917.critical_sequence,
+    `MooreGap.all_power_gaps,
+    `MooreGap.even_log_gap,
+    `MooreGap.even_power_gap,
+    `MooreGap.diameter_three,
+    `MooreGap.Cage.progression,
+    `MooreGap.Cage.bb2_false,
     `Erdos616LocalTransversals.lt_of_lt_transversalNumber,
     `Erdos616LocalTransversals.transversalNumber_le]
   for name in required do

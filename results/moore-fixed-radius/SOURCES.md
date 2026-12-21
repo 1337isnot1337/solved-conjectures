@@ -22,7 +22,7 @@ Before the claim, I checked this repository at main `2f6d08539` and research `2b
 
 ## Verification
 
-The arguments are written proofs. No independent review, external refereeing or Lean verification is claimed. The following checks were made by the author of the argument.
+The [Lean verification](README.md#lean-verification) covers the graph bounds. The original written arguments were checked by their author and have no external referee report. The following checks were made by the author of the argument.
 
 - At diameter $`k`$, two arcs of length at most $`k-1`$ can both be prolonged by any edge avoiding their two last edges. This is why the deficit argument works through cycles of length $`2k-2`$.
 - The derivative ratio in (2) has positive sign. The root shift has negative sign. The first $`k`$ moments start at exponent zero and the omitted principal eigenvalue contributes vanishingly after normalization.

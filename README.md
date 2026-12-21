@@ -30,7 +30,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **5.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **10.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ |
 | **5.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **10.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ |
 | **5.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **10.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ |
-| **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ |
+| **5.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **10.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ |
 | **5.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **10.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
 | **10.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **10.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
 | **10.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **10.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
@@ -53,7 +53,7 @@ The badges cover the Lean proofs in this repository. [External proofs and missio
 | **10.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **10.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ |
 | **10.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **10.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ |
 | **10.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **10.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ |
-| **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ |
+| **10.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **10.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 |
 | **10.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **10.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ |
 
 <details>
