@@ -10,6 +10,7 @@
 | $k=5$ | A digon at every vertex suffices. Marking some single arcs allows vertices without digons as well. | [Marked arcs](REGULAR-DIGONS.md) and [Lean proof](../../lean/Conjectures/MajorityRegular/Marked.lean) |
 | $k=5,6$, at most 17 vertices | An equitable majority coloring, with class sizes differing by at most one | [Counting and finite search below](#degrees-five-and-six-through-order-17) |
 | Every $k$ | A sufficient condition is that distinct directed walks with common endpoints have combined length at least 29. In particular this covers oriented graphs of underlying girth at least 29. | [Walks and random palettes](REGULAR-WALKS.md) with exact checks |
+| $k=73$, at most 4,874 vertices | Arbitrary lists of three colors. The order bound holds for every minimum outdegree at least 73. There is also a block condition for arbitrary orders. | [Capacity argument](CAPACITY-REPAIR.md) and [integer checks](check_capacity_repair.py) |
 | $k=77,78$ | Arbitrary lists of three colors | [Direct suppression](REGULAR-77.md) and [a paired estimate](REGULAR-PAIRED.md), plus the [Lean proof](REGULAR-LEAN.md#the-paired-comparison-at-77-and-78) |
 | $79\le k\le82$ | Arbitrary lists of three colors | [Transfer for one occurrence](REGULAR-79.md) and [Lean proof](REGULAR-LEAN.md) |
 | $k=83,84$ | Arbitrary arc permutations, hence also arbitrary lists of three colors | [Nine-site averaging](REGULAR-83.md) and [Lean proof](REGULAR-LEAN.md) |
