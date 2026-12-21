@@ -1,5 +1,11 @@
 # History
 
+## 20 December 2026 — Verify Grinshpan’s coefficient inequalities and the permanental compound algorithm
+
+The [coefficient proof](results/goodman-multivalent/README.md#lean-verification) supplies the analytic estimates required by the earlier reduction and establishes Grinshpan’s inequalities.
+
+The [permanental compound algorithm](results/perron-root-permanental-compounds/README.md#lean-verification) now includes the permanent sampler, support test and a polynomial bound on the counted operations.
+
 ## 20 December 2026 — Verify the eight-cycle thresholds and four-critical degree order
 
 The [four-critical construction](results/erdos-1032-order/REVIEW.md#lean-proof) matches Ethan Yang’s upper bound in order of growth and gives attainment at each sufficiently large order.
