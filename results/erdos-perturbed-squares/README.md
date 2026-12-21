@@ -2,6 +2,8 @@
 
 How many changes does it take to turn the squares into a sum of two sets? For a fixed sumset, at least as many as there are squares, to leading order. The constant is sharp.
 
+**Lean status:** full. Lean proves the sharp lower limit 1, the attaining example, the sparse subsequence estimate for two infinite summands, and total primitivity with either convention for zero. [Lean source](../../lean/Conjectures/PerturbedSquaresSharp.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#perturbedsquaressharp)
+
 Let $Q$ be the set of nonnegative integer squares. For **every** pair of sets $A,B$ of nonnegative integers with at least two members apiece,
 
 ```math
@@ -15,6 +17,6 @@ This proves the [1965 question of Erdős, recorded by Sárközy and Szemerédi o
 
 The [proof](PROOF.md) starts with a finite inequality valid in every abelian group. For each chosen sum, mark one cell in the addition table. The square roots of the row and column counts give weights whose differences can be controlled using the marked sums. The result bounds the number of marked cells in terms of the size of the whole sumset and the maximum multiplicity of a nonzero difference. Section 2 already gives the full original conjecture. Sections 3 and 4 prove the sharp constant.
 
-**Verification.** Written proof with [author self-review, an alternative derivation and prior work](REVIEW.md). [Exact finite checks](check.py) exercise the combinatorial counts and rounding. There is no Lean formalization or independent review.
+**Verification.** Written proof with [author self-review, an alternative derivation and prior work](REVIEW.md). [Exact finite checks](check.py) exercise the combinatorial counts and rounding. There has been no independent review.
 
 **Credit.** OpenAI Codex and Cinna Davis. [Research history and checks](https://github.com/1337isnot1337/solved-conjectures/issues/428). If you use this result, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-perturbed-squares/PROOF.md), and credit the original question above.

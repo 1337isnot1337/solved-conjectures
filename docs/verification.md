@@ -980,7 +980,7 @@ Compile and run both C++20 programs in [the result directory](../results/erdos-8
 
 ## Chung–Erdős–Graham’s covering product problem
 
-Run `python3 results/ceg-covering-extrema/verify.py` with assertions enabled. Only the standard library is required. The [finite checks](../results/ceg-covering-extrema/finite.md) reproduce the boundary table, test the divisibility obstructions, expand four block families and exclude the nine-point case by exhaustive branching. [The general argument](../results/ceg-covering-extrema/) and [structural classification](../results/ceg-covering-extrema/structure.md) are written proofs.
+Run `python3 results/ceg-covering-extrema/verify.py` with assertions enabled. Only the standard library is required. The [finite checks](../results/ceg-covering-extrema/finite.md) reproduce the boundary table, test the divisibility obstructions, expand four block families and exclude the nine-point case by exhaustive branching. [Lean](verification/shared-lean-20261218.md#coverproductmain) verifies both extrema and the equality tests. The additional [structural classification](../results/ceg-covering-extrema/structure.md) remains written.
 
 ## Plagne’s exact-order bound for additive bases
 
@@ -1152,7 +1152,7 @@ python3 results/erdos-819-quasi-sidon/check_digits.py
 python3 results/erdos-819-quasi-sidon/sharp/verify.py
 ```
 
-These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
+These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). The [Lean record](verification/shared-lean-20261218.md#sumcurvemain) gives commands for all three limits. See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
 
 ## Rohrbach’s two-stamp problem (Erdős 791)
 
@@ -1163,7 +1163,7 @@ python3 -I -B results/rohrbach-finite-bases/certificate.py
 python3 -I -B results/rohrbach-finite-bases/verify.py
 ```
 
-The first recomputes the rational range bound from every one-sided density value in the [witness](../results/rohrbach-finite-bases/witness.md). The second exercises the integer covering lemma in both directions, multi-bucket linear systems and the exceptional-block repair. The [written proof](../results/rohrbach-finite-bases/README.md) supplies the limiting arguments. See the [audit](../results/rohrbach-finite-bases/REVIEW.md) for the exact scope.
+The first recomputes the rational range bound from every one-sided density value in the [witness](../results/rohrbach-finite-bases/witness.md). The second exercises the integer covering lemma in both directions, multi-bucket linear systems and the exceptional-block repair. The [Lean proof](verification/shared-lean-20261218.md#rohrbachbrackets) covers both limits, the variational formula, the numerical witness and the finite brackets. See the [audit](../results/rohrbach-finite-bases/REVIEW.md) for the exact scope.
 
 ## Faust–Tait’s fixed-order postage stamp limit
 
@@ -2424,7 +2424,7 @@ Run `python3 results/welton-khudairi-tuite-lower-gp-product/verify.py`. It build
 
 ## Bollobás–Erdős–Tuza conjecture (Erdős 611)
 
-Run `python3 results/erdos-611-clique-transversals/check_linear_transversals.py` with Python 3.10 or newer and assertions enabled. It tests the colored selections, the cyclic shifts, the transfer of maximality along hyperedges and the sampling bound. See the [review and exact counts](../results/erdos-611-clique-transversals/LINEAR-REVIEW.md). The [first construction](../results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md), [probability lemma](../results/erdos-611-clique-transversals/PIN-PROBABILITY.md) and [threshold theorem](../results/erdos-611-clique-transversals/THRESHOLD.md) have written proofs. The examples in the checker have small parameters. There is no independent review or Lean verification of these arguments.
+Run `python3 results/erdos-611-clique-transversals/check_linear_transversals.py` with Python 3.10 or newer and assertions enabled. It tests the colored selections, the cyclic shifts, the transfer of maximality along hyperedges and the sampling bound. See the [review and exact counts](../results/erdos-611-clique-transversals/LINEAR-REVIEW.md). The [first construction](../results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md), [probability lemma](../results/erdos-611-clique-transversals/PIN-PROBABILITY.md) and [threshold theorem](../results/erdos-611-clique-transversals/THRESHOLD.md) have written proofs. The examples in the checker have small parameters. There is no independent review of these arguments. A [Lean proof](../lean/Conjectures/Erdos611AllCliques.lean) checks both conclusions, including the convention on singleton cliques.
 
 Run `python3 results/erdos-611-clique-transversals/check_phase_construction.py` to test the multipartite lift, the two grid separation properties, the choice of blocks and the final maximal independent sets with and without a selector. The [intermediate audit](../results/erdos-611-clique-transversals/PHASE-AUDIT.md) records the model sizes. The asymptotic bounds use the [written proof](../results/erdos-611-clique-transversals/TWO-MEASURES.md).
 

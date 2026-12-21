@@ -2,6 +2,8 @@
 
 The [sharp asymptotic results](sharp/README.md) concern finite sets. We count distinct integer sums of two elements, allowing repeated summands.
 
+**Lean verification.** [Erdős 819](../../lean/Conjectures/Erdos819Final.lean) and [Erdős 840 and Pikhurko’s Problem 11](../../lean/Conjectures/SumCurveMain.lean) are all checked. See the [scope, credit and checks](../../docs/verification/shared-lean-20261218.md#sumcurvemain).
+
 **External Lean proof.** [Discovery Lab’s Lean proof](https://github.com/yukari-C-byte/erdos-problem-819/blob/df4fa1527bdb4d3989f414476bf090aad1dd6de7/Check.lean#L3-L16) verifies the leading constant for Erdős 819. [Their chronology](https://github.com/yukari-C-byte/erdos-problem-819/blob/df4fa1527bdb4d3989f414476bf090aad1dd6de7/README.md) credits Davis’s [11 December announcement](https://github.com/1337isnot1337/solved-conjectures/issues/1366#issuecomment-7639013117), preceding their release. The other two results have separate scope. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 **Additional formalizations.** Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer prove the [leading term for 819](https://github.com/Ghuffy1/erdos-819/blob/6f96d3046bfd1a40bde9b8958a702502212a2aa1/TruncatedSums.lean#L78-L84) with the same cardinality and diagonal convention. Their [theorems for 840](https://github.com/Ghuffy1/Erdos840/blob/351b9cd5c3274aa1e5760791052657e1440b029c/Erdos840.lean#L7505-L7518) give a maximum and attainment using a finite convolution extremum. They [credit Davis’s earlier argument](https://github.com/Ghuffy1/Erdos840/blob/351b9cd5c3274aa1e5760791052657e1440b029c/README.md#prior-work). The full curve in Pikhurko’s problem has a separate proof.
