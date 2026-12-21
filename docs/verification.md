@@ -1216,7 +1216,7 @@ Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-
 
 ## Klotz’s logarithmic densities
 
-The [written proof](../results/klotz-logarithmic-density/proof.md) has no computational dependencies. Check inequality (1) before taking limits, the uniform bound on primitive sets, and the order in which the two thresholds are chosen. The [source notes](../results/klotz-logarithmic-density/prior-art.md) describe the normalization in Klotz and the separate single-equation question.
+The Lean module [`KlotzLogarithmicDensity.lean`](../lean/Conjectures/KlotzLogarithmicDensity.lean) proves the full classification and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/klotz-logarithmic-density/FORMALIZATION.md). The [written proof](../results/klotz-logarithmic-density/proof.md) has no computational dependencies. Check inequality (1) before taking limits, the uniform bound on primitive sets, and the order in which the two thresholds are chosen. The [source notes](../results/klotz-logarithmic-density/prior-art.md) describe the normalization in Klotz and the separate single-equation question.
 
 ## Erdős and Graham’s factorial-sum divisibility problem
 

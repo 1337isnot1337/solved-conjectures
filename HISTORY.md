@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof of Klotz’s logarithmic density classification
+
+A new Lean module proves the [exact range](results/klotz-logarithmic-density/FORMALIZATION.md) of the three logarithmic densities for nonempty homogeneous systems, $`0\le a\le b\le c\lt1`$, with no unproved hypotheses. Both the existence of the finite limit and the realization of every triple by forbidden pairs are included. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proofs for the remaining results at ranks 1 and 5
 
 All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems. These six are new.
