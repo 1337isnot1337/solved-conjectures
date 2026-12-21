@@ -1,5 +1,18 @@
 # History
 
+## 21 December 2026 — Lean proofs for the remaining results at ranks 1 and 5
+
+All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems. These six are new.
+
+- For [Erdős 176](results/erdos-176-proportional/), one signing works for every sufficiently large length up to the stated exponential bound on the step.
+- The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities, with the arithmetic cost.
+- The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous integer equation.
+- The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a finite list of equations.
+- The [Saxton–Yu proof](results/saxton-yu/) gives the weighted theorem, the minimum essential cover of the cube and the sharp term-rank bound.
+- The [Faust–Tait proof](results/faust-tait-postage-limit/) gives convergence at each fixed order for integer and nonnegative denominations.
+
+The [report](docs/verification/shared-lean-20261218.md) lists the theorems, commands and source digests, and the parts that remain written.
+
 ## 20 December 2026 — Lean proof of Gyárfás–Sumner for set-defined classes
 
 Lean proves the [theorem for arbitrary set-defined classes](results/gyarfas-sumner-set-defined/FORMALIZATION.md), including the directed-test variant. For graphs on distinct $`d`$-tuples whose adjacency depends only on the cross-equality pattern, excluding a fixed induced forest gives $`\chi\le C\,\omega^{2^d-1}`$. The other cases remain outside Lean.

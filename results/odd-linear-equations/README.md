@@ -4,10 +4,11 @@
 
 The construction also gives **one balanced coloring for any prescribed finite list** of these equations and any fixed number $`r\ge2`$ of colors, beating $`r^{1-k}`$ by a fixed relative amount for each equation. The constants can be very small. This concerns a list of separate solution counts, with no assertion about the common zero set of a system.
 
+* [Lean proof](../../lean/Conjectures/OddEquationMain.lean) of the [simultaneous coloring theorem](../../lean/Conjectures/OddEquationFamily.lean) and both two-color estimates. [Scope and checks](../../docs/verification/shared-lean-20261218.md#oddequationmain).
 * [Proof](PROOF.md) including the exact two-color perturbation formula, simultaneous construction and rounding.
 * [Source, priority search and mathematical audit](AUDIT.md) including the scope of the earlier results.
 * [Exact checker](check_odd.py) for five test equations, including the cases of five and seven coefficients of equal magnitude. Run `python3 -I -B -O check_odd.py` from this directory.
 
 The proof places small signed step functions near one face of the solution slice. Their vanishing moments cancel lower powers in the expansion of the monochromatic density. A corner of the face then contributes with a strictly negative sign.
 
-Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. The argument is analytic, and the finite checks are supplementary. No independent mathematical review, external refereeing or Lean verification. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1862).
+Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. The argument is analytic, and the finite checks are supplementary. The Lean proof passed local compilation, an axiom audit and kernel replay. No independent mathematical review or external refereeing. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1862).

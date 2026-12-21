@@ -37,4 +37,4 @@ The screen is bounded. The Omega recursive tree was truncated. Some checks were 
 
 Run `python3 -I -B -O check_scales.py` from this directory. The exact integer replay tested 173,666 scale decompositions and 103,506 phase identities on 52 paths, 26 of them with input rounding. It checked 7,916 common-box triples. The samples include negative starts, nonzero floor terms and negative reduced expressions. The script checks arithmetic instances of the proof. It is independent of the asymptotic counting and existence arguments.
 
-Written proof and author audit only. No independent review, external refereeing or Lean verification.
+This author audit predates the [Lean verification of both the fixed-length and simultaneous theorems](../../docs/verification/shared-lean-20261218.md#erdos176simultaneous). No independent review or external refereeing.
