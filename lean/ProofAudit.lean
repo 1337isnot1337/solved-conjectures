@@ -16955,7 +16955,13 @@ run_cmd do
     `KMM.spec_real,
     `KMM.perturb_selfAdjoint,
     `LocRam.exists_locallyRamsey,
-    `LocRam.homogeneous_order]
+    `LocRam.homogeneous_order,
+    `LocRam.lower_bound_strong,
+    `LocRam.lower_bound,
+    `LocRam.above_every_power,
+    `LocRam.threshold_bounds,
+    `LocRam.fixed_power,
+    `LocRam.power_hundred]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

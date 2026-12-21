@@ -1788,7 +1788,7 @@ python3 results/audenaert-norm-compression/check_entropy.py
 
 ## The fixed-power question for locally Ramsey graphs
 
-Run `python3 results/erdos-805-local-ramsey/check.py`. It checks balancing on a nonuniform probability space, information accounting on a four-child experiment, and the overlap, exponent and rounding estimates for the construction. Lean proves the [upper bounds](../lean/Conjectures/LocRamUpper.lean). The [lower bound](../results/erdos-805-local-ramsey/LOWER.md) is a written proof. An external Lean proof covers a stronger one. See the [source audit](../results/erdos-805-local-ramsey/REVIEW.md) for the earlier cubic result and the scope of the new bounds.
+Run `python3 results/erdos-805-local-ramsey/check.py`. It checks balancing on a nonuniform probability space, information accounting on a four-child experiment, and the overlap, exponent and rounding estimates for the construction. Lean proves the [lower bound](../lean/Conjectures/LocRamLower.lean) and the [upper bounds](../lean/Conjectures/LocRamUpper.lean). The formal lower bound uses Methuku’s proof of a stronger estimate, and the [argument written here](../results/erdos-805-local-ramsey/LOWER.md) is separate. See the [source audit](../results/erdos-805-local-ramsey/REVIEW.md) for the earlier cubic result and the scope of the new bounds.
 
 ## Erdős’s minimum-length unit-fraction conjecture
 

@@ -1,8 +1,8 @@
 # History
 
-## 21 December 2026 — Verify the upper bounds for locally Ramsey graphs
+## 21 December 2026 — Verify both bounds for locally Ramsey graphs
 
-The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) establishes the coefficient $`65/24`$ and, above that threshold, the order of the smallest possible global clique and independence numbers. The lower bound that settles the fixed-power question remains a written proof here. Methuku’s external Lean proof covers a stronger one.
+The [Lean proof](results/erdos-805-local-ramsey/README.md#verification) covers the lower bound that settles the fixed-power question, the coefficient $`65/24`$ in the upper bound and the order of the smallest possible global clique and independence numbers. The lower bound rests on Abhishek Methuku’s Lean proof of a stronger estimate by Balogh, Bucić, Luo and Methuku, ported under Apache-2.0.
 
 ## 21 December 2026 — Verify the subspace perturbation thresholds
 

@@ -2533,4 +2533,4 @@ import Conjectures.GrinshpanMain
 import Conjectures.GrinshpanUnconditional
 import Conjectures.CompoundTraceFpras
 import Conjectures.KMMSharp
-import Conjectures.LocRamUpper
+import Conjectures.LocRamLower

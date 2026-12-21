@@ -32,7 +32,7 @@ the smallest possible maximum of the two global orders is $`\Theta_\varepsilon(r
 
 Lean proves both theorems of the [upper bound](PROOF.md) as `exists_locallyRamsey` and `homogeneous_order` in [this module](../../lean/Conjectures/LocRamUpper.lean). The second covers the clique number and the independence number separately. Every locally Ramsey graph in the stated range has both at least a constant times $`r^2/\log_2 m`$, and some graph has both at most a larger constant times it.
 
-The [lower bound](LOWER.md) on $`m(n)`$ is not formalized here. The external Lean proof cited above covers a stronger bound.
+The lower bound on $`m(n)`$ is `threshold_bounds` in [a second module](../../lean/Conjectures/LocRamLower.lean), and `lower_bound` covers every target order $`\lceil a\log n\rceil`$ with fixed $`a>0`$. `fixed_power` and `power_hundred` give the negative answers to the two questions. These follow from a stronger estimate of Balogh, Bucić, Luo and Methuku. Its Lean proof is by Abhishek Methuku and is [ported here](../../lean/Conjectures/LocallyRamseyShortLemmaTwo.lean) under the [Apache 2.0 license](../../lean/LICENSE-locally-ramsey). The [argument written here](LOWER.md) for the lower bound is different and is not formalized.
 
 The formal proof of the upper bound follows the written one with these changes.
 

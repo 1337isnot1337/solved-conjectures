@@ -8629,6 +8629,54 @@ modules=(
   Conjectures.LocRamCost
   Conjectures.LocRamGlobal
   Conjectures.LocRamUpper
+  Conjectures.LocallyRamseyFiniteProbability
+  Conjectures.LocallyRamseyLowerMinimax
+  Conjectures.LocallyRamseyPowerGame
+  Conjectures.LocallyRamseyPowerDensities
+  Conjectures.LocallyRamseyDefinitions
+  Conjectures.LocallyRamseyThreshold
+  Conjectures.LocallyRamseyShortPattern
+  Conjectures.LocallyRamseyShortDistribution
+  Conjectures.LocallyRamseyShortPeel
+  Conjectures.LocallyRamseyShortDual
+  Conjectures.LocallyRamseyShortHard
+  Conjectures.LocallyRamseyShortSignals
+  Conjectures.LocallyRamseyShortRefresh
+  Conjectures.LocallyRamseyIndependentBlocks
+  Conjectures.LocallyRamseyShortDesignMoment
+  Conjectures.LocallyRamseyShortCalibration
+  Conjectures.LocallyRamseyShortStability
+  Conjectures.LocallyRamseyShortPairScore
+  Conjectures.LocallyRamseyShortChooseRow
+  Conjectures.LocallyRamseyShortRow
+  Conjectures.LocallyRamseyShortPartition
+  Conjectures.LocallyRamseyShortPatch
+  Conjectures.LocallyRamseyShortProduct
+  Conjectures.LocallyRamseyShortExperiment
+  Conjectures.LocallyRamseyShortPairing
+  Conjectures.LocallyRamseyShortShared
+  Conjectures.LocallyRamseyShortDesign
+  Conjectures.LocallyRamseyShortContraction
+  Conjectures.LocallyRamseyShortSize
+  Conjectures.LocallyRamseyShortTree
+  Conjectures.LocallyRamseyShortClique
+  Conjectures.LocallyRamseyShortScale
+  Conjectures.LocallyRamseyShortThreshold
+  Conjectures.LocallyRamseyLowerDeferredDraws
+  Conjectures.LocallyRamseyShortDraws
+  Conjectures.LocallyRamseyShortPrepare
+  Conjectures.LocallyRamseyShortUnreserved
+  Conjectures.LocallyRamseyShortSmallMass
+  Conjectures.LocallyRamseyShortElimination
+  Conjectures.LocallyRamseyShortPrice
+  Conjectures.LocallyRamseyShortRows
+  Conjectures.LocallyRamseyShortSampling
+  Conjectures.LocallyRamseyShortContradiction
+  Conjectures.LocallyRamseyShortWindow
+  Conjectures.LocallyRamseyShortCosts
+  Conjectures.LocallyRamseyShortSlots
+  Conjectures.LocallyRamseyShortLemmaTwo
+  Conjectures.LocRamLower
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
