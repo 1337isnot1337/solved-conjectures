@@ -2528,3 +2528,7 @@ import Conjectures.CageMassEnd
 import Conjectures.EightCycleGuarantee
 import Conjectures.Erdos1032Result
 import Conjectures.EightCycleSparseFinal
+import Conjectures.CompoundTraceMain
+import Conjectures.GrinshpanMain
+import Conjectures.GrinshpanUnconditional
+import Conjectures.CompoundTraceFpras

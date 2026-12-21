@@ -1389,6 +1389,8 @@ Read the [two-index proof](../results/ma-zalcman/) and its [source audit](../res
 
 ## Grinshpan’s coefficient conjecture
 
+Lean proves the [polynomial, determinant and several-variable inequalities](../lean/Conjectures/GrinshpanUnconditional.lean) and sharpness. Goodman’s unrestricted multivalent conjecture remains open. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/goodman-multivalent/README.md).
+
 From the repository root, run the following commands with Python assertions enabled.
 
 ```sh
@@ -1399,7 +1401,7 @@ python3 -B results/goodman-multivalent/check_deletion.py
 python3 -B results/goodman-multivalent/check_degree.py
 ```
 
-The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 776 finite inequalities in the corrected proof. It also checks the multiplier in (14), the penalty shares and sample identities for the square root, logarithmic evolution and energy. The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
+The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 776 finite inequalities in the corrected proof. It also checks the multiplier in (14), the penalty shares and sample identities for the square root, logarithmic evolution and energy. The [earlier Lean calculation](../lean/Conjectures/GrinshpanMain.lean) assumed the analytic estimates now supplied by the [full proof](../results/goodman-multivalent/README.md#lean-verification). The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
 
 ## Fox–Sudakov’s eight-cycle exponent question
 
@@ -3546,7 +3548,9 @@ Read the [proof](../results/saxton-yu/PROOF.md) and [source and proof audit](../
 
 ## Perron root of permanental compounds
 
-Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. They do not implement the permanent approximation sampler or prove the FPRAS's unbounded scope; those claims depend on the [written proof](../results/perron-root-permanental-compounds/proof.md), Gurvits's theorem and the Jerrum–Sinclair–Vigoda theorem. The result has no Lean verification or computer-assisted proof badge.
+The [finite-tape algorithm](../lean/Conjectures/CompoundTraceFpras.lean) includes a matching sampler, exact zero detection and a polynomial bound on binary and indexed operations for every tape. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/perron-root-permanental-compounds/README.md).
+
+Run `python3 results/perron-root-permanental-compounds/verify.py` with assertions enabled. It uses only the Python standard library and checks 126 exact cyclic-permanent identities, 81 Newton inequalities and 2,048 support/zero-root comparisons. These finite checks validate the reduction formulas. The [written proof](../results/perron-root-permanental-compounds/proof.md) cites Gurvits’s theorem and the Jerrum–Sinclair–Vigoda theorem. The [earlier Lean reduction](../lean/Conjectures/CompoundTraceMain.lean) assumes accuracy of the permanent calls. The [full algorithm](../results/perron-root-permanental-compounds/README.md#lean-verification) supplies the matching sampler and proves a polynomial bound on binary and indexed operations for every tape.
 
 ## Malek's conjecture
 
