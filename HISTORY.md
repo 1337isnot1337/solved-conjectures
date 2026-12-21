@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Verify the subspace perturbation thresholds
+
+The [Lean proof](results/kmm-subspace-perturbation/README.md#verification) establishes the thresholds $`d/2`$ and $`\sqrt3\,d/2`$ of Kostrykin, Makarov and Motovilov for possibly unbounded self-adjoint operators. It constructs the spectral projections, proves that they are unique and gives a two-dimensional example of sharpness for each threshold.
+
 ## 20 December 2026 — Verify Grinshpan’s coefficient inequalities and the permanental compound algorithm
 
 The [coefficient proof](results/goodman-multivalent/README.md#lean-verification) supplies the analytic estimates required by the earlier reduction and establishes Grinshpan’s inequalities.

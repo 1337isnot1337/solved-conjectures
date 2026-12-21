@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify Grinshpan’s coefficient inequalities and the permanental compound algorithm.
+[Recent Lean proofs and their scope](../HISTORY.md). Latest entry — Verify the subspace perturbation thresholds.
 
 The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
 

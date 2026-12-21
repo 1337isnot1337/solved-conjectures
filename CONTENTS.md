@@ -1013,7 +1013,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | Proposed sharp thresholds of $`d/2`$ for general bounded self-adjoint perturbations and $`\sqrt3\,d/2`$ for off-diagonal ones. The spectral sets may interlace and the original operator may be unbounded. No independent review. | Not formalized | [Common proof](results/kmm-subspace-perturbation/proof.md) · [General case](results/kmm-subspace-perturbation/generic.md) · [Off-diagonal case](results/kmm-subspace-perturbation/local.md) · [Sources and checks](results/kmm-subspace-perturbation/REVIEW.md) |
+| [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | Sharp thresholds of $`d/2`$ for general bounded self-adjoint perturbations and $`\sqrt3\,d/2`$ for off-diagonal ones. The spectral sets may interlace and the original operator may be unbounded. | Complete | [Lean proof](lean/Conjectures/KMMResult.lean) · [Scope](results/kmm-subspace-perturbation/README.md#verification) · [Common proof](results/kmm-subspace-perturbation/proof.md) · [General case](results/kmm-subspace-perturbation/generic.md) · [Off-diagonal case](results/kmm-subspace-perturbation/local.md) · [Sources and checks](results/kmm-subspace-perturbation/REVIEW.md) |
 
 ## Matrix norm inequalities
 

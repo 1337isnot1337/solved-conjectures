@@ -1971,14 +1971,16 @@ Run `python3 -I -B results/fallat-xing-spread/check_patterns.py` and `python3 -I
 
 ## Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
-The [proofs](../results/kmm-subspace-perturbation/proof.md) are analytic. Neither uses a computational step. The following optional checks use SymPy 1.14.0 and NumPy 2.2.6 in CI.
+Lean proves [both theorems](../lean/Conjectures/KMMResult.lean) for possibly unbounded operators and their [sharpness](../lean/Conjectures/KMMSharp.lean). The shared check runs through `scripts/verify_lean.sh`. See the [scope](../results/kmm-subspace-perturbation/README.md#verification).
+
+The [written proofs](../results/kmm-subspace-perturbation/proof.md) are analytic. Neither uses a computational step. The following optional checks use SymPy 1.14.0 and NumPy 2.2.6 in CI.
 
 ```sh
 python3 -I -B results/kmm-subspace-perturbation/check_identities.py
 python3 -I -B results/kmm-subspace-perturbation/stress.py
 ```
 
-The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review or Lean formalization.
+The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review.
 
 ## Sharp GTZ bound for six equal-norm rows
 

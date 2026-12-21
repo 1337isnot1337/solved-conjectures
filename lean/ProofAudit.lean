@@ -16946,7 +16946,14 @@ run_cmd do
     `CompoundTrace.RandomTape.JSV.capacity_bound,
     `CompoundTrace.RandomTape.JSV.draw_good,
     `CompoundTrace.RandomTape.boundFor,
-    `CompoundTrace.RandomTape.fpras]
+    `CompoundTrace.RandomTape.fpras,
+    `KMM.half_gap,
+    `KMM.off_diagonal,
+    `KMM.half_gap_sharp,
+    `KMM.off_diagonal_sharp,
+    `KMM.SplitSpectrum.existsUnique_projection,
+    `KMM.spec_real,
+    `KMM.perturb_selfAdjoint]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

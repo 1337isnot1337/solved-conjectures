@@ -1,6 +1,6 @@
 # Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
-**Proposed proofs of both sharp thresholds.** Let $`A`$ be self-adjoint,
+**Both sharp thresholds, verified in Lean.** Let $`A`$ be self-adjoint,
 possibly unbounded, with spectrum split into two nonempty closed sets
 $`\sigma`$ and $`\Sigma`$ at distance $`d>0`$. Put $`P=E_A(\sigma)`$
 and let $`V`$ be bounded and self-adjoint. Then
@@ -53,9 +53,27 @@ so it passes to the unbounded case.
 
 ## Verification
 
-Both proofs are written and self-checked. They are not formalized in Lean
-and have had no independent mathematical review. Neither script is
-needed for the argument. From this directory run
+Lean proves [both theorems](../../lean/Conjectures/KMMResult.lean) as stated
+above. An unbounded operator is a partially defined linear map, and
+self-adjoint means equal to its adjoint. The [spectral projection](../../lean/Conjectures/KMMUnboundedDefs.lean)
+of an operator for a set is defined as the orthogonal projection that
+reduces the operator and splits its spectrum into the parts inside
+and outside the set. Lean proves that this projection exists and is
+unique for $`A`$ and $`\sigma`$, and for $`A+V`$ and $`O_{d/2}(\sigma)`$.
+The projection from the spectral theorem has these properties, because
+each set is separated from the rest of the spectrum. It is therefore
+the same one. This last remark is not part of the Lean proof.
+The [two examples](../../lean/Conjectures/KMMSharp.lean) have $`d=1`$ and
+$`\|P-E_{A+V}(O_{1/2}(\sigma))\|=1`$ at each threshold.
+
+The formal proof differs from the written one in two places. Its
+off-diagonal estimate uses an explicit positive margin in place of
+approximate norm-attaining vectors. It truncates $`A`$ and leaves $`V`$
+and $`P`$ unchanged, so the off-diagonal condition is the same for
+every truncation.
+
+There has been no independent mathematical review. The two scripts
+below are optional checks of the written proof. From this directory run
 
 ```sh
 python3 -I -B check_identities.py

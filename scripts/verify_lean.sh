@@ -8588,6 +8588,31 @@ modules=(
   Conjectures.CompoundTraceJSVRuntime
   Conjectures.CompoundTraceJSVPackets
   Conjectures.CompoundTraceFpras
+  Conjectures.KMMForm
+  Conjectures.KMMResolvent
+  Conjectures.KMMUnboundedDefs
+  Conjectures.KMMInverse
+  Conjectures.KMMWeight
+  Conjectures.KMMLocal
+  Conjectures.KMMParts
+  Conjectures.KMMCutoff
+  Conjectures.KMMApprox
+  Conjectures.KMMIntertwine
+  Conjectures.KMMProjection
+  Conjectures.KMMOffDiagonal
+  Conjectures.KMMPath
+  Conjectures.KMMIntervals
+  Conjectures.KMMSum
+  Conjectures.KMMInclusion
+  Conjectures.KMMBounded
+  Conjectures.KMMScale
+  Conjectures.KMMTruncate
+  Conjectures.KMMLimit
+  Conjectures.KMMStrong
+  Conjectures.KMMGapPoint
+  Conjectures.KMMTransfer
+  Conjectures.KMMResult
+  Conjectures.KMMSharp
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
