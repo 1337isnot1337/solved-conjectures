@@ -2,7 +2,7 @@
 
 [Issue #1415](https://github.com/1337isnot1337/solved-conjectures/issues/1415) · [Sources and scope](SOURCES.md) · [Finite checks](check.py)
 
-**Written proof, 11 December 2026.** No independent review or Lean verification is claimed.
+**Written proof, 11 December 2026.** The [Lean proof](README.md#lean-verification) gives the same uniform bounds. The two approaches differ at the radii already covered by Garbe.
 
 For integers $`d\ge3`$ and $`k\ge1`$ write
 

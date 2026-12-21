@@ -992,9 +992,11 @@ The Lean modules [`LinearChordFraction`](../lean/Conjectures/LinearChordFraction
 
 ## Biggs and Ito’s even-girth question and fixed-radius Moore bounds
 
-Read the [even-girth proof](../results/moore-fixed-radius/EVEN.md), the [odd-girth and diameter proof](../results/moore-fixed-radius/PROOF.md) and the [source and scope audit](../results/moore-fixed-radius/SOURCES.md). Run `python3 -B results/moore-fixed-radius/check.py` and `python3 -B results/moore-fixed-radius/check_even.py` for the finite identity checks. The asymptotic conclusions use the written arguments.
+The [uniform bounds](../lean/Conjectures/MooreUniformResult.lean) cover odd girth and diameter. For even girth and bipartite diameter the logarithmic bounds require a positive gap at h = 4 and 6. The [diameter-three bound](../lean/Conjectures/MooreNormResult.lean) has exponent 4/5. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/moore-fixed-radius/README.md).
 
-For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three/README.md), run `python3 -B results/moore-fixed-radius/diameter-three/check.py` for the cycle and entropy count and `python3 -B results/moore-fixed-radius/diameter-three/check_lists.py` for the two path lists and residual estimate. Both use exact arithmetic. The [four-fifths proof](../results/moore-fixed-radius/diameter-three/TRACE-NORM.md) also needs the spectral argument, which is checked in writing.
+Read the [even-girth proof](../results/moore-fixed-radius/EVEN.md), the [odd-girth and diameter proof](../results/moore-fixed-radius/PROOF.md) and the [source and scope audit](../results/moore-fixed-radius/SOURCES.md). Run `python3 -B results/moore-fixed-radius/check.py` and `python3 -B results/moore-fixed-radius/check_even.py` for the finite identity checks.
+
+For the [diameter-three supplement](../results/moore-fixed-radius/diameter-three/README.md), run `python3 -B results/moore-fixed-radius/diameter-three/check.py` for the cycle and entropy count and `python3 -B results/moore-fixed-radius/diameter-three/check_lists.py` for the two path lists and residual estimate. Both use exact arithmetic. The [written four-fifths proof](../results/moore-fixed-radius/diameter-three/TRACE-NORM.md) separates spectral clusters. The [formal spectral proof](../lean/Conjectures/MoorePriceResult.lean) sums a logarithmic inequality over the full spectrum.
 
 ## Erdős’s square-modulus density question
 
@@ -1072,6 +1074,8 @@ The Lean module [`PlateauedFourierRank.lean`](../lean/Conjectures/PlateauedFouri
 The Lean module [`ErikssonHighDimensionalRulers.lean`](../lean/Conjectures/ErikssonHighDimensionalRulers.lean) proves the main lower bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/eriksson-high-dimensional-rulers/FORMALIZATION.md). Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
 
 ## Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
+
+The [exponential gap](../lean/Conjectures/CageMassResult.lean) holds on multiples of 257 at fixed degree and [disproves BB2](../lean/Conjectures/CageMassEnd.lean). The arbitrary-girth and arbitrary-diameter statements, including BB3, remain written. The shared check runs through `scripts/verify_lean.sh`. See the [proof and checks](../results/bermond-bollobas-cages/README.md).
 
 Run `python3 -B results/bermond-bollobas-cages/all-girths/check.py` for exact walk matrices, mixed traces and numerical interpolation tests. The [all-girth proof](../results/bermond-bollobas-cages/all-girths/PROOF.md) also gives the fixed-degree diameter statements. Its [review](../results/bermond-bollobas-cages/all-girths/REVIEW.md) records the two supporting lemmas and their scope.
 
