@@ -53,6 +53,21 @@ class DeltaTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             audit.audit_source(roots, ["Extra.y' ]"], [])
 
+    def test_new_licence_text_stays_additive(self):
+        self.write("lean/LICENSE-source", "terms\n")
+        self.files.append("lean/LICENSE-source")
+        self.assertEqual(self.select()[0], "delta")
+        self.git("add", "lean/LICENSE-source")
+        self.git("-c", "user.name=test", "-c", "user.email=test@example.org",
+                 "commit", "-qm", "licence", "--", "lean/LICENSE-source")
+        self.assertEqual(self.select()[0], "full")
+
+    def test_licence_text_alone_or_elsewhere_forces_full(self):
+        for path in ("lean/LICENSE", "lean/Conjectures/LICENSE-source", "lean/LICENSE-source.toml"):
+            self.files.append(path)
+            self.assertEqual(self.select()[0], "full")
+            self.files.pop()
+
     def test_push_manual_and_schedule_keep_full_gate(self):
         for event in ("push", "schedule", "workflow_dispatch"):
             self.assertEqual(self.select(event)[0], "full")
