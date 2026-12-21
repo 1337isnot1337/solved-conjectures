@@ -1,5 +1,9 @@
 # History
 
+## 21 December 2026 — Lean proof for Mauldin’s circle subgroup problem
+
+A new Lean module proves the [quantitative theorem](results/mauldin-circle-origami/FORMALIZATION.md) with no unproved hypotheses: a circle subgroup that forces lower box dimension one in every countable cover, while the field it generates has Hausdorff dimension zero in every finite power. The ring and origami statements are included. The closing consequence, which rests on theorems of other authors, is not formalized. The module uses only the standard axioms.
+
 ## 21 December 2026 — Lean proofs for the remaining results at ranks 1 and 5
 
 All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems. These six are new.

@@ -1,6 +1,6 @@
 # Scope, precedents and self-audit
 
-Research record for [issue 1527](https://github.com/1337isnot1337/solved-conjectures/issues/1527), 11 December 2026. The [proof](PROOF.md) has a self-audit and a finite check of the construction. It has no independent mathematical review, Lean verification or external refereeing. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
+Research record for [issue 1527](https://github.com/1337isnot1337/solved-conjectures/issues/1527), 11 December 2026. The [proof](PROOF.md) has a self-audit and a finite check of the construction. The main theorem is [proved in Lean](FORMALIZATION.md). There is no independent mathematical review or external refereeing. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
 
 ## Two questions with different conclusions
 
