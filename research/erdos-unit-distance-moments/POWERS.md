@@ -2,7 +2,7 @@
 
 [Gaussian integral](SINGULARITY.md) · [Jacobian bound](BINARY.md) · [Sources](SOURCES.md)
 
-Write $F=F(n)$ for the largest number of unit pairs among $n\ge2$ distinct points in the plane. Let $X$ consist of $n$ independent standard Gaussian points. Use the same interaction as in Theorem 3. For each unordered pair $e=ij$ put $r_e=\|X_i-X_j\|^2$, $f_e=r_e-1$ and
+Write $F=F(n)$ for the largest number of unit pairs among $n\ge2$ distinct points in the plane. Let $X$ consist of $n$ independent standard Gaussian points. Use the same interaction as in Theorem 3. For each unordered pair $e=ij$ put $`r_e=\|X_i-X_j\|^2`$, $f_e=r_e-1$ and
 
 ```math
  K_t(X)=\prod_e\frac{\exp(-1/r_e)}{t+f_e^2},
@@ -160,6 +160,137 @@ Around this tuple take $r$ independent residuals as coordinates. Each normalized
  2d+r=\min\{F+d,n-c+2+2d\}\ge\min\{F,n+1\}.
 ```
 
-Finite covering and (1) give $2\kappa\ge\min\{F,n+1\}$. Since $F\ge2n-3$ by a strip of consecutive equilateral triangles starting from one edge, this proves $\lceil E-1/2\rceil\le\max\{1,\lfloor(n-1)/2\rfloor\}$, including $n=2,3$.
+Finite covering and (1) give $`2\kappa\ge\min\{F,n+1\}`$. Since $F\ge2n-3$ by a strip of consecutive equilateral triangles starting from one edge, this proves $`\lceil E-1/2\rceil\le\max\{1,\lfloor(n-1)/2\rfloor\}`$, including $n=2,3$.
 
-The unknown growth rate in [Erdős 1085](https://www.erdosproblems.com/1085) remains in the dependence of these exponents on $n$.
+## A test using near-maximizers
+
+The same estimates give a way to study small powers, even below the guaranteed threshold. For each distinct tuple $x$ write $d(x)$ for its deficit in unit pairs and $h(x)$ for $2n-3$ minus the rank of its actual unit rows. For every $p\ge1$,
+
+```math
+ \max_x\bigl(h(x)/4-pd(x)\bigr)
+ \le g_p-pF+n-\tfrac32
+ \le\max_x\bigl(h(x)/2-pd(x)\bigr).
+ \tag{7}
+```
+
+The maxima are over finite sets of possible values. For the lower estimate, repeat the slice construction leading to (3) at any one tuple using just its $F-d(x)$ contacts. The volume is bounded below by a constant times $t^{n-3/2-h(x)/4}$. On this set the integrand is bounded below by a constant times $t^{-p(F-d(x))}$ in a fixed large box. For the upper estimate, use all independent rows of a maximal independent subset as coordinates near each tuple. Each such coordinate contributes $O_p(\sqrt t)$ after normalizing the edge factors, just as in the preceding section. Cover each fixed box by finitely many neighborhoods and use (1).
+
+In particular, if every tuple satisfies $h(x)\le2d(x)$, then already $g_1=F-n+3/2$. Conversely that equality requires $h(x)\le4d(x)$ for every tuple. This gives two concrete conditions on configurations close to optimal. We have not proved the sufficient condition in general.
+
+## Products of configurations
+
+Restore $n$ in the notation and put $H_p(n)=g_p(n)+n-1$. For $a,b\ge2$ and $p\ge1$,
+
+```math
+ H_p(ab)\ge H_{bp}(a)+H_{ap}(b).
+ \tag{8}
+```
+
+For the proof choose fixed compact boxes for the two factors. In each box take the unweighted integral in (1) with exponent within $\epsilon$ of its supremum from below, uniformly for sufficiently small $t$. Explicitly, for each of $q=bp$ and $q=ap$ we choose $B$ so that $J_q(B,t)\ge t^{-g_q+\epsilon}$ for **all sufficiently small** $t$. This uniformity follows from the weak norm tests in the proof of (1). For real powers one can first choose a nearby smaller rational power and use monotonicity of the norm on normalized volume.
+
+Write the first tuple as $(x_i)$ and anchor the second by $y_1=0$. For this second tuple subtract its first point from all the others. The lost translation contributes at most a fixed factor to the original integral. Enlarge the set of possible anchored tuples to a rotation-invariant bounded ball intersected with the same separation conditions. This preserves a lower witness.
+
+Consider the array
+
+```math
+ z_{ij}=x_i+y_j+v_{ij},\qquad
+ v_{i1}=v_{1j}=0,\qquad \|v_{ij}\|\le\sqrt t .
+```
+
+For at least half the rotations of the second tuple, every difference $x_i-x_k+y_j-y_l$ with distinct labels $(i,j),(k,l)$ stays uniformly away from zero. Indeed, when both differences are nonzero their lengths have fixed positive lower bounds. The dangerous rotations placing their sum within distance $\rho$ of zero lie on an arc of length $O(\rho)$ in angle. Choose $\rho$ small enough for a union bound over all pairs. When one difference vanishes use separation in the other tuple. By rotation invariance and averaging, restricting to these good pairs of tuples costs at most a factor of two in the product integral.
+
+All resulting arrays lie in some fixed larger separated box for small $t$. The change of variables has absolute determinant one, as the first column recovers $x$ and the first row then recovers $y$. The free perturbations contribute a volume factor proportional to $t^{(a-1)(b-1)}$. On each row or column the perturbation in a squared length is $O(\sqrt t)$, so $t+f_e^2$ increases by at most a constant factor. The weights for all remaining pairs are bounded below by positive constants. There are $b$ copies of the first tuple's weights and $a$ copies of the second tuple's weights. This yields
+
+```math
+ g_p(ab)\ge g_{bp}(a)+g_{ap}(b)-(a-1)(b-1)
+```
+
+after letting $\epsilon$ decrease to zero, which proves (8).
+
+The usual sum construction has at least $bF(a)+aF(b)$ unit pairs. If this already equals $F(ab)$, (8) at sufficiently high powers gives
+
+```math
+ \eta(ab)\ge\eta(a)+\eta(b)+\tfrac12,
+ \qquad \eta(n)=n-\tfrac32-\lambda(n).
+```
+
+Thus equality in the product construction forces a rigidity defect. With $k$ factors attaining the corresponding sum bound the defect in the intercept is at least $(k-1)/2$, by iteration. In particular an extremum with only infinitesimally rigid realizations must beat every such nontrivial product bound.
+
+## Why the first power need not give the rigid correction
+
+The first failure occurs at six points. For $2\le n\le10$ these are the exact exponents for all real $p\ge1$.
+
+| $n$ | $F(n)$ | $pF(n)-g_p(n)$ |
+| --- | --- | --- |
+| 2 to 5 | $2n-3$ | $n-3/2$ |
+| 6 | 9 | 4 |
+| 7 | 12 | $11/2$ |
+| 8 | 14 | 6 |
+| 9 | 18 | 7 |
+| 10 | 20 | 8 |
+
+The small counts are [known](https://arxiv.org/abs/2412.11914v2). We include elementary details because we need rank bounds at **all** configurations, including those short of the maximum. Write $m$ here for the actual number of unit edges, $d=F(n)-m$ and $r$ for their row rank. By (7), a lower bound $B$ on $2d+r$ gives $g_p\le pF-B/2$ simultaneously for all $p\ge1$.
+
+### Counting around one vertex
+
+Let a vertex of maximum degree $k$ be the origin. Call its neighbours the ring and the remaining $n-1-k$ points the exterior. Write $a$ for the number of edges within the ring, $b$ for those from ring to exterior and $c$ for those within the exterior. Thus $m=k+a+b+c$.
+
+Ring edges take steps of sixty degrees around a unit circle. Each component is a path or a complete regular hexagon. In particular $a\le k$, with $a\le k-1$ whenever $k$ is positive and not divisible by six. Each exterior point has at most two neighbours in the ring by circle intersection. Call it full if it has two. A full point with neighbours $u,v$ equals $u+v$ since the other common neighbour is zero. These two edges are noncollinear, since their midpoint in the antipodal case would be the origin.
+
+Keep all the spokes, a forest obtained by dropping one edge per ring cycle, and all the edges counted by $b$. These rows are independent. Inspecting the exterior columns in a dependence eliminates the last group. Peel leaves of the forest using the nonparallel spoke and ring edge at each leaf. This gives
+
+```math
+ r\ge m-c-\lfloor k/6\rfloor.
+ \tag{9}
+```
+
+When $k\le2$ all the rows are independent. When $k\le3$ we also have $r\ge2m/3$. In a connected component with a cycle take a spanning tree and one extra edge, giving as many independent rows as vertices by the forest argument. There are at most three halves as many edges as vertices. Trees give all their edges.
+
+Two restrictions on full points will be useful.
+
+1. If all their supporting ring vertices belong to the same regular hexagon, the full points are pairwise nonadjacent. The only sums of two distinct vertices with length neither zero nor one are sums of adjacent vertices. These lie on a regular hexagon of radius $\sqrt3$.
+2. A triangle of full points must use at least five different ring vertices. Indeed three distinct supporting pairs using at most four labels form a triangle, a star or a three-edge path on those labels. In the first two cases subtracting sums gives a triangle on the ring, impossible. In the path case write the sums as $u+v,v+w,w+z$. Then $u-w$ and $v-z$ are unit vectors with unit sum, so their directions differ by 120 degrees. Each unit chord's two endpoints on the unit circle belong to the regular hexagon generated by its direction, since the endpoints together with the origin form an equilateral triangle. Hence all four labels lie on a single hexagon, contrary to the first restriction.
+
+### Two through seven
+
+For $2\le n\le5$, either $k\le2$ or at most one point is exterior. In both cases $m\le2n-3$ and $r=m$. The strip of triangles attains the bound. Thus $2d+r\ge2n-3$, and (3) gives the matching lower bound on $g_p$.
+
+For six points, degree at most three gives $m\le9$, and larger degree gives $m\le9$ by the ring count. A strip again gives nine. For $k\ge3$ there are at most two exterior points, so $r\ge m-1$. For smaller $k$ all rows are independent. Hence $2d+r\ge8$. Two equilateral triangles related by a generic unit translation give a flexible maximizer. The matching exponent follows from (8) with $6=2\cdot3$.
+
+For seven points the wheel has twelve unit edges. For $k=4,5,6$ the ring bounds on $m$ are respectively $12,11,12$ and (9) gives $r\ge m-1$. With $k\le3$ we have $m\le10$ and $2d+r\ge24-4m/3>10$. Thus $2d+r\ge11$ in every case, which suffices by (3).
+
+### Eight and nine
+
+For eight points the product of a unit segment with a four-point unit rhombus made of two equilateral triangles gives fourteen edges. The ring bounds for $k=5,6,7$ are $14,14,13$ and (9) gives $r\ge m-1$. Degree at most three gives at most twelve edges and $2d+r\ge28-4m/3\ge12$.
+
+Suppose $k=4$. Then $a\le3,b\le6,c\le3$. If $a=3$ the ring lies on one regular hexagon. With $b=6$ none of the exterior points are adjacent to one another, and with $b=5$ at least two are full and those two are nonadjacent. This excludes $m\ge15$ in this case. With $a\le2$, fifteen edges would require $b=6,c=3$, a triangle of full points supported on four labels. Thus $F(8)=14$. By (9) we need only treat $m=14,c=3$ to get $2d+r\ge12$. The exterior triangle has a vertex with at most one ring attachment. At that vertex one of its two triangle edges adds an independent row, as required.
+
+For nine points take sums of two relatively rotated unit equilateral triangles, giving eighteen contacts. Degree at most four gives at most eighteen by the degree sum. The ring bounds for $k=5,6,7,8$ are $18,17,15,15$. Delete a vertex of degree $j\le4$. The new deficit is $d'=d+j-4$. Restoring the vertex adds at least $u(j)$ independent rows, where $u(0)=0$, $u(1)=u(2)=1$ and $u(j)=2$ for $j\ge3$. The eight-point bound gives
+
+```math
+ 2d+r\ge12+2(4-j)+u(j)\ge14 .
+```
+
+For the matching lower bounds on $g_p$ use (8) with $8=2\cdot4$ and $9=3\cdot3$.
+
+### Ten
+
+Start with sums of two unit equilateral triangles, each having a vertex at zero. If the first triangle is $0,u,v$, add $u+v$. For a generic relative rotation this gives ten distinct points with at least twenty contacts.
+
+The only case where the degree sum or the immediate ring count can give more than twenty is $k=5$ or $6$. For six ring points equality at twenty-one requires a complete ring hexagon and a triangle of full exterior points, impossible. For five ring points $a\le4,b\le8,c\le5$. If $a=4$, at least twenty-one edges would require $b\ge7,c\ge4$, impossible because at least three of the four exterior points would be full and pairwise nonadjacent.
+
+Otherwise twenty-one edges require $a=3,b=8,c=5$. The four exterior points form two triangles with common edge $XY$ and respective third vertices $Z,W$. All are full. The supporting pairs for $X,Y$ must be disjoint, since otherwise both $Z$ and $W$ would have to use the same two remaining labels to reach five. Write $X=u+v,Y=w+z$. The supporting pairs of $Z,W$ both contain the fifth ring vertex $e$. If the other labels are on the same side, say $Z=u+e,W=v+e$, adjacency to $X$ makes $e$ a common unit neighbour of $u,v$, hence $e=X$. This is impossible. In the other case write $Z=u+e,W=w+e$. The two common neighbours of $X,Y$ have sum $X+Y$, so $2e=v+z$, impossible for distinct points on the unit circle. This proves $F(10)=20$.
+
+We need $2d+r\ge16$. For $k\le3$ this follows from $m\le15$ and $r\ge2m/3$. For $k\ge6$ the loss in (9) is at most four. For $k=5$ the loss is at most five. The only remaining case there is $m=20,c=5$. The preceding argument excluding four full points forming two triangles still applies. At a nonfull vertex one of the incident triangle edges gives an additional independent row.
+
+Let $k=4$. If $c\le4$ we are done. If $c=5$ we are done unless $m=20$. In that case every vertex has degree four and, at every choice of center, $b=12-2a$ and $c=4+a$. Each center has $a\ge1$ since $b\le10$. Some center has $a\ge2$, since otherwise the number of incidences of vertices with triangles would be ten, not a multiple of three. Choose such a center.
+
+It remains to recover $c-4$ further independent rows when $c=6,7$. Regard degrees in the following paragraph as internal to the five exterior points. A vertex of degree four has no ring attachments and can contribute two rows in independent directions. A vertex of degree three has at most one attachment and can contribute one row. At most one of its three incident edges is parallel to its attachment.
+
+For $c=6$ the degree sum is twelve. Take a degree-four vertex if possible, otherwise two degree-three vertices using edges avoiding each other. For $c=7$ the degree sum is fourteen. If there is a degree-four vertex take it and a second vertex of degree at least three, each using edges avoiding the other. Three available directions at the first vertex suffice for two independent choices. Otherwise there are at least four vertices of degree three. Choose one, $v$, and an edge $vw$ independent of its attachment if present. Choose two further degree-three vertices $x,y$ outside $v,w$. At $x$ take an edge avoiding $y$ independent of its attachment, and at $y$ any edge independent of its attachment. Modulo the attachment directions the three rows have triangular form on the blocks $v,x,y$, hence are independent. This finishes the upper estimate.
+
+For the lower estimate the ten-point construction varies in four smooth parameters. Two specify translation, one rotates the first triangle and one rotates the second. The four parameters are recovered locally from the position of zero and the directions of the first side in each triangle. Restrict to a small product box of parameters with no collisions. A fixed compact subbox thickened by $c_0\sqrt t$ in the other sixteen local coordinates has volume at least a constant times $t^8$. Every prescribed squared unit length stays within $O(\sqrt t)$ of one. This gives $g_p\ge20p-8$.
+
+In particular, at $n=6,8,9,10$ the first difference $\Delta_1$ already equals $F$, while the stopping test first certifies the answer at $j=2$. The guaranteed threshold need not be the earliest point of linearity.
+
+[Exact examples](verify_powers.py) check the edge counts and ranks of the displayed constructions through ten points. The unknown growth rate in [Erdős 1085](https://www.erdosproblems.com/1085) remains in the dependence of these exponents on $n$.

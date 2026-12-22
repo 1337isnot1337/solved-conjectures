@@ -1,7 +1,8 @@
 """Finite checks for POWERS.md using only Python 3.
 
 Check the forest-plus-two rank bound, including a dependent graph
-with three cycles. These examples do not prove the limiting estimates.
+with three cycles. Check counts and ranks of the small examples.
+These checks do not prove the limiting estimates.
 """
 
 from itertools import combinations
@@ -90,6 +91,34 @@ def rectangle():
     print("Subdivided rectangle:", n, "points,", m, "edges, rank", m-1)
 
 
+def small_configurations():
+    """Exact examples in a basis with angle pi/3, with unit length 7."""
+    strip = [(0, 0), (7, 0), (0, 7), (7, 7), (14, 0)]
+    rotated = [(0, 0), (3, 5), (-5, 8)]
+    def sums(a, b):
+        return [(x+u, y+v) for x, y in a for u, v in b]
+
+    examples = {k: strip[:k] for k in range(2, 6)}
+    examples[6] = sums(strip[:3], rotated[:2])
+    examples[7] = [(0, 0), (7, 0), (0, 7), (-7, 7), (-7, 0), (0, -7), (7, -7)]
+    examples[8] = sums(strip[:4], rotated[:2])
+    examples[9] = sums(strip[:3], rotated)
+    examples[10] = examples[9] + [strip[3]]
+    # The rank listed is the one attained by this particular example.
+    for n, upper in enumerate([1, 3, 5, 7, 9, 12, 14, 18, 20], 2):
+        points = examples[n]
+        assert len(points) == len(set(points)) == n
+        edges = []
+        for i, j in combinations(range(n), 2):
+            u, v = (points[i][k] - points[j][k] for k in (0, 1))
+            if u*u + u*v + v*v == 49:
+                edges.append((i, j))
+        r = rank(row(points, edge) for edge in edges)
+        assert len(edges) == upper
+        assert r == 2*n - 3 - int(n in (6, 8, 9, 10))
+        print(f"n={n}: {len(edges)} unit edges, rank {r}")
+
+
 def integer_bounds():
     cases = 0
     for n in range(2, 81):
@@ -107,4 +136,5 @@ def integer_bounds():
 if __name__ == "__main__":
     wheel()
     rectangle()
+    small_configurations()
     integer_bounds()

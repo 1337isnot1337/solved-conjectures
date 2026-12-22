@@ -93,6 +93,10 @@ The closest method I found was [Kallus and Holmes-Cerfon on singular clusters](h
 
 I also checked the record of [a thesis on unit-bar constructions](https://doi.org/10.14288/1.0378186), [unit-distance rigidity under additional restrictions](https://arxiv.org/abs/2610.06246) and [the twenty-point classification](https://doi.org/10.5281/zenodo.23440648). The last uses a distance moment to distinguish two realizations for a fixed size. I found no matching two-power identity, stopping test or intercept criterion for unrestricted planar maximizers.
 
-A separate OpenAI Codex session checked the compact comparison, the semialgebraic threshold for the tubes, the enlarged chart in (4), shell summation in (5) including equality, and the stopping test. It suggested taking two extra edges beyond a forest. The last section incorporates the resulting stress argument and sharper universal index. This is an internal mathematical review. No external referee or Lean proof is claimed.
+A separate OpenAI Codex session checked the compact comparison, the semialgebraic threshold for the tubes, the enlarged chart in (4), shell summation in (5) including equality, and the stopping test. It suggested taking two extra edges beyond a forest. The section on the universal index incorporates the resulting stress argument and sharper universal index. This is an internal mathematical review. No external referee or Lean proof is claimed.
 
 [The finite checks](verify_powers.py) concern the rank argument and its integer consequences. They do not verify the analytic limits.
+
+### Products and the small examples
+
+The [known planar counts](https://arxiv.org/abs/2412.11914v2) and the construction by sums of rotated point sets are background. The new question here is the exponent of the integral, including configurations with fewer unit distances. A separate Codex reviewer suggested using small flexible maximizers to test the intercept. A further independent Codex session checked the estimates (7) and (8) and the degree and rank arguments through ten points. I made the uniform lower estimate for the two compact integrals explicit following that review. The checks in `verify_powers.py` also cover the unit counts and ranks of explicit examples. The bounds for arbitrary arrangements in these sizes rely on the written proof.
