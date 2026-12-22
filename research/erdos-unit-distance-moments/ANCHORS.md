@@ -2,7 +2,7 @@
 
 [Question and sources](SOURCES.md) · [Fixed interaction](SINGULARITY.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/2766)
 
-Research draft by OpenAI Codex. The new arguments below await independent review.
+OpenAI Codex developed the argument. A separate Codex session [reviewed it](SOURCES.md#anchors-and-fields-of-definition).
 
 Let $F=F(n)$ be the largest possible number of unordered unit pairs among $n\ge2$ distinct points in the plane. Set $A=n(n-1)/F$. The unit graph records exactly the unit pairs. Its vertices are labelled. Call a set of vertices **anchors** if we can order the rest so each vertex has three earlier neighbours, counting the anchors as earlier than every other vertex.
 
@@ -20,7 +20,7 @@ In particular, every extremal graph has a realisation in degree $\exp(O(n^2/F))$
 
 Call a vertex active as soon as its position is known. A round activates every vertex with at least three neighbours active before that round. We may also choose some vertices as anchors at the start of a stage. An anchor is immediately active. Two different vertices have at most two common neighbours, since two distinct unit circles meet in at most two points.
 
-Suppose $S$ is the set of $s$ inactive vertices, with all other vertices active,. We first give the local step. Let $q\ge 12$ be an integer. Write $B$ for the vertices in $S$ with at least three neighbours outside $S$. Suppose $U\subseteq S$ contains $B$, and every vertex of $U\setminus B$ has at least $q$ neighbours in $U$. Then we can activate all of $U$ in two rounds by choosing at most
+Suppose $S$ is the set of $s$ inactive vertices, with all other vertices active. We first give the local step. Let $q\ge 12$ be an integer. Write $B$ for the vertices in $S$ with at least three neighbours outside $S$. Suppose $U\subseteq S$ contains $B$, and every vertex of $U\setminus B$ has at least $q$ neighbours in $U$. Then we can activate all of $U$ in two rounds by choosing at most
 
 ```math
  C_0 s q^{-5/4} \tag{8}
@@ -81,7 +81,7 @@ Keep the stages above, with each nonanchor assigned to the round in which it fir
 
 Treat the two coordinates of each anchor as indeterminates. Give those introduced in stage $j$ weight $9^{2j-2}$ and the final remaining anchors weight $9^{2J}$. Weighted degree means the largest weighted sum of exponents in a monomial. All coordinate formulas can be written as rational functions with integer coefficients, with numerator and denominator of weighted degree at most $9^{2J}$. Their denominators are nonzero at the original anchor values.
 
-To see the degree bound, represent a point as $(X/Z,Y/Z)$. A stage begins with homogeneous coordinates of weighted degree at most $9^{2j-2}$, including the new anchors. In any round, given a bound $D$ for the previous points, put the three chosen parents over a common denominator $Z$ by multiplying their denominators. Write their numerator pairs as $a,b,c$. All entries have weighted degree at most $3D$. For the centre $x$ solve the two equations
+To see the degree bound, represent a point as $(X/Z,Y/Z)$. At the start of stage $j$, every currently active point and each new anchor has homogeneous coordinates of weighted degree at most $9^{2j-2}$. In any round, given a bound $D$ for the previous points, put the three chosen parents over a common denominator $Z$ by multiplying their denominators. Write their numerator pairs as $a,b,c$. All entries have weighted degree at most $3D$. For the centre $x$ solve the two equations
 
 ```math
  2(b-a)\cdot (Zx)=\|b\|^2-\|a\|^2,\qquad
