@@ -4,6 +4,14 @@ import Conjectures.CageSpectrum
 import Conjectures.DensityFolkmanAccounting
 import Conjectures.DensityFolkmanDefs
 import Conjectures.DensityFolkmanSymplectic
+import Conjectures.Erdos1033Boundary
+import Conjectures.Erdos1033Cut
+import Conjectures.Erdos1033Defs
+import Conjectures.Erdos1033Maximum
+import Conjectures.Erdos1033Quartic
+import Conjectures.Erdos1033ScalarOpt
+import Conjectures.Erdos1033TopEdge
+import Conjectures.Erdos1033TwoBlockScalar
 import Conjectures.FolkmanDensity
 import Conjectures.GyarfasNearlyBipartite
 import Conjectures.JalanMoshkovitzBiasCore

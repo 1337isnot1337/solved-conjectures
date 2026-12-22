@@ -12,6 +12,17 @@ These are partial Lean proofs on the research branch. The [tracking note](https:
 
 [The spectral estimates](Conjectures/CageSpectrum.lean) pair adjacency and error eigenvalues in the four girth and diameter settings. They also cover the trigonometric identity for the walk polynomials, the lower bound outside the spectral band and monotonicity of the Kesten–McKay density as a function of the squared argument. The product estimate assumes a lower bound on the product. The counting argument assumes equal fiber sizes. The graph-sequence argument for [the cage question](https://github.com/1337isnot1337/solved-conjectures/issues/1543) still needs these hypotheses established in context.
 
+### Triangle degree sums
+
+For [Erdős 1033](https://github.com/1337isnot1337/solved-conjectures/issues/1361), the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/erdos-1033-triangle-degree-sums/PROOF.md) credits [Wouter CvB](https://woutercvb.github.io/Erdos1033_smalloptimization.pdf) for the optimized polynomial and construction, following [rickyc and ChatGPT](https://www.erdosproblems.com/forum/thread/1033). The graph lower bound is the new part of the written result.
+
+* [The constant](Conjectures/Erdos1033Defs.lean) is the unique zero of the given polynomial in $`(1.46387722696,1.46387722697)`$. The [optimizer](Conjectures/Erdos1033ScalarOpt.lean) uses a tighter rational enclosure for the denominator and the double root.
+* The [sum of squares](Conjectures/Erdos1033Maximum.lean), [four boundary estimates](Conjectures/Erdos1033Boundary.lean) and [motion along a line](Conjectures/Erdos1033Cut.lean) prove the entire [scalar maximum](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/erdos-1033-triangle-degree-sums/optimization.md). For $`L\ge1`$, $`a,c\ge0`$, $`1+a+2c\ge y`$ and $`a+c\le(y-1/2)/2`$, the objective is at most $`1/2`$. Equality holds precisely at the prescribed optimizer. The weighted mean degree there is $`1/2`$.
+* [Both top-edge certificates](Conjectures/Erdos1033TopEdge.lean) apply on the closed parameter triangle. The regularity estimate uses $`u<m`$.
+* In the [two-block calculation](https://github.com/1337isnot1337/solved-conjectures/blob/9e935b7aa5cd4d26c99738d41c3c2f9f9e6c2b88/results/erdos-1033-triangle-degree-sums/two-block-scalar.md), [completion of squares](Conjectures/Erdos1033TwoBlockScalar.lean) reduces the analytic case to a quartic. The [sign proof](Conjectures/Erdos1033Quartic.lean) uses the four intervals between $`0,1,r,8,100`$ that would contain distinct roots if the value at $`r\in[1,8]`$ were positive. That contradicts the zero discriminant.
+
+The general graph lower bound, the remaining finite certificates and the rounded upper construction are outside this checkpoint.
+
 ## Density bounds
 
 * [Density Folkman numbers](Conjectures/FolkmanDensity.lean) converts a uniform bound on hitting maximum independent sets into a graph on at most $`B r^3 k (\log(2k))^B`$ vertices. The hypothesis `UniformHittingSpec` is the missing input to that result. The file also proves the vertex lower bound and estimates for balanced clique blow-ups and the relay construction. See [the hitting-set problem](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
