@@ -10,7 +10,7 @@ The consecutive set is the unique primitive six-speed equality case. The seven-c
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

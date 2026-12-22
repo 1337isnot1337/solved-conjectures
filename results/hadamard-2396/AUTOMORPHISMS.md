@@ -44,4 +44,4 @@ Neither coefficient is divisible by $599$. The element with these two coefficien
 
 In $K$, write $`(u)=P^a\bar P^b`$ with $a+b=3$. Taking ideal norms to $F$ gives a principal ideal whose class is $`[\mathfrak p]^{239(a-b)}`$, as each relative residue degree is 239 and the two classes are inverses. Thus $5\mid239(a-b)$, impossible for $`a-b\in\{\pm1,\pm3\}`$. This also rules out $u$.
 
-The argument is unrefereed. The integer replay verifies the arithmetic inputs to both proofs. [Arithmetic check](automorphisms.py)
+The integer replay verifies the arithmetic inputs to both proofs. [Arithmetic check](automorphisms.py)

@@ -8,7 +8,7 @@ Natalchenko–Sagdeev’s main packing conjecture for arbitrary gap counts. The 
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

@@ -9,7 +9,7 @@ The combinatorics lane authored the negative-potential and weighted-tail compone
 
 ## Source and input scope
 
-The statement compares every measurable partition with the regular benchmark, including partitions with empty cells. The proof invokes the credited balanced first-moment theorem and its covariance stability consequence only for balanced fractional labels or through the local unequal-mass assignment bound. It does not assume a global unrestricted first-moment extremum. The earlier source remains explicitly identified as an unrefereed public manuscript.
+The statement compares every measurable partition with the regular benchmark, including partitions with empty cells. The proof invokes the credited balanced first-moment theorem and its covariance stability consequence only for balanced fractional labels or through the local unequal-mass assignment bound. It does not assume a global unrestricted first-moment extremum. The earlier source remains explicitly identified as a public preprint.
 
 This review is mathematical. The separate negative-correlation source and priority comparison remains a separate gate; the completed positive-correlation audit does not automatically cover the new assertion.
 

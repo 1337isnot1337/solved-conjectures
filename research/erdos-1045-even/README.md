@@ -1,6 +1,6 @@
 # Erdős 1045 for even orders
 
-[Issue 1379](https://github.com/1337isnot1337/solved-conjectures/issues/1379) tracks this research. **Partial results only.** The arguments below are unrefereed and have no independent review or Lean verification.
+[Issue 1379](https://github.com/1337isnot1337/solved-conjectures/issues/1379) tracks this research. **Partial results only.** The arguments below have no independent review or Lean verification.
 
 Let $`n\ge6`$ be even. Among $`n`$ planar points of diameter at most two, maximize
 

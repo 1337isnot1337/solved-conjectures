@@ -43,7 +43,7 @@ Every regular-simplex partition has first-moment squared norm $`c^2`$ and moment
 - The negative winner gap, compact-core limit, and weighted tail estimates in [NEGATIVE_POTENTIAL_TAIL.md](NEGATIVE_POTENTIAL_TAIL.md).
 - The balancing construction and unrestricted-mass localization in [NEGATIVE_LOCALIZATION.md](NEGATIVE_LOCALIZATION.md).
 
-The earlier balanced manuscript is an unrefereed public source. Its inputs are stated and checked in the first-moment notes; they are not new claims of this proof.
+The earlier balanced manuscript is a public preprint. Its inputs are stated and checked in the first-moment notes; they are not new claims of this proof.
 
 Use $`C_{\mathrm g}>0`$ for the global alignment constant: a balanced fractional partition with moment matrix $`N`$ admits a regular moment matrix satisfying
 

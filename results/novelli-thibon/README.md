@@ -1,6 +1,6 @@
 # Novelli–Thibon's conjecture
 
-**Status:** complete proposed proof of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed; the notes remain unrefereed.
+Proof of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed.
 
 **Lean status:** none. The exact Python checks are supplementary convention checks.
 

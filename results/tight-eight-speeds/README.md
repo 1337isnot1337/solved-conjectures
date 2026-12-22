@@ -8,7 +8,7 @@ The consecutive speeds 1 through 8 are the only primitive set attaining 1/9.
 
 ## Proof and sources
 
-Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources. These notes are unrefereed.
+Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.
 
 ## Verification
 

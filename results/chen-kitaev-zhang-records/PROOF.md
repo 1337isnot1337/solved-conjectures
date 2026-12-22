@@ -1,6 +1,6 @@
 # Chen–Kitaev–Zhang's record conjectures
 
-Date: 21 November 2026. Status: complete proposed proof of Conjectures 1 and 3, independently checked within this research campaign; external review remains open. The bounded priority audit is recorded separately.
+Date: 21 November 2026. Proof of Conjectures 1 and 3, independently checked within this research campaign; external review remains open. The bounded priority audit is recorded separately.
 
 ## Statement and attribution
 
@@ -344,4 +344,4 @@ Section 2 supplies $`H_1-H_2\succeq0`$. The series $`H-tz`$ has the same rows at
 
 Run `python3 verify.py` in the directory containing the script. Only Python's standard library is required. It regenerates all sixteen certificates, checks their complete nonnegative prefixes and their exact polynomial remainder identities, verifies the universal reduction (14), and checks the three low-record identities symbolically in the variable $`m`$. As a separate convention check, it enumerates the actual separable permutations through length eight and compares the record distributions with the displayed generating functions.
 
-The mathematical argument covers every permitted length and record count. Enumeration through eight is a diagnostic check of the definitions; it is not the reason the all-length result holds. The exact certificate arithmetic is a finite component of the proof of the reused tail theorem. The work is unrefereed. The source audit in [SOURCES.md](SOURCES.md) records the prior-resolution search and its limits; it found no earlier resolution of Conjectures 1 and 3 in the searched sources.
+The mathematical argument covers every permitted length and record count. Enumeration through eight is a diagnostic check of the definitions; it is not the reason the all-length result holds. The exact certificate arithmetic is a finite component of the proof of the reused tail theorem. The source audit in [SOURCES.md](SOURCES.md) records the prior-resolution search and its limits; it found no earlier resolution of Conjectures 1 and 3 in the searched sources.

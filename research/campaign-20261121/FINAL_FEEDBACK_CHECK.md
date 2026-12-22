@@ -40,4 +40,4 @@ An older misplaced withdrawal comment in issue 177 concerns the Khare–Vishwaka
 
 This is a bounded check for new feedback and inconsistencies between current package summaries and issue discussion. It does **not** replace the packages' mathematical reviews or prior-work audits, repeat a literature search, or re-audit the campaign count. Proof bodies other than their README summaries were not reread for this task, and no formal verification was performed.
 
-All inspected comments were posted through the same repository account; their account name does not establish an independent external referee. Absence of an objection in these threads is not validation of the proofs and does not establish that no objection exists elsewhere. The result packages remain proposed, unrefereed work.
+All inspected comments were posted through the same repository account; their account name does not establish an independent external referee. Absence of an objection in these threads is not validation of the proofs and does not establish that no objection exists elsewhere. The results remain proposals.

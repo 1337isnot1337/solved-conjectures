@@ -1,6 +1,6 @@
 # The published L-solitaire limit-shape conjecture and a corrected theorem
 
-**Research note (17 November 2026). Unrefereed.** This Markdown transcription is provided for searching and checking the mathematical arguments. The [four-page original PDF](proof.pdf) is the primary presentation and includes figures and an embedded verifier.
+**Research note (17 November 2026).** This Markdown transcription is provided for searching and checking the mathematical arguments. The [four-page original PDF](proof.pdf) is the primary presentation and includes figures and an embedded verifier.
 
 ## Definition and the conjecture actually published
 
@@ -173,7 +173,7 @@ The [embedded Python verifier](verify.py) independently enumerates every partiti
 
 The 2017 preprint by these authors uses a different normalization, by the largest pile, but the same two-cycle also separates its profiles: for the stable state the height of the second pile tends to `1/3`, and for the one-pile recurrent state it is 1 at `x=7/8` (after the 2017 normalization). The 2020 paper is the precise target of the published-conjecture claim.
 
-Hopkins (2024), Theorem 5, had already classified cycles for this consecutive-bottom-`B` picking rule (his `H_B`). Neither the existence of this simple two-cycle nor a separate limit-shape refutation is claimed to be a first discovery without a full priority investigation. The return-time/interlacing argument is presented as an unrefereed theorem, not a claim of established priority.
+Hopkins (2024), Theorem 5, had already classified cycles for this consecutive-bottom-`B` picking rule (his `H_B`). Neither the existence of this simple two-cycle nor a separate limit-shape refutation is claimed to be a first discovery without a full priority investigation. We claim no priority for the return-time/interlacing argument.
 
 ### References
 

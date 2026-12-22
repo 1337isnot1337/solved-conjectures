@@ -4,7 +4,11 @@
 
 [Convex quotients with arbitrary cluster slopes](arbitrary-slopes.md) extends the sharp size bound to mixed orientations at a convex quotient for sufficiently large polygon bounds, assuming the local joint estimate. [Finite checks](check_slopes.py) cover an example and the paired mass estimate.
 
-[Minimal weighted obstructions](weighted-obstructions.md) reduces the unrestricted problem at each fixed polygon size to configurations satisfying deletion, half-plane and cluster constraints.
+[Minimal weighted obstructions](weighted-obstructions.md) reduces the unrestricted problem at each fixed polygon size to configurations satisfying deletion, half-plane and cluster constraints. [Two hull vertices](weighted-hull-pairs.md) bounds the number of interior points from below. The [computer-assisted triangle exclusion](weighted-hull-triangle.md) raises the bound to 19 for a smallest weighted obstruction to the heptagon formula.
+
+[Sweeping between adjacent double anchors](weighted-hull-sweep.md) treats the remaining adjacent pair case. Using Schroeder's 26-point theorem, it forces two consecutive projection intervals with both a five-point cup and a five-point cap among the 21 unit points. An [eight-point example](weighted-hull-sweep.py) shows why tracking only the first swap is insufficient. A [computer-assisted check of the two endpoint orders](weighted-hull-window.md) increases the minimum overlap to four consecutive intervals. Every choice of 21 unit points includes one involved in at least three swaps within that choice. For $`n\ge 21`$ unit points this gives at least $`3n-59`$ consecutive intervals with both chains.
+
+A [sharp four-cap bound](weighted-four-caps.md) works separately in each projection interval. With adjacent double anchors, at most 13 unit points can avoid a four-cap, and 13 are possible. Every 14 unit points contain triples increasing in both original coordinates with each of the two turn signs. The proof uses Baek's theorem. A [separate deletion argument](weighted-four-caps.md#deleting-second-points) bounds the number of unit points by 26 using Schroeder's theorem. The target is 20.
 
 ## Target and sources
 

@@ -51,7 +51,7 @@ From the repository root run
 python3 research/erdos-gyarfas-conjecture/check_endpoint_rotations.py
 ```
 
-The check uses the standard library and assertions. It enumerates the indicated rotation component, bounded simple cycles and connectivity in the cubic control, then all Hamilton paths and the cycle spectrum of the 62-vertex example. It found 288 oriented paths in the first test and 384 in the second. The final test checks the fixed 21-vertex input to the all-path obstruction, with rooted counts 80, 58, 58 and split counts 1492, 1492, 80. That theorem uses these finite checks and a written general argument. The work is self-checked, unrefereed and has no independent review. No Lean verification or claim of priority.
+The check uses the standard library and assertions. It enumerates the indicated rotation component, bounded simple cycles and connectivity in the cubic control, then all Hamilton paths and the cycle spectrum of the 62-vertex example. It found 288 oriented paths in the first test and 384 in the second. The final test checks the fixed 21-vertex input to the all-path obstruction, with rooted counts 80, 58, 58 and split counts 1492, 1492, 80. That theorem uses these finite checks and a written general argument. Only the authors have checked the work. No Lean verification or claim of priority.
 
 ## Paths one above distance
 

@@ -113,11 +113,11 @@ class RankedReadme(unittest.TestCase):
 | Problem | Lean verification status | Problem | Lean verification status |
 | --- | --- | --- | --- |
 | **1.** [A](results/a/) | ✅ | **3.** [C](results/c/) | ⬜ |
-| **1.** [B](results/b/) | 🟡 | | |
+| **2.** [B](results/b/) | 🟡 | | |
 """
 
-    def test_column_major_rank_order_with_ties_and_odd_count(self):
-        expected = [(1, "a", "✅"), (1, "b", "🟡"), (3, "c", "⬜")]
+    def test_column_major_rank_order_with_odd_count(self):
+        expected = [(1, "a", "✅"), (2, "b", "🟡"), (3, "c", "⬜")]
         b = Builder(Path('/tmp/ranked-readme-test'), 'https://example.test/', 1)
         b.documents = {"README.md": doc("README.md", self.markdown)}
         self.assertEqual(b.readme_result_entries(), expected)
@@ -125,9 +125,10 @@ class RankedReadme(unittest.TestCase):
 
     def test_invalid_rank_duplicate_and_missing_pair(self):
         for markdown in [
+            self.markdown.replace("**2.**", "**1.**"),
             self.markdown.replace("**3.**", "**2.**"),
             self.markdown.replace("results/c/", "results/a/"),
-            self.markdown.replace("**1.** [B](results/b/) | 🟡", " | "),
+            self.markdown.replace("**2.** [B](results/b/) | 🟡", " | "),
             self.markdown.replace("⬜", "Not formalized"),
         ]:
             with self.subTest(markdown=markdown):

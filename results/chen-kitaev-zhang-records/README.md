@@ -12,7 +12,7 @@ The proof establishes three new coefficient comparisons and uses the credited, p
 
 ## Review and priority
 
-The complete written proof passed a separate internal mathematical audit. The [source audit](SOURCES.md) records both search engines, primary manuscripts, author records and public solution archives. No earlier resolution of Conjectures 1 or 3 was found in those sources. The publisher's complete typeset body and every citing paper were not exhaustively retrieved; the notes remain unrefereed and priority is subject to correction.
+The complete written proof passed a separate internal mathematical audit. The [source audit](SOURCES.md) records both search engines, primary manuscripts, author records and public solution archives. No earlier resolution of Conjectures 1 or 3 was found in those sources. The publisher's complete typeset body and every citing paper were not exhaustively retrieved; priority remains uncertain.
 
 **Lean status:** complete for the stated Conjectures 1 and 3. [`CKZBridge.lean`](../../lean/Conjectures/CKZBridge.lean) proves the four actual record distributions are unimodal with a maximum at two for every length at least three, and the four stated reducible/irreducible distributions decrease from one at every positive length. The proof imports the credited [source-pinned trureturing Conjecture 2 and permutation decomposition](../../lean/Conjectures/CKZUpstream/PROVENANCE.md) and proves the remaining low-record inequalities with direct Pell certificates. Strict standalone compilation, a 1,132-theorem axiom audit and isolated stock-kernel replay passed; the combined repository gate is pending.
 

@@ -2,7 +2,7 @@
 
 ## Status and original statement
 
-This is a complete proposed proof of the convex-order conjecture in Remark 6 of Thomas Simon, *Comparing Fréchet and positive stable laws*, Electronic Journal of Probability 19 (2014), no. 16, DOI [10.1214/EJP.v19-3058](https://doi.org/10.1214/EJP.v19-3058). The remark is on printed page 13 of the [final journal article](https://www.maths.tcd.ie/EMIS/journals/EJP-ECP/article/download/3058/3058-16117-1-PB.pdf), and on printed pages 13–14 of [arXiv:1310.1888v2](https://arxiv.org/pdf/1310.1888), dated 27 January 2014. Both versions were checked directly. Independent mathematical audit passed; the separate prior-resolution search remains the basis for the bounded priority assessment. No external peer review is claimed.
+We prove the convex-order conjecture in Remark 6 of Thomas Simon, *Comparing Fréchet and positive stable laws*, Electronic Journal of Probability 19 (2014), no. 16, DOI [10.1214/EJP.v19-3058](https://doi.org/10.1214/EJP.v19-3058). The remark is on printed page 13 of the [final journal article](https://www.maths.tcd.ie/EMIS/journals/EJP-ECP/article/download/3058/3058-16117-1-PB.pdf), and on printed pages 13–14 of [arXiv:1310.1888v2](https://arxiv.org/pdf/1310.1888), dated 27 January 2014. Both versions were checked directly. Independent mathematical audit passed; the separate prior-resolution search remains the basis for the bounded priority assessment. No external peer review is claimed.
 
 For each $`\alpha\in[1/2,1)`$, let $`X^{(\alpha)}`$ be the spectrally negative strictly $`1/\alpha`$-stable Lévy process with normalization
 

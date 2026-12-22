@@ -1,8 +1,8 @@
 # Lyon’s conjecture
 
-Status: complete proposed computer-assisted proof; not formalized.
+**Lean status:** none.
 
-Complete proposed proof of the strict decrease of
+The computer-assisted proof establishes the strict decrease of
 
 ```math
 A(a)=2^{1/a}m(a)-a,\qquad a>0,
@@ -10,7 +10,7 @@ A(a)=2^{1/a}m(a)-a,\qquad a>0,
 
 where $`m(a)`$ is the median of the unit-scale gamma distribution of shape $`a`$. This is the monotonicity conjecture retained in Lyon’s 2023 paper and explicitly still open in arXiv:2611.14429v1, November 2026.
 
-The proof covers the entire positive half-line. The ranges $`a\le1/10`$ and $`a\ge7`$ are proved analytically. On $`[1/10,7]`$, an exact integer certificate proves 4258 median enclosures and uses convexity to verify the derivative inequality on 4256 adjacent real intervals. The certificate is an essential component of the proof. It is not a finite sampling claim, a proof of selected parameter values, or a Lean formalization.
+The proof covers the entire positive half-line. The ranges $`a\le1/10`$ and $`a\ge7`$ are proved analytically. On $`[1/10,7]`$, an exact integer certificate proves 4258 median enclosures and uses convexity to verify the derivative inequality on 4256 adjacent real intervals. The proof depends on this certificate.
 
 ## Files
 

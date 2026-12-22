@@ -6,7 +6,7 @@ Reviewed on 21 November 2026. Files read in full: `FIRST_MOMENT_STABILITY.md`, `
 
 No mathematical gap was found in the assembled argument. Subject to the explicitly credited and checked first-moment inputs, it proves the following proposed partial theorem: for every fixed number of cells, regular-simplex partitions uniquely maximize balanced Gaussian noise stability for every sufficiently small positive correlation, with a threshold independent of the ambient dimension.
 
-This is an analytic interval theorem. It is not a finite numerical check. It remains a partial result toward Standard Simplex: larger positive correlations and the negative-correlation clause are not covered. It must not increase the campaign's full-resolution count. The proof is unrefereed, and priority remains a separate source-review question.
+This is an analytic interval theorem. It is not a finite numerical check. It remains a partial result toward Standard Simplex: larger positive correlations and the negative-correlation clause are not covered. It must not increase the campaign's full-resolution count. Priority requires a separate source review.
 
 The root developed the core coercivity argument, the potential lower bound, and the sharpness construction in the preceding stability note. This review independently checks the complete combination and the other estimates; the separate algebra and combinatorics reviews are the independent checks of the root-authored core argument.
 

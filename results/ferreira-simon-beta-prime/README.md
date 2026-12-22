@@ -1,6 +1,6 @@
 # Ferreira–Simon's conjecture
 
-Complete proposed proof of Conjecture 1 in *Convolution of beta prime distribution*: for every $`a>0`$ and $`0\lt b<1/2`$,
+Proof of Conjecture 1 in *Convolution of beta prime distribution*: for every $`a>0`$ and $`0\lt b<1/2`$,
 
 ```math
 B'_{a,b}+\widetilde B'_{a,b}

@@ -1,6 +1,6 @@
 # Roos–Seiringer’s conjecture
 
-Proposed complete proof of the radial Dirichlet kernel nonnegativity asserted in §5, immediately after Lemma 5.1, of Roos and Seiringer, *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis **249** (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x).
+Proof of the radial Dirichlet kernel nonnegativity asserted in §5, immediately after Lemma 5.1, of Roos and Seiringer, *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis **249** (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x).
 
 The proved assertion is stronger: the kernel is strictly positive at every positive real argument, and vanishes at zero. This is the entire scalar assertion from the source, not a finite-dimensional subcase of a conjecture over arbitrary dimensions.
 
