@@ -2,9 +2,11 @@
 
 [Issue 2462](https://github.com/1337isnot1337/solved-conjectures/issues/2462) · [Locality and quantitative rate](LOCALITY.md) · [Source and scope](SOURCES.md) · [Small checks](check.py)
 
-**Partial result, 14 December 2026.** [ProofAtlas 405](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-connective-constant-of-the-square-lattice) asks for the exact square-lattice connective constant. Its value remains open here. We bound the error of replacing the whole lattice by a tube or a finite collection of box polynomials. The proof applies to every fixed dimension $d\ge2$.
+**Partial result, 14 December 2026.** [ProofAtlas 405 on 14 December](https://www.proofatlas.ai/open-problems/#problem-exact-value-of-the-connective-constant-of-the-square-lattice) asks for the exact square-lattice connective constant. Its value remains open here. We bound the error of replacing the whole lattice by a tube or a finite collection of box polynomials. The proof applies to every fixed dimension $d\ge2$.
 
 Let $c_n$ count nearest-neighbor self-avoiding walks of length $n$ from zero in $`\mathbb Z^d`$. Write $`\mu=\lim c_n^{1/n}`$. In the tube $`\mathbb Z\times\{0,\ldots,m-1\}^{d-1}`$ let $\mu_m$ be the analogous rate with the maximum over starting vertices. Both limits exist by submultiplicativity. All logarithms are to base two.
+
+**22 December.** [Cutting at coordinate excursions](EXCURSIONS.md) improves the planar comparison to an error smaller than inverse width, using Lu’s new displacement estimate. The finite comparison there needs no external displacement estimate.
 
 ## Theorem
 
