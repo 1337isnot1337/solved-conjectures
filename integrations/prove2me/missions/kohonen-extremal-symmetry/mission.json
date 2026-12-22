@@ -1,0 +1,41 @@
+{
+  "name": "A quantitative obstruction to restricted two-stamp bases",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRestrictedBases.upper_tail",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRestrictedBases",
+      "title": "A quantitative obstruction to restricted two-stamp bases — definitions",
+      "file": "Definitions/Def_Prove2MeRestrictedBases.lean",
+      "natural_language_statement": "Coverage includes both zero and N and allows equal summands. Integer cross-products express both decimal thresholds exactly.",
+      "source": "Kohonen, Section 1, Question 3, https://www.maths.tcd.ie/EMIS/journals/JIS/VOL17/Kohonen2/kohonen5.pdf#page=2",
+      "tags": [
+        "additive-bases",
+        "sumsets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "88babc7ef8cfa16d710f745bfc291cb37af1ce1f6cf3d117bac4a8c13e5aaade"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRestrictedBases.upper_tail",
+      "title": "A quantitative obstruction to restricted two-stamp bases",
+      "file": "missions/kohonen-extremal-symmetry/goal.lean",
+      "natural_language_statement": "Let A contain K ≥ 100000 nonnegative integers. If A+A contains every integer from zero through N, with N ≥ 0.403 K², then more than 0.000004 K members of A exceed 0.500001 N. Summands may coincide. [Original source](https://www.maths.tcd.ie/EMIS/journals/JIS/VOL17/Kohonen2/kohonen5.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kohonen-extremal-symmetry/restricted.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/kohonen-extremal-symmetry/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/KohonenExtremalSymmetry.lean)",
+      "source": "Kohonen, Section 1, Question 3, https://www.maths.tcd.ie/EMIS/journals/JIS/VOL17/Kohonen2/kohonen5.pdf#page=2",
+      "tags": [
+        "additive-bases",
+        "sumsets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "5b2f733c93d304d0c5ad96b0545906769ac6a5b470fae6540f71ad70b0754308"
+    }
+  ]
+}

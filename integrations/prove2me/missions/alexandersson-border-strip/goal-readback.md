@@ -1,0 +1,1 @@
+For every natural n and every pair of Young shapes D and E with n cells each in the n by n grid, their coefficient in that order is nonnegative. For n ≥ 3, three times the coefficient is at least the product of the two standard counts.

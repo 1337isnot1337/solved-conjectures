@@ -1,0 +1,1 @@
+There is a strictly increasing sequence of positive integers such that no sum of two or more consecutive terms equals any term of the sequence. There are real constants 0 < c ≤ C such that for every sufficiently large real x its reciprocal mass below x lies between c(log log x)² and C(log log x)², inclusive.

@@ -1,0 +1,1 @@
+Frequency through n is the fraction of the positive integers through n in a set. The difference set used here is symmetric difference. A set meets the residue condition when it contains a representative of every residue class for every positive modulus.

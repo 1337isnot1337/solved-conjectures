@@ -1,0 +1,43 @@
+{
+  "name": "The 18-triangle lower bound on the double torus",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDoubleTorusMinimum.triangle_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDoubleTorusMinimum",
+      "title": "The 18-triangle lower bound on the double torus — definitions",
+      "file": "Definitions/Def_Prove2MeDoubleTorusMinimum.lean",
+      "natural_language_statement": "The vertex rotation σ and fixed-point-free edge involution α act transitively on darts, with face permutation σα. Triangulations here are loopless with triangular faces, even vertex degrees and Euler characteristic −2, and a coloring assigns one color per edge using all three colors on every face.",
+      "source": "Kotrbčík, Matsumoto, Mohar, Nakamoto, Noguchi, Ozeki and Vodopivec, Table 1, https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3",
+      "tags": [
+        "triangulations",
+        "graph-coloring",
+        "topological-graph-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e5d7d3667431aa0ca22ce69877ffc56f6b2c24fc232843dcb744d7fc08be7eba"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDoubleTorusMinimum.triangle_bound",
+      "title": "The 18-triangle lower bound on the double torus",
+      "file": "missions/grunbaum-even-double-torus/goal.lean",
+      "natural_language_statement": "Every connected orientable loopless triangulation of Euler characteristic −2 with all vertex degrees even and no Grünbaum coloring has at least 18 triangles. Parallel edges are allowed. A Grünbaum coloring uses all three edge colors on each triangle. [Original source](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grunbaum-even-double-torus/MINIMA.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/grunbaum-even-double-torus/EVEN-AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/GrunbaumEvenDoubleTorus.lean)",
+      "source": "Kotrbčík, Matsumoto, Mohar, Nakamoto, Noguchi, Ozeki and Vodopivec, Table 1, https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3",
+      "tags": [
+        "triangulations",
+        "graph-coloring",
+        "topological-graph-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "39005c1da7df6a8e3e78ff7766f3c815c3d0be50a0371ad6822acc5c474cf043"
+    }
+  ]
+}

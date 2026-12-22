@@ -1,0 +1,43 @@
+{
+  "name": "When does a countable catalyst have finite Shannon entropy?",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "information-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCatalystEntropy.criterion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCatalystEntropy",
+      "title": "When does a countable catalyst have finite Shannon entropy? — definitions",
+      "file": "Definitions/Def_Prove2MeCatalystEntropy.lean",
+      "natural_language_statement": "A probability vector has nonnegative entries summing to one and the finite-entropy condition requires summability of −x log x. Mass above a threshold counts entries at least exp(−t) by their weight, and majorization compares sums of positive parts of tensor entries minus a common cutoff.",
+      "source": "Pereira and Plosker, Conjecture 1, https://arxiv.org/pdf/1405.2845#page=7 and the catalyst entropy criterion in Section 1 of catalysts.md",
+      "tags": [
+        "majorization",
+        "entropy",
+        "probability-vectors"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "dd4148d0048ed54b404dd0511ad835b3c99c3f1c970db576678f49598bc68f9f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCatalystEntropy.criterion",
+      "title": "When does a countable catalyst have finite Shannon entropy?",
+      "file": "missions/pereira-plosker-trumping/goal.lean",
+      "natural_language_statement": "Suppose probability vectors x,y have finite entropy with H(x) > H(y), and x has strictly smaller power sums for every exponent above 1. Put U(t) equal to the mass of y entries at least exp(−t) minus that of x entries at least exp(−t). A finite-entropy probability vector c with x⊗c majorized by y⊗c exists exactly when t max(0,−U(t)) is integrable on the positive half-line. [Original source](https://arxiv.org/pdf/1405.2845#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/pereira-plosker-trumping/catalysts.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/pereira-plosker-trumping/audit.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/PereiraPloskerTrumping.lean)",
+      "source": "Pereira and Plosker, Conjecture 1, https://arxiv.org/pdf/1405.2845#page=7 and the catalyst entropy criterion in Section 1 of catalysts.md",
+      "tags": [
+        "majorization",
+        "entropy",
+        "probability-vectors"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e09f7cd88e873d0d687067065be71942951b982e850ed85aef295d68901ffb2d"
+    }
+  ]
+}

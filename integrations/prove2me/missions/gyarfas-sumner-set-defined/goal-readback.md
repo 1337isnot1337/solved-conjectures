@@ -1,0 +1,1 @@
+For any finite forest F and nonnegative integer D there are natural constants C,k such that for every nonnegative integer w, any finite simple graph whose full vertex set fails to have rank at least D+1, with no induced copy of F and no clique of size w+1, admits a coloring with C(w+1)^k colors.

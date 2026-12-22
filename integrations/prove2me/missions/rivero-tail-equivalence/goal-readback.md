@@ -1,0 +1,1 @@
+There exist a probability space and such a Lévy process tending almost surely to negative infinity as time tends to infinity, with positive probability of exceeding every specified real level at some positive time. As the natural number n tends to infinity, the ratio at 2^(n²)−1 converges to a real number below 13 and the ratio at 2^(n²)+1 converges to a real number above 131.

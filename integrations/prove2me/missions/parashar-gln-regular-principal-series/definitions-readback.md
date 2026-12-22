@@ -1,0 +1,1 @@
+An upper triangular square matrix has zero entries strictly below the main diagonal. The bidiagonal matrix B(c) has prescribed entries c on the diagonal, ones immediately above it and zeros elsewhere.

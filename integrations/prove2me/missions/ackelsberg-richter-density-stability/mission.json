@@ -1,0 +1,43 @@
+{
+  "name": "Density-preserving repair of near-extremal sumsets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDensityRepair.sumset_stability",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDensityRepair",
+      "title": "Density-preserving repair of near-extremal sumsets — definitions",
+      "file": "Definitions/Def_Prove2MeDensityRepair.lean",
+      "natural_language_statement": "Frequencies use the initial positive integers through n. Changes are measured by symmetric difference, and meeting all residues means that every residue modulo each positive modulus occurs.",
+      "source": "Ethan Ackelsberg and Florian K. Richter, Question 16.7, https://arxiv.org/pdf/2604.12864v1#page=113",
+      "tags": [
+        "natural-density",
+        "sumsets",
+        "stability"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "58868b3e040278bddf7b70826a2d2d8cfa6cf2917f083db25d00850d6552a100"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDensityRepair.sumset_stability",
+      "title": "Density-preserving repair of near-extremal sumsets",
+      "file": "missions/ackelsberg-richter-density-stability/goal.lean",
+      "natural_language_statement": "Fix positive natural densities α and β with σ = α+β < 1. For every ε > 0 there is δ > 0. Suppose A and B are sets of positive integers of those densities, B meets every residue class, and A+B has density in [σ,σ+δ] along a sequence tending to infinity. One can preserve the individual densities and achieve ordinary sumset density σ, changing each set by density at most ε along one common subsequence. [Original source](https://arxiv.org/pdf/2604.12864v1#page=113) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-stability/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/ackelsberg-richter-density-stability/REVIEW.md)",
+      "source": "Ethan Ackelsberg and Florian K. Richter, Question 16.7, https://arxiv.org/pdf/2604.12864v1#page=113",
+      "tags": [
+        "natural-density",
+        "sumsets",
+        "stability"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "87515da75f9855d22fa0c3439a88de5b3d4630887d18df302d404fd8fe298304"
+    }
+  ]
+}

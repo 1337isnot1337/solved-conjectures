@@ -1,0 +1,1 @@
+There are positive real constants c₀,c₁,C,η and a threshold M such that for all integers m ≥ M and e in {0,1} with p = 4m+2e+1 prime, the difference count for p divided by (2m+e)2ᵐ differs from cₑ by at most C times 2^(−ηm).

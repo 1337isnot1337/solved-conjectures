@@ -1,0 +1,41 @@
+{
+  "name": "A quadratic-growth quasi-sum-Sidon sequence",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeQuasiSumSidon.quadratic_growth",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeQuasiSumSidon",
+      "title": "A quadratic-growth quasi-sum-Sidon sequence — definitions",
+      "file": "Definitions/Def_Prove2MeQuasiSumSidon.lean",
+      "natural_language_statement": "Index zero denotes the first term. Prefix sums form a finite set of sums of two terms with indices less than N, including equal indices and counting each value once.",
+      "source": "Cilleruelo, Quasi Sidon sets, p. 2 following (1.2), https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2",
+      "tags": [
+        "additive-combinatorics",
+        "sumsets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "fe1db8376aa91b75fcb3ab658ba328c8b37b705c3d9e99ce9f93d784217ab160"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeQuasiSumSidon.quadratic_growth",
+      "title": "A quadratic-growth quasi-sum-Sidon sequence",
+      "file": "missions/cilleruelo-infinite-quasi-sidon/goal.lean",
+      "natural_language_statement": "There is a strictly increasing sequence of positive integers whose term at index i is bounded by C(i+1)² for a fixed C, and for which the sumset of the first N terms, allowing repetition, has cardinality divided by N² tending to 1/2. [Original source](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cilleruelo-infinite-quasi-sidon/README.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/cilleruelo-infinite-quasi-sidon/REVIEW.md)",
+      "source": "Cilleruelo, Quasi Sidon sets, p. 2 following (1.2), https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2",
+      "tags": [
+        "additive-combinatorics",
+        "sumsets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "a7714f3e9d8f0df4807cfbd6d16c8c6c28549bde10d842d7a6c8f67236752c3e"
+    }
+  ]
+}

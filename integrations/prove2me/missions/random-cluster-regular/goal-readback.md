@@ -1,0 +1,1 @@
+Fix an integer d ≥ 2 and positive real x,y. There is a real limit t common to every sequence of finite d-regular simple graphs whose orders tend to infinity and whose short-cycle fractions tend to zero for every fixed L. The Tutte value at x,y raised to the reciprocal of the graph order tends to t.

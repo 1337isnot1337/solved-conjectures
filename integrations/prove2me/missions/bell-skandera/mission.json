@@ -1,0 +1,27 @@
+{
+  "name": "Bell and Skandera’s simplicial face numbers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBellSkandera.face_numbers",
+  "items": [
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBellSkandera.face_numbers",
+      "title": "Bell and Skandera’s simplicial face numbers",
+      "file": "missions/bell-skandera/goal.lean",
+      "natural_language_statement": "For a polynomial with nonnegative integer coefficients, constant coefficient one and all complex roots real, there is a finite family of finite sets closed under subsets with exactly the coefficient of z^j faces of size j at every j ≥ 0. [Original source](https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bell-skandera/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/bell-skandera/CHECKS.md)",
+      "source": "Bell and Skandera, Conjecture 4.1, https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8",
+      "tags": [
+        "real-rootedness",
+        "simplicial-complexes",
+        "face-numbers"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "7970d3597f129c262684247e69ecc98203a783712eb1165830bad3afd093cc1d"
+    }
+  ]
+}

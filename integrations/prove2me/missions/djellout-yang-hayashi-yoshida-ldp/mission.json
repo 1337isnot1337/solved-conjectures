@@ -1,0 +1,41 @@
+{
+  "name": "The asymmetric two-gap bound for the Hayashi–Yoshida estimator",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTwoGapVariance.rayleigh",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTwoGapVariance",
+      "title": "The asymmetric two-gap bound for the Hayashi–Yoshida estimator — definitions",
+      "file": "Definitions/Def_Prove2MeTwoGapVariance.lean",
+      "natural_language_statement": "The three interval lengths are normalized to 1, b and t. Each has a pair of coordinates. Correlated increments use ρ times the first coordinate plus √(1−ρ²) times the second.",
+      "source": "Djellout and Yang, Conjecture 5.4, https://arxiv.org/abs/2612.07201",
+      "tags": [
+        "quadratic-forms",
+        "large-deviations"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "144be7132c11f47ebdbd5217b2857f75fd4d57c96e8db1ad7626dfdadaa7f94d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwoGapVariance.rayleigh",
+      "title": "The asymmetric two-gap bound for the Hayashi–Yoshida estimator",
+      "file": "missions/djellout-yang-hayashi-yoshida-ldp/goal.lean",
+      "natural_language_statement": "For every correlation strictly between −1 and 1 and every two positive ratios of gap lengths, a unit direction of the normalized two-gap quadratic form attains at least half the overhang factor. For positive b and t this factor is ((1+ρ)+t+ρt²/(1+ρ))/(1+t/(2(1+ρ))). [Original source](https://arxiv.org/abs/2612.07201) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md)",
+      "source": "Djellout and Yang, Conjecture 5.4, https://arxiv.org/abs/2612.07201",
+      "tags": [
+        "quadratic-forms",
+        "large-deviations"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "bd4c829511dfb8c3dc5980354e62acc0f9abba3d05ddc250424569eb870baa17"
+    }
+  ]
+}

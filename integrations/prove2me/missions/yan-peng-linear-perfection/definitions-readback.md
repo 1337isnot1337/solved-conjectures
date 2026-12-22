@@ -1,0 +1,1 @@
+An r-uniform family is a set of r-element edges. The value set ranges over finite r-uniform hosts admitting no injective edge-preserving map of the forbidden family, with nonnegative vertex weights totaling one. Each value is r factorial times the sum over host edges of the product of their vertex weights.

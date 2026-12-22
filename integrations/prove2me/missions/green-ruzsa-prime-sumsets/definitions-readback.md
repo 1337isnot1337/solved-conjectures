@@ -1,0 +1,1 @@
+The difference count for p is the number of distinct subsets of integers modulo p obtained as A−A from any subset A, including the empty set. Each such set contains all differences of two members of A, allowing equal members.

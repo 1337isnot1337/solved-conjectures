@@ -1,0 +1,41 @@
+{
+  "name": "Eriksson’s sparse-ruler limit with exponential rate",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRulerLimits.limit_and_rate",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRulerLimits",
+      "title": "Eriksson’s sparse-ruler limit with exponential rate — definitions",
+      "file": "Definitions/Def_Prove2MeRulerLimits.lean",
+      "natural_language_statement": "A ruler is a finite set of integer vectors in the nonnegative box of side N realizing every displacement in the symmetric box as an ordered difference. The mark count is the least size of such a ruler.",
+      "source": "Lluis Eriksson, Conjecture 4.3, https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/",
+      "tags": [
+        "difference-bases",
+        "sparse-rulers"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "327b6deca2b289e41416e0f0979de5d4f8ff0037eb341f6d3fe0c7948333dd8e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRulerLimits.limit_and_rate",
+      "title": "Eriksson’s sparse-ruler limit with exponential rate",
+      "file": "missions/eriksson-high-dimensional-rulers/goal.lean",
+      "natural_language_statement": "Let F(d,N) be the fewest integer points of [0,N]ᵈ whose differences cover all integer vectors in [−N,N]ᵈ. For every positive d, F(d,N)/N^(d/2) has a limit c. The gap √2 − c/2^(d/2) lies between zero and √2 exp(−d/7682400). [Original source](https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/eriksson-high-dimensional-rulers/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/eriksson-high-dimensional-rulers/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/ErikssonHighDimensionalRulers.lean)",
+      "source": "Lluis Eriksson, Conjecture 4.3, https://airr.science/papers/ARR-2026-4XQ0BJWKA39NQRY9/versions/v1/",
+      "tags": [
+        "difference-bases",
+        "sparse-rulers"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "e5f4ed53d71a7958235512f9b25053e4f70dcbbd032008087acc42c34f2ed28d"
+    }
+  ]
+}

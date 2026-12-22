@@ -1,0 +1,1 @@
+On any probability space with such a process, take a real q ≥ 0. If q is zero require the process to tend almost surely to negative infinity as time tends to infinity. Any two solutions for this process and q then agree Lebesgue almost everywhere on the positive half-line.

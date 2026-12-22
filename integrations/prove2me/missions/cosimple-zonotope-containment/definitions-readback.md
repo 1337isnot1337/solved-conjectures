@@ -1,0 +1,1 @@
+A cosimple family spans real d-space, consists of nonzero vectors with integer coordinates, and has no two distinct members proportional over the reals. It admits a linear relation with every coefficient nonzero and their absolute values pairwise distinct. The associated zonotope consists of all linear combinations with coefficients in [0,1].

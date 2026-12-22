@@ -1,0 +1,1 @@
+An eigenvalue of a real n by n matrix has a nonzero real eigenvector. The specified matrix has entry a in its leading k by k block and one elsewhere. The squared comparison value is n² + (1−a)(2nk−(3+a)k²).

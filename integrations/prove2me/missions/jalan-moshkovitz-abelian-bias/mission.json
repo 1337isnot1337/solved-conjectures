@@ -1,0 +1,43 @@
+{
+  "name": "Symmetric small-bias subsets at vanishing error",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "group-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAbelianAmplification.uniform_bias",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAbelianAmplification",
+      "title": "Symmetric small-bias subsets at vanishing error — definitions",
+      "file": "Definitions/Def_Prove2MeAbelianAmplification.lean",
+      "natural_language_statement": "The precision parameter rounds log₂(8/ε) up to the next integer and regards it as a real number.",
+      "source": "Jalan and Moshkovitz, Near-Optimal Cayley Expanders for Abelian Groups, FSTTCS 2021, §1.5, https://doi.org/10.4230/LIPIcs.FSTTCS.2021.24",
+      "tags": [
+        "abelian-groups",
+        "cayley-expanders",
+        "small-bias-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "2952c1337ca7ae46c9d75c1d83bcd38c768c5d90442b368a337327f2ec2cc5c7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAbelianAmplification.uniform_bias",
+      "title": "Symmetric small-bias subsets at vanishing error",
+      "file": "missions/jalan-moshkovitz-abelian-bias/goal.lean",
+      "natural_language_statement": "For a finite abelian group of order N > 1 and any 0 < ε < 1, there is a nonempty symmetric subset with every nontrivial character mean of modulus at most ε. Its size is at most C log(N) ε⁻² exp(C√(R log R)), where R = ⌈log₂(8/ε)⌉ and C is absolute. [Original source](https://doi.org/10.4230/LIPIcs.FSTTCS.2021.24) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/amplification.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/REVIEW.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/jalan-moshkovitz-abelian-bias/FORMALIZATION.md)",
+      "source": "Jalan and Moshkovitz, Near-Optimal Cayley Expanders for Abelian Groups, FSTTCS 2021, §1.5, https://doi.org/10.4230/LIPIcs.FSTTCS.2021.24",
+      "tags": [
+        "abelian-groups",
+        "cayley-expanders",
+        "small-bias-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "f3158480a9274b5bde66e156db123b8692a89b5bba5d8158795106966a1f6f90"
+    }
+  ]
+}

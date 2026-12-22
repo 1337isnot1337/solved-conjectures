@@ -1,0 +1,1 @@
+For a sequence of nonnegative integers and a real cutoff x, the mass sums reciprocals of entries strictly below x among the first max(0,⌈x⌉) terms, starting at index zero. For strictly increasing positive integers this includes every term below x.

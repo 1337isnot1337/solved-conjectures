@@ -1,0 +1,1 @@
+The vertex set has 6d+1 elements. A balanced coloring is a symmetric assignment of six colors to ordered vertex pairs in which each vertex has exactly d other vertices joined to it in each color. The palette of a triple is the set of colors on its three sides.

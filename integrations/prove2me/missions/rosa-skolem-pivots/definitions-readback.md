@@ -1,0 +1,1 @@
+For each index i from 0 through n−1 the triangle joins p(i), 2i+1 and 2i+2, and the edge set is the union of all these triangles’ edges. The target differences are the integers from 1 through 3n−1 together with 3n when n is 0 or 1 modulo four, or 3n+1 otherwise.

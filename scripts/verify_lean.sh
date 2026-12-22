@@ -9561,6 +9561,45 @@ modules=(
   Conjectures.RainbowSevenCycleExactBound
   Conjectures.RainbowSevenCycleExactCrossing
   Conjectures.RainbowSevenCycle
+  Conjectures.DensityFolkmanDefs
+  Conjectures.DensityFolkmanSymplectic
+  Conjectures.DensityFolkmanWp
+  Conjectures.DensityFolkmanLinesTools
+  Conjectures.DensityFolkmanLinesColor
+  Conjectures.DensityFolkmanLinesProb
+  Conjectures.DensityFolkmanLinesMain
+  Conjectures.DensityFolkmanAccounting
+  Conjectures.DensityFolkmanRouting
+  Conjectures.DensityFolkmanCircuit
+  Conjectures.DensityFolkmanCircBuild
+  Conjectures.DensityFolkmanExpander
+  Conjectures.DensityFolkmanColoringGraph
+  Conjectures.DensityFolkmanColoringBuild
+  Conjectures.DensityFolkmanColoringSize
+  Conjectures.DensityFolkmanColoringAlphaCert
+  Conjectures.DensityFolkmanColoringAlpha
+  Conjectures.DensityFolkmanColoringMatch
+  Conjectures.DensityFolkmanColoringHit
+  Conjectures.DensityFolkmanColoringMain
+  Conjectures.DensityFolkman
+  Conjectures.PermExpandersAccounting
+  Conjectures.PermExpandersSpectral
+  Conjectures.PermExpandersAbelian
+  Conjectures.PermExpandersAltFactor
+  Conjectures.PermExpandersGroupTools
+  Conjectures.PermExpandersToolsSq
+  Conjectures.PermExpandersToolsTree
+  Conjectures.PermExpandersTools
+  Conjectures.PermExpandersSync
+  Conjectures.PermExpandersAlternating
+  Conjectures.PermExpandersWreath
+  Conjectures.PermExpandersBlocks
+  Conjectures.PermExpandersCollision
+  Conjectures.PermExpandersPrimitive
+  Conjectures.PermExpandersMatrixRound
+  Conjectures.PermExpandersWalkOp
+  Conjectures.PermExpandersSignCorrect
+  Conjectures.PermExpandersMain
   Conjectures.EGHFourConfiguration
   Conjectures.SaganSwansonNormality
   Conjectures.McCreaSingleCrossover

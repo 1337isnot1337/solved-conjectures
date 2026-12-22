@@ -1,0 +1,41 @@
+{
+  "name": "Failure of integral pattern representations in every mean degree above three",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeVincularMeans.counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeVincularMeans",
+      "title": "Failure of integral pattern representations in every mean degree above three — definitions",
+      "file": "Definitions/Def_Prove2MeVincularMeans.lean",
+      "natural_language_statement": "A pattern specifies relative order and a set of adjacent positions. An expression is a finite list of patterns, with multiplicities recording nonnegative integral weights. No endpoint conditions are imposed.",
+      "source": "Babson and Steingrímsson, Remark 6 and Question 7, https://arxiv.org/html/2612.05763v1#Thmtheorem7",
+      "tags": [
+        "permutations",
+        "vincular-patterns"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "b46ead1266adf20b0e21b8289d0e79803969e2d6da7e08ea2cc456011fc2381b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeVincularMeans.counterexamples",
+      "title": "Failure of integral pattern representations in every mean degree above three",
+      "file": "missions/babson-steingrimsson-integrality/goal.lean",
+      "natural_language_statement": "For every j at least four, construct a natural-valued statistic on permutations whose mean eventually agrees with a degree-j polynomial. Twice the statistic must have a nonnegative integer pattern expression of lengths at most 7j−2, while the statistic itself must have none at this cutoff. [Original source](https://arxiv.org/html/2612.05763v1#Thmtheorem7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/babson-steingrimsson-integrality/PROOF.md) · [Source and checks](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/babson-steingrimsson-integrality/AUDIT.md) · [Related Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/VincularPermutation.lean)",
+      "source": "Babson and Steingrímsson, Remark 6 and Question 7, https://arxiv.org/html/2612.05763v1#Thmtheorem7",
+      "tags": [
+        "permutations",
+        "vincular-patterns"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "OpenAI Codex independent mission auditor",
+      "readback_sha256": "4c2a20e16685d0ff9ec0718cc20abd9da937349e3e50dc1fd91d2c9d609e5438"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+For all integers n ≥ 2, real −1 ≤ a < 1 and nonnegative integers k within one half of n/(3+a), the specified matrix has rank two and two eigenvalues whose squared difference equals the comparison value. No pair of eigenvalues of any real symmetric n by n matrix with all entries in [a,1] has larger squared difference.
