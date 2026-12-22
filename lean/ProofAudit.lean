@@ -17358,7 +17358,18 @@ run_cmd do
     `LimitShapes.polygons_ne_nil,
     `LimitShapes.gauge_le_of_low,
     `LimitShapes.mean_le_of_up,
-    `LimitShapes.exists_stage]
+    `LimitShapes.exists_stage,
+    `BukhRate.exact_rate,
+    `BukhRate.exists_independent_distances,
+    `BukhRate.exists_colorable_iff,
+    `BukhRate.avoidDensity_eq_sInf,
+    `BukhRate.decouple,
+    `BukhRate.exists_field_of_not_bound,
+    `BukhRate.bound_or_exists,
+    `BukhRate.exists_maxChromatic_le,
+    `BukhRate.exists_eq_maxChromatic,
+    `BukhRate.exists_eq_maxChromaticIndep,
+    `BukhRate.PlaneField.residual]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

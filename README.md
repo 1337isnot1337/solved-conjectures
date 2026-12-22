@@ -31,7 +31,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **19.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **44.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ |
 | **20.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ⬜ | **45.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ |
 | **21.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **46.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ |
-| **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | 🟡 |
+| **22.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ | **47.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ |
 | **23.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **48.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ |
 | **24.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ | **49.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ |
 | **25.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **50.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ |

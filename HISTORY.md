@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the exact rate for forbidden distances
+
+New Lean modules prove the [exact exponential rate](results/bukh-independent-distances/FORMALIZATION.md) for the number of colours that $`k`$ dilates of a compact set of distances can force, in every dimension from two up and with no assumed theorem. Bukh’s question on algebraically independent distances therefore has a complete Lean disproof, with $`m^{-k}`$ colours on a finite set of points. The rigidity theorem is adapted from Plasma AI’s formalization of Erdős problem 173, which extends work of OpenAI. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the criterion for planar limit shapes
 
 New Lean modules prove the [criterion for limit shapes](results/fpp-limit-shapes/FORMALIZATION.md) of planar first-passage percolation with no assumed theorem. A compact convex set occurs for independent, identically distributed edge times exactly when it passes finite rational tests at every precision, for one fixed class. The lists of polygons come from an executable definition, and Lean proves that its search stops. The shape theorem is adapted from the Lean Pool project of Scott Armstrong, Ahmed Bou-Rabee and Justin Leder. The modules use only the standard axioms.

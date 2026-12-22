@@ -9276,6 +9276,69 @@ modules=(
   Conjectures.LimitShapeAvail
   Conjectures.LimitShapeSupport
   Conjectures.LimitShapeMain
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Amenability
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Carrier
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Basic
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Characters
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.InvariantMean
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Multipliers
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.FourierTests
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.SmallArcs
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.PhaseEncoding
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.PhaseCollision
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.ConditionalSelection
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.ConditionalSpectrum
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Centers
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.RelativeCenters
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Approximation
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.ConditionalLimits
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Kernels
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.BoundedFunctions
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.RelativeProducts
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Separability
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.AlgebraModels
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Functions
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Factors
+  Conjectures.PlaneRigidity.OAI.MeasureTheory.CompactFactors.Stationary
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Representations
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Energy
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.NumberFields
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Selections
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.RadialEnergy
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.SpectralMeasure
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Ergodicity
+  Conjectures.PlaneRigidity.OAI.Analysis.PlaneSpectrum.Carriers
+  Conjectures.PlaneRigidity.Erdos173.Template.Density
+  Conjectures.PlaneRigidity.Erdos173.Template.Algebraic
+  Conjectures.PlaneRigidity.Erdos173.Template.Branches
+  Conjectures.PlaneRigidity.Erdos173.Template.Annihilator
+  Conjectures.PlaneRigidity.Erdos173.Template.CayleyEscape
+  Conjectures.PlaneRigidity.Erdos173.Template.GeneralPosition
+  Conjectures.PlaneRigidity.Erdos173.Template.FunctionField
+  Conjectures.PlaneRigidity.Erdos173.Template.Cover
+  Conjectures.PlaneRigidity.Erdos173.Template.Scale
+  Conjectures.PlaneRigidity.Erdos173.Template.Transcendental
+  Conjectures.BukhRate.Field
+  Conjectures.BukhRate.Law
+  Conjectures.BukhRate.Step
+  Conjectures.BukhRate.Project
+  Conjectures.BukhRate.Space
+  Conjectures.BukhRate.Iterate
+  Conjectures.PlaneRigidity.OAI.Geometry.PlaneColoring.Coloring
+  Conjectures.PlaneRigidity.OAI.Geometry.PlaneColoring.BorelTransfer
+  Conjectures.BukhRate.Sample
+  Conjectures.BukhRate.Density
+  Conjectures.BukhRate.Converse
+  Conjectures.BukhRate.Shift
+  Conjectures.BukhRate.Turn
+  Conjectures.BukhRate.Decay
+  Conjectures.BukhRate.Decouple
+  Conjectures.BukhRate.Lower
+  Conjectures.BukhRate.Periodic
+  Conjectures.BukhRate.Cover
+  Conjectures.BukhRate.Main
+  Conjectures.BukhRate.Finite
+  Conjectures.BukhRate
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
