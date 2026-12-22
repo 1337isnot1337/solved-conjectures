@@ -9,3 +9,9 @@ The construction refines a lattice in six cosets, preserving integer decompositi
 - [Independent audit](AUDIT.md)
 - [Exact count checker](verify.py)
 - [Discovery issue #409](https://github.com/1337isnot1337/solved-conjectures/issues/409)
+
+## Prove2Me submissions
+
+- [A literal 170-dimensional IDP lattice polytope counterexample](../../integrations/prove2me/missions/ferroni-higashitani-early-interior-ehrhart/goal.lean) · [Lean port](../../integrations/mission-proofs/live/ferroni-higashitani-early-interior-ehrhart.lean) · [@vincentmele](https://prove2.me/theorems/b1132664-cce2-518a-8edc-e70cd97047ea?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). Ferroni supplied the Cayley-box construction.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

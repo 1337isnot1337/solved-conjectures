@@ -58,3 +58,9 @@ For each certificate it checks simplicity and maximum degree, checks the colouri
 - Only the seven listed degrees are new here; all other Δ ≥ 8 rest on the repository's earlier notes and their own verification status.
 - Novelty rests on the repository's statement that these degrees were open (README of `circular-index-upper-half-delta-3-mod-4`, checked against the `main` and `research` branches on 2026-11-24). No independent literature search beyond that was made.
 - Problem 6 (connectivity) and Problem 7 (every integer denominator q > 2) of Mazák–Zrubák are not resolved by these certificates.
+
+## Prove2Me submissions
+
+- [Every integer degree at least eight occurs in the upper half](../../integrations/prove2me/missions/circular-index-upper-half-remaining-deltas/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-remaining-deltas.lean) · [@vincentmele](https://prove2.me/theorems/909b1df7-21e3-511c-a55d-2f3ee3664787?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b). The earlier constructions are due to @aadrianvv and the seven exceptional graphs to tomdif.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

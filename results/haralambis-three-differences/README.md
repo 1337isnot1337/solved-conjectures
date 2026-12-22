@@ -23,3 +23,9 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 ## Formalization
 
 Complete Lean formalization. `Haralambis.three_difference_theorem` proves the exact density and attainment by a periodic set whose period is a pair sum, for every positive integer triple. Common-divisor normalization and arbitrary competing sets are included. The explicit set `{n : n % 7 ∈ {0,1,4}}` attains density `3/7` for `{2,5,9}`. See [the checked proof](LEAN.md) and [the status report](../../docs/lean-status.md).
+
+## Prove2Me submissions
+
+- [Exact all-triple density and pair-sum periodic attainment](../../integrations/prove2me/missions/haralambis-three-differences/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_13/hex_77/Sol_Prove2MeThreeDifferences_exact_density.lean) · [@ichxorya](https://prove2.me/submissions/24baec11-3085-4fae-93f1-0c04ed54dcd6) · 2026-12-17. Reuses Lean code from this repository.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

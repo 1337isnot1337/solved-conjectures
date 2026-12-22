@@ -9,3 +9,11 @@ A finite sieve based on Yang’s construction works for every $`k\ge4{,}000{,}00
 **External Lean proof.** [@bhiaibogf’s accepted Lean submission](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) covers all three exceptions. It draws on Ethan Yang’s sieve and uses different finite cutoffs. Two analytic dependencies lack solution files in the export inspected here. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 If you use this classification, please cite Cinna Davis’s project and the result record. Credit Ecklund, Erdős and Selfridge for the question and Ethan Yang for the eventual theorem and sieve construction. [Project](https://itsdavis.com/) · [Result source](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1095-uniform-lcm)
+
+## Prove2Me submissions
+
+- [The binomial bound holds exactly outside three indices](../../integrations/prove2me/missions/erdos-1095-uniform-lcm/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_55/hex_95/Sol_Prove2MeErdos1095_exact_exceptions.lean) · [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) · 2026-12-11. Includes Ethan Yang’s sieve. See the [analytic dependency](../../integrations/mission-proofs/SUPPORT.md#schoenfeld-bound).
+
+The mission classifies the three exceptions 2, 3 and 6.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

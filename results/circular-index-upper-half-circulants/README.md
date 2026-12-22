@@ -74,3 +74,9 @@ Optional checks, not run by CI:
 - [`verify_part2.py`](verify_part2.py) and [`data/part2_certificates.json`](data/part2_certificates.json): standard-library check of the Section 7 certificates.
 - [`review/`](review): the referee report and the referee's scripts.
 - [`search/`](search): search scripts, outputs and work log.
+
+## Prove2Me submissions
+
+- [The 4g-regular, 4g-connected circulant of index 4g+2/3](../../integrations/prove2me/missions/circular-index-upper-half-circulants/goal.lean) · [Lean port](../../integrations/mission-proofs/live/circular-index-upper-half-circulants.lean) · [@vincentmele](https://prove2.me/theorems/a679631b-eb15-5f53-881f-757d8a7ddf31?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

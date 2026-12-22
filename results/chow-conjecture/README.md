@@ -57,3 +57,9 @@ The alternative unweighted proof joins analytic estimates to exact dyadic certif
 [Alternative proof](ALTERNATIVE-PROOF.md) · [Exact checker](check_dyadic.py) · [Supplement audit](ALTERNATIVE-AUDIT.md)
 
 For the Yang–Zhang weight counting negative entries in positions two through the last, a separate research note proves strict consecutive interlacing at every positive parameter except the initial pair at parameter one. This weighted extension is unranked and has a written proof only. [Weighted extension and its sources](https://github.com/1337isnot1337/solved-conjectures/blob/46a5bf1913dc3f2b44fbb1f78583f3eb0e157b30/research/chow-type-d-weighted/weighted-extension.md)
+
+## Prove2Me submissions
+
+- [Strict consecutive interlacing from rank three](../../integrations/prove2me/missions/chow-strict-type-d-interlacing/goal.lean) · [Lean port](../../integrations/mission-proofs/live/chow-strict-type-d-interlacing.lean) · [@vincentmele](https://prove2.me/theorems/bf16bdeb-d472-5f10-ae92-7132fef1f891?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

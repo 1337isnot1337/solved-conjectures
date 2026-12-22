@@ -34,3 +34,11 @@ For the dense-set extension, run `python3 results/erdos-block-size-multiplicity/
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/780) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-block-size-multiplicity).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-block-size-multiplicity/regularity.md).
+
+## Prove2Me submissions
+
+- [One size occurs at least as many times as there are points](../../integrations/prove2me/missions/erdos-block-size-multiplicity/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_71/hex_2f/Sol_Prove2MeErdosPurdyAbelianDesign_abelian_multiplicity.lean) · [@kaiyue](https://prove2.me/submissions/9afefaa8-54c5-4913-a3ba-7487328c4911) · 2026-12-14
+
+The mission assumes a point-transitive abelian action.
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

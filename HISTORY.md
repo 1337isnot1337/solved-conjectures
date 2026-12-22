@@ -4,6 +4,10 @@
 
 New Lean modules prove the [endpoint bound for Erdős problem 1194](results/erdos-1194-perfect-differences/FORMALIZATION.md) with no assumed theorem. One set of positive integers represents every $`n\ge1`$ exactly once as a difference, with larger endpoint $`O(n^{2.9999})`$. The Lean proof uses fixed polynomial projections and finite counting in place of random fields and isomorphisms. The counting function of the set is not formalized, so the entry’s Lean status is partial. The optimal exponent remains open. The modules use only the standard axioms.
 
+## 22 December 2026 — Prove2Me proofs
+
+The [mission archive](integrations/mission-proofs/) now links 132 solutions for 130 completed goals to 126 results. It also includes [36 supporting proofs](integrations/mission-proofs/SUPPORT.md). Each result links the submitted statement and Lean source, with separate credit for ports of earlier proofs. Prove2Me checked these submissions. The shared Lean package and its verification badges are unchanged.
+
 ## 22 December 2026 — One rank for each result
 
 Every result in the [Results table](README.md) now has its own rank from 1 to 343. The table previously had 52 distinct ranks, with as many as 55 results sharing one. Results that shared a rank were ordered by the completeness and generality of the answer, the standing of the problem, consequences beyond the source paper and sharpness. No result moved past one that already had a different rank. The visible table now holds the first 50 entries. The README checker and the site builder reject tied ranks.

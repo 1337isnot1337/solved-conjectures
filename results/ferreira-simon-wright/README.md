@@ -71,3 +71,9 @@ The analytic proof establishes whole intervals. The computation below only check
 Run `python3 results/ferreira-simon-wright/verify.py` from the repository root. The exact check passes. Separate internal reviews by the root and algebra agents found no mathematical gap; these are not outside peer review.
 
 No earlier resolution of the exact conjecture was located in the sources inspected as of 20 November 2026. The novelty record identifies the inaccessible published full text and the abstract-only screen of a recent related manuscript.
+
+## Prove2Me submissions
+
+- [Strict midpoint failures for both full small-parameter families](../../integrations/prove2me/missions/ferreira-simon-wright/goal.lean) · [Lean port](../../integrations/mission-proofs/live/ferreira-simon-wright.lean) · [@vincentmele](https://prove2.me/theorems/21e934df-0ae2-51aa-b11b-db5e88c8b50b?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

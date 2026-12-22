@@ -28,3 +28,9 @@ The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has m
 **Review record.** See the [scope, sources and checks](AUDIT.md). Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/842) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/58f2edc4bc4de5ecdf851efa271505b41d2c10c2/research/blazsik-lemons-one-intersection).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and the [specific proof you use](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/blazsik-lemons-one-intersection/). When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+
+## Prove2Me submissions
+
+- [A proper weak coloring rainbow in every prescribed block](../../integrations/prove2me/missions/blazsik-lemons-one-intersection/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_84/hex_c7/Sol_Prove2MeBlazsikLemonsRainbowBlocks_rainbow_blocks.lean) · [@ichxorya](https://prove2.me/submissions/e59e273b-7429-4929-ae9c-756a37f61699) · 2026-12-16
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

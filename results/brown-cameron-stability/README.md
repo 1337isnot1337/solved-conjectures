@@ -35,3 +35,9 @@ python3 results/brown-cameron-stability/verify_z3.py
 ```
 
 The [maintainer’s mathematical review and exact replay](https://github.com/1337isnot1337/solved-conjectures/pull/838#pullrequestreview-6077450143) is recorded on the original submission. If you use this proof, please credit [@adamben04](https://github.com/adamben04) and cite [the project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/brown-cameron-stability/PROOF.md).
+
+## Prove2Me submissions
+
+- [Quantitative limsup bounds at every fixed edge density](../../integrations/prove2me/missions/brown-cameron-random-independence/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-cameron-random-independence.lean) · [@vincentmele](https://prove2.me/theorems/ed2c97e7-2402-5db2-acf0-a86f962d0159?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.

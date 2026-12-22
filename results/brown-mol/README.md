@@ -29,3 +29,9 @@ The assertion disproved is Brown–Mol's Conjecture 4.2 (2018 preprint; 2020 pub
 An earlier ArtificialZeng archive result was checked and concerns trees of diameter at most three only. Its full arbitrary-tree problem is explicitly left open. The present counterfamily has diameter four for every parameter at least two. No claim is made about the conjecture's separate outer radius inequality.
 
 Repository coordination: [issue #210](https://github.com/1337isnot1337/solved-conjectures/issues/210). Independent mathematical, root, and documented priority reviews passed. Lean checks the actual 1001-vertex counterexample and proves that all sufficiently large trees in the construction have diameter four and a nonzero subtree root in the forbidden disk, counting their actual connected induced vertex sets. Standalone strict source, axiom audit and kernel replay passed; the combined gate is pending. The current audit found no earlier full resolution within its documented coverage.
+
+## Prove2Me submissions
+
+- [Nonzero inner-disk roots at every sufficiently large order 5r+1](../../integrations/prove2me/missions/brown-mol/goal.lean) · [Lean port](../../integrations/mission-proofs/live/brown-mol.lean) · [@vincentmele](https://prove2.me/theorems/a697c837-1b10-5375-b3ba-eeafe3125df6?view=graph) · 2026-12-20. Port of [Solved Conjectures at 63769c62](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b).
+
+The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
