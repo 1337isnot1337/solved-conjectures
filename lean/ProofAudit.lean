@@ -17706,7 +17706,11 @@ run_cmd do
     `FerreiraSimonPollard.integral_density,
     `FerreiraSimonPollard.eq_zero_of_laplace_eq_zero,
     `FerreiraSimonPollard.diagonal_eq_densityIntegral,
-    `FerreiraSimonPollard.continuous_mittagLeffler_one]
+    `FerreiraSimonPollard.continuous_mittagLeffler_one,
+    `FerreiraSimonBetaPrime.self_convolution,
+    `FerreiraSimonBetaPrime.laws_isProbabilityMeasure,
+    `FerreiraSimonBetaPrime.isProbabilityMeasure_betaPrime,
+    `FerreiraSimonBetaPrime.isProbabilityMeasure_beta]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

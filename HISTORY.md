@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the beta-prime convolution identity
+
+A new Lean module proves [Ferreira and Simon’s beta-prime identity](results/ferreira-simon-beta-prime/FORMALIZATION.md) with no assumed theorem. For every $`a\gt0`$ and $`0\lt b\lt1/2`$ the sum of two independent beta-prime variables with parameters $`a,b`$ has the law stated in their conjecture. The Lean proof compares moments of negative order and uses no hypergeometric function. The module uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of the diagonal Mittag–Leffler conjecture
 
 A new Lean module proves [Ferreira and Simon’s diagonal conjecture](results/ferreira-simon-diagonal/FORMALIZATION.md) with no assumed theorem. The value $`E_{a,a}(-1)`$ of the Mittag–Leffler function is strictly increasing in $`a`$ on $`(0,1)`$. The module proves Pollard’s integral formula, which the earlier module assumed, and the limits $`0`$ and $`1/e`$ at the ends of the interval. It uses only the standard axioms.

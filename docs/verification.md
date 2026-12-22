@@ -3368,7 +3368,7 @@ The Lean module [`SimonTricomiWronskian.lean`](../lean/Conjectures/SimonTricomiW
 python3 results/simon-tricomi-wronskian/check_identity.py
 ```
 
-The [Ferreira–Simon beta-prime proof](../results/ferreira-simon-beta-prime/PROOF.md) is a complete analytic Mellin-transform argument for the full parameter range. Its [two](../results/ferreira-simon-beta-prime/ALGEBRA_REVIEW.md) [independent reviews](../results/ferreira-simon-beta-prime/ROOT_REVIEW.md) check the normalization, domains, positive-series interchanges, and uniqueness step. The standard-library script checks 18 exact identities in formal parameters; these are supplementary algebra checks, not a finite-parameter proof.
+The Lean module [`FerreiraSimonBetaPrime.lean`](../lean/Conjectures/FerreiraSimonBetaPrime.lean) proves the whole theorem by a different route. [Lean scope](../results/ferreira-simon-beta-prime/FORMALIZATION.md). The [Ferreira–Simon beta-prime proof](../results/ferreira-simon-beta-prime/PROOF.md) is a complete analytic Mellin-transform argument for the full parameter range. Its [two](../results/ferreira-simon-beta-prime/ALGEBRA_REVIEW.md) [independent reviews](../results/ferreira-simon-beta-prime/ROOT_REVIEW.md) check the normalization, domains, positive-series interchanges, and uniqueness step. The standard-library script checks 18 exact identities in formal parameters; these are supplementary algebra checks, not a finite-parameter proof.
 
 ```bash
 python3 results/ferreira-simon-beta-prime/verify.py
