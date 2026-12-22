@@ -35,7 +35,11 @@ sums. The [second](check_transfer.py) compares the polynomial with an
 enumeration of restrictions using rational arithmetic. These are small
 examples for a written proof. There has been no external refereeing.
 
-**Lean status:** none.
+**Lean status:** full for this partial result.
+[`TrifferenceFourthMoment.lean`](../../lean/Conjectures/TrifferenceFourthMoment.lean)
+proves every estimate in the note with only the standard axioms and no assumed
+theorem. The growth rate remains open. See the
+[formalization scope](FORMALIZATION.md).
 
 [Research source and internal review](https://github.com/1337isnot1337/solved-conjectures/tree/d1972cb01b89564466d166201b556c619dcfb4f1/research/trifference)
 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/2445)

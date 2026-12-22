@@ -49,4 +49,6 @@ The [transfer theorem](transfer/) gives ordinary limits for prime-fiber and frac
 
 These are partial theorems on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. The proofs here are independent of those estimates.
 
-**Lean status:** None. Written proof with self-checks. No independent review or external refereeing is claimed.
+**Lean status:** partial. [`Erdos301Density.lean`](../../lean/Conjectures/Erdos301Density.lean) and its submodules prove the [density theorem](proof.md), including the comparison function, with only the standard axioms and no assumed theorem. The tree removal, crossing, four-position and transfer theorems and the numerical bounds are not formalized. See the [formalization scope](FORMALIZATION.md).
+
+Written proof with self-checks. No independent review or external refereeing is claimed.

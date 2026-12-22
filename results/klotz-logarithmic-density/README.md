@@ -24,4 +24,6 @@ Every such triple occurs even when the forbidden sets are just pairs of differen
 
 The proof compares reciprocal weights before and after admitting new primes. To separate the limits, one family of forbidden ratios applies permanently and a second applies on alternating intervals. A third rule lets us vary the finite optimum without changing either density of individual sets.
 
-**Lean status:** None. Written proof with a self-check. No independent review or external refereeing is claimed.
+**Lean status:** full. [`KlotzLogarithmicDensity.lean`](../../lean/Conjectures/KlotzLogarithmicDensity.lean) proves the complete classification with only the standard axioms. See the [formalization scope](FORMALIZATION.md).
+
+Written proof with a self-check. No independent review or external refereeing is claimed.

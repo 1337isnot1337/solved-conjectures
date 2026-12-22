@@ -2,7 +2,7 @@
 
 **11 December 2026.** [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/802) · [First version of the energy argument](https://github.com/1337isnot1337/solved-conjectures/blob/934fb38cef0a3cab0c2a052336ddeb40d317d3ed/research/erdos-1192-square-mean-bases/ALGEBRAIC.md)
 
-This is a partial result. There has been no independent review, external refereeing or Lean verification. The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
+This is a partial result. There has been no independent review or external refereeing. The graph theorem has since been [proved in Lean](FORMALIZATION.md). The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
 
 ## Exact question and difference from the finite theorem
 

@@ -1,6 +1,6 @@
 # Scope and proof audit
 
-**11 December 2026.** This is the author’s audit of a written disproof. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. There is no independent mathematical review, external refereeing or Lean verification. The [source note](SOURCES.md) records the prior-resolution search and its limitations.
+**11 December 2026.** This is the author’s audit of a written disproof. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. There is no independent mathematical review or external refereeing. The binary case has since been [proved in Lean](FORMALIZATION.md). The [source note](SOURCES.md) records the prior-resolution search and its limitations.
 
 ## Quantifiers
 

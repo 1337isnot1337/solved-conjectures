@@ -1,5 +1,89 @@
 # History
 
+## 22 December 2026 — Twenty contributed Lean proofs
+
+[FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the twenty Lean proofs described in the next twenty entries, in pull requests [#2715](https://github.com/1337isnot1337/solved-conjectures/pull/2715), [#2716](https://github.com/1337isnot1337/solved-conjectures/pull/2716), [#2717](https://github.com/1337isnot1337/solved-conjectures/pull/2717), [#2718](https://github.com/1337isnot1337/solved-conjectures/pull/2718), [#2719](https://github.com/1337isnot1337/solved-conjectures/pull/2719), [#2720](https://github.com/1337isnot1337/solved-conjectures/pull/2720), [#2722](https://github.com/1337isnot1337/solved-conjectures/pull/2722), [#2723](https://github.com/1337isnot1337/solved-conjectures/pull/2723), [#2724](https://github.com/1337isnot1337/solved-conjectures/pull/2724), [#2725](https://github.com/1337isnot1337/solved-conjectures/pull/2725), [#2726](https://github.com/1337isnot1337/solved-conjectures/pull/2726), [#2727](https://github.com/1337isnot1337/solved-conjectures/pull/2727), [#2728](https://github.com/1337isnot1337/solved-conjectures/pull/2728), [#2729](https://github.com/1337isnot1337/solved-conjectures/pull/2729), [#2730](https://github.com/1337isnot1337/solved-conjectures/pull/2730), [#2731](https://github.com/1337isnot1337/solved-conjectures/pull/2731), [#2732](https://github.com/1337isnot1337/solved-conjectures/pull/2732), [#2733](https://github.com/1337isnot1337/solved-conjectures/pull/2733), [#2734](https://github.com/1337isnot1337/solved-conjectures/pull/2734) and [#2735](https://github.com/1337isnot1337/solved-conjectures/pull/2735). Ten cover everything their entry states. The other ten cover part of it.
+
+## 22 December 2026 — Lean proof of the countable trumping criterion and boundary counterexamples
+
+New Lean modules prove the [main results on Pereira and Plosker’s trumping conjecture](results/pereira-plosker-trumping/FORMALIZATION.md) with no assumed theorem. They cover the exact criterion for a countable catalyst between probability vectors of finite entropy, the multiplier criterion for Dirichlet series, the counterexamples for a continuous boundary derivative, and the positive Dini and holomorphic cases. The note on the entropy of catalysts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean disproof of Chae and Lee’s dense sumset conjecture
+
+New Lean modules prove that [Chae and Lee’s Conjecture 5.1](results/chae-lee-threefold-sumsets/FORMALIZATION.md) is false, with no assumed theorem. For every odd $`k\ge3`$ and every large elementary abelian 2-group of order $`n`$, all subsets missing at most $`n^{2/(k+1)}`$ points, up to a power of $`\log n`$, are $`k`$-fold sumsets. The conjectured exponent is $`1/k`$. Even $`k`$ and the other families of groups are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of Yan–Peng’s disjoint-union conjecture
+
+New Lean modules prove the [disjoint-union theorem for Lagrangian-perfect hypergraphs](results/yan-peng-disjoint-unions/FORMALIZATION.md) with no assumed theorem. The union of two perfect $`r`$-graphs of orders at least $`r`$ is perfect whenever the total order is large in terms of $`r`$. The modules also prove the splitting theorem, the description of equality and the small-component corollary. The entry’s Lean status is now full. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the coloring for Cohen’s question
+
+New Lean modules prove the [negative answer to Cohen’s logarithmic question](results/erdos-187-cohen/FORMALIZATION.md) in Erdős problem 187. One two-coloring of the integers has monochromatic progressions of length $`O(\log d/\log\log d)`$ for every large common difference $`d`$. No external theorem is assumed, and the entry’s Lean status is now full. The optimal rate remains open. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the edge-polytope Ehrhart counterexamples
+
+New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. Conjecture 4.9(ii) remains open. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the weighted fourth moment for trifferent codes
+
+A new Lean module proves the [weighted fourth-moment estimate](results/trifference/FORMALIZATION.md) for trifferent codes with no assumed theorem, together with the bounds on the signed triple sum and the off-diagonal polynomial. The entry’s Lean status is now full for this partial result. No new rate bound follows, and the growth rate remains open. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of the fixed-start bound for factorial sums
+
+New Lean modules prove the [fixed-start theorem for Erdős problem 404](results/erdos-404-factorial-sums/FORMALIZATION.md) with no assumed theorem. For large primes $`p`$ and every first term up to $`p/2`$, some sum of distinct factorials has $`p`$-adic valuation larger than any fixed power of $`p`$. The density theorem for varying starts is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the rank-1,673 disproof of Volkmann’s formula
+
+A new Lean module proves this project’s [disproof of Volkmann’s small Davenport formula](results/extraspecial-davenport/FORMALIZATION.md) at rank 1,673 and the lower bound $`4s+2r+3`$ for $`s\ge2`$ and $`s+r\ge1675`$. The kernel checks the finite certificate. The exact value takes Volkmann’s upper bound as an explicit hypothesis, so the entry’s Lean status is partial. Volkmann independently disproved the formula, later at rank 31. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of two orientation bounds for high-chromatic graphs
+
+A new Lean module proves [two bounds on Erdős problem 761](results/erdos-761-orientations/FORMALIZATION.md) with no assumed theorem: the sublogarithmic order bound for every fixed number of acyclic colours, and the near-linear bound for graphs defined by equalities between coordinates. The limitation construction is not formalized, so the entry’s Lean status is partial. The Erdős–Neumann-Lara conjecture remains open. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of logarithmic subcubic growth for a greedy sequence
+
+A new Lean module proves the [greedy-sequence theorem](results/erdos-357-distinct-consecutive-sums/FORMALIZATION.md) for distinct consecutive sums with no assumed theorem. The sum of $`a_n/n^4`$ up to $`X`$ is $`O(\log\log X)`$, and the indices with $`a_n\ge\eta n^3`$ have logarithmic density zero. The finite lower bound and the other notes on Erdős problem 357 are not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of the unit-fraction density theorem
+
+New Lean modules prove the [density theorem for Erdős problem 301](results/erdos-301-density/FORMALIZATION.md) with no assumed theorem: the upper limit equals the infimum of the finite divisor bounds, and the exceptional sizes have finite logarithmic weight. The theorem covers every hereditary condition preserved by common division. The removal, transfer and numerical results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the polynomial graph energy theorem
+
+New Lean modules prove the [graph theorem for Erdős problem 1192](results/erdos-1192-quadratic-energy/FORMALIZATION.md) with no assumed theorem: the energy lower bound near quadratic images, matching polynomial graphs at every number of nonquadratic coordinates, and the cubic refinement. The signed translates theorem is not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the growing-facets Turán density
+
+A new Lean module proves that any $`k`$ facets on $`r+1`$ vertices ([scope](results/turan-growing-facets/FORMALIZATION.md)) have Turán density asymptotic to $`k/r`$ as $`k`$ grows, uniformly for $`k\le r+1`$ and with relative error $`O(k^{-1/10})`$. It assumes no theorem: a direct construction covers the range where the written proof cites Pikhurko, Yang and Zhu. The corollary on prime multiples is not formalized, so the entry’s Lean status is partial. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of Simon’s Tricomi determinant conjecture
+
+A new Lean module proves [Simon’s conjecture](results/simon-tricomi-wronskian/FORMALIZATION.md) with no assumed hypotheses: for every order and all positive parameters above the staircase, the weighted Tricomi determinant is positive and strictly decreasing on the positive half-line. The derivative identity is proved algebraically for Hankel matrices, without analytic continuation. The entry’s Lean status is now full. The module uses only the standard axioms.
+
+## 21 December 2026 — Lean proof of the Erdős 554 partial results
+
+New Lean modules prove the [odd-cycle Ramsey results](results/erdos-554-odd-cycle-ratios/FORMALIZATION.md) with no assumed theorem: the triangle lower bound $`(c\sqrt k/(\log k)^3)^k`$, the vanishing ratio for every fixed odd cycle of length at least seven, and the five-cycle bound $`\sqrt{k!}\exp(O(\sqrt k))`$. The five-cycle ratio remains open. The modules use only the standard axioms.
+
+## 21 December 2026 — Lean proof of the minimum-overlap moment theorem
+
+New Lean modules prove the [window-moment theorem](results/erdos-36-minimum-overlap/FORMALIZATION.md) for the continuous minimum-overlap constant with no assumed hypotheses: the two-sided estimate, the $`n^{-2/3}`$ rate, the reconstruction and the two-prefix test. Kernel-checked integer computations exclude every reweighting of the 262 published profiles at cap 0.382. The value of the constant remains open. The modules use only the standard axioms.
+
+## 21 December 2026 — Lean proof of edge transport in Conway’s 99-graph problem
+
+New Lean modules prove that in any strongly regular graph with parameters $`(99,14,1,2)`$ parallel moves across squares [connect all 1,386 ordered edges](results/conway-99-transport/FORMALIZATION.md). They also prove that the real matrices supported on edges and the diagonal and commuting with adjacency are the combinations of adjacency and the identity. The covers, ranks and binary incidence results are not formalized, so the entry’s Lean status is partial. The modules use only the standard axioms.
+
+## 21 December 2026 — Lean proof of the Erdős 616 upper bound
+
+A new Lean module proves the [local transversal bound](results/erdos-616-local-transversals/FORMALIZATION.md) $`\lceil(r+2)/(5+10^{-8})\rceil`$ for every $`r\ge3`$, with no unproved hypotheses and for families of any size. The optimal bound remains open. The module uses only the standard axioms.
+
+## 21 December 2026 — Lean proof of Klotz’s logarithmic density classification
+
+A new Lean module proves the [exact range](results/klotz-logarithmic-density/FORMALIZATION.md) of the three logarithmic densities for nonempty homogeneous systems, $`0\le a\le b\le c\lt1`$, with no unproved hypotheses. Both the existence of the finite limit and the realization of every triple by forbidden pairs are included. The module uses only the standard axioms.
+
+## 21 December 2026 — Lean proof for Mauldin’s circle subgroup problem
+
+A new Lean module proves the [quantitative theorem](results/mauldin-circle-origami/FORMALIZATION.md) with no unproved hypotheses: a circle subgroup that forces lower box dimension one in every countable cover, while the field it generates has Hausdorff dimension zero in every finite power. The ring and origami statements are included. The closing consequence, which rests on theorems of other authors, is not formalized. The module uses only the standard axioms.
+
 ## 21 December 2026 — Verify the five-colour sphere
 
 The [Lean proof](results/malen-five-sphere/README.md#verification) shows that the two-sphere has measurable chromatic number five for unit distance at every radius in an interval that ends at $`1/\sqrt3`$. It also covers the statement about four measurable colours at all larger radii except $`1/\sqrt2`$, and Straus’s five-colouring.

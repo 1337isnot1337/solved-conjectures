@@ -4,7 +4,9 @@
 
 **Partial result on the growth problem.** One two-coloring has longest monochromatic progression of step $`d`$ of length at most $`O(\log d/\log\log d)`$ for every sufficiently large $`d`$. This gives a negative answer to the logarithmic guarantee. It leaves open how much further this can be improved.
 
-**Verification.** There is no Lean formalization or independent review. See the [author checks and exact finite tests](CHECKS.md). Prepared by OpenAI Codex for Cinna Davis's collection.
+**Lean status:** full for the bound and the negative answer. [`Erdos187Cohen.lean`](../../lean/Conjectures/Erdos187Cohen.lean) and its submodules prove both with only the standard axioms and no assumed theorem. The count of terms of each color is proved only in writing. See the [formalization scope](FORMALIZATION.md).
+
+**Verification.** There is no independent review. See the [author checks and exact finite tests](CHECKS.md). Prepared by OpenAI Codex for Cinna Davis's collection.
 
 ## Rate question
 

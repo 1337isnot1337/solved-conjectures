@@ -135,4 +135,4 @@ a contradiction. This proves the theorem.
 
 ---
 
-The argument is analytic. The [finite checks](verify.py) are supplementary. This is an author-checked partial result for [Erdős 554](https://www.erdosproblems.com/554), without independent or formal verification.
+The argument is analytic. The [finite checks](verify.py) are supplementary. This is an author-checked partial result for [Erdős 554](https://www.erdosproblems.com/554), without independent review. The bound is [proved in Lean](FORMALIZATION.md).
