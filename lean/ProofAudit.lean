@@ -17539,7 +17539,13 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `EGHFourConfiguration.exists_system_of_card_continuum,
+    `EGHFourConfiguration.exists_system_on_omega1_of_CH,
+    `EGHFourConfiguration.hasPrivateApex_iff,
+    `EGHFourConfiguration.exists_twoBounded_coloring,
+    `EGHFourConfiguration.exists_isProper_of_rainbowPartition,
+    `EGHFourConfiguration.no_system_on_omega1_of_rainbowPartition]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
