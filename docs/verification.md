@@ -3990,6 +3990,10 @@ Run `python3 results/defant-engen-miller-lassalle/interval_check.py` to verify t
 
 Run `python3 results/hkm-ehrhart/check_sturm.py` and `python3 results/hkm-ehrhart/check_interlace.py` to reproduce the two exact complete-multipartite counterexamples. The [proof](../results/hkm-ehrhart/STURM-CERTIFICATE.md) and [interlacing supplement](../results/hkm-ehrhart/INTERLACING-CL.md) give the mathematical derivation.
 
+## Sagan–Wilson’s plactic centralizer conjecture
+
+The Lean module [`SaganWilsonPlacticStability.lean`](../lean/Conjectures/SaganWilsonPlacticStability.lean) proves both clauses of the [stability theorem](../results/sagan-wilson-plactic/PROOF.md). The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sagan-wilson-plactic/FORMALIZATION.md). Run `python3 results/sagan-wilson-plactic/check.py` for separate finite diagnostics.
+
 ## Sagan–Wilson coefficient mode certificate
 
 Run `python3 results/sagan-wilson-plactic-mode/check.py` to verify the exact length-ten witness. The [proof](../results/sagan-wilson-plactic-mode/PROOF.md) also gives the general asymptotic position independently of the finite check. The [Lean receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/sagan-wilson-plactic-mode/verification/receipt.json) records strict compilation, the complete axiom audit and stock-kernel replay. Run `python3 results/sagan-wilson-plactic-mode/check_tableaux.py` for the direct insertion comparison.

@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of Sagan–Wilson’s plactic centralizer conjecture
+
+A new Lean module proves [both clauses of the conjecture](results/sagan-wilson-plactic/FORMALIZATION.md) with no assumed theorem. Let $`u`$ be a word on the positive integers with largest letter $`m`$. The words that commute with $`u^k`$ in the plactic monoid are the same for all $`k\ge m(m+1)/2+2`$, and they are the words that commute with some positive power of $`u`$. The module also proves the facts about Johnson and Kambites’s tropical representation that the written proof cites. It uses only the standard axioms.
+
 ## 22 December 2026 — Lean proof of linear Lipschitz clustering
 
 A new Lean module proves the [answer to Kovalev’s clustering questions](results/kovalev-lipschitz-clustering/FORMALIZATION.md) with no assumed theorem. For every real or complex normed space and all $`1\le k\lt n`$, there is a retraction from the nonempty sets of at most $`n`$ points to those of at most $`k`$ points. It sends each set into its convex hull and has Lipschitz constant at most $`2+32(n-1)`$ for the Hausdorff distance. The Lean proof also gives the constant $`1+28(n-1)`$. The cited lower bound and the extension to spaces with a barycenter are not formalized. The module uses only the standard axioms.

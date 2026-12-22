@@ -17351,7 +17351,11 @@ run_cmd do
     `Erdos158TwoRepresentations.Boxes.counterexample_digit_dependence,
     `KovalevLipschitzClustering.linear_retraction,
     `KovalevLipschitzClustering.linear_retraction_sharper,
-    `KovalevLipschitzClustering.linear_retraction_complex]
+    `KovalevLipschitzClustering.linear_retraction_complex,
+    `SaganWilsonPlacticStability.alphabet_only_threshold,
+    `SaganWilsonPlacticStability.centralizer_power_eq_iUnion,
+    `SaganWilsonPlacticStability.sagan_wilson_stability,
+    `SaganWilsonPlacticStability.kEq_of_W_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
