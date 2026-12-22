@@ -17539,7 +17539,16 @@ run_cmd do
     `MarbleWalk.Approx.tuple_count,
     `MarbleWalk.Approx.Parameters.table_bound,
     `MarbleWalk.Approx.uniform_error,
-    `MarbleWalk.Approx.uniform_grouping]
+    `MarbleWalk.Approx.uniform_grouping,
+    `JeffriesHypertournamentsPolynomial.jeffries_conjecture_6_27_polynomial,
+    `JeffriesHypertournamentsPolynomial.exists_dice_exact_polynomial,
+    `JeffriesHypertournamentsPolynomial.core_exact,
+    `JeffriesHypertournamentsPolynomial.short_balance,
+    `JeffriesHypertournamentsPolynomial.sum_perm,
+    `JeffriesHypertournamentsPolynomial.sum_coeff,
+    `JeffriesHypertournamentsPolynomial.monomial_symm,
+    `JeffriesHypertournamentsPolynomial.auxVal_bijective,
+    `JeffriesHypertournamentsPolynomial.faces_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

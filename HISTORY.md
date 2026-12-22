@@ -1,5 +1,9 @@
 # History
 
+## 22 December 2026 — Lean proof of the polynomial face bound for hypertournament dice
+
+A new Lean module proves the polynomial face bound of the [hypertournament dice theorem](results/jeffries-hypertournaments/FORMALIZATION.md). For fixed $`r`$, dice with $`O_r(n^r)`$ faces realize any prescribed weak orders of win counts on every group of two to $`r`$ players. The number of faces does not depend on the prescription. Together with the earlier module, which proves the count $`g(r)\cdot n!`$, both face counts of the written theorem are now verified. The module uses only the standard axioms and no assumed theorem.
+
 ## 22 December 2026 — Marbles on a self-avoiding walk
 
 The [unranked aside on xkcd 2529](https://github.com/1337isnot1337/solved-conjectures/tree/main/asides/xkcd-2529) gives the exact distribution for four marks after sixteen steps, a transfer calculation and bounds for longer walks. The probability law is uniform over completed walks. The sharp growth rate remains open.
