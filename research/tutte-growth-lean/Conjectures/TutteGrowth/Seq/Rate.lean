@@ -91,6 +91,10 @@ theorem tendsto_tutte (hw : 0 < w) (hx : 0 < x) (hq : (x - 1) * w ≤ 2) (hd : 3
   field_simp
   ring
 
+theorem _root_.TutteGrowth.IsRoot.rate_pos (h : IsRoot w c k r) (hw : 0 < w) (hc : -1 - w < c)
+    (hJ : 0 < fJ w c r) : 0 < rate (k + 1) w c r :=
+  h.exp_phi hw hc hJ ▸ Real.exp_pos _
+
 end RegularSeq
 
 end TutteGrowth

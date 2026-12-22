@@ -148,16 +148,19 @@ theorem IsRoot.nhds_le (h : IsRoot w c k r) : 𝓝[<] r ≤ 𝓝[Set.Icc 0 1] r 
   nhdsWithin_le_iff.2 (mem_of_superset (Ioo_mem_nhdsLT h.pos)
     fun _ ht => ⟨ht.1.le, ht.2.le.trans h.le_one⟩)
 
+theorem IsRoot.fQ_nonneg (h : IsRoot w c k r) (hw : 0 < w) (hc : -1 - w < c) (hc1 : c ≤ 1)
+    (hk : 1 ≤ k) : 0 ≤ fQ w c k r := by
+  have hcont : Tendsto (fQ w c k) (𝓝[<] r) (𝓝 (fQ w c k r)) := by
+    have : Continuous (fQ w c k) := by unfold fQ fA fB; fun_prop
+    exact this.continuousAt.mono_left nhdsWithin_le_nhds
+  refine ge_of_tendsto hcont ?_
+  filter_upwards [Ioo_mem_nhdsLT h.pos] with t ht
+  exact (fQ_pos hw hc hc1 hk ht.1.le (ht.2.trans_le h.le_one)
+    (h.zf_lt hw hc hk ht.1.le ht.2)).le
+
 theorem IsRoot.fJ_pos (h : IsRoot w c k r) (hw : 0 < w) (hc : -1 - w < c) (hc1 : c ≤ 1)
     (hk : 2 ≤ k) : 0 < fJ w c r := by
-  have hQ : 0 ≤ fQ w c k r := by
-    have hcont : Tendsto (fQ w c k) (𝓝[<] r) (𝓝 (fQ w c k r)) := by
-      have : Continuous (fQ w c k) := by unfold fQ fA fB; fun_prop
-      exact this.continuousAt.mono_left nhdsWithin_le_nhds
-    refine ge_of_tendsto hcont ?_
-    filter_upwards [Ioo_mem_nhdsLT h.pos] with t ht
-    exact (fQ_pos hw hc hc1 (by omega) ht.1.le (ht.2.trans_le h.le_one)
-      (h.zf_lt hw hc (by omega) ht.1.le ht.2)).le
+  have hQ := h.fQ_nonneg hw hc hc1 (by omega)
   rw [fJ_eq (k := k)]
   have h₂ : (0 : ℝ) < k - 1 := by
     have : (2 : ℝ) ≤ k := by exact_mod_cast hk
