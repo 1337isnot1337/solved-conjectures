@@ -1,5 +1,17 @@
 # History
 
+## 22 December 2026 — Lean proof of the two-representation construction for Erdős 158
+
+New Lean modules prove the [main partial results on Erdős problem 158](results/erdos-158-two-representations/FORMALIZATION.md) with no assumed theorem. One infinite set of positive integers has at most two representations of every integer and counting function between $`x^{\sqrt6-2}\exp(-C\sqrt{\log x})`$ and $`x^{\sqrt6-2}`$ for all large $`x`$. The digit restriction on a counterexample at square-root density is also proved. The box estimate in several coordinates is not formalized, so the entry’s Lean status is partial. The square-root question remains open. The modules use only the standard axioms.
+
+## 22 December 2026 — Lean proof of the strictly convex coloring counterexample
+
+A new Lean module proves the [counterexample to the conjecture of Frankl, Gehér, Sagdeev and Tóth](results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) with no assumed theorem. There are a strictly convex norm on real five-space and a bounded countably infinite set such that every coloring by the natural numbers has an isometric copy of the set that misses a color. Adam Benazouz contributed the written proof. The Lean proof makes every parameter explicit and builds the norm from an $`\ell^4`$ term and a supremum of linear functionals. The notes on strictly convex planes and polynomial norms are not formalized. The module uses only the standard axioms.
+
+## 22 December 2026 — Lean proof of the power saving for perfect difference sets
+
+New Lean modules prove the [endpoint bound for Erdős problem 1194](results/erdos-1194-perfect-differences/FORMALIZATION.md) with no assumed theorem. One set of positive integers represents every $`n\ge1`$ exactly once as a difference, with larger endpoint $`O(n^{2.9999})`$. The Lean proof uses fixed polynomial projections and finite counting in place of random fields and isomorphisms. The counting function of the set is not formalized, so the entry’s Lean status is partial. The optimal exponent remains open. The modules use only the standard axioms.
+
 ## 22 December 2026 — Lean proof that no uniform width gives four colors
 
 New Lean modules prove the negative answer to [Hutchinson, Richter and Seymour’s question](results/hutchinson-richter-seymour/FORMALIZATION.md) with no assumed theorem. For every width $`r\ge3`$ and chromatic number $`k\ge5`$, all large genera have triangulations with exactly these values and all degrees divisible by six. The proof replaces Thomassen’s five-list-color theorem with a direct coloring in layers. The upper bounds on a sufficient width remain written proofs. The modules use only the standard axioms.

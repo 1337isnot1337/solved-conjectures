@@ -1615,7 +1615,7 @@ Run `python3 -I -B results/abelian-planar-difference-sets/check_rank.py` and `py
 
 ## Erdős’s problem on perfect difference sets
 
-Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
+The Lean module [`Erdos1194PerfectDifferences.lean`](../lean/Conjectures/Erdos1194PerfectDifferences.lean) and its submodules prove the endpoint bound with exponent $`2.9999`$. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1194-perfect-differences/FORMALIZATION.md). Run `python3 -I -O -B results/erdos-1194-perfect-differences/check.py` for the three-level field example and rational exponent comparisons. The [audit](../results/erdos-1194-perfect-differences/audit.md) separates these checks from the [counting argument](../results/erdos-1194-perfect-differences/counts.md) and the [infinite construction](../results/erdos-1194-perfect-differences/proof.md).
 
 ## Hegyvári–Hennecart–Plagne bounded-gap threshold
 
@@ -2249,7 +2249,7 @@ The standard-library [Stanley checkers](research-results/stanley-tree-subdivisio
 
 ## Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture
 
-Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` for exact height identities and rational curvature and support bounds. The [review](../results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) distinguishes these checks from the full written argument.
+The Lean module [`FranklGeherSagdeevTothStrictConvexity.lean`](../lean/Conjectures/FranklGeherSagdeevTothStrictConvexity.lean) proves the counterexample in five-space. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md). Run `python3 results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py` for exact height identities and rational curvature and support bounds. The [review](../results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) distinguishes these checks from the full written argument.
 
 ## Bonfioli’s double-angle tiling conjecture
 
@@ -2554,7 +2554,7 @@ Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 posi
 
 ## Erdős 158 on infinite sets with at most two representations
 
-Run `python3 -I -B results/erdos-158-two-representations/check_power.py` and `python3 -I -B results/erdos-158-two-representations/check_boxes.py`. The first tests the rounding rule, high-digit coincidences, forced deletion and prime inputs. The second verifies the finite entropy, partition, translate and rectangle inequalities on small instances. The [partial results](../results/erdos-158-two-representations/README.md) use written arguments for the infinite statements.
+The Lean module [`Erdos158TwoRepresentations.lean`](../lean/Conjectures/Erdos158TwoRepresentations.lean) and its submodule prove the construction and the digit restriction. The development is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-158-two-representations/FORMALIZATION.md). Run `python3 -I -B results/erdos-158-two-representations/check_power.py` and `python3 -I -B results/erdos-158-two-representations/check_boxes.py`. The first tests the rounding rule, high-digit coincidences, forced deletion and prime inputs. The second verifies the finite entropy, partition, translate and rectangle inequalities on small instances. The [partial results](../results/erdos-158-two-representations/README.md) use written arguments for the infinite statements.
 
 ## Erdős–Pach on rare distances
 

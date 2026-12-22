@@ -8,7 +8,7 @@ The separate [counting argument](density.md) answers the R1 existence question i
 
 ## Mathematical checks
 
-These were direct checks of the written argument. There has been no independent review, external refereeing or Lean verification.
+These were direct checks of the written argument. There has been no independent review or external refereeing. The endpoint bound has since been [proved in Lean](FORMALIZATION.md).
 
 1. **Identifying the stages.** The high digits are small even at a marker position. The bound on the four lower tails works for signed low parts. The marker encoding includes zero, so an equality between four endpoints detects multiplicities even if fewer than four are in that block. An older marker hidden among the low digits has endpoints too small to realize a cross difference of the latest stage.
 2. **Signs and carries.** After the identifier comparison one may have to move terms to compare two endpoints with the same identifier. The signs in the low parts belong to the endpoints and survive this rearrangement. Parity removes the possible carry $`\pm p`$ when four balanced digits are combined. The omitted zero residue vector is essential to the argument distinguishing two opposite signs. The odd modulus $`q`$ need not be prime.
